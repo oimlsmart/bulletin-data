@@ -1,0 +1,25 @@
+schema_version: 1
+issue_id: 1969-02
+dir: 1969/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 57
+ocr_lines: 2359
+ocr_chars: 111304
+pdfs:
+- filename: 1969-bulletin-36.pdf
+  stem: 1969-bulletin-36
+  role: single
+  pages: 57
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 111304
+    start_line: 1
+    end_line: 2359
+    page_markers:
+    - 0
+    - 8

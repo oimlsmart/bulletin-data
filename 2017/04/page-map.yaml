@@ -1,0 +1,42 @@
+schema_version: 1
+issue_id: 2017-04
+dir: 2017/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 44
+ocr_lines: 2176
+ocr_chars: 132186
+pdfs:
+- filename: oiml_bulletin_october_2017.pdf
+  stem: oiml_bulletin_october_2017
+  role: single
+  pages: 44
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 132186
+    start_line: 1
+    end_line: 2176
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 4
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 14
+    - 16
+    - 18
+    - 20
+    - 22
+    - 24
+    - 26
+    - 28
+    - 29

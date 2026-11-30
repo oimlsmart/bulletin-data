@@ -1,0 +1,39 @@
+schema_version: 1
+issue_id: 1991-01
+dir: 1991/01
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 82
+ocr_lines: 3651
+ocr_chars: 184522
+pdfs:
+- filename: 1991-bulletin-122.pdf
+  stem: 1991-bulletin-122
+  role: single
+  pages: 82
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 184522
+    start_line: 1
+    end_line: 3651
+    page_markers:
+    - 0
+    - 2
+    - 3
+    - 5
+    - 8
+    - 9
+    - 10
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20

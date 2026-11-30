@@ -1,0 +1,44 @@
+schema_version: 1
+issue_id: 1974-01
+dir: 1974/01
+layout: multi-bulletin
+ocr_file: ocr.md
+status: mapped
+strategy: page-reset
+reason: null
+total_pdf_pages: 124
+ocr_lines: 2490
+ocr_chars: 122964
+pdfs:
+- filename: 1974-bulletin-54.pdf
+  stem: 1974-bulletin-54
+  role: bulletin
+  pages: 76
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 78607
+    start_line: 1
+    end_line: 1032
+    page_markers:
+    - 0
+    - 10
+    - 12
+    - 13
+    - 15
+    - 16
+    - 20
+- filename: 1974-bulletin-57.pdf
+  stem: 1974-bulletin-57
+  role: bulletin
+  pages: 48
+  page_offset: 76
+  ocr_slice:
+    start_char: 78607
+    end_char: 122964
+    start_line: 1034
+    end_line: 2490
+    page_markers:
+    - 12
+    - 13
+    - 15

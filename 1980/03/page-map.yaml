@@ -1,0 +1,35 @@
+schema_version: 1
+issue_id: 1980-03
+dir: 1980/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 62
+ocr_lines: 2561
+ocr_chars: 125395
+pdfs:
+- filename: 1980-bulletin-80.pdf
+  stem: 1980-bulletin-80
+  role: single
+  pages: 62
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 125395
+    start_line: 1
+    end_line: 2561
+    page_markers:
+    - 0
+    - 4
+    - 5
+    - 6
+    - 7
+    - 9
+    - 14
+    - 17
+    - 20
+    - 26
+    - 28
+    - 29

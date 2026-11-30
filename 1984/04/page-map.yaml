@@ -1,0 +1,32 @@
+schema_version: 1
+issue_id: 1984-04
+dir: 1984/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 62
+ocr_lines: 2571
+ocr_chars: 140171
+pdfs:
+- filename: 1984-bulletin-97.pdf
+  stem: 1984-bulletin-97
+  role: single
+  pages: 62
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 140171
+    start_line: 1
+    end_line: 2570
+    page_markers:
+    - 0
+    - 1
+    - 3
+    - 4
+    - 5
+    - 6
+    - 13
+    - 21
+    - 27

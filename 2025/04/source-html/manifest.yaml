@@ -1,0 +1,58 @@
+schema_version: 1
+pubid: 2025-04
+issue: 2025/04
+issue_url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04
+captured_at: '2026-11-30T06:19:57+00:00'
+pages:
+- role: index
+  url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04
+  final_url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04
+  http_status: 200
+  fetched_at: '2026-11-30T06:19:38+00:00'
+  sha256: 2ceaf8cdc1623bcd9233d4809cddf4589e6177607d92548ec07aebb99717e9e8
+  file: index.html
+- role: article
+  url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250401
+  final_url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250401
+  http_status: 200
+  fetched_at: '2026-11-30T06:19:42+00:00'
+  sha256: 6b3d7092469de3ae32e4d1161a476765a8880a853cec75a79be0cf3b9f517a89
+  slug: '20250401'
+  file: 20250401.html
+  markdown: articles/01-20250401.md
+- role: article
+  url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250402
+  final_url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250402
+  http_status: 200
+  fetched_at: '2026-11-30T06:19:45+00:00'
+  sha256: 766e236d77223e3a4e4506df7b9bfcef31b77d9ae1f91c80df1f60115bbf8827
+  slug: '20250402'
+  file: 20250402.html
+  markdown: articles/02-20250402.md
+- role: article
+  url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250403
+  final_url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250403
+  http_status: 200
+  fetched_at: '2026-11-30T06:19:49+00:00'
+  sha256: 5463a3365acfc9242133e097db610361b7030752de8fe067dd7f696738728f71
+  slug: '20250403'
+  file: 20250403.html
+  markdown: articles/03-20250403.md
+- role: article
+  url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250404
+  final_url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250404
+  http_status: 200
+  fetched_at: '2026-11-30T06:19:53+00:00'
+  sha256: 88a7560e4ab7c04a0807c9137fbbdecab949349bafa470a330fefb658a8b9735
+  slug: '20250404'
+  file: 20250404.html
+  markdown: articles/04-20250404.md
+- role: article
+  url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250405
+  final_url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250405
+  http_status: 200
+  fetched_at: '2026-11-30T06:19:57+00:00'
+  sha256: fc9bc4a6f2a787aee736c2b1747b10d1029f0ff9dd81f208281c3ff04d693fa2
+  slug: '20250405'
+  file: 20250405.html
+  markdown: articles/05-20250405.md

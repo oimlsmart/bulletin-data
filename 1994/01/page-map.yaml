@@ -1,0 +1,52 @@
+schema_version: 1
+issue_id: 1994-01
+dir: 1994/01
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 76
+ocr_lines: 5027
+ocr_chars: 214218
+pdfs:
+- filename: oiml-bulletin-jan-1994.pdf
+  stem: oiml-bulletin-jan-1994
+  role: single
+  pages: 76
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 214218
+    start_line: 1
+    end_line: 5027
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

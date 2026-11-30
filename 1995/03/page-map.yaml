@@ -1,0 +1,49 @@
+schema_version: 1
+issue_id: 1995-03
+dir: 1995/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 75
+ocr_lines: 5935
+ocr_chars: 268999
+pdfs:
+- filename: oiml-bulletin-jul-1995.pdf
+  stem: oiml-bulletin-jul-1995
+  role: single
+  pages: 75
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 268999
+    start_line: 1
+    end_line: 5935
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 9
+    - 10
+    - 11
+    - 12
+    - 14
+    - 16
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

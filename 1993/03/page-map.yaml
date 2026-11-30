@@ -1,0 +1,50 @@
+schema_version: 1
+issue_id: 1993-03
+dir: 1993/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 74
+ocr_lines: 4556
+ocr_chars: 202942
+pdfs:
+- filename: 1993-bulletin-132-133.pdf
+  stem: 1993-bulletin-132-133
+  role: single
+  pages: 74
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 202942
+    start_line: 1
+    end_line: 4556
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

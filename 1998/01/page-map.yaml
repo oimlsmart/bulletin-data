@@ -1,0 +1,46 @@
+schema_version: 1
+issue_id: 1998-01
+dir: 1998/01
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 84
+ocr_lines: 6901
+ocr_chars: 270582
+pdfs:
+- filename: oiml-bulletin-jan-1998.pdf
+  stem: oiml-bulletin-jan-1998
+  role: single
+  pages: 84
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 270582
+    start_line: 1
+    end_line: 6901
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 12
+    - 13
+    - 14
+    - 15
+    - 18
+    - 19
+    - 20
+    - 22
+    - 24
+    - 26
+    - 27
+    - 28
+    - 29

@@ -1,0 +1,42 @@
+schema_version: 1
+issue_id: 2015-03
+dir: 2015/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 47
+ocr_lines: 2395
+ocr_chars: 139792
+pdfs:
+- filename: oiml_bulletin_july_2015.pdf
+  stem: oiml_bulletin_july_2015
+  role: single
+  pages: 47
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 139792
+    start_line: 1
+    end_line: 2395
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 6
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 16
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

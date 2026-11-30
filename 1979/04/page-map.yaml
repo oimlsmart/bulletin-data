@@ -1,0 +1,29 @@
+schema_version: 1
+issue_id: 1979-04
+dir: 1979/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 58
+ocr_lines: 2025
+ocr_chars: 104194
+pdfs:
+- filename: 1979-bulletin-77.pdf
+  stem: 1979-bulletin-77
+  role: single
+  pages: 58
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 104194
+    start_line: 1
+    end_line: 2025
+    page_markers:
+    - 0
+    - 5
+    - 17
+    - 18
+    - 27
+    - 28

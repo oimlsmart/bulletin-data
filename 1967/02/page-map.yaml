@@ -1,0 +1,28 @@
+schema_version: 1
+issue_id: 1967-02
+dir: 1967/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 34
+ocr_lines: 607
+ocr_chars: 64895
+pdfs:
+- filename: 1967-bulletin-28.pdf
+  stem: 1967-bulletin-28
+  role: single
+  pages: 34
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 64895
+    start_line: 1
+    end_line: 607
+    page_markers:
+    - 0
+    - 14
+    - 16
+    - 24
+    - 27

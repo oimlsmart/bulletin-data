@@ -1,0 +1,27 @@
+schema_version: 1
+issue_id: 1982-02
+dir: 1982/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 66
+ocr_lines: 2533
+ocr_chars: 154583
+pdfs:
+- filename: 1982-bulletin-87.pdf
+  stem: 1982-bulletin-87
+  role: single
+  pages: 66
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 154583
+    start_line: 1
+    end_line: 2533
+    page_markers:
+    - 0
+    - 13
+    - 27
+    - 28

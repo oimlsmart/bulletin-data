@@ -1,0 +1,41 @@
+schema_version: 1
+issue_id: 2022-04
+dir: 2022/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 47
+ocr_lines: 1406
+ocr_chars: 160358
+pdfs:
+- filename: oiml_bulletin_october_2022.pdf
+  stem: oiml_bulletin_october_2022
+  role: single
+  pages: 47
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 160358
+    start_line: 1
+    end_line: 1406
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 28
+    - 29

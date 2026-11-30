@@ -1,0 +1,48 @@
+schema_version: 1
+issue_id: 2015-01
+dir: 2015/01
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 60
+ocr_lines: 2610
+ocr_chars: 165104
+pdfs:
+- filename: oiml_bulletin_jan_2015.pdf
+  stem: oiml_bulletin_jan_2015
+  role: single
+  pages: 60
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 165104
+    start_line: 1
+    end_line: 2610
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 6
+    - 8
+    - 10
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

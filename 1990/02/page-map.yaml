@@ -1,0 +1,38 @@
+schema_version: 1
+issue_id: 1990-02
+dir: 1990/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 70
+ocr_lines: 2808
+ocr_chars: 151065
+pdfs:
+- filename: 1990-bulletin-119.pdf
+  stem: 1990-bulletin-119
+  role: single
+  pages: 70
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 151065
+    start_line: 1
+    end_line: 2808
+    page_markers:
+    - 0
+    - 1
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 12
+    - 14
+    - 15
+    - 16
+    - 17
+    - 19
+    - 28

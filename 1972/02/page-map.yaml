@@ -1,0 +1,31 @@
+schema_version: 1
+issue_id: 1972-02
+dir: 1972/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 68
+ocr_lines: 2565
+ocr_chars: 120531
+pdfs:
+- filename: 1972-bulletin-47.pdf
+  stem: 1972-bulletin-47
+  role: single
+  pages: 68
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 120531
+    start_line: 1
+    end_line: 2565
+    page_markers:
+    - 0
+    - 1
+    - 3
+    - 4
+    - 24
+    - 25
+    - 27
+    - 29

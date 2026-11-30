@@ -1,0 +1,42 @@
+schema_version: 1
+issue_id: 2013-03
+dir: 2013/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 43
+ocr_lines: 2371
+ocr_chars: 138852
+pdfs:
+- filename: oiml_bulletin_july_2013.pdf
+  stem: oiml_bulletin_july_2013
+  role: single
+  pages: 43
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 138852
+    start_line: 1
+    end_line: 2371
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 6
+    - 7
+    - 8
+    - 10
+    - 12
+    - 14
+    - 15
+    - 18
+    - 21
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

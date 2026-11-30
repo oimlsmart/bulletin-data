@@ -1,0 +1,44 @@
+schema_version: 1
+issue_id: 2014-02
+dir: 2014/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 59
+ocr_lines: 2690
+ocr_chars: 172211
+pdfs:
+- filename: oiml_bulletin_april_july_2014.pdf
+  stem: oiml_bulletin_april_july_2014
+  role: single
+  pages: 59
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 172211
+    start_line: 1
+    end_line: 2690
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 4
+    - 9
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 22
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

@@ -1,0 +1,30 @@
+schema_version: 1
+issue_id: 1970-02
+dir: 1970/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 87
+ocr_lines: 3217
+ocr_chars: 155228
+pdfs:
+- filename: 1970-bulletin-40.pdf
+  stem: 1970-bulletin-40
+  role: single
+  pages: 87
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 155228
+    start_line: 1
+    end_line: 3217
+    page_markers:
+    - 0
+    - 2
+    - 3
+    - 4
+    - 16
+    - 20
+    - 23

@@ -1,0 +1,29 @@
+schema_version: 1
+issue_id: 1977-02
+dir: 1977/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 56
+ocr_lines: 1995
+ocr_chars: 84045
+pdfs:
+- filename: 1977-bulletin-67.pdf
+  stem: 1977-bulletin-67
+  role: single
+  pages: 56
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 84045
+    start_line: 1
+    end_line: 1995
+    page_markers:
+    - 0
+    - 11
+    - 13
+    - 17
+    - 18
+    - 24

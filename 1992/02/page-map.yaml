@@ -1,0 +1,42 @@
+schema_version: 1
+issue_id: 1992-02
+dir: 1992/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 70
+ocr_lines: 2749
+ocr_chars: 140007
+pdfs:
+- filename: 1992-bulletin-127.pdf
+  stem: 1992-bulletin-127
+  role: single
+  pages: 70
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 140007
+    start_line: 1
+    end_line: 2749
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 13
+    - 15
+    - 16
+    - 20
+    - 21
+    - 23
+    - 27
+    - 28

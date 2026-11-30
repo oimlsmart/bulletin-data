@@ -1,0 +1,44 @@
+schema_version: 1
+issue_id: 1978-01
+dir: 1978/01
+layout: multi-bulletin
+ocr_file: ocr.md
+status: mapped
+strategy: page-reset
+reason: null
+total_pdf_pages: 118
+ocr_lines: 2176
+ocr_chars: 91375
+pdfs:
+- filename: 1978-bulletin-70.pdf
+  stem: 1978-bulletin-70
+  role: bulletin
+  pages: 64
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 43869
+    start_line: 1
+    end_line: 710
+    page_markers:
+    - 0
+    - 8
+    - 9
+    - 10
+    - 14
+    - 15
+    - 23
+    - 27
+    - 28
+- filename: 1978-bulletin-73.pdf
+  stem: 1978-bulletin-73
+  role: bulletin
+  pages: 54
+  page_offset: 64
+  ocr_slice:
+    start_char: 43869
+    end_char: 91375
+    start_line: 712
+    end_line: 2176
+    page_markers:
+    - 0

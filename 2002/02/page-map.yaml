@@ -1,0 +1,38 @@
+schema_version: 1
+issue_id: 2002-02
+dir: 2002/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 57
+ocr_lines: 2854
+ocr_chars: 169266
+pdfs:
+- filename: oiml_bulletin_april_2002.pdf
+  stem: oiml_bulletin_april_2002
+  role: single
+  pages: 57
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 169266
+    start_line: 1
+    end_line: 2854
+    page_markers:
+    - 0
+    - 3
+    - 4
+    - 5
+    - 8
+    - 11
+    - 12
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 23
+    - 25

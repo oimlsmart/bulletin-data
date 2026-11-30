@@ -1,0 +1,52 @@
+schema_version: 1
+issue_id: 1994-04
+dir: 1994/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 83
+ocr_lines: 5490
+ocr_chars: 265522
+pdfs:
+- filename: oiml-bulletin-oct-1994.pdf
+  stem: oiml-bulletin-oct-1994
+  role: single
+  pages: 83
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 265522
+    start_line: 1
+    end_line: 5490
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

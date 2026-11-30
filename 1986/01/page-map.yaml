@@ -1,0 +1,33 @@
+schema_version: 1
+issue_id: 1986-01
+dir: 1986/01
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 58
+ocr_lines: 2333
+ocr_chars: 116545
+pdfs:
+- filename: 1986-bulletin-102.pdf
+  stem: 1986-bulletin-102
+  role: single
+  pages: 58
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 116545
+    start_line: 1
+    end_line: 2333
+    page_markers:
+    - 0
+    - 4
+    - 7
+    - 10
+    - 11
+    - 14
+    - 17
+    - 18
+    - 21
+    - 23

@@ -1,0 +1,27 @@
+schema_version: 1
+issue_id: 1973-02
+dir: 1973/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 64
+ocr_lines: 2813
+ocr_chars: 103118
+pdfs:
+- filename: 1973-bulletin-51.pdf
+  stem: 1973-bulletin-51
+  role: single
+  pages: 64
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 103118
+    start_line: 1
+    end_line: 2813
+    page_markers:
+    - 0
+    - 1
+    - 11
+    - 14

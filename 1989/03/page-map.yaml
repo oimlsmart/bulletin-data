@@ -1,0 +1,40 @@
+schema_version: 1
+issue_id: 1989-03
+dir: 1989/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 70
+ocr_lines: 3052
+ocr_chars: 134678
+pdfs:
+- filename: 1989-bulletin-116.pdf
+  stem: 1989-bulletin-116
+  role: single
+  pages: 70
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 134678
+    start_line: 1
+    end_line: 3052
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 5
+    - 8
+    - 9
+    - 10
+    - 12
+    - 13
+    - 14
+    - 15
+    - 17
+    - 20
+    - 24
+    - 25
+    - 29

@@ -1,0 +1,36 @@
+schema_version: 1
+issue_id: 1964-01
+dir: 1964/01
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 84
+ocr_lines: 2885
+ocr_chars: 141109
+pdfs:
+- filename: 1964-bulletin-15.pdf
+  stem: 1964-bulletin-15
+  role: single
+  pages: 84
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 141109
+    start_line: 1
+    end_line: 2885
+    page_markers:
+    - 0
+    - 3
+    - 8
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 17
+    - 18
+    - 19
+    - 20
