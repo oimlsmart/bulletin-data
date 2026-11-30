@@ -7,8 +7,8 @@ status: mapped
 strategy: cumulative-offset
 reason: null
 total_pdf_pages: 48
-ocr_lines: 3242
-ocr_chars: 134506
+ocr_lines: 2115
+ocr_chars: 148836
 pdfs:
 - filename: oiml_bulletin_july_2018.pdf
   stem: oiml_bulletin_july_2018
@@ -17,16 +17,14 @@ pdfs:
   page_offset: 0
   ocr_slice:
     start_char: 0
-    end_char: 134506
+    end_char: 148836
     start_line: 1
-    end_line: 3242
+    end_line: 2115
     page_markers:
     - 0
     - 1
     - 2
-    - 3
     - 4
-    - 5
     - 6
     - 7
     - 8
@@ -68,7 +66,6 @@ pdfs:
     - 44
     - 45
     - 46
-    - 47
 - filename: oiml_bulletin_july_2018_part1.pdf
   stem: oiml_bulletin_july_2018_part1
   role: oversize-part
@@ -76,16 +73,14 @@ pdfs:
   page_offset: 0
   ocr_slice:
     start_char: 0
-    end_char: 68033
+    end_char: 78140
     start_line: 1
-    end_line: 1634
+    end_line: 1163
     page_markers:
     - 0
     - 1
     - 2
-    - 3
     - 4
-    - 5
     - 6
     - 7
     - 8
@@ -110,10 +105,10 @@ pdfs:
   pages: 24
   page_offset: 24
   ocr_slice:
-    start_char: 68033
-    end_char: 134506
-    start_line: 1636
-    end_line: 3242
+    start_char: 78140
+    end_char: 148836
+    start_line: 1165
+    end_line: 2115
     page_markers:
     - 24
     - 25
@@ -138,4 +133,3 @@ pdfs:
     - 44
     - 45
     - 46
-    - 47
