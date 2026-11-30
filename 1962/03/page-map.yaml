@@ -1,0 +1,31 @@
+schema_version: 1
+issue_id: 1962-03
+dir: 1962/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 56
+ocr_lines: 1757
+ocr_chars: 93564
+pdfs:
+- filename: 1962-bulletin-10.pdf
+  stem: 1962-bulletin-10
+  role: single
+  pages: 56
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 93564
+    start_line: 1
+    end_line: 1757
+    page_markers:
+    - 0
+    - 8
+    - 9
+    - 11
+    - 12
+    - 13
+    - 16
+    - 20

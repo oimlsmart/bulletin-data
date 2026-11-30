@@ -1,0 +1,38 @@
+schema_version: 1
+issue_id: 1985-03
+dir: 1985/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 66
+ocr_lines: 2669
+ocr_chars: 131113
+pdfs:
+- filename: 1985-bulletin-100.pdf
+  stem: 1985-bulletin-100
+  role: single
+  pages: 66
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 131113
+    start_line: 1
+    end_line: 2669
+    page_markers:
+    - 0
+    - 1
+    - 4
+    - 5
+    - 6
+    - 11
+    - 12
+    - 15
+    - 16
+    - 17
+    - 19
+    - 20
+    - 23
+    - 24
+    - 25

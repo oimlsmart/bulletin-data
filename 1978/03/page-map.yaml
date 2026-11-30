@@ -1,0 +1,28 @@
+schema_version: 1
+issue_id: 1978-03
+dir: 1978/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 66
+ocr_lines: 2468
+ocr_chars: 108439
+pdfs:
+- filename: 1978-bulletin-72.pdf
+  stem: 1978-bulletin-72
+  role: single
+  pages: 66
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 108439
+    start_line: 1
+    end_line: 2468
+    page_markers:
+    - 0
+    - 8
+    - 9
+    - 13
+    - 29

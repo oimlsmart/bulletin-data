@@ -1,0 +1,35 @@
+schema_version: 1
+issue_id: 1989-04
+dir: 1989/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 74
+ocr_lines: 3264
+ocr_chars: 163713
+pdfs:
+- filename: 1989-bulletin-117.pdf
+  stem: 1989-bulletin-117
+  role: single
+  pages: 74
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 163713
+    start_line: 1
+    end_line: 3264
+    page_markers:
+    - 0
+    - 3
+    - 4
+    - 5
+    - 10
+    - 12
+    - 18
+    - 20
+    - 21
+    - 22
+    - 26
+    - 27

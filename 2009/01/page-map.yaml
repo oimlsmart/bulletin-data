@@ -1,0 +1,43 @@
+schema_version: 1
+issue_id: 2009-01
+dir: 2009/01
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 83
+ocr_lines: 3567
+ocr_chars: 225760
+pdfs:
+- filename: oiml_bulletin_jan_2009.pdf
+  stem: oiml_bulletin_jan_2009
+  role: single
+  pages: 83
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 225760
+    start_line: 1
+    end_line: 3567
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 8
+    - 9
+    - 11
+    - 12
+    - 14
+    - 16
+    - 17
+    - 18
+    - 20
+    - 22
+    - 25
+    - 27
+    - 28

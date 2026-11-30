@@ -1,0 +1,42 @@
+schema_version: 1
+issue_id: 2021-02
+dir: 2021/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 62
+ocr_lines: 2149
+ocr_chars: 178550
+pdfs:
+- filename: oiml_bulletin_april_2021.pdf
+  stem: oiml_bulletin_april_2021
+  role: single
+  pages: 62
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 178550
+    start_line: 1
+    end_line: 2149
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 4
+    - 5
+    - 7
+    - 8
+    - 14
+    - 16
+    - 18
+    - 20
+    - 21
+    - 22
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

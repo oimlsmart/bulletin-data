@@ -1,0 +1,44 @@
+schema_version: 1
+issue_id: 1999-03
+dir: 1999/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 52
+ocr_lines: 2485
+ocr_chars: 176468
+pdfs:
+- filename: oiml_bulletin_july_1999.pdf
+  stem: oiml_bulletin_july_1999
+  role: single
+  pages: 52
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 176468
+    start_line: 1
+    end_line: 2485
+    page_markers:
+    - 0
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 12
+    - 13
+    - 16
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 24
+    - 26
+    - 27
+    - 28

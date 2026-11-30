@@ -1,0 +1,39 @@
+schema_version: 1
+issue_id: 1999-04
+dir: 1999/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 37
+ocr_lines: 1817
+ocr_chars: 128745
+pdfs:
+- filename: oiml_bulletin_october_1999.pdf
+  stem: oiml_bulletin_october_1999
+  role: single
+  pages: 37
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 128745
+    start_line: 1
+    end_line: 1817
+    page_markers:
+    - 0
+    - 1
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 11
+    - 12
+    - 18
+    - 19
+    - 20
+    - 21
+    - 23
+    - 26
+    - 28

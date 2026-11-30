@@ -1,0 +1,50 @@
+schema_version: 1
+issue_id: 1996-02
+dir: 1996/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 90
+ocr_lines: 6268
+ocr_chars: 277411
+pdfs:
+- filename: oiml-bulletin-april-1996.pdf
+  stem: oiml-bulletin-april-1996
+  role: single
+  pages: 90
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 277411
+    start_line: 1
+    end_line: 6268
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 14
+    - 15
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

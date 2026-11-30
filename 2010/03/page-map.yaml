@@ -1,0 +1,41 @@
+schema_version: 1
+issue_id: 2010-03
+dir: 2010/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 47
+ocr_lines: 2039
+ocr_chars: 144287
+pdfs:
+- filename: oiml_bulletin_jul_2010.pdf
+  stem: oiml_bulletin_jul_2010
+  role: single
+  pages: 47
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 144287
+    start_line: 1
+    end_line: 2039
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 7
+    - 8
+    - 9
+    - 10
+    - 12
+    - 13
+    - 16
+    - 20
+    - 22
+    - 26
+    - 27
+    - 28
+    - 29

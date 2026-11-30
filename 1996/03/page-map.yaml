@@ -1,0 +1,50 @@
+schema_version: 1
+issue_id: 1996-03
+dir: 1996/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 72
+ocr_lines: 5953
+ocr_chars: 240363
+pdfs:
+- filename: oiml-bulletin-jul-1996.pdf
+  stem: oiml-bulletin-jul-1996
+  role: single
+  pages: 72
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 240363
+    start_line: 1
+    end_line: 5953
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 13
+    - 14
+    - 15
+    - 16
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

@@ -1,0 +1,44 @@
+schema_version: 1
+issue_id: 2006-04
+dir: 2006/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 59
+ocr_lines: 2588
+ocr_chars: 191471
+pdfs:
+- filename: oiml_bulletin_oct_2006.pdf
+  stem: oiml_bulletin_oct_2006
+  role: single
+  pages: 59
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 191471
+    start_line: 1
+    end_line: 2588
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 6
+    - 8
+    - 9
+    - 10
+    - 12
+    - 14
+    - 19
+    - 20
+    - 21
+    - 22
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

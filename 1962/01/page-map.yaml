@@ -1,0 +1,31 @@
+schema_version: 1
+issue_id: 1962-01
+dir: 1962/01
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 64
+ocr_lines: 2153
+ocr_chars: 109299
+pdfs:
+- filename: 1962-bulletin-7-8.pdf
+  stem: 1962-bulletin-7-8
+  role: single
+  pages: 64
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 109299
+    start_line: 1
+    end_line: 2153
+    page_markers:
+    - 0
+    - 8
+    - 9
+    - 12
+    - 16
+    - 20
+    - 26
+    - 28

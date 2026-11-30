@@ -1,0 +1,48 @@
+schema_version: 1
+issue_id: 2017-01
+dir: 2017/01
+layout: oversize-with-full
+ocr_file: ocr.md
+status: mapped
+strategy: full-pdf
+reason: full PDF covers complete ocr.md; oversize parts not individually separable
+  (detected 4 page-reset segments for 2 PDFs)
+total_pdf_pages: 47
+ocr_lines: 2161
+ocr_chars: 151449
+pdfs:
+- filename: oiml_bulletin_jan_2017.pdf
+  stem: oiml_bulletin_jan_2017
+  role: full
+  pages: 47
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 151449
+    start_line: 1
+    end_line: 2161
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+- filename: oiml_bulletin_jan_2017_part1.pdf
+  stem: oiml_bulletin_jan_2017_part1
+  role: oversize-part
+  pages: 24
+  page_offset: 0
+  ocr_slice: null
+- filename: oiml_bulletin_jan_2017_part2.pdf
+  stem: oiml_bulletin_jan_2017_part2
+  role: oversize-part
+  pages: 23
+  page_offset: 24
+  ocr_slice: null

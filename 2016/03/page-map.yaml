@@ -1,0 +1,49 @@
+schema_version: 1
+issue_id: 2016-03
+dir: 2016/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 47
+ocr_lines: 2265
+ocr_chars: 130733
+pdfs:
+- filename: oiml_bulletin_july_2016.pdf
+  stem: oiml_bulletin_july_2016
+  role: single
+  pages: 47
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 130733
+    start_line: 1
+    end_line: 2265
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 21
+    - 22
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29

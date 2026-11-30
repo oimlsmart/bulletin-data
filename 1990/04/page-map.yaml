@@ -1,0 +1,43 @@
+schema_version: 1
+issue_id: 1990-04
+dir: 1990/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 74
+ocr_lines: 3333
+ocr_chars: 169339
+pdfs:
+- filename: 1990-bulletin-121.pdf
+  stem: 1990-bulletin-121
+  role: single
+  pages: 74
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 169339
+    start_line: 1
+    end_line: 3333
+    page_markers:
+    - 0
+    - 2
+    - 3
+    - 4
+    - 5
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 17
+    - 18
+    - 19
+    - 21
+    - 27
+    - 29

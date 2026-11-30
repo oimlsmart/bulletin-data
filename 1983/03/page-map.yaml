@@ -1,0 +1,35 @@
+schema_version: 1
+issue_id: 1983-03
+dir: 1983/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 58
+ocr_lines: 2398
+ocr_chars: 136228
+pdfs:
+- filename: 1983-bulletin-92.pdf
+  stem: 1983-bulletin-92
+  role: single
+  pages: 58
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 136228
+    start_line: 1
+    end_line: 2398
+    page_markers:
+    - 0
+    - 1
+    - 5
+    - 6
+    - 8
+    - 14
+    - 15
+    - 21
+    - 22
+    - 24
+    - 27
+    - 28

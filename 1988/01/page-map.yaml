@@ -1,0 +1,42 @@
+schema_version: 1
+issue_id: 1988-01
+dir: 1988/01
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 78
+ocr_lines: 2713
+ocr_chars: 168711
+pdfs:
+- filename: 1988-bulletin-110.pdf
+  stem: 1988-bulletin-110
+  role: single
+  pages: 78
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 168711
+    start_line: 1
+    end_line: 2713
+    page_markers:
+    - 0
+    - 1
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 11
+    - 13
+    - 17
+    - 18
+    - 21
+    - 23
+    - 25
+    - 26
+    - 27
+    - 28

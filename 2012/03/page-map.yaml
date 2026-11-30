@@ -1,0 +1,45 @@
+schema_version: 1
+issue_id: 2012-03
+dir: 2012/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 48
+ocr_lines: 2531
+ocr_chars: 140835
+pdfs:
+- filename: oiml_bulletin_jul_2012.pdf
+  stem: oiml_bulletin_jul_2012
+  role: single
+  pages: 48
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 140835
+    start_line: 1
+    end_line: 2531
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 12
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24

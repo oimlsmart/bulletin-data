@@ -1,0 +1,48 @@
+schema_version: 1
+issue_id: 2024-02
+dir: 2024/02
+layout: oversize-with-full
+ocr_file: ocr.md
+status: mapped
+strategy: full-pdf
+reason: full PDF covers complete ocr.md; oversize parts not individually separable
+  (detected 6 page-reset segments for 2 PDFs)
+total_pdf_pages: 63
+ocr_lines: 2029
+ocr_chars: 182621
+pdfs:
+- filename: oiml_bulletin_april_2024.pdf
+  stem: oiml_bulletin_april_2024
+  role: full
+  pages: 63
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 182621
+    start_line: 1
+    end_line: 2029
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+- filename: oiml_bulletin_april_2024_part1.pdf
+  stem: oiml_bulletin_april_2024_part1
+  role: oversize-part
+  pages: 32
+  page_offset: 0
+  ocr_slice: null
+- filename: oiml_bulletin_april_2024_part2.pdf
+  stem: oiml_bulletin_april_2024_part2
+  role: oversize-part
+  pages: 31
+  page_offset: 32
+  ocr_slice: null

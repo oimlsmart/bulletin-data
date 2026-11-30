@@ -1,0 +1,33 @@
+schema_version: 1
+issue_id: 1965-03
+dir: 1965/03
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 80
+ocr_lines: 2525
+ocr_chars: 142426
+pdfs:
+- filename: 1965-bulletin-21.pdf
+  stem: 1965-bulletin-21
+  role: single
+  pages: 80
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 142426
+    start_line: 1
+    end_line: 2525
+    page_markers:
+    - 0
+    - 7
+    - 8
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 25
+    - 26

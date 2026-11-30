@@ -1,0 +1,43 @@
+schema_version: 1
+issue_id: 2004-04
+dir: 2004/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 51
+ocr_lines: 2041
+ocr_chars: 150586
+pdfs:
+- filename: oiml_bulletin_oct_2004.pdf
+  stem: oiml_bulletin_oct_2004
+  role: single
+  pages: 51
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 150586
+    start_line: 1
+    end_line: 2041
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 22
+    - 25
+    - 26

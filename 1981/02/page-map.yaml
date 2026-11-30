@@ -1,0 +1,28 @@
+schema_version: 1
+issue_id: 1981-02
+dir: 1981/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 54
+ocr_lines: 1894
+ocr_chars: 134502
+pdfs:
+- filename: 1981-bulletin-83.pdf
+  stem: 1981-bulletin-83
+  role: single
+  pages: 54
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 134502
+    start_line: 1
+    end_line: 1894
+    page_markers:
+    - 0
+    - 3
+    - 6
+    - 13
+    - 25

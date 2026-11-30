@@ -1,0 +1,30 @@
+schema_version: 1
+issue_id: 1960-01
+dir: 1960/01
+layout: multi-bulletin
+ocr_file: ocr.md
+status: needs-reocr
+strategy: none
+reason: detected 2 page-reset segments for 3 PDFs
+total_pdf_pages: 188
+ocr_lines: 1857
+ocr_chars: 106734
+pdfs:
+- filename: 1960-bulletin-1.pdf
+  stem: 1960-bulletin-1
+  role: bulletin
+  pages: 56
+  page_offset: 0
+  ocr_slice: null
+- filename: 1960-bulletin-2.pdf
+  stem: 1960-bulletin-2
+  role: bulletin
+  pages: 60
+  page_offset: 56
+  ocr_slice: null
+- filename: 1960-bulletin-4.pdf
+  stem: 1960-bulletin-4
+  role: bulletin
+  pages: 72
+  page_offset: 116
+  ocr_slice: null

@@ -1,0 +1,38 @@
+schema_version: 1
+issue_id: 2003-04
+dir: 2003/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 61
+ocr_lines: 2481
+ocr_chars: 213906
+pdfs:
+- filename: oiml_bulletin_oct_2003.pdf
+  stem: oiml_bulletin_oct_2003
+  role: single
+  pages: 61
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 213906
+    start_line: 1
+    end_line: 2481
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 8
+    - 13
+    - 16
+    - 18
+    - 19
+    - 20
+    - 23
+    - 25
+    - 28
+    - 29

@@ -1,0 +1,40 @@
+schema_version: 1
+issue_id: 1980-01
+dir: 1980/01
+layout: multi-bulletin
+ocr_file: ocr.md
+status: mapped
+strategy: page-reset
+reason: null
+total_pdf_pages: 112
+ocr_lines: 2073
+ocr_chars: 147789
+pdfs:
+- filename: 1980-bulletin-78.pdf
+  stem: 1980-bulletin-78
+  role: bulletin
+  pages: 58
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 115668
+    start_line: 1
+    end_line: 1013
+    page_markers:
+    - 0
+    - 13
+    - 14
+    - 15
+    - 27
+- filename: 1980-bulletin-81.pdf
+  stem: 1980-bulletin-81
+  role: bulletin
+  pages: 54
+  page_offset: 58
+  ocr_slice:
+    start_char: 115668
+    end_char: 147789
+    start_line: 1015
+    end_line: 2073
+    page_markers:
+    - 11

@@ -1,0 +1,12 @@
+schema_version: 1
+issue_id: 2026-02
+dir: 2026/02
+layout: pdf-less
+ocr_file: null
+status: no-ocr
+strategy: none
+reason: no PDFs present in issue directory
+total_pdf_pages: 0
+ocr_lines: 0
+ocr_chars: 0
+pdfs: []

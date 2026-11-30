@@ -1,0 +1,47 @@
+schema_version: 1
+issue_id: 2001-01
+dir: 2001/01
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 87
+ocr_lines: 3857
+ocr_chars: 307319
+pdfs:
+- filename: oiml_bulletin_jan_2001.pdf
+  stem: oiml_bulletin_jan_2001
+  role: single
+  pages: 87
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 307319
+    start_line: 1
+    end_line: 3857
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 8
+    - 9
+    - 10
+    - 12
+    - 13
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 23
+    - 24
+    - 25
+    - 28
+    - 29

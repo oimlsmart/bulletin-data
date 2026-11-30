@@ -1,0 +1,46 @@
+schema_version: 1
+issue_id: 1991-04
+dir: 1991/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 78
+ocr_lines: 3458
+ocr_chars: 163212
+pdfs:
+- filename: 1991-bulletin-125.pdf
+  stem: 1991-bulletin-125
+  role: single
+  pages: 78
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 163212
+    start_line: 1
+    end_line: 3458
+    page_markers:
+    - 0
+    - 2
+    - 3
+    - 4
+    - 5
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 13
+    - 15
+    - 16
+    - 17
+    - 18
+    - 20
+    - 21
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28

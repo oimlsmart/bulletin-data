@@ -1,0 +1,45 @@
+schema_version: 1
+issue_id: 1999-02
+dir: 1999/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 90
+ocr_lines: 7682
+ocr_chars: 295172
+pdfs:
+- filename: oiml-bulletin-april-1999.pdf
+  stem: oiml-bulletin-april-1999
+  role: single
+  pages: 90
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 295172
+    start_line: 1
+    end_line: 7682
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 9
+    - 10
+    - 11
+    - 14
+    - 15
+    - 17
+    - 18
+    - 19
+    - 20
+    - 22
+    - 23
+    - 27
+    - 28
+    - 29

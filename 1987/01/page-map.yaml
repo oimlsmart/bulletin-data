@@ -1,0 +1,33 @@
+schema_version: 1
+issue_id: 1987-01
+dir: 1987/01
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 70
+ocr_lines: 2604
+ocr_chars: 160859
+pdfs:
+- filename: 1987-bulletin-106.pdf
+  stem: 1987-bulletin-106
+  role: single
+  pages: 70
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 160859
+    start_line: 1
+    end_line: 2604
+    page_markers:
+    - 0
+    - 2
+    - 11
+    - 18
+    - 19
+    - 21
+    - 23
+    - 26
+    - 28
+    - 29

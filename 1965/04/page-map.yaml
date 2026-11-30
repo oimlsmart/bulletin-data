@@ -1,0 +1,30 @@
+schema_version: 1
+issue_id: 1965-04
+dir: 1965/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 60
+ocr_lines: 2386
+ocr_chars: 111930
+pdfs:
+- filename: 1965-bulletin-22.pdf
+  stem: 1965-bulletin-22
+  role: single
+  pages: 60
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 111930
+    start_line: 1
+    end_line: 2386
+    page_markers:
+    - 0
+    - 4
+    - 17
+    - 18
+    - 22
+    - 23
+    - 26

@@ -1,0 +1,36 @@
+schema_version: 1
+issue_id: 1964-04
+dir: 1964/04
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 84
+ocr_lines: 2967
+ocr_chars: 167283
+pdfs:
+- filename: 1964-bulletin-18.pdf
+  stem: 1964-bulletin-18
+  role: single
+  pages: 84
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 167283
+    start_line: 1
+    end_line: 2967
+    page_markers:
+    - 0
+    - 9
+    - 10
+    - 11
+    - 12
+    - 14
+    - 15
+    - 20
+    - 21
+    - 23
+    - 26
+    - 27
+    - 28

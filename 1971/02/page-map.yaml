@@ -1,0 +1,24 @@
+schema_version: 1
+issue_id: 1971-02
+dir: 1971/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 56
+ocr_lines: 2215
+ocr_chars: 103698
+pdfs:
+- filename: 1971-bulletin-43.pdf
+  stem: 1971-bulletin-43
+  role: single
+  pages: 56
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 103698
+    start_line: 1
+    end_line: 2215
+    page_markers:
+    - 0

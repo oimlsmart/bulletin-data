@@ -1,0 +1,24 @@
+schema_version: 1
+issue_id: 1967-01
+dir: 1967/01
+layout: multi-bulletin
+ocr_file: ocr.md
+status: needs-reocr
+strategy: none
+reason: 'continuous page markers (max=3) have no boundary marker for: 1967-bulletin-30.pdf'
+total_pdf_pages: 105
+ocr_lines: 1783
+ocr_chars: 138347
+pdfs:
+- filename: 1967-bulletin-27.pdf
+  stem: 1967-bulletin-27
+  role: bulletin
+  pages: 55
+  page_offset: 0
+  ocr_slice: null
+- filename: 1967-bulletin-30.pdf
+  stem: 1967-bulletin-30
+  role: bulletin
+  pages: 50
+  page_offset: 55
+  ocr_slice: null

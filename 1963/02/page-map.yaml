@@ -1,0 +1,27 @@
+schema_version: 1
+issue_id: 1963-02
+dir: 1963/02
+layout: single-pdf
+ocr_file: ocr.md
+status: mapped
+strategy: single-pdf
+reason: null
+total_pdf_pages: 60
+ocr_lines: 2521
+ocr_chars: 121831
+pdfs:
+- filename: 1963-bulletin-12.pdf
+  stem: 1963-bulletin-12
+  role: single
+  pages: 60
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 121831
+    start_line: 1
+    end_line: 2521
+    page_markers:
+    - 0
+    - 8
+    - 13
+    - 14
