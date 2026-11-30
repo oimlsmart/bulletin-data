@@ -7,8 +7,8 @@ status: mapped
 strategy: cumulative-offset
 reason: null
 total_pdf_pages: 44
-ocr_lines: 2636
-ocr_chars: 108178
+ocr_lines: 2157
+ocr_chars: 130895
 pdfs:
 - filename: oiml_bulletin_october_2018.pdf
   stem: oiml_bulletin_october_2018
@@ -17,17 +17,14 @@ pdfs:
   page_offset: 0
   ocr_slice:
     start_char: 0
-    end_char: 108178
+    end_char: 130895
     start_line: 1
-    end_line: 2636
+    end_line: 2157
     page_markers:
     - 0
     - 1
-    - 2
     - 3
-    - 4
     - 5
-    - 6
     - 7
     - 8
     - 9
@@ -72,17 +69,14 @@ pdfs:
   page_offset: 0
   ocr_slice:
     start_char: 0
-    end_char: 60924
+    end_char: 67815
     start_line: 1
-    end_line: 1427
+    end_line: 1149
     page_markers:
     - 0
     - 1
-    - 2
     - 3
-    - 4
     - 5
-    - 6
     - 7
     - 8
     - 9
@@ -104,10 +98,10 @@ pdfs:
   pages: 22
   page_offset: 22
   ocr_slice:
-    start_char: 60924
-    end_char: 108178
-    start_line: 1429
-    end_line: 2636
+    start_char: 67815
+    end_char: 130895
+    start_line: 1151
+    end_line: 2157
     page_markers:
     - 22
     - 23
