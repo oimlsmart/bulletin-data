@@ -1,0 +1,141 @@
+schema_version: 1
+issue_id: 2018-03
+dir: 2018/03
+layout: oversize-with-full
+ocr_file: ocr.md
+status: mapped
+strategy: cumulative-offset
+reason: null
+total_pdf_pages: 48
+ocr_lines: 3242
+ocr_chars: 134506
+pdfs:
+- filename: oiml_bulletin_july_2018.pdf
+  stem: oiml_bulletin_july_2018
+  role: full
+  pages: 48
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 134506
+    start_line: 1
+    end_line: 3242
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+- filename: oiml_bulletin_july_2018_part1.pdf
+  stem: oiml_bulletin_july_2018_part1
+  role: oversize-part
+  pages: 24
+  page_offset: 0
+  ocr_slice:
+    start_char: 0
+    end_char: 68033
+    start_line: 1
+    end_line: 1634
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+- filename: oiml_bulletin_july_2018_part2.pdf
+  stem: oiml_bulletin_july_2018_part2
+  role: oversize-part
+  pages: 24
+  page_offset: 24
+  ocr_slice:
+    start_char: 68033
+    end_char: 134506
+    start_line: 1636
+    end_line: 3242
+    page_markers:
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
