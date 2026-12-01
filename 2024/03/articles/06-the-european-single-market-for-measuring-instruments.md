@@ -1,11 +1,13 @@
 ---
 pubid: 2024-03
 issue: 2024/03
+seq: 6
 title: The European single market for measuring instruments
 authors:
 - Pavel Klenovský
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments/images/fig1-a.jpg
   alt: Fig1-a.jpg
@@ -13,6 +15,7 @@ figures:
   alt: fig1-b.jpg
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments/images/fig1-c.jpg
   alt: fig1-c.jpg
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments
 ---
 
 ## 1. Abstract

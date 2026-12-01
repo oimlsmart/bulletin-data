@@ -1,0 +1,314 @@
+schema_version: 1
+id: 2023-01
+pubid: OIML Bulletin 2023-01
+dir: 2023/01
+era: digital-pdf
+volume: LXIV
+issue_number: '1'
+published: 2023-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2023.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2023-01-01
+  slug: ciml
+  title: ciml
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-ciml.md
+  title_en: ciml
+- seq: 2
+  pubid: OIML Bulletin 2023-01-02
+  slug: 57th-ciml-meeting-summary-report-oiml-awards-report-on-the
+  title: '57th CIML Meeting: Summary Report, OIML Awards, Report on the RLMO Round
+    Table'
+  authors:
+  - BIML and Charles Ehrlich
+  lang: en
+  section: null
+  kind: news
+  pages:
+    from: 5
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-57th-ciml-meeting-summary-report-oiml-awards-report-on-the.md
+- seq: 3
+  pubid: OIML Bulletin 2023-01-04
+  slug: international-engagement-sim-week-saint-lucia
+  title: 'International engagement: SIM Week, Saint Lucia'
+  authors:
+  - Anthony Donnellan
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 15
+    to: 15
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-international-engagement-sim-week-saint-lucia.md
+- seq: 4
+  pubid: OIML Bulletin 2023-01-05
+  slug: international-engagement-27th-cgpm-meeting
+  title: 'International engagement: 27th CGPM Meeting'
+  authors:
+  - Report given by the BIML - Anthony Donnellan
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 16
+    to: 16
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-international-engagement-27th-cgpm-meeting.md
+  title_en: 'International engagement: 27th CGPM Meeting'
+- seq: 5
+  pubid: OIML Bulletin 2023-01-06
+  slug: international-engagement-27th-cgpm-meeting-digital
+  title: 'International engagement: 27th CGPM Meeting - Digital transformation and
+    the SI; SI prefixes'
+  authors:
+  - Bobjoseph Mathew and Luis Mussio
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 16
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-international-engagement-27th-cgpm-meeting-digital.md
+- seq: 6
+  pubid: OIML Bulletin 2023-01-07
+  slug: international-engagement-the-unece-steering-committee-on
+  title: 'International engagement: The UNECE Steering Committee on Trade Capacity
+    and Standards: 32nd Annual Session of WP.6 on Regulatory Cooperation and Standardization
+    Policies'
+  authors:
+  - Anthony Donnellan
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 20
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-international-engagement-the-unece-steering-committee-on.md
+- seq: 7
+  pubid: OIML Bulletin 2023-01-08
+  slug: international-engagement-tbt-agreement-and-the-wto-tbt
+  title: 'International engagement: TBT Agreement and the WTO TBT Committee'
+  authors:
+  - Ian Dunmill
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 25
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-international-engagement-tbt-agreement-and-the-wto-tbt.md
+  title_en: 'International engagement: TBT Agreement and the WTO TBT Committee'
+- seq: 8
+  pubid: OIML Bulletin 2023-01-09
+  slug: international-engagement-9th-annual-meeting-of-the-oecd
+  title: 'International engagement: 9th Annual Meeting of the OECD Partnership of
+    international organisations for effective international rulemaking'
+  authors:
+  - Anthony Donnellan
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 28
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-international-engagement-9th-annual-meeting-of-the-oecd.md
+- seq: 9
+  pubid: OIML Bulletin 2023-01-10
+  slug: international-engagement-brazilian-delegation-meets-with-the
+  title: 'International engagement: Brazilian delegation meets with the OIML'
+  authors:
+  - Anthony Donnellan
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 30
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-international-engagement-brazilian-delegation-meets-with-the.md
+- seq: 10
+  pubid: OIML Bulletin 2023-01-11
+  slug: international-engagement-delegation-from-prc-meets-with
+  title: 'International engagement: Delegation from PRC meets with the OIML'
+  authors:
+  - Anthony Donnellan
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 31
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-international-engagement-delegation-from-prc-meets-with.md
+- seq: 11
+  pubid: OIML Bulletin 2023-01-12
+  slug: international-engagement-gulfmet-tc-legal-metrology-meeting
+  title: 'International engagement: GULFMET TC Legal Metrology Meeting'
+  authors:
+  - Paul Dixon
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 32
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-international-engagement-gulfmet-tc-legal-metrology-meeting.md
+  title_en: 'International engagement: GULFMET TC Legal Metrology Meeting'
+- seq: 12
+  pubid: OIML Bulletin 2023-01-14
+  slug: world-metrology-day-2023-measurements-supporting-the
+  title: 'World Metrology Day 2023: Measurements supporting the global food system'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 33
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-world-metrology-day-2023-measurements-supporting-the.md
+- seq: 13
+  pubid: OIML Bulletin 2023-01-15
+  slug: oiml-certification-system-oiml-cs
+  title: OIML Certification System (OIML-CS)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-oiml-certification-system-oiml-cs.md
+- seq: 14
+  pubid: OIML Bulletin 2023-01-16
+  slug: announcement-first-international-conference-of-weighing-icw
+  title: 'Announcement: First International Conference of Weighing (ICW)'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-announcement-first-international-conference-of-weighing-icw.md
+- seq: 15
+  pubid: OIML Bulletin 2023-01-17
+  slug: announcement-21st-international-metrology-congress-cim-2023
+  title: 'Announcement: 21st International Metrology Congress (CIM 2023)'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 42
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-announcement-21st-international-metrology-congress-cim-2023.md
+- seq: 16
+  pubid: OIML Bulletin 2023-01-18
+  slug: promotion-of-the-oiml-bulletin-become-a-mentor-future
+  title: 'Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-promotion-of-the-oiml-bulletin-become-a-mentor-future.md
+- seq: 17
+  pubid: OIML Bulletin 2023-01-19
+  slug: oiml-meetings-new-members-committee-drafts-received-by-the
+  title: OIML meetings, New Members, Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 46
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-oiml-meetings-new-members-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages:
+  - page: 16
+    seqs:
+    - 4
+    - 5
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,0 +1,307 @@
+schema_version: 1
+id: 1964-04
+pubid: OIML Bulletin 1964-04
+dir: 1964/04
+era: image
+volume: V
+issue_number: '4'
+published: 1964-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1964-bulletin-18.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1964-04-01
+  slug: recommandations-internationales-provisoires
+  title: RECOMMANDATIONS INTERNATIONALES provisoires
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: RECOMMANDATIONS INTERNATIONALES provisoires
+- seq: 2
+  pubid: OIML Bulletin 1964-04-02
+  slug: de-a-deuxieme-conference-internationale-de-metrologie-legale
+  title: de a Deuxième Conférence Internationale de Métrologie Légale — Vienne, Autriche
+    — juin 1962
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: de a Deuxième Conférence Internationale de Métrologie Légale — Vienne,
+    Autriche — juin 1962
+- seq: 3
+  pubid: OIML Bulletin 1964-04-03
+  slug: commentaires-sur-ta-recommandation-internationale-provisoire
+  title: Commentaires sur ta Recommandation Internationale provisoire n° 4 relative
+    aux Erreurs maximales tolérées en vérification primitive sur les instruments de
+    pesage à indication ou impression discontinue (de la classe de précision moyenne),
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Commentaires sur ta Recommandation Internationale provisoire n° 4 relative
+    aux Erreurs maximales tolérées en vérification primitive sur les instruments de
+    pesage à indication ou impression discontinue (de la classe de précision moyenne),
+- seq: 4
+  pubid: OIML Bulletin 1964-04-04
+  slug: note-sur-l-avant-projef-du-vocabulaire-de-metrologie
+  title: Note sur l'avant-projef du « Vocabulaire de Métrologie Léaale », parle Prof.
+    J. OBALSKI — POLOGNE
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Note sur l'avant-projef du « Vocabulaire de Métrologie Léaale », parle
+    Prof. J. OBALSKI — POLOGNE
+- seq: 5
+  pubid: OIML Bulletin 1964-04-05
+  slug: l-autriche-la-metrologie-et-les-pays-du-benelux-par-j-lj
+  title: L'Autriche, la Métrologie et les Pays du Bénélux, par J.LJ. CLAESEN, Métroiogiste
+    en Chef,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: L'Autriche, la Métrologie et les Pays du Bénélux, par J.LJ. CLAESEN, Métroiogiste
+    en Chef,
+- seq: 6
+  pubid: OIML Bulletin 1964-04-06
+  slug: directeur-du-service-de-la-metrologie-belge
+  title: Directeur du Service de la Métrologie Belge
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Directeur du Service de la Métrologie Belge
+- seq: 7
+  pubid: OIML Bulletin 1964-04-07
+  slug: equivalence-economique-de-la-precision-par-le-dr-e-menna
+  title: Équivalence économique de la précision,par le Dr E. MENNA, Chef du Bureau
+    des Poids et Mesures de Pavîe, Italie
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Équivalence économique de la précision,par le Dr E. MENNA, Chef du Bureau
+    des Poids et Mesures de Pavîe, Italie
+- seq: 8
+  pubid: OIML Bulletin 1964-04-08
+  slug: inde-adoption-du-systeme-metrique-estimation-des-depenses
+  title: Inde — Adoption du Système Métrique, Estimation des dépenses
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Inde — Adoption du Système Métrique, Estimation des dépenses
+- seq: 9
+  pubid: OIML Bulletin 1964-04-09
+  slug: qu-est-ce-qu-un-milliard-par-m-jacob-ancien-president-du
+  title: Qu’est-ce qu’un milliard ,par M. JACOB, ancien Président du Comité international
+    de Métrologie Légale .
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Qu’est-ce qu’un milliard ,par M. JACOB, ancien Président du Comité international
+    de Métrologie Légale .
+- seq: 10
+  pubid: OIML Bulletin 1964-04-11
+  slug: douzieme-conference-generale-des-poids-et-mesures
+  title: Douzième Conférence Générale des Poids et Mesures
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Douzième Conférence Générale des Poids et Mesures
+- seq: 11
+  pubid: OIML Bulletin 1964-04-12
+  slug: bureau-international-des-poids-et-mesures
+  title: Bureau International des Poids et Mesures
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Bureau International des Poids et Mesures
+- seq: 12
+  pubid: OIML Bulletin 1964-04-13
+  slug: reunion-du-comite-international-de-metrologie-legale
+  title: Réunion du Comité International de Métrologie Légale — Compte rendu sommaire
+    ..
+  authors: []
+  lang: fr
+  section: informations
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Comité International de Métrologie Légale — Compte rendu sommaire
+    ..
+- seq: 13
+  pubid: OIML Bulletin 1964-04-14
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 14
+  pubid: OIML Bulletin 1964-04-15
+  slug: les-unites-des-grandeurs-physiques-m-bourdoun-u-r-s-s
+  title: Les Unités des grandeurs physiques ; M. BOURDOUN — U.R.S.S.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Les Unités des grandeurs physiques ; M. BOURDOUN — U.R.S.S.
+- seq: 15
+  pubid: OIML Bulletin 1964-04-16
+  slug: tablas-de-equivalencies-ministerio-de-industries-cuba
+  title: 'Tablas de Equivalencies : Mînîsterio de Industries — CUBA .'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Tablas de Equivalencies : Mînîsterio de Industries — CUBA .'
+- seq: 16
+  pubid: OIML Bulletin 1964-04-18
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises .
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises .
+- seq: 17
+  pubid: OIML Bulletin 1964-04-19
+  slug: etats-membres-de-organisation-internationale-de-metrologie
+  title: États-membres de ¡’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de ¡’Organisation Internationale de Métrologie Légale
+- seq: 18
+  pubid: OIML Bulletin 1964-04-20
+  slug: membres-actuels-du-comite-internationa-de-metrologie-legale
+  title: Membres actuels du Comité Internationa! de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité Internationa! de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

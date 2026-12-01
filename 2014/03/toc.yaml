@@ -1,0 +1,496 @@
+schema_version: 1
+id: 2014-03
+pubid: OIML Bulletin 2014-03
+dir: 2014/03
+era: digital-pdf
+volume: LV
+issue_number: '3'
+published: 2014-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_april_july_2014.pdf
+toc_source: ocr-sommaire
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2014-03-01
+  slug: the-application-of-in-service-testing-of-domestic-type-gas
+  title: The application of "In-Service Testing" of domestic type gas and electricity
+    meters in the UK Leighton Burgess and David Moorhouse
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 8
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-the-application-of-in-service-testing-of-domestic-type-gas.md
+- seq: 2
+  pubid: OIML Bulletin 2014-03-02
+  slug: a-new-approach-in-sound-power-metrology-volker-wittstock
+  title: A new approach in sound power metrology Volker Wittstock
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 9
+    to: 13
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-a-new-approach-in-sound-power-metrology-volker-wittstock.md
+- seq: 3
+  pubid: OIML Bulletin 2014-03-03
+  slug: a-complete-and-accurate-system-for-the-measurement-of
+  title: A complete and accurate system for the measurement of speed and acceleration
+    based on piezoelectric wires and applied to road traffic Agustin Falcón López
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 14
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-a-complete-and-accurate-system-for-the-measurement-of.md
+- seq: 4
+  pubid: OIML Bulletin 2014-03-04
+  slug: results-of-the-evaluation-and-preliminary-validation-of-a
+  title: Results of the evaluation and preliminary validation of a primary LNG mass
+    flow standard Mijndert van der Beek, Peter Lucas and Oswin Kerkhof
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 20
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-results-of-the-evaluation-and-preliminary-validation-of-a.md
+- seq: 5
+  pubid: OIML Bulletin 2014-03-05
+  slug: towards-an-electronic-vocabulary-for-legal-metrology-jerzy
+  title: Towards an electronic vocabulary for legal metrology Jerzy Borzyminski and
+    Willem Kool
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 35
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-towards-an-electronic-vocabulary-for-legal-metrology-jerzy.md
+- seq: 6
+  pubid: OIML Bulletin 2014-03-06
+  slug: harmonization-of-oiml-r-49-iso-4064-and-cen-en-14154-water
+  title: Harmonization of OIML R 49, ISO 4064 and CEN EN 14154 (Water meters) standards
+    and its impacts Morayo Awosola and Michael Reader-Harris
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 39
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-harmonization-of-oiml-r-49-iso-4064-and-cen-en-14154-water.md
+- seq: 7
+  pubid: OIML Bulletin 2014-03-07
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2014.01-2014.05'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 42
+    to: 52
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 8
+  pubid: OIML Bulletin 2014-03-08
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 53
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-list-of-oiml-issuing-authorities.md
+- seq: 9
+  pubid: OIML Bulletin 2014-03-09
+  slug: world-metrology-day-2014-press-release
+  title: World Metrology Day 2014 - Press Release
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 54
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-world-metrology-day-2014-press-release.md
+- seq: 10
+  pubid: OIML Bulletin 2014-03-10
+  slug: sixth-oiml-award-for-excellent-contributions-from-developing
+  title: Sixth OIML Award for Excellent contributions from Developing Countries to
+    legal metrology
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 55
+    to: 55
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-sixth-oiml-award-for-excellent-contributions-from-developing.md
+- seq: 11
+  pubid: OIML Bulletin 2014-03-11
+  slug: new-members-committee-drafts-received-by-the-biml-calendar
+  title: New Members, Committee Drafts received by the BIML, Calendar of OIML meetings
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 56
+    to: 56
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-new-members-committee-drafts-received-by-the-biml-calendar.md
+- seq: 12
+  pubid: OIML Bulletin 2014-03-12
+  slug: l-x27-application-des-quot-essais-en-service-quot-de
+  title: L&#x27;application des&quot;Essais en service&quot;de compteurs de gas et
+    d&#x27;électricité de type domestique au Royaume-Uni
+  authors:
+  - Leighton Burgess
+  - David Moorhouse
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 8
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-l-x27-application-des-quot-essais-en-service-quot-de.md
+- seq: 13
+  pubid: OIML Bulletin 2014-03-13
+  slug: une-nouvelle-approche-envers-la-metrologie-de-la-puissance
+  title: Une nouvelle approche envers la métrologie de la puissance du son
+  authors:
+  - Volker Wittstock
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 9
+    to: 13
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-une-nouvelle-approche-envers-la-metrologie-de-la-puissance.md
+- seq: 14
+  pubid: OIML Bulletin 2014-03-14
+  slug: un-systeme-complet-et-exact-pour-la-mesure-de-la-vitesse
+  title: Un système complet et exact pour la mesure de la vitesse et de l&#x27;accélération
+    basé sur des fils piézoélectriques et appliqué à la circulation routière
+  authors:
+  - Agustín Falcón López
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 14
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-un-systeme-complet-et-exact-pour-la-mesure-de-la-vitesse.md
+- seq: 15
+  pubid: OIML Bulletin 2014-03-15
+  slug: resultats-de-l-x27-evaluation-et-de-la-validation
+  title: Résultats de l&#x27;evaluation et de la validation préliminaire d&#x27;une
+    norme de débit massique LNG
+  authors:
+  - Mijndert van der Beek
+  - Peter Lucas
+  - Oswin Kerkhof
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 20
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-resultats-de-l-x27-evaluation-et-de-la-validation.md
+- seq: 16
+  pubid: OIML Bulletin 2014-03-16
+  slug: 2013-revision-du-oiml-d-11
+  title: 2013 révision du OIML D 11
+  authors:
+  - George Teunisse
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 30
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-2013-revision-du-oiml-d-11.md
+- seq: 17
+  pubid: OIML Bulletin 2014-03-17
+  slug: vers-un-vocabulaire-electronique-pour-la-metrologie-legale
+  title: Vers un vocabulaire électronique pour la métrologie legale
+  authors:
+  - Jerzy Borzyminski
+  - Willem Kool
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 35
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-vers-un-vocabulaire-electronique-pour-la-metrologie-legale.md
+- seq: 18
+  pubid: OIML Bulletin 2014-03-18
+  slug: harmonisation-des-normes-oiml-r-49-iso-4064-et-cen-en
+  title: Harmonisation des normes OIML R 49, ISO 4064 et CEN EN 14154 (Compteurs d'eau)
+    et ses impacts
+  authors:
+  - Morayo Awosola
+  - Michael Reader-Harris
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 39
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/18-harmonisation-des-normes-oiml-r-49-iso-4064-et-cen-en.md
+- seq: 19
+  pubid: OIML Bulletin 2014-03-19
+  slug: systemes-oiml-certificats-de-base-et-maa-enregistres-par
+  title: 'Systèmes OIML: Certificats de Base et MAA enregistrés par le BIML, 2014.01-2014.05'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 42
+    to: 52
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/19-systemes-oiml-certificats-de-base-et-maa-enregistres-par.md
+- seq: 20
+  pubid: OIML Bulletin 2014-03-20
+  slug: liste-des-autorites-de-delivrance-oiml
+  title: Liste des Autorités de Délivrance OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 53
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/20-liste-des-autorites-de-delivrance-oiml.md
+- seq: 21
+  pubid: OIML Bulletin 2014-03-21
+  slug: journee-mondiale-de-la-metrologie-2014-communique-de-presse
+  title: Journée Mondiale de la Métrologie 2014 - Communiqué de presse
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 54
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/21-journee-mondiale-de-la-metrologie-2014-communique-de-presse.md
+- seq: 22
+  pubid: OIML Bulletin 2014-03-22
+  slug: sixieme-recompense-oiml-pour-les-contributions-d-x27
+  title: Sixième Récompense OIML pour les contributions d&#x27;excellence de la part
+    de pays en développement envers la métrologie legale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 55
+    to: 55
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/22-sixieme-recompense-oiml-pour-les-contributions-d-x27.md
+- seq: 23
+  pubid: OIML Bulletin 2014-03-23
+  slug: nouveaux-membres-projets-de-comite-recus-par-le-biml
+  title: Nouveaux Membres, Projets de Comité reçus par le BIML, Agenda des réunions
+    OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 56
+    to: 56
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/23-nouveaux-membres-projets-de-comite-recus-par-le-biml.md
+- seq: 24
+  pubid: OIML Bulletin 2014-03-24
+  slug: variations-of-the-poster-were-published-and-30-countries
+  title: variations of the poster were published and 30 countries submitted details
+    of national or regional events to celebrate World Metrology Day. This led to a
+    large number of exchanges between participants across the world and productive
+    exchanges between the BIPM and the BIML who again jointly coordinated the production
+    of the Press Release, Directors' messages, posters and website. The WMD Team would
+    like to extend a very warm thank-you to our colleagues at KRISS, the Republic
+    of Korea's national metrology institute, who designed the poster and who worked
+    tirelessly to perfect it and respond to our (numerous!) suggestions and requests.
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 25
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/24-variations-of-the-poster-were-published-and-30-countries.md
+- seq: 25
+  pubid: OIML Bulletin 2014-03-25
+  slug: '75100150200'
+  title: '75100150200'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 50
+    to: 58
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/25-75100150200.md
+edge_cases:
+  multi_article_pages:
+  - page: 5
+    seqs:
+    - 1
+    - 12
+  - page: 9
+    seqs:
+    - 2
+    - 13
+  - page: 14
+    seqs:
+    - 3
+    - 14
+  - page: 20
+    seqs:
+    - 4
+    - 15
+  - page: 35
+    seqs:
+    - 5
+    - 17
+  - page: 39
+    seqs:
+    - 6
+    - 18
+  - page: 42
+    seqs:
+    - 7
+    - 19
+  - page: 53
+    seqs:
+    - 8
+    - 20
+  - page: 54
+    seqs:
+    - 9
+    - 21
+  - page: 55
+    seqs:
+    - 10
+    - 22
+  - page: 56
+    seqs:
+    - 11
+    - 23
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

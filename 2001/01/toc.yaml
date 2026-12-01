@@ -1,0 +1,297 @@
+schema_version: 1
+id: 2001-01
+pubid: OIML Bulletin 2001-01
+dir: 2001/01
+era: digital-pdf
+volume: XLII
+issue_number: '1'
+published: 2001-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2001.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2001-01-01
+  slug: calibration-and-verification-two-procedures-having
+  title: 'Calibration and verification: Two procedures having comparable objectives
+    and results'
+  authors:
+  - KLAUS-DIETER SOMMER, SAMUEL E. CHAPPELL
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-calibration-and-verification-two-procedures-having.md
+- seq: 2
+  pubid: OIML Bulletin 2001-01-02
+  slug: resource-management-a-proposal-for-targeting-weighing-and
+  title: RESOURCE MANAGEMENT A proposal for targeting weighing and measuring devices
+    to optimize local metrology authorities’ resources
+  authors:
+  - GIUSEPPE ARDIMENTO, ROSARIO GIOVANNI AUDIOSI
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-resource-management-a-proposal-for-targeting-weighing-and.md
+- seq: 3
+  pubid: OIML Bulletin 2001-01-03
+  slug: london-uk-9-13-october-2000-london-2000-eleventh
+  title: LONDON, UK, 9–13 OCTOBER 2000, London 2000, Eleventh International Conference
+    of Legal Metrology Thirty-fifth CIML Meeting, Development Council Meeting Round
+    Table on “Mutual Recognition” Meeting of Representatives of RLMOs
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-london-uk-9-13-october-2000-london-2000-eleventh.md
+- seq: 4
+  pubid: OIML Bulletin 2001-01-04
+  slug: 11th-oiml-conference-opening-address
+  title: 11TH OIML CONFERENCE, Opening Address
+  authors:
+  - Dr. Kim Howells (MP)
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-11th-oiml-conference-opening-address.md
+- seq: 5
+  pubid: OIML Bulletin 2001-01-05
+  slug: 11th-oiml-conference
+  title: 11TH OIML CONFERENCE
+  authors:
+  - Report CHRIS PULHAM
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-11th-oiml-conference.md
+  title_en: 11TH OIML CONFERENCE
+- seq: 6
+  pubid: OIML Bulletin 2001-01-06
+  slug: 35th-ciml-meeting-opening-address
+  title: 35TH CIML MEETING, Opening Address
+  authors:
+  - Mr. Gerard Faber, PRESIDENT
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-35th-ciml-meeting-opening-address.md
+- seq: 7
+  pubid: OIML Bulletin 2001-01-07
+  slug: 35th-ciml-meeting-opening-address
+  title: 35TH CIML MEETING, Opening Address
+  authors:
+  - Dr. Seton Bennett, CHIEF EXECUTIVE
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-35th-ciml-meeting-opening-address.md
+- seq: 8
+  pubid: OIML Bulletin 2001-01-08
+  slug: development-council
+  title: DEVELOPMENT COUNCIL
+  authors:
+  - Report
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-development-council.md
+  title_en: DEVELOPMENT COUNCIL
+- seq: 9
+  pubid: OIML Bulletin 2001-01-09
+  slug: round-table-mutual-recognition
+  title: ROUND TABLE, Mutual recognition
+  authors:
+  - ATTILA SZILVÁSSY
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-round-table-mutual-recognition.md
+  title_en: ROUND TABLE, Mutual recognition
+- seq: 10
+  pubid: OIML Bulletin 2001-01-10
+  slug: meeting-of-representatives-of-rlmos-14-october-2000
+  title: Meeting of representatives, of RLMOs, 14 October 2000
+  authors:
+  - SETON BENNETT, Chief Executive
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-meeting-of-representatives-of-rlmos-14-october-2000.md
+- seq: 11
+  pubid: OIML Bulletin 2001-01-11
+  slug: developing-countries-ptb-s-contribution-to-legal-metrology
+  title: DEVELOPING COUNTRIES, PTB’s contribution to legal metrology in developing
+    countries - DR. EBERHARD SEILER
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-developing-countries-ptb-s-contribution-to-legal-metrology.md
+- seq: 12
+  pubid: OIML Bulletin 2001-01-12
+  slug: report-ilac-2000-technical-conference-and-fourth-general
+  title: REPORT ILAC 2000 Technical, Conference and Fourth General Assembly, 30 October–4
+    November 2000, Washington D.C
+  authors:
+  - ATTILA SZILVÁSSY
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-report-ilac-2000-technical-conference-and-fourth-general.md
+- seq: 13
+  pubid: OIML Bulletin 2001-01-13
+  slug: summary-proceedings-legal-metrology-seminar-for-the-americas
+  title: SUMMARY PROCEEDINGS Legal Metrology Seminar for the Americas, 16–20 July
+    2000
+  authors:
+  - S.E. CHAPPELL, C.D. EHRLICH
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-summary-proceedings-legal-metrology-seminar-for-the-americas.md
+- seq: 14
+  pubid: OIML Bulletin 2001-01-14
+  slug: report-iso-devco-casco-workshop-milan-italy-26-september
+  title: REPORT ISO DEVCO/CASCO *, workshop Milan, Italy, 26 September 2000
+  authors:
+  - IAN DUNMILL
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-report-iso-devco-casco-workshop-milan-italy-26-september.md
+- seq: 15
+  pubid: OIML Bulletin 2001-01-15
+  slug: report-34th-iso-devco-meeting-milan-italy-27-september-2000
+  title: REPORT 34th ISO DEVCO meeting, Milan, Italy, 27 September 2000
+  authors:
+  - IAN DUNMILL
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-report-34th-iso-devco-meeting-milan-italy-27-september-2000.md
+- seq: 16
+  pubid: OIML Bulletin 2001-01-16
+  slug: oiml-meeting-report-tc-8-sc-5-paris-9-10-november-2000
+  title: OIML MEETING REPORT TC 8/SC 5, Paris, 9–10 November 2000
+  authors:
+  - JIM WILLIAMSON
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-oiml-meeting-report-tc-8-sc-5-paris-9-10-november-2000.md
+- seq: 17
+  pubid: OIML Bulletin 2001-01-17
+  slug: oiml-certificate-system-certificates-registered-2000-08-2000
+  title: 'OIML Certificate System: Certificates registered 2000.08–2000.10'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-oiml-certificate-system-certificates-registered-2000-08-2000.md
+- seq: 18
+  pubid: OIML Bulletin 2001-01-18
+  slug: biml-report-on-activities-1999-10-2000-09
+  title: BIML Report on Activities 1999.10 – 2000.09
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/18-biml-report-on-activities-1999-10-2000-09.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

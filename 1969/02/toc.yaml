@@ -1,0 +1,253 @@
+schema_version: 1
+id: 1969-02
+pubid: OIML Bulletin 1969-02
+dir: 1969/02
+era: image
+volume: X
+issue_number: '2'
+published: 1969-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1969-bulletin-36.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1969-02-01
+  slug: errors-in-the-measurement-of-mass-caused-b-thermal
+  title: Errors in the measurement of mass caused b/ thermal disturbances, b/ C.R.W
+    van LIGTEN — Pays-Bas
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1969-02-02
+  slug: projet-de-recommandation-internationale-relative-aux-classes
+  title: Projet de recommandation internationale relative aux classes de précision
+    des instruments de mesurage
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Projet de recommandation internationale relative aux classes de précision
+    des instruments de mesurage
+- seq: 3
+  pubid: OIML Bulletin 1969-02-03
+  slug: secretariat-rapporteur-oiml-c-3-urss-proposition
+  title: Secrétariat-rapporteur OIML-C.3. — URSS (proposition rédactionnelle du Bureau
+    International de Métrologie Légale)
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Secrétariat-rapporteur OIML-C.3. — URSS (proposition rédactionnelle du
+    Bureau International de Métrologie Légale)
+- seq: 4
+  pubid: OIML Bulletin 1969-02-04
+  slug: loi-sur-les-poids-et-mesures-cuba
+  title: Loi sur les Poids et Mesures — Cuba
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Loi sur les Poids et Mesures — Cuba
+- seq: 5
+  pubid: OIML Bulletin 1969-02-05
+  slug: a-propos-des-nombres-relatifs-et-de-leurs-proprietes
+  title: A propos des nombres relatifs et de leurs propriétés latentes
+  authors:
+  - M. JACOB
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: A propos des nombres relatifs et de leurs propriétés latentes
+- seq: 6
+  pubid: OIML Bulletin 1969-02-06
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 7
+  pubid: OIML Bulletin 1969-02-07
+  slug: introduction-de-la-grandeur-poids-dans-les-automatismes
+  title: « Introduction de la grandeur « poids » dans les automatismes industriels
+    », par H. ISCHETELAT
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: « Introduction de la grandeur « poids » dans les automatismes industriels
+    », par H. ISCHETELAT
+- seq: 8
+  pubid: OIML Bulletin 1969-02-08
+  slug: dizionario-de-metrologia-generale-par-alfredo-ferraro
+  title: « Dizionario de Metrologia generale », par Alfredo FERRARO
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: « Dizionario de Metrologia generale », par Alfredo FERRARO
+- seq: 9
+  pubid: OIML Bulletin 1969-02-10
+  slug: compte-rendu-du-conseil-de-la-presidence-paris-mai-1969
+  title: Compte rendu du Conseil de la Présidence, Paris-mai 1969
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu du Conseil de la Présidence, Paris-mai 1969
+- seq: 10
+  pubid: OIML Bulletin 1969-02-11
+  slug: comite-international-de-metrologie-legale
+  title: Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Comité International de Métrologie Légale
+- seq: 11
+  pubid: OIML Bulletin 1969-02-12
+  slug: vocabulaire-de-metrologie-legale
+  title: Vocabulaire de métrologie légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Vocabulaire de métrologie légale
+- seq: 12
+  pubid: OIML Bulletin 1969-02-13
+  slug: secretariats-rapporteurs
+  title: Secrétariats-rapporteurs
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Secrétariats-rapporteurs
+- seq: 13
+  pubid: OIML Bulletin 1969-02-15
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 14
+  pubid: OIML Bulletin 1969-02-16
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l'Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l'Organisation Internationale de Métrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1969-02-17
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

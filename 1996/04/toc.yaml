@@ -1,0 +1,213 @@
+schema_version: 1
+id: 1996-04
+pubid: OIML Bulletin 1996-04
+dir: 1996/04
+era: image
+volume: XXXVII
+issue_number: '4'
+published: 1996-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-oct-1996.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1996-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1996-04-02
+  slug: software-verification-for-measuring-instruments-a-european
+  title: 'Software verification for measuring instruments: a European approach'
+  authors:
+  - U. Grottker, R. Hauser, R. Ohl, N. Greif, H. Schrepf, D. Baksteen - T. Erdmann,
+    B. Kramer
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1996-04-03
+  slug: using-networks-to-study-and-control-the-maintenance-and
+  title: Using networks to study and control the maintenance and surveillance of standards
+    - R. Husain and G.M.S. De-Silva
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 14
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1996-04-04
+  slug: practical-problems-of-using-non-automatic-weighing
+  title: Practical problems of using non automatic weighing instruments in automatic
+    process lines - A. Pusa
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 21
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1996-04-05
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1996-04-06
+  slug: standard-type-approval-and-test-certificates-p-eekhout
+  title: Standard type approval and test certificates - P. Eekhout
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 24
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1996-04-07
+  slug: accreditation-of-the-inimet-testing-laboratory
+  title: Accreditation of the INIMET testing laboratory - implementation of ISO 9000
+    and ISO/IEC Guide 25 - Y. Reyes Ponce
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 28
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1996-04-08
+  slug: goals-and-approaches-for-legal-metrology-development
+  title: Goals and approaches for legal metrology development programs - J. F. Magana
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 31
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1996-04-09
+  slug: slow-speed-weigh-in-motion-how-it-has-evolved-and-why-l-f
+  title: 'Slow speed weigh in motion: how it has evolved and why - L. F. Gorman'
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 36
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1996-04-10
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 11
+  pubid: OIML Bulletin 1996-04-11
+  slug: oiml-meetings-oiml-certificate-system
+  title: OIML Meetings OIML Certificate System
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 47
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1996-04-12
+  slug: metrology-for-health-france-is-now-equipped-with-a
+  title: 'Metrology for health: France is now equipped with a standard linear accelerator
+    - B. Athane'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 49
+    to: 71
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

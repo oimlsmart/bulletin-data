@@ -1,0 +1,250 @@
+schema_version: 1
+id: 2005-02
+pubid: OIML Bulletin 2005-02
+dir: 2005/02
+era: digital-pdf
+volume: XLVI
+issue_number: '2'
+published: 2005-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_apr_2005.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2005-02-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2005-02-02
+  slug: development-council-meeting
+  title: Development Council Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-development-council-meeting.md
+  title_en: Development Council Meeting
+- seq: 3
+  pubid: OIML Bulletin 2005-02-03
+  slug: 39th-ciml-meeting
+  title: 39th CIML Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-39th-ciml-meeting.md
+  title_en: 39th CIML Meeting
+- seq: 4
+  pubid: OIML Bulletin 2005-02-04
+  slug: 12-th-international-conference
+  title: 12 th International Conference
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-12-th-international-conference.md
+  title_en: 12 th International Conference
+- seq: 5
+  pubid: OIML Bulletin 2005-02-05
+  slug: evolutions
+  title: ■evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-evolutions.md
+- seq: 6
+  pubid: OIML Bulletin 2005-02-06
+  slug: the-measuring-instruments-directive-mid
+  title: The Measuring Instruments Directive (MID)
+  authors:
+  - Martin Birdseye
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-the-measuring-instruments-directive-mid.md
+- seq: 7
+  pubid: OIML Bulletin 2005-02-07
+  slug: the-inter-american-metrology-system-sim
+  title: The Inter-American Metrology System (SIM)
+  authors:
+  - Dianne Lalla-Rodrigues
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 32
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-the-inter-american-metrology-system-sim.md
+- seq: 8
+  pubid: OIML Bulletin 2005-02-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update.md
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 2005-02-09
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2004.11 -
+    2005.01'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 10
+  pubid: OIML Bulletin 2005-02-10
+  slug: oiml-technical-activities-2004-review-2005-forecast
+  title: 'OIML Technical Activities: 2004 Review / 2005 Forecast'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-oiml-technical-activities-2004-review-2005-forecast.md
+- seq: 11
+  pubid: OIML Bulletin 2005-02-11
+  slug: oiml-tc-8-sc-5-meeting
+  title: OIML TC 8/SC 5 Meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 0
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-tc-8-sc-5-meeting.md
+- seq: 12
+  pubid: OIML Bulletin 2005-02-12
+  slug: oiml-tc-3-sc-4-working-group-meeting
+  title: OIML TC 3/SC 4 Working Group Meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 51
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-oiml-tc-3-sc-4-working-group-meeting.md
+- seq: 13
+  pubid: OIML Bulletin 2005-02-13
+  slug: oiml-tc-12-working-group-meeting
+  title: OIML TC 12 (Working Group) Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-oiml-tc-12-working-group-meeting.md
+  title_en: OIML TC 12 (Working Group) Meeting
+- seq: 14
+  pubid: OIML Bulletin 2005-02-14
+  slug: ciml-presidential-council-meeting
+  title: CIML Presidential Council Meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 55
+    to: 55
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-ciml-presidential-council-meeting.md
+- seq: 15
+  pubid: OIML Bulletin 2005-02-15
+  slug: new-members-oiml-meetings-committee-drafts-received-by-the
+  title: New Members; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 56
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-new-members-oiml-meetings-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

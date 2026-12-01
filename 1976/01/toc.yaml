@@ -1,0 +1,857 @@
+schema_version: 1
+id: 1976-01
+pubid: OIML Bulletin 1976-01
+dir: 1976/01
+era: image
+volume: XVII
+issue_number: '1'
+published: 1976-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1976-bulletin-62.pdf
+- 1976-bulletin-63.pdf
+- 1976-bulletin-64.pdf
+- 1976-bulletin-65.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1976-01-01
+  slug: verification-of-wheel-and-axle-load-scales
+  title: Verification of wheel and axle load scales
+  authors:
+  - Dr F, PETIK and G, KOVAC5
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1976-01-02
+  slug: suede-survey-concerning-legal-metrology-in-sweden
+  title: Suède — Survey concerning legal Metrology in Sweden.
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1976-01-03
+  slug: enseignement-de-ia-metrologie-en-republique-democratique
+  title: Enseignement de ia Métrologie — en République Démocratique Allemande.
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Enseignement de ia Métrologie — en République Démocratique Allemande.
+- seq: 4
+  pubid: OIML Bulletin 1976-01-04
+  slug: norvege-centenary-celebration-of-the-norwegian-service-of
+  title: Norvège — Centenary Celebration of the Norwegian Service of Legal Metrology.
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1976-01-05
+  slug: rapport-abrege-de-ia-reunion-du-secretariat-rapporteur
+  title: Rapport abrégé de ia Réunion du Secrétariat-Rapporteur GiML Fl.7 :« Distributeurs
+    et compteurs de liquides autres que l'eau » 2/5 décembre 1975 — Londres (Grande-Bretagne).
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Rapport abrégé de ia Réunion du Secrétariat-Rapporteur GiML Fl.7 :« Distributeurs
+    et compteurs de liquides autres que l'eau » 2/5 décembre 1975 — Londres (Grande-Bretagne).
+- seq: 6
+  pubid: OIML Bulletin 1976-01-06
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 7
+  pubid: OIML Bulletin 1976-01-07
+  slug: u-s-a-weighing-and-proportioning-of-bulk-solids-by-h-colijn
+  title: U.S.A. — « Weighing and proportioning of bulk solids », by H. COLiJN .
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1976-01-08
+  slug: france-notions-elementaires-sur-les-instruments-de-pesaqe
+  title: France — « Notions élémentaires sur les instruments de pesaqe », pari. TRAMUS.
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: France — « Notions élémentaires sur les instruments de pesaqe », pari.
+    TRAMUS.
+- seq: 9
+  pubid: OIML Bulletin 1976-01-10
+  slug: necrologie-mr-le-prof-dr-v-o-aroutunov-u-r-s-s-mr-ie-prof-dr
+  title: 'Nécrologie : Mr le Prof. Dr. V.O. AROUTUNOV (U.R.S.S.), Mr ie Prof. Dr.
+    U. STSLLE (Rép. Fédérale d''Allemagne)'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nécrologie : Mr le Prof. Dr. V.O. AROUTUNOV (U.R.S.S.), Mr ie Prof. Dr.
+    U. STSLLE (Rép. Fédérale d''Allemagne)'
+- seq: 10
+  pubid: OIML Bulletin 1976-01-11
+  slug: symposium-international-de-metrologie-16-19-novembre-1976
+  title: Symposium International de Métrologie — 16/19 novembre 1976 — Bratislava
+    (Rép. Socialiste Tchécoslovaque)
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Symposium International de Métrologie — 16/19 novembre 1976 — Bratislava
+    (Rép. Socialiste Tchécoslovaque)
+- seq: 11
+  pubid: OIML Bulletin 1976-01-12
+  slug: centre-de-documentation-documents-recus-au-cours-du-1-r
+  title: Centre de Documentation — Documents reçus au cours du 1 *r trimestre 1976
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centre de Documentation — Documents reçus au cours du 1 *r trimestre 1976
+- seq: 12
+  pubid: OIML Bulletin 1976-01-13
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 13
+  pubid: OIML Bulletin 1976-01-15
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour États-membres de
+    ¡’Organisation Internationale de Métrologie Légale'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour États-membres
+    de ¡’Organisation Internationale de Métrologie Légale'
+- seq: 14
+  pubid: OIML Bulletin 1976-01-16
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité international de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité international de Métrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1976-01-17
+  slug: france-le-mesurage-des-liquides-chimiques-par-compteurs
+  title: France— Le mesurage des liquides chimiques par compteurs
+  authors:
+  - M. N, RICHARD
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: France— Le mesurage des liquides chimiques par compteurs
+- seq: 16
+  pubid: OIML Bulletin 1976-01-18
+  slug: enseignement-de-la-metrologie-aux-etats-unis-d-amerique
+  title: Enseignement de la Métrologie — aux Etats-Unis d'Amérique
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Enseignement de la Métrologie — aux Etats-Unis d'Amérique
+- seq: 17
+  pubid: OIML Bulletin 1976-01-19
+  slug: rapport-abrege-de-la-reunion-du-secretariat-rapporteur
+  title: Rapport abrégé de la Réunion du Secrétariat-Rapporteur OIML. P,7- 4
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Rapport abrégé de la Réunion du Secrétariat-Rapporteur OIML. P,7- 4
+- seq: 18
+  pubid: OIML Bulletin 1976-01-20
+  slug: revision-de-la-recommandation-internationale-n-3
+  title: 'Révision de la Recommandation internationale n° 3 : Réglementation métrologique
+    des instruments de pesage à fonctionnement non automatique'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Révision de la Recommandation internationale n° 3 : Réglementation métrologique
+    des instruments de pesage à fonctionnement non automatique'
+- seq: 19
+  pubid: OIML Bulletin 1976-01-21
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 20
+  pubid: OIML Bulletin 1976-01-22
+  slug: u-r-s-s-introduction-a-la-metrologie-par-n-j-turine
+  title: U,R,S.S. — « Introduction à la Métrologie », par N. J. TURINE, rédigée et
+    complétée par G. D. BOURDOUN
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: U,R,S.S. — « Introduction à la Métrologie », par N. J. TURINE, rédigée
+    et complétée par G. D. BOURDOUN
+- seq: 21
+  pubid: OIML Bulletin 1976-01-23
+  slug: principes-de-metrologie
+  title: « Principes de Métrologie »
+  authors:
+  - G. D. BOURDOUN et B
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: « Principes de Métrologie »
+- seq: 22
+  pubid: OIML Bulletin 1976-01-25
+  slug: collaboration-entre-la-cnuced-et-l-oiml
+  title: Collaboration entre la CNUCED et l’OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Collaboration entre la CNUCED et l’OIML
+- seq: 23
+  pubid: OIML Bulletin 1976-01-26
+  slug: cinquieme-conference-internationale-de-metrologie-legale
+  title: Cinquième Conférence Internationale de Métrologie Légale Paris, du 6 au 12
+    octobre 1976
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Cinquième Conférence Internationale de Métrologie Légale Paris, du 6 au
+    12 octobre 1976
+- seq: 24
+  pubid: OIML Bulletin 1976-01-27
+  slug: ordre-du-jour-provisoire-ei-projet-d-emploi-du-temps
+  title: Ordre du jour provisoire ei projet d’emploi du temps
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Ordre du jour provisoire ei projet d’emploi du temps
+- seq: 25
+  pubid: OIML Bulletin 1976-01-28
+  slug: centre-de-documentation-documents-recus-au-cours-du-2
+  title: Centre de Documentation — Documents reçus au cours du 2* trimestre 1976
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centre de Documentation — Documents reçus au cours du 2* trimestre 1976
+- seq: 26
+  pubid: OIML Bulletin 1976-01-29
+  slug: prochaines-reunions
+  title: Prochaines réunions.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions.
+- seq: 27
+  pubid: OIML Bulletin 1976-01-31
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: Recommandations internationales ; liste complète à jour États-membres de
+    l'Organisation Internationale de Métrologie Légale Membres actuels du Comité International
+    de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Recommandations internationales ; liste complète à jour États-membres
+    de l'Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale
+- seq: 28
+  pubid: OIML Bulletin 1976-01-32
+  slug: france-le-mesurage-des-liquides-chimiques-par-compteurs
+  title: France — Le mesurage des liquides chimiques par compteurs, par M. N, RICHARD,
+    Ingénieur du Service Français des Instruments de Mesure (2* partie),
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: France — Le mesurage des liquides chimiques par compteurs, par M. N, RICHARD,
+    Ingénieur du Service Français des Instruments de Mesure (2* partie),
+- seq: 29
+  pubid: OIML Bulletin 1976-01-33
+  slug: enseignement-de-la-metrologie-en-inde
+  title: Enseignement de la Métrologie — en INDE.
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Enseignement de la Métrologie — en INDE.
+- seq: 30
+  pubid: OIML Bulletin 1976-01-34
+  slug: o-i-m-l-and-e-e-c-in-relation-to-u-k-legislation-by-a-b
+  title: O.I.M.L, and E.E.C. in relation to U.K. Legislation, by A.B. TURSKI, B. Sc.
+    (Eng,), C Eng., M. I. MECH. E, Principal Officer, International Weights and Measures,
+    Standards, Weights and Measures Division D.P.C.P,
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 31
+  pubid: OIML Bulletin 1976-01-35
+  slug: centenary-of-the-metric-system-in-hungary-budapest-april
+  title: Centenary of the Metric System in Hungary, Budapest, April 26, 1976
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 32
+  pubid: OIML Bulletin 1976-01-37
+  slug: nouveaux-membres-du-ciml-finlande-france-pologne-suede
+  title: 'Nouveaux Membres du CIML : Finlande, France, Pologne, Suède'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nouveaux Membres du CIML : Finlande, France, Pologne, Suède'
+- seq: 33
+  pubid: OIML Bulletin 1976-01-38
+  slug: centre-de-documentation-documents-recus-au-cours-du-3
+  title: Centre de Documentation — Documents reçus au cours du 3* trimestre 1976.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centre de Documentation — Documents reçus au cours du 3* trimestre 1976.
+- seq: 34
+  pubid: OIML Bulletin 1976-01-39
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 35
+  pubid: OIML Bulletin 1976-01-41
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: Recommandations internationales ; liste complète à jour États-membres de
+    l'Organisation Internationale de Métrologie Légale Membres actuels du Comité International
+    de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Recommandations internationales ; liste complète à jour États-membres
+    de l'Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale
+- seq: 36
+  pubid: OIML Bulletin 1976-01-42
+  slug: biml-remarques-sur-les-sujets-des-travaux-des-secretariats
+  title: BIML — Remarques sur les sujets des travaux des Secrétariats de l’OIML par
+    Z. REFEROWSKI, Adjoint au Directeur du BIML
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: BIML — Remarques sur les sujets des travaux des Secrétariats de l’OIML
+    par Z. REFEROWSKI, Adjoint au Directeur du BIML
+- seq: 37
+  pubid: OIML Bulletin 1976-01-43
+  slug: mesures-et-incertitudes
+  title: Mesures et incertitudes
+  authors:
+  - P. GIACOMO
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 38
+  pubid: OIML Bulletin 1976-01-44
+  slug: enseignement-de-la-metrologie-en-autriche
+  title: Enseignement de la Métrologie — en Autriche
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Enseignement de la Métrologie — en Autriche
+- seq: 39
+  pubid: OIML Bulletin 1976-01-46
+  slug: compte-rendu-de-la-cinquieme-conference-internationale-de
+  title: Compte rendu de la Cinquième Conférence Internationale de Métrologie Légale
+    — Paris, 6/12 octobre 1976
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu de la Cinquième Conférence Internationale de Métrologie Légale
+    — Paris, 6/12 octobre 1976
+- seq: 40
+  pubid: OIML Bulletin 1976-01-47
+  slug: compte-rendu-du-quinzieme-comite-international-de-metrologie
+  title: Compte rendu du Quinzième Comité International de Métrologie Légale — Paris,
+    5 et 12 octobre 1976
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu du Quinzième Comité International de Métrologie Légale —
+    Paris, 5 et 12 octobre 1976
+- seq: 41
+  pubid: OIML Bulletin 1976-01-48
+  slug: compte-rendu-succinct-de-la-reunion-du-groupe-de-travail
+  title: Compte rendu succinct de la réunion du Groupe de travail international du
+    SP, « Mesure des températures et de l’énergie calorifique »
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu succinct de la réunion du Groupe de travail international
+    du SP, « Mesure des températures et de l’énergie calorifique »
+- seq: 42
+  pubid: OIML Bulletin 1976-01-49
+  slug: compte-rendu-succinct-de-la-reunion-du-sp-18-sr-8
+  title: Compte rendu succinct de la réunion du SP, 18 — Sr 8 « Bulyromèfres pour
+    lait »
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu succinct de la réunion du SP, 18 — Sr 8 « Bulyromèfres pour
+    lait »
+- seq: 43
+  pubid: OIML Bulletin 1976-01-50
+  slug: premiere-reunion-du-sp-25-pays-en-voie-de-developpement
+  title: Première réunion du SP. 25 « Pays en voie de développement »
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Première réunion du SP. 25 « Pays en voie de développement »
+- seq: 44
+  pubid: OIML Bulletin 1976-01-51
+  slug: participation-de-l-oiml-a-la-56-assemblee-generale-de-office
+  title: Participation de l’OIML à la 56* Assemblée Générale de OFFICE INTERNATIONAL
+    de la VIGNE et du VIN
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Participation de l’OIML à la 56* Assemblée Générale de OFFICE INTERNATIONAL
+    de la VIGNE et du VIN
+- seq: 45
+  pubid: OIML Bulletin 1976-01-52
+  slug: dixieme-assemblee-generale-de-l-iso-geneve-20-24-septembre
+  title: Dixième Assemblée Générale de l’ISO — Genève, 20/24 septembre 1976
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Dixième Assemblée Générale de l’ISO — Genève, 20/24 septembre 1976
+- seq: 46
+  pubid: OIML Bulletin 1976-01-53
+  slug: la-conference-internationale-sur-la-normalisation-dans-les
+  title: La Conférence Internationale sur la Normalisation dans les pays en voie de
+    développement —
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: La Conférence Internationale sur la Normalisation dans les pays en voie
+    de développement —
+- seq: 47
+  pubid: OIML Bulletin 1976-01-54
+  slug: alger-21-sepfembre-1-r-octobre-1976
+  title: Alger, 21 sepfembre/1 *r octobre 1976
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 48
+  pubid: OIML Bulletin 1976-01-55
+  slug: third-international-conference-metering-apparatus-and
+  title: Third international Conference Metering. Apparatus and Tariffs for Electricity
+    Supply — London, 15/18 November 1977.
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 49
+  pubid: OIML Bulletin 1976-01-56
+  slug: metrology-77-moscou-28-mars-8-avril-1977
+  title: « Metrology 77 » — Moscou, 28 mars/8 avril 1977.
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 50
+  pubid: OIML Bulletin 1976-01-57
+  slug: centre-de-documentation-documents-recus-au-cours-du-4
+  title: Centre de Documentation — Documents reçus au cours du 4' trimestre 1976
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centre de Documentation — Documents reçus au cours du 4' trimestre 1976
+- seq: 51
+  pubid: OIML Bulletin 1976-01-58
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 52
+  pubid: OIML Bulletin 1976-01-60
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour'
+- seq: 53
+  pubid: OIML Bulletin 1976-01-61
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l'Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l'Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

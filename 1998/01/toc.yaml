@@ -1,0 +1,383 @@
+schema_version: 1
+id: 1998-01
+pubid: OIML Bulletin 1998-01
+dir: 1998/01
+era: image
+volume: XXXIX
+issue_number: '1'
+published: 1998-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-jan-1998.pdf
+toc_source: ocr-sommaire
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1998-01-01
+  slug: practical-issues-encountered-in-using-simulation-for-ems
+  title: Practical issues encountered in using simulation for EMS testing of fuel
+    dispensers K.Brown
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 10
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1998-01-02
+  slug: traceability-and-quality-assurance-d-kisets
+  title: Traceability and quality assurance D. Kisets
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 11
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1998-01-03
+  slug: 3-2-mathrm-n-d-meeting-of-the-international-committee-of
+  title: $ 3 2^{\mathrm{n d}} $ meeting of the International Committee of Legal Metrology
+    - Rio de Janeiro
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 18
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1998-01-04
+  slug: workshop-metrology-development-in-the-world-rio-de-janeiro
+  title: Workshop "Metrology Development in the World"- Rio de Janeiro
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 34
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1998-01-05
+  slug: metrology-in-egypt-a-b-el-sebai
+  title: Metrology in Egypt A. B. El-Sebai
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 40
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1998-01-06
+  slug: oiml-development-council-meeting
+  title: OIML Development Council meeting
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 42
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1998-01-07
+  slug: st-iso-devco-meeting
+  title: $ ^{st} $ ISO/DEVCO meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 31
+    to: 56
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1998-01-08
+  slug: new-oiml-publications-committee-drafts-received-by-the
+  title: New OIML publications; Committee Drafts received by the BIML; Announcement
+    of the 2 $ ^{nd} $ European Conference on "Weigh-in-motion of road vehicles"
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 57
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1998-01-09
+  slug: announcement-of-an-international-seminar-on-the-role-of
+  title: Announcement of an International Seminar on "The role of metrology in economic
+    and social development"
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 58
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1998-01-10
+  slug: other-information
+  title: Other information
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 60
+    to: 60
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1998-01-11
+  slug: problemes-pratiques-rencontres-en-utilisant-la-simulation
+  title: Problèmes pratiques rencontrés en utilisant la simulation lors des essais
+    de susceptibilité électromagnétique pour les distributeurs de carburant pour véhicules
+    à moteur
+  authors: []
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 10
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1998-01-12
+  slug: tracabilite-et-assurance-de-la-qualite-d-kisets
+  title: Traçabilité et assurance de la qualité D. Kisets
+  authors: []
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 11
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1998-01-13
+  slug: atelier-developpement-de-la-metrologie-dans-le-monde-rio
+  title: Atelier “Développement de la métrologie dans le monde” - Rio de Janeiro
+  authors: []
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 4
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1998-01-14
+  slug: reunion-du-conseil-de-developpement-de-l-oiml
+  title: Réunion du Conseil de Développement de l'OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 44
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 15
+  pubid: OIML Bulletin 1998-01-15
+  slug: reunion-de-oiml-tc-13
+  title: Réunion de OIML TC 13
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 47
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 16
+  pubid: OIML Bulletin 1998-01-16
+  slug: compte-rendu-asia-pacific-legal-metrology-forum-aplmf
+  title: 'Compte rendu: Asia-Pacific Legal Metrology Forum (APLMF)'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 50
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 17
+  pubid: OIML Bulletin 1998-01-17
+  slug: compte-rendu-12eme-reunion-du-comite-de-welmec
+  title: 'Compte rendu: 12ème réunion du Comité de WELMEC'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 52
+    to: 52
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 18
+  pubid: OIML Bulletin 1998-01-18
+  slug: systeme-de-certificats-oiml
+  title: Système de Certificats OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 53
+    to: 56
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 19
+  pubid: OIML Bulletin 1998-01-19
+  slug: nouvelles-publications-oiml-projets-de-comite-recus-par-le
+  title: Nouvelles publications OIML; Projets de comité reçus par le BIML;
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 57
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 20
+  pubid: OIML Bulletin 1998-01-20
+  slug: annonce-d-un-seminaire-international-sur-le-role-de-la
+  title: Annonce d'un Séminaire International sur le rôle de la métrologie dans le
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 58
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 21
+  pubid: OIML Bulletin 1998-01-21
+  slug: informations-diverses
+  title: Informations diverses
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 60
+    to: 83
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages:
+  - page: 5
+    seqs:
+    - 1
+    - 11
+  - page: 11
+    seqs:
+    - 2
+    - 12
+  - page: 57
+    seqs:
+    - 8
+    - 19
+  - page: 58
+    seqs:
+    - 9
+    - 20
+  - page: 60
+    seqs:
+    - 10
+    - 21
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

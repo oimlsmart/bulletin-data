@@ -1,0 +1,281 @@
+schema_version: 1
+id: 1984-04
+pubid: OIML Bulletin 1984-04
+dir: 1984/04
+era: image
+volume: XXV
+issue_number: '4'
+published: 1984-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1984-bulletin-97.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1984-04-01
+  slug: breves-informations-sur-la-septieme-conference
+  title: Brèves informations sur la Septième Conférence Internationale de Métrologie
+    Légale et la Vingtième Réunion du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 5
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 2
+  source_url: null
+  file: null
+  title_fr: Brèves informations sur la Septième Conférence Internationale de Métrologie
+    Légale et la Vingtième Réunion du Comité International de Métrologie Légale
+- seq: 2
+  pubid: OIML Bulletin 1984-04-02
+  slug: brief-note-on-the-seventh-international-conference-of
+  title: Brief note on the Seventh International Conference of Legal Metrology and
+    the Twentieth Meeting of the International Committee of Legal Metrology
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 6
+    to: 7
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 1
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1984-04-03
+  slug: republique-federale-d-allemagne-pattern-approval
+  title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Pattern approval principles for electronic
+    measuring instruments, par E.SEILER
+  authors:
+  - E. SEILER
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 8
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: REPUBLIQUE FEDERALE D’ALLEMAGNE — Pattern approval principles for electronic
+    measuring instruments, par E.SEILER
+- seq: 4
+  pubid: OIML Bulletin 1984-04-04
+  slug: republique-democratique-allemande-a-standard-calibrator
+  title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — A standard calibrator for air hygrometers
+  authors:
+  - G
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 18
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1984-04-05
+  slug: australie-calibration-of-weighbridges-used-for-weighing
+  title: AUSTRALIE — Calibration of weighbridges used for weighing trains in motion
+    par I. HOERLEIN
+  authors:
+  - I. HOERLEIN
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 28
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: AUSTRALIE — Calibration of weighbridges used for weighing trains in motion
+    par I. HOERLEIN
+- seq: 6
+  pubid: OIML Bulletin 1984-04-06
+  slug: literature
+  title: Literature
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 40
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Literature
+- seq: 7
+  pubid: OIML Bulletin 1984-04-08
+  slug: francais
+  title: FRANÇAIS
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 42
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 8
+  source_url: null
+  file: null
+  title_fr: FRANÇAIS
+- seq: 8
+  pubid: OIML Bulletin 1984-04-09
+  slug: english
+  title: ENGLISH
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 42
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 7
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1984-04-10
+  slug: imeko
+  title: IMEKO
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 43
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: IMEKO
+- seq: 10
+  pubid: OIML Bulletin 1984-04-11
+  slug: reunions
+  title: Réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 45
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions
+- seq: 11
+  pubid: OIML Bulletin 1984-04-13
+  slug: centre-de-documentation-documents-recus-au-cours-du-4eme
+  title: 'Centre de Documentation : Documents reçus au cours du 4ème trimestre 1984'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 46
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 4ème trimestre
+    1984'
+- seq: 12
+  pubid: OIML Bulletin 1984-04-14
+  slug: publications-liste-complete-ajour
+  title: Publications:Liste complète àjour
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 48
+    to: 52
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Publications:Liste complète àjour
+- seq: 13
+  pubid: OIML Bulletin 1984-04-15
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 53
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 14
+  pubid: OIML Bulletin 1984-04-16
+  slug: membres-actuelsdu-comite-international-de-metrologie-legale
+  title: Membres actuelsdu Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 54
+    to: 61
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuelsdu Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages:
+  - page: 42
+    seqs:
+    - 7
+    - 8
+  bilingual_pairs:
+  - en_seq: 2
+    fr_seq: 1
+    seqs:
+    - 1
+    - 2
+  - en_seq: 8
+    fr_seq: 7
+    seqs:
+    - 7
+    - 8
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

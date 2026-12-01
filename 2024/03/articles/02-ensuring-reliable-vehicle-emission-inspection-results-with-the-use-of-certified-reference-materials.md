@@ -1,12 +1,14 @@
 ---
 pubid: 2024-03
 issue: 2024/03
+seq: 2
 title: Ensuring reliable vehicle emission inspection results with the use of certified
   reference materials
 authors:
 - Najjy Hamad Al Yami
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/fig-1.png/@@images/af937aab-a1ee-4f98-82ba-a235045c225f.png
   alt: Fig 1.png
@@ -22,6 +24,7 @@ figures:
   alt: eq3.jpg
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/table-2.png/@@images/1a26045c-9683-4920-ab2d-96dba07628c8.png
   alt: Table 2.png
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials
 ---
 
 ## Abstract

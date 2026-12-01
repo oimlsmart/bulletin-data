@@ -1,0 +1,215 @@
+schema_version: 1
+id: 2017-02
+pubid: OIML Bulletin 2017-02
+dir: 2017/02
+era: digital-pdf
+volume: LVIII
+issue_number: '2'
+published: 2017-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_april_2017.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2017-02-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2017-02-02
+  slug: uncertainty-contribution-due-to-eccentricity
+  title: Uncertainty contribution due to eccentricity
+  authors:
+  - Pablo Canalejo Cabrera and Augusto Maury Toledo
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-uncertainty-contribution-due-to-eccentricity.md
+  title_en: Uncertainty contribution due to eccentricity
+- seq: 3
+  pubid: OIML Bulletin 2017-02-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2017-02-04
+  slug: metrological-support-of-gas-flowrate-measurement-in-the
+  title: Metrological support of gas flowrate measurement in the Russian Federation
+  authors:
+  - Viktor Fafurin and Ilya Isaev
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-metrological-support-of-gas-flowrate-measurement-in-the.md
+- seq: 5
+  pubid: OIML Bulletin 2017-02-05
+  slug: first-experiences-with-national-metrology-legislation-a
+  title: First experiences with national metrology legislation – a benchmark test
+    to OIML D 1:2012 Considerations for a Law on Metrology
+  authors:
+  - Manfred Kochsiek and Hans-Dieter Velfe
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 16
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-first-experiences-with-national-metrology-legislation-a.md
+- seq: 6
+  pubid: OIML Bulletin 2017-02-06
+  slug: the-place-of-legal-metrology-in-a-national-quality
+  title: The place of Legal Metrology in a National Quality Infrastructure
+  authors:
+  - Peter Mason
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 25
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-the-place-of-legal-metrology-in-a-national-quality.md
+- seq: 7
+  pubid: OIML Bulletin 2017-02-07
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-update.md
+  title_en: ■ update
+- seq: 8
+  pubid: OIML Bulletin 2017-02-08
+  slug: update-on-the-oiml-certification-system-oiml-cs
+  title: Update on the OIML Certification System (OIML-CS)
+  authors:
+  - Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 28
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update-on-the-oiml-certification-system-oiml-cs.md
+- seq: 9
+  pubid: OIML Bulletin 2017-02-09
+  slug: report-on-the-coomet-seminar-on-the-status-quo-of-legal
+  title: Report on the COOMET Seminar on the Status Quo of Legal Metrology in COOMET
+    Member Countries
+  authors:
+  - Peter Ulbig
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 31
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-report-on-the-coomet-seminar-on-the-status-quo-of-legal.md
+- seq: 10
+  pubid: OIML Bulletin 2017-02-10
+  slug: world-metrology-day-2017-measurements-for-transport
+  title: 'World Metrology Day 2017: Measurements for transport'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 32
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-world-metrology-day-2017-measurements-for-transport.md
+- seq: 11
+  pubid: OIML Bulletin 2017-02-11
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 34
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-list-of-oiml-issuing-authorities.md
+- seq: 12
+  pubid: OIML Bulletin 2017-02-12
+  slug: oiml-systems-basic-and-maa-certificates-registered
+  title: 'OIML Systems: Basic and MAA Certificates registered'
+  authors:
+  - the BIML, 2017.01–2017.03 40 OIML meetings
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 35
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-oiml-systems-basic-and-maa-certificates-registered.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

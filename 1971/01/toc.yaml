@@ -1,0 +1,239 @@
+schema_version: 1
+id: 1971-01
+pubid: OIML Bulletin 1971-01
+dir: 1971/01
+era: image
+volume: XII
+issue_number: '1'
+published: 1971-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1971-bulletin-42.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1971-01-01
+  slug: recommandation-internationale-n-5
+  title: 'Recommandation internationale n° 5 :'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: 'Recommandation internationale n° 5 :'
+- seq: 2
+  pubid: OIML Bulletin 1971-01-02
+  slug: compteurs-de-liquides-autres-que-l-eau-a-chambres-mesureuses
+  title: Compteurs de liquides (autres que l’eau) à chambres mesureuses
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compteurs de liquides (autres que l’eau) à chambres mesureuses
+- seq: 3
+  pubid: OIML Bulletin 1971-01-03
+  slug: japan-measurement-law-resume
+  title: 'Japan : Measurement Law (résumé)'
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Japan : Measurement Law (résumé)'
+- seq: 4
+  pubid: OIML Bulletin 1971-01-04
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 5
+  pubid: OIML Bulletin 1971-01-05
+  slug: 10-000-jahre-wagestucke-als-vergleichskorper-bei-der
+  title: 10 000 Jahre Wägestücke als Vergleichskörper bei der .Massebestimmung
+  authors:
+  - Erna PADELT Analyse par M
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1971-01-06
+  slug: utiuia-e-industria-della-misara
+  title: Utiüía'e Industria della Misara
+  authors:
+  - E
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1971-01-08
+  slug: resume-des-deliberations
+  title: résumé des délibérations
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: résumé des délibérations
+- seq: 8
+  pubid: OIML Bulletin 1971-01-09
+  slug: reunion-du-groupe-de-travail-a-5-a-new-delhi
+  title: Réunion du Groupe de travail A.5 à New-Delhi
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Groupe de travail A.5 à New-Delhi
+- seq: 9
+  pubid: OIML Bulletin 1971-01-10
+  slug: republique-populaire-de-bulgarie-modification-dans-le
+  title: République Populaire de Bulgarie — Modification dans le service de métrologie
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: République Populaire de Bulgarie — Modification dans le service de métrologie
+- seq: 10
+  pubid: OIML Bulletin 1971-01-11
+  slug: conference-metering-apparatus-and-tariffs-for-electricity
+  title: Conférence — Metering, Apparatus and Tariffs for Electricity Supply — Institution
+    of Electrical Engineers
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1971-01-12
+  slug: londres-26-au-29-septembre-1972
+  title: Londres — 26 au 29 septembre 1972
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 12
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1971-01-13
+  slug: conference-sur-le-systeme-des-anciennes-mesures-d-europe
+  title: Conférence sur le Système des anciennes mesures d’Europe Centrale — Institut
+    Histoire de l’Académie Yougoslave des Sciences et Arts Zagreb — 24 au 26 mai 1971
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 11
+  source_url: null
+  file: null
+  title_fr: Conférence sur le Système des anciennes mesures d’Europe Centrale — Institut
+    Histoire de l’Académie Yougoslave des Sciences et Arts Zagreb — 24 au 26 mai 1971
+- seq: 13
+  pubid: OIML Bulletin 1971-01-15
+  slug: etudes-mefroiogiques-entreprises
+  title: Études méfroiogiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études méfroiogiques entreprises
+- seq: 14
+  pubid: OIML Bulletin 1971-01-16
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats-membres de l’Organisation internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats-membres de l’Organisation internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 11
+    fr_seq: 12
+    seqs:
+    - 11
+    - 12
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

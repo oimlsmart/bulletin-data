@@ -1,0 +1,194 @@
+schema_version: 1
+id: 2004-04
+pubid: OIML Bulletin 2004-04
+dir: 2004/04
+era: digital-pdf
+volume: XLV
+issue_number: '4'
+published: 2004-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_oct_2004.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2004-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2004-04-02
+  slug: liquid-flow-measuring-systems-on-pipelines
+  title: Liquid flow measuring systems on pipelines
+  authors:
+  - Detlev Mencke
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 16
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-liquid-flow-measuring-systems-on-pipelines.md
+- seq: 3
+  pubid: OIML Bulletin 2004-04-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2004-04-04
+  slug: online-traffic-surveillance
+  title: Online traffic surveillance
+  authors:
+  - Walter Fasel
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 17
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-online-traffic-surveillance.md
+- seq: 5
+  pubid: OIML Bulletin 2004-04-05
+  slug: metrology-and-traceability
+  title: Metrology and traceability
+  authors:
+  - Jeffrey Williams
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 22
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-metrology-and-traceability.md
+  title_en: Metrology and traceability
+- seq: 6
+  pubid: OIML Bulletin 2004-04-06
+  slug: modernization-of-legal-metrology-in-germany
+  title: Modernization of legal metrology in Germany
+  authors:
+  - Manfred Kochsiek
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 27
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-modernization-of-legal-metrology-in-germany.md
+  title_en: Modernization of legal metrology in Germany
+- seq: 7
+  pubid: OIML Bulletin 2004-04-07
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-update.md
+  title_en: ■ update
+- seq: 8
+  pubid: OIML Bulletin 2004-04-08
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2004.05 -
+    2004.07'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 9
+  pubid: OIML Bulletin 2004-04-09
+  slug: meeting-reports-54th-cecip-general-assembly
+  title: 'Meeting Reports: 54th CECIP General Assembly'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-meeting-reports-54th-cecip-general-assembly.md
+- seq: 10
+  pubid: OIML Bulletin 2004-04-10
+  slug: 20th-welmec-committee-meeting-tc-17-sc-8-working-group
+  title: 20th WELMEC Committee Meeting TC 17/SC 8 Working Group Meeting TC 12 Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-20th-welmec-committee-meeting-tc-17-sc-8-working-group.md
+- seq: 11
+  pubid: OIML Bulletin 2004-04-11
+  slug: new-members-oiml-meetings-committee-drafts-received-by-the
+  title: New Members; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-new-members-oiml-meetings-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

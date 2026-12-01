@@ -1,0 +1,264 @@
+schema_version: 1
+id: 1979-02
+pubid: OIML Bulletin 1979-02
+dir: 1979/02
+era: image
+volume: XX
+issue_number: '2'
+published: 1979-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1979-bulletin-75.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1979-02-01
+  slug: republique-federale-d-allemagne-contribution-to-the
+  title: REPUBLIQUE FEDERALE D’ALLEMAGNE — « Contribution to the testing of strain
+    gauge load cells for suitability for use in electromechanical weighing machines,
+    par B. MEISSNER et R. SUSS
+  authors:
+  - B. MEISSNER et R. SUSS
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: REPUBLIQUE FEDERALE D’ALLEMAGNE — « Contribution to the testing of strain
+    gauge load cells for suitability for use in electromechanical weighing machines,
+    par B. MEISSNER et R. SUSS
+- seq: 2
+  pubid: OIML Bulletin 1979-02-02
+  slug: republique-democratique-allemande-neues-verfahren-bei-der
+  title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — « Neues Verfahren bei der periodisehen
+    Nacheichung von Messmitteln in der D.D.R. »
+  authors:
+  - H
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 20
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1979-02-03
+  slug: autriche-attemp-of-a-graphical-representation-of-si-by-f
+  title: AUTRICHE — « Attemp of a Graphical Representation of SI », by F. ROTTER
+  authors:
+  - F. ROTTER
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 25
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1979-02-05
+  slug: publication-of-an-english-russian-dictionary-on-metrology
+  title: Publication of an English-Russian Dictionary on Metrology and Precise Measurement
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 31
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1979-02-06
+  slug: technology
+  title: Technology
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Technology
+- seq: 6
+  pubid: OIML Bulletin 1979-02-07
+  slug: calendars-to-foster-si
+  title: Calendars to foster SI
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 33
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1979-02-08
+  slug: summary-report-on-inaugural-meeting-of-oiml-iso-water
+  title: Summary Report on inaugural meeting of OIML-ISO Water-Meter Liaison Group
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 34
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1979-02-09
+  slug: london-2-4-april-1979
+  title: London, 2-4 April 1979
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: London, 2-4 April 1979
+- seq: 9
+  pubid: OIML Bulletin 1979-02-10
+  slug: nouvel-etat-membre
+  title: Nouvel Etat-Membre
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 36
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Nouvel Etat-Membre
+- seq: 10
+  pubid: OIML Bulletin 1979-02-11
+  slug: nouveaux-membres-correspondants
+  title: Nouveaux Membres-Correspondants
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 36
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1979-02-12
+  slug: erratum
+  title: Erratum
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 36
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Erratum
+- seq: 12
+  pubid: OIML Bulletin 1979-02-13
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 37
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 13
+  pubid: OIML Bulletin 1979-02-15
+  slug: centre-de-documentation-documents-recus-au-cours-du-2e
+  title: 'Centre de Documentation : Documents reçus au cours du 2e trimestre 1979'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 38
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 2e trimestre 1979'
+- seq: 14
+  pubid: OIML Bulletin 1979-02-16
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour Etats-membres de
+    l’Organisation Internationale de Métrologie Légale Membres actuels du Comité International
+    de Métrologie Légale'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour Etats-membres
+    de l’Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+edge_cases:
+  multi_article_pages:
+  - page: 36
+    seqs:
+    - 9
+    - 10
+    - 11
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

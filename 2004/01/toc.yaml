@@ -1,0 +1,274 @@
+schema_version: 1
+id: 2004-01
+pubid: OIML Bulletin 2004-01
+dir: 2004/01
+era: digital-pdf
+volume: XLV
+issue_number: '1'
+published: 2004-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2004.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2004-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2004-01-02
+  slug: moisture-meters-a-new-certification-approach
+  title: 'Moisture meters: A new certification approach'
+  authors:
+  - Régine Gaucher and Estelle Saccardi
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-moisture-meters-a-new-certification-approach.md
+- seq: 3
+  pubid: OIML Bulletin 2004-01-03
+  slug: uncertainty-of-measurement-calculations-for-the-weighing
+  title: Uncertainty of measurement calculations for the “Weighing Performance Test”
+    under OIML R 76
+  authors:
+  - Richard Sanders and Christine Munteanu
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 12
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-uncertainty-of-measurement-calculations-for-the-weighing.md
+- seq: 4
+  pubid: OIML Bulletin 2004-01-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-evolutions.md
+- seq: 5
+  pubid: OIML Bulletin 2004-01-05
+  slug: the-relationship-between-calibration-verification-and
+  title: The relationship between calibration, verification and metrological confirmation
+  authors:
+  - Dai Runsheng and Han Jianping
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-the-relationship-between-calibration-verification-and.md
+- seq: 6
+  pubid: OIML Bulletin 2004-01-06
+  slug: seminar-2020
+  title: ■ seminar 2020
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-seminar-2020.md
+- seq: 7
+  pubid: OIML Bulletin 2004-01-07
+  slug: the-expanding-scope-of-legal-metrology-and-the-changing-role
+  title: The expanding scope of legal metrology and the changing role of the state
+    in a globalization world
+  authors:
+  - John Birch
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 23
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-the-expanding-scope-of-legal-metrology-and-the-changing-role.md
+- seq: 8
+  pubid: OIML Bulletin 2004-01-08
+  slug: opportunities-and-future-trends-in-legal-metrology-control
+  title: Opportunities and future trends in legal metrology control of measuring instruments
+  authors:
+  - Sam Chappell
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 25
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-opportunities-and-future-trends-in-legal-metrology-control.md
+- seq: 9
+  pubid: OIML Bulletin 2004-01-09
+  slug: measuring-instrument-technology-and-customers-and
+  title: Measuring instrument technology and customers and contractors of legal metrology
+    in the mid 21st century
+  authors:
+  - Mitsuru Tanaka
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 29
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-measuring-instrument-technology-and-customers-and.md
+- seq: 10
+  pubid: OIML Bulletin 2004-01-10
+  slug: the-pattern-approval-process-the-past-present-and-future
+  title: 'The pattern approval process: The past, present and future as seen by US
+    instrument manufacturers'
+  authors:
+  - Darrell Flocken and Daryl Tonini
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 32
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-the-pattern-approval-process-the-past-present-and-future.md
+- seq: 11
+  pubid: OIML Bulletin 2004-01-11
+  slug: measuring-instruments-invisibly-connected
+  title: Measuring instruments invisibly connected
+  authors:
+  - Wim Volmer
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 35
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-measuring-instruments-invisibly-connected.md
+- seq: 12
+  pubid: OIML Bulletin 2004-01-12
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-update.md
+  title_en: ■ update
+- seq: 13
+  pubid: OIML Bulletin 2004-01-13
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2003.08 -
+    2003.10 Kyoto 2003 Introductory speeches Reports: OIML TC 8/SC 1 Meeting'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 14
+  pubid: OIML Bulletin 2004-01-14
+  slug: oiml-tc-8-sc-3-amp-4-meeting
+  title: OIML TC 8/SC 3 &amp; 4 Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-oiml-tc-8-sc-3-amp-4-meeting.md
+- seq: 15
+  pubid: OIML Bulletin 2004-01-15
+  slug: future-aspects-of-software-and-it-in-legal-metrology-fasit
+  title: Future Aspects of Software and IT in Legal Metrology (FASIT)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-future-aspects-of-software-and-it-in-legal-metrology-fasit.md
+- seq: 16
+  pubid: OIML Bulletin 2004-01-16
+  slug: new-ciml-members-oiml-meetings-committee-drafts-received
+  title: New CIML Members; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-new-ciml-members-oiml-meetings-committee-drafts-received.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

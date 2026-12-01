@@ -1,0 +1,248 @@
+schema_version: 1
+id: 2004-02
+pubid: OIML Bulletin 2004-02
+dir: 2004/02
+era: digital-pdf
+volume: XLV
+issue_number: '2'
+published: 2004-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_apr_2004.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2004-02-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2004-02-02
+  slug: uncertainty-evaluation-of-the-romanian-reference-standard
+  title: Uncertainty evaluation of the Romanian reference standard for cereals moisture
+  authors:
+  - George-Victor Ionescu - Mirella Buzoianu
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-uncertainty-evaluation-of-the-romanian-reference-standard.md
+- seq: 3
+  pubid: OIML Bulletin 2004-02-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2004-02-04
+  slug: economic-and-social-benefits-of-legal-metrology-summary
+  title: Economic and Social Benefits of Legal Metrology Summary Report and Conclusions
+    ,John Birch
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 10
+    to: 13
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-economic-and-social-benefits-of-legal-metrology-summary.md
+- seq: 5
+  pubid: OIML Bulletin 2004-02-05
+  slug: integrity-check-of-embedded-software-in-weighing-instruments
+  title: Integrity check of embedded software in weighing instruments via the Internet
+  authors:
+  - Satoshi Matsuoka
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 14
+    to: 18
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-integrity-check-of-embedded-software-in-weighing-instruments.md
+- seq: 6
+  pubid: OIML Bulletin 2004-02-06
+  slug: seminar-2020
+  title: ■ seminar 2020
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-seminar-2020.md
+- seq: 7
+  pubid: OIML Bulletin 2004-02-07
+  slug: metrology-in-a-global-market
+  title: Metrology in a global market
+  authors:
+  - Pieter van Breugel
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 19
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-metrology-in-a-global-market.md
+  title_en: Metrology in a global market
+- seq: 8
+  pubid: OIML Bulletin 2004-02-08
+  slug: changes-in-consumer-protection-in-legal-metrology-as-a
+  title: Changes in consumer protection in legal metrology as a result of new technologies
+  authors:
+  - Wilfried Schulz
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 21
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-changes-in-consumer-protection-in-legal-metrology-as-a.md
+- seq: 9
+  pubid: OIML Bulletin 2004-02-09
+  slug: the-evolution-of-the-metrological-control-of-measuring
+  title: The evolution of the metrological control of measuring instruments in France
+    (The new professions in legal metrology)
+  authors:
+  - Gérard Lagauterie
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 25
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-the-evolution-of-the-metrological-control-of-measuring.md
+- seq: 10
+  pubid: OIML Bulletin 2004-02-10
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-update.md
+  title_en: ■ update
+- seq: 11
+  pubid: OIML Bulletin 2004-02-11
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2003.11 -
+    2004.01 36OIML Technical Activities: 2003 Review / 2004 Forecasts'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 32
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 12
+  pubid: OIML Bulletin 2004-02-12
+  slug: kyoto-2003-oiml-development-council-and-38th-ciml-meeting
+  title: 'Kyoto 2003: OIML Development Council and 38th CIML Meeting accounts'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 62
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-kyoto-2003-oiml-development-council-and-38th-ciml-meeting.md
+- seq: 13
+  pubid: OIML Bulletin 2004-02-13
+  slug: presentation-of-oiml-awards
+  title: Presentation of OIML Awards
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 63
+    to: 63
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-presentation-of-oiml-awards.md
+- seq: 14
+  pubid: OIML Bulletin 2004-02-14
+  slug: new-ciml-member-oiml-meetings-committee-drafts-received-by
+  title: New CIML Member; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 64
+    to: 65
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-new-ciml-member-oiml-meetings-committee-drafts-received-by.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

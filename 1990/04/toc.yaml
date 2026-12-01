@@ -1,0 +1,267 @@
+schema_version: 1
+id: 1990-04
+pubid: OIML Bulletin 1990-04
+dir: 1990/04
+era: image
+volume: XXXI
+issue_number: '4'
+published: 1990-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1990-bulletin-121.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1990-04-01
+  slug: 25e-reunion-du-comite-international-de-metrologie-legale
+  title: 25e Réunion du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 25e Réunion du Comité International de Métrologie Légale
+- seq: 2
+  pubid: OIML Bulletin 1990-04-02
+  slug: 25th-meeting-of-the-international-committee-of-legal
+  title: 25th Meeting of the International Committee of Legal Metrology
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: 25th Meeting of the International Committee of Legal Metrology
+- seq: 3
+  pubid: OIML Bulletin 1990-04-03
+  slug: allemagne-practical-application-of-certain-requirements-in
+  title: ALLEMAGNE ;—Practical application of certain requirements in OIML R 76 "Non-automatic
+    weighing instruments", by P. BRANDES
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1990-04-04
+  slug: chine-the-development-of-weighing-instruments-and-the
+  title: CHINE — The development of weighing instruments and the experiences and problems
+    for applying R 76 In China, by SHI CHANGYAN and SHI HANQIAN
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 5
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1990-04-05
+  slug: etats-unis-d-amerique-the-weight-classifier-is-there-a-place
+  title: ETATS-UNIS D'AMERIQUE — The weight classifier — Is there a place for it in
+    R 76, by S. FEIN LAND
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 4
+  source_url: null
+  file: null
+  title_fr: ETATS-UNIS D'AMERIQUE — The weight classifier — Is there a place for it
+    in R 76, by S. FEIN LAND
+- seq: 6
+  pubid: OIML Bulletin 1990-04-06
+  slug: finlande-gravity-compensation-of-weighing-instruments-in
+  title: FINLANDE — Gravity compensation of weighing instruments in Finland, by T.
+    LAMM1
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1990-04-07
+  slug: royaume-uni-the-impact-of-the-gravity-effect-on-weighing
+  title: ROYAUME-UNI — The impact of the gravity effect on weighing machines and metrological
+    legislation, by D.H. FEREDAY
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1990-04-08
+  slug: rqyaume-uni-a-new-weighbridge-test-unit-for-hampshire-county
+  title: RQYAUME-UNI — A new weighbridge test unit for Hampshire County Council,by
+    R.C. GOLOUP
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1990-04-09
+  slug: european-cooperation-in-the-field-of-testing-eotc-and
+  title: European cooperation in the field of testing, EOTC and EUROLAB
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1990-04-11
+  slug: francais-english
+  title: Français/English
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Français/English
+- seq: 11
+  pubid: OIML Bulletin 1990-04-12
+  slug: quelques-evenements-a-venir-some-coming-events
+  title: Quelques événements à venir — Some coming events
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Quelques événements à venir — Some coming events
+- seq: 12
+  pubid: OIML Bulletin 1990-04-13
+  slug: reunions-oiml-meetings
+  title: Réunions OIML/Meetings
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions OIML/Meetings
+- seq: 13
+  pubid: OIML Bulletin 1990-04-15
+  slug: publications-liste-complete-a-jour
+  title: 'Publications: Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Publications: Liste complète à jour'
+- seq: 14
+  pubid: OIML Bulletin 1990-04-16
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1990-04-17
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 16
+  pubid: OIML Bulletin 1990-04-18
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 4
+    fr_seq: 5
+    seqs:
+    - 4
+    - 5
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

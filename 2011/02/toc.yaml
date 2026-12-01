@@ -1,0 +1,202 @@
+schema_version: 1
+id: 2011-02
+pubid: OIML Bulletin 2011-02
+dir: 2011/02
+era: digital-pdf
+volume: LII
+issue_number: '2'
+published: 2011-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_apr_2011.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2011-02-01
+  slug: technique
+  title: ■technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■technique
+- seq: 2
+  pubid: OIML Bulletin 2011-02-02
+  slug: rice-moisture-measurement-in-thailand
+  title: Rice moisture measurement in Thailand
+  authors:
+  - Surachai Sungzikaw and Warachai Triarun
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-rice-moisture-measurement-in-thailand.md
+- seq: 3
+  pubid: OIML Bulletin 2011-02-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2011-02-04
+  slug: why-do-we-regulate-measuring-instruments-used-for-trade
+  title: Why do we regulate measuring instruments used for trade
+  authors:
+  - Richard Sanders
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 13
+    to: 15
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-why-do-we-regulate-measuring-instruments-used-for-trade.md
+- seq: 5
+  pubid: OIML Bulletin 2011-02-05
+  slug: legal-metrology-in-the-inter-american-metrology-system-sim
+  title: Legal metrology in the Inter-American Metrology System (SIM) - Marcos J.
+    H. Senna
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 16
+    to: 18
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-legal-metrology-in-the-inter-american-metrology-system-sim.md
+- seq: 6
+  pubid: OIML Bulletin 2011-02-06
+  slug: accreditation-and-legal-metrology-in-france
+  title: Accreditation and legal metrology in France
+  authors:
+  - Gérard Lagauterie and Gilles Pecchioli
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 19
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-accreditation-and-legal-metrology-in-france.md
+  title_en: Accreditation and legal metrology in France
+- seq: 7
+  pubid: OIML Bulletin 2011-02-07
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-update.md
+  title_en: ■ update
+- seq: 8
+  pubid: OIML Bulletin 2011-02-08
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2010.11-2011.02
+    List of OIML Issuing Authorities'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 30
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 9
+  pubid: OIML Bulletin 2011-02-09
+  slug: meeting-report-afrimets-2011-metrology-school
+  title: 'Meeting Report: AFRIMETS 2011 Metrology School'
+  authors:
+  - 'Ian Dunmill Meeting Report: SADCMEL - Brian Beard'
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 37
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-meeting-report-afrimets-2011-metrology-school.md
+- seq: 10
+  pubid: OIML Bulletin 2011-02-10
+  slug: 2011-oiml-award-for-excellent-contribution-to-legal
+  title: 2011 OIML Award for Excellent contribution to legal metrology in a developing
+    country Key points discussed during the March 2011 Presidential Council meeting
+    2011 World Metrology Day (20 May)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 41
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-2011-oiml-award-for-excellent-contribution-to-legal.md
+- seq: 11
+  pubid: OIML Bulletin 2011-02-11
+  slug: new-ciml-members-calendar-of-oiml-meetings-committee
+  title: New CIML Members, Calendar of OIML meetings, Committee Drafts received
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-new-ciml-members-calendar-of-oiml-meetings-committee.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,0 +1,194 @@
+schema_version: 1
+id: 2013-01
+pubid: OIML Bulletin 2013-01
+dir: 2013/01
+era: digital-pdf
+volume: LIV
+issue_number: '1'
+published: 2013-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2013.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2013-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2013-01-02
+  slug: the-proposed-new-si-and-consequences-for-legal-metrology
+  title: The proposed new SI and consequences for legal metrology
+  authors:
+  - Roman Schwartz, Philippe Richard
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-the-proposed-new-si-and-consequences-for-legal-metrology.md
+- seq: 3
+  pubid: OIML Bulletin 2013-01-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2013-01-04
+  slug: history-of-scales-part-5-weights-in-ancient-times-part-6
+  title: 'History of scales - Part 5: Weights in ancient times Part 6: Weights in
+    the Modern Age'
+  authors:
+  - Wolfgang Euler and Heinz Weisser
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-history-of-scales-part-5-weights-in-ancient-times-part-6.md
+- seq: 5
+  pubid: OIML Bulletin 2013-01-05
+  slug: bucharest-2012
+  title: Bucharest 2012
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-bucharest-2012.md
+- seq: 6
+  pubid: OIML Bulletin 2013-01-06
+  slug: opening-speeches-resolutions-and-some-photos-from-our
+  title: Opening speeches, Resolutions and some photos from our Bucharest meetings
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-opening-speeches-resolutions-and-some-photos-from-our.md
+- seq: 7
+  pubid: OIML Bulletin 2013-01-07
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-update.md
+  title_en: ■ update
+- seq: 8
+  pubid: OIML Bulletin 2013-01-08
+  slug: meeting-report-oiml-tc-8-sc-5-morayo-awosola-meeting
+  title: 'Meeting Report: OIML TC 8/SC 5 - Morayo Awosola Meeting Report: OIML TC
+    6 - Willem Kool Meeting Report: OIML TC 18/SC 1'
+  authors:
+  - 'Ian Dunmill Meeting Report: OIML TC 8/SC 3 - Ralph Richter'
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 30
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-meeting-report-oiml-tc-8-sc-5-morayo-awosola-meeting.md
+- seq: 9
+  pubid: OIML Bulletin 2013-01-09
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2012.09-2012.11'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 37
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 10
+  pubid: OIML Bulletin 2013-01-10
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 43
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-list-of-oiml-issuing-authorities.md
+- seq: 11
+  pubid: OIML Bulletin 2013-01-11
+  slug: new-members-calendar-of-oiml-meetings
+  title: New Members, Calendar of OIML meetings
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-new-members-calendar-of-oiml-meetings.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles:
+  - seq: 4
+    title: 'History of scales - Part 5: Weights in ancient times Part 6: Weights in
+      the Modern Age'
+    continuation: true
+  unnumbered_front_matter: true
+  supplements: []

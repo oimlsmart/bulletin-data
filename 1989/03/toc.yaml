@@ -1,0 +1,263 @@
+schema_version: 1
+id: 1989-03
+pubid: OIML Bulletin 1989-03
+dir: 1989/03
+era: image
+volume: XXX
+issue_number: '3'
+published: 1989-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1989-bulletin-116.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1989-03-01
+  slug: republique-federale-d-allemagne-gravimetric-measuring-device
+  title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Gravimetric measuring device for liquids
+    at rest in storage tanks, by M. KOCHSIEK and H. SCHNEIDER
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1989-03-02
+  slug: new-weighing-center-at-the-office-of-weights-and-measures
+  title: New weighing center at the Office of Weights and Measures for Legal Metrology
+    in West-Berlin, by D. BAUMGARTEN
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1989-03-03
+  slug: france-calibration-of-tanks-by-internal-optical-method-by
+  title: FRANCE — Calibration of tanks by internal optical method, by P. CANAVAGGIO
+    and P. DEMANY
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1989-03-04
+  slug: pays-bas-l-institut-neerlandais-de-mesures-nmi-par-g-j-faber
+  title: PAYS-BAS — L’Institut Néerlandais de Mesures, NMi, par G.J. FABER
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 5
+  source_url: null
+  file: null
+  title_fr: PAYS-BAS — L’Institut Néerlandais de Mesures, NMi, par G.J. FABER
+- seq: 5
+  pubid: OIML Bulletin 1989-03-05
+  slug: the-netherlands-measurement-institute-nmi-by-g-j-faber
+  title: The Netherlands Measurement Institute (NMi) by G.J. FABER
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 4
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1989-03-06
+  slug: tchecoslovaquie-comparison-of-geometric-calibration
+  title: TCHECOSLOVAQUIE — Comparison of geometric calibration methods for storage
+    measuring tanks, by I.CHREN
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1989-03-07
+  slug: in-memoriam-jerzy-jasnorzewski
+  title: In Memoriam — Jerzy JASNORZEWSKI
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1989-03-09
+  slug: francais
+  title: Français
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Français
+- seq: 9
+  pubid: OIML Bulletin 1989-03-10
+  slug: litterature
+  title: Littérature
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Littérature
+- seq: 10
+  pubid: OIML Bulletin 1989-03-11
+  slug: english
+  title: English
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1989-03-12
+  slug: literature
+  title: Literature
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Literature
+- seq: 12
+  pubid: OIML Bulletin 1989-03-13
+  slug: reunions-oiml
+  title: Réunions OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions OIML
+- seq: 13
+  pubid: OIML Bulletin 1989-03-15
+  slug: publications-liste-complete-a-jour
+  title: 'Publications : Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Publications : Liste complète à jour'
+- seq: 14
+  pubid: OIML Bulletin 1989-03-16
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1989-03-17
+  slug: membres-actuels-du-comiteinternational-de-metrologie-legale
+  title: Membres actuels du ComitéInternational de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du ComitéInternational de Métrologie Légale
+- seq: 16
+  pubid: OIML Bulletin 1989-03-18
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 5
+    fr_seq: 4
+    seqs:
+    - 4
+    - 5
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

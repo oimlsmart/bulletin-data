@@ -1,0 +1,293 @@
+schema_version: 1
+id: 2016-03
+pubid: OIML Bulletin 2016-03
+dir: 2016/03
+era: digital-pdf
+volume: LVII
+issue_number: '3'
+published: 2016-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_july_2016.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2016-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2016-03-02
+  slug: portable-test-equipment-for-residential-utility-meters
+  title: Portable test equipment for residential utility meters.
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 5
+    to: 5
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-portable-test-equipment-for-residential-utility-meters.md
+- seq: 3
+  pubid: OIML Bulletin 2016-03-03
+  slug: part-3-wireless-portable-test-equipment-with-load
+  title: 'Part 3: Wireless portable test equipment with load generator for electricity
+    meters'
+  authors:
+  - Young-Kag Ban
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 5
+    to: 8
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-part-3-wireless-portable-test-equipment-with-load.md
+- seq: 4
+  pubid: OIML Bulletin 2016-03-04
+  slug: continuous-totalizing-weighing-instruments-of-the-arched
+  title: Continuous totalizing weighing instruments of the arched chute type
+  authors:
+  - Vincent van der Wel
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 9
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-continuous-totalizing-weighing-instruments-of-the-arched.md
+- seq: 5
+  pubid: OIML Bulletin 2016-03-05
+  slug: measuring-facilities-for-testing-breath-analyzers-in-poland
+  title: Measuring facilities for testing breath analyzers in Poland
+  authors:
+  - Robert Kordulasmski, Jolanta Wasilewska, Piotr Kolasinski, ElZbieta Lenard
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 12
+    to: 15
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-measuring-facilities-for-testing-breath-analyzers-in-poland.md
+- seq: 6
+  pubid: OIML Bulletin 2016-03-06
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-evolutions.md
+- seq: 7
+  pubid: OIML Bulletin 2016-03-07
+  slug: history-of-scales-part-19-consumer-protection-and-fair
+  title: 'History of scales: Part 19: Consumer protection and fair competition'
+  authors:
+  - rules for prepackages - Sigurd Reinhard
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 16
+    to: 23
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-history-of-scales-part-19-consumer-protection-and-fair.md
+- seq: 8
+  pubid: OIML Bulletin 2016-03-08
+  slug: change-and-uncertainty-in-the-container-logistics-supply
+  title: Change and uncertainty in the container logistics supply chain
+  authors:
+  - Richard Brough
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-change-and-uncertainty-in-the-container-logistics-supply.md
+- seq: 9
+  pubid: OIML Bulletin 2016-03-09
+  slug: the-russian-academy-of-metrology
+  title: The Russian Academy of Metrology
+  authors:
+  - Vladimir Okrepilov
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 24
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-the-russian-academy-of-metrology.md
+- seq: 10
+  pubid: OIML Bulletin 2016-03-10
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-update.md
+  title_en: ■ update
+- seq: 11
+  pubid: OIML Bulletin 2016-03-11
+  slug: coomet-s-25th-anniversary
+  title: COOMET's 25th Anniversary
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 27
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-coomet-s-25th-anniversary.md
+- seq: 12
+  pubid: OIML Bulletin 2016-03-12
+  slug: meeting-report-oiml-tc-12-instruments-for-measuring
+  title: 'Meeting report: OIML TC 12 Instruments for measuring electrical quantities'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 28
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-meeting-report-oiml-tc-12-instruments-for-measuring.md
+- seq: 13
+  pubid: OIML Bulletin 2016-03-13
+  slug: international-exhibition-of-measuring-instruments-testing
+  title: International exhibition of measuring instruments, testing equipment and
+    metrological provision “MetrolExpo-2016”
+  authors:
+  - Andrey Gridasov
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 30
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-international-exhibition-of-measuring-instruments-testing.md
+- seq: 14
+  pubid: OIML Bulletin 2016-03-14
+  slug: 46th-metrology-forum-slovakia-awards
+  title: '46th Metrology Forum, Slovakia: Awards'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 32
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-46th-metrology-forum-slovakia-awards.md
+- seq: 15
+  pubid: OIML Bulletin 2016-03-15
+  slug: new-era-of-cooperation-for-the-global-weighing-industry
+  title: New Era of Cooperation for the global Weighing Industry
+  authors:
+  - CECIP 66th General Assembly List of OIML Issuing Authorities
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 33
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-new-era-of-cooperation-for-the-global-weighing-industry.md
+- seq: 16
+  pubid: OIML Bulletin 2016-03-16
+  slug: oiml-systems-basic-and-maa-certificates-registered
+  title: 'OIML Systems: Basic and MAA Certificates registered'
+  authors:
+  - the BIML, 2016.03-2016.05 New CIML Members, OIML meetings
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 37
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-oiml-systems-basic-and-maa-certificates-registered.md
+edge_cases:
+  multi_article_pages:
+  - page: 5
+    seqs:
+    - 2
+    - 3
+  bilingual_pairs: []
+  serialized_articles:
+  - seq: 3
+    title: 'Part 3: Wireless portable test equipment with load generator for electricity
+      meters'
+    continuation: true
+  - seq: 7
+    title: 'History of scales: Part 19: Consumer protection and fair competition'
+    continuation: true
+  unnumbered_front_matter: true
+  supplements: []

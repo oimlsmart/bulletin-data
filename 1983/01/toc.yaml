@@ -1,0 +1,269 @@
+schema_version: 1
+id: 1983-01
+pubid: OIML Bulletin 1983-01
+dir: 1983/01
+era: image
+volume: XXIV
+issue_number: '1'
+published: 1983-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1983-bulletin-90.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1983-01-01
+  slug: bruckenwaagen-in-gleisanlagen-par-m-jacob
+  title: Brückenwaagen in Gleisanlagen, par M. JACOB
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Brückenwaagen in Gleisanlagen, par M. JACOB
+- seq: 2
+  pubid: OIML Bulletin 1983-01-02
+  slug: pologne-pesage-d-un-train-dans-des-conditions-dynamiques-par
+  title: POLOGNE — Pesage d'un train dans des conditions dynamiques, par K. KACPRZAK
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: POLOGNE — Pesage d'un train dans des conditions dynamiques, par K. KACPRZAK
+- seq: 3
+  pubid: OIML Bulletin 1983-01-03
+  slug: suisse-transducers-for-weighing-instruments-using
+  title: SUISSE — Transducers for weighing instruments using electromagnetic force
+    compensation, par K. LANG BIML — Travaux desSecrétariatsOIMLen1982et1983
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 4
+  source_url: null
+  file: null
+  title_fr: SUISSE — Transducers for weighing instruments using electromagnetic force
+    compensation, par K. LANG BIML — Travaux desSecrétariatsOIMLen1982et1983
+- seq: 4
+  pubid: OIML Bulletin 1983-01-04
+  slug: biml-the-work-ofoimlsecretariatsin1982-1983
+  title: BIML — The work ofOIMLSecretariatsin1982-1983
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 3
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1983-01-05
+  slug: metrologie-historique
+  title: Métrologie historique
+  authors:
+  - Mesures de débit
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Métrologie historique
+- seq: 6
+  pubid: OIML Bulletin 1983-01-06
+  slug: english-new-member-state-new-member-of-the-committee
+  title: 'ENGLISH : New Member State, New Member of the Committee'
+  authors:
+  - Committee Member -
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1983-01-07
+  slug: historical-metrology-flowmeasurement
+  title: Historical metrology- Flowmeasurement
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1983-01-08
+  slug: quatrieme-assemblee-generale-de-l-organisation-regionale
+  title: Quatrième Assemblée Générale de l'Organisation Régionale Africaine de Normalisation
+    (ORAN)
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Quatrième Assemblée Générale de l'Organisation Régionale Africaine de
+    Normalisation (ORAN)
+- seq: 9
+  pubid: OIML Bulletin 1983-01-09
+  slug: fourth-general-assembly-of-the-african-regional-organization
+  title: Fourth General Assembly of the African Regional Organization for Standardization
+    (ARSO)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1983-01-10
+  slug: reunions
+  title: Réunions
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions
+- seq: 11
+  pubid: OIML Bulletin 1983-01-12
+  slug: centre-de-documentation-documents-recus-au-cours-du-1er
+  title: 'Centre de Documentation : Documents reçus au cours du 1er trimestre 1983'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 1er trimestre 1983'
+- seq: 12
+  pubid: OIML Bulletin 1983-01-13
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations Internationales : Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations Internationales : Liste complète à jour'
+- seq: 13
+  pubid: OIML Bulletin 1983-01-14
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 14
+  pubid: OIML Bulletin 1983-01-15
+  slug: membres-actuels-du-comiteinternationaldemetrologie-legale
+  title: Membres actuels du ComitéInternationaldeMétrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du ComitéInternationaldeMétrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1983-01-16
+  slug: republique-democratique-allemande-neue-ausrustungen-fur
+  title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — Neue Ausrüstungen für die Eichung von
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 16
+  pubid: OIML Bulletin 1983-01-18
+  slug: francais-nouvel-etat-membre-nouveau-membre-du-comite
+  title: 'FRANÇAIS : Nouvel Etat Membre, Nouveau Membre du Comité'
+  authors:
+  - Membre du Comité -
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'FRANÇAIS : Nouvel Etat Membre, Nouveau Membre du Comité'
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 4
+    fr_seq: 3
+    seqs:
+    - 3
+    - 4
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

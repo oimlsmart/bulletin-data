@@ -1,0 +1,218 @@
+schema_version: 1
+id: 2000-04
+pubid: OIML Bulletin 2000-04
+dir: 2000/04
+era: digital-pdf
+volume: XLI
+issue_number: '4'
+published: 2000-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_october_2000.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2000-04-02
+  slug: new-standard-measurement-transmission-device-for-standard
+  title: New standard measurement transmission device for standard track scales
+  authors:
+  - Chen-Senlin
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 7
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-new-standard-measurement-transmission-device-for-standard.md
+- seq: 2
+  pubid: OIML Bulletin 2000-04-03
+  slug: uncertainty-budgets-and-mpes-in-refractometry-a-project
+  title: 'Uncertainty budgets and mpes in refractometry: A project study'
+  authors:
+  - Daniela Vaz, Isabel Castanheira
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 8
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-uncertainty-budgets-and-mpes-in-refractometry-a-project.md
+- seq: 3
+  pubid: OIML Bulletin 2000-04-05
+  slug: european-directive-for-measuring-instruments
+  title: European Directive for Measuring Instruments
+  authors:
+  - A new challenge to industry and to the state - Hartmut Apel
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-european-directive-for-measuring-instruments.md
+- seq: 4
+  pubid: OIML Bulletin 2000-04-07
+  slug: oiml-meetings-tc-3-sc-5-27-29-june-2000-conformity
+  title: 'OIML meetings: TC 3/SC 5 (27–29 June 2000) Conformity assessment'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-oiml-meetings-tc-3-sc-5-27-29-june-2000-conformity.md
+- seq: 5
+  pubid: OIML Bulletin 2000-04-08
+  slug: tc-9-sc-2-7-9-june-2000-automatic-weighing-instruments
+  title: TC 9/SC 2 (7–9 June 2000) Automatic weighing instruments
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-tc-9-sc-2-7-9-june-2000-automatic-weighing-instruments.md
+- seq: 6
+  pubid: OIML Bulletin 2000-04-09
+  slug: liaison-activities-welmec-16th-committee-meeting
+  title: 'Liaison activities: WELMEC 16th Committee Meeting'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-liaison-activities-welmec-16th-committee-meeting.md
+- seq: 7
+  pubid: OIML Bulletin 2000-04-10
+  slug: coomet-10th-meeting
+  title: COOMET 10th Meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-coomet-10th-meeting.md
+  title_en: COOMET 10th Meeting
+- seq: 8
+  pubid: OIML Bulletin 2000-04-11
+  slug: wto-tbt-seminar-19-21-july-2000
+  title: WTO TBT Seminar, 19–21 July 2000
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-wto-tbt-seminar-19-21-july-2000.md
+- seq: 9
+  pubid: OIML Bulletin 2000-04-12
+  slug: cecip-50th-general-assembly
+  title: CECIP 50th General Assembly
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-cecip-50th-general-assembly.md
+- seq: 10
+  pubid: OIML Bulletin 2000-04-13
+  slug: joint-iso-3930-oiml-r-99-publication-information-and
+  title: 'Joint ISO 3930/OIML R 99 publication: Information and status report'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-joint-iso-3930-oiml-r-99-publication-information-and.md
+- seq: 11
+  pubid: OIML Bulletin 2000-04-14
+  slug: certificate-system-certificates-registered-by-the-biml
+  title: 'Certificate System: Certificates registered by the BIML 2000.05.01–2000.07.31'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 34
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-certificate-system-certificates-registered-by-the-biml.md
+- seq: 12
+  pubid: OIML Bulletin 2000-04-15
+  slug: announcement-metrologie-2001-france
+  title: 'Announcement: Métrologie 2001, France'
+  authors: []
+  lang: fr
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-announcement-metrologie-2001-france.md
+  title_fr: 'Announcement: Métrologie 2001, France'
+- seq: 13
+  pubid: OIML Bulletin 2000-04-16
+  slug: calendar-new-ciml-members-other-information
+  title: Calendar, new CIML Members, other information
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-calendar-new-ciml-members-other-information.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

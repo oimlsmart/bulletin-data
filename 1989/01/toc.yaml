@@ -1,0 +1,233 @@
+schema_version: 1
+id: 1989-01
+pubid: OIML Bulletin 1989-01
+dir: 1989/01
+era: image
+volume: XXX
+issue_number: '1'
+published: 1989-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1989-bulletin-114.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1989-01-01
+  slug: republique-federale-d-allemagne-mobile-equipment-for-the
+  title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Mobile equipment for the verification of
+    weighbridges up to 50 tonnes, by W. LUDWIG
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1989-01-02
+  slug: france-survey-of-methods-used-in-europe-for-the-verification
+  title: FRANCE — Survey of methods used in Europe for the verification of LPG dispensers,
+    by J. GOELLNER
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1989-01-03
+  slug: how-developing-countries-can-benefit-from-oiml-activities
+  title: How developing countries can benefit from OIML activities and implement International
+    Recommendations, by S.A. THULIN
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1989-01-04
+  slug: travaux-de-i-oiml-work-of-oiml-1988-1989
+  title: Travaux de I’OIML/Work of OIML 1988-1989
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1989-01-06
+  slug: francais
+  title: Français
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Français
+- seq: 6
+  pubid: OIML Bulletin 1989-01-07
+  slug: english
+  title: English
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1989-01-08
+  slug: seminaire-oiml-sur-le-pesage-electronique
+  title: Séminaire OIML sur le pesage électronique
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 8
+  source_url: null
+  file: null
+  title_fr: Séminaire OIML sur le pesage électronique
+- seq: 8
+  pubid: OIML Bulletin 1989-01-09
+  slug: oiml-seminar-on-electronicweighing
+  title: OIML Seminar on electronicweighing
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 7
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1989-01-10
+  slug: quelques-evenements-a-venir-some-coming-events
+  title: Quelques événements à venir — Some coming events
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Quelques événements à venir — Some coming events
+- seq: 10
+  pubid: OIML Bulletin 1989-01-11
+  slug: reunions-oiml
+  title: Réunions OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions OIML
+- seq: 11
+  pubid: OIML Bulletin 1989-01-13
+  slug: publications-liste-complete-a-jour
+  title: 'Publications : Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Publications : Liste complète à jour'
+- seq: 12
+  pubid: OIML Bulletin 1989-01-14
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 13
+  pubid: OIML Bulletin 1989-01-15
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 14
+  pubid: OIML Bulletin 1989-01-16
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 8
+    fr_seq: 7
+    seqs:
+    - 7
+    - 8
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

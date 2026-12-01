@@ -1,0 +1,5149 @@
+schema_version: 1
+issue_id: 2002-03
+era: digital-pdf
+source: embedded-text
+authoritative: true
+link_level: article
+banner_required: false
+pagefind_weight: 1.0
+block_count: 44
+blocks:
+- page: 0
+  text: 'K Editorial
+
+    Market surveillance
+
+    The OIML Certificate System now has over 900
+
+    certificates registered, but this alone is not sufficient
+
+    to ensure free circulation of measuring instruments
+
+    and worldwide acceptance of measurement results. The
+
+    final goal of the OIML is the establishment of a worldwide
+
+    global measurement system as described in the Birkeland
+
+    Report, and calls for further developments:
+
+    J To develop confidence in the certificates and test reports,
+
+    J To establish a system for assessing the conformity of
+
+    instruments to the certified type in order to develop confidence in individual
+    instruments, and
+
+    J To establish a system for assessing the instruments in
+
+    service and their use in order to develop confidence in
+
+    measurement results.
+
+    The first issue is covered by the work on the MAA, which
+
+    will facilitate type approvals. The second issue calls for a
+
+    system of product certification which would facilitate initial
+
+    verification. But in all cases these three issues need to
+
+    establish principles and procedures for the follow-up to the
+
+    systems, for supervision and surveillance.
+
+    A mutual acceptance agreement is based on initial
+
+    evaluation of the confidence which may be granted to
+
+    issuing authorities, but also necessitates constant attention
+
+    from each participant to the certificates issued in order to
+
+    maintain the level of confidence and to avoid deviations in
+
+    the implementation of the Recommendations. Mutual
+
+    information and intercomparisons are important tools for
+
+    this.
+
+    Conformity to type cannot be fully assessed by simple
+
+    tests and necessitates random examinations on various
+
+    specific features of the instruments, as well as a follow-up to
+
+    the manufacturing processes. This issue is partially
+
+    addressed by the work in the European Union on market
+
+    surveillance. The OIML should start a more general
+
+    reflection on the ways to ensure and survey conformity to
+
+    type in production.
+
+    Assessment of instruments in service may be partially
+
+    answered by formal reverification procedures, but more
+
+    generally for this third issue, surveillance of the repairers,
+
+    owners and users of instruments is of major importance.
+
+    This issue of the Bulletin presents different contributions to these reflections:
+    surveillance of instruments in
+
+    service, intercomparisons and quality management, and
+
+    gives details of a forthcoming conference on market
+
+    surveillance. K
+
+    BIML'
+  page_mapped: true
+- page: 1
+  text: '1 Introduction
+
+    The surveillance policy operated by a Local Metrology
+
+    Authority (LMA) is the means by which both consumer
+
+    protection and the fairness of commercial transactions
+
+    are ensured in the marketplace.
+
+    Generally, the surveillance policy provides for
+
+    periodical inspection and/or random surveillance to be
+
+    made on instruments in order to ascertain whether they
+
+    maintain a steady level of performance within the
+
+    required accuracy limits during a stated period fixed by
+
+    law.
+
+    The choice of an appropriate weighing and measuring instrument inspection and
+    surveillance policy is
+
+    nowadays a major concern for LMAs because the new
+
+    approach European Directive on Measuring Instruments
+
+    (MID) [1] is oriented to conformity assessment by
+
+    means of procedural modules that predominantly allow
+
+    manufacturers having sound quality assurance systems
+
+    to “self-certify” their own products.
+
+    Thus, since article 14 of the MID provides for market
+
+    surveillance operated by EU Member States, the inspection of instruments put into
+    use may be regarded as the
+
+    only truly independent control in the lifetime of certain
+
+    instruments [2].
+
+    However, in many jurisdictions the large number of
+
+    devices subjected to legal control does not allow LMAs
+
+    to efficiently operate in order to ensure fairness in the
+
+    marketplace and to protect consumers. In these cases it
+
+    is necessary to entrust the task of periodical inspection
+
+    to private organizations or laboratories, provided that
+
+    the latter can guarantee an adequate quality management system for inspections
+    as well as independence
+
+    and competence in performing inspections, whilst
+
+    allowing the LMAs to continue their task of carrying out
+
+    an a posteriori sample control on inspected devices in
+
+    order to monitor the overall performance of those
+
+    organizations.
+
+    2 Main requirements for licensing private
+
+    verifying organizations or laboratories
+
+    A solution which could be implemented in order to solve
+
+    the problem of assessing the prerequisites of an organization seeking verification
+    licensing is to apply the
+
+    ISO/IEC 17025 General requirements for the competence
+
+    of testing and calibration laboratories [3].
+
+    Indeed legal metrology legislations actually tend to
+
+    transfer those principles into the national regulation
+
+    framework, but they often do not provide for an adequate
+
+    a posteriori surveillance; moreover, since the number of
+
+    weighing and measuring devices used for legal purposes
+
+    can range from hundreds up to several thousands in
+
+    many jurisdictions, it is necessary to adopt statistical
+
+    decision criteria [8] to ascertain whether licensed organizations or laboratories
+    do assure adequate performance
+
+    when inspecting and certifying instruments.
+
+    This paper deals with the attempt to conceive a
+
+    statistical test method to assess the above quoted
+
+    performances by means of drawing by the LMAs
+
+    samples from licensee inspected instrument population
+
+    and infer a decision based on a stated significance level
+
+    (see [6] and [7]).
+
+    3 The French statistical decision test model
+
+    The French regulation Arrêté du 22 mars 1993 relatif au
+
+    contrôle des instruments de pesage a fonctionnement non
+
+    automatique, en service [4] (Decree of 22 March 1993
+
+    relating to the inspection of nonautomatic weighing
+
+    instruments in service) could be of inspiration to design
+
+    sound statistical decision tests.
+
+    In that regulation (articles 10 and 11) criteria on the
+
+    significance level of statistical tests as well as the minimum licensee verified
+    instrument population size are
+
+    set out, namely:
+
+    - An a posteriori control which can be exerted on, say, an
+
+    annual basis by means of statistical tests must have a
+
+    significance level (see [5] and [6]) of 0.05 or less;
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002 5
+
+    technique
+
+    CONSUMER PROTECTION
+
+    Surveillance policies on
+
+    weighing and measuring
+
+    instruments
+
+    GIUSEPPE ARDIMENTO
+
+    Weights and Measures Officer
+
+    Camera di Commercio Industria Artigianato
+
+    e Agricoltura di Napoli
+
+    EMILIO CLEMENTE
+
+    Chief Executive Weights and Measures Officer
+
+    Camera di Commercio Industria Artigianato
+
+    e Agricoltura di Genova'
+  page_mapped: true
+- page: 2
+  text: '- Licensed laboratories or organizations must perform
+
+    at least 500 inspections per year in a given LMA
+
+    jurisdiction;
+
+    - The verifying license must be repealed if the
+
+    a posteriori control reveals that the licensee improperly accepts or refuses instruments
+    in a proportion greater than 5 %.
+
+    4 The probability model
+
+    In order to study the statistical significance level of the
+
+    decision test to be performed, the binomial distribution
+
+    can be used: in this instance, the population size has to
+
+    be considered in respect of the sample size; thus,
+
+    indicating with:
+
+    p the probability of finding an instrument
+
+    properly accepted or refused;
+
+    q = 1 – p the probability of finding an instrument
+
+    improperly accepted or refused.
+
+    (Note: p and q are empirically defined as the proportion
+
+    of properly and improperly accepted or refused
+
+    instruments in the population subjected to
+
+    investigation).
+
+    The probability of finding exactly r instruments
+
+    properly accepted or refused in sample of n is:
+
+    P(r) = ( n
+
+    r ) ⋅ pr ⋅ qn–r (1)
+
+    When large samples are involved in the investigation
+
+    it becomes more convenient to use a normal distribution, since that is the limit
+    to which the binomial
+
+    distribution tends as n increases.
+
+    The approximation of the binomial distribution by
+
+    means of the normal distribution can generally be
+
+    considered as satisfactory where the two following
+
+    constraints hold simultaneously:
+
+    n ⋅ p ≥ 5 and n ⋅ q ≥ 5 (2)
+
+    If the conditions set out in (2) hold then the normal
+
+    approximation can be used, thus facilitating calculations. A normal distributed
+    stochastic variable z with
+
+    zero mean and unity standard deviation can be defined
+
+    [5] as:
+
+    z = (X – n ⋅ p)/ (npq) (3)
+
+    where X is the current number of weighing and
+
+    measuring instruments properly accepted or refused. In
+
+    equation (3) use has been made of the above quoted
+
+    approximation because the population mean (µ) and the
+
+    standard deviation (σ) characterizing the normal
+
+    distribution have been set to be equal as follows:
+
+    µ = n ⋅ p and σ = (npq) (4)
+
+    (see [5], Chapter 7).
+
+    5 The statistical decision test in detail
+
+    The statistical decision test is based on the analysis of
+
+    the z variable as defined in equation (3).
+
+    The decision as to whether the licensee verifying
+
+    performance can be deemed satisfactory shall be taken
+
+    by minimizing the I type error ([5 ] and [6]), i.e. the
+
+    probability of rejecting the hypothesis H0, where H0
+
+    denotes the fact that a licensee performs its work well,
+
+    for example, properly accepting or refusing at least 95 %
+
+    of the verified instrument population.
+
+    Usually for legal purposes the probability of a I Type
+
+    error (denoted as α) is set to 0.05 as in the French
+
+    regulation described in paragraph 2.
+
+    In Figure 1 a typical one-way decision test is shown:
+
+    in such a type of statistical decision test the critical
+
+    z-value (zc) is zc = –1.645 for the significance level set to
+
+    α = 0.05 (see [5 ], Chapter 10 and [6]).
+
+    Moreover, in the case of poor licensee performance,
+
+    further investigations are needed in order to evaluate the
+
+    probability of a II Type error [7] associated with the
+
+    sample based statistical decision.
+
+    An acceptable criterion to render the decision
+
+    reliable with respect to the occurrence of II Type error
+
+    could be the following:
+
+    6 OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    technique
+
+    Fig. 1 The normal distribution and the confidence level α along with its
+
+    one way critical z-value
+
+    ABBBB
+
+    ABBBB
+
+    X – µ
+
+    σ z =
+
+    α = 0.05
+
+    Zc = – 1.645 µ
+
+    µ = n ⋅ p
+
+    σ = n ABBBBBB ⋅ p ⋅ q'
+  page_mapped: true
+- page: 3
+  text: '- The probability (indicated as β) of accepting H0
+
+    hypothesis (p = 0.95) when the actual p equals 0.90
+
+    must be less than 0.10.
+
+    An administrative provision of the LMA limiting or
+
+    even withdrawing the private organizations or laboratories verifying license should
+    always be based on the
+
+    analysis of the occurrence of the II Type error in addition
+
+    to the I Type error one [8].
+
+    6 Worked out examples of statistical
+
+    evaluation of licensee performances
+
+    This section deals with the attempt to provide some
+
+    examples in order to better explain the calculations that
+
+    should be carried out for evaluating the performances of
+
+    the licensed verifying laboratories and organizations.
+
+    6.1 Example No. 1
+
+    A licensed laboratory notifies the LMA of a list of 1680
+
+    verified small capacity weighing instruments.
+
+    The LMA decides to inspect 150 weighing instruments and finds 142 conforming to
+    the relevant
+
+    metrological regulations from this sample: in symbols
+
+    Population: N = 1680
+
+    Sample size n = 150
+
+    Number of conforming
+
+    instruments
+
+    X = 142
+
+    In order to assess the licensee performances,
+
+    p = 0.95
+
+    q = 1 – p = 0.05
+
+    and so the expected number of conforming instruments
+
+    in a sample and the standard deviation are respectively
+
+    µ = n ⋅ p = 142.5
+
+    σ = (n⋅p⋅q) = 2.67
+
+    The z critical value for the test is
+
+    Zc = – 1.645
+
+    From the definition of the z variable in (3), the
+
+    acceptance criteria can be written as
+
+    [(X – n ⋅ p)/ (npq)] ≥ zc (5)
+
+    From equation (5) the acceptance criterion can be
+
+    written as follows
+
+    X ≥ n ⋅ p + zc ⋅ [ (npq)] =
+
+    = n ⋅ p – 1.645⋅ [ (npq)] =
+
+    = XLIM (6)
+
+    Since X = 142 and from (6) XLIM = 138, the laboratory
+
+    passes the a posteriori control at a significance level of
+
+    0.05.
+
+    6.2 Example No. 2
+
+    A servicing company is accredited to perform official
+
+    inspections after a fuel dispenser repair.
+
+    In one year it submits to the LMA 1950 “self verification” reports. An a posteriori
+    control of the LMA on a
+
+    sample of 150 reveals that 131 dispensers can be deemed
+
+    as conforming to the relevant regulations.
+
+    In symbols,
+
+    N = 1950
+
+    n = 150
+
+    X = 131
+
+    Using the same symbols as in the example 6.1 above,
+
+    we have
+
+    µ = n ⋅ p = 142.5
+
+    σ = (n⋅p⋅q) = 2.67
+
+    XLIM = n ⋅ p – 1.645⋅ (npq) = 142.5 – 1.645⋅2.67 = 138
+
+    Since X < XLIM, the acceptance criterion does not
+
+    hold. But nothing can be said about the performance
+
+    level delivered by the licensee because only I Type error
+
+    has been investigated: i.e. only the probability of rejecting hypothesis H0 is
+    below the significance level 0.05.
+
+    It should be necessary, in order to decide whether the
+
+    company performance is poor, to investigate the II Type
+
+    error by using the criterion set out in Paragraph 4:
+
+    - The probability (indicated as β) of accepting H0
+
+    hypothesis (p = 0.95) when the actual p equals 0.90
+
+    must be less than 0.10.
+
+    That graphically corresponds to the situation
+
+    depicted in Figure 2.
+
+    In order to reasonably state that the company
+
+    performances are not satisfactory to the LMA granting
+
+    the verifying license, the area β (the so-called consumer
+
+    risk [5]) should be less than or equal to 0.10
+
+    Thus, in order to evaluate β let
+
+    p = 0.90
+
+    q = 1 – p = 0.10
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002 7
+
+    technique
+
+    ABBBBB
+
+    ABBBB
+
+    ABBBB
+
+    ABBBB
+
+    ABBBBB
+
+    ABBBB'
+  page_mapped: true
+- page: 4
+  text: 'The corresponding values for µ and σ are
+
+    µβ = n ⋅ p = 150⋅0.90 = 135
+
+    σβ = (n⋅p⋅q) = 3.67
+
+    Thus
+
+    zβ = (XLIM – µβ)/σβ = (138 – 135)/3.67 = 0.82
+
+    β = Probability (z ≥ zβ) = 0.21
+
+    The criterion set out in paragraph 4 and above is not
+
+    met; thus the sample should be enlarged to render the
+
+    decision based on the sample test more reliable.
+
+    A further 50 dispensers are then randomly drawn
+
+    from the population and inspected by the LMA. The
+
+    results it achieves, considering the whole sample, are
+
+    n = 200
+
+    X = 170
+
+    Let
+
+    p = 0.95
+
+    q = 1 – p= 0.05
+
+    We then have
+
+    µ = n ⋅ p = 200 ⋅ 0.95 = 190
+
+    σ = (n⋅p⋅q) = 3.08
+
+    XLIM = µ – zc ⋅ σ = 190 – 1.645 ⋅ 3.08 = 184
+
+    Since X < XLIM the company does not pass the I Type
+
+    error criterion. In order to establish whether the decision
+
+    is well-founded that the company performances are not
+
+    satisfactory, let us analyze the II Type error.
+
+    Let
+
+    p = 0.90
+
+    q = 1 – p = 0.10
+
+    We have
+
+    µβ = n ⋅ p = 200 ⋅ 0.90 = 180
+
+    σβ = (n⋅p⋅q) = 4.24
+
+    Thus,
+
+    zβ = (XLIM – µβ)/σβ = (184 – 180)/4.24 = 0.94
+
+    β = Probability (z ≥ zβ) = 0.17
+
+    Also this time the II Type error criterion is not met:
+
+    thus we need to further increase the sample size in order
+
+    to achieve the required significance level. A further subsample of 50 dispensers
+    is drawn from the population of
+
+    licensee verified instruments.
+
+    The overall results obtained by the LMA are
+
+    n = 250
+
+    X = 214
+
+    Let
+
+    p = 0.95
+
+    q = 1 – p= 0.05
+
+    We have then
+
+    µ = n ⋅ p = 250 ⋅ 0.95 = 237.5
+
+    σ = (n⋅p⋅q) = 3.45
+
+    XLIM = µ – zc ⋅ σ = 237.5 – 1.645 ⋅ 3.45 = 231
+
+    Since X < XLIM the LMA confirms that the company
+
+    does not pass the I Type error criterion. The analysis of
+
+    the II Type error yields:
+
+    Let
+
+    p = 0.90
+
+    q = 1 – p = 0.10
+
+    We have
+
+    µβ = n ⋅ p = 250 ⋅ 0.90 = 225
+
+    σβ = (n⋅p⋅q) = 4.74
+
+    Thus,
+
+    zβ = (XLIM – µβ)/σβ = (231 – 225)/4.74 = 1.27
+
+    β = Probability (z ≥ zβ) = 0.10
+
+    Based on the results obtained the LMA may
+
+    reasonably conclude that the servicing performance of
+
+    the company is not satisfactory and thus the quality
+
+    assurance system on which the verifying license was
+
+    granted must be reviewed; meanwhile the LMA will have
+
+    to limit, suspend or even withdraw the license.
+
+    8 OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    technique
+
+    p = 0.90
+
+    α β
+
+    x XLIM
+
+    p = 0.95
+
+    Fig. 2 α-confidence level, β-confidence level and the probability density for
+
+    good performance (p =0.95) and for poor performance (p = 0.90)
+
+    ABBBBB
+
+    ABBBBB
+
+    ABBBBB
+
+    ABBBBB
+
+    ABBBBB'
+  page_mapped: true
+- page: 5
+  text: '7 Acknowledgements
+
+    The authors wish to thank Mr Jean-François Magaña
+
+    (BIML Director); they also extend their thanks to Mrs.
+
+    Corinne Lagauterie (Sous-Direction de la Métrologie,
+
+    France) for supplying useful information about
+
+    Reference 4, Mr Constantine V. Cotsoradis (Kansas
+
+    Department of Agriculture) who gave detailed information about the statistical
+    testing program on the
+
+    performance of licensed servicing companies operating
+
+    in the state of Kansas, USA and, last but not least, Dr.
+
+    Walter Bich (Istituto di Metrologia G. Colonnetti, Italy)
+
+    as well as Prof. Giulio Barbato (Politecnico di Torino,
+
+    Italy) for their courtesy in granting valuable hints and
+
+    comments to this paper.
+
+    References
+
+    [1] Directive of the European Parliament and of the
+
+    Council on Measuring instruments (MID),
+
+    Commission proposal 15/09/2000
+
+    [2] Michael Harvey, The Balance must swing towards
+
+    inspection, The Trading Standards Review, October
+
+    1998
+
+    [3] ISO – IEC 17025: General requirements for the
+
+    competence of testing and calibration laboratories
+
+    [4] Arrêté du 22 mars 1993 relatif au contrôle des
+
+    instruments de pesage a fonctionnement non
+
+    automatique, en service, J.O. de la République
+
+    Française du 28 mars 1993
+
+    [5] Murray R. Spiegel, Statistics, Mc Graw-Hill
+
+    [6] ISO 2854: Statistical interpretation of data -
+
+    Techniques of estimation and tests relating to means
+
+    and variables
+
+    [7] ISO 3494: Statistical interpretation of data - Power
+
+    tests relating to means and variances
+
+    [8] Nello Polese, Misure per la gestione, Collana di
+
+    Ingegneria Economico - Gestionale, Edizioni
+
+    Scientifiche Italiane
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002 9
+
+    technique
+
+    GIUSEPPE ARDIMENTO
+
+    Weights and Measures
+
+    Officer
+
+    Camera di Commercio
+
+    Industria Artigianato
+
+    e Agricoltura di Napoli
+
+    EMILIO CLEMENTE
+
+    Chief Executive
+
+    Weights and Measures
+
+    Officer
+
+    Camera di Commercio
+
+    Industria Artigianato
+
+    e Agricoltura di Genova'
+  page_mapped: true
+- page: 6
+  text: '10 OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    technique
+
+    Intercomparisons in the field
+
+    of legal metrology
+
+    An intercomparison on non-automatic
+
+    weighing instruments (NAWI) carried out by
+
+    the Asia-Pacific Legal Metrology Forum
+
+    (APLMF)
+
+    General introduction on intercomparisons in the
+
+    field of legal metrology
+
+    One important element to facilitate international trade
+
+    is the acceptance of measurement results since the price
+
+    of goods and services is based on a number of quantitative and qualitative parameters,
+    many of which are
+
+    determined through measurements.
+
+    Several international bodies are concerned with this
+
+    matter, including the Meter Convention (which has
+
+    developed a mutual acceptance agreement on the
+
+    equivalence of national measurement standards and
+
+    measurement certificates based on a system of intercomparisons), ISO and the IEC
+    (for example through
+
+    the standardization of measurement methods) and the
+
+    OIML (in so far as measuring instruments covered by
+
+    OIML Recommendations are used in international
+
+    trading operations). As a result of the role it has played,
+
+    the OIML has been granted observer status by the WTO
+
+    TBT Committee, within which several international
+
+    organizations (ISO, IEC, OIML, etc.) cooperate closely.
+
+    Another of the OIML’s responsibilities is to develop
+
+    mutual acceptance of type approval certificates with a
+
+    view to reducing the redundancy of national or regional
+
+    legal metrology controls.
+
+    In order to reach these goals, the OIML Action Plan
+
+    provides for the organization of intercomparisons
+
+    (preferably at the regional level) concerning:
+
+    J testing standards and equipment, in order to prove
+
+    their equivalence; and
+
+    J measuring instruments, in order to prove that the
+
+    participating legal metrology laboratories may
+
+    implement OIML requirements in a uniform manner.
+
+    In addition, the BIML has the responsibility to
+
+    publish the results of such intercomparisons in order to
+
+    keep other countries and regions informed.
+
+    It is not practical, especially due to the large number
+
+    of pages involved, to publish intercomparison reports in
+
+    the OIML Bulletin in their entirety. Current policy is
+
+    therefore to publish only a summary, the complete
+
+    report being accessible on the OIML web site and/or the
+
+    site of the Regional Legal Metrology Organization
+
+    concerned.
+
+    The APLMF intercomparison on NAWI
+
+    Below is a summary of the report published by the
+
+    National Standards Commission (NSC) of Australia,
+
+    Pilot Secretariat for this APLMF intercomparison,
+
+    carried out between June 1996 and April 2000. The
+
+    complete report, dated July 2000, is available for
+
+    download on the OIML web site www.oiml.org. The
+
+    summary has been compiled by the BIML and approved
+
+    by the APLMF and the NSC.
+
+    1. Purpose of the intercomparison
+
+    The scope of the intercomparison of non-automatic
+
+    weighing instrument testing is to provide a transparent
+
+    basis for the comparability of pattern approval
+
+    evaluation of weighing instruments carried out by legal
+
+    metrology authorities in the Asia-Pacific region. It is
+
+    expected that these results will make a significant
+
+    contribution to mutual recognition agreements between
+
+    participating members. Some members of WELMEC
+
+    have also participated to provide a comparability with
+
+    pattern evaluation testing in the Western European
+
+    Region.
+
+    The OIML is responsible for providing the means for
+
+    harmonization of legal metrology requirements for its
+
+    Members. One such means is the OIML Certificate
+
+    System whereby an OIML Member can (under certain
+
+    INTERCOMPARISONS
+
+    NAWI intercomparison
+
+    carried out by the APLMF
+
+    IAN HOERLEIN
+
+    Former Head of Standardization
+
+    and Certification, NSC (Australia)
+
+    Report prepared for the APLMF
+
+    (Summarized by the BIML for publication)'
+  page_mapped: true
+- page: 7
+  text: 'OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002 11
+
+    technique
+
+    conditions) issue an OIML certificate and a test report
+
+    for a particular measuring instrument and these can be
+
+    accepted by other Members as a basis for their own
+
+    pattern approval without further testing. This system
+
+    forms the basis for mutual recognition agreements
+
+    between Members. However acceptance of tests conducted by other laboratories is
+    only likely if there is
+
+    mutual confidence in the capabilities of laboratories.
+
+    This intercomparison is aimed at fostering such
+
+    confidence.
+
+    2. Participants
+
+    The following agreed to participate in the intercomparison: Australia, Canada,
+    People’s Republic of
+
+    China, Germany, Indonesia, Japan, Republic of Korea,
+
+    Malaysia, New Zealand, Russia, Chinese Taipei, United
+
+    Kingdom and the United States of America. Two State
+
+    laboratories represented the USA.
+
+    3. Artefacts
+
+    Two non-automatic weighing instruments were circulated among the participants.
+    These instruments were of
+
+    a type intended for direct trading with the public and
+
+    had tare and price computing facilities.
+
+    The instruments were of the same pattern:
+
+    Manufacturer: ................................... CAS Corporation
+
+    Model: ................................................ CAS AP-1
+
+    Class: ................................................. 3
+
+    Maximum capacity: .......................... 15 kg
+
+    Verification scale interval (e): .......... 0.005 kg
+
+    Temperature range: .......................... –10 °C to +40 °C
+
+    Nominal voltage: ............................... 220 V
+
+    4. Instructions for the intercomparison
+
+    Detailed instructions were provided to all participants in
+
+    order to eliminate deviations in the examination and
+
+    testing that might result in inconsistencies in the
+
+    evaluation results. These instructions mainly covered:
+
+    J a visual inspection of the equipment when received,
+
+    its initial set-up and calibration;
+
+    J the preliminary tests;
+
+    J the examinations and test to be carried out (according to OIML R 76-1);
+
+    J the test report to be completed (according to OIML
+
+    R 76-2); and
+
+    J the dispatch of the instrument to its next destination
+
+    (including customs formalities).
+
+    5. Circulation schedule
+
+    Due to a number of factors, the final circulation
+
+    schedules for the two instruments differed from the
+
+    initial schedules. Table 1 gives these final schedules, and
+
+    notes explain certain delays in the circulation, resulting
+
+    from technical or administrative constraints.
+
+    6. Comments on the instruments
+
+    The two instruments used for the intercomparison were
+
+    purchased by the Commission from the local agent for
+
+    CAS Corporation. The instruments were common, class
+
+    III non-automatic weighing instruments of electronic,
+
+    load cell type intended for direct trading with the public
+
+    and having tare and price computing facilities.
+
+    On receipt of the instruments preliminary tests were
+
+    carried out to establish whether they were suitable for
+
+    the intercomparison. The tests revealed that there were
+
+    some areas of non-compliance with R 76 but this was
+
+    not considered to be a problem. In fact it was considered
+
+    that an instrument with some points of non-compliance
+
+    would be beneficial for an intercomparison, particularly
+
+    if the performance was near a specified limit of error.
+
+    In particular the Commission noted that for both
+
+    instruments the temperature effect on no-load indication exceeded the error limit
+    considerably and that the
+
+    temperature effect on the weighing performance was
+
+    close to the limits of the maximum permissible errors at
+
+    some temperatures. The latter affected other weighing
+
+    performance tests such as tare and damp-heat as well. In
+
+    addition the instruments were affected by radiated
+
+    electromagnetic fields at some frequencies. The
+
+    Commission found that the instruments showed a
+
+    tendency to creep during the load tests. One laboratory
+
+    also commented on a tendency for Instrument A to drift
+
+    which caused errors during decreasing load tests.
+
+    However the instruments showed good repeatability
+
+    and as it turned out they maintained their performance
+
+    over the whole period of the intercomparison despite
+
+    breakdowns and other mishaps. Both instruments,
+
+    when retested by the Commission, showed similar but
+
+    not quite the same results as they did on the initial tests.
+
+    Both instruments were damaged once during an
+
+    electrostatic discharge test with the keyboard failing
+
+    when a discharge was applied to the keyboard. Both
+
+    were repaired by the local CAS agent in the country
+
+    where the damage was done and both continued to
+
+    perform after the repair. On its return to the Commis-'
+  page_mapped: true
+- page: 8
+  text: 'Country Organization Import date Export date
+
+    Instrument A Australia National Standards Commission 22.7.96
+
+    serial no. 95111021 New Zealand Trade Measurement Unit 5.8.96 7.10.96
+
+    USA Ohio Department of Agriculture 11.10.96 23.12.96
+
+    Canada Measurement Canada 3.1.97 ?
+
+    USA California Division of Measurement Standards ?1 27.5.97
+
+    Japan National Research Laboratory of Metrology 2.6.97 16.7.97
+
+    Australia National Standards Commission 10.8.97 19.11.99
+
+    Canada Measurement Canada 14.12.99 2 16.5 00
+
+    Australia National Standards Commission 25.5.00
+
+    Instrument B Australia National Standards Commission — 22.7.96
+
+    serial no. 95111033 China China State Bureau of Technical Supervision 18.8.96
+    12.9.96
+
+    Germany Physikalisch-Technische Bundesanstalt 18.10.96 2.1.97
+
+    United Kingdom National Weights and Measures Laboratory 6.1.973 4.9.97
+
+    Australia National Standards Commission 28.9.97 17.3.98
+
+    Russia Russian Research Institute for Metrological Services 22.5.984 29.6.98
+
+    Korea Korean National Institute of Technology and Quality 6.7.98 7.8.98
+
+    Chinese Taipei National Bureau of Standards, Electronics Testing Center 12.8.98
+    23.10.98
+
+    Malaysia SIRIM 25.8.995 1.12.99
+
+    Australia National Standards Commission 3.12.99 13.1.00
+
+    Indonesia Directorate Metrology 20.1.00 6.3.00
+
+    Australia National standards Commission 12.4.00
+
+    Table 1 Final circulation schedules for the two instruments
+
+    1 Instrument failed and had to be repaired by a CAS agent.
+
+    2 Canada requested to retest the instrument, as results from the first test were
+    not available.
+
+    3 Instrument had to be repaired which caused considerable delay. The instrument
+    was returned to the Pilot Secretary for retesting.
+
+    4 Instrument held up in Russian Customs.
+
+    5 Instrument misplaced at the wrong address in Malaysia for nearly a year.
+
+    12 OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    technique
+
+    sion Instrument B was found not to perform at
+
+    maximum capacity. A piece of plastic was removed from
+
+    the bump stop for the load cell and this fixed the
+
+    problem. Instrument A did not have the piece of plastic.
+
+    Instrument A lost the liquid in the level indicator but the
+
+    subsequent laboratory in the schedule performed the tilt
+
+    test as if there was no level indicator. The level indicator
+
+    was replaced on return to the Commission. Three test
+
+    reports for the temperature effect on zero indication for
+
+    Instrument B showed a dramatically different performance to the others. Perhaps
+    the instrument was rezeroed between tests. Instrument A did show a shift in
+
+    the temperature effect on span for –10 °C for the last two
+
+    tests.
+
+    7. Comments on the test results
+
+    As described above, the instruments were reliable and
+
+    repeatable enough to provide meaningful results on all
+
+    tests included in the intercomparison. There was a fair
+
+    degree of agreement in the test results by all laboratories
+
+    for both instruments. The performance of both instruments was very similar. As
+    agreed, the results for the
+
+    initial tests obtained by the Commission as the Pilot
+
+    Laboratory are considered to be the reference results.
+
+    A large number of graphs and tables have been
+
+    prepared for both instruments showing the results
+
+    obtained by each laboratory and are included in the'
+  page_mapped: true
+- page: 9
+  text: 'OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002 13
+
+    technique
+
+    Annexes of the complete text of the report. These have
+
+    been drawn up to show the difference in results between
+
+    laboratories as well as the comparison with the maximum permissible errors specified.
+    A comparison has
+
+    also been made between the conclusions reached by
+
+    each laboratory for the checklist.
+
+    As a measure of the degree of concurrence between
+
+    laboratories, the maximum difference between the
+
+    reference results and all other results are shown on the
+
+    graphs and can be compared with the applicable maximum permissible error. However
+    no matter how small
+
+    this may be, if one result is just inside the maximum
+
+    permissible errors and one is just outside, then the final
+
+    decision of whether the instrument passes or fails will be
+
+    different.
+
+    A comparison has also been made of the test
+
+    facilities and standards used by each laboratory for the
+
+    tests.
+
+    The complete text of the report contains detailed
+
+    comments on each test for each instrument.
+
+    8. Comments on the checklist
+
+    The checklist forms the second major part of the OIML
+
+    R 76-2 test report. It has to be completed to show
+
+    whether or not the pattern complies with the functional
+
+    requirements of OIML R 76. The report requires the
+
+    laboratory to mark either the ‘passed’ or ‘failed’ columns
+
+    against each item with an ‘X’ depending on the result of
+
+    the examination. If the item is not applicable to that
+
+    pattern both columns should be marked with a ‘/ ’.
+
+    Figures A.12 and B.12 of the Annexes to the complete
+
+    text of the report compare laboratories and for each
+
+    instrument show how the checklist was completed.
+
+    Some laboratories also recorded remarks in the appropriate column.
+
+    Some of the laboratories:
+
+    J made up their own copy of the checklist which was
+
+    not identical with OIML R 76-2, e.g. it had different
+
+    page numbers, items were on a different page and
+
+    some items were missing;
+
+    J did not use the correct symbols to complete the
+
+    columns for ‘passed’, ‘failed’ or ‘not applicable’;
+
+    J did not enter symbols for all requirements.
+
+    For the purpose of accepting reports from other
+
+    laboratories as part of the OIML Certificate System, it is
+
+    important for the reports to be uniform in all respects.
+
+    When looking at the results specific to Instruments A
+
+    and B, one may notice that although there was
+
+    considerable agreement between laboratories, there
+
+    were some disagreements.
+
+    Overall most laboratories failed the checklist in the
+
+    Summary of Pattern Evaluation. However one laboratory (Instrument A) and two laboratories
+    (Instrument
+
+    B) recorded ‘passed’ while, in both cases, one laboratory
+
+    recorded neither ‘passed’ nor ‘failed’. The Pilot Laboratory did not repeat the
+    checklist on the return of the
+
+    instrument.
+
+    Figures A.12 and B.12 compare the results for each
+
+    item given by each laboratory for Instruments A and B
+
+    respectively. As the two instruments are the same, the
+
+    charts for each instrument can also be compared. All
+
+    participants can therefore see the differences and
+
+    compare their results with other laboratories. The items
+
+    for which significantly different results were obtained
+
+    are listed and commented in the complete text of the
+
+    report.
+
+    9. Test facilities and standards
+
+    Figures A.13 and B.13 of the annexes to the complete
+
+    text of the report compare the test facilities and
+
+    standards used by the laboratories in the intercomparison tests of Instruments
+    A and B respectively.
+
+    10. Conclusions and recommendations
+
+    Despite a number of problems which developed during
+
+    the intercomparison and the extra time required to
+
+    complete the circuit of test laboratories, the intercomparison can be considered
+    a success as it has
+
+    provided meaningful results on the capability of the
+
+    laboratories to test non-automatic weighing instruments
+
+    to the requirements of OIML R 76.
+
+    Although the results show general agreement on the
+
+    performance of the instruments, there are enough
+
+    differences to require consideration by the APLMF to
+
+    determine the conclusions and recommendations of the
+
+    intercomparison. Some of the differences are explainable and can be overcome.
+    However others are not. In
+
+    particular the varying interpretations of the requirements in the checklist need
+    some consideration.
+
+    The Pilot Laboratory, Australia tested the two
+
+    instruments three times, i.e. at the beginning and end of
+
+    the circuit as well as in between. The results are not
+
+    exactly the same for each test but there is reasonable
+
+    agreement for the tests for Instrument B showing that
+
+    its performance remained stable. However the results
+
+    for Instrument A indicate that its performance did
+
+    change by a small amount but the results are still
+
+    comparable. K'
+  page_mapped: true
+- page: 11
+  text: '15
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    1 Summary
+
+    In prepackaging, a prepackage is defined as the
+
+    combination of a product and the packing material in
+
+    which it is prepacked. The product is defined through
+
+    the definition of “packing material” as everything that is
+
+    intended to be left over after use, except for items
+
+    naturally in the product. Use includes consumption or
+
+    subjecting to a treatment.
+
+    The relationship between content and quantity is set
+
+    by this definition: the content of a prepackage is the
+
+    quantity of product in a prepackage. Content and
+
+    quantity can be actual, nominal and average.
+
+    The use of the word “net” in net content and net
+
+    quantity is superfluous: the quantity of product in a
+
+    prepackage (or content of a prepackage) is by definition
+
+    net of packing material and should not be used in the
+
+    future.
+
+    2 Preface
+
+    The authors would like to thank:
+
+    K The members of WELMEC Working Group 6 for
+
+    their critical comments;
+
+    K Mr. D. Hanekuyk of the European Commission for
+
+    his suggestions of European Legislation.
+
+    Hints while reading this document:
+
+    K Basic definitions are marked with this symbol: 9;
+
+    K Definitions that derive from a basic definition are in
+
+    orange text;
+
+    K Clarifications and remarks are in italics and lower
+
+    case;
+
+    K References to legislation or interpretation of
+
+    legislation are in the page footers and are marked in
+
+    the text with a figure (for instance: 1).
+
+    3 Introduction
+
+    A Dutch court of law decided that individual wrappings
+
+    of sweets that are sold in a bag are considered to be
+
+    product rather than packing material, because the
+
+    difference between product and packing material is not
+
+    clear in legislation.
+
+    Two international documents are currently being
+
+    revised that cover the subject of prepackaging:
+
+    K OIML Recommendation R 87 (Net quantity of
+
+    product in prepackages);
+
+    K European Council Directives 75/106/EEC and
+
+    76/211/EEC;
+
+    This study helps to achieve international harmonization on the subject of definitions
+    in prepackaging to
+
+    facilitate fair competition and to prevent barriers to
+
+    trade.
+
+    This paper gives the definitions of “prepackage”,
+
+    “packing material” and “prepacked product” and their
+
+    relationship in part 4 and gives guidance to terms that
+
+    are related to the terms “quantity” and “contents” in
+
+    chapter 5.
+
+    4 Definitions
+
+    This part gives the definitions of prepackage, packing
+
+    material and prepacked product that are consistent and
+
+    leave no room for misunderstanding.
+
+    4.1 Prepackage
+
+    9 A prepackage is defined as the combination of a
+
+    product and the packing material in which it is
+
+    prepacked1.
+
+    Prepackage is also referred to as “package” (USA)
+
+    and “pre-package”.
+
+    DEFINITIONS IN PREPACKAGING
+
+    Consistent definitions
+
+    in prepackaging and
+
+    their relationship
+
+    DR. W. FRANKVOORT and J.M. ROMMERTS
+
+    NMi, The Netherlands
+
+    1 European Council Directive 76/211/EEC, article 2, clause 1, where
+
+    “individual package” has been replaced by “packing material”.'
+  page_mapped: true
+- page: 12
+  text: '16
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    Recycling, reusable (refillable) packing material or
+
+    using the packing material by an end-user is still
+
+    “intended to be left over after use”.
+
+    When prepackages contain solid goods in a liquid
+
+    medium, the definition of packing material differentiates between the product
+    and the liquid medium
+
+    when the liquids are not naturally in the product and
+
+    intended to be left over after use. This is in accordance
+
+    with the definition of “net weight” of the Unites States
+
+    Weights and Measures Law4.
+
+    4.3 Product
+
+    By defining the terms “prepackage” and “packing
+
+    material”, there is no need to define the term “product”
+
+    as it is everything apart from the packing material in a
+
+    prepackage.
+
+    Product is also referred to as “commodity”,
+
+    “consumer commodity”, “goods” and “contents”.
+
+    Usually the product is the reason the prepackage is
+
+    purchased.
+
+    4.4 Prepacked product
+
+    9 A product is prepacked when it is combined with
+
+    packing material of whatever nature, whether such
+
+    packing material encloses the product completely
+
+    or only partially, without the purchaser being
+
+    present and the quantity of product contained in
+
+    the packing material cannot be altered without the
+
+    packing material either being opened or undergoing a perceptible modification5.
+
+    4.2 Packing material
+
+    9 Packing material is everything that is intended to
+
+    be left over after use, except for items naturally in
+
+    the product. Use includes consumption or
+
+    subjecting to a treatment1.
+
+    Packing material is also referred to as “individual
+
+    package2”, “package”, “packaging”, “packaging material(s)” and “packing materials”.
+
+    Packing material is generally used to preserve, transport, inform about and as
+    an aid while using the
+
+    product it contains.
+
+    It proved to be easier to define “packing material” to
+
+    differentiate between the product and packing material within a prepackage than
+    to define “product”,
+
+    which would have had the same result.
+
+    Instead of leaving it up to the packer to identify the
+
+    product on the label on which the indication of quantity applies, this definition
+    does it for him, leaving no
+
+    room for misunderstanding, thus facilitating fair
+
+    competition.
+
+    The definition distinguishes between product and
+
+    packing material with the phrase “intended to be left
+
+    over after use”. The US Weights and Measures Law
+
+    differentiates with the phrase “items not considered to
+
+    be part of the commodity”3 which should give the
+
+    same result.
+
+    Sometimes it is not clear what part of the prepackage
+
+    “is intended to be left over after use”. This is the case
+
+    where certain items might or might not be used, for
+
+    instance fruits in sweetened fruit-juice. Then the label
+
+    of the prepackage might give guidance as to if and
+
+    how to use the different items of the product (for
+
+    instance by a recipe). Also several examples listed in
+
+    annex III together with the application of this
+
+    definition might give guidance.
+
+    1 WELMEC Working Group 6, resolution 81, where “individual
+
+    package” is replaced with “packing material”
+
+    2 European Council Directive 76/211/EEC, article 2, clause 1
+
+    3 USA Weights and Measures Law, section 1 Definitions, 1.10:
+
+    The term “net mass” or “net weight” means the weight of a
+
+    commodity excluding any materials, substances, or items not
+
+    considered to be part of the commodity. Materials, substances,
+
+    or items not considered to be part of the commodity include,
+
+    but are not limited to, containers, conveyances, bags, wrappers,
+
+    packaging materials, labels, individual piece coverings, decorative
+
+    accompaniments, and coupons, …
+
+    4 USA Weights and Measures Law, section 1 Definitions, 1.2:
+
+    The term “weight” as used in connection with any commodity
+
+    or service means net weight. When a commodity is sold by
+
+    drained weight, the term means net drained weight.
+
+    5 European Council Directive 76/211/EEC, article 2, clause 2, where:
+
+    - the phrase that “the quantity of product contained in the package
+
+    has a predetermined value” has been deleted for reasons of
+
+    international harmonization, “placed in” is replaced with
+
+    “combined with”, and
+
+    - the phrase “whether such packaging encloses the product
+
+    completely or only partially” is added to harmonize with and
+
+    originates from European Council Directive 2000/13/EC, and
+
+    - the terms “package” and “packaging” are replaced by “packing
+
+    material”'
+  page_mapped: true
+- page: 13
+  text: '17
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    Product cannot be prepacked when there is no
+
+    packaging material. Desiccating and hygroscopic
+
+    products can only be prepacked in packing material
+
+    preventing the effects.
+
+    An example of a product that is enclosed only partially
+
+    by the packing material is knitting yarn.
+
+    This definition also includes prepackages of which the
+
+    quantity is determined individually after the dosing of
+
+    the product.
+
+    5 Linguistic problems
+
+    The word “content” has two meanings, illustrated by
+
+    the following two phrases:
+
+    1. “the content of this glass jar is marmalade”, where it
+
+    is used with the meaning of “product”
+
+    2. “the content of this glass jar is 200 ml”, where it is
+
+    used with the meaning of “amount”
+
+    An example of the first meaning can be found in
+
+    Directive 75/106/EEC (Annex I, 1.1):
+
+    The actual volume of the contents shall not be less,
+
+    on average, than the nominal volume of the contents.
+
+    An example of the second meaning can be found in
+
+    Directive 76/211/EEC (Annex I, 1.1):
+
+    The actual contents shall not be less, on average,
+
+    than the nominal quantity
+
+    When using the terms “content” and “quantity” in
+
+    relation to prepackage, product and package, it is easy
+
+    to become confused, especially when interpreting
+
+    different legislation.
+
+    This part sets the relationship between content and
+
+    quantity, explains why the term “net” may be abolished
+
+    and explains about different types of content and
+
+    quantity.
+
+    A complete overview of terms is given in annex I.
+
+    5.1 Content and quantity
+
+    The relationship between content and quantity is set by
+
+    these definitions:
+
+    9 The content of a prepackage is the quantity of
+
+    product in a prepackage.
+
+    Content is also referred to as “contents” and
+
+    “quantity of content”.
+
+    The term “content” usually relates to the “product” as
+
+    that is what a prepackage contains. Content of a
+
+    product relates to ingredients.
+
+    9 The quantity of product in a prepackage is the
+
+    amount of product in a prepackage.
+
+    The term “quantity” can be replaced with:
+
+    K The “weight” of product in a prepackage is the
+
+    amount of product in a prepackage expressed in
+
+    kilogram;
+
+    K The “volume” of product in a prepackage is the
+
+    amount or product in a prepackage expressed in
+
+    litre;
+
+    K The “length” of product in a prepackage is the
+
+    amount of product in a prepackage expressed in
+
+    metre;
+
+    K The “area” of product in a prepackage is the
+
+    amount of product in a prepackage expressed in
+
+    square metre;
+
+    K The number of product in a prepackage is the
+
+    amount of product in a prepackage expressed in
+
+    numerical count.
+
+    The term “quantity” can apply to the product and
+
+    the packing material of a prepackage. Usually the
+
+    quantity of product is meant. When the quantity of
+
+    packing material of a prepackage is meant, this
+
+    should be formulated explicitly to prevent misunderstanding.
+
+    5.2 Actual, nominal, average
+
+    The terms “actual”, “nominal”, and “average” specify
+
+    the terms “content” and “quantity”.
+
+    The nominal quantity of product in the prepackage is
+
+    the quantity indicated on the prepackage.
+
+    The symbol “Qn” is used to designate “nominal
+
+    quantity of product”.
+
+    The nominal quantity is also referred to as
+
+    “labeled quantity” and “declared quantity”.
+
+    The term “nominal quantity of product in the
+
+    prepackage” has the same meaning as “nominal
+
+    content of the prepackage”.
+
+    The nominal quantity of product is the quantity of
+
+    product the prepackage is supposed to contain. It
+
+    gives a packer a target to aim at.
+
+    The actual quantity of the product in the prepackage
+
+    is the quantity of product, which the prepackage in
+
+    fact contains.
+
+    The term “actual quantity of product in the
+
+    prepackage” has the same meaning as “actual
+
+    content of the prepackage”.'
+  page_mapped: true
+- page: 14
+  text: '18
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    9 The net content of a prepackage is the quantity of
+
+    product in a prepackage.
+
+    9 The net quantity of product in a prepackage is the
+
+    amount of product in a prepackage.
+
+    By these definitions, the term “net content of a
+
+    prepackage” is equal to “content of a prepackage” and
+
+    the term “net quantity of product in a prepackage” is
+
+    equal to “quantity of product in a prepackage”.
+
+    In future, the term “net” may be abolished as
+
+    content and quantity of product are by definition “net”
+
+    of packing material.
+
+    6 Recommendations
+
+    This document can be used as a “translator” between
+
+    different legislation. The definitions below set the
+
+    standard for future legislation. They leave no room for
+
+    misunderstanding and facilitate fair competition.
+
+    K A prepackage is defined as the combination of a
+
+    product and the packing material in which it is
+
+    prepacked.
+
+    K Packing material is everything that is meant to be
+
+    left over after use, except for items naturally in the
+
+    product. Use includes consumption or subjecting to
+
+    a treatment.
+
+    K Prepacked product: a product is prepacked when
+
+    it is placed in packing material of whatever nature,
+
+    whether such packing material encloses the product
+
+    completely or only partially, without the purchaser
+
+    being present and the quantity of product contained
+
+    in the packing material cannot be altered without
+
+    the packing material either being opened or
+
+    undergoing a perceptible modification.
+
+    K The content of a prepackage is the quantity of
+
+    product in a prepackage.
+
+    K The quantity of product in a prepackage is the
+
+    amount of product in a prepackage.
+
+    K The nominal quantity of product in the
+
+    prepackage is the quantity indicated on the
+
+    prepackage. The symbol “Qn” is used to designate
+
+    “nominal quantity of product”.
+
+    K The actual quantity of the product in the
+
+    prepackage is the quantity of product, which the
+
+    prepackage in fact contains.
+
+    K The average quantity of product in prepackages
+
+    is the arithmetic average actual quantity of
+
+    product in prepackages.
+
+    In future, the term “net” in relation to content and
+
+    quantity should be abolished as content and quantity of
+
+    product are by definition “net” of packing material. K
+
+    The actual quantity is a characteristic of an individual prepackage.
+
+    The average quantity of product in prepackages is the
+
+    arithmetic average actual quantity of product in
+
+    prepackages.
+
+    The term “average quantity of product in the
+
+    prepackage” has the same meaning as “average content of the prepackage”.
+
+    The average quantity is a characteristic of any
+
+    collection of prepackages, whether such a collection is
+
+    termed population, batch, lot or sample.
+
+    The nominal, actual and average quantity relate
+
+    differently to one another when used in a system of
+
+    predetermined nominal quantity (the nominal quantity
+
+    is set before dosing) and a system of individual
+
+    measured quantity (the nominal quantity is set after
+
+    dosing).
+
+    5.3 Net
+
+    Net content and net quantity are frequently used terms
+
+    in prepackaging and in legislation. The use of the word
+
+    “net” is superfluous: the quantity of product in a
+
+    prepackage (or content of a prepackage) is by definition
+
+    net of packing material.
+
+    This has been recognized in:
+
+    K The European Council Directive 2000/13/EC
+
+    relating to the labeling, presentation and advertising of foodstuffs, where “quantity”
+    is regarded to
+
+    be “net quantity”1;
+
+    K The USA Weights and Measures Law, where
+
+    “weight” is regarded to be “net weight”2.
+
+    As the terms “net quantity” and “net content” appear
+
+    in legislation, these are the definitions:
+
+    1 European Council Directive 2000/13/EC, article 8.2(a): Where the
+
+    indication of a certain type of quantity (e.g. nominal quantity,
+
+    minimum quantity, average quantity) is required by Community
+
+    provisions or, where there are none, by national provisions, this
+
+    quantity shall be regarded as the net quantity for the purposes
+
+    of this Directive.
+
+    2 USA Weights and Measures Law, section 1 Definitions, 1.2:
+
+    The term “weight” as used in connection with any commodity
+
+    or service means net weight. When a commodity is sold by
+
+    drained weight, the term means net drained weight.'
+  page_mapped: true
+- page: 15
+  text: '19
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002'
+  page_mapped: true
+- page: 16
+  text: '20
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002'
+  page_mapped: true
+- page: 17
+  text: '21
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002'
+  page_mapped: true
+- page: 18
+  text: '22
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002'
+  page_mapped: true
+- page: 19
+  text: '23
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002'
+  page_mapped: true
+- page: 20
+  text: '24
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002'
+  page_mapped: true
+- page: 21
+  text: '25
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002'
+  page_mapped: true
+- page: 22
+  text: '26
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    The Verification Authority of Rhineland-Palatinate
+
+    (located in Bad Kreuznach, Germany) owns an
+
+    air-conditioned weighing laboratory equipped
+
+    with seven comparator weighing machines, in which
+
+    the examination (calibration or verification) of weights
+
+    of accuracy classes F1 and E2 takes place using the
+
+    substitution method in accordance with OIML Recommendation R 111.
+
+    In the laboratory the following weights are
+
+    examined:
+
+    • Standard weights used by the Verification Authority
+
+    for the verification of scales,
+
+    • Weights used by the chemical and pharmaceutical
+
+    industry, and
+
+    • Weights used in the field of quality assurance.
+
+    To establish traceability to national standards and
+
+    depending on the field of application, corresponding
+
+    calibration or verification certificates are issued.
+
+    Up to the beginning of 1997, weighing results were
+
+    determined manually. Measurement deviations of
+
+    weights were found by comparison to corresponding
+
+    nominal weights and the measured values obtained
+
+    during the weighing cycle (standard weight - test weight
+
+    - standard weight) were transcribed onto forms. The
+
+    necessary calculations of the measurement deviations
+
+    and measurement uncertainties were performed
+
+    afterwards with the aid of the handwritten records, and
+
+    then transcribed onto the corresponding certificates.
+
+    However, the number of certificates to be issued
+
+    increased continuously and so it became necessary to
+
+    minimize the time spent on recording and calculating
+
+    the data, and to eliminate possible transfer errors by
+
+    automating the whole process.
+
+    With the company Maro-Elektronik a partner was
+
+    found that had the ability to write a program for
+
+    transferring weighing results data onto a computer.
+
+    So the calculation of measurement deviations and
+
+    uncertainties dependent on the standard weights used
+
+    in their corresponding accuracy class had to be
+
+    performed based on automatically entered data of the
+
+    values measured. Simultaneously, the certificates to be
+
+    issued had to be produced by the computer.
+
+    The program was especially tailored to the
+
+    requirements of the Verification Authority of
+
+    Rhineland-Palatinate and has successfully been used
+
+    for testing weights and drawing up certificates since
+
+    March 1997.
+
+    In the meantime, with the professional support of a
+
+    reputed weight manufacturer, Häfner Gewichte GmbH,
+
+    Maro-Elektronik had extensively revised their software
+
+    and now offers a complete hardware and software
+
+    package called Scales-net32, which is designed for legal
+
+    verification authority laboratories as well as for
+
+    accredited calibration laboratories and weight manufacturers.
+
+    The package consists of several components: the
+
+    basic version consists of a comparator weighing
+
+    machine, a terminal, a climatic station, a PC plug-incard and the PC software.
+    The system can be expanded
+
+    at any time.
+
+    This configuration is able to manage up to four
+
+    climatic stations or data loggers and display on a
+
+    monitor the ambient climatic data of all the climatic
+
+    stations that are connected, as well as to store the data
+
+    for documentation. For example, the first three inputs
+
+    of a connected data logger having eight inputs can be
+
+    used for room temperature, ambient air pressure and
+
+    R 111
+
+    Data registration and
+
+    quality management
+
+    on examination of high
+
+    accuracy class weights
+
+    ROBERT MATZINGER, Maro-Elektronik, Germany
+
+    DETLEF SCHEIDT, Verification Authority
+
+    of Rhineland-Palatinate, Germany
+
+    Micro scale with 6 g maximum for the determination of weights
+
+    of accuracy class E2'
+  page_mapped: true
+- page: 23
+  text: '27
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    This ensures that on a scale which, for example, is
+
+    qualified for accuracy class E2, an examination of an E1
+
+    weight cannot be carried out - which consequently
+
+    guarantees that on a scale with an expired calibration
+
+    period, a weighing process cannot be performed.
+
+    It also means that in this enhanced examination
+
+    program, the test equipment is also monitored in
+
+    addition to the computation of the measuring results, in
+
+    order to better ensure quality assurance. If the calibration and adjustment of
+    the scale or the calibration of
+
+    the sets of standards used is performed using Scalesnet32, a statement relative
+    to the quality progress of the
+
+    scale or the standards can be made. If the scale or the
+
+    data set is blocked, the user will be informed by the
+
+    scale-controller. The release of the scale will be
+
+    obtained by a new calibration or adjustment.
+
+    The user is asked to place the test weight on the
+
+    scale pan and to confirm the selected type of weighing
+
+    cycle on the comparator weighing machine: “Standard -
+
+    test unit - standard” or “standard - test unit - test unit -
+
+    standard”. After the scale has reached its position or
+
+    after a certain lapse of time (for time-controlled
+
+    weighing) the weighing data is automatically entered
+
+    into the comparator weighing machine. On each
+
+    weighing, the parameters detected (room temperature,
+
+    air pressure, air humidity) are combined with the
+
+    weighing data and the customer data.
+
+    After the predefined number of weighing cycles
+
+    (depending on the accuracy class of the test unit) have
+
+    been performed and the weighing process has been
+
+    air humidity, so that the remaining five inputs are
+
+    available for the temperature sensors, which are
+
+    incorporated in the comparators or scales. Defining
+
+    which channel of the data logger is connected to which
+
+    temperature sensor of a comparator or scale is achieved
+
+    by adjusting the PC software. In this way, during the
+
+    comparison the temperature in the weighing room can
+
+    be registered. The climatic station continuously
+
+    displays the room temperature on a four-digit display
+
+    and therefore continuously indicates the actual values.
+
+    If the temperature parameter that is set is exceeded by
+
+    drift, this is signaled by a flashing LED display. At
+
+    present, the system is able to manage 28 scale controllers and four climatic stations.
+
+    It is possible to connect to the system automatic and
+
+    non-automatic working scales and comparator weighing machines with load changing
+    equipment of various
+
+    manufacturers (as well as those which are to be
+
+    operated manually). The only necessity is to have a
+
+    defined connection to the particular scale.
+
+    For the operation of the PC software, a Pentium
+
+    166 MHz or higher with Windows 95/98/NT is necessary.
+
+    The software provides all the relevant data that is
+
+    required by the units (for example the climatic station
+
+    and the comparator weighing machine with the scale).
+
+    Also, the connections for the data import and export are
+
+    designated in accordance with ASCII.
+
+    The comparator weighing machine consists of a
+
+    micro-processor controlled input and output unit which
+
+    enables the user to connect to the scale and PC
+
+    software, and the user is guided in a straightforward
+
+    way by a menu on the scale controller.
+
+    At the beginning of a weight comparison the user is
+
+    asked to enter the required basic data, such as:
+
+    • Inspector,
+
+    • Scale registration number,
+
+    • Customer identification number,
+
+    • Order number,
+
+    • Serial number of the test unit set of weights,
+
+    • Nominal value,
+
+    • Accuracy class of the unit under test,
+
+    • Characteristic “point” or “star” for double weights,
+
+    • Shape of weights (for example: polygonal disk or
+
+    cylindrical weight),
+
+    • Density or volume of the test unit, and
+
+    • Set of standards used.
+
+    After this data has been entered, the scale is tested
+
+    to ascertain:
+
+    a) If it is suited to this nominal value or class, and
+
+    b) If the preset adjustments and fixed calibration time
+
+    limits are not exceeded, and
+
+    c) If the standard weights used are qualified for their
+
+    designation and if their recalibration time limits are
+
+    not exceeded.
+
+    Micro scale with 6 g maximum and scale controller'
+  page_mapped: true
+- page: 24
+  text: '28
+
+    evolutions
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    concluded, the data package obtained is transmitted to
+
+    the PC and evaluated. It can then be printed out in the
+
+    form of a verification, calibration or test certificate.
+
+    The entire method and evaluation are based on
+
+    current OIML Recommendations (notably R 111) and
+
+    the weighing data is stored in a database, which
+
+    remains accessible for the purposes of checking back
+
+    up on the history of a weight or set of weights.
+
+    The Verification Authority of Rhineland-Palatinate
+
+    took delivery of new hardware at the end of June 2000
+
+    and has upgraded to a more recent version of Scalesnet32. The built-in test monitoring
+    program can now be
+
+    integrated into the quality management system of the
+
+    Verification Authority because of the new user-friendly
+
+    hardware and the extended software package, in
+
+    addition to the automated evaluation of the measuring
+
+    results and drawing up of the certificates. K
+
+    Robert Matzinger
+
+    Maro-Elektronik
+
+    Breslauer Straße 4
+
+    D-55559 Bretzenheim
+
+    Germany
+
+    Detlef Scheidt
+
+    Verification Authority
+
+    of Rhineland-Palatinate
+
+    Bad Kreuznach
+
+    Germany
+
+    Automatic comparator weighing machine for the determination of weights
+
+    up to 50 kg of accuracy class E2 with scale controller'
+  page_mapped: true
+- page: 25
+  text: 'update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002 29
+
+    Assessment of
+
+    OIML Activities
+
+    2001
+
+    Contents
+
+    1 OIML Member States and Corresponding Members
+
+    2 New and revised OIML Recommendations, Documents and other Publications issued
+
+    3 OIML Technical Committees and Subcommittees: Meetings and degree of participation
+    of OIML Members
+
+    4 Liaisons with other international and regional bodies
+
+    5 Degree of implementation of OIML Recommendations by OIML Members
+
+    6 Categories of measuring instruments covered by the OIML Certificate System
+
+    7 Cumulative number of registered OIML certificates (as at the end of 2001)
+
+    8 Degree of acceptance of OIML certificates by OIML Members
+
+    9 Distribution of the OIML Bulletin and revenue from sales of OIML Publications
+
+    10 Connections to and development of the OIML Internet site
+
+    11 Activities in support of development'
+  page_mapped: true
+- page: 26
+  text: '30
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    3
+
+    2
+
+    1
+
+    Assessment of OIML Activities
+
+    2001
+
+    OIML Member States and Corresponding Members
+
+    Member States: 58 (+1) Albania
+
+    Corresponding Members: 53 (+2) Comores, Gabon, Uzbekistan (Albania became a Member
+    State)
+
+    Total: 111 (+ 3)
+
+    New OIML Recommendations and Documents issued
+
+    New Recommendations issued: 3 R 130, R 131, R 132
+
+    New Document issued: 1 D 27
+
+    1998 1999 2000 2001
+
+    Total number of Recommendations: 108 108 111 114
+
+    Total number of Documents: 25 26 26 27
+
+    Total number of other Vocabularies: 3 3 3 3
+
+    Total number of other Publications: 17 17 17 17
+
+    OIML Technical Committees and Subcommittees:
+
+    Meetings and degree of participation of OIML Members
+
+    TC 8/SC 5 9 October 2001 Brussels 11 P-members present out of 24
+
+    TC 8/SC 7 5–9 March 2001 Brussels 10 P-members present out of 19
+
+    TC 9/SC 2 7–9 November 2001 Teddington 12 P-members present out of 23
+
+    TC 11 16–17 January 2001 Berlin 8 P-members present out of 18
+
+    TC 17/SC 1 22 June 2001 Berlin 6 P-members present out of 14'
+  page_mapped: true
+- page: 27
+  text: '31
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    5
+
+    4 Liaisons with other international and regional bodies
+
+    BIML representatives participated in the following meetings in 2001:
+
+    WTO TBT Committee 23 January & 8–9 October Geneva Informal Meeting and Committee
+    Meeting
+
+    CIPM - ILAC - CIML - APMP 21 February Paris Joint Meeting
+
+    SADCMEL 26 April Maseru Committee Meeting
+
+    JCGM 9–10 May & 28–29 November Sèvres WG2 Meetings
+
+    WELMEC 24–25 May Dublin Committee Meeting
+
+    European Commission 7 June Brussels Meeting on the MID
+
+    SECI 11–12 June Istanbul Road Transport Committee Meeting
+
+    EMLMF 28–29 June Poitiers 3rd Forum Meeting
+
+    UN/ECE 29–31 October Geneva Working Party Meeting
+
+    APLMF 13–15 November Auckland Committee Meeting
+
+    EA 21–22 November Budapest General Assembly
+
+    ISO CASCO 29–30 November Geneva Annual Meeting
+
+    SIM 13–14 December Miami Annual Meeting
+
+    In addition, the CIML President, Vice-Presidents, Development Council Chairperson
+    and certain CIML Members represented the OIML at
+
+    meetings of:
+
+    APLMF - COOMET - EMLMF - EUROMET - ISO - SADCMEL - WELMEC
+
+    Concerning various technical activities of ISO, IEC, CEN, CENELEC and the European
+    Commission, OIML experts participated in meetings and/or
+
+    reports were given for the following fields:
+
+    J Water meters
+
+    J Draft European Directive on Measuring Instruments (MID); WELMEC WG 8
+
+    J Acoustic measurements
+
+    J Electromagnetic interference
+
+    Degree of implementation of OIML Recommendations by OIML Members
+
+    An inquiry on the implementation of OIML Recommendations was made in 2000. In
+    comparison with the previous inquiries made in
+
+    1992 and in 1996, the significant increase in the number of countries implementing
+    individual Recommendations and in the degree of
+
+    implementation ensured is represented in the histogram on the following page.
+    Based on the inquiry, on additional information and on
+
+    corrections received from Member States in 2001, the highest performing OIML Recommendations
+    in 2001 were as in the table below:
+
+    R 76 Nonautomatic weighing instruments ..............................................................................................................................
+    Implemented in 39 countries
+
+    R 35 Material measures of length for general use ..................................................................................................................
+    Implemented in 33 countries
+
+    R 111 Weights of classes E1,E2,F1,F2,M1,M2,M3 ...................................................................................................................
+    Implemented in 33 countries
+
+    R 50 Continuous totalizing automatic weighing instruments ..................................................................................................
+    Implemented in 29 countries
+
+    R 31 Diaphragm gas meters ....................................................................................................................................................
+    Implemented in 29 countries
+
+    R 117 Measuring systems for liquids other than water .............................................................................................................
+    Implemented in 29 countries
+
+    R 51 Automatic catchweighing instruments ............................................................................................................................
+    Implemented in 28 countries'
+  page_mapped: true
+- page: 28
+  text: '32
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    Categories of measuring instruments covered by the OIML Certificate System
+
+    Thirty-four categories of measuring instruments are covered by the following OIML
+    Recommendations:
+
+    Total number of categories 1996 1997 1998 1999 2000 2001
+
+    16 21 25 28 31 34
+
+    + 31 % + 19 % + 12 % + 11 % + 10 %
+
+    6
+
+    1992
+
+    1996
+
+    2000
+
+    1–4 5–9 10–14 15–19 20–24 25–29 30+
+
+    Number of Member States implementing OIML Recommendations
+
+    40
+
+    35
+
+    30
+
+    25
+
+    20
+
+    15
+
+    10
+
+    5
+
+    0
+
+    Number of OIML Recommendations implemented
+
+    Histogram showing the degree of implementation of OIML Recommendations in force
+    in 1992, 1996 and 2000
+
+    R 31
+
+    R 50
+
+    R 51
+
+    R 58
+
+    R 60
+
+    R 61
+
+    R 65
+
+    R 76
+
+    R 85
+
+    R 88
+
+    R 93
+
+    R 97
+
+    R 98
+
+    R 102
+
+    R 104
+
+    R 105
+
+    R 106
+
+    R 107
+
+    R 110
+
+    R 112
+
+    R 113
+
+    R 114
+
+    R 115
+
+    R 116
+
+    R 117/118
+
+    R 122
+
+    R 123
+
+    R 126
+
+    R 127
+
+    R 128
+
+    R 129
+
+    R 130
+
+    R 131
+
+    R 132'
+  page_mapped: true
+- page: 29
+  text: '33
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    7
+
+    8
+
+    Cumulative number of registered OIML certificates (as at the end of 2000)
+
+    Category: Nonautomatic weighing instruments (R 76) ...............................................
+    397 ≈ 45.2 %
+
+    Load cells (R 60/1991) ................................................................................
+    226 ≈ 25.8 %
+
+    Load cells (R 60/2000) ..................................................................................
+    54 ≈ 6.1 %
+
+    Automatic catchweighing instruments (R 51) ...............................................
+    68 ≈ 7.7 %
+
+    Automatic gravimetric filling instruments (R 61) ..........................................
+    40 ≈ 4.6 %
+
+    Fuel dispensers for motor vehicles (R’s 117/118) ..........................................
+    38 ≈ 4.3 %
+
+    Gas meters (R 31) .........................................................................................
+    18 ≈ 2.0 %
+
+    Automatic level gauges (R 85) ......................................................................
+    16 ≈ 1.8 %
+
+    Automatic weighing instruments (R 107) ........................................................
+    8 ≈ 0.9 %
+
+    Continuous totalizing automatic weighing instruments (R 50) .......................
+    8 ≈ 0.9 %
+
+    Direct mass flow measurement systems (R 106) .............................................
+    4 ≈ 0.5 %
+
+    Evidential breath analyzers (R 126) .................................................................
+    1 ≈ 0.1 %
+
+    Clinical electrical thermometers (R 115) .........................................................
+    1 ≈ 0.1 %
+
+    Cumulative total, as at the end of 2001 .......................................
+    879
+
+    Degree of acceptance of OIML certificates by OIML Members
+
+    The most recent inquiry on the acceptance of OIML certificates by OIML Members
+    was carried out by the BIML in 2000. Forty-two
+
+    countries sent responses and the results can be summarized as follows:
+
+    J More than 190 certificates were accepted and more than 260 were taken into consideration
+    to facilitate the process of national type
+
+    evaluation and approval;
+
+    J Certificates were accepted by 10 Member States and 3 Corresponding Members;
+
+    J Certificates were taken into consideration by 18 Member States and 4 Corresponding
+    Members.
+
+    Cumulative number of registered certificates
+
+    1996 1997 1998 1999 2000 2001
+
+    226 318 452 582 736 879
+
+    + 40 % + 42 % + 29 % + 26 % + 19 %
+
+    244 manufacturers and applicants of measuring instruments
+
+    from 31 countries have been granted OIML certificates'
+  page_mapped: true
+- page: 30
+  text: '11
+
+    34
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    Distribution of the OIML Bulletin and revenue from the sale of OIML Publications
+
+    Connections to and development of the OIML web site (www.oiml.org)
+
+    J 1998: average 500 connections per month
+
+    J 1999: average 1000 connections per month
+
+    J 2000–2001: average 2500 connections per month
+
+    The site is regularly updated and contains a Members Area with information on
+    OIML events, meetings, deadlines for replies, etc.
+
+    Members will soon be able to update their information directly via the new integrated
+    database and a number of other developments
+
+    are also underway.
+
+    Most customers now place orders via the form on the web site and secure online
+    payment methods are being investigated.
+
+    Activities in support of development
+
+    Main activities:
+
+    J OIML Development Council Meeting (24 September 2001, Moscow) with 82 participants;
+
+    J Continued activities of Development Council Working Groups on their existing
+    work programmes;
+
+    J Participation in a first WTO meeting on developing country participation in
+    standard-setting activities;
+
+    J Contact with the World Bank to establish a meeting to discuss funding issues;
+
+    J Contacts with international organisations (such as WTO TBT Committee, ISO DEVCO,
+    UNIDO, UN/ECE, etc.), and regional metrology
+
+    and legal metrology organisations;
+
+    J Contacts with the national legal metrology institutes of a number of developing
+    countries;
+
+    J Participation, with UNIDO, in a PTB-UEMOA project in West Africa concerning
+    the development of metrology in the region;
+
+    J Prioritisation of OIML technical committees and subcommittees whose work is
+    of interest to developing countries;
+
+    J Maintenance of the lists of technical experts and metrology training courses
+    on the Development Council part of the OIML web site.
+
+    Conversion of these lists into a database.
+
+    9
+
+    10
+
+    BIML, June 2002
+
+    1998 1999 2000 2001
+
+    Average number of Bulletins distributed quarterly 1039 1044 1100 1050
+
+    + 0.5 % + 5.4 % – 4.5 %
+
+    ... of which Bulletin subscribers 170 163 156 153
+
+    – 4.1 % – 4.3 % – 1.9 %
+
+    Sales of Publications (FRF) 160 930 187 272 214 010 249 400
+
+    + 16.4 % + 14.2 % + 16.5 %'
+  page_mapped: true
+- page: 31
+  text: '35
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    E Issuing Authority / Autorité de délivrance
+
+    Netherlands Measurement Institute (NMi)
+
+    Certin B.V., The Netherlands
+
+    R60/2000-NL1-02.02
+
+    Type 0765 (Class C)
+
+    Mettler-Toledo Inc., 150 Accurate Way,
+
+    Inman, SC 29349, USA
+
+    This list is classified by Issuing
+
+    Authority; updated information
+
+    on these Authorities may be
+
+    obtained from the BIML.
+
+    Cette liste est classée par Autorité
+
+    de délivrance; les informations
+
+    à jour relatives à ces Autorités sont
+
+    disponibles auprès du BIML.
+
+    OIML Recommendation applicable within the System /
+
+    Year of publication
+
+    Recommandation OIML applicable dans le cadre du
+
+    Système / Année d''édition
+
+    Certified pattern(s)
+
+    Modèle(s) certifié(s)
+
+    Applicant
+
+    Demandeur
+
+    The code (ISO) of the Member State in
+
+    which the certificate was issued, with
+
+    the Issuing Authority’s serial number if
+
+    there is more than one in that Member
+
+    State.
+
+    Le code (ISO) indicatif de l''État Membre
+
+    ayant délivré le certificat, avec le numéro de
+
+    série de l’Autorité de Délivrance s’il en existe
+
+    plus d’une dans cet État Membre.
+
+    For each Member State,
+
+    certificates are numbered in
+
+    the order of their issue
+
+    (renumbered annually).
+
+    Pour chaque État Membre, les
+
+    certificats sont numérotés par
+
+    ordre de délivrance (cette
+
+    numérotation est annuelle).
+
+    Year of issue
+
+    Année de délivrance
+
+    The OIML Certificate System for Measuring Instruments was introduced
+
+    in 1991 to facilitate administrative procedures and lower costs
+
+    associated with the international trade of measuring instruments subject
+
+    to legal requirements.
+
+    The System provides the possibility for a manufacturer to obtain an OIML
+
+    certificate and a test report indicating that a given instrument pattern
+
+    complies with the requirements of relevant OIML International
+
+    Recommendations.
+
+    Certificates are delivered by OIML Member States that have established
+
+    one or several Issuing Authorities responsible for processing applications
+
+    by manufacturers wishing to have their instrument patterns certified.
+
+    OIML certificates are accepted by national metrology services on a
+
+    voluntary basis, and as the climate for mutual confidence and recognition
+
+    of test results develops between OIML Members, the OIML Certificate
+
+    System serves to simplify the pattern approval process for manufacturers
+
+    and metrology authorities by eliminating costly duplication of application
+
+    and test procedures. K
+
+    Le Système de Certificats OIML pour les Instruments de Mesure a été
+
+    introduit en 1991 afin de faciliter les procédures administratives et
+
+    d’abaisser les coûts liés au commerce international des instruments de
+
+    mesure soumis aux exigences légales.
+
+    Le Système permet à un constructeur d’obtenir un certificat OIML et un
+
+    rapport d’essai indiquant qu’un modèle d’instrument satisfait aux
+
+    exigences des Recommandations OIML applicables.
+
+    Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi
+
+    une ou plusieurs autorités de délivrance responsables du traitement des
+
+    demandes présentées par des constructeurs souhaitant voir certifier leurs
+
+    modèles d’instruments.
+
+    Les services nationaux de métrologie légale peuvent accepter les certificats
+
+    sur une base volontaire; avec le développement entre Membres OIML d’un
+
+    climat de confiance mutuelle et de reconnaissance des résultats d’essais, le
+
+    Système simplifie les processus d’approbation de modèle pour les
+
+    constructeurs et les autorités métrologiques par l’élimination des
+
+    répétitions coûteuses dans les procédures de demande et d’essai. K
+
+    Système de Certificats OIML:
+
+    Certificats enregistrés 2002.02–2002.04
+
+    Pour des informations à jour: www.oiml.org
+
+    OIML Certificate System:
+
+    Certificates registered 2002.02–2002.04
+
+    For up to date information: www.oiml.org'
+  page_mapped: true
+- page: 32
+  text: '36
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    E Issuing Authority / Autorité de délivrance
+
+    Physikalisch-Technische Bundesanstalt (PTB),
+
+    Germany
+
+    R051/1996-DE-1997.01 Rev. 1
+
+    Types KWE30xx, KPE10xx, KWI30xx and KPI10xx
+
+    (Class X(1))
+
+    Robert BOSCH GmbH, Geschäftsbereich
+
+    Verpackungsmaschinen, Stuttgarter Straße 130,
+
+    D-71332 Waiblingen, Germany
+
+    R051/1996-DE-1999.05 Rev. 1
+
+    L2-PTLs-... (Classes Y(a) and Y(b))
+
+    Mettler-Toledo (Albstadt) GmbH,
+
+    Unter dem Malesfelden 34, D-72458 Albstadt, Germany
+
+    E Issuing Authority / Autorité de délivrance
+
+    Centro Español de Metrologia, Spain
+
+    R051/1996-ES-2001.01
+
+    Automatic catchweighing instrument, type “CP-90”,
+
+    accuracy class Y(a)
+
+    VARPE CONTROL DE PESO, S.A., Osona, 21 - Poligono
+
+    Industrial Can Casablancas, Sant Quirze del Vallés,
+
+    E-08192 Barcelona, Spain
+
+    E Issuing Authority / Autorité de délivrance
+
+    Netherlands Measurement Institute (NMi) Certin B.V.,
+
+    The Netherlands
+
+    R051/1996-NL1-1998.06 Rev. 1
+
+    Type C-50 (Class X(1))
+
+    BTH, Kuiper 14, NL-5521 DH Eersel, The Netherlands
+
+    R051/1996-NL1-2002.02
+
+    MB-900B (Class Y(b))
+
+    Shinko Denshi Co., Ltd, 3-9-11 Yushima, Bunkyo-ku,
+
+    Tokyo 113-0034, Japan
+
+    E Issuing Authority / Autorité de délivrance
+
+    Netherlands Measurement Institute (NMi) Certin B.V.,
+
+    The Netherlands
+
+    R060/2000-NL1-2002.01 Rev. 1
+
+    Types 3410 and 3411 (Class C)
+
+    Tedea Huntleigh International Ltd., 5a Hatzoran St.,
+
+    Netanya 42506, Israël
+
+    R060/2000-NL1-2002.04
+
+    Types SWRC 551 TL and SWRC 551 TF (Class C)
+
+    Balea, 8, avenue du Grand Chêne, Z.A. Les Avants,
+
+    F-34270 Saint-Mathieu de Tréviers, France
+
+    R060/2000-NL1-2002.05
+
+    Type SBH (Class C)
+
+    Mettler-Toledo (Changzhou) Scale & System Ltd.,
+
+    111 Changxi Road, Changzhou, Jiangsu 213001, China
+
+    R060/2000-NL1-2002.06
+
+    IMV1, IMV2 and IMV... (Class C)
+
+    Grupo Epelsa, S.L. or EXA, Ctra. Sta. Cruz de Calafell,
+
+    35 km. 9,400, E-08830 Sant Boi de Llobregat, Barcelona,
+
+    Spain
+
+    R060/2000-NL1-2002.07
+
+    SBC (Class C)
+
+    CIBE Srl., Viale Milano, 11, I-21047 Saronno (VA), Italy
+
+    R060/2000-NL1-2002.08
+
+    Type CPT (Class C)
+
+    Precia Molen, BP 106, F-07001 Privas cedex, France
+
+    R060/2000-NL1-2002.09
+
+    Type BK2 (Class C)
+
+    Flintec GmbH, Bahnhofstraße 52-54,
+
+    D-74909 Meckesheim, Germany
+
+    R060/2000-NL1-2002.10
+
+    MTB (Class C)
+
+    Mettler-Toledo (Changzhou) Scale & System Ltd.,
+
+    111 Changxi Road, Changzhou, Jiangsu 213001, China
+
+    INSTRUMENT CATEGORY
+
+    CATÉGORIE D’INSTRUMENT
+
+    Automatic catchweighing instruments
+
+    Instruments de pesage trieurs-étiqueteurs
+
+    à fonctionnement automatique
+
+    R 51 (1996)
+
+    INSTRUMENT CATEGORY
+
+    CATÉGORIE D’INSTRUMENT
+
+    Metrological regulation for load cells
+
+    (applicable to analog and/or digital load cells)
+
+    Réglementation métrologique des cellules de pesée
+
+    (applicable aux cellules de pesée à affichage
+
+    analogique et/ou numérique)
+
+    R 60 (2000)'
+  page_mapped: true
+- page: 33
+  text: '37
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    E Issuing Authority / Autorité de délivrance
+
+    Netherlands Measurement Institute (NMi) Certin B.V.,
+
+    The Netherlands
+
+    R061/1996-NL1-1998.09 Rev. 1
+
+    Types N-50, B-50 and U-50 (Class X(1))
+
+    BTH, Kuiper 14, NL-5521 DH Eersel, The Netherlands
+
+    R061/1996-NL1-2002.01
+
+    Types CCW-M-****(*)-*/**-**, CCW-EM-****(*)-*/**-**,
+
+    CCW-NZ-****(*)-*/**-**, CCW-RZ-****-*/**-**-N,
+
+    CCW-DZ-****-*/**-**-N (Class X(1))
+
+    Ishida Co., Ltd., 44, Sanno-cho, Shogoin, Sakyo-ku,
+
+    Kyoto-city 606-8392, Japan
+
+    E Issuing Authority / Autorité de délivrance
+
+    Danish Agency for Development of Trade
+
+    and Industry, Division of Metrology, Denmark
+
+    R076/1992-DK-2002.01
+
+    CUC-Ex (Classes III and IIII)
+
+    Crisplant a/s, P.O. Pedersens Vej 10, DK-8200 Aarhus N,
+
+    Denmark
+
+    E Issuing Authority / Autorité de délivrance
+
+    Centro Español de Metrologia, Spain
+
+    R076/1992-ES-1999.01 Rev. 1
+
+    Nonautomatic, graduated, self-indicating, electronic
+
+    counter-top weighing instrument, type “PLUS-20” intended
+
+    for direct sale to the public (Class III)
+
+    Campesa S.A., Avinguda Cova Solera, 25-29,
+
+    E-08191 Rubi-Barcelona, Spain
+
+    E Issuing Authority / Autorité de délivrance
+
+    Netherlands Measurement Institute (NMi) Certin B.V.,
+
+    The Netherlands
+
+    R076/1992-NL1-2001.50 Rev. 1
+
+    Hytech-6200 (Class III)
+
+    Hytech Europe BV, Bramenberg 9-a,
+
+    NL-3755 BT EEMNES, The Netherlands
+
+    R076/1992-NL1-2002.03 Rev. 1
+
+    6200 , 1500 (Class III)
+
+    Hytech Europe BV, Bramenberg 9-a,
+
+    NL-3755 BT EEMNES, The Netherlands
+
+    R076/1992-NL1-2002.04
+
+    SM-200... (Class III)
+
+    Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome,
+
+    Ohta-ku, Tokyo 146-8580, Japan
+
+    R076/1992-NL1-2002.05
+
+    JCA, JWA -series (Class III)
+
+    Jadever Scale Co. Ltd., No. 5, Wu-Chuan 2 RD.,
+
+    Wu-Ku Hsiang, Taipei Hsien, R.O.C, Taiwan
+
+    R076/1992-NL1-2002.06
+
+    Viper ..... (Class III)
+
+    Mettler-Toledo (Albstadt) GmbH,
+
+    Unter dem Malesfelden 34, D-72458 Albstadt, Germany
+
+    R076/1992-NL1-2002.07
+
+    SM-300... (Class III)
+
+    Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome,
+
+    Ohta-ku, Tokyo 146-8580, Japan
+
+    R076/1992-NL1-2002.08
+
+    SM-700.. (Class III)
+
+    Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome,
+
+    Ohta-ku, Tokyo 146-8580, Japan
+
+    R076/1992-NL1-2002.09
+
+    AP series (Class III)
+
+    CAS Corporation, CAS Factory # 19 Kanap-ri,
+
+    Kwangjeok-myon, Yangju-kun Kyungki-do, Rep. of Korea
+
+    R076/1992-NL1-2002.10
+
+    TROOPER (Class III)
+
+    Ohaus Corporation, 19A Chapin Road, Pine Brook,
+
+    New Jersey 07058, USA
+
+    R076/1992-NL1-2002.11
+
+    TBF-410MA, TBF-300MA (Class III)
+
+    Ishida Co., Ltd., 44, Sanno-cho, Shogoin, Sakyo-ku,
+
+    Kyoto-city 606-8392, Japan
+
+    INSTRUMENT CATEGORY
+
+    CATÉGORIE D’INSTRUMENT
+
+    Automatic gravimetric filling instruments
+
+    Doseuses pondérales à fonctionnement automatique
+
+    R 61 (1996)
+
+    INSTRUMENT CATEGORY
+
+    CATÉGORIE D’INSTRUMENT
+
+    Nonautomatic weighing instruments
+
+    Instruments de pesage à fonctionnement
+
+    non automatique
+
+    R 76-1 (1992), R 76-2 (1993)'
+  page_mapped: true
+- page: 34
+  text: '38
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    R076/1992-NL1-2002.12
+
+    BWB-800MA (Class III)
+
+    Tanita Corporation (Brand names: Tanita, Rhewa,
+
+    Wunder), 14-2, 1-Chome, Maeno-cho, Itabashi-ku,
+
+    Tokyo 147-8630, Japan
+
+    R076/1992-NL1-2002.13
+
+    Nova-II series (Class III)
+
+    Minebea Co. Ltd., Measuring components div., Kuruizawa
+
+    Factory Miyota-Machi, Kitasakugun Nagano-Ken, Japan
+
+    R076/1992-NL1-2002.14
+
+    Type 2100 (Class III)
+
+    Ranger Instruments, 41 Success Street, Acacia Ridge,
+
+    QLD 4110, Australia
+
+    R076/1992-NL1-2002.16
+
+    Jeep-Bat (Class III)
+
+    Mobba S.C.C.L., C/ Colom 6-8,
+
+    E-08912 Badalona- Barcelona, Spain
+
+    E Issuing Authority / Autorité de délivrance
+
+    Netherlands Measurement Institute (NMi) Certin B.V.,
+
+    The Netherlands
+
+    R129/2000-NL1-2002.01
+
+    MB-900B
+
+    Shinko Denshi Co., Ltd, 3-9-11 Yushima, Bunkyo-ku,
+
+    Tokyo 113-0034, Japan
+
+    Updated information
+
+    on OIML certificates:
+
+    www.oiml.org
+
+    INSTRUMENT CATEGORY
+
+    CATÉGORIE D’INSTRUMENT
+
+    Multi-dimensional measuring instruments
+
+    Instruments de mesure multidimensionnels
+
+    R 129 (2000)'
+  page_mapped: true
+- page: 35
+  text: 'The 11th SADCMEL and Technical Committee
+
+    meetings formed part of the annual series of
+
+    meetings of SADC organizations dealing with
+
+    Standardisation, Quality Assurance, Accreditation and
+
+    Metrology (SQAM).
+
+    The 11th SADCMEL meeting was attended by 41
+
+    delegates representing 13 of the 14 SADC countries and
+
+    observers from Kenya (associate members), NWML
+
+    (UK), BIML, PTB, UNIDO and COMESA.
+
+    Technical Committee Meetings (8 May 2002)
+
+    Technical Committee meetings are normally held prior
+
+    to the SADCMEL meeting in order to discuss issues that
+
+    have not been resolved by correspondence. Full reports
+
+    on activities are then tabled at the main meeting.
+
+    A TC 1 Packaging and Sale of Goods - discussed outstanding issues in the SADCMEL
+    labelling of goods
+
+    document.
+
+    A TC 2 Instruments - discussed the almost complete
+
+    draft of a document including stand alone on requirements for mechanical non self
+    indicating counter
+
+    scales and beam scales based on the requirements of
+
+    OIML R 76.
+
+    A TC 4 Training - Comments to a draft document on
+
+    minimum training requirements for legal metrology
+
+    practitioners were discussed. Once completed, train
+
+    the trainer courses will be developed after attending
+
+    similar courses offered internationally.
+
+    11th SADCMEL Meeting (9 May 2002)
+
+    Mr. Ali Tukai, SADCMEL Chairperson, opened the
+
+    meeting by welcoming all present. He had a special
+
+    word of welcome for the international observers.
+
+    The meeting agenda and minutes of the 10th
+
+    SADCMEL meeting were then approved.
+
+    Among matters arising it was noted that:
+
+    A Kenya had formally been accepted as an associate
+
+    member.
+
+    A Members had been invited to join SABS subcommittees dealing with legal metrology
+    issues which
+
+    included the adoption of OIML Recommendations as
+
+    National Standards, which in turn, could be adopted
+
+    as Regional Standards if so agreed.
+
+    Addresses by invited guests
+
+    Mr. Chris Rosenberg (NWML, UK) gave an overview of
+
+    the history of legal metrology in the UK and the present
+
+    activities of the NWML. EU legislation is fast changing
+
+    in line with the “New Approach” directives and it is
+
+    important that the NWML be involved and give input to
+
+    ensure that UK needs are incorporated. Legal metrology
+
+    legislation is currently being liberalized in the UK and
+
+    moving from total regulator control to allowing private
+
+    industry to carry out certain tasks such as verification,
+
+    and relying on quality systems to prove confidence. The
+
+    NWML participates in OIML and WELMEC activities
+
+    including 30 technical committees and hosting several
+
+    secretariats.
+
+    The following points of interest to members were
+
+    highlighted during question time:
+
+    A Training courses offered, especially the seminar on
+
+    the benefits of legal metrology aimed at senior government officials.
+
+    A The implications of the Measuring Instrument
+
+    Directive.
+
+    A ISO 9000 and not ISO 17025 was used to prove
+
+    competence and quality in private verification
+
+    companies.
+
+    Mr. Attila Szilvássy (BIML) briefly outlined current
+
+    OIML activities that included the replacement of Mr.
+
+    Athané by Mr. Magaña as BIML Director and matters
+
+    discussed at the February OIML Presidential Council
+
+    Meeting. He also mentioned forthcoming events - the
+
+    seminar on What will Legal Metrology be in the Year 2020,
+
+    the CIML and the Development Council meetings - to be
+
+    organized in France in September–October 2002.
+
+    Further he dealt with the requirements for applying
+
+    for OIML membership as well as membership fees and
+
+    obligations and rights of Member States and Corresponding Members. He stressed
+    that it was easy and
+
+    inexpensive (1 828 € entry fee plus 914 € subscription
+
+    fee for the current year) to become a Corresponding
+
+    Member when compared with the complete set of OIML
+
+    RLMO MEETING
+
+    Report on the 11th
+
+    SADCMEL Meeting
+
+    8–9 April 2002
+
+    Mahé, Seychelles
+
+    BRIAN BEARD, SABS (South Africa)
+
+    39
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002'
+  page_mapped: true
+- page: 36
+  text: '40
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    (packed) or requirements for commodities that are
+
+    susceptible to moisture loss and therefore weight loss,
+
+    after packing. It seems that SADCMEL will have to
+
+    develop regional requirements for such issues.
+
+    Members were reminded that comments to 3 CD
+
+    should be submitted to the TC chairperson by 17 May so
+
+    that they could be sent to other members for comment
+
+    and submitted to OIML TC 6 as SADCMEL comments.
+
+    In addition the document will be discussed with South
+
+    African industry and comments made to OIML TC 6.
+
+    Instruments
+
+    Mr. Zulu of Zambia, TC 2 Chairperson, gave a report on
+
+    the activities of the committee and various issues were
+
+    discussed. The following points were highlighted:
+
+    A The document on requirements for mechanical nonself indicating counter scales
+    will be amended and
+
+    distributed within industry for comment and industry
+
+    requirements will be discussed at the next TC
+
+    meeting.
+
+    A A target matrix for implementation, including target
+
+    dates for acceptance of relevant OIML Recommendations by members, has been distributed
+    to members
+
+    for completion. The target dates are intended to set
+
+    priorities for adoption of Recommendations in order
+
+    to establish training and other infrastructural needs.
+
+    The final date for completion of the matrix was set as
+
+    31 May 2002.
+
+    Training
+
+    Mr. Molefe of Botswana, TC 4 Chairperson, reported
+
+    that the document on minimum training requirements
+
+    will be amended and distributed for comment and the
+
+    revision of OIML D 14 will also be followed and used as
+
+    input when completed.
+
+    In connection with the PTB proposal for a regional
+
+    training course the Regional Coordinator mentioned
+
+    that after Angola and DRC requested funding to attend a
+
+    course on the verification of Non Automatic Weighing
+
+    Instruments, the PTB had suggested holding a regional
+
+    course that would be more cost effective. The PTB had
+
+    generously offered to assist with costs and members
+
+    would be expected to provide counterpart funding to
+
+    ensure ownership, as follows:
+
+    A Least developed countries (UN list): 15 %
+
+    A Other members: 30 %
+
+    The course would be offered in South Africa and
+
+    would include a visit to a weighbridge and practical
+
+    documents and services received in return. A document
+
+    dealing with fees, obligations and rights was distributed.
+
+    Letters addressed to SADCMEL by Mr. Bernard
+
+    Athané as outgoing BIML Director and Mr. JeanFrançois Magaña, the new BIML Director,
+    were read.
+
+    Report on SQAM funding proposal
+
+    A needs analysis within member countries was carried
+
+    out and a project proposal to secure donor funding for
+
+    the development of legal metrology infrastructures
+
+    within the region, has been completed. This project
+
+    forms part of a greater project covering all SQAM structures (Standards bodies,
+    Accreditation bodies, National
+
+    Metrology bodies and Legal Metrology bodies).
+
+    It appears that the EU will be a likely donor and the
+
+    proposals will now be edited to reflect EU terminology
+
+    and give a clear link to SADC policy frameworks. This
+
+    will require a technical regulation framework acceptable
+
+    to SADC members and in line with international best
+
+    practices. It is expected that the editing process and
+
+    linkage to policies will be completed by September 2002.
+
+    Technical activities
+
+    Packaging of goods
+
+    Mr. Beard, TC 1 Chairperson, reported on committee
+
+    activities and the following discussion points were
+
+    highlighted:
+
+    A The SADCMEL document on labelling and sale of
+
+    goods requirements has recently been circulated to
+
+    industry within member countries; discussions with
+
+    industry should continue as a matter of urgency in
+
+    order to accommodate industry requirements and to
+
+    ensure acceptance.
+
+    A Members will discuss the need for harmonization of
+
+    requirements for fresh fruit and vegetables with their
+
+    Departments of Agriculture.
+
+    The TC 1 Chairperson mentioned that the 3 CD of
+
+    revision of OIML R 87, that deals with tolerances, sampling methods and other
+    aspects of the sale of goods, has
+
+    recently been distributed. There were over 500 comments to the 2 CD and many of
+    these appear to have
+
+    been incorporated in the latest draft. It appeared
+
+    however as if several requirements requested by
+
+    SADCMEL and incorporated in the 2 CD have now been
+
+    omitted. This is of great concern as it means that due to
+
+    a lack of consensus there will be no international
+
+    harmonization on aspects such as a standard temperature at which prepacked liquids
+    should be correct'
+  page_mapped: true
+- page: 37
+  text: '41
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    Election of new SADCMEL Chairperson
+
+    The SADCMEL chair rotates every two years and the
+
+    term of office of Mr. Tukai expired in April 2002. Mr.
+
+    Kimon Zulu of Zambia was elected as chairperson for
+
+    the next two years.
+
+    Closure
+
+    Mr. Tukai closed the meeting after thanking delegates
+
+    for their input and the regional coordinator for a well
+
+    organized meeting.
+
+    Mr. Zulu as the new chairperson thanked members
+
+    and delegates for the confidence shown in electing him
+
+    to chair SADCMEL and promised to give of his best and
+
+    trusted that he will receive the same loyal support
+
+    accorded to Mr. Tukai over the last two years.
+
+    Contact details
+
+    SADCMEL Chairperson
+
+    Mr. Kimon Zulu - Deputy Superintendent Assizer
+
+    Assize Department
+
+    PO Box 30989, Lusaka, Zambia
+
+    Tel: +260 1 236062 - Fax: +260 1 222294
+
+    E mail: assize@zamnet.zm
+
+    SADCMEL Regional Coordinator
+
+    Mr. B E Beard - Technical Specialist: Legal Metrology
+
+    Policy Development and Implementation
+
+    SABS
+
+    Private Bag X191, Pretoria, South Africa
+
+    Tel: +27 12 4287001 - Fax: +27 12 4286116
+
+    E mail: beardbe@sabs.co.za
+
+    Web site: www.sadc-sqam.org
+
+    testing of single and multi interval electronic scales. The
+
+    course would be held in July or August and cater for
+
+    about ten people who could then train others in their
+
+    respective countries. At the end of the course a PTB
+
+    representative would hold an evaluation workshop at
+
+    the PTB’s expense to establish needs to start a verification activity (equipment,
+    etc.) and possibly assist with
+
+    further funding where appropriate. Course arrangements will be made if there is
+    sufficient interest.
+
+    Dr Stoll-Malke (PTB) said that he felt that the region
+
+    would benefit more by holding the course under local
+
+    conditions and using local expertise. The PTB wanted to
+
+    assist institutions to get started at a basic level and
+
+    support self-sustainable functions which is why countries are required to pay
+    a portion of training costs.
+
+    Long term strategy for SADCMEL
+
+    Mr. Carstens (SABS) gave a presentation on how he
+
+    viewed the future role and activities of SADCMEL. He
+
+    gave an overview of the benefits of Legal Metrology to
+
+    the economy, including promotion of trade, and stressed
+
+    the need for harmonized technical requirements. He
+
+    then mentioned how technical regulations were being
+
+    dealt with in South Africa and put forward his thoughts
+
+    on how the harmonisation process should proceed
+
+    within SADCMEL. Initiatives should be put in place to
+
+    assist with the uniform interpretation, implementation
+
+    and maintenance of regulations and he proposed an
+
+    annual Regional Workshop on Legal Metrology.
+
+    Mr. Pamacheche (SADC Secretariat) noted that the
+
+    information given ties in with overall SADC thinking.
+
+    General
+
+    Dr Hengstberger (Regional Coordinator of SADCMET -
+
+    the grouping of National Metrology Laboratories)
+
+    mentioned that it was important that the SADC
+
+    Resource Centre for Metrology Education (SRCME)
+
+    started functioning according to the signed MOU.
+
+    It was confirmed that Mr. Beard would be the
+
+    SADCMEL board member and SADCMEL will give its
+
+    full support to the SRCME.
+
+    Date and venue of next meeting
+
+    Mozambique’s offer to host the 12th SADCMEL meeting
+
+    in late October or early November was accepted
+
+    unanimously. Malawi and Namibia offered to host
+
+    future meetings.'
+  page_mapped: true
+- page: 38
+  text: 'On February 27th, the annual coordination meeting
+
+    between the OIML, the Metre Convention and
+
+    ILAC was held at the BIPM. Again this year, the
+
+    meeting served to demonstrate that the three organizations have very similar concerns
+    and priorities, and also
+
+    that a considerable number of fields were indeed
+
+    common to all of them: two general issues were
+
+    identified as being worked on in the three organizations
+
+    in a similar way and are consequently considered as
+
+    being important fields for cooperation:
+
+    J Studies on the economic impact of metrology and
+
+    accreditation worldwide, especially on the cost to
+
+    countries of technical barriers to trade, will be the
+
+    object of mutual information and consultation,
+
+    J Government awareness of the issues developed by
+
+    the three organizations, together with coordination
+
+    with standard-setting bodies and Regional Organizations, are major prerequisites
+    for the joint projects of
+
+    the three organizations to be successful,
+
+    J All three organisations either have or are in the
+
+    process of agreeing and implementing Mutual
+
+    Recognition Arrangements/Agreements and the
+
+    global consistency of these arrangements is an
+
+    important issue for their coordination.
+
+    In addition to the usual items on the agenda (Joint
+
+    Committee for Guides on Metrology (JCGM) activities,
+
+    ISO 17011, ISO 9001, etc.), two particular issues were
+
+    discussed and further joint meetings have been held.
+
+    The revision of OIML D 1 Law on Metrology is a
+
+    priority for a number of members of the three
+
+    organizations, since many countries are revising their
+
+    own law on metrology, on legal metrology, on conformity assessment, etc. A Law
+    on Metrology is a concern
+
+    for the three organizations, since it sets the bases for
+
+    traceability and consistency of measurements. A joint
+
+    working group met on February 28th and discussed the
+
+    working document, which had been drawn up by the
+
+    OIML (BIML and the USA). Following the incorporation
+
+    of comments submitted by the joint working group, this
+
+    working document is now at the status of first
+
+    committee draft (1 CD) of OIML TC 3 and will shortly be
+
+    submitted for discussion within the three organizations,
+
+    so as to progress jointly rather than individually at the
+
+    next meeting of the joint working group.
+
+    The revised D 1 will be different from the existing
+
+    one. While D 1 was previously a model law on metrology
+
+    which was recommended to be adopted in the various
+
+    countries, the future D 1 will consist of fundamental
+
+    points to be considered when drafting laws on metrology, laws on legal metrology
+    and laws on conformity
+
+    assessment. These elements will take into account the
+
+    different specific requirements of the countries, such as
+
+    the level of economic development, the degree of
+
+    centralization of the country and the extension of the
+
+    role of the state compared to that of private bodies.
+
+    The second issue of common interest is to promote
+
+    consistency in the assistance programs to developing
+
+    countries and to improve the way in which metrology
+
+    and accreditation are taken into account in these
+
+    programs. A Joint Committee had been formed, the title
+
+    of which was initially Joint Committee for Coordinating
+
+    Assistance to Developing Countries in Metrology. The aim
+
+    of this Joint Committee is to assist international
+
+    development agencies, funding organizations and
+
+    governments to design technical assistance programs
+
+    which have consistent and comprehensive parts dealing
+
+    with metrology, legal metrology and accreditation.
+
+    Another purpose of this Joint Committee is to provide
+
+    technical assistance bodies with a list of experts whose
+
+    technical competence is adapted to the tasks required by
+
+    the programs.
+
+    A further meeting was held on 24 April 2002 between
+
+    the BIPM, ILAC and the OIML to study the ways in
+
+    which this Joint Committee could be further developed,
+
+    in association with other international organizations
+
+    whose activity is complementary to metrology and
+
+    accreditation (ISO, ISO/CASCO, ISO/DEVCO, IEC, IAF),
+
+    and with some regional organizations that are interested
+
+    by this issue (OAS, APEC, SADC, SIM). UNIDO also
+
+    participated in this meeting, and the OIML was
+
+    represented by the BIML Director and the Chairperson
+
+    of the OIML Development Council. All the participants
+
+    recognized the need to expand the scope of the Joint
+
+    Committee to include the coordination of technical
+
+    assistance to developing countries and countries in
+
+    transition in metrology, accreditation and standardization. A number of activities
+    to be considered by this
+
+    Joint Committee have been identified and will be
+
+    discussed at its next meeting in Stockholm on 28
+
+    September. K
+
+    JOINT MEETING
+
+    Cooperation with the Metre
+
+    Convention, ILAC and other
+
+    International Organizations
+
+    BIML REPORT
+
+    42
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002'
+  page_mapped: true
+- page: 39
+  text: '43
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    Heat meters
+
+    Part 1: General requirements
+
+    Compteurs d’énergie thermique
+
+    Partie 1: Exigences générales
+
+    OIML R 75-1 Edition 2002 (E)
+
+    OIML R 75-1
+
+    Edition 2002 (E)
+
+    ORGANISATION INTERNATIONALE
+
+    DE MÉTROLOGIE LÉGALE
+
+    INTERNATIONAL ORGANIZATION
+
+    OF LEGAL METROLOGY
+
+    INTERNATIONAL
+
+    RECOMMENDATION
+
+    Liquid-in-glass thermometres
+
+    Thermomètres à liquide en verre
+
+    OIML R 133 Edition 2002 (E)
+
+    OIML R 133
+
+    Edition 2002 (E)
+
+    ORGANISATION INTERNATIONALE
+
+    DE MÉTROLOGIE LÉGALE
+
+    INTERNATIONAL ORGANIZATION
+
+    OF LEGAL METROLOGY
+
+    INTERNATIONAL
+
+    RECOMMENDATION
+
+    Mechanical non-invasive sphygmomanometers
+
+    Sphygmomanomètres non invasifs mécaniques
+
+    OIML R 16-1 Edition 2002 (E)
+
+    OIML R 16-1
+
+    Edition 2002 (E)
+
+    ORGANISATION INTERNATIONALE
+
+    DE MÉTROLOGIE LÉGALE
+
+    INTERNATIONAL ORGANIZATION
+
+    OF LEGAL METROLOGY
+
+    INTERNATIONAL
+
+    RECOMMENDATION
+
+    General principles of the use of certified reference
+
+    materials in measurements
+
+    Principes généraux d’utilisation des matériaux de référence
+
+    certifiés dans les mesurages
+
+    OIML D 18 Edition 2002 (E)
+
+    OIML D 18
+
+    Edition 2002 (E)
+
+    ORGANISATION INTERNATIONALE
+
+    DE MÉTROLOGIE LÉGALE
+
+    INTERNATIONAL ORGANIZATION
+
+    OF LEGAL METROLOGY
+
+    INTERNATIONAL
+
+    DOCUMENT
+
+    Forthcoming OIML Publications
+
+    The following Recommendations and Document are being finalized at the BIML and
+    it is
+
+    expected that they will be available before
+
+    the summer vacation'
+  page_mapped: true
+- page: 40
+  text: '44
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    Trilingual dictionary
+
+    (English-French-German)
+
+    of the technical terms and idioms
+
+    used in the field of static and
+
+    dynamic measurement of
+
+    quantities of liquids and gases
+
+    DETLEV MENCKE
+
+    Based on International Recommendations and
+
+    Documents of the OIML, ISO Standards and other
+
+    sources, and compiled by Dr. Detlev Mencke (formerly
+
+    PTB Braunschweig)
+
+    The scope of this dictionary, which contains over 3600
+
+    terms and idioms, is a result of the wide scope of the
+
+    technical area involved. It comprises simple volume
+
+    measures (bottles, capacity serving measures, casks),
+
+    fixed storage tanks with automatic level gauges, the
+
+    different types of volume and mass flowmeters both
+
+    for liquids and gases, their combination with other
+
+    devices (gas separators, pumps, valves) to form a
+
+    measuring system, electronic devices as components
+
+    of this equipment, modern telecommunication devices,
+
+    the designations of petroleum products and of other
+
+    liquids, the terms of metrology, mathematics,
+
+    mechanical and electrical engineering, finance
+
+    and typography as well as the test methods and test
+
+    facilities both for mechanical and electronic devices,
+
+    etc.
+
+    In the translation of the terms, the author has attached
+
+    the greatest importance to technical equivalence and
+
+    not to word-for-word correspondence. For example,
+
+    some years ago the members of the OIML Subcommittee TC 8/SC 3 agreed to regard
+    the terms
+
+    “Measuring System”, “Messanlage” and “Ensemble
+
+    de Mesurage” as synonyms and that they apply to
+
+    the combination of all devices needed to carry out
+
+    a specified measurement of flowing liquids.
+
+    The Dictionary is available in the following formats:
+
+    - 3.5” disk,
+
+    - CD-ROM with autorun,
+
+    - Acrobat PDF Files.
+
+    The disk contains the following files, which can be
+
+    opened using Adobe Acrobat Reader:
+
+    GEN-2001.PDF Foreword
+
+    Exceptional features
+
+    Meaning of the characters
+
+    Bibliography
+
+    DEU-2001.PDF Dictionary part 1*
+
+    German-English-French
+
+    ENG-2001.PDF Dictionary part 2*
+
+    English-French-German
+
+    FRA-2001.PDF Dictionary part 3*
+
+    French-German-English
+
+    *sorted by alphabetic order of the first language
+
+    The price for the disk is 40 €, plus shipping costs and
+
+    bank charges.
+
+    The Dictionary is based on the following
+
+    International Publications:
+
+    VIM, VIML, GUM
+
+    OIML R 6, R 22, R 29, R 31, R 32, R 45, R 49-1,
+
+    R 71, R 81, R 85, R 86, R 96, R 105, R 117, R 119,
+
+    R 120, R 125;
+
+    OIML D 4, D 7, D 11, D 25;
+
+    ISO 1998-1, 1998-2, 1998-5, 1998-6, 4006;
+
+    CEN prEN 14154-1 to -3;
+
+    EEC 76/766 + Practical alcohol tables, 92/81,
+
+    92/83, COM 566 (MID)
+
+    CECOD Vocabulary, I.G.U. Dictionary of the
+
+    Gas Industry
+
+    Contact address
+
+    Dr. Detlev Mencke
+
+    c/o Physikalisch-Technische Bundesanstalt
+
+    Bundesallee 100
+
+    D-38116 Braunschweig
+
+    Germany
+
+    Tel.: +49 531 592 1363
+
+    Fax: +49 531 592 1305
+
+    E-mail: detlev.mencke@ptb.de'
+  page_mapped: true
+- page: 41
+  text: 'update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002 45
+
+    Basic Metrology for
+
+    ISO 9000 Certification
+
+    G.M.S. DE SILVA
+
+    Quantum IT LLC, New Jersey, USA
+
+    Traceable calibration of test and measurement
+
+    equipment is a requirement of the ISO 9000 series
+
+    of standards. Basic Metrology for ISO 9000 Certification
+
+    provides essential information for the growing number
+
+    of firms registered for ISO 9000.
+
+    Dr. G.M.S. de Silva, who has a lifetime of experience
+
+    in metrology and quality management fields, condenses
+
+    that knowledge in this valuable and practical workbook. The book provides a basic
+    understanding of the
+
+    principles of measurement and calibration of
+
+    measuring instruments falling into the following fields:
+
+    Length, Angle, Mass, Pressure, Force, Temperature
+
+    and AC/DC Electrical quantities. Basic concepts and
+
+    definitions, ISO 9001 requirements and uncertainty
+
+    determinations are also included.
+
+    J Includes worked examples in the text and solutions
+
+    to problems which can be compared to real life
+
+    situations.
+
+    J Includes basic metrology principles and data that
+
+    will be useful to test and calibration personnel in
+
+    their day to day work.
+
+    J Contains features of the metrology management
+
+    structure which an organization needs to set up in
+
+    order to satisfy ISO 9000 criteria.
+
+    Contents
+
+    Absolute, gauge and differential pressure modes
+
+    Accuracy classes of balances
+
+    Basic concepts
+
+    Calibration of a multifunction calibrator
+
+    Calibration of balances
+
+    Calibration of dimensional standards and
+
+    measuring instruments
+
+    Calibration of force standards and test
+
+    instruments
+
+    Calibration of multimeters and other instruments
+
+    Calibration of pressure standards and
+
+    instruments
+
+    Calibration of thermometers
+
+    Electrical measurement standards
+
+    Evolution of IS0 9000 standards
+
+    Examples of uncertainty calculations
+
+    Force measuring instruments
+
+    Fundamental concepts of measurement
+
+    Industrial thermometers
+
+    Industrial weighing systems
+
+    International Temperature Scale of 1990 (ITS-9O)
+
+    Linear and angular measurements
+
+    Mass and weight
+
+    Mass measurements
+
+    Mass standards - types and classes
+
+    Measurement of angle
+
+    Measurement of force
+
+    Measurement of temperature
+
+    Practical temperature scales
+
+    Pressure measurements
+
+    Pressure measuring instruments
+
+    Primary standards and SI units
+
+    Recommendations of the IS0 Guide
+
+    Requirements of ISO 9000 standards for test and
+
+    measuring equipment
+
+    Secondary and working standards
+
+    SI and other units
+
+    Spinning ball gauge standard
+
+    Thermodynamic scale
+
+    Uncertainty of measurements
+
+    Working standards
+
+    Contact address
+
+    Heinemann Publishers
+
+    PO Box 382
+
+    Oxford OX2 8RU
+
+    United Kingdom
+
+    Tel.: +44 (0)1865 888130
+
+    Fax: +44 (0)1865 314029
+
+    E-mail: bhuk.orders@repp.co.uk
+
+    Web site: www.bh.com'
+  page_mapped: true
+- page: 42
+  text: '46
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    SOUTH YORKSHIRE
+
+    TRADING
+
+    STANDARDS UNIT
+
+    INTERNATIONAL
+
+    WEIGHING
+
+    CONFERENCE
+
+    2003
+
+    CALL FOR PAPERS
+
+    Please contact Mr. Doug Palmer (doug@sytsu.co.uk) or
+
+    Mrs Jenny Bashforth (jenny@sytsu.co.uk) for further details.
+
+    www.sytsu.com
+
+    Tel. +44 (0)114 246 3491 - Fax +44 (0)114 240 2536
+
+    T
+
+    he South Yorkshire Trading Standards Unit (United Kingdom) has in the past organised
+
+    several successful conferences on weighing and mass measurement, the most recent
+    of which
+
+    was held in 2000. Visitors and speakers came from government, calibration organisations
+    and
+
+    a varied cross-section of industry, representing some twenty countries, not only
+    in Europe, but
+
+    also the Far East, the USA and Australia.
+
+    Another conference is now provisionally scheduled for 17 and 18 June 2003, which
+    will also include
+
+    a Workshop entitled Uncertainty Budgeting for Mass and Weighing Machine Calibration.
+
+    Several demonstrations of new products are also scheduled and a full social programme
+    is planned.
+
+    Papers are now being invited for presentation at the conference, and each presentation
+    is
+
+    scheduled to last about thirty-five minutes. In the first instance abstracts (up
+    to 300 words) should be
+
+    submitted, together with the proposed title of the paper, and the name and address
+    of the contributor.
+
+    Abstracts should be submitted to the above address by 31 July 2002.
+
+    For speakers representing non-profit making organisations which are based outside
+    the United Kingdom
+
+    a grant towards travel is offered, and will usually cover the costs of travel
+    to and from the United
+
+    Kingdom. All speakers receive complimentary conference registration.
+
+    Subjects to be included will cover such topics as:
+
+    Legal Metrology (including European Legislation)
+
+    Mass Metrology and Calibration
+
+    Metrology and Quality Assurance
+
+    Measurement Control
+
+    International Laboratory Accreditation
+
+    Computer Applications in the Laboratory
+
+    Automation in Calibration
+
+    UKAS Laboratory Accreditation
+
+    Developments at the National Laboratories
+
+    Measurement in the Service Industries
+
+    Calibration Procedures
+
+    Best Practice Guides
+
+    Industrial Weighing Machine Design and Use
+
+    Magnetic Susceptibility in the Calibration
+
+    of OIML Weights'
+  page_mapped: true
+- page: 43
+  text: '47
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 3 • J ULY 2002
+
+    Abstract submission
+
+    Prospective authors are invited to submit Abstracts by
+
+    September 2, 2002. Extended abstracts (two typewritten A4
+
+    pages) should be sent by e-mail (imeko2003@hmd.hr) as an
+
+    attachment in Adobe Acrobat (*.pdf) format and, mandatory,
+
+    Microsoft Word (*.doc) format, not exceeding 2 Mb.
+
+    The City of Dubrovnik
+
+    Dubrovnik is situated in the very south of the Republic of
+
+    Croatia and its favourable geographical position led to its very
+
+    successful development based on maritime and trading
+
+    activities. The city has preserved the beauty of a medieval town
+
+    and its outstanding cultural and historical monuments have
+
+    earned it a place on UNESCO’s World Heritage List.
+
+    XVII IMEKO World Congress
+
+    Metrology in the 3rd Millennium
+
+    Dubrovnik, Croatia, June 22–27, 2003
+
+    First Announcement and Call for Papers
+
+    European Conference on
+
+    "Safe Products By Means Of
+
+    Market Surveillance"
+
+    16–18 October 2002
+
+    Berlin, Germany
+
+    Safe products are in the interests of all market
+
+    participants – consumers are concerned about the
+
+    protection of health and safety, whilst manufacturers
+
+    wish to guarantee the free movement of merchandise. In relation to this, market
+    surveillance is a
+
+    fundamental instrument for ensuring that only safe
+
+    products arrive on the market and that a fair basis for
+
+    competition is provided for.
+
+    In Europe the practice of market surveillance has
+
+    developed extensively, producing a large pool of
+
+    experience and know-how in this area. The EU
+
+    Member states have set up special bodies to carry
+
+    out market surveillance, and these bodies are
+
+    increasingly being perceived by manufacturers and
+
+    those who place products on the market as being
+
+    instrumental in realising the concept of the European
+
+    Single Market.
+
+    In order to maintain the same level of market
+
+    surveillance between the EU Member states, a
+
+    continual inter-change of experience and know-how
+
+    is required on matters such as national implementation concepts, practice of enforcement,
+    sanctions and
+
+    other measures, and risk assessment procedures.
+
+    This Conference is aimed at all those who are
+
+    involved in market activities. Regardless of whether
+
+    you are a manufacturer, a certifying body, an
+
+    importer, a merchant, a market scrutiniser, a lawyer, a
+
+    judge or a consumer, don’t miss this opportunity to
+
+    get involved in the debate.
+
+    Conference
+
+    Organisation:
+
+    Mr. Klaus Link
+
+    Hinte Messe- und AusstellungsGmbH
+
+    Griesbachstraße 10,
+
+    D-76185 Karlsruhe,
+
+    Germany
+
+    Tel. +49 (0)721 93133-820
+
+    Fax +49 (0)721 93133-810
+
+    E-Mail: klink@hinte-messe.de
+
+    www.arbeitsschutz-aktuell.info
+
+    General Inquiries
+
+    XVII IMEKO Office - Prof. Dr. Mladen Borsic
+
+    Croatian Metrology Society
+
+    Berislaviæeva 8, HR-10000 Zagreb, Croatia
+
+    Fax: (+385 1) 48 72 487
+
+    E-mail: mladen.borsic@hmd.tel.hr
+
+    “
+
+    “'
+  page_mapped: true
+- page: 44
+  text: '48
+
+    update
+
+    OIML BULLETIN V OLUME XLIII • N UMBER 2 • A PRIL 2002
+
+    K Committee Drafts
+
+    received by the BIML, 2002.02.01 – 2002.04.30
+
+    Framework for a Mutual Acceptance Arrangement E 9 CD TC 3/SC 5 USA
+
+    (MAA) on OIML Type Evaluations
+
+    Revision of R 87: Net quantity of product in prepackages E 3 CD TC 6 USA
+
+    Revision of R 100: Atomic absorption spectrometers for measuring E 1 CD TC 16/SC
+    2 USA
+
+    metal pollutants in water
+
+    Revision of R 116: Inductively coupled plasma atomic emission E 1 CD TC 16/SC
+    2 USA
+
+    spectrometers for measurement of metal pollutants in water
+
+    Light absorption spectrometers for medical laboratories E 3 CD TC 18/SC 5 Germany
+
+    2002.09.26–27 (Saint-Jean-de-Luz, France)
+
+    SEMINAR:
+
+    What will legal metrology be in the year 2020?
+
+    2002.09.30 – 2002.10.04 (Saint-Jean-de-Luz, France)
+
+    DEVELOPMENT COUNCIL MEETING
+
+    37TH CIML MEETING
+
+    October 2002 Delft (The Netherlands) Date to be confirmed
+
+    OIML TC 5/SC 1 Electronic Instruments
+
+    The OIML is pleased to welcome
+
+    the following new
+
+    K CIML Members
+
+    Albania
+
+    Mr. Bashkim Koçi
+
+    Slovenia
+
+    Dr. Ivan Skubic
+
+    United Kingdom
+
+    Dr. Jeff Llewellyn
+
+    K OIML Meetings
+
+    www.oiml.org
+
+    Stay informed'
+  page_mapped: true

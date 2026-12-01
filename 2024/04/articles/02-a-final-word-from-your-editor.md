@@ -1,12 +1,15 @@
 ---
 pubid: 2024-04
 issue: 2024/04
+seq: 2
 title: A final word from your (retiring) Editor
 authors:
 - Chris Pulham
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/a-final-word-from-your-editor
+kind: article
+era: fully-digital
 figures: []
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/a-final-word-from-your-editor
 ---
 
 ##### OIML BULLETIN - VOLUME LXV - NUMBER 4 - October 2024

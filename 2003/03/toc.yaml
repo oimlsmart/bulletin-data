@@ -1,0 +1,311 @@
+schema_version: 1
+id: 2003-03
+pubid: OIML Bulletin 2003-03
+dir: 2003/03
+era: digital-pdf
+volume: XLIV
+issue_number: '3'
+published: 2003-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_july_2003.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2003-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2003-03-02
+  slug: confidence-levels-of-measurement-based-decisions-jos-g-m-van
+  title: Confidence levels of measurement-based decisions - Jos G.M. van der Grinten
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-confidence-levels-of-measurement-based-decisions-jos-g-m-van.md
+- seq: 3
+  pubid: OIML Bulletin 2003-03-03
+  slug: seminar-2020
+  title: ■ seminar 2020
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-seminar-2020.md
+- seq: 4
+  pubid: OIML Bulletin 2003-03-04
+  slug: how-will-the-development-of-regional-and-local-authorities
+  title: How will the development of regional and local authorities affect intergovernmental
+    organizations such as the OIML
+  authors:
+  - Jean-Francois Magaña
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 12
+    to: 15
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-how-will-the-development-of-regional-and-local-authorities.md
+- seq: 5
+  pubid: OIML Bulletin 2003-03-05
+  slug: legal-metrology-and-the-metre-convention-lev-k-issaev
+  title: Legal Metrology and the Metre Convention - Lev K. Issaev
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 16
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-legal-metrology-and-the-metre-convention-lev-k-issaev.md
+- seq: 6
+  pubid: OIML Bulletin 2003-03-06
+  slug: the-role-of-metrology-in-a-cognitive-society
+  title: The role of metrology in a cognitive society
+  authors:
+  - Thierry Gaudin
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 18
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-the-role-of-metrology-in-a-cognitive-society.md
+- seq: 7
+  pubid: OIML Bulletin 2003-03-07
+  slug: towards-total-approach-in-legal-metrology
+  title: Towards total approach in legal metrology
+  authors:
+  - Bruno Vaucher
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 20
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-towards-total-approach-in-legal-metrology.md
+- seq: 8
+  pubid: OIML Bulletin 2003-03-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update.md
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 2003-03-09
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2003.02 -
+    2003.04'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 10
+  pubid: OIML Bulletin 2003-03-10
+  slug: reports-towards-a-global-legal-metrology-system-speech-given
+  title: 'Reports: Towards a Global Legal Metrology System: Speech given'
+  authors:
+  - Gerard Faber in Maastricht
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-reports-towards-a-global-legal-metrology-system-speech-given.md
+- seq: 11
+  pubid: OIML Bulletin 2003-03-11
+  slug: oiml-tc-12-meeting
+  title: OIML TC 12 Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-tc-12-meeting.md
+  title_en: OIML TC 12 Meeting
+- seq: 12
+  pubid: OIML Bulletin 2003-03-12
+  slug: wto-oiml-iec-seminars
+  title: WTO/OIML/IEC Seminars
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-wto-oiml-iec-seminars.md
+- seq: 13
+  pubid: OIML Bulletin 2003-03-13
+  slug: 13th-coomet-meeting
+  title: 13th COOMET Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-13th-coomet-meeting.md
+  title_en: 13th COOMET Meeting
+- seq: 14
+  pubid: OIML Bulletin 2003-03-14
+  slug: sadc-sqam-meetings
+  title: SADC SQAM Meetings
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-sadc-sqam-meetings.md
+- seq: 15
+  pubid: OIML Bulletin 2003-03-15
+  slug: press-release-cooperation-with-the-metre-convention
+  title: 'Press Release: Cooperation with the Metre Convention,'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-press-release-cooperation-with-the-metre-convention.md
+- seq: 16
+  pubid: OIML Bulletin 2003-03-16
+  slug: ilac-and-other-international-organizations
+  title: ILAC and other International Organizations
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-ilac-and-other-international-organizations.md
+- seq: 17
+  pubid: OIML Bulletin 2003-03-17
+  slug: assessment-of-oiml-activities-2002
+  title: Assessment of OIML Activities, 2002
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-assessment-of-oiml-activities-2002.md
+- seq: 18
+  pubid: OIML Bulletin 2003-03-18
+  slug: announcements-of-forthcoming-events
+  title: Announcements of forthcoming events
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 43
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/18-announcements-of-forthcoming-events.md
+- seq: 19
+  pubid: OIML Bulletin 2003-03-19
+  slug: new-ciml-members-oiml-meetings-committee-drafts-received
+  title: New CIML Members; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/19-new-ciml-members-oiml-meetings-committee-drafts-received.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

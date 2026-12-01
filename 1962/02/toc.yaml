@@ -1,0 +1,387 @@
+schema_version: 1
+id: 1962-02
+pubid: OIML Bulletin 1962-02
+dir: 1962/02
+era: image
+volume: III
+issue_number: '2'
+published: 1962-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1962-bulletin-9.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1962-02-01
+  slug: le-probleme-international-de-la-pollution-de-l-air
+  title: Le problème international de la pollution de l'air
+  authors:
+  - F, BOSAN
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Le problème international de la pollution de l'air
+- seq: 2
+  pubid: OIML Bulletin 1962-02-02
+  slug: la-metrologie-dans-la-republique-arabe-unie
+  title: La métrologie dans la République Arabe Unie,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: La métrologie dans la République Arabe Unie,
+- seq: 3
+  pubid: OIML Bulletin 1962-02-03
+  slug: ministere-de-l-industrie-republique-arabe-unie
+  title: Ministère de l'Industrie, République Arabe Unie
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Ministère de l'Industrie, République Arabe Unie
+- seq: 4
+  pubid: OIML Bulletin 1962-02-04
+  slug: circulaire-du-29-decembre-1961-relative-a-l-application-du
+  title: Circulaire du 29 décembre 1961 relative à l'application du décret n° 61-501
+    du 3 mai 1961 sur les Unités de mesure et le contrôle des instruments de mesure,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Circulaire du 29 décembre 1961 relative à l'application du décret n° 61-501
+    du 3 mai 1961 sur les Unités de mesure et le contrôle des instruments de mesure,
+- seq: 5
+  pubid: OIML Bulletin 1962-02-05
+  slug: service-des-instruments-de-mesure-france
+  title: Service des Instruments de Mesure, France.
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Service des Instruments de Mesure, France.
+- seq: 6
+  pubid: OIML Bulletin 1962-02-06
+  slug: equipement-de-l-administration-berlinoise-des-poids-et
+  title: Équipement de l’Administration Berlinoise des Poids et Mesures en vue de
+    la vérification des bascules pour véhicules routiers
+  authors:
+  - H. JOANNSEN
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Équipement de l’Administration Berlinoise des Poids et Mesures en vue
+    de la vérification des bascules pour véhicules routiers
+- seq: 7
+  pubid: OIML Bulletin 1962-02-07
+  slug: platine-et-systeme-metrique
+  title: Platine et Système Métrique
+  authors:
+  - A. MACHABEY
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Platine et Système Métrique
+- seq: 8
+  pubid: OIML Bulletin 1962-02-09
+  slug: promotions-elections-retraites
+  title: Promotions — Élections — Retraites,
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Promotions — Élections — Retraites,
+- seq: 9
+  pubid: OIML Bulletin 1962-02-10
+  slug: hommage-a-notre-ancien-president
+  title: Hommage à notre ancien Président,
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Hommage à notre ancien Président,
+- seq: 10
+  pubid: OIML Bulletin 1962-02-11
+  slug: m-l-inspecteur-general-m-jacob
+  title: M. l’Inspecteur général M. JACOB
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: M. l’Inspecteur général M. JACOB
+- seq: 11
+  pubid: OIML Bulletin 1962-02-12
+  slug: u-r-s-s-m-le-professeur-dr-g-d-bourdoun
+  title: U.R.S.S. — M. le Professeur Dr G.-D. BOURDOUN
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1962-02-13
+  slug: roumanie-m-l-ingenieur-e-georgescu
+  title: Roumanie — M. l'Ingénieur E. GEORGESCU
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Roumanie — M. l'Ingénieur E. GEORGESCU
+- seq: 13
+  pubid: OIML Bulletin 1962-02-14
+  slug: deuxieme-conference-internationale-de-metrologie-legale
+  title: Deuxième Conférence internationale de Métrologie légale,
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Deuxième Conférence internationale de Métrologie légale,
+- seq: 14
+  pubid: OIML Bulletin 1962-02-15
+  slug: vienne-autriche-12-au-17-juin-1962
+  title: Vienne, Autriche — 12 au 17 juin 1962
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 15
+  pubid: OIML Bulletin 1962-02-16
+  slug: voix-de-la-presse-autrichienne
+  title: Voix de la Presse Autrichienne
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Voix de la Presse Autrichienne
+- seq: 16
+  pubid: OIML Bulletin 1962-02-18
+  slug: liste-des-etudes-metrologiques-entreprises-mise-a-jour
+  title: Liste des études métrologiques entreprises (mise à jour).
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Liste des études métrologiques entreprises (mise à jour).
+- seq: 17
+  pubid: OIML Bulletin 1962-02-19
+  slug: constitution-et-methode-de-travail-des-secretariats
+  title: Constitution et méthode de travail des Secrétariats-rapporteurs O.I.M.L.
+    (nouvelle étude),
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Constitution et méthode de travail des Secrétariats-rapporteurs O.I.M.L.
+    (nouvelle étude),
+- seq: 18
+  pubid: OIML Bulletin 1962-02-20
+  slug: etats-membres
+  title: États-Membres
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-Membres
+- seq: 19
+  pubid: OIML Bulletin 1962-02-21
+  slug: nouveau-comite-internationa-de-metrologie-legale
+  title: Nouveau Comité Internationa! de Métrologie Légale,
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveau Comité Internationa! de Métrologie Légale,
+- seq: 20
+  pubid: OIML Bulletin 1962-02-22
+  slug: m-le-president-j-stulla-gotz
+  title: M. le Président J. STULLA-GÔTZ
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: M. le Président J. STULLA-GÔTZ
+- seq: 21
+  pubid: OIML Bulletin 1962-02-23
+  slug: vice-presidences-conseil-de-la-presidence
+  title: Vice-Présidences — Conseil de la Présidence
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Vice-Présidences — Conseil de la Présidence
+- seq: 22
+  pubid: OIML Bulletin 1962-02-24
+  slug: nouveaux-membres-du-comite
+  title: 'Nouveaux Membres du Comité :'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nouveaux Membres du Comité :'
+- seq: 23
+  pubid: OIML Bulletin 1962-02-25
+  slug: pays-bas-cuba-u-r-s-s-royaume-uni
+  title: Pays-Bas — Cuba — U.R.S.S. — Royaume Uni —
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 24
+  pubid: OIML Bulletin 1962-02-26
+  slug: liste-des-membres-du-comite-internationa-de-metrologie
+  title: Liste des Membres du Comité Internationa! de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Liste des Membres du Comité Internationa! de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

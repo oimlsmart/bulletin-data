@@ -1,0 +1,248 @@
+schema_version: 1
+id: 2002-02
+pubid: OIML Bulletin 2002-02
+dir: 2002/02
+era: digital-pdf
+volume: XLIII
+issue_number: '2'
+published: 2002-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_april_2002.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2002-02-01
+  slug: verification-weighing-a-combinatorial-technique-for
+  title: VERIFICATION/WEIGHING A combinatorial technique for weighbridge verification
+  authors:
+  - MARK T. CLARKSON
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-verification-weighing-a-combinatorial-technique-for.md
+  title_en: VERIFICATION/WEIGHING A combinatorial technique for weighbridge verification
+- seq: 2
+  pubid: OIML Bulletin 2002-02-02
+  slug: weighing-verification-of-weighing-instruments-from-a
+  title: WEIGHING Verification of weighing instruments from a statistical point of
+    view
+  authors:
+  - TEUVO LAMMI
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-weighing-verification-of-weighing-instruments-from-a.md
+- seq: 3
+  pubid: OIML Bulletin 2002-02-03
+  slug: uncertainty-role-of-measurement-uncertainty-in-deciding
+  title: UNCERTAINTY Role of measurement uncertainty in deciding conformance in legal
+    metrology(*)
+  authors:
+  - KLAUS-DIETER SOMMER and MANFRED KOCHSIEK
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-uncertainty-role-of-measurement-uncertainty-in-deciding.md
+- seq: 4
+  pubid: OIML Bulletin 2002-02-04
+  slug: cuba-regulations-for-the-metrological-control-of-measuring
+  title: CUBA Regulations for the metrological control of measuring instruments in
+    the Republic of Cuba - DR. YSABEL REYES PONCE
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-cuba-regulations-for-the-metrological-control-of-measuring.md
+- seq: 5
+  pubid: OIML Bulletin 2002-02-05
+  slug: oiml-technical-activities-a-2001-review-a-2002-forecasts
+  title: OIML technical activities, A 2001 Review, A 2002 Forecasts
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-oiml-technical-activities-a-2001-review-a-2002-forecasts.md
+- seq: 6
+  pubid: OIML Bulletin 2002-02-06
+  slug: oiml-certificate-system
+  title: 'OIML Certificate System:'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-oiml-certificate-system.md
+- seq: 7
+  pubid: OIML Bulletin 2002-02-07
+  slug: certificates-registered-2001-11-2002-01
+  title: Certificates registered 2001.11–2002.01
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-certificates-registered-2001-11-2002-01.md
+- seq: 8
+  pubid: OIML Bulletin 2002-02-08
+  slug: rlmo-meeting-accounts
+  title: RLMO MEETING ACCOUNTS
+  authors:
+  - 8th APLMF Meeting, Meeting of the Regional Groups 12–16 November 2001, Auckland
+    (New Zealand), AYAKO TANIGUCHI
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-rlmo-meeting-accounts.md
+- seq: 9
+  pubid: OIML Bulletin 2002-02-09
+  slug: communique-meeting-of-the-south-pacific-legal-metrology
+  title: COMMUNIQUÉ Meeting of the South Pacific Legal Metrology Forum (SPLMF), 15–16
+    November 2001
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-communique-meeting-of-the-south-pacific-legal-metrology.md
+- seq: 10
+  pubid: OIML Bulletin 2002-02-10
+  slug: workshop-metrology-and-testing-systems
+  title: WORKSHOP Metrology and testing systems
+  authors:
+  - Catalysts for economic and social development 4–6 December 2001, Ouagadougou
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-workshop-metrology-and-testing-systems.md
+- seq: 11
+  pubid: OIML Bulletin 2002-02-11
+  slug: iso-casco-17th-plenary-meeting-29-30-november-2001-geneva
+  title: ISO CASCO, 17th Plenary Meeting, 29–30 November 2001, (Geneva)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-iso-casco-17th-plenary-meeting-29-30-november-2001-geneva.md
+- seq: 12
+  pubid: OIML Bulletin 2002-02-12
+  slug: workshop-report-interamerican-workshop-on-packaging-and
+  title: WORKSHOP REPORT Interamerican Workshop on Packaging and Labeling, 9–10 December
+    2001, Miami
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-workshop-report-interamerican-workshop-on-packaging-and.md
+- seq: 13
+  pubid: OIML Bulletin 2002-02-13
+  slug: workshop-report-initiation-workshop-for-national-metrology
+  title: WORKSHOP REPORT Initiation Workshop for National Metrology Institutes, 13–14
+    December 2001, Rotterdam (The Netherlands)
+  authors:
+  - ATTILA SZILVÁSSY
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-workshop-report-initiation-workshop-for-national-metrology.md
+- seq: 14
+  pubid: OIML Bulletin 2002-02-14
+  slug: meeting-report-presidential-council-25-26-february-2002-biml
+  title: MEETING REPORT Presidential Council, 25–26 February 2002 (BIML)
+  authors:
+  - JEAN-FRANÇOIS MAGAÑA
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-meeting-report-presidential-council-25-26-february-2002-biml.md
+- seq: 15
+  pubid: OIML Bulletin 2002-02-15
+  slug: seminar-report-wto-tbt-agreement-and-standards-matters-for
+  title: SEMINAR REPORT WTO/TBT Agreement and Standards Matters for Caribbean Countries,
+    19–21 February 2002, Castries, Saint Lucia
+  authors:
+  - IAN DUNMILL
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-seminar-report-wto-tbt-agreement-and-standards-matters-for.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

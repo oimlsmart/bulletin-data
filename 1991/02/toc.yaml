@@ -1,0 +1,195 @@
+schema_version: 1
+id: 1991-02
+pubid: OIML Bulletin 1991-02
+dir: 1991/02
+era: image
+volume: XXXII
+issue_number: '2'
+published: 1991-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1991-bulletin-123.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1991-02-01
+  slug: allemagne-personal-computers-as-part-of-measuring
+  title: ALLEMAGNE - Personal computers as part of measuring instruments subject to
+    verification, by U. GROTTKER and J. GLIMM
+  authors:
+  - U. GROTTKER
+  - J. GLIMM
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1991-02-02
+  slug: allemagne-computers-used-as-auxiliary-measuring-devices-in
+  title: ALLEMAGNE - Computers used as auxiliary measuring devices in legal metrology,
+    by R. OHL
+  authors:
+  - R. OHL
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 10
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1991-02-03
+  slug: royaume-uni-examination-and-testing-of-peripheral
+  title: ROYAUME-UNI - Examination and testing of peripheral equipment connected to
+    non-automatic weighing instruments, by P.D. EDWARDS and P.C. KNOWLES
+  authors:
+  - P.D. EDWARDS
+  - P.C. KNOWLES
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 18
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1991-02-04
+  slug: air-humidity-and-air-density-determinations-in-metrology
+  title: Air humidity and air density determinations in metrology laboratories, by
+    S.A. THULIN
+  authors:
+  - S.A. THULIN
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 32
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1991-02-06
+  slug: literature-in-english
+  title: Literature (in English)
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 40
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1991-02-07
+  slug: reunions-oiml-meetings
+  title: Réunions OIML/Meetings
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 43
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions OIML/Meetings
+- seq: 7
+  pubid: OIML Bulletin 1991-02-09
+  slug: publications
+  title: Publications
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages:
+    from: 44
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1991-02-10
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États membres de l’Organisation Internationale de Métrologie Légale
+- seq: 9
+  pubid: OIML Bulletin 1991-02-11
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 52
+    to: 56
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 10
+  pubid: OIML Bulletin 1991-02-12
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 57
+    to: 61
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

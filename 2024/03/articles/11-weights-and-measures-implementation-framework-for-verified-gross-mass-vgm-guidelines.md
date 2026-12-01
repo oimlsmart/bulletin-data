@@ -1,12 +1,14 @@
 ---
 pubid: 2024-03
 issue: 2024/03
+seq: 11
 title: Weights and measures implementation framework for verified gross mass (VGM)
   guidelines under the International Convention for the Safety of Life at Sea (SOLAS)
 authors:
 - Henry Maeda
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines/images/fig-1.jpg/@@images/47e09277-d6bc-4d40-986f-ef4555fdf543.jpeg
   alt: Fig 1.jpg
@@ -14,6 +16,7 @@ figures:
   alt: Fig 2.jpg
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines/images/fig-3.jpg/@@images/8946c38b-210f-44d5-8253-df4d394df2ce.jpeg
   alt: Fig 3.jpg
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines
 ---
 
 ## 1 Introduction
@@ -47,7 +50,7 @@ The WMA acts on behalf of the Government of Tanzania, and functions under the We
 
 ### 1.2 Problem statement
 
-Misdeclaration of container cargo mass has been a significant problem and has led to many incidents of collapsing container stacks, damaged containers, overturned vehicles and equipment, and even whole vessels capsizing (Capt. Richard Brough O.B.E & ICHCA, 2016; Devos, 2013). However, the IMO decided to adopt an amendment to the SOLAS Convention (Chapter VI, Part A, Regulatory 2) that requires the container’s gross mass to be verified prior to stowage on board a ship (Guevara & Dalaklis, 2021; IMO, 2016; Krilić, 2015; Rahmatika, Putri, Sirait, & Setyawati, 2017; Sánchez, 2016; Tai, 2016). Hence the verifying of container weight is rendered mandatory by the SOLAS 2016 amendment which provided for member states to govern requirements according to the country’s statutory laws.
+Misdeclaration of container cargo mass has been a significant problem and has led to many incidents of collapsing container stacks, damaged containers, overturned vehicles and equipment, and even whole vessels capsizing (Capt. Richard Brough O.B.E & ICHCA, 2016; Devos, 2013). However, the IMO decided to adopt an amendment to the SOLAS Convention (Chapter VI, Part A, Regulatory 2) that requires the container’s gross mass to be verified prior to stowage on board a ship (Guevara & Dalaklis, 2021; IMO, 2016; Krilić, 2015; Rahmatika, Putri, Sirait, & Setyawati, 2017; Sánchez, 2016; Tai, 2016). Hence the verifying of container weight is rendered mandatory by the SOLAS 2016 amendment which provided for member states to govern requirements according to the country’s statutory laws.
 
 ## 2 Literature review
 
@@ -211,7 +214,7 @@ The Weights and Measures Agency is mandated to protect consumers and society aga
 12. Krilić, T. (2015). News from IMO. *Transactions on Maritime Science* , *4* (01), 54–57.
 13. Rahim, G. P. (2019). Container ship accident analysis due to container stacked on deck as an attempt to improve maritime logistic system. *E3S Web of Conferences* , *130* , 1010. EDP Sciences.
 14. Rahmatika, R., Putri, R. A., Sirait, D. P., & Setyawati, A. (2017). The impact of VGM (verified gross mass) implementation as SOLAS’s new regulation-case study at port of Tg. Priok. *Global Research on Sustainable Transport (GROST 2017)* , 693–703. Atlantis Press.
-15. Sánchez, M. J. N. (2016). Towards a new SOLAS convention: A transformation of the ship safety regulatory framework. *International Journal of Maritime Engineering* , *158* (A2).
+15. Sánchez, M. J. N. (2016). Towards a new SOLAS convention: A transformation of the ship safety regulatory framework. *International Journal of Maritime Engineering* , *158* (A2).
 16. Svilen, V. (2013). Measures to enhance safety of containerized cargo transport by revising standards for cargo information and Edi Baplie and Movins messages structure. *Journal of Marine Technology & Environment* , *2* .
 17. Tai, S. K. (2016). The application of the verified gross mass rules in Hong Kong. *Maritime Business Review* , *1* (3), 225–230.
 18. The Merchant Shipping, T. (2016). *The Merchant Shipping(Verified Gross Mass of a Container Carrying Cargo) Regulations,GN 197 2016 pdf.pdf* . Retrieved from https://www.tasac.go.tz/publications/legislation

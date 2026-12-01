@@ -1,0 +1,228 @@
+schema_version: 1
+id: 1994-03
+pubid: OIML Bulletin 1994-03
+dir: 1994/03
+era: image
+volume: XXXV
+issue_number: '3'
+published: 1994-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-jul-1994.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1994-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1994-03-02
+  slug: air-quality-measurement-determination-of-n0x-in-gas
+  title: 'Air quality measurement: determination of N0X in gas emissions and in reference
+    calibration gases by NEDA-photometry - S. Yanagisawa'
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1994-03-03
+  slug: traceability-for-weights-design-principles-of-mass
+  title: 'Traceability for weights: design principles of mass comparators - A. Helms'
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 15
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1994-03-04
+  slug: the-comparison-of-the-romanian-prototype-of-the-kilogram
+  title: The comparison of the Romanian prototype of the kilogram with the four duplicate
+    standards of order 1 - A. Valcû
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 18
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1994-03-05
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1994-03-06
+  slug: the-expression-of-uncertainty-in-measurement-a-new-guide-w-h
+  title: 'The expression of uncertainty in measurement: a new Guide - W. H. Emerson'
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 25
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1994-03-07
+  slug: verification-progress-in-portugal-m-delgado
+  title: Verification progress in Portugal - M. Delgado
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 29
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1994-03-08
+  slug: oiml-in-perspective-biml
+  title: 'OIML in perspective: BIML'
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 31
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1994-03-09
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 10
+  pubid: OIML Bulletin 1994-03-10
+  slug: oiml-activities
+  title: OIML Activities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1994-03-11
+  slug: european-cooperation-in-metrology-report-on-recent
+  title: European cooperation in metrology - report on recent developments
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1994-03-12
+  slug: oiml-certificate-system
+  title: OIML Certificate System
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 42
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1994-03-13
+  slug: calendar
+  title: Calendar
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 58
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Calendar
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

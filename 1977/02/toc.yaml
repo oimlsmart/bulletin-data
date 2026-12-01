@@ -1,0 +1,441 @@
+schema_version: 1
+id: 1977-02
+pubid: OIML Bulletin 1977-02
+dir: 1977/02
+era: image
+volume: XVIII
+issue_number: '2'
+published: 1977-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1977-bulletin-67.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1977-02-01
+  slug: pologne-programme-de-l-activite-du
+  title: POLOGNE — Programme de l'activité du
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: POLOGNE — Programme de l'activité du
+- seq: 2
+  pubid: OIML Bulletin 1977-02-02
+  slug: secretariat-pilote-sp-1-terminologie
+  title: 'Secrétariat-Pilote SP. 1 : « Terminologie ».'
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Secrétariat-Pilote SP. 1 : « Terminologie ».'
+- seq: 3
+  pubid: OIML Bulletin 1977-02-03
+  slug: enseignement-de-la-metrologie-en-republique-federale-d
+  title: Enseignement de la Métrologie — en RÉPUBLIQUE FÉDÉRALE d’ALLEMAGME
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Enseignement de la Métrologie — en RÉPUBLIQUE FÉDÉRALE d’ALLEMAGME
+- seq: 4
+  pubid: OIML Bulletin 1977-02-05
+  slug: necrologie-m-j-a-de-artigas-espagne
+  title: NÉCROLOGIE — M. J.A. de ARTIGAS, Espagne
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: NÉCROLOGIE — M. J.A. de ARTIGAS, Espagne
+- seq: 5
+  pubid: OIML Bulletin 1977-02-06
+  slug: compte-rendu-succinct-de-la-premiere-reunion-du
+  title: Compte rendu succinct de la Première réunion du
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu succinct de la Première réunion du
+- seq: 6
+  pubid: OIML Bulletin 1977-02-07
+  slug: secretariat-pilote-sp-30-mesures-physico-chimiques
+  title: Secrétariat-Pilote SP,30 ; « Mesures physico-chimiques »
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Secrétariat-Pilote SP,30 ; « Mesures physico-chimiques »
+- seq: 7
+  pubid: OIML Bulletin 1977-02-08
+  slug: compte-rendu-de-la-premiere-reunion-du
+  title: Compte rendu de la Première réunion du
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu de la Première réunion du
+- seq: 8
+  pubid: OIML Bulletin 1977-02-09
+  slug: secretariat-pilote-sp-2-sr-5-controle-par-echantillonnage
+  title: 'Secrétariat-Pilote SP.2 — Sr.5 : « Contrôle par échantillonnage »'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Secrétariat-Pilote SP.2 — Sr.5 : « Contrôle par échantillonnage »'
+- seq: 9
+  pubid: OIML Bulletin 1977-02-10
+  slug: les-capteurs-de-force-et-le-mesurage-des-masses
+  title: Les capteurs de force et le mesurage des masses
+  authors:
+  - j, GOUZIL
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Les capteurs de force et le mesurage des masses
+- seq: 10
+  pubid: OIML Bulletin 1977-02-11
+  slug: centre-de-documentation-documents-recus-au-cour-du-2e
+  title: Centre de documentation — Documents reçus au cour du 2e trimestre 1977.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centre de documentation — Documents reçus au cour du 2e trimestre 1977.
+- seq: 11
+  pubid: OIML Bulletin 1977-02-12
+  slug: prochaines-reunions
+  title: Prochaines réunions.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions.
+- seq: 12
+  pubid: OIML Bulletin 1977-02-14
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: Recommandations internationales ; liste complète à jour États-membres de
+    l'Organisation Internationale de Métrologie Légale Membres actuels du Comité International
+    de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Recommandations internationales ; liste complète à jour États-membres
+    de l'Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale
+- seq: 13
+  pubid: OIML Bulletin 1977-02-15
+  slug: republique-federale-d-allemagne-realization-and
+  title: REPUBLIQUE FEDERALE d’ALLEMAGNE — Realization and dissemination of the Unit
+    of Mass, the KILOGRAM in the Federal Republic of Germany
+  authors:
+  - S. GERMAN and M. KOCHSIEK. P.T.B.
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 14
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1977-02-16
+  slug: republique-populaire-de-bulgarie-allocution-prononcee-par
+  title: 'REPUBLIQUE POPULAIRE DE BULGARIE — Allocution prononcée par M. P. ZLATAREV
+    à la XXI'' Conférence de l’Organisation Européenne pour le Contrôle de la Qualité
+    : « EOQC — Varna 77 »'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 13
+  source_url: null
+  file: null
+  title_fr: 'REPUBLIQUE POPULAIRE DE BULGARIE — Allocution prononcée par M. P. ZLATAREV
+    à la XXI'' Conférence de l’Organisation Européenne pour le Contrôle de la Qualité
+    : « EOQC — Varna 77 »'
+- seq: 15
+  pubid: OIML Bulletin 1977-02-17
+  slug: grande-bretagne-the-quality-of-distributed-gas-by-j-plant
+  title: GRANDE BRETAGNE — The quality of distributed gas, by J, PLANT, Head of R.
+    &amp; D Field Services — Gas Standards Branch,
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 16
+  pubid: OIML Bulletin 1977-02-18
+  slug: department-of-energy
+  title: Department of Energy
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Department of Energy
+- seq: 17
+  pubid: OIML Bulletin 1977-02-19
+  slug: suisse-le-probleme-des-distributions-non-normales-lors-des
+  title: SUISSE — Le problème des distributions non-normales lors des contrôles statistiques
+    officiels
+  authors:
+  - P. Koch, V-Directeur du Bureau Fédéra! des Poids et Mesures
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: SUISSE — Le problème des distributions non-normales lors des contrôles
+    statistiques officiels
+- seq: 18
+  pubid: OIML Bulletin 1977-02-21
+  slug: visite-du-president-de-l-i-s-o-au-bureau-international-de
+  title: Visite du Président de l’i S O au Bureau International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Visite du Président de l’i S O au Bureau International de Métrologie Légale
+- seq: 19
+  pubid: OIML Bulletin 1977-02-22
+  slug: compte-rendu-du-conseil-de-la-presidence-paris-biml-27
+  title: Compte rendu du Conseil de la Présidence — Paris, BIML ■— 27/29septembre
+    1977 .
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 20
+  source_url: null
+  file: null
+  title_fr: Compte rendu du Conseil de la Présidence — Paris, BIML ■— 27/29septembre
+    1977 .
+- seq: 20
+  pubid: OIML Bulletin 1977-02-23
+  slug: summary-report-of-the-meeting-of-the-working-group-oiml-sp-7
+  title: Summary Report of the meeting of the Working Group OIML SP.7 - SR,5 « Automatic
+    Weighing machines checkweighing and weight grading machines» - London 10,11,12
+    May 1977. 36
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 19
+  source_url: null
+  file: null
+- seq: 21
+  pubid: OIML Bulletin 1977-02-24
+  slug: compte-rendu-succinf-de-la-reunion-du-sp-11-mesure-des
+  title: Compte rendu succinf de la réunion du SP.11 — « Mesure des Pressions » Vienne,
+    Autriche — 24/26 mai 1977.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu succinf de la réunion du SP.11 — « Mesure des Pressions »
+    Vienne, Autriche — 24/26 mai 1977.
+- seq: 22
+  pubid: OIML Bulletin 1977-02-25
+  slug: centre-de-documentation-documents-recus-au-cours-des-3-et-4e
+  title: 'Centre de Documentation : documents reçus au cours des 3* et 4e trimestres
+    1977'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : documents reçus au cours des 3* et 4e trimestres
+    1977'
+- seq: 23
+  pubid: OIML Bulletin 1977-02-26
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 24
+  pubid: OIML Bulletin 1977-02-28
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour'
+- seq: 25
+  pubid: OIML Bulletin 1977-02-29
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
+- seq: 26
+  pubid: OIML Bulletin 1977-02-30
+  slug: membres-actuels-du-comite-internationa-de-metrologie-legale
+  title: Membres actuels du Comité Internationa! de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité Internationa! de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 13
+    fr_seq: 14
+    seqs:
+    - 13
+    - 14
+  - en_seq: 20
+    fr_seq: 19
+    seqs:
+    - 19
+    - 20
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

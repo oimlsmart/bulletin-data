@@ -1,0 +1,300 @@
+schema_version: 1
+id: 2023-02
+pubid: OIML Bulletin 2023-02
+dir: 2023/02
+era: digital-pdf
+volume: LXIV
+issue_number: '2'
+published: 2023-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_april_2023.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2023-02-02
+  slug: the-checkpoint-model-for-a-confident-choice-of-sample-size
+  title: The checkpoint model for a confident choice of sample size
+  authors:
+  - Manuel Bastuck and Yoshitada Tanaka
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-the-checkpoint-model-for-a-confident-choice-of-sample-size.md
+- seq: 2
+  pubid: OIML Bulletin 2023-02-04
+  slug: rlmo-feature-gulfmet-the-impact-of-legal-metrology-on-the
+  title: 'RLMO Feature (GULFMET): The impact of legal metrology on the economy in
+    the UAE - Eng. Amina Al Bastaki and Eng. Mekhled Al Zaben'
+  authors:
+  - SDreal
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 12
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-rlmo-feature-gulfmet-the-impact-of-legal-metrology-on-the.md
+- seq: 3
+  pubid: OIML Bulletin 2023-02-05
+  slug: rlmo-feature-gulfmet-legal-metrology-in-the-kingdom-of
+  title: 'RLMO Feature (GULFMET): Legal Metrology in the Kingdom of Bahrain'
+  authors:
+  - Abdulla Alsaad
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 15
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-rlmo-feature-gulfmet-legal-metrology-in-the-kingdom-of.md
+  title_en: 'RLMO Feature (GULFMET): Legal Metrology in the Kingdom of Bahrain'
+- seq: 4
+  pubid: OIML Bulletin 2023-02-06
+  slug: rlmo-feature-gulfmet-oiml-workshop-on-oiml-d-1-2020-and
+  title: 'RLMO Feature (GULFMET): OIML Workshop on OIML D 1:2020 and the OIML-CS -
+    Eng. Omar S. Kanakrieh'
+  authors:
+  - SDreal
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 18
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-rlmo-feature-gulfmet-oiml-workshop-on-oiml-d-1-2020-and.md
+- seq: 5
+  pubid: OIML Bulletin 2023-02-07
+  slug: rlmo-feature-gulfmet-the-gcc-certification-scheme-eng-omar-s
+  title: 'RLMO Feature (GULFMET): The GCC Certification Scheme - Eng. Omar S. Kanakrieh'
+  authors:
+  - SDreal
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 20
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-rlmo-feature-gulfmet-the-gcc-certification-scheme-eng-omar-s.md
+- seq: 6
+  pubid: OIML Bulletin 2023-02-08
+  slug: rlmo-feature-sim-smart-meters-the-brazilian-point-of-view-of
+  title: 'RLMO Feature (SIM): Smart meters: The Brazilian point of view of legal metrology'
+  authors:
+  - Juan Carlos Mateus Sánchez
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 22
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-rlmo-feature-sim-smart-meters-the-brazilian-point-of-view-of.md
+- seq: 7
+  pubid: OIML Bulletin 2023-02-09
+  slug: rlmo-feature-sim-status-of-legal-metrology-in-the-sim-region
+  title: 'RLMO Feature (SIM): Status of legal metrology in the SIM Region'
+  authors:
+  - Pedro Pérez
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 32
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-rlmo-feature-sim-status-of-legal-metrology-in-the-sim-region.md
+- seq: 8
+  pubid: OIML Bulletin 2023-02-10
+  slug: rlmo-feature-aplmf-control-on-prepackaged-goods-within-the
+  title: 'RLMO Feature (APLMF): Control on prepackaged goods within the Asia-Pacific
+    Region and challenges faced'
+  authors:
+  - the local authorities - Rifan Ardianto
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 40
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-rlmo-feature-aplmf-control-on-prepackaged-goods-within-the.md
+- seq: 9
+  pubid: OIML Bulletin 2023-02-11
+  slug: legal-aspects-of-measurement-traceability-and-some
+  title: Legal aspects of measurement traceability and some national practices in
+    the Russian Federation - L.K. Isaev and A.Yu. Kuzin
+  authors:
+  - SDreal
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 47
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-legal-aspects-of-measurement-traceability-and-some.md
+- seq: 10
+  pubid: OIML Bulletin 2023-02-12
+  slug: international-engagement-ethiopian-state-minister-visits
+  title: 'International engagement: Ethiopian State Minister visits Paris to meet
+    with the BIML'
+  authors:
+  - Anthony Donnellan
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 54
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-international-engagement-ethiopian-state-minister-visits.md
+- seq: 11
+  pubid: OIML Bulletin 2023-02-14
+  slug: oiml-certification-system-oiml-cs
+  title: OIML Certification System (OIML-CS)
+  authors:
+  - SDreal
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 55
+    to: 58
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-certification-system-oiml-cs.md
+- seq: 12
+  pubid: OIML Bulletin 2023-02-15
+  slug: eighth-oiml-cs-management-committee-meeting
+  title: Eighth OIML-CS Management Committee Meeting
+  authors:
+  - Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 59
+    to: 60
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-eighth-oiml-cs-management-committee-meeting.md
+- seq: 13
+  pubid: OIML Bulletin 2023-02-16
+  slug: presidential-council-strategy-meeting-and-presidential
+  title: Presidential Council Strategy meeting and Presidential Council meeting
+  authors:
+  - Chris Pulham
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 61
+    to: 61
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-presidential-council-strategy-meeting-and-presidential.md
+- seq: 14
+  pubid: OIML Bulletin 2023-02-17
+  slug: imeko-tc-6-oiml-blockchain-webinar
+  title: IMEKO TC 6/OIML Blockchain Webinar
+  authors:
+  - Sascha Eichstaedt
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 62
+    to: 62
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-imeko-tc-6-oiml-blockchain-webinar.md
+  title_en: IMEKO TC 6/OIML Blockchain Webinar
+- seq: 15
+  pubid: OIML Bulletin 2023-02-18
+  slug: promotion-of-the-oiml-bulletin-become-a-mentor-future
+  title: 'Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions'
+  authors:
+  - SDreal
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 63
+    to: 64
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-promotion-of-the-oiml-bulletin-become-a-mentor-future.md
+- seq: 16
+  pubid: OIML Bulletin 2023-02-19
+  slug: oiml-meetings-new-members-committee-drafts-received-by-the
+  title: OIML meetings, New Members, Committee Drafts received by the BIML
+  authors:
+  - SDreal
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 65
+    to: 67
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-oiml-meetings-new-members-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

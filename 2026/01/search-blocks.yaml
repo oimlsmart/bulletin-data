@@ -1,0 +1,1823 @@
+schema_version: 1
+issue_id: 2026-01
+era: fully-digital
+source: articles
+authoritative: true
+link_level: article
+banner_required: false
+pagefind_weight: 1.0
+block_count: 13
+blocks:
+- article: 01-20260100
+  text: 'This edition of the OIML Bulletin provides an overview of the 60th Meeting
+    of the International Committee of Legal Metrology (CIML) and the Conference, held
+    from 13 to 15 October 2025 in Paris.
+
+
+    It was a particular honour to celebrate a remarkable milestone – the 70th anniversary
+    of the OIML – and to do so in the very city where our Organization was founded.
+    On 12 October 1955, representatives from 24 visionary nations gathered in Paris
+    to sign the Convention that established the International Organization of Legal
+    Metrology. Returning to Paris for this anniversary underscored the enduring relevance
+    and global impact of the mission they set in motion.
+
+
+    This year’s CIML Meeting and Conference brought together representatives from
+    fifty-five Member States, twelve Corresponding Members, and five liaison organizations.
+    We were privileged to receive opening remarks from the Ambassadors of Saudi Arabia
+    and Kazakhstan. I would like to express my sincere appreciation to our Members
+    for approving the budget for the 2026–2029 financial period. This decision provides
+    the mandate and stability needed to address emerging challenges and continue advancing
+    our strategic priorities. In addition, several key publications were revised and
+    approved, demonstrating that the technical work of our Organization remains relevant
+    and responsive to the needs of our Members.
+
+
+    We concluded the meeting with reports from our liaison partners and a reflection
+    on the OIML’s contribution to COP29. Two distinguished colleagues, Dr Charles
+    Ehrlich and Mrs. Corinne Lagauterie, were appointed Members of Honour. The session
+    also included the presentation of several awards, including the OIML Medal to
+    Dr Martin Milton and CEEMS Awards recognizing Thailand’s Department of Internal
+    Trade and the Zambia Metrology Agency.
+
+
+    ![0100-group-photo.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0100-group-photo.jpg)'
+- article: 02-20260101
+  text: 'We appreciate the invitation from OIML to address this highest gathering
+    of professionals in legal metrology, in recognition of the initiative taken by
+    the Delegation of Kazakhstan to UNESCO to have World Metrology Day, which is celebrated
+    annually on 20th May, proclaimed as a UNESCO World Day in 2023 – thereby securing
+    the recognition of metrology within the UN system.
+
+
+    It was an honour to participate on behalf of Kazakhstan in the 60th meeting of
+    the CIML and the 17th Conference of OIML, and to give the following opening statement.
+
+
+    ![0101-AmbassadorAbdrakhmanov.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0101-ambassadorabdrakhmanov.jpg/@@images/2ebe671d-7fb9-4a0c-9d90-4e23307df13f.jpeg)
+
+
+    #### Distinguished colleagues, dear friends,
+
+
+    The 60th meeting of the CIML takes place in what is a remarkable year for the
+    metrology community, as the international diplomatic and professional communities
+    commemorate both the 150th anniversary of the Metre Convention and the 70th anniversary
+    of the Convention establishing the International Organization of Legal Metrology
+    – a milestone that reminds us of the lasting vision of those who, in 1955, sought
+    to ensure that trust, transparency, and fairness in measurements would underpin
+    global trade, technology, and daily life. In this regard, we extend our warm congratulations
+    to all professionals in this most practical field whose dedication continues to
+    make our economies more reliable and our lives safer.
+
+
+    The legacy of these two key conventions continues to evolve through the cooperation
+    between the BIPM and the OIML, as their partnership bridges science, regulation,
+    and sustainable development.
+
+
+    UNESCO’s recognition of the relevance of World Metrology Day reflects a profound
+    belief that metrology is not only a scientific discipline, but a universal language
+    of cooperation – connecting economies, protecting consumers, and promoting trust
+    between nations.
+
+
+    Kazakhstan’s engagement with international legal metrology has deepened over the
+    past decades, as our country has modernized its national quality control infrastructure
+    and aligned it with international standards. The Kazakhstan Institute of Standardisation
+    and Metrology (KazStandard) is now an active participant in both the OIML and
+    the BIPM systems, contributing to mutual recognition arrangements and capacity-building.
+    Through this work, metrology in Kazakhstan has become a driver of industrial innovation,
+    digital transformation, and economic growth.
+
+
+    Legal metrology plays a vital role in protecting consumers, ensuring fair trade,
+    and supporting public confidence in everything from healthcare and environmental
+    monitoring to smart energy and digital technologies. Metrology has a particular
+    role to play when there is a societal need to protect both the buyer and seller
+    in a commercial exchange of commodity or service provided. Consumers can be confident
+    that purchases of measured items, for example, a litre of petrol or a milligram
+    of medicine, will be fair, safe and have the expected quality. They can be confident
+    that metrology laws intended to protect them or impose a sanction will be enforced
+    fairly.
+
+
+    As our societies undergo profound technological change – from artificial intelligence
+    to green transition – we believe that the mission of OIML grows ever more relevant.
+    Reliable measurements ensure that innovation remains safe, inclusive, and accountable.
+
+
+    In this spirit, Kazakhstan supports OIML’s ongoing modernization agenda, including
+    its digital transformation initiatives, new approaches to certification, and its
+    close cooperation with regional and international organizations. We also value
+    OIML’s contribution to global capacity-building – a dimension essential for ensuring
+    that all Member States, regardless of size or level of economic and institutional
+    development, can benefit from a harmonized metrology framework.
+
+
+    The story of metrology is, in essence, a story of trust. It is about the confidence
+    we place in every transaction, every medical test, scientific result, and industrial
+    process. It is the quiet foundation upon which our interconnected world depends. As
+    we celebrate seventy years of the OIML and a century and a half of the Metre Convention,
+    we must renew our shared commitment to cooperation, innovation, and human progress,
+    and we must ensure that metrology continues to serve all peoples and all generations
+    – enabling a future where measurements remain not only precise, but meaningful.'
+- article: 03-20260102
+  text: 'The 60th Meeting of the International Committee of Legal Metrology (CIML)
+    was held on 13 and 15 October 2025 in Paris, France, as an in-person meeting.
+    Fifty-five Member States were present or represented, so the quorum was reached.
+    In addition, there were representatives from twelve Corresponding Members and
+    five Organizations in Liaison.
+
+
+    Opening speeches were given by His Excellency Fahad M. Al Ruwaily (Ambassador
+    of the Kingdom of Saudi Arabia to the French Republic) and His Excellency Askar
+    Abdrakhmanov, (Ambassador, Permanent Delegate of the Republic of Kazakhstan to
+    the United Nations Education, Scientific and Cultural Organization (UNESCO)).
+
+
+    The CIML President, Dr Bobjoseph Mathew, welcomed Venezuela as a new Corresponding
+    Member, and welcomed the new CIML Members and Representatives from Corresponding
+    Members. He reported on the key activities including international activities
+    in which the OIML was represented.
+
+
+    The BIML Director, Mr Anthony Donnellan, reported on financial matters, and the
+    activities and achievements of the International Bureau of Legal Metrology (BIML)
+    and its staff. For the 60th CIML Meeting, Mr Donnellan’s report included a summary
+    of the activities that the BIML staff performed to raise awareness of, and to
+    promote, international legal metrology.
+
+
+    The financial accounts for 2024 were presented and were approved by the CIML.
+    The status of the membership was also presented. Mr Donnellan reported that the
+    Organization continues to be in a strong financial position, although late payments
+    still present an underlying risk to the OIML. He stated that expenses remain generally
+    within expectations. The budget for the financial period 2026–2029 was presented
+    and approved by the CIML.
+
+
+    The BIML gave a report on the progress of the technical work of the Organization,
+    and lists of high-priority projects and publications were approved by the Committee.
+
+
+    The following publications were approved:
+
+
+    - Revision of OIML R 142:2008 Automated refractometers
+
+    - Amendment to OIML R 111:2004 Weights of classes E1, E2, F1, F2, M1, M1-2, M2,
+    M2-3 and M3
+
+    - Revision of R 91:1990 Radar equipment for the measurement of the speed of vehicles,
+    to be published with the new title Traffic speed meters
+
+    - Revision of OIML B 18:2022 Framework for the OIML Certification System (OIML-CS)
+
+
+    The following publications were withdrawn:
+
+
+    - OIML B 17:2012 Policies and rules for the reimbursement of travel expenses incurred
+    by CIML Members of Honour and invited guests in attending OIML events (including
+    Amendment 1 dated 2023-11)
+
+    - OIML D 37:2022 Guide to the application of ISO/IEC 17020 to the assessment of
+    OIML Issuing Authorities under the OIML-CS
+
+
+    A new technical project was approved under TC8/SC1 and the convenership of Ukraine:
+
+
+    - The development of a new OIML Guide Fixed storage and transportable tanks. Calibration
+    using electro-optical distance-ranging method
+
+
+    The following projects were cancelled:
+
+
+    - TC8/SC1/p5 Revision of R 95 Ships’ tanks - General requirements
+
+    - TC8/SC1/p11 Revision of R 125 Measuring systems for the mass of liquids in tanks
+
+    - TC10/SC2/p2 Combined revision of R 101 and R 109 Indicating and recording pressure
+    gauges, vacuum gauges and pressure-vacuum gauges with elastic sensing elements
+
+    - TC17/SC3/p2 New publication: Method of carrying out pH-measurements and certification
+    methods of solution for verification of pH-meters
+
+
+    Dr Janet Miles gave a brief update on OIML communications and publications, highlighting
+    the importance of celebrations of World Metrology Day in raising the profile of
+    metrology, and presenting new work relating to the OIML Bulletin and the registration
+    of Digital Object Identifiers (DOIs).
+
+
+    The Chairperson of the OIML-CS Management Committee (MC), Mr Marc Schmidt, reported
+    on the activities of the OIML-CS, including the 10th MC Meeting held in Prague,
+    Czechia. His report focused on the cooperation with IAF on the endorsement of
+    the OIML-CS, global acceptance of OIML-CS certificates and reports, development
+    and future growth of the OIML-CS, and the high-priority work of the MC.
+
+
+    The Chairperson of the CEEMS Advisory Group (CEEMS AG), Mr Jaco Marneweck, gave
+    an update on the activities of the CEEMS AG. He was re-appointed for a period
+    of three years subject to his renomination by the CEEMS AG.
+
+
+    The Chairperson of the OIML Digitalization Task Group (DTG), Dr Sascha Eichstädt,
+    reported on the activities of the group. The Chairperson and Deputy Chairperson,
+    Dr Yang Ping, were re-appointed for three years with immediate effect.
+
+
+    Dr Pamela Dagg (Ireland) reported on the activities of the RLMO Round Table (RT).
+    Mr Pedro Pérez Vargas (Colombia), who was appointed as Chairperson of the RLMO
+    RT in 2024, has had to step down from this role and Dr Pamela Dagg was appointed
+    Chairperson. She reported on the outputs of the RLMO RT since the previous meeting
+    of the CIML.
+
+
+    Liaison reports were presented by CECIP, IAEA and SMIIC.
+
+
+    Mr Ian Dunmill reported on the role of the OIML during COP29 (November 2024).
+
+
+    Dr Charles Ehrlich and Mrs Corinne Lagauterie were appointed Members of Honour.
+
+
+    The following OIML awards were presented:
+
+
+    - OIML Medal to:
+
+    - Letters of appreciation to:
+
+    - CEEMS Awards to:
+
+
+    The 60th CIML Meeting Resolutions, documents, and presentations are available
+    on the OIML website at:
+
+
+    [https://www.oiml.org/en/structure/ciml/sites](https://www.oiml.org/en/structure/ciml/sites)'
+- article: 04-20260103
+  text: 'The 17th International Conference on Legal Metrology (the Conference) was
+    held on 14 October 2025 in Paris, France. 51 Member States were present, so the
+    quorum was reached. In addition, there were representatives from twelve OIML Corresponding
+    Members and five Organizations in Liaison.
+
+
+    His Excellency Fahad M. Al Ruwaily (Ambassador of the Kingdom of Saudi Arabia
+    to the French Republic) was elected as the Conference President, and Ms Renée
+    Hansson (Sweden, CIML First Vice-President) and Dr Bobjoseph Mathew (Switzerland,
+    CIML President) were elected as Conference Vice-Presidents.
+
+
+    Dr Mathew reported on key developments, strategic initiatives, and operational
+    highlights since the 16th International Conference on Legal Metrology (2021),
+    welcoming the increase in membership that reflects the increasing recognition
+    of legal metrology’s importance in supporting national economies and the global
+    quality infrastructure.
+
+
+    The financial accounts for the period 2021–2024 were presented. The Conference
+    noted that the budget had been managed in conformity with the expenses necessary
+    for carrying out the work of the Organization, and that the accuracy of the financial
+    report had been certified by annual external audits.
+
+
+    The Conference gave its definitive discharge to the CIML President and to the
+    BIML Director for their management of the budget during the financial period.
+
+
+    The Conference studied and approved the budget for the 2026–2029 financial period,
+    which included proposals to maintain the base contributory share for Member States
+    without increase, to continue with the increase in Corresponding Member fees approved
+    at the 16th Conference (2021), and to increase the certificate registration fee
+    for OIML-CS certificates.
+
+
+    The Conference sanctioned the list of new, revised, and withdrawn publications
+    approved by the CIML over the last four years.
+
+
+    Mr Anthony Donnellan, BIML Director, reported on the activities and achievements
+    of the BIML and its staff over the four-year period, particularly the continued
+    efforts to improve the effectiveness of OIML technical work, and activities in
+    support of the OIML-CS, CEEMS, the DTG, and World Metrology Day.
+
+
+    The Chairpersons of the OIML-CS Management Committee, the CEEMS Advisory Group,
+    and the Digitalization Task Group, provided reports on their activities.
+
+
+    The 17th Conference Resolutions and documents can be found on the OIML website
+    at:
+
+
+    [https://www.oiml.org/en/structure/conference/sites](https://www.oiml.org/en/structure/conference/sites).
+
+
+    It is planned to hold the 18th Conference in 2029.'
+- article: 05-20260104
+  text: '## Introduction
+
+
+    Since the 59th CIML Meeting, online in October 2024, the Organization has remained
+    highly active, achieving significant progress across multiple areas. The breadth
+    of important topics on our agenda this year is a clear testament to the continued
+    relevance of legal metrology to our Members.
+
+
+    One of the key decisions before the Committee is the approval of the budget for
+    the 2026–2029 period. Additionally, we will be confirming the mandates of the
+    Chairperson and Deputy Chairperson of the Digitalization Task Group for a further
+    term.
+
+
+    ## Membership
+
+
+    Over the past twelve months, our membership has grown. I am pleased to report
+    that one new Corresponding Member (**[Venezuela](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=231)**)
+    has joined our Organization, underscoring the increasing importance of legal metrology
+    to national economies. Moreover, no OIML Member States have been delisted since
+    the last CIML Meeting.
+
+
+    As of today, the OIML comprises [64 Member States](https://www.oiml.org/en/structure/members/member-states)
+    and [67 Corresponding Members](https://www.oiml.org/en/structure/members/corresponding-members).
+
+
+    I warmly welcome the following new CIML Members:
+
+
+    - Albania [Ms Alkida Llaka](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=2)
+
+    - Belarus [Ms Alena Marhunova](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=20)
+
+    - Colombia [Ms Beatriz Helena Sánchez Gomez](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=47)
+
+    - France [Mr Sylvain Drouin](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=74)
+
+    - Republic of Korea [Dr Soonpa Hong](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=114)
+
+    - Thailand [Mr Wittayakorn Maneenetr](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=211)
+
+    - United Kingdom [Ms Sophie George](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=224)
+
+    - United States [Dr Katya Delak](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=225)
+
+    - Viet Nam [Mr Nguyen Nam Hai](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=232)
+
+
+    and new Corresponding Member Representatives:
+
+
+    - Azerbaijan [Mr Ilgar Hasanov](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=15)
+
+    - Bangladesh [Mr Islam Shahinur](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=18)
+
+    - Kuwait [Ms Aisha Rashed Al-Abdulhadi](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=115)
+
+    - Oman Mr Majid bin Nasser Al-Sinawi
+
+    - Sierra Leone [Dr John Paul Kaisam](https://www.oiml.org/structure/members/contactmember_view?IDCountry=191)
+
+    - Uganda [Eng James Kasigwa](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=221)
+
+    - Venezuela [Ms Peggy Alejandra Silva Rojas](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/structure/members/contactmember_view?IDCountry=231)
+
+
+    ## Presidential Council
+
+
+    Mr Pedro Pérez Vargas, the former CIML Member from Colombia, served on the Presidential
+    Council (PC) for one year. Having recently taken on a new role in his country,
+    he has stepped down from both the PC and his position as Chairperson of the RLMO
+    Round Table. I extend my sincere thanks to Mr Pérez-Vargas for his valuable contributions
+    and active support of the OIML’s work, and I wish him all the best in his future
+    endeavours.
+
+
+    The PC convened online in March 2025 and held an in-person meeting in May 2025,
+    focusing on financial, strategic, and operational matters. In addition to PC Members,
+    the Chairpersons of the OIML Certification System (OIML-CS), the CEEMS Advisory
+    Group (AG) and the Digitalization Task Group (DTG) also participated.
+
+
+    Key topics included preparations for the Conference, prioritization of publications
+    and projects, and – critically – the budget for 2026–2029.
+
+
+    The need to accelerate the development of technical publications was acknowledged.
+    One approach is that the BIML assumes the role of PG convener, as is the case
+    with the revision of R 76.
+
+
+    ## Financial matters
+
+
+    The Organization’s financial position remains healthy and stable. However, the
+    economic challenges faced by many Member States and Corresponding Members may
+    have direct or indirect effects on the OIML. It is therefore essential that our
+    resources are used judiciously to maximize impact and deliver value to our Members.
+
+
+    ## International cooperation
+
+
+    International cooperation remains a cornerstone of our Organization, especially
+    in today’s complex global landscape.
+
+
+    The OIML participated in COP29 in Azerbaijan. Thanks to our collaboration with
+    ISO and IEC, we shared a booth and hosted panel discussions with representatives
+    from UNESCO, Azerbaijan’s standardization and metrology institutes, the Standards
+    and Metrology Institute for Islamic Countries (SMIIC), the German Institute for
+    Standardization (DIN), and the BIPM. This platform allowed us to highlight the
+    importance of the global metrology system in advancing the UN Sustainable Development
+    Goals, and to showcase the benefits of quality infrastructure to a worldwide audience.
+
+
+    A major milestone this year was the celebration on 20 May of the 150th Anniversary
+    of the Metre Convention. In November 2023 the UNESCO General Conference officially
+    adopted World Metrology Day as a UNESCO International Day. This proposal, initiated
+    by Kazakhstan and supported by 43 UNESCO Member States, along with BIPM and OIML,
+    will significantly enhance global awareness of metrology’s role in daily life
+    and aligns with UNESCO’s mission to build a better world through science and education.
+
+
+    Beyond our longstanding partnership with the BIPM, other collaborations are also
+    worth noting. I attended the Inter Weighing event in Shanghai, organized by the
+    China Weighing Instrument Association (CWIA), and the CECIP General Assembly in
+    Frankfurt. On both occasions, I discussed the OIML’s support for the upcoming
+    International Conference of Weighing (ICW) in 2026, continuing our involvement
+    from ICW 2023.
+
+
+    I also participated in the Tenth OIML-CS Management Committee meeting in Prague,
+    which was excellently hosted and highly productive.
+
+
+    In Suzhou, I joined an APLMF seminar on the OIML-CS. Strengthening ties with Regional
+    Legal Metrology Organizations (RLMOs) remains a priority, and our Vice-Presidents
+    and BIML colleagues are committed to attending RLMO committee meetings.
+
+
+    Additionally, I had the honour of speaking on the OIML’s contribution to international
+    quality infrastructure at the Global Quality Conference in Nanjing, attended by
+    the ISO President and the IAF Chair, along with many high-level representatives
+    from international organizations and governments. Last but not least, I am pleased
+    to inform you that OIML has joined the AIQI Consortium. This global initiative
+    aims to promote open dialogue and collaboration, supporting global quality infrastructure
+    bodies in ensuring the safe, secure, and ethical development of AI technologies.
+
+
+    ## In closing
+
+
+    I express my heartfelt thanks to the two Vice-Presidents, the Presidential Council
+    Members, the Director, Assistant Directors, the BIML team, and the Chairpersons
+    and Deputy Chairpersons of the OIML-CS, the CEEMS AG, and the DTG, as well as
+    all TC/SC/PG members.
+
+
+    Your dedication and support throughout the year have been instrumental to our
+    success. Your engagement truly makes a difference.
+
+
+    Thank you very much!
+
+
+    ![President of the CIML](https://www.oiml.org/en/ressources/conf-ciml/presidency/bobjoseph-mathew.jpg/@@images/a09e56a6-a1fa-4665-be2d-7f97e7c6096c.jpeg)'
+- article: 06-20260105
+  text: '## Introduction
+
+
+    The BIML has been very busy during the brief period since the 59th CIML Meeting
+    in late October 2024. In this auspicious year marking both the 70th anniversary
+    of the OIML and the 150th anniversary of the signing of the Metre Convention,
+    we are focused on looking to the future of the Organization as well as reflecting
+    on the past. We have participated in a multitude of anniversary events, engaged
+    with social media, and contributed to anniversary publications.
+
+
+    ![0105-OIML-70-ans.png](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0105-oiml-70-ans.png/@@images/d24556e9-1908-4052-8675-ec1a275d48c6.png)
+
+
+    As with every Conference year, a significant project for the BIML is the preparation
+    of the draft budget for the OIML for the next financial period. I am pleased to
+    report that, through careful financial management and planning, the Organization
+    is able to present a draft budget with no increase to the Base Contributory Share
+    for Members, and therefore no increase to Member State contributions. In this
+    report, I will also concentrate on a number of the transformative changes occurring
+    within the BIML to drive the Organization forward.
+
+
+    ## Digital transformation
+
+
+    The future of the Organization must be digitally enabled and digitally integrated.
+
+
+    Continuing its work from 2024, the BIML has been pursuing transformation initiatives
+    to orientate itself towards a digitally-focused future. It has also been exploring
+    options for future-focused product and service delivery, with a “think digital
+    first” approach to the services, offerings, and products that the BIML provides.
+
+
+    [![SI-Digital-Framework-logo.png](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/si-digital-framework-logo.png/@@images/8b890824-55ab-4681-b1dc-8b306aca4683.png)](https://si-digital-framework.org)
+    The importance of these initiatives has been underlined by the reprofiling and
+    recrafting of a position within the BIML to focus on digital services and support
+    the work of the OIML’s Digitalization Task Group (DTG). It is in this context
+    that we are delighted to welcome Dr Janet R. Miles to the BIML. Janet joins us
+    from the International Bureau of Weights and Measures (BIPM), with significant
+    experience of both metrology and digitalization.
+
+
+    In all our projects to improve the “digital-readiness” of the Organization’s products
+    and services, we
+
+    aim to increase the value and usability of the OIML’s data through applying the
+    FAIR Principles (i.e.,that data and metadata be Findable, Accessible, Interoperable,
+    and Reusable).
+
+
+    Work also continues in close coordination with our International Organization
+    (IO) counterparts to explore the development of “intelligent” standards to meet
+    the needs of our Members. This is an iterative and evolving process, with continued
+    coordination and cooperation required. I am delighted that the BIML is taking
+    a proactive, leadership role in this regard.
+
+
+    ### Representing the interests of legal metrology internationally
+
+
+    In support of the OIML’s mission to promote legal metrology, the BIML continues
+    to cultivate cooperative relationships with a wide range of international and
+    intergovernmental organizations. It also seeks opportunities to broaden its spectrum
+    of engagement by developing relationships with new organizations and stakeholders.
+
+
+    From a standardization and conformity assessment perspective, the BIML has been
+    working closely with the International Accreditation Forum (IAF), International
+    Electrotechnical Commission (IEC), International Laboratory Accreditation Cooperation
+    (ILAC), and International Organization for Standardization (ISO). With a focus
+    on the future, the BIML looks forward to working in a constructive and engaging
+    manner with Global Accreditation Cooperation.
+
+
+    From an international trade and harmonization of international technical requirements
+    perspective, the BIML continues to work closely with the World Trade Organization
+    (WTO) Technical Barriers to Trade (TBT) Committee. We are particularly looking
+    forward to contributing to the TBT thematic session on metrology later this year.
+
+
+    We have also engaged with the Testing, Inspection and Certification (TIC) Council,
+    the International Standard Serial Number (ISSN) International Centre, and the
+    International Organization of Vine and Wine (OIV). These latter two being intergovernmental
+    organizations, they allowed a valuable exchange of best practices between the
+    respective secretariats based in France.
+
+
+    The BIML has also continued to provide support to, and participated in, the organizing
+    committees of the International Metrology Congress (CIM2025) and the upcoming
+    International Conference of Weighing (ICW2026).
+
+
+    The BIML continues to provide diplomatic representation and engagement for the
+    OIML with many diplomatic missions represented in Paris, and elsewhere, to advance
+    understanding of, engagement with, and importantly, membership of the OIML. We
+    look forward to more bilateral visits and engagements between the BIML and diplomatic
+    missions, existing and new.
+
+
+    ![0105-CIM2025.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0105-cim2025.jpg/@@images/0eb62ff6-4a32-4680-be4d-d150351765b1.jpeg)
+
+
+    ##### A relaxed moment with Martin Milton and Sascha Eichstädt, celebrating the
+    successful CIM2025
+
+
+    Concerning COP29, the BIML provided support for the CIML President’s participation
+    in the event, as well as a number of other sessions, to advance the interests
+    of the Organization, and to showcase the benefits of legal metrology, consistent
+    with the 2024 CIML Resolution.
+
+
+    Furthermore, the BIML continues to cooperate and engage proactively with our partners
+    - including the International Atomic Energy Agency (IAEA), International Network
+    on Quality Infrastructure (INetQI), Organisation for Economic Co-operation and
+    Development (OECD), United Nations Economic Commission for Europe (UNECE), and
+    United Nations Industrial Development Organization (UNIDO) - to advance capacity
+    building, training, and knowledge transfer opportunities to benefit the diverse
+    range of economies engaged with the OIML, including developing and least developed
+    economies.
+
+
+    Lastly, this year being an anniversary year, the BIML has been supporting the
+    announcements, activities, and events celebrating the 150th anniversary of the
+    signing of the Metre Convention, and therefore the BIPM. In this special year,
+    we have been celebrating the significance to the OIML of the signing of the Metre
+    Convention in 1875. In the OIML’s 70th year, it is clear that the need for international
+    coordination of the legislative and regulatory aspects of legal metrology – as
+    recognized almost 100 years ago – continues to grow.
+
+
+    [![0105-BIPM-150-ans.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0105-bipm-150-ans.jpg)](https://www.bipm.org/en/bipm-anniversary)
+    ![0105-UNESCO-celebration.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0105-unesco-celebration.jpg/@@images/932d76ee-6e9b-4ea6-bbb4-094e071e3d84.jpeg)
+
+
+    ##### Assistant Directors Paul Dixon and Ian Dunmill pictured with former Assistant
+    Director Attila Szilvassy outside the UNESCO Headquarters during a break on World
+    Metrology Day 2025
+
+
+    ![0105-METAS-seminar.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0105-metas-seminar.jpg/@@images/58040e78-358a-423f-9850-c3972c13ff5b.jpeg)
+
+
+    ##### Speaking at a METAS seminar celebrating the 150th anniversary of the Metre
+    Convention
+
+
+    ### Review of the OIML technical work
+
+
+    As mentioned in my introduction, this short reporting period has continued to
+    be focused on the transformation of the Organization for the future, and it is
+    in this context that we have conducted a comprehensive review of the progress
+    and status of OIML technical projects. The analysis of the data from this review
+    has enabled us to develop proposals which have been endorsed by the CIML President,
+    First Vice-President, Second Vice-President, and Presidential Council. These proposals
+    will be further discussed as part of the 60th CIML Meeting and 17th Conference.
+
+
+    OIML technical publications are developed collaboratively by National Metrology
+    Institutes, Legal Metrology Authorities and industry experts, and their objectives
+    include promoting fairness in trade by ensuring that measures are accurate, increasing
+    consumer confidence in everyday transactions, and reducing disputes between buyers
+    and sellers due to measurement errors. Moreover, OIML technical publications enhance
+    public trust, and support economic growth, by establishing a global framework
+    for accurate and reliable measurements, reinforcing the critical link between
+    accurate legal metrology and public welfare.
+
+
+    I am pleased to report that, following the review of the progress of technical
+    publication development within the Organization, the BIML will be holding a training
+    course for conveners in September 2025. This training will empower and enhance
+    the work of OIML technical project conveners, and the opportunity will be seized
+    to develop e-Learning training products, thereby maximizing the benefit of both
+    the financial and time investment of the Organization.
+
+
+    ### Governance, finance, and office holder support
+
+
+    The BIML provides support for the International Conference on Legal Metrology,
+    the International Committee of Legal Metrology, the Presidential Council and its
+    various meetings throughout the year, the Countries and Economies with Emerging
+    Metrology Systems Advisory Group (CEEMS AG), the DTG, the OIML Certification System
+    (OIML-CS), and the Regional Legal Metrology Organizations Round Table (RLMO RT).
+
+
+    ![0105-OIML-CS-MC-2025.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0105-oiml-cs-mc-2025.jpg/@@images/6a57efbd-a2ce-4886-83af-4da58fa750d1.jpeg)
+
+
+    As usual, the BIML has provided advice, continuity of operations, support services,
+    and stability for the Organization as it transforms its operations.
+
+
+    Financially, the Organization remains in a good position, with no need to access
+    the OIML Designated Operating Reserve during this reporting period. Furthermore,
+    multiple rounds of budget presentations and preparations have been undertaken
+    during this period with the various organs of the Organization to develop a future-focused
+    budget for the OIML with no increase to OIML Member State contributions.
+
+
+    ### Looking back and to the future
+
+
+    In this historical anniversary year for metrology, it is important to reflect
+    on the many achievements since the signing of Metre Convention in 1875 and the
+    establishment of the OIML in 1955. However, the momentum must continue.
+
+
+    ![0105-ADonnellan.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0105-adonnellan.jpg/@@images/3f4b861a-937c-4ff8-969c-73da268fa2bb.jpeg)
+
+
+    There are many opportunities and challenges for metrology now and into the future.
+    International Organizations have a critical role to play regarding consensus building,
+    fairness, and for transformation. Engagement with technology and the integration
+    of Artificial Intelligence in design, processes, and for developing solutions,
+    is important, as is maintaining the integrity, impartiality, and credibility of
+    international systems, frameworks and organizations.
+
+
+    From high-level science, to providing a legal metrology system and framework to
+    protect the most vulnerable individuals and consumers in society, “Measurements
+    for all times, for all people” is as pertinent today as it was in 1875.'
+- article: 07-20260106
+  text: '## Abstract
+
+
+    Since the OIML-CS was launched on 1 January 2018, replacing the OIML Basic Certificate
+    System and the OIML Mutual Acceptance Arrangement, the OIML-CS has continued to
+    develop. Most of these developments are taking place without the public noticing
+    them, but they always aim to further develop the OIML-CS by increasing usage and
+    trust by Utilizers and Associates in the OIML Certificates issued by OIML Issuing
+    Authorities. In this overview we highlight some of the changes in 2025.
+
+
+    ## Key statistics
+
+
+    One of the measures to evaluate the success of the system is looking at the number
+    of Utilizers, Associates, OIML Issuing Authorities and Certificates.
+
+
+    - In the last years, there has been an increase in the number of OIML Issuing
+    Authorities, from 12 in 2021 to 14 in 2025. Unfortunately a couple of OIML Issuing
+    Authorities have withdrawn, but overall the number is still increasing.
+
+    - The number of Utilizers and Associates has also increased, from 33 in 2021 to
+    38 in 2025 . Although the number is increasing, it is not increasing fast enough.
+    We have therefore discussed this in the Management Committee and we are focusing
+    to see if we can increase the participation by for instance making it easier for
+    Utilizers and Associates to show their participation without too much pressure
+    to commit to all aspects of the OIML-CS.
+
+    - There has been an increase in the number of OIML-CS certificates issued per
+    year, from 249 in 2020 to 292 in 2024. This number is highly depending on the
+    number of new and revised OIML Recommendations.
+
+    - There has been an increase in the number of measuring instrument categories,
+    from 39 categories in 2021 to 41 categories in 2025 (with 39 categories in Scheme
+    A and two categories (R 80:2017 and R 111:2004 ) in Scheme B).
+
+    - Membership of the Management Committee now stands at 24 voting members (an increase
+    of two from 2021). The Management Committee discusses the operation of the OIML-CS.
+    After several years of remote meetings with decreased participation, we have seen
+    that the in-person meetings have so much value that the participation has increased.
+    Not only through their physical presence, but also the real participation of all
+    members during the meeting has been very valuable.
+
+    - In 2022, a proposal was implemented to allow OIML Issuing Authorities to use
+    ISO/IEC 17020 (with additional requirements) as an alternative to ISO/IEC 17065
+    for demonstrating competence. In combination a new OIML Document D 37:2022 was
+    developed, providing guidance and interpretation on the application of ISO/IEC
+    17020. In 2025 the option to use ISO/IEC 17020 (with additional requirements)
+    as an alternative to ISO/IEC 17065 has been removed from the OIML-CS, as it has
+    proven to be an obstacle for accreditation organisation to grant accreditation
+    with the different pathway options.
+
+    - OIML-CS Operational and Procedural Documents have been revised during the period
+    to implement changes and improvements to the operation of the OIML-CS.
+
+    - Working Groups have been established to address modular approvals under the
+    OIML-CS, and to explore the possible implementation of Conformity to Type (CTT)
+    in the OIML-CS.
+
+
+    [![Graph showing the number of OIML-CS certificates issued per year](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0106-image01.png/@@images/628868a3-611c-4f6f-8eb3-eefec9e4029f.png)](https://www.oiml.org/en/oiml-cs/search-registered-certificates)
+
+
+    ## Developments within the OIML-CS
+
+
+    Following the challenges posed by the Covid-19 pandemic, the OIML-CS Management
+    Committee has returned to holding in-person Management Committee meetings, with
+    meetings held in Bern, Switzerland in 2023, New Delhi, India in 2024 and Prague,
+    Czech Republic in 2025.
+
+
+    The OIML-CS has continued to develop, with increased participation (now 38 OIML
+    Member States and Corresponding Members) and an increased number of OIML-CS certificates
+    being issued each year.
+
+
+    The number of OIML Issuing Authorities has increased during the period. In addition,
+    the OIML Issuing Authorities have extended their scopes throughout the period
+    to include additional Recommendations, or new editions of existing Recommendations.
+    In addition, a number of new Test Laboratories have been approved since 2022.
+
+
+    [![List of OIML Issuing Authorities and their scopes](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0106-image02.png)](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0106-oiml-ia-summary-table-20251029.pdf)
+
+
+    ## Looking towards the future
+
+
+    Efforts continue to promote the OIML-CS, especially within the Regional Legal
+    Metrology Organizations, in order to increase participation. Increasing the number
+    of Utilizers and Associates will increase demand from manufacturers for OIML-CS
+    certificates which, in turn, will lead to an increase in the number of OIML Issuing
+    Authorities and associated Test Laboratories.
+
+
+    ![0106-MSchmidt.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0106-mschmidt.jpg/@@images/a765961b-7072-4d69-8fe3-9be61b79841e.jpeg)'
+- article: 08-20260107
+  text: '### 1 Introduction
+
+
+    The OIML Digitalization Task Group (DTG) was founded in May 2022 and confirmed
+    by the 57th CIML (2022). It has 57 Members from 21 different countries and economies,
+    and two organizations in liaison. Sascha Eichstädt (Germany) serves as Chairperson
+    and Yang Ping (China) as Deputy Chairperson; both were reelected by the CIML in
+    2025.
+
+
+    ![0107-SEichstaedt.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0107-seichstaedt.jpg/@@images/ce0592d0-439e-4881-b72f-cac9e4c9e6fb.jpeg)
+    In 2024, the OIML DTG conducted an online survey to gather more details on the
+    DTG roadmap items, their prioritization and implementation. A detailed synthesis
+    of the survey was [published in the July 2025 issue of the OIML Bulletin](https://www.oiml.org/en/publications/oiml-bulletin/2025-03/20250307).
+    In brief, the survey showed that there is a huge variety of digital readiness
+    across the OIML, and also across the stakeholders. Furthermore, the survey asked
+    for technical barriers, challenges and expected risks in the implementation of
+    the DTG roadmap. The Bulletin article provides detailed conclusions from the survey
+    outcomes. In particular, conclusions were drawn from the survey on how to prioritize
+    the activities in the sub-committees on Smart OIML Recommendations and e-Learning.
+
+
+    ### 2 DTG Sub-Committees
+
+
+    Aligned with the DTG roadmap, two Sub-Committees were established in 2022:
+
+
+    - “e-Learning”, Convener Catharina Kulka-Peschke (Germany)
+
+    - “Smart Standards”, Convener Katya Delak (USA)
+
+
+    The work of these Sub-Committees is summarized in sections 3 and 4 below.
+
+
+    At the 60th CIML Meeting, the creation of a third DTG sub-committee was approved,
+    to develop online guidance on AI in legal metrology. This new Sub-Committee will
+    address AI in measurement as well as AI in processes and services related to legal
+    metrology, and  cover topics such as terminology, regulation, standardization,
+    examples, risks and challenges.
+
+
+    Developing the guidance will benefit from interaction and involvement beyond the
+    members of the Sub-Committee. The group therefore seeks close collaboration with
+    existing groups and projects, including OIML D 31 ([TG5/SC2](https://www.oiml.org/tc-sc-pg/scinfo_view?idsc=7)),
+    OIML G 18 ([TC1](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/tc-sc-pg/scinfo_view?idsc=50)),
+    the CIPM Forum “Metrology and Digitalization” *ad hoc* Task Group on Building
+    Safe and Trustworthy AI ([FORUM-MD-TG-AI](https://www.bipm.org/en/committees/fo/forum-md/wg/forum-md-tg-ai)),
+    the AI Consortium ([AIQ](https://www.aiqi.org/)I), ISO/IEC, and UNECE.
+
+
+    It is expected that an initial version of the guidance will be published in September
+    2026, in the DTG area of the OIML website.
+
+
+    ### 3 Training and education
+
+
+    The DTG Sub-committee “e-Learning” has compiled general requirements and concepts
+    for an initial, high-level course on digital transformation in legal metrology
+    and the quality infrastructure. This project was approved by the 59th CIML and
+    a budget was allocated by the OIML Presidential Council (PC) to support its implementation.
+    An expert company was hired to develop the concept and outline of this course
+    based on material provided by the SC. The course will be organized in seven modules:
+    an introductory module to contextualize digitalization in the legal metrology
+    landscape; five modules on digital solutions available for improving legal metrology
+    core functions; a final module on first steps for implementing digital transformation
+    in legal metrology organizations. The material collated will be amended with interviews
+    in March 2026.
+
+
+    The final course will present
+
+
+    - Digital tools and technologies available for improvement and innovation
+
+    - An explanation of key terminology
+
+    - Real-world examples of “in-use” and/or “in-development” digital transformation
+    initiatives, and vision
+
+    - Interactive activities and quizzes, to reinforce learning, self-assess understanding
+    and monitor progress
+
+    - Graphic visual aids (videos, diagrams, pictures)
+
+    - Links for further learning (readings/videos)
+
+    - Downloadable resources.
+
+
+    The course should enable the learner to understand the definition of key terms
+    and principles in digital transformation; understand the OIML’s goals of digitalization;
+    gain familiarity with best practices and use cases; better distinguish between
+    visionary topics and state-of-the-art technology; prepare for in-depth courses
+    on specific topics (in-depth knowledge and implementation examples).
+
+
+    ### 4 Machine-readable OIML documents
+
+
+    The core task of the SC on Smart OIML Documents is the development of machine-readable
+    information in legal metrology. The SC has established contact with the ISO/IEC
+    SMART initiative, with a view to adapting their approach to the needs of the OIML.
+    With the approval of the 59th CIML and a budget allocated by the OIML PC, a recent
+    request for tenders has led to the selection of a supplier to develop a prototype
+    "smart" version of OIML R 60 in collaboration with the Sub-Committee.
+
+
+    The collaborative project is scheduled to begin in March 2026, covering:
+
+
+    - Creation of an appropriate XML schema in line with developments of other international
+    standards-setting organizations
+
+    - Translation of the four parts of R 60:2021 into XML, with priority to part 1
+    “Metrological and technical requirements”
+
+    - Incorporation of relevant references from the SI Digital Framework and from
+    the ISO/IEC Framework
+
+    - Provision of a guidance document on the necessary steps to develop similar XML
+    standards from existing OIML Recommendations, with attention to gaps to be addressed
+    specific to the technology under issue
+
+    - Provision of an outline of the next steps required to improve the machine-readability
+    of the document
+
+    - Provision of an outline of the future steps that would be required to provide
+    a machine actionable version of the document
+
+
+    The International Bureau of Weights and Measures (BIPM) plans to transition all
+    its services and “products” to become digital and machine-readable. The Seminar
+    attendees in 2023 saw a similar plan for the OIML and expected the OIML to provide
+    corresponding infrastructures and digital processes. In particular the provision
+    of information, e.g., about approved instruments, test results and the authenticity
+    of certificates for automated verification and testing was considered of great
+    benefit to foster digitalization in legal metrology.'
+- article: 09-20260108
+  text: 'The Advisory Group on matters concerning Countries and Economies with Emerging
+    Metrology Systems (CEEMS AG) has had a busy and successful year.
+
+
+    In 2025 we organized three OIML training events (OTEs):
+
+
+    1. The first was hosted by the Instituto Nacional de Normalização e Qualidade
+    (INNOQ) in Maputo, Mozambique, from 8-10 April 2025. This event was fully funded
+    by UNIDO. It focused on labelling requirements, and the control of quantity in
+    prepackages according to the two OIML Recommendations R 79 and R 87. The training
+    was given in Portuguese by Mr Pedro Pérez Vargas (Colombia) and Mr Jaco Marneweck.
+    In addition to UNIDO, we are grateful to INNOQ for supporting the event by supplying
+    the venue, laboratory equipment, and also the samples used for practical testing.
+    The 27 participants were left with wonderful memories, and the feedback on the
+    OTE was tremendously positive. It was well worth providing the education in Portuguese,
+    the language with which the trainees were familiar. ![0108-Mozambique.png](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0108-mozambique.png/@@images/090c2118-0dd8-47f0-bfea-0adc0ebd577c.png)
+
+    2. The second OTE was held in Johannesburg, South Africa, from 13-15 May 2025.
+    It was arranged by the Southern African Development Community Cooperation in Legal
+    Metrology (SADCMEL) and was fully funded by the PTB. It also focused on OIML R
+    79 and R 87, but this time Jaco Marneweck was the only trainer. Thanks go to the
+    PTB, and also the South African National Regulator for Compulsory Specifications
+    (NRCS) who supported the event by providing the trainer, the training material,
+    the laboratory equipment, and the product samples. There were 32 participants
+    and English/Portuguese/ French translation was provided. Again the feedback was
+    very positive.
+
+    3. The last OTE took place from 2-4 September 2025. This was planned and arranged
+    by the Working Group on Goods Packed by Measure of the Asia Pacific Legal Metrology
+    Forum (APLMF), and took place at the Central Bureau of Weights and Measures of
+    the Department of Internal Trade, Thailand, in the Nonthaburi district of Bangkok.
+    This OTE was part of the continued support to the Kingdom of Thailand with respect
+    to their “NEXT Legal Metrology Systems” programme, which was approved by the CIML
+    as the “Chang Mai Declaration” in 2023. The OTE focused mainly on the contents,
+    or quantity, of prepackaged products according to OIML R 87. We commend the APLMF
+    trainers: Mr Phil Sorrell and Mr David Wallace from Trading Standards, Ministry
+    of Business, Innovation and Employment (MBIE), New Zealand; Mr Kittisak Ngamsanga
+    and Mr Varantorn Weruwanarak from the Central Bureau of Weights and Measures (CBWM),
+    Department of Internal Trade (DIT), Thailand; and Mrs Faith Tan from the Weights
+    and Measures Office (WMO), Competition and Consumer Commission of Singapore (CCCS).
+    Trainees from six economies participated, and again the feedback was overwhelmingly
+    positive. ![0108-Thailand.png](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0108-thailand.png/@@images/d95417d7-c4c5-4156-aab3-61c6223ad2ec.png)
+
+
+    The OIML DTG subcommittee on e-learning is developing a new course on digitalization,
+    which will be made available on the OIML''s e-learning platform. This subgroup
+    is also coordinating the Organization’s e-learning activities, and we thank them
+    for ensuring that e-learning activities are progressing.
+
+
+    [![BIPM-OIML-D1-Folder.jpg](https://www.oiml.org/en/about/policy-and-legislation/images/bipm-oiml-d1-folder.jpg/@@images/dd466223-f859-4309-8d5c-f186010f9c7d.jpeg)](https://www.oiml.org/en/about/policy-and-legislation/bipm-oiml-brochure-on-d-1)
+
+
+    We draw attention to the supplementary brochure on OIML D 1 *National metrology
+    systems – Developing the institutional and legislative framework*, which is available
+    on the OIML website. This includes six inserts which can be used to help develop
+    decision-makers’ knowledge of D 1. Both D 1 and the brochure were developed in
+    cooperation with the BIPM, and an e-learning course on OIML D 1 is also available
+    free of charge on the BIPM website.
+
+
+    The CEEMS AG continues to assist with the development of the institutional and
+    legislative framework of various countries. Two activities on OIML D 1 are already
+    in train. A first course took place from 25-26 November 2025 at the OIML Training
+    Centre in Shanghai, China, and explained how to use OIML D 1 when setting up national
+    infrastructure. The Southern African Development Cooperation (SADC) has also asked
+    for a training event on D 1 in early 2026, to be held in Johannesburg, South Africa.
+    This OTE will be aimed at the directors of national measuring institutes and legal
+    metrology authorities in the region, to build capacity with introducing new legislation.
+
+
+    The CEEMS AG has been approached by the Republic of Ecuador and by the Republic
+    of Uganda for special assistance. Initial meetings have been held, and the CEEMS
+    AG will be taking the matter further with help from the OIML RLMO Round Table
+    and the OIML-CS to identify specific projects and training to assist these two
+    economies.
+
+
+    A survey on the needs of CEEMS will be launched on the OIML website in early 2026,
+    and delegates are encouraged to complete it to ensure that their needs are taken
+    into account in future CEEMS work.
+
+
+    A first Working Draft revision of OIML D 14 *Training and qualification of legal
+    metrology personnel* has been circulated by the Project Group’s convener, Dr Cord
+    Müller. Comments have been received on this Working Draft, and the CEEMS AG stresses
+    the importance of broad participation in the revision of this important OIML Document.
+
+
+    We thank the BIML for naming Mr Paul Dixon as convenor for the Project Group to
+    revise OIML D 19 *Pattern evaluation and pattern approval*. The CEEMS AG is participating,
+    and encourages all its members to help as far as possible in the revision of this
+    35 year old Document. A First Committee Draft (CD) was circulated in May 2025
+    and 60 comments were received; a 2CD was circulated before the end of 2025. It
+    is recommended that more members join this Project Group, as it is important to
+    canvas a wide range of opinions and inputs.
+
+
+    The CEEMS AG continues to cooperate with the RLMO Round Table, the DTG, and the
+    OIML-CS, and thanks the BIML for their support of the CEEMS AG’s activities.'
+- article: 10-20260109
+  text: '## Introduction
+
+
+    ![RLMO-RT chairperson: Pedro PEREZ](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0109-pperez.jpg/@@images/874788c6-c679-48ef-a1eb-f8bae0608c8d.jpeg)Throughout
+    2025 the Regional Legal Metrology Organizations Round Table Group (RLMO-RT) has
+    continued its tradition of fostering international collaboration, knowledge sharing,
+    and innovation in legal metrology. Following the transition of leadership at the
+    59th CIML Meeting, Mr Pedro Pérez (Colombia) assumed the role of Chair, with Pamela
+    Dagg (Ireland) appointed as Vice Chair. Under this renewed leadership, and with
+    consistent support from the BIML throughout the year, the group advanced its mission
+    of strengthening global cooperation and enhancing the visibility and effectiveness
+    of legal metrology activities worldwide.
+
+
+    ## Highlights from 2025
+
+
+    ### Leadership Recognition and Acknowledgements
+
+
+    The RLMO Round Table Group owes much of its progress to the dedication of its
+    Chair, Mr Pedro Pérez, who has overseen and inspired the RLMO-RT’s mission of
+    global knowledge exchange. We also thank Yara Saavedra for her invaluable support
+    and coordination, ensuring the smooth operation of meetings and initiatives. Their
+    commitment has been pivotal in driving forward the RLMO-RT’s priorities and activities.
+
+
+    ### One-to-One Meetings: Strengthening Regional Collaboration
+
+
+    A highlight of 2025 has been the series of one-to-one meetings with representatives
+    from each RLMO. These engagements provided an opportunity to discuss unique regional
+    challenges, exchange best practices, and reinforce the organisation’s collaborative
+    ethos. The meetings addressed topics ranging from digital transformation and capacity
+    building to attracting new talent and retaining expertise within the legal metrology
+    community. Outcomes from these discussions have shaped the RLMO-RT’s strategies
+    for the coming year, with an emphasis on knowledge sharing, joint projects, and
+    professional development.
+
+
+    ### Development of Information Sheets
+
+
+    In an effort to enhance visibility and communication, the RLMO-RT is developing
+    information sheets about each RLMO. These materials serve to clarify the roles,
+    missions, and activities of the RLMOs, facilitating greater understanding and
+    engagement among stakeholders. The initiative underscores the group’s commitment
+    to transparency and effective outreach, supporting both internal cohesion and
+    external awareness.
+
+
+    ## RLMO Workshop 2025
+
+
+    ### Key Discussions and Outcomes
+
+
+    The annual workshop, held alongside the 60th CIML meeting in Paris, served as
+    a cornerstone event for 2025. The session opened with welcoming remarks from the
+    Chair and Vice Chair, recognizing the collaborative spirit among RLMOs and the
+    support of the BIML staff. The workshop featured presentations from Measurement
+    Canada on software evaluation requirements, the Zambia Metrology Agency on sectoral
+    impact and awareness, and the OIML Digitalization Task Group (DTG) on digital
+    transformation and future guidance.
+
+
+    Key themes included:
+
+
+    - Digitalization and AI in legal metrology
+
+    - Capacity building and training initiatives
+
+    - Knowledge sharing and joint projects
+
+    - Climate action and sustainability priorities
+
+
+    Robust discussions highlighted the importance of future-proofing metrology systems,
+    leveraging new technologies, and engaging stakeholders at all levels.
+
+
+    ### Summary of Activities and Achievements
+
+
+    Throughout 2025, the RLMO-RT hosted multiple virtual and in-person meetings, including
+    its interim round table and workshop sessions. These events focused on topics
+    such as water tare in pre-packaged seafood, digitalization, software requirements
+    for measuring devices, and the coordination of e-learning activities. The group
+    also contributed actively to global initiatives, including COP 29 and COP 30,
+    and maintained strong engagement with OIML and BIML teams.
+
+
+    Regional highlights included:
+
+
+    - Capacity-building programmes in Africa (AFRIMETS)
+
+    - Harmonization and strategic planning in Asia-Pacific (APLMF)
+
+    - Technical coordination and digitalization in Eastern Europe and Central Asia
+    (COOMET)
+
+    - Legislative alignment and guideline development in the Gulf (GULFMET)
+
+    - Digital transformation and framework development in the Americas (SIM)
+
+    - Innovation in guidance documentation and strategy in Europe (WELMEC)
+
+
+    These achievements reflect the commitment of the RLMOs to advancing quality infrastructure,
+    supporting climate action, and promoting international cooperation.
+
+
+    ### Presentations and Documentation
+
+
+    The RLMO’s activities and outcomes were formally presented at the 60th CIML meeting,
+    with a comprehensive report delivered by Vice Chair Pamela Dagg. The presentation
+    highlighted the group’s priorities, regional successes, and ongoing projects,
+    further reinforcing the value of collaborative engagement. Meeting minutes and
+    agendas from 2025 provide an authoritative record of decisions, discussions, and
+    future directions.
+
+
+    ### Priorities for 2026
+
+
+    Building on its achievements in 2025, the RLMO-RT has identified several priorities
+    for the coming year:
+
+
+    - Expanding knowledge sharing across regions
+
+    - Launching new joint projects and collaborative initiatives
+
+    - Enhancing professional development and training
+
+    - Supporting quality infrastructure and climate action
+
+
+    These goals reflect the group’s vision for sustained progress, innovation, and
+    effective advocacy in legal metrology.
+
+
+    ## Conclusion
+
+
+    ![Incoming RLMO-RT chairperson: Pamela DAGG](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0110-pdagg.jpg/@@images/2e0ea36f-05cb-4bde-9eaf-6aef1a980b34.jpeg)The
+    RLMO Round Table Group’s activities in 2025 have demonstrated the power of international
+    collaboration and the dedication of its members. With appreciation to Mr Pedro
+    Pérez, Yara Saavedra, and all contributors, the group stands poised to continue
+    its mission of advancing legal metrology and supporting OIML’s strategic objectives.
+    The year’s achievements and lessons learned will guide future efforts, ensuring
+    that measurement remains a cornerstone of fair trade, consumer protection, and
+    technological progress worldwide.
+
+
+    Having recently taken on a new role in Colombia, Pedro Pérez stepped down as Chairperson
+    at the 60th Meeting and Pamela Dagg has taken the role of new Chairperson.'
+- article: 11-20260110
+  text: '## Introduction
+
+
+    The OIML CEEMS Awards were established to raise awareness of the importance of
+    legal metrology activities in countries and economies with emerging metrology
+    systems (CEEMS) and to provide an incentive for their improvement. The Awards
+    acknowledge and honour "*new and outstanding activities achieved by individuals,
+    national services or regional legal metrology organizations contributing significantly
+    to legal metrology objectives on national or regional levels*”, in line with OIML
+    D 1:2020 National metrology systems – Developing the institutional and legislative
+    framework.
+
+
+    The BIML circulates an annual call for nominations for the Award, and the CIML
+    President, in consultation with the two Vice-Presidents and the BIML Director,
+    selects the Award winner(s), announced at the next CIML meeting.
+
+
+    At the 60th CIML Meeting (2025) it was our pleasure to present the following two
+    OIML CEEMS Awards.
+
+
+    ## 1. Department of Internal Trade (DIT), Ministry of Commerce, Thailand
+
+
+    The APLMF nominates the Department of Internal Trade (DIT), Ministry of Commerce,
+    Thailand, for the CEEMS Award. Although this organization already received the
+    award in 2010, it has made significant achievements since then:
+
+
+    - The DIT hosted eleven training courses in 2010, 2012, 2013, 2015, 2016, 2017,
+    2018 (twice), 2022, and 2025 (twice), including an OTE on pre-packages in 2025.
+    It also provided trainers for most of these events.
+
+    - The DIT successfully organised the “Seminar on enhancing competitiveness of
+    Thai Weights and Measures Business Holders” on 25 September 2024. More than 300
+    participants from Thailand and other countries attended this event.
+
+    - The DIT has provided training for the Industrial Technology Development Institute
+    (ITDI, Philippines), regarding the verification and inspection of spring scales,
+    digital scales, truck scales, and bulk flow meters.
+
+    - The DIT supported a PTB programme, in which three trainees from Cambodia were
+    invited to learn how to verify and inspect LPG dispensers.
+
+    - The DIT is in the process of supporting the Lao People’s Democratic Republic
+    in developing its legal metrology system. It plans to extend cooperation with
+    other countries in ASEAN.
+
+
+    The DIT has collaborated with the OIML and the APLMF to strengthen the legal metrology
+    framework in their region by driving various projects and achieving tangible outcomes.
+    It is highly prepared to be an effective training centre in the future. It possesses
+    competent personnel, necessary standards, and tools for various important fields
+    in legal metrology.
+
+
+    ![0110-TH.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0110-th.jpg/@@images/1b2f00d9-b000-4cf2-ac29-f6fbb93fce83.jpeg)
+
+
+    ##### Left: Jaco Marneweck; Right: Bobjoseph Mathew; Center: Mr Wittayakorn Maneenetr
+    (Director General, DIT), receiving the OIML CEEMS Award on behalf of the DIT.
+
+
+    ## 2. Zambia Metrology Agency (ZMA), represented by Humphrey Nkobeni
+
+
+    The Zambia Metrology Agency (ZMA), operates under the Ministry of Commerce, Trade,
+    and Industry, and was established under the Metrology Act No. 6 of 2017.  It plays
+    a pivotal role in overseeing the provision of essential metrology services in
+    Zambia. ZMA’s mandate extends across sectors, including mining, construction,
+    energy, manufacturing, agricultural, petroleum, and many other sub-sectors.
+
+
+    Humphrey Nkobeni’s leadership has transformed Zambia’s legal metrology framework
+    in alignment with the principles outlined in OIML D 1:2020, with demonstrable
+    impact across institutional growth, technical performance, revenue generation,
+    and international cooperation.
+
+
+    ### Growth of legal metrology in Zambia
+
+
+    Under Mr Nkobeni’s stewardship, Zambia has witnessed remarkable expansion and
+    modernization of its legal metrology system.
+
+
+    - Staff numbers have grown by 74% between 2022 and 2024 (from 54 to 94), ensuring
+    improved nationwide coverage and service delivery.
+
+    - Annual verifications increased by 91% between 2022 and 2024 (from 37 780 to
+    72 209), signifying enhanced consumer protection and fairness in trade.
+
+    - National Treasury Receipts rose by 52% between 2022 and 2024 (from ZMW 88.8
+    million to ZMW 135 million), reinforcing the sustainability of Zambia’s quality
+    infrastructure and contributing to national development.
+
+
+    The ZMA has built a resilient, performance-driven legal metrology system that
+    supports economic growth and trust in measurement.
+
+
+    ### Awareness of legal metrology
+
+
+    - Successfully got support from key policy makes such as the Minister of Commerce,
+    Trade and Industry
+
+    - Collaboration with the Ministry of Agriculture and Ministry of Mines and Minerals
+    Development
+
+    - Excellent use of media through quarterly Press / media briefings, and daily
+    updates on social media.
+
+    - Through cross-ministerial presentations, inter-agency committees, and technical
+    working groups, Mr Nkobeni has consistently positioned legal metrology as a foundational
+    pillar of governance and economic development.
+
+
+    ### Legal and institutional framework
+
+
+    Mr Nkobeni has played a central role in strengthening Zambia’s legal and institutional
+    architecture for metrology, aligning it with international best practice and OIML
+    Recommendations. His work has facilitated the creation of a regulatory environment
+    that is transparent, inclusive, and responsive to the evolving needs of trade,
+    industry, and consumers.
+
+
+    ### Regional and international collaboration
+
+
+    Mr Nkobeni has positioned Zambia as a recognized voice in regional and global
+    metrology platforms, actively advancing South-South cooperation and knowledge
+    sharing. He has championed harmonization of metrology systems across Africa, promoted
+    the uptake of OIML instruments, and facilitated Zambia’s emergence as a regional
+    hub for legal metrology excellence.
+
+
+    These achievements have made a tangible improvement to consumer protection, trade
+    fairness, and institutional capacity, whilst advancing the OIML’s objectives across
+    Africa.
+
+
+    ![0110-ZM.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2026-01/images/0110-zm.jpg/@@images/eb305a59-45db-436c-b096-e9f7d17a871b.jpeg)
+
+
+    ##### Left: Jaco Marneweck; Right: Bobjoseph Mathew; Center: Humphrey Nkobeni,
+    receiving the OIML CEEMS Award on behalf of ZMA.'
+- article: 12-20260111
+  text: '## Criteria for prioritization
+
+
+    The following criteria have been established for the prioritization of OIML publications
+    and projects.
+
+
+    1. Recommendations with relevance to OIML-CS – based on number of certificates
+    issued in the past
+
+    2. Publications where we expect “demand” in the future – based on:
+
+    - needs of society
+
+    - needs of Member States
+
+    - needs of manufacturers (e.g. demand for certificates)
+
+    - needs of CEEMS
+
+    3. Generic documents that cover a wide range of instruments – such as OIML D 11
+    and OIML D 31
+
+    4. Publications with relevance to the organization – such as B 6, D 30 and Vocabularies
+
+    5. Publications with relevance to RLMOs – such as those used for Normative Documents
+    in the EU
+
+
+    ## High-priority publications
+
+
+    The following list of high-priority publications (presented in alphabetical order)
+    was approved by the CIML at their 60th Meeting (October 2025). It is unchanged
+    from that approved by the CIML in October 2024.
+
+
+    - **B 6** *Directives for OIML technical work*
+
+    - **D 11** *General requirements for measuring instruments - Environmental conditions*
+
+    - **D 31** *General requirements for software-controlled measuring instruments*
+
+    - **R 46** *Active electrical energy meters*
+
+    - **R 49** *Water meters for cold potable water and hot water*
+
+    - **R 51** *Automatic catchweighing instruments*
+
+    - **R 60** *Metrological regulation for load cells*
+
+    - **R 76** *Non-automatic weighing instruments*
+
+    - **R 91** *Radar equipment for the measurement of the speed of vehicles*
+
+    - **R 117** *Dynamic measuring systems for liquids other than water*
+
+    - **R 137** *Gas meters*
+
+    - **R 139** *Compressed gaseous fuel measuring systems for vehicles*
+
+
+    ## High-priority projects
+
+
+    The following list of high-priority projects was approved by the CIML at their
+    60th Meeting (October 2025). It also is unchanged from that approved by the CIML
+    in October 2024.
+
+
+    - **TC5/SC1/p2** – D 11 *General requirements for measuring instruments – Environmental
+    conditions*
+
+    - **TC5/SC2/p5** – D 31 *General requirements for software controlled measuring
+    instruments*
+
+    - **TC12/p1** – R 46 *Electricity meters*
+
+    - **TC12/p3** – *Electric Vehicle Supply Equipment (EVSE)*
+
+    - **TC12/p4** – *DC electricity metering*
+
+    - **TC9/SC1/p1** – R 76 *Non-automatic weighing instruments*
+
+    - **TC6/p6** – R 87 *Quantity of product in prepackages*
+
+    - **TC7/SC4/p3** – R 91 *Radar equipment for the measurement of the speed of vehicles*
+
+    - **TC9/SC2/p11** – R 134 *Automatic instruments for weighing road vehicles in
+    motion and measuring axle loads*'
+- article: 13-20260112
+  text: '## Introduction
+
+
+    Accreditation of calibration laboratories to the requirements of ISO/IEC 17025
+    [1] promotes confidence in their operation. The recognition granted allows the
+    laboratory''s customers and regulatory authorities, based on an evaluation by
+    an independent third party, to have confidence that they operate competently and
+    can generate valid results.
+
+
+    National accreditation systems operate similarly, thanks to the set of standards
+    issued by the Committee for Conformity Assessment (CASCO) of the International
+    Organization for Standardization (ISO). On the other hand, international cooperation
+    plays a crucial role in the global consolidation of accreditation, particularly
+    through the Global Accreditation Cooperation Incorporated (recently formed with
+    the merging of ILAC and IAF). Regional accreditation bodies, aligned with the
+    work of Global Accreditation Cooperation Incorporated, recognize the equivalence
+    of the work of national accreditation bodies in these regions through recognition
+    agreements for specific conformity assessment standards.
+
+
+    The International Organization of Legal Metrology (OIML) is a global intergovernmental
+    organization with the primary objective of harmonizing the regulations and metrological
+    controls applied by the national metrological services or related organizations
+    of its Member States in the field of Legal Metrology. Among the documents published
+    by OIML are the international Recommendations (OIML R), which serve as model regulations
+    that establish the metrological characteristics of measuring instruments and the
+    methods and means of controlling their conformity.
+
+
+    The former bodies ILAC and IAF both had Memoranda of Understanding in place with
+    OIML [2] to work collaboratively on issues related to legal metrology and accreditation,
+    recognizing that their activities are closely linked.
+
+
+    ## Legal Metrology
+
+
+    "Legal metrology" comprises all activities for which legal measurement requirements
+    are prescribed, and includes units of measurement, requirements on the use of
+    measuring instruments or systems, and measurement methods, as well as activities
+    carried out by or on behalf of government authorities, to ensure an appropriate
+    level of confidence in measurement results in the national regulatory environment.
+    The scope of legal metrology may vary from country to country.
+
+
+    Legal metrology is one of the three fields of work into which metrology is currently
+    divided by convention, the remaining two fields being scientific metrology and
+    industrial metrology. The approach to these three fields of work is carried out
+    as a substantive part of the National Metrology System (NMS) implemented, with
+    its particularities, within each country. The NMS is structured by all organisations
+    (public and private), together with the relevant policies, legal and regulatory
+    framework, and practices needed to support and improve metrology activities carried
+    out at the local level.
+
+
+    According to OIML document D 1 [3],  at the centre of a national metrology infrastructure
+    should be an authority in government in charge of national metrology policy and
+    coordinating the actions of other parts of government related to metrology issues.
+
+
+    The head of the NMS is sometimes the National Institute of Metrology (NMI); however,
+    this function may be delegated to a unit with competence in the area.
+
+
+    The NMS is a vital part of the National Quality Infrastructure and must articulate
+    its actions with the rest of the actors that make it up.
+
+
+    Among the activities carried out in the field of legal metrology are the initial
+    and in-service verifications of instruments subject to legal metrological control.
+    Among the instruments verified are those used in regulated fields such as commerce,
+    commercial transactions, sports competitions, fuel transfer, and those used in
+    public health. The extent to which instruments are subject to these controls is
+    decided at the national level.
+
+
+    Next, we will focus on the verification of instruments subject to metrological
+    control in health.
+
+
+    ## Mandatory verification of instruments that fall within the scope of legal metrology
+
+
+    In the field of public health, the universe of measurement instruments is growing
+    every day, so one of the fundamental responsibilities of metrology is to ensure
+    that all the principles observed in this science are met.
+
+
+    - The form of expression of the results, including the uncertainty of the result
+    of the measurement.
+
+    - Measurement methods.
+
+    - The traceability of the results to the units of measurement of the International
+    System or to units of consensus.
+
+    - The competence of the personnel who address this field of metrology work.
+
+    - The design and manufacture of measuring instruments.
+
+    - The approval of the model.
+
+    - Initial verification and subsequent verification (during use).
+
+    - Metrological controls on proper use (metrological supervision) and compliance
+    with applicable national regulations.
+
+
+    According to the international vocabulary of legal metrology [6], the verification
+    of a measuring instrument is the conformity assessment procedure that results
+    in the affixing of a verification mark and/or the issuance of a verification certificate.
+
+
+    Verification has historically had the fundamental purpose of providing confidence
+    in the results of the measurements made with a "verified" instrument and consequently
+    of the decisions made on them, this activity is an integral part of the metrological
+    control activities carried out within the NMS.
+
+
+    Verification is carried out in accordance with documented procedures that take
+    as a reference the international recommendations of the OIML or, failing that,
+    the national regulations for each instrument. If the verifications are carried
+    out by the national authority with competence in legal metrology, it establishes
+    provisions to ensure the technical competence of the activities carried out.
+
+
+    On the other hand, in some countries, there may be situations that do not allow
+    the national authority to directly assume verification activities, for example,
+    where the metrological infrastructure is not sufficiently developed, the extension
+    of the territory where the instruments are located is very large and the volume
+    of instruments subject to mandatory verification is very high. In this scenario,
+    certain activities, including verification, are delegated to other actors, other
+    than the national authority in matters of legal metrology.
+
+
+    It is important to understand that even when the execution of the activity is
+    carried out by a third party, the national legal metrology body supervises and
+    controls the delegated activities.
+
+
+    For some types of instruments, only the approval of the model and the initial
+    verification could be implemented; this is the case of those instruments that
+    are marketed to private individuals, for example, digital blood pressure meters
+    (sphygmomanometers). It can even be considered that the manufacturer of the measuring
+    instrument is responsible for carrying out the initial verification of the measuring
+    instrument in accordance with the provisions of its Quality Management System
+    [7]. The above also includes the evaluation and authorization of the manufacturer
+    to carry out this verification.
+
+
+    In some economies, even though for individuals the equipment only requires initial
+    verification, if it is intended to use that same type of instrument in the provision
+    of services, it must be periodically verified by the entity with competence at
+    the national level and taken out of service in case it is found that the errors
+    it has exceed the values of the maximum allowed error.
+
+
+    It is also common to find that manufacturers or their commercial representatives
+    carry out the maintenance, adjustment and verification service of instruments
+    that have a certain degree of complexity or specialization, for example, electrocardiographs,
+    vital signs analysers and electroencephalographs. If it is decided to proceed
+    in this way, the national authority in the field of legal metrology must clearly
+    define the requirements to carry out this activity without prejudice to the parties
+    involved and above all, without compromising the reliability of the results obtained
+    with these instruments.
+
+
+    ## Competence in the execution of delegated activities
+
+
+    The authorization of a third party by the national legal metrology body may consider
+    compliance with various administrative, legal, and technical requirements.
+
+
+    A Conformity Assessment Body (CAB) that carries out metrological control activities
+    that partially or totally replace the activities usually carried out by the state
+    must possess the technical competence in the field in question, which includes
+    knowledge of the national and international regulations (OIML) that govern the
+    measuring instrument, including any national regulations and their location within
+    the National Metrology System.
+
+
+    To meet the requirements for technical competence, it is mandatory for the CAB
+    to be accredited to ISO/IEC 17025, in addition to considering the guidance and
+    interpretations given in OIML document D 30 [4] and applicable national requirements.
+
+
+    If the decision on the accreditation status of the CAB is established, it is advisable,
+    whenever possible, that the Accreditation Body (AB) evaluating the competence
+    be a signatory to the Global Accreditation Cooperation Incorporated recognition
+    agreement for ISO/IEC 17025.
+
+
+    ## Accreditation of a CAB in the field of legal metrology
+
+
+    The AB will act at the time of evaluation in accordance with the requirements
+    of the ISO/IEC 17011 standard [5], also including those complementary requirements
+    established by the national authority with competence in matters of legal metrology.
+
+
+    It is essential to consider that the evaluation teams of these CABs comprise technical
+    experts with expertise in legal metrology, specifically in the delegated activities.
+    If needed, the OIML database of legal metrology experts can be consulted on their
+    website.
+
+
+    The assessment must confirm that the CAB follows the requirements of ISO/IE 17025
+    and the additional rules of the AB, such as its policies on measurement uncertainty,
+    metrological traceability of measurements, participation in proficiency tests,
+    the level of risk in issuing statements of conformity, and more. The focus should
+    be on verifying that the CAB meets the rules set at the national, regional, or
+    international level for the activity that is being regulated.
+
+
+    ## Calibration of instruments used in the field of legal metrology
+
+
+    In most countries, the accreditation of activities related to measuring instruments
+    used in the field of legal metrology is harmonized with international practice
+    as described above.
+
+
+    Certainly, what is applicable for regulated instruments is that their metrological
+    verification is carried out. However, in some countries, the development of legal
+    metrology is incipient or does not cover all the instruments that must be subject
+    to control; for example, metrological control schemes have been established for
+    non-automatic weighing instruments, but automatic weighing instruments are not
+    included. In other scenarios, there are no metrological controls for instruments
+    in public health.
+
+
+    The existing gaps are sometimes filled by calibration laboratories working in
+    the field of industrial or scientific metrology by implementing calibration methods
+    to evaluate the metrological performance of instruments used in the field of legal
+    metrology, particularly instruments related to public health.
+
+
+    Examples of the above are clinical thermometers (OIML R 7, OIML R114, OIML R 115),
+    electrocardiographs (OIML R90), electroencephalographs (OIML R89), spectrophotometers
+    used in clinical laboratories (OIML R 135), and sphygmomanometers (OIML R 148
+    and OIML R149).
+
+
+    For this type of OEC in the process of accreditation, evaluation teams must be
+    aware that the recognition of competence has a direct impact on health professionals
+    who will consider the results obtained with these "calibrated" instruments in
+    their diagnoses.
+
+
+    It must be assumed from the fact, even if the presumption is not correct, that
+    the general public may assume, for example, that an instrument calibrated by an
+    accredited laboratory yields reliable results, however, if the selection of the
+    standard is not adequate, if the conformity of the equipment is not evaluated
+    (comparison of the determined metrological characteristics with respect to the
+    defined metrological characteristics),  If an adequate decision rule is not used
+    to assess conformity, this assumption is not correct and consequently decisions
+    made based on measurement results may have consequences on the patient''s health.
+
+
+    In view of the above, it is essential that, within the framework of the evaluation,
+    it is reviewed that the method documented by the laboratory complies with the
+    legal provisions issued in this regard by the body with national competence and,
+    if it does not exist, with the corresponding international recommendation of the
+    OIML or another regional or international standard.
+
+
+    Among the elements to be evaluated are the following:
+
+
+    1. Correspondence of the tests carried out with what is required for the initial
+    or in-service verification of the measuring instrument in national or international
+    documents. If any modification is made, the evidence of validation demonstrating
+    that the change does not adversely affect the original performance of the method
+    in question.
+
+    2. Participation in proficiency tests, with satisfactory results, in accordance
+    with the scheme of the ISO/IEC 17043 standard [8] for the instruments or family
+    of instruments included in its scope.
+
+    3. Availability of standard and auxiliary measuring instruments as recommended
+    nationally or internationally to carry out the tests.
+
+    4. The uncertainty values for the evaluated measurement (usually the instrument
+    indication error) should ensure an appropriate accuracy ratio with the maximum
+    allowable error of the instrument under test (usually if the normative reference
+    is an OIML 1/3 publication).
+
+    5. The decision rule used to issue statements of conformity.
+
+    6. Staff knowledge of the provisions relating to legal metrology for the instrument
+    in question.
+
+
+    For more information, international recommendations, memorandum of understanding
+    and other publications on the subject can be found directly on the OIML website.
+
+
+    ## Conclusions
+
+
+    The accreditation of calibration laboratories for scopes related to measuring
+    instruments in the field of legal metrology must consider compliance with complementary
+    requirements established for this type of instrument, especially those referred
+    to in the national documents published by the national authority of legal metrology,
+    and, in their absence, those published by the OIML. Even though the accreditation
+    of activities related to calibration services is becoming more and more important
+    and the public is aware of the added value of using such accredited services,
+    evaluation teams must pay special care and consequently carry out thorough review
+    and preparation activities when they are responsible for evaluating scopes that
+    include instruments that are used in the field of legal metrology.
+
+
+    Without underestimating the rest of the calibration methods for which accreditation
+    is granted, it is vital that the national metrology and accreditation bodies jointly
+    draw up a particular strategy for the accreditation schemes that include these
+    scopes, having as a common goal to ensure the competence of the accredited and
+    the public guarantee of the decisions that are made based on the results of the
+    measurements that are carried out with these instruments.
+
+
+    ## References
+
+
+    [1] ISO/IEC 17025:2017 General requirements for the competence of testing and
+    calibration laboratories
+
+
+    [2] Memoranda of Understanding (MOU) between the International Laboratory Accreditation
+    Cooperation (ILAC) and the International Organization of Legal Metrology (OIML),
+    and the International Accreditation Forum (IAF) and the OIML; see www.oiml.org
+
+
+    [3] [OIML D 1:2020](https://www.oiml.org/en/files/pdf_d/d001-e20.pdf) National
+    Metrology Systems – Development of the institutional and legislative framework
+
+
+    [4] [OIML D 30:2020](https://www.oiml.org/en/files/pdf_d/d030-e20.pdf) Guide for
+    the application of ISO/IEC 17025 to the assessment of Testing Laboratories involved
+    in legal metrology
+
+
+    [5] ISO/IEC 17011:2017 Conformity assessment – Requirements for accreditation
+    bodies accrediting conformity assessment bodies
+
+
+    [6] [OIML V 1:2022](https://www.oiml.org/en/files/pdf_v/v001-ef22.pdf) International
+    vocabulary of terms in legal metrology (VIML).
+
+
+    [7] [OIML D 27:2001](https://www.oiml.org/en/files/pdf_d/d027-e01.pdf) Initial
+    verification of measuring instruments utilizing the manufacturer''s quality management
+    system
+
+
+    [8] ISO/IEC 17043:2023 Conformity assessment – General requirements for the competence
+    of proficiency testing providers.'

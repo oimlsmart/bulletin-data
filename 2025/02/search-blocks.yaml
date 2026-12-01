@@ -1,0 +1,1764 @@
+schema_version: 1
+issue_id: 2025-02
+era: fully-digital
+source: articles
+authoritative: true
+link_level: article
+banner_required: false
+pagefind_weight: 1.0
+block_count: 6
+blocks:
+- article: 01-20250200
+  text: 'Conformity assessment lies at the heart of trust in modern society. By demonstrating
+    that products and services meet agreed requirements, it contributes to consumer
+    protection, fair trade, innovation, and global commerce. Confidence in certification,
+    testing, and inspection strengthens markets, enhances the credibility of regulations,
+    and builds public trust. A harmonized approach to conformity assessment further
+    contributes by promoting recognition of results, reducing unnecessary trade barriers,
+    and addressing the needs of governments, businesses, and citizens alike.
+
+
+    The OIML-Certification System (OIML-CS) aligns with this by providing harmonized
+    conformity assessment procedures and a framework for the evaluation and mutual
+    recognition of type approval test results and certificates. It supports regulators
+    through simplified policy-making and assists manufacturers in accessing markets
+    more efficiently, while ensuring compliance with international requirements. At
+    the same time societal evolutions, such as digitalization and the green transition,
+    are reshaping the landscape of conformity assessment. This creates both opportunities
+    and challenges that call for new testing methods, certification tools, and digital
+    solutions such as electronic certificates and markings.
+
+
+    The articles in this edition show diverse perspectives and ongoing activities
+    in the field of conformity assessment. They will inform you about developments
+    and best practices to increase the global acceptance of conformity assessment
+    of a variety of instruments. The edition starts with a horizontal topic: EMC compliance.
+    With a continually evolving electrical environment, mastering **[EMC compliance](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/20250201)**
+    can be challenging for manufacturers of measuring instruments, and the first paper
+    provides practical, hands-on advice to support these efforts. Colleagues from
+    the Netherlands describe their work on [**static liquid quantity meters**](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/20250202)
+    – a new type of tank measurement. A paper from Colombia shares a valuable [**"utilizer"
+    perspective**](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/20250203)
+    of the OIML-CS. A paper from Austria gives a demonstration of [**digital transformation
+    in practice**](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/20250204),
+    showing how digitalized information useful to, for example, market surveillance
+    and an instrument''s in-use phase, can be made readily available. Finally, an
+    article highlights the growing demand for [**DC energy metering**](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/20250205)
+    – arising from the energy transition – which is placing pressure on policymakers
+    and standardization efforts.
+
+
+    We hope you enjoy this edition and will be inspired to share your own valuable
+    knowledge, experiences, and insights in future issues of the Bulletin.'
+- article: 02-20250201
+  text: '## Introduction
+
+
+    Ensuring accurate and reliable measurements is essential to fair trade. Whether
+    weighing produce in a supermarket, dispensing fuel at a gas station, or calculating
+    electricity consumption in a home, measurement devices must maintain precision
+    despite the electromagnetic noise present in everyday environments. Yet, as electronic
+    systems become more complex and interconnected, they are increasingly vulnerable
+    to **electromagnetic interference (EMI).**These phenomena can disrupt measurement
+    accuracy, cause transaction errors, and lead to financial loss or regulatory non-compliance.
+
+
+    Real-world examples illustrate the consequences of EMI in legal metrology:
+
+
+    - A **weighing scale could fluctuate** when a nearby mobile phone receives a call,
+    leading to an incorrect transaction.
+
+    - A **taximeter could register an inflated fare** when the driver presses a button
+    and unintentionally triggers an electrostatic discharge.
+
+    - A **flowmeter measuring crude oil could deviate** because of interference from
+    a nearby radio transmitter.
+
+    - **LED lighting could cause disturbances** on power lines, making an electricity
+    meter register higher consumption than actual use.
+
+
+    To prevent such issues, the International Organization of Legal Metrology (OIML)
+    requires Electromagnetic Compatibility (EMC) immunity testing for measurement
+    devices used in trade . These tests ensure that instruments continue to function
+    correctly despite exposure to radio frequency interference (RFI), transient electrical
+    disturbances, electrostatic discharges (ESD), and power surges. Unlike general
+    EMC testing, which evaluates a device’s overall electromagnetic emissions and
+    susceptibility, OIML focuses specifically on measurement accuracy in the presence
+    of EMI.
+
+
+    Yet, despite well-established testing frameworks, many manufacturers fail EMC
+    testing due to design flaws, insufficient shielding, and a lack of pre-compliance
+    testing. Such failures result in costly redesigns, delays in market entry, and
+    compliance roadblocks. Understanding the root causes of EMC failures and applying
+    best practices early in the design process can help manufacturers avoid these
+    setbacks and ensure regulatory approval.
+
+
+    This article explores common EMC failures in legal metrology devices, key engineering
+    best practices, and strategies for effective conformity assessment under OIML
+    requirements.
+
+
+    ## Common EMC failures in regulated measuring devices
+
+
+    Different types of measuring instruments react differently to electromagnetic
+    disturbances. The impact depends on the device''s nature, the surrounding electromagnetic
+    environment, and how well the device is shielded. Understanding these vulnerabilities
+    is the first step toward compliance.
+
+
+    ### Weighing scales
+
+
+    Weighing instruments rely on sensitive analogue-to-digital (A/D) conversion to
+    measure weight accurately. When exposed to EMI, the A/D converter can pick up
+    unwanted signals, causing fluctuations in weight readings. For instance, radio
+    frequency signals can be demodulated within the converter, introducing noise that
+    results in incorrect outputs.
+
+
+    Other common issues include communication failures between internal components
+    due to signal interference and display flickering when pulsed disturbances disrupt
+    display drivers. Electrostatic discharge and power surges can also damage integrated
+    circuits, leading to permanent malfunctions.
+
+
+    ### Pulse counting devices (water meters, fuel dispensers, flow meters)
+
+
+    Devices that rely on pulse-based counting mechanisms are particularly vulnerable
+    to EMI. Electrical transients—such as burst pulses, ESD, or power surges—can be
+    mistakenly interpreted as valid pulses, leading to incorrect flow measurements.
+    This is especially problematic in fuel dispensing, where an erroneous pulse count
+    can result in overbilling or underbilling.
+
+
+    ### Current and voltage measurement devices (kWh meters, EV chargers)
+
+
+    Energy meters and charging stations are susceptible to EMI from power lines or
+    industrial equipment, which can distort voltage and current readings. Conducted
+    RF disturbances and harmonics generated by nearby machinery can alter the waveform
+    detected by the meter, leading to miscalculations in energy consumption. This
+    can result in incorrect billing, disputes, and potential regulatory action.
+
+
+    Understanding these failure modes allows engineers to develop strategies to design
+    for compliance rather than react to failures later in the development cycle.
+
+
+    **Table 1.** Failure mechanisms due to electromagnetic phenomena. ![table1.png](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250201/copy_of_table1.png)
+
+
+    ## Best practice for EMC compliance
+
+
+    Addressing EMC risks early in the design phase is the most effective way to ensure
+    compliance. Implementing robust printed circuit board (PCB) design, shielding
+    techniques, and pre-compliance testing can significantly improve a device’s immunity
+    to electromagnetic disturbances.
+
+
+    ### Designing for EMC from the start
+
+
+    A well-designed PCB can significantly improve EMC performance. Engineers should
+    use solid ground planes to minimize noise coupling, route high-frequency signals
+    close to a ground reference, and keep power and ground traces wide and close together.
+    Sensitive analogue circuits, such as A/D converters, should be shielded from high-frequency
+    digital lines when necessary.
+
+
+    Grounded guard loops around sensitive signal lines can reduce noise pickup.
+
+
+    Component selection is also critical. Opting for low-EMI components and ensuring
+    proper decoupling with capacitors can prevent unnecessary emissions and improve
+    immunity. Surface-mount components generally perform better than through-hole
+    alternatives due to shorter lead lengths and reduced susceptibility to radiated
+    EMI.
+
+
+    ![figure1.png](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250201/figure1.png/@@images/452e234a-a82c-4d3b-b923-3deb36651560.png)
+
+
+    ### Shielding and grounding strategies
+
+
+    Shielding is essential for protecting a device from external interference. Metal
+    enclosures should be electrically bonded to prevent RF leakage, and cables should
+    be shielded at entry points using a 360-degree metal gland to decouple unwanted
+    signals to ground. Proper connection of your shielding is essential.
+
+
+    Good grounding practices ensure that electromagnetic disturbances are safely dissipated
+    rather than coupled into sensitive circuitry. while bonding straps maintain ground
+    continuity in enclosures with moving parts.
+
+
+    ### Filtering and surge protection
+
+
+    Many EMI issues arise from disturbances entering a device through its **power
+    lines**. Proper filtering at the power input—using ferrite beads, common-mode
+    chokes, and transient voltage suppression (TVS) diodes—can prevent conducted noise
+    from affecting performance. In surge-prone environments, additional metal oxide
+    varistors (MOVs) can help absorb high-energy pulses before they damage critical
+    components.
+
+
+    ### ESD protection
+
+
+    Placement of your most sensitive parts is extremely critical. Too close to a metal
+    housing can cause sparks from the discharge during ESD-testing directly to your
+    PCB or in case of a plastic housing, air discharges easier bridge the gap between
+    exterior and your PCB.
+
+
+    Manufacturers should closely consider the discharge path for applied ESD. A common
+    method is to bring chassis ground on a circuit board ground back to the main power
+    input. This allows any discharges to dissipate without affecting the rest of the
+    circuitry.
+
+
+    ### Power lines
+
+
+    Many instruments are powered by AC/DC adapters. It pays off to invest in better
+    quality adapters from a trusted manufacturer. Requesting a test report from the
+    manufacturer is always a good idea. Many manufacturers will provide test reports
+    to support their claims about their equipment.
+
+
+    ### Pre-compliance testing: Detecting issues early
+
+
+    Many manufacturers fail formal EMC testing because they skip pre-compliance testing
+    during development. In-house EMC testing using ESD guns, burst generators, and
+    RF immunity setups can help identify potential failures before formal certification.
+    Simulating real-world EMI conditions ensures that vulnerabilities are addressed
+    early, reducing the risk of costly redesigns.
+
+
+    ## Preparing for OIML conformity assessment
+
+
+    To streamline the approval process, manufacturers should follow a structured approach
+    to EMC compliance:
+
+
+    1. **Understand applicable standards.** Research OIML EMC immunity requirements
+    as well as any regional emissions regulations, such as the European EMC Directive.
+
+    2. **Perform pre-compliance testing.** Test the device under real-world EMI conditions
+    to identify potential weaknesses.
+
+    3. **Work with an EMC laboratory.** Partnering with an accredited test laboratory
+    ensures that the device meets all regulatory requirements.
+
+    4. **Document all test results.** Maintaining detailed test reports facilitates
+    a smoother certification process and helps resolve potential compliance questions.
+
+
+    A common misconception among manufacturers is that general EMC compliance guarantees
+    OIML approval. However, OIML evaluates devices based on their ability to maintain
+    accurate measurements under electromagnetic stress, rather than their overall
+    emissions or immunity performance. Addressing compliance at the design stage rather
+    than after a failed test is key to avoiding delays and costly modifications.
+
+
+    ## Conclusion
+
+
+    EMC compliance is not just a regulatory requirement – it is fundamental to ensuring
+    that measuring instruments provide accurate and reliable data in real-world conditions.
+    As electromagnetic environments become increasingly complex, proactive EMC design
+    is essential to prevent interference that can compromise measurement accuracy,
+    lead to compliance failures, and cause delays in market approval.
+
+
+    By incorporating shielding, grounding, circuit layout optimization, and pre-compliance
+    testing early in the development process, manufacturers can reduce the risk of
+    costly redesigns and improve their chances of passing conformity assessment on
+    the first attempt. Understanding the nuances of OIML-specific EMC requirements,
+    which focus on maintaining measurement accuracy under EMI exposure, is also key
+    to navigating the approval process successfully.
+
+
+    ![figure2.png](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250201/figure2.png/@@images/1bec6d1b-be32-4956-9575-a2ee74c00775.png)
+
+
+    For those working through EMC challenges in legal metrology, staying informed
+    about best practices, testing methodologies, and regulatory updates can help streamline
+    compliance efforts. If you have further questions about the technical aspects
+    of EMC testing, conformity assessment, or best practices for ensuring compliance,
+    NMi’s expertise in legal metrology testing and certification serves as a valuable
+    resource.'
+- article: 03-20250202
+  text: '## Abstract
+
+
+    Tank measurements have been used for decades to trade liquids, but the Dutch legally
+    introduced term “statische vloeistofhoeveelheidmeter” – or so-called static liquid
+    quantity meter – is still relatively unknown. In this paper we provide information
+    from NMi Certin B.V. about the static liquid quantity meter, intended for owners
+    of tank farms and measuring instruments, manufacturers of measuring instruments,
+    certification bodies and legislators, both in the Netherlands and other countries
+    interested in these developments.
+
+
+    ## Introduction
+
+
+    In November 2016, the Dutch law “Regeling nationaal autonoom geregelde meetinstrumenten”
+    came into effect. This Regulation introduced for the first time the term "static
+    liquid quantity meter", being an instrument for measuring the amount of liquid
+    in a measuring reservoir or the amount of liquid displaced in or out of a measuring
+    reservoir. This liquid quantity is measured by means of the combination of a measuring
+    reservoir and one of the following measuring instruments:
+
+
+    - a dipstick divided into units of volume;
+
+    - a dipstick divided into units of length;
+
+    - an automatic level gauge; or
+
+    - a mass meter or so-called hydrostatic tank gauging (HTG) with pressure sensors.
+
+
+    ![Figure 1, showing a static liquid quantity meter](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250202/figure1.png)
+
+
+    ##### **Figure 1.** A static liquid quantity meter with radar and servo automatic
+    level gauges (in blue), pressure sensors for a HTG (in green), automatic tank
+    thermometer (in orange) and the calculating and indicating device (in purple).
+
+
+    These static liquid quantity meters are of different types, adapted to:
+
+
+    - relatively small tanks on road tankers;
+
+    - medium sized tanks as with rail tankers or ships’ tanks; or
+
+    - large fixed land-based tanks with heights up to around 40 metres.
+
+
+    While ships’ tanks are excluded from the Dutch legislation, for all other tanks
+    a static liquid quantity meter must, among other things, meet the requirement
+    set for the maximum permissible error of the measured or converted quantity (see
+    Article 17 of the Regulation), namely:
+
+
+    - at the initial conformity assessment: ±0.8%;
+
+    - after commissioning: ±1.0%.
+
+
+    The maximum permissible error for the static liquid quantity meter may not be
+    exceeded under any operating conditions. Considering conditions such as different
+    liquid product densities, and different ambient and liquid temperatures, how can
+    it be proven that the static liquid quantity meter complies with this maximum
+    permissible error of 0.8 % (for initial conformity assessment) and 1.0 % (after
+    commissioning, during use)?
+
+
+    ## 2. Current legislation
+
+
+    In the previous Dutch legislation (“Regeling meetreservoirs, vloeistofhoogtemeters
+    en discontinue brandstofmeters”) the concept of static liquid quantity meter did
+    not yet exist. The measuring reservoir and measuring instrument were still considered
+    and tested separately. Indeed it is common around the world to have this separation.
+
+
+    When testing the measuring reservoir and measuring instrument, manufacturers and
+    certification bodies can use international documents (such as those of OIML, ISO,
+    EN, API, AGA, etc.). However, no international documents are available for testing
+    the static quantity meter as a combined measuring instrument.
+
+
+    Let us consider the available OIML Recommendations:
+
+
+    | Recommendation | Title |
+
+    | --- | --- |
+
+    | [R 71:2008](https://www.oiml.org/en/files/pdf_r/r071-e08.pdf) | Fixed storage
+    tanks. General requirements |
+
+    | [R 80:2017](https://www.oiml.org/en/files/pdf_r/r080-p-e17.pdf) | Road and rail
+    tankers with level gauging |
+
+    | [R 85:2008](https://www.oiml.org/en/files/pdf_r/r085-p-e08.pdf) | Automatic
+    level gauges for measuring the level of liquid in stationary storage tanks |
+
+    | [R 95:1990](https://www.oiml.org/en/files/pdf_r/r095-e90.pdf) | Ships'' tanks
+    - General requirements |
+
+    | [R 125:1998](https://www.oiml.org/en/files/pdf_r/r125-e98.pdf) | Measuring systems
+    for the mass of liquids in tanks |
+
+
+    OIML Recommendations R 71 and R 95 are specific to storage tanks and do not include
+    further details about the measuring devices involved. OIML Recommendation R 85
+    is specific to automatic level gauges as measuring device and is focused on proving
+    the accuracy in length, and not other quantities, such as volume or mass, of relevance
+    to the static liquid quantity meter.
+
+
+    OIML R 125 is specific to mass measuring systems relying on hydrostatic tank gauging
+    (HTG). In this Recommendation the maximum permissible error in the mass determination
+    is specified to be ± 0.5 %, but not all details are specified for the execution
+    of a type approval investigation, such as the maximum permissible error for the
+    pressor transducers. Within OIML R 125 a reference is given to ISO 11223, where
+    this information can be found but this need only be taken into account if the
+    accuracy of the mass determination of ± 0.5 % can be achieved by measurement uncertainty
+    calculations. Despite the lack of some detailed information in the OIML R 125
+    and ISO 11223, this Recommendation can be used for static liquid quantity meters
+    based on HTG.
+
+
+    OIML R 80 includes the combination of a measuring reservoir and measuring instrument
+    as road and rail tanker with level gauging as measuring device. Herewith testing
+    is described for the complete measuring system, but also parts of the system such
+    as volume conversion, temperature measuring devices, inclination sensor, floats
+    (general), dipstick pipes for ultrasonic systems, calculator and indicating device.
+    However this Recommendation is specific to static volume measurements for road
+    and rail tankers which often have smaller tanks than fixed large land-based tanks.
+    So it is possible to test this as a complete measuring system with a reference
+    volume prover or reference meter. Also measurement characteristics are defined
+    such as minimum level difference corresponding to MMQ, which are noted in the
+    OIML R 80 to be based on an expanded uncertainty. Within OIML R 80 conditions
+    are specified to achieve the required accuracy, such as a maximum permissible
+    error for the temperature sensor, and requirements for the tank material due to
+    temperature differences. So OIML R 80 can be used for static liquid quantity meters
+    for road and rail tankers with level gauging, but as the Dutch legislation state
+    a maximum permissible error of 0.8 % (for initial conformity assessment) and 1.0
+    % (after commissioning), the following measuring systems cannot use the OIML R
+    80 as the accuracy requirement is higher for these measuring systems:
+
+
+    - liquefied gases under pressure measured at a temperature equal to or above –10
+    °C;
+
+    - liquefied carbon dioxide;
+
+    - liquefied gases under pressure measured at a temperature below –10 °C;
+
+    - cryogenic liquids.
+
+
+    Similarly, large fixed land-based tanks fall outside the scope of OIML R 80. With
+    large tanks it is also more difficult to prove the accuracy by testing.
+
+
+    The question is therefore: How can the testing of a ‘static liquid quantity meter’
+    be carried out to check that the requirements set out in the “Regeling nationaal
+    autonoom geregelde meetinstrumenten” (hereinafter Regulation) are met?
+
+
+    It is practically impossible to test all possible operating conditions in the
+    field. To begin with, the size of the static liquid quantity meter with the measuring
+    device and the tank is quite large. Some tanks are 40 metres high. Environmental
+    tests cannot be performed with the static liquid quantity meter here, as is normally
+    done in a climate chamber. Temperature tests with liquid are also time-consuming
+    and expensive due to the heating or cooling of large quantities of liquid. In
+    addition, a stratified temperature distribution is then created in large tanks.
+    Transferring liquids to other tanks is often not possible due to insufficient
+    tank capacity or the risk of contamination of the liquid. Another method must
+    therefore be used to be able to test the static liquid quantity meter against
+    the maximum permissible error.
+
+
+    Finally, a temperature measurement is used to determine a converted quantity,
+    for example the volume at 15 °C. The Regulation does not set any requirements
+    for a separate temperature sensor. The maximum permissible error for the temperature
+    sensor is not specified here, but again the maximum permissible error for the
+    total static liquid quantity meter may not be exceeded (see Article 17 of the
+    Regulation). Some guidance can be found in OIML R 80 and other standards such
+    as API chapter 7.3 for fixed automatic tank temperature systems where a specific
+    maximum permissible error for temperature measurements is defined, but the effect
+    on the accuracy of the complete measuring system remains unknown.
+
+
+    ## 3. Method
+
+
+    Since it is not possible to test a static liquid quantity meter against the maximum
+    permissible error by means of testing, the only way to do this is by determining
+    the measurement uncertainty of the static liquid quantity meter. When determining
+    the measurement uncertainty, all sources of uncertainty of the static liquid quantity
+    meter must be mapped. The contributions of individual sources of uncertainty are
+    determined by means of separate measurements, converted data and calculations
+    based on assumptions.
+
+
+    The relationship of these sources of uncertainty to the measured or converted
+    quantity of the static liquid quantity meter is set up in a calculation model.
+    This calculation model can be used to determine the measurement uncertainty of
+    the static liquid quantity meter for all possible operating conditions. This method
+    for determining the measurement uncertainty is described in international standards,
+    such as [OIML G1-100-en:2008](https://www.oiml.org/en/files/pdf_g/g001-100-e08.pdf) ‘Guide
+    to the expression of uncertainty in measurement’ (abbreviated GUM) or the EA-4/02
+    ‘Evaluation of the Uncertainty of Measurement in Calibration’.
+
+
+    The following uncertainty sources must be taken into account where applicable:
+
+
+    - Tank measuring reservoir
+
+    - Tank bottom calibration
+
+    - Tank shell calibration
+
+    - Hydrostatic shell deformation
+
+    - Density liquid → Calibration liquid different compared to actual liquid
+
+    - Pressure vapour space → Overpressure
+
+    - Tank shell elasticity coefficient → Determination of this coefficient
+
+    - Tank shell design (rims)
+
+    - Thermal expansion shell
+
+    - Tank shell temperature (wet and dry)
+
+    - Sunlight heating
+
+    - Tank isolation factor
+
+    - Ambient temperature
+
+    - Wind speed → Influences the tank shell temperature
+
+    - Tanks shell temperature expansion factor → Determination of this factor
+
+    - Bottom settling effects
+
+    - Floating roof
+
+    - Tank floating roof calibration
+
+    - Effects on weight
+
+    - Ladder weight
+
+    - Water (e.g. rain)
+
+    - Snow
+
+    - Wind speed
+
+    - Friction
+
+    - Angle
+
+    - Gauge reference height (GRH) [1]
+
+    - GRH calibration
+
+    - Temperature expansion
+
+    - GRH expansion factor
+
+    - GRH temperature (wet, dry and ambient)
+
+    - Insulation factor tank shell → With automatic level gauge (ALG) fixed to roof
+
+    - Shell temperature due to sunlight → With ALG fixed to roof
+
+    - Hydrostatic shell deformation → With ALG fixed to roof
+
+    - Fixed roof deformation → With ALG fixed to roof
+
+    - Measuring device – Automatic level gauge
+
+    - Accuracy ALG
+
+    - Calibration uncertainty
+
+    - Measurement error
+
+    - Reading / resolution
+
+    - Mounting angle
+
+    - Magnetic strength (temperature) → For servo level gauges
+
+    - Wire weight → For servo level gauges
+
+    - Immersion dept → For servo level gauges
+
+    - Vapour composition → For radar level gauges
+
+    - Vapour pressure
+
+    - Vapour temperature
+
+    - Measuring device – HTG
+
+    - Accuracy pressure sensor
+
+    - Calibration uncertainty
+
+    - Measurement error
+
+    - Reading / resolution
+
+    - Mounting height sensor
+
+    - Mounting angle sensor
+
+    - Temperature expansion mounting point
+
+    - Hydrostatic deformation effect on angle
+
+    - Air density → Applicable for differential pressure sensors
+
+    - Vapour density
+
+    - Vapour content [2]
+
+    - Vapour space volume calculation
+
+    - Vapour room pressure → Compressibility
+
+    - EVP (equilibrium vapour pressure)
+
+    - Liquid composition
+
+    - Vapour room locked gases (Nitrogen)
+
+    - Vapour space calculation
+
+    - Accuracy
+
+    - Temperature expansion shell
+
+    - Hydrostatic shell deformation
+
+    - Standard volume conversions
+
+    - Product temperature
+
+    - Measurement by automatic tank thermometer (ATT) or manual method
+
+    - Temperature stratification
+
+    - Product pressure
+
+    - Product type
+
+    - Observed density
+
+    - Density stratification
+
+    - Mass and/or weight
+
+    - Density of liquid
+
+    - Weight is corrected for the buoyancy effect
+
+    - Density of air
+
+    - Temperature
+
+    - Humidity
+
+    - Pressure
+
+    - Density of liquid
+
+
+    This list is not exhaustive and other sources of uncertainty may also need to
+    be considered.
+
+
+    ## 4. Operating ranges
+
+
+    On the basis of the results of the uncertainty calculation of the static liquid
+    quantity meter and the specific components used, the operating range can be determined.
+    This information of the operating ranges will be stated on the markings of the
+    measuring instrument and in the certificate belonging to the verification. Important
+    information on the marking and this certificate are the measuring range (minimum,
+    maximum and difference), the density and the temperature of the liquid for which
+    the certificate applies.
+
+
+    The certificate of the static liquid quantity meter can be based on existing certificates
+    of measuring devices such as a liquid automatic level gauge or mass meter (HTG).
+
+
+    Each individual static liquid quantity meter is required to have its unique certificate.
+    There is no validity period on the certificate, but if a change occurs after the
+    certificate has been issued, the certification body must be contacted.
+
+
+    In other words, the certification of the static liquid quantity meter ensures
+    that there is clarity about which measuring range and conditions the static liquid
+    quantity meter can be used within the legal frameworks of metrology.
+
+
+    ## 5. Example
+
+
+    As example, we assume a static liquid quantity meter with measuring reservoir
+    (tank), automatic level gauge (ALG) and with a gauge reference height (GRH) of
+    30 m. Both tank and ALG are calibrated to (inter)national standards according
+    to the applicable OIML R 71 and R 85. The calibration tank table is given at reference
+    conditions for liquid temperature and density. Also the reference height is given
+    at reference temperature.
+
+
+    Now in this example, the initial situation is that there is no temperature sensor
+    such as an automatic tank thermometer (ATT). Based on all the relevant information
+    for the measurements, the following simplified uncertainty calculations of the
+    measured volume are made by Honeywell Enraf (for confidential information the
+    partial derivatives are hidden) for different levels:
+
+
+    ![Table 2](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250202/table2.png)
+
+
+    In these tables, the symbols are defined as follows:
+
+
+    ![symbols.png](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250202/symbols.png)
+
+
+    As seen from the uncertainty calculation, the expanded uncertainty becomes higher
+    as the level becomes lower. With such calculation an optimum can be found what
+    the minimum measured quantity for inventory can be in compliance with the maximum
+    permissible error of ±0.8% (or ±1.0%).
+
+
+    In the uncertainty calculation examples above the temperature is not measured.
+    But when product and vapour temperature is measured, for example with an ATT,
+    the uncertainty for *T**v*ap and *T*prod can be lowered which results in a lower
+    expanded uncertainty as shown in the following example:
+
+
+    ![Table 3](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250202/table3.png)
+
+
+    It should be noted that these are only examples and that the above uncertainty
+    calculation is simplified and not all uncertainty sources are included. So other
+    aspects of the static liquid quantity meter need to be taken into account to determine
+    the operating ranges.
+
+
+    ## 6. Harmonization
+
+
+    At the time of writing there are no international documents available for testing
+    and certification of a static quantity meter as a combined measuring instrument.
+    Within the Dutch Regulation only the requirements are laid down, but there is
+    no guidance on how they can be achieved, in particular concerning what should
+    be taken into account when making an uncertainty calculation and which uncertainty
+    sources can be excluded.
+
+
+    NMi Certin is actively involved with this subject and has organized serveral events
+    to bring Dutch parties up to date on the latest developments and provide insights
+    on this new type of measuring instrument. At such a meeting at NMi Certin on 21
+    January 2025, the need for harmonization was agreed amongst all participants,
+    including designated bodies, manufacturers and some terminals. It is intended
+    to harmonize the above into a standard so that within the Netherlands all parties
+    involved can handle certification and verification of static liquid quantity meters
+    in a harmonized manner.
+
+
+    ## Notes
+
+
+    [1] With a fixed roof the bulking effect can be significant. Usage stilling well
+    has a major impact on the measurement uncertainty
+
+
+    [2] This has a big impact during a transfer, as the volume of vapour space changes.'
+- article: 04-20250203
+  text: '## 1. Introduction
+
+
+    As an OIML Member State and OIML-CS utilizer [1], Colombia is directing efforts
+    – through its surveillance authority, the Superintendency of Industry and Commerce
+    (SIC) – to promote the use of reliable, trustworthy measuring instruments, thereby
+    ensuring the quality of measurements.
+
+
+    Since 2016 Colombia has adopted six OIML recommendations (R 21, R 76, R 117, R
+    126, R 79 and R 87) and is working on the regulation to adopt at least three more
+    (R 49, R 46 and R 137).
+
+
+    To facilitate monitoring of the metrological control provisions applicable to
+    measuring instruments, a Legal Metrology Information System (SIMEL) has been implemented.
+    This is a database containing conformity assessment and other documents for measuring
+    instruments such as liquid fuel dispensers, non-automatic weighing instruments
+    (NAWI), and evidential breath analysers. In this paper we focus on the information
+    in SIMEL related to fuel dispensers and NAWI.
+
+
+    Every manufacturer or importer of NAWI or fuel dispensers in Colombia has to create
+    an account in SIMEL and must register every model produced in or imported into
+    the country, including the documents demonstrating its conformity. In this paper
+    we consider the data from instruments that have demonstrated compliance with OIML
+    certificates.
+
+
+    ## 2. Background
+
+
+    According to Decree 1595 of 2015 [2], the SIC has implemented a two-phase approach
+    to metrological control:
+
+
+    - *Conformity assessment.* Prior to importation, or prior to entry into circulation
+    for instruments manufactured in the country, the importer or producer of a measuring
+    instrument must demonstrate its compliance with the appropriate metrological technical
+    regulation issued by the Superintendency of Industry and Commerce in accordance
+    with the provisions of section 9 of Decree 1595. or alternatively demonstrate
+    compliance with the requirements stated in the corresponding Recommendation of
+    the International Organization of Legal Metrology (OIML). Measuring instruments
+    subject to metrological control that do not demonstrate their compliance with
+    the respective metrological technical regulation may not be imported or put into
+    circulation.
+
+
+    - *Measuring instruments in service.* Any person who uses or maintains a measuring
+    instrument used in any of the activities listed in the decree shall be responsible
+    for the proper functioning and maintenance of the measuring instrument, with regard
+    to its mandatory metrological characteristics and the reliability of its measurements,
+    as well as for compliance with the corresponding metrological technical regulations.
+    They must also permit the periodic verifications established in the technical
+    regulations or those carried out after a repair or modification of the instrument,
+    at their own expense, allowing access to the measuring instrument and the relevant
+    documents.” [2]
+
+
+    To monitor the conformity assessment phase, the SIC developed SIMEL, a database
+    that integrates information on the actors and measuring instruments monitored
+    in the country, including producers and importers, marketers, repairers, measuring
+    instrument users, and Authorized Metrological Verification Bodies (OAVMs).
+
+
+    Among the obligations of producers and importers of measuring instruments subject
+    to metrological control is the early incorporation into SIMEL of documents demonstrating
+    compliance with the technical regulation, particularly type approval, before introducing
+    instruments subject to metrological control into the national market.
+
+
+    In this paper we consider the information in SIMEL demonstrating the compliance
+    of fuel dispensers and NAWI since regulation of these instruments in Colombia
+    was introduced in 2016.
+
+
+    ## 3. Measuring instruments monitored in Colombia.
+
+
+    Compared to other economies with a Gross Domestic Product (GDP) between USD 100
+    billion and USD 1 trillion, in 2022 Colombia was ranked 16th out of 46 in a "Quality
+    Infrastructure for Sustainable Development Index" published by UNIDO [3], with
+    several challenges in terms of metrology development. However, in the same study
+    Columbia was ranked 3rd out of 46 in terms of the number of OIML-CS services recognized [3].
+
+
+    As the country''s legal metrology authority, SIC currently monitors technical
+    regulations for:
+
+
+    - Liquid fuel pumps
+
+    - Non-automatic weighing instruments
+
+    - Breathalysers
+
+    - Taximeters
+
+
+    In this paper we focus on dispensers, scales, and truck scales, as for these instruments
+    there is a considerable inventory of models registered with SIMEL (see Figure
+    1).
+
+
+    ![Figure 1](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/picture1.png/@@images/8e1b7043-6346-4165-b7e7-52e5723b7eef.jpeg)
+
+
+    ##### **Figure 1.** Number of models of measuring instrument registered in SIMEL
+    as of March 2025.
+
+
+    Across both kinds of measuring instrument (76 % for NAWI and 24 % for Fuel Dispensers),
+    there are 99 registered companies in SIMEL, including manufacturers and importers.
+    For 66 % of those companies, conformity of at least one of their models is demonstrated
+    with OIML certificates: 67 % of the companies that put NAWI on the Colombian market
+    and 63 % of the companies selling fuel dispensers.
+
+
+    ![Figure 2](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/picture2.png/@@images/f4e10e63-9df2-4844-942c-513492fcfdbe.jpeg)
+
+
+    ##### **Figure 2.** Number of companies as of March 2025 using OIML-CS certificates
+    or other valid documents to demonstrate conformity with the Colombian regulation.
+
+
+    ### 3.1. NAWI (commercial scales and truck scales)
+
+
+    As of March 2025, there are 1579 different models of NAWI registered in SIMEL,
+    including scales for commercial use and truck scales.
+
+
+    Currently, the Colombian regulation for NAWI has three equivalent legal acts/regulations/standards:
+    Directive 2014/31/EU, Section 2.20 of Manual No. 44 from NIST, and NOM-010-SCFI-1994
+    – in addition to the OIML R 76:2006 "Non- automatic weighing instruments". In
+    SIMEL, 23 % of the  registered models of NAWI demonstrate conformity with Type
+    approvals issued in the OIML-CS framework.
+
+
+    ![Figure 3](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/picture3.png/@@images/fd02c37d-f787-4fe1-b2b9-dbfa70fd27a9.jpeg)
+
+
+    ##### **Figure 3. Number of NAWI in SIMEL as of March 2025 demonstrating conformity
+    with OIML-CS certificates or other standards.**
+
+
+    The main issuing authority for these OIML-CS documents is NMi Certin BV (Netherlands)
+    with 55% of the instruments.
+
+
+    It is important to note that not all registered models are active in SIMEL; manufacturers
+    or importers can desactivate a registration depending on the demand for a particular
+    model.
+
+
+    As of March 2025, 77% of the registered models are active in SIMEL, even though
+    many have been registered for more than seven years. This indicates a high demand
+    for these models in the Colombian market - due to their metrological reliability,
+    features, and long lifetime.
+
+
+    These instruments arrive into Colombia from several countries: Chinese Taipei,
+    Japan, India, United Kingdom, Canada. Poland, Spain, Italy, Germany, USA, People''s
+    Republic of China, Republic of Korea, and Brazil (Figure 4).
+
+
+    ![Figure 4](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/picture4.png/@@images/22ae2ba7-e305-41fa-aa5c-d468112fd460.jpeg)
+
+
+    ##### **Figure 4.** Countries exporting NAWI to Colombia are shown in red; Colombia
+    is shown in green.
+
+
+    Colombia, which became an OIML Member State in 2012, issued its first regulations
+    for measuring instruments in 2016, establishing that demonstration of conformity
+    is required and allowing certificates issued under the OIML-CS to be valid documents
+    for the demonstration of compliance. As of March 2025, six Colombian companies
+    have obtained OIML certificates for their measuring instruments; 90% of these
+    certificates have been issued after 2016, demonstrating the impact of the regulation.
+
+
+    ##### **![Picture5.png](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/picture5.png/@@images/3442dc60-ff60-4b01-ab30-e9b26b38be11.jpeg)Figure
+    5.**OIML certificates issued to Colombian NAWI manufacturers in the last 10 years.
+
+
+    ### 3.2 Fuel dispensers
+
+
+    As of March 2025, there are 855 different models of fuel dispenser registered
+    in SIMEL.
+
+
+    Currently, the Colombian regulation for fuel dispensers has three equivalent legal
+    acts/regulations/standards: Annex MI-005 of Directive 2014/32/EU, Section 3.30
+    of Manual No. 44 from NIST and NOM-005-SCFI-2017 – in addition to the OIML R 117:2019
+    "Dynamic measuring systems for liquids other than water". As of March 2025, 12
+    % of the models reported in SIMEL demonstrate conformity with OIML-CS certificates
+    (see Figure 6).
+
+
+    ![Figure 6](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/figure6.jpg/@@images/dd2fd3fb-15a3-47c6-87a9-e28a8acf3632.jpeg)
+
+
+    ##### **Figure 6.** Number of fuel dispensers in SIMEL as of March 2025 demonstrating
+    conformity with OIML-CS certificates or other standards.
+
+
+    These instruments arrive into Colombia from several countries: Japan, India, Canada,
+    Spain, Italy, Germany, USA, People''s Republic of China, Republic of Korea (Figure
+    7).
+
+
+    ![Figure 7](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/figure7.jpg/@@images/3de94cdb-487a-4119-bc0b-9f131338bd10.jpeg)
+
+
+    ##### **Figure 7.** Countries exporting fuel dispensers to Colombia are shown
+    in red; Colombia is shown in green.
+
+
+    As seen in Figure 6, 12% of the models of fuel dispenser registered in SIMEL,
+    correspond to OIML certificates, with 66% of those issued by CMI (Czech Metrology
+    Institute) in the Czech Republic.
+
+
+    As discussed for NAWI, not all of the registered models of fuel dispenser are
+    active in SIMEL, as manufacturers or importers can desactivate the registration
+    depending on the demand for a particular model. As of March 2025, 77% of the registered
+    models are active, with all registrations made since 2020. This indicates a high
+    demand for these models in the Colombian market due to their metrological reliability,
+    features, and long lifetime.
+
+
+    ## Conclusions
+
+
+    The two main types of measuring instruments affecting commercial transactions
+    in Colombia are NAWI and fuel dispensers. These were therefore the first measuring
+    instruments to be regulated in Colombia, and thus there are more records of their
+    means of conformity assessment.
+
+
+    The information in SIMEL shows hat OIML certificates occupy a significant portion
+    of the conformity assessment market for NAWI and Liquid Fuel Dispensers in Colombia.
+    Approximately two-thirds of the agents introducing these measuring instruments
+    into the market use this type of certification to demonstrate the conformity of
+    at least one of their models.
+
+
+    The development of the quality infrastructure and the issuance of regulations
+    related to measuring instruments in Colombia have been a driving force behind
+    the country''s growth. Before regulations for measuring instruments existed, only
+    one company in the country held an OIML certificate for a single model. Now, six
+    Colombian companies hold this type of certification, allowing them to be competitive
+    not only in the domestic market but also in the 37 countries identified as OIML-CS
+    users [1].
+
+
+    The lack of laboratories to perform some of the tests required for type approval,
+    the opening of markets, regulatory mechanisms to avoid unnecessary obstacles to
+    trade, and the strictness of the OIML in issuing its recommendations have made
+    these standards a valuable alternative for achieving equivalence with Colombian
+    regulations. This has consolidated OIML certificates as a useful tool within the
+    framework of the country''s quality infrastructure, not only for manufacturers
+    and importers but also for the legal metrology surveillance and control authority,
+    given that it is easy to verify that the information uploaded to SIMEL is authentic,
+    since it is accessible on the OIML website.
+
+
+    ## References
+
+
+    [1] OIML Certification System (OIML-CS) List of Utilisers, Associates and their
+    scopes: [https://www.oiml.org/en/oiml-cs/docs/oiml-util-and-assoc-summary-table.pdf](https://www.oiml.org/en/oiml-cs/docs/oiml-util-and-assoc-summary-table.pdf)
+
+
+    [2] Decree 1595, 2015, Presidency of Colombia (2015) *Función Pública.* Available
+    from [https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=62889](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=62889)
+
+
+    [3] UNIDO (2022). *Quality Infraestructure for Sustainable Development Index*.
+    Available from [https://hub.unido.org/qi4sd/COL?year=2022&compare=GDP&value=L](https://hub.unido.org/qi4sd/COL?year=2022&compare=GDP&value=L)'
+- article: 05-20250204
+  text: '## 1 Introduction
+
+
+    ### 1.1 Motivation
+
+
+    As important as it is for a well-functioning modern society, legal metrology is
+    often not seen or recognized by the larger public. In Austria, for instance, the
+    initial and subsequent verifications of measuring instruments used to be visible
+    exclusively by means of the verification stamp sealing the instrument against
+    tampering. While this may be a reassuring sign for some consumers and end users,
+    others are less convinced and request additional documentation or inspections
+    from the national authority. In either case, the legal metrology process, as well
+    as the sophisticated measurement, traceable to the International System of Units
+    (SI), remains invisible.
+
+
+    This is also the case for legal metrological control of measuring instruments
+    put on the market in Europe under the Measuring Instruments Directive (2014/32/EU) [1]
+    and the Directive on Non-Automatic Weighing Instruments (2014/31/EU) [2].
+
+
+    The aims of this article are to show how digital transfer of information can:
+
+
+    - facilitate access to information on legal metrological control
+
+    - increase trust in measurements under legal metrological control
+
+    - improve transparency of proceedings in this context
+
+    - increase visibility of legal metrology
+
+    - contribute to the information and education of the general public on the public
+    purpose and benefit of legal metrological control
+
+
+    In this article, we will show how a simple app makes the national process of initial
+    and subsequent verifications more transparent in Austria. We will present how
+    this digitalization project at the Federal Office of Metrology and Surveying (BEV)
+    has delivered practical results [3] and how this could be extended to measuring
+    instruments placed on the market through the two mentioned EU directives.
+
+
+    We will summarize how measuring instruments are placed on the market in Europe
+    and which information is currently transferred to the consumer or end user. We
+    will point out room for improvement and show how digitalization of public services
+    can be used to realize this improvement.
+
+
+    ### 1.2 Building trust through digital access to information
+
+
+    Providing access to measurement data through digital solutions offered by authorities
+    or official institutions helps build trust. When users know that verification
+    and calibration data originate from an authorized source, they are more likely
+    to rely on its accuracy and authenticity.
+
+
+    Austria has taken a major step towards digitalization in the management of measuring
+    instruments by introducing a system that allows instant access to national verification
+    and calibration data via QR codes ([Figure 1](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/figure1)).
+    This innovation, implemented through the Test Equipment Management Application
+    (MMAPP) and the Test Equipment Verification Information System (MMEII) [3], enhances
+    efficiency, reduces administrative workload, and improves transparency for businesses,
+    institutions, and the public.
+
+
+    ![Picture1.png](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250204/picture1.png)
+
+
+    ##### **Figure 1.** MMEII/MMAPP QR Code on instruments, information directly on
+    the mobile device.
+
+
+    Even as machine-readable data becomes more prevalent, human readability remains
+    crucial – especially in the field of verification, where precision and credibility
+    are equally important. By scanning the QR code, users can directly read calibration
+    certificates and obtain human-readable information on verifications. A transparent
+    system such as MMAPP ensures that users, from industry professionals to consumers,
+    can confidently access up-to-date measurement data without concerns about accuracy
+    or data integrity.
+
+
+    We believe that this system could also be of use for the procedures used to place
+    measuring instruments on the market according to the directives.
+
+
+    ## 2 Legal metrology in EU directives on measuring instruments
+
+
+    ### 2.1 Placing measuring instruments on the market in Europe
+
+
+    Measuring instruments in the European Union have to fulfil the requirements of
+    the Directives (2014/32/EU) [1] and (2014/31/EU) [2] if the EU member state has
+    defined in its legislation that they are subject to legal metrological control
+    (e.g. initial and possibly subsequent verifications). Examples of instruments
+    covered by these directives are meters for gas, water, electricity and thermal
+    energy, weighing instruments, length measuring instruments of various kinds, measuring
+    systems for liquids other than water, taximeters, and capacity serving measures.
+
+
+    The compliance of a measuring instrument with these directives is determined in
+    a conformity assessment procedure, usually carried out by a designated conformity
+    assessment body – the “notified body”. The conformity assessment procedure can
+    take different forms (“modules”, in the terminology of the directives) and involves
+    technical testing of the instruments and/or prototypes, or assessments of the
+    instrument manufacturer’s quality assurance systems. In all cases, the metrological
+    control of the measuring instrument through traceable calibration is part of the
+    process.
+
+
+    Instruments that have been found to fulfil the requirements of the applicable
+    directive carry the conformity marking (Figure 2): a CE marking, the supplementary
+    metrology marking and, if applicable, the 4-digit identification number of the
+    notified body.
+
+
+    ![Figure 2](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250204/picture2.png)
+
+
+    ##### **Figure 2.** Example of a conformity marking.
+
+
+    Once the instrument is placed on the market, it is recognized as compliant with
+    the directive in all EU member states; additional initial verification procedures
+    are obsolete. In the continuing operating life of the instrument, subsequent verifications
+    and in-service inspections may be carried out in each member state according to
+    national legislation.
+
+
+    ### 2.2 Information transfer to the consumer and (in)visibility of legal metrology
+
+
+    Once on the market, the most recognizable marking on the instrument is the CE
+    marking. Consumers are familiar with its appearance on a large number of different
+    products because it designates conformity with many EU directives and regulations,
+    not just those on measuring instruments. In contrast, the meaning of the metrology
+    marking and the identification number of the notified body (Figure 2) is often
+    not understood. Through the identification number, the involved notified body
+    and its scope of notification can be traced. The metrology marking designates
+    the instrument as under legal metrological control, but this meaning, as well
+    as its connection to sophisticated and reliable measurements that are traceable
+    to the SI, is not a part of general knowledge.
+
+
+    Aside from the conformity marking, information is also transferred to the user
+    or consumer by the EU declaration of conformity. It is issued by the manufacturer
+    and contains necessary information to allow *product* traceability, required information
+    declaring the manufacturer’s responsibility for conformity, and concise information
+    on the legal procedure and its technical background. This latter information –
+    lists of harmonized standards or references to technical specifications; the module
+    chosen to establish conformity; the name, number and certificates of the notified
+    body – pertains to legal metrology: The certificates of the notified body and
+    the declaration of conformity are issued on the basis of measurement reports,
+    which contain information on traceability to the SI, but this is unclear to anyone
+    unfamiliar with the modules.
+
+
+    Nonetheless, consumers are interested in whether their electricity meter reading
+    is accurate, whether they paid the correct fare for their taxi ride, or if they
+    are served the full 0.25 l of drink they are being charged for. Often, they are
+    familiar with the concept of verification, but are unaware of the conceptual connection
+    between this process and the conformity marking. As a result, legal metrology
+    institutes and authorities regularly receive requests inquiring about the verification
+    status or correctness of measuring instruments. Just as for the national verifications,
+    there are sometimes requests for certificates, measurement data or other forms
+    of further evidence, even though the metrological control and successful conformity
+    assessment are evident to the trained eye by the clear and indelible conformity
+    marking.
+
+
+    ### 2.3 Access to information on legal metrology
+
+
+    Gaining access to the information on the legal metrology behind the conformity
+    marking is time-consuming. If the consumer has no prior knowledge, the educational
+    work required to elucidate the meaning of the conformity marking and to interpret
+    the declaration of conformity may possibly be accomplished through skilful research
+    and correct assembly of publicly available information. It is, however, somewhat
+    unlikely that the consumer is willing to go through this research and trust their
+    own conclusions, rather than to contact the national authority responsible for
+    verifications.
+
+
+    Assuming that the consumer has, or has successfully gained, the required knowledge,
+    there are still obstacles. The declaration of conformity is legally required to
+    be provided with the instrument upon delivery to the end user (for example, the
+    electricity provider), but not necessarily the consumer (who is required to pay
+    the electricity bill). Tracing the notified body, including the scope and validity
+    of its notification on the appropriate website (NANDO - New Approach Notified
+    and Designated Organisations Information System [4]), is possible, but not fast.
+    The certificates issued by a notified body may or may not be publicly available.
+    Declarations of conformity and certificates of notified bodies are often issued
+    as electronic documents (PDFs), and either sent by mail or generated through websites.
+    In some cases, they are still issued as paper documents.
+
+
+    Last, but not least, if only the declaration of conformity is available to the
+    consumers, they are asked to solely trust the manufacturer declaring their compliance
+    with EU directives. The role of the notified body as an independent third party
+    and the associated trust in legal metrological control is obscured by the lack
+    of direct information transfer.
+
+
+    In conclusion, while both the conformity marking and the declaration of conformity
+    contain information on legal metrological control and designate its validity,
+    the meaning is most likely lost to the majority of consumers and end users due
+    to the lack of easy access to information.
+
+
+    We have identified the following information linked to legal metrological control
+    that is worth transferring to the general public more directly in order to improve
+    trust in legal metrology:
+
+
+    - the meaning of the metrology marking;
+
+    - the meaning of “metrological control” and the fact that the measurement is traceable
+    to the SI;
+
+    - information on which measurement value (if the instrument has more than one
+    function) is under metrological control;
+
+    - the role of the notified body;
+
+    - the scope of its notification; and
+
+    - possibly information on required subsequent verifications, which are outside
+    the scope of the two EU directives, but of great interest to the user.
+
+
+    While all of this information is, in principle, publicly available, easy access
+    to this type of annotated information, elucidation of terminology and the meaning
+    of specialized concepts could greatly reduce the time and effort spent both by
+    consumers and national authorities clarifying requests. In addition, a better
+    and quicker understanding of the meaning of the conformity marking can improve
+    trust in transparent and accountable public institutions. Finally, legal metrology
+    and the reliable efforts going into its maintenance become more visible.
+
+
+    ## 3 Improving visibility and transparency through digitalization
+
+
+    ### 3.1 The need for digital transformation
+
+
+    There is a growing need for easily accessible verification systems which are clear,
+    easy to use, and readily available, as highlighted by input from industry players,
+    testing organizations, and government agencies. Currently, consumers often find
+    themselves without user-friendly insight into verification information, putting
+    their faith in manufacturers'' assurances of compliance. The need for readily
+    accessible and trustworthy data is on the rise, especially since regulatory bodies
+    overseeing measurement standards are constantly fielding questions regarding the
+    verification history of measuring devices.
+
+
+    A crucial element of Europe''s digital shift is the creation of the Digital Product
+    Passport (DPP) [5]. This initiative seeks to furnish standardized, machine-interpretable
+    product information, boosting transparency and accountability throughout a product''s
+    entire life cycle. The DPP is intended to serve as a repository for essential
+    product details, including sustainability metrics, regulatory adherence documentation,
+    and technical blueprints. The future holds great potential for the DPP to be enhanced
+    by incorporating machine-readable verification certificates. This integration
+    would streamline access to legal metrology information, enabling both consumers
+    and regulatory bodies to quickly and effortlessly confirm a product''s adherence
+    to standards, eliminating the need for paper documentation or time-consuming manual
+    inquiries.
+
+
+    A hurdle for incorporating digital verification certificates into the DPP stems
+    from differing re-verification timelines among EU countries [6]. Each country
+    has its own schedules for these follow-up checks. Thus, a measuring device compliant
+    in one nation could require reverification earlier in another. If these digital
+    certificates were part of the DPP, systems would need to precisely reflect these
+    country-specific validity periods. This could complicate mutual recognition of
+    metrological compliance across borders and bring up issues regarding uniformity
+    within the EU’s legal metrology system.
+
+
+    The National Metrology Institute of Austria (Federal Office of Metrology and Surveying,
+    BEV) has already taken significant steps in enhancing visibility and accessibility
+    of verification data through the MMEII (Test Equipment Verification Information
+    System) customer portal. This platform allows consumers to access digital verification
+    certificates via QR codes, providing instant confirmation of a measuring instrument’s
+    validity. Applying this principle more broadly could further empower consumers,
+    enabling them to retrieve declarations of conformity digitally. This would be
+    particularly beneficial for cross-border transactions, as it could allow Austrian
+    consumers to access conformity declarations issued by foreign authorities in a
+    standardized, user-friendly format.
+
+
+    The overarching goal of digital transformation in legal metrology is to strengthen
+    user experience and consumer trust. By leveraging technologies such as the Digital
+    Product Passport and integrating machine-readable compliance data, authorities
+    can ensure that verification and conformity processes are more transparent, efficient,
+    and accessible to all stakeholders.
+
+
+    ### 3.2 QR codes and web applications for seamless access
+
+
+    The integration of QR codes on all measuring instruments verified at BEV provides
+    a simple and direct method for accessing relevant calibration and verification
+    data. Users can scan the QR code at any time to retrieve publicly available verification
+    information without authentication.
+
+
+    The MMEII system provides:
+
+
+    - verification status: Instant access to the current verification status of the
+    measuring device;
+
+    - random sample data: Insights into random sampling procedures and results.
+
+
+    This solution overcomes the long-standing challenge of critical verification information
+    being not directly visible on the device itself. With this digital system, users
+    can retrieve all relevant details – such as manufacturer, calibration authority,
+    date of last verification, and validity period – without requiring physical labels
+    or additional paperwork. The MMAPP system mentioned in Section 1.2 offers extended
+    functionalities to authorized users, such as companies, so they can:
+
+
+    - manage measuring instruments efficiently,
+
+    - schedule calibrations and verifications,
+
+    - monitor deadlines and compliance requirements and
+
+    - access structured reports and detailed documentation.
+
+
+    The user-friendly interface allows instruments to be organized by location, laboratory
+    assignment, or verification status, ensuring a streamlined workflow. Additionally,
+    the system supports structured data provision, enabling automated integration
+    into ERP systems and internal reporting tools, reducing manual administrative
+    work and improving data accuracy.
+
+
+    In the near future we intend to extend the MMEII system on a voluntary basis to
+    the measuring instruments placed on the market through the two EU directives by
+    providing concise additional information such as the points listed in Section
+    2.3.
+
+
+    Attaching a QR code on instruments is possible for procedures in which instruments
+    are directly tested by a notified body (modules F, F1, G). It may be more challenging
+    to establish a procedure to do this for modules in which the manufacturer’s quality
+    control system is assessed, as the notified body has no direct access to the instruments.
+
+
+    ### 3.3 Challenges of practical implementation
+
+
+    In implementing the MMEII system, we also recognized the potential challenges
+    posed by such an undertaking. Currently, Austria has approximately 5.5 million
+    electricity meters, with a total of around 10 million measuring devices in use.
+    However, only 1.3 million meters are verified each year. This means, it would
+    take 10 to 15 years for all devices to be gradually added to the MMEII system.
+
+
+    Recognizing that customers may hesitate to use the system if they cannot find
+    their devices within the MMEII system, BEV engaged in discussions with Austria’s
+    largest energy suppliers. Their response was overwhelmingly positive: to accelerate
+    adoption, these suppliers agreed to upload all their measuring devices into the
+    database, even those that have not yet undergone official verification.
+
+
+    To maintain transparency, a disclaimer will clearly indicate which devices have
+    not yet been verified by an official authority. Despite this, suppliers are eager
+    to participate because they recognize that customers place greater trust in BEV
+    as an official body than in the energy providers themselves. This approach ensures
+    a rapid expansion of the database, improving usability and adoption rates.
+
+
+    A key goal ensuing from the collected insights and experiences is to ensure that
+    measurement data are not only available in machine-readable formats but also easily
+    readable and understandable for end users. Many individuals and businesses lack
+    technical expertise but still need to work with verification and calibration data.
+
+
+    By embedding QR codes that directly link to relevant verification information,
+    the system enables a wide audience to access the necessary data without significant
+    barriers. This approach ensures that digital transformation does not exclude non-technical
+    users but rather empowers them with a user-friendly way to retrieve essential
+    measurement data.
+
+
+    ## 4 Benefits and conclusions
+
+
+    The introduction of digital solutions can significantly improve the management
+    of measuring instruments and their verification processes. The integration of
+    the MMAPP and MMEII systems at BEV represents a forward-thinking approach to measurement
+    data management. By leveraging modern web technologies and mobile applications,
+    a scalable and always-available solution is provided to end-users and consumers.
+
+
+    Instead of relying on time-consuming personal inquiries at national authorities,
+    users can retrieve and manage their data instantly. This digital transformation
+    leads to:
+
+
+    - faster, real-time access to calibration and verification reports
+
+    - significant reduction of administrative workload
+
+    - reduced reliance on paper documentation
+
+
+    For MMAPP users, the benefits extend to:
+
+
+    - improved efficiency in measurement management
+
+    - seamless integration with existing business processes and digital systems
+
+    - improved planning and scheduling of maintenance and re-verification deadlines
+
+    - reduction of administrative workload through automation and integration with
+    ERP systems
+
+
+    We see great benefits in the potential extension of these systems to the procedures
+    of the EU Directives on measuring instruments and non-automated weighing instruments.
+    Here, the benefits also serve a more general educational purpose by making legal
+    metrology more visible to the consumers. We expect that the digitalization of
+    the information will lead to
+
+
+    - a more efficient dissemination of relevant information on the verification status
+    of the instruments
+
+    - improved understanding of the meaning of the conformity marking and the role
+    of the notified body
+
+    - improved visibility of traceability to the SI
+
+    - increased trust in measurements
+
+    - increased trust in both national authorities and the harmonized European process
+
+    - a better understanding of the role of legal metrology in the procedures that
+    place measuring instruments on the market in Europe
+
+
+    Austria''s approach may serve as an inspiration to integrate accurate and reliable
+    verification processes into digital workflows while ensuring and improving accessibility
+    of important information to the consumers. The continued development of such digital
+    solutions will lead to greater transparency and accountability of public services.
+
+
+    ## References
+
+
+    [1] *Directive 2014/32/EU of the European Parliament and of the Council of 26
+    February 2014 on the harmonisation of the laws of the Member States relating to
+    the making available on the market of measuring instruments*. EUR-Lex. [Online].
+    Available: [https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0032](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0032).
+    [Accessed: 2 Oct. 2025].
+
+
+    [2] *Directive 2014/31/EU of the European Parliament and of the Council of 26
+    February 2014 on the harmonisation of the laws of the Member States relating to
+    the making available on the market of non-automatic weighing instruments*. EUR-Lex.
+    [Online]. Available: [https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0031](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0031).
+    [Accessed: 2 Oct. 2025].
+
+
+    [3] *Measuring Instruments* BEV – Federal Office of Metrology and Surveying. [Online].
+    Available: [https://www.bev.gv.at/en/Press/News/Measuring-Instruments.html](https://www.bev.gv.at/en/Press/News/Measuring-Instruments.html). [Accessed:
+    2 Oct. 2025].
+
+
+    [4] *NANDO (New Approach Notified and Designated Organisations ) Information System
+    on Notified Bodies*. European Commission. [Online]. Available: [https://webgate.ec.europa.eu/single-market-compliance-space/notified-bodies](https://webgate.ec.europa.eu/single-market-compliance-space/notified-bodies). [Accessed:
+    2 Oct. 2025].
+
+
+    [5] *EU’s Digital Product Passport: Advancing Transparency and Sustainability*.
+    Data.europa.eu. [Online]. Available: [https://data.europa.eu/en/news-events/news/eus-digital-product-passport-advancing-transparency-and-sustainability](https://data.europa.eu/en/news-events/news/eus-digital-product-passport-advancing-transparency-and-sustainability).
+    [Accessed: 2 Oct. 2025].
+
+
+    [6] *Country Information | WELMEC* WELMEC. [Online]. Available: [https://www.welmec.org/legal-metrology-information/country-information](https://www.welmec.org/legal-metrology-information/country-information).
+    [Accessed: 2 Oct. 2025].'
+- article: 06-20250205
+  text: '## Abstract
+
+
+    The increasing adoption of direct current (DC) energy across various applications
+    – such as energy storage systems, DC microgrids, and electric vehicle (EV) charging
+    infrastructure – demonstrates a clear shift toward DC-based solutions. Unlike
+    alternating current (AC) systems, DC microgrids offer significant advantages,
+    including reduced power conversion losses, lower costs, and more compact system
+    designs. As a result, accurately measuring DC energy has become essential, particularly
+    for billing applications.
+
+
+    Several product standards for DC meters have emerged in recent years to support
+    this transition. Additionally, the International Organization of Legal Metrology
+    (OIML) is actively developing a dedicated Recommendation for these instruments.
+    In Europe, while the Measuring Instruments Directive (MID) was initially intended
+    for AC meters, it is already being applied to certify DC meters. Moreover, the
+    European Commission has proposed amendments to the MID that explicitly incorporate
+    DC meters. Despite these advancements, the broader integration of DC technologies
+    into existing infrastructure remains challenging.
+
+
+    ## Introduction
+
+
+    Electricity is essential to modern society, powering homes, industries, and transportation.
+    Historically, AC has been the dominant method for generating, transmitting, and
+    distributing electrical energy. However, recent technological advancements are
+    challenging this paradigm, as DC emerges as a compelling alternative for many
+    applications.
+
+
+    This article examines the increasing relevance of DC energy, particularly in the
+    context of metering and legal metrology. It explores the evolving regulatory landscape
+    in Europe, recent advancements in DC meter product standards, and ongoing efforts
+    within OIML to establish a dedicated Recommendation. Additionally, practical experiences
+    with DC meter certification and future industry developments are discussed.
+
+
+    ## The Growing Importance of DC Energy
+
+
+    Modern electrical systems increasingly rely on DC, driven by the widespread adoption
+    of energy storage systems and the shift toward renewable energy. Unlike AC, which
+    requires frequent conversions to interface with DC-based technologies, a fully
+    integrated DC system eliminates unnecessary energy losses associated with these
+    conversions.
+
+
+    Photovoltaic (PV) systems and batteries inherently operate on DC. In a traditional
+    AC-based system, energy from a PV array or battery must be converted multiple
+    times – first from DC to AC for grid compatibility, then back to DC for storage
+    or consumption. By adopting DC-based power distribution, we can eliminate these
+    intermediate conversions and improve overall efficiency.
+
+
+    DC power also offers inherent stability advantages. Unlike AC systems, which can
+    experience disruptions from harmonic distortions, DC provides a constant, oscillation-free
+    energy flow. This makes DC microgrids more resilient and reliable. Additionally,
+    DC enables faster and more efficient charging of energy storage systems, particularly
+    in high-power applications such as EV charging infrastructure.
+
+
+    The development of DC microgrids further supports this transition. These systems
+    integrate DC loads, energy storage, and renewable generation sources, minimizing
+    reliance on AC grid connections. Compared to AC microgrids, their DC counterparts
+    require fewer energy conversions, reducing power losses and improving system efficiency.
+    Moreover, DC microgrids eliminate issues related to reactive power, further optimizing
+    performance.
+
+
+    ## Legal Metrology for DC Meters in Europe
+
+
+    As the adoption of DC energy increases, the need for accurate and legally recognized
+    DC metering becomes critical – particularly for billing applications. Historically,
+    legal metrology frameworks have focused on AC metering. In Europe, the MID (2014/32/EU),
+    which has been in force since 2006, specifies in its Annex V requirements for
+    active electrical energy meters.  While traditionally these requirements have
+    been interpreted as applying only to AC meters, this perspective is evolving.
+
+
+    Several factors support the inclusion of DC meters within the existing MID framework:
+
+
+    - The term "active electrical energy" encompasses both AC and DC energy, suggesting
+    no fundamental limitation to AC-only applications.
+
+    - DC meters can meet the same instrument-specific requirements outlined in the
+    directive.
+
+    - The European Commission''s Mandate M/541 specifically requested the development
+    of standards for DC meters, signalling regulatory intent to include them under
+    the MID.
+
+
+    In November 2024, the European Commission further clarified this position by proposing
+    an amendment to the MID explicitly incorporating DC meters into Annex V. This
+    amendment is expected to take effect within the next few years and provide a clear
+    legal pathway for DC meter certification.
+
+
+    ## Advancements in DC Meter Product Standards
+
+
+    The certification of DC electricity meters requires well-defined product standards.
+    Such standards were lacking until recently, but significant progress has been
+    made since 2020:
+
+
+    - **Germany (2020):** VDE-AR-E 2418-3-100 introduced a national standard for metering
+    within EV charging infrastructure, including Annex A for DC meters.
+
+    - **United States (2021):** ANSI C12.32 established commercial, revenue-grade
+    DC meter requirements aligned with OIML R 46.
+
+    - **International Electrotechnical Commission (2021):** IEC 62053-41 defined measurement
+    requirements for DC electrical energy in conjunction with IEC 62052-11:2020.
+
+    - **Europe (2023):** EN 50470-4 adapted IEC 62053-41 for European applications,
+    with the goal of becoming a harmonized MID standard.
+
+
+    These developments mark a significant breakthrough, providing a solid foundation
+    for DC meter assessment and certification.
+
+
+    ## Ongoing OIML Developments
+
+
+    Recognizing the need for a dedicated international Recommendation for DC meters,
+    [OIML Technical Committee 12 (TC12)](https://www.oiml.org/tc-sc-pg/scinfo_view?idsc=61)
+    has undertaken efforts to establish one. Initially, the plan was to modify [OIML
+    R 46:2012](https://www.oiml.org/en/files/pdf_r/r046-p-e12.pdf) "Active Electrical
+    Energy Meters" to accommodate DC meters. However, incorporating DC metering requirements
+    within the existing framework proved complex. Instead, a separate Recommendation
+    is now being developed within [Project Group P4](https://www.oiml.org/projectedit_view?idproject=528),
+    led by Katya Delak (United States).
+
+
+    The Working Draft includes:
+
+
+    - **Part 1: Metrological and Technical Requirements** – accuracy classes, environmental
+    influences, and disturbance factors.
+
+    - **Part 2: Metrological Controls and Performance Tests** – verification procedures
+    and compliance testing.
+
+
+    This effort aligns with [OIML G 22:2022](https://www.oiml.org/en/files/pdf_g/g022-e22.pdf)
+    "Electric Vehicle Supply Equipment (EVSE)", which is also being transitioned into
+    a full Recommendation. These two Recommendations will work in harmony to ensure
+    consistency across DC metering and EV charging infrastructure.
+
+
+    ## Experiences with DC Meter Certification
+
+
+    In Europe, MID approvals for DC meters are already being issued. However, DC metering
+    presents unique challenges compared to traditional AC metering:
+
+
+    - Design considerations: High-current DC meters (e.g., 600 A for standard EVSE,
+    up to 1,500 A for megawatt charging) require robust designs. Some manufacturers
+    separate the sensor unit from the display unit, enabling flexible installation
+    within EV charging stations.
+
+    - Measurement techniques: While some meters use digital sensors, others rely on
+    external shunts with analogue signal processing.
+
+    - Testing limitations: Until recently, test bench manufacturers lacked suitable
+    setups for DC metering. While progress has been made, challenges remain for high-current
+    and high-voltage applications.
+
+    - Thermal effects: Proper connection design is critical to minimizing resistance-related
+    heating, which can impact measurement accuracy.
+
+
+    As testing capabilities continue to advance, these challenges will be addressed,
+    improving the reliability and accessibility of DC meter certification.
+
+
+    ## Future Outlook
+
+
+    The transition toward DC energy is accelerating, supported by emerging product
+    standards and regulatory frameworks. However, broader integration into existing
+    infrastructure remains a hurdle.
+
+
+    To address this, NMi, in collaboration with the Current/OS Foundation, is actively
+    working on safety standards and regulations to ensure the secure and efficient
+    deployment of DC technologies. Engaging regulatory authorities and industry stakeholders
+    is essential to fostering widespread adoption and maximizing the benefits of DC
+    energy.
+
+
+    By overcoming these challenges, the energy sector can fully harness the potential
+    of DC technologies – enhancing efficiency, reducing costs, and contributing to
+    a more sustainable energy future.'

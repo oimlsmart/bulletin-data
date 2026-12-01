@@ -1,0 +1,163 @@
+schema_version: 1
+id: 1971-03
+pubid: OIML Bulletin 1971-03
+dir: 1971/03
+era: image
+volume: XII
+issue_number: '3'
+published: 1971-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1971-bulletin-44.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1971-03-01
+  slug: recommandation-internationale-oiml-n-7-thermometres-medicaux
+  title: 'Recommandation internationale OIML n” 7: Thermomètres médicaux (à mercure,
+    en verre, avec dispositif à maximum)'
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandation internationale OIML n” 7: Thermomètres médicaux (à mercure,
+    en verre, avec dispositif à maximum)'
+- seq: 2
+  pubid: OIML Bulletin 1971-03-02
+  slug: ordonnance-concernant-les-declarations-qui-valent-engagement
+  title: Ordonnance concernant les déclarations qui valent engagement dans le commerce
+    des biens en quantités mesurables Loi Suisse
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 13
+    to: 25
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Ordonnance concernant les déclarations qui valent engagement dans le commerce
+    des biens en quantités mesurables Loi Suisse
+- seq: 3
+  pubid: OIML Bulletin 1971-03-03
+  slug: examination-of-domestic-gas-meters-in-the-united-kingdom
+  title: Examination of domestic gas meters in the United Kingdom by a sampling system
+  authors:
+  - G.R. BOREHAM
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 26
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1971-03-05
+  slug: extrari-du-report-of-the-55th-national-conference-on-weights
+  title: Extrari du « Report of the 55th National Conference on 'Weights and Measures
+    19/0 » — USA
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 29
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Extrari du « Report of the 55th National Conference on 'Weights and Measures
+    19/0 » — USA
+- seq: 5
+  pubid: OIML Bulletin 1971-03-06
+  slug: allocution-de-mr-aj-van-male-president-du-comite
+  title: Allocution de Mr AJ. van MALE, Président du Comité International de Métrologie
+    Légale.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Allocution de Mr AJ. van MALE, Président du Comité International de Métrologie
+    Légale.
+- seq: 6
+  pubid: OIML Bulletin 1971-03-07
+  slug: note-sur-la-reunion-du-secretariat-rapporteur-compteurs-de
+  title: Note sur la réunion du Secrétariat-rapporteur « Compteurs de liquides autres
+    que beau — Braunschweig - juin 1971.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 37
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Note sur la réunion du Secrétariat-rapporteur « Compteurs de liquides
+    autres que beau — Braunschweig - juin 1971.
+- seq: 7
+  pubid: OIML Bulletin 1971-03-09
+  slug: etudes-metrologiques-entreprises
+  title: Etudes métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etudes métrologiques entreprises
+- seq: 8
+  pubid: OIML Bulletin 1971-03-10
+  slug: etats-membres-de-1-organisgtion-internationale-de-metrologie
+  title: Etats-membres de 1'OrganisGtion internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats-membres de 1'OrganisGtion internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

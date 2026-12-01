@@ -1,0 +1,234 @@
+schema_version: 1
+id: 1997-02
+pubid: OIML Bulletin 1997-02
+dir: 1997/02
+era: image
+volume: XXXVIII
+issue_number: '2'
+published: 1997-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-april-1997.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1997-02-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1997-02-02
+  slug: automatic-control-of-20-kg-and-50-kg-weights-in-large
+  title: Automatic control of 20 kg and 50 kg weights in large numbers - A. Helms
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1997-02-03
+  slug: calibration-of-weights-and-surface-roughness
+  title: Calibration of weights and surface roughness
+  authors:
+  - T. Myklebust, H. Kallgren, P. Lau, L. Nielsen
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 8
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1997-02-04
+  slug: accurate-weighing-in-motion-of-vehicles-at-low-speed
+  title: Accurate weighing in motion of vehicles at low speed
+  authors:
+  - L. Brulant
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 18
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1997-02-05
+  slug: calibration-of-flexible-tapes-to-ppm-accuracy-level
+  title: Calibration of flexible tapes to ppm accuracy level
+  authors:
+  - B. Rosenberg, C. S. C. Munteanu
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 25
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1997-02-06
+  slug: optimum-traceability-type-hierarchies
+  title: Optimum traceability type hierarchies
+  authors:
+  - Kisets
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 30
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1997-02-07
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1997-02-08
+  slug: the-development-of-metrology-in-mauritius-k-ramful
+  title: The development of metrology in Mauritius - K. Ramful
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 37
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1997-02-09
+  slug: interamerican-accreditation-cooperation-iaac
+  title: InterAmerican Accreditation Cooperation (IAAC)
+  authors:
+  - Communiqué
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 40
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: InterAmerican Accreditation Cooperation (IAAC)
+- seq: 10
+  pubid: OIML Bulletin 1997-02-10
+  slug: the-verification-and-test-laboratory-accreditation-system-of
+  title: The verification and test laboratory accreditation system of the Republic
+    of Belarus
+  authors:
+  - N. Kusakin
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 41
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1997-02-11
+  slug: the-establishment-of-a-regional-metrology-network-in-south
+  title: The establishment of a regional metrology network in South Africa - M. Kochsiek
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 43
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1997-02-12
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 13
+  pubid: OIML Bulletin 1997-02-13
+  slug: report-on-oiml-technical-activities-1996-1997-reports-on
+  title: 'Report on OIML technical activities 1996-1997 Reports on OIML meetings:
+    Presidential Council and TC 17/SC 7 OIML Certificate system 11th WELMEC committee
+    meeting New publications'
+  authors:
+  - General information
+  lang: en
+  section: null
+  kind: news
+  pages:
+    from: 45
+    to: 87
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

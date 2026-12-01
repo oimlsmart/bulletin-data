@@ -1,0 +1,243 @@
+schema_version: 1
+id: 2003-02
+pubid: OIML Bulletin 2003-02
+dir: 2003/02
+era: digital-pdf
+volume: XLIV
+issue_number: '2'
+published: 2003-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_apr_2003.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2003-02-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2003-02-02
+  slug: calibration-of-electronic-nonautomatic-weighing-instruments
+  title: Calibration of electronic nonautomatic weighing instruments
+  authors:
+  - Error analysis - Paschalis Tsimitras
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-calibration-of-electronic-nonautomatic-weighing-instruments.md
+- seq: 3
+  pubid: OIML Bulletin 2003-02-03
+  slug: seminar-2020
+  title: ■ seminar 2020
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-seminar-2020.md
+- seq: 4
+  pubid: OIML Bulletin 2003-02-04
+  slug: desirable-legal-metrology-framework-for-the-aplmf
+  title: Desirable legal metrology framework for the APLMF
+  authors:
+  - Akira Ooiwa
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-desirable-legal-metrology-framework-for-the-aplmf.md
+- seq: 5
+  pubid: OIML Bulletin 2003-02-05
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-evolutions.md
+- seq: 6
+  pubid: OIML Bulletin 2003-02-06
+  slug: software-in-legal-metrology
+  title: Software in legal metrology
+  authors:
+  - Ulrich Grottker &amp; Roman Schwartz
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 24
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-software-in-legal-metrology.md
+- seq: 7
+  pubid: OIML Bulletin 2003-02-07
+  slug: saint-jean-2002
+  title: ■ Saint-Jean 2002
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-saint-jean-2002.md
+- seq: 8
+  pubid: OIML Bulletin 2003-02-08
+  slug: oiml-development-council
+  title: OIML Development Council
+  authors:
+  - Task Group - 37th CIML Meeting
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 2
+    to: 80
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-development-council.md
+  title_en: OIML Development Council
+- seq: 9
+  pubid: OIML Bulletin 2003-02-09
+  slug: accounts-in-french
+  title: Accounts in French
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-accounts-in-french.md
+- seq: 10
+  pubid: OIML Bulletin 2003-02-10
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-update.md
+  title_en: ■ update
+- seq: 11
+  pubid: OIML Bulletin 2003-02-11
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2002.11 -
+    2003.01'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 12
+  pubid: OIML Bulletin 2003-02-12
+  slug: reports-oiml-tc-5-sc-1-meeting
+  title: 'Reports: OIML TC 5/SC 1 Meeting'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-reports-oiml-tc-5-sc-1-meeting.md
+- seq: 13
+  pubid: OIML Bulletin 2003-02-13
+  slug: 4th-emlmf-forum-meeting-sadcmel-seminar-9-th-aplmf-forum
+  title: 4th EMLMF Forum Meeting SADCMEL Seminar 9 th APLMF Forum Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-4th-emlmf-forum-meeting-sadcmel-seminar-9-th-aplmf-forum.md
+- seq: 14
+  pubid: OIML Bulletin 2003-02-14
+  slug: oiml-technical-activities-2002-review-2003-forecasts
+  title: 'OIML Technical Activities: 2002 Review / 2003 Forecasts'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-oiml-technical-activities-2002-review-2003-forecasts.md
+- seq: 15
+  pubid: OIML Bulletin 2003-02-15
+  slug: new-ciml-members-oiml-meetings-committee-drafts-received
+  title: New CIML Members; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-new-ciml-members-oiml-meetings-committee-drafts-received.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

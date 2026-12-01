@@ -1,0 +1,320 @@
+schema_version: 1
+id: 1992-01
+pubid: OIML Bulletin 1992-01
+dir: 1992/01
+era: image
+volume: XXXIII
+issue_number: '1'
+published: 1992-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1992-bulletin-126.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1992-01-01
+  slug: centenaire-de-la-loi-sur-les-poids-et-mesures-du-japan
+  title: Centenaire de la loi sur les poids et mesures du Japan
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centenaire de la loi sur les poids et mesures du Japan
+- seq: 2
+  pubid: OIML Bulletin 1992-01-02
+  slug: centenary-of-the-law-on-weights-and-measures-in-japan
+  title: Centenary of the law on weights and measures in Japan
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1992-01-03
+  slug: trends-in-modern-metrology-by-d-kind
+  title: Trends in modern metrology, by D. KIND
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1992-01-04
+  slug: legal-metrology-facing-the-future-by-k-birkeland
+  title: Legal metrology facing the future, by K. BIRKELAND
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Legal metrology facing the future, by K. BIRKELAND
+- seq: 5
+  pubid: OIML Bulletin 1992-01-05
+  slug: australie-pattern-approval-and-verification-of-area
+  title: AUSTRALIE - Pattern approval and verification of area measuring instruments,
+    by I. HOERLEIN
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1992-01-06
+  slug: norvege-testing-of-discontinuous-totalising-automatic
+  title: NORVÈGE - Testing of discontinuous totalising automatic weighing instruments,
+    by T. MYKLEBUST
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1992-01-07
+  slug: royaume-uni-in-motion-rail-weighbridges-and-continuous
+  title: ROYAUME-UNI - In-motion rail weighbridges and continuous belt weighers, by
+    R.G. YARWOOD
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1992-01-08
+  slug: royaume-uni-trade-by-draft-survey-or-belt-weighing-by-j-p
+  title: ROYAUME-UNI - Trade by draft survey or belt weighing, by J.P. KELLY
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1992-01-09
+  slug: travaux-de-l-oiml
+  title: Travaux de l'OIML
+  authors:
+  - Work of OIML 1991-1992
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Travaux de l'OIML
+- seq: 10
+  pubid: OIML Bulletin 1992-01-10
+  slug: nouvelle-edition-de-r-76
+  title: Nouvelle édition de R 76
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 11
+  source_url: null
+  file: null
+  title_fr: Nouvelle édition de R 76
+- seq: 11
+  pubid: OIML Bulletin 1992-01-11
+  slug: new-edition-of-r-76
+  title: New edition of R 76
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 10
+  source_url: null
+  file: null
+  title_en: New edition of R 76
+- seq: 12
+  pubid: OIML Bulletin 1992-01-12
+  slug: symposium-eurolab
+  title: Symposium Eurolab
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1992-01-13
+  slug: eurolab-symposium
+  title: Eurolab symposium
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1992-01-15
+  slug: francais
+  title: Français
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Français
+- seq: 15
+  pubid: OIML Bulletin 1992-01-16
+  slug: english
+  title: English
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 16
+  pubid: OIML Bulletin 1992-01-17
+  slug: reunions-oiml-meetings
+  title: Réunions OIML Meetings
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions OIML Meetings
+- seq: 17
+  pubid: OIML Bulletin 1992-01-19
+  slug: publications
+  title: Publications
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 18
+  pubid: OIML Bulletin 1992-01-20
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États membres de l'Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États membres de l'Organisation Internationale de Métrologie Légale
+- seq: 19
+  pubid: OIML Bulletin 1992-01-21
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 20
+  pubid: OIML Bulletin 1992-01-22
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 11
+    fr_seq: 10
+    seqs:
+    - 10
+    - 11
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

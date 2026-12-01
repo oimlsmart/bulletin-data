@@ -1,0 +1,298 @@
+schema_version: 1
+id: 2011-04
+pubid: OIML Bulletin 2011-04
+dir: 2011/04
+era: digital-pdf
+volume: LII
+issue_number: '4'
+published: 2011-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_oct_2011.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2011-04-01
+  slug: technique
+  title: ■technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■technique
+- seq: 2
+  pubid: OIML Bulletin 2011-04-02
+  slug: proposed-change-to-the-definition-of-the-kilogram
+  title: 'Proposed change to the definition of the kilogram: Consequences for legal
+    metrology'
+  authors:
+  - Richard Davis
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-proposed-change-to-the-definition-of-the-kilogram.md
+- seq: 3
+  pubid: OIML Bulletin 2011-04-03
+  slug: areas-of-leather-measured-for-the-first-time-according-to
+  title: Areas of leather measured for the first time according to OIML R 136 - Rudolf
+    Mascherek, Ingo Lohse, Frank Püschel, Michael Krystek, and Jürgen Hirsch
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 13
+    to: 16
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-areas-of-leather-measured-for-the-first-time-according-to.md
+- seq: 4
+  pubid: OIML Bulletin 2011-04-04
+  slug: metrological-traceability-and-uncertainty-of-measurement
+  title: 'Metrological traceability and uncertainty of measurement:'
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 17
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-metrological-traceability-and-uncertainty-of-measurement.md
+- seq: 5
+  pubid: OIML Bulletin 2011-04-05
+  slug: concepts-that-define-the-quality-of-measurements
+  title: Concepts that define the quality of measurements
+  authors:
+  - Elvira Buzac
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 17
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-concepts-that-define-the-quality-of-measurements.md
+- seq: 6
+  pubid: OIML Bulletin 2011-04-06
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-evolutions.md
+- seq: 7
+  pubid: OIML Bulletin 2011-04-07
+  slug: the-role-of-metrology-in-medical-devices
+  title: The role of metrology in medical devices
+  authors:
+  - Maria do Ceu Ferreira
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 22
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-the-role-of-metrology-in-medical-devices.md
+- seq: 8
+  pubid: OIML Bulletin 2011-04-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update.md
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 2011-04-09
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2011.07-2011.09'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 10
+  pubid: OIML Bulletin 2011-04-10
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-list-of-oiml-issuing-authorities.md
+- seq: 11
+  pubid: OIML Bulletin 2011-04-11
+  slug: meeting-report-oiml-tc-12
+  title: 'Meeting Report: OIML TC 12'
+  authors:
+  - Phillip Mitchell
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-meeting-report-oiml-tc-12.md
+  title_en: 'Meeting Report: OIML TC 12'
+- seq: 12
+  pubid: OIML Bulletin 2011-04-12
+  slug: meeting-report-oiml-tc-5-sc-1
+  title: 'Meeting Report: OIML TC 5/SC 1'
+  authors:
+  - George Teunisse
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-meeting-report-oiml-tc-5-sc-1.md
+- seq: 13
+  pubid: OIML Bulletin 2011-04-13
+  slug: new-mou-between-the-oiml-and-the-iec
+  title: New MoU between the OIML and the IEC
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-new-mou-between-the-oiml-and-the-iec.md
+  title_en: New MoU between the OIML and the IEC
+- seq: 14
+  pubid: OIML Bulletin 2011-04-14
+  slug: chinese-delegation-visits-the-biml
+  title: Chinese delegation visits the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 42
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-chinese-delegation-visits-the-biml.md
+- seq: 15
+  pubid: OIML Bulletin 2011-04-15
+  slug: report-27th-welmec-committee-meeting
+  title: 'Report: 27th WELMEC Committee Meeting'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 43
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-report-27th-welmec-committee-meeting.md
+  title_en: 'Report: 27th WELMEC Committee Meeting'
+- seq: 16
+  pubid: OIML Bulletin 2011-04-16
+  slug: report-workshop-20th-anniversary-of-coomet-and-the
+  title: 'Report: Workshop “20th Anniversary of COOMET” and the Competition for the
+    “Best Young Metrologist of COOMET - 2011”'
+  authors:
+  - Manfred Kochsiek
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 46
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-report-workshop-20th-anniversary-of-coomet-and-the.md
+- seq: 17
+  pubid: OIML Bulletin 2011-04-17
+  slug: new-ciml-members-new-corresponding-member-calendar-of-oiml
+  title: New CIML Members, New Corresponding Member, Calendar of OIML meetings, Committee
+    Drafts received
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-new-ciml-members-new-corresponding-member-calendar-of-oiml.md
+edge_cases:
+  multi_article_pages:
+  - page: 17
+    seqs:
+    - 4
+    - 5
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

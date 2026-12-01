@@ -1,0 +1,217 @@
+schema_version: 1
+id: 1997-04
+pubid: OIML Bulletin 1997-04
+dir: 1997/04
+era: image
+volume: XXXVIII
+issue_number: '4'
+published: 1997-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-oct-1997.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1997-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1997-04-02
+  slug: testing-of-weights-part-3
+  title: 'Testing of weights: Part 3'
+  authors:
+  - Magnetism and convection - T. Myklebust, H. Kâllgren, P. Lau, L. Nielsen
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 5
+    to: 10
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1997-04-03
+  slug: improvement-of-traceable-measurements-d-kisets
+  title: Improvement of traceable measurements - D. Kisets
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 11
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1997-04-04
+  slug: connections-between-various-interpretations-of-measurement
+  title: Connections between various interpretations of measurement uncertainty -
+    D. Bolôni
+  authors: []
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 21
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Connections between various interpretations of measurement uncertainty
+    - D. Bolôni
+- seq: 5
+  pubid: OIML Bulletin 1997-04-05
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1997-04-06
+  slug: resource-control
+  title: Resource control
+  authors:
+  - use of belt weighers in the fishing industry - R. Kleppan, E. Koren, T. Myklebust
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1997-04-07
+  slug: new-standard-in-the-russian-federation
+  title: New standard in the Russian Federation
+  authors:
+  - A. I. Astashenkov
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 29
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1997-04-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 1997-04-09
+  slug: oiml-meetings-tc-9-and-tc-9-sc-2
+  title: 'OIML meetings: TC 9 and TC 9/SC 2'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 31
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1997-04-10
+  slug: new-oiml-publications-and-committee-drafts
+  title: New OIML publications and committee drafts
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 35
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1997-04-11
+  slug: oiml-certificate-system
+  title: OIML Certificate System
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1997-04-12
+  slug: inauguration-of-the-new-justervesenet-offices-and
+  title: Inauguration of the new Justervesenet offices and laboratories XIVIMEKO World
+    Congress
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 65
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles:
+  - seq: 2
+    title: 'Testing of weights: Part 3'
+    continuation: true
+  unnumbered_front_matter: true
+  supplements: []

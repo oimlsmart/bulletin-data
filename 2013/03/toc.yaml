@@ -1,0 +1,217 @@
+schema_version: 1
+id: 2013-03
+pubid: OIML Bulletin 2013-03
+dir: 2013/03
+era: digital-pdf
+volume: LIV
+issue_number: '3'
+published: 2013-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_july_2013.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2013-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2013-03-02
+  slug: improvement-of-the-calibration-process-for-class-e1
+  title: Improvement of the calibration process for class E1 weights using an adaptive
+    subdivision method
+  authors:
+  - Adriana Valcu
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-improvement-of-the-calibration-process-for-class-e1.md
+- seq: 3
+  pubid: OIML Bulletin 2013-03-03
+  slug: application-of-truck-scales-in-the-petroleum-industry
+  title: Application of truck scales in the petroleum industry
+  authors:
+  - Luiz Gustavo do Val
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 12
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-application-of-truck-scales-in-the-petroleum-industry.md
+- seq: 4
+  pubid: OIML Bulletin 2013-03-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-evolutions.md
+- seq: 5
+  pubid: OIML Bulletin 2013-03-05
+  slug: history-of-scales-part-9-further-details-on-strain-gauge
+  title: 'History of scales - Part 9: Further details on strain-gauge load cells in
+    the technology of'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-history-of-scales-part-9-further-details-on-strain-gauge.md
+- seq: 6
+  pubid: OIML Bulletin 2013-03-06
+  slug: scales-and-weighing
+  title: scales and weighing
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-scales-and-weighing.md
+- seq: 7
+  pubid: OIML Bulletin 2013-03-07
+  slug: part-10-the-international-organization-of-legal-metrology
+  title: 'Part 10: The International Organization of Legal Metrology'
+  authors:
+  - Wolfgang Euler and Heinz Weisser
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-part-10-the-international-organization-of-legal-metrology.md
+  title_en: 'Part 10: The International Organization of Legal Metrology'
+- seq: 8
+  pubid: OIML Bulletin 2013-03-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update.md
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 2013-03-09
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2013.03-2013.05'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 32
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 10
+  pubid: OIML Bulletin 2013-03-10
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-list-of-oiml-issuing-authorities.md
+- seq: 11
+  pubid: OIML Bulletin 2013-03-11
+  slug: 16th-international-congress-of-metrology
+  title: 16th International Congress of Metrology
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 39
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-16th-international-congress-of-metrology.md
+- seq: 12
+  pubid: OIML Bulletin 2013-03-12
+  slug: new-members-committee-drafts-received
+  title: New Members, Committee Drafts received
+  authors:
+  - the BIML
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-new-members-committee-drafts-received.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles:
+  - seq: 5
+    title: 'History of scales - Part 9: Further details on strain-gauge load cells
+      in the technology of'
+    continuation: true
+  - seq: 7
+    title: 'Part 10: The International Organization of Legal Metrology'
+    continuation: true
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,0 +1,247 @@
+schema_version: 1
+id: 1999-03
+pubid: OIML Bulletin 1999-03
+dir: 1999/03
+era: image
+volume: XL
+issue_number: '3'
+published: 1999-07
+languages:
+- en
+source_pdfs:
+- oiml_bulletin_july_1999.pdf
+toc_source: ocr-serial-scan
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1999-03-01
+  slug: editorial
+  title: Editorial
+  authors: []
+  lang: en
+  section: null
+  kind: editorial
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1999-03-02
+  slug: type-testing-facilities-for-load-cells-in-the-netherlands
+  title: Type testing facilities for load cells in The Netherlands
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1999-03-03
+  slug: qualifying-measuring-instruments-based-on-the-quadratic
+  title: Qualifying measuring instruments based on the quadratic approach of the Guide
+    to the Expression of Uncertainty in Measurement
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1999-03-04
+  slug: technological-developments
+  title: TECHNOLOGICAL DEVELOPMENTS
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1999-03-05
+  slug: security-of-computerized-instruments
+  title: Security of computerized instruments
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1999-03-06
+  slug: a-legal-metrology-training-program-in-the-asia-pacific
+  title: A legal metrology training program in the Asia-Pacific Region
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1999-03-07
+  slug: metrological-infrastructures
+  title: METROLOGICAL INFRASTRUCTURES
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1999-03-08
+  slug: 75-years-of-trade-metrology-in-south-africa
+  title: 75 Years of Trade Metrology in South Africa
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1999-03-09
+  slug: excerpts-from-the-speech-given-at-the-banquet-by-mr-g
+  title: Excerpts from the speech given at the banquet by Mr. G. Faber, CIML President
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1999-03-10
+  slug: 9th-coomet-committee-meeting-12-13-may-1999-moscow
+  title: 9th COOMET Committee Meeting 12-13 May 1999, Moscow
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1999-03-11
+  slug: coomet-activity-in-the-period-between-meetings-and-tasks
+  title: COOMET activity in the period between meetings and tasks relating to the
+    increase in the effectiveness of cooperation
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1999-03-12
+  slug: dam-workshop-on-checking-the-net-content-in-prepackages
+  title: DAM Workshop on Checking the net content in prepackages
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1999-03-13
+  slug: april-22-30-1999-munich-germany
+  title: April 22-30,1999 Munich, Germany
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1999-03-14
+  slug: new-oiml-publication
+  title: New OIML Publication
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 15
+  pubid: OIML Bulletin 1999-03-15
+  slug: international-conference-on-metrology-trends-and
+  title: International Conference on Metrology - Trends and Applications in Calibration
+    and Testing Laboratories
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 16
+  pubid: OIML Bulletin 1999-03-16
+  slug: the-oiml-is-pleased-to-welcome-the-following-new-ciml
+  title: 'The OIML is pleased to welcome the following new CIML Members for:'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

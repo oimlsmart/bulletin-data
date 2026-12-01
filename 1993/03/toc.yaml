@@ -1,0 +1,287 @@
+schema_version: 1
+id: 1993-03
+pubid: OIML Bulletin 1993-03
+dir: 1993/03
+era: image
+volume: XXXIV
+issue_number: '3'
+published: 1993-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1993-bulletin-132-133.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1993-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1993-03-02
+  slug: non-invasive-sphygmomanometers-a-review-and-outlook
+  title: 'Non-invasive sphygmomanometers: a review and outlook'
+  authors:
+  - STEPHAN MIEKE AND ULRICH EICKELKAMP
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 10
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1993-03-03
+  slug: swiss-reference-gases-for-checking-emission-measuring
+  title: Swiss reference gases for checking emission measuring instruments
+  authors:
+  - JEAN-FRANÇOIS PERROCHET
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 11
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1993-03-04
+  slug: fabrication-of-knife-edges-for-a-high-precision-balance
+  title: Fabrication of knife-edges for a high precision balance
+  authors:
+  - MATI LAL DAS AND SATYA VIR GUPTA
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 21
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1993-03-05
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1993-03-06
+  slug: the-us-national-conference-on-weights-and-measures
+  title: The US National Conference on Weights and Measures Excellence in OIML Recommendations...
+    A step forward
+  authors:
+  - BERNARD ATHANÉ AND KRISTINE FRENCH
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 24
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1993-03-07
+  slug: legal-metrology-in-the-united-states-of-america-samuel-e
+  title: Legal metrology in the United States of America - SAMUEL E. CHAPPELL
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 31
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1993-03-08
+  slug: legal-metrology-in-china-today-and-tomorrow
+  title: 'Legal metrology in China: today and tomorrow'
+  authors:
+  - BERNARD ATHANÉ
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 35
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: 'Legal metrology in China: today and tomorrow'
+- seq: 9
+  pubid: OIML Bulletin 1993-03-09
+  slug: quality-assurance-for-medical-laboratories-in-germany
+  title: Quality assurance for medical laboratories in Germany
+  authors:
+  - WALTER LUDWIG
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 39
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1993-03-10
+  slug: vehicle-exhaust-emission-measurement-based-on-oiml
+  title: Vehicle exhaust emission measurement based on OIML Recommendation 99
+  authors:
+  - MARIA ROHALY
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 44
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1993-03-11
+  slug: evaluation-of-performance-characteristics-for-in-stack-or
+  title: Evaluation of performance characteristics for in stack or ambient air analyzers
+  authors:
+  - RÉMI PERRET
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 47
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1993-03-12
+  slug: oiml-recommendations-the-elimination-of-technical-barriers
+  title: 'OIML Recommendations: the elimination of technical barriers in commercial
+    exchanges WELMEC agrees to recognize certification of conformity with OIML Recommendations'
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 50
+    to: 52
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1993-03-13
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 14
+  pubid: OIML Bulletin 1993-03-14
+  slug: oiml-activities
+  title: OIML activities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 53
+    to: 55
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 15
+  pubid: OIML Bulletin 1993-03-15
+  slug: verification-of-weighing-instruments-training-course-in
+  title: Verification of weighing instruments Training course in Munich, 3-13 August
+    1993
+  authors:
+  - Training course in Munich
+  - 3-13 August 1993
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 56
+    to: 58
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 16
+  pubid: OIML Bulletin 1993-03-16
+  slug: oiml-certificate-system-correspondence
+  title: OIML Certificate System Correspondence
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 59
+    to: 73
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

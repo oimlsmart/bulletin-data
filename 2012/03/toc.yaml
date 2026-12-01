@@ -1,0 +1,220 @@
+schema_version: 1
+id: 2012-03
+pubid: OIML Bulletin 2012-03
+dir: 2012/03
+era: digital-pdf
+volume: LIII
+issue_number: '3'
+published: 2012-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jul_2012.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2012-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2012-03-02
+  slug: the-computer-infrastructure-grid-prospects-for
+  title: 'The computer infrastructure grid: prospects for applications in metrology'
+  authors:
+  - Pavel Neyezhmakov
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-the-computer-infrastructure-grid-prospects-for.md
+- seq: 3
+  pubid: OIML Bulletin 2012-03-03
+  slug: assessment-of-domestic-diaphragm-gas-meter-service
+  title: Assessment of domestic diaphragm gas meter service lifetime - F. Cascetta
+    and G. Rotondo
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-assessment-of-domestic-diaphragm-gas-meter-service.md
+- seq: 4
+  pubid: OIML Bulletin 2012-03-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-evolutions.md
+- seq: 5
+  pubid: OIML Bulletin 2012-03-05
+  slug: history-of-scales-part-1-weights-scales-and-weighing-in
+  title: 'History of scales - Part 1: Weights, scales and weighing in the course of
+    time and Part 2: Weights, scales and weighing through the ages'
+  authors:
+  - Wolfgang Euler and Heinz Weisser
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-history-of-scales-part-1-weights-scales-and-weighing-in.md
+- seq: 6
+  pubid: OIML Bulletin 2012-03-06
+  slug: wmd-2012
+  title: ■ wmd 2012
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-wmd-2012.md
+  title_en: ■ wmd 2012
+- seq: 7
+  pubid: OIML Bulletin 2012-03-07
+  slug: poster-directors-message-and-accounts-of-the-2012-world
+  title: Poster, Directors' Message and accounts of the 2012 World Metrology Day events
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-poster-directors-message-and-accounts-of-the-2012-world.md
+- seq: 8
+  pubid: OIML Bulletin 2012-03-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update.md
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 2012-03-09
+  slug: meeting-report-34th-iso-copolco-plenary-meeting-and-workshop
+  title: 'Meeting Report: 34th ISO COPOLCO Plenary meeting and workshop'
+  authors:
+  - John Birch
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-meeting-report-34th-iso-copolco-plenary-meeting-and-workshop.md
+- seq: 10
+  pubid: OIML Bulletin 2012-03-10
+  slug: meeting-report-26th-sadcmel-meeting
+  title: 'Meeting Report: 26th SADCMEL meeting'
+  authors:
+  - Brian Beard
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-meeting-report-26th-sadcmel-meeting.md
+- seq: 11
+  pubid: OIML Bulletin 2012-03-11
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-list-of-oiml-issuing-authorities.md
+- seq: 12
+  pubid: OIML Bulletin 2012-03-12
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2012.04-2012.06'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 34
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 13
+  pubid: OIML Bulletin 2012-03-13
+  slug: calendar-of-oiml-meetings-committee-drafts-received-obituary
+  title: Calendar of OIML meetings, Committee Drafts received, Obituary
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-calendar-of-oiml-meetings-committee-drafts-received-obituary.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles:
+  - seq: 5
+    title: 'History of scales - Part 1: Weights, scales and weighing in the course
+      of time and Part 2: Weights, scales and weighing through the ages'
+    continuation: true
+  unnumbered_front_matter: true
+  supplements: []

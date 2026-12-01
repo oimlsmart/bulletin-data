@@ -1,12 +1,15 @@
 ---
 pubid: 2024-03
 issue: 2024/03
+seq: 14
 title: Meetings, Calendar, CDs, announcements
 authors:
 - BIML
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/meetings-calendar-cds-announcements
+kind: article
+era: fully-digital
 figures: []
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/meetings-calendar-cds-announcements
 ---
 
 ### OIML Membership:

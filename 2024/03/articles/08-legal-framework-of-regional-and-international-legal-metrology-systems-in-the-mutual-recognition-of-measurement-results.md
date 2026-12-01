@@ -1,15 +1,18 @@
 ---
 pubid: 2024-03
 issue: 2024/03
+seq: 8
 title: Legal framework of regional and international legal metrology systems in the
   mutual recognition of measurement results
 authors:
 - Sergey Aleksandrovich Denisenko
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-framework-of-regional-and-international-legal-metrology-systems-in-the-mutual-recognition-of-measurement-results
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-framework-of-regional-and-international-legal-metrology-systems-in-the-mutual-recognition-of-measurement-results/images/fig-1.jpg/@@images/f1889fff-f71f-4374-8655-4044830ab489.jpeg
   alt: Fig 1.jpg
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-framework-of-regional-and-international-legal-metrology-systems-in-the-mutual-recognition-of-measurement-results
 ---
 
 ## 1 Abstract

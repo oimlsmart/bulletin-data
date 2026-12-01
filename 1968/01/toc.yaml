@@ -1,0 +1,470 @@
+schema_version: 1
+id: 1968-01
+pubid: OIML Bulletin 1968-01
+dir: 1968/01
+era: image
+volume: IX
+issue_number: '1'
+published: 1968-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1968-bulletin-31.pdf
+- 1968-bulletin-32-33.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1968-01-01
+  slug: l-organisation-internationale-de-metrologie-legale-et-les-pa
+  title: L'Organisation Internationale de Métrologie Légale et les Pa/s en voie de
+    développement, par V.B. MAINKAR — Inde
+  authors:
+  - V.B. MAINKAR (Inde ... 7)
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: L'Organisation Internationale de Métrologie Légale et les Pa/s en voie
+    de développement, par V.B. MAINKAR — Inde
+- seq: 2
+  pubid: OIML Bulletin 1968-01-02
+  slug: tables-alcoometrlques-internationales-pratiques-d-apres-e
+  title: Tables alcoométrlques internationales pratiques d’après E. PLUNIAN — O.I.M.L
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 13
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Tables alcoométrlques internationales pratiques d’après E. PLUNIAN — O.I.M.L
+- seq: 3
+  pubid: OIML Bulletin 1968-01-03
+  slug: problemes-de-metrologie-aujourd-hui-et-demain
+  title: « Problèmes de Métrologie », aujourd'hui et demain
+  authors:
+  - le Professeur l.l. NOVIKOV — U
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 22
+    to: 25
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: « Problèmes de Métrologie », aujourd'hui et demain
+- seq: 4
+  pubid: OIML Bulletin 1968-01-04
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 5
+  pubid: OIML Bulletin 1968-01-05
+  slug: a-propos-de-i-etude-critique-du-systeme-metrique-par-m-jacob
+  title: A propos de I'« Étude critique du Système Métrique »,par M. JACOB — Belgique
+  authors:
+  - M. JACOB — Belgique
+  lang: fr
+  section: null
+  kind: editorial
+  pages:
+    from: 26
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: A propos de I'« Étude critique du Système Métrique »,par M. JACOB — Belgique
+- seq: 6
+  pubid: OIML Bulletin 1968-01-07
+  slug: nouvel-etat-membre-ceylan
+  title: 'Nouvel Etat Membre : CEYLAN'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 31
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 7
+  source_url: null
+  file: null
+  title_en: 'Nouvel Etat Membre : CEYLAN'
+- seq: 7
+  pubid: OIML Bulletin 1968-01-08
+  slug: nouveau-membre-du-comite-international-de-metrologie-legale
+  title: 'Nouveau Membre du Comité International de Métrologie Légale :'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 31
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 6
+  source_url: null
+  file: null
+  title_fr: 'Nouveau Membre du Comité International de Métrologie Légale :'
+- seq: 8
+  pubid: OIML Bulletin 1968-01-09
+  slug: mr-i-iscrulescu-roumanie
+  title: Mr I. ISCRULESCU — Roumanie
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1968-01-11
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 32
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 10
+  pubid: OIML Bulletin 1968-01-12
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 42
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
+- seq: 11
+  pubid: OIML Bulletin 1968-01-13
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 43
+    to: 95
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 12
+  pubid: OIML Bulletin 1968-01-14
+  slug: metrologie-france-et-apercu-donne-par-m-beunder-sur-la
+  title: métrologie (France) et Aperçu donné par M. BEUNDER sur la formation des Agents
+    du Service de la Métrologie des Pays-Bas
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: métrologie (France) et Aperçu donné par M. BEUNDER sur la formation des
+    Agents du Service de la Métrologie des Pays-Bas
+- seq: 13
+  pubid: OIML Bulletin 1968-01-15
+  slug: retournons-la-question-par-j-jasnorzewski-biml
+  title: Retournons la question, par J. JASNORZEWSKI — BIML
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Retournons la question, par J. JASNORZEWSKI — BIML
+- seq: 14
+  pubid: OIML Bulletin 1968-01-16
+  slug: l-australie-et-le-systeme-metrique
+  title: L'Australie et le Système Métrique
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: L'Australie et le Système Métrique
+- seq: 15
+  pubid: OIML Bulletin 1968-01-17
+  slug: extrait-du-rapport-senate-select-committee-on-the-metric
+  title: Extrait du Rapport « Senate Select Committee on the Metric System of Weights
+    and Measures
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Extrait du Rapport « Senate Select Committee on the Metric System of Weights
+    and Measures
+- seq: 16
+  pubid: OIML Bulletin 1968-01-18
+  slug: prescriptions-de-verification-des-manometres-pour
+  title: Prescriptions de vérification des manomètres pour pneumatiques des véhicules
+    (pneus) d’après les idées de base des prescriptions Autrichiennes du Bundesamt
+    für Eich- und Vermessung- swesen sous le titre « Eichvorschriften für Reifendrückmesser
+    »
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prescriptions de vérification des manomètres pour pneumatiques des véhicules
+    (pneus) d’après les idées de base des prescriptions Autrichiennes du Bundesamt
+    für Eich- und Vermessung- swesen sous le titre « Eichvorschriften für Reifendrückmesser
+    »
+- seq: 17
+  pubid: OIML Bulletin 1968-01-19
+  slug: news-release-by-irish-government-january-1968-irlande
+  title: News Release by Irish Government (January 1968) — IRLANDE
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 18
+  pubid: OIML Bulletin 1968-01-20
+  slug: les-fractions-de-voix-dans-la-convention-internationale-de
+  title: Lés fractions de voix dans la Convention internationale de Métrologie légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Lés fractions de voix dans la Convention internationale de Métrologie
+    légale
+- seq: 19
+  pubid: OIML Bulletin 1968-01-21
+  slug: par-m-jacob-belgique
+  title: par M. JACOB—Belgique
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: par M. JACOB—Belgique
+- seq: 20
+  pubid: OIML Bulletin 1968-01-23
+  slug: troisieme-conference-internationale-de-metrologie-legale
+  title: Troisième Conférence Internationale de Métrologie Légale, Paris — octobre
+    1968 et Conseil de Présidence du Comité de Métrologie légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Troisième Conférence Internationale de Métrologie Légale, Paris — octobre
+    1968 et Conseil de Présidence du Comité de Métrologie légale
+- seq: 21
+  pubid: OIML Bulletin 1968-01-24
+  slug: nouveaux-membres-du-comite-international-de-metrologie
+  title: Nouveaux Membres du Comité international de Métrologie légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveaux Membres du Comité international de Métrologie légale
+- seq: 22
+  pubid: OIML Bulletin 1968-01-25
+  slug: reunion-des-groupes-de-travail-des-secretariats-rapporteurs
+  title: Réunion des Groupes de travail des Secrétariats-rapporteurs
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion des Groupes de travail des Secrétariats-rapporteurs
+- seq: 23
+  pubid: OIML Bulletin 1968-01-26
+  slug: reunions-internationales-de-metrologie-industrielle
+  title: Réunions internationales de métrologie industrielle
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions internationales de métrologie industrielle
+- seq: 24
+  pubid: OIML Bulletin 1968-01-27
+  slug: necrologie-monsieur-le-professeur-j-obalski-pologne
+  title: 'Nécrologie : Monsieur le Professeur J. OBALSKI — Pologne'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nécrologie : Monsieur le Professeur J. OBALSKI — Pologne'
+- seq: 25
+  pubid: OIML Bulletin 1968-01-29
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 26
+  pubid: OIML Bulletin 1968-01-30
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l'Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l'Organisation Internationale de Métrologie Légale
+- seq: 27
+  pubid: OIML Bulletin 1968-01-31
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages:
+  - page: 31
+    seqs:
+    - 6
+    - 7
+  bilingual_pairs:
+  - en_seq: 6
+    fr_seq: 7
+    seqs:
+    - 6
+    - 7
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

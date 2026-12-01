@@ -1,0 +1,276 @@
+schema_version: 1
+id: 1987-03
+pubid: OIML Bulletin 1987-03
+dir: 1987/03
+era: image
+volume: XXVIII
+issue_number: '3'
+published: 1987-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1987-bulletin-108.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1987-03-01
+  slug: calibration-of-liquid-volume-measuring-installations
+  title: Calibration of liquid volume measuring installations
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1987-03-02
+  slug: oiml-seminar-arles-france-11-15-may-1987
+  title: OIML Seminar — Arles, France, 11-15 May 1987
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1987-03-03
+  slug: la-verification-des-installations-de-mesure-de-volume-de
+  title: La vérification des installations de mesure de volume de liquides
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 10
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: La vérification des installations de mesure de volume de liquides
+- seq: 4
+  pubid: OIML Bulletin 1987-03-04
+  slug: seminaire-oiml-arles-france-11-15-mai-1987
+  title: Séminaire OIML — Arles, France, 11-15 mai 1987
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 5
+  source_url: null
+  file: null
+  title_fr: Séminaire OIML — Arles, France, 11-15 mai 1987
+- seq: 5
+  pubid: OIML Bulletin 1987-03-05
+  slug: biml-progress-of-oiml-work-on-control-of-net-content-in
+  title: BIML — Progress of OIML work on control of net content in packages and statistical
+    testing
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 18
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 4
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1987-03-06
+  slug: biml-progres-des-activites-de-l-oiml-concernant-le
+  title: BIML — Progrès des activités de l’OIML concernant le contrôle du contenu
+    net 'des préemballages et destests statistiques
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 22
+    to: 25
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: BIML — Progrès des activités de l’OIML concernant le contrôle du contenu
+    net 'des préemballages et destests statistiques
+- seq: 7
+  pubid: OIML Bulletin 1987-03-07
+  slug: republique-democratique-allemande-representation-and
+  title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — Representation and transfer of the units
+    of vibration quantities in the GDR, by H.-J. v. MARTENS and P. ROGAZEWSK1
+  authors:
+  - H.-J. v. MARTENS
+  - P. ROGAZEWSKI
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 26
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1987-03-08
+  slug: royaume-uni-activities-of-independent-calibration
+  title: ROYAUME-UNI — Activities of independent calibration companies in the metrology
+    of bulk liquids, by A.T.J. HAYWARD
+  authors:
+  - A.T.J. HAYWARD
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 38
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1987-03-09
+  slug: activites-du-bureau-communautaire-de-reference-bcr
+  title: Activités du Bureau Communautaire de Référence (BCR)
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 48
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Activités du Bureau Communautaire de Référence (BCR)
+- seq: 10
+  pubid: OIML Bulletin 1987-03-11
+  slug: francais
+  title: FRANÇAIS
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 50
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: FRANÇAIS
+- seq: 11
+  pubid: OIML Bulletin 1987-03-12
+  slug: english
+  title: ENGLISH
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 52
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1987-03-14
+  slug: publications-liste-completea-jour
+  title: 'Publications: Liste complèteà jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 54
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Publications: Liste complèteà jour'
+- seq: 13
+  pubid: OIML Bulletin 1987-03-15
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l'Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 60
+    to: 60
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l'Organisation Internationale de Métrologie Légale
+- seq: 14
+  pubid: OIML Bulletin 1987-03-16
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 61
+    to: 69
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1987-03-17
+  slug: adresses-desservices-desmembres-correspondants
+  title: Adresses desServices desMembres Correspondants
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 5
+    fr_seq: 4
+    seqs:
+    - 4
+    - 5
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

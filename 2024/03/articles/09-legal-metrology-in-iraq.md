@@ -1,11 +1,13 @@
 ---
 pubid: 2024-03
 issue: 2024/03
+seq: 9
 title: Legal metrology in Iraq
 authors:
 - Gailan Hashim Mustafa
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-1.jpg/@@images/addbcbe7-21cf-454f-9f61-e7651ee4f42a.jpeg
   alt: fig 1.jpg
@@ -25,6 +27,7 @@ figures:
   alt: fig 8.jpg
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-9.jpg/@@images/6f8f9ea7-ead6-4ef1-939d-c507a35559ee.jpeg
   alt: fig 9.jpg
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq
 ---
 
 ## 1. Introduction

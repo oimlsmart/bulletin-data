@@ -1,0 +1,256 @@
+schema_version: 1
+id: 2022-02
+pubid: OIML Bulletin 2022-02
+dir: 2022/02
+era: digital-pdf
+volume: LXIII
+issue_number: '2'
+published: 2022-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_april_2022.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2022-02-02
+  slug: measurement-comparison-between-the-national-road-vehicle
+  title: Measurement comparison between the national road vehicle speed standards
+    of Germany, Austria and Switzerland
+  authors:
+  - T. Beckmann, W. Siemann, F. Märtens, R. Wynands, E. Chatagny, S. Farron, D. Sprecher,
+    F. Assi
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-measurement-comparison-between-the-national-road-vehicle.md
+- seq: 2
+  pubid: OIML Bulletin 2022-02-03
+  slug: validation-of-the-metas-reference-speed-meter-using-a-gps
+  title: Validation of the METAS reference speed meter using a GPS-based speed sensor
+  authors:
+  - Daniel Sprecher, Eric Chatagny
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 12
+    to: 15
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-validation-of-the-metas-reference-speed-meter-using-a-gps.md
+- seq: 3
+  pubid: OIML Bulletin 2022-02-04
+  slug: autonomous-driving-overview-and-challenges
+  title: Autonomous driving − Overview and challenges
+  authors:
+  - Stefan Kothe, Sascha Meyne
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 16
+    to: 18
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-autonomous-driving-overview-and-challenges.md
+- seq: 4
+  pubid: OIML Bulletin 2022-02-05
+  slug: revision-of-oiml-r-126-evidential-breath-analysers
+  title: Revision of OIML R 126 Evidential Breath Analysers − Achievements and application
+  authors:
+  - Regina Kluess and Laetitia Delette
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 19
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-revision-of-oiml-r-126-evidential-breath-analysers.md
+- seq: 5
+  pubid: OIML Bulletin 2022-02-06
+  slug: e-vehicle-charging-dr-christian-mester-and-dr-matthijs-h-d
+  title: E-vehicle charging - Dr Christian Mester and Dr Matthijs H.D. van der Wiel
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 29
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-e-vehicle-charging-dr-christian-mester-and-dr-matthijs-h-d.md
+- seq: 6
+  pubid: OIML Bulletin 2022-02-08
+  slug: oiml-tc-7-sc-4-p3-project-group-oiml-r-91-revision
+  title: OIML TC 7/SC 4/p3 Project Group – OIML R 91 Revision
+  authors:
+  - Roman Flegar
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 35
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-oiml-tc-7-sc-4-p3-project-group-oiml-r-91-revision.md
+- seq: 7
+  pubid: OIML Bulletin 2022-02-10
+  slug: oiml-certification-system-oiml-cs
+  title: OIML Certification System (OIML-CS)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 37
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-oiml-certification-system-oiml-cs.md
+- seq: 8
+  pubid: OIML Bulletin 2022-02-11
+  slug: seventh-oiml-cs-management-committee-meeting-march-2022
+  title: Seventh OIML-CS Management Committee meeting, March 2022
+  authors:
+  - Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 41
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-seventh-oiml-cs-management-committee-meeting-march-2022.md
+- seq: 9
+  pubid: OIML Bulletin 2022-02-12
+  slug: the-implementation-of-the-oiml-cs-in-p-r-china
+  title: The implementation of the OIML-CS in P.R. China
+  authors:
+  - Cai Changqing, Li Xiaomeng
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 42
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-the-implementation-of-the-oiml-cs-in-p-r-china.md
+- seq: 10
+  pubid: OIML Bulletin 2022-02-13
+  slug: inaugural-meeting-of-the-oiml-digitalisation-task-group-oiml
+  title: Inaugural meeting of the OIML Digitalisation Task Group (OIML DTG)
+  authors:
+  - Chris Pulham
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-inaugural-meeting-of-the-oiml-digitalisation-task-group-oiml.md
+- seq: 11
+  pubid: OIML Bulletin 2022-02-14
+  slug: signing-of-a-joint-statement-of-intent
+  title: Signing of a Joint Statement of Intent
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-signing-of-a-joint-statement-of-intent.md
+- seq: 12
+  pubid: OIML Bulletin 2022-02-15
+  slug: world-metrology-day-2022
+  title: World Metrology Day 2022
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 52
+    to: 52
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-world-metrology-day-2022.md
+  title_en: World Metrology Day 2022
+- seq: 13
+  pubid: OIML Bulletin 2022-02-16
+  slug: promotion-of-the-oiml-bulletin-become-a-mentor-future
+  title: 'Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 53
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-promotion-of-the-oiml-bulletin-become-a-mentor-future.md
+- seq: 14
+  pubid: OIML Bulletin 2022-02-17
+  slug: oiml-meetings-new-members-committee-drafts-received-by-the
+  title: OIML meetings, New Members, Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 55
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-oiml-meetings-new-members-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

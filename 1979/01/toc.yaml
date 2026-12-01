@@ -1,0 +1,233 @@
+schema_version: 1
+id: 1979-01
+pubid: OIML Bulletin 1979-01
+dir: 1979/01
+era: image
+volume: XX
+issue_number: '1'
+published: 1979-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1979-bulletin-74.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1979-01-01
+  slug: kessler-et-f-bernhard
+  title: KESSLER et F. BERNHARD
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1979-01-03
+  slug: adoption-des-recommandations-de-01-ml
+  title: Adoption des Recommandations de ¡’01 ML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adoption des Recommandations de ¡’01 ML
+- seq: 3
+  pubid: OIML Bulletin 1979-01-04
+  slug: minutes-of-the-first-meeting-of-oiml-sp-16-sr-2-secondary
+  title: 'Minutes of the First Meeting of OîML SP.16/Sr.2 : « Secondary Standard Dosimetry'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1979-01-05
+  slug: laboratories-budapest-4-6-october-1978
+  title: Laboratories » Budapest, 4-6 October 1978
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1979-01-06
+  slug: unesco-regional-seminar-on-metrology-and-legal-metrology
+  title: UNESCO Regional Seminar on Metrology and Legal Metrology,
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1979-01-07
+  slug: colombo-sri-lanka-4-9-december-1978
+  title: Colombo, Sri Lanka, 4-9 December 1978
+  authors:
+  - B, AFEiCHE
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1979-01-08
+  slug: symposium-insymet-78
+  title: Symposium INSYMET 78
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1979-01-09
+  slug: bratislava-tchecoslovaquie-du-31-octobre-su-1er-novembre
+  title: Bratislava, Tchécoslovaquie, du 31 octobre su 1er novembre 1378
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Bratislava, Tchécoslovaquie, du 31 octobre su 1er novembre 1378
+- seq: 9
+  pubid: OIML Bulletin 1979-01-10
+  slug: nouveau-membre-correspondant-le-portugal
+  title: 'Nouveau Membre Correspondant : le Portugal'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1979-01-11
+  slug: nouveaux-membres-du-comite-international-de-metrologie
+  title: Nouveaux Membres du Comité International de Métrologie Légale Deuil — Disparition
+    de Monsieur l’ingénieur F, BQSAN, Monaco
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveaux Membres du Comité International de Métrologie Légale Deuil —
+    Disparition de Monsieur l’ingénieur F, BQSAN, Monaco
+- seq: 11
+  pubid: OIML Bulletin 1979-01-12
+  slug: erratum
+  title: Erratum
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Erratum
+- seq: 12
+  pubid: OIML Bulletin 1979-01-13
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 13
+  pubid: OIML Bulletin 1979-01-15
+  slug: centre-de-documentation-documents-recus-au-cours-du-1er
+  title: 'Centre de Documentation : Documents reçus au cours du 1er trimestre 1979'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 38
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 1er trimestre 1979'
+- seq: 14
+  pubid: OIML Bulletin 1979-01-16
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour Etats-membres de
+    l''Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour Etats-membres
+    de l''Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

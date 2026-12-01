@@ -1,0 +1,222 @@
+schema_version: 1
+id: 2013-02
+pubid: OIML Bulletin 2013-02
+dir: 2013/02
+era: digital-pdf
+volume: LIV
+issue_number: '2'
+published: 2013-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_apr_2013.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2013-02-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2013-02-02
+  slug: quality-assurance-of-breath-alcohol-measurements-mirela
+  title: Quality assurance of breath alcohol measurements - Mirela-Adelaida Anghel
+    and Prof. Fanel Iacobescu
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 13
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-quality-assurance-of-breath-alcohol-measurements-mirela.md
+- seq: 3
+  pubid: OIML Bulletin 2013-02-03
+  slug: a-new-guidance-document-on-measurement-uncertainty-and
+  title: A new guidance document on measurement uncertainty and conformity assessment
+    - W. Tyler Estler and D. Brynn Hibbert
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 14
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-a-new-guidance-document-on-measurement-uncertainty-and.md
+- seq: 4
+  pubid: OIML Bulletin 2013-02-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-evolutions.md
+- seq: 5
+  pubid: OIML Bulletin 2013-02-05
+  slug: history-of-scales-part-7-the-world-of-load-cells-in-the
+  title: 'History of scales - Part 7: The world of load cells in the technology of
+    scales and weighing Part 8: Load cells and measuring with strain gauges Wolfgang
+    Euler and Heinz Weisser'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-history-of-scales-part-7-the-world-of-load-cells-in-the.md
+- seq: 6
+  pubid: OIML Bulletin 2013-02-06
+  slug: weighing-scales-re-checker-unit-a-tool-to-boost-public
+  title: 'Weighing scales re-checker unit: a tool to boost public awareness and encourage
+    participation in legal metrological control'
+  authors:
+  - Rifan Ardianto
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 24
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-weighing-scales-re-checker-unit-a-tool-to-boost-public.md
+- seq: 7
+  pubid: OIML Bulletin 2013-02-07
+  slug: mercosur-mercado-comun-del-sur-qf-katherine-mcconnell
+  title: 'MERCOSUR: Mercado Común del Sur QF Katherine McConnell'
+  authors: []
+  lang: fr
+  section: evolutions
+  kind: article
+  pages:
+    from: 28
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-mercosur-mercado-comun-del-sur-qf-katherine-mcconnell.md
+  title_fr: 'MERCOSUR: Mercado Común del Sur QF Katherine McConnell'
+- seq: 8
+  pubid: OIML Bulletin 2013-02-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update.md
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 2013-02-09
+  slug: world-metrology-day-2013-measurements-in-daily-life
+  title: 'World Metrology Day 2013: Measurements in daily life'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 30
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-world-metrology-day-2013-measurements-in-daily-life.md
+- seq: 10
+  pubid: OIML Bulletin 2013-02-10
+  slug: information-call-for-nominations-for-the-2013-oiml-award-for
+  title: 'Information: Call for nominations for the 2013 OIML Award for Excellent
+    Achievements in Legal Metrology in Developing Countries'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 32
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-information-call-for-nominations-for-the-2013-oiml-award-for.md
+- seq: 11
+  pubid: OIML Bulletin 2013-02-11
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2012.12-2013.02
+    List of OIML Issuing Authorities'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 33
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 12
+  pubid: OIML Bulletin 2013-02-12
+  slug: new-members-committee-drafts-received
+  title: New Members, Committee Drafts received
+  authors:
+  - the BIML
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-new-members-committee-drafts-received.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles:
+  - seq: 5
+    title: 'History of scales - Part 7: The world of load cells in the technology
+      of scales and weighing Part 8: Load cells and measuring with strain gauges Wolfgang
+      Euler and Heinz Weisser'
+    continuation: true
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,0 +1,462 @@
+schema_version: 1
+id: 1974-03
+pubid: OIML Bulletin 1974-03
+dir: 1974/03
+era: image
+volume: XV
+issue_number: '3'
+published: 1974-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1974-bulletin-56.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1974-03-01
+  slug: the-relation-between-sensitivity-reciprocal-and-load-in-an
+  title: The relation between sensitivity reciprocal and load in an equal arm balance
+  authors:
+  - C.R.VV. van LIGTEN
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1974-03-02
+  slug: service-for-metrology-the-hague-netherlands
+  title: Service for Metrology — The Hague ■— Netherlands.
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1974-03-03
+  slug: france-la-verification-des-compteurs-routiers-en-service
+  title: FRANCE —• La vérification des compteurs routiers en service —■ nouvelles
+    orientations , ..... U.R,S,S. — Projet de Loi sur la Normalisation et la Métrologie
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: FRANCE —• La vérification des compteurs routiers en service —■ nouvelles
+    orientations , ..... U.R,S,S. — Projet de Loi sur la Normalisation et la Métrologie
+- seq: 4
+  pubid: OIML Bulletin 1974-03-05
+  slug: premiere-conference-arabe-sur-la-normalisation-la-metrologie
+  title: Première Conférence Arabe sur la Normalisation, la Métrologie et le Contrôle
+    de la Qualité Le Caire, mai 1974
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Première Conférence Arabe sur la Normalisation, la Métrologie et le Contrôle
+    de la Qualité Le Caire, mai 1974
+- seq: 5
+  pubid: OIML Bulletin 1974-03-06
+  slug: compte-rendu-par-mr-b-afeiche-b-i-m-l
+  title: Compte rendu par Mr B, AFEiCHE, B.I.M.L.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu par Mr B, AFEiCHE, B.I.M.L.
+- seq: 6
+  pubid: OIML Bulletin 1974-03-07
+  slug: reunion-du-groupe-de-travail-oiml-a-2-vocabulaire-de
+  title: Réunion du Groupe de Travail OIML A.2 « Vocabulaire de Métrologie Légale
+    » Paris, 25-28 juin 1974
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Groupe de Travail OIML A.2 « Vocabulaire de Métrologie Légale
+    » Paris, 25-28 juin 1974
+- seq: 7
+  pubid: OIML Bulletin 1974-03-08
+  slug: u-s-a-adoption-des-recommandations-internationales-de-l-oiml
+  title: U.S.À. — Adoption des Recommandations internationales de l'OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: U.S.À. — Adoption des Recommandations internationales de l'OIML
+- seq: 8
+  pubid: OIML Bulletin 1974-03-09
+  slug: resolution-de-la-59-conference-nationale-sur-les-poids-et
+  title: Résolution de la 59° Conférence Nationale sur les Poids et Mesures. juillet
+    1974 — Washington-USA
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Résolution de la 59° Conférence Nationale sur les Poids et Mesures. juillet
+    1974 — Washington-USA
+- seq: 9
+  pubid: OIML Bulletin 1974-03-10
+  slug: conference-on-fluid-flow-measurement-in-the-mid-1970-s
+  title: Conference on Fluid Flow Measurement in the Mid 1970’S
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1974-03-11
+  slug: 8-10-aprsi-1975-national-engineering-laboratory-east
+  title: 8-10 aprsi 1975, National Engineering Laboratory, East Kilbride. Glasgow.
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1974-03-12
+  slug: congres-sur-la-thermometrie-industrielle-4-5-6-decembre-1974
+  title: Congrès sur la « Thermométrie industrielle » 4-5-6 décembre 1974, Hôtel Hilton,
+    Paris
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Congrès sur la « Thermométrie industrielle » 4-5-6 décembre 1974, Hôtel
+    Hilton, Paris
+- seq: 12
+  pubid: OIML Bulletin 1974-03-13
+  slug: nouveaux-membres-belgique-bulgarie
+  title: Nouveaux Membres — Belgique, Bulgarie
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1974-03-14
+  slug: centre-de-documentation-documents-recus-au-cours-du-3e
+  title: Centre de Documentation — Documents reçus au cours du 3e trimestre 1974
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centre de Documentation — Documents reçus au cours du 3e trimestre 1974
+- seq: 14
+  pubid: OIML Bulletin 1974-03-15
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 15
+  pubid: OIML Bulletin 1974-03-17
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour'
+- seq: 16
+  pubid: OIML Bulletin 1974-03-18
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats-membres de l’Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats-membres de l’Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+- seq: 17
+  pubid: OIML Bulletin 1974-03-19
+  slug: metrology-service-in-ethiopia-problems-and-prog-rams
+  title: Metrology Service in Ethiopia, Problems and Prog rams
+  authors:
+  - NEGUSSIE ABEBE, Metrologlst
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 18
+  pubid: OIML Bulletin 1974-03-20
+  slug: measurement-in-sri-lanka-by-h-l-k-goonetilleke-deputy-warden
+  title: Measurement in Sri Lanka,by H.L.K. GOONETILLEKE, Deputy Warden of the Standards,
+    Sri Lanka
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 19
+  pubid: OIML Bulletin 1974-03-21
+  slug: une-tentative-peu-connue-d-unification-des-poids-et
+  title: Une tentative peu connue d’unification des Poids et Mesures à l'échelle mondiale
+    par M. JACOB. Ancien Président et Membre d'Honneur du CIML
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Une tentative peu connue d’unification des Poids et Mesures à l'échelle
+    mondiale par M. JACOB. Ancien Président et Membre d'Honneur du CIML
+- seq: 20
+  pubid: OIML Bulletin 1974-03-23
+  slug: conseil-de-la-presidence-1-3-octobre-1974
+  title: Conseil de la Présidence, 1/3 octobre 1974
+  authors:
+  - BIML
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 21
+  source_url: null
+  file: null
+  title_fr: Conseil de la Présidence, 1/3 octobre 1974
+- seq: 21
+  pubid: OIML Bulletin 1974-03-24
+  slug: meeting-of-the-working-group-oiml-fl-6-wafer-meters-8-10
+  title: Meeting of the Working Group OIML Fl.6 «Wafer meters » 8/10 October 1974,
+    Scotland (brief Report) .
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 20
+  source_url: null
+  file: null
+- seq: 22
+  pubid: OIML Bulletin 1974-03-25
+  slug: italie-nouveau-membre
+  title: ITALIE — nouveau Membre
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ITALIE — nouveau Membre
+- seq: 23
+  pubid: OIML Bulletin 1974-03-26
+  slug: centre-de-documentation-documents-recus-au-cours-du-4
+  title: Centre de Documentation — Documents reçus au cours du 4* trimestre 1974
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centre de Documentation — Documents reçus au cours du 4* trimestre 1974
+- seq: 24
+  pubid: OIML Bulletin 1974-03-27
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 25
+  pubid: OIML Bulletin 1974-03-28
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 26
+  pubid: OIML Bulletin 1974-03-29
+  slug: world-national-capabilities-for-measurements
+  title: World National Capabilities for Measurements
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 27
+  pubid: OIML Bulletin 1974-03-30
+  slug: compiled-par-h-e-barnett-formerly-director-of-the-british
+  title: (compiled par H.E. Barnett, formerly Director of the British Calibration
+    Service)
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: (compiled par H.E. Barnett, formerly Director of the British Calibration
+    Service)
+- seq: 28
+  pubid: OIML Bulletin 1974-03-32
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour États-membres de
+    l''Organisation internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour États-membres
+    de l''Organisation internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 21
+    fr_seq: 20
+    seqs:
+    - 20
+    - 21
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

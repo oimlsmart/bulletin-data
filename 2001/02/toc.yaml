@@ -1,0 +1,252 @@
+schema_version: 1
+id: 2001-02
+pubid: OIML Bulletin 2001-02
+dir: 2001/02
+era: digital-pdf
+volume: XLII
+issue_number: '2'
+published: 2001-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_april_2001.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2001-02-01
+  slug: volume-mobile-calibration-rig-for-volumetric-testing
+  title: VOLUME Mobile calibration rig for volumetric testing
+  authors:
+  - ROGER KLEPPAN
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-volume-mobile-calibration-rig-for-volumetric-testing.md
+- seq: 2
+  pubid: OIML Bulletin 2001-02-02
+  slug: road-safety-breath-analyzers-implementation-of
+  title: 'ROAD SAFETY Breath analyzers: Implementation of traceability in Portugal'
+  authors:
+  - DANIELA VAZ &amp; ISABEL CASTANHEIRA
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-road-safety-breath-analyzers-implementation-of.md
+- seq: 3
+  pubid: OIML Bulletin 2001-02-03
+  slug: barriers-to-trade-towards-a-global-measurement-system
+  title: 'BARRIERS TO TRADE Towards a global measurement system: Contributions of
+    international organizations'
+  authors:
+  - MANFRED KOCHSIEK AND ANDREAS ODIN
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-barriers-to-trade-towards-a-global-measurement-system.md
+- seq: 4
+  pubid: OIML Bulletin 2001-02-04
+  slug: prepackaged-products-cooperation-between-three-nordic
+  title: PREPACKAGED PRODUCTS Cooperation between three Nordic countries on market
+    surveillance of e-marked prepackaged goods
+  authors:
+  - HILLEVI STEIN, KELD PALNER JACOBSEN
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-prepackaged-products-cooperation-between-three-nordic.md
+- seq: 5
+  pubid: OIML Bulletin 2001-02-05
+  slug: oiml-technical-activities-a-2000-review-a-2001-forecasts
+  title: OIML technical activities, A 2000 Review, A 2001 Forecasts
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-oiml-technical-activities-a-2000-review-a-2001-forecasts.md
+- seq: 6
+  pubid: OIML Bulletin 2001-02-06
+  slug: oiml-certificate-system-certificates-registered-2000-11-2001
+  title: 'OIML Certificate System: Certificates registered 2000.11–2001.01'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-oiml-certificate-system-certificates-registered-2000-11-2001.md
+- seq: 7
+  pubid: OIML Bulletin 2001-02-07
+  slug: oiml-tc-12-instruments-for-measuring-electrical-quantities
+  title: OIML TC 12 - INSTRUMENTS FOR MEASURING ELECTRICAL QUANTITIES, Revision of
+    OIML R 46, PTB, 2000.10.26
+  authors:
+  - HANS BACHMAIR
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-oiml-tc-12-instruments-for-measuring-electrical-quantities.md
+- seq: 8
+  pubid: OIML Bulletin 2001-02-08
+  slug: oiml-tc-11-instruments-for-measuring-temperature-and
+  title: OIML TC 11 - INSTRUMENTS FOR MEASURING TEMPERATURE AND ASSOCIATED QUANTITIES,
+    Revision of OIML R 75, PTB, 2001.01.16–17
+  authors:
+  - DIETER STUCK
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-tc-11-instruments-for-measuring-temperature-and.md
+- seq: 9
+  pubid: OIML Bulletin 2001-02-09
+  slug: rlmo-meeting-seventh-meeting-of-the-asia-pacific-legal
+  title: RLMO MEETING, Seventh meeting of the Asia-Pacific Legal Metrology Forum (APLMF),
+    2–4 October 2000, Grand Hotel Taipei, Chinese Taipei
+  authors:
+  - MRS. LOON KHOO
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-rlmo-meeting-seventh-meeting-of-the-asia-pacific-legal.md
+- seq: 10
+  pubid: OIML Bulletin 2001-02-10
+  slug: second-regional-seminar-on-legal-metrology-for-asean-and
+  title: Second Regional Seminar on Legal Metrology for ASEAN and APLMF economies,
+    5–6 October 2000, Grand Hotel Taipei, Chinese Taipei
+  authors:
+  - MRS. LOON KHOO
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-second-regional-seminar-on-legal-metrology-for-asean-and.md
+- seq: 11
+  pubid: OIML Bulletin 2001-02-11
+  slug: seminar-report-conclusions-of-the-euromediterranean
+  title: SEMINAR REPORT Conclusions of the EuroMediterranean Seminar on metrology
+    serving economic and social development, 2000.11.30 – 2000.12.01
+  authors:
+  - JEAN-FRANÇOIS MAGAÑA
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-seminar-report-conclusions-of-the-euromediterranean.md
+- seq: 12
+  pubid: OIML Bulletin 2001-02-12
+  slug: wto-meeting-first-informal-meeting-on-developing-country
+  title: WTO MEETING First informal meeting on developing country participation in
+    standard-setting activities and their TBT-related technical assistance needs,
+    WTO, Geneva, 2001.01.23
+  authors:
+  - IAN DUNMILL
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-wto-meeting-first-informal-meeting-on-developing-country.md
+- seq: 13
+  pubid: OIML Bulletin 2001-02-13
+  slug: report-presidential-council-meeting-biml-2001-02-19-20
+  title: REPORT Presidential Council Meeting, BIML, 2001.02.19–20
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-report-presidential-council-meeting-biml-2001-02-19-20.md
+- seq: 14
+  pubid: OIML Bulletin 2001-02-14
+  slug: press-release-joint-meeting-biml-21-february-2001
+  title: PRESS RELEASE, Joint Meeting, (BIML, 21 February 2001)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-press-release-joint-meeting-biml-21-february-2001.md
+- seq: 15
+  pubid: OIML Bulletin 2001-02-15
+  slug: announcement-and-call-for-papers-international-conference-on
+  title: ANNOUNCEMENT AND CALL FOR PAPERS, International Conference on Metrology celebrating
+    the 50th Anniversary of the Romanian National Institute of Metrology, BUCHAREST,
+    18–20 SEPTEMBER, 2001
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-announcement-and-call-for-papers-international-conference-on.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

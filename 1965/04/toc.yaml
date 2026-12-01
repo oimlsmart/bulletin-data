@@ -1,0 +1,257 @@
+schema_version: 1
+id: 1965-04
+pubid: OIML Bulletin 1965-04
+dir: 1965/04
+era: image
+volume: VI
+issue_number: '4'
+published: 1965-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1965-bulletin-22.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1965-04-01
+  slug: decret-sur-les-unites-de-mesure-et-la
+  title: Décret sur les unités de mesure et la vérificationdesinstrumentsdemesurage
+    — Finlande Instruction pour la vérification des seringues médicales — Autriche
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Décret sur les unités de mesure et la vérificationdesinstrumentsdemesurage
+    — Finlande Instruction pour la vérification des seringues médicales — Autriche
+- seq: 2
+  pubid: OIML Bulletin 1965-04-02
+  slug: la-flexion-des-etalons-de-longueur-a-bouts-plans
+  title: La flexion des étalons de longueur à bouts plans parallèles chargés dissymétriquement,
+    par M. J. JASNORZEWSKI — BIML
+  authors:
+  - M. J. JASNORZEWSKI (BIML 20)
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: La flexion des étalons de longueur à bouts plans parallèles chargés dissymétriquement,
+    par M. J. JASNORZEWSKI — BIML
+- seq: 3
+  pubid: OIML Bulletin 1965-04-03
+  slug: l-organisation-internationale-de-metrologie-legale-installee
+  title: L’Organisation Internationale de Métrologie Légale installée rue Turgot,
+    Paris, par M. M. JACOB — Belgique
+  authors:
+  - M. M. JACOB (Belgique 29)
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: L’Organisation Internationale de Métrologie Légale installée rue Turgot,
+    Paris, par M. M. JACOB — Belgique
+- seq: 4
+  pubid: OIML Bulletin 1965-04-04
+  slug: l-art-plastique-et-la-metrologie-pays-bas
+  title: L’art plastique et la métrologie — Pays-Bas
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: L’art plastique et la métrologie — Pays-Bas
+- seq: 5
+  pubid: OIML Bulletin 1965-04-06
+  slug: mise-en-application-des-recommandations-internationales
+  title: Mise en application des Recommandations Internationales provisoires
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Mise en application des Recommandations Internationales provisoires
+- seq: 6
+  pubid: OIML Bulletin 1965-04-07
+  slug: reunion-du-conseil-de-la-presidence-du-comite
+  title: Réunion du Conseil de la Présidence du Comité International de Métrologie
+    Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Conseil de la Présidence du Comité International de Métrologie
+    Légale
+- seq: 7
+  pubid: OIML Bulletin 1965-04-08
+  slug: nouveau-membre-du-comite-international-de-metrologie-legale
+  title: Nouveau Membre du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveau Membre du Comité International de Métrologie Légale
+- seq: 8
+  pubid: OIML Bulletin 1965-04-09
+  slug: distinction-honorifique
+  title: Distinction honorifique
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1965-04-10
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 10
+  pubid: OIML Bulletin 1965-04-11
+  slug: compte-rendu-par-m-jacob-belgique
+  title: Compte rendu par M. JACOB — Belgique
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu par M. JACOB — Belgique
+- seq: 11
+  pubid: OIML Bulletin 1965-04-12
+  slug: l-intervention-de-l-etat-dans-le-domaine-de-la-metrologie
+  title: l’intervention de l’État dans le domaine de la métrologie, par M. F. VIAUD
+    — France
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: l’intervention de l’État dans le domaine de la métrologie, par M. F. VIAUD
+    — France
+- seq: 12
+  pubid: OIML Bulletin 1965-04-13
+  slug: thermometrique-et-pyrometrie
+  title: thermométrique et pyrométrie,
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: thermométrique et pyrométrie,
+- seq: 13
+  pubid: OIML Bulletin 1965-04-14
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 14
+  pubid: OIML Bulletin 1965-04-15
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1965-04-16
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

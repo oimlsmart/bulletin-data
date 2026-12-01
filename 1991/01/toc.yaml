@@ -1,0 +1,275 @@
+schema_version: 1
+id: 1991-01
+pubid: OIML Bulletin 1991-01
+dir: 1991/01
+era: image
+volume: XXXII
+issue_number: '1'
+published: 1991-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1991-bulletin-122.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1991-01-01
+  slug: le-systeme-de-certificats-oiml
+  title: Le Système de Certificats OIML
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 2
+  source_url: null
+  file: null
+  title_fr: Le Système de Certificats OIML
+- seq: 2
+  pubid: OIML Bulletin 1991-01-02
+  slug: the-oiml-certificate-system
+  title: The OIML Certificate System
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 1
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1991-01-03
+  slug: allemagne-electronic-scales-a-manufacturer-s-test-procedures
+  title: ALLEMAGNE — Electronic scales — a manufacturer’s test procedures, by H. BIERMAN'N
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 4
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1991-01-04
+  slug: allemagne-balances-electroniques-methodes-d-essais-d-un
+  title: ALLEMAGNE — Balances électroniques — méthodes d’essais d’un fabricant,by
+    H. BIERMAN'N
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 3
+  source_url: null
+  file: null
+  title_fr: ALLEMAGNE — Balances électroniques — méthodes d’essais d’un fabricant,by
+    H. BIERMAN'N
+- seq: 5
+  pubid: OIML Bulletin 1991-01-05
+  slug: allemagne-failure-preventing-tools
+  title: ALLEMAGNE — Failure preventing tools
+  authors:
+  - R
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1991-01-06
+  slug: etats-unis-d-amerique-elements-of-production-conformity-by
+  title: ETATS-UNIS D’AMERIQUE — Elements of production conformity, by Bill PAULL
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ETATS-UNIS D’AMERIQUE — Elements of production conformity, by Bill PAULL
+- seq: 7
+  pubid: OIML Bulletin 1991-01-07
+  slug: suisse-une-proposition-pour-remplacer-les-essais-de
+  title: SUISSE — Une proposition pour remplacer les essais de durabilité par des
+    informations de la surveillance, par H. LERCH
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 8
+  source_url: null
+  file: null
+  title_fr: SUISSE — Une proposition pour remplacer les essais de durabilité par des
+    informations de la surveillance, par H. LERCH
+- seq: 8
+  pubid: OIML Bulletin 1991-01-08
+  slug: switzerland-a-proposal-to-replace-the-durability-tests-by-an
+  title: SWITZERLAND — A proposal to replace the durability tests by an information
+    feed back system, by H. LERCH
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 7
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1991-01-09
+  slug: travaux-de-l-oiml-work-of-oiml-1990-1991
+  title: Travaux de l’OIML — Work of OIML 1990-1991
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1991-01-10
+  slug: in-memoriam-josef-stulla-gotz
+  title: In Memoriam — Josef STULLA-GOTZ
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1991-01-12
+  slug: literature-in-english
+  title: Literature (in English)
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1991-01-13
+  slug: reunions-oiml-meetings
+  title: Réunions OIML/Meetings
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions OIML/Meetings
+- seq: 13
+  pubid: OIML Bulletin 1991-01-15
+  slug: publications-liste-complete-a-jour
+  title: 'Publications: Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Publications: Liste complète à jour'
+- seq: 14
+  pubid: OIML Bulletin 1991-01-16
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1991-01-17
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 16
+  pubid: OIML Bulletin 1991-01-18
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 2
+    fr_seq: 1
+    seqs:
+    - 1
+    - 2
+  - en_seq: 3
+    fr_seq: 4
+    seqs:
+    - 3
+    - 4
+  - en_seq: 8
+    fr_seq: 7
+    seqs:
+    - 7
+    - 8
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

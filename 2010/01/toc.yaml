@@ -1,0 +1,210 @@
+schema_version: 1
+id: 2010-01
+pubid: OIML Bulletin 2010-01
+dir: 2010/01
+era: digital-pdf
+volume: LI
+issue_number: '1'
+published: 2010-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2010.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2010-01-01
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-evolutions.md
+- seq: 2
+  pubid: OIML Bulletin 2010-01-02
+  slug: afrimets-intra-africa-metrology-system
+  title: AFRIMETS (Intra-Africa Metrology System)
+  authors:
+  - Stuart Carstens
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 5
+    to: 10
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-afrimets-intra-africa-metrology-system.md
+- seq: 3
+  pubid: OIML Bulletin 2010-01-03
+  slug: electricity-smart-metering-in-canada
+  title: Electricity smart metering in Canada
+  authors:
+  - Michael Abraham
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 11
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-electricity-smart-metering-in-canada.md
+- seq: 4
+  pubid: OIML Bulletin 2010-01-04
+  slug: strategy-used-in-implementing-the-new-federal-law-on-the
+  title: Strategy used in implementing the new Federal Law on the assurance of measurement
+    uniformity ,S.A. Kononogov
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 18
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-strategy-used-in-implementing-the-new-federal-law-on-the.md
+- seq: 5
+  pubid: OIML Bulletin 2010-01-05
+  slug: integration-of-environmental-aspects-into-oiml
+  title: Integration of environmental aspects into OIML Recommendations
+  authors:
+  - Morayo Awosola
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 22
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-integration-of-environmental-aspects-into-oiml.md
+- seq: 6
+  pubid: OIML Bulletin 2010-01-06
+  slug: tested-certified-once-accepted-everywhere-oecd-workshop
+  title: Tested/certified once, accepted everywhere (OECD Workshop and Policy Dialogue
+    on TBT)
+  authors:
+  - Merih Malmqvist Nilsson
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 24
+    to: 66
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-tested-certified-once-accepted-everywhere-oecd-workshop.md
+- seq: 7
+  pubid: OIML Bulletin 2010-01-07
+  slug: mombasa-2009
+  title: ■mombasa 2009
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-mombasa-2009.md
+- seq: 8
+  pubid: OIML Bulletin 2010-01-08
+  slug: 44th-ciml-meeting-and-associated-events-resolutions-photos
+  title: '44th CIML Meeting and Associated Events: Resolutions, Photos, Speeches,
+    Awards'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-44th-ciml-meeting-and-associated-events-resolutions-photos.md
+- seq: 9
+  pubid: OIML Bulletin 2010-01-09
+  slug: update
+  title: ■update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-update.md
+  title_en: ■update
+- seq: 10
+  pubid: OIML Bulletin 2010-01-10
+  slug: report-mass-metrology-workshop-for-caribbean-countries-crosq
+  title: 'Report: Mass Metrology Workshop for Caribbean countries - CROSQ / CARIMET
+    and PTB Report: ISO CASCO WG 29 Meeting - Revision of ISO/IEC Guide 65 - Régine
+    Gaucher Report: CECIP Working Group Meetings and General Assembly - Vincent van
+    der Wel OIML Certificate System: Certificates registered by the BIML, 2009.09-2009.11'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-report-mass-metrology-workshop-for-caribbean-countries-crosq.md
+- seq: 11
+  pubid: OIML Bulletin 2010-01-11
+  slug: list-of-oiml-issuing-authorities-by-country
+  title: List of OIML Issuing Authorities (by Country)
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-list-of-oiml-issuing-authorities-by-country.md
+- seq: 12
+  pubid: OIML Bulletin 2010-01-12
+  slug: new-ciml-members-calendar-of-oiml-meetings-committee
+  title: New CIML Members, Calendar of OIML meetings, Committee Drafts received
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-new-ciml-members-calendar-of-oiml-meetings-committee.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

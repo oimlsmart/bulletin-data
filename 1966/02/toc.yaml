@@ -1,0 +1,222 @@
+schema_version: 1
+id: 1966-02
+pubid: OIML Bulletin 1966-02
+dir: 1966/02
+era: image
+volume: VII
+issue_number: '2'
+published: 1966-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1966-bulletin-24.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1966-02-01
+  slug: le-centenaire-de-l-introduction-du-systeme-metrique-en
+  title: Le Centenaire de l’introduction du Système Métrique en Roumanie, par T. PENESCU
+    — Roumanie
+  authors:
+  - T. PENESCU (Roumanie 7)
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Le Centenaire de l’introduction du Système Métrique en Roumanie, par T.
+    PENESCU — Roumanie
+- seq: 2
+  pubid: OIML Bulletin 1966-02-02
+  slug: loi-sur-les-mesures-et-son-application
+  title: Loi sur les Mesures et son application
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Loi sur les Mesures et son application
+- seq: 3
+  pubid: OIML Bulletin 1966-02-03
+  slug: venezuela
+  title: VENEZUELA
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: VENEZUELA
+- seq: 4
+  pubid: OIML Bulletin 1966-02-04
+  slug: les-bureaux-des-poids-et-mesures-en-grande-bretagne
+  title: Les Bureaux des Poids et Mesures en Grande-Bretagne
+  authors:
+  - E.W. ALLWRIGHT — Bureau International de Métrologie Légale
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Les Bureaux des Poids et Mesures en Grande-Bretagne
+- seq: 5
+  pubid: OIML Bulletin 1966-02-05
+  slug: curieux-nom-d-unite-de-mesure-par-m-jacob-belgique
+  title: Curieux nom d’unité de mesure, par M. JACOB — Belgique
+  authors:
+  - M. JACOB (Belgique 35)
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Curieux nom d’unité de mesure, par M. JACOB — Belgique
+- seq: 6
+  pubid: OIML Bulletin 1966-02-07
+  slug: huitieme-reunion-du-comite-international-de-metrologie
+  title: Huitième Réunion du Comité International de Métrologie Légale Mise en application
+    des Recommandations Internationales provisoires
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Huitième Réunion du Comité International de Métrologie Légale Mise en
+    application des Recommandations Internationales provisoires
+- seq: 7
+  pubid: OIML Bulletin 1966-02-08
+  slug: etat-d-avancement-des-travaux-metrologiques-entrepris-par
+  title: Etat d’avancement des travaux métrologiques entrepris par l’Organisation
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etat d’avancement des travaux métrologiques entrepris par l’Organisation
+- seq: 8
+  pubid: OIML Bulletin 1966-02-09
+  slug: distinction-honorifique
+  title: Distinction honorifique
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1966-02-10
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 10
+  pubid: OIML Bulletin 1966-02-11
+  slug: compte-rendu-par-m-jacob-belgique
+  title: Compte rendu par M. JACOB — Belgique
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu par M. JACOB — Belgique
+- seq: 11
+  pubid: OIML Bulletin 1966-02-13
+  slug: etudes-metrologiques-entreprises
+  title: Etudes métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etudes métrologiques entreprises
+- seq: 12
+  pubid: OIML Bulletin 1966-02-14
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats-membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats-membres de l’Organisation Internationale de Métrologie Légale
+- seq: 13
+  pubid: OIML Bulletin 1966-02-15
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

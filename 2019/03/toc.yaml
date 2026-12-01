@@ -1,0 +1,277 @@
+schema_version: 1
+id: 2019-03
+pubid: OIML Bulletin 2019-03
+dir: 2019/03
+era: digital-pdf
+volume: LX
+issue_number: '3'
+published: 2019-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_july_2019.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2019-03-02
+  slug: a-critical-review-of-indian-packaged-commodities-rules-2011
+  title: A critical review of Indian Packaged Commodities Rules 2011
+  authors:
+  - Gopishetty Srikkanth
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 5
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-a-critical-review-of-indian-packaged-commodities-rules-2011.md
+- seq: 2
+  pubid: OIML Bulletin 2019-03-04
+  slug: world-metrology-day-2019-in-p-r-china
+  title: World Metrology Day 2019 in P.R. China
+  authors:
+  - GUO Su
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 10
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-world-metrology-day-2019-in-p-r-china.md
+  title_en: World Metrology Day 2019 in P.R. China
+- seq: 3
+  pubid: OIML Bulletin 2019-03-05
+  slug: 29th-coomet-committee-meeting
+  title: 29th COOMET Committee meeting
+  authors:
+  - Nadezhda Liakhova
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 12
+    to: 13
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-29th-coomet-committee-meeting.md
+  title_en: 29th COOMET Committee meeting
+- seq: 4
+  pubid: OIML Bulletin 2019-03-06
+  slug: 13th-afrimets-general-assembly
+  title: 13th AFRIMETS General Assembly
+  authors:
+  - Jaco Marneweck
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 14
+    to: 15
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-13th-afrimets-general-assembly.md
+- seq: 5
+  pubid: OIML Bulletin 2019-03-07
+  slug: adding-value-quality-infrastructure-for-sustainable
+  title: 'Adding Value: Quality Infrastructure for Sustainable Development'
+  authors:
+  - Ian Dunmill
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 16
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-adding-value-quality-infrastructure-for-sustainable.md
+- seq: 6
+  pubid: OIML Bulletin 2019-03-08
+  slug: oiml-tc-8-sc-3-p-4-meeting-on-oiml-r-117
+  title: OIML TC 8/SC 3/p 4 meeting on OIML R 117
+  authors:
+  - Ralph Richter and Luis Mussio
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 22
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-oiml-tc-8-sc-3-p-4-meeting-on-oiml-r-117.md
+- seq: 7
+  pubid: OIML Bulletin 2019-03-09
+  slug: oiml-tc-12-p-1-meeting-on-oiml-r-46
+  title: OIML TC 12/p 1 meeting on OIML R 46
+  authors:
+  - Phillip Mitchell
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 23
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-oiml-tc-12-p-1-meeting-on-oiml-r-46.md
+  title_en: OIML TC 12/p 1 meeting on OIML R 46
+- seq: 8
+  pubid: OIML Bulletin 2019-03-10
+  slug: second-saarc-workshop-on-best-practice-in-metrology-law
+  title: Second SAARC Workshop on Best Practice in Metrology Law Development
+  authors:
+  - Manfred Kochsiek
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 24
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-second-saarc-workshop-on-best-practice-in-metrology-law.md
+- seq: 9
+  pubid: OIML Bulletin 2019-03-11
+  slug: oiml-certification-system-oiml-cs
+  title: OIML Certification System (OIML-CS)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 27
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-certification-system-oiml-cs.md
+- seq: 10
+  pubid: OIML Bulletin 2019-03-12
+  slug: interweighing-exhibition-p-r-china
+  title: InterWeighing Exhibition - P.R. China
+  authors:
+  - Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 31
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-interweighing-exhibition-p-r-china.md
+  title_en: InterWeighing Exhibition - P.R. China
+- seq: 11
+  pubid: OIML Bulletin 2019-03-13
+  slug: oiml-aplmf-seminar-on-the-oiml-cs-p-r-china
+  title: OIML-APLMF Seminar on the OIML-CS - P.R. China
+  authors:
+  - Paul Dixon and Phil Sorrell
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 32
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-aplmf-seminar-on-the-oiml-cs-p-r-china.md
+- seq: 12
+  pubid: OIML Bulletin 2019-03-14
+  slug: iii-international-congress-on-legal-metrology
+  title: III International Congress on legal metrology
+  authors:
+  - Bogota - Ian Dunmill
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 35
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-iii-international-congress-on-legal-metrology.md
+- seq: 13
+  pubid: OIML Bulletin 2019-03-15
+  slug: world-metrology-day-2019-in-numbers
+  title: World Metrology Day 2019 in numbers
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 37
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-world-metrology-day-2019-in-numbers.md
+- seq: 14
+  pubid: OIML Bulletin 2019-03-16
+  slug: now-available-collection-history-of-scales-weights-scales
+  title: 'Now available: Collection “History of scales: weights, scales and weighing
+    in the course of time”'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-now-available-collection-history-of-scales-weights-scales.md
+- seq: 15
+  pubid: OIML Bulletin 2019-03-17
+  slug: oiml-meetings-new-members-committee-drafts-received-by-the
+  title: OIML meetings, New Members, Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 39
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-oiml-meetings-new-members-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

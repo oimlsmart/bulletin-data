@@ -1,0 +1,147 @@
+schema_version: 1
+id: 1999-04
+pubid: OIML Bulletin 1999-04
+dir: 1999/04
+era: image
+volume: XL
+issue_number: '4'
+published: 1999-10
+languages:
+- en
+source_pdfs:
+- oiml_bulletin_october_1999.pdf
+toc_source: ocr-serial-scan
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1999-04-01
+  slug: editorial
+  title: Editorial
+  authors: []
+  lang: en
+  section: null
+  kind: editorial
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1999-04-02
+  slug: uncertainty-of-measurement-and-error-limits-in-legal
+  title: Uncertainty of measurement and error limits in legal metrology
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1999-04-03
+  slug: mathematical-control-of-the-randomness-of-gambling-devices
+  title: Mathematical control of the randomness of gambling devices
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1999-04-04
+  slug: history-of-italian-metrology
+  title: HISTORY OF ITALIAN METROLOGY
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1999-04-05
+  slug: legal-metrology-in-the-city-of-naples-during-the-aragonese
+  title: Legal metrology in the city of Naples during the Aragonese domination (1442-1503)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1999-04-06
+  slug: tavole
+  title: TAVOLE
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1999-04-07
+  slug: international-working-group-oiml-tc-3-metrological-control
+  title: 'International Working Group: OIML TC 3 Metrological Control'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1999-04-08
+  slug: wto-symposium-on-conformity-assessment-procedures-geneva-8-9
+  title: WTO Symposium on Conformity Assessment Procedures (Geneva, 8-9 June 1999)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1999-04-09
+  slug: the-xvi-imeko-world-congress-will-be-held-in-vienna-from
+  title: The XVI IMEKO World Congress will be held in Vienna from 25-28 September
+    2000, organized by ÖGMA (Austrian Society for Measurement and Automation)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

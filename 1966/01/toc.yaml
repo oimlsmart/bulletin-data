@@ -1,0 +1,225 @@
+schema_version: 1
+id: 1966-01
+pubid: OIML Bulletin 1966-01
+dir: 1966/01
+era: image
+volume: VII
+issue_number: '1'
+published: 1966-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1966-bulletin-23.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1966-01-01
+  slug: l-introduction-du-systeme-metrique-et-l-organisation-d-un
+  title: L’introduction du Système Métrique et l’organisation d’un Service de métrologie
+    légale dans
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: L’introduction du Système Métrique et l’organisation d’un Service de métrologie
+    légale dans
+- seq: 2
+  pubid: OIML Bulletin 1966-01-02
+  slug: un-pays-non-industrialise
+  title: un Pays non industrialisé
+  authors:
+  - F. VIAUD — France
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: un Pays non industrialisé
+- seq: 3
+  pubid: OIML Bulletin 1966-01-03
+  slug: loi-pour-etablir-les-etalons-des-poids-et-mesures-bases
+  title: Loi pour établir les étalons des poids et mesures basés sur le Système Métrique
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Loi pour établir les étalons des poids et mesures basés sur le Système
+    Métrique
+- seq: 4
+  pubid: OIML Bulletin 1966-01-04
+  slug: nepal
+  title: NEPAL
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: NEPAL
+- seq: 5
+  pubid: OIML Bulletin 1966-01-05
+  slug: un-procede-optique-pour-l-etalonnage-des-recipients
+  title: Un procédé optique pour l’étalonnage des récipients-mesures de stockage des
+    liquides, par A.FRIEBES •— Autriche
+  authors:
+  - A. FRIEBES (Autriche. 33)
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Un procédé optique pour l’étalonnage des récipients-mesures de stockage
+    des liquides, par A.FRIEBES •— Autriche
+- seq: 6
+  pubid: OIML Bulletin 1966-01-06
+  slug: la-balance-et-le-paratonnerre-de-franklin-un-usage-inattendu
+  title: La balance et le paratonnerre de Franklin (un usage inattendu d’un instrument
+    de pesage), par M.JACOB—Belgique
+  authors:
+  - M. JACOB (Belgique. 44)
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: La balance et le paratonnerre de Franklin (un usage inattendu d’un instrument
+    de pesage), par M.JACOB—Belgique
+- seq: 7
+  pubid: OIML Bulletin 1966-01-08
+  slug: mise-en-application-des-recommandations-internationales
+  title: Mise en application des Recommandations Internationales provisoires
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Mise en application des Recommandations Internationales provisoires
+- seq: 8
+  pubid: OIML Bulletin 1966-01-09
+  slug: nouveaux-membres-du-comite-international-de-metrologie
+  title: Nouveaux Membres du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveaux Membres du Comité International de Métrologie Légale
+- seq: 9
+  pubid: OIML Bulletin 1966-01-10
+  slug: reunions-prevues
+  title: Réunions prévues
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions prévues
+- seq: 10
+  pubid: OIML Bulletin 1966-01-11
+  slug: divers
+  title: Divers
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1966-01-13
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 12
+  pubid: OIML Bulletin 1966-01-14
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
+- seq: 13
+  pubid: OIML Bulletin 1966-01-15
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,12 +1,15 @@
 ---
 pubid: 2024-03
 issue: 2024/03
+seq: 10
 title: 'The importance of metrology:'
 authors:
 - Dr Mukesh Kumar
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-importance-of-metrology-from-early-civilization-to-digitalisation-the-indian-perspective
+kind: article
+era: fully-digital
 figures: []
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-importance-of-metrology-from-early-civilization-to-digitalisation-the-indian-perspective
 ---
 
 The evolution of measurement systems is deeply intertwined with the unfolding tapestry of human history. From the invention of the wheel to the discovery of fire, the ability to quantify and measure has been a cornerstone of human advancement. It has evolved significantly over the centuries, from primitive measuring tools to modern digital and precision instruments.

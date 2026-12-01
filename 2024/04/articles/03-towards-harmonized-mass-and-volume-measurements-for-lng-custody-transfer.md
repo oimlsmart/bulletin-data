@@ -1,13 +1,15 @@
 ---
 pubid: 2024-04
 issue: 2024/04
+seq: 3
 title: LNG measurement Towards harmonized mass and volume measurements for LNG custody
   transfer
 authors:
 - Menne Schakel
 - Erik Smits
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/fig-1.png/@@images/c2061e8c-d9cb-41ad-802f-3f5c0d15a2e6.png
   alt: fig-1.png
@@ -25,6 +27,7 @@ figures:
   alt: eq2-b.jpg
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-c.jpg
   alt: eq2-c.jpg
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer
 ---
 
 Download PDF file

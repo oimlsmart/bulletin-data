@@ -1,0 +1,307 @@
+schema_version: 1
+id: 2012-02
+pubid: OIML Bulletin 2012-02
+dir: 2012/02
+era: digital-pdf
+volume: LIII
+issue_number: '2'
+published: 2012-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_apr_2012.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2012-02-01
+  slug: evolving-concepts-in-metrology
+  title: ■ Evolving Concepts in Metrology
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-evolving-concepts-in-metrology.md
+- seq: 2
+  pubid: OIML Bulletin 2012-02-02
+  slug: joint-committee-for-guides-in-metrology-online-surveys
+  title: Joint Committee for Guides in Metrology - Online surveys seeking the views
+    of VIM and GUM users
+  authors:
+  - Willem Kool
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-joint-committee-for-guides-in-metrology-online-surveys.md
+- seq: 3
+  pubid: OIML Bulletin 2012-02-03
+  slug: evolution-of-the-concept-of-measurement-uncertainty-from
+  title: Evolution of the concept of measurement uncertainty - From errors to probability
+    density functions
+  authors:
+  - Walter Bich and Willem Kool
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolution-of-the-concept-of-measurement-uncertainty-from.md
+- seq: 4
+  pubid: OIML Bulletin 2012-02-04
+  slug: uncertainty-of-error-the-error-dilemma
+  title: 'Uncertainty of error: The error dilemma'
+  authors:
+  - Charles Ehrlich and René Dybkaer
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-uncertainty-of-error-the-error-dilemma.md
+  title_en: 'Uncertainty of error: The error dilemma'
+- seq: 5
+  pubid: OIML Bulletin 2012-02-05
+  slug: considerations-on-the-evolution-of-metrological-concepts
+  title: Considerations on the evolution of metrological concepts
+  authors:
+  - Dumitru Dinu
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-considerations-on-the-evolution-of-metrological-concepts.md
+- seq: 6
+  pubid: OIML Bulletin 2012-02-06
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-technique.md
+  title_en: ■ technique
+- seq: 7
+  pubid: OIML Bulletin 2012-02-07
+  slug: uncertainty-analysis-of-custody-transfer-operations-with
+  title: Uncertainty analysis of custody transfer operations with upright cylindrical
+    tanks
+  authors:
+  - Luiz Gustavo do Val and Abdullah Saleh Al-Hijji
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-uncertainty-analysis-of-custody-transfer-operations-with.md
+- seq: 8
+  pubid: OIML Bulletin 2012-02-08
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-evolutions.md
+- seq: 9
+  pubid: OIML Bulletin 2012-02-09
+  slug: a-way-to-stimulate-public-awareness
+  title: A way to stimulate public awareness
+  authors:
+  - Rifan Ardianto
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-a-way-to-stimulate-public-awareness.md
+- seq: 10
+  pubid: OIML Bulletin 2012-02-10
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-update.md
+  title_en: ■ update
+- seq: 11
+  pubid: OIML Bulletin 2012-02-11
+  slug: meeting-report-oiml-tc-17-sc-7
+  title: 'Meeting Report: OIML TC 17/SC 7'
+  authors:
+  - Luis Mussio
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 39
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-meeting-report-oiml-tc-17-sc-7.md
+- seq: 12
+  pubid: OIML Bulletin 2012-02-12
+  slug: meeting-report-presidential-council-march-2012
+  title: 'Meeting Report: Presidential Council (March 2012)'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-meeting-report-presidential-council-march-2012.md
+- seq: 13
+  pubid: OIML Bulletin 2012-02-13
+  slug: press-release-world-metrology-day-2012
+  title: 'Press Release: World Metrology Day 2012'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 41
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-press-release-world-metrology-day-2012.md
+- seq: 14
+  pubid: OIML Bulletin 2012-02-14
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2012.01-2012.03'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 42
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 15
+  pubid: OIML Bulletin 2012-02-15
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 46
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-list-of-oiml-issuing-authorities.md
+- seq: 16
+  pubid: OIML Bulletin 2012-02-16
+  slug: information-call-for-nominations-for-the-2012-oiml-award-for
+  title: 'Information: Call for nominations for the 2012 OIML Award for Excellent
+    Achievements in Legal Metrology in Developing Countries'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 47
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-information-call-for-nominations-for-the-2012-oiml-award-for.md
+- seq: 17
+  pubid: OIML Bulletin 2012-02-17
+  slug: new-ciml-members-calendar-of-oiml-meetings
+  title: New CIML Members, Calendar of OIML meetings,
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-new-ciml-members-calendar-of-oiml-meetings.md
+- seq: 18
+  pubid: OIML Bulletin 2012-02-18
+  slug: committee-drafts-received-obituary
+  title: Committee Drafts received, Obituary
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 48
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/18-committee-drafts-received-obituary.md
+edge_cases:
+  multi_article_pages:
+  - page: 48
+    seqs:
+    - 17
+    - 18
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

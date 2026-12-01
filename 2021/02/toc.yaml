@@ -1,0 +1,154 @@
+schema_version: 1
+id: 2021-02
+pubid: OIML Bulletin 2021-02
+dir: 2021/02
+era: digital-pdf
+volume: LXII
+issue_number: '2'
+published: 2021-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_april_2021.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2021-02-02
+  slug: monitoring-the-validity-of-reported-results-in-weighing
+  title: Monitoring the validity of reported results in weighing operations according
+    to ISO/IEC 17025:2017
+  authors:
+  - Adriana Vâlcu
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-monitoring-the-validity-of-reported-results-in-weighing.md
+- seq: 2
+  pubid: OIML Bulletin 2021-02-03
+  slug: thermal-energy-measurements-in-liquids
+  title: Thermal energy measurements in liquids
+  authors:
+  - Heat and cooling meters in legal metrology - Sebastian Baack, Jürgen Rose, Martin
+    Straka
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 12
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-thermal-energy-measurements-in-liquids.md
+- seq: 3
+  pubid: OIML Bulletin 2021-02-05
+  slug: key-reforms-in-the-indonesian-legal-metrology-system-mr
+  title: Key reforms in the Indonesian Legal Metrology System - Mr. Herosobroto
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 43
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-key-reforms-in-the-indonesian-legal-metrology-system-mr.md
+- seq: 4
+  pubid: OIML Bulletin 2021-02-07
+  slug: sixth-oiml-cs-management-committee-meeting
+  title: Sixth OIML-CS Management Committee meeting
+  authors:
+  - Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 50
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-sixth-oiml-cs-management-committee-meeting.md
+- seq: 5
+  pubid: OIML Bulletin 2021-02-08
+  slug: oiml-certification-system-oiml-cs
+  title: OIML Certification System (OIML-CS)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 51
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-oiml-certification-system-oiml-cs.md
+- seq: 6
+  pubid: OIML Bulletin 2021-02-09
+  slug: call-for-oiml-ceems-award-nominations-to-be-presented-at-the
+  title: Call for OIML CEEMS Award nominations to be presented at the 56th CIML Meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 55
+    to: 55
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-call-for-oiml-ceems-award-nominations-to-be-presented-at-the.md
+- seq: 7
+  pubid: OIML Bulletin 2021-02-10
+  slug: promotion-of-the-oiml-bulletin-become-a-mentor-future
+  title: 'Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 56
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-promotion-of-the-oiml-bulletin-become-a-mentor-future.md
+- seq: 8
+  pubid: OIML Bulletin 2021-02-11
+  slug: oiml-meeting-new-members-committee-draft-received-by-the
+  title: OIML meeting, New Members, Committee Draft received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 58
+    to: 61
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-meeting-new-members-committee-draft-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,13 +1,16 @@
 ---
 pubid: 2024-03
 issue: 2024/03
+seq: 1
 title: Editorial
 authors:
 - Dr Mike Nelson
 - Dr Charles D. Ehrlich
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/editorial
+kind: article
+era: fully-digital
 figures: []
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/editorial
 ---
 
 ##### OIML BULLETIN - VOLUME LXV - NUMBER 3 - JULY 2024

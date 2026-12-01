@@ -1,0 +1,198 @@
+schema_version: 1
+id: 1990-01
+pubid: OIML Bulletin 1990-01
+dir: 1990/01
+era: image
+volume: XXXI
+issue_number: '1'
+published: 1990-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1990-bulletin-118.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1990-01-01
+  slug: republique-federale-d-allemagne-the-design-of-air
+  title: REPUBLIQUE FEDERALE D’ALLEMAGNE — The design of air-conditioning systems
+    for metrology and testing laboratories, by W. SCHOLLMEIER
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1990-01-02
+  slug: republique-populaire-de-chine-a-method-for-automatic
+  title: REPUBLIQUE POPULAIRE DE CHINE — A method for automatic calibration of belt
+    conveyor scales, by SHI FAN and JIN JUN-HUA
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1990-01-03
+  slug: royalime-lini-automatic-rail-weighbridges-by-r-robinson
+  title: ROYALIME-LINI — Automatic rail-weighbridges, by R. ROBINSON
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1990-01-04
+  slug: urss-gosstandart-s-experience-in-designing-and-equipping
+  title: URSS — Gosstandart’s experience in designing and equipping metrological and
+    test laboratories, by A. VISHENKOV
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1990-01-05
+  slug: travaux-de-l-oiml-work-of-oiml-1989-1990
+  title: Travaux de l’OIML — Work of OIML 1989-1990
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1990-01-07
+  slug: francais
+  title: Français
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Français
+- seq: 7
+  pubid: OIML Bulletin 1990-01-08
+  slug: english
+  title: English
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1990-01-09
+  slug: reunions-oiml
+  title: Réunions OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions OIML
+- seq: 9
+  pubid: OIML Bulletin 1990-01-11
+  slug: publications-liste-completea-jour
+  title: 'Publications: Liste complèteà jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Publications: Liste complèteà jour'
+- seq: 10
+  pubid: OIML Bulletin 1990-01-12
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 11
+  pubid: OIML Bulletin 1990-01-13
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 12
+  pubid: OIML Bulletin 1990-01-14
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

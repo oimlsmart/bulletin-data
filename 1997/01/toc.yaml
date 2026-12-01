@@ -1,0 +1,326 @@
+schema_version: 1
+id: 1997-01
+pubid: OIML Bulletin 1997-01
+dir: 1997/01
+era: image
+volume: XXXVIII
+issue_number: '1'
+published: 1997-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-jan-1997.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1997-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1997-01-02
+  slug: examples-of-uncertainty-calculations-dr-g-m-s-de-silva
+  title: Examples of uncertainty calculations - Dr. G. M. S. De Silva
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1997-01-03
+  slug: statistical-process-measurement-assurance-used-to-ensure
+  title: Statistical process measurement assurance used to ensure adequate confidence
+    in the measurement process - M. Harwitz
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 12
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1997-01-04
+  slug: test-procedures-for-class-e-weights-at-the-state
+  title: 'Test procedures for class E, weights at the State Verification Office, Brandenburg,
+    Germany - G. Missuweit, conference: special feature'
+  authors: []
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 18
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Test procedures for class E, weights at the State Verification Office,
+    Brandenburg, Germany - G. Missuweit, conference: special feature'
+- seq: 5
+  pubid: OIML Bulletin 1997-01-05
+  slug: introduction-and-opening-speech
+  title: Introduction and opening speech
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 23
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1997-01-06
+  slug: speech-by-the-ciml-president-g-j-faber
+  title: Speech by the CIML President, - G. J. Faber
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 24
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1997-01-07
+  slug: developing-countries
+  title: Developing countries
+  authors:
+  - Liaisons
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 28
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1997-01-08
+  slug: rapprochement-with-the-bipm
+  title: Rapprochement with the BIPM
+  authors:
+  - Long-term policy - Technical work
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 29
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Rapprochement with the BIPM
+- seq: 9
+  pubid: OIML Bulletin 1997-01-09
+  slug: oiml-certificate-system
+  title: OIML Certificate System
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 30
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1997-01-10
+  slug: budget
+  title: Budget
+  authors:
+  - Thanks and Awards - Future meetings
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Budget
+- seq: 11
+  pubid: OIML Bulletin 1997-01-11
+  slug: agenda
+  title: Agenda
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 32
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Agenda
+- seq: 12
+  pubid: OIML Bulletin 1997-01-12
+  slug: account-of-the-conference-in-the-french-language-oiml
+  title: Account of the Conference in the French language OIML round table on accreditation
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 33
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Account of the Conference in the French language OIML round table on accreditation
+- seq: 13
+  pubid: OIML Bulletin 1997-01-13
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 14
+  pubid: OIML Bulletin 1997-01-14
+  slug: oiml-activities
+  title: OIML Activities
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 15
+  pubid: OIML Bulletin 1997-01-15
+  slug: oiml-workshop-in-boras-sweden-practical-test-procedures
+  title: 'OIML Workshop in Boras (Sweden) Practical test procedures for classes E}
+    to M3 weights BIML: Report on activities November 1995'
+  authors:
+  - October 1996
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 45
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 16
+  source_url: null
+  file: null
+- seq: 16
+  pubid: OIML Bulletin 1997-01-16
+  slug: note-on-the-2nd-meeting-of-the-joint-working-group-of-the
+  title: Note on the 2nd meeting of the joint working group of the Convention du Mètre
+    and the OIML
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 15
+  source_url: null
+  file: null
+  title_fr: Note on the 2nd meeting of the joint working group of the Convention du
+    Mètre and the OIML
+- seq: 17
+  pubid: OIML Bulletin 1997-01-17
+  slug: oiml-certificate-system
+  title: OIML Certificate System
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 30
+    to: 77
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 18
+  pubid: OIML Bulletin 1997-01-18
+  slug: oiml-in-china
+  title: OIML in China
+  authors:
+  - Dai Runshen
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: OIML in China
+edge_cases:
+  multi_article_pages:
+  - page: 30
+    seqs:
+    - 9
+    - 17
+  bilingual_pairs:
+  - en_seq: 15
+    fr_seq: 16
+    seqs:
+    - 15
+    - 16
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

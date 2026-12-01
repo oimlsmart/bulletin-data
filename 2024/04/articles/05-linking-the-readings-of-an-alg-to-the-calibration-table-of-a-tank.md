@@ -1,6 +1,7 @@
 ---
 pubid: 2024-04
 issue: 2024/04
+seq: 5
 title: Linking the readings of an automatic level gauge to the calibration table of
   a tank before it is put into operation
 authors:
@@ -8,7 +9,8 @@ authors:
 - Zaiets Volodymyr
 - Akolzin Ivan
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-1.jpg/@@images/cea563ad-b762-4241-9d51-fd31274eb364.jpeg
   alt: Fig 1.jpg
@@ -30,6 +32,7 @@ figures:
   alt: Fig 7.jpg
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/eq-2-1.jpg
   alt: Eq 2.jpg
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank
 ---
 
 ## Abstract

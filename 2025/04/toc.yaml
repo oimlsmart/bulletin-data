@@ -1,0 +1,104 @@
+schema_version: 1
+id: 2025-04
+pubid: OIML Bulletin 2025-04
+dir: 2025/04
+era: fully-digital
+volume: LXVI
+issue_number: '4'
+published: 2025-10
+languages:
+- en
+source_pdfs: []
+toc_source: source-html
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2025-04-01
+  slug: '20250401'
+  title: Happy birthday, OIML!
+  authors:
+  - Bobjoseph Mathew
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250401
+  file: articles/01-20250401.md
+- seq: 2
+  pubid: OIML Bulletin 2025-04-02
+  slug: '20250402'
+  title: Celebrating 70 years of the OIML
+  authors:
+  - Anthony Donnellan
+  - Janet R. Miles
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250402
+  file: articles/02-20250402.md
+- seq: 3
+  pubid: OIML Bulletin 2025-04-03
+  slug: '20250403'
+  title: Measuring Legal Metrology Competency Across Countries
+  authors:
+  - Ann-Sara Ramkissoon
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250403
+  file: articles/03-20250403.md
+- seq: 4
+  pubid: OIML Bulletin 2025-04-04
+  slug: '20250404'
+  title: Metrological validation of the procedure used for industrial filling of gas
+    cylinders
+  authors:
+  - Alessandro Ferrero 1
+  - Andrea Fieschi 2
+  - Carlo Nasso 2
+  - '3'
+  - Veronica Scotti 1
+  - Monica Soana 2
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250404
+  file: articles/04-20250404.md
+- seq: 5
+  pubid: OIML Bulletin 2025-04-05
+  slug: '20250405'
+  title: Innovative Weighing for Global Sustainability International Conference of
+    Weighing, 8-10 June 2026
+  authors:
+  - Daniel Kneubühl 1
+  - Naoko Yoshikawa 2
+  - Samuel Schmidt 3
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2025-04/20250405
+  file: articles/05-20250405.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: false
+  supplements: []

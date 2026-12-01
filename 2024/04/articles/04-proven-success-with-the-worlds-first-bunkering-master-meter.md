@@ -1,13 +1,15 @@
 ---
 pubid: 2024-04
 issue: 2024/04
+seq: 4
 title: Proven success with the world’s first bunkering master meter Revolutionary
   transformation in marine fuel measurement - maintaining traceability in a digitalised
   bunkering environment
 authors:
 - Daryl Lim
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic1.jpg/@@images/05483943-318c-4b3f-8891-7f922929022c.jpeg
   alt: pic1.jpg
@@ -17,6 +19,7 @@ figures:
   alt: pic3.jpg
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic4.png/@@images/db8d9bee-00b1-4ead-8e89-ca63a4582152.png
   alt: pic4.png
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter
 ---
 
 ## Introduction

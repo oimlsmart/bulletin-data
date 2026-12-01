@@ -1,0 +1,135 @@
+schema_version: 1
+id: 1970-02
+pubid: OIML Bulletin 1970-02
+dir: 1970/02
+era: image
+volume: XI
+issue_number: '2'
+published: 1970-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1970-bulletin-40.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1970-02-01
+  slug: recommandation-internationale-n-3-reglementation
+  title: 'Recommandation internationale n° 3 : Réglementation « métrologique » des
+    instruments de pesage à fonctionnement non automatique Loi sur la Métrologie et
+    la vérification des Poids et Mesures de la République Fédérale d’Allemagne'
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 70
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandation internationale n° 3 : Réglementation « métrologique »
+    des instruments de pesage à fonctionnement non automatique Loi sur la Métrologie
+    et la vérification des Poids et Mesures de la République Fédérale d’Allemagne'
+- seq: 2
+  pubid: OIML Bulletin 1970-02-02
+  slug: a-30-kg-mass-comparator-par-j-g-tuinder-du-laboratoire
+  title: « A 30 kg Mass comparator », par J.G. TUINDER du Laboratoire Central de Métrologie
+    des Pays-Bas
+  authors:
+  - J.G. TUINDER du Laboratoire Central de Métrologie des Pays (Bas. ... 63)
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: « A 30 kg Mass comparator », par J.G. TUINDER du Laboratoire Central de
+    Métrologie des Pays-Bas
+- seq: 3
+  pubid: OIML Bulletin 1970-02-03
+  slug: cooperation-metrologique-des-etats-membres-du-conseil-d
+  title: Coopération métrologique des Etats-membres du Conseil d’Assistance Economique
+    Mutuelle (COMECOM ou SEV)
+  authors:
+  - E.W. Allwright
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 71
+    to: 72
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Coopération métrologique des Etats-membres du Conseil d’Assistance Economique
+    Mutuelle (COMECOM ou SEV)
+- seq: 4
+  pubid: OIML Bulletin 1970-02-04
+  slug: metrologie-legale
+  title: Métrologie Légale
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 73
+    to: 74
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Métrologie Légale
+- seq: 5
+  pubid: OIML Bulletin 1970-02-06
+  slug: nouvel-etat-membre-la-republique-federale-du-cameroun
+  title: 'Nouvel Etat-Membre : la République Fédérale du CAMEROUN'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 75
+    to: 75
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nouvel Etat-Membre : la République Fédérale du CAMEROUN'
+- seq: 6
+  pubid: OIML Bulletin 1970-02-07
+  slug: reunion-du-conseil-de-la-presidence
+  title: Réunion du Conseil de la Présidence
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 75
+    to: 86
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Conseil de la Présidence
+edge_cases:
+  multi_article_pages:
+  - page: 75
+    seqs:
+    - 5
+    - 6
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

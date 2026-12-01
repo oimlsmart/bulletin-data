@@ -1,0 +1,349 @@
+schema_version: 1
+id: 1963-04
+pubid: OIML Bulletin 1963-04
+dir: 1963/04
+era: image
+volume: IV
+issue_number: '4'
+published: 1963-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1963-bulletin-14.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1963-04-01
+  slug: nouveau-siege-de-l-organisation-internationale-de-metrologie
+  title: Nouveau Siège de l’Organisation Internationale de Métrologie Légale», par
+    le Bureau International de Métrologie Légale
+  authors:
+  - le Bureau International de Métrologie Légale
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveau Siège de l’Organisation Internationale de Métrologie Légale»,
+    par le Bureau International de Métrologie Légale
+- seq: 2
+  pubid: OIML Bulletin 1963-04-02
+  slug: nomagramrnes-pour-les-corrections-de-temperature-et-de
+  title: Nomagramrnes pour les corrections de température et de poussée de l'air dans
+    la vérification des mesures linéaires et voluméfriaues, par Md, A. GREGORY et
+    A, W. PANARIO,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nomagramrnes pour les corrections de température et de poussée de l'air
+    dans la vérification des mesures linéaires et voluméfriaues, par Md, A. GREGORY
+    et A, W. PANARIO,
+- seq: 3
+  pubid: OIML Bulletin 1963-04-03
+  slug: standard-weights-and-measures-department-board-of-trade
+  title: Standard Weights and Measures Department — Board of Trade, London. 11 Prescriptions
+    de vérification des instruments de mesure du « plein ralentissement » des véhicules
+    (décélération). « Commentaires » par M. le Dr F. ROÏTER» Service de la »Métrologie»
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Standard Weights and Measures Department — Board of Trade, London. 11
+    Prescriptions de vérification des instruments de mesure du « plein ralentissement
+    » des véhicules (décélération). « Commentaires » par M. le Dr F. ROÏTER» Service
+    de la »Métrologie»
+- seq: 4
+  pubid: OIML Bulletin 1963-04-04
+  slug: autriche
+  title: Autriche,
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Autriche,
+- seq: 5
+  pubid: OIML Bulletin 1963-04-05
+  slug: mesurages-internationaux-de-comparaison-de-durete-et
+  title: Mesurages internationaux de comparaison de dureté et proposition pour la
+    fixation d’une base de référence pour le procédé de mesurage de dureté Rockwell
+  authors:
+  - le Dipl.-lng. Karl HORMUTH, Deutsches Amt für Messwesen
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Mesurages internationaux de comparaison de dureté et proposition pour
+    la fixation d’une base de référence pour le procédé de mesurage de dureté Rockwell
+- seq: 6
+  pubid: OIML Bulletin 1963-04-07
+  slug: nouveaux-prefixes-pour-les-unites
+  title: Nouveaux préfixes pour les unités,
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveaux préfixes pour les unités,
+- seq: 7
+  pubid: OIML Bulletin 1963-04-08
+  slug: bureau-international-des-poids-et-mesures
+  title: Bureau International des Poids et Mesures, .
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Bureau International des Poids et Mesures, .
+- seq: 8
+  pubid: OIML Bulletin 1963-04-09
+  slug: code-du-bon-usage-en-matiere-de-publications-scientifiques
+  title: « Code du bon usage » en matière de publications scientifiques,
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: « Code du bon usage » en matière de publications scientifiques,
+- seq: 9
+  pubid: OIML Bulletin 1963-04-10
+  slug: extrait-d-un-document-edite-par-unesco
+  title: Extrait d’un document édité par [‘UNESCO
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Extrait d’un document édité par [‘UNESCO
+- seq: 10
+  pubid: OIML Bulletin 1963-04-11
+  slug: nomination-promotion
+  title: Nomination — Promotion
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Nomination — Promotion
+- seq: 11
+  pubid: OIML Bulletin 1963-04-12
+  slug: m-le-dr-j-stulla-go1t-autriche
+  title: M. le Dr. J. STULLA-GÔ1T,.Autriche
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: M. le Dr. J. STULLA-GÔ1T,.Autriche
+- seq: 12
+  pubid: OIML Bulletin 1963-04-13
+  slug: president-du-comite-international-de-metrologie-legale
+  title: Président du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Président du Comité International de Métrologie Légale
+- seq: 13
+  pubid: OIML Bulletin 1963-04-14
+  slug: nomination-de-membres-d-honneur
+  title: Nomination de Membres d’Honneur
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1963-04-15
+  slug: lettre-de-m-le-professeur-dr-ing-r-vieweg
+  title: Lettre de M. le Professeur Dr îng. R, VIEWEG
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Lettre de M. le Professeur Dr îng. R, VIEWEG
+- seq: 15
+  pubid: OIML Bulletin 1963-04-16
+  slug: reunion-du-comite-international-de-metrologie-legale-de
+  title: Réunion du Comité International de Métrologie légale de novembre 1963
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Comité International de Métrologie légale de novembre 1963
+- seq: 16
+  pubid: OIML Bulletin 1963-04-17
+  slug: compte-rendu-sommaire
+  title: Compte rendu sommaire
+  authors: []
+  lang: en
+  section: informations
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 17
+  pubid: OIML Bulletin 1963-04-19
+  slug: etudes-metroiogiques-entreprises
+  title: Etudes métroiogiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etudes métroiogiques entreprises
+- seq: 18
+  pubid: OIML Bulletin 1963-04-20
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
+- seq: 19
+  pubid: OIML Bulletin 1963-04-21
+  slug: etats-signataires-de-sa-convention-internationale-de
+  title: États signataires de Sa Convention internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États signataires de Sa Convention internationale de Métrologie Légale
+- seq: 20
+  pubid: OIML Bulletin 1963-04-22
+  slug: depot-des-instruments-de-ratification-ou-d-adhesion
+  title: Dépôt des Instruments de Ratification ou d'Adhésion
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Dépôt des Instruments de Ratification ou d'Adhésion
+- seq: 21
+  pubid: OIML Bulletin 1963-04-23
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

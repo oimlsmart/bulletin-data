@@ -1,0 +1,272 @@
+schema_version: 1
+id: 1964-03
+pubid: OIML Bulletin 1964-03
+dir: 1964/03
+era: image
+volume: V
+issue_number: '3'
+published: 1964-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1964-bulletin-17.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1964-03-01
+  slug: n-3-recommandation-internationale-provisoire-relative-aux
+  title: N° 3. Recommandation internationale provisoire relative aux Erreurs maximales
+    tolérées en vérification primitive sur les instruments de pesage à indication
+    continue (de la classe de précision moyenne), /
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: N° 3. Recommandation internationale provisoire relative aux Erreurs maximales
+    tolérées en vérification primitive sur les instruments de pesage à indication
+    continue (de la classe de précision moyenne), /
+- seq: 2
+  pubid: OIML Bulletin 1964-03-02
+  slug: n-4-recommandation-internationale-provisoire-relative-aux
+  title: N° 4. — Recommandation internationale provisoire relative aux Erreurs maximales
+    tolérées en vérification primitive sur les instruments de pesage à indication
+    ou impression discontinue (de la classe de précision moyenne)
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: N° 4. — Recommandation internationale provisoire relative aux Erreurs
+    maximales tolérées en vérification primitive sur les instruments de pesage à indication
+    ou impression discontinue (de la classe de précision moyenne)
+- seq: 3
+  pubid: OIML Bulletin 1964-03-03
+  slug: nomogramme-donnant-les-corrections-de-temperature-et-de
+  title: Nomogramme donnant les corrections de température et de poussée de l'air
+    lors de i’éfaionnage des mesures de capacité (par pesées) par W.A. GREGORY et
+    A.W. PANARIO
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nomogramme donnant les corrections de température et de poussée de l'air
+    lors de i’éfaionnage des mesures de capacité (par pesées) par W.A. GREGORY et
+    A.W. PANARIO
+- seq: 4
+  pubid: OIML Bulletin 1964-03-04
+  slug: standard-weighfs-and-measures-department-board-of-trade
+  title: Standard Weighfs and Measures Department — Board of Trade. London
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1964-03-05
+  slug: projet-de-loi-sur-les-unites-de-mesure-et-sur-le-controle
+  title: Projet de Loi sur les Unités de mesure et sur le contrôle des instruments
+    de mesures, Liban
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Projet de Loi sur les Unités de mesure et sur le contrôle des instruments
+    de mesures, Liban
+- seq: 6
+  pubid: OIML Bulletin 1964-03-06
+  slug: pesez-le-cout-du-retard-dans-la-conversion-au-systeme
+  title: Pesez le coût du retard dans la conversion au Système Métrique
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Pesez le coût du retard dans la conversion au Système Métrique
+- seq: 7
+  pubid: OIML Bulletin 1964-03-07
+  slug: extrait-de-news-setter-usa
+  title: Extrait de « News Setter ». USA.
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1964-03-08
+  slug: le-national-bureau-of-standards-adopte-le-systeme
+  title: Le National Bureau of Standards adopte le Système International d’Unités.
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Le National Bureau of Standards adopte le Système International d’Unités.
+- seq: 9
+  pubid: OIML Bulletin 1964-03-09
+  slug: extrait-du-technicai-news-bulletin-usa
+  title: Extrait du « Technicai News Bulletin » — USA
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Extrait du « Technicai News Bulletin » — USA
+- seq: 10
+  pubid: OIML Bulletin 1964-03-11
+  slug: nouveau-membre-du-comite-international-de-metrologie
+  title: Nouveau membre du Comité international de Métrologie Légale. INDE
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveau membre du Comité international de Métrologie Légale. INDE
+- seq: 11
+  pubid: OIML Bulletin 1964-03-12
+  slug: royaume-un-retraite-de-m-le-directeur-t-g-poppy
+  title: ROYAUME UN! — Retraite de M, le Directeur T,G. POPPY
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1964-03-13
+  slug: reunion-du-comite-international-de-metrologie-legale
+  title: Réunion du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Comité International de Métrologie Légale
+- seq: 13
+  pubid: OIML Bulletin 1964-03-14
+  slug: paris-du-14-au-16-octobre-1964
+  title: Paris du 14 au 16 octobre 1964
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Paris du 14 au 16 octobre 1964
+- seq: 14
+  pubid: OIML Bulletin 1964-03-16
+  slug: etudes-metroiogiques-entreprises
+  title: Études métroiogiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métroiogiques entreprises
+- seq: 15
+  pubid: OIML Bulletin 1964-03-17
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats-membres de l’Organisation Internationale de Métrologie Légale.
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats-membres de l’Organisation Internationale de Métrologie Légale.
+- seq: 16
+  pubid: OIML Bulletin 1964-03-18
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

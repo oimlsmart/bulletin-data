@@ -1,12 +1,14 @@
 ---
 pubid: 2024-04
 issue: 2024/04
+seq: 8
 title: The fluid flow and volume measurement OIML Recommendations applied to the oil
   and gas upstream market in Brazil
 authors:
 - Edisio Alves de Aguiar Junior
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-1.jpg/@@images/eb746cbd-6fc8-4e3c-95c9-b64aa9abaee6.jpeg
   alt: Fig 1.jpg
@@ -24,6 +26,7 @@ figures:
   alt: Fig 4.png
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-5.png/@@images/77b0116f-de37-454d-a83b-23f644a29e57.png
   alt: Fig 5.png
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil
 ---
 
 ## Introduction

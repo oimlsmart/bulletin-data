@@ -1,0 +1,175 @@
+schema_version: 1
+id: 2018-01
+pubid: OIML Bulletin 2018-01
+dir: 2018/01
+era: digital-pdf
+volume: LIX
+issue_number: '1'
+published: 2018-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2018.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2018-01-02
+  slug: the-challenge-of-determining-the-economic-value-of-metrology
+  title: The challenge of determining the economic value of metrology
+  authors:
+  - N.A. Cristaudo
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 5
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-the-challenge-of-determining-the-economic-value-of-metrology.md
+  title_en: The challenge of determining the economic value of metrology
+- seq: 2
+  pubid: OIML Bulletin 2018-01-03
+  slug: digital-transformation-of-legal-metrology
+  title: Digital transformation of legal metrology
+  authors:
+  - The European Metrology Cloud - Florian Thiel
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 10
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-digital-transformation-of-legal-metrology.md
+- seq: 3
+  pubid: OIML Bulletin 2018-01-04
+  slug: using-diagnostics-in-market-surveillance
+  title: Using diagnostics in market surveillance
+  authors:
+  - Wim Volmer
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 22
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-using-diagnostics-in-market-surveillance.md
+- seq: 4
+  pubid: OIML Bulletin 2018-01-05
+  slug: reasons-for-concerns-about-and-prospects-of-the-new
+  title: Reasons for, concerns about and prospects of the new International System
+    of Units (SI)
+  authors:
+  - Ysabel Reyes-Ponce and Alejandra Regla Hernández-Leonard
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 25
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-reasons-for-concerns-about-and-prospects-of-the-new.md
+- seq: 5
+  pubid: OIML Bulletin 2018-01-07
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2017.09–2017.11'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 31
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 6
+  pubid: OIML Bulletin 2018-01-08
+  slug: announcement-xiv-moscow-international-innovation-forum-and
+  title: 'Announcement: XIV Moscow International Innovation Forum and Exhibition:
+    Accurate measurements ‒ the basis of quality and safety'
+  authors:
+  - S.S. Golubev, A. Yu. Kuzin
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 43
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-announcement-xiv-moscow-international-innovation-forum-and.md
+- seq: 7
+  pubid: OIML Bulletin 2018-01-09
+  slug: 25th-anniversary-of-the-russian-metrological-academy
+  title: 25th Anniversary of the Russian Metrological Academy
+  authors:
+  - Lev Isaev
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 45
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-25th-anniversary-of-the-russian-metrological-academy.md
+- seq: 8
+  pubid: OIML Bulletin 2018-01-10
+  slug: launch-of-the-oiml-certification-system-oiml-cs
+  title: Launch of the OIML Certification System (OIML-CS)
+  authors:
+  - Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 46
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-launch-of-the-oiml-certification-system-oiml-cs.md
+- seq: 9
+  pubid: OIML Bulletin 2018-01-11
+  slug: oiml-meetings-new-members-committee-drafts-received-by-the
+  title: OIML meetings, New Members, Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-meetings-new-members-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

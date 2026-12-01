@@ -1,11 +1,13 @@
 ---
 pubid: 2024-03
 issue: 2024/03
+seq: 3
 title: Legal metrology systems in the Asia-Pacific region
 authors:
 - Tsuyoshi Matsumoto
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/fig1-aplmf_member_economies.png
   alt: Fig1-APLMF_member_economies.png
@@ -41,6 +43,7 @@ figures:
   alt: ''
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo7ab-train_sphygmo-2004-2024.jpg
   alt: Photo7ab-Train_sphygmo-2004-2024.jpg
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region
 ---
 
 ## 1 Introduction
