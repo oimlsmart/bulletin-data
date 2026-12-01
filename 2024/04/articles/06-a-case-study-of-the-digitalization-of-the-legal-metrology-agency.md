@@ -1,16 +1,19 @@
 ---
 pubid: 2024-04
 issue: 2024/04
+seq: 6
 title: Evolution and sustainability of digital transformation in government services
   A case study of Nigeria’s Public Sector - the digitalization of the Legal Metrology
   Agency
 authors:
 - Salim Muktar Mohammed
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/a-case-study-of-the-digitalization-of-the-legal-metrology-agency
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/a-case-study-of-the-digitalization-of-the-legal-metrology-agency/images/pic1.jpg/@@images/cad98ca0-2b94-4401-85a9-ee6e7508421f.jpeg
   alt: pic1.jpg
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/a-case-study-of-the-digitalization-of-the-legal-metrology-agency
 ---
 
 ## Abstract

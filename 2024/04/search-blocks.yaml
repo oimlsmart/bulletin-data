@@ -1,0 +1,2950 @@
+schema_version: 1
+issue_id: 2024-04
+era: fully-digital
+source: articles
+authoritative: true
+link_level: article
+banner_required: false
+pagefind_weight: 1.0
+block_count: 11
+blocks:
+- article: 01-editorial
+  text: '##### OIML BULLETIN - VOLUME LXV - NUMBER 4 - October 2024
+
+
+    ##### **Mr Wim Volmer**
+
+
+    ##### RDI, Dutch Authority for Digital Infrastructure The Netherlands
+
+
+    ***The relativity of volume***
+
+
+    When I was invited to mentor this edition of the OIML Bulletin on the topic of
+    volume, because I have a background mainly in oil and gas, the question immediately
+    translated in my mind to metrology, especially the measurement of liquids and
+    gases. However, there are other interpretations as to what the topic of “volume”
+    could encompass.
+
+
+    According to the Cambridge dictionary, volume is:
+
+
+    - the amount of space that is contained within an object or solid shape;
+
+    - the number or amount of something in general: for example, “It’s the sheer *volume*
+    of traffic in the city that is causing the problems”;
+
+    - the level of sound produced by a television, radio, etc., or the switch or other
+    device controlling it: for example, “Could you turn the *volume* down, please,
+    I’m trying to sleep”; or
+
+    - one in a set of related books: For example, “The second *volume* of his memoirs
+    will be published later this year”.
+
+
+    As can be seen, the variety in meanings speaks *volumes* on our perception of
+    a seemingly straightforward question! Given the scope and field of activity of
+    the OIML, it was not difficult for me to restrict my thinking to my initial thoughts
+    on the matter. However, measurement of the level of sound was somewhat tempting
+    to include as well.
+
+
+    Having used the word “perception”, I found it interesting to (briefly) talk to
+    non-metrologists about volumes of liquids and gases. Although they too typically
+    take into consideration measurements involving, for example, petrol, natural gas,
+    drinks etc., in their perception volume is a perfectly viable quantity to express
+    the amounts of goods in.
+
+
+    As a hardened metrologist since many years, the scientist in me is always looking
+    for occasions to educate people on the relative nature of volume (and maybe even
+    promote the use of other measurement quantities), but this may not be needed.
+    When one thinks about it, their perception is – as I see it – a compliment to
+    our sector. To the general public, using volume is a fit for purpose quantity
+    they know and trust. And it is this trust that we, metrologists, are giving them.
+
+
+    On that note, with many thanks to all the contributors, I would say “keep up the
+    good *volume* of work” and enjoy reading this *volume* of the Bulletin.
+
+
+    #### [contents](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/contents)
+    | [next &gt;&gt;](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/a-final-word-from-your-editor)'
+- article: 02-a-final-word-from-your-editor
+  text: '##### OIML BULLETIN - VOLUME LXV - NUMBER 4 - October 2024
+
+
+    Dear Readers of the OIML Bulletin,
+
+    Dear Authors and Mentors,
+
+    Dear Friends,
+
+
+    After just over 28 years of editing and producing the OIML Bulletin, managing
+    the OIML website, and carrying out a number of other editing, support and communications
+    roles at the BIML, as some of you may already know I will be retiring at the end
+    of 2024.
+
+
+    This edition of the Bulletin, the 108th that I have edited and produced since
+    I took over the role of Editor when I joined the BIML in the summer of 1996, will
+    therefore be my last!
+
+
+    I would therefore like to take this opportunity to express my sincere appreciation
+    to all the authors and mentors who have contributed so much to the OIML Bulletin
+    over the years. So many subjects have been covered, and there has been a huge
+    degree of enthusiasm on the part of all those who have contributed. Thank you
+    all for sharing your experiences, for imparting your knowledge, and for supporting
+    the Bulletin.
+
+
+    I have learnt a lot from the vast number of articles we have published and the
+    fields we have covered over these years and I have very much enjoyed working with
+    everyone involved.
+
+
+    A special thank you as well to my BIML colleague Luis Mussio - his knowledge,
+    patience and availability in explaining to me certain technical concepts in both
+    the Bulletin and in certain OIML Recommendations over many years has been invaluable.
+
+
+    I wish you all well for the future - thank you again, and *au revoir*!
+
+
+    With my best wishes,
+
+
+    **Chris Pulham**
+
+    *Editor / Webmaster, BIML*'
+- article: 03-towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer
+  text: 'Download PDF file
+
+
+    ## Abstract
+
+
+    Over the past decades the liquefied natural gas (LNG) industry has grown at a
+    steady, strong rate. Measurement capabilities have evolved as technologies have
+    matured alongside the take-up of LNG as a significant component in the energy
+    mix.
+
+
+    At large scale (un)loading of LNG carriers at export or import terminals, the
+    customary practice of LNG custody transfer is based on the determination of the
+    carriers’ cargo tank volume and the measurement of the LNG composition. At small
+    scale, where LNG is used as a transportation fuel, the custody transfer is typically
+    based on the amount of transferred mass. With the LNG measurement capabilities
+    that are currently available, including the traceability to the SI units of measurement,
+    it is possible to significantly improve custody transfer measurements.
+
+
+    By upgrading small scale measurement capabilities to large scale capabilities,
+    an independent measurement methodology based on mass can be harmonized with the
+    customary measurement practice based on the carriers’ tank volume. In a similar
+    fashion, large scale volume measurements can be downscaled to small scale mass-based
+    measurement methods. Thus, harmonization of mass and volume measurements for LNG
+    custody transfer is readily available, however it is not yet routinely implemented.
+    In metrology it is well known that harmonization can lead to an overall improvement
+    in the accuracy of custody transfer systems, thereby increasing reliability in
+    the trade of LNG.
+
+
+    ## Introduction
+
+
+    The global LNG custody transfer market has grown at the steady and strong pace
+    of approximately 5 % over the last decade and a half [1–8] as economies seek to
+    match supply and demand globally. A primary mechanism of natural gas transport
+    is through pipelines while LNG is transported with LNG carriers from regions of
+    production to regions of consumption. The rise of transported volume of LNG was
+    predicted over the past two decades [9, 10]. LNG accounted for nearly 59 % of
+    all globally traded natural gas in 2023 [11] and is projected to remain of importance
+    for future energy demand in the upcoming decades [12, 13].
+
+
+    LNG transport takes place when an LNG carrier is being loaded at an LNG production
+    plant and unloads at an LNG importing terminal. Custody transfer takes place when
+    the cargo changes owner. LNG is customarily traded following the practices set
+    out in the custody transfer handbook (CTH) of the international group of LNG importers
+    (GIIGNL) [14]. LNG trade is based on the measurement of transferred energy, and
+    comprises the determination of the volume of the carriers’ cargo tank, the LNG
+    density, and the gross calorific value. Billing then takes place based on the
+    price of the transferred energy. After the LNG is received by an LNG importing
+    terminal, the bulk of LNG is regasified and, following treatments to ensure the
+    required gas quality, distributed through the natural gas grid.
+
+
+    Over the past two decades, the use of LNG as fuel for ships and trucks has evolved,
+    driven by the goal set by governments and industry of transitioning to cleaner
+    transportation fuels. Reduced emitted CO2 and sulfuric compounds, and noise reduction
+    from LNG engines in comparison to engines using traditional fuels are commonly
+    mentioned advantages towards cleaner transportation [15]. When transitioning further
+    towards liquefied methane from biomethane or liquefied biogas (bio-LNG), fully
+    decarbonized transportation is envisioned as a readily available solution [16].
+    Figure 1 shows the transport routes when a carrier containing LNG unloads its
+    cargo at the receiving terminal. When the LNG is received, it is transported either
+    through the natural gas grid (after regasification), or used as a fuel. In the
+    latter application, the LNG is transported through bunkering ships and road tankers.
+    The LNG is then supplied by the bunkering ship to LNG fuelled ships or supplied
+    by the road tanker to LNG refuelling stations, which in turn dispense the LNG
+    to LNG fuelled trucks and buses. The bulk of the LNG is transported into the natural
+    gas grid and a relatively small amount is used as a fuel. Global trade in LNG
+    stood at about 400 megatons per annum (MTPA), which equates to about 500 billion
+    m3 of natural gas at standard conditions (at 15 ºC and 1013 mbar), or 59 % of
+    all globally traded natural gas.
+
+
+    ![fig-1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/fig-1.png/@@images/c2061e8c-d9cb-41ad-802f-3f5c0d15a2e6.png)
+
+
+    ##### Figure 1: Schematic of LNG transport routes for large scale and small-to-mid
+    scale and its end-uses, including estimates of traded LNG amounts. This figure
+    used pictures from Shutterstock (2135901935 & 2329479395) and from the 16ENG09
+    LNGIII project ([EURAMET website](https://www.euramet.org/research-innovation/search-research-projects/details?tx_eurametctcp_project%5Bproject%5D=1468&cHash=7b29902ab296475662fe33f21c4e067e)).
+    Estimates are based on the GIIGNL 2023 annual report [8].
+
+
+    While custody transfer at the large scale requires volume measurements, those
+    at the small-to-mid scale are typically mass based. The LNG-density can be used
+    to convert a volume measurement to a mass measurement, or vice-versa, and since
+    LNG-density is determined in the practices set out in the large scale transport
+    of LNG there is a natural potential overlap in measurement methodologies between
+    the small-to-mid scale and the large scale. This in turn can be exploited to harmonize
+    small-to-mid-scale LNG custody transfer measurement methods with those used at
+    the large scale.
+
+
+    In this article, custody transfer measurement at the large scale and at the small-to-mid
+    scale will be presented followed by possible pathways to increase reliability
+    in the trade of LNG.
+
+
+    ## Large scale LNG custody transfer
+
+
+    Large scale LNG is customarily traded following the GIIGNL CTH, in which the following
+    formula is employed [14]:
+
+
+    ![eq1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq1.jpg)                                                             
+    (1)
+
+
+    where:
+
+
+    ![eq1-table.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq1-table.jpg)
+
+
+    Note that 1 BTU approximately equals 1.055 kJ and the prefix M indicates 1 × 106.
+
+
+    The GIIGNL CTH [14] provides a systematic overview of customarily employed methods
+    for the determination of *VLNG*, *DLNG*, *GCVLNG, Egas,displaced,* and *Egas,to,ER*.
+
+
+    *VLNG* is traditionally determined from the gauge tables where the LNG level measurement
+    is related to the corresponding volume of the carriers’ cargo tank.
+
+
+    *DLNG* is typically determined from the LNG composition and an equation-of-state
+    in which the composition and temperature measurements are combined to compute
+    the density.
+
+
+    *GCVLNG* is also computed from the LNG composition measurement and applicable
+    documentary standards such as ISO 6976 [17]. The LNG composition measurement is
+    typically performed by taking samples from the LNG stream, when in liquid phase,
+    their vaporization, and subsequent composition measurement in the gas phase by
+    gas analysers. The GIIGNL CTH refers to ISO 8943 [18] for the sampling processes.
+
+
+    *Egas,displaced* in turn is determined from , the carriers’ tank pressure and
+    temperature, and the gross calorific value of the gas. *Egas,displaced* is typically
+    less than 1 % of *E*.
+
+
+    *Egas,to,ER*, which is not always applicable, is determined from the amount of
+    consumed gas as determined by flow meters or from an agreed formula between buyer
+    and seller. It is typically small with respect to *E*.
+
+
+    Thus the determination of *E* requires measurements of LNG volume, density, composition,
+    temperature, and pressure and the employment of an equation-of-state. The GIIGNL
+    CTH provides a combined measurement uncertainty statement from relative uncertainties
+    on *VLNG*, *DLNG*, *GCVLNG*, which is reprocessed in Table 1 below (for a coverage
+    factor of 2, indicating a coverage probability of 95 %). It is noted in the GIIGNL
+    CTH that the uncertainty budgets should be determined for each (un)loading (of
+    the LNG carrier).
+
+
+    ##### Table 1: Combined relative measurement uncertainty statement on total LNG
+    energy transferred, or *E* (Table reprocessed from the GIIGNL CTH [14]).
+
+
+    ![table-1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/table-1.jpg/@@images/0e863e87-eb63-42b2-8b1e-f24a52ebf499.jpeg)
+
+
+    ## Small-to-mid scale LNG custody transfer
+
+
+    The GIIGNL CTH describes that the large scale custody transfer methods, and corresponding
+    measurements, are applicable to the loading and unloading of small scale vessels
+    in a similar fashion to the large scale. Small scale vessels are defined as having
+    cargo sizes ranging between 200 m³ and 30 000 m³. At the same time the GIIGNL
+    CTH states that usage of in-line flow meters for determining the volume or mass
+    transferred may be a more practical option against the background of several completed
+    European LNG metrology research projects [15, 19-20].
+
+
+    In-line flow meters used in LNG custody transfer are typically based on the Coriolis
+    force principle, or on the ultrasonic transit time difference principle, both
+    effects created from the flow through the flow meter. Coriolis flow meters used
+    in LNG applications have sizes starting from about 25 mm pipe diameter and, by
+    nature of their measurement principle, measure mass flow rate (unit: [t/h]) directly.
+    Ultrasonic flow meters used in LNG applications have sizes starting from about
+    80 mm pipe diameter and can cover pipe diameters as large as 1300 mm, which occur
+    at LNG terminals [21]. Ultrasonic LNG flow meters, by nature of their measurement
+    principle, measure volume flow rate (unit: [m3/h]).
+
+
+    At LNG fuel dispensing stations custody transfer takes place based on the LNG
+    mass transferred which is typically determined by Coriolis LNG flow meter measurement.
+    Within OIML R 117 [22], LNG measuring systems fall within accuracy class 1.5.
+    When using a flow meter, it is required to have a maximum permissible error (MPE)
+    of 1.0 %. Over the past one-and-a-half decades, capability was developed to calibrate
+    LNG flow meters directly with LNG with uncertainties as low as 0.17 % (coverage
+    probability of 95 %) on mass flow rate.
+
+
+    Figure 2 shows VSL’s calibration and test facility for LNG quantity and LNG composition
+    measurement systems. The facility is fully traceable to the SI units of measurement.
+    At this facility, research was performed into Coriolis LNG flow meter errors suggesting
+    that lower accuracy classes for the LNG in-line flow meter can be achieved [23-26].
+    It can then be seen that usage of a Coriolis LNG flow meter for LNG custody transfer
+    based on mass can improve the overall accuracy of the system it operates in. It
+    is noted that the OIML R 117 accuracy class for fuel dispensers, (un)loading ships,
+    rail and road tankers, fuelling aircraft, and bunkering measuring systems is at
+    0.5, which requires the flow meter to have an MPE of 0.3 % to 0.5 %. It can further
+    be seen that calibration of ultrasonic flow meters directly on LNG, enables a
+    direct link to be established with the SI units of measurement, which in turn
+    enables an alternative method to determine *VLNG* (c.f., equation (1)).
+
+
+    Thus, several opportunities arise to harmonize small-to-mid-scale and large scale
+    LNG measurements.
+
+
+    ![fig-2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/fig-2.jpg/@@images/7cf96b66-9345-4314-a983-7918f8ff27de.jpeg)
+
+
+    ###### Figure 2: VSL’s calibration and test facility for LNG quantity and LNG
+    composition measurement systems, which is fully traceable to the SI units of measurement.
+    Outline of several main components (top, reprocessed from [21]), LNG composition
+    measurement system (device) under test connection point (lower left, reprocessed
+    from [25]), zoom-in of in-line flow meter test section (lower right, reprocessed
+    from [27]).
+
+
+    ## Harmonizing mass and volume LNG custody transfer measurements
+
+
+    Substituting
+
+
+    ![eq2-a.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-a.jpg)
+
+
+    into equation (1), the custody transfer equation is written as [25]:
+
+
+    ![eq2-b.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-b.jpg)
+
+
+    where:
+
+
+    ![eq2-c.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-c.jpg)
+    = mass of LNG loaded or unloaded.
+
+
+    Other variables are defined with equation (1).
+
+
+    Thus, conceptually, employment of a Coriolis LNG flow meter at the large custody
+    transfer scale would enable comparison of this independent LNG measurement method
+    with the traditional method. If both the LNG Coriolis flow meter and the traditional
+    volume determination of the LNG carriers’ cargo are traceable to the SI units
+    of measurement, one can improve the reliability in the trade of LNG. This means
+    that independently measured values on the LNG mass (*mLNG* – from the Coriolis
+    LNG flow meter) or (*VLNG* x *DLNG*  - from the customary method) are in agreement
+    with each other and that redundancy of measurement systems ensures robust custody
+    transfer.
+
+
+    In a practical sense, employment of Coriolis LNG flow meters at the large scale
+    custody transfer is not as trivial as it may seem. Coriolis LNG flow meters are
+    limited in their size, due to (limiting) cost increases and/or due to physical
+    constraints. Further, calibration capability on LNG is limited in its range (to
+    the best knowledge of the authors, at the time of writing, at about 150 m3/h or
+    ±70 t/h [25]).
+
+
+    Alternatively, flow meter calibrations can be performed on water at larger flow
+    rates. However, strictly speaking the transferability of the calibration on water
+    result to LNG conditions comes with a  thus far unknown, additional error (which
+    may be sufficiently small given the accuracy class needed). In metrological terms,
+    this additional, unknown error renders an uncertainty source that is difficult
+    to quantify, and, by that fact, not supporting reliability in the trade of LNG.
+    This can be solved by a so-called bootstrapping scheme. This would involve direct
+    flow calibration of a flow meter on LNG, which establishes the direct link with
+    the SI units of measurement at relatively small flow rates. Then, the calibration
+    is upscaled to larger flow rates. This can entail parallelizing Coriolis LNG flow
+    meters calibrated on LNG to measure larger flow rates and/or establishing LNG
+    flow calibration relationships between smaller sized and larger sized Coriolis
+    LNG flow meters. A 150 mm diameter Coriolis LNG flow meter has a stated maximum
+    flow rate at about 500 t/h, which is about seven times the 70 t/h maximum flow
+    rate for which direct calibration capability on LNG exists, and which is nearly
+    the typical maximum flow rate for a 50 mm diameter sized Coriolis LNG flow meter.
+
+
+    A “back-of-the-envelope” computation of a 30 000 m3 vessel, which demarcates the
+    small scale from larger scales, of which unloading takes place in about 6 hours
+    suggests that the flow rate would be at about 2300 t/h. This flow rate could then
+    be measured by five parallelized 150 mm diameter Coriolis LNG flow meters. Comparison
+    of independent measurement methods can also be performed by downscaling the large
+    scale measurements for volume and density determination to the smaller scale,
+    for instance by assessing the performance of LNG composition measurement systems
+    and resulting LNG-density values (*DLNG*) concurrently with the LNG calibrations
+    of dedicated LNG-densitometers and Coriolis LNG flow meters at the small scale.
+
+
+    Ultrasonic LNG flow meters are customarily used during LNG transport measurements
+    at the large scale for allocation and non-fiscal measurements [21]. Their calibration
+    can be performed directly on LNG to determine *VLNG* and then, similar to as described
+    above, one can improve the reliability in the trade of LNG by comparing independent
+    measurements from the ultrasonic LNG flow meter and from the customary method.
+    Now, the practical challenges are:
+
+
+    1. restricted LNG flow meter calibration capability (ultrasonic flow meters used
+    in LNG applications have sizes starting from about 80 mm pipe diameter while direct
+    calibration capability on LNG can cover up to typically 50 mm pipe diameter);
+
+    2. less data is available on ultrasonic LNG flow meters’ achievable accuracy on
+    LNG; and
+
+    3. less data is available on the relationship between their calibration on water
+    and their calibration on LNG (see, [23, 24] for some indications).
+
+
+    Yet, in a similar fashion as for Coriolis LNG flow meters, a bootstrapping scheme
+    can be developed for ultrasonic LNG flow meters to transfer directly traceable
+    small-to-mid scale LNG calibrations to large scale LNG calibrations while maintaining
+    full traceability to the SI units of measurement. Given the current install base
+    of ultrasonic LNG flow meters at LNG terminals, it can be envisioned that in the
+    future ultrasonic LNG flow meters are customarily used, in conjunction with, or
+    as an alternative to, the customary volume determination of LNG energy transferred
+    (c.f., equation (1)).
+
+
+    Further possibilities to improve accuracy from comparison of independent LNG measurement
+    methods exist. For instance, the volume of LNG can be determined from Coriolis
+    LNG flow meters through the calibration of their mass and density measurements,
+    which is then used to calibrate ultrasonic LNG flow meters in the bootstrapping
+    procedure while maintaining a complete and full link to the SI units of measurement.
+
+
+    Sophisticated methods exist in metrology to reduce overall measurement uncertainty:
+
+
+    - When two in-line flow meters are placed in series, which are based on different
+    (independent) measurement principles, overall measurement uncertainty can be reduced
+    to a value lower than the lowest uncertainty value of the two meters in series
+    [28].
+
+    - Reduction of uncertainty from uncorrelated uncertainty sources when parallelizing
+    flow meters (as part of bootstrapping schemes) with respect to using a single
+    flow meter instead [29].
+
+    - Harmonizing of measurement values obtained from independent SI-traceability
+    chains involving corrections to the reference value as obtained from intercomparisons
+    between laboratories [30].
+
+
+    It appears that the comparison of different, independent measurement methods for
+    LNG custody transfer, at all scales, can reduce the overall measurement uncertainty,
+    thereby improving the accuracy. Furthermore, these methods are readily available
+    which enables reliability in the trade of LNG to be increased.
+
+
+    ## Conclusions
+
+
+    LNG is a significant source of energy supply globally and its trade continues
+    to grow and diversify, in terms of its end-uses, global shipping pathways, and
+    versatility when transitioning towards decarbonized energy from bio-LNG.
+
+
+    Alongside the steady growth in LNG trade in the past decades, new LNG measurement
+    capabilities have matured. These include calibration capabilities which establish
+    a direct link to the SI units of measurement on LNG, and as applicable during
+    LNG custody transfer process conditions.
+
+
+    Bootstrapping schemes can be adopted to transfer fully traceable small-scale calibrations
+    on LNG to the scale needed. Verifying improved accuracy classes of in-line flow
+    meters and composition measurement systems seems attainable. Furthermore, sophisticated
+    metrology practices can be adopted to reduce overall measurement uncertainty during
+    LNG custody transfer by harmonizing independent measurement techniques. In particular,
+    mass based and volume based measurements can be harmonized by combining small-to-mid
+    scale and large scale LNG custody transfer measurements. Financial risk to either
+    the exporter or importer of LNG can then significantly be reduced. This stimulates
+    reliability in LNG trade as desired from the continued significance of the global
+    trade in LNG.
+
+
+    ## Acknowledgements
+
+
+    Ara Abdulrahman at VSL is acknowledged for his careful review of the initial manuscript.
+
+
+    ## References
+
+
+    [1-8] International Group of Liquefied Natural Gas Importers (GIIGNL), 2010, 2011,
+    2013, 2014, 2015, 2021, 2022, 2023 annual reports.
+
+
+    [9] International Energy Agency, *World Energy Outlook 2010*.
+
+
+    [10] BP, *BP Energy Outlook 2030*, 2011.
+
+
+    [11] Energy Institute, *Statistical Review of World Energy*, 73rd edition, 2024.
+
+
+    [12] BP, BP*Energy Outlook*, 2023 edition.
+
+
+    [13] International Energy Agency, *World Energy Outlook 2023*.
+
+
+    [14] International Group of Liquefied Natural Gas Importers (GIIGNL), *LNG custody
+    transfer handbook*, 6th edition: 2021 (Paris, GIIGNL).
+
+
+    [15] Publishable Summary for 16ENG09 LNGIII, *Metrological support for LNG and
+    LBG as transport fuel*, EURAMET, [Link](https://www.euramet.org/research-innovation/search-research-projects/details?tx_eurametctcp_project%5Bproject%5D=1468&cHash=7b29902ab296475662fe33f21c4e067e),
+    27 June 2024.
+
+
+    [16] DNV, 2023, *Energy Transition Outlook 2023, Maritime Forecast to 2050*. [Link](https://www.dnv.com/maritime/publications/maritime-forecast-2023/download-the-report.html),
+    27 June 2024.
+
+
+    [17] ISO 6976:2016, Natural gas — Calculation of calorific values, density, relative
+    density and Wobbe indices from composition.
+
+
+    [18] ISO 8943:2007 Refrigerated light hydrocarbon fluids — Sampling of liquefied
+    natural gas — Continuous and intermittent methods.
+
+
+    [19] Publishable Summary for ENG03 LNG, *Metrology for Liquefied Natural Gas*,
+    EURAMET, [Link](https://www.euramet.org/research-innovation/search-research-projects/details/project/metrology-for-liquefied-natural-gas),
+    3 July 2024.
+
+
+    [20] Publishable Summary for ENG60 LNGII, *Metrological support for LNG custody
+    transfer and transport fuel applications*, EURAMET, [Link](https://www.euramet.org/research-innovation/search-research-projects/details/?tx_eurametctcp_project%5bproject%5d=1215),
+    3 July 2024.
+
+
+    [21] Final report 16ENG09 LNGIII, *Metrological support for LNG and LBG as transport
+    fuel*, EURAMET, [Link](https://www.euramet.org/research-innovation/search-research-projects/details?tx_eurametctcp_project%5Bproject%5D=1468&cHash=7b29902ab296475662fe33f21c4e067e),
+    27 June 2024.
+
+
+    [22] OIML R 117*Dynamic measuring systems for liquids other than water. Part 1:
+    Metrological and technical requirements*, 2019.
+
+
+    [23] Schakel, M., *Liquid nitrogen calibrations of industry-standard LNG flow
+    meters used in LNG custody transfer*, 2019, [Link](https://www.vsl.nl/wp-content/uploads/2023/02/Liquid-nitrogen-calibrations-of-industry-standard-LNG-flow-meters-used-in-LNG-custody-transfer_public_date_added.pdf),
+    3 July 2024.
+
+
+    [24] Kenbar, A., Schakel, M., *Influence of flow disturbances on the performance
+    of industry-standard LNG flow meters*, 2021, Flow Measurement and Instrumentation
+    77, 101871, [https://doi.org/10.1016/j.flowmeasinst.2020.101871](https://doi.org/10.1016/j.flowmeasinst.2020.101871).
+
+
+    [25] Smits, F.M., *Financial risks in dynamic LNG measurement*, Global LNG Bunkering
+    Experience, 2021.
+
+
+    [26] Gugole, F., Schakel, M.D., Druzhkov, A., Brugman, M., *Assessment of alternative
+    fluid calibration to estimate traceable liquefied hydrogen flow measurement uncertainty*,
+    2024, International Journal of Hydrogen Energy 77, 1056–1065, [https://doi.org/10.1016/j.ijhydene.2024.06.177](https://doi.org/10.1016/j.ijhydene.2024.06.177).
+
+
+    [27] Standiford, D., *Calibration is the key*, 2021, LNG Industry.
+
+
+    [28] Wilson, A., Stockton, P., Steven, R., *Data Reconciliation in Microcosm –
+    Reducing DP Meter Uncertainty*, North Sea Flow Measurement Workshop, 2019.
+
+
+    [29] ISO 5168:2005, Measurement of fluid flow — Procedures for the evaluation
+    of uncertainties.
+
+
+    [30] Dopheide, D., Mickan, B., Kramer, R., Hotze, H.-J., van der Beek, M., Blom,
+    G., Vallet, J.-P., Gorieu, O., *Final report on the CIPM Key Comparisons for Natural
+    Gas at High-Pressure Conducted in November / December 2004 CCM.FF-5.a*, BIPM Key
+    Comparison Database, CCM.FF-K5.a, 2005.'
+- article: 04-proven-success-with-the-worlds-first-bunkering-master-meter
+  text: '## Introduction
+
+
+    The winds of change have reached our shores and are here to stay. Mass flow metering
+    (MFM) systems have gained traction in major ports around the world. Although the
+    conventional ullage gauging method is currently the mainstay for volumetric measurement
+    for bunkering, it is inevitable that the more advanced MFM technology will be
+    preferred in bunkering operations. It employs the latest metrology with accuracy
+    and traceability in line with the various international standards, typically OIML,
+    for the global shipping industry.
+
+
+    ![pic1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic1.jpg/@@images/05483943-318c-4b3f-8891-7f922929022c.jpeg)
+
+
+    ##### Picture 1: Bunkering operations in process using master meter
+
+
+    Following the successful and proven mandated implementation of MFM systems in
+    the Port of Singapore since 2017, more major port authorities including the ports
+    of Rotterdam, Antwerp-Bruges, and Sohar, are now in the process of implementing
+    their own mandates.
+
+
+    While it is crucial to fulfil the need for a national or regional metrology regime
+    for measuring instruments to be in place for trade or custody transfer, there
+    must be greater adoption of recognised and proven standards to harmonise the measurement
+    practices across various international jurisdictions. This is to simplify the
+    recognition process for bunker tankers which ply the international shipping routes
+    to be compliant with different national laws and port authorities.
+
+
+    ## What is the conventional method using tank and ullage gauging methodology?
+
+
+    The conventional method for bunker fuel measurement onboard bunker tankers is
+    using the tank and ullage gauging methodology. When it is performed correctly,
+    this method enables a good measurement to be made of the quantity of bunker fuel
+    delivered, and also calculates the remaining fuel volume in the fuel cargo tank
+    of the bunker vessels.
+
+
+    However, in the modern age of digitalisation, the conventional method is losing
+    out to the more advanced MFM system for bunkering application. Although ullage
+    tank gauging has been the main method for many bunker operators, various operating
+    factors may still contribute to uncertainty in the measurements obtained. These
+    include the trim of the vessels or air bubbles present in marine fuel causing
+    considerable mismeasurement to the actual bunker fuel volume. Other contributing
+    factors include the associated equipment such as ullage gauge and temperature
+    sensors which could affect the overall measurement accuracy.
+
+
+    ## Embracing MFM technology for enhanced efficiency and assured integrity
+
+
+    The major ports of Singapore, Rotterdam, and Sohar have been advocating enhanced
+    efficiency and a faster turnaround time for bunker fuel supply. Marine bunkering
+    is not yet a fully modernised sector, and any mishandling of bunker fuel measurement
+    poses a high risk of escalating into disputes by both supplier and buyer.
+
+
+    Although change is inevitable, many bunker stakeholders remained entrenched in
+    the old method of tank gauging. The resolve of multi-agencies with the support
+    of all bunkering industry stakeholders is needed to ensure the successful adoption
+    of the MFM system. It is also important to have an independent third party to
+    provide an impartial and trusted assessment for certification of the MFM system
+    in its implementation, with reference to internationally recognised standards
+    such as SS 648:2019, ISO 22192:2021 and OIML R 117.
+
+
+    ## World’s first master meter for MFM system verification
+
+
+    The Port of Singapore’s SS 648 requirements for MFMs for custody transfer of bunker
+    fuel stipulates that following an initial calibration, subsequent calibration
+    is needed three years after its approval by the implementing authority. Since
+    there was no local calibration support during the initial stage of implementing,
+    the MFM must be removed from the bunker vessel and sent overseas to the manufacturer’s
+    flow laboratory for this purpose. This results in downtime of the vessel and considerably
+    higher cost incurred due to its non-operational state. In addition, the implementing
+    authority requires the vessel and MFM system to undergo sea trial after re-installation
+    of the calibrated MFM.
+
+
+    ![pic2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic2.jpg/@@images/9bb98c54-d0b0-4d63-96c2-9ccf2ed71ea9.jpeg)
+
+
+    ##### Picture 2: The Master Meter is calibrated annually at Endress+Hauser’s flow
+    lab with direct traceability through its highly precision [calibration rig in
+    Reinach, Switzerland](https://www.ch.endress.com/en/instrumentation-services/instrumentation-maintenance-services/Accreditation-on-site-calibration)
+
+
+    These changes in the fast-paced bunkering environment created a need for a master
+    meter to prove the MFM in-situ, while maintaining the overall system measurement
+    integrity. Hence, the technical experts in Metcore International took on the leadership
+    role with the meter verification using the Coriolis master meter for proving of
+    bunker tankers’ MFM. During the initial stage, Metcore worked closely with Endress+Hauser
+    (E+H) to design and produce the “Revolutionary Master Meter” which is now employed
+    in the Port of Singapore. Master meter proving or meter verification has been
+    accepted by the Maritime and Port Authority of Singapore as an alternative to
+    the longer downtime system acceptance test (performance test) method, for the
+    annual extension of the bunker tankers’ MFM systems in Singapore.
+
+
+    ## Practical and traceable: Master Meter is Singapore’s solution for MFM onsite
+    verification
+
+
+    Measurement is conducted via in-field testing using a Coriolis master metering
+    system under actual bunkering conditions, in compliance with established requirements
+    and maintaining traceability to the International System (SI) unit of mass (the
+    kg). The aim is to achieve a high level of confidence and assurance towards the
+    performance testing of MFMs currently in service for marine fuel measurement.
+
+
+    Master meter proving which is also referred to as “meter verification” is considered
+    a more viable and practical method to verify the continual performance of the
+    MFMs. It allows onsite testing of the duty meters, without the hassle of dismantling
+    them for calibration at a recognised flow laboratory. Although reference is made
+    to Singapore Technical Reference 80 (TR 80) on meter verification using master
+    mass flow meter, the master meter was set up very much based on the requirements
+    of OIML R 117, before TR 80 was formalised in 2020.
+
+
+    The benefits are very much pro-businesses, as this method increases the operating
+    bunker vessels’ efficiency by reducing the MFM system testing time and logistics
+    from three or more days to a single day without the need for a supporting tanker.
+    Hence, the master meter enables faster turnaround time compared to the acceptance
+    test onsite verification method. This translates into an increased number of bunkering
+    operations performed.
+
+
+    ![pic3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic3.jpg/@@images/43bb88b7-1342-4656-8984-2a36ed7edd20.jpeg)
+
+
+    ##### Picture 3: Metcore’s Master Meter at the port for bunkering operations
+
+
+    ## Trending the bunker MFMs digitally
+
+
+    The bunker MFMs enable electronic recording of the measurement results, thereby
+    translated to a transparent and trusted foundation for digitalisation. Efficient
+    trending of the duty MFMs performance becomes paramount to monitor their performance
+    for bunker fuel custody transfer measurements, are not compromised.
+
+
+    ![pic4.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic4.png/@@images/db8d9bee-00b1-4ead-8e89-ca63a4582152.png)
+
+
+    ##### Picture 4: Periodic verification of MFM to ensure consistent performance
+
+
+    Considering the effect of prolonged use in the Singapore waterfront for bunker
+    fuel measurement application, the Master Meter provides an efficient method of
+    validating the duty MFMs, effectively identifying potential drift in its performance.
+    Although MFMs provide a highly accurate and digitalised measuring tool for the
+    industry, the stakeholders nevertheless do not compromise on the traceability
+    and accuracy aspects.
+
+
+    The Master Meter has successfully completed numerous meter verifications to ensure
+    the duty MFMs continue to be metrologically appropriate for bunker fuel measurement,
+    thereby facilitating a more reliable and trusted bunkering environment for industry
+    and stakeholders.
+
+
+    ## Conclusion
+
+
+    The revolutionary transformation in the marine fuel measurement industry, exemplified
+    by Metcore’s Coriolis Master Meter, marks a significant advancement in maintaining
+    metrological traceability within a digitalised bunkering environment using the
+    advanced MFM system. As it is probably the first recognised bunkering master meter
+    in the world, the integration with globally recognised and accepted standards
+    ensures the continuous performance necessary for reliable custody transfer bunker
+    measurement.
+
+
+    By embracing such innovating technologies, stakeholders can navigate the complexities
+    of modern bunkering with confidence, paving the way for a more efficient and sustainable
+    future in bunkering operations.'
+- article: 05-linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank
+  text: '## Abstract
+
+
+    The problem of linking the readings of an automatic level gauge (ALG) installed
+    on a tank to its calibration table is quite acute and well known to tank calibration
+    laboratories, engineers who install ALGs, and tank operations staff. If the problem
+    is not solved, then the consequences can be very significant systematic biases
+    during the measurements of the volume and mass of liquids by tanks.
+
+
+    The problem arises because it is at the border between the two procedures for
+    tank calibration and ALG installation. It is not described in the instructions
+    and the guides, so not all specialists pay enough attention to it. A calibration
+    laboratory may make a gross error in linking the tank calibration table to its
+    reference points when calibrating a tank by the manual or electro-optical distance-ranging
+    method. If this is not detected and corrected during the ALG installation, the
+    consequences will be acutely felt by those who operate the tanks during fiscal
+    and/or custody liquid operations.
+
+
+    The following are precautions should be taken when calibrating tanks and installing
+    ALGs so that the error in linking the readings of an automatic level gauge to
+    calibration table of tank is minimal.
+
+
+    ## 1. Introduction
+
+
+    The calibration of tanks by means of the electro-optical distance-ranging (geodetic)
+    measuring method using laser scanners is unequalled in terms of speed, accuracy
+    and cost [1 – 17]. But this method will only be effective enough if we have mathematically
+    strict and objective methods for linking the readings of automatic level gauges
+    (ALG) to the calibration table of a tank before they are put into operation (problem
+    of the ALG readings linking to the calibration table).
+
+
+    OIML R 71 [18] specifies that the maximum permissible uncertainty for the capacity
+    of tanks calculated according to the GUM [19] for k = 2, shall be equal to:
+
+
+    - 0.2 % of the indicated volume for vertical cylindrical tanks;
+
+
+    - 0.3 % of the indicated volume for horizontal or tilted cylindrical tanks;
+
+
+    - 0.5 % of the indicated volume for other tanks.
+
+
+    The use of the electro-optical distance-ranging (geodetic) measuring method allows
+    the accuracy of the capacity determination to be significantly improved. The experimental
+    expanded uncertainty of the tank’s incremental capacity is:
+
+
+    - 0.05 % – 0.1 % for vertical tilted and non-tilted cylindrical tanks;
+
+
+    - 0.1 % – 0.2 % for horizontal and spherical tanks;
+
+
+    - 0.1 % – 0.3 % for arbitrary geometrical tanks shape.
+
+
+    According to OIML R 85 [20], in the field of legal metrology, it is recommended
+    to use ALGs with the maximum permissible error of liquid level measurement in
+    the range ± 1 mm during testing and verification in the laboratory. According
+    to [20] the maximum permissible error (MPE) of the liquid level measurement using
+    the ALG should be ± 4 mm during operation on the tank.
+
+
+    According to ISO 4266 [21 – 23] an even smaller MPE is established: “The total
+    error of the ALG in a fiscal/custody conditions transfer application should not
+    be affected by more than ± 3 mm due to installation, due to variation of operating
+    conditions, and due to variation of physical and electrical properties of the
+    liquid and/or vapour, provided these conditions are within the limits specified
+    by the ALG manufacturer”. However, in this standard, the linking problem is not
+    even mentioned among the reasons that can cause deterioration in the accuracy
+    of liquid volume and mass measurements using the tank and ALG.
+
+
+    This MPE includes the measurement error component associated with linking the
+    readings of an automatic level gauge to the calibration table. Considering other
+    components of the MPE, the error (expanded uncertainty) of linking among them
+    should not exceed 1–2 mm for small-sized tanks,
+
+    1–2.5 mm for medium-sized tanks, and 1–3 mm for large-sized tanks.
+
+
+    The above means that there can be a systematic bias of the zero of the calibration
+    table up or down relative to the point from which the liquid level will be measured.
+    This can lead to a significant deterioration of the specified accuracy. The problem
+    of the ALG readings linking to the calibration table for horizontal, spherical
+    and arbitrary shaped tanks can increase the liquid volume measurement extended
+    uncertainty to 0.3 % – 1 % with use of the tank and ALG.
+
+
+    In the standards [1 – 7] and a number of publications [8 – 10], no attention is
+    paid to this important problem at all, but only to the measurement and calculation
+    of the volume of the tanks during their calibration. In the standards [11 – 13]
+    developed by the authors of this publication, some attention is paid to linking
+    the reference point of the total station or scanner to the tank’s dipping datum
+    point, but this is not enough. In the authors’ publications [14 – 17] attention
+    is paid to complex cases of linking. For example, in [14] for horizontal tanks
+    there is a solution for the case when the tank’s dipping datum point cannot be
+    identified. In [14], for vertical tanks, a scan sweep is given, where the weight
+    of the dipping tape measure installed on the dipping datum point of the tank can
+    clearly be recognized. In [16] a carefully developed linking of the calibration
+    table of the spherical tank to the ALG readings is presented, when there is no
+    dipping datum point, and the linking is carried out through the ALG flange.
+
+
+    In publication [8], the processing of the results of the scanning of the spherical
+    tank is given, but unlike [16], the method of calculating the calibration table
+    and the method of linking it to the ALG readings are not given.
+
+
+    The advantage of the scanner given in [9, 10] is the ability to scan through a
+    small hole in the lid of the tank, but its measurement is not linked to the tank’s
+    dipping datum point in any way. This scanner cannot scan the bottom of the tank.
+    This is clearly visible in the figure in [10].
+
+
+    Thus, the purpose of this publication is to improve the accuracy of static volume
+    measurements of liquids using tanks by improving the accuracy of linking the tank
+    calibration table with ALG readings.
+
+
+    Much of what is discussed in this publication is reflected in one way or another
+    in the Working Draft (WD) Guide OIML G ...-1:2025 *Fixed storage and transportable
+    tanks. Calibration using electro-optical distance-ranging method. Part 1: Requirements
+    for automatic measurements*. This document compiles the tanks calibration best
+    practices using the electro-optical distance-ranging measuring method. All aspects
+    of linking the tank calibration table with the ALG readings is also included in
+    this document.
+
+
+    Therefore, we invite all interested parties, and above all members of OIML TC
+    8/SC 1 *Static volume and mass measurement*, to become involved in improving the
+    WD of this publication.
+
+
+    ## 2. Influence linking the readings of an automatic level gauge to the calibration
+    table on liquid volume measurement uncertainty
+
+
+    The influence linking the readings of an automatic level gauge to the calibration
+    table on liquid volume measurement uncertainty is different for different type
+    of tanks. For smaller tanks, the effect of the same biases on the error of the
+    volume measurements is greater.
+
+
+    ![Fig 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-1.jpg/@@images/cea563ad-b762-4241-9d51-fd31274eb364.jpeg)
+
+
+    ##### Figure 1: Influence linking the readings of an ALG to the calibration table
+    on liquid volume measurement uncertainty for a 25 m3 horizontal cylindrical tank
+
+
+    From Figure 1, it can be concluded that for horizontal cylindrical tanks with
+    a capacity of approximately 25 m3, it is desirable that the bias for zero of the
+    calibration table relative to the ALG readings does not exceed 2 mm. Then, the
+    error in the measurement of the volume of liquid does not exceed 25 L in the middle
+    of the tank.
+
+
+    ![Fig 2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-2.jpg/@@images/b149d002-95b6-40e0-b17e-bde528746077.jpeg)
+
+
+    ##### Figure 2: Influence linking the readings of an ALG to the calibration table
+    on liquid volume measurement uncertainty for a 600 m3 spherical tank
+
+
+    From Figure 2, it can be concluded that for spherical tanks with a capacity of
+    approximately 600 m3, the bias for zero of the calibration table relative to the
+    ALG readings of nearly 4 mm is satisfactory (error in the measurement of the volume
+    of liquefied gas 0.35 m3). But, if the dimensions of the spherical tank are not
+    determined from measurements, but taken from the drawings, then an error of 20
+    mm in the geometric dimensions of the tank leads to a significant error in the
+    measurement of the volume of liquefied gas of more than 1.75 m3 in the middle
+    of the tank.
+
+
+    ![Fig 3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-3.jpg/@@images/f8d775a1-9e87-4cff-87d6-19f33c3a54e5.jpeg)
+
+
+    ##### Figure 3: Influence linking the readings of an ALG to the calibration table
+    on liquid volume measurement uncertainty for a 1000 m3 vertical cylindrical tank
+
+
+    From Figures 1 and 2 we can see that linking the readings of an ALG to the calibration
+    table significantly affects the accuracy of each daily liquid volume measurement
+    by horizontal cylindrical and spherical tanks. There is no such effect for vertical
+    cylindrical tanks. That is, the linking error does not affect the accuracy of
+    the daily liquid volume measurement of vertical cylindrical tanks. The effect
+    is only on the measurement of the total volume of liquid in the tank during its
+    first filling. In addition, the deformation of the bottom of a vertical cylindrical
+    tank can be larger than the linking error, so a linking error of 4 mm when the
+    scanner measurement is performed from the outside of the tank is quite acceptable.
+
+
+    Figure 4 plots the relative error in the liquid volume measurement that can be
+    caused by the 4 mm error of linking the tank’s calibration table to the ALG readings
+    versus the percentage of tank fill. The blue curve is for a 25 m3 horizontal cylindrical
+    tank (hor), the red curve is for a 600 m3 spherical tank (sph), and the green
+    curve is for a 1000 m3 vertical cylindrical tank (ver).
+
+
+    ![Fig 4.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-4.jpg/@@images/e913f5c7-e3a5-45c2-a23a-c0da22e627bc.jpeg)
+
+
+    ##### Figure 4: Volume measurement relative error that can be caused by the error
+    linking the readings of an ALG to the calibration table
+
+
+    Figure 4 confirms that the error of 4 mm for a 25 m3 horizontal cylindrical tank
+    is too large, for a 600 m3 spherical tank is the maximum allowable error, and
+    for a 1000 m3 vertical cylindrical tank is an acceptable error.
+
+
+    ## 3. Tanks classification by operation purpose and linking place
+
+
+    From the point of view of solving the problem of linking the tank calibration
+    table with the ALG readings, the tanks should be divided into two large groups.
+
+
+    The first group (Figure 5) are tanks that are operated under atmospheric pressure
+    or a small excess pressure (not more than 0.1 MPa) and are used to store oil and
+    petroleum products. The second group are tanks that are operated under pressure
+    up to 1.8 MPa and are used to store liquefied petroleum gas. The difference between
+    these groups is that the first group can perform manual measurements of the liquid
+    level with a dipping tape, which meet the requirements of OIML R 35 [24], and
+    the second group does not. Therefore, the first ones have a hatch for measuring
+    with a dipping tape and a place for mounting ALG, and the second only for mounting
+    ALG.
+
+
+    Obtaining high-accuracy measurements of the volume and mass of liquids using the
+    tanks calibrated electro-optical distance-ranging method measurements by laser
+    scanners is possible only if these measurements are performed in the same height
+    system as the liquid level measurement. That is, the height measurement of all
+    points by scanners and the measurement of the liquid level by the ALG must be
+    performed relative to the same reference points. Methods of linking measurements
+    made by scanners and measurements made by the ALG through reference points solve
+    the problem of linking the calibration table with the ALG readings.
+
+
+    For tanks of the first group, such reference points are the dipping datum point
+    and the upper reference point of the tank and the horizontal plane of the flange
+    on which the ALG will be mounted (Figure 5), and for tanks of the second group
+    only the horizontal plane of the ALG flange. In fact the horizontal plane of the
+    ALG flange is the ALG upper reference point. Sometimes a dipping datum point ALG
+    can be set. For tanks of the first group, the zero of the tank calibration table
+    is aligned with the dipping datum point of the tank. For tanks of the second group,
+    the zero of the calibration table can be aligned with any horizontal plane, including
+    the lower ALG reference point, but the height of this plane must be precisely
+    known relative to the ALG flange.
+
+
+    During the calibration of the tanks of the first group, it is necessary to ensure
+    reliable linking of the reference point of the scanner to the dipping datum point
+    of the tank. Linking the reference point of the scanner to the ALG flange on the
+    tanks of the first group will enable independent control of the linking using
+    a dipping tape.
+
+
+    During the calibration of the tanks of the second group, it is necessary to ensure
+    reliable linking of the reference point of the scanner to the ALG flange. An alternative
+    can be only the volumetric linking method described below. Of course, it is possible
+    to determine the geometric dimensions of the tanks, especially spherical and horizontal
+    cylindrical ones, necessary for the installation of ALG, with the help of working
+    drawings of the tanks. But it should be borne in mind that manufacturing errors
+    of such a large structure (for example, the diameter of a spherical tank with
+    a capacity of 1000 m3 is 12.3 m) can be from 10 to 50 mm without harming their
+    operational properties, but unacceptable for accurate linking.
+
+
+    ![Fig 5.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-5.jpg/@@images/f4af2698-83c7-4b39-8f85-babbe0c189f9.jpeg)
+
+
+    Figure 5: Scanner reference point height relative dipping datum point for internal
+    tanks calibration
+
+
+    ## 4. Brief description of tank calibration using the electro-optical distance-ranging
+    method
+
+
+    The final result of measurements using the electro-optical distance-ranging method
+    is the millions of 3D coordinate points on all the surfaces from the inside or
+    outside of the tanks, which can be reached by the laser beam directed by the scanner.
+    The standard deviation of the coordinate measurements is 1–3 mm. The systematic
+    error component of the remote measurements should not exceed 0.5 mm for small
+    tanks, 1 mm for medium tanks, and 2 mm for large ones.
+
+
+    All point coordinates *x*, *y*, *z* measured from one measurement point (measurement
+    station) are called a scan. The origin (zero place) of the coordinate system for
+    each scan is the reference point of the scanner, which is the point of intersection
+    of its horizontal and vertical axes of rotation and the optical axis of the laser
+    beam.
+
+
+    Direct linking of the scan coordinate system to the dipping datum point is carried
+    out by internal measurements, and to the ALG flange by external ones. For the
+    external calibration of the tanks of the first group to the coordinate system
+    of one or more scans linking the upper reference point of the tank and, if necessary,
+    the ALG flange. For the internal calibration of the tanks of the second group,
+    the ALG flange is indirectly linked to the coordinate system of one or more scans.
+
+
+    It is important that the axis *z* of each scan coincides with a plumb line, that
+    is, it is oriented in the same direction as the direction of the level measurements.
+    When recalculating the coordinates of each scan (if there are several scans, because
+    for internal measurements there can be only one scan), it is necessary to align
+    the origin (zero) of the scanner coordinate system with the dipping datum point
+    of the tank for tanks operating at atmospheric pressure (first group) to a single
+    coordinate system *X*, *Y*, *h* of the tank. The coordinate *h* is the height
+    of any point in the tank relative to the dipping datum point or ALG flange. For
+    tanks that operate under excess pressure (second group), the height *h* reference
+    is made to the flange on which the ALG will be installed or is already installed.
+    Linking to the ALG flange for tanks operating at atmospheric pressure is a mandatory
+    procedure if it is not possible to link to a dipping datum point.
+
+
+    If it is impossible to make linking using the geometric method, then linking can
+    be done using the volumetric method according to section 5.
+
+
+    ## 5. Classification of ALGs by the method of measuring the height of the liquid
+    level and linking tanks calibration tables to their readings
+
+
+    ALGs can also be divided into groups. The first includes those that measure the
+    height of the level from a certain reference point, for example, servo-driven
+    ALGs. They are in automatic mode, lower the float on a thin wire, and, with high
+    accuracy, fix the moment of touching both the surface of the liquid and the ALG
+    dipping datum point. Thus, the servo-driven ALG measures the level from the ALG
+    dipping datum point to the surface of the liquid. Dipping tape is a non-automatic
+    measuring device according to OIML R 35 [24], which also measures the height of
+    the liquid level relative to the dipping datum point.
+
+
+    For this ALG group, it is sufficient to link the tank calibration table to the
+    ALG dipping datum point. No additional procedures are required. If the calibration
+    table is linking to the tank’s dipping datum point, then for such an ALG, the
+    usual linking procedure is performed using dipping tape.
+
+
+    That is, if the calibration table of the tank is linked to the ALG dipping datum
+    point of this group, which can be recognized on the scan made in the tank, then
+    the ALG linking process has already been done during the creation of the calibration
+    table. The same can be said about the calibration table, if the level is measured
+    with a dipping tape and the calibration table is linked to the tank’s dipping
+    datum point.
+
+
+    The second group of ALGs includes those that measure the difference between two
+    values ​​of the height of the level, for example, magnetostrictive. The probe
+    of this ALG in the form of a thin tube is mounted vertically so that its end does
+    not touch the bottom or wall of the tank. The zero position of the scale of such
+    an ALG is not linked to the end of the tube. In order for the float on the tube
+    to float, the height of the liquid level must reach approximately 30–60 mm. That
+    is, it is impossible to measure the height of the liquid level with such an ALG
+    relative to the reference point on the tank, with which the zero of the calibration
+    table is aligned.
+
+
+    The second group of ALGs measures the difference between some arbitrary liquid
+    level and all others. The readings of such ALGs must be linked to the calibration
+    table. The liquid level must be measured with another ALG or with a dipping tape
+    relative to the reference point with which the zero of the calibration table is
+    aligned. The measured level must be entered into the ALG settings along with the
+    calibration table.
+
+
+    The third group of ALGs includes those that measure the height of unfilled space
+    (ullage). For example, these are radar ALGs that measure the distance from the
+    flange on which they are installed to the surface of the liquid (ullage). For
+    the third ALG group, the reference height of the flange for the installation of
+    the ALG must be defined (ALG reference height).
+
+
+    The ALG reference height is the distance from the horizontal plane that passes
+    through the dipping datum point of the tank to the horizontal plane that passes
+    through the ALG flange. During the filling of the tank, which belongs to the tanks
+    of the first group, the liquid level is measured with a dipping tape and the height
+    of the unfilled space is measured using ALG. The ALG reference height is calculated
+    by the formula:
+
+
+    ![Eq 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/eq-1.jpg)
+
+
+    where
+
+
+    *hi* is the liquid level measured with a dipping tape equal to the height of the
+    liquid surface relative dipping datum point;
+
+
+    *Ci* is the ullage height measured by an automatic level gauge.
+
+
+    The height of the unfilled space for this linking method can be measured by the
+    ALG from an arbitrary point, not from the flange on which the ALG is mounted.
+
+
+    The reference height *HALGi* is entered into the ALG to calculate the liquid level
+    *hi* from the measured height of the unfilled space *Ci*. If possible, it is recommended
+    to repeat such measurements at several liquid levels and enter the averaged value
+    into the ALG.
+
+
+    For the second group of tanks, a dipping tape measurement cannot be performed.
+    For this group, the reference height *HALG* can be determined only during the
+    calibration of the tanks. For spherical tanks, the procedure for measurements
+    and calculations during calibration, as well as the procedure for linking the
+    calibration table with ALG readings with mathematically rigorous uncertainty evaluation,
+    is described in detail by the authors of this publication in [16]. The ALG reference
+    height *HALG* of the spherical tank is determined indirectly during least square
+    method approximation by the sphere of the coordinate measurements results on the
+    surface of the tank. The ALG reference height *HALG* of the spherical tank is
+    the vertical distance from the ALG flange to the bottom point of the approximating
+    sphere.
+
+
+    With minor additions, this procedure can be applied to horizontal cylindrical
+    tanks of the second group.
+
+
+    We would like to emphasize that there is no alternative to the method described
+    in [16] for tanks of the second group, that is, for those operated under excess
+    pressure.
+
+
+    At the same time, if the ALG measures the height of the unfilled space (ullage),
+    then it must be calibrated so that its measurement zero coincides with its reference
+    surface, which is installed on the corresponding flange of the tank. The thickness
+    of the gasket between the flange surface and the ALG reference surface must be
+    added to the ALG reference height.
+
+
+    The method described is also suitable for tanks of the first group, if measurements
+    with a dipping tape are not possible for some reason. For tanks of the first group,
+    this method provides independent control if measurements with a dipping tape are
+    possible.
+
+
+    ## 6. Linking the calibration table to the ALG readings using the volumetric method
+
+
+    Linking the calibration table obtained from the results of the tank scanning with
+    the ALG readings using the volumetric method is used when it is impossible to
+    determine the height of the reference point of the scanner above the dipping datum
+    point of the tank or ALG. Even if such linking is performed during tank scanning,
+    the volumetric method can be an effective method of controlling and clarifying
+    such linking. According to our estimates and experience, this method is the most
+    accurate.
+
+
+    This method can be applied to any types of tanks that are operated at atmospheric
+    pressure (the first group) before their operation, both with the possibility of
+    measuring the liquid level with a dipping tape, and with the possibility of measuring
+    only the level with the ALG. This method can be applied to tanks of the second
+    group before they are put into operation, if the filling of water and its removal
+    from the tank is technically possible and economically justified.
+
+
+    This method is recommended to be used to refine the linking even when the height
+    of the scanner reference point above the dipping datum point of the tank has been
+    determined, for example, it is effective for small horizontal tanks.
+
+
+    Pour one or more known doses of liquid (e.g. fuel) into the tank through a volume
+    measurement standard (volume measure) or meter according to ISO 4269 [25]. These
+    doses should not be large. For example, for a tank with a nominal capacity of
+    10 to 50 m3, it can be several doses poured into a volume measurement standard
+    with a capacity of 0.05, 0.1 or 0.2 m3 and uncertainty of capacity 0.05 % (first
+    column of Table 1). For accurate and reliable linking, it is necessary to pour
+    from 3 to 5 doses of liquid. After each draining, the level must be measured with
+    a dipping tape, dipstick and/or ALG (third column of Table 1).
+
+
+    Table 1 Measurement and processing bias of calibration table
+
+
+    ![Table 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/table-1.jpg/@@images/a17c99c2-c944-4bd3-b8ab-413c56318f00.jpeg)
+
+
+    For a vertical tank, it is necessary to pour several doses through the meter to
+    a height of the liquid level from 50 to 500 mm. This will also allow the bottom
+    to be deformed under the weight of the poured liquid.
+
+
+    In the calibration table (it should be drawn after 1 mm), select the liquid levels
+    that correspond to the doses poured into the tank (the second column of table
+    1) and record them in the fourth column of Table 1. These values ​​are subtracted
+    from the values ​​of the levels measured with a dipping tape and/or ALG and written
+    in the fifth column of Table 1. Large deviations from the average of the differences
+    should be discarded and a new average value calculated. The average between these
+    differences gives the bias by which the calibration table must be shifted. To
+    all the point heights in the file of point coordinates on the surface of the tank,
+    the value of the resulting bias is added, taking into account its sign. The software
+    used must have the appropriate functionality. The calibration table is recalculated
+    and checked against column 3 of Table 1.
+
+
+    The ALG readings are set taking into account the value of the averaged bias of
+    the calibration table.
+
+
+    If the ALG measures the height of the unfilled space *Ci* (ullage), then formula
+    (1) is used to calculate *HALGi*. But, in formula (1) *hi* is the interpolated
+    liquid level (not measured with a dipping tape) by the measured and poured into
+    the tank liquid volume (fourth column of Table 1). The average value from *HALGi*
+    is entered into the ALG. The calibration table of the tank does not change.
+
+
+    ## 7. Linking the calibration table to the ALG readings using the indirect geometrical
+    method
+
+
+    To carry out internal measurements and other work in the tank the tank hatch cover
+    can be dismounted together with the guide pipe where the upper reference point
+    is located. At the same time the task of the direct identification (localization)
+    of the dipping datum point may be complicated or impossible (location of dipping
+    datum point is unknown). The indirect geometrical method of linking the scanner
+    measurements to the dipping datum point is to solve this task.
+
+
+    On one side of a special rod a scanner is mounted and on the other side a laser
+    level (crossliner) (Figure 6). The distance *d* from the scanner reference point
+    to the rod end is precisely known from the metrological measurements with an uncertainty
+    better 0.5 mm. The tank is scanned by a scanner mounted on a rod in the upside-down
+    position. After tank scanning, the first reading *r1* is carried out by a level
+    laser beam using a tape scale.
+
+
+    ![Fig 6.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-6.jpg/@@images/394d377a-5848-4fa8-b339-ebb526908a3d.jpeg)
+
+
+    ##### Figure 6 Scanning of the horizontal cylindrical underground tank through
+    its hatch
+
+
+    After the tank hatch and the guide pipe are mounted on what is the upper reference
+    point at the gauge hatch, the laser level is mounted on it and the second reading
+    *r2* is performed by a level laser beam using the tape scale (Figure 7). The reference
+    height *H* is measured by the dipping tape.
+
+
+    ![Fig 7.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-7.jpg/@@images/0f7700b4-4005-445f-b9b4-e11df3f6ae0e.jpeg)
+
+
+    Figure 7 Laser level at the gauge hatch of the horizontal cylindrical underground
+    tank
+
+
+    The height *h0* of the scanner reference point regarding the tank dipping datum
+    point, when the location of the dipping datum point is unknown, is calculated
+    by the formula:
+
+
+    ![Eq 2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/eq-2-1.jpg)
+
+
+    where *cD* is the additive constant of the scanner distance range on the results
+    of its calibration.
+
+
+    The signs *r1* and *r2* in formula (8) are given for the case when the zero of
+    the tape is on top (Figures 6 and 7). If the zero of the tape is on the bottom,
+    then the signs should be reversed to the opposite.
+
+
+    The height *h* is used for calculating the points’ height on the tank surface
+    in the 3D reference coordinate system. These 3D coordinates is use for calculating
+    the tank calibration table.
+
+
+    ## 8. Conclusions
+
+
+    1. The error of linking the tanks calibration table to the ALG readings has a
+    significant impact on the error of measuring the volume and mass of liquids using
+    tanks. This error can be greater than the errors of the calibration tables obtained
+    by the electro-optical distance-ranging method of measurement by laser scanners
+    and other error components.
+
+    2. There is no international document that would unambiguously and mathematically
+    accurately describe the procedures for linking the tank calibration table to the
+    ALG readings. An OIML publication, consisting of a series of several Guides (OIML
+    G) entitled *Fixed storage and transportable tanks. Calibration using electro-optical
+    distance-ranging method* is being developed. They will cover automated measurement
+    methods using scanners and manual measurement methods using total stations. The
+    methods of measuring and calculating the capacity of tanks described in the Guides
+    will involve solving the problem of linking the tank calibration table to the
+    ALG readings.
+
+
+    ## 9. References
+
+
+    1. EN ISO 8311:2013 Refrigerated hydrocarbon and non-petroleum based liquefied
+    gaseous fuels – Calibration of membrane tanks and independent prismatic tanks
+    in ships – manual and internal electro-optical distance-ranging methods. Switzerland:
+    ISO; 2013. p. 39
+
+    2. ISO 7507-2:2022 Petroleum and liquid petroleum products – Calibration of vertical
+    cylindrical tanks – Part 2: Optical-reference-line method or electro-optical distance-ranging
+    method. Switzerland: ISO; 2022. p. 28
+
+    3. ISO 7507-4:2010 Petroleum and liquid petroleum products – Calibration of vertical
+    cylindrical tanks – Part 4: Internal electro-optical distance-ranging method.
+    Switzerland: ISO; 2010. p. 20
+
+    4. ISO 7507-5:2000 Petroleum and liquid petroleum products – Calibration of vertical
+    cylindrical tanks – Part 5: External electro-optical distance-ranging method.
+    Switzerland: ISO; 2000. p. 11
+
+    5. [5] ISO 12917-2:2002 Petroleum and liquid petroleum products – Calibration
+    of horizontal cylindrical tanks – Part 2: Internal electro-optical distance-ranging
+    method. Switzerland: ISO; 2002. p. 14
+
+    6. API Standard. Manual of Petroleum Measurement Standards. Chapter 2 – Tank Calibration.
+    Section 2D – Calibration of Upright Cylindrical Tanks Using the Internal Electro-optical
+    Distance Ranging Method. USA Standard. American Petroleum Institute; 2003. p.
+    11.
+
+    7. API Standard 2552 (R2018). Method for measurement and calibration of spheres
+    and spheroids. USA Standard. American Petroleum Institute; 1965. p. 17.
+
+    8. Wang Jintao, Tong Lin, Ma Xinyuand Zheng He The Non-contact Precision Measurement
+    for Spherical Metrology Tank [Journal of Physics: Conference Series](https://iopscience.iop.org/journal/1742-6596)
+    , [Volume 1065](https://iopscience.iop.org/volume/1742-6596/1065) , [Issue 4](https://iopscience.iop.org/issue/1742-6596/1065/4)
+    Citation Wang Jintao *et al* 2018 *Phys.: Conf. Ser.* 1065 042029 Published under
+    license by IOP Publishing Ltd
+
+    9. 3D LASER Startitaliana. [http://www.startitaliana.com/areatest/prodotti_hscroll_laser.php#info](http://www.startitaliana.com/areatest/prodotti_hscroll_laser.php#info)
+
+    10. 3D Laser Tank Calibration System. Tokheim ProGauge. [https://www.pshglobalgroup.com/product/3d-laser-tank-calibration-system/](https://www.pshglobalgroup.com/product/3d-laser-tank-calibration-system/)
+
+    11. GOST 8.655-2016 The reservoirs for fluid gas steel spherical. Methods of the
+    verification (calibration) by geometrical method with the use of the geodetic
+    instruments (DSTU 7474 IDT). Minsk: Euro-Asian council for standardization, metrology
+    and certification; 2016. p. 75
+
+    12. GOST 8.656-2016 The vertical measurement reservoirs. Methods of the verification
+    (calibration) by geometrical method with the use of the geodetic instruments (DSTU
+    7473 IDT). Minsk: Euro-Asian council for standardization, metrology and certification;
+    2016. p. 112
+
+    13. GOST 8.659-2016 The reservoirs steel cylindrical horizontal. Methods of the
+    verification (calibration) by geometrical method with the use of the geodetic
+    instruments (DSTU 7475 IDT). Minsk: Euro-Asian council for standardization, metrology
+    and certification; 2016. p. 108
+
+    14. Samoilenko O., Zaets V. October 2021 *Calibration of Tanks and Ships’ Tanks
+    for Storage and Transportation of Liquids by Laser Scanning.* Applied Aspects
+    of Modern Metrology. DOI: [10.5772/intechopen.100565](http://dx.doi.org/10.5772/intechopen.100565)
+
+    15. Samoylenko, V. Zaets Interlaboratory comparisons of tank capacity calculated
+    by laboratories’ own software – key stage of their proficiency testing OIML bulletin,
+    – Paris.: Volume LIX, Number 4, October 2018. pp. 5-11
+
+    16. Samoylenko, V. Zaets Evaluation of the uncertainties of the geometrical parameters
+    and capacity of spherical tanks – Paris.: OIML Bulletin, Volume LVII, Number 4,
+    October 2016. pp. 10-16
+
+    17. Samoylenko, V. Zaets Evaluation by least square method of geometrical parameters
+    and capacity of all tank tapes by the results of laser scanning – Paris.: OIML
+    Bulletin, Volume LVI, Number 3, July 2015. pp. 14-21
+
+    18. OIML R 71:2008 Fixed storage tanks. General requirements. Paris – France:
+    Bureau International de Métrologie Légale; 2008. Available from: https://www.oiml.org.
+    p. 22
+
+    19. OIML G 1:1995 Guide to the expression of uncertainty in measurement (GUM).
+    Paris – France: Bureau International de Métrologie Légale; 2008. Available from:
+    https://www.oiml.org.
+
+    20. OIML R 85-1&2:2008 Automatic level gauges for measuring the level of liquid
+    in stationary storage tanks. Part 1: Metrological and technical requirements.
+    Part 2: Metrological control and tests. Paris – France: Bureau International de
+    Métrologie Légale; 2008. Available from: https://www.oiml.org. p. 49
+
+    21. ISO 4266-1:2002 Petroleum and liquid petroleum products – Measurement of level
+    and temperature in storage tanks by automatic methods — Part 1: Measurement of
+    level in atmospheric tanks. Switzerland: ISO; 2002. p. 18
+
+    22. ISO 4266-2:2002 Petroleum and liquid petroleum products – Measurement of level
+    and temperature in storage tanks by automatic methods — Part 2: Measurement of
+    level in marine vessels. Switzerland: ISO; 2002. p. 11
+
+    23. ISO 4266-3:2002 Petroleum and liquid petroleum products – Measurement of level
+    and temperature in storage tanks by automatic methods — Part 3: Measurement of
+    level in pressurized storage tanks (non-refrigerated). Switzerland: ISO; 2002.
+    p. 15
+
+    24. OIML R 35-1:2007 Material measures of length for general use Part 1: Metrological
+    and technical requirements. Paris – France: Bureau International de Métrologie
+    Légale; 2008. Available from: https://www.oiml.org. p. 36
+
+    25. ISO 4269:2001 Petroleum and liquid petroleum products – Tank calibration by
+    liquid measurement – Incremental method using volumetric method. Switzerland:
+    ISO; 2001. p. 26 [&lt;&lt; previous](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter)
+    | [contents](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/contents)
+    | [next &gt;&gt;](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/a-case-study-of-the-digitalization-of-the-legal-metrology-agency)'
+- article: 06-a-case-study-of-the-digitalization-of-the-legal-metrology-agency
+  text: '## Abstract
+
+
+    This study examines the evolving role of e-governance in improving public service
+    delivery, focusing on the digitalization efforts of the Weights and Measures Department
+    (WMD) in Nigeria. Governments worldwide, particularly in developing nations, face
+    persistent challenges in delivering effective and efficient public services. E-governance
+    offers a transformative path to enhance government processes, citizen connectivity,
+    and civil society interactions.
+
+
+    The core of e-governance is the transformative powers of Information and Communication
+    Technologies (ICTs), which provide three key change potentials for good governance
+    and development:
+
+
+    1. Automation: Replacing human-executed processes involving the acceptance, storage,
+    processing, output, or transmission of information, such as automation of clerical
+    functions.
+
+    2. Informatization: Supporting current human-executed information processes such
+    as decision-making, communication, and implementation.
+
+    3. Transformation: Creating new information processes executed by ICT or supporting
+    new human-executed information processes, such as innovative public service delivery
+    methods.
+
+
+    These change potentials can bring about five main benefits to governance for development
+    (Heeks, 2001):
+
+
+    Efficiency:
+
+
+    1. Governance that is cheaper: Producing the same outputs at lower total cost.
+
+    2. Governance that does more: Producing more outputs at the same total cost.
+
+    3. Quicker governance: Producing the same outputs in less time at the same total
+    cost.
+
+
+    Effectiveness:
+
+
+    1. Governance that works better: Producing the same outputs at the same total
+    cost and time but with higher quality.
+
+    2. Governance that is innovative: Producing new outputs.
+
+
+    In Nigeria, as is seen in other developing countries, public service has long
+    been plagued by inefficiency, corruption, and bureaucratic delays. Despite reform
+    efforts, quality service provision has remained elusive. However, the Federal
+    Government through the office of the Secretary to the Government of the Federation,
+    OSGF, the Office of the Head of Civil Service of the Federation, OHCSF, the Federal
+    Ministry of Communications and Digital Economy, NITDA, and so on, have implemented
+    initiatives to leverage digital transformation, such as the Government Service
+    Portal and digital tools such as Remita.
+
+
+    The WMD in Nigeria plays a vital role in upholding standards, protecting consumers,
+    and ensuring the integrity of commercial transactions. The department faces challenges
+    related to manual processes, data management, and limited transparency, underscoring
+    the need for a comprehensive digitalization plan.
+
+
+    The digitalization of WMD operations involves a collaborative effort among stakeholders,
+    IT professionals, legal experts, and international partners. The process is envisioned
+    in three phases over 18-24 months, focusing on developing a centralized digital
+    platform, integrating technological solutions, and ensuring change management
+    and employee training.
+
+
+    Successful implementation can bring several benefits, including increased efficiency,
+    transparency, and data-driven decision-making. However, the process faces legal
+    and regulatory challenges related to data privacy, security, and compliance. Continuous
+    stakeholder engagement, capacity building, and transformative leadership are crucial
+    for effective digitalization of the WMD and the broader public service in Nigeria.
+
+
+    ***Keywords***: e-government, e-governance, digitization, digitalization, digital
+    transformation, digital economy, legal metrology.
+
+
+    ***Funding statement***: The study was supported by the Department of Weights
+    and Measures, FMITI.
+
+
+    ***Ethical compliance***: All procedures were conducted in compliance with ethical
+    standards.
+
+
+    ## Literature review
+
+
+    The evolution of e-government through the use of ICT-enabled innovations that
+    transform organizational structures, documents, and the way services are provided,
+    as well as the overall policy and governance systems, gives rise to digital government
+    transformation. The only constant in the digital transformation era is the constant
+    “CHANGE”. From the perspective of computerization, followed by the period of Information
+    Technology (IT), Information Communication Technology (ICT), and the current period
+    of Digital Transformation, the pattern of government has evolved and innovated
+    over the years, as shown below:
+
+
+    1. 1990-2000, e-government: IT, computerization; world wide web replaces paperwork.
+
+    2. 2000-2010, e-government: Investment in ICT. Open government web 2.0; collaborative
+    technologies. e-Governance.
+
+    3. 2010-2015, e-government: e-governance, ICT enable innovations, policy innovation,
+    sustainability, digital government.
+
+    4. 2015-Digital transformation, e-government, e-governance, digital government,
+    smart intelligent government.
+
+
+    The parameters utilized for the analysis and assessment of the maturity level
+    of the digital transformation of government are drivers, services model, digital
+    system, users, technology, key metrics, and leadership.
+
+
+    Chukwudi referred to smart government as relying on a consolidated information
+    system. As previously mentioned, innovation is a catalyst that leads to the continuous
+    development of digital transformation. As the government innovates digitally,
+    four types of digital innovation are identified:
+
+
+    1. Process: innovations and their effects on public administration processes.
+
+    2. Governance (external process): innovation and the effects on citizens and stakeholder
+    engagement.
+
+    3. Policy: innovation and how digital technology affects the policymaking cycle.
+
+    4. Service: how digital technologies charge public service design and delivery.
+
+
+    The incorporation of digital mechanisms has become a national imperative, particularly
+    in Africa, with a surge in interest and enthusiasm among stakeholders worldwide
+    regarding digital technologies. Ministries, donors, and implementing agencies
+    are intensifying efforts to leverage the power of digitalization, which has the
+    potential to boost citizens’ access to public information, streamline data collection
+    for resource allocation, and enhance financial service accessibility through mobile
+    platforms (Steur & Seiter, 2021; Agarwal et al., 2020; Aker, 2017; UNCTAD, 2021).
+
+
+    According to a UN Study in 2001, almost all developed nations had launched comprehensive
+    initiatives in e-governance with big budgets. Forefront in this progress is the
+    United States, Australia, New Zealand, Singapore, Norway, Canada and the UK (UN/ASPA,
+    2002). However, reports in the same year (Backus, 2001) indicate that e-governance
+    is being deployed as a vehicle for facilitating uniform democracies in some developing
+    economies such as Uganda and South Africa, where issues of uneven spread of ICTs
+    and low literacy are limiting the progress. In India, a progressive developing
+    democracy, e-governance seemingly is visualised as an equaliser which will eventually
+    empower the disparate population in participating in the democratic process (E-government:
+    Macro Issues R. K. Mitra GIFT, 2006).
+
+
+    Digital divide presents a significant challenge to ensuring equitable access to
+    digital technologies and tools for public service delivery in Nigeria. Discrepancies
+    in income, location, and education have contributed to a substantial gap in the
+    utilization of digital resources among citizens. The limited availability of ICT
+    facilities outside urban areas at high costs restricts participation in the emerging
+    information economy, particularly in rural and suburban communities. Despite these
+    obstacles, digital technology and ICT play a crucial role in today’s globalized
+    world, driving the Fourth Industrial Revolution and facilitating digital transformation
+    across industries. Governments, including Nigeria’s, recognize the strategic imperativeness
+    of embracing digital transformation to enhance service performance, customer experience,
+    operational efficiency, and revenue generation.
+
+
+    The Federal Civil Service of Nigeria aims to achieve full digitalization of its
+    processes across Ministries, Departments, and Agencies (MDAs) by 2025. Dr. Folasade
+    Yemi-Esan, Head of the Civil Service of the Federation, emphasized that this digital
+    transformation is essential for efficient service delivery. However, Nigeria lags
+    behind other nations with less than 20 % compared to governments worldwide having
+    fully embraced digital solutions.
+
+
+    To accelerate digitalization, MDAs would:
+
+
+    1. Prioritize technology adoption: Allocate adequate budgetary resources to digital
+    initiatives.
+
+    2. Ensure data uniformity: Establish common data standards and interoperability
+    protocols.
+
+    3. Promote interagency collaboration: Foster cooperation among MDAs to achieve
+    common goals.
+
+    4. Embrace artificial intelligence: Deploy AI solutions for efficiency gains.
+
+
+    The digitalization of legal metrology operations is a transformative process that
+    incorporates technology and digitization into measuring instruments and systems
+    used for trade, industry, and consumer protection. By transitioning from traditional
+    manual processes to digital systems, legal metrology can streamline operations,
+    enhance accuracy and efficiency, and improve the overall regulatory compliance.
+
+
+    ## Introduction
+
+
+    The advent of digital technologies has revolutionized various sectors globally,
+    including government services. This transformation, often referred to as e-governance,
+    leverages Information and Communication Technologies (ICTs) to enhance the efficiency,
+    effectiveness, and transparency of public service delivery. In developing nations
+    such as Nigeria, the potential of e-governance to address longstanding issues
+    of inefficiency, corruption, and bureaucratic delays is particularly significant.
+
+
+    Nigeria’s public sector has historically struggled with challenges that impede
+    effective service delivery. These challenges include cumbersome manual processes,
+    lack of transparency, and limited access to reliable data. Despite numerous reform
+    efforts, these issues have persisted, undermining the quality of services provided
+    to citizens. However, the rise of digital transformation initiatives offers a
+    promising avenue for overcoming these obstacles.
+
+
+    The Federal Ministry of Communications and Digital Economy in Nigeria has spearheaded
+    several initiatives aimed at harnessing the power of digital technologies to improve
+    public services. Notable among these initiatives are the Government Service Portal
+    and the adoption of digital tools such as Remita, which facilitate more efficient
+    and transparent service delivery. These efforts are part of a broader strategy
+    to integrate ICTs into government operations, thereby fostering a more connected
+    and responsive public sector.
+
+
+    A critical component of this digital transformation is the digitalization of the
+    Weights and Measures Department (WMD) within the Federal Ministry of Industry
+    Trade and Investment. The WMD is responsible for upholding standards, protecting
+    consumers, and ensuring the integrity of commercial transactions through its regulatory
+    oversight functions. However, the department’s reliance on manual processes and
+    data management has highlighted the urgent need for a comprehensive digitalization
+    plan.
+
+
+    The digitalization of the WMD is envisioned as a multi-phase process involving
+    collaboration among various stakeholders, including department officials, IT professionals,
+    legal experts, and international partners. The goal is to develop a centralized
+    digital platform that integrates technological solutions, enhances transparency,
+    and supports data-driven decision-making. This transformation is expected to span
+    18-24 months and will include significant efforts in change management and employee
+    training to ensure successful implementation.
+
+
+    The potential benefits of digitalizing the WMD are substantial. Increased efficiency,
+    improved transparency, and enhanced data management capabilities can lead to more
+    effective regulatory oversight and better service delivery. However, the process
+    also presents challenges, particularly in terms of legal and regulatory compliance,
+    data privacy, and security. Addressing these challenges requires continuous stakeholder
+    engagement, capacity building, and a transformative leadership approach.
+
+
+    This study aims to explore the evolution and sustainability of digital transformation
+    in Nigeria’s public sector, with a specific focus on the digitalization of the
+    WMD. By examining the strategies, challenges, and outcomes associated with this
+    initiative, the research seeks to provide insights into the broader implications
+    of e-governance for public service delivery in developing countries.
+
+
+    This paper is an abridged format of the main research project work, which may
+    be downloaded from the following link: [https://1drv.ms/b/s!AnG4hUgi0UVAi-QCB5DuqHsHXHYtXA](https://1drv.ms/b/s!AnG4hUgi0UVAi-QCB5DuqHsHXHYtXA)
+
+
+    ## Overview of the Weights and Measures Department (WMD)
+
+
+    The Weights and Measures Department (WMD) in Nigeria is a critical regulatory
+    body under the Federal Ministry of Industry, Trade and Investment. Its primary
+    role is to ensure the accuracy and reliability of measurements used in commercial
+    transactions, thereby protecting consumers and maintaining fair trade practices.
+    The department’s responsibilities include:
+
+
+    *Regulatory oversight*: Enforcing standards for weights and measures to ensure
+    compliance with legal metrology principles.
+
+
+    *Consumer protection*: Safeguarding consumers by ensuring that products are accurately
+    measured and labeled.
+
+
+    *Commercial integrity:* Ensuring that businesses adhere to measurement standards,
+    thereby promoting fair competition and trust in the marketplace.
+
+
+    *Data management*: Collecting and managing data related to weights and measures
+    to support regulatory activities and policy development.
+
+
+    The WMD faces several challenges, including reliance on manual processes, limited
+    transparency, and inefficient data management. These challenges underscore the
+    need for a comprehensive digitalization plan to enhance the department’s operations
+    and service delivery.
+
+
+    ## Methodology
+
+
+    This study employs a mixed-methods approach, combining qualitative and quantitative
+    research methods to provide a comprehensive analysis of the digital transformation
+    in Nigeria’s public sector, specifically focusing on the digitalization of the
+    Legal Metrology Agency (Weights and Measures Department).
+
+
+    ## Research design
+
+
+    *Qualitative methods:*
+
+
+    Interviews: Semi-structured interviews were conducted with key stakeholders, including
+    senior officials from the Weights and Measures Department, IT professionals, legal
+    experts, and international partners involved in the digitalization process. These
+    interviews aimed to gather in-depth insights into the challenges, strategies,
+    and outcomes of the digital transformation initiative.
+
+
+    *Document analysis:*
+
+
+    Relevant documents, such as policy papers, strategic plans, and progress reports,
+    were reviewed to understand the context and framework of the digitalization efforts.
+
+
+    *Quantitative methods:*
+
+
+    *Surveys*: Structured questionnaires were distributed to a broader group of officers
+    within the Weights and Measures Department to collect quantitative data on their
+    experiences, perceptions, and attitudes towards the digitalization process.
+
+
+    *Data analysis*:
+
+
+    Statistical analysis was performed on the survey data to identify trends, correlations,
+    and significant factors influencing the success of the digital transformation
+    initiative.
+
+
+    *Sampling:*
+
+
+    A purposive sampling technique was used to select participants for the interviews
+    and surveys. This approach ensured that individuals with relevant knowledge and
+    experience were included in the study.
+
+
+    Interview participants: 20 senior officials and stakeholders were interviewed.
+
+
+    Survey participants: 40 officers from various levels within the Weights and Measures
+    Department participated in the survey.
+
+
+    ## Data collection and analysis
+
+
+    *Interviews*:
+
+
+    The interviews were recorded, transcribed, and analyzed using thematic analysis
+    to identify key themes and patterns.
+
+
+    *Surveys*:
+
+
+    The survey data were analyzed using descriptive and inferential statistics to
+    provide a quantitative overview of the findings.
+
+
+    *Ethical considerations:*
+
+
+    The study adhered to ethical guidelines, ensuring informed consent, confidentiality,
+    and the right to withdraw from the study at any time. Ethical approval was obtained
+    from the relevant institutional review board.
+
+
+    Diagrammatic representation of the above explained Methodology of the research
+    work
+
+
+    *Survey results and statistical analysis:*
+
+
+    The survey results from the Weights and Measures Department staff are summarized
+    in the table below:
+
+
+    Response                 Count         Percentage
+
+
+    Agree                         36                90 %
+
+
+    Not sure                      2                   5 %
+
+
+    Prefer manual           2                   5 %
+
+
+    ## Interpretation of results
+
+
+    *Majority in favor of digitalization:*
+
+
+    36 out of 40 staff members (90 %) agreed that the department could not stand the
+    test of complexity of enforcement without a digitalized system. This represents
+    a strong consensus among the staff, indicating a clear recognition of the need
+    for digital transformation.
+
+
+    *Uncertain about impact:*
+
+
+    2 out of 40 staff members (5 %) were not sure about the impact of digitalization.
+
+
+    This small group might benefit from further information or training about the
+    potential benefits of digital systems.
+
+
+    *Preference for manual systems:*
+
+
+    Two out of 40 staff members (5 %) preferred the manual management of data, citing
+    limited computer knowledge.
+
+
+    This group represents a minority but highlights the need for comprehensive training
+    programs to ensure all staff can effectively use new digital systems.
+
+
+    *Bar chart:*
+
+
+    ![pic1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/a-case-study-of-the-digitalization-of-the-legal-metrology-agency/images/pic1.jpg/@@images/cad98ca0-2b94-4401-85a9-ee6e7508421f.jpeg)
+
+
+    ## Survey results
+
+
+    *Additional statistical insights:*
+
+
+    Mode: The mode of the responses is “Agree,” as it is the most frequent response.
+
+
+    Confidence interval: With a sample size of 40 and 90 % agreeing, we can calculate
+    a 95 % confidence interval for the true proportion of staff who agree with digitalization.
+    Using the Wilson score interval:
+
+
+    Lower bound: approximately 77.4 %
+
+
+    Upper bound: approximately 96.3 %
+
+
+    This means we can be 95 % confident that between 77.4 % and 96.3 % of all staff
+    in the department would agree with the need for digitalization.
+
+
+    Chi-square Goodness of Fit Test: If we were to test whether the observed distribution
+    differs significantly from an equal distribution (33.33 % for each category),
+    we would find a highly significant difference (p &lt; 0.001), confirming that
+    the preference for digitalization is not due to chance.
+
+
+    This statistical analysis strongly supports the implementation of a digitalized
+    system in the Weights and Measures Department. The vast majority of staff recognize
+    its necessity, which should facilitate the transition process. However, it also
+    highlights the need for comprehensive training programs to address the concerns
+    and limitations of the small minority who are unsure or prefer manual systems.
+
+
+    ## Conclusion
+
+
+    The digital transformation of the Weights and Measures Department is a crucial
+    step towards improving public service delivery in Nigeria. The study highlights
+    the significant benefits of digitalization, including increased efficiency, transparency,
+    and data-driven decision-making. The strong consensus among staff members in favor
+    of digitalization indicates a clear recognition of its necessity. However, the
+    process also presents challenges, particularly in terms of legal and regulatory
+    compliance, data privacy, and security.
+
+
+    The successful implementation of the digitalization plan requires continuous stakeholder
+    engagement, capacity building, and a transformative leadership approach. By addressing
+    these challenges and leveraging the potential of digital technologies, the WMD
+    can enhance its regulatory functions and contribute to the broader goals of good
+    governance and sustainable development in Nigeria.
+
+
+    ## Recommendations
+
+
+    *Comprehensive training programs:* Develop and implement training programs to
+    ensure all staff members are proficient in using new digital systems. This will
+    address the concerns of those who prefer manual processes due to limited computer
+    knowledge.
+
+
+    *Stakeholder engagement*: Maintain continuous engagement with all stakeholders,
+    including department officials, IT professionals, legal experts, and international
+    partners, to ensure a collaborative approach to digitalization.
+
+
+    *Legal and regulatory compliance*: Establish robust frameworks to address legal
+    and regulatory challenges related to data privacy, security, and compliance. This
+    includes updating policies and procedures to align with evolving digital standards.
+
+
+    *Change management*: Implement effective change management strategies to facilitate
+    the transition from manual to digital processes. This includes clear communication,
+    support mechanisms, and incentives for staff to embrace digitalization.
+
+
+    *Monitoring and evaluation*: Develop a monitoring and evaluation system to track
+    the progress of the digitalization initiative, identify areas for improvement,
+    and ensure that the desired outcomes are achieved.
+
+
+    *Infrastructure development*: Invest in the necessary technological infrastructure
+    to support the digitalization of the WMD. This includes developing a centralized
+    digital platform and integrating technological solutions to enhance data management
+    and transparency.
+
+
+    By following these recommendations, the Weights and Measures Department can successfully
+    navigate the digital transformation process and achieve its goals of improved
+    efficiency, transparency, and service delivery.
+
+
+    ## References
+
+
+    1. Adegoroye, A. A., Ojo, A. I., & Ibikunle, F. (2018). Impact of E- Government
+    on Governance Service Delivery in Nigeria. International Journal of Public Administration
+    and Management Research, 4(2), 1-12.
+
+    2. Agbozo, E., & Sarbah, A. (2018). Establishing Efficient Governance through
+    Data-Driven e-Government. In Proceedings of the 18 th European Conference on Digital
+    Government ECDG 2018 (pp. 1-8).
+
+    3. Aladwani, A. M. (2013). A cross-cultural comparison of Kuwaiti and British
+    citizens’ views of e-government interface quality. Government Information Quarterly,
+    30(1), 74–86
+
+    4. Almunawar, M. N., Low Kim Cheng, P., Habibur Rahman, M., & Mohiddin, F. (2012).
+    E-Governance and Civic Engagement. (A. Manoharan & M. Holzer, Eds.)E-Governance
+    and Civic Engagement: Factors and Determinants of E- Democracy. IGI Global.
+
+    5. Andersen, K. N., Medaglia, R., & Henriksen, H. Z. (2012). Social media in public
+    health care: Impact domain propositions. Government Information Quarterly, 29(4),
+    462–469.
+
+    6. Arendsen, R., Peters, O., ter Hedde, M., & van Dijk, J. (2014). Does e-government
+    reduce the administrative burden of businesses? An assessment of business-to-government
+    systems usage in the Netherlands. Government Information Quarterly, 31(1), 160–169.
+
+    7. AT Kearney. (2014). Creating a More Effective Government.
+
+    8. Australian Public Service Commission. (2004). Connecting Government: Whole
+    of Government Responses to Australia’s Priority Challenges.
+
+    9. Awoleye, O. M., Ojuloge, B., & Ilori, M. O. (2014). Web application vulnerability
+    assessment and policy direction towards a secure smart government. Government
+    Information Quarterly, 31(S1), S118–S125.
+
+    10. Bannister, F., & Connolly, R. (2011). Trust and transformational government:
+    A proposed framework for research. Government Information Quarterly, 28(2), 137–147.
+
+    11. Batlle-Montserrat, J., Abadal, E., & Blat, J. (2011). Benchmarking Del e-Gobierno
+    Local: Limitaciones de Los Métodos de Evaluación Comparativa. El Profesional de
+    La Informacion, 20(3), 251–259.
+
+    12. Bertot, J. C., Butler, B. S., & Travis, D. M. (2014). Local Big Data: The
+    Role of Libraries in Building Community Data Infrastructures | Bear Man – Academia.edu.
+    Proceedings of DG.O 2014 Conference, June 2014, Aguascalientes, Mexico.
+
+    13. Bertot, J. C., Jaeger, P. T., & Grimes, J. M. (2010). Using ICTs to create
+    a culture of transparency: E-government and social media as Openness and anti-corruption
+    tools for societies. Government Information Quarterly, 27(3), 264–271.
+
+    14. Bertot, J. C., Jaeger, P. T., & Hansen, D. (2012). The impact of polices on
+    government social media usage: Issues, challenges, and recommendations. Government
+    Information Quarterly, 29(1), 30–40.
+
+    15. Bhuiyan, S. H. (2011). Modernizing Bangladesh public administration through
+    e-governance: Benefits and challenges. Government Information Quarterly, 28(1),
+    54–65.
+
+    16. Bicking, M., Janssen, M., & Wimmer, M. A. (2006). Looking into the future:
+    Scenarios for e-government in 2020. IFIP International Federation for Information
+    Processing.
+
+    17. Bracken, M. (2015). Government as a Platform: the next phase of digital transformation
+    | Government Digital Service. UK Government Digital Service.
+
+    18. Cackovic, V., & Ćosić, I. (2016). Role of Data Analytics in Utilities Transformation.
+    In Proceedings of the 2016 IEEE PES Asia-Pacific Power and Energy Engineering
+    Conference (APPEEC) (pp. 1937-1942). IEEE. [https://doi.org/10.1109/APPEEC.2016.7779728](https://doi.org/10.1109/APPEEC.2016.7779728)
+
+    19. Carlitz, R. D., & Gunn, R. W. (2002). Online rulemaking: a step toward E-governance.
+    Government Information Quarterly, 19(4), 389–405.
+
+    20. Cegarra-Navarro, J.-G., Garcia-Perez, A., & Moreno-Cegarra, J. L. (2014).
+    Technology knowledge and governance: Empowering citizen engagement and participation.
+    Government Information Quarterly, 31(4), 660–668.
+
+    21. Çelik, A. K., & Kabakuş, A. K. (2015). Do E-government Services “Really” Make
+    Life Easier? Analyzing Demographic Indicators of Turkish Citizens’ E-government
+    Perception Using Ordered Response Models. Mediterranean Journal of Social Sciences,
+    6(1), 185–194.
+
+    22. Chen, J., Yan, Y., & Mingins, C. (2011). A Three-Dimensional Model for E-Government
+    Development with Cases in China’s Regional E-Government Practice and Experience.
+    In 2011 Fifth International Conference on Management of e-Commerce and e-Government
+    (pp. 113–120). IEEE.
+
+    23. Chen, S.-C., Chen, M., Zhao, N., Hamid, S., Chatterjee, K., & Armella, M.
+    (2009). Florida public hurricane loss model: Research in multi-disciplinary system
+    integration assisting government policy making. Government Information Quarterly,
+    26(2), 285–294.
+
+    24. Chen, Z., Gangopadhyay, A., Holden, S. H., Karabatis, G., & McGuire M. P.
+    (2007). Semantic integration of government data for water quality management.
+    Government Information Quarterly, 24(4), 716–735.
+
+    25. Cordella, A., & Bonina, C. M. (2012). A public value perspective for ICT enabled
+    public sector reforms: A theoretical reflection. Government Information Quarterly,
+    29(4), 512–520.
+
+    26. Cordella, A., & Tempini, N. (2015). E-government and organizational change:
+    Reappraising the role of ICT and bureaucracy in public service delivery. Government
+    Information Quarterly.
+
+    27. David, O. A., Adebayo, F. O., & Adebowale, O. S. (2022). E-Governance Response
+    in Tackling Covid-19 in Nigeria. Perspektif, 11(1), 17-28.
+
+    28. Dawes, S. S. (2008). The Evolution and Continuing Challenges of E- Governance.
+    Public Administration Review, (December).
+
+    29. Dawes, S. S., Pardo, T. A., & Cresswell, A. M. (2004). Designing electronic
+    government information access programs: a holistic approach. Government Information
+    Quarterly, 21(1), 3–23.
+
+    30. De Jong, M., & Lentz, L. (2006). Scenario evaluation of municipal Web sites:
+    Development and use of an expert-focused evaluation tool. Government Information
+    Quarterly, 23(2), 191–206.
+
+    31. Dilip Potnis, D., & Pardo, T. A. (2011). Mapping the evolution of e‐ Readiness
+    assessments. Transforming Government: People, Process and Policy, 5(4), 345–363.
+
+    32. Dugan, R. E., & Cheverie, J. F. (1992). Electronic government information
+    and the depository library program: Paradise found? Government Information Quarterly,
+    9(3), 269–289.
+
+    33. Ebbers, W. E., & van Dijk, J. A. G. M. (2007). Resistance and support to electronic
+    government, building a model of innovation. Government Information Quarterly,
+    24(3), 554–575.
+
+    34. Eggers, W., & Macmillan, P. (2015). Gov2020 : A Journey into the Future of
+    Government.
+
+    35. (2015). Scopus.
+
+    36. Estevez, E., & Janowski, T. (2013). Electronic Governance for Sustainable
+    Development — Conceptual framework and state of research. Government Information
+    Quarterly, 30(1), S94–S109.
+
+    37. Faro, B., Pinheiro, P., & Varajão, J. (2019). Continuous Transformation of
+    Public Sector Organisations in the Digital Era. In Proceedings of the 19 th European
+    Conference on Digital Government ECDG 2019 (pp. 93-101).
+
+    38. Ferro, E., & Sorrentino, M. (2010). Can intermunicipal collaboration help
+    the diffusion of E-Government in peripheral areas? Evidence from Italy. Government
+    Information Quarterly, 27(1), 17–25.
+
+    39. García-Sánchez, I.-M., Rodríguez-Domínguez, L., & Frias-Aceituno, J.-V. (2013).
+    Evolutions in E-governance: Evidence from Spanish Local Governments. Environmental
+    Policy and Governance, 23(5), 323–340.
+
+    40. Garson, D. (2006). A Brief History of Public-Sector Information Technology
+    Policy. In Public Information Technology and E-governance: Managing the Virtual
+    State. Jones and Barlett Publishers.
+
+    41. Gebre, B., Hallman, P., Minukas, M., & O’Brien, B. (2012). Transforming Government
+    Performance through Lean Management.
+
+    42. Gil-Garcia, J., & Martinez-Moyano, I. (2007). Understanding the Evolution
+    of e-Government: The Influence of Systems of Rules on Public Sector Dynamics☆.
+    Government Information Quarterly, 24(2), 266–290.
+
+    43. Goldsmith, S., & Eggers, W. D. (2004). Governing by network: The new shape
+    of the public sector. Brookings Inst Pr.
+
+    44. Grudin, J. (1994). Computer-Supported Cooperative Work: History and Focus.
+    IEEE Computer.
+
+    45. (2014). Mobile Privacy: Consumer Research Insights and Considerations for
+    Policymakers. GSMA Mobile and Privacy.
+
+    46. Guha, J., & Chakrabarti, B. (2014). Making e-government work: Adopting the
+    network approach. Government Information Quarterly, 31(2), 327–336.
+
+    47. Halchin, L. E. (2004). Electronic government: Government capability and terrorist
+    resource. Government Information.
+
+    48. Kokh, L. V., Demidov, P. V., & Butyrin, P. A. (2021). Big Data in Public Administration.
+    In Proceedings of the 2 nd International Conference on Control Systems, Mathematical
+    Modeling, Automation and Energy Efficiency (SUMMA 2020) (pp. 556-559). Atlantis
+    Press.
+
+    49. Lawan, B. M., Babalola, D. R., Sambo, A. S., & Abdullateef, R. I. (2020).
+    E-government and public service delivery in Nigeria. African Journal of Science,
+    Technology, Innovation and Development, 12(4), 487- 496.
+
+    50. Manikam, S., Shanmugam, B., & Savarimuthu, A. (2019). Business intelligence
+    addressing service quality for big data analytics in public sector. Indonesian
+    Journal of Electrical Engineering and Computer Science, 16(1), 338-346.
+
+    51. Mergel, I., Edelmann, N., & Haug, N. (2019). Defining digital transformation
+    in the public sector. In Shaping the digital transformation in the public sector
+    (pp. 13-22). Springer, Cham.
+
+    52. Nazarov, D. M., & Zhirnov, A. V. (2022). SAP Analytics Cloud: Intellectual
+    service of digital transformation. Informatika I obrazovanie, 37(7), 23-29.
+
+    53. Nwozor, A., Audu, C. I., Olley, N. J., & Abolarin, E. (2022). Digital Transformation
+    and the Fight against Corruption in Nigeria’s Public Sector. Perspektif, 11(1),
+    1-16.
+
+    54. Ojo, J. S. (2019). E-Governance and Anti-Corruption War in Africa: The Nigeria
+    Experience. In Governance and Anti-Corruption Measures in Africa (pp. 215-244).
+    Springer, Cham.
+
+    55. Oni, S., Chidiebere, O., Ayo, C. K., & Oni, A. A. (2019). E- Government and
+    the Challenge of Cybercrime in Nigeria. In Proceedings of the 2019 International
+    Conference on E-Business and Applications (ICEBA 2019) (pp. 42-47).
+
+    56. Provost, C. (2022). Digital Government. In Digital Transformation and Public
+    Services (pp. 83-105). Routledge. Shenkoya, T. (2022). Can digital transformation
+    improve transparency and accountability of public governance in Nigeria?. Transforming
+    Government: People, Process and Policy, 16(4), 591-607.
+
+    57. Suryanto, A. A., Kusumaningrum, R., Puspitasari, D., & Hasibuan, Z. (2023).
+    Digital transformation in enhancing knowledge acquisition of public sector employees.
+    International Journal of Data and Network Science, 7(1), 79-90.
+
+    58. Syed, R., Kuhn, O., & Syed, K. B. S. (2022). Public sector digital transformation
+    barriers: A developing country experience. Information Polity, 27(3), 345-363.
+
+    59. Wang, J., Xu, J., Whinston, A. B., & Deng, X. (2022). Leveraging Data and
+    Analytics for Digital Business Transformation through Data Ops: An Information
+    Processing Perspective. Journal of Management Information Systems, 39(1), 44-72.
+
+    60. Yeung, K. (2022). The New Public Analytics as an Emerging Paradigm in Public
+    Sector Administration. Tilburg Law Review, 27(1), 1-20.
+
+    61. Yukhno, A. (2022). Digital Transformation: Exploring big data Governance in
+    Public Administration. Public Organization Review.'
+- article: 07-measurement-canadas-evaluation-of-hydrogen-blending-in-natural-gas
+  text: 'Measurement Canada is dedicated to maintaining the integrity and accuracy
+    of trade measurement in Canada. It fulfills this mission by enforcing the Weights
+    and Measures Act and the Electricity and Gas Inspection Act (EGIA), along with
+    their respective regulations. However, its mandate does not extend to areas such
+    as traffic regulation, safety, health measurements, or environmental measurements.
+    Instead, its primary focus is on ensuring the accuracy of trade measurements for
+    goods and services.
+
+
+    Measuring and billing natural gas consumption involves a range of technical and
+    metrological considerations. In Canada, gas meters are regulated under the EGIA,
+    which mandates strict metrological requirements, including accuracy in various
+    environmental conditions and mechanical durability, throughout their operational
+    lifespan.
+
+
+    The type evaluation and verification processes for utility meters are crucial
+    to ensure accurate and fair gas charges to consumers, businesses, and industry.
+    Gas meter manufacturers must submit their models for thorough type evaluation
+    assessment by Measurement Canada. Initial verification for most meters, such as
+    diaphragm and rotary types used in residential and commercial settings, occurs
+    before installation to ensure accuracy and reliability. Once installed, periodic
+    reverifications are conducted throughout the service life of the meters. However,
+    for some devices, such as compressed natural gas dispensers, initial verification
+    is performed on-site after installation.
+
+
+    Additionally, Measurement Canada uses statistical methods to evaluate batches
+    of meters, enhancing the overall integrity of the measurement. Consumers have
+    the right to request a Measurement Canada inspection of their gas meters, if they
+    suspect inaccurate metering, ensuring transparency and trust in the system.
+
+
+    The EGIA provides the essential legal framework in Canada for the type evaluation
+    and verification of gas meters, ensuring both ongoing accuracy and fairness in
+    gas measurement. It clearly defines acceptable accuracy tolerances for gas meters,
+    outlining the permissible deviation from actual gas consumption. For gas sales
+    based on volume, energy, or mass, the Act establishes a strict limit of error
+    of ±3 % of the amount of gas supplied.
+
+
+    In 2020, Canada launched the Hydrogen Strategy [1] to position Canada as a global
+    leader in low-carbon hydrogen production, use and export. This initiative outlines
+    a plan that identifies low-carbon hydrogen as a key strategy in achieving Canada’s
+    target of net-zero emissions by 2050. Hydrogen is a versatile energy carrier,
+    produced from various feedstocks including renewable sources, making it a clean
+    and widely available fuel [2].
+
+
+    Blending hydrogen into existing natural gas pipelines and distribution networks
+    presents a cost-effective method to create a cleaner-burning fuel alternative
+    for various applications [3]. This approach enhances energy delivery efficiency
+    and uses existing assets, all the while reducing the carbon intensity of natural
+    gas [4]. Additionally, this approach contributes to the partial decarbonization
+    of sectors that are challenging to electrify. However, additional research is
+    needed to assess how blending effectiveness may vary based on Canada’s pipeline
+    infrastructure and gas meter technology. Currently, only limited quantities of
+    hydrogen have been blended into Canadian gas networks, largely due to the existing
+    standards developed for natural occurring low percentages of hydrogen in natural
+    gas [5]. Prior to updating standards and increasing hydrogen concentrations in
+    blends, it is essential to conduct a thorough evaluation of blending tolerances,
+    metering accuracy, technical and safety standards, and the functionality of end-use
+    equipment. Moreover, the existing regulatory framework governing natural gas cannot
+    be directly applied to pure hydrogen.
+
+
+    The composition of gas mixtures greatly affects pipeline flow rates and pressure
+    levels. Blending hydrogen into high-pressure pipelines can also impact mechanical
+    integrity and shorten the operational lifespan of the pipeline. Furthermore, this
+    blending may compromise the performance and safety of existing end-user gas appliances.
+
+
+    The performance of metering stations hinges on the accuracy required for measuring
+    gas flow, which can be affected by hydrogen blending, dependent on the meter’s
+    design. According to NREL [6], this deviation was deemed acceptable since the
+    recalibration requirement (under 4 %) was met when measuring a gas mixture with
+    less than 50 % hydrogen. Blending hydrogen into gas mixtures alters fluid properties,
+    such as density and viscosity, and increases the speed of sound in the gas, leading
+    to variations in flow rates and turbulence, affecting the performance of gas meters,
+    including ultrasonic flow meters. Consequently, current meters may operate outside
+    their designed range, making it essential to evaluate the stability of meter parts
+    in relation to changing gas characteristics. At high pressures, factors such as
+    permeability and flow characteristics are crucial in evaluating hydrogen’s effects
+    [7]. These issues could cause meters to exceed permissible error limits and create
+    unacceptable blends.
+
+
+    Canada is progressing with hydrogen blending initiatives, as it aims to have over
+    30 % of its energy supplied by hydrogen, and more than 50 % of its natural gas
+    mix being blended with hydrogen by 2050, using both existing and newly proposed
+    pipeline infrastructures. Hydrogen hubs are emerging in the Provinces of Alberta,
+    Ontario, and British Columbia to connect the supply of low-carbon hydrogen with
+    the demand for it. In the fall of 2021, a major Canadian utility piloted a project
+    to generate hydrogen using an electrolyser, for blending with natural gas and
+    distribution in a region north of Toronto. This pilot is supplying a natural gas
+    blend with 2 % hydrogen to approximately four thousand residential customers.
+    In October 2022, a project in Alberta aimed to supply a natural gas blend with
+    5 % hydrogen to about two thousand homes. Many other blending or pure hydrogen
+    distribution projects are underway or planned for the near future across the country.
+
+
+    Measurement Canada established the G-25 policy [8] in April 2023, establishing
+    temporary requirements for gas meters used in hydrogen-blending within the natural
+    gas network. This policy applies to meters measuring hydrogen-enriched natural
+    gas supplied to industrial, commercial, and residential users, supporting Canada’s
+    Hydrogen Strategy towards achieving net-zero emissions by 2050. It outlines conditions
+    for meter type evaluation, sampling, and reverification periods, ensuring compliance
+    with the EGIA. Clear regulatory guidelines will be essential to ensure that developing
+    hydrogen blending projects can operate as planned. Currently, TransCanada Pipeline’s
+    minimum heating value of 36 MJ/m³ limits what can be transported in pipelines
+    to hydrogen blends of approximately 5 % by volume [7].
+
+
+    Canada’s national Hydrogen Strategy has taken concrete steps to establish key
+    blending targets, align pilot projects, and research initiatives, and outline
+    tasks and accountability [9]. Clear measurement specifications that support these
+    efforts without inhibiting demonstration programs for blending will offer crucial
+    knowledge and expertise to help regulators develop future standards and regulations
+    for hydrogen and gas infrastructure.
+
+
+    **References**
+
+
+    1. [https://natural-resources.canada.ca/climate-change/canadas-green-future/the-hydrogen-strategy/23080](https://natural-resources.canada.ca/climate-change/canadas-green-future/the-hydrogen-strategy/23080)
+
+    2. Conte M, Iacobazzi A, Ronchetti M, Vellone R. Hydrogen economy for a sustainable
+    development: State-of-the-art and technological perspectives. J Power Sources;
+    2001; 100: 171-87. [https://doi.org/10.1016/S0378-7753(01)00893-X](https://doi.org/10.1016/S0378-7753(01)00893-X)
+    .
+
+    3. Melaina MW, Penev M, Zuboy J. Hydrogen blending in natural gas pipelines. Unites
+    States: N. p., 2015. [https://doi.org/10.1002/9781118991978.hces205](https://doi.org/10.1002/9781118991978.hces205)
+    .
+
+    4. Noussan M, Raimondi PP, Scita R, Hafner M. The role of green and blue hydrogen
+    in the energy transition - a technological and geopolitical perspective. Sustain
+    Times; 2021; 13: 1-26. [https://doi.org/10.3390/su13010298](https://doi.org/10.3390/su13010298)
+    .
+
+    5. Yoo Y, Glass N, Baker R. Review of hydrogen tolerance of key Power-to-Gas (P2G)
+    components and systems in Canada. NRC Publications Archive; 2017. [https://doi.org/10.4224/23002611](https://doi.org/10.4224/23002611)
+    .
+
+    6. Melaina MW, Antonia O, Penev M. Blending Hydrogen into Natural Gas Pipeline
+    Networks: A Review of Key Issues. NREL Technical Report; 2013; 5600-51995. [https://www.nrel.gov/docs/fy13osti/51995.pdf](https://www.nrel.gov/docs/fy13osti/51995.pdf)
+
+    7. Fujiwara H, Ono H, Ohyama K, Kasai M, Kaneko F, Nishimura S. Hydrogen permeation
+    under high pressure conditions and the destruction of exposed polyethylene-property
+    of polymeric materials for high-pressure hydrogen devices (2)-. International
+    Journal of Hydrogen Energy; 2021; 46(21): 11832-11848. [https://doi.org/10.1016/j.ijhydene.2020.12.223](https://doi.org/10.1016/j.ijhydene.2020.12.223)
+    .
+
+    8. [https://ised-isde.canada.ca/site/measurement-canada/en/node/676](https://ised-isde.canada.ca/site/measurement-canada/en/node/676)
+
+    9. [https://natural-resources.canada.ca/climate-change/canadas-green-future/the-hydrogen-strategy/hydrogen-strategy-for-canada-progress-report/25678](https://natural-resources.canada.ca/climate-change/canadas-green-future/the-hydrogen-strategy/hydrogen-strategy-for-canada-progress-report/25678)'
+- article: 08-fluid-flow-and-volume-measurement-recommendations-applied-in-brazil
+  text: '## Introduction
+
+
+    As we know, the OIML is an intergovernmental treaty organization whose activities
+    are focused on legal metrology. Its mission includes enabling economies to put
+    in place effective legal metrology infrastructures that are mutually compatible
+    and internationally recognized, for all areas where governments take responsibility,
+    such as those which facilitate trade, establish mutual confidence and harmonize
+    the level of consumer protection worldwide [1].
+
+
+    However, different countries and economies have different resources and economic
+    sectors in which it is be necessary to reinforce consumer and society protection.
+    As the International Vocabulary of Terms in Legal Metrology (VIML) presents in
+    Note 1 from definition 1.01, “The scope of legal metrology may be different from
+    country to country” [2].
+
+
+    The oil and gas upstream market in Brazil is regulated by the National Petroleum
+    Agency, including INMETRO as the responsible body for legal metrological control
+    applied to oil and gas meters and metering systems. These definitions are presented
+    in a joint resolution, published in 2013 [7].
+
+
+    In addition to the joint resolution, definitions related to instruments are published
+    by INMETRO in various ordinances, based not only on oil and gas standards, but
+    also on OIML publications, especially Recommendations R 117 [4] and R 137 [5].
+    This offers an overview of these applications.
+
+
+    ## OIML R 117 *Dynamic measuring systems for liquids other than water*
+
+
+    Brazil is the largest oil producer in South America, and the oil and gas market
+    represents around 10 % of the country’s GDP. Thus, such an economic impact justifies
+    Brazilian government efforts in regulating measurements in this field. These measurements
+    have a material impact on the calculation and payment of royalties and taxes [3].
+
+
+    OIML R 117, whose scope includes dynamic measurement systems of fluids other than
+    water, was initially adopted for oil meters in Brazil in 2003, as a reference
+    for the publication of INMETRO Ordinance number 64, from April 11, 2003 [8]. This
+    ordinance included requirements applied to the measuring systems used at petroleum
+    production plants and its parts, including stand-alone flow meters from different
+    technologies and flow computers, presented in Figure 1.
+
+
+    ![Fig 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-1.jpg/@@images/eb746cbd-6fc8-4e3c-95c9-b64aa9abaee6.jpeg)
+
+
+    ##### Figure 1: Flow computers testing facilities in INMETRO
+
+
+    Based on this Ordinance, INMETRO defined that the legal control applied to these
+    instruments includes type approval and verifications. In the beginning, INMETRO
+    started creating type approval processes for stand-alone flow meters. The main
+    technologies used in Brazil include turbines (a), positive displacement (b), ultrasonic
+    (c) and Coriolis (d) meters, presented in Figure 2.
+
+
+    ![Fig 2a.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2a.png/@@images/6672af3e-aff2-4a07-9e69-f97ae970dcab.png)
+
+
+    ##### Figure 2a
+
+
+    ![Fig 2b.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2b.png/@@images/bc3f74cb-bfea-4c34-a29f-5b0d4d6028bc.png)
+
+
+    ##### Figure 2b
+
+
+    ![Fig 2c.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2c.png/@@images/89571d99-3101-44df-b0be-26e6343710a1.png)
+
+
+    ##### Figure 2c
+
+
+    ![Fig 2d.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2d.png/@@images/d299f448-ae2b-41f6-9d4d-8caf951a4490.png)
+
+
+    ##### Figure 2d
+
+
+    ##### Figure 2: Flow meter technologies
+
+
+    In 2010, INMETRO started legal metrological control for flow computers. Even if
+    flow computers are not measuring instruments, they are responsible for realizing
+    the flow calculations and work as the “audit trail” for all measurements, calibrations,
+    and results from the measuring system. In Brazil, the oil market management is
+    realized by the National Petroleum Agency [6], and data from the flow computers
+    is one of the main tools applied in this management.
+
+
+    Following these actions, INMETRO detected that the requirements defined for flow
+    computers until that moment were not sufficient to meet the oil and gas market
+    needs. Not only were the requirements only from liquid measurements, but also
+    the algorithms and calculations from other standards, outside the OIML but applicable
+    to oil and gas measurements, such as ISO, API and AGA, were not included.
+
+
+    Based on that, requirements that are more specific to flow computers were developed,
+    considering OIML R 117 and additional standards. The result of this effort was
+    published as INMETRO Ordinance number 499, from October 2, 2015 [9]. Some years
+    later, this ordinance was reviewed, and INMETRO published Ordinance number 298,
+    from July 8, 2021 [10].
+
+
+    Such requirements separation allowed the modernization of INMETRO Ordinance number
+    64, from April 11, 2003. The scope of this ordinance has been redefined, excluding
+    flow computers, thus allowing INMETRO to carry out type approvals of stand-alone
+    meters and complete metering systems (presented in Figure 3) applied to oil metering.
+
+
+    ![Fig 3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-3.jpg/@@images/af40101f-6c6f-4981-984f-389eda0b993f.jpeg)
+
+
+    ##### Figure 3: Complete metering system applicable to oil metering
+
+
+    The stand-alone meters are tested in a more conventional manner, taking as a basis
+    the requirements from OIML R 117. In the case of the complete metering systems,
+    however, as most of these systems are unique solutions, based on local and fluid
+    characteristics; these approvals are realized in a documental way, and tests are
+    realized during verifications.
+
+
+    This model is currently defined through INMETRO Ordinance number 291, from July
+    7, 2021 [11]. However, INMETRO is continuously working, both internally and together
+    with the National Petroleum Agency, and is searching for optimizations that could
+    make the entire system smarter and safer, from a metrological point of view. The
+    next steps include:
+
+
+    - Simplifying the type approval processes, but reinforcing metrological supervision
+    as defined in OIML D 9 [12];
+
+    - Application of ISO/IEC 17025 to the assessment of Testing Laboratories involved
+    in the activity, as defined in OIML D 30 [13];
+
+    - Sharing the initial verification responsibility using the quality management
+    systems from manufacturers and operators, based on OIML D 27 [14];
+
+    - Defining requirements for software and environmental conditions applicable to
+    these instruments, as mentioned in OIML D 11 [15] and OIML D 31 [16];
+
+    - Some kind of remote monitoring of larger oil and gas meters, for in-service
+    surveillance, as presented in the Webinar: Digital Transformation in Legal Metrology
+    [17, 22].
+
+
+    Although it is not part of the scope of this article, it is worth noting that
+    OIML R 117 is also a fundamental part of other INMETRO regulations, such as in
+    the case of liquid fuel metering pumps. Brazil faced cases of electronic fraud
+    and the involvement of organized crime in the liquid fuels market, which led to
+    a modernization of the regulations in force until then [18].
+
+
+    ## OIML R 137 *Gas meters*
+
+
+    Gas meters were initially regulated by INMETRO in 1997, and during the first few
+    years, especially between 1997 and 2007, Brazil focused on metrological control
+    of smaller gas meters, including diaphragm-type meters (presented in Figure 4),
+    for residential use, and rotary and turbine-type meters, more focused on industrial
+    use. The Coriolis gas meters applied to vehicular compressed natural gas were
+    also regulated, but this application was outside the scope of OIML R 137.
+
+
+    ![Fig 4.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-4.png/@@images/2c365af7-6971-47c3-b90d-e8a524b825e8.png)
+
+
+    ##### Figure 4: Diaphragm-type gas meters
+
+
+    In the case of natural gas production, upstream, until now, most of the measurements
+    were based on differential pressure meters, especially orifice plates, due to
+    their simplicity, low cost and possibility of simple, dimensional-only calibration.
+
+
+    However, as natural gas production increases in Brazil, the regulation of the
+    joint resolution from INMETRO and the National Petroleum Agency has seen its severity
+    increased [19].
+
+
+    The oil and gas operators have already been informed that the use of Differential
+    Pressure Flow Meters, such as the orifice plate, will not be allowed in the larger
+    gas metering points. Technologies such as turbines, ultrasonic and coriolis meters
+    will be a mandatory solution.
+
+
+    This situation motivated INMETRO to update the legal metrology requirements, previously
+    restricted to smaller gas meters, to a new scenario, where all of the technologies
+    and applications of gas meters need to be regulated. These new requirements were
+    defined by INMETRO Ordinance number 156, from March 30, 2022 [20].
+
+
+    As presented in the previous section, the flow computer requirements were reviewed
+    in 2016, and INMETRO Ordinance number 298, from July 8, 2021 is already prepared
+    for type approval of flow computers prepared for gas metering systems.
+
+
+    Natural gas in Brazil is considered a transition fuel for reducing greenhouse
+    gas emissions, so its consumption is expected to increase in the coming years,
+    in several applications. In the energy market, for example, recently large thermoelectric
+    projects are being constructed [21]. This will increase the importance related
+    to this metrological control.
+
+
+    Currently, INMETRO is carrying out type approval processes for meters that belong
+    to this new scope, as presented in Figure 5, with the prospect of publishing the
+    first approvals in 2024. Approvals of different technologies are already underway.
+
+
+    ![Fig 5.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-5.png/@@images/77b0116f-de37-454d-a83b-23f644a29e57.png)
+
+
+    ##### Figure 5: Ultrasonic gas meters
+
+
+    However, just as in the case of oil metering, INMETRO is continuously working,
+    both internally and together with National Petroleum Agency, looking to improve
+    the gas metering applications. The lessons learned from the twenty years in oil
+    metering will surely be useful in the gas case. The next steps include:
+
+
+    - Application of ISO/IEC 17025 to the assessment of Testing Laboratories involved
+    in the activity, as defined in OIML D 30;
+
+    - Sharing the initial verification responsibility using the quality management
+    systems from manufacturers and operators, based on OIML D 27;
+
+    - Defining requirements for software and environmental conditions applicable to
+    these instruments, as mentioned in OIML D 11 and OIML D 31;
+
+    - Some kind of remote monitoring of larger oil and gas meters, for in-service
+    surveillance, as presented in the Webinar: Digital Transformation in Legal Metrology
+    [17, 22].
+
+    - Evaluating the application of OIML R 140 *Measuring systems for gaseous fuel*
+    [23], as INMETRO Ordinance number 156, from March 30, 2022 covers only stand-alone
+    meters.
+
+
+    ## Conclusions
+
+
+    Brazil is a major oil and gas producer and consumer. Thinking about the offshore
+    production, the legal metrology aspects related to oil measurements have been
+    developed since 2003. Therefore, INMETRO has acquired more experience, so that
+    improvements in management are being proposed. Improvements have been made to
+    the type approval processes, and verifications are being evaluated.
+
+
+    Comparing the oil market regulation with the gas market, the regulation for gas
+    meters is more recent, having been implemented in 2016. However, it is expected
+    that the experience acquired during the execution of activities related to oil
+    meters can contribute to accelerating the development of the legal metrological
+    control model applied to gas situations.
+
+
+    In common, there is understanding that there is a need to explore more sophisticated
+    metrological control models in both cases, involving tools such as software requirements,
+    aiming at the use of remote measurements and data analysis, which can function
+    as information for the development of a more assertive remote verification and
+    metrological supervision model.
+
+
+    ## References
+
+
+    [1] OIML, OIML Strategy (B 15), 2011. Available at [https://www.oiml.org/en/publications/basic/en/files/pdf_b/b015-e11.pdf](https://www.oiml.org/en/basic/en/files/pdf_b/b015-e11.pdf)
+
+
+    [2] OIML, International vocabulary of terms in legal metrology (VIML), 2022. Available
+    at [https://www.oiml.org/en/publications/vocabularies/en/files/pdf_v/v001-ef22.pdf](https://www.oiml.org/en/vocabularies/en/files/pdf_v/v001-ef22.pdf)
+
+
+    [3] ITA, Energy Resource Guide, Brazil - Oil & Gas, 2021. [https://www.trade.gov/energy-resource-guide-brazil-oil-and-gas#:~:text=Brazil%20is%20the%20largest%20oil,oil%20reserves%20in%20the%20world](https://www.trade.gov/energy-resource-guide-brazil-oil-and-gas#:~:text=Brazil%20is%20the%20largest%20oil,oil%20reserves%20in%20the%20world)
+
+
+    [4] OIML, Dynamic measuring systems for liquids other than water (R 117), 2019.
+    Available at [https://www.oiml.org/en/publications/recommendations/en/files/pdf_r/r117-p-e19.pdf](https://www.oiml.org/en/recommendations/en/files/pdf_r/r117-p-e19.pdf)
+
+
+    [5] OIML, Gas meters (R 137), 2012. Available at [https://www.oiml.org/en/publications/recommendations/en/files/pdf_r/r137-p-e12.pdf](https://www.oiml.org/en/recommendations/en/files/pdf_r/r137-p-e12.pdf)
+
+
+    [6] ANP, What is ANP, 2023. Available at [https://www.gov.br/anp/en/access-information/what-is-anp](https://www.gov.br/anp/en/access-information/what-is-anp)
+
+
+    [7] INMETRO; ANP, Joint Resolution 1 from June 10, 2013. Available at [https://www.legisweb.com.br/legislacao/?id=255251](https://www.legisweb.com.br/legislacao/?id=255251)
+
+
+    [8] INMETRO, Ordinance Inmetro/Dimel 64 from April 11, 2003. Available at [https://www.legisweb.com.br/legislacao/?id=186404](https://www.legisweb.com.br/legislacao/?id=186404)
+
+
+    [9] INMETRO, Ordinance Inmetro/Dimel 499 from October 2nd, 2015. Available at
+    [http://inmetro.gov.br/legislacao/rtac/pdf/RTAC002313.pdf](http://inmetro.gov.br/legislacao/rtac/pdf/RTAC002313.pdf)
+
+
+    [10] INMETRO, Ordinance Inmetro/Dimel 298 from July 8, 2021. Available at [http://inmetro.gov.br/legislacao/rtac/pdf/RTAC002798.pdf](http://inmetro.gov.br/legislacao/rtac/pdf/RTAC002798.pdf)
+
+
+    [11] INMETRO, Ordinance Inmetro/Dimel 291 from July 7, 2021. Available at [http://sistema-sil.inmetro.gov.br/rtac/RTAC002800.pdf](http://sistema-sil.inmetro.gov.br/rtac/RTAC002800.pdf)
+
+
+    [12] OIML, Principles of metrological supervision (D 9), 2004. Available at [https://www.oiml.org/en/publications/documents/en/files/pdf_d/d009-e04.pdf](https://www.oiml.org/en/documents/en/files/pdf_d/d009-e04.pdf)
+
+
+    [13] OIML, Guide for the application of ISO/IEC 17025 to the assessment of Testing
+    Laboratories involved in legal metrology (D 30), 2020. Available at [https://www.oiml.org/en/publications/documents/en/files/pdf_d/d030-e20.pdf](https://www.oiml.org/en/documents/en/files/pdf_d/d030-e20.pdf)
+
+
+    [14] OIML, Initial verification of measuring instruments using the manufacturer''s
+    quality management system (D 27), 2001. Available at [https://www.oiml.org/en/publications/documents/en/files/pdf_d/d027-e01.pdf](https://www.oiml.org/en/documents/en/files/pdf_d/d027-e01.pdf)
+
+
+    [15] OIML, General requirements for measuring instruments - Environmental conditions
+    (D 11), 2013. Available at [https://www.oiml.org/en/publications/documents/en/files/pdf_d/d011-e13.pdf](https://www.oiml.org/en/documents/en/files/pdf_d/d011-e13.pdf)
+
+
+    [16] OIML, General requirements for software-controlled measuring instruments
+    (D 31), 2023. Available at [https://www.oiml.org/en/publications/documents/en/files/pdf_d/d031-e23.pdf](https://www.oiml.org/en/documents/en/files/pdf_d/d031-e23.pdf)
+
+
+    [17] “Digital Transformation is a Journey not a Destination.” Let’s travel together
+    Webinar: Digital Transformation in Legal Metrology. Available at [https://www.oiml.org/en/news-meetings/oiml-seminars/digital-transformation/docs/oiml-digital-transformation-webinar-presentations-2021-05-05.pdf](https://www.oiml.org/news-meetings/oiml-seminars/digital-transformation/docs/oiml-digital-transformation-webinar-presentations-2021-05-05.pdf)
+
+
+    [18] LEITÃO, F. O.; VASCONCELLOS, M. T.; BRANDÃO, P. C. R.; "Hardware and Software
+    Countermeasures on High Technology Fraud at Fuel Dispensers under the Scope of
+    Legal Metrology", *IX Simposio Internacional ’Metrologia 2014’*, pp. 1-10, 2014.
+
+
+    [19] ANP, Consultation and Public Hearing 1/2022. [Available at https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2022/consulta-e-audiencia-publicas-no-1-2022](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/Available
+    at https:/www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2022/consulta-e-audiencia-publicas-no-1-2022)
+
+
+    [20] INMETRO, Ordinance Inmetro/Dimel 156 from March 30, 2022. Available at [http://sistema-sil.inmetro.gov.br/rtac/RTAC002972.pdf](http://sistema-sil.inmetro.gov.br/rtac/RTAC002972.pdf)
+
+
+    [21] SOUZA, R. CPG Click Petroleo e Gas. Available at [https://en.clickpetroleoegas.com.br/eneva-starts-commercial-production-in-the-azulao-field-in-the-amazonas-basin/](https://en.clickpetroleoegas.com.br/eneva-starts-commercial-production-in-the-azulao-field-in-the-amazonas-basin/)
+
+
+    [22] NAKUTIS, Ž. et al. A framework for remote in-service metrological surveillance
+    of energy meters. Measurement, v. 168, p. 108438, jan. 2021
+
+
+    [23] OIML, Measuring systems for gaseous fuel (R 140), 2007. Available at [https://www.oiml.org/en/publications/recommendations/en/files/pdf_r/r140-e07.pdf](https://www.oiml.org/en/recommendations/en/files/pdf_r/r140-e07.pdf)'
+- article: 09-oiml-certification-system
+  text: '## Introduction
+
+
+    The OIML-CS is a system for issuing, registering and using OIML Certificates and
+    their associated OIML type evaluation reports for types of measuring instruments
+    (including families of measuring instruments, modules, or families of modules),
+    based on the requirements of OIML Recommendations.
+
+
+    The OIML-CS comprises two Schemes: Scheme A and Scheme B. Competence of the OIML
+    Issuing Authorities and their Test Laboratories is demonstrated through self-declaration
+    under Scheme B and accreditation or peer assessment under Scheme A.
+
+
+    The aim of the OIML-CS is to facilitate, accelerate and harmonize the work of
+    national and regional bodies that are responsible for type evaluation and approval
+    of measuring instruments subject to legal metrological control. In the same way,
+    instrument manufacturers, who are required to obtain type approval in some countries
+    in which they wish to sell their products, should benefit from the OIML-CS as
+    it will provide evidence that their instrument type complies with the requirements
+    of the relevant OIML Recommendation(s).
+
+
+    It is a voluntary system and OIML Member States and Corresponding Members are
+    free to participate. Participating in the OIML-CS commits, in principle, the signatories
+    to abide by the rules of the OIML-CS that are established in OIML B 18:2022 *Framework
+    for the OIML Certification System (OIML-CS)*. Signatories voluntarily accept and
+    utilize OIML type evaluation and test reports, when associated with an OIML Certificate
+    issued by an OIML Issuing Authority, for type approval or recognition in their
+    national or regional metrological controls.
+
+
+    The OIML-CS was launched on 1 January 2018 and has replaced the former OIML Basic
+    Certificate System and the OIML Mutual Acceptance Arrangement (MAA).
+
+
+    ## OIML certificates
+
+
+    OIML certificates issued under Scheme A and Scheme B can be downloaded from the
+    database on the OIML website [here](https://www.oiml.org/en/oiml-cs/search-registered-certificates).
+
+
+    The database also includes certificates issued under the former OIML Basic Certificate
+    System and the MAA. Although these two systems are no longer in operation, the
+    certificates remain valid.
+
+
+    ## OIML Issuing Authorities, Utilizers and Associates
+
+
+    A summary of the approved OIML Issuing Authorities is published [here](https://www.oiml.org/en/oiml-cs/docs/oiml-ia-summary-table.pdf),
+    and a summary of those Utilizers and Associates that have declared that they will
+    accept OIML certificates and/or OIML type evaluation reports as the basis for
+    a national or regional approval is published [here](https://www.oiml.org/en/oiml-cs/docs/oiml-util-and-assoc-summary-table.pdf).
+
+
+    ## Outcome of the 59th CIML Meeting
+
+
+    The OIML Certification System (OIML-CS) Management Committee (MC) Acting Chairperson,
+    Mr Marc Schmidt, reported on the activities of the OIML-CS, including the Ninth
+    MC meeting held in New Delhi, India in March 2024. He welcomed the newest OIML
+    Issuing Authority to join the OIML-CS, LNE-GMED UK Limited. Mr Schmidt also spoke
+    about the desire for increased participation in the activities of the MC, exploring
+    the possibilities of including Conformity to Type in the OIML-CS, and IAF ‘endorsement’
+    of the OIML-CS for the purposes of accreditation of OIML Issuing Authorities.
+    The CIML appointed Mr Schmidt (the Netherlands) as the MC Chairperson, and Ms
+    Katharina Gierschke (Germany) was appointed as the MC Deputy Chairperson. Both
+    of these appointments are effective from 1 January 2025 for a period of three
+    years.
+
+
+    ## More information
+
+
+    For enquiries regarding the OIML-CS, please contact the OIML-CS Executive Secretary
+    Mr Paul Dixon
+
+    (executive.secretary@oiml.org) and [visit the OIML-CS section](https://www.oiml.org/en/oiml-cs/oiml-cs-homepage)
+    of the OIML website.'
+- article: 10-promotion-of-the-oiml-bulletin-become-a-mentor
+  text: 'In accordance with CIML Resolutions 2019/30 and 2020/21, there is a clear
+    desire amongst OIML Members for the Bulletin to continue to be an attractive publication
+    for legal metrology worldwide, and for it to be an excellent advertisement for
+    our Organisation.
+
+
+    This has been achieved through long-term planning of the future editions and identification
+    of key topics of high interest, for instance, legal control of measuring instruments
+    in the fields of energy, health and the environment, where important aspects such
+    as new technology, legal requirements, or test/verification procedures will be
+    addressed.
+
+
+    In addition, support has been sought from CIML Members and Corresponding Member
+    Representatives who have taken on the responsibility of acting as “**Mentors**”
+    for future editions, certain key topics, or specific technical articles. The role
+    of “**Mentors**” is to support the Editor of the Bulletin by coordinating the
+    development of articles for a key topic through the identification of authors
+    / experts. It is not necessarily expected that articles are written by the “**Mentors**”
+    themselves, but by experts that a “**Mentor**” has identified and contacted.
+
+
+    In order to identify key topics of significant interest for future editions and
+    “**Mentors**” to lead them, the BIML prepares, and makes available on the OIML
+    website ([www.oiml.org/en/publications/bulletin/future-editions](https://www.oiml.org/en/publications/oiml-bulletin/future-editions)),
+    a plan for the upcoming four to six editions of the Bulletin.
+
+
+    The table on [this page](https://www.oiml.org/en/publications/oiml-bulletin/future-editions)
+    is intended to be “dynamic”, i.e. proposed key topics may be moved to other editions
+    depending on available “**Mentors**” and authors for technical articles.
+
+
+    All CIML Members and Corresponding Member Representatives are encouraged to support
+    the OIML Bulletin, to share their legal metrology experiences with the legal metrology
+    community worldwide, and to take responsibility either as a “**Mentor**” for one
+    of the next editions of the Bulletin, or by promoting it at TC/SC/Project Group
+    meetings, RLMO meetings, CEEMS AG meetings, and other opportunities.
+
+
+    CIML Members and Corresponding Member Representatives who would like to be a “**Mentor**”
+    for a specific edition / key topic, or who would like to suggest that a new key
+    topic be added to the list, are asked to contact the BIML (chris.pulham@oiml.org).'
+- article: 11-meetings-calendar-cds-announcements
+  text: '### OIML Membership:
+
+
+    - The following new CIML Members were appointed since the publication of the last
+    edition of the OIML Bulletin:
+
+    - Zimbabwe was readmitted as an OIML Corresponding Member.
+
+
+    ### Calendar of meetings
+
+
+    - The calendar of meetings can be [viewed on this page](https://www.oiml.org/en/news-meetings/oiml-meetings-events)
+    .
+
+
+    ### Committee Drafts received by the BIML:
+
+
+    - Committee Drafts received by the BIML can be [viewed on this page](https://www.oiml.org/en/tc-sc-pg/committee-drafts)
+    .
+
+
+    ### 59th CIML Meeting:
+
+
+    - The 59th CIML Meeting was held online from 22-24 October 2024. The approved
+    Resolutions and a Summary Report are available [here](https://www.oiml.org/en/structure/ciml/sites)
+    .
+
+
+    #### [&lt;&lt; previous](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/promotion-of-the-oiml-bulletin-become-a-mentor)
+    | [contents](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/contents)
+    |'

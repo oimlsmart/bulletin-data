@@ -1,0 +1,278 @@
+schema_version: 1
+id: 2006-02
+pubid: OIML Bulletin 2006-02
+dir: 2006/02
+era: digital-pdf
+volume: XLVII
+issue_number: '2'
+published: 2006-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_apr_2006.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2006-02-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2006-02-02
+  slug: first-approach-towards-a-global-reference-value-for
+  title: First approach towards a global reference value for natural gas flow measurement
+    at high pressure
+  authors:
+  - D. Dopheide, B. Mickan, R. Kramer, H.-J. Hotze, M. van der Beek, G. Blom
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-first-approach-towards-a-global-reference-value-for.md
+- seq: 3
+  pubid: OIML Bulletin 2006-02-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2006-02-04
+  slug: development-of-metrology-in-developing-economies-g-m-s-de
+  title: Development of metrology in developing economies - G.M.S de Silva
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-development-of-metrology-in-developing-economies-g-m-s-de.md
+- seq: 5
+  pubid: OIML Bulletin 2006-02-05
+  slug: 12th-metrology-congress
+  title: ■ 12th Metrology Congress
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-12th-metrology-congress.md
+- seq: 6
+  pubid: OIML Bulletin 2006-02-06
+  slug: verification-of-weighing-instruments-in-use-in-european
+  title: Verification of weighing instruments in use in European countries
+  authors:
+  - Michel Turpain
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 21
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-verification-of-weighing-instruments-in-use-in-european.md
+- seq: 7
+  pubid: OIML Bulletin 2006-02-07
+  slug: preparation-of-the-first-oiml-working-document-on-software
+  title: Preparation of the first OIML Working Document on Software in measuring instruments
+  authors:
+  - Tanasko Tasic
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 25
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-preparation-of-the-first-oiml-working-document-on-software.md
+- seq: 8
+  pubid: OIML Bulletin 2006-02-08
+  slug: proficiency-testing-of-laboratories-performing
+  title: Proficiency testing of laboratories performing verification of measuring
+    instruments
+  authors:
+  - Edi Kulderknup and Rein Laaneots
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 30
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-proficiency-testing-of-laboratories-performing.md
+- seq: 9
+  pubid: OIML Bulletin 2006-02-09
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-update.md
+  title_en: ■ update
+- seq: 10
+  pubid: OIML Bulletin 2006-02-10
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2005.11 -
+    2006.01'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 11
+  pubid: OIML Bulletin 2006-02-11
+  slug: list-of-oiml-issuing-authorities-by-country
+  title: List of OIML Issuing Authorities (by Country)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 45
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-list-of-oiml-issuing-authorities-by-country.md
+- seq: 12
+  pubid: OIML Bulletin 2006-02-12
+  slug: ilac-arc-meeting-tel-aviv-israel-regine-gaucher
+  title: ILAC ARC Meeting (Tel Aviv, Israel) Régine Gaucher
+  authors: []
+  lang: fr
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-ilac-arc-meeting-tel-aviv-israel-regine-gaucher.md
+  title_fr: ILAC ARC Meeting (Tel Aviv, Israel) Régine Gaucher
+- seq: 13
+  pubid: OIML Bulletin 2006-02-13
+  slug: ptb-training-courses-for-experts-from-coomet-member
+  title: PTB Training courses for experts from COOMET Member Countries
+  authors:
+  - Apel, K. Herrmann, W. Sabuga and H-D. Velfe BIPM, OIML
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 49
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-ptb-training-courses-for-experts-from-coomet-member.md
+- seq: 14
+  pubid: OIML Bulletin 2006-02-14
+  slug: farewell-from-the-ptb-retirement-of-prof-dr-manfred-kochsiek
+  title: 'Farewell from the PTB: Retirement of Prof. Dr. Manfred Kochsiek Roman Schwartz
+    and Panagiotis Zervos'
+  authors:
+  - Roman Schwartz
+  - Panagiotis Zervos
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 55
+    to: 55
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-farewell-from-the-ptb-retirement-of-prof-dr-manfred-kochsiek.md
+- seq: 15
+  pubid: OIML Bulletin 2006-02-15
+  slug: new-ciml-member-oiml-meetings-committee-drafts-received-by
+  title: New CIML Member; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 56
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-new-ciml-member-oiml-meetings-committee-drafts-received-by.md
+- seq: 16
+  pubid: OIML Bulletin 2006-02-16
+  slug: uncertainty-in-type-approval-and-verification-h-morinaka
+  title: Uncertainty in type approval and verification - H. Morinaka
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-uncertainty-in-type-approval-and-verification-h-morinaka.md
+  title_en: Uncertainty in type approval and verification - H. Morinaka
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

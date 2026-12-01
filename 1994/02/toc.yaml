@@ -1,0 +1,277 @@
+schema_version: 1
+id: 1994-02
+pubid: OIML Bulletin 1994-02
+dir: 1994/02
+era: image
+volume: XXXV
+issue_number: '2'
+published: 1994-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-april-1994.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1994-02-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1994-02-02
+  slug: verification-a-way-to-iso-9000-h-kallgren-and-p-lau
+  title: 'Verification: a way to ISO 9000 - H. Kallgren and P. Lau'
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1994-02-03
+  slug: gravity-correction-an-italian-preliminary-proposal
+  title: 'Gravity correction: An Italian preliminary proposal'
+  authors:
+  - G. Barbato, A. Bray, G. Cerutti, F. Franceschini
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 13
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1994-02-04
+  slug: methods-for-the-reproduction-of-plane-angle-units-oiml
+  title: Methods for the reproduction of plane angle units OIML former Reporting Secretariat
+    SP 4-Sr 5 (Poland)
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 23
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1994-02-05
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1994-02-06
+  slug: the-new-vim-w-h-emerson
+  title: The new VIM - W. H. Emerson
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 30
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1994-02-07
+  slug: viewpoint-reflections-about-the-vim-w-h-emerson
+  title: 'Viewpoint: Reflections about the VIM - W. H. Emerson'
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 35
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1994-02-08
+  slug: metrology-in-the-czech-republic-under-new-political-and
+  title: Metrology in the Czech Republic under new political and economical conditions
+  authors:
+  - P. Klenovsky
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 38
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1994-02-09
+  slug: oiml-in-perspective-the-presidential-council
+  title: 'OIML in perspective: the Presidential Council'
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 44
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1994-02-10
+  slug: a-flash-on-the-oiml-presidential-council-at-work
+  title: A flash on the OIML Presidential Council at work
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 47
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1994-02-11
+  slug: the-commonwealth-india-metrology-centre-b-s-mathur
+  title: The Commonwealth-India Metrology Centre - B. S. Mathur
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 50
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1994-02-12
+  slug: ec-verification-in-practice-d-beardsly-and-m-harvey
+  title: EC verification in practice - D. Beardsly and M. Harvey
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 54
+    to: 55
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1994-02-13
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 14
+  pubid: OIML Bulletin 1994-02-14
+  slug: oiml-activities-annual-reports-for-1993
+  title: 'OIML Activities: Annual reports for 1993'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 56
+    to: 63
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 15
+  pubid: OIML Bulletin 1994-02-15
+  slug: oiml-certificate-system
+  title: OIML Certificate System
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 64
+    to: 67
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 16
+  pubid: OIML Bulletin 1994-02-16
+  slug: calendar
+  title: Calendar
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 68
+    to: 83
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Calendar
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,0 +1,220 @@
+schema_version: 1
+id: 1997-03
+pubid: OIML Bulletin 1997-03
+dir: 1997/03
+era: image
+volume: XXXVIII
+issue_number: '3'
+published: 1997-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-jul-1997.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1997-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1997-03-02
+  slug: electromagnetic-compensation-comparator-for-heavy-masses-g
+  title: Electromagnetic compensation comparator for heavy masses - G. Ardimento
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1997-03-03
+  slug: testing-of-weights-density-determination-and-the-checklist
+  title: 'Testing of weights: Density determination and the checklist'
+  authors:
+  - T. Myklebust, E. S. Koren, H. Kallgren - P. Lau, L. Nielsen
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 10
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1997-03-04
+  slug: the-role-of-certified-reference-materials-in-the-romanian
+  title: The role of certified reference materials in the Romanian traceability scheme
+    - S. Duta
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 15
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1997-03-05
+  slug: analysis-and-optimization-of-vortex-flow-meters-with
+  title: Analysis and optimization of vortex flow meters with acoustical clamp-on
+    vortex detection
+  authors:
+  - B. Menz
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 24
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1997-03-06
+  slug: pooled-variance-and-its-applications-with-specific-reference
+  title: Pooled variance and its applications with specific reference to Type A uncertainty
+    in the calibration of measuring instruments - S. V. Gupta
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 31
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1997-03-07
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1997-03-08
+  slug: metrological-activity-in-ukraine-o-velychko
+  title: Metrological activity in Ukraine - O. Velychko
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 36
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Metrological activity in Ukraine - O. Velychko
+- seq: 9
+  pubid: OIML Bulletin 1997-03-09
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 10
+  pubid: OIML Bulletin 1997-03-10
+  slug: oiml-meetings-tc-8-sc-7-oiml-certificate-system-7th-coomet
+  title: 'OIML Meetings: TC 8/SC 7 OIML Certificate System 7th COOMET meeting 3 rd
+    APLMF meeting'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 11
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1997-03-11
+  slug: note-on-the-3rd-meeting-of-the-joint-oiml-convention-du
+  title: Note on the 3rd meeting of the joint OIML/Convention du Mètre Working Group
+    7th UN/ECE Working Party session General information
+  authors: []
+  lang: fr
+  section: update
+  kind: news
+  pages:
+    from: 52
+    to: 78
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 10
+  source_url: null
+  file: null
+  title_fr: Note on the 3rd meeting of the joint OIML/Convention du Mètre Working
+    Group 7th UN/ECE Working Party session General information
+- seq: 12
+  pubid: OIML Bulletin 1997-03-12
+  slug: determining-the-density-of-oiml-weights
+  title: Determining the density of OIML WEIGHTS
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 10
+    fr_seq: 11
+    seqs:
+    - 10
+    - 11
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

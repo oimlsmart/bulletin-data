@@ -1,0 +1,186 @@
+schema_version: 1
+id: 2014-01
+pubid: OIML Bulletin 2014-01
+dir: 2014/01
+era: digital-pdf
+volume: LIV
+issue_number: '1'
+published: 2014-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2014.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2014-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2014-01-02
+  slug: conformity-assessment-using-monte-carlo-methods-jos-g-m
+  title: Conformity assessment using Monte Carlo methods - Jos G.M. van der Grinten
+    and Alex M. van der Spek
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-conformity-assessment-using-monte-carlo-methods-jos-g-m.md
+- seq: 3
+  pubid: OIML Bulletin 2014-01-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2014-01-04
+  slug: history-of-scales-part-11-weighing-loose-bulk-products
+  title: 'History of scales - Part 11: Weighing loose bulk products'
+  authors:
+  - Wolfgang Euler and Werner Braun
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 13
+    to: 18
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-history-of-scales-part-11-weighing-loose-bulk-products.md
+- seq: 5
+  pubid: OIML Bulletin 2014-01-05
+  slug: nmij-test-facility-for-immunity-to-radiated
+  title: NMIJ test facility for immunity to radiated electromagnetic interference
+    used for type approval testing of measuring instruments in conformity with international
+    requirements
+  authors:
+  - Tomoko Fukuzaki, Katsuhiko Harada
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 19
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-nmij-test-facility-for-immunity-to-radiated.md
+- seq: 6
+  pubid: OIML Bulletin 2014-01-06
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-update.md
+  title_en: ■ update
+- seq: 7
+  pubid: OIML Bulletin 2014-01-07
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 27
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-list-of-oiml-issuing-authorities.md
+- seq: 8
+  pubid: OIML Bulletin 2014-01-08
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2013.09-2013.11
+    Report: 16th International Congress of Metrology'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 28
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 9
+  pubid: OIML Bulletin 2014-01-09
+  slug: announcement-9th-international-symposium-metrology-2014-june
+  title: 'Announcement: 9th International Symposium: Metrology 2014 (June 2014, Cuba)
+    Report: 48th CIML Meeting'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-announcement-9th-international-symposium-metrology-2014-june.md
+- seq: 10
+  pubid: OIML Bulletin 2014-01-10
+  slug: new-members-committee-drafts-received
+  title: New Members, Committee Drafts received
+  authors:
+  - the BIML
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-new-members-committee-drafts-received.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles:
+  - seq: 4
+    title: 'History of scales - Part 11: Weighing loose bulk products'
+    continuation: true
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,16 +1,19 @@
 ---
 pubid: 2024-03
 issue: 2024/03
+seq: 5
 title: The Costa Rican Legal Metrology System
 authors:
 - M.Sc. Sandra Marcela Rodríguez Zúñiga
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-costa-rican-legal-metrology-system
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-costa-rican-legal-metrology-system/images/figure-1.png/@@images/fa86726a-a755-48e1-bad8-2d6896f2a000.png
   alt: figure 1.png
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-costa-rican-legal-metrology-system/images/figure-2.png/@@images/dd74df87-3ed2-463d-8232-c5b91e3ca3c0.png
   alt: figure 2.png
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-costa-rican-legal-metrology-system
 ---
 
 ## Abstract

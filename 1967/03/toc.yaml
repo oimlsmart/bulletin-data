@@ -1,0 +1,468 @@
+schema_version: 1
+id: 1967-03
+pubid: OIML Bulletin 1967-03
+dir: 1967/03
+era: image
+volume: VIII
+issue_number: '3'
+published: 1967-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1967-bulletin-29.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1967-03-01
+  slug: 150-annees-de-systeme-metrique-en-pologne-par-j-obalski
+  title: 150 années de Système Métrique en Pologne, par J. OBALSKI — Pologne
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 150
+    to: 150
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 150 années de Système Métrique en Pologne, par J. OBALSKI — Pologne
+- seq: 2
+  pubid: OIML Bulletin 1967-03-02
+  slug: a-new-alcoholmetrlc-specifie-gravity-table
+  title: A new alcoholmetrlc spécifie gravity table
+  authors:
+  - T. KAWASAKI
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: A new alcoholmetrlc spécifie gravity table
+- seq: 3
+  pubid: OIML Bulletin 1967-03-03
+  slug: importancia-de-la-metrologia
+  title: Importancia de la Metrologia,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Importancia de la Metrologia,
+- seq: 4
+  pubid: OIML Bulletin 1967-03-04
+  slug: extrait-de-la-revue-unc-n-3-1966-cuba
+  title: Extrait de la revue « UNC », n° 3 - 1966 — Cuba
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 23
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Extrait de la revue « UNC », n° 3 - 1966 — Cuba
+- seq: 5
+  pubid: OIML Bulletin 1967-03-05
+  slug: jadis-les-aubergistes-achetaient-du-vin-en-poincons-par-m
+  title: Jadis, les aubergistes achetaient du vin en ..... poinçons, par M. JACOB
+    — Belgique
+  authors:
+  - M. JACOB (Belgique ... 28)
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 28
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Jadis, les aubergistes achetaient du vin en ..... poinçons, par M. JACOB
+    — Belgique
+- seq: 6
+  pubid: OIML Bulletin 1967-03-06
+  slug: pourquoi-si-lentement-par-e-w-allwright-b-i-m-l
+  title: Pourquoi si lentement, par E.W. ALLWRIGHT — B.I.M.L
+  authors:
+  - E.W. ALLWRIGHT (B.I.M.L. ... 31)
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Pourquoi si lentement, par E.W. ALLWRIGHT — B.I.M.L
+- seq: 7
+  pubid: OIML Bulletin 1967-03-08
+  slug: reunion-du-conseil-de-la-presidence
+  title: Réunion du Conseil de la Présidence
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Conseil de la Présidence
+- seq: 8
+  pubid: OIML Bulletin 1967-03-09
+  slug: du-comite-international-de-metrologie-legale
+  title: du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: du Comité International de Métrologie Légale
+- seq: 9
+  pubid: OIML Bulletin 1967-03-10
+  slug: reunions-des-secretariats-rapporteurs-pour-1967
+  title: Réunions des Secrétariats-Rapporteurs pour 1967
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 39
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions des Secrétariats-Rapporteurs pour 1967
+- seq: 10
+  pubid: OIML Bulletin 1967-03-11
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 11
+  pubid: OIML Bulletin 1967-03-12
+  slug: compte-rendu-par-m-jacob-belgique
+  title: Compte rendu par M. JACOB — Belgique
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu par M. JACOB — Belgique
+- seq: 12
+  pubid: OIML Bulletin 1967-03-13
+  slug: le-probleme-du-kilogramme-poids-par-m-danloux-dumesnils0
+  title: Le problème du kilogramme-poids par M. DANLOUX-DUMESNILS0
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Le problème du kilogramme-poids par M. DANLOUX-DUMESNILS0
+- seq: 13
+  pubid: OIML Bulletin 1967-03-15
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 41
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 14
+  pubid: OIML Bulletin 1967-03-16
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 50
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1967-03-17
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 16
+  pubid: OIML Bulletin 1967-03-18
+  slug: regles-generales-pour-l-emploi-des-unites-du-systeme
+  title: Règles générales pour l’emploi des unités du Système International (SI) de
+    leurs multiples’ et sous-multiples dans les diverses industries, par M. AMBARD
+    — France
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Règles générales pour l’emploi des unités du Système International (SI)
+    de leurs multiples’ et sous-multiples dans les diverses industries, par M. AMBARD
+    — France
+- seq: 17
+  pubid: OIML Bulletin 1967-03-19
+  slug: unites-de-mesure-par-j-jasnorzewski-biml
+  title: Unités de mesure, par J. JASNORZEWSKI — BIML
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Unités de mesure, par J. JASNORZEWSKI — BIML
+- seq: 18
+  pubid: OIML Bulletin 1967-03-20
+  slug: historique-du-developpement-de-l-administration-des
+  title: Historique du développement de l'Administration des Mesures en Pologne, par
+    Z. KOWALCZYK — Pologne
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Historique du développement de l'Administration des Mesures en Pologne,
+    par Z. KOWALCZYK — Pologne
+- seq: 19
+  pubid: OIML Bulletin 1967-03-21
+  slug: a-propos-de-turgot-par-m-jacob-belgique
+  title: A propos de Turgot, par M. JACOB — Belgique
+  authors: []
+  lang: fr
+  section: documentation
+  kind: editorial
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: A propos de Turgot, par M. JACOB — Belgique
+- seq: 20
+  pubid: OIML Bulletin 1967-03-23
+  slug: reunion-du-conseil-de-la-presidence-du-comite
+  title: Réunion du Conseil de la Présidence du Comité International de Métrologie
+    Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 38
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Conseil de la Présidence du Comité International de Métrologie
+    Légale
+- seq: 21
+  pubid: OIML Bulletin 1967-03-24
+  slug: treizieme-conference-generale-des-poids-et-mesures
+  title: Treizième Conférence Générale des Poids et Mesures
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Treizième Conférence Générale des Poids et Mesures
+- seq: 22
+  pubid: OIML Bulletin 1967-03-25
+  slug: paris-10-16-octobre-1967
+  title: Paris, 10 -16 octobre 1967
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 23
+  pubid: OIML Bulletin 1967-03-26
+  slug: reunions-des-secretariats-rapporteurs-pour-1968
+  title: Réunions des Secrétariats-Rapporteurs pour 1968
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions des Secrétariats-Rapporteurs pour 1968
+- seq: 24
+  pubid: OIML Bulletin 1967-03-27
+  slug: institution-britannique-des-ingenieurs-electriciens
+  title: Institution Britannique des Ingénieurs Électriciens — Royaume-Uni
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Institution Britannique des Ingénieurs Électriciens — Royaume-Uni
+- seq: 25
+  pubid: OIML Bulletin 1967-03-28
+  slug: distinction-honorifique-dr-j-stulla-gotz
+  title: 'Distinction honorifique : Dr J. STULLA-GOTZ'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 26
+  pubid: OIML Bulletin 1967-03-30
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 27
+  pubid: OIML Bulletin 1967-03-31
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l'Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l'Organisation Internationale de Métrologie Légale
+- seq: 28
+  pubid: OIML Bulletin 1967-03-32
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

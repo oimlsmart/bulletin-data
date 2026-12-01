@@ -1,0 +1,338 @@
+schema_version: 1
+id: 1994-01
+pubid: OIML Bulletin 1994-01
+dir: 1994/01
+era: image
+volume: XXXV
+issue_number: '1'
+published: 1994-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-jan-1994.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1994-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1994-01-02
+  slug: electromagnetic-compatibility-emc-tests-based-on-oiml-r-76-j
+  title: Electromagnetic compatibility (EMC) tests based on OIML R 76 - J. Welinder
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 10
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1994-01-03
+  slug: environment-measurement-progress-with-the-coarse-dust
+  title: 'Environment: measurement progress with the coarse dust recorder - E. Vrins'
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 11
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1994-01-04
+  slug: influence-of-calibration-on-environmental-measurement-of
+  title: Influence of calibration on environmental measurement of gaseous pollutants
+    - T. Vahlman and K. Larjava
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 18
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1994-01-05
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1994-01-06
+  slug: ciml-meets-in-a-unified-germany-for-the-first-time
+  title: CIML meets in a unified Germany for the first time
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 22
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1994-01-07
+  slug: the-28th-ciml-meeting-opens-with-a-vision-of-metrology-in
+  title: The 28th CIML Meeting opens with a vision of metrology in Germany - Opening
+    Address - D. Kind
+  authors: []
+  lang: en
+  section: technique
+  kind: news
+  pages:
+    from: 27
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1994-01-08
+  slug: changing-metrology-in-a-changing-world-presidential
+  title: Changing metrology in a changing world - Presidential Address, 28th CIML
+    Meeting - K.Birkeland
+  authors: []
+  lang: en
+  section: evolutions
+  kind: news
+  pages:
+    from: 30
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1994-01-09
+  slug: oiml-in-perspective-the-comite-international-de-metrologie
+  title: 'OIML in perspective: the Comité International de Métrologie Légale The first
+    of a series of articles presenting the structures of OIML'
+  authors: []
+  lang: fr
+  section: evolutions
+  kind: article
+  pages:
+    from: 32
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'OIML in perspective: the Comité International de Métrologie Légale The
+    first of a series of articles presenting the structures of OIML'
+- seq: 10
+  pubid: OIML Bulletin 1994-01-10
+  slug: germany-actively-pursues-its-cooperation-in-developing
+  title: Germany actively pursues its cooperation in developing countries - H. Fàhnel
+  authors: []
+  lang: fr
+  section: evolutions
+  kind: article
+  pages:
+    from: 35
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Germany actively pursues its cooperation in developing countries - H.
+    Fàhnel
+- seq: 11
+  pubid: OIML Bulletin 1994-01-11
+  slug: the-rep-of-korea-contributes-to-international-metrological
+  title: The Rep. of Korea contributes to international metrological cooperation -
+    S. Lee
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 37
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1994-01-12
+  slug: new-legislation-for-metrology-introduces-changes-in-the
+  title: New legislation for metrology introduces changes in the Russian Federation
+    - K. Issaev
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 39
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1994-01-13
+  slug: the-fruits-of-international-cooperation-two-useful
+  title: 'The fruits of international cooperation: two useful publications for metrologists
+    Interview: BIML meets'
+  authors:
+  - Dr S. Bennett
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 43
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1994-01-14
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 15
+  pubid: OIML Bulletin 1994-01-15
+  slug: oiml-activities
+  title: OIML Activities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 47
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 16
+  pubid: OIML Bulletin 1994-01-16
+  slug: development-council-meeting
+  title: Development Council Meeting
+  authors:
+  - INTERNATIONAL DE MÉTROLOGIE LÉGALE HOLDS ITS 28TH MEETING IN BERLIN
+  - 4-6 OCTOBER 1993.
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 49
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Development Council Meeting
+- seq: 17
+  pubid: OIML Bulletin 1994-01-17
+  slug: biml-activities
+  title: BIML Activities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 52
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 18
+  pubid: OIML Bulletin 1994-01-18
+  slug: oiml-technical-committees-and-subcommittees
+  title: OIML Technical Committees and Subcommittees
+  authors:
+  - SubcommitteesPAGE 22
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 54
+    to: 56
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 19
+  pubid: OIML Bulletin 1994-01-19
+  slug: oiml-certificate-system
+  title: OIML Certifícate System
+  authors:
+  - The Image Bank
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 57
+    to: 75
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

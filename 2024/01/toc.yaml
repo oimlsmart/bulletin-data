@@ -1,0 +1,221 @@
+schema_version: 1
+id: 2024-01
+pubid: OIML Bulletin 2024-01
+dir: 2024/01
+era: digital-pdf
+volume: LXV
+issue_number: '1'
+published: 2024-01
+languages:
+- en
+source_pdfs:
+- oiml_bulletin_jan_2024_p1a.pdf
+- oiml_bulletin_jan_2024_p1b.pdf
+- oiml_bulletin_jan_2024_p1c.pdf
+- oiml_bulletin_jan_2024_part2.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2024-01-01
+  slug: 58th-ciml-meeting-summary-report-english-and-french
+  title: 58th CIML Meeting Summary Report (English and French)
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages:
+    from: 5
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-58th-ciml-meeting-summary-report-english-and-french.md
+  title_en: 58th CIML Meeting Summary Report (English and French)
+- seq: 2
+  pubid: OIML Bulletin 2024-01-02
+  slug: oiml-digitalisation-group-oiml-dtg-seminar-the-future-of-the
+  title: OIML Digitalisation Group (OIML DTG) Seminar The future of the OIML in the
+    digital era
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 10
+    to: 16
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-oiml-digitalisation-group-oiml-dtg-seminar-the-future-of-the.md
+  title_en: OIML Digitalisation Group (OIML DTG) Seminar The future of the OIML in
+    the digital era
+- seq: 3
+  pubid: OIML Bulletin 2024-01-03
+  slug: next-novelty-and-innovation-enhancement-in-protection-and
+  title: NEXT (Novelty and innovation – Enhancement in protection and services – EXperiences
+    and intelligence – Transparency and accountability) Legal Metrology Systems (LMS)
+    programme (“Chiang Mai Declaration”)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 17
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-next-novelty-and-innovation-enhancement-in-protection-and.md
+  title_en: NEXT (Novelty and innovation – Enhancement in protection and services
+    – EXperiences and intelligence – Transparency and accountability) Legal Metrology
+    Systems (LMS) programme (“Chiang Mai Declaration”)
+- seq: 4
+  pubid: OIML Bulletin 2024-01-04
+  slug: cultural-visits-to-the-borsang-umbrella-making-centre-and
+  title: Cultural visits to the Borsang Umbrella Making Centre and the Wat Sri Suphan
+    (Silver Temple)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 20
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-cultural-visits-to-the-borsang-umbrella-making-centre-and.md
+  title_en: Cultural visits to the Borsang Umbrella Making Centre and the Wat Sri
+    Suphan (Silver Temple)
+- seq: 5
+  pubid: OIML Bulletin 2024-01-05
+  slug: oiml-awards
+  title: OIML Awards
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 22
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-oiml-awards.md
+  title_en: OIML Awards
+- seq: 6
+  pubid: OIML Bulletin 2024-01-06
+  slug: oiml-regional-legal-metrology-organisations-round-table-rlmo
+  title: OIML Regional Legal Metrology Organisations Round Table (RLMO RT)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 23
+    to: 25
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-oiml-regional-legal-metrology-organisations-round-table-rlmo.md
+  title_en: OIML Regional Legal Metrology Organisations Round Table (RLMO RT)
+- seq: 7
+  pubid: OIML Bulletin 2024-01-07
+  slug: transforming-nigeria-s-public-service-by-building-an
+  title: 'Transforming Nigeria’s public service by building an efficient and effective
+    national quality infrastructure: Focus on the regulatory enforcement environment'
+  authors:
+  - Salim Muktar Mohammed
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 26
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-transforming-nigeria-s-public-service-by-building-an.md
+  title_en: 'Transforming Nigeria’s public service by building an efficient and effective
+    national quality infrastructure: Focus on the regulatory enforcement environment'
+- seq: 8
+  pubid: OIML Bulletin 2024-01-08
+  slug: oiml-certification-system-oiml-cs
+  title: OIML Certification System (OIML-CS)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-certification-system-oiml-cs.md
+  title_en: OIML Certification System (OIML-CS)
+- seq: 9
+  pubid: OIML Bulletin 2024-01-09
+  slug: promotion-of-the-oiml-bulletin-become-a-mentor-future
+  title: 'Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-promotion-of-the-oiml-bulletin-become-a-mentor-future.md
+  title_en: 'Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions'
+- seq: 10
+  pubid: OIML Bulletin 2024-01-10
+  slug: a-personal-message-from-dr-roman-schwartz-ciml-immediate
+  title: A personal message from Dr Roman Schwartz, CIML Immediate Past President
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 42
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-a-personal-message-from-dr-roman-schwartz-ciml-immediate.md
+  title_en: A personal message from Dr Roman Schwartz, CIML Immediate Past President
+- seq: 11
+  pubid: OIML Bulletin 2024-01-11
+  slug: oiml-meeting-new-members-committee-drafts-received-by-the
+  title: OIML meeting, New Members, Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-meeting-new-members-committee-drafts-received-by-the.md
+  title_en: OIML meeting, New Members, Committee Drafts received by the BIML
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

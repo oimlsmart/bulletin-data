@@ -1,0 +1,261 @@
+schema_version: 1
+id: 2006-03
+pubid: OIML Bulletin 2006-03
+dir: 2006/03
+era: digital-pdf
+volume: XLVII
+issue_number: '3'
+published: 2006-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_july_2006.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2006-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2006-03-02
+  slug: averaging-results-of-single-substitution-weighing
+  title: Averaging results of single substitution weighing
+  authors:
+  - Arend Helms
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-averaging-results-of-single-substitution-weighing.md
+- seq: 3
+  pubid: OIML Bulletin 2006-03-03
+  slug: measuring-systems-for-the-determination-of-the-mass-of
+  title: Measuring systems for the determination of the mass of liquids in storage
+    tanks - W. Kolaczia
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 10
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-measuring-systems-for-the-determination-of-the-mass-of.md
+- seq: 4
+  pubid: OIML Bulletin 2006-03-04
+  slug: 12th-metrology-congress
+  title: ■ 12th Metrology Congress
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-12th-metrology-congress.md
+- seq: 5
+  pubid: OIML Bulletin 2006-03-05
+  slug: uncertainty-in-conformity-assessment-in-legal-metrology
+  title: Uncertainty in conformity assessment in legal metrology (related to the MID)
+  authors:
+  - Hakan Kallgren
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-uncertainty-in-conformity-assessment-in-legal-metrology.md
+- seq: 6
+  pubid: OIML Bulletin 2006-03-06
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-evolutions.md
+- seq: 7
+  pubid: OIML Bulletin 2006-03-07
+  slug: legal-metrological-control-over-measuring-instruments-in-use
+  title: 'Legal metrological control over measuring instruments in use: current situation'
+  authors:
+  - Pavel Klenovsky
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 22
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-legal-metrological-control-over-measuring-instruments-in-use.md
+- seq: 8
+  pubid: OIML Bulletin 2006-03-08
+  slug: conformity-assessment-and-metrology-ysabel-reyes-ponce-and
+  title: Conformity assessment and metrology - Ysabel Reyes Ponce and Alejandra R.
+    Hernández Leonard
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 35
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-conformity-assessment-and-metrology-ysabel-reyes-ponce-and.md
+- seq: 9
+  pubid: OIML Bulletin 2006-03-09
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-update.md
+  title_en: ■ update
+- seq: 10
+  pubid: OIML Bulletin 2006-03-10
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2006.02 -
+    2006.04'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 41
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 11
+  pubid: OIML Bulletin 2006-03-11
+  slug: list-of-oiml-issuing-authorities-by-country
+  title: List of OIML Issuing Authorities (by Country)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 47
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-list-of-oiml-issuing-authorities-by-country.md
+- seq: 12
+  pubid: OIML Bulletin 2006-03-12
+  slug: oiml-tc-8-sc-1-meeting-reports
+  title: OIML TC 8/SC 1 Meeting reports
+  authors:
+  - Richard Goblirsch
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 50
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-oiml-tc-8-sc-1-meeting-reports.md
+- seq: 13
+  pubid: OIML Bulletin 2006-03-13
+  slug: coomet-15-years-of-collaboration
+  title: 'COOMET: 15 years of collaboration'
+  authors:
+  - Nikolai Zhagora
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 52
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-coomet-15-years-of-collaboration.md
+- seq: 14
+  pubid: OIML Bulletin 2006-03-14
+  slug: oiml-cape-town-meetings-october-2006
+  title: OIML Cape Town Meetings, October 2006
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 58
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-oiml-cape-town-meetings-october-2006.md
+- seq: 15
+  pubid: OIML Bulletin 2006-03-15
+  slug: new-ciml-members-oiml-meetings-committee-drafts-received
+  title: New CIML Members; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 60
+    to: 62
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-new-ciml-members-oiml-meetings-committee-drafts-received.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

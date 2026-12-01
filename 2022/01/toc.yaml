@@ -1,0 +1,169 @@
+schema_version: 1
+id: 2022-01
+pubid: OIML Bulletin 2022-01
+dir: 2022/01
+era: digital-pdf
+volume: LXIII
+issue_number: '1'
+published: 2022-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2022.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2022-01-04
+  slug: online-16th-international-conference
+  title: Online 16th International Conference
+  authors:
+  - Summary report
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 5
+    to: 6
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-online-16th-international-conference.md
+  title_en: Online 16th International Conference
+- seq: 2
+  pubid: OIML Bulletin 2022-01-05
+  slug: online-56th-ciml-meeting
+  title: Online 56th CIML Meeting
+  authors:
+  - Summary report
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 7
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-online-56th-ciml-meeting.md
+  title_en: Online 56th CIML Meeting
+- seq: 3
+  pubid: OIML Bulletin 2022-01-06
+  slug: screenshots-and-photos-of-conference-ciml-meeting
+  title: Screenshots and photos of Conference/CIML Meeting participants
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 10
+    to: 13
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-screenshots-and-photos-of-conference-ciml-meeting.md
+- seq: 4
+  pubid: OIML Bulletin 2022-01-07
+  slug: oiml-awards-presented-at-the-online-56th-ciml-meeting
+  title: OIML Awards presented at the Online 56th CIML Meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 14
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-oiml-awards-presented-at-the-online-56th-ciml-meeting.md
+- seq: 5
+  pubid: OIML Bulletin 2022-01-08
+  slug: report-on-the-rlmo-round-table-meeting-by-dr-charles-ehrlich
+  title: Report on the RLMO Round Table Meeting by Dr Charles Ehrlich and BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 15
+    to: 18
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-report-on-the-rlmo-round-table-meeting-by-dr-charles-ehrlich.md
+- seq: 6
+  pubid: OIML Bulletin 2022-01-09
+  slug: new-look-for-the-oiml-website
+  title: New look for the OIML website
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 19
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-new-look-for-the-oiml-website.md
+- seq: 7
+  pubid: OIML Bulletin 2022-01-10
+  slug: oiml-certification-system-oiml-cs
+  title: OIML Certification System (OIML-CS)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 21
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-oiml-certification-system-oiml-cs.md
+- seq: 8
+  pubid: OIML Bulletin 2022-01-11
+  slug: promotion-of-the-oiml-bulletin-become-a-mentor-future
+  title: 'Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 25
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-promotion-of-the-oiml-bulletin-become-a-mentor-future.md
+- seq: 9
+  pubid: OIML Bulletin 2022-01-12
+  slug: oiml-meetings-committee-draft-received-by-the-biml
+  title: OIML meetings, Committee Draft received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 27
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-meetings-committee-draft-received-by-the-biml.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

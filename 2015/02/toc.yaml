@@ -1,0 +1,172 @@
+schema_version: 1
+id: 2015-02
+pubid: OIML Bulletin 2015-02
+dir: 2015/02
+era: digital-pdf
+volume: LVI
+issue_number: '2'
+published: 2015-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_april_2015.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2015-02-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2015-02-02
+  slug: monte-carlo-simulations-of-the-susceptometer-method
+  title: Monte Carlo simulations of the susceptometer method
+  authors:
+  - Frank Scholz
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-monte-carlo-simulations-of-the-susceptometer-method.md
+- seq: 3
+  pubid: OIML Bulletin 2015-02-03
+  slug: a-simple-method-for-the-in-field-control-of-standard
+  title: A simple method for the in-field control of standard capacity measures used
+    by licensed verifiers of fuel dispensing devices
+  authors:
+  - Giuseppe Ardimento
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 13
+    to: 16
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-a-simple-method-for-the-in-field-control-of-standard.md
+- seq: 4
+  pubid: OIML Bulletin 2015-02-04
+  slug: metrological-confirmation-of-volume-measuring-systems
+  title: Metrological confirmation of volume measuring systems installed at PETROBRAS'
+    fuel road tanker loading terminals
+  authors:
+  - Crhistian Raffaelo Baldo and Erico Vieira Porto
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 17
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-metrological-confirmation-of-volume-measuring-systems.md
+- seq: 5
+  pubid: OIML Bulletin 2015-02-05
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-update.md
+  title_en: ■ update
+- seq: 6
+  pubid: OIML Bulletin 2015-02-06
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 24
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-list-of-oiml-issuing-authorities.md
+- seq: 7
+  pubid: OIML Bulletin 2015-02-07
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2014.12-2015.02
+    World Metrology Day 2015: Measurements and Light'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 25
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 8
+  pubid: OIML Bulletin 2015-02-08
+  slug: legal-metrology-well-prepared-for-the-asean-economic
+  title: Legal metrology well prepared for the ASEAN Economic Community
+  authors:
+  - Manfred Kochsiek
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-legal-metrology-well-prepared-for-the-asean-economic.md
+- seq: 9
+  pubid: OIML Bulletin 2015-02-09
+  slug: seventh-oiml-award-for-excellent-contributions-from
+  title: Seventh OIML Award for Excellent Contributions from Developing Countries
+    to Legal Metrology New Member, Committee Draft received
+  authors:
+  - the BIML
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 39
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-seventh-oiml-award-for-excellent-contributions-from.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

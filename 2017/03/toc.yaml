@@ -1,0 +1,244 @@
+schema_version: 1
+id: 2017-03
+pubid: OIML Bulletin 2017-03
+dir: 2017/03
+era: digital-pdf
+volume: LVIII
+issue_number: '3'
+published: 2017-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_july_2017_part1.pdf
+- oiml_bulletin_july_2017_part2.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2017-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2017-03-02
+  slug: performance-based-method-for-determining-the-calibration
+  title: Performance based method for determining the calibration frequency of upright
+    cylindrical tanks in custody/royalty service
+  authors:
+  - James Clyde Hassell and Luiz Gustavo do Val
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-performance-based-method-for-determining-the-calibration.md
+- seq: 3
+  pubid: OIML Bulletin 2017-03-03
+  slug: controlling-the-quantity-of-prepackages-using-oiml-r-87-2016
+  title: Controlling the quantity of prepackages using OIML R 87:2016 – Statistical
+    outline of sampling plans
+  authors:
+  - Hans-Peter Vaterlaus
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-controlling-the-quantity-of-prepackages-using-oiml-r-87-2016.md
+- seq: 4
+  pubid: OIML Bulletin 2017-03-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-evolutions.md
+- seq: 5
+  pubid: OIML Bulletin 2017-03-05
+  slug: measuring-the-benefits-of-legal-metrology-to-place-it-in-the
+  title: Measuring the benefits of legal metrology to place it in the National Quality
+    Infrastructure
+  authors:
+  - Bruno Amado Rodrigues Filho
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-measuring-the-benefits-of-legal-metrology-to-place-it-in-the.md
+- seq: 6
+  pubid: OIML Bulletin 2017-03-06
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-update.md
+  title_en: ■ update
+- seq: 7
+  pubid: OIML Bulletin 2017-03-07
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-list-of-oiml-issuing-authorities.md
+- seq: 8
+  pubid: OIML Bulletin 2017-03-08
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2017.04–2017.05
+    31'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 9
+  pubid: OIML Bulletin 2017-03-09
+  slug: oiml-training-workshops-for-pg-conveners-and-tc-sc
+  title: OIML Training Workshops for PG Conveners and TC/SC Secretariats
+  authors:
+  - Gilles Vinet
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 31
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-training-workshops-for-pg-conveners-and-tc-sc.md
+- seq: 10
+  pubid: OIML Bulletin 2017-03-10
+  slug: update-on-the-oiml-certification-system-oiml-cs
+  title: Update on the OIML Certification System (OIML-CS)
+  authors:
+  - Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 32
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-update-on-the-oiml-certification-system-oiml-cs.md
+- seq: 11
+  pubid: OIML Bulletin 2017-03-11
+  slug: report-on-the-oiml-certification-system-oiml-cs-seminar
+  title: Report on the OIML Certification System (OIML-CS) Seminar
+  authors:
+  - Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 34
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-report-on-the-oiml-certification-system-oiml-cs-seminar.md
+- seq: 12
+  pubid: OIML Bulletin 2017-03-12
+  slug: report-on-the-final-oiml-maa-cpr-meeting
+  title: Report on the final OIML MAA CPR meeting
+  authors:
+  - Luis Mussio
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 37
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-report-on-the-final-oiml-maa-cpr-meeting.md
+  title_en: Report on the final OIML MAA CPR meeting
+- seq: 13
+  pubid: OIML Bulletin 2017-03-13
+  slug: announcement-international-metrology-congress-cim-2017
+  title: 'Announcement: International Metrology Congress (CIM 2017)'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-announcement-international-metrology-congress-cim-2017.md
+- seq: 14
+  pubid: OIML Bulletin 2017-03-14
+  slug: oiml-meetings-new-members-committee-drafts-received-by-the
+  title: OIML meetings, new Members, Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-oiml-meetings-new-members-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

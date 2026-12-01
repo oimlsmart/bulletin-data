@@ -1,0 +1,93 @@
+---
+pubid: OIML Bulletin 2014-02-21
+issue: 2014/02
+seq: 21
+title: Journée Mondiale de la Métrologie 2014 - Communiqué de presse
+authors: []
+lang: fr
+section: informations
+kind: news
+era: digital-pdf
+pages:
+  from: 54
+  to: 54
+pdf_pages:
+  from: 55
+  to: 55
+figures:
+- file: figures/fig-p055-04.png
+  page: 55
+  bbox:
+  - 252.0
+  - 263.0
+  - 438.0
+  - 360.0
+  width_px: 155
+  height_px: 81
+- file: figures/fig-p055-05.png
+  page: 55
+  bbox:
+  - 1512.0
+  - 256.0
+  - 1650.0
+  - 377.0
+  width_px: 115
+  height_px: 101
+- file: figures/fig-p055-06.png
+  page: 55
+  bbox:
+  - 680.0
+  - 1783.0
+  - 1221.0
+  - 2439.0
+  width_px: 451
+  height_px: 546
+source_pdf: oiml_bulletin_april_july_2014.pdf
+series_continuation: false
+---
+
+54
+Measurements and the 2014 global energy challenge
+Metrology
+World Metrology Day
+20 May www.worldmetrologyday.org
+Measurements and the global energy challenge
+Release:
+May 20 is World Metrology Day, commemorating the anniversary of the signing of the Metre Convention in
+1875. This treaty provides the basis for a coherent measurement system worldwide.
+The theme chosen for 2014 is Measurements and the global energy challenge.
+The world is facing a growing global energy challenge over the coming decades. The crux of the problem is the
+growing energy demand, particularly from the emerging nations, coupled with the need to limit or reduce
+greenhouse gases. Add in the desire to have diversity and security of supply and the increasing costs to extract
+fossil fuels, and we see the trend is for a greater mix of energy sources, including renewables. Diversification,
+combined with demands for improvements in efficiency of energy generation, transmission and use, mean
+that technology is constantly being pushed to the limit.
+To meet the challenge we need to improve our ability to measure a whole series of parameters. For example,
+more accurate measurement of the manufacturing temperature or surface form of a turbine blade will enable
+efficiency improvements. Better power quality measurements will help improve the stability of transmission
+grids, which nowadays must also cope with variable inputs from wind turbines and photovoltaic cells, etc. More
+complex electrical power metering is needed to ensure the energy we buy, or even perhaps sell, is correct.
+Across the world, national metrology institutes continually advance measurement science by developing and
+validating new measurement techniques at whatever level of sophistication is needed. They also participate in
+comparisons coordinated by the Bureau International des Poids et Mesures (BIPM) to ensure the reliability of
+measurement results worldwide.
+Many measuring instruments are controlled by law or are subject to regulatory control, for example the scales
+used to weigh goods in a shop, instruments to measure environmental pollution, or meters used to bill energy.
+The International Organization of Legal Metrology (OIML) develops international Recommendations, the aim
+of which is to align and harmonize requirements for these types of instruments worldwide.
+World Metrology Day recognizes and celebrates the contribution of all the people that work in
+intergovernmental and national organizations throughout the year on behalf of all.
+Further information, including a message from the Directors,
+posters, and a list of events, is available at
+www.worldmetrologyday.org
+Contact: wmd@worldmetrologyday.org
+
+T
+Press release
+WORLD METROLOGY DAY 2014
+
+![](../figures/fig-p055-04.png)
+
+![](../figures/fig-p055-05.png)
+
+![](../figures/fig-p055-06.png)

@@ -1,0 +1,323 @@
+schema_version: 1
+id: 1995-01
+pubid: OIML Bulletin 1995-01
+dir: 1995/01
+era: image
+volume: XXXVI
+issue_number: '1'
+published: 1995-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-jan-1995.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1995-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1995-01-02
+  slug: the-oiml-bulletin-presents-a-special-series-of-articles-on
+  title: The OIML Bulletin presents a special series of articles on the subject “Metrology
+    and road safety”, a timely subject for OIML given its present elaboration of a
+    new International Recommendation on evidential breath analyzers (TC17/SC 7).
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: The OIML Bulletin presents a special series of articles on the subject
+    “Metrology and road safety”, a timely subject for OIML given its present elaboration
+    of a new International Recommendation on evidential breath analyzers (TC17/SC
+    7).
+- seq: 3
+  pubid: OIML Bulletin 1995-01-03
+  slug: campaign-against-drinking-and-driving-in-france-foreword
+  title: 'Campaign against drinking-and-driving in France: foreword (in French) -
+    M. Berard'
+  authors: []
+  lang: en
+  section: technique
+  kind: editorial
+  pages:
+    from: 5
+    to: 5
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1995-01-04
+  slug: campaign-against-drinking-and-driving-in-france-evaluation
+  title: 'Campaign against drinking-and-driving in France: evaluation and necessary
+    actions (in French) - J. Lefranc'
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1995-01-05
+  slug: checking-of-evidential-breath-analyzers-foreword-a-bryden
+  title: 'Checking of evidential breath analyzers: foreword - A. Bryden'
+  authors: []
+  lang: en
+  section: technique
+  kind: editorial
+  pages:
+    from: 28
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1995-01-06
+  slug: evidential-breath-analyzers-the-influence-of-temperature-and
+  title: 'Evidential breath analyzers: the influence of temperature and alcohol in
+    the mouth for road controls- J. Lefranc, M. Montamat'
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 28
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1995-01-07
+  slug: the-influence-of-ambient-conditions-on-nox-emissions-from
+  title: The influence of ambient conditions on NOx emissions from domestic boilers
+    - C. J. A. Pulles
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 36
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1995-01-08
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1995-01-09
+  slug: a-new-president-will-lead-ciml-up-to-the-turn-of-the-century
+  title: A new President will lead CIML up to the turn of the century
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 41
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1995-01-10
+  slug: retiring-president-birkeland-leaves-a-testimony-for-the
+  title: Retiring President Birkeland leaves a testimony for the future of OIML Opening
+    address of the 29th CIML meeting - K. Birkeland
+  authors: []
+  lang: en
+  section: evolutions
+  kind: news
+  pages:
+    from: 42
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1995-01-11
+  slug: the-north-american-metrology-cooperation-p-l-m-heydemann
+  title: The North American metrology cooperation - P. L. M. Heydemann
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 46
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: The North American metrology cooperation - P. L. M. Heydemann
+- seq: 12
+  pubid: OIML Bulletin 1995-01-12
+  slug: welmec-takes-steps-to-facilitate-trade-with-a-new-type
+  title: WELMEC takes steps to facilitate trade with a new type approval agreement
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 49
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1995-01-13
+  slug: the-launch-of-eal-european-accreditation-of-laboratories
+  title: The launch of EAL (European Accreditation of Laboratories)
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1995-01-14
+  slug: iso-9000-series-in-china-c-li
+  title: ISO 9000 series in China - C. Li
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 52
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 15
+  pubid: OIML Bulletin 1995-01-15
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 16
+  pubid: OIML Bulletin 1995-01-16
+  slug: oiml-activities
+  title: OIML activities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 55
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 17
+  pubid: OIML Bulletin 1995-01-17
+  slug: oiml-certificate-system
+  title: OIML Certificate System
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 60
+    to: 63
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 18
+  pubid: OIML Bulletin 1995-01-18
+  slug: report-on-recent-meetings-of-iso-iec-imeko-and-ilac
+  title: Report on recent meetings of ISO, IEC, IMEKO, and ILAC
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 64
+    to: 87
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages:
+  - page: 5
+    seqs:
+    - 3
+    - 4
+  - page: 28
+    seqs:
+    - 5
+    - 6
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

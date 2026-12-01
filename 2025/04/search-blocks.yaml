@@ -1,0 +1,1589 @@
+schema_version: 1
+issue_id: 2025-04
+era: fully-digital
+source: articles
+authoritative: true
+link_level: article
+banner_required: false
+pagefind_weight: 1.0
+block_count: 5
+blocks:
+- article: 01-20250401
+  text: 'On 12 October 2025 the OIML hosted a dinner cruise along the Seine to celebrate
+    70 years to the day since the signing of the intergovernmental convention that
+    created the OIML.
+
+
+    The cruise, which took place just ahead of the 60th meeting of the CIML and the
+    17th Conference, was attended by CIML Members, Corresponding Member Representatives,
+    diplomatic representatives, representatives of Liaisons, and other distinguished
+    guests.
+
+
+    As CIML President, I had the honour of giving the following address.
+
+
+    ![0401-BM.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0401-bm.jpg/@@images/b6708c3a-c76e-4738-a416-ec333ff8572e.jpeg)
+
+
+    What an honour to celebrate a remarkable milestone, and to do so in the heart
+    of the city where it all began. And what better way to mark this historic occasion
+    than with a cruise along the iconic Seine?
+
+
+    As you know, seventy years ago, on 12 October 1955, just a short walk from this
+    very river, representatives from 24 visionary nations came together in Paris to
+    sign the Convention that gave birth to the International Organization of Legal
+    Metrology.
+
+
+    Their mission was as clear as the view from the Eiffel Tower on a bright and beautiful
+    day like today:
+
+
+    To harmonize legal metrology across borders, to build trust in measurements, and
+    to support fair trade, consumer protection, and innovation.
+
+
+    Since that historic moment, the OIML has grown significantly – now comprising
+    64 Member States and 67 Corresponding Members.
+
+
+    Over the decades, we have achieved remarkable progress:
+
+
+    - Published over 150 OIML Recommendations
+
+    - Launched the OIML Certification System (OIML-CS)
+
+    - Supported Countries and Economies with Emerging Metrology Systems (CEEMS), fostering
+    global cooperation in the pursuit of measurement excellence
+
+    - Strengthened partnerships with global institutions such as the BIPM, ISO, UNESCO,
+    UNIDO, and the WTO, aligning our work with international standards.
+
+
+    Today, we not only honour our past, we celebrate our present and look into the
+    future.
+
+
+    The OIML continues to serve as a distinguished exemplar of international cooperation,
+    scientific integrity, and mutual trust. Our work touches every aspect of daily
+    life.
+
+
+    As we gather for the 17th International Conference and the 60th CIML Meeting,
+    we celebrate not just an anniversary, but a legacy – a legacy of trust, precision,
+    and progress.
+
+
+    Looking ahead, we face evolving challenges: digitalization, artificial intelligence,
+    climate change, shifting global trade dynamics and continuing explaining the difference
+    between metrology and meteorology.
+
+
+    I am confident that we will rise to meet these challenges. Our technical experts,
+    committee members, and national delegates have shaped the OIML into what it is
+    today – and will continue to ensure that our Organization remains a trusted global
+    authority through and adaptation
+
+
+    Legal metrology is the invisible backbone of trust. It is the language of confidence
+    in trade, safety, health, and innovation.
+
+
+    To all who have contributed to this journey – thank you. Let us continue our global
+    collaboration to build a world where measurements matter, and where metrology
+    serves society.
+
+
+    ![0401-ap.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0401-ap.jpg/@@images/26447c82-ae81-44df-adf3-c507520e60d6.jpeg)
+
+
+    ### Joyeux anniversaire, OIML – Happy Birthday, OIML!
+
+
+    ![0401-te.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0401-te.jpg/@@images/a401c832-a1ed-429b-b0aa-c7eb3bb0377e.jpeg)'
+- article: 02-20250402
+  text: 'The year 2025 is an auspicious one for metrology as we look back on 150 years
+    since the signing of the Metre Convention and 70 years since the creation of the
+    International Organization for Legal Metrology (OIML).
+
+
+    ![OIML''s 70 year logo](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/20250401/picture11.png/@@images/a94ececb-4c3f-4cf5-a791-90eb683aa83f.png)
+
+
+    Measurements underpin so many aspects of daily life that they are often taken
+    for granted, but ensuring their reliability is not only of interest to scientists
+    but is fundamental for trade, ensuring consumer protection, and ensuring our health
+    and safety. Metrology – the science of measurement - sets the framework for reliable
+    and consistent measurements around the world. In this article we trace the development
+    of the International System of Units (SI) and review some of the landmark decisions
+    in the development of today’s metrology infrastructure.
+
+
+    The metric system was established in France through a national law passed in 1795,
+    and platinum standards representing the metre and the kilogram were deposited
+    in the national archives of France in 1799. Nearly 70 years later, during the
+    International Exhibition in Paris in 1867, a *Comité des poids, mesures et monnaies*(Committee
+    for weights, measures and moneys) called for international adoption of the metric
+    system, and in 1869 Napoleon III, encouraged by the *Bureau des longitudes*, the
+    French Academy of Sciences, and the Academy of Saint Petersburg, initiated the
+    international discussions that led – through the work of the International Metre
+    Commission (1870, 1872) - to the Diplomatic Conference of the Metre and the signing
+    of the Metre Convention in Paris on 20 May 1875. It is in recognition of this
+    date that 20 May is now celebrated as World Metrology Day. Since 2024 it is celebrated
+    as an international day observed by UNESCO.
+
+
+    [![poster for World Metrology Day 2025](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/20250401/worldmetrologyday2025.jpg/@@images/e6ef70e4-6ce3-4069-80cb-59fe5b85e61b.jpeg)](https://worldmetrologyday.org/)
+
+
+    The Metre Convention established the first permanent organizational structure
+    for member governments to act together on matters relating to measurement science.
+    It established the General Conference on Weights and Measures (CGPM) consisting
+    of the delegates of all the contracting governments, an International Committee
+    for Weights and Measures (CIPM) composed of eminent metrologists from different
+    Member States to supervise the work undertaken, and the International Bureau of
+    Weights and Measures (BIPM) with headquarters near Paris.
+
+
+    Initially the scope of the Metre Convention was limited to measurements of mass
+    and length (with associated measurements of temperature). Prototype metres and
+    kilograms were fabricated in a platinum-iridium alloy and distributed to the Member
+    States, and international prototypes were sanctioned by the 1st CGPM (1889) and
+    deposited at the BIPM. Indeed, these international prototypes are still maintained
+    at the BIPM under the conditions specified by the 1st CGPM – even though the definitions
+    of the metre and kilogram have subsequently evolved and are now independent of
+    the artefacts.
+
+
+    It soon became evident that there was a need for international agreement on measurement
+    units in other domains, and in 1921 the Convention was amended to broaden its
+    scope to other fields. The CIPM set up Consultative Committees to advise it on
+    different areas of metrology. The first of these was the Consultative Committee
+    for Electricity (now the Consultative Committee for Electricity and Magnetism),
+    which first met in 1928. The Consultative Committee for Photometry (now the Consultative
+    Committee for Photometry and Radiometry) first met in 1937, and the Consultative
+    Committee for Thermometry first met in 1939. In 1954 the CGPM approved the definitions
+    of the ampere, the kelvin and the candela as units for electric current, thermodynamic
+    temperature and luminous intensity respectively. The Consultative Committee for
+    the Definition of the Second (now the Consultative Committee for Time and Frequency)
+    first met in 1956, and in 1960 the CGPM adopted a new definition of the second
+    as the base unit for time.
+
+
+    At that same meeting, the 11th CGPM adopted the name International System of Units
+    (SI) for the system based on the six base units: the metre, kilogram, second,
+    ampere, kelvin and candela. A seventh base unit, the mole, for amount of substance,
+    was added by the CGPM in 1971. During the 26th CGPM (2018), the Member States
+    of the BIPM voted unanimously in favour of a major evolution of the SI, such that
+    from 20 May 2019 all SI units are defined in terms of constants that describe
+    the natural world. This fulfils one of the early aims of the metric system - that
+    the measurement units be defined by natural phenomena rather than by physical
+    artefacts - and enables the use of quantum technologies to implement the definitions.
+    Full information about the SI is published by the BIPM in the SI Brochure.
+
+
+    [![SI logo](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/20250401/si-logo.png/@@images/5107c145-06c5-4725-8fbb-a6c8a18b8014.png)](https://www.bipm.org/en/publications/si-brochure)
+
+
+    By the early 1930s it was already clear that in addition to international agreement
+    on units there was a need for international compatibility in the trade of measuring
+    instruments. Although largely based on the metric system, national statutory and
+    regulatory requirements for measuring instruments were not necessarily compatible
+    internationally. In 1933 it was proposed that the CIPM create a Consultative Committee
+    for Applied Metrology to address such issues, but after much discussion it was
+    decided that this was outside the scope of the Metre Convention. The subsequent
+    considerations led to the signing on 12 October 1955 of a second intergovernmental
+    treaty in the field of metrology, establishing the International Organization
+    of Legal Metrology (OIML). The treaty also set up the International Committee
+    of Legal Metrology (CIML) and the International Bureau of Legal Metrology (BIML),
+    the Secretariat of the OIML, with its headquarters in Paris.
+
+
+    Legal metrology is the application of legal requirements to measurements and measuring
+    instruments. The mission of the OIML is to enable economies to put into place
+    effective legal metrology infrastructures that are mutually compatible and international
+    recognized, for all areas for which governments take responsibility – such as
+    those that facilitate trade, establish mutual confidence and harmonize the level
+    of consumer protection world-wide. The OIML is an “international standard-setting
+    body” in the sense of the World Trade Organization’s Technical Tarriers to Trade
+    Agreement. OIML publications should therefore be applied, when appropriate, by
+    all signatories of the TBT Agreement when developing technical regulations.
+
+
+    As with the BIPM, over time new subjects have been added to “legal metrology”,
+    and Technical Committees were developed to deal with them. In particular the OIML
+    now plays a key role in the fields of:
+
+
+    - Legal metrology in health
+
+    - Legal metrology in safety
+
+    - Legal metrology in environmental protection
+
+    - Legal metrology in resource monitoring
+
+    - Legal metrology in chemistry.
+
+
+    The OIML’s membership has also expanded greatly and now includes 64 Member States
+    and a further 66 Corresponding Members. Each Member State is represented by a
+    CIML Member designated by their government, and the CIML meets annually to approve
+    the programme of technical work and adopt OIML Recommendations.
+
+
+    The CIML is also responsible for selecting a President and two Vice-Presidents
+    to lead the work of the organization, and appointing the Director and two Assistant
+    Directors of the BIML. The current CIML President is Dr Bobjoseph Mathew (METAS),
+    whose six-year term runs from October 2023 to October 2029, and the Director of
+    the BIML is Mr Anthony Donnellan, who is serving a second five-year term.
+
+
+    [![CIML President: Dr Bobjoseph Mathew](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/20250401/bobjoseph-mathew.jpg/@@images/b1c570a7-4864-476b-a94b-6b7a32dcddcf.jpeg)![CIML
+    First Vice-President: Ms Renée Hansson](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/20250401/renee-hansson.jpg/@@images/00d0207d-f154-4539-a335-d784fb66ccab.jpeg)![CIML
+    Second Vice-President: Bill Loizides](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/20250401/bill-loizides.jpg/@@images/808428ea-e157-4b36-b79a-b33683e2dd5b.jpeg)](https://www.oiml.org/structure/ciml/presidency)
+
+
+    ##### From left to right: CIML President: Dr Bobjoseph Mathew; CIML First Vice-President:
+    Renée Hansson; CIML Second Vice-President: Bill Loizides
+
+
+    ![BIML Director: Mr Anthony Donnellan](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/20250401/anthony-donnellan.jpg/@@images/ef1bfef6-b5ce-4033-bc8d-0fba4a69bb31.jpeg)![BIML
+    Assistant Director: Mr Ian Dunmill](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/20250401/ian-dunmill.jpg/@@images/193165ec-59ee-41c7-8933-30f1fe672b7e.jpeg)![BIML
+    Assistant Director: Mr Paul Dixon](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/20250401/paul-dixon.jpg/@@images/f1f578dc-35b5-4e60-8b75-cf130736cfd6.jpeg)
+
+
+    ##### From left to right: BIML Director: Anthony Donnellan; BIML Assistant Directors:
+    Ian Dunmill and Paul Dixon
+
+
+    In legal metrology, a type approval is a decision taken by a competent authority
+    designated by the State, recognizing that a new model or type of instrument is
+    in full conformity with the mandatory national type approval performance requirements
+    for this category of instrument. The purpose of type approval is to ensure that
+    any new model or type of instrument is fit for its intended use, does not facilitate
+    fraudulent or deceptive practices and will, in normal use, maintain its required
+    metrological characteristics, such as appropriate accuracy (or “uncertainty”)
+    of measurement, for a reasonable time.
+
+
+    The OIML Recommendations establish the relevant type approval and performance
+    requirements, and create a procedure for conformity assessment. For all categories
+    of instruments covered by OIML Recommendations, the results of one complete and
+    credible conformity assessment are sufficient basis for the decision of national
+    type approval in all WTO Member States, completed only with the results of assessment
+    of conformity to any supplementary national requirements if applicable.
+
+
+    To this end OIML has developed the OIML Certification System, whereby a manufacturer
+    may apply for an OIML Certificate to be issued in confirmation of one successful,
+    complete conformity assessment, provided the results show full conformity to the
+    OIML Recommendation in question.
+
+
+    Full details of the OIML Certification System, including the categories of measuring
+    instruments, Issuing Authorities and Test Laboratories, are available from the
+    OIML website at [https://www.oiml.org/en/oiml-cs](https://www.oiml.org/oiml-cs).
+
+
+    ![OIML-CS logo](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/20250401/oiml-cs-logo.svg/@@images/ee7aa56c-7eb7-42cc-8f77-45a4cb2e19fa.svg)
+
+
+    At the international level, the national measurement systems must be compatible
+    and harmonized, and mutual confidence and mutual recognitions are necessary. Through
+    the CIPM Mutual Recognition Arrangement (CIPM MRA), national metrology institutes
+    demonstrate the international equivalence of their measurement standards and the
+    calibration and measurement certificates they issue. Together the CIPM MRA and
+    OIML-CS demonstrate international consistency of measurements and testing, and
+    the international network of national metrology institutes and national legal
+    metrology authorities provides the support required to ensure that quality measurements
+    are available to underpin trade, reliable data are available so that policy makers
+    can take appropriate decisions with respect to the environment, and patients and
+    healthcare teams throughout the world can rely on health-related measurements
+    and medicines.
+
+
+    The future for international legal metrology is an exciting one. Legal metrology
+    will play a key role in the development of Digital Product Passports for measuring
+    instruments, for example, and efforts are already under way to develop Digital
+     Calibration Certificates and Digital Certificates of Conformity. In 2022 the
+    OIML, along with the BIPM, the International Measurement Confederation (IMEKO),
+    the International Science Council (ISC) and its Committee on Data (CODATA) signed
+    a Joint Statement of Intent “*On the digital transformation in the international
+    scientific and quality infrastructure*“. This joint statement has since been signed
+    by the International Commission on Illumination (CIE), International Electrotechnical
+    Commission (IEC), International Organization for Standardization (ISO), the International
+    Laboratory Accreditation Cooperation (ILAC) and the National Conference for Standards
+    Laboratories International (NCSLI), and provides a platform for the signatory
+    organizations to support, as appropriate to each organization, the development,
+    implementation, and promotion of the SI Digital Framework as part of a wider digital
+    transformation of the international scientific and quality infrastructure.
+
+
+    The OIML remains fully committed to increasing the accessibility and inclusion
+    of OIML technical standards to the wider community, and enhancing the transparency
+    of the traceability of measuring instruments to the benefit of businesses, consumers,
+    and governments alike.'
+- article: 03-20250403
+  text: '## 1. Introduction
+
+
+    Over a two-week period, from 12–23 May 2025, I visited the International Bureau
+    of Legal Metrology (BIML) in Paris with the objective to examine the availability
+    of and collect data for measuring legal metrology capability at the country level.
+    The challenge was to identify indicators that demonstrate the presence and level
+    of legal metrology development across as many countries as possible, while also
+    providing a reasonable level of granularity within the constraints of data availability,
+    particularly given the target to develop a time series dataset and generate usable
+    data for economic impact analysis.
+
+
+    Legal metrology development is essential for ensuring fairness, transparency,
+    and safety in both domestic markets and international trade (Birch, 2003). Accurate
+    and reliable measurements underpin consumer protection, equitable commercial transactions,
+    regulatory compliance, and public health and safety (OIML, 2015). As economies
+    grow more complex and interconnected, the role of legal metrology expands - from
+    verifying weights and measures in trade to ensuring accuracy in medical devices,
+    environmental monitoring, and fuel dispensing. Strengthening legal metrology systems
+    contributes to market efficiency, reduces transaction costs, supports industrial
+    competitiveness, and builds trust between consumers and producers (Robertson and
+    Swanepoel, 2015). For developing countries in particular, investing in legal metrology
+    is a critical enabler of economic integration and sustainable development.
+
+
+    Therefore, it is essential to measure the presence and development of legal metrology
+    in order to understand how well countries are equipped to support fair trade,
+    consumer protection, and regulatory enforcement through reliable measurement systems.
+    Without clear metrics, it is difficult to assess the effectiveness of legal metrology
+    institutions, identify gaps in capacity, or track progress over time (Harmes-Liedtke
+    and Ramkissoon, 2024). Reliable indicators help policymakers, development partners,
+    and international organizations design targeted interventions, allocate resources
+    efficiently, and benchmark progress across countries. Moreover, measuring legal
+    metrology development enables its integration into broader economic and development
+    analyses, highlighting its role in reducing transaction costs, improving market
+    functioning, and enabling compliance with international trade requirements. In
+    short, robust measurement of legal metrology systems provides the evidence base
+    needed to strengthen them and maximize their contribution to national development
+    goals.
+
+
+    In the last few years, there have been various efforts to measure legal metrology
+    competency at the country-level. One of the first initiatives was the Pan African
+    Quality Infrastructure (PAQI) index, which was introduced in 2014 to provide an
+    overview of the Quality Infrastructure (QI) landscape and monitor QI development
+    across Africa (PAQI, 2023). It is prepared every three years; thus four editions
+    have been published since 2014 (2014, 2017, 2020, 2023). A key component of the
+    PAQI index is legal metrology. Countries are scored from one to a maximum of five
+    depending on how well they meet the following criteria:
+
+
+    - Existence of an official institute responsible for legal metrology
+
+    - OIML Membership
+
+    - Being a participant in the OIML Mutual Acceptance Arrangement (MAA)
+
+    - Having a Trade Metrology Act that covers health, safety, the environment and
+    trade
+
+    - Having facilities to execute technical activities
+
+    - Competent staff
+
+    - Pre-packages
+
+    - Participation in OIML Technical Committees (TCs)
+
+    - Having categories of measuring instruments that fully support the scope of the
+    Legal Metrology Act
+
+    - Having an approved quality system in place, accreditation or certification
+
+
+    While the criteria for measuring legal metrology competency in the PAQI index
+    are comprehensive, there are a few limitations that make it unsuitable for conducting
+    an economic impact analysis. It is only available for African countries; a sufficiently
+    long time-series is not available and due to the design of the scoring criteria,
+    there is a lack of granularity.
+
+
+    Another index that tries to capture country-level legal metrology competency is
+    the Quality Infrastructure for Sustainable Development (QI4SD) index, which was
+    launched in 2022. So far, two editions have been published. The QI4SD index measures
+    legal metrology competency by accounting for membership to the International Organization
+    of Legal Metrology (OIML), participation in the OIML Certification System (OIML-CS)
+    and involvement in OIML project groups (UNIDO, 2024). While the QI4SD covers around
+    155 countries, due to the short time-series it is not suitable for country-level
+    economic impact analyses.
+
+
+    The Global Quality Infrastructure Index (GQII) is another indicator of QI development
+    across countries (Harmes-Liedtke et al., 2025). However, it does not yet account
+    for legal metrology competency since it relies only on publicly available data
+    and some of the indicators of interest for legal metrology do not meet this requirement.
+
+
+    Other indicators; such as Maximum Permissible Errors (MPEs), standards specifically
+    related to legal metrology, budgets of legal metrology authorities and enforcement
+    activities have also been suggested as suitable measures for cross-country legal
+    metrology competency (OIML, 2015). However, collecting data for these indicators,
+    especially time-series data, is challenging due to availability issues.
+
+
+    While at the BIML I was able to identify several potential indicators, but all
+    come with significant limitations. The current data landscape is limited not only
+    by a lack of depth and consistency but also by issues related to accessibility
+    and coverage (Harmes-Liedtke and Ramkissoon, 2024). Much of the historical data
+    for key legal metrology indicators remain undigitized, making systematic collection
+    and analysis difficult. Furthermore, some indicators only cover a small subset
+    of countries or reflect legal metrology activities where only a limited number
+    of countries are involved, making them ineffective as global indicators. In certain
+    cases, countries may formally sign up for specific initiatives or programs but
+    demonstrate limited active engagement, which complicates the interpretation and
+    reliability of these indicators. As a result, the available data does not fully
+    capture the presence, development, or operational effectiveness of legal metrology
+    systems globally. Further work is required to improve data quality, enhance accessibility,
+    and develop more robust, comprehensive indicators that can support meaningful
+    cross-country comparisons and inform policy decisions.
+
+
+    ## 2. Legal Metrology Indicators: Possibilities and Constraints
+
+
+    ### 2.1. OIML Membership
+
+
+    The first indicator I examined was membership of the OIML, given the organization''s
+    role as the international coordinator in this field and the broad participation
+    of economies in its activities. Economies would be assigned a score based on their
+    type of OIML membership: Member States would receive a score of 2, Corresponding
+    Members a score of 1, and non-members a score of 0. This information is available
+    on the OIML’s website.
+
+
+    #### Data Availability and Accessibility
+
+
+    Several limitations emerged upon closer examination. While current membership
+    data is available, constructing a reliable time series dataset is challenging
+    due to gaps in historical records and limited documentation of changes in membership
+    status over time. To create a precise time series dataset reflecting OIML membership,
+    it is necessary to know the year countries became Member States or Corresponding
+    Members. Currently, this data is not publicly  available.
+
+
+    Another challenge is that some economies have changed their membership status
+    over time, but comprehensive data on these changes is not readily available. For
+    example, Guinea [1]  was previously a Member State but is now a Corresponding
+    Member, while Viet Nam transitioned from Corresponding Member to Member State.
+    Additionally, some economies maintained a form of OIML membership for several
+    years before being delisted, and others have experienced multiple cycles of delisting
+    and relisting. The BIML is making a concerted effort to collect and digitize data
+    on the exact years these changes occurred. We expect this data to be published
+    on the OIML’s website in early 2026.
+
+
+    Figure 1 and Figure 2 show the performance of countries in international QI rankings
+    in relation to the number of years of OIML membership. Data on the years of membership
+    to the OIML and the membership were provided by the BIML. The data reflect only
+    the number of years that have elapsed since a country became a Member State or
+    a Corresponding Member to the OIML. Changes to membership status and gaps in membership
+    are not shown. The OIML was established by an international convention signed
+    in 1955, which entered into force in 1958 when eighteen States became Member States
+    (OIML, 2025). Today, despite having the same amount of experience in the OIML,
+    the performance of these States in both the GQII and QI4SD vary significantly.
+    Interestingly, Jordan and Luxembourg are amongst those States having the longest
+    membership of the OIML with both economies having become Corresponding Members
+    in 1955; they are still listed as Corresponding Members on the OIML’s website.
+    Also noteworthy is that some of the "younger" OIML Member States, with less than
+    two decades of OIML experience, performed better in the GQII 2025 and QI4SD 2024
+    than their counterparts with many more years of OIML membership. These figures
+    simply provide an overview of the situation, with no claims to correlation or
+    causality.
+
+
+    #### Indicator Suitability Assessment
+
+
+    OIML membership is not a reliable indicator of an economy’s legal metrology development
+    or competency. Membership primarily reflects an economy’s willingness to engage
+    with the international legal metrology community, rather than its actual technical
+    capacity or institutional maturity. While Member States must ratify the OIML Convention
+    and pay annual contributions, there is no formal assessment of whether they maintain
+    effective legal metrology frameworks, enforcement mechanisms, or technical infrastructure.
+    Engagement levels vary widely; some countries actively participate in technical
+    work and the OIML Certification System (OIML-CS), while others have minimal involvement
+    or implementation of OIML Recommendations. Corresponding Members may have strong
+    legal metrology systems but remain outside full membership due to political or
+    budgetary reasons. Participation in the OIML-CS is voluntary and limited to a
+    subset of countries, underscoring that membership status alone does not reflect
+    actual competency.
+
+
+    Additionally, membership classifications lack the granularity needed for meaningful
+    economic analysis. Simply categorizing countries as Member States, Corresponding
+    Members or non-members fails to capture important variations in institutional
+    capacity, regulatory enforcement, and technical engagement. Without detailed indicators,
+    critical differences in how legal metrology systems function are obscured, risking
+    oversimplification and misleading conclusions about their economic impact.
+
+
+    It is also important to note that non-membership does not imply the absence of
+    legal metrology. Countries can adopt OIML Recommendations without being members,
+    as these documents are freely accessible. Moreover, some countries have been delisted
+    but may still maintain legal metrology systems.
+
+
+    ##### **Figure 1.** Years of OIML Membership in relation to performance in the
+    GQII 2025
+
+
+    ![Figure 1. Years of OIML Membership in relation to performance in the GQII 2025](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0403-figure01.png/@@images/61a5921d-1347-488d-b63d-8984c26a70bf.png)
+
+
+    ##### **Figure 2.** Years of OIML Membership in relation to performance in the
+    QI4SD Index 2024
+
+
+    ![Figure 2. Years of OIML Membership in relation to performance in the QI4SD Index
+    2024](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0403-figure02.png/@@images/90c701d0-7135-43ef-90b1-fd1fbe38137d.png)
+
+
+    ### 2.2. Participation in the OIML-CS
+
+
+    Launched in 2018, the OIML-CS is a voluntary international system for issuing,
+    registering, and using OIML Certificates and type evaluation reports for measuring
+    instruments, based on OIML Recommendations. It replaced the former OIML Basic
+    Certificate System and Mutual Acceptance Arrangement (Oosterman, 2018). The OIML-CS
+    supports national and regional authorities in streamlining type evaluation and
+    approval processes of measuring instruments subject to legal metrological control
+    and helps instrument manufacturers demonstrate compliance with international requirements
+    where relevant. There are two main forms of participation under the OIML-CS: Issuing
+    Authorities and Utilizers (or both). The system includes two schemes: Scheme A
+    (based on accreditation or peer assessment) and Scheme B (based on self-declaration).
+    Participation is open to OIML Member States and Corresponding Members that commit
+    to accepting and utilizing OIML type evaluation and test reports, when associated
+    with an OIML Certificate issued by an OIML Issuing Authority, for type approval
+    or recognition in their national or regional metrological controls (OIML 2025b).
+
+
+    A potential scoring system based on the OIML Certification System (OIML-CS) could
+    assign countries a score according to their level of participation. Issuing Authorities
+    could be assigned a score of 2, Utilizers a score of 1, and non-participants a
+    score of 0. However, this basic classification should be refined to signal the
+    depth of participation. For Issuing Authorities, the number of scopes covered
+    (from 1 to 23 out of 27 possible) should be factored in. The number of scopes
+    as well as the scheme under which countries participate should be taken into consideration.
+    Measurement instruments are categorized into Scheme A or Scheme B, depending on
+    how compliance with recommendations should be demonstrated. Under Scheme A, a
+    peer-assessment or accreditation is required, while under Scheme B, a self-declaration
+    with supporting evidence is sufficient. Without incorporating these nuances, the
+    scoring system may misrepresent the actual level of legal metrology competency.
+
+
+    #### Data Availability and Accessibility
+
+
+    Upon closer analysis, I identified some limitations of using the OIML-CS as a
+    proxy for legal metrology development. First, only current participation data
+    is publicly available on the OIML website. Historical records on when countries
+    became Utilizers or Issuing Authorities, as well as the specific scopes and schemes
+    they participate in, have not been systematically compiled by the BIML. While
+    some of this information may be retrievable from the minutes of OIML-CS Management
+    Committee meetings (not published online) or CIML meeting documentation (partially
+    available on the OIML website), extracting and structuring this data would require
+    considerable effort – assuming it is all available and made accessible.
+
+
+    Second, the OIML-CS only began in 2018, which limits the length of any potential
+    time series. As most economic analyses require data spanning at least 20-30 years,
+    this restricts its immediate usefulness for such purposes.
+
+
+    Finally, participation in the OIML-CS is still relatively limited, which poses
+    challenges for cross-country analysis. As of May 2025, only 37 economies were
+    listed as Utilizers, 13 of which also serve as Issuing Authorities. Where an organization
+    becomes an OIML Issuing Authority under Scheme A, the OIML Member State must designate
+    at least one Utilizer for that category of measuring instrument. Therefore, issuers
+    also appear as utilizers. This small sample may constrain the generalizability
+    of findings and reduce statistical robustness in broader analyses.
+
+
+    Figure 3 and Figure 4 also show the performance of countries in international
+    QI rankings in relation to the number of years of OIML membership. However, they
+    highlight participation in the OIML-CS. Interestingly, we can see two groups of
+    issuing authorities, one of which being early members of the OIML, while the others
+    joined over twenty years later. Both groups score relatively highly in the GQII
+    2025 and the QI4SD 2024. For utilizers, no clear patterns appear with both years
+    of OIML membership and performance in the GQII 2025 and QI4SD 2024 varyies significantly.
+
+
+    #### Indicator Suitability Assessment
+
+
+    Participation in the OIML-CS could be considered a strong indicator of legal metrology
+    competence because it requires countries to demonstrate technical capability,
+    institutional maturity, and adherence to international standards. Under Scheme
+    A of the OIML-CS, participating economies and their associated test laboratories
+    must undergo peer assessment or accreditation, ensuring that they meet rigorous
+    competence requirements. Participation also implies that national systems are
+    equipped to evaluate, approve, and recognize measuring instruments in line with
+    OIML Recommendations – functions that demand a high level of legal, technical,
+    and administrative infrastructure. However, due to the overall limited participation
+    at present, this indicator should be used in addition to or in combination with
+    another to capture more countries.
+
+
+    ### 2.3. Involvement in OIML Technical Committees, Subcommittees and Project Groups
+
+
+    Technical Committees (TCs) are established to address broad issues in legal metrology,
+    with Subcommittees (SCs) formed under TCs to focus on more specific topics. Within
+    both TCs and SCs, Project Groups (PGs) may be created to work on targeted issues.
+    Each structure allows for different levels of participation: Conveners, Participants,
+    and Observers. A scoring system can be applied to reflect engagement levels –
+    for example, 3 points for Conveners, 2 for Participants, 1 for Observers, and
+    0 for non-participation.
+
+
+    #### Data Availability and Accessibility
+
+
+    Current data is not publicly available in a format suitable for statistical analysis.
+    While participation information for TCs, SCs, and PGs is accessible on the OIML
+    website, it must be retrieved manually by navigating through each level (TC →
+    SC → PG), which makes data collection cumbersome. Time series data is also not
+    publicly available, as key information on the start and end dates of their different
+    phases of activity (e.g., Phase 1, Phase 2) is not published online. Additionally,
+    the timing of when countries joined or exited these groups is also not publicly
+    accessible. However, during my visit to the BIML, I was able to access this information
+    through their internal digital database, which includes data from 2000, offering
+    a reasonable time series. Still, further verification of the dataset by the BIML
+    is required before it can be used confidently.
+
+
+    #### Indicator Suitability Assessment
+
+
+    Participation in TCs, SCs, and PGs offers some insight into a country''s legal
+    metrology competency, particularly when a country takes on active roles such as
+    convener or participant. These roles suggest a certain level of technical capacity
+    and institutional interest. However, participation does not always translate into
+    meaningful involvement. In practice, some countries may be listed as participants
+    or even conveners but contribute little to the actual work. Moreover, participation
+    in these committees/ groups does not necessarily reflect the state or effectiveness
+    of a country’s national legal metrology system. As such, while committee involvement
+    can serve as a complementary indicator, it should be interpreted cautiously and
+    used alongside other metrics.
+
+
+    ##### **Figure 3.** Years of OIML Membership in relation to performance in the
+    GQII 2025
+
+
+    ![Figure 3. Years of OIML Membership in relation to performance in the GQII 2025](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0403-figure03.png/@@images/a5131150-013f-455b-9c34-d53c848d7d6b.png)
+
+
+    ##### **Figure 4.**Years of OIML Membership in relation to performance in the
+    QI4SD Index 2024
+
+
+    ![Figure 4. Years of OIML Membership in relation to performance in the QI4SD Index
+    2024](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0403-figure04.png/@@images/9ad6b41e-1a53-4431-9071-0822bcc0f719.png)
+
+
+    ### 2.4. OIML Surveys on the State of Legal Metrology and use of OIML Recommendations
+    in Member States and Corresponding Members
+
+
+    More than two decades ago, the BIML undertook an initiative to collect information
+    on the state of legal metrology development across Member States and Corresponding
+    Members. A detailed questionnaire was mailed in paper format to participating
+    economies, covering the following areas:
+
+    ![section2.4-list.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0403-list.jpg/@@images/4cb59742-3e8e-42e0-ab27-90e6c9077dc3.jpeg)
+
+
+    The last edition of this survey was published in 1996 with information on 54 Member
+    States and 37 Corresponding Members. Where updated responses were not provided
+    by Member States or Corresponding Members, data from the 1990 edition was used.
+    The survey was ultimately discontinued due to low participation from Member States
+    and Corresponding Members.
+
+
+    Another survey was previously conducted, distributed in paper format via mail,
+    on the OIML Recommendations used by Member States and Corresponding Members. However,
+    no record of this survey or the results were found during my visit. It is likely
+    stored in the BIML archives and would need to be retrieved from there.
+
+
+    #### Data Availability and Accessibility
+
+
+    Given that both surveys were discontinued, no current data is available. The data
+    is not publicly accessible, and the only known edition of one survey is the 1996
+    version, which exists only in paper format. As for the other survey, no records
+    were found during my visit. It remains unclear how many editions were conducted
+    in total or how many are still preserved in the BIML archives.
+
+
+    #### Indicator Suitability Assessment
+
+
+    The surveys have the potential to offer rich sources of data, covering key areas
+    such as legislation, institutional arrangements, technical infrastructure, and
+    the use of OIML Recommendations. Both could be updated and shared with economies
+    affiliated with the OIML, as well as non-member countries, to understand the state
+    of development there. If maintained and updated regularly, it could provide strong
+    indicators of legal metrology development and institutional capacity at the national
+    level. Future surveys should be conducted digitally using online survey tools
+    to ensure easier distribution, higher response rates, and more efficient data
+    processing.
+
+
+    Table 1 summarizes the potential country-level indicators discussed and their
+    limitations.
+
+
+    ##### **Table 1**: Summary of potential country-level indicators of legal metrology
+    competency and their limitations.
+
+
+    ![Table 1](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0403-table1.jpg)
+
+
+    ## 3. Recommendations
+
+
+    The following recommendations arise from the findings of this research:
+
+
+    ### 3.1. Develop a Composite Indicator
+
+
+    None of the individual indicators currently available or attainable, such as OIML
+    membership status, participation in technical work, or involvement in the OIML-CS,
+    are sufficient on their own to capture the complexity of legal metrology competency
+    at the national level. For example, OIML membership signals formal engagement
+    with the international legal metrology community but says little about actual
+    implementation or enforcement capacity. Participation in technical work may suggest
+    expertise or institutional interest, but not all countries listed as participants
+    are actively involved. Similarly, while the OIML-CS highlights countries that
+    are applying harmonized standards, it involves only a limited number of economies
+    and technical scopes.
+
+
+    To achieve the granularity, coverage, and analytical strength required for meaningful
+    cross-country comparisons and economic analysis, a composite indicator incorporating
+    the 3 proxies should be developed. Such a composite metric would help distinguish
+    between countries that are nominally engaged and those that demonstrate robust
+    implementation. It would also support more reliable econometric analysis of the
+    role legal metrology plays in enabling trade, protecting consumers, and lowering
+    compliance costs. However, the data required to construct this indicator must
+    still be systematically collected and verified.
+
+
+    ### 3.2. Digitize Archived Data
+
+
+    The BIML archives contain valuable historical data on legal metrology, participation
+    trends, and institutional developments that are not currently accessible in usable
+    formats. To support research and evidence-based policymaking, this archival material
+    should be prioritized for digitization. Making these records available in structured,
+    machine-readable formats would greatly enhance the ability to build time series
+    datasets, track institutional progress over time. This initiative would require
+    dedicated resources and collaboration with the BIML but would be a strategic investment
+    in long-term data infrastructure.
+
+
+    ### 3.3. Relaunch the OIML Legal Metrology Survey
+
+
+    An updated survey on the status of legal metrology systems would be a valuable
+    tool for collecting data on legal frameworks, institutional structures, technical
+    infrastructure, and the adoption of OIML Recommendations. To ensure usability
+    and broad participation, the survey should be redesigned in digital format using
+    accessible tools such as Google Forms or a similar online platform.
+
+
+    Survey questions should be clearly structured, with dropdown menus and tick boxes
+    where appropriate - for example, to capture which versions of OIML Recommendations
+    are being used. The design should minimize reporting burdens while maximizing
+    data quality and comparability. The survey should also allow for the inclusion
+    of non-OIML members, thereby expanding its relevance and coverage.
+
+
+    If conducted periodically and well-maintained, this survey could become a foundational
+    tool for tracking legal metrology development across a wide range of economies.
+
+
+    ## 4. Conclusions
+
+
+    This paper has examined the strengths and limitations of various proxies, for
+    which data is currently and potentially available, to assess legal metrology competency
+    at the national level. These include OIML membership, participation in technical
+    work, and involvement in the OIML-CS. While each of these indicators offers some
+    insight, none is sufficiently robust or comprehensive on its own to capture the
+    complexity of legal metrology systems across countries. Moreover, data gaps, especially
+    around historical participation and implementation, further limit their analytical
+    value. To address these shortcomings, this paper recommends developing a composite
+    indicator that integrates multiple dimensions of legal metrology capacity. Achieving
+    this will require improved data collection efforts, such as the digitization of
+    archival records. In addition, the revival of standardized, digital surveys could
+    help deepen our understanding of legal metrology competency at the country level
+    and improve the data landscape. Taken together, these steps can lay the foundation
+    for a more evidence-based understanding of legal metrology’s role in supporting
+    trade, consumer protection, and regulatory effectiveness globally.
+
+
+    ## 5. References
+
+
+    [[1]](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/_ftn1) Guinea
+    became a Member State in 1959 but was delisted in 1990. Guinea expressed interest
+    in rejoining the OIML in 2008, and a formal request was submitted to the CIML
+    in 2010, which was declined at the time. Guinea was readmitted as a Corresponding
+    Member in 2013; see [Minutes of the 48th CIML Meeting (2013)](https://www.oiml.org/en/structure/ciml/pdf/48-ciml-minutes-english.pdf).
+
+
+    Birch, J., 2003. Benefit of Legal metrology for the economy and society. Australia.
+
+
+    Harmes-Liedtke, U., Ramkissoon, A.-S., 2024. The State of the Art in Quality Infrastructure
+    Data, in: Bhatnagar, A., Yadav, S., Achanta, V., Harmes-Liedtke, U., Rab, S. (Eds.),
+    Handbook of Quality System, Accreditation and Conformity Assessment. Springer
+    Nature, Singapore, pp. 1–29. [https://doi.org/10.1007/978-981-99-4637-2_49-1](https://doi.org/10.1007/978-981-99-4637-2_49-1)
+
+
+    Harmes-Liedtke, U., Ramkissoon, A.-S., Muñoz, M.M., Waltos, E., 2025. GQII 2025
+    – Global Quality Infrastructure Index (GQII) Program. URL [https://gqii.org/home/gqii-2025/](https://gqii.org/home/gqii-2025/)(accessed
+    2025-12-10).
+
+
+    OIML, 2025. List of Utilizers, Associates and their scopes. URL [https://www.oiml.org/en/oiml-cs/docs/oiml-util-and-assoc-summary-table.pdf](https://www.oiml.org/en/oiml-cs/docs/oiml-util-and-assoc-summary-table.pdf)
+
+
+    OIML, 2025b. Our Members. Int. Organ. Leg. Metrol. URL [https://www.oiml.org/en/structure/members](https://www.oiml.org/en/structure/members)
+    (accessed 2025-12-10).
+
+
+    OIML, 2015. [Modelling the economic impact of legal metrology (OIML E 7)](https://www.oiml.org/en/files/pdf_e/e007-e15.pdf).
+
+
+    Oosterman, C., 2018. [Update on the OIML Certification System (OIML-CS). OIML
+    Bull. 59](https://www.oiml.org/en/oiml-cs/docs/oiml-cs-bulletin-2018-07-cs-update).
+
+
+    PAQI, 2023. TBT/QI Stocktaking Document (No. 4th edition).
+
+
+    Robertson, K., Swanepoel, J.A., 2015. The Economics of Metrology (Research Paper
+    No. 6/2015). Australia.
+
+
+    UNIDO, 2024. Quality Infrastructure for Sustainable Development (QI4SD).'
+- article: 04-20250404
+  text: '## Abstract
+
+
+    Industrial gases, such as oxygen (O2), nitrogen (N2) and argon (Ar), are generally
+    exchanged in cylinders, of volume between 5 L and 50 L, while economic transactions
+    are based on the mass of the gas contained within the cylinders under given filling
+    conditions. The most immediate and, hence, accurate way to quantify the mass of
+    gas contained in a cylinder is the gravimetric method, which requires weighing
+    the cylinder before and after the filling process on a Non-Automatic Weighing
+    Instrument (NAWI), so that the gas mass is obtained as the difference between
+    the two measured values. This method is, however, time and resource consuming
+    and, as such, not sustainable when applied at industrial level. An alternative,
+    time- and resource-effective method is the pressure-based method, where the amount
+    of gas is quantified using the well-known gas law, knowing the volume of the cylinder
+    and measuring gas pressure and temperature during the filling process. In this
+    paper we present a metrological analysis of the pressure-based method, and show
+    its metrological compatibility with the gravimetric method. The analysis has been
+    validated through experiments conducted at industrial gas filling facilities.
+
+
+    ## 1. Introduction
+
+
+    Industrial gases represent a significant market, globally estimated at 100 billion
+    USD and rapidly growing, due to increasing demand in several sectors, such as
+    manufacturing, metallurgy, chemicals, electronics, and healthcare. It is estimated
+    that 1.74 billion tons of gas were produced and sold in 2025 worldwide, with oxygen
+    leading the global market with a 32% share and delivery by cylinders representing
+    37.2 % of all deliveries [1].
+
+
+    These figures indicate the critical importance of a fast and efficient filling
+    procedure in the whole production and delivery process of industrial gases. A
+    widely employed filling method for compressed gases – probably the most widely
+    used – is the so-called pressure-based method, which is suitable for filling cylinders
+    with both single gases and mixtures of gases. Although various standards regulate
+    the filling process and the requirements for the cylinders [2, 3, 4, 5], no specific
+    standards or laws regulate the way in which the quantity of gas in the cylinders
+    at the end of the filling process is measured. This leaves scope for different
+    interpretations as to which measurement method should be used to assess the quantity
+    of gas exchanged in a commercial transaction, which could become particularly
+    critical if the measurement activity falls in the legal metrology domain.
+
+
+    The trade of compressed industrial gases is usually based on the mass of the exchanged
+    gas, not its volume, even though it is stored in cylinders of a fixed size. The
+    most direct way of measuring the amount of the gas contained in a cylinder is
+    the gravimetric method, whereby the cylinder is weighed before and after being
+    filled, and the net mass of gas is obtained as the difference between the two
+    measured values.
+
+
+    However, although accurate, this method is not sustainable at the industrial level,
+    because it is time, resource and energy consuming. It must be applied to every
+    individual cylinder, whereas the filling process is typically an automated process
+    applied to batches of several cylinders – usually 16. Moreover, the filling process
+    estimates the amount of gas delivered to the cylinders by means of the well-known
+    thermodynamic gas law, without any additional operation on the cylinders.
+
+
+    While this method has been accepted for decades as best industrial practice, it
+    lacks a strict metrological characterization aimed at evaluating all uncertainty
+    contributions and an assessment as to whether it is metrologically compatible
+    with the gravimetric method and meets the agreed maximum permissible error, or
+    tolerance, requirements.
+
+
+    In this paper we present a metrological analysis of this pressure-based method
+    to derive the mass of the gas filled into the cylinders from the gas law, identifying
+    all significant contributions to uncertainty, and providing directions on how
+    to evaluate them. We then report the results of experiments conducted at an industrial
+    gas filling facility, utilizing a station that is regularly used for standard
+    filling operations. A comparison of the mass values obtained with those obtained
+    by gravimetric measurements, shows that the commonly employed method is metrologically
+    compatible with the gravimetric one, and is adequate for the intended application.
+
+
+    ## 2. Pressure-based filling method
+
+
+    At industrial filling facilities, gas cylinders are filled following the sequence
+    of operations shown schematically in Figure 1.
+
+
+    ![Figure 1. Sequence of filling operations](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/figure1.png/@@images/2502b0f5-fd1b-41e8-935c-0b4ebcdc25ea.png)
+
+
+    ##### **Figure 1**. Sequence of filling operations
+
+
+    The gas is stored in liquid phase at cryogenic temperature and is transferred,
+    by means of a cryogenic pump, to a heat exchanger (the cryogenic vaporizer), where
+    the liquid-gas phase transformation occurs. The gas is then sent to the filling
+    station, where it is filled into the cylinders until the filling pressure reaches
+    the preset condition.
+
+
+    When gas mixtures are considered, each gas is sequentially sent to the filling
+    station and is filled into the cylinders until the filling pressure reaches the
+    preset partial pressure. Since the measurement process can be considered, in principle,
+    as the same for single-gas and gas-mixture filling operations, which differ only
+    for the preset conditions, the simplest case of single-gas filling operations
+    is considered here, without loss of generality.
+
+
+    The thermodynamics of the filling process follows the well-known gas law:
+
+
+    ![equation 1](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-eqn01.jpg/@@images/265088cb-c124-480b-a336-bb99a3229b8b.jpeg)
+
+
+    (1)
+
+
+    where:
+
+
+    - *P* is the gas absolute pressure;
+
+    - *vm* is the gas molar volume;
+
+    - *Z* is the gas compressibility factor at the given pressure and temperature
+    and can be obtained from the NIST Standard Reference Database 23 - “NIST Reference
+    Fluid Thermodynamic and Transport Properties” [6] ;
+
+    - *R* is the universal gas constant;
+
+    - *T* is the gas absolute temperature.
+
+
+    Considering the gas density *r* under the above conditions, the molar mass *M*
+    = *ρ* *vm* is obtained. Similarly, given the volume *Vc* of the cylinder, the
+    mass of gas filled into the cylinder, under the above filling conditions is given
+    by:
+
+
+    ![equation 2](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-eqn02.jpg/@@images/cca6e723-7e19-4152-a377-7ea0b9514623.jpeg)
+
+
+    (2)
+
+
+    Inserting the molar volume given by (1) into (2), the mass of the gas filled into
+    the cylinder is obtained:
+
+
+    ![equation 3](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-eqn03.jpg/@@images/2d3fe998-5a3d-4979-b9f2-5a5dfd6ced86.jpeg)
+
+
+    (3)
+
+
+    Equation (3) shows that the mass of the gas filled into the cylinder can be obtained
+    from the cylinder volume *Vc* and measuring the absolute pressure *P* and the
+    absolute temperature *T* of the gas at the end of the filling process.
+
+
+    While in theory (3) provides the exact mass value, it does not take into account
+    the different contributions to uncertainty that affect the measured quantities
+    and, consequently, the quantities – such as the compressibility factor *Z* – that
+    depend on the measured quantities.
+
+
+    ## 3. Uncertainty budget
+
+
+    The different contributions to uncertainty are considered in the uncertainty budget
+    shown in Figure 2.
+
+
+    ![Figure 2. Uncertainty components.](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-figure2.png/@@images/60cf9451-c715-4562-81f2-2f44316e6b30.jpeg)
+
+
+    ##### **Figure 2.** Uncertainty budget for the gas mass provided by (3).
+
+
+    The following components can be identified.
+
+
+    - *u* ( *T* ) is the standard uncertainty associated with the measured value of
+    gas temperature. It is obtained by combining three components:
+
+    - *ud* ( *T* ) is the definitional uncertainty contribution: it considers that
+    the actual measured temperature is that of the external surface of the cylinder,
+    and, hence, it takes into account the uncertainty in the evaluation of the internal
+    gas temperature from the measured external surface temperature;
+
+    - *ui* ( *T* ) is the instrumental uncertainty obtained from the calibration certificate,
+    issued by an accredited calibration lab, of the thermometer (or temperature sensor)
+    employed to measure the temperature of the cylinder external surface;
+
+    - *ur* ( *T* ) is the uncertainty contribution associated with the thermometer
+    resolution.
+
+    - *u* ( *P* ) is the standard uncertainty associated with the pressure measurement.
+    It is obtained by combining three components:
+
+    - *ui* ( *P* ) is the instrumental uncertainty obtained from the calibration certificate,
+    issued by an accredited calibration lab, of the instrument employed to measure
+    the gas pressure inside the cylinder;
+
+    - *ur* ( *P* ) is the uncertainty contribution associated with the instrument
+    resolution;
+
+    - *up* ( *P* ) is the uncertainty contribution associated with the possible parallax
+    errors that may occur when reading analog pressure gauges.
+
+    - *u* ( *Vc* ) is the standard uncertainty associated with the value assigned
+    to the cylinder volume. It is obtained by combining two components:
+
+    - *up* ( *Vc* ) is the uncertainty contribution due to the variability in the
+    cylinder production process that results in a dispersion of volume values about
+    the rated value;
+
+    - *u* Δ *P* ( *Vc* ) is the uncertainty contribution associated with the estimated
+    volume increment due to the pressure increase during the filling process.
+
+    - *u* ( *Z* ) is the standard uncertainty value associated with the compressibility
+    factor *Z* of the considered gas under the pressure and temperature conditions
+    at the end of the filling process. Even though the values provided by NIST [6]
+    have negligible uncertainty, the pressure and temperature values for which they
+    are obtained are affected by the uncertainty contributions identified above. Therefore,
+    the *Z* values obtained are also distributed over an interval related to the possible
+    variations of the pressure and temperature values. The *u* ( *Z* ) uncertainty
+    contribution is evaluated according to this interval.
+
+
+    These uncertainty contributions can be combined, according to the uncertainty
+    propagation law [7], to obtain the combined standard uncertainty *u*(*Wc*) associated
+    with the *Wc* value given by (3). Considering that *Z* depends directly on the
+    measured values of *P* and *T*, and hence a full direct correlation must be considered
+    between *Z* and *P* and between *Z* and *T*, the combined standard uncertainty
+    is given by:
+
+
+    ![equation 4](https://www.oiml.org/0404-eqn04.jpg/@@images/8d6520f9-83ff-4878-914e-af6351a84a15.jpeg)
+
+
+    (4)
+
+
+    where, according to (3):
+
+
+    - ![0404-eqn04_a.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-eqn04_a.jpg/@@images/a015ac5b-1711-457a-942e-b66a113f938c.jpeg)
+
+    - ![0404-eqn04_b.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-eqn04_b.jpg/@@images/511fa834-d0ce-432f-9ccc-b1faa7f78f3b.jpeg)
+
+    - ![0404-eqn04_c.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-eqn04_c.jpg/@@images/95d98eba-863a-41f5-bddb-cc319eafdab1.jpeg)
+
+    - ![0404-eqn04_d.jpg](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-eqn04_d.jpg/@@images/9e600eab-8ae2-4230-b4c4-2e2666062e10.jpeg)
+
+
+    ## 4. Evaluation of the uncertainty contributions
+
+
+    In order to assess whether the measurement method is adequate for the intended
+    use, including when the measurement application falls within the legal metrology
+    domain, the uncertainty contributions identified in the previous section must
+    be evaluated. To this purpose, Assogastecnici [a] shared the knowledge of its
+    member companies about the filling process and the employed equipment and promoted
+    controlled filling experiments on the filling facilities of its member companies,
+    thus obtaining the results reported in the following sections.
+
+
+    ### 4.1 Evaluation of *u*(*Vc*)
+
+
+    Each cylinder undergoes periodic verifications imposed by law, and therefore there
+    exists a database of thousands (and sometimes tens of thousands) of values of
+    cylinder volume. For the most commonly used cylinder sizes, we can thus determine
+    the mean volume and the standard deviation of the distribution of the values.
+    The obtained standard deviation is the *up*(*Vc*) standard uncertainty contribution
+    associated with the dispersion of volume values. Table 1 shows the values obtained
+    for cylinders of volume 5 L, 14 L, 40 L, and 50 L.
+
+
+    ##### **Table 1**. Mean volume values (*V*c) and standard uncertainty contributions
+    (*up*(*V*c)) associated with the dispersion of volume values, for cylinders of
+    rated volume *V*r.
+
+
+    ![Table 1. Mean volume values and standard uncertainty contributions associated
+    with the dispersion of volume values, for cylinders of rated volume Vr.](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-table01.jpg/@@images/78e76068-d691-4ea0-b858-e35f12738fbc.jpeg)
+
+
+    The data shown in Table 1 refer to the cylinder volume at atmospheric pressure.
+    During the filling process, the volume increases slightly due to the increased
+    pressure. This variation, and the associated standard uncertainty contribution
+    *u*Δ*P*(*Vc*), have been evaluated theoretically for the expected pressure [b]
+    at the end of the filling process, starting from the cylinder design data, and
+    the obtained values have been experimentally validated by immersing the cylinders
+    in water before and after filling. Table 2 reports the correction factors for
+    the average volumes and the associated standard uncertainty contributions, for
+    the same rated volumes as considered in Table 1.
+
+
+    ##### **Table 2.**. Correction factors (Δ*V*c) and associated standard uncertainty
+    contributions (*u*Δ*P*(*V*c)) for the cylinder volumes due to the increment of
+    the internal pressure, for cylinders of rated volume *V*r.
+
+
+    ![Table 2. Correction factors and associated standard uncertainty contributions
+    for the cylinder volumes due to the increment of the internal pressure, for cylinders
+    of rated volume Vr.](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-table02.jpg/@@images/0530c564-e568-4641-b34e-47d117dc5c6b.jpeg)
+
+
+    The volume to be considered in (3) is therefore given by:
+
+
+    ![equation 5](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-eqn05.jpg)
+
+
+    (5)
+
+
+    and the associated uncertainty is given by:
+
+
+    ![equation 6](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-eqn06.jpg/@@images/b93f4ba0-80fa-480e-a417-0d39e1768590.jpeg)
+
+
+    (6)
+
+
+    ### 4.2 Evaluation of *u*(*T*)
+
+
+    According to the considerations reported in Section 3, three components contribute
+    to the evaluation of the standard uncertainty associated with the measured gas
+    temperature. The component that is most difficult to evaluate is *u*d(*T*), associated
+    with the difference Δ*T*g,s between the desired gas temperature and the measured
+    temperature of the cylinder external surface. The theoretical determination of
+    such a difference involves a number of parameters, related to the heat-transfer
+    equation, that are almost impossible to estimate. This difference was therefore
+    determined experimentally by letting the cylinders cool down in controlled environments.
+    The process involved monitoring the thermal transient of pressure and temperature
+    until the gas, the cylinder wall, and the environment reached a state of thermal
+    equilibrium. By applying the gas law, it is possible to extrapolate the gas temperature
+    at the beginning of the cooling process, which corresponds to the end of the filling
+    process.
+
+
+    The experiments repeated under different conditions showed an average temperature
+    difference of +1 °C of the gas over the external cylinder surface, with a standard
+    deviation of 0.29 °C. Consequently, the gas temperature is obtained by applying
+    a +1 °C correction to the measured temperature of the cylinder external surface
+    and it is assumed that the corresponding uncertainty contribution is *u*d(*T*)
+    = 0.29 °C.
+
+
+    The calibration certificate of the temperature sensor employed provided a calibration
+    standard uncertainty *u*i(*T*) = 0.15 °C. The instrument resolution is 1 °C and
+    therefore, assuming a uniform distribution over interval ±0.5 °C, the component
+    of standard uncertainty associated with the sensor resolution is given by *ur*(*T*)
+    = 0.29 °C.
+
+
+    The standard uncertainty associated with the temperature measurement is therefore
+    given by:
+
+
+    ![equation 7](https://www.oiml.org/0404-eqn07.jpg/@@images/2002d365-261d-494b-9a80-2aad83c677ad.jpeg)
+
+
+    (7)
+
+
+    which for the experiments performed yields *u*(*T*) = 0.43 °C.
+
+
+    ### 4.3 Evaluation of *u*(*P*)
+
+
+    According to the considerations reported in Section 3, two components contribute
+    to the evaluation of the standard uncertainty associated with the measured gas
+    pressure, independently of the type of employed instrument, while a third component
+    shall be additionally considered when the employed instrument is an analogue gauge.
+
+
+    The first component, *ui*(*P*), is obtained from the calibration certificate and,
+    for the instrument employed in the reported validation experiment, it is: *u*i(*P*)
+    = 130 kPa = 1.3 bar [c].
+
+
+    The second component (*u*r(*P*)) is the uncertainty contribution associated with
+    the instrument resolution. In the validation experiment, a digital instrument
+    was employed, with a 1 bar resolution, corresponding to the value assigned to
+    the least significant digit. Therefore, assuming a uniform distribution of the
+    resolution error in a ±0.5 bar interval, the standard uncertainty contribution
+    associated with the instrument resolution is given by *u*r(*P*) = 0.29 bar.
+
+
+    If an analogue gauge is used, a third contribution (*u*p(*P*)) associated to a
+    possible parallax error shall be considered. To evaluate this contribution, at
+    the end of the filling process, the gauge is repeatedly read by several operators
+    so that no less than 10 readings are obtained. The standard deviation of such
+    readings is then assigned to *u*p(*P*).
+
+
+    The resulting standard uncertainty, for the pressure measurement, is hence given
+    by:
+
+
+    ![equation 8](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-eqn08.jpg/@@images/c5480ac0-092e-42d5-b232-97bc2080680f.jpeg)
+
+
+    (8)
+
+
+    In the considered validation experiment, a digital instrument was used so there
+    was no parallax error (*u*p(*P*)  = 0), and, according to the above data, *u*(*P*)
+    = 1.3 bar.
+
+
+    ### 4.4 Evaluation of *u*(*Z*)
+
+
+    As stated in the previous section 3, the compressibility factor *Z* is obtained
+    from the NIST database [6], starting from the measured values of *T* and *P*,
+    for which the standard uncertainties are respectively *u*(*T*) and *u*(*P*). From
+    these values, we can estimate the possible interval of variation for *T* and *P*,
+    and, hence, the possible interval of variation for *Z*. Assuming a value *z* for
+    such an interval, and assuming that the values that can be assigned to *Z* are
+    uniformly distributed over this interval, the standard uncertainty associated
+    with *Z* is given by:
+
+
+    ![equation 9](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-eqn09.jpg/@@images/a8736838-74f4-4958-9725-0ea67a067b8c.jpeg)
+
+
+    (9)
+
+
+    ## 5. Results of the validation experiment
+
+
+    Having evaluated all components of uncertainty, it is possible to apply (4) and
+    obtain the standard uncertainty *u*(*Wc*) associated with the obtained value *Wc*
+    for the mass of gas filled into the cylinders.
+
+
+    The filling procedure was repeated several times, with different gases (O2, N2
+    and Ar) on batches of 16 cylinders. Pressure and temperature were measured at
+    the end of the filling process and again after the cylinders cooled down to ambient
+    temperature, so that gas, cylinder wall and environment could be considered in
+    a state of thermal equilibrium. In such a way, the assumption made on the temperature
+    difference between the internal gas and the cylinder external surface could be
+    verified.
+
+
+    Each cylinder was weighed on a calibrated NAWI before being filled, and was weighed
+    again, on the same NAWI, after being filled. The mass of the gas filled into each
+    cylinder was then estimated by computing the difference between the two measured
+    weights. The repeatability *u*rep(*W*) of the employed NAWI was experimentally
+    evaluated as the standard deviation of 20 measurements of the same cylinder. Since
+    the same NAWI was used to weigh the cylinders before and after being filled, and
+    was thus employed as a mass comparator, the only contributions to uncertainty
+    were the repeatability and resolution (*ur*(*W*)). Therefore, the standard uncertainty
+    associated with the gravimetric measurement of the gas mass is given by:
+
+
+    ![equation 10](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-eqn10.jpg/@@images/3ee94eb4-40db-4c23-8749-904fa6537e9e.jpeg)
+
+
+    (10)
+
+
+    In the considered validation experiment we obtained *u*(*W*) = 3.3 g.
+
+
+    Figure 3 shows the measured values of the mass of N2 gas filled into a batch of
+    16 cylinders with rated volume of 40 L at one of the filling facilities.
+
+
+    ![Figure 3. Measured values of the mass of gas filled into each of 16 cylinders.](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0404-figure3.png/@@images/c477dd32-5813-4e6b-a645-3a0c93d54971.png)
+
+
+    ##### **Figure 3.** Values of the mass of N2 gas filled into each of 16 cylinders,
+    measured by means of the gravimetric method (green line), applying (3) at the
+    end of the filling process (grey line) and after the cylinders have cooled down
+    to ambient temperature (blue line). The orange line shows the values obtained
+    from (3) under the reference conditions of 200 bar and 15 °C and considering the
+    rated volume of 40 L for all cylinders, since this value is generally used in
+    the transactions. The vertical bars represent the intervals defined by the expanded
+    uncertainty (*k* = 2) about the measured values.
+
+
+    The green line shows the values of mass measured by means of the gravimetric method.
+    This method being the most accurate one, these values are considered as reference
+    values. The difference of measured values between the cylinders in the batch is
+    due to the differences in the actual volume of the cylinders and the unavoidable
+    slight differences in the temperature and pressure of each cylinder that result
+    in different quantities of gas filled into them.
+
+
+    The grey and blue lines show the mass values obtained by applying (3) to the measured
+    pressure and temperature at the end of the filling process (grey line) and after
+    the cylinders cooled down to ambient temperature (blue line). The vertical error
+    bars represent the intervals, about the measured values, of amplitude ±*U*(*Wc*),
+    where *U*(*Wc*) = 2*u*(*Wc*) is the expanded uncertainty obtained by multiplying
+    the standard uncertainty given by (4) by a coverage factor *k* = 2.
+
+
+    It is seen that the values provided by (3) at the end of the filling process (grey)
+    and after the cooling time (blue) are metrologically compatible with each other
+    and with the values obtained from the gravimetric method (green). Moreover, the
+    estimated expanded uncertainty was always less than 5 % of the measured value,
+    so the employed measurement method is adequate to ensure that the quantity of
+    gas filled into the cylinders is compliant with the 10 % tolerance that is generally
+    agreed upon by the parties in gas trading.
+
+
+    The orange line in Figure 3 shows the theoretical values obtained by (3) under
+    the reference conditions of 200 bar and 15 °C for a rated volume of 40 L. These
+    values are also compatible with the measured ones, thus showing that the conditions
+    set to stop the filling process were correctly evaluated.
+
+
+    The same experiment was repeated with different gases (O2 and Ar), with different
+    rated volumes, and in different filling facilities. Similar results to those shown
+    in Figure 3 were obtained each time: in particular, the expanded uncertainty was
+    always less than 5 % of the measured value and the results provided by the pressure-based
+    filling method (3) and the gravimetric method were always compatible, with a computed
+    normalized error always less than 1.
+
+
+    ## 6. Conclusions
+
+
+    Based on a study promoted by Assogastecnici (an Italian association representing
+    companies that produce and distribute industrial gases) and developed on the basis
+    of theoretical considerations as well as experimental results, this paper has
+    shown that the measurement method that quantifies the gas filled into cylinders
+    by processing the pressure and temperature values measured at the end of a pressure-based
+    filling process provides results metrologically compatible with those obtained
+    by means of the accurate but far less efficient gravimetric method, thus proving
+    the validity of the method used.
+
+
+    The different uncertainty components affecting the measurement method have been
+    identified, evaluated and combined according to the uncertainty propagation law
+    [7]. Particular attention was paid to the identification and evaluation of the
+    uncertainty components related to temperature measurements, to estimate the gas
+    temperature from the measured cylinder external temperature.
+
+
+    Carefully designed experiments aimed at collecting in-field data from the filling
+    stations employed under normal operating conditions proved that the values obtained
+    by processing pressure and temperature values measured at the end of the filling
+    process are metrologically compatible with those obtained by processing pressure
+    and temperature data collected after the gas reached a state of thermal equilibrium
+    with the environment, thus proving the validity of the assumptions.
+
+
+    The evaluated uncertainty proved that the method is adequate for the intended
+    use of delivering quantities of gas well below the required 10 % tolerance and
+    thus complies with the commercial uses allowed by international laws and regulations.
+    Furthermore, the analysis of the individual uncertainty contributions provides
+    information about where it would be most effective to act in case a reduction
+    of the uncertainty of the final result is necessary.
+
+
+    We conclude that the pressure-based filling method traditionally employed at industrial
+    level to quantify the gas filled into cylinders is metrologically adequate for
+    its intended use and may therefore be employed when the measurement activity falls
+    inside the legal metrology field.
+
+
+    ## References
+
+
+    [1] Mordor Intelligence, Industrial Gas Market Size & Share Analysis - Growth
+    Trends & Forecasts (2025 - 2030) Source: [https://www.mordorintelligence.com/industry-reports/industrial-gas-market](https://www.mordorintelligence.com/industry-reports/industrial-gas-market).
+
+
+    [2] CGA P-15: Standard for the Filling of Nonflammable Compressed Gas Cylinders,
+    2022.
+
+
+    [3] EIGA Doc. 30/22, The safe preparation of gas mixtures, 2022.
+
+
+    [4] ISO 10286:2021, Gas cylinders. Vocabulary, 2021.
+
+
+    [5] ISO 11755:2005, Gas cylinders – Cylinder bundles for compressed and liquefied
+    gases (excluding acetylene) – Inspection at time of filling, 2005.
+
+
+    [6] L. Huber, E. W. Lemmon, I. H. Bell, M. Q. McLinden, The NIST REFPROP Database
+    for Highly Accurate Properties of Industrially Important Fluids, *Industrial &
+    Engineering Chemistry Research,*2022, 61 (42), pp. 15449-15472.
+
+
+    [7] ISO/IEC Guide 98-3:2008, Uncertainty of measurement. Part 3: Guide to the
+    expression of uncertainty in measurement (GUM:1995), 2008.
+
+
+    ## Footnotes
+
+
+    [a] Assogastecnici is the Italian association of companies that produce and distribute
+    industrial, specialty, and medical gases. Its member companies together represent
+    roughly 95% of the national market.
+
+
+    [b] Strictly, the volume variation should be evaluated at the actual pressure
+    measured at the end of the filling process, instead of the expected one. Due to
+    the small variation between these two values observed in practice, the resulting
+    variation on the volume increment is well within the estimated uncertainty and
+    can, hence, be neglected.
+
+
+    [c] Although not an SI unit, the measurement unit traditionally employed in this
+    field is the bar, which is therefore used in the following.'
+- article: 05-20250405
+  text: 'Following the successful inaugural edition in Hamburg in 2023, the 2nd International
+    Conference of Weighing (ICW) will take place from 8 to 10 June 2026, in Kitakyushu,
+    Japan. Hosted by the Japan Measuring Instruments Federation (JMIF) and organized
+    by two Steering Committees from around the globe, ICW 2026 will bring together
+    the global metrology community to explore the theme *Innovative Weighing Solutions
+    for a Sustainable World*.
+
+
+    ![ICW 2026](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0405-icw-01.png/@@images/95d398af-044a-483d-b185-0f8d6224dba9.png)
+
+
+    This edition places sustainability at the centre of its agenda, emphasizing the
+    critical role of high-precision measurement in addressing global challenges. From
+    climate monitoring and resource efficiency to responsible production and innovation,
+    the conference will highlight how scientific metrology underpins progress toward
+    key UN Sustainable Development Goals. The programme will feature three parallel
+    tracks – Legal, Scientific, and Applied Metrology – with a strong emphasis on
+    the scientific dimension. Researchers and institutions will have the opportunity
+    to present cutting-edge work, exchange methodologies, and engage in interdisciplinary
+    dialogue. A highlight of the programme will be a keynote lecture by Nobel Laureate
+    Professor Takaaki Kajita, who will speak on *Extreme Measurements and Gravitational
+    Wave Astronomy*. New elements in 2026 include a poster session focused on sustainability,
+    with active participation from students and early-career scientists, and a technical
+    tour on Day 3, offering insights into local innovations and measurement practices.
+
+
+    The conference will be held at the Kitakyushu International Conference Center,
+    conveniently located near Fukuoka Airport and accessible via Japan’s high-speed
+    rail network. Attendees will benefit from exhibitions, poster sessions, and networking
+    opportunities with peers from all continents and over 30 countries, fostering
+    global collaboration in the metrology community and exchange between scientists
+    and practitioners.
+
+
+    ICW 2026 offers a unique platform for the metrology community to shape the future
+    of weighing in service of a more sustainable world. Travel and accommodation guidance
+    will be provided to support international participants.
+
+
+    ### Key dates
+
+
+    #### 27 February 2026
+
+
+    - [Deadline for submission of abstracts for presentations](https://www.weighingconference.com/call-for-submissions/call-for-abstracts/index.html)
+
+
+    #### 31 March 2026
+
+
+    - [Close of early-bird registrations](https://www.weighingconference.com/registration/index.html)
+
+
+    #### 31 March 2026
+
+
+    - [Deadline for submission of abstracts for posters](https://www.weighingconference.com/call-for-submissions/call-for-posters/index.html)
+
+
+    #### 17 April 2026
+
+
+    - [Deadline for submission of manuscripts for publication in the proceedings](https://www.weighingconference.com/call-for-submissions/call-for-posters/index.html)
+
+
+    #### 22 May 2026
+
+
+    - [Deadline for registrations](https://www.weighingconference.com/registration/index.html)
+
+
+    ### More information
+
+
+    For full details please visit the conference website at:
+
+
+    [https://www.weighingconference.com](https://www.weighingconference.com/index.html)
+
+
+    ![Kitakyushu International Conference Center](https://www.oiml.org/en/publications/oiml-bulletin/2025-04/images/0405-icw-02.jpeg/@@images/c34c11e9-4427-4f7d-9d84-0cc6572883c3.jpeg)'

@@ -1,0 +1,268 @@
+schema_version: 1
+id: 2003-04
+pubid: OIML Bulletin 2003-04
+dir: 2003/04
+era: digital-pdf
+volume: XLIV
+issue_number: '4'
+published: 2003-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_oct_2003.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2003-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2003-04-02
+  slug: selection-of-standard-weights-for-calibration-of-weighing
+  title: Selection of standard weights for calibration of weighing instruments
+  authors:
+  - Teuvo Lammi
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 16
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-selection-of-standard-weights-for-calibration-of-weighing.md
+- seq: 3
+  pubid: OIML Bulletin 2003-04-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2003-04-04
+  slug: the-metrology-system-in-chile-present-situation-and-outlook
+  title: 'The metrology system in Chile: Present situation and outlook'
+  authors:
+  - Hartmut Apel and Ignacio Lira
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 17
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-the-metrology-system-in-chile-present-situation-and-outlook.md
+- seq: 5
+  pubid: OIML Bulletin 2003-04-05
+  slug: measurement-support-services-alfred-menyhard
+  title: Measurement support services, Alfréd Menyhârd
+  authors: []
+  lang: fr
+  section: evolutions
+  kind: article
+  pages:
+    from: 22
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-measurement-support-services-alfred-menyhard.md
+  title_fr: Measurement support services, Alfréd Menyhârd
+- seq: 6
+  pubid: OIML Bulletin 2003-04-06
+  slug: seminar-2020
+  title: ■ seminar 2020
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-seminar-2020.md
+- seq: 7
+  pubid: OIML Bulletin 2003-04-07
+  slug: legal-metrology-tendencies-in-the-russian-federation
+  title: Legal metrology tendencies in the Russian Federation
+  authors:
+  - Alexander Astashenkov
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 29
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-legal-metrology-tendencies-in-the-russian-federation.md
+- seq: 8
+  pubid: OIML Bulletin 2003-04-08
+  slug: legal-metrology-in-2020-role-of-governments-in-africa-s
+  title: Legal metrology in 2020 - Role of governments in Africa's developing countries
+  authors:
+  - Jackai Derrick Mosima
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 30
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-legal-metrology-in-2020-role-of-governments-in-africa-s.md
+- seq: 9
+  pubid: OIML Bulletin 2003-04-09
+  slug: perspective-for-china-s-legal-metrology
+  title: Perspective for China's legal metrology
+  authors:
+  - Li Dai
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 33
+    to: 60
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-perspective-for-china-s-legal-metrology.md
+- seq: 10
+  pubid: OIML Bulletin 2003-04-10
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-update.md
+  title_en: ■ update
+- seq: 11
+  pubid: OIML Bulletin 2003-04-11
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2003.05 -
+    2003.07'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 12
+  pubid: OIML Bulletin 2003-04-12
+  slug: reports-oiml-workshop-report-maa
+  title: 'Reports: OIML Workshop Report: MAA'
+  authors:
+  - Checklists
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-reports-oiml-workshop-report-maa.md
+- seq: 13
+  pubid: OIML Bulletin 2003-04-13
+  slug: coomet-tc-2-meeting-19th-welmec-committee-meeting-53rd-cecip
+  title: COOMET TC 2 Meeting 19th WELMEC Committee Meeting 53rd CECIP General Assembly
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-coomet-tc-2-meeting-19th-welmec-committee-meeting-53rd-cecip.md
+- seq: 14
+  pubid: OIML Bulletin 2003-04-14
+  slug: international-conference-the-role-of-metrology-in-the
+  title: 'International Conference: The role of metrology in the conditions of a globalized
+    market'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-international-conference-the-role-of-metrology-in-the.md
+- seq: 15
+  pubid: OIML Bulletin 2003-04-15
+  slug: notices
+  title: Notices
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-notices.md
+- seq: 16
+  pubid: OIML Bulletin 2003-04-16
+  slug: new-ciml-member-oiml-meetings-committee-drafts-received-by
+  title: New CIML Member; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-new-ciml-member-oiml-meetings-committee-drafts-received-by.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

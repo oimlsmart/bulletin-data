@@ -1,0 +1,211 @@
+schema_version: 1
+id: 2004-03
+pubid: OIML Bulletin 2004-03
+dir: 2004/03
+era: digital-pdf
+volume: XLV
+issue_number: '3'
+published: 2004-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_july_2004.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2004-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2004-03-02
+  slug: new-method-and-instrument-for-heat-metering-and-billing
+  title: New method and instrument for heat metering and billing
+  authors:
+  - Paul Darvariu
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 13
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-new-method-and-instrument-for-heat-metering-and-billing.md
+- seq: 3
+  pubid: OIML Bulletin 2004-03-03
+  slug: dissemination-of-the-mass-unit-from-1-kg-reference-standards
+  title: Dissemination of the mass unit from 1 kg reference standards to weights of
+    Class Ej between (1...10) kg
+  authors:
+  - Adriana Valcu and Constantin Militaru
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 14
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-dissemination-of-the-mass-unit-from-1-kg-reference-standards.md
+- seq: 4
+  pubid: OIML Bulletin 2004-03-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-evolutions.md
+- seq: 5
+  pubid: OIML Bulletin 2004-03-05
+  slug: history-and-worldwide-use-of-the-term-weights-amp-measures
+  title: History and worldwide use of the term “Weights &amp; Measures”
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 20
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-history-and-worldwide-use-of-the-term-weights-amp-measures.md
+- seq: 6
+  pubid: OIML Bulletin 2004-03-06
+  slug: detlev-mencke
+  title: Detlev Mencke
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-detlev-mencke.md
+  title_en: Detlev Mencke
+- seq: 7
+  pubid: OIML Bulletin 2004-03-07
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-update.md
+  title_en: ■ update
+- seq: 8
+  pubid: OIML Bulletin 2004-03-08
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2004.02 -
+    2004.04'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 28
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 9
+  pubid: OIML Bulletin 2004-03-09
+  slug: assessment-of-oiml-activities-2003
+  title: Assessment of OIML Activities, 2003
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 33
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-assessment-of-oiml-activities-2003.md
+- seq: 10
+  pubid: OIML Bulletin 2004-03-10
+  slug: meeting-reports-sadcmel-update
+  title: 'Meeting Reports: SADCMEL: Update'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-meeting-reports-sadcmel-update.md
+- seq: 11
+  pubid: OIML Bulletin 2004-03-11
+  slug: coomet-legal-metrology-working-group
+  title: 'COOMET: Legal Metrology Working Group'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 39
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-coomet-legal-metrology-working-group.md
+  title_en: 'COOMET: Legal Metrology Working Group'
+- seq: 12
+  pubid: OIML Bulletin 2004-03-12
+  slug: new-members-oiml-meetings-committee-drafts-received-by-the
+  title: New Members; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-new-members-oiml-meetings-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

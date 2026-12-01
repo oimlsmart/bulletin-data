@@ -1,0 +1,301 @@
+schema_version: 1
+id: 1984-02
+pubid: OIML Bulletin 1984-02
+dir: 1984/02
+era: image
+volume: XXV
+issue_number: '2'
+published: 1984-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1984-bulletin-95.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1984-02-01
+  slug: finlande-legal-metrology-in-finland-par-u-lahteenmaki-et-e
+  title: FINLANDE — Legal metrology in Finland, par U. LÀHTEENMÀKI et E. RAITANEN
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: FINLANDE — Legal metrology in Finland, par U. LÀHTEENMÀKI et E. RAITANEN
+- seq: 2
+  pubid: OIML Bulletin 1984-02-02
+  slug: tchecoslovaquie-organization-of-metrology-in
+  title: TCHECOSLOVAQUIE — Organization of metrology in Czechoslovakia, par V.SINDELAR
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: TCHECOSLOVAQUIE — Organization of metrology in Czechoslovakia, par V.SINDELAR
+- seq: 3
+  pubid: OIML Bulletin 1984-02-03
+  slug: u-r-s-s-l-heritage-createur-de-d-l-mendeleev-et-l-etat
+  title: U.R.S.S. — L'héritage créateur de D.l. Mendeleev et l’état actuel du progrès
+    de la métrologie, par Yu.V. TARBEEV
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: U.R.S.S. — L'héritage créateur de D.l. Mendeleev et l’état actuel du progrès
+    de la métrologie, par Yu.V. TARBEEV
+- seq: 4
+  pubid: OIML Bulletin 1984-02-04
+  slug: reunion-du-conseil-de-developpement-de-l-oiml
+  title: Réunion du Conseil de Développement de l’OIML
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Conseil de Développement de l’OIML
+- seq: 5
+  pubid: OIML Bulletin 1984-02-05
+  slug: rapport-sur-les-activites-de-l-oiml-pour-les-pays-en
+  title: Rapport sur les activités de l’OIML pour les pays en développement
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 6
+  source_url: null
+  file: null
+  title_fr: Rapport sur les activités de l’OIML pour les pays en développement
+- seq: 6
+  pubid: OIML Bulletin 1984-02-06
+  slug: meeting-of-the-oiml-development-council
+  title: Meeting of the OIML Development Council
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 5
+  source_url: null
+  file: null
+  title_en: Meeting of the OIML Development Council
+- seq: 7
+  pubid: OIML Bulletin 1984-02-07
+  slug: report-on-oiml-activities-for-developing-countries
+  title: Report on OIML activities for developing countries
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1984-02-08
+  slug: asmo-metrology-activities-of-the-arab-organization-for
+  title: ASMO — Metrology activities of the Arab Organization for Standardization
+    and Metrology, par A. HADDAD
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ASMO — Metrology activities of the Arab Organization for Standardization
+    and Metrology, par A. HADDAD
+- seq: 9
+  pubid: OIML Bulletin 1984-02-09
+  slug: unido-quality-control-standardization-and-metrology
+  title: UNIDO — Quality control, standardization and metrology programme of the United
+    Nations Industrial Development Organization, par R. SCUMlED
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: UNIDO — Quality control, standardization and metrology programme of the
+    United Nations Industrial Development Organization, par R. SCUMlED
+- seq: 10
+  pubid: OIML Bulletin 1984-02-10
+  slug: litterature
+  title: Littérature
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Littérature
+- seq: 11
+  pubid: OIML Bulletin 1984-02-11
+  slug: vocabulaire-international-de-metrologie
+  title: Vocabulaire International de Métrologie
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Vocabulaire International de Métrologie
+- seq: 12
+  pubid: OIML Bulletin 1984-02-13
+  slug: francais
+  title: FRANÇAIS
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: FRANÇAIS
+- seq: 13
+  pubid: OIML Bulletin 1984-02-14
+  slug: english
+  title: ENGLISH
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1984-02-15
+  slug: reunions
+  title: Réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions
+- seq: 15
+  pubid: OIML Bulletin 1984-02-17
+  slug: centre-de-documentation-documents-recus-au-cours-du-2eme
+  title: 'Centre de Documentation : Documents reçus au cours du 2ème trimestre 1984'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 2ème trimestre
+    1984'
+- seq: 16
+  pubid: OIML Bulletin 1984-02-18
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations Internationales : Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations Internationales : Liste complète à jour'
+- seq: 17
+  pubid: OIML Bulletin 1984-02-19
+  slug: etats-membres-de-l-organisation-internationale
+  title: Etats membres de l’Organisation internationale deMétrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation internationale deMétrologie Légale
+- seq: 18
+  pubid: OIML Bulletin 1984-02-20
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 6
+    fr_seq: 5
+    seqs:
+    - 5
+    - 6
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

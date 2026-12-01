@@ -1,0 +1,287 @@
+schema_version: 1
+id: 1995-03
+pubid: OIML Bulletin 1995-03
+dir: 1995/03
+era: image
+volume: XXXVI
+issue_number: '3'
+published: 1995-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-jul-1995.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1995-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1995-03-02
+  slug: metrology-and-road-safety-organization-of-the-metrological
+  title: 'Metrology and road safety: Organization of the metrological control of evidential
+    breath analyzers in France - M. Fritz'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1995-03-03
+  slug: metrology-and-road-safety-the-need-for-reliable-quality
+  title: 'Metrology and road safety: The need for reliable quality controls of evidential
+    breath analyzers - J. Le Bechec and J. Lefranc'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1995-03-04
+  slug: the-stability-of-two-large-capacity-load-cells-used-as
+  title: The stability of two large capacity load cells used as reference force standards
+  authors:
+  - A. Bray
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1995-03-05
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1995-03-06
+  slug: metrology-and-road-safety-evidential-breath-analyzers-the
+  title: 'Metrology and road safety: Evidential breath analyzers: the French experience
+    and the work of OIML TC 17/SC 7'
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 30
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 7
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1995-03-07
+  slug: interview-with-g-lagauterie-responsible-for-evidential
+  title: Interview with G. Lagauterie, Responsible for evidential breath analyzers
+    at the Sous-Direction de la Métrologie in France
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 30
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 6
+  source_url: null
+  file: null
+  title_fr: Interview with G. Lagauterie, Responsible for evidential breath analyzers
+    at the Sous-Direction de la Métrologie in France
+- seq: 8
+  pubid: OIML Bulletin 1995-03-08
+  slug: metrology-and-road-safety-roadside-checks-for-drink
+  title: 'Metrology and road safety: Roadside checks for drink-drivers: a policeman’s
+    point of view Interview with Lt. Ph. Baran, 5th Compagnie Républicaine de Sécurité
+    in Massy, France (summary)'
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 36
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1995-03-09
+  slug: a-new-20-litre-measure-for-facilitating-metrological
+  title: A new 20 litre measure for facilitating metrological controls of fuel dispensers
+    - H. B. Sisk
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 37
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1995-03-10
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 11
+  pubid: OIML Bulletin 1995-03-11
+  slug: oiml-meetings
+  title: OIML meetings
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 41
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1995-03-12
+  slug: oiml-certificate-system
+  title: OIML Certificate System
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 45
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1995-03-13
+  slug: new-oiml-publications-long-term-policy-and-general
+  title: 'New OIML publications: Long-term policy and General information brochure'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1995-03-14
+  slug: liaison-activities
+  title: Liaison activities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 49
+    to: 52
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 15
+  pubid: OIML Bulletin 1995-03-15
+  slug: oiml-policy-in-the-field-of-weighing-allocution-by-g-j-faber
+  title: OIML policy in the field of weighing Allocution by G. J. Faber, 45th CECIP
+    General Assembly
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 53
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 16
+  pubid: OIML Bulletin 1995-03-16
+  slug: second-brazilian-symposium-on-flow-measurement
+  title: Second Brazilian Symposium on Flow Measurement
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 55
+    to: 74
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages:
+  - page: 30
+    seqs:
+    - 6
+    - 7
+  bilingual_pairs:
+  - en_seq: 6
+    fr_seq: 7
+    seqs:
+    - 6
+    - 7
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

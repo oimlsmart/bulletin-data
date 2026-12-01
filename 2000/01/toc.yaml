@@ -1,0 +1,284 @@
+schema_version: 1
+id: 2000-01
+pubid: OIML Bulletin 2000-01
+dir: 2000/01
+era: digital-pdf
+volume: XLI
+issue_number: '1'
+published: 2000-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2000.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2000-01-01
+  slug: uncertainty-measurement-uncertainty-and-legal-limits-in
+  title: UNCERTAINTY Measurement uncertainty and legal limits in analytical measurements
+  authors:
+  - MIRELLA BUZOIANU
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-uncertainty-measurement-uncertainty-and-legal-limits-in.md
+- seq: 2
+  pubid: OIML Bulletin 2000-01-02
+  slug: metrological-infrastructures-new-directions-for
+  title: METROLOGICAL INFRASTRUCTURES New directions for measurement in New Zealand
+  authors:
+  - JOHN BARKER
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-metrological-infrastructures-new-directions-for.md
+- seq: 3
+  pubid: OIML Bulletin 2000-01-03
+  slug: key-meetings-held-in-tunisia
+  title: Key meetings held in Tunisia,
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-key-meetings-held-in-tunisia.md
+- seq: 4
+  pubid: OIML Bulletin 2000-01-04
+  slug: a-round-table-on-euro-mediterranean-cooperation
+  title: A Round Table on Euro-Mediterranean Cooperation
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-a-round-table-on-euro-mediterranean-cooperation.md
+  title_en: A Round Table on Euro-Mediterranean Cooperation
+- seq: 5
+  pubid: OIML Bulletin 2000-01-05
+  slug: a-oiml-development-council-meeting
+  title: A OIML Development Council Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-a-oiml-development-council-meeting.md
+  title_en: A OIML Development Council Meeting
+- seq: 6
+  pubid: OIML Bulletin 2000-01-06
+  slug: a-ciml-meeting
+  title: A CIML Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-a-ciml-meeting.md
+  title_en: A CIML Meeting
+- seq: 7
+  pubid: OIML Bulletin 2000-01-07
+  slug: a-presidential-council-meeting
+  title: A Presidential Council Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-a-presidential-council-meeting.md
+- seq: 8
+  pubid: OIML Bulletin 2000-01-08
+  slug: software-seminar
+  title: Software Seminar
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-software-seminar.md
+- seq: 9
+  pubid: OIML Bulletin 2000-01-09
+  slug: report-workshop-on-weights-boras-sweden-13-15-october-1999
+  title: REPORT, Workshop on Weights, Borås, Sweden (13–15 October 1999)
+  authors:
+  - Debbie Ripley
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-report-workshop-on-weights-boras-sweden-13-15-october-1999.md
+- seq: 10
+  pubid: OIML Bulletin 2000-01-10
+  slug: report-15th-welmec-committee-meeting-warsaw-poland-23-24
+  title: REPORT 15th WELMEC Committee Meeting, Warsaw, Poland (23–24 September 1999)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-report-15th-welmec-committee-meeting-warsaw-poland-23-24.md
+- seq: 11
+  pubid: OIML Bulletin 2000-01-11
+  slug: report-6th-meeting-of-the-asia-pacific-legal-metrology-forum
+  title: REPORT 6th Meeting of the Asia-Pacific Legal Metrology Forum Nusa Dua, Bali,
+    Indonesia (7–9 September 1999), Loon Hooi, APLMF Secretariat
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-report-6th-meeting-of-the-asia-pacific-legal-metrology-forum.md
+- seq: 12
+  pubid: OIML Bulletin 2000-01-12
+  slug: report-33rd-iso-devco-meeting-beijing-18-19-october-1999
+  title: REPORT 33rd ISO DEVCO Meeting, Beijing (18–19 October 1999)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-report-33rd-iso-devco-meeting-beijing-18-19-october-1999.md
+- seq: 13
+  pubid: OIML Bulletin 2000-01-13
+  slug: report-third-ilac-general-assembly-rio-de-janeiro-19-20
+  title: REPORT Third ILAC General Assembly, Rio de Janeiro (19–20 October 1999)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-report-third-ilac-general-assembly-rio-de-janeiro-19-20.md
+- seq: 14
+  pubid: OIML Bulletin 2000-01-14
+  slug: report-pefim-preparatory-workshop-at-the-ptb-braunschweig
+  title: REPORT PEFIM Preparatory Workshop at the PTB, Braunschweig, Germany (14–16
+    September 1999)
+  authors:
+  - Dr. Hans-Dieter Velfe, PTB
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-report-pefim-preparatory-workshop-at-the-ptb-braunschweig.md
+- seq: 15
+  pubid: OIML Bulletin 2000-01-15
+  slug: report-2nd-south-american-congress-of-metrology
+  title: REPORT 2nd South American Congress of Metrology
+  authors:
+  - METROSUL ‘99
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-report-2nd-south-american-congress-of-metrology.md
+- seq: 16
+  pubid: OIML Bulletin 2000-01-16
+  slug: conditions-and-potential-of-legal-metrology-at-the-dawn-of
+  title: Conditions and Potential of Legal Metrology at the Dawn of the 21st Century,
+    Summary of the presentation given by G. Faber and M. Kochsiek
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-conditions-and-potential-of-legal-metrology-at-the-dawn-of.md
+- seq: 17
+  pubid: OIML Bulletin 2000-01-17
+  slug: oiml-certificates-registered-1999-08-1999-10
+  title: OIML certificates registered 1999.08 – 1999.10
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-oiml-certificates-registered-1999-08-1999-10.md
+- seq: 18
+  pubid: OIML Bulletin 2000-01-18
+  slug: r-e-p-o-r-t-biml-activities-november-1998-september-1999
+  title: R E P O R T BIML Activities, November 1998 – September 1999
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/18-r-e-p-o-r-t-biml-activities-november-1998-september-1999.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

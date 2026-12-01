@@ -1,0 +1,251 @@
+schema_version: 1
+id: 2016-01
+pubid: OIML Bulletin 2016-01
+dir: 2016/01
+era: digital-pdf
+volume: LVII
+issue_number: '1'
+published: 2016-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2016.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2016-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2016-01-02
+  slug: portable-test-equipment-for-residential-utility-meters
+  title: 'Portable test equipment for residential utility meters - Part 1: Portable
+    test equipment using thermo-electric modules (TEM) for residential heat meters'
+  authors:
+  - Young-Mun Kweon and Sung-Wook Kim
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-portable-test-equipment-for-residential-utility-meters.md
+- seq: 3
+  pubid: OIML Bulletin 2016-01-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2016-01-04
+  slug: history-of-scales-part-17-automatic-checkweighers-acws
+  title: 'History of scales: Part 17: Automatic checkweighers (ACWs) - Automatic catchweighing
+    instruments in accordance with OIML R 51. Design, function and application'
+  authors:
+  - Wolfgang Euler and Bernd Zinke
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-history-of-scales-part-17-automatic-checkweighers-acws.md
+- seq: 5
+  pubid: OIML Bulletin 2016-01-05
+  slug: re-thinking-legal-metrology
+  title: Re-thinking Legal Metrology
+  authors:
+  - Peter Mason
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 14
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-re-thinking-legal-metrology.md
+  title_en: Re-thinking Legal Metrology
+- seq: 6
+  pubid: OIML Bulletin 2016-01-06
+  slug: electricity-metering-regulation-in-australia
+  title: Electricity metering regulation in Australia
+  authors:
+  - Valerie Villiere
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 18
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-electricity-metering-regulation-in-australia.md
+- seq: 7
+  pubid: OIML Bulletin 2016-01-07
+  slug: ciml-2015
+  title: ■ ciml 2015
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-ciml-2015.md
+  title_en: ■ ciml 2015
+- seq: 8
+  pubid: OIML Bulletin 2016-01-08
+  slug: 50th-ciml-meeting-and-60th-oiml-anniversary
+  title: 50th CIML Meeting and 60th OIML Anniversary
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-50th-ciml-meeting-and-60th-oiml-anniversary.md
+- seq: 9
+  pubid: OIML Bulletin 2016-01-09
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-update.md
+  title_en: ■ update
+- seq: 10
+  pubid: OIML Bulletin 2016-01-10
+  slug: report-oiml-workshop-on-the-participation-of-sim-countries
+  title: 'Report: OIML Workshop on the participation of SIM countries in the work
+    of the OIML'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 30
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-report-oiml-workshop-on-the-participation-of-sim-countries.md
+- seq: 11
+  pubid: OIML Bulletin 2016-01-11
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2015.09-2015.11'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 31
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 12
+  pubid: OIML Bulletin 2016-01-12
+  slug: report-meeting-of-oiml-tc-8-sc-1-static-volume-and-mass
+  title: 'Report: Meeting of OIML TC 8/SC 1 Static volume and mass measurement'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 37
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-report-meeting-of-oiml-tc-8-sc-1-static-volume-and-mass.md
+- seq: 13
+  pubid: OIML Bulletin 2016-01-13
+  slug: report-international-metrology-congress-2015
+  title: 'Report: International Metrology Congress 2015'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-report-international-metrology-congress-2015.md
+- seq: 14
+  pubid: OIML Bulletin 2016-01-14
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-list-of-oiml-issuing-authorities.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles:
+  - seq: 2
+    title: 'Portable test equipment for residential utility meters - Part 1: Portable
+      test equipment using thermo-electric modules (TEM) for residential heat meters'
+    continuation: false
+  - seq: 4
+    title: 'History of scales: Part 17: Automatic checkweighers (ACWs) - Automatic
+      catchweighing instruments in accordance with OIML R 51. Design, function and
+      application'
+    continuation: true
+  unnumbered_front_matter: true
+  supplements: []

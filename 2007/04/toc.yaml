@@ -1,0 +1,274 @@
+schema_version: 1
+id: 2007-04
+pubid: OIML Bulletin 2007-04
+dir: 2007/04
+era: digital-pdf
+volume: XLVIII
+issue_number: '4'
+published: 2007-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_oct_2007.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2007-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2007-04-02
+  slug: calibration-of-the-comparator-for-long-length-measures
+  title: Calibration of the comparator for long length measures used for the verification/calibration
+    of tape measures with high accuracy
+  authors:
+  - Elena Dugheanu
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-calibration-of-the-comparator-for-long-length-measures.md
+- seq: 3
+  pubid: OIML Bulletin 2007-04-03
+  slug: euroloop-unique-oil-and-gas-calibration-facilities
+  title: 'EUROLOOP: Unique oil and gas calibration facilities'
+  authors:
+  - Wim Volmer
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 10
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-euroloop-unique-oil-and-gas-calibration-facilities.md
+- seq: 4
+  pubid: OIML Bulletin 2007-04-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-evolutions.md
+- seq: 5
+  pubid: OIML Bulletin 2007-04-05
+  slug: technical-cooperation-between-india-and-germany-in-the-field
+  title: Technical cooperation between India and Germany in the field of legal metrology
+  authors:
+  - Manfred Kochsiek
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 13
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-technical-cooperation-between-india-and-germany-in-the-field.md
+  title_en: Technical cooperation between India and Germany in the field of legal
+    metrology
+- seq: 6
+  pubid: OIML Bulletin 2007-04-06
+  slug: improvement-of-legal-metrology-in-india
+  title: Improvement of legal metrology in India
+  authors:
+  - Manfred Kochsiek
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 20
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-improvement-of-legal-metrology-in-india.md
+  title_en: Improvement of legal metrology in India
+- seq: 7
+  pubid: OIML Bulletin 2007-04-07
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-update.md
+  title_en: ■ update
+- seq: 8
+  pubid: OIML Bulletin 2007-04-08
+  slug: oiml-certificate-system-certificates-registered
+  title: 'OIML Certificate System: Certificates registered'
+  authors:
+  - the BIML, 2007.05 - 2007.07 List of OIML Issuing Authorities
+  lang: en
+  section: evolutions
+  kind: news
+  pages:
+    from: 22
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-certificate-system-certificates-registered.md
+- seq: 9
+  pubid: OIML Bulletin 2007-04-09
+  slug: r-60-and-r-76-declarations-of-mutual-confidence-domc-third-r
+  title: 'R 60 and R 76 Declarations of Mutual Confidence (DoMC): Third R 60/R 76
+    CPR Meeting Régine Gaucher'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 30
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-r-60-and-r-76-declarations-of-mutual-confidence-domc-third-r.md
+- seq: 10
+  pubid: OIML Bulletin 2007-04-10
+  slug: development-of-mutual-recognitions-within-the-oiml
+  title: Development of mutual recognitions within the OIML
+  authors:
+  - Régine Gaucher
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 33
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-development-of-mutual-recognitions-within-the-oiml.md
+- seq: 11
+  pubid: OIML Bulletin 2007-04-11
+  slug: 92nd-annual-ncwm-meeting
+  title: 92nd Annual NCWM Meeting
+  authors:
+  - Régine Gaucher
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 37
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-92nd-annual-ncwm-meeting.md
+  title_en: 92nd Annual NCWM Meeting
+- seq: 12
+  pubid: OIML Bulletin 2007-04-12
+  slug: 23rd-welmec-committee-meeting
+  title: 23rd WELMEC Committee Meeting
+  authors:
+  - Gabriele Wessely
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 39
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-23rd-welmec-committee-meeting.md
+  title_en: 23rd WELMEC Committee Meeting
+- seq: 13
+  pubid: OIML Bulletin 2007-04-13
+  slug: 57th-cecip-general-assembly
+  title: 57th CECIP General Assembly
+  authors:
+  - Michel Turpain
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 43
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-57th-cecip-general-assembly.md
+- seq: 14
+  pubid: OIML Bulletin 2007-04-14
+  slug: prize-for-the-best-young-metrologist-of-coomet
+  title: Prize for the “Best Young Metrologist of COOMET”
+  authors:
+  - Manfred Kochsiek
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 47
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-prize-for-the-best-young-metrologist-of-coomet.md
+- seq: 15
+  pubid: OIML Bulletin 2007-04-15
+  slug: new-ciml-members-oiml-meetings-committee-drafts-received
+  title: New CIML Members, OIML Meetings, Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-new-ciml-members-oiml-meetings-committee-drafts-received.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

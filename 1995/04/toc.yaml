@@ -1,0 +1,306 @@
+schema_version: 1
+id: 1995-04
+pubid: OIML Bulletin 1995-04
+dir: 1995/04
+era: image
+volume: XXXVI
+issue_number: '4'
+published: 1995-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-oct-1995.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1995-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1995-04-02
+  slug: la-dosimetrie-des-rayonnements-en-medecine-expansion-des
+  title: 'La dosimétrie des rayonnements en médecine: expansion des réseaux mondiaux
+    - P. Nette et H. Svensson'
+  authors: []
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 8
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'La dosimétrie des rayonnements en médecine: expansion des réseaux mondiaux
+    - P. Nette et H. Svensson'
+- seq: 3
+  pubid: OIML Bulletin 1995-04-03
+  slug: etalonnage-des-generateurs-de-rayons-x-a-haute-tension
+  title: 'Etalonnage des générateurs de rayons X à haute tension: procédures de mesurage
+    et résultats - W. de Vries'
+  authors: []
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 9
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Etalonnage des générateurs de rayons X à haute tension: procédures de
+    mesurage et résultats - W. de Vries'
+- seq: 4
+  pubid: OIML Bulletin 1995-04-04
+  slug: mesurage-sans-contact-de-la-pression-intra-oculaire
+  title: Mesurage sans contact de la pression intra-oculaire - vérification des instruments
+    utilisés - M. Speicher
+  authors: []
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 12
+    to: 16
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Mesurage sans contact de la pression intra-oculaire - vérification des
+    instruments utilisés - M. Speicher
+- seq: 5
+  pubid: OIML Bulletin 1995-04-05
+  slug: approbation-de-modeles-et-verification-des-instruments-de
+  title: Approbation de modèles et vérification des instruments de pesage construits
+    à partir de modules
+  authors:
+  - I. M. Hoerlein
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 17
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Approbation de modèles et vérification des instruments de pesage construits
+    à partir de modules
+- seq: 6
+  pubid: OIML Bulletin 1995-04-06
+  slug: un-instrument-etalon-multi-fonction-pour-l-etalonnage-des
+  title: Un instrument étalon multi-fonction pour l’étalonnage des transformateurs
+    de courant - I. Zoltân
+  authors: []
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 28
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Un instrument étalon multi-fonction pour l’étalonnage des transformateurs
+    de courant - I. Zoltân
+- seq: 7
+  pubid: OIML Bulletin 1995-04-07
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1995-04-08
+  slug: metrologie-legale-pour-les-instruments-de-mesure-medicaux-au
+  title: Métrologie légale pour les instruments de mesure médicaux au Japan - H. Yamamoto
+  authors: []
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 33
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Métrologie légale pour les instruments de mesure médicaux au Japan - H.
+    Yamamoto
+- seq: 9
+  pubid: OIML Bulletin 1995-04-09
+  slug: le-controle-metrologique-des-thermometres-medicaux-au-bresil
+  title: Le contrôle métrologique des thermomètres médicaux au Brésil - S. H. M. Rabelo
+  authors: []
+  lang: fr
+  section: evolutions
+  kind: article
+  pages:
+    from: 34
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Le contrôle métrologique des thermomètres médicaux au Brésil - S. H. M.
+    Rabelo
+- seq: 10
+  pubid: OIML Bulletin 1995-04-10
+  slug: le-controle-metrologique-des-photometres-a-absorption-et-des
+  title: Le contrôle métrologique des photomètres à absorption et des spectrophotomètres
+    en Pologne - J. Pietrzykowski
+  authors: []
+  lang: fr
+  section: evolutions
+  kind: article
+  pages:
+    from: 36
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Le contrôle métrologique des photomètres à absorption et des spectrophotomètres
+    en Pologne - J. Pietrzykowski
+- seq: 11
+  pubid: OIML Bulletin 1995-04-11
+  slug: technologies-et-instruments-de-mesure-medicaux-rapport-sur
+  title: Technologies et instruments de mesure médicaux Rapport sur METROMED 95
+  authors: []
+  lang: fr
+  section: evolutions
+  kind: article
+  pages:
+    from: 37
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Technologies et instruments de mesure médicaux Rapport sur METROMED 95
+- seq: 12
+  pubid: OIML Bulletin 1995-04-12
+  slug: ifcc-comite-sur-les-systemes-analytiques
+  title: 'IFCC: Comité sur les systèmes analytiques'
+  authors: []
+  lang: fr
+  section: evolutions
+  kind: article
+  pages:
+    from: 39
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'IFCC: Comité sur les systèmes analytiques'
+- seq: 13
+  pubid: OIML Bulletin 1995-04-13
+  slug: organisation-internationale-de-metrologie-legale
+  title: 'Organisation Internationale de Métrologie Légale:'
+  authors: []
+  lang: fr
+  section: evolutions
+  kind: article
+  pages:
+    from: 40
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Organisation Internationale de Métrologie Légale:'
+- seq: 14
+  pubid: OIML Bulletin 1995-04-14
+  slug: comite-technique-18
+  title: Comité technique 18
+  authors:
+  - Instmments de mesure médicaux
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Comité technique 18
+- seq: 15
+  pubid: OIML Bulletin 1995-04-15
+  slug: cours-de-formation-international-la-determination-du
+  title: 'Cours de formation international: la détermination du volume des réservoirs
+    de stockage fixes Système de Certificats OIML'
+  authors: []
+  lang: fr
+  section: evolutions
+  kind: article
+  pages:
+    from: 42
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Cours de formation international: la détermination du volume des réservoirs
+    de stockage fixes Système de Certificats OIML'
+- seq: 16
+  pubid: OIML Bulletin 1995-04-16
+  slug: les-etats-de-l-oea-collaborent-pour-ameliorer-la-qualite-les
+  title: Les Etats de l'OEA collaborent pour améliorer la qualité, les normes et le
+    comm
+  authors: []
+  lang: fr
+  section: evolutions
+  kind: article
+  pages:
+    from: 50
+    to: 68
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Les Etats de l'OEA collaborent pour améliorer la qualité, les normes et
+    le comm
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

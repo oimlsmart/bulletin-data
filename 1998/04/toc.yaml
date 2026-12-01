@@ -1,0 +1,831 @@
+schema_version: 1
+id: 1998-04
+pubid: OIML Bulletin 1998-04
+dir: 1998/04
+era: image
+volume: XXXIX
+issue_number: '4'
+published: 1998-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-oct-1998.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1998-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1998-04-02
+  slug: creep-and-creep-recovery-response-of-load-cells-tested
+  title: Creep and creep recovery response of load cells tested according to US and
+    international evaluation procedures T. Bartel and S. Yaniv
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 5
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1998-04-03
+  slug: expression-of-uncertainty-in-measurements-made-by-calibrated
+  title: Expression of uncertainty in measurements made by calibrated equipment -
+    G.K.N.S. Subasinghe
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 18
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1998-04-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1998-04-05
+  slug: establishing-appropriate-metrological-infrastructures-in-a
+  title: Establishing appropriate metrological infrastructures in a small country
+    with important industrial production - J. Drnovsek and B. Topic
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 24
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1998-04-06
+  slug: legal-metrology-in-the-republic-of-korea
+  title: Legal metrology in the Republic of Korea
+  authors:
+  - Seung-Bae Lee
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 30
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Legal metrology in the Republic of Korea
+- seq: 7
+  pubid: OIML Bulletin 1998-04-07
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 8
+  pubid: OIML Bulletin 1998-04-08
+  slug: cecip-account-of-the-48th-general-assembly
+  title: 'CECIP: Account of the 48th General Assembly'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1998-04-09
+  slug: coordination-of-metrological-activities-in
+  title: Coordination of metrological activities in
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1998-04-10
+  slug: cis-commonwealth-of-independent-states-countries
+  title: CIS (Commonwealth of Independent States) countries
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 40
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1998-04-11
+  slug: coomet-account-of-the-8th-committee-meeting
+  title: 'COOMET: Account of the 8th Committee meeting'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 42
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: 'COOMET: Account of the 8th Committee meeting'
+- seq: 12
+  pubid: OIML Bulletin 1998-04-12
+  slug: oiml-certificate-system
+  title: OIML Certificate System
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 43
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1998-04-13
+  slug: seminar-account-the-role-of-metrology-in-economic-and-social
+  title: 'Seminar account: The Role of Metrology in Economic and Social Development,
+    Braunschweig, Germany, 16-19 June 1998'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 60
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1998-04-14
+  slug: biml-in-perspective-role-of-the-biml-and-its-staff
+  title: 'BIML in perspective: Role of the BIML and its staff'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 61
+    to: 64
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 15
+  pubid: OIML Bulletin 1998-04-15
+  slug: new-oiml-and-other-publications
+  title: New OIML (and other) publications
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 65
+    to: 65
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 16
+  pubid: OIML Bulletin 1998-04-16
+  slug: announcement-metrologie-99
+  title: 'Announcement: Métrologie 99'
+  authors: []
+  lang: fr
+  section: update
+  kind: news
+  pages:
+    from: 66
+    to: 66
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Announcement: Métrologie 99'
+- seq: 17
+  pubid: OIML Bulletin 1998-04-17
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 18
+  pubid: OIML Bulletin 1998-04-18
+  slug: practical-issues-encountered-in-using-simulation-for-ems
+  title: Practical issues encountered in using simulation for EMS testing of fuel
+    dispensers - B K. Brown
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 19
+  pubid: OIML Bulletin 1998-04-19
+  slug: traceability-and-quality-assurance-d-kisets
+  title: Traceability and quality assurance - D. Kisets
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 20
+  pubid: OIML Bulletin 1998-04-20
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 21
+  pubid: OIML Bulletin 1998-04-21
+  slug: 32nd-meeting-of-the-international-committee-of-legal
+  title: 32nd meeting of the International Committee of Legal Metrology
+  authors:
+  - Rio de Janeiro
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: 32nd meeting of the International Committee of Legal Metrology
+- seq: 22
+  pubid: OIML Bulletin 1998-04-22
+  slug: workshop-metrology-development-in-the-world
+  title: Workshop "Metrology Development in the World”
+  authors:
+  - Rio de Janeiro
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 23
+  pubid: OIML Bulletin 1998-04-23
+  slug: metrology-in-egypt-a-b-el-sebai
+  title: Metrology in Egypt - A. B. El-Sebai
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 24
+  pubid: OIML Bulletin 1998-04-24
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 25
+  pubid: OIML Bulletin 1998-04-25
+  slug: oiml-development-council-meeting-oiml-tc-13-meeting-31st-iso
+  title: OIML Development Council meeting OIML TC 13 meeting 31st ISO/DEVCO meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 26
+  pubid: OIML Bulletin 1998-04-26
+  slug: report-of-the-asia-pacific-legal-metrology-forum-aplmf
+  title: Report of the Asia-Pacific Legal Metrology Forum (APLMF)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 27
+  pubid: OIML Bulletin 1998-04-27
+  slug: welmec-12th-committee-meeting-report-oiml-certificate-system
+  title: WELMEC 12th Committee Meeting report OIML Certificate System
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 43
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 28
+  pubid: OIML Bulletin 1998-04-28
+  slug: new-oiml-publications-committee-drafts-received-by-the-biml
+  title: New OIML publications; Committee Drafts received by the BIML;
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 29
+  pubid: OIML Bulletin 1998-04-29
+  slug: announcement-of-the-2nd-european-conference-on-weigh-in
+  title: Announcement of the 2nd European Conference on “Weigh-in-motion of road vehicles”
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 30
+  pubid: OIML Bulletin 1998-04-30
+  slug: announcement-of-an-international-seminar-on-the-role-of
+  title: Announcement of an International Seminar on “The role of metrology in economic
+    and social development”
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 31
+  pubid: OIML Bulletin 1998-04-31
+  slug: other-information
+  title: Other information
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Other information
+- seq: 32
+  pubid: OIML Bulletin 1998-04-32
+  slug: inmetro-laboratory-complex-at-xerem-brazil
+  title: INMETRO LABORATORY COMPLEX at Xerem, Brazil
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: INMETRO LABORATORY COMPLEX at Xerem, Brazil
+- seq: 33
+  pubid: OIML Bulletin 1998-04-33
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 34
+  pubid: OIML Bulletin 1998-04-34
+  slug: creep-and-creep-recovery-response-of-load-cells-tested
+  title: Creep and creep recovery response of load cells tested according to US and
+    international evaluation procedures - T. Bartel and S. Yaniv
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 5
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 35
+  pubid: OIML Bulletin 1998-04-35
+  slug: expression-of-uncertainty-in-measurements-made-by-calibrated
+  title: Expression of uncertainty in measurements made by calibrated equipment -
+    G.K.N.S. Subasinghe
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 18
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 36
+  pubid: OIML Bulletin 1998-04-36
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 37
+  pubid: OIML Bulletin 1998-04-37
+  slug: establishing-appropriate-metrological-infrastructures-in-a
+  title: Establishing appropriate metrological infrastructures in a small country
+    with important industrial production - J. Drnovsek and B. Topic
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 24
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 38
+  pubid: OIML Bulletin 1998-04-38
+  slug: legal-metrology-in-the-republic-of-korea
+  title: Legal metrology in the Republic of Korea
+  authors:
+  - Seung-Bae Lee
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 30
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Legal metrology in the Republic of Korea
+- seq: 39
+  pubid: OIML Bulletin 1998-04-39
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 40
+  pubid: OIML Bulletin 1998-04-40
+  slug: cecip-account-of-the-48th-general-assembly
+  title: 'CECIP: Account of the 48th General Assembly'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 41
+  pubid: OIML Bulletin 1998-04-41
+  slug: coordination-of-metrological-activities-in
+  title: Coordination of metrological activities in
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 40
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 42
+  pubid: OIML Bulletin 1998-04-42
+  slug: cis-commonwealth-of-independent-states-countries
+  title: CIS (Commonwealth of Independent States) countries
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 40
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 43
+  pubid: OIML Bulletin 1998-04-43
+  slug: coomet-account-of-the-8th-committee-meeting
+  title: 'COOMET: Account of the 8th Committee meeting'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: 'COOMET: Account of the 8th Committee meeting'
+- seq: 44
+  pubid: OIML Bulletin 1998-04-44
+  slug: oiml-certificate-system
+  title: OIML Certificate System
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 43
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 45
+  pubid: OIML Bulletin 1998-04-45
+  slug: seminar-account-the-role-of-metrology-in-economic-and-social
+  title: 'Seminar account: The Role of Metrology in Economic and Social Development,
+    Braunschweig, Germany, 16-19 June 1998'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 48
+    to: 60
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 46
+  pubid: OIML Bulletin 1998-04-46
+  slug: biml-in-perspective-role-of-the-biml-and-its-staff
+  title: 'BIML in perspective: Role of the BIML and its staff'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 61
+    to: 64
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 47
+  pubid: OIML Bulletin 1998-04-47
+  slug: new-oiml-and-other-publications
+  title: New OIML (and other) publications
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 65
+    to: 65
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 48
+  pubid: OIML Bulletin 1998-04-48
+  slug: announcement-metrologie-99
+  title: 'Announcement: Métrologie 99'
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 66
+    to: 67
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Announcement: Métrologie 99'
+- seq: 49
+  pubid: OIML Bulletin 1998-04-49
+  slug: calendar-miscellaneous-information
+  title: Calendar, miscellaneous information
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 68
+    to: 94
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages:
+  - page: 5
+    seqs:
+    - 2
+    - 34
+  - page: 18
+    seqs:
+    - 3
+    - 35
+  - page: 24
+    seqs:
+    - 5
+    - 37
+  - page: 30
+    seqs:
+    - 6
+    - 38
+  - page: 40
+    seqs:
+    - 9
+    - 10
+    - 41
+    - 42
+  - page: 43
+    seqs:
+    - 12
+    - 27
+    - 44
+  - page: 48
+    seqs:
+    - 13
+    - 45
+  - page: 61
+    seqs:
+    - 14
+    - 46
+  - page: 65
+    seqs:
+    - 15
+    - 47
+  - page: 66
+    seqs:
+    - 16
+    - 48
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

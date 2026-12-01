@@ -1,0 +1,228 @@
+schema_version: 1
+id: 1973-01
+pubid: OIML Bulletin 1973-01
+dir: 1973/01
+era: image
+volume: XIV
+issue_number: '1'
+published: 1973-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1973-bulletin-50.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1973-01-01
+  slug: l-administration-des-poids-et-mesures-aux-u-s-a-extraits
+  title: L’Administration des Poids et Mesures aux U.S.A. (extraits du Handbook, n°
+    82, par Mr E. ALLWRIGHT-BIML)
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: L’Administration des Poids et Mesures aux U.S.A. (extraits du Handbook,
+    n° 82, par Mr E. ALLWRIGHT-BIML)
+- seq: 2
+  pubid: OIML Bulletin 1973-01-02
+  slug: u-s-a-extraits-du-report-upon-weights-and-measures-adresse
+  title: U.S.A. — Extraits du « Report upon Weights and Measures » adressé au Gouvernement
+    des États-Unis en 1821
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: U.S.A. — Extraits du « Report upon Weights and Measures » adressé au Gouvernement
+    des États-Unis en 1821
+- seq: 3
+  pubid: OIML Bulletin 1973-01-03
+  slug: report-on-asmo-activities-in-the-field-of-legal-metrology
+  title: Report on ASMO activities in the field of legal Metrology
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1973-01-04
+  slug: la-metrologie-legale-doit-elle-se-preoccuper-de-la
+  title: La métrologie légale doit-elle se préoccuper de la sécurité d'emploi des
+    instruments de mesure
+  authors:
+  - Mr M. JACOB
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 22
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: La métrologie légale doit-elle se préoccuper de la sécurité d'emploi des
+    instruments de mesure
+- seq: 5
+  pubid: OIML Bulletin 1973-01-06
+  slug: necrologie-mr-m-oberziner-italie
+  title: Nécrologie — Mr M. OBERZINER, Italie
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nécrologie — Mr M. OBERZINER, Italie
+- seq: 6
+  pubid: OIML Bulletin 1973-01-07
+  slug: etats-membres-monaco-italie
+  title: 'États-Membres : Monaco, Italie'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'États-Membres : Monaco, Italie'
+- seq: 7
+  pubid: OIML Bulletin 1973-01-08
+  slug: centre-de-documentation-documents-recus-au-cours-du-1er
+  title: Centre de Documentation — documents reçus au cours du 1er trimestre 1973
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centre de Documentation — documents reçus au cours du 1er trimestre 1973
+- seq: 8
+  pubid: OIML Bulletin 1973-01-09
+  slug: reunions-des-secretariats-rapporteurs-oiml-en-1973
+  title: Réunions des Secrétariats-rapporteurs OIML en 1973
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions des Secrétariats-rapporteurs OIML en 1973
+- seq: 9
+  pubid: OIML Bulletin 1973-01-10
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 10
+  pubid: OIML Bulletin 1973-01-11
+  slug: cooperation-des-etats-membres-du-conseil-d-assistance
+  title: Coopération des États-membres du Conseil d'Assistance Économique Mutuelle
+    (SEV) dans le
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Coopération des États-membres du Conseil d'Assistance Économique Mutuelle
+    (SEV) dans le
+- seq: 11
+  pubid: OIML Bulletin 1973-01-12
+  slug: domaine-de-la-metrologie
+  title: domaine de la Métrologie
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: domaine de la Métrologie
+- seq: 12
+  pubid: OIML Bulletin 1973-01-14
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 13
+  pubid: OIML Bulletin 1973-01-15
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l’Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l’Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

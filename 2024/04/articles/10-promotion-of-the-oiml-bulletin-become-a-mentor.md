@@ -1,12 +1,15 @@
 ---
 pubid: 2024-04
 issue: 2024/04
+seq: 10
 title: 'Promotion of the OIML Bulletin: Become a Mentor'
 authors:
 - BIML
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/promotion-of-the-oiml-bulletin-become-a-mentor
+kind: article
+era: fully-digital
 figures: []
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/promotion-of-the-oiml-bulletin-become-a-mentor
 ---
 
 In accordance with CIML Resolutions 2019/30 and 2020/21, there is a clear desire amongst OIML Members for the Bulletin to continue to be an attractive publication for legal metrology worldwide, and for it to be an excellent advertisement for our Organisation.

@@ -1,0 +1,237 @@
+schema_version: 1
+id: 2011-03
+pubid: OIML Bulletin 2011-03
+dir: 2011/03
+era: digital-pdf
+volume: LII
+issue_number: '3'
+published: 2011-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jul_2011.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2011-03-01
+  slug: evolutions
+  title: ■evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-evolutions.md
+- seq: 2
+  pubid: OIML Bulletin 2011-03-02
+  slug: software-in-weighing-instruments-impacts-of-the-european
+  title: Software in weighing instruments - Impacts of the European Directive on measuring
+    instruments (MID)
+  authors:
+  - Karsten Schulz
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 5
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-software-in-weighing-instruments-impacts-of-the-european.md
+- seq: 3
+  pubid: OIML Bulletin 2011-03-03
+  slug: accreditation-et-metrologie-legale-english-translation
+  title: Accréditation et métrologie légale (English translation published in the
+    April 2011 Bulletin)
+  authors:
+  - Gérard Lagauterie and Gilles Pecchioli
+  lang: fr
+  section: evolutions
+  kind: article
+  pages:
+    from: 10
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-accreditation-et-metrologie-legale-english-translation.md
+  title_fr: Accréditation et métrologie légale (English translation published in the
+    April 2011 Bulletin)
+- seq: 4
+  pubid: OIML Bulletin 2011-03-04
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-update.md
+  title_en: ■ update
+- seq: 5
+  pubid: OIML Bulletin 2011-03-05
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 23
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-list-of-oiml-issuing-authorities.md
+- seq: 6
+  pubid: OIML Bulletin 2011-03-06
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2011.03-2011.06
+    BIML: Meet the Team'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 24
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 7
+  pubid: OIML Bulletin 2011-03-07
+  slug: jacques-bourgeois-retires-after-33-years-at-the-biml
+  title: Jacques Bourgeois retires after 33 years at the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 28
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-jacques-bourgeois-retires-after-33-years-at-the-biml.md
+- seq: 8
+  pubid: OIML Bulletin 2011-03-08
+  slug: meeting-report-oiml-tc-9-sc-2
+  title: 'Meeting Report: OIML TC 9/SC 2'
+  authors:
+  - Morayo Awosola
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 30
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-meeting-report-oiml-tc-9-sc-2.md
+- seq: 9
+  pubid: OIML Bulletin 2011-03-09
+  slug: meeting-report-20-years-of-coomet
+  title: 'Meeting Report: 20 years of COOMET'
+  authors:
+  - Pavel Neyezhmakov
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 32
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-meeting-report-20-years-of-coomet.md
+- seq: 10
+  pubid: OIML Bulletin 2011-03-10
+  slug: 2011-world-metrology-day-20-may
+  title: 2011 World Metrology Day (20 May)
+  authors:
+  - Chris Pulham
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 38
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-2011-world-metrology-day-20-may.md
+  title_en: 2011 World Metrology Day (20 May)
+- seq: 11
+  pubid: OIML Bulletin 2011-03-11
+  slug: call-for-papers-milestones-in-metrology-iv
+  title: 'Call for Papers: Milestones in Metrology IV'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 50
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-call-for-papers-milestones-in-metrology-iv.md
+- seq: 12
+  pubid: OIML Bulletin 2011-03-12
+  slug: announcement-15th-international-metrology-congress
+  title: 'Announcement: 15th International Metrology Congress'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-announcement-15th-international-metrology-congress.md
+- seq: 13
+  pubid: OIML Bulletin 2011-03-13
+  slug: new-ciml-members-calendar-of-oiml-meetings-committee
+  title: New CIML Members, Calendar of OIML meetings, Committee Drafts received
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 52
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-new-ciml-members-calendar-of-oiml-meetings-committee.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

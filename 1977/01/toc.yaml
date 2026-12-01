@@ -1,0 +1,286 @@
+schema_version: 1
+id: 1977-01
+pubid: OIML Bulletin 1977-01
+dir: 1977/01
+era: image
+volume: XVIII
+issue_number: '1'
+published: 1977-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1977-bulletin-66.pdf
+- 1977-bulletin-68-69.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1977-01-01
+  slug: hongrie-decret-sur-la-metrologie-legale-du-27-avril-1976
+  title: HONGRIE — Décret sur la Métrologie légale du 27 avril 1976
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 25
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: HONGRIE — Décret sur la Métrologie légale du 27 avril 1976
+- seq: 2
+  pubid: OIML Bulletin 1977-01-02
+  slug: u-r-s-5-traininc-of-metrological-cadres-through-unido-in
+  title: U.R.S.5, — « Traininc of Metrological Cadres through UNIDO IN-PLANT GROUP
+    TRAINING PROGRAMME »
+  authors:
+  - V. OGRYZKQV
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 26
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1977-01-03
+  slug: naissance-de-l-organisation-regionale-africaine-de
+  title: Naissance de l'Organisation Régionale Africaine de Normalisation.
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 30
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Naissance de l'Organisation Régionale Africaine de Normalisation.
+- seq: 4
+  pubid: OIML Bulletin 1977-01-05
+  slug: necrologie-deces-de-m-n-p-nielsen-danemark-et-de-m-a
+  title: NÉCROLOGIE — Décès de M. N.P. NIELSEN (Danemark) et de M. A, DOLIMIER (France)
+    ..
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 33
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: NÉCROLOGIE — Décès de M. N.P. NIELSEN (Danemark) et de M. A, DOLIMIER
+    (France) ..
+- seq: 5
+  pubid: OIML Bulletin 1977-01-06
+  slug: nouveaux-membres-correspondants-fiji-irak
+  title: 'Nouveaux Membres Correspondants : FIJI — IRAK'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 34
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 6
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1977-01-07
+  slug: nouveau-membre-du-comite-grande-bretagne
+  title: Nouveau Membre du Comité — Grande Bretagne
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 34
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 5
+  source_url: null
+  file: null
+  title_fr: Nouveau Membre du Comité — Grande Bretagne
+- seq: 7
+  pubid: OIML Bulletin 1977-01-08
+  slug: meeting-of-the-working-group-oiml-p7-sr5-automatic
+  title: 'Meeting of the Working Group OIML P7/Sr5 : « Automatic Weighing Machines,
+    Checkweighers » — 7, 8, 9 September 1976 — London, England'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 35
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 8
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1977-01-09
+  slug: bref-rapport-de-la-premiere-reunion-du-sp-25-pays-en-voie-de
+  title: Bref Rapport de la Première réunion du SP.25 « Pays en voie de Développement
+    » 13/15 octobre 1976 — BIML
+  authors:
+  - M. B. AFEICHE
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 37
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 7
+  source_url: null
+  file: null
+  title_fr: Bref Rapport de la Première réunion du SP.25 « Pays en voie de Développement
+    » 13/15 octobre 1976 — BIML
+- seq: 9
+  pubid: OIML Bulletin 1977-01-10
+  slug: compte-rendu-de-ia-reunion-du-sp-6-sr4-mesure-des
+  title: 'Compte rendu de ia réunion du SP. 6 Sr4 : « .Mesure des hydrocarbures gazeux
+    distribués'
+  authors:
+  - pipe-line — 26/29 octobre 1976
+  - Prague
+  - Tchécoslovaquie.
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 40
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Compte rendu de ia réunion du SP. 6 Sr4 : « .Mesure des hydrocarbures
+    gazeux distribués'
+- seq: 10
+  pubid: OIML Bulletin 1977-01-11
+  slug: par-pipe-line-26-29-octobre-1976-prague-tchecoslovaquie
+  title: par pipe-line — 26/29 octobre 1976, Prague, Tchécoslovaquie.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: par pipe-line — 26/29 octobre 1976, Prague, Tchécoslovaquie.
+- seq: 11
+  pubid: OIML Bulletin 1977-01-12
+  slug: compte-rendu-de-la-reunion-du-sp-21-normalisation-des
+  title: 'Compte rendu de la réunion du SP. 21 : « Normalisation des caractéristiques
+    métroiogiques des moyens de mesurage » — 22/25 novembre 1976 — Tbilissi-URSS'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 43
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Compte rendu de la réunion du SP. 21 : « Normalisation des caractéristiques
+    métroiogiques des moyens de mesurage » — 22/25 novembre 1976 — Tbilissi-URSS'
+- seq: 12
+  pubid: OIML Bulletin 1977-01-13
+  slug: centre-de-documentation-documents-recus-au-cours-du-1
+  title: Centre de Documentation — Documents reçus au cours du 1 " trimestre 1977.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 46
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centre de Documentation — Documents reçus au cours du 1 " trimestre 1977.
+- seq: 13
+  pubid: OIML Bulletin 1977-01-14
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 52
+    to: 143
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 14
+  pubid: OIML Bulletin 1977-01-16
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour Etats-membres de
+    l''Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour Etats-membres
+    de l''Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+edge_cases:
+  multi_article_pages:
+  - page: 34
+    seqs:
+    - 5
+    - 6
+  bilingual_pairs:
+  - en_seq: 5
+    fr_seq: 6
+    seqs:
+    - 5
+    - 6
+  - en_seq: 7
+    fr_seq: 8
+    seqs:
+    - 7
+    - 8
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

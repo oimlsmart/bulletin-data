@@ -1,0 +1,325 @@
+schema_version: 1
+id: 1981-02
+pubid: OIML Bulletin 1981-02
+dir: 1981/02
+era: image
+volume: XXII
+issue_number: '2'
+published: 1981-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1981-bulletin-83.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1981-02-01
+  slug: belgique-equipement-du-service-de-la-metrologie-belge
+  title: BELGIQUE — Equipement du Service de la Métrologie belge destiné à la vérification
+    des ponts à peser routiers, par E. BEFAHY et Ph. DEGAVRE
+  authors:
+  - E. BEFAHY et Ph. DEGAVRE
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 6
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: BELGIQUE — Equipement du Service de la Métrologie belge destiné à la vérification
+    des ponts à peser routiers, par E. BEFAHY et Ph. DEGAVRE
+- seq: 2
+  pubid: OIML Bulletin 1981-02-02
+  slug: royaume-uni-the-use-of-chebyshev-polynomials-for-the
+  title: ROYAUME-UNI — The use of Chebyshev polynomials for the production of spirits
+    tables, par P.E.M. CURTIS et J.G. HAYES
+  authors:
+  - P.E.M. CURTIS et J.G. HAYES
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ROYAUME-UNI — The use of Chebyshev polynomials for the production of spirits
+    tables, par P.E.M. CURTIS et J.G. HAYES
+- seq: 3
+  pubid: OIML Bulletin 1981-02-03
+  slug: b-i-m-l-mise-en-application-des-recommandations-oiml
+  title: B.I.M.L. — Mise en application des Recommandations OIML
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 21
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 4
+  source_url: null
+  file: null
+  title_fr: B.I.M.L. — Mise en application des Recommandations OIML
+- seq: 4
+  pubid: OIML Bulletin 1981-02-04
+  slug: b-i-m-l-the-extent-of-national-implementation-of-oiml
+  title: B.I.M.L. — The extent of national implementation of OIML Recommendations
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 25
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 3
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1981-02-05
+  slug: list-of-metrology-standards-issued-within-the-framework-of
+  title: List of Metrology Standards issued within the framework of the CMEA-Countries
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 28
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1981-02-07
+  slug: notice-necrologique-monsieur-peter-honti
+  title: 'Notice nécrologique : Monsieur Peter HONTI'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 32
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Notice nécrologique : Monsieur Peter HONTI'
+- seq: 7
+  pubid: OIML Bulletin 1981-02-08
+  slug: membres-du-comite-espagne-monsieur-rivas-rep-de-coree
+  title: 'Membres du Comité : Espagne (Monsieur RIVAS), Rép. de Corée, Grèce et Inde'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 34
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Membres du Comité : Espagne (Monsieur RIVAS), Rép. de Corée, Grèce et
+    Inde'
+- seq: 8
+  pubid: OIML Bulletin 1981-02-09
+  slug: seminaires-internationaux-oiml
+  title: 'Séminaires internationaux : OIML'
+  authors:
+  - Japan
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 34
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Séminaires internationaux : OIML'
+- seq: 9
+  pubid: OIML Bulletin 1981-02-10
+  slug: nouvelles-publications-rep-dem-allemande-et-rep-pop-de-chine
+  title: 'Nouvelles publications : Rép. Dém. Allemande et Rép. Pop. de Chine'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 35
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nouvelles publications : Rép. Dém. Allemande et Rép. Pop. de Chine'
+- seq: 10
+  pubid: OIML Bulletin 1981-02-11
+  slug: france-cerlab-un-nouvel-outil-pour-l-assistance-technique
+  title: FRANCE — CERLAB, un nouvel outil pour l’assistance technique française aux
+    pays
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 36
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: FRANCE — CERLAB, un nouvel outil pour l’assistance technique française
+    aux pays
+- seq: 11
+  pubid: OIML Bulletin 1981-02-12
+  slug: en-developpement
+  title: en développement
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: en développement
+- seq: 12
+  pubid: OIML Bulletin 1981-02-13
+  slug: france-cerlab-a-new-tool-for-french-technical-assistance
+  title: FRANCE — CERLAB, a new tool for French technical assistance in developing
+    countries
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 37
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1981-02-14
+  slug: reunions
+  title: Réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 38
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions
+- seq: 14
+  pubid: OIML Bulletin 1981-02-16
+  slug: centre-de-documentation-documents-recus-au-cours-du-2e
+  title: 'Centre de Documentation : Documents reçus au cours du 2e trimestre 1981'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 39
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 2e trimestre 1981'
+- seq: 15
+  pubid: OIML Bulletin 1981-02-17
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations Internationales: Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 44
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations Internationales: Liste complète à jour'
+- seq: 16
+  pubid: OIML Bulletin 1981-02-18
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 47
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 17
+  pubid: OIML Bulletin 1981-02-19
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 48
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages:
+  - page: 34
+    seqs:
+    - 7
+    - 8
+  bilingual_pairs:
+  - en_seq: 4
+    fr_seq: 3
+    seqs:
+    - 3
+    - 4
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

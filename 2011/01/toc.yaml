@@ -1,0 +1,211 @@
+schema_version: 1
+id: 2011-01
+pubid: OIML Bulletin 2011-01
+dir: 2011/01
+era: digital-pdf
+volume: LII
+issue_number: '1'
+published: 2011-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2011.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2011-01-01
+  slug: evolutions
+  title: ■evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-evolutions.md
+- seq: 2
+  pubid: OIML Bulletin 2011-01-02
+  slug: the-challenge-for-legal-metrology-of-operating-systems
+  title: The challenge for legal metrology of operating systems embedded in measuring
+    instruments - F. Thiel, U. Grottker, and D. Richter
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-the-challenge-for-legal-metrology-of-operating-systems.md
+- seq: 3
+  pubid: OIML Bulletin 2011-01-03
+  slug: orlando-2010
+  title: ■orlando 2010
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-orlando-2010.md
+  title_en: ■orlando 2010
+- seq: 4
+  pubid: OIML Bulletin 2011-01-04
+  slug: 45th-ciml-meeting-and-associated-events-resolutions-photos
+  title: '45th CIML Meeting and Associated Events: Resolutions, Photos, Speeches,
+    Awards Feature on legal metrology in Thailand'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-45th-ciml-meeting-and-associated-events-resolutions-photos.md
+- seq: 5
+  pubid: OIML Bulletin 2011-01-05
+  slug: update
+  title: ■update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-update.md
+  title_en: ■update
+- seq: 6
+  pubid: OIML Bulletin 2011-01-06
+  slug: meeting-report-oiml-tc-3-sc-5-conformity-assessment
+  title: 'Meeting Report: OIML TC 3/SC 5 Conformity assessment'
+  authors:
+  - BIML
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 34
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-meeting-report-oiml-tc-3-sc-5-conformity-assessment.md
+- seq: 7
+  pubid: OIML Bulletin 2011-01-07
+  slug: meeting-report-oiml-tc-1-terminology
+  title: 'Meeting Report: OIML TC 1 Terminology'
+  authors:
+  - Willem Kool
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-meeting-report-oiml-tc-1-terminology.md
+  title_en: 'Meeting Report: OIML TC 1 Terminology'
+- seq: 8
+  pubid: OIML Bulletin 2011-01-08
+  slug: meeting-report-ilac-iaf-general-assemblies-signature-of
+  title: 'Meeting Report: ILAC/IAF General Assemblies; Signature of the revisedMoU-Willem
+    Kool'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-meeting-report-ilac-iaf-general-assemblies-signature-of.md
+- seq: 9
+  pubid: OIML Bulletin 2011-01-09
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML,2010.09-2010.10'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 43
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 10
+  pubid: OIML Bulletin 2011-01-10
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 50
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-list-of-oiml-issuing-authorities.md
+- seq: 11
+  pubid: OIML Bulletin 2011-01-11
+  slug: announcement-15th-international-metrology-congress-october
+  title: 'Announcement: 15th International Metrology Congress, October 2011'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-announcement-15th-international-metrology-congress-october.md
+- seq: 12
+  pubid: OIML Bulletin 2011-01-12
+  slug: new-ciml-members-calendar-of-oiml-meetings-committee
+  title: New CIML Members, Calendar of OIML meetings, Committee Drafts received
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 52
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-new-ciml-members-calendar-of-oiml-meetings-committee.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

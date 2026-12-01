@@ -1,0 +1,190 @@
+schema_version: 1
+id: 1985-04
+pubid: OIML Bulletin 1985-04
+dir: 1985/04
+era: image
+volume: XXVI
+issue_number: '4'
+published: 1985-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1985-bulletin-101.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1985-04-01
+  slug: republique-federale-d-allemagne-totalisateurs-discontinus
+  title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Totalisateurs discontinus, installation
+    et vérifi-, par P. WASSER
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: REPUBLIQUE FEDERALE D’ALLEMAGNE — Totalisateurs discontinus, installation
+    et vérifi-, par P. WASSER
+- seq: 2
+  pubid: OIML Bulletin 1985-04-02
+  slug: federal-republic-of-germany-discontinuous-totalizers-their
+  title: FEDERAL REPUBLIC OF GERMANY — Discontinuous totalizers, their installation
+    and testing, par P. WASSER
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: FEDERAL REPUBLIC OF GERMANY — Discontinuous totalizers, their installation
+    and testing, par P. WASSER
+- seq: 3
+  pubid: OIML Bulletin 1985-04-03
+  slug: royaume-uni-testing-of-automatic-rail-weighbridges-par-r
+  title: ROYAUME-UNI — Testing of automatic rail-weighbridges, par R. ROBINSON
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ROYAUME-UNI — Testing of automatic rail-weighbridges, par R. ROBINSON
+- seq: 4
+  pubid: OIML Bulletin 1985-04-04
+  slug: iso-weighing-of-copper-concentrate-par-d-r-r-gowdie-etj
+  title: ISO — Weighing of copper concentrate, par D.R.R. GOWDIE etJ.vander LINDEN
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ISO — Weighing of copper concentrate, par D.R.R. GOWDIE etJ.vander LINDEN
+- seq: 5
+  pubid: OIML Bulletin 1985-04-05
+  slug: litterature
+  title: Littérature
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Littérature
+- seq: 6
+  pubid: OIML Bulletin 1985-04-06
+  slug: literature
+  title: Literature
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Literature
+- seq: 7
+  pubid: OIML Bulletin 1985-04-08
+  slug: reunions
+  title: Réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions
+- seq: 8
+  pubid: OIML Bulletin 1985-04-10
+  slug: publications-liste-completea-jour
+  title: 'Publications : Liste complèteà jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Publications : Liste complèteà jour'
+- seq: 9
+  pubid: OIML Bulletin 1985-04-11
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 10
+  pubid: OIML Bulletin 1985-04-12
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 11
+  pubid: OIML Bulletin 1985-04-13
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

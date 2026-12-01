@@ -1,0 +1,215 @@
+schema_version: 1
+id: 2009-03
+pubid: OIML Bulletin 2009-03
+dir: 2009/03
+era: digital-pdf
+volume: L
+issue_number: '3'
+published: 2009-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jul_2009.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2009-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2009-03-02
+  slug: a-survey-on-the-test-methods-used-in-italy-to-verify-road
+  title: A survey on the test methods used in Italy to verify road tankers
+  authors:
+  - Giuseppe Ardimento
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-a-survey-on-the-test-methods-used-in-italy-to-verify-road.md
+- seq: 3
+  pubid: OIML Bulletin 2009-03-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2009-03-04
+  slug: guideline-for-selecting-a-suitable-class-of-weights-for
+  title: Guideline for selecting a suitable class of weights for balance calibration
+    - T.K. Chan
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-guideline-for-selecting-a-suitable-class-of-weights-for.md
+- seq: 5
+  pubid: OIML Bulletin 2009-03-05
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-update.md
+  title_en: ■ update
+- seq: 6
+  pubid: OIML Bulletin 2009-03-06
+  slug: report-oiml-tc-sc-secretariat-training-second-session-regine
+  title: 'Report: OIML TC/SC Secretariat Training (Second Session) - Régine Gaucher
+    Report: Meeting of OIML TC 6 - Willem Kool Report: Meeting of OIML TC 8/SC 5 -
+    Morayo Awosola Report: OIML Seminar on Smart Meters'
+  authors:
+  - Willem Kool
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-report-oiml-tc-sc-secretariat-training-second-session-regine.md
+- seq: 7
+  pubid: OIML Bulletin 2009-03-07
+  slug: report-asean-seminar-on-the-development-of-mras-maas-in
+  title: 'Report: ASEAN Seminar on the development of MRAs/MAAs in legal metrology'
+  authors:
+  - Régine Gaucher
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-report-asean-seminar-on-the-development-of-mras-maas-in.md
+- seq: 8
+  pubid: OIML Bulletin 2009-03-08
+  slug: the-oiml-mutual-acceptance-arrangement-presentation-given-at
+  title: The OIML Mutual Acceptance Arrangement - Presentation given at Milestones
+    III and at the 14th International Metrology Congress
+  authors:
+  - Régine Gaucher
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-the-oiml-mutual-acceptance-arrangement-presentation-given-at.md
+- seq: 9
+  pubid: OIML Bulletin 2009-03-09
+  slug: report-international-conference-metrology-2009-and-the
+  title: 'Report: International Conference “Metrology 2009” and the Competition for
+    the “Best Young Metrologist of COOMET”'
+  authors:
+  - Manfred Kochsiek
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 35
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-report-international-conference-metrology-2009-and-the.md
+- seq: 10
+  pubid: OIML Bulletin 2009-03-10
+  slug: report-tbt-committee-workshop-on-the-role-of-international
+  title: 'Report: TBT Committee Workshop on the role of international standards in
+    economic development'
+  authors:
+  - Xueyan Guo
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-report-tbt-committee-workshop-on-the-role-of-international.md
+- seq: 11
+  pubid: OIML Bulletin 2009-03-11
+  slug: press-release-the-southern-african-development-community
+  title: 'Press Release: The Southern African Development Community Accreditation
+    Service (SADCAS) OIML Certificate System: Certificates registered'
+  authors:
+  - the BIML, 2009.03-2009.05 List of OIML Issuing Authorities
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-press-release-the-southern-african-development-community.md
+- seq: 12
+  pubid: OIML Bulletin 2009-03-12
+  slug: new-ciml-members-calendar-of-oiml-meetings-committee
+  title: New CIML Members, Calendar of OIML meetings, Committee Drafts received
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-new-ciml-members-calendar-of-oiml-meetings-committee.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

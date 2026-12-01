@@ -1,0 +1,321 @@
+schema_version: 1
+id: 1966-03
+pubid: OIML Bulletin 1966-03
+dir: 1966/03
+era: image
+volume: VII
+issue_number: '3'
+published: 1966-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1966-bulletin-25.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1966-03-01
+  slug: structure-du-nouveau-bureau-federal-des-poids-et-mesures-par
+  title: Structure du nouveau Bureau fédéral des Poids et Mesures, par H. KÖNIG —
+    Suisse
+  authors:
+  - H. KÖNIG (Suisse ... 7)
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Structure du nouveau Bureau fédéral des Poids et Mesures, par H. KÖNIG
+    — Suisse
+- seq: 2
+  pubid: OIML Bulletin 1966-03-02
+  slug: cinq-annees-de-participation-francaise-aux-travaux-de-l
+  title: 'Cinq années de participation française aux travaux de l’Organisation Internationale
+    de Métrologie Légale : Apports et profits, par F. VIAUD — France'
+  authors:
+  - F. VIAUD (France. ... 10)
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 10
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Cinq années de participation française aux travaux de l’Organisation
+    Internationale de Métrologie Légale : Apports et profits, par F. VIAUD — France'
+- seq: 3
+  pubid: OIML Bulletin 1966-03-03
+  slug: la-productivite-d-un-service-des-poids-et-mesures-par-e
+  title: La productivité d'un Service des Poids et Mesures, par E. MENNA — Italie
+  authors:
+  - E. MENNA (Italie ... 25)
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 25
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: La productivité d'un Service des Poids et Mesures, par E. MENNA — Italie
+- seq: 4
+  pubid: OIML Bulletin 1966-03-04
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 5
+  pubid: OIML Bulletin 1966-03-05
+  slug: compte-rendu-de-e-w-all-wright-bureau-international-de
+  title: Compte rendu de E.W. ALL WRIGHT, Bureau International de Métrologie Légale,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu de E.W. ALL WRIGHT, Bureau International de Métrologie Légale,
+- seq: 6
+  pubid: OIML Bulletin 1966-03-06
+  slug: sur-le-developpement-de-la-verification-des-compteurs-d
+  title: sur le développement de la vérification des compteurs d'énergie électrique
+    au Japan.
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: sur le développement de la vérification des compteurs d'énergie électrique
+    au Japan.
+- seq: 7
+  pubid: OIML Bulletin 1966-03-08
+  slug: nouvel-etat-membre-israel
+  title: 'Nouvel Etat-Membre : ISRAËL'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 33
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nouvel Etat-Membre : ISRAËL'
+- seq: 8
+  pubid: OIML Bulletin 1966-03-09
+  slug: nouveaux-membres-du-comite-international-de-metrologie
+  title: Nouveaux Membres du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 33
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveaux Membres du Comité International de Métrologie Légale
+- seq: 9
+  pubid: OIML Bulletin 1966-03-10
+  slug: accord-sur-les-liaisons-et-la-collaboration-entre-l
+  title: Accord sur les liaisons et la collaboration entre l'Organisation Internationale
+    de Métrologie
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 34
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Accord sur les liaisons et la collaboration entre l'Organisation Internationale
+    de Métrologie
+- seq: 10
+  pubid: OIML Bulletin 1966-03-11
+  slug: legale-et-l-organisation-internationale-de-normalisation
+  title: Légale et l'Organisation Internationale de Normalisation
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Légale et l'Organisation Internationale de Normalisation
+- seq: 11
+  pubid: OIML Bulletin 1966-03-12
+  slug: nomination-m-m-m-salama-republique-arabe-unie
+  title: 'Nomination : M. M.M. SALAMA, République Arabe Unie'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 36
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nomination : M. M.M. SALAMA, République Arabe Unie'
+- seq: 12
+  pubid: OIML Bulletin 1966-03-13
+  slug: mise-a-la-retraite-m-le-directeur-j-w-beunder-pays-bas6
+  title: 'Mise à la retraite : M. le Directeur J.W. BEUNDER, Pays-Bas6'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 36
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Mise à la retraite : M. le Directeur J.W. BEUNDER, Pays-Bas6'
+- seq: 13
+  pubid: OIML Bulletin 1966-03-14
+  slug: soixante-douzieme-conference-annuelle-de-the-institute-of
+  title: Soixante douzième Conférence annuelle de « The Institute of Weights and Measures
+    Administration » —• Royaume-Uni
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 38
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1966-03-15
+  slug: reunion-du-comite-international-de-metrologie-legale-rappel
+  title: Réunion du Comité International de Métrologie Légale (rappel)
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 39
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Comité International de Métrologie Légale (rappel)
+- seq: 15
+  pubid: OIML Bulletin 1966-03-17
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 41
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 16
+  pubid: OIML Bulletin 1966-03-18
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 50
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
+- seq: 17
+  pubid: OIML Bulletin 1966-03-19
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages:
+  - page: 33
+    seqs:
+    - 7
+    - 8
+  - page: 36
+    seqs:
+    - 11
+    - 12
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,12 +1,15 @@
 ---
 pubid: 2024-04
 issue: 2024/04
+seq: 7
 title: Measurement Canada’s evaluation of hydrogen blending in natural gas
 authors:
 - Arezoo Habibagahi
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/measurement-canadas-evaluation-of-hydrogen-blending-in-natural-gas
+kind: article
+era: fully-digital
 figures: []
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/measurement-canadas-evaluation-of-hydrogen-blending-in-natural-gas
 ---
 
 Measurement Canada is dedicated to maintaining the integrity and accuracy of trade measurement in Canada. It fulfills this mission by enforcing the Weights and Measures Act and the Electricity and Gas Inspection Act (EGIA), along with their respective regulations. However, its mandate does not extend to areas such as traffic regulation, safety, health measurements, or environmental measurements. Instead, its primary focus is on ensuring the accuracy of trade measurements for goods and services.

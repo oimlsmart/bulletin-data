@@ -1,0 +1,295 @@
+schema_version: 1
+id: 1980-01
+pubid: OIML Bulletin 1980-01
+dir: 1980/01
+era: image
+volume: XXI
+issue_number: '1'
+published: 1980-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1980-bulletin-78.pdf
+- 1980-bulletin-81.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1980-01-01
+  slug: b-i-m-l-a-propos-de-1980-par-s-a-thulin
+  title: B.I.M.L. — A propos de 1980, par S .A. THULIN
+  authors:
+  - S.A. THULIN
+  lang: fr
+  section: null
+  kind: editorial
+  pages:
+    from: 2
+    to: 2
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: B.I.M.L. — A propos de 1980, par S .A. THULIN
+- seq: 2
+  pubid: OIML Bulletin 1980-01-02
+  slug: republique-democratique-allemande-betrachtungen-uber
+  title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — Betrachtungen über Fehlergrenzen von
+    Wägestücken, par U. POERSCH et L. MÜLLER
+  authors:
+  - U. POERSCH et L. MÜLLER
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — Betrachtungen über Fehlergrenzen von
+    Wägestücken, par U. POERSCH et L. MÜLLER
+- seq: 3
+  pubid: OIML Bulletin 1980-01-03
+  slug: etats-unis-d-amerique-the-present-and-future-of-legal
+  title: ETATS-UNIS d’AMERIQUE — The present and future of legal metrology in the
+    U.S.A
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 15
+    to: 15
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ETATS-UNIS d’AMERIQUE — The present and future of legal metrology in the
+    U.S.A
+- seq: 4
+  pubid: OIML Bulletin 1980-01-04
+  slug: measurement-assurance-the-future-of-legal-metrology-par-a
+  title: Measurement assurance — The future of legal metrology, par A.O. McCOUBREY
+  authors:
+  - A.O. McCOUBREY
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 15
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Measurement assurance — The future of legal metrology, par A.O. McCOUBREY
+- seq: 5
+  pubid: OIML Bulletin 1980-01-05
+  slug: traceability-in-the-u-s-a-an-evolving-concept-par-b-c
+  title: 'Traceability in the U.S.A. : An evolving concept, par B.C. BELANGER'
+  authors:
+  - B.C. BELANGER
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 21
+    to: 25
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Traceability in the U.S.A. : An evolving concept, par B.C. BELANGER'
+- seq: 6
+  pubid: OIML Bulletin 1980-01-06
+  slug: france-enseignement-de-la-metrologie-legale-en-france
+  title: FRANCE — Enseignement de la métrologie légale en France
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 26
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: FRANCE — Enseignement de la métrologie légale en France
+- seq: 7
+  pubid: OIML Bulletin 1980-01-07
+  slug: grande-bretagne-the-measurement-of-length-starting-from
+  title: GRANDE-BRETAGNE — The measurement of length starting from square one, par
+    P.J. CAMPION
+  authors:
+  - P.J. CAMPION
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 30
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: GRANDE-BRETAGNE — The measurement of length starting from square one,
+    par P.J. CAMPION
+- seq: 8
+  pubid: OIML Bulletin 1980-01-09
+  slug: le-code-de-normes-etabli-par-gatt
+  title: Le Code de Normes établi par GATT
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 37
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 9
+  source_url: null
+  file: null
+  title_fr: Le Code de Normes établi par GATT
+- seq: 9
+  pubid: OIML Bulletin 1980-01-10
+  slug: the-agreement-technical-barriers-to-trade-established-by
+  title: The agreement « Technical Barriers to Trade » established by GATT
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 39
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 8
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1980-01-11
+  slug: membres-du-comite-japan
+  title: 'Membres du Comité : Japan'
+  authors:
+  - République Unie de Tanzanie
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Membres du Comité : Japan'
+- seq: 11
+  pubid: OIML Bulletin 1980-01-12
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 42
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 12
+  pubid: OIML Bulletin 1980-01-14
+  slug: centre-de-documentation-documents-recus-au-cours-du-1er
+  title: 'Centre de Documentation : Documents reçus au cours du 1er trimestre 1980'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 44
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 1er trimestre 1980'
+- seq: 13
+  pubid: OIML Bulletin 1980-01-15
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations Internationales : liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 49
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations Internationales : liste complète à jour'
+- seq: 14
+  pubid: OIML Bulletin 1980-01-16
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l'Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 52
+    to: 58
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l'Organisation Internationale de Métrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1980-01-17
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 59
+    to: 111
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages:
+  - page: 15
+    seqs:
+    - 3
+    - 4
+  bilingual_pairs:
+  - en_seq: 9
+    fr_seq: 8
+    seqs:
+    - 8
+    - 9
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

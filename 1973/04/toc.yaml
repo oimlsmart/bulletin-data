@@ -1,0 +1,194 @@
+schema_version: 1
+id: 1973-04
+pubid: OIML Bulletin 1973-04
+dir: 1973/04
+era: image
+volume: XIV
+issue_number: '4'
+published: 1973-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1973-bulletin-53.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1973-04-01
+  slug: plan-d-echantillonnage-sequentiel-adopte-par-la-suisse
+  title: Plan d'échantillonnage séquentiel adopté par la Suisse pour le contrôle officiel
+    des quantités de remplissage
+  authors:
+  - MM. P. KOCH et R. LEHNER
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Plan d'échantillonnage séquentiel adopté par la Suisse pour le contrôle
+    officiel des quantités de remplissage
+- seq: 2
+  pubid: OIML Bulletin 1973-04-02
+  slug: avant-propos-de-mr-e-w-allwright-biml
+  title: Avant-propos de Mr E.W. Allwright (BIML)
+  authors: []
+  lang: fr
+  section: null
+  kind: editorial
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Avant-propos de Mr E.W. Allwright (BIML)
+- seq: 3
+  pubid: OIML Bulletin 1973-04-03
+  slug: verification-des-thermometres-medicaux-a-mercure-en-verre
+  title: Vérification des thermomètres médicaux (à mercure en verre) avec dispositif
+    à maximum (INDE)
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Vérification des thermomètres médicaux (à mercure en verre) avec dispositif
+    à maximum (INDE)
+- seq: 4
+  pubid: OIML Bulletin 1973-04-05
+  slug: nouveaux-membres-du-comite-iran-japan-pakistan-pologne
+  title: 'Nouveaux Membres du Comité : Iran, Japan, Pakistan, Pologne'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nouveaux Membres du Comité : Iran, Japan, Pakistan, Pologne'
+- seq: 5
+  pubid: OIML Bulletin 1973-04-06
+  slug: nouveau-membre-correspondant-irlande
+  title: 'Nouveau Membre Correspondant : Irlande'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1973-04-07
+  slug: sri-lanka-adoption-du-systeme-metrique
+  title: 'SRI LANKA : adoption du Système métrique'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'SRI LANKA : adoption du Système métrique'
+- seq: 7
+  pubid: OIML Bulletin 1973-04-08
+  slug: depart-en-retraite-de-mr-m-costamagna-directeur-du-bureau
+  title: Départ en retraite de Mr M. COSTAMAGNA, Directeur du Bureau
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Départ en retraite de Mr M. COSTAMAGNA, Directeur du Bureau
+- seq: 8
+  pubid: OIML Bulletin 1973-04-09
+  slug: centre-de-documentation-documents-recus-au-cours-du-4e
+  title: 'Centre de Documentation : documents reçus au cours du 4e trimestre 1973'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : documents reçus au cours du 4e trimestre 1973'
+- seq: 9
+  pubid: OIML Bulletin 1973-04-10
+  slug: prochaines-reunions-conseil-de-la-presidence-secretariats
+  title: 'Prochaines réunions : Conseil de la Présidence, Secrétariats-Rapporteurs'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Prochaines réunions : Conseil de la Présidence, Secrétariats-Rapporteurs'
+- seq: 10
+  pubid: OIML Bulletin 1973-04-12
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 11
+  pubid: OIML Bulletin 1973-04-13
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations Internationales : liste complète à jour États-membres de
+    l''Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations Internationales : liste complète à jour États-membres
+    de l''Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

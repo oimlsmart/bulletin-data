@@ -1,0 +1,290 @@
+schema_version: 1
+id: 2007-03
+pubid: OIML Bulletin 2007-03
+dir: 2007/03
+era: digital-pdf
+volume: XLVIII
+issue_number: '3'
+published: 2007-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jul_2007.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2007-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2007-03-02
+  slug: mathematical-control-of-the-randomness-of-gambling-devices
+  title: Mathematical control of the randomness of gambling devices II
+  authors:
+  - ErnoGati
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-mathematical-control-of-the-randomness-of-gambling-devices.md
+- seq: 3
+  pubid: OIML Bulletin 2007-03-03
+  slug: traceability-of-breath-alcohol-concentrations-in-romania
+  title: Traceability of breath alcohol concentrations in Romania
+  authors:
+  - Mirela Adelaida Anghel
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 15
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-traceability-of-breath-alcohol-concentrations-in-romania.md
+- seq: 4
+  pubid: OIML Bulletin 2007-03-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-evolutions.md
+- seq: 5
+  pubid: OIML Bulletin 2007-03-05
+  slug: metrology-helps-in-improving-road-safety
+  title: Metrology helps in improving road safety
+  authors:
+  - Jean-François Magaña
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 21
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-metrology-helps-in-improving-road-safety.md
+- seq: 6
+  pubid: OIML Bulletin 2007-03-06
+  slug: the-benefits-of-a-dual-legislative-system-for-prepackages
+  title: The benefits of a dual legislative system for prepackages
+  authors:
+  - Jeroen Rommerts
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-the-benefits-of-a-dual-legislative-system-for-prepackages.md
+- seq: 7
+  pubid: OIML Bulletin 2007-03-07
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-update.md
+  title_en: ■ update
+- seq: 8
+  pubid: OIML Bulletin 2007-03-08
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2007.02 -
+    2007.04'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 30
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 9
+  pubid: OIML Bulletin 2007-03-09
+  slug: list-of-oiml-issuing-authorities-by-country
+  title: List of OIML Issuing Authorities (by Country)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-list-of-oiml-issuing-authorities-by-country.md
+- seq: 10
+  pubid: OIML Bulletin 2007-03-10
+  slug: first-r-49-cpr-meeting
+  title: First R 49 CPR Meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 39
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-first-r-49-cpr-meeting.md
+- seq: 11
+  pubid: OIML Bulletin 2007-03-11
+  slug: outcome-of-the-2004-berlin-forum-on-developing-countries
+  title: Outcome of the 2004 Berlin Forum on Developing Countries
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-outcome-of-the-2004-berlin-forum-on-developing-countries.md
+- seq: 12
+  pubid: OIML Bulletin 2007-03-12
+  slug: meeting-with-the-unido-director-general
+  title: Meeting with the UNIDO Director-General
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 42
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-meeting-with-the-unido-director-general.md
+  title_en: Meeting with the UNIDO Director-General
+- seq: 13
+  pubid: OIML Bulletin 2007-03-13
+  slug: new-online-web-site-of-special-interest-to-developing
+  title: New online web site of special interest to Developing Countries
+  authors: []
+  lang: fr
+  section: update
+  kind: news
+  pages:
+    from: 43
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-new-online-web-site-of-special-interest-to-developing.md
+  title_fr: New online web site of special interest to Developing Countries
+- seq: 14
+  pubid: OIML Bulletin 2007-03-14
+  slug: joint-committee-for-guides-in-metrology-jcgm
+  title: Joint Committee for Guides in Metrology (JCGM)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-joint-committee-for-guides-in-metrology-jcgm.md
+- seq: 15
+  pubid: OIML Bulletin 2007-03-15
+  slug: new-ciml-members
+  title: New CIML Members
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-new-ciml-members.md
+- seq: 16
+  pubid: OIML Bulletin 2007-03-16
+  slug: oiml-meetings
+  title: OIML Meetings
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-oiml-meetings.md
+- seq: 17
+  pubid: OIML Bulletin 2007-03-17
+  slug: committee-drafts-received-by-the-biml
+  title: Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-committee-drafts-received-by-the-biml.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

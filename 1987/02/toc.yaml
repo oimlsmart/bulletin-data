@@ -1,0 +1,201 @@
+schema_version: 1
+id: 1987-02
+pubid: OIML Bulletin 1987-02
+dir: 1987/02
+era: image
+volume: XXVIII
+issue_number: '2'
+published: 1987-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1987-bulletin-107.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1987-02-01
+  slug: republique-democratique-allemande-standards-for-the
+  title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — Standards for the calibration of gas
+    flowmeters by H. PAMP and P. MAHR
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1987-02-02
+  slug: royaume-uni-bulk-liquid-metering-a-survey-of-current
+  title: ROYAUME-UNI — Bulk liquid metering — A survey of current practice and a forecast
+    of future trends by A.T.J. HAYWARD
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1987-02-03
+  slug: arabie-saoudite-recent-metrological-developments-in-the
+  title: ARABIE SAOUDITE — Recent metrological developments in the Kingdom of Saudi
+    Arabia by R.A. COLEMAN and M. AIYASH
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1987-02-04
+  slug: litterature
+  title: Littérature
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Littérature
+- seq: 5
+  pubid: OIML Bulletin 1987-02-05
+  slug: literature
+  title: Literature
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Literature
+- seq: 6
+  pubid: OIML Bulletin 1987-02-07
+  slug: membres-du-ciml-ciml-members
+  title: Membres du CIML — CIML Members
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres du CIML — CIML Members
+- seq: 7
+  pubid: OIML Bulletin 1987-02-08
+  slug: inde-india
+  title: Inde — India
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Inde — India
+- seq: 8
+  pubid: OIML Bulletin 1987-02-09
+  slug: reunions-oiml
+  title: Réunions OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions OIML
+- seq: 9
+  pubid: OIML Bulletin 1987-02-11
+  slug: publications-liste-complete-a-jour
+  title: 'Publications : Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Publications : Liste complète à jour'
+- seq: 10
+  pubid: OIML Bulletin 1987-02-12
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 11
+  pubid: OIML Bulletin 1987-02-13
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 12
+  pubid: OIML Bulletin 1987-02-14
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

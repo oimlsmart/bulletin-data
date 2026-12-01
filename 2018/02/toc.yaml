@@ -1,0 +1,161 @@
+schema_version: 1
+id: 2018-02
+pubid: OIML Bulletin 2018-02
+dir: 2018/02
+era: digital-pdf
+volume: LIX
+issue_number: '2'
+published: 2018-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_april_2018_part1.pdf
+- oiml_bulletin_april_2018_part2.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2018-02-02
+  slug: investigation-into-the-performance-of-laboratories-that
+  title: Investigation into the performance of laboratories that carry out verifications
+    in legal mass metrology
+  authors:
+  - Adriana Vâlcu, Fănel Iacobescu
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-investigation-into-the-performance-of-laboratories-that.md
+- seq: 2
+  pubid: OIML Bulletin 2018-02-03
+  slug: implementation-of-a-mobile-laboratory-for-200-kg-and-500
+  title: Implementation of a mobile laboratory for 200 kg and 500 kg mass standards
+  authors:
+  - Aline de Souza Pinto
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 12
+    to: 15
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-implementation-of-a-mobile-laboratory-for-200-kg-and-500.md
+- seq: 3
+  pubid: OIML Bulletin 2018-02-04
+  slug: calibration-and-operation-of-a-system-for-measuring-the-mass
+  title: Calibration and operation of a system for measuring the mass of liquids in
+    tanks
+  authors:
+  - Oleksandr Samoylenko
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 16
+    to: 16
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-calibration-and-operation-of-a-system-for-measuring-the-mass.md
+- seq: 4
+  pubid: OIML Bulletin 2018-02-06
+  slug: united-kingdom-uk-participation-in-the-oiml
+  title: United Kingdom (UK) participation in the OIML
+  authors:
+  - Morayo Awosola
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-united-kingdom-uk-participation-in-the-oiml.md
+  title_en: United Kingdom (UK) participation in the OIML
+- seq: 5
+  pubid: OIML Bulletin 2018-02-08
+  slug: coomet-international-competition-the-best-young-metrologist
+  title: COOMET International Competition “The Best Young Metrologist”
+  authors:
+  - Pavel Neyezhmakov and Yuliya Bunyayeva
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 5
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-coomet-international-competition-the-best-young-metrologist.md
+- seq: 6
+  pubid: OIML Bulletin 2018-02-09
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 32
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-list-of-oiml-issuing-authorities.md
+- seq: 7
+  pubid: OIML Bulletin 2018-02-10
+  slug: oiml-systems-oiml-cs-basic-and-maa-certificates-registered
+  title: 'OIML Systems: OIML-CS, Basic and MAA Certificates registered by the BIML,
+    2017.12–2018.02'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 33
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-oiml-systems-oiml-cs-basic-and-maa-certificates-registered.md
+- seq: 8
+  pubid: OIML Bulletin 2018-02-11
+  slug: oiml-meetings-new-members-committee-drafts-received-by-the
+  title: OIML meetings, New Members, Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-meetings-new-members-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages:
+  - page: 5
+    seqs:
+    - 1
+    - 5
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

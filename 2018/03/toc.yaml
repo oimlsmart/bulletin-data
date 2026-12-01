@@ -1,0 +1,240 @@
+schema_version: 1
+id: 2018-03
+pubid: OIML Bulletin 2018-03
+dir: 2018/03
+era: digital-pdf
+volume: LIX
+issue_number: '3'
+published: 2018-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_july_2018.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2018-03-02
+  slug: traceable-calibration-of-automatic-weighing-instruments
+  title: Traceable calibration of automatic weighing instruments operating in dynamic
+    mode
+  authors:
+  - Matej Grum
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 10
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-traceable-calibration-of-automatic-weighing-instruments.md
+- seq: 2
+  pubid: OIML Bulletin 2018-03-03
+  slug: the-role-of-control-instruments-in-the-calibration-of
+  title: The role of control instruments in the calibration of automatic gravimetric
+    filling instruments in dynamic mode
+  authors:
+  - Sevda Kaçmaz
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 11
+    to: 15
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-the-role-of-control-instruments-in-the-calibration-of.md
+- seq: 3
+  pubid: OIML Bulletin 2018-03-04
+  slug: how-to-ensure-the-future-quality-of-utility-meters
+  title: How to ensure the future quality of utility meters
+  authors:
+  - Katy Klauenberg and Clemens Elster
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 16
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-how-to-ensure-the-future-quality-of-utility-meters.md
+- seq: 4
+  pubid: OIML Bulletin 2018-03-06
+  slug: improving-measurements-in-metrology-for-health
+  title: Improving measurements in metrology for health
+  authors:
+  - E. Batista
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 24
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-improving-measurements-in-metrology-for-health.md
+- seq: 5
+  pubid: OIML Bulletin 2018-03-08
+  slug: update-on-the-oiml-certification-system-oiml-cs
+  title: Update on the OIML Certification System (OIML-CS)
+  authors:
+  - Cock Oosterman
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 27
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-update-on-the-oiml-certification-system-oiml-cs.md
+- seq: 6
+  pubid: OIML Bulletin 2018-03-09
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 32
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-list-of-oiml-issuing-authorities.md
+- seq: 7
+  pubid: OIML Bulletin 2018-03-10
+  slug: oiml-systems-oiml-cs-basic-and-maa-certificates-registered
+  title: 'OIML Systems: OIML-CS, Basic and MAA Certificates registered by the BIML,
+    2018.03–2018.05'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 33
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-oiml-systems-oiml-cs-basic-and-maa-certificates-registered.md
+- seq: 8
+  pubid: OIML Bulletin 2018-03-11
+  slug: oiml-aplmf-training-course-on-prepackaged-goods
+  title: OIML/APLMF Training Course on prepackaged goods
+  authors:
+  - GUO Su
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-aplmf-training-course-on-prepackaged-goods.md
+- seq: 9
+  pubid: OIML Bulletin 2018-03-12
+  slug: announcement-19th-international-metrology-congress
+  title: 'Announcement: 19th International Metrology Congress'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-announcement-19th-international-metrology-congress.md
+- seq: 10
+  pubid: OIML Bulletin 2018-03-13
+  slug: world-metrology-day-2018-a-resounding-success
+  title: 'World Metrology Day 2018: A resounding success!'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 41
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-world-metrology-day-2018-a-resounding-success.md
+- seq: 11
+  pubid: OIML Bulletin 2018-03-14
+  slug: in-remembrance-of-ferenc-petik
+  title: In remembrance of Ferenc Petik
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 42
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-in-remembrance-of-ferenc-petik.md
+  title_en: In remembrance of Ferenc Petik
+- seq: 12
+  pubid: OIML Bulletin 2018-03-15
+  slug: announcement-oiml-ceems-award
+  title: 'Announcement: OIML CEEMS Award'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 43
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-announcement-oiml-ceems-award.md
+- seq: 13
+  pubid: OIML Bulletin 2018-03-16
+  slug: professor-dieter-kind-oiml-meetings-new-members-committee
+  title: Professor Dieter Kind; OIML meetings, New Members, Committee Drafts received
+    by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-professor-dieter-kind-oiml-meetings-new-members-committee.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,0 +1,186 @@
+schema_version: 1
+id: 2010-03
+pubid: OIML Bulletin 2010-03
+dir: 2010/03
+era: digital-pdf
+volume: LI
+issue_number: '3'
+published: 2010-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jul_2010.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2010-03-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2010-03-02
+  slug: calibration-of-quartz-control-plates
+  title: Calibration of quartz control plates
+  authors:
+  - high resolution polarimetry - Ana Paula D. Alvarenga, Natacha Cristina E.Pereira,
+    Luiz Vicente G. Tarelho
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 5
+    to: 10
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-calibration-of-quartz-control-plates.md
+- seq: 3
+  pubid: OIML Bulletin 2010-03-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2010-03-04
+  slug: the-optimization-of-multifunctional-national-metrological
+  title: The optimization of multifunctional national metrological systems
+  authors:
+  - Oleh Velychko
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 11
+    to: 16
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-the-optimization-of-multifunctional-national-metrological.md
+- seq: 5
+  pubid: OIML Bulletin 2010-03-05
+  slug: working-across-cultures-in-oiml-tcs-and-scs
+  title: Working across cultures in OIML TCs and SCs
+  authors:
+  - Morayo Awosola
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 17
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-working-across-cultures-in-oiml-tcs-and-scs.md
+- seq: 6
+  pubid: OIML Bulletin 2010-03-06
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-update.md
+  title_en: ■ update
+- seq: 7
+  pubid: OIML Bulletin 2010-03-07
+  slug: meetings-of-oiml-tc-8-sc-5-and-the-joint-iso-oiml-working
+  title: Meetings of OIML TC 8/SC 5 and the Joint ISO/OIML Working Group
+  authors:
+  - Morayo Awosola Meeting of OIML TC 6 - Willem Kool
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 20
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-meetings-of-oiml-tc-8-sc-5-and-the-joint-iso-oiml-working.md
+- seq: 8
+  pubid: OIML Bulletin 2010-03-08
+  slug: cooperation-between-ilac-and-the-oiml-laurent-vinson-and
+  title: 'Cooperation between ILAC and the OIML - Laurent Vinson and Régine Gaucher
+    Press release: UNIDO celebrates World Metrology Day 2010 ISO CASCO WG 29 4th meeting'
+  authors:
+  - Régine Gaucher SADCMEL 24th Annual Meeting - Katima Temba
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 25
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-cooperation-between-ilac-and-the-oiml-laurent-vinson-and.md
+- seq: 9
+  pubid: OIML Bulletin 2010-03-09
+  slug: seminar-on-metrology-and-conformity-assessment-natasa
+  title: Seminar on metrology and conformity assessment - Natasa Mejak-Vukovic and
+    Leslie Pendrill List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 34
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-seminar-on-metrology-and-conformity-assessment-natasa.md
+- seq: 10
+  pubid: OIML Bulletin 2010-03-10
+  slug: oiml-systems-basic-and-maa-certificates-registered
+  title: 'OIML Systems: Basic and MAA Certificates registered'
+  authors:
+  - the BIML, 2010.03-2010.04 New CIML Members, Calendar of OIML meetings
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 39
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-oiml-systems-basic-and-maa-certificates-registered.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,0 +1,867 @@
+schema_version: 1
+id: 1975-01
+pubid: OIML Bulletin 1975-01
+dir: 1975/01
+era: image
+volume: XVI
+issue_number: '1'
+published: 1975-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1975-bulletin-58.pdf
+- 1975-bulletin-59.pdf
+- 1975-bulletin-60.pdf
+- 1975-bulletin-61.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1975-01-01
+  slug: centenaire-de-la-convention-du-metre-l-organisation
+  title: Centenaire de la Convention du Mètre « L’Organisation internationale de Métrologie
+    Légale et le Bureau international des Poids et Mesures » — par Mr M. COST AMAG
+    N A .........
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centenaire de la Convention du Mètre « L’Organisation internationale de
+    Métrologie Légale et le Bureau international des Poids et Mesures » — par Mr M.
+    COST AMAG N A .........
+- seq: 2
+  pubid: OIML Bulletin 1975-01-02
+  slug: les-materiaux-de-reference-en-france-et-dans-la-communaute
+  title: Les Matériaux de Référence en France et dans la Communauté Européenne
+  authors:
+  - Mr G. DENEGRE, Secrétaire Générai du Bureau National de Métrologie, France Rohrprüfschleifen
+    oder Eichkolben, par Mr Erich KOGLER, Oberrat Dipl. Ing., Bundesamt für Eich und
+    Vermessungswesen, e Métrologie
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Les Matériaux de Référence en France et dans la Communauté Européenne
+- seq: 3
+  pubid: OIML Bulletin 1975-01-03
+  slug: les-materiaux-de-reference-dans-le-cadre-communautaire-le
+  title: 'Les matériaux de référence dans le cadre communautaire : le B.C.R. Autriche'
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Les matériaux de référence dans le cadre communautaire : le B.C.R. Autriche'
+- seq: 4
+  pubid: OIML Bulletin 1975-01-04
+  slug: on-the-influence-of-filling-process-and-of-volume-variations
+  title: On the Influence of filling process and of volume variations in standardized
+    glass on quantity of
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1975-01-05
+  slug: liquid-found-in-the-filled-bottles-israel-precede-d-une-note
+  title: liquid found in the filled bottles — Israël (précédé d'une note du B.I.M.L.)
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: liquid found in the filled bottles — Israël (précédé d'une note du B.I.M.L.)
+- seq: 6
+  pubid: OIML Bulletin 1975-01-07
+  slug: necrologie-disparition-de-mr-v-b-majnkar-inde
+  title: 'Nécrologie : disparition de Mr V.B. MAJNKÂR, Inde'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nécrologie : disparition de Mr V.B. MAJNKÂR, Inde'
+- seq: 7
+  pubid: OIML Bulletin 1975-01-08
+  slug: nouveaux-membres-du-gml-republique-democratique-allemande
+  title: 'Nouveaux Membres du GML : République Démocratique Allemande, Chypre, République
+    Unie du Cameroun, République Populaire de Bulgarie'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nouveaux Membres du GML : République Démocratique Allemande, Chypre,
+    République Unie du Cameroun, République Populaire de Bulgarie'
+- seq: 8
+  pubid: OIML Bulletin 1975-01-09
+  slug: nouveau-membre-correspondant-le-botswana
+  title: Nouveau Membre Correspondant ; le Botswana
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1975-01-10
+  slug: centre-de-documentation-documents-recus-au-cours-du-1
+  title: 'Centre de Documentation : documents reçus au cours du 1 " trimestre 1975'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : documents reçus au cours du 1 " trimestre 1975'
+- seq: 10
+  pubid: OIML Bulletin 1975-01-11
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 11
+  pubid: OIML Bulletin 1975-01-13
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: Recommandations internationales ; liste complète à jour États-membres de
+    l’Organisation Internationale de Métrologie Légale Membres actuels du Comité Internationa!
+    de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Recommandations internationales ; liste complète à jour États-membres
+    de l’Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    Internationa! de Métrologie Légale
+- seq: 12
+  pubid: OIML Bulletin 1975-01-14
+  slug: commemoration-du-centenaire-de-la-convention-du-metre-et
+  title: Commémoration du Centenaire de la Convention du Mètre et de la création du
+    Bureau International des Poids et Mesures, XVs Conférence Générale des Poids et
+    Mesures
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Commémoration du Centenaire de la Convention du Mètre et de la création
+    du Bureau International des Poids et Mesures, XVs Conférence Générale des Poids
+    et Mesures
+- seq: 13
+  pubid: OIML Bulletin 1975-01-15
+  slug: comite-international-de-metrologie-legale-quatorzieme
+  title: Comité International de Métrologie Légale, Quatorzième réunion Paris, 4,
+    5 et 6 juin 1975 — Rapport résumé
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 14
+  source_url: null
+  file: null
+  title_fr: Comité International de Métrologie Légale, Quatorzième réunion Paris,
+    4, 5 et 6 juin 1975 — Rapport résumé
+- seq: 14
+  pubid: OIML Bulletin 1975-01-16
+  slug: brief-repom-of-the-meeting-of-the-oiml-pilot-secretariat
+  title: Brief RepoM of the meeting of the OIML Pilot-Secretariat SP.24 « Equipment
+    used in legal metrology Offices » New-Delhi (India), 24 et 25 January 1975.
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 13
+  source_url: null
+  file: null
+- seq: 15
+  pubid: OIML Bulletin 1975-01-17
+  slug: brief-report-of-the-international-conference-of
+  title: Brief Report of the International Conference of Metrication and Legal Metrology
+    sponsored by the Indian Government New-Delhi (India), 27, 28 et 29 January 1975.
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 16
+  pubid: OIML Bulletin 1975-01-18
+  slug: nouveau-membre-du-ciml-republique-democratique-populaire
+  title: 'Nouveau Membre du CIML : République Démocratique Populaire de COREE .'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nouveau Membre du CIML : République Démocratique Populaire de COREE .'
+- seq: 17
+  pubid: OIML Bulletin 1975-01-19
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 18
+  pubid: OIML Bulletin 1975-01-20
+  slug: centre-de-documeniion-documents-recus-au-cours-du-2
+  title: 'Centre de Documeniion : documents reçus au cours du 2® trimestre 1975 Poids
+    et Mesures).'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documeniion : documents reçus au cours du 2® trimestre 1975
+    Poids et Mesures).'
+- seq: 19
+  pubid: OIML Bulletin 1975-01-22
+  slug: calibration-of-glassware-for-precise-measurement-of-small
+  title: Calibration of glassware for precise measurement of small volumes
+  authors:
+  - Mr D. PROKIC, Federal Bureau of Measurement, Beograd
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 20
+  pubid: OIML Bulletin 1975-01-24
+  slug: commemoration-du-centenaire-de-la-convention-du-metre-et
+  title: Commémoration du Centenaire de la Convention du Mètre et de la création du
+    Bureau Inter
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Commémoration du Centenaire de la Convention du Mètre et de la création
+    du Bureau Inter
+- seq: 21
+  pubid: OIML Bulletin 1975-01-25
+  slug: stade-actuel-des-machines-etalons-de-force
+  title: Stade actuel des machines étalons de force
+  authors:
+  - Mr I’lng, N. FINTINARU
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Stade actuel des machines étalons de force
+- seq: 22
+  pubid: OIML Bulletin 1975-01-26
+  slug: laboratoire-de-timisoara-bucarest-roumanie
+  title: Laboratoire de Timisoara — Bucarest, Roumanie
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 23
+  pubid: OIML Bulletin 1975-01-27
+  slug: the-influence-of-errors-in-a-gauging-system-on-the-final
+  title: The influence of errors in a gauging system on the final result
+  authors:
+  - W.R., WAFELMAN, Vice-President Marketing, Enraf-Nonius, Delft and A.C. BIJLOO
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 24
+  pubid: OIML Bulletin 1975-01-28
+  slug: die-internationale-harmonisierung-des-gesetzlichen
+  title: Die internationale Harmonisierung des gesetzlichen Messwesens aus der Sicht
+    derBundesanstalt, Braunschweig, Rép. Féd. d’Allemagne par W. MUHE, Membre du CIML,
+    P,T,B, et VV. GÔGGE, P,T.B, (extraits)
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Die internationale Harmonisierung des gesetzlichen Messwesens aus der
+    Sicht derBundesanstalt, Braunschweig, Rép. Féd. d’Allemagne par W. MUHE, Membre
+    du CIML, P,T,B, et VV. GÔGGE, P,T.B, (extraits)
+- seq: 25
+  pubid: OIML Bulletin 1975-01-29
+  slug: voting-of-international-recommendations
+  title: Voting of International Recommendations
+  authors:
+  - E.W. ALLWRIGHT
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 26
+  pubid: OIML Bulletin 1975-01-31
+  slug: international-conference-on-metrication-and-legal
+  title: International Conference on Metrication and Legal Metrology 27/29 January
+    1975 — New-Delhi, Inde.
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: International Conference on Metrication and Legal Metrology 27/29 January
+    1975 — New-Delhi, Inde.
+- seq: 27
+  pubid: OIML Bulletin 1975-01-32
+  slug: resolutions-adopted-list-of-delegates
+  title: Resolutions adopted — List of Delegates
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 28
+  pubid: OIML Bulletin 1975-01-33
+  slug: reunions-du-secretariat-pilote-oiml-sp-11-mesure-des
+  title: Réunions du Secrétariat-pilote OIML SP. 11 « Mesure des pressions » Vienne,
+    Autriche — 8/11 avril 1975
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions du Secrétariat-pilote OIML SP. 11 « Mesure des pressions » Vienne,
+    Autriche — 8/11 avril 1975
+- seq: 29
+  pubid: OIML Bulletin 1975-01-34
+  slug: reunion-du-grouse-de-travail-oiml-13-3a-compteurs-d
+  title: Réunion du Grouse de Travail OIML 13-3a « Compteurs d'énergie électrique
+    »,
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Grouse de Travail OIML 13-3a « Compteurs d'énergie électrique
+    »,
+- seq: 30
+  pubid: OIML Bulletin 1975-01-35
+  slug: paris-14-15-16-mai-1975
+  title: Paris — 14-15-16 mai 1975
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 31
+  pubid: OIML Bulletin 1975-01-36
+  slug: au-revoir-a-un-ami-nouveau-membre-hongrie
+  title: Au revoir à un Ami — nouveau Membre — HONGRIE
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Au revoir à un Ami — nouveau Membre — HONGRIE
+- seq: 32
+  pubid: OIML Bulletin 1975-01-37
+  slug: commemoration-du-centenaire-de-la-convention-du-metre
+  title: Commémoration du Centenaire de la Convention du Mètre manifestations- distinction
+    honorifique.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Commémoration du Centenaire de la Convention du Mètre manifestations-
+    distinction honorifique.
+- seq: 33
+  pubid: OIML Bulletin 1975-01-38
+  slug: errata
+  title: Errata.
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Errata.
+- seq: 34
+  pubid: OIML Bulletin 1975-01-39
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 35
+  pubid: OIML Bulletin 1975-01-40
+  slug: centre-de-documentation-documents-recus-au-cours-du-3
+  title: 'Centre de Documentation : documents reçus au cours du 3" trimestre 1975'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : documents reçus au cours du 3" trimestre 1975'
+- seq: 36
+  pubid: OIML Bulletin 1975-01-42
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour États-membres de
+    l’Organisation Internationale de Métrologie Légale Membres actuels du Comité international
+    de Métrologie Légale'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour États-membres
+    de l’Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    international de Métrologie Légale'
+- seq: 37
+  pubid: OIML Bulletin 1975-01-43
+  slug: the-influence-of-dissolved-sugars-on-the-thermal-expansion
+  title: The influence of dissolved sugars on the thermal expansion of aqueous ethanol,
+    par Pd. SAVAGE and P.J. WAGSTAFFE,
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: The influence of dissolved sugars on the thermal expansion of aqueous
+    ethanol, par Pd. SAVAGE and P.J. WAGSTAFFE,
+- seq: 38
+  pubid: OIML Bulletin 1975-01-44
+  slug: laboratory-of-the-government-chemist-london
+  title: Laboratory of the Government Chemist, London
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 39
+  pubid: OIML Bulletin 1975-01-45
+  slug: a-propos-de-l-etalonnage-des-tubes-etalons
+  title: A propos de l’étalonnage des tubes étalons
+  authors:
+  - B. ATHANE
+  lang: fr
+  section: documentation
+  kind: editorial
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: A propos de l’étalonnage des tubes étalons
+- seq: 40
+  pubid: OIML Bulletin 1975-01-46
+  slug: a-new-weights-and-measures-law-in-cyprus
+  title: À new Weights and Measures Law in Cyprus
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: À new Weights and Measures Law in Cyprus
+- seq: 41
+  pubid: OIML Bulletin 1975-01-47
+  slug: ministry-of-commerce-and-industry-nicosia
+  title: Ministry of Commerce and Industry, Nicosia.
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 42
+  pubid: OIML Bulletin 1975-01-48
+  slug: l-exposition-metrologie-annee-100-au-palais-de-la-decouverte
+  title: L’Exposition « Métrologie, Année 100 » au Palais de la Découverte à Paris
+  authors:
+  - J. GOUZIL
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: L’Exposition « Métrologie, Année 100 » au Palais de la Découverte à Paris
+- seq: 43
+  pubid: OIML Bulletin 1975-01-49
+  slug: france-etalons-metrologiques-nationaux
+  title: France — Etalons Métrologiques nationaux
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: France — Etalons Métrologiques nationaux
+- seq: 44
+  pubid: OIML Bulletin 1975-01-50
+  slug: a-propos-du-centenaire-de-la-convention-du-metre-mesure
+  title: À propos du Centenaire de la Convention du Mètre Mesure
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: À propos du Centenaire de la Convention du Mètre Mesure
+- seq: 45
+  pubid: OIML Bulletin 1975-01-51
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 46
+  pubid: OIML Bulletin 1975-01-52
+  slug: belgique-guide-d-etalonnage-publie-par-le-service-de-la
+  title: Belgique — Guide d’étalonnage publié par le Service de la Métrologie — Administration
+    du
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Belgique — Guide d’étalonnage publié par le Service de la Métrologie —
+    Administration du
+- seq: 47
+  pubid: OIML Bulletin 1975-01-53
+  slug: commerce
+  title: Commerce
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Commerce
+- seq: 48
+  pubid: OIML Bulletin 1975-01-54
+  slug: terminologie-metrologique-dans-le-cadre-du-conseil-d
+  title: Terminologie métrologique dans le cadre du Conseil d'Assïstanee Economique
+    Mutuelle (CEMA)
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Terminologie métrologique dans le cadre du Conseil d'Assïstanee Economique
+    Mutuelle (CEMA)
+- seq: 49
+  pubid: OIML Bulletin 1975-01-56
+  slug: nouveaux-membres-cuba-inde
+  title: Nouveaux Membres — Cuba — Inde
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 50
+  pubid: OIML Bulletin 1975-01-57
+  slug: centre-de-documentation-documents-recus-au-cours-du-4
+  title: Centre de Documentation — Documents reçus au cours du 4' trimestre 1975
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centre de Documentation — Documents reçus au cours du 4' trimestre 1975
+- seq: 51
+  pubid: OIML Bulletin 1975-01-58
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 52
+  pubid: OIML Bulletin 1975-01-60
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour'
+- seq: 53
+  pubid: OIML Bulletin 1975-01-61
+  slug: etats-membres-de-organisation-internationale-de-metrologie
+  title: États -membres de ¡‘Organisation internationale de Métrologie Légale Membres
+    actuels du Comité international de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États -membres de ¡‘Organisation internationale de Métrologie Légale Membres
+    actuels du Comité international de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 14
+    fr_seq: 13
+    seqs:
+    - 13
+    - 14
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

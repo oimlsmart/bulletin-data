@@ -1,0 +1,177 @@
+schema_version: 1
+id: 2018-04
+pubid: OIML Bulletin 2018-04
+dir: 2018/04
+era: digital-pdf
+volume: LIX
+issue_number: '4'
+published: 2018-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_october_2018.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2018-04-02
+  slug: interlaboratory-comparisons-of-tank-capacity-calculated-by
+  title: Interlaboratory comparisons of tank capacity calculated by laboratories’
+    own software –
+  authors:
+  - DO INMETRO NOS ESTADOS
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 5
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-interlaboratory-comparisons-of-tank-capacity-calculated-by.md
+- seq: 2
+  pubid: OIML Bulletin 2018-04-03
+  slug: key-stage-of-their-proficiency-testing
+  title: key stage of their proficiency testing
+  authors:
+  - Oleksandr Samoylenko and Volodymyr Zaets
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 4
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-key-stage-of-their-proficiency-testing.md
+- seq: 3
+  pubid: OIML Bulletin 2018-04-05
+  slug: information-technology-in-legal-metrology-activities-in
+  title: Information technology in legal metrology activities in Brazil
+  authors:
+  - Alexandre Soratto, D.Sc., Bruno A. Rodrigues Filho, D.Sc. and Léssio L. Nunes
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 12
+    to: 16
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-information-technology-in-legal-metrology-activities-in.md
+- seq: 4
+  pubid: OIML Bulletin 2018-04-07
+  slug: historic-revision-of-the-si-at-the-26th-cgpm
+  title: Historic Revision of the SI at the 26th CGPM
+  authors:
+  - DO INMETRO NOS ESTADOS
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 17
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-historic-revision-of-the-si-at-the-26th-cgpm.md
+- seq: 5
+  pubid: OIML Bulletin 2018-04-08
+  slug: 2018-renewal-of-the-iec-oiml-and-the-ilac-iaf-oiml-mous
+  title: 2018 Renewal of the IEC/OIML and the ILAC/IAF/OIML MoUs
+  authors:
+  - DO INMETRO NOS ESTADOS
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 24
+    to: 25
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-2018-renewal-of-the-iec-oiml-and-the-ilac-iaf-oiml-mous.md
+- seq: 6
+  pubid: OIML Bulletin 2018-04-09
+  slug: 2018-renewal-of-the-joint-bipm-oiml-ilac-and-iso-declaration
+  title: 2018 Renewal of the Joint BIPM, OIML, ILAC, and ISO Declaration on Metrological
+    Traceability
+  authors:
+  - DO INMETRO NOS ESTADOS
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 26
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-2018-renewal-of-the-joint-bipm-oiml-ilac-and-iso-declaration.md
+- seq: 7
+  pubid: OIML Bulletin 2018-04-10
+  slug: oiml-systems-certificates-registered-by-the-biml-2018-06
+  title: 'OIML Systems: Certificates registered by the BIML, 2018.06–2018.09'
+  authors:
+  - DO INMETRO NOS ESTADOS
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 31
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-oiml-systems-certificates-registered-by-the-biml-2018-06.md
+- seq: 8
+  pubid: OIML Bulletin 2018-04-11
+  slug: list-of-oiml-issuing-authorities-and-scopes-list-of-utilizer
+  title: List of OIML Issuing Authorities and scopes / List of Utilizer and Associate
+    scopes
+  authors:
+  - DO INMETRO NOS ESTADOS
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-list-of-oiml-issuing-authorities-and-scopes-list-of-utilizer.md
+- seq: 9
+  pubid: OIML Bulletin 2018-04-12
+  slug: oiml-meetings-new-members-committee-drafts-received-by-the
+  title: OIML meetings, New Members, Committee Drafts received by the BIML
+  authors:
+  - DO INMETRO NOS ESTADOS
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-meetings-new-members-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,0 +1,347 @@
+schema_version: 1
+id: 1986-02
+pubid: OIML Bulletin 1986-02
+dir: 1986/02
+era: image
+volume: XXVII
+issue_number: '2'
+published: 1986-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1986-bulletin-103.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1986-02-01
+  slug: 21e-reunion-du-ciml
+  title: 21e Réunion du CIML
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 2
+  source_url: null
+  file: null
+  title_fr: 21e Réunion du CIML
+- seq: 2
+  pubid: OIML Bulletin 1986-02-02
+  slug: 21st-ciml-meeting
+  title: 21st CIML Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 1
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1986-02-03
+  slug: reunion-du-conseil-de-developpement-de-l-oiml
+  title: Réunion du Conseil de Développement de l’OIML
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Conseil de Développement de l’OIML
+- seq: 4
+  pubid: OIML Bulletin 1986-02-04
+  slug: rapport-sur-les-activites-de-l-oiml-pour-les-pays-en
+  title: Rapport sur les activités de l’OIML pour les pays en développement
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 5
+  source_url: null
+  file: null
+  title_fr: Rapport sur les activités de l’OIML pour les pays en développement
+- seq: 5
+  pubid: OIML Bulletin 1986-02-05
+  slug: meeting-of-the-oiml-development-council
+  title: Meeting of the OIML Development Council
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 4
+  source_url: null
+  file: null
+  title_en: Meeting of the OIML Development Council
+- seq: 6
+  pubid: OIML Bulletin 1986-02-06
+  slug: report-on-oiml-activities-for-developing-countries
+  title: Report on OIML activities for developing countries
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1986-02-07
+  slug: italie-aspects-juridiques-et-aspects-techniques-de-la
+  title: ITALIE — Aspects juridiques et aspects techniques de la métrologie légale,
+    par E. MENNA
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ITALIE — Aspects juridiques et aspects techniques de la métrologie légale,
+    par E. MENNA
+- seq: 8
+  pubid: OIML Bulletin 1986-02-08
+  slug: norvege-high-capacity-belt-weigher-for-iron-ore-by-jens
+  title: NORVEGE — High capacity belt weigher for iron ore, by Jens Chr. LANGE
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1986-02-09
+  slug: royaume-uni-testing-of-static-weighbridges-by-b-j-anthony
+  title: ROYAUME-UNI — Testing of static weighbridges, by B.J. ANTHONY
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1986-02-10
+  slug: royaume-uni-metrology-facilities-of-south-yorkshire
+  title: ROYAUME-UNI — Metrology facilities of South Yorkshire Trading Standards Unit,
+    by M.J. BUCKLEY
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1986-02-11
+  slug: cuba-cours-de-metrologie-pour-pays-en-developpement
+  title: CUBA — Cours de métrologie pour pays en développement
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 12
+  source_url: null
+  file: null
+  title_fr: CUBA — Cours de métrologie pour pays en développement
+- seq: 12
+  pubid: OIML Bulletin 1986-02-12
+  slug: cuba-metrology-course-fordeveloping-countries
+  title: CUBA — Metrology course fordeveloping countries
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 11
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1986-02-13
+  slug: litterature
+  title: Littérature
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Littérature
+- seq: 14
+  pubid: OIML Bulletin 1986-02-14
+  slug: literature
+  title: Literature
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Literature
+- seq: 15
+  pubid: OIML Bulletin 1986-02-16
+  slug: francais
+  title: FRANÇAIS
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: FRANÇAIS
+- seq: 16
+  pubid: OIML Bulletin 1986-02-17
+  slug: english
+  title: ENGLISH
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 17
+  pubid: OIML Bulletin 1986-02-18
+  slug: reunions
+  title: Réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions
+- seq: 18
+  pubid: OIML Bulletin 1986-02-20
+  slug: publications-liste-completea-jour
+  title: 'Publications : Liste complèteà jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Publications : Liste complèteà jour'
+- seq: 19
+  pubid: OIML Bulletin 1986-02-21
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 20
+  pubid: OIML Bulletin 1986-02-22
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 21
+  pubid: OIML Bulletin 1986-02-23
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 2
+    fr_seq: 1
+    seqs:
+    - 1
+    - 2
+  - en_seq: 5
+    fr_seq: 4
+    seqs:
+    - 4
+    - 5
+  - en_seq: 12
+    fr_seq: 11
+    seqs:
+    - 11
+    - 12
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

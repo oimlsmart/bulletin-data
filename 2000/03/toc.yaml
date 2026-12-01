@@ -1,0 +1,247 @@
+schema_version: 1
+id: 2000-03
+pubid: OIML Bulletin 2000-03
+dir: 2000/03
+era: digital-pdf
+volume: XLI
+issue_number: '3'
+published: 2000-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_july_2000.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2000-03-01
+  slug: verification-vehicle-for-the-verification-of-truck-scales
+  title: VERIFICATION Vehicle for the verification of truck scales
+  authors:
+  - WOLFHARD GÖGGE and DETLEF SCHEIDT,
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-verification-vehicle-for-the-verification-of-truck-scales.md
+- seq: 2
+  pubid: OIML Bulletin 2000-03-02
+  slug: nawi-a-strain-load-methodology-for-fast-verification-of
+  title: NAWI A strain-load methodology for fast verification of medium capacity nonautomatic
+    weighing instruments - DOTT. ING. GIUSEPPE ARDIMENTO
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-nawi-a-strain-load-methodology-for-fast-verification-of.md
+- seq: 3
+  pubid: OIML Bulletin 2000-03-03
+  slug: training-accreditation-of-training-in-legal-metrology
+  title: TRAINING Accreditation of training in legal metrology
+  authors:
+  - KERRY MARSTON, Regional Training Coordinator
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-training-accreditation-of-training-in-legal-metrology.md
+  title_en: TRAINING Accreditation of training in legal metrology
+- seq: 4
+  pubid: OIML Bulletin 2000-03-04
+  slug: sanctions-penalties-for-offences-committed-under-legal
+  title: SANCTIONS Penalties for offences committed under legal metrology regulations
+    in Germany
+  authors:
+  - FRIEDRICH HOLLINGER
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-sanctions-penalties-for-offences-committed-under-legal.md
+- seq: 5
+  pubid: OIML Bulletin 2000-03-05
+  slug: software-welmec-activities-towards-harmonized-software
+  title: SOFTWARE WELMEC activities towards harmonized software requirements and software
+    examination for measuring instruments under legal control
+  authors:
+  - ROMAN SCHWARTZ and ULRICH GROTTKER
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-software-welmec-activities-towards-harmonized-software.md
+- seq: 6
+  pubid: OIML Bulletin 2000-03-06
+  slug: 100-years-of-the-vniims-main-russian-state-metrology-service
+  title: 100 YEARS OF THE VNIIMS, Main Russian State Metrology Service, Scientific
+    Center commemorates centenary
+  authors:
+  - ALEXANDR ASTASHENKOV, Director of VNIIMS (Gosstandart of Russia)
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-100-years-of-the-vniims-main-russian-state-metrology-service.md
+- seq: 7
+  pubid: OIML Bulletin 2000-03-07
+  slug: information-on-the-tunisian-law-relating-to-legal-metrology
+  title: Information on the Tunisian Law relating to legal metrology
+  authors:
+  - GHAÏET-EL-MOUNA ANNABI
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-information-on-the-tunisian-law-relating-to-legal-metrology.md
+- seq: 8
+  pubid: OIML Bulletin 2000-03-08
+  slug: revision-of-oiml-d-11-1994-status-of-revision-and-comments
+  title: REVISION OF OIML D 11 (1994), Status of revision, and comments on changes
+    in the numbering of IEC Publications - GEP ENGLER, OIML Contact Person, NMi (Netherlands)
+  authors:
+  - OIML TC 5/SC 1 Secretary
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-revision-of-oiml-d-11-1994-status-of-revision-and-comments.md
+- seq: 9
+  pubid: OIML Bulletin 2000-03-09
+  slug: oiml-certificates-registered-2000-02-2000-04
+  title: OIML certificates registered 2000.02 – 2000.04
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-certificates-registered-2000-02-2000-04.md
+- seq: 10
+  pubid: OIML Bulletin 2000-03-10
+  slug: meeting-of-oiml-tc-8-sc-7-gas-metering-paris-20-24-march
+  title: Meeting of OIML TC 8/SC 7, Gas metering, Paris, 20–24 March 2000
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-meeting-of-oiml-tc-8-sc-7-gas-metering-paris-20-24-march.md
+- seq: 11
+  pubid: OIML Bulletin 2000-03-11
+  slug: sadcmel-meeting-gaborone-botswana-10-april-2000
+  title: SADCMEL Meeting, Gaborone, Botswana, 10 April 2000
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-sadcmel-meeting-gaborone-botswana-10-april-2000.md
+- seq: 12
+  pubid: OIML Bulletin 2000-03-12
+  slug: coomet-working-group-on-legal-metrology-braunschweig-germany
+  title: COOMET Working Group on Legal Metrology, Braunschweig, Germany 5–7 April
+    2000
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-coomet-working-group-on-legal-metrology-braunschweig-germany.md
+- seq: 13
+  pubid: OIML Bulletin 2000-03-13
+  slug: 4th-international-symposium-on-metrological-assurance
+  title: 4th International Symposium on Metrological Assurance Metrología 2000, La
+    Habana, Cuba 28–30 March 2000
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-4th-international-symposium-on-metrological-assurance.md
+- seq: 14
+  pubid: OIML Bulletin 2000-03-14
+  slug: assessment-of-oiml-activities-1999
+  title: Assessment of OIML Activities 1999
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-assessment-of-oiml-activities-1999.md
+- seq: 15
+  pubid: OIML Bulletin 2000-03-15
+  slug: metrologia-2000-metrologia-2000-sao-paulo-sp-brazil-4-7
+  title: METROLOGIA-2000 METROLOGIA-2000, São Paulo, SP, Brazil 4–7 December 2000,
+    An international event organized by the Brazilian Society of Metrology
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-metrologia-2000-metrologia-2000-sao-paulo-sp-brazil-4-7.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

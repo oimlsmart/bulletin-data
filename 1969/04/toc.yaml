@@ -1,0 +1,255 @@
+schema_version: 1
+id: 1969-04
+pubid: OIML Bulletin 1969-04
+dir: 1969/04
+era: image
+volume: X
+issue_number: '4'
+published: 1969-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1969-bulletin-38.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1969-04-01
+  slug: le-systeme-international-d-unites-essai-de-classification-de
+  title: Le Système International d’Unités —■ Essai de classification de ses Unités,
+    par le Dr. F. ROTTER— Autriche
+  authors:
+  - le Dr. F. ROTTER (Autriche 7)
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Le Système International d’Unités —■ Essai de classification de ses Unités,
+    par le Dr. F. ROTTER— Autriche
+- seq: 2
+  pubid: OIML Bulletin 1969-04-02
+  slug: the-weights-and-measures-service-of-the-state-of-israel
+  title: The Weights and Measures Service of the State of Israël par Monsieur S. ZEEVI,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: The Weights and Measures Service of the State of Israël par Monsieur S.
+    ZEEVI,
+- seq: 3
+  pubid: OIML Bulletin 1969-04-03
+  slug: membre-du-comite-international-de-metrologie-legale-israel
+  title: Membre du Comité International de Métrologie Légale — Israël
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membre du Comité International de Métrologie Légale — Israël
+- seq: 4
+  pubid: OIML Bulletin 1969-04-04
+  slug: conversion-de-l-australie-au-systeme-metrique
+  title: Conversion de l’Australie au Système Métrique
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Conversion de l’Australie au Système Métrique
+- seq: 5
+  pubid: OIML Bulletin 1969-04-05
+  slug: communication-du-ministere-de-l-education-et-de-la-science-d
+  title: Communication du Ministère de l’Éducation et de la Science d’Australie
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Communication du Ministère de l’Éducation et de la Science d’Australie
+- seq: 6
+  pubid: OIML Bulletin 1969-04-06
+  slug: deuxieme-avant-projet-de-recommandation-internationale
+  title: Deuxième Avant-projet de Recommandation internationale relative aux Mesures
+    en ruban ou fil pour grandes longueurs
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Deuxième Avant-projet de Recommandation internationale relative aux Mesures
+    en ruban ou fil pour grandes longueurs
+- seq: 7
+  pubid: OIML Bulletin 1969-04-07
+  slug: secretariat-rapporteur-oiml-d-2-hongrie
+  title: Secrétariat-rapporteur OIML-D.2—Hongrie
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Secrétariat-rapporteur OIML-D.2—Hongrie
+- seq: 8
+  pubid: OIML Bulletin 1969-04-08
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 9
+  pubid: OIML Bulletin 1969-04-09
+  slug: loi-sur-la-metrologie-et-la-verification-des-poids-et
+  title: Loi sur la Métrologie et la vérification des Poids et Mesures — République
+    Fédérale d’Allemagne
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Loi sur la Métrologie et la vérification des Poids et Mesures — République
+    Fédérale d’Allemagne
+- seq: 10
+  pubid: OIML Bulletin 1969-04-10
+  slug: analyse-et-commentaires-d-apres-le-dr-a-strecker-e-w-a-biml
+  title: Analyse et commentaires d’après le Dr A. STRECKER — (E.W.A. — BIML)
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Analyse et commentaires d’après le Dr A. STRECKER — (E.W.A. — BIML)
+- seq: 11
+  pubid: OIML Bulletin 1969-04-12
+  slug: nouveaux-membres-du-comite-international-de-metrologie
+  title: Nouveaux membres du Comité international de Métrologie légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveaux membres du Comité international de Métrologie légale
+- seq: 12
+  pubid: OIML Bulletin 1969-04-13
+  slug: r-f-allemagne-suisse
+  title: R. F. Allemagne — Suisse
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1969-04-14
+  slug: secretariats-rapporteurs
+  title: Secrétariats-rapporteurs
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Secrétariats-rapporteurs
+- seq: 14
+  pubid: OIML Bulletin 1969-04-16
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 15
+  pubid: OIML Bulletin 1969-04-17
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l’Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l’Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,0 +1,219 @@
+schema_version: 1
+id: 2026-02
+pubid: OIML Bulletin 2026-02
+dir: 2026/02
+era: fully-digital
+volume: LXVII
+issue_number: '2'
+published: 2026-04
+languages:
+- en
+source_pdfs: []
+toc_source: source-html
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2026-02-01
+  slug: '20260200'
+  title: Supporting Climate Action and Sustainability Foreword
+  authors:
+  - Legal Metrology Services
+  - NSAI
+  - Ireland
+  lang: en
+  section: null
+  kind: editorial
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2026-02/20260200
+  file: articles/01-20260200.md
+- seq: 2
+  pubid: OIML Bulletin 2026-02-02
+  slug: '20260201'
+  title: Legal metrology for global sustainability The role of the OIML
+  authors:
+  - BIML
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2026-02/20260201
+  file: articles/02-20260201.md
+- seq: 3
+  pubid: OIML Bulletin 2026-02-03
+  slug: '20260202'
+  title: Thoughts on measurement and metrology for global sustainablility
+  authors:
+  - Högskolan i Gävle
+  - and Centre for Global Sustainability
+  - University of Oslo
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2026-02/20260202
+  file: articles/03-20260202.md
+- seq: 4
+  pubid: OIML Bulletin 2026-02-04
+  slug: '20260203'
+  title: Reliability of Essential Climate Variables Uncertainty in Sea Surface Temperature
+    and Its Impact on Derived Climate Monitoring Products
+  authors:
+  - Momoe Yoshida 1
+  - Blake L. Spady 2
+  - '3'
+  - '1'
+  - Andy Harris 4
+  - Scott F. Heron 1
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2026-02/20260203
+  file: articles/04-20260203.md
+- seq: 5
+  pubid: OIML Bulletin 2026-02-05
+  slug: '20260204'
+  title: OIML participation in COP29, COP30, and the UNFCCC
+  authors:
+  - BIML
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2026-02/20260204
+  file: articles/05-20260204.md
+- seq: 6
+  pubid: OIML Bulletin 2026-02-06
+  slug: '20260205'
+  title: The importance of national legal metrological control in EU Emissions Trading
+  authors:
+  - ETS Team
+  - Climate Programme
+  - Office of Evidence
+  - Assessment
+  - Environmental Protection Agency
+  - Ireland
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2026-02/20260205
+  file: articles/06-20260205.md
+- seq: 7
+  pubid: OIML Bulletin 2026-02-07
+  slug: '20260206'
+  title: Technical regulation for controlling air quality measurements in the United
+    Arab Emirates Preparation and implementation of Cabinet Resolution No. 86 of 2023
+  authors:
+  - Amina Hassan Mohammad AlBastaki
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2026-02/20260206
+  file: articles/07-20260206.md
+- seq: 8
+  pubid: OIML Bulletin 2026-02-08
+  slug: '20260207'
+  title: Supporting sustainability and climate action world-wide The role of weighing
+    instrument manufacturers
+  authors:
+  - Ian Turner
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2026-02/20260207
+  file: articles/08-20260207.md
+- seq: 9
+  pubid: OIML Bulletin 2026-02-09
+  slug: '20260208'
+  title: Navigating the gap Australia's experience in regulating electric vehicle
+    supply equipment ahead of an OIML Recommendation
+  authors:
+  - Chris Jarrett
+  - Cathy Nicoll
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2026-02/20260208
+  file: articles/09-20260208.md
+- seq: 10
+  pubid: OIML Bulletin 2026-02-10
+  slug: '20260209'
+  title: The importance of metrology in the fishing industry
+  authors:
+  - Sean Daly
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2026-02/20260209
+  file: articles/10-20260209.md
+- seq: 11
+  pubid: OIML Bulletin 2026-02-11
+  slug: '20260210'
+  title: Use of legal metrology for sustainable mining Measuring compliance vs. performance
+  authors:
+  - Humphrey Nkobeni
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2026-02/20260210
+  file: articles/11-20260210.md
+- seq: 12
+  pubid: OIML Bulletin 2026-02-12
+  slug: '20260211'
+  title: The digital tachograph An alternative analysis of the uncertainty of the
+    calibration process
+  authors:
+  - Giuseppe Ardimento
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: https://www.oiml.org/en/publications/oiml-bulletin/2026-02/20260211
+  file: articles/12-20260211.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: false
+  supplements: []

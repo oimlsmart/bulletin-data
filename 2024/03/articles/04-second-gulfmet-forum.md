@@ -1,16 +1,19 @@
 ---
 pubid: 2024-03
 issue: 2024/03
+seq: 4
 title: Second Gulf Metrology Forum
 authors:
 - Eng. Omar S. Kanakrieh
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/second-gulfmet-forum
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/second-gulfmet-forum/images/gulfmet-article-figure-2.jpeg/@@images/464b8764-3aaf-4736-a91e-b7df5011c1e1.jpeg
   alt: gulfmet article figure 2.jpeg
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/second-gulfmet-forum/images/gulfmet-article-figure-1.jpeg/@@images/4238173d-a1c4-41b5-b0a9-9b935c80f240.jpeg
   alt: gulfmet article figure 1.jpeg
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/second-gulfmet-forum
 ---
 
 The Second Gulf Metrology Forum took place in Dubai on 22–23 April, 2024. The event was hosted by the Ministry of Industry and Advanced Technology (MoIAT) in collaboration with the Gulf Association for Metrology (GULFMET) and the Abu Dhabi Quality and Conformity Council (QCC), represented by the Emirates Metrology Institute (EMI). The forum brought together over 200 local and international officials and experts.

@@ -1,0 +1,301 @@
+schema_version: 1
+id: 1963-02
+pubid: OIML Bulletin 1963-02
+dir: 1963/02
+era: image
+volume: IV
+issue_number: '2'
+published: 1963-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1963-bulletin-12.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1963-02-01
+  slug: instauration-du-systeme-metrique-decimal-au-japan
+  title: Instauration du Système Métrique Décimal au Japan
+  authors:
+  - M. TAMANO, Directeur du Laboratoire National de Recherches sur la Métrologie
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Instauration du Système Métrique Décimal au Japan
+- seq: 2
+  pubid: OIML Bulletin 1963-02-02
+  slug: loi-sur-les-poids-et-mesures
+  title: Loi sur les Poids et Mesures,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Loi sur les Poids et Mesures,
+- seq: 3
+  pubid: OIML Bulletin 1963-02-03
+  slug: service-des-poids-et-mesures-iran
+  title: Service des Poids et Mesures, Iran
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Service des Poids et Mesures, Iran
+- seq: 4
+  pubid: OIML Bulletin 1963-02-04
+  slug: arrete-du-14-septembre-1959-fixant-les-conditions-et-le
+  title: Arrêté du 14 septembre 1959 fixant les conditions et le programme de l'examen
+    professionnel pour l’accession des fonctionnaires de la catégorie « C » à l’emploi
+    d'Adjoint Technique des Instruments de Mesure,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Arrêté du 14 septembre 1959 fixant les conditions et le programme de l'examen
+    professionnel pour l’accession des fonctionnaires de la catégorie « C » à l’emploi
+    d'Adjoint Technique des Instruments de Mesure,
+- seq: 5
+  pubid: OIML Bulletin 1963-02-05
+  slug: service-des-instruments-de-mesure-france
+  title: Service des Instruments de Mesure, France.
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Service des Instruments de Mesure, France.
+- seq: 6
+  pubid: OIML Bulletin 1963-02-06
+  slug: prescriptions-relatives-a-la-verification-des-taximetres
+  title: Prescriptions relatives à la vérification des taximètres,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prescriptions relatives à la vérification des taximètres,
+- seq: 7
+  pubid: OIML Bulletin 1963-02-07
+  slug: service-de-la-metrologie-autriche
+  title: Service de la Métrologie, Autriche
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Service de la Métrologie, Autriche
+- seq: 8
+  pubid: OIML Bulletin 1963-02-08
+  slug: mesure-et-facturation-de-l-energie-thermique-suite-et-fin
+  title: Mesure et facturation de l’énergie thermique (suite et fin)
+  authors:
+  - W. FRITZ, H. BLUSCHKE, E. EUJEN et U. SCHLEY
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Mesure et facturation de l’énergie thermique (suite et fin)
+- seq: 9
+  pubid: OIML Bulletin 1963-02-10
+  slug: bibliographie
+  title: Bibliographie,
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Bibliographie,
+- seq: 10
+  pubid: OIML Bulletin 1963-02-11
+  slug: les-unites-des-grandeurs-physiques-parm-g-d-bourdoun-u-r-s-s
+  title: « Les Unités des grandeurs physiques », parM. G.-D. BOURDOUN, U.R.S.S.
+  authors:
+  - M. G. (D. BOURDOUN, U.R.S.S. 40)
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: « Les Unités des grandeurs physiques », parM. G.-D. BOURDOUN, U.R.S.S.
+- seq: 11
+  pubid: OIML Bulletin 1963-02-12
+  slug: distinction-honorifique
+  title: 'Distinction honorifique :'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1963-02-13
+  slug: m-m-jacob-et-m-m-v-d-costamagna
+  title: M. M. JACOB et M. M.-V.-D. COSTAMAGNA
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1963-02-14
+  slug: nouveaux-membres-du-comite-tchecoslovaquie
+  title: Nouveaux Membres du Comité. — Tchécoslovaquie
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveaux Membres du Comité. — Tchécoslovaquie
+- seq: 14
+  pubid: OIML Bulletin 1963-02-16
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 15
+  pubid: OIML Bulletin 1963-02-17
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l'Organisation Internationale de Métrologie Légale'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l'Organisation Internationale de Métrologie Légale'
+- seq: 16
+  pubid: OIML Bulletin 1963-02-18
+  slug: etats-signataires-de-la-convention-internationale-de
+  title: États signataires de la Convention internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États signataires de la Convention internationale de Métrologie Légale
+- seq: 17
+  pubid: OIML Bulletin 1963-02-19
+  slug: depot-des-instruments-de-ratification-ou-d-adhesion
+  title: Dépôt des Instruments de Ratification ou d'Adhésion
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Dépôt des Instruments de Ratification ou d'Adhésion
+- seq: 18
+  pubid: OIML Bulletin 1963-02-20
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles:
+  - seq: 8
+    title: Mesure et facturation de l’énergie thermique (suite et fin)
+    continuation: true
+  unnumbered_front_matter: true
+  supplements: []

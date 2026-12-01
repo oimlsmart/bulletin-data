@@ -1,0 +1,276 @@
+schema_version: 1
+id: 1981-01
+pubid: OIML Bulletin 1981-01
+dir: 1981/01
+era: image
+volume: XXII
+issue_number: '1'
+published: 1981-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1981-bulletin-82.pdf
+- 1981-bulletin-85.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1981-01-01
+  slug: weights-and-measures-regulations-the-european-scene-in-the
+  title: Weights and Measures Regulations — The European Scene in the Eighties
+  authors:
+  - G.F. HODSMAN
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 7
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1981-01-02
+  slug: republique-populaire-democratique-de-coree-une-methode
+  title: REPUBLIQUE POPULAIRE DEMOCRATIQUE DE COREE — Une méthode pour le calcul de
+    la température par le thermomètre à résistance de platine, par PYEN KOUK EUN
+  authors:
+  - PYEN KOUK EUN
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 8
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: REPUBLIQUE POPULAIRE DEMOCRATIQUE DE COREE — Une méthode pour le calcul
+    de la température par le thermomètre à résistance de platine, par PYEN KOUK EUN
+- seq: 3
+  pubid: OIML Bulletin 1981-01-03
+  slug: hongrie-italie-comparison-between-the-hrc-hrb-and-hv-30
+  title: HONGRIE - ITALIE — Comparison between the HRC, HRB and HV 30 Hardness scales
+    maintained at the Istituto di Metroiogia « G. Colonnetti » (IMGC), Torino, and
+    at the Orszâgos Mérésügyi Hivatal (OMH), Budapest, par G. BARBATO et F. PETIK
+  authors:
+  - G. BARBATO et F. PETIK
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 12
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: HONGRIE - ITALIE — Comparison between the HRC, HRB and HV 30 Hardness
+    scales maintained at the Istituto di Metroiogia « G. Colonnetti » (IMGC), Torino,
+    and at the Orszâgos Mérésügyi Hivatal (OMH), Budapest, par G. BARBATO et F. PETIK
+- seq: 4
+  pubid: OIML Bulletin 1981-01-04
+  slug: b-i-m-l-travaux-des-secretariats-oiml-en-1980
+  title: B.I.M.L. — Travaux des Secrétariats OIML en 1980
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 22
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: B.I.M.L. — Travaux des Secrétariats OIML en 1980
+- seq: 5
+  pubid: OIML Bulletin 1981-01-05
+  slug: b-i-m-l-work-of-the-oiml-secretariats-in-1980
+  title: B.I.M.L. — Work of the OIML Secretariats in 1980
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 27
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1981-01-07
+  slug: notice-necrologique-monsieur-le-professeur-g-d-bourdoun
+  title: 'Notice nécrologique : Monsieur le Professeur G.D. BOURDOUN'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 32
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Notice nécrologique : Monsieur le Professeur G.D. BOURDOUN'
+- seq: 7
+  pubid: OIML Bulletin 1981-01-08
+  slug: distinction-honorifique-monsieur-a-j-van-male
+  title: Distinction honorifique — Monsieur A.J. van MALE
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 33
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 8
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1981-01-09
+  slug: nouveau-membre-correspondant-la-republique-de-trinite-et
+  title: 'Nouveau Membre Correspondant : La République de Trinité et Tobago'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 33
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 7
+  source_url: null
+  file: null
+  title_fr: 'Nouveau Membre Correspondant : La République de Trinité et Tobago'
+- seq: 9
+  pubid: OIML Bulletin 1981-01-10
+  slug: france
+  title: France
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 33
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: France
+- seq: 10
+  pubid: OIML Bulletin 1981-01-11
+  slug: reunions
+  title: Réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 34
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions
+- seq: 11
+  pubid: OIML Bulletin 1981-01-13
+  slug: centre-de-documentation-documents-recus-au-cours-du-1er
+  title: 'Centre de Documentation : Documents reçus au cours du 1er trimestre 1981'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 36
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 1er trimestre 1981'
+- seq: 12
+  pubid: OIML Bulletin 1981-01-14
+  slug: recommandations-internationales-liste-complete-a-jour-40
+  title: 'Recommandations Internationales : Liste complète à jour 40'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 40
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations Internationales : Liste complète à jour 40'
+- seq: 13
+  pubid: OIML Bulletin 1981-01-15
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 43
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 14
+  pubid: OIML Bulletin 1981-01-16
+  slug: membres-actuelsdu-comite-international-de-metrologie-legale
+  title: Membres actuelsdu Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 44
+    to: 115
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuelsdu Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages:
+  - page: 33
+    seqs:
+    - 7
+    - 8
+    - 9
+  bilingual_pairs:
+  - en_seq: 7
+    fr_seq: 8
+    seqs:
+    - 7
+    - 8
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

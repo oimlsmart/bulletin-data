@@ -1,0 +1,235 @@
+schema_version: 1
+id: 1996-01
+pubid: OIML Bulletin 1996-01
+dir: 1996/01
+era: image
+volume: XXXVII
+issue_number: '1'
+published: 1996-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-jan-1996.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1996-01-01
+  slug: dynamic-test-rig-for-medical-foot-crank-ergometers
+  title: Dynamic test rig for medical foot crank ergometers
+  authors:
+  - R. Drahn, H. Pfeiffer, W. Riedel
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1996-01-02
+  slug: software-interfaces-and-requirements-for-freeprogrammable
+  title: Software interfaces and requirements for freeprogrammable nonautomatic weighing
+    instruments - R. Schwartz
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 10
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1996-01-03
+  slug: development-of-a-reference-flow-measurement-laboratory-in
+  title: Development of a reference flow measurement laboratory in Brazil - M. T.
+    Pereira
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 15
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1996-01-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1996-01-05
+  slug: the-oiml-international-round-table-on-confidence-in-type
+  title: The OIML international round table on Confidence in type approval Beijing,
+    26 October 1995
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 20
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: The OIML international round table on Confidence in type approval Beijing,
+    26 October 1995
+- seq: 6
+  pubid: OIML Bulletin 1996-01-06
+  slug: metrology-in-china-r-dai
+  title: Metrology in China - R. Dai
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 22
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Metrology in China - R. Dai
+- seq: 7
+  pubid: OIML Bulletin 1996-01-07
+  slug: chinese-weighing-in-development-c-shi-and-y-ma
+  title: Chinese weighing in development - C. Shi and Y. Ma
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 27
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1996-01-08
+  slug: multiple-dimension-measuring-devices-n-dupuis-desormeaux
+  title: Multiple dimension measuring devices - N. Dupuis-Desormeaux
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 30
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1996-01-09
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 10
+  pubid: OIML Bulletin 1996-01-10
+  slug: oiml-seminar-weighing-towards-the-year-2000-13-15
+  title: 'OIML seminar: Weighing towards the year 2000, 13-15 September 1995'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 34
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1996-01-11
+  slug: abstracts-of-the-lectures-presented-at-the-oiml-seminar
+  title: Abstracts of the lectures presented at the OIML seminar Weighing towards
+    the year 2000
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1996-01-12
+  slug: oiml-symposium-metrological-activities-in-developing
+  title: 'OIML symposium: Metrological activities in developing countries, 23-24 October
+    1995'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1996-01-13
+  slug: oiml-meetings-oiml-certificate-system-liaison-activitie
+  title: OIML Meetings OIML Certificate System Liaison activitie
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 42
+    to: 79
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,0 +1,263 @@
+schema_version: 1
+id: 1985-03
+pubid: OIML Bulletin 1985-03
+dir: 1985/03
+era: image
+volume: XXVI
+issue_number: '3'
+published: 1985-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1985-bulletin-100.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1985-03-01
+  slug: l-oiml-a-30-ans
+  title: L’OIML a 30 ans
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1985-03-02
+  slug: 30-years-of-oiml
+  title: 30 Years of OIML
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 30
+    to: 65
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1985-03-03
+  slug: cuba-verification-of-heavy-weighing-machines-using-mobile
+  title: CUBA — Verification of heavy weighing machines using mobile mass laboratories,
+    par Pedro G. CAMARA CAMINO
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: CUBA — Verification of heavy weighing machines using mobile mass laboratories,
+    par Pedro G. CAMARA CAMINO
+- seq: 4
+  pubid: OIML Bulletin 1985-03-04
+  slug: etats-unis-d-amerique-mass-comparator-for-in-situ
+  title: ETATS-UNIS D’AMERIQUE — Mass comparator for in-situ calibration of large
+    mass standards, par R.M. SCHOONOVER
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ETATS-UNIS D’AMERIQUE — Mass comparator for in-situ calibration of large
+    mass standards, par R.M. SCHOONOVER
+- seq: 5
+  pubid: OIML Bulletin 1985-03-05
+  slug: pays-bas-piston-prover-primary-standard-for-high-pressure
+  title: PAYS-BAS — Piston prover primary standard for high-pressure gas metering
+  authors:
+  - H. BELUNGA, C.P. HOEKS, A. KOOI
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1985-03-06
+  slug: suede-mobile-mass-comparator-for-heavy-weights-par-h
+  title: SUEDE — Mobile mass comparator for heavy weights, par H. KALLGREN
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: SUEDE — Mobile mass comparator for heavy weights, par H. KALLGREN
+- seq: 7
+  pubid: OIML Bulletin 1985-03-07
+  slug: litterature
+  title: Littérature
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Littérature
+- seq: 8
+  pubid: OIML Bulletin 1985-03-08
+  slug: literature
+  title: Literature
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Literature
+- seq: 9
+  pubid: OIML Bulletin 1985-03-09
+  slug: in-memoriam-francis-viaud-1899-1985
+  title: In memoriam — Francis ViAUD 1899-1985
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1985-03-11
+  slug: francais
+  title: FRANÇAIS
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: FRANÇAIS
+- seq: 11
+  pubid: OIML Bulletin 1985-03-12
+  slug: english
+  title: ENGLISH
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1985-03-13
+  slug: reunions
+  title: Réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions
+- seq: 13
+  pubid: OIML Bulletin 1985-03-15
+  slug: publications-liste-complete-a-jour
+  title: 'Publications : Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Publications : Liste complète à jour'
+- seq: 14
+  pubid: OIML Bulletin 1985-03-16
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1985-03-17
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 16
+  pubid: OIML Bulletin 1985-03-18
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,0 +1,258 @@
+schema_version: 1
+id: 1979-04
+pubid: OIML Bulletin 1979-04
+dir: 1979/04
+era: image
+volume: XX
+issue_number: '4'
+published: 1979-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1979-bulletin-77.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1979-04-01
+  slug: republique-democratique-allemande-die-nacheichung-von
+  title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — « Die Nacheichung von Elektrizitätszählern
+    in der D.D.R. unter Berücksichtigung ökonomischer Gesichtspunkte » par Horst SOLGA
+  authors:
+  - Horst SOLGA
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — « Die Nacheichung von Elektrizitätszählern
+    in der D.D.R. unter Berücksichtigung ökonomischer Gesichtspunkte » par Horst SOLGA
+- seq: 2
+  pubid: OIML Bulletin 1979-04-02
+  slug: bulgarie-distributions-de-probabilites-entrainant-un
+  title: BULGARIE — « Distributions de probabilités entraînant un extrêmum de l'erreur
+    de premier ordre lors de la vérification des moyens de mesurage »
+  authors:
+  - B.l. MITRAKOV
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 15
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: BULGARIE — « Distributions de probabilités entraînant un extrêmum de l'erreur
+    de premier ordre lors de la vérification des moyens de mesurage »
+- seq: 3
+  pubid: OIML Bulletin 1979-04-03
+  slug: pologne-uniformisation-des-schemas-de-hierarchie-des
+  title: POLOGNE — « Uniformisation des schémas de hiérarchie des instruments de mesure
+    &gt;, par Tadeusz MACZUBSKI
+  authors:
+  - Tadeusz MACZUBSKI
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 23
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: POLOGNE — « Uniformisation des schémas de hiérarchie des instruments de
+    mesure &gt;, par Tadeusz MACZUBSKI
+- seq: 4
+  pubid: OIML Bulletin 1979-04-05
+  slug: seventh-conference-of-the-association-for-science
+  title: Seventh Conference of the Association for Science Cooperation in Asia (ASCA)
+    —
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 31
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1979-04-06
+  slug: report-on-seminar-standardization-for-industrial-development
+  title: 'Report on Seminar : « Standardization for industrial development »'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1979-04-07
+  slug: u-r-s-s-monsieur-ermakov-est-devenu-grand-pere
+  title: U.R.S.S. — Monsieur ERMAKOV est devenu grand-père
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 34
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: U.R.S.S. — Monsieur ERMAKOV est devenu grand-père
+- seq: 7
+  pubid: OIML Bulletin 1979-04-08
+  slug: table-of-densities-in-air-of-aqueous-alcohol-mixtures
+  title: Table of Densities in Air of Aqueous Alcohol Mixtures
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 36
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1979-04-09
+  slug: nouvel-etat-membre-nouveaux-membres-du-comite
+  title: Nouvel Etat Membre — Nouveaux Membres du Comité
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 37
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 9
+  source_url: null
+  file: null
+  title_fr: Nouvel Etat Membre — Nouveaux Membres du Comité
+- seq: 9
+  pubid: OIML Bulletin 1979-04-10
+  slug: deferment-of-u-k-training-course-in-metrology-quality
+  title: Deferment of U.K. Training Course in Metrology, Quality Assurance and Standardization
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 37
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 8
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1979-04-11
+  slug: erratum
+  title: Erratum
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 37
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Erratum
+- seq: 11
+  pubid: OIML Bulletin 1979-04-12
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 38
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 12
+  pubid: OIML Bulletin 1979-04-14
+  slug: centre-de-documentation-documents-recus-au-cours-du-4e
+  title: 'Centre de Documentation : Documents reçus au cours du 4e trimestre 1979'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 40
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 4e trimestre 1979'
+- seq: 13
+  pubid: OIML Bulletin 1979-04-15
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour Etats-membres de
+    l’Organisation Internationale de Métrologie Légale Membres actuels du Comité International
+    de Métrologie Légale'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour Etats-membres
+    de l’Organisation Internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+edge_cases:
+  multi_article_pages:
+  - page: 37
+    seqs:
+    - 8
+    - 9
+    - 10
+  bilingual_pairs:
+  - en_seq: 9
+    fr_seq: 8
+    seqs:
+    - 8
+    - 9
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,0 +1,244 @@
+schema_version: 1
+id: 2009-04
+pubid: OIML Bulletin 2009-04
+dir: 2009/04
+era: digital-pdf
+volume: L
+issue_number: '4'
+published: 2009-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_oct_2009.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2009-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2009-04-02
+  slug: statistical-tools-for-evaluating-measurement-uncertainty
+  title: Statistical tools for evaluating measurement uncertainty
+  authors:
+  - Teuvo Lammi
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-statistical-tools-for-evaluating-measurement-uncertainty.md
+- seq: 3
+  pubid: OIML Bulletin 2009-04-03
+  slug: development-of-an-ultrasonic-method-for-measuring-the
+  title: Development of an ultrasonic method for measuring the moisture content of
+    wood
+  authors:
+  - Rusmin Amin, Amoranto Trisnobudi, Deddy Kurniadi
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 18
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-development-of-an-ultrasonic-method-for-measuring-the.md
+- seq: 4
+  pubid: OIML Bulletin 2009-04-04
+  slug: evaluation-of-the-influence-of-the-liquid-used-in-the
+  title: Evaluation of the influence of the liquid used in the verification of fuel
+    dispensers and their standard calibration
+  authors:
+  - Nelson Almeida, Elsa Batista
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 21
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-evaluation-of-the-influence-of-the-liquid-used-in-the.md
+- seq: 5
+  pubid: OIML Bulletin 2009-04-05
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-evolutions.md
+- seq: 6
+  pubid: OIML Bulletin 2009-04-06
+  slug: the-role-of-portuguese-legal-metrology-in-the-field-of
+  title: The role of Portuguese legal metrology in the field of oenology
+  authors:
+  - Maria do Ceu Ferreira
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 29
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-the-role-of-portuguese-legal-metrology-in-the-field-of.md
+- seq: 7
+  pubid: OIML Bulletin 2009-04-07
+  slug: belt-weighers-significance-of-the-revision-of-oiml-r-50
+  title: 'Belt weighers: Significance of the revision of OIML R 50'
+  authors:
+  - Karsten Schulz
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 35
+    to: 66
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-belt-weighers-significance-of-the-revision-of-oiml-r-50.md
+- seq: 8
+  pubid: OIML Bulletin 2009-04-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update.md
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 2009-04-09
+  slug: report-meeting-of-oiml-tc-12
+  title: 'Report: Meeting of OIML TC 12'
+  authors:
+  - Cheryl Lim
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-report-meeting-of-oiml-tc-12.md
+  title_en: 'Report: Meeting of OIML TC 12'
+- seq: 10
+  pubid: OIML Bulletin 2009-04-10
+  slug: press-release-14th-international-metrology-congress-sandrine
+  title: 'Press Release: 14th International Metrology Congress - Sandrine Gazal Report:
+    25th WELMEC Committee Meeting - Tana Balkovec Report: ISO CASCO WG 29 Meeting'
+  authors:
+  - Régine Gaucher
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-press-release-14th-international-metrology-congress-sandrine.md
+- seq: 11
+  pubid: OIML Bulletin 2009-04-11
+  slug: report-combined-r-49-r-60-r-76-cpr-meeting-and-r-60-r-76-cpr
+  title: 'Report: Combined R 49/R 60/R 76 CPR Meeting and R 60/R 76 CPR Meeting -
+    Régine Gaucher Report: Milestones in Metrology III'
+  authors:
+  - Pieter van Breugel
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-report-combined-r-49-r-60-r-76-cpr-meeting-and-r-60-r-76-cpr.md
+- seq: 12
+  pubid: OIML Bulletin 2009-04-12
+  slug: information-concerning-nominations-for-developing-country
+  title: Information concerning nominations for Developing Country Awards
+  authors:
+  - 'Eberhard Seiler Call for papers: CAFMET 2010'
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-information-concerning-nominations-for-developing-country.md
+- seq: 13
+  pubid: OIML Bulletin 2009-04-13
+  slug: oiml-certificate-system-certificates-registered
+  title: 'OIML Certificate System: Certificates registered'
+  authors:
+  - the BIML, 2009.06-2009.08 List of OIML Issuing Authorities
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-oiml-certificate-system-certificates-registered.md
+- seq: 14
+  pubid: OIML Bulletin 2009-04-14
+  slug: new-ciml-members-calendar-of-oiml-meetings-committee
+  title: New CIML Members, Calendar of OIML meetings, Committee Drafts received
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-new-ciml-members-calendar-of-oiml-meetings-committee.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

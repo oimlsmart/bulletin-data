@@ -1,0 +1,220 @@
+schema_version: 1
+id: 2021-04
+pubid: OIML Bulletin 2021-04
+dir: 2021/04
+era: digital-pdf
+volume: LXII
+issue_number: '4'
+published: 2021-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_october_2021.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2021-04-02
+  slug: influential-factors-on-the-calibration-accuracy-of
+  title: Influential factors on the calibration accuracy of ventilators
+  authors:
+  - Jie Sun, Xiang Ding
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-influential-factors-on-the-calibration-accuracy-of.md
+- seq: 2
+  pubid: OIML Bulletin 2021-04-03
+  slug: pandemic-response-in-austria-establishing-a-full-testing-and
+  title: 'Pandemic response in Austria: establishing a full testing and certification
+    infrastructure for particle filtering half masks - Mag. Anna Wonaschütz'
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 13
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-pandemic-response-in-austria-establishing-a-full-testing-and.md
+- seq: 3
+  pubid: OIML Bulletin 2021-04-04
+  slug: a-sound-basis-for-mid-acceptance-sampling-executive
+  title: 'A sound basis for MID acceptance sampling: executive summary - Cord A. Müller
+    and Katy Klauenberg'
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 24
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-a-sound-basis-for-mid-acceptance-sampling-executive.md
+- seq: 4
+  pubid: OIML Bulletin 2021-04-05
+  slug: proposal-for-improving-metrological-control-in-health-rafael
+  title: Proposal for improving Metrological Control in health - Rafael F. Farias
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 27
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-proposal-for-improving-metrological-control-in-health-rafael.md
+- seq: 5
+  pubid: OIML Bulletin 2021-04-06
+  slug: determining-the-measurement-uncertainty-of-hospital-and
+  title: Determining the measurement uncertainty of hospital and healthcare centre
+    weighing systems
+  authors:
+  - A study survey in Ruvuma - Henry Geoffrey Maeda
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 35
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-determining-the-measurement-uncertainty-of-hospital-and.md
+- seq: 6
+  pubid: OIML Bulletin 2021-04-08
+  slug: the-challenges-of-medical-metrology
+  title: The challenges of medical metrology
+  authors:
+  - Dana Maria Rosu
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 42
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-the-challenges-of-medical-metrology.md
+- seq: 7
+  pubid: OIML Bulletin 2021-04-09
+  slug: china-s-good-practices-in-legal-metrology-in-conformity-with
+  title: China’s Good Practices in Legal Metrology in Conformity with International
+    Regulations
+  authors:
+  - WANG Can1, ZHENG Huaxin, GAO Wei
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 45
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-china-s-good-practices-in-legal-metrology-in-conformity-with.md
+- seq: 8
+  pubid: OIML Bulletin 2021-04-11
+  slug: report-on-the-meeting-of-the-oiml-task-group-on-medical
+  title: Report on the meeting of the OIML Task Group on Medical devices
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 47
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-report-on-the-meeting-of-the-oiml-task-group-on-medical.md
+- seq: 9
+  pubid: OIML Bulletin 2021-04-12
+  slug: ian-dunmill
+  title: Ian Dunmill
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-ian-dunmill.md
+  title_en: Ian Dunmill
+- seq: 10
+  pubid: OIML Bulletin 2021-04-13
+  slug: oiml-certification-system-oiml-cs
+  title: OIML Certification System (OIML-CS)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 49
+    to: 52
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-oiml-certification-system-oiml-cs.md
+- seq: 11
+  pubid: OIML Bulletin 2021-04-14
+  slug: promotion-of-the-oiml-bulletin-become-a-mentor-future
+  title: 'Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 53
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-promotion-of-the-oiml-bulletin-become-a-mentor-future.md
+- seq: 12
+  pubid: OIML Bulletin 2021-04-15
+  slug: oiml-meetings-new-members-committee-draft-received-by-the
+  title: OIML meetings, New Members, Committee Draft received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 55
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-oiml-meetings-new-members-committee-draft-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

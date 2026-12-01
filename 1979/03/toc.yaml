@@ -1,0 +1,225 @@
+schema_version: 1
+id: 1979-03
+pubid: OIML Bulletin 1979-03
+dir: 1979/03
+era: image
+volume: XX
+issue_number: '3'
+published: 1979-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1979-bulletin-76.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1979-03-01
+  slug: danemark-a-20-m-measuring-machine-for-the-calibration-of
+  title: DANEMARK — « A 20 m measuring machine for the calibration of steel tape measures
+    constructed by the Danish National Bureau of Weights and Measures », par L. ROSENKILDE
+  authors:
+  - L. ROSENKILDE
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: DANEMARK — « A 20 m measuring machine for the calibration of steel tape
+    measures constructed by the Danish National Bureau of Weights and Measures »,
+    par L. ROSENKILDE
+- seq: 2
+  pubid: OIML Bulletin 1979-03-02
+  slug: finlande-development-of-metrological-service-in-finland
+  title: FINLANDE — « Development of Metrological Service in Finland », par F. KIVALO
+  authors:
+  - P. KIVALO
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 18
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: FINLANDE — « Development of Metrological Service in Finland », par F.
+    KIVALO
+- seq: 3
+  pubid: OIML Bulletin 1979-03-03
+  slug: grande-bretagne-an-inter-laboratory-comparison-of-volumetric
+  title: GRANDE-BRETAGNE — « An inter-laboratory comparison of volumetric standards
+    in Holland, France and the United Kingdom », par P.L. LANGBORNE et R.S. BAILEY
+  authors:
+  - P.L. LANGBORNE et R.S. BAILEY
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 21
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: GRANDE-BRETAGNE — « An inter-laboratory comparison of volumetric standards
+    in Holland, France and the United Kingdom », par P.L. LANGBORNE et R.S. BAILEY
+- seq: 4
+  pubid: OIML Bulletin 1979-03-05
+  slug: publication-d-un-guide-du-systeme-international-d-unites
+  title: Publication d'un « Guide du Système International d’Unités »
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 34
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Publication d'un « Guide du Système International d’Unités »
+- seq: 5
+  pubid: OIML Bulletin 1979-03-06
+  slug: ville-congres-imeko-some-characteristic-recent-changes-in
+  title: Ville Congrès IMEKO — « Some characteristic recent changes in the verification
+    of measuring instruments », par F. PETIK
+  authors:
+  - F. PETIK
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 35
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Ville Congrès IMEKO — « Some characteristic recent changes in the verification
+    of measuring instruments », par F. PETIK
+- seq: 6
+  pubid: OIML Bulletin 1979-03-07
+  slug: summary-report-on-the-first-caribbean-metrology-project
+  title: Summary Report on the First Caribbean Metrology Project Group Meeting, held
+    in Port-of-Spain, Trinidad, 23-37 April 1979, par G. SOUGH
+  authors:
+  - G. SOUCH
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 38
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Summary Report on the First Caribbean Metrology Project Group Meeting,
+    held in Port-of-Spain, Trinidad, 23-37 April 1979, par G. SOUGH
+- seq: 7
+  pubid: OIML Bulletin 1979-03-08
+  slug: nouveaux-etats-membres-nouveaux-membres-correspondants
+  title: Nouveaux Etats Membres — Nouveaux Membres Correspondants — Etat en suspens
+    —
+  authors: []
+  lang: fr
+  section: informations
+  kind: front-matter
+  pages:
+    from: 44
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveaux Etats Membres — Nouveaux Membres Correspondants — Etat en suspens
+    —
+- seq: 8
+  pubid: OIML Bulletin 1979-03-09
+  slug: membres-du-comite
+  title: Membres du Comité
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres du Comité
+- seq: 9
+  pubid: OIML Bulletin 1979-03-10
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 45
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 10
+  pubid: OIML Bulletin 1979-03-12
+  slug: centre-de-documentation-documents-recus-au-cours-du-3e
+  title: 'Centre de Documentation : Documents reçus au cours du 3e trimestre 1979'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 47
+    to: 65
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 3e trimestre 1979'
+- seq: 11
+  pubid: OIML Bulletin 1979-03-13
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour Etats-membres de
+    l’Organisation internationale de Métrologie Légale Membres actuels du Comité International
+    de Métrologie Légale'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour Etats-membres
+    de l’Organisation internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

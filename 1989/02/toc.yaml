@@ -1,0 +1,247 @@
+schema_version: 1
+id: 1989-02
+pubid: OIML Bulletin 1989-02
+dir: 1989/02
+era: image
+volume: XXX
+issue_number: '2'
+published: 1989-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1989-bulletin-115.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1989-02-01
+  slug: 1789-1889-1989-turgot-condorcet-et-la-recherche-d-une-mesure
+  title: 1789 - 1889 - 1989 Turgot, Condorcet et la recherche d’une mesure universelle,
+    par L. MARQUET
+  authors:
+  - L. MARQUET
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 8
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 1789 - 1889 - 1989 Turgot, Condorcet et la recherche d’une mesure universelle,
+    par L. MARQUET
+- seq: 2
+  pubid: OIML Bulletin 1989-02-02
+  slug: la-metrologie-legale-sous-la-revolution-francaise-par-b
+  title: La métrologie légale sous la Révolution française, par B. ATHANÉ
+  authors:
+  - B. ATHANÉ
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 9
+    to: 16
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: La métrologie légale sous la Révolution française, par B. ATHANÉ
+- seq: 3
+  pubid: OIML Bulletin 1989-02-03
+  slug: legal-metrology-under-the-french-revolution
+  title: Legal metrology under the French Revolution
+  authors:
+  - B
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 17
+    to: 1888
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Legal metrology under the French Revolution
+- seq: 4
+  pubid: OIML Bulletin 1989-02-04
+  slug: le-chevalier-delambre-1889-1989-centenary-of-national-metric
+  title: Le Chevalier DELAMBRE 1889 - 1989 Centenary of National metric standards,
+    by A. THU LIN
+  authors:
+  - A. THULIN
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 1889
+    to: 1889
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1989-02-05
+  slug: royaume-lini-the-yard-and-the-pound-a-short-history-by-s
+  title: 'ROYAUME-LINI — The Yard and the Pound : a short history, by S. BENNETT'
+  authors:
+  - S. BENNETT
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 26
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1989-02-06
+  slug: international-comparisons-of-standards-1820-1850-by-a-thulin
+  title: International comparisons of standards 1820-1850, by A. THULIN
+  authors:
+  - A. THULIN
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 33
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1989-02-07
+  slug: litterature-sur-la-metrologie-historique
+  title: Littérature sur la métrologie historique
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 38
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Littérature sur la métrologie historique
+- seq: 8
+  pubid: OIML Bulletin 1989-02-08
+  slug: literature-on-historical-metrology
+  title: Literature on historical metrology
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 39
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1989-02-09
+  slug: reunions-oiml
+  title: Réunions OIML
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 41
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions OIML
+- seq: 10
+  pubid: OIML Bulletin 1989-02-11
+  slug: publications-liste-complete-a-jour
+  title: 'Publications : Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 42
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Publications : Liste complète à jour'
+- seq: 11
+  pubid: OIML Bulletin 1989-02-12
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 49
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 12
+  pubid: OIML Bulletin 1989-02-13
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 50
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 13
+  pubid: OIML Bulletin 1989-02-14
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 55
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

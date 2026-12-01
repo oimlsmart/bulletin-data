@@ -1,0 +1,277 @@
+schema_version: 1
+id: 2005-01
+pubid: OIML Bulletin 2005-01
+dir: 2005/01
+era: digital-pdf
+volume: XLVI
+issue_number: '1'
+published: 2005-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2005.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2005-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2005-01-02
+  slug: metrological-surveillance-in-public-utilities-measurements
+  title: Metrological surveillance in public utilities measurements
+  authors:
+  - Paul Darvariu
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 11
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-metrological-surveillance-in-public-utilities-measurements.md
+- seq: 3
+  pubid: OIML Bulletin 2005-01-03
+  slug: vehicle-for-dynamic-calibration-of-a-multiple-sensor-weigh
+  title: Vehicle for dynamic calibration of a multiple sensor weigh-in-motion system
+  authors:
+  - Boudewijn Hoogvelt, Nol van Asseldonk, Ronald Henny
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 12
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-vehicle-for-dynamic-calibration-of-a-multiple-sensor-weigh.md
+- seq: 4
+  pubid: OIML Bulletin 2005-01-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-evolutions.md
+- seq: 5
+  pubid: OIML Bulletin 2005-01-05
+  slug: conformity-assessment-and-metrology-where-to-go-in-the
+  title: 'Conformity assessment and metrology: Where to go in the future'
+  authors:
+  - Pavel Klenovsky
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 23
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-conformity-assessment-and-metrology-where-to-go-in-the.md
+- seq: 6
+  pubid: OIML Bulletin 2005-01-06
+  slug: dreams-about-legal-gas-metering-jos-g-m-van-der-grinten
+  title: Dreams about legal gas metering - Jos G.M. van der Grinten
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 32
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-dreams-about-legal-gas-metering-jos-g-m-van-der-grinten.md
+- seq: 7
+  pubid: OIML Bulletin 2005-01-07
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-update.md
+  title_en: ■ update
+- seq: 8
+  pubid: OIML Bulletin 2005-01-08
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2004.08 -
+    2004.10'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 9
+  pubid: OIML Bulletin 2005-01-09
+  slug: in-memoriam-knut-birkeland-1929-2004
+  title: 'In memoriam: Knut Birkeland, 1929-2004'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 2
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-in-memoriam-knut-birkeland-1929-2004.md
+  title_en: 'In memoriam: Knut Birkeland, 1929-2004'
+- seq: 10
+  pubid: OIML Bulletin 2005-01-10
+  slug: decisions-and-resolutions-12-th-international-conference
+  title: 'Decisions and Resolutions: 12 th International Conference'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-decisions-and-resolutions-12-th-international-conference.md
+- seq: 11
+  pubid: OIML Bulletin 2005-01-11
+  slug: 39-th-ciml-meeting-development-council-meeting
+  title: 39 th CIML Meeting Development Council Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-39-th-ciml-meeting-development-council-meeting.md
+  title_en: 39 th CIML Meeting Development Council Meeting
+- seq: 12
+  pubid: OIML Bulletin 2005-01-12
+  slug: oiml-tc-8-sc-8-working-group-meeting
+  title: OIML TC 8/SC 8 Working Group Meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-oiml-tc-8-sc-8-working-group-meeting.md
+- seq: 13
+  pubid: OIML Bulletin 2005-01-13
+  slug: forum-metrology
+  title: 'Forum: Metrology'
+  authors:
+  - Trade facilitator
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 52
+    to: 52
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-forum-metrology.md
+  title_en: 'Forum: Metrology'
+- seq: 14
+  pubid: OIML Bulletin 2005-01-14
+  slug: oiml-awards-made-in-berlin
+  title: OIML Awards made in Berlin
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 53
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-oiml-awards-made-in-berlin.md
+- seq: 15
+  pubid: OIML Bulletin 2005-01-15
+  slug: lyon-2005-press-release
+  title: 'Lyon 2005: Press Release'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 54
+    to: 55
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-lyon-2005-press-release.md
+- seq: 16
+  pubid: OIML Bulletin 2005-01-16
+  slug: new-members-oiml-meetings-committee-drafts-received-by-the
+  title: New Members; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 56
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-new-members-oiml-meetings-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

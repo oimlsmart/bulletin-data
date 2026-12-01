@@ -1,0 +1,236 @@
+schema_version: 1
+id: 1999-01
+pubid: OIML Bulletin 1999-01
+dir: 1999/01
+era: image
+volume: XL
+issue_number: '1'
+published: 1999-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-jan-1999.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1999-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1999-01-02
+  slug: handling-correlated-quantities-in-metrology-e-gati
+  title: Handling correlated quantities in metrology - E. Gâti
+  authors: []
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 13
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Handling correlated quantities in metrology - E. Gâti
+- seq: 3
+  pubid: OIML Bulletin 1999-01-03
+  slug: verification-of-flow-computers-i-f-cretu
+  title: Verification of flow computers - I.F. Cretu
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 14
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1999-01-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1999-01-05
+  slug: metrology-education-in-a-quality-engineering-undergraduate
+  title: Metrology education in a Quality Engineering Undergraduate Study Program
+  authors:
+  - J. Drnovsek, P.H. Osanna, J. McGhee
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 21
+    to: 25
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1999-01-06
+  slug: semat-a-technology-partnership-programme-h-mcneill
+  title: 'SEMAT: a Technology Partnership Programme - H. McNeill'
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 26
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1999-01-07
+  slug: legal-metrology-in-algeria-n-hamiham
+  title: Legal metrology in Algeria - N. Hamiham
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 29
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Legal metrology in Algeria - N. Hamiham
+- seq: 8
+  pubid: OIML Bulletin 1999-01-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 1999-01-09
+  slug: 33rd-ciml-meeting-and-oiml-development-council-meeting-seoul
+  title: 33rd CIML Meeting and OIML Development Council Meeting (Seoul)
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1999-01-10
+  slug: iso-committee-on-developing-country-matters-devco
+  title: ISO Committee on Developing Country Matters (DEVCO)
+  authors:
+  - 32nd meeting (Geneva) Symposium on Measurements and Measuring Equipment
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1999-01-11
+  slug: 2nd-european-conference-on-weigh-in-motion-lisbon
+  title: 2nd European Conference on Weigh-in-motion (Lisbon)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1999-01-12
+  slug: oiml-certificate-system
+  title: OIML Certificate System
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1999-01-13
+  slug: report-on-biml-activities-november-1997
+  title: Report on BIML activities, November 1997
+  authors:
+  - 'October 1998 New OIML (and other) publications Announcement: Metrology ‘99'
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1999-01-14
+  slug: calendar-miscellaneous-information
+  title: Calendar, miscellaneous information
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 60
+    to: 87
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

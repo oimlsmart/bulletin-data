@@ -1,16 +1,19 @@
 ---
 pubid: 2024-03
 issue: 2024/03
+seq: 7
 title: BIPM-OIML Joint Knowledge Transfer initiative
 authors:
 - Chingis Kuanbayev
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/bipm-oiml-joint-knowledge-transfer-initiative
+kind: article
+era: fully-digital
 figures:
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/bipm-oiml-joint-knowledge-transfer-initiative/images/picture8.png/@@images/82ec3a50-1bf6-43d3-bf95-ea3f8bd34d72.png
   alt: Picture8.png
 - src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/bipm-oiml-joint-knowledge-transfer-initiative/images/picture1.png/@@images/dd2deda9-65c6-40b5-8d49-184e10074d91.png
   alt: Picture1.png
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/bipm-oiml-joint-knowledge-transfer-initiative
 ---
 
 ## 1 Introduction

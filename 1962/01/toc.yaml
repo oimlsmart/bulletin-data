@@ -1,0 +1,418 @@
+schema_version: 1
+id: 1962-01
+pubid: OIML Bulletin 1962-01
+dir: 1962/01
+era: image
+volume: III
+issue_number: '1'
+published: 1962-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1962-bulletin-7-8.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1962-01-01
+  slug: soyez-les-bienvenus-en-autriche-la-deuxieme-conference
+  title: « Soyez les bienvenus en Autriche » — La deuxième Conférence Internationale
+    de Métrologie Légale à Vienne
+  authors:
+  - J. STULLA-GÔTZ
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: « Soyez les bienvenus en Autriche » — La deuxième Conférence Internationale
+    de Métrologie Légale à Vienne
+- seq: 2
+  pubid: OIML Bulletin 1962-01-02
+  slug: loi-sur-les-poids-et-mesures
+  title: Loi sur les Poids et Mesures,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Loi sur les Poids et Mesures,
+- seq: 3
+  pubid: OIML Bulletin 1962-01-03
+  slug: service-des-poids-et-mesures-danemark
+  title: Service des Poids et Mesures, Danemark
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Service des Poids et Mesures, Danemark
+- seq: 4
+  pubid: OIML Bulletin 1962-01-04
+  slug: prescriptions-de-verification-pour-les-instruments-de-mesure
+  title: Prescriptions de vérification pour les Instruments de mesure des décélérations,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prescriptions de vérification pour les Instruments de mesure des décélérations,
+- seq: 5
+  pubid: OIML Bulletin 1962-01-05
+  slug: service-de-la-metrologie-autriche
+  title: Service de la Métrologie, Autriche
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Service de la Métrologie, Autriche
+- seq: 6
+  pubid: OIML Bulletin 1962-01-06
+  slug: prescriptions-surjles-dioptriometres-universels
+  title: Prescriptions surjles dioptriomètres universels,
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prescriptions surjles dioptriomètres universels,
+- seq: 7
+  pubid: OIML Bulletin 1962-01-07
+  slug: service-des-mesures-pologne
+  title: Service des Mesures, Pologne
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Service des Mesures, Pologne
+- seq: 8
+  pubid: OIML Bulletin 1962-01-08
+  slug: a-propos-du-prefixe-kilo
+  title: A propos du préfixe « kilo »
+  authors:
+  - M. JACOB
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: A propos du préfixe « kilo »
+- seq: 9
+  pubid: OIML Bulletin 1962-01-09
+  slug: extrait-du-decret-n-46-945-du-7-mai-1946-fixant-le-statut
+  title: Extrait du décret N° 46-945 du 7 mai 1946 fixant le Statut des fonctionnaires
+    du Service des Instruments de Mesure, France
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Extrait du décret N° 46-945 du 7 mai 1946 fixant le Statut des fonctionnaires
+    du Service des Instruments de Mesure, France
+- seq: 10
+  pubid: OIML Bulletin 1962-01-10
+  slug: ancien-poids-assyrien-de-valeur-de-5-talents
+  title: Ancien poids assyrien de valeur de 5 talents
+  authors:
+  - le B.I.M.L
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Ancien poids assyrien de valeur de 5 talents
+- seq: 11
+  pubid: OIML Bulletin 1962-01-11
+  slug: erratum-6e-bulletin-appareils-de-mesure-des-bruits
+  title: 'Erratum'': 6e Bulletin « Appareils de mesure des bruits »'
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Erratum'': 6e Bulletin « Appareils de mesure des bruits »'
+- seq: 12
+  pubid: OIML Bulletin 1962-01-13
+  slug: extrait-des-proces-verbaux-des-seances-du-comite
+  title: Extrait des Procès-verbaux des séances du Comité International des Poids
+    et Mesures,
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Extrait des Procès-verbaux des séances du Comité International des Poids
+    et Mesures,
+- seq: 13
+  pubid: OIML Bulletin 1962-01-14
+  slug: 50e-session-octobre-1961-bureau-international-des-poids-et
+  title: 50e session (octobre 1961), Bureau International des Poids et Mesures
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 50e session (octobre 1961), Bureau International des Poids et Mesures
+- seq: 14
+  pubid: OIML Bulletin 1962-01-15
+  slug: nouveaux-membres-du-comite-international-de-metrologie
+  title: 'Nouveaux membres du Comité international de Métrologie légale :'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nouveaux membres du Comité international de Métrologie légale :'
+- seq: 15
+  pubid: OIML Bulletin 1962-01-16
+  slug: australie-indonesie-iran-japan-maroc
+  title: Australie — Indonésie — Iran — Japan — Maroc
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Australie — Indonésie — Iran — Japan — Maroc
+- seq: 16
+  pubid: OIML Bulletin 1962-01-17
+  slug: promotion-election-retraite
+  title: 'Promotion — Élection — Retraite :'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Promotion — Élection — Retraite :'
+- seq: 17
+  pubid: OIML Bulletin 1962-01-18
+  slug: australie-retraite-m-le-directeur-esserman
+  title: 'Australie — Retraite : M. le Directeur ESSERMAN'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 18
+  pubid: OIML Bulletin 1962-01-19
+  slug: iran-promotion-m-l-ingenieur-homayoun
+  title: 'Iran — Promotion : M. l’Ingénieur HOMAYOUN.'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Iran — Promotion : M. l’Ingénieur HOMAYOUN.'
+- seq: 19
+  pubid: OIML Bulletin 1962-01-20
+  slug: u-r-s-s-election-m-le-president-viatkine
+  title: 'U.R.S.S. — Élection : M. le Président VIATKINE'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'U.R.S.S. — Élection : M. le Président VIATKINE'
+- seq: 20
+  pubid: OIML Bulletin 1962-01-21
+  slug: modifcation-de-titres
+  title: 'Modifcation’de titres :'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 21
+  pubid: OIML Bulletin 1962-01-22
+  slug: tchecoslovaquie-titre-actuel-du-service-national
+  title: Tchécoslovaquie — Titre actuel du Service national
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Tchécoslovaquie — Titre actuel du Service national
+- seq: 22
+  pubid: OIML Bulletin 1962-01-24
+  slug: liste-des-etudes-entreprises
+  title: Liste des Études entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Liste des Études entreprises
+- seq: 23
+  pubid: OIML Bulletin 1962-01-25
+  slug: constitution-des-secretariats-rapporteurs
+  title: Constitution des Secrétariats-rapporteurs
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Constitution des Secrétariats-rapporteurs
+- seq: 24
+  pubid: OIML Bulletin 1962-01-26
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-Membres de l'Organisation internationale de Métrologie légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-Membres de l'Organisation internationale de Métrologie légale
+- seq: 25
+  pubid: OIML Bulletin 1962-01-27
+  slug: nouvel-etat-membre-et-nouvel-etat-correspondant-de-l
+  title: Nouvel État-Membre et Nouvel État-Correspondant de l’Organisation
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouvel État-Membre et Nouvel État-Correspondant de l’Organisation
+- seq: 26
+  pubid: OIML Bulletin 1962-01-28
+  slug: membres-du-comite-international-de-metrologie-legale
+  title: Membres du Comité international de Métrologie légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres du Comité international de Métrologie légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

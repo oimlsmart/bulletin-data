@@ -1,0 +1,273 @@
+schema_version: 1
+id: 2006-04
+pubid: OIML Bulletin 2006-04
+dir: 2006/04
+era: digital-pdf
+volume: XLVII
+issue_number: '4'
+published: 2006-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_oct_2006.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2006-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2006-04-02
+  slug: inferences-based-on-the-examination-of-statistical-data
+  title: Inferences based on the examination of statistical data
+  authors:
+  - Teuvo Lammi
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-inferences-based-on-the-examination-of-statistical-data.md
+- seq: 3
+  pubid: OIML Bulletin 2006-04-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2006-04-04
+  slug: fundamental-constants-metrology-and-physics-s-a-kononogov
+  title: 'Fundamental constants: Metrology and physics - S.A. Kononogov'
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 14
+    to: 18
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-fundamental-constants-metrology-and-physics-s-a-kononogov.md
+- seq: 5
+  pubid: OIML Bulletin 2006-04-05
+  slug: preoccupation-at-national-level-in-romania-concerning
+  title: Preoccupation at national level, in Romania, concerning standardization in
+    the field of electrical energy
+  authors:
+  - Fanel Iacobescu, Elvira Buzac
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 19
+    to: 58
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-preoccupation-at-national-level-in-romania-concerning.md
+- seq: 6
+  pubid: OIML Bulletin 2006-04-06
+  slug: risk-based-approach-to-legal-control-of-measuring
+  title: Risk-based approach to legal control of measuring instruments - UK professional
+    enforcement practice
+  authors:
+  - Martin Birdseye and Richard Frewin
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-risk-based-approach-to-legal-control-of-measuring.md
+- seq: 7
+  pubid: OIML Bulletin 2006-04-07
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-update.md
+  title_en: ■ update
+- seq: 8
+  pubid: OIML Bulletin 2006-04-08
+  slug: reports-milestones-in-metrology
+  title: 'Reports: Milestones in Metrology'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-reports-milestones-in-metrology.md
+- seq: 9
+  pubid: OIML Bulletin 2006-04-09
+  slug: 56th-cecip-general-assembly
+  title: 56th CECIP General Assembly
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-56th-cecip-general-assembly.md
+- seq: 10
+  pubid: OIML Bulletin 2006-04-10
+  slug: 22nd-welmec-committee-meeting
+  title: 22nd WELMEC Committee Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-22nd-welmec-committee-meeting.md
+  title_en: 22nd WELMEC Committee Meeting
+- seq: 11
+  pubid: OIML Bulletin 2006-04-11
+  slug: maa-presentation-at-the-91st-annual-meeting-of-the-ncwm
+  title: MAA Presentation at the 91st Annual Meeting of the NCWM
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-maa-presentation-at-the-91st-annual-meeting-of-the-ncwm.md
+- seq: 12
+  pubid: OIML Bulletin 2006-04-12
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2006.05 -
+    2006.07'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 13
+  pubid: OIML Bulletin 2006-04-13
+  slug: list-of-oiml-issuing-authorities-by-country
+  title: List of OIML Issuing Authorities (by Country)
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-list-of-oiml-issuing-authorities-by-country.md
+- seq: 14
+  pubid: OIML Bulletin 2006-04-14
+  slug: modern-biml-communication-methods-information-technology
+  title: 'Modern BIML communication methods: Information Technology at the service
+    of OIML Members'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-modern-biml-communication-methods-information-technology.md
+- seq: 15
+  pubid: OIML Bulletin 2006-04-15
+  slug: announcements-13th-international-metrology-congress
+  title: 'Announcements: 13th International Metrology Congress'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-announcements-13th-international-metrology-congress.md
+- seq: 16
+  pubid: OIML Bulletin 2006-04-16
+  slug: 2007-ncsl-international-workshop-amp-symposium
+  title: 2007 NCSL International Workshop &amp; Symposium
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-2007-ncsl-international-workshop-amp-symposium.md
+- seq: 17
+  pubid: OIML Bulletin 2006-04-17
+  slug: new-ciml-member-oiml-meetings-committee-drafts-received-by
+  title: New CIML Member; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-new-ciml-member-oiml-meetings-committee-drafts-received-by.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

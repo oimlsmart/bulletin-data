@@ -1,0 +1,289 @@
+schema_version: 1
+id: 2009-01
+pubid: OIML Bulletin 2009-01
+dir: 2009/01
+era: digital-pdf
+volume: L
+issue_number: '1'
+published: 2009-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2009.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2009-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2009-01-02
+  slug: using-test-results-of-nonautomatic-weighing-instruments-nawi
+  title: Using test results of nonautomatic weighing instruments (NAWI) for automatic
+    weighing instruments (AWI)
+  authors:
+  - Karsten Schulz
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-using-test-results-of-nonautomatic-weighing-instruments-nawi.md
+- seq: 3
+  pubid: OIML Bulletin 2009-01-03
+  slug: traceability-of-the-mass-concentration-of-exhaled-breath
+  title: Traceability of the mass concentration of exhaled breath alcohol measurements
+    and associated uncertainty evaluation in Romania
+  authors:
+  - Mirela Adelaida Anghel and Mirella Buzoianu
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 13
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-traceability-of-the-mass-concentration-of-exhaled-breath.md
+- seq: 4
+  pubid: OIML Bulletin 2009-01-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-evolutions.md
+- seq: 5
+  pubid: OIML Bulletin 2009-01-05
+  slug: outline-of-a-voluntary-oiml-certification-system-for
+  title: 'Outline of a voluntary OIML certification system for prepackages: An alternative
+    IQ-Mark scheme'
+  authors:
+  - Willem Kool
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-outline-of-a-voluntary-oiml-certification-system-for.md
+- seq: 6
+  pubid: OIML Bulletin 2009-01-06
+  slug: sydney-2008
+  title: ■ sydney 2008
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-sydney-2008.md
+- seq: 7
+  pubid: OIML Bulletin 2009-01-07
+  slug: thirteenth-international-conference-on-legal-metrology-forty
+  title: Thirteenth International Conference on Legal Metrology Forty-third Meeting
+    of the International Committee of Legal Metrology Working Group on Conformity
+    to Type
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 29
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-thirteenth-international-conference-on-legal-metrology-forty.md
+  title_en: Thirteenth International Conference on Legal Metrology Forty-third Meeting
+    of the International Committee of Legal Metrology Working Group on Conformity
+    to Type
+- seq: 8
+  pubid: OIML Bulletin 2009-01-08
+  slug: speeches-resolutions-photos
+  title: Speeches, Resolutions, Photos
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 29
+    to: 60
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-speeches-resolutions-photos.md
+- seq: 9
+  pubid: OIML Bulletin 2009-01-09
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-update.md
+  title_en: ■ update
+- seq: 10
+  pubid: OIML Bulletin 2009-01-10
+  slug: meeting-of-oiml-tc-6
+  title: Meeting of OIML TC 6
+  authors:
+  - Report - Willem Kool
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 61
+    to: 63
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-meeting-of-oiml-tc-6.md
+  title_en: Meeting of OIML TC 6
+- seq: 11
+  pubid: OIML Bulletin 2009-01-11
+  slug: joint-ilac-iaf-general-assembly
+  title: Joint ILAC/IAF General Assembly
+  authors:
+  - Report - Régine Gaucher
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 64
+    to: 66
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-joint-ilac-iaf-general-assembly.md
+- seq: 12
+  pubid: OIML Bulletin 2009-01-12
+  slug: 24th-iso-casco-plenary-meeting
+  title: 24th ISO/CASCO Plenary Meeting
+  authors:
+  - Report - Régine Gaucher
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 67
+    to: 69
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-24th-iso-casco-plenary-meeting.md
+- seq: 13
+  pubid: OIML Bulletin 2009-01-13
+  slug: new-post-facilitator-on-developing-country-matters
+  title: 'New post: Facilitator on Developing Country Matters'
+  authors:
+  - Eberhard Seiler
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 70
+    to: 70
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-new-post-facilitator-on-developing-country-matters.md
+- seq: 14
+  pubid: OIML Bulletin 2009-01-14
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2008.08-2008.10'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 71
+    to: 76
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 15
+  pubid: OIML Bulletin 2009-01-15
+  slug: list-of-oiml-issuing-authorities-by-country
+  title: List of OIML Issuing Authorities (by Country)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 77
+    to: 79
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-list-of-oiml-issuing-authorities-by-country.md
+- seq: 16
+  pubid: OIML Bulletin 2009-01-16
+  slug: new-ciml-member-calendar-of-oiml-meetings
+  title: New CIML Member, Calendar of OIML meetings
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 80
+    to: 82
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-new-ciml-member-calendar-of-oiml-meetings.md
+edge_cases:
+  multi_article_pages:
+  - page: 29
+    seqs:
+    - 7
+    - 8
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

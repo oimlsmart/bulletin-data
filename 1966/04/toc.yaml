@@ -1,0 +1,238 @@
+schema_version: 1
+id: 1966-04
+pubid: OIML Bulletin 1966-04
+dir: 1966/04
+era: image
+volume: VII
+issue_number: '4'
+published: 1966-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1966-bulletin-26.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1966-04-01
+  slug: dans-l-enseignement-a-suivre
+  title: dans l'enseignement (à suivre)
+  authors:
+  - A. THULIN
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: dans l'enseignement (à suivre)
+- seq: 2
+  pubid: OIML Bulletin 1966-04-02
+  slug: a-propos-de-la-calibration-des-grands-reservoirs-de
+  title: A propos de la calibration des grands réservoirs de pétrole, par W. LOTMAR
+    — Suisse
+  authors:
+  - W. LOTMAR (Suisse ... 17)
+  lang: fr
+  section: null
+  kind: editorial
+  pages:
+    from: 17
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: A propos de la calibration des grands réservoirs de pétrole, par W. LOTMAR
+    — Suisse
+- seq: 3
+  pubid: OIML Bulletin 1966-04-03
+  slug: normaigerate-besonderer-bauart-par-w-von-ohnesorge-rep-fed-d
+  title: Normaigerâte besonderer Bauart, par W. von OHNESORGE—Rép. Féd. d’Allemagne
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Normaigerâte besonderer Bauart, par W. von OHNESORGE—Rép. Féd. d’Allemagne
+- seq: 4
+  pubid: OIML Bulletin 1966-04-05
+  slug: compte-rendu-sommaire-du-comite-international-de
+  title: Compte rendu sommaire du Comité international de Métrologie légale, septembre
+    1966
+  authors: []
+  lang: fr
+  section: informations
+  kind: front-matter
+  pages:
+    from: 40
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu sommaire du Comité international de Métrologie légale, septembre
+    1966
+- seq: 5
+  pubid: OIML Bulletin 1966-04-06
+  slug: celebration-du-centenaire-de-l-introduction-du-systeme
+  title: Célébration du Centenaire de l’introduction du Système Métrique en Roumanie
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 43
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Célébration du Centenaire de l’introduction du Système Métrique en Roumanie
+- seq: 6
+  pubid: OIML Bulletin 1966-04-07
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 7
+  pubid: OIML Bulletin 1966-04-08
+  slug: compte-rendu-par-e-w-all-wright-b-i-m-l
+  title: Compte rendu par E.W. ALL WRIGHT—B.I.M.L
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu par E.W. ALL WRIGHT—B.I.M.L
+- seq: 8
+  pubid: OIML Bulletin 1966-04-09
+  slug: les-balances-et-les-poids-une-esquisse-historique-par-le
+  title: Les balances et les poids — Une esquisse historique par le Dr B. KISCH
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 45
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Les balances et les poids — Une esquisse historique par le Dr B. KISCH
+- seq: 9
+  pubid: OIML Bulletin 1966-04-10
+  slug: compte-rendu-par-m-jacob-belgique
+  title: Compte rendu par M. JACOB — Belgique
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu par M. JACOB — Belgique
+- seq: 10
+  pubid: OIML Bulletin 1966-04-11
+  slug: les-contacts-internationaux-du-service-des-poids-et-mesures
+  title: Les contacts internationaux du Service des Poids et Mesures .
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 46
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Les contacts internationaux du Service des Poids et Mesures .
+- seq: 11
+  pubid: OIML Bulletin 1966-04-13
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 49
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 12
+  pubid: OIML Bulletin 1966-04-14
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 58
+    to: 58
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
+- seq: 13
+  pubid: OIML Bulletin 1966-04-15
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 59
+    to: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

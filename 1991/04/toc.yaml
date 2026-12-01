@@ -1,0 +1,302 @@
+schema_version: 1
+id: 1991-04
+pubid: OIML Bulletin 1991-04
+dir: 1991/04
+era: image
+volume: XXXII
+issue_number: '4'
+published: 1991-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1991-bulletin-125.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1991-04-01
+  slug: vingt-sixieme-reunion-du-ciml
+  title: Vingt-sixième réunion du CIML
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Vingt-sixième réunion du CIML
+- seq: 2
+  pubid: OIML Bulletin 1991-04-02
+  slug: relations-entre-l-oiml-et-l-industrie-de-fabrication-d
+  title: Relations entre l'OIML et l'industrie de fabrication d'instruments de mesure
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Relations entre l'OIML et l'industrie de fabrication d'instruments de
+    mesure
+- seq: 3
+  pubid: OIML Bulletin 1991-04-03
+  slug: twenty-sixth-meeting-of-ciml
+  title: Twenty-sixth meeting of CIML
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1991-04-04
+  slug: relations-between-oiml-and-industries-manufacturing
+  title: Relations between OIML and Industries manufacturing measuring instruments
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1991-04-05
+  slug: allemagne-metrological-control-of-medical-measuring
+  title: ALLEMAGNE - Metrological control of medical measuring instruments, by E.
+    SEILER ;
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1991-04-06
+  slug: allemagne-non-invasive-blood-pressure-measurement-by-s-mieke
+  title: ALLEMAGNE - Non-invasive blood pressure measurement, by S. MIEKE
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1991-04-07
+  slug: autriche-theory-and-simulation-of-oscillometric-blood
+  title: AUTRICHE - Theory and simulation of oscillometric blood pressure measurements,
+    by H. TÔMBÔL
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: AUTRICHE - Theory and simulation of oscillometric blood pressure measurements,
+    by H. TÔMBÔL
+- seq: 8
+  pubid: OIML Bulletin 1991-04-08
+  slug: australie-pattern-approval-and-verification-of-a-vapour
+  title: AUSTRALIE - Pattern approval and verification of a vapour recovery flow metering
+    system, by I. HOERLEIN
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1991-04-10
+  slug: membres-du-ciml
+  title: Membres du CIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres du CIML
+- seq: 10
+  pubid: OIML Bulletin 1991-04-11
+  slug: systeme-de-certificats-oiml
+  title: Système de Certificats OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Système de Certificats OIML
+- seq: 11
+  pubid: OIML Bulletin 1991-04-12
+  slug: reglementation-dans-les-pays-de-la-cee-et-aele
+  title: Réglementation dans les pays de la CEE et AELE
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réglementation dans les pays de la CEE et AELE
+- seq: 12
+  pubid: OIML Bulletin 1991-04-13
+  slug: regulations-in-the-countries-of-eec-and-efta
+  title: Regulations in the countries of EEC and EFTA
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1991-04-14
+  slug: oiml-seminar-clean-air-measurement
+  title: OIML seminar Clean Air Measurement
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1991-04-15
+  slug: workshop-on-medical-measuring-instruments
+  title: Workshop on medical measuring instruments
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 15
+  pubid: OIML Bulletin 1991-04-16
+  slug: reunions-oiml-meetings
+  title: Réunions OIML Meetings
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions OIML Meetings
+- seq: 16
+  pubid: OIML Bulletin 1991-04-18
+  slug: publications
+  title: Publications
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 17
+  pubid: OIML Bulletin 1991-04-19
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États membres de l'Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États membres de l'Organisation Internationale de Métrologie Légale
+- seq: 18
+  pubid: OIML Bulletin 1991-04-20
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 19
+  pubid: OIML Bulletin 1991-04-21
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

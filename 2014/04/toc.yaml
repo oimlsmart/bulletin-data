@@ -1,0 +1,393 @@
+schema_version: 1
+id: 2014-04
+pubid: OIML Bulletin 2014-04
+dir: 2014/04
+era: digital-pdf
+volume: LIV
+issue_number: '4'
+published: 2014-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-october-2014.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2014-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2014-04-02
+  slug: the-application-of-in-service-testing-of-domestic-type-gas
+  title: The application of “In-Service Testing” of domestic type gas and electricity
+    meters in the UK
+  authors:
+  - Leighton Burgess and David Moorhouse
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-the-application-of-in-service-testing-of-domestic-type-gas.md
+- seq: 3
+  pubid: OIML Bulletin 2014-04-03
+  slug: a-new-approach-in-sound-power-metrology
+  title: A new approach in sound power metrology
+  authors:
+  - Volker Wittstock
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-a-new-approach-in-sound-power-metrology.md
+- seq: 4
+  pubid: OIML Bulletin 2014-04-04
+  slug: a-complete-and-accurate-system-for-the-measurement-of
+  title: A complete and accurate system for the measurement of speed and acceleration
+    based on piezoelectric wires and applied to road traffic
+  authors:
+  - Agustín Falcón López
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-a-complete-and-accurate-system-for-the-measurement-of.md
+- seq: 5
+  pubid: OIML Bulletin 2014-04-05
+  slug: results-of-the-evaluation-and-preliminary-validation-of-a
+  title: Results of the evaluation and preliminary validation of a primary LNG mass
+    flow standard
+  authors:
+  - Mijndert van der Beek
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-results-of-the-evaluation-and-preliminary-validation-of-a.md
+- seq: 6
+  pubid: OIML Bulletin 2014-04-06
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-update.md
+  title_en: ■ update
+- seq: 7
+  pubid: OIML Bulletin 2014-04-07
+  slug: 2013-revision-of-oiml-d-11
+  title: 2013 revision of OIML D 11
+  authors:
+  - George Teunisse
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-2013-revision-of-oiml-d-11.md
+- seq: 8
+  pubid: OIML Bulletin 2014-04-08
+  slug: towards-an-electronic-vocabulary-for-legal-metrology
+  title: Towards an electronic vocabulary for legal metrology
+  authors:
+  - Jerzy Borzyminski and Willem Kool
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-towards-an-electronic-vocabulary-for-legal-metrology.md
+- seq: 9
+  pubid: OIML Bulletin 2014-04-09
+  slug: harmonization-of-oiml-r-49-iso-4064-and-cen-en-14154-water
+  title: Harmonization of OIML R 49, ISO 4064 and CEN EN 14154 (Water meters) standards
+    and its impacts
+  authors:
+  - Morayo Awosola and Michael Reader-Harris
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-harmonization-of-oiml-r-49-iso-4064-and-cen-en-14154-water.md
+- seq: 10
+  pubid: OIML Bulletin 2014-04-10
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2014.01-2014.05'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 41
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 11
+  pubid: OIML Bulletin 2014-04-11
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 47
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-list-of-oiml-issuing-authorities.md
+- seq: 12
+  pubid: OIML Bulletin 2014-04-12
+  slug: world-metrology-day-2014
+  title: World Metrology Day 2014
+  authors:
+  - Press Release
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-world-metrology-day-2014.md
+  title_en: World Metrology Day 2014
+- seq: 13
+  pubid: OIML Bulletin 2014-04-13
+  slug: sixth-oiml-award-for-excellent-contributions-from-developing
+  title: Sixth OIML Award for Excellent contributions from Developing Countries to
+    legal metrology New Members, Committee Drafts received
+  authors:
+  - the BIML
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-sixth-oiml-award-for-excellent-contributions-from-developing.md
+- seq: 14
+  pubid: OIML Bulletin 2014-04-14
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-technique.md
+  title_en: ■ technique
+- seq: 15
+  pubid: OIML Bulletin 2014-04-15
+  slug: investigation-and-characterization-of-water-meter-behavior
+  title: Investigation and characterization of water meter behavior under different
+    flow conditions
+  authors:
+  - Gudrun Wendt
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-investigation-and-characterization-of-water-meter-behavior.md
+- seq: 16
+  pubid: OIML Bulletin 2014-04-16
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-evolutions.md
+- seq: 17
+  pubid: OIML Bulletin 2014-04-17
+  slug: technology-for-totalizing-weighing-instruments-used-for
+  title: Technology for totalizing weighing instruments used for receiving and shipping
+    loose bulk products
+  authors:
+  - Wolfgang Euler and Werner Braun
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 15
+    to: 25
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-technology-for-totalizing-weighing-instruments-used-for.md
+- seq: 18
+  pubid: OIML Bulletin 2014-04-18
+  slug: the-development-and-transformation-of-national-metrology
+  title: The development and transformation of national metrology legislation in Ukraine
+  authors:
+  - Oleh Velychko
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 26
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/18-the-development-and-transformation-of-national-metrology.md
+- seq: 19
+  pubid: OIML Bulletin 2014-04-19
+  slug: metrology-and-globalization
+  title: Metrology and globalization
+  authors:
+  - Ysabel Reyes Ponce
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 32
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/19-metrology-and-globalization.md
+  title_en: Metrology and globalization
+- seq: 20
+  pubid: OIML Bulletin 2014-04-20
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/20-update.md
+  title_en: ■ update
+- seq: 21
+  pubid: OIML Bulletin 2014-04-21
+  slug: asean-working-group-on-legal-metrology-manfred-kochsiek
+  title: ASEAN Working Group on Legal Metrology - Manfred Kochsiek and C. Sanetra
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/21-asean-working-group-on-legal-metrology-manfred-kochsiek.md
+- seq: 22
+  pubid: OIML Bulletin 2014-04-22
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2014.06-2014.08
+    List of OIML Issuing Authorities'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages:
+    from: 41
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/22-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 23
+  pubid: OIML Bulletin 2014-04-23
+  slug: new-members-committee-drafts-received
+  title: New Members, Committee Drafts received
+  authors:
+  - the BIML
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/23-new-members-committee-drafts-received.md
+edge_cases:
+  multi_article_pages:
+  - page: 41
+    seqs:
+    - 10
+    - 22
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

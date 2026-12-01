@@ -1,0 +1,7228 @@
+schema_version: 1
+issue_id: 2023-03
+era: digital-pdf
+source: embedded-text
+authoritative: true
+link_level: article
+banner_required: false
+pagefind_weight: 1.0
+block_count: 53
+blocks:
+- page: 0
+  text: 'OIML
+
+    BULLETIN
+
+    VOLUME LXIV • NUMBER 3
+
+    JULY 2023
+
+    Quarterly Journal
+
+    Organisation Internationale de Métrologie Légale
+
+    Renewable energy
+
+    ISSN 0473-2812
+
+    Photo: Pixabay'
+  page_mapped: true
+- page: 1
+  text: 'OR G A N I S AT I O N I N T E R N AT I O N A L E
+
+    D E MÉ T R O L O G I E L É G A L E
+
+    The Organisation Internationale de Métrologie Légale
+
+    (OIML), established 12 October 1955, is an intergovernmental organization whose
+    principal aim is to
+
+    harmonize the regulations and metrological controls
+
+    applied by the national metrology services of its Members.
+
+    EDITOR- I N -CHIEF: Anthony Donnellan
+
+    EDITOR: Chris Pulham
+
+    THE OIML BULLETIN IS FREE OF CHARGE
+
+    PUB LIS H ED ONLINE B Y T H E BIML
+
+    OIML S E C R E TA R I AT
+
+    BU R E A U I N T E R N ATIO N A L
+
+    DE MÉ T ROLOGI E L ÉGA L E (BIML)
+
+    11 RUE TURGOT – 75009 PAR IS – FR ANC E
+
+    T E L: 33 (0)1 4878 1282
+
+    FAX: 33 (0)1 4282 1727
+
+    INT ERNE T: www.oiml.org or www.oiml.int
+
+    www.met rologyinfo.org
+
+    BIML STA FF
+
+    DI R E C TOR
+
+    Anthony Donnellan (anthony.donnellan@oiml.org)
+
+    ASSISTA N T DI R E C TOR S
+
+    Paul Dixon (paul.dixon@oiml.org)
+
+    Ian Dunmill (ian.dunmill@oiml.org)
+
+    STA FF MEMB E R S ( I N A LP H A B E TI C A L ORDE R )
+
+    Jalil Adnani: Database Systems Management
+
+    (jalil.adnani@oiml.org)
+
+    Jean-Christophe Esmiol: IT Systems Management
+
+    (jean-christophe.esmiol@oiml.org)
+
+    Florence Martinie: Administrator, Finance
+
+    (florence.martinie@oiml.org)
+
+    Luis Mussio: Engineer
+
+    (luis.mussio@oiml.org)
+
+    Chris Pulham: Editor/Webmaster
+
+    (chris.pulham@oiml.org)
+
+    Patricia Saint-Germain: Administrator, Members
+
+    (patricia.saint-germain@oiml.org)
+
+    AL B ANIA
+
+    ALGER IA
+
+    AUSTR ALIA
+
+    AUSTR IA
+
+    BE LARUS
+
+    BE LGIUM
+
+    BR AZIL
+
+    BULGAR IA
+
+    CAMBODIA
+
+    CANADA
+
+    P.R. C H INA
+
+    COLOMB IA
+
+    CROATIA
+
+    CUB A
+
+    C Y PRUS
+
+    CZ E C H RE PUB LIC
+
+    DENMARK
+
+    EGY PT
+
+    ET H IOPA
+
+    FINLAND
+
+    FR ANC E
+
+    GERMANY
+
+    GR E E C E
+
+    HUNGARY
+
+    INDIA
+
+    INDONE SIA
+
+    ISLAMIC RE PUB LIC OF IR AN
+
+    IR E LAND
+
+    ISR A E L
+
+    ITALY
+
+    JAPAN
+
+    KAZAK H STAN
+
+    KENYA
+
+    RE P. OF KOR E A
+
+    MONACO
+
+    MOROCCO
+
+    NE T H ER LANDS
+
+    NEW Z E ALAND
+
+    NORT H MAC EDONIA, RE PUB LIC OF
+
+    NORWAY
+
+    PAKISTAN
+
+    POLAND
+
+    PORTUGAL
+
+    ROMANIA
+
+    RUSSIAN F EDER ATION
+
+    SAUDI AR A B IA
+
+    S ER B IA
+
+    SLOVAKIA
+
+    SLOV ENIA
+
+    SOUT H AFR ICA
+
+    SPAIN
+
+    SR I LANKA
+
+    SWEDEN
+
+    SWITZ ER LAND
+
+    TANZANIA
+
+    T H AILAND
+
+    TUNISIA
+
+    TURKE Y
+
+    UKR AINE
+
+    UNIT ED KINGDOM
+
+    UNIT ED STAT E S OF AMER ICA
+
+    VI E TNAM
+
+    ZAMB IA
+
+    ANGOLA
+
+    ARGENTINA
+
+    AZ ER B AI JAN
+
+    BA H R AIN
+
+    BANGLADE S H
+
+    BAR B ADOS
+
+    BENIN
+
+    BOLI V IA
+
+    BOSNIA AND HER Z EGOV INA
+
+    BOTSWANA
+
+    COSTA RICA
+
+    DOMINICAN RE PUB LIC
+
+    ECUADOR
+
+    ESTONIA
+
+    FI J I
+
+    GA BON
+
+    GEORGIA
+
+    G H ANA
+
+    GUAT EMALA
+
+    GUINE A
+
+    GUYANA
+
+    HONG KONG, C H INA
+
+    IC E LAND
+
+    IR AQ
+
+    JORDAN
+
+    KIR I B ATI
+
+    KUWAIT
+
+    KYRGY ZSTAN
+
+    LAT V IA
+
+    LIT H UANIA
+
+    LUXEMBURG
+
+    MADAGASCAR
+
+    MALAWI
+
+    MALAY SIA
+
+    MALI
+
+    MALTA
+
+    MAUR ITIUS
+
+    MEXICO
+
+    MOLDOVA
+
+    MONGOLIA
+
+    MONT ENEGRO
+
+    MOZAMB IQUE
+
+    NAMI B IA
+
+    NE PAL
+
+    NIGER IA
+
+    OMAN
+
+    PANAMA
+
+    PAPUA NEW GUINE A
+
+    PAR AGUAY
+
+    P ERU
+
+    P H ILIPPINE S
+
+    QATAR
+
+    RWANDA
+
+    SAINT LUCIA
+
+    S E Y C H E LL E S
+
+    SI ER R A L EONE
+
+    SINGAPOR E
+
+    SUDAN
+
+    C H INE S E TAIP E I
+
+    TR INIDAD AND TOB AGO
+
+    UGANDA
+
+    UNIT ED AR A B EMIR AT E S
+
+    URUGUAY
+
+    UZ B EKISTAN
+
+    VOLUME LXIV • NUMBER 3
+
+    J U LY 2023
+
+    OIML P R E SIDI UM
+
+    A N D P R E SIDE N TI A L COU N C IL
+
+    P R E SIDE N T
+
+    Roman Schwar tz (GERMANY )
+
+    FI R ST VI C E -P R E SIDE N T
+
+    Char les Ehr lich (UNIT ED STAT E S)
+
+    S E CO N D VI C E -P R E SIDE N T
+
+    Bobjoseph Mathew (SWITZ ER LAND)
+
+    MEMB E R S
+
+    Mai read Buckley (IR E LAND)
+
+    Renée Hans son (SWEDEN)
+
+    Rober t Lambregts (Nether lands )
+
+    Bill Loizides (AUSTR ALIA)
+
+    Yizhi Qin (P.R. C H INA)
+
+    Toshiyuki Takatsuji (JAPAN)
+
+    S E C R E TA RY
+
+    Anthony Donnellan (DIR E CTOR OF BIML)'
+  page_mapped: true
+- page: 2
+  text: '5 Digital sampled value stream calibrator for performing metrological work
+    at digital substations
+
+    Kiselev V.V., Kutsobin A.A., Dubrovskaya T.A.
+
+    10 Review: Photovoltaics metrology and related international standards:
+
+    Towards improved energy efficiency
+
+    Khaled M. Ahmed
+
+    17 Evaluation of the impact of environmental dust on the optical and
+
+    thermal performance of a solar cell
+
+    Oqab N. Alotaibi, Mussad Mohammed Alzahrani, Yusuf N. Chanchangi
+
+    20 Determination of carbon dioxide emissions from coal and fuel oil in a stationary
+    combustion
+
+    source using the fuel analysis approach
+
+    Haifeng Wang, Xiaoping Song, Jia Li
+
+    27 Metrology boosts the quality of China’s photovoltaic products
+
+    Haifeng Meng, Junchao Zhang, Wende Liu, Nan Xu, Limin Xiong, Haiyong Gan
+
+    34 Research on the monitoring method of intelligent energy meter operation status
+
+    based on big data analysis technology
+
+    Liu Jing, Yu Haibo, Chen Tianyang, Chen Hao, Gao Bo
+
+    42 Construction and application of a power metrology intelligent laboratory
+
+    Jing Meng, Xiaomeng Duan, Jingfen Bai, Yubo Yang, Bo Gao, Hao Chen
+
+    48 Research into an intelligent supervision pattern of electric vehicle charging
+    pile metering
+
+    Shaohui Chen, Ruiheng Chen, Di Zhou
+
+    52 Instrument transformer metering errors calibration - overview and challenges
+
+    Zhou Feng, Jiang Chunyang, Du Bolun, Wang Huan
+
+    RENEWABLE ENERGY:
+
+    HOW IT AFFECTS THE WORK OF LEGAL METROLOGISTS
+
+    OIML
+
+    BULLETIN
+
+    VOLUME LXIV • NUMBER 3
+
+    JULY 2023
+
+    Contents
+
+    continued /...'
+  page_mapped: true
+- page: 3
+  text: '59 Review article: Opportunities and challenges of solar energy in Saudi
+    Arabia:
+
+    Past, present and future
+
+    Khaled M. Ahmed
+
+    67 Unveiling the benefits of smart meters for renewable energy users
+
+    Ahmed A. AlZuwair and Mohammed Aldossary
+
+    71 Renewable energy and its role in achieving sustainable development in Gulf
+    Cooperation
+
+    Council (GCC) countries
+
+    Talaat Abdul Kadder Al-Rahali
+
+    75 The national response to the uses of renewable energy calibration techniques
+    and their
+
+    efficiency in Vision 2030
+
+    Talaat Abdul Kadder Al-Rahali
+
+    78 Unnatural gas: Fuel for thought for legal metrology -
+
+    Wim Volmer
+
+    80 Legal aspects of digital transformation in metrology -
+
+    Alexander Kuzin and Alexey Kroshkin
+
+    Contents (cont’d)
+
+    continued /...'
+  page_mapped: true
+- page: 4
+  text: '87 OIML TC 5/SC 1/p2 meeting: Revision of D 11:2013
+
+    88 OIML TC 12/p1 meeting: Revision of R 46:2012
+
+    90 International Conference of Weighing 2023 (ICW 2023)
+
+    94 ISO CASCO: Conformity assessment, digitalization and legal metrology
+
+    for a fair and more accurate world
+
+    95 OIML Certification System (OIML-CS)
+
+    99 OIML CEEMS Award 2023: Call for nominations
+
+    100 Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions
+
+    102 OIML meetings, New Members, Committee Drafts received by the BIML
+
+    OIML
+
+    BULLETIN
+
+    VOLUME LXIV • NUMBER 3
+
+    JULY 2023'
+  page_mapped: true
+- page: 5
+  text: 'Exploiter la puissance des énergies renouvelables pour un avenir durable
+
+    Le monde se trouve aujourd’hui à un moment crucial
+
+    où le besoin de solutions énergétiques durables est
+
+    devenu primordial. L’ère des combustibles fossiles
+
+    s’achève lentement, avec leurs effets néfastes sur l’environnement et la diminution
+    de leur disponibilité. Dans ce
+
+    contexte, les sources d’énergie renouvelables apparaissent
+
+    comme la pierre angulaire d’un avenir durable. Cette
+
+    édition du Bulletin de l’OIML explore l’importance des
+
+    énergies renouvelables et souligne l’immense potentiel
+
+    qu’elles recèlent pour répondre à nos besoins énergétiques
+
+    mondiaux, grâce à de nombreux exemples concrets
+
+    présentés par nos auteurs.
+
+    Les énergies renouvelables, dérivées de sources telles
+
+    que le soleil, le vent, l’eau et la chaleur géothermique,
+
+    offrent une alternative propre et abondante aux combustibles fossiles. Contrairement
+    à leurs équivalents non
+
+    renouvelables, ces sources ne s’épuisent pas avec le temps et
+
+    produisent peu ou pas d’émissions nocives. En passant des
+
+    combustibles fossiles aux énergies renouvelables, nous
+
+    pouvons atténuer de manière significative le changement
+
+    climatique, réduire la pollution atmosphérique et assurer
+
+    un avenir plus durable aux générations futures :
+
+    - L’énergie solaire, exploitée au moyen de cellules photovoltaïques ou d’énergie
+    solaire concentrée, est extrêmement
+
+    prometteuse. Le soleil est une source d’énergie abondante : en une heure, il fournit
+    à la Terre plus d’énergie
+
+    que la population entière n’en consomme en un an !
+
+    L’exploitation de l’énergie solaire permet non seulement
+
+    de réduire les émissions de carbone, mais aussi d’assurer
+
+    l’indépendance énergétique des communautés et des
+
+    nations. En outre, les progrès de la technologie solaire
+
+    font baisser les coûts, ce qui la rend de plus en plus
+
+    accessible et économiquement viable.
+
+    - L’énergie éolienne est une autre source d’énergie
+
+    renouvelable qui a connu une croissance remarquable ces
+
+    dernières années. En exploitant la puissance des
+
+    éoliennes, les pays du monde entier produisent de
+
+    l’électricité propre à une échelle sans précédent.
+
+    - L’hydroélectricité, produite en captant l’énergie de l’eau
+
+    qui coule, est depuis longtemps utilisée comme source
+
+    d’énergie renouvelable. Elle fournit un approvisionnement énergétique constant
+    et fiable, tandis que les
+
+    réservoirs formés par les barrages peuvent servir à
+
+    d’autres fins, telles que la lutte contre les inondations et
+
+    le stockage de l’eau.
+
+    - L’énergie géothermique exploite la chaleur emprisonnée
+
+    dans la croûte terrestre et la convertit en électricité ou en
+
+    applications de chauffage direct. Cette forme d’énergie
+
+    renouvelable est non seulement abondante, mais aussi
+
+    disponible 24 heures sur 24 et 7 jours sur 7, ce qui en fait
+
+    une source d’énergie fiable.
+
+    Cependant, malgré l’énorme potentiel des sources
+
+    d’énergie renouvelables citées ci-dessus, plusieurs défis
+
+    empêchent leur adoption à grande échelle. Les coûts
+
+    initiaux, l’intermittence et l’intégration au réseau restent des
+
+    obstacles majeurs qui doivent être surmontés par des
+
+    avancées technologiques, des politiques de soutien et des
+
+    investissements adéquats. Les gouvernements, les entités du
+
+    secteur privé et les institutions de recherche doivent
+
+    collaborer pour accélérer le développement et le déploiement des technologies
+    d’énergie renouvelable. En outre, la
+
+    sensibilisation et l’éducation du public jouent un rôle
+
+    essentiel pour favoriser un état d’esprit durable et encourager les individus
+    à adopter des solutions en matière
+
+    d’énergies renouvelables.
+
+    En tant que métrologues légales, il est clair que nous
+
+    avons un rôle clé à jouer pour assurer une transition en
+
+    douceur vers les énergies renouvelables, qui ne sont pas
+
+    seulement un impératif environnemental, mais aussi une
+
+    opportunité économique. Elles permettent de lutter contre
+
+    le changement climatique, de réduire la dépendance à
+
+    l’égard de ressources limitées, et de créer des emplois verts.
+
+    En exploitant la puissance de l’énergie solaire, éolienne,
+
+    hydroélectrique et géothermique, nous pouvons construire
+
+    un avenir durable où l’énergie est abondante, propre et
+
+    accessible à tous.
+
+    Les rédacteurs du Bulletin de l’OIML souhaitent
+
+    remercier tout particulièrement la République populaire de
+
+    Chine d’avoir parrainé cette édition et d’avoir fourni une
+
+    série d’articles très instructifs, le Royaume d’Arabie
+
+    Saoudite pour ses rapports et articles détaillés sur les
+
+    énergies renouvelables, ainsi que la Fédération de Russie
+
+    pour ses contributions. Une fois de plus, nous offrons à nos
+
+    lecteurs et aux parties prenantes une édition du Bulletin
+
+    riche en informations et nous espérons que vous le
+
+    trouverez instructif et utile.
+
+    MR CHRIS PULHAM
+
+    RÉDACTEUR/WEBMESTRE
+
+    Editorial BIML'
+  page_mapped: true
+- page: 6
+  text: 'Harnessing the power of renewable energy for a sustainable future
+
+    The world now stands at a crucial juncture where the
+
+    need for sustainable energy solutions has become
+
+    paramount. The era of fossil fuels is slowly waning,
+
+    with their detrimental effects on the environment and
+
+    diminishing availability. In this context, renewable energy
+
+    sources emerge as the cornerstone of a sustainable future.
+
+    This edition of the OIML Bulletin explores the significance
+
+    of renewable energy and highlights the immense potential it
+
+    holds for addressing our global energy needs, thanks to
+
+    multiple real-life examples presented by our contributing
+
+    authors.
+
+    Renewable energy, derived from sources such as
+
+    sunlight, wind, water, and geothermal heat, offers a clean
+
+    and abundant alternative to fossil fuels. Unlike their nonrenewable counterparts,
+    these sources do not deplete over
+
+    time and produce little or no harmful emissions. By transitioning from fossil
+    fuels to renewable energy, we can
+
+    significantly mitigate climate change, reduce air pollution,
+
+    and secure a more sustainable future for generations to
+
+    come:
+
+    - Solar energy, harnessed through photovoltaic cells or
+
+    concentrated solar power, holds immense promise. The
+
+    sun is an abundant source of power, providing more
+
+    energy to the Earth in one hour than the entire
+
+    population consumes in a year! Harnessing solar power
+
+    not only reduces carbon emissions but also offers energy
+
+    independence to communities and nations. Furthermore,
+
+    advancements in solar technology are driving down costs,
+
+    making it increasingly accessible and economically
+
+    viable.
+
+    - Wind power is another renewable energy source that has
+
+    witnessed remarkable growth in recent years. By
+
+    harnessing the power of wind turbines, countries across
+
+    the globe are generating clean electricity on an
+
+    unprecedented scale.
+
+    - Hydropower, generated by capturing the energy of
+
+    flowing water, has long been utilised as a renewable
+
+    energy source. It provides a consistent and reliable energy
+
+    supply, while reservoirs formed by dams can serve
+
+    additional purposes such as flood control and water
+
+    storage.
+
+    - Geothermal energy harnesses the heat trapped within the
+
+    Earth’s crust, converting it into electricity or direct
+
+    heating applications. This form of renewable energy is
+
+    not only abundant but is also available 24/7, making it a
+
+    reliable power source.
+
+    However, despite the tremendous potential of the
+
+    renewable energy sources cited above, several challenges
+
+    impede their widespread adoption. Initial costs, intermittency, and grid integration
+    remain key hurdles that need to
+
+    be addressed through technological advancements,
+
+    supportive policies, and adequate investment. Governments,
+
+    private sector entities, and research institutions must
+
+    collaborate to accelerate the development and deployment
+
+    of renewable energy technologies. Furthermore, public
+
+    awareness and education play a vital role in fostering a
+
+    sustainable mindset and encouraging individuals to
+
+    embrace renewable energy solutions.
+
+    As legal metrologists, it is clear that we have a key role
+
+    to play to ensure the smooth transition to renewable energy
+
+    which is not just an environmental imperative, but also an
+
+    economic opportunity. It offers a pathway to combat
+
+    climate change, reduce dependence on finite resources, and
+
+    create green jobs. By harnessing the power of solar, wind,
+
+    hydroelectric, and geothermal energy, we can build a
+
+    sustainable future where energy is abundant, clean, and
+
+    accessible to all.
+
+    The Editors of the OIML Bulletin would like to express
+
+    their special thanks to the People’s Republic of China for
+
+    mentoring this edition and for providing a series of very
+
+    informative articles; to the Kingdom of Saudi Arabia for
+
+    their comprehensive in-depth reports and articles on
+
+    renewable energy; and also to the Russian Federation for
+
+    their contributions. Again, we offer our readers and
+
+    stakeholders an information-rich edition of the Bulletin and
+
+    we hope you find it informative and useful.
+
+    MR CHRIS PULHAM
+
+    EDITOR/WEBMASTER
+
+    BIML'
+  page_mapped: true
+- page: 8
+  text: 'Abstract
+
+    The present article describes a digital sampled value
+
+    (SV) stream calibrator. The instrument is designed to
+
+    generate signals transmitted according to the
+
+    IEC 61850-9-2 [2] standard communication protocol in
+
+    order to perform verification of measuring instruments
+
+    and commissioning of digital substations (DS). Its
+
+    principle of operation, scope of application, and the
+
+    metrological and technical characteristics are described,
+
+    and a study of the calibrator was carried out and its
+
+    characteristics determined. The results are relevant for
+
+    the assessment of the metrological characteristics of
+
+    digital intelligent measuring devices, metering devices,
+
+    and for the quality control of the electrical energy used
+
+    in the power industry.
+
+    1 Introduction
+
+    Recently, the overall pace of innovation at the global
+
+    level has been increasing, while the introduction of
+
+    innovations in the energy sector has become a complex,
+
+    long-term task. This is important from the point of view
+
+    of legal metrology. The concept of digitalization of the
+
+    electric power industry in the Russian Federation
+
+    became widespread after the “Digital Economy of the
+
+    Russian Federation” program was approved in 2017,
+
+    revealing the policy of transition to a digital economy.
+
+    Digital technologies are a new tool for increasing
+
+    efficiency, reducing capital requirements and operating
+
+    costs. Ultimately, digitalization will help industrial
+
+    companies to reduce production costs and reduce the
+
+    negative impact on the environment.
+
+    The absolute core of digitalization of the electrical
+
+    power industry is a digital substation. To date, measuring complexes using a technological
+    bus based on [1], as
+
+    well as intelligent electronic devices equipped with a
+
+    “digital” interface, are one of the priority directions for
+
+    the development of the electric power industry to a new
+
+    generation of power objects – the DS. According to the
+
+    standards developed by the “Federal Grid Company of
+
+    Unified Energy System”, a Public Joint Stock Company
+
+    (hereinafter referred to as FGC UES), this term means a
+
+    substation of an electric power system with a high level
+
+    of automation, in which the processes of information
+
+    exchange between the components of a substation, as
+
+    well as the management of a substation are carried out
+
+    digitally based on [1] series of standards. These technologies have great technical
+    and economic potential.
+
+    To compare the previously implemented and new
+
+    technologies, it is possible to give approximate calculations for the equipment
+    of a “traditional” substation
+
+    and a similar one for the tasks of the DS. In the first
+
+    case, a copper cable will be required that is 10 times the
+
+    length of the fiber-optic cable required for DS, about
+
+    30 times more automatic control cabinets vs protection
+
+    and control cabinets (taking into account double server
+
+    redundancy), six times more area, and, finally, the total
+
+    equipment and installation costs for a “traditional”
+
+    substation will exceed the cost of the DS option by
+
+    2.5 times.
+
+    Besides, taking into account the fact that one
+
+    operator with a tablet can remotely manage and monitor
+
+    everything at the DS, it is not difficult to imagine the
+
+    overall benefit of the capital and operational investments. Thus, the use of digital
+    technologies is advantageous in the new construction of a central data center
+
+    not only in terms of reducing maintenance and
+
+    electricity costs, but also by saving resources.
+
+    In addition, there will be the ability for systems to
+
+    adapt quickly to changing conditions, and there will be
+
+    an increase in reliability and security by ensuring the
+
+    transparency of the algorithms implemented. In addition, the effect of introducing
+    innovations in the form of
+
+    digitalization will be cost reduction, improving the
+
+    quality of energy supply to consumers, creating new
+
+    intelligent ecosystems as close as possible to subscribers, and building a solid
+    foundation for the further
+
+    development of the domestic fuel and energy (and
+
+    related) sectors of the economy.
+
+    Currently, various companies continue to develop
+
+    and implement various solutions, prototypes of devices,
+
+    and experimental models. The application of information technology in the electrical
+    power industry is a
+
+    rapidly developing field, and there are many opportunities for further research
+    and development. The commissioning of DSs as a consequence raises the question
+    of
+
+    metrological support for SV-stream measurements of
+
+    electric power quantities. VNIIMS was assigned a
+
+    VERIFICATION
+
+    Digital sampled value
+
+    stream calibrator for
+
+    performing metrological
+
+    work at digital substations
+
+    KISELEV V.V., KUTSOBIN A.A., DUBROVSKAYA T.A.
+
+    VNIIMS, Russian Federation
+
+    5'
+  page_mapped: true
+- page: 9
+  text: '6
+
+    calibrator accuracy class for active and reactive
+
+    energy: 0.03;
+
+    generation of calibrated values of active and reactive
+
+    electric energy of forward and reverse directions and
+
+    four-quadrant reactive energy;
+
+    assignment of timestamps with an accuracy of no
+
+    more than 1 µs;
+
+    control of phase alternation, availability of load
+
+    current and power direction;
+
+    emergency alarm and self-diagnosis;
+
+    built-in real-time clock;
+
+    time synchronization via the Precision Time Protocol
+
+    (PTP);
+
+    maintaining and displaying event logs;
+
+    ability to print data from the device;
+
+    generation of calibrated values of electrical energy
+
+    quality parameters and generation of reports;
+
+    calibrated values of electric power quality parameters
+
+    (hereinafter referred to as PQP) according to the
+
+    Russian National Standard GOST 30804.4.30–2013,
+
+    class A;
+
+    calibrated values of harmonics and inter-harmonics
+
+    according to GOST 30804.4.7–2013.
+
+    An important requirement for the calibrator was the
+
+    availability of an automated calibration (verification)
+
+    mode of measuring instruments with the ability to
+
+    create a library of streams with various parameters that
+
+    can be selected later when creating a test scenario.
+
+    The main metrological characteristics of the
+
+    SV-stream calibrator are represented in Table 1, and the
+
+    technical characteristics are represented in Table 2.
+
+    number of tasks in this field of measurement, among
+
+    which was the development of a digital SV-stream
+
+    calibrator.
+
+    The present article describes a digital SV-stream
+
+    calibrator, designed to generate signals transmitted
+
+    according to the [2] protocol in order to perform the
+
+    verification of measuring instruments and commissioning of DS, developed and manufactured
+    in the Russian
+
+    Federation. This SV-stream calibrator is designed to
+
+    generate signals, i.e. electric power quantities transmitted according to the
+    [2] protocol, and is necessary for
+
+    metrological and commissioning work during the
+
+    manufacture of measuring instruments for DS and in
+
+    the process of their operation. This is important for legal
+
+    metrology.
+
+    2 Main technical characteristics
+
+    For the direct verification, calibration and testing of
+
+    measuring instruments with a digital input, the digital
+
+    SV-stream calibrator has the following functions and
+
+    characteristics:
+
+    generation of calibrated values of three main and
+
+    three backup SV-streams according to the [2] profile
+
+    and the corporate profile of FGC UES IEC 61850 with
+
+    different nominal sampling rates of the digital output;
+
+    generation of SV-streams of calibrated values of the
+
+    electrical parameters of a three-phase four-wire
+
+    network;
+
+    Table 1: Main metrological characteristics of the SV-stream calibrator'
+  page_mapped: true
+- page: 10
+  text: '7
+
+    Interface module;
+
+    Manufacturing Message Specification (MMS)-Client;
+
+    Comparison module.
+
+    The software sets instantaneous current and voltage
+
+    values for an external generation module, which
+
+    generates a data stream according to [2].
+
+    There are three possible generation modes: Counter,
+
+    PQP and Telemechanics.
+
+    3 Technical implementation of the
+
+    SV-stream calibrator
+
+    When creating the calibrator, special software was
+
+    developed called the “Module for automatic test start
+
+    and comparison module” based on “MMS”, which
+
+    consists of three main modules, according to the
+
+    software block diagram shown in Figure 1:
+
+    Table 2: Technical characteristics of the SV-stream calibrator
+
+    Figure 1: Software block diagram'
+  page_mapped: true
+- page: 11
+  text: '8
+
+    parameters of the stream and interfaces for which the
+
+    stream is issued;
+
+    signal parameters, depending on the generation
+
+    mode.
+
+    The calibrator itself is an industrial computer with
+
+    an LCD screen and touch function buttons. The picture
+
+    of the device is represented in Figure 2. Local control of
+
+    the digital calibrator is carried out using a virtual
+
+    keyboard.
+
+    The digital calibrator implements an automated
+
+    calibration (verification) mode of the measuring
+
+    instruments. To start it, it is possible to create a library
+
+    of generated signals, with the assignment of current,
+
+    voltage and power factor parameters for each signal.
+
+    Also, the calibrator is capable of saving streams with
+
+    various parameters that can be selected later when
+
+    generating a signal.
+
+    When creating a typical scenario for calibration
+
+    (verification), it is necessary to select from the library
+
+    the signals that will be included into the scenario,
+
+    specifying the duration of the data stream in seconds.
+
+    When all the calibrations are included in the test
+
+    program, the device must be selected and automatic
+
+    playback of the script started.
+
+    The calibrator allows tracking of which signal is
+
+    currently being played in the scenario by counting the
+
+    remaining playback time. The script itself can be edited
+
+    and calibrations can be removed from the list. The
+
+    number of scenarios created is unlimited, allowing the
+
+    creation of an extensive database of scenarios for the
+
+    calibration (verification) of measuring instruments.
+
+    From the tested intelligent device, the software
+
+    “Module for automatic test start and comparison
+
+    module” based on “MMS” receives the calculated RMS
+
+    values of currents, voltages, capacities, and frequencies,
+
+    as well as the electric energy values according to the IEC
+
+    61850-8-1 (MMS) protocol. Based on the data received,
+
+    the software compares the generated data and the data
+
+    from the device. When the device is turned on, the
+
+    software checksum and the license key of the external
+
+    generation module are checked. Upon successful
+
+    launch, the interface module is triggered.
+
+    The interface module is a user interaction module
+
+    which is responsible for the control of the generation of:
+
+    selection of the generation operation mode;
+
+    setting parameters for stream and interfaces;
+
+    setting parameters for stream generation;
+
+    stream generation control;
+
+    management of communication channels;
+
+    indication of flow generation.
+
+    The interface module is capable of representing
+
+    reference information about the software version and
+
+    error information for incorrectly set control parameters.
+
+    The external generation module calculates the
+
+    parameters, generates a frame according to the selected
+
+    mode, and at a certain time corresponding to the last
+
+    sample in the frame, the generated frame is sent to the
+
+    specified network interface (or several interfaces).
+
+    All the parameters that are set in the interface
+
+    module can be divided into two groups:
+
+    Figure 2: The SV-stream calibrator'
+  page_mapped: true
+- page: 12
+  text: '9
+
+    5 Bibliography
+
+    [1] IEC 61850 Communication Networks and Systems
+
+    in Substations
+
+    [2] IEC 61850-9-2 Communication Networks and
+
+    Systems in Substations – Part 9-2: Specific
+
+    Communication Service Mapping (SCSM) –
+
+    Sampled values over ISO/IEC 8802-3
+
+    4 Practical application
+
+    For the onsite metrological practical application of the
+
+    DS equipment, a mobile reference complex was
+
+    developed and manufactured, shown in Figure 3.
+
+    The SV-stream calibrator is installed inside the
+
+    trailer next to the operator’s workplace and is connected
+
+    to the IEC 61850 DS bus via a switchboard (Figure 4).
+
+    First the SV data stream parameters are entered into the
+
+    calibrator, then a calibrated signal from the script
+
+    library is sent to the digital measuring instrument under
+
+    test.
+
+    For verification (calibration) of the backup measuring instruments at the DS,
+    it is possible to carry out
+
+    work both inside the trailer and directly inside the
+
+    laboratory, since the reference equipment is portable. -
+
+    Figure 3: Mobile reference complex (external view) Figure 4: Operator’s workplace
+    (interior view)'
+  page_mapped: true
+- page: 13
+  text: '10
+
+    1 Introduction
+
+    The goal of authorities around the world is to increase
+
+    the security, accessibility, and sustainability of the
+
+    energy supply for citizens as this can indirectly improve
+
+    the global strategy for securing a sustainable and
+
+    reliable energy supply for all. A review clause allowing
+
+    an upward revision of the EU level objective by 2023 and
+
+    a commitment to reach a 32 % proportion of renewables
+
+    by 2030 are both already in place as part of this policy
+
+    framework for energy and climate for 2030 [EU, 2018].
+
+    Being the renewable energy technology with the
+
+    greatest potential for cost reduction (five-fold over the
+
+    last ten years) and efficiency advances, photovoltaics
+
+    (PV) is predicted to significantly contribute to reaching
+
+    these goals. The price per watt approach, or euros per
+
+    watt-peak of the PV modules’ rated electrical power, now
+
+    governs the PV industry. The methods and standards for
+
+    calibrating the power of PV modules and systems are
+
+    crucial for determining if PV is economically viable,
+
+    given that the annual world PV output reached 120 GW
+
+    in 2019 [Jäg, 2019] and that the market value of just the
+
+    PV module components would approach €30 billion.
+
+    The PV market depends on high precision of the power
+
+    measurement due to the rising relevance of the PV
+
+    contribution to the energy supply and to financial
+
+    investments.
+
+    Because a PV module effectively converts incident
+
+    sunlight directly into direct-current (DC) electricity, the
+
+    electrical power produced by a PV module is affected by
+
+    the intensity and spectral composition of the sunlight
+
+    that illuminates it. As a result, measuring solar
+
+    irradiance is necessary to determine the electrical
+
+    performance of PV cells and modules, and this
+
+    measurement may be explained from two interrelated
+
+    perspectives. While the second examines the spectrum
+
+    irradiance, or the distribution of the total irradiance
+
+    over the wavelengths that make up the first, the first
+
+    takes into account the irradiance as a whole and
+
+    measures the overall (total) irradiance. The primary
+
+    requirement of international standards is the PV calibration at standard test
+    conditions (STC), which is
+
+    established by [IEC TS 61836] and calls for a total
+
+    irradiance of 1000 W/m2 with a spectral irradiance
+
+    distribution of the reference spectrum [IEC 60904-3] for
+
+    terrestrial applications.
+
+    The rating of PV goods based on the energy that can
+
+    be produced at the PV system’s installation location as
+
+    opposed to their power output at STC is an important
+
+    movement that is currently taking place in the
+
+    assessment of PV devices. A rated energy output for
+
+    these conditions can be calculated [IEC 61853-3] based
+
+    on a series of performance measurements at a range of
+
+    irradiance and device temperatures, which together
+
+    make up the PV module’s power matrix [IEC 61853-1].
+
+    The energy rating is based on internationally agreed
+
+    climate specific data sets. The energy rating is a rating of
+
+    energy output under usual conditions rather than a
+
+    prediction of the actual output of PV products at a
+
+    specific site or a direct prediction of future energy
+
+    production. The latter are conceptually similar to STC in
+
+    some ways, but they are described in considerably
+
+    greater detail and with more characteristics, which can
+
+    better represent the real conditions that PV modules
+
+    deployed in the field would meet throughout their
+
+    lifetime, in addition to a number of climate zones
+
+    [IEC 61853-4].
+
+    The traceability of all measured quantities to
+
+    international standards is a crucial criterion for every
+
+    measurement. Measuring electrical parameters under
+
+    well-defined solar irradiation circumstances is
+
+    necessary for evaluating the electrical performance of
+
+    PV devices. The latter exact and traceable measurement
+
+    is the most challenging and important, whereas those of
+
+    the electrical quantities are very simple.
+
+    2 Emerging PV technologies and
+
+    state-of-the-art chart
+
+    This state-of-the-art chart (Figure 1) includes devices
+
+    whose efficiency have been verified by independent,
+
+    reputable test labs such as NREL, AIST, JRC-ESTI (Joint
+
+    Research Centre-European Solar Test Installation), and
+
+    Fraunhofer-ISE, and are reported on a consistent basis.
+
+    PHOTOVOLTAICS
+
+    Review:
+
+    Photovoltaics metrology
+
+    and related international
+
+    standards:
+
+    Towards improved energy
+
+    efficiency
+
+    ASS. PROF. KHALED M. AHMED (PHD)
+
+    SASO, Saudi Arabia'
+  page_mapped: true
+- page: 14
+  text: '11
+
+    3 PV Traceability standards
+
+    The traceability chain of the solar irradiance
+
+    measurements for photovoltaics is described in the
+
+    international standard [IEC 60904-4]. Under the
+
+    direction of the JRC, this standard was initially created
+
+    and most recently amended. The second edition was
+
+    released in November 2019. The prerequisites for
+
+    traceability are laid out in IEC 60904-4, along with
+
+    several paths to achieving it. Additionally, its annex
+
+    provides a thorough description of typical implementations of methods that are
+    currently on the market. In
+
+    essence, the measurement of irradiance can be traced to
+
+    either the World Radiometric Reference (WRR), a
+
+    traditional detector-based measurement standard for
+
+    direct natural sunlight, or to the International System
+
+    (SI) irradiance scale, through standard detectors,
+
+    spectroradiometers, standard lamps, and black-body
+
+    sources (Figure 2). The WRR needs measurements to be
+
+    taken outside in proper conditions and has total and
+
+    spectral irradiance that is similar to the prescribed PV
+
+    reference spectrum [IEC 60904-3]. The other
+
+    approaches require more work during the metrological
+
+    transfer to PV devices in terms of linearity and spectral
+
+    mismatch because they are laboratory-based, often have
+
+    significantly lower irradiance intensities, and have
+
+    highly different spectral irradiance compared to the
+
+    reference spectrum.
+
+    As specified by the direct reference spectrum for
+
+    concentrator devices and the global reference spectrum
+
+    for flat-plate devices as indicated in standards IEC
+
+    60904-3 version 2 or ASTM G173, the measurements for
+
+    new entries must be made with respect to Standard Test
+
+    or Reporting Conditions. The area is either the complete
+
+    area of the cell or the area enclosed by an aperture, with
+
+    the reference temperature being 25°C [Source: NREL
+
+    website, accessed 10 June 2023].
+
+    Results for cell efficiency are given for different
+
+    semiconductor families:
+
+    Multi-junction cells;
+
+    Single-junction gallium arsenide cells;
+
+    Crystalline silicon cells;
+
+    Thin-film technologies;
+
+    Emerging photovoltaics.
+
+    There are about 28 separate subcategories
+
+    represented by recognizable colored symbols in the
+
+    chart.
+
+    A flag with the efficiency and the symbol of the
+
+    technology is displayed along the right edge, highlighting the most recent world
+    record for each technology.
+
+    Each most recent record’s device manufacturer is
+
+    highlighted in bold on the plot (refer to Figure 1).
+
+    Figure 1: Best Research-Cell Efficiencies [Source: NREL, website accessed on 5
+    June 5 2023]'
+  page_mapped: true
+- page: 15
+  text: '12
+
+    4 World Radiometric Reference (WRR)
+
+    The World Reference Radiation (WRR) is an established
+
+    primary (measurement) standard that is based on a
+
+    collection of cavity radiometers known as the World
+
+    Standard Group (WSG) and is transferred every five
+
+    years to secondary (measurement) standards during the
+
+    International Pyrheliometer Comparison (IPC).
+
+    According to IEC 60904-4, ESTI, for instance, uses three
+
+    of these secondary standards to transfer the calibration
+
+    chain to PV devices. The Global Sunlight Method (GSM)
+
+    and the Direct Sunlight Method (DSM) are the two main
+
+    techniques used at ESTI. The DSM was initially
+
+    produced by NREL and applied at ESTI for comparison
+
+    and validation purposes, whereas the former was
+
+    created at ESTI and is unique.
+
+    5 World Photovoltaic Scale (WPVS)
+
+    The dilemma of whether they all concur and, if so,
+
+    which primary calibration approach is best arises since
+
+    many primary calibration techniques have historically
+
+    been used in the PV community. A consensus was
+
+    reached during international round-robins, and it was
+
+    decided that all legitimate measurements should be
+
+    taken into account for calculating the average reference
+
+    When the primary calibration (i.e. transfer to a PV
+
+    reference device, often a solar cell) has been accomplished traceably using these
+    procedures, the secondary
+
+    calibration (i.e. transfer to other PV devices) can be
+
+    carried out and is governed by distinct IEC standards
+
+    [IEC 60904-2] [IEC 60904-1]. The first PV device in the
+
+    PV traceability chain must be calibrated against a
+
+    measurement standard (i.e. a calibrated reference),
+
+    which measures irradiance traceable to international
+
+    measurement standards, even though the traceability
+
+    transfer between two PV devices is fairly simple due to
+
+    their shared operating principle. In the case of natural
+
+    sunlight, the WRR, which is determined via cavity
+
+    radiometers (commonly referred to as cavities), serves
+
+    as the international standard for irradiance. However,
+
+    compared to PV devices, cavity radiometers have
+
+    fundamentally different properties, most notably a very
+
+    broad spectral responsivity that extends well beyond the
+
+    visible portion of the electromagnetic spectrum and a
+
+    substantially slower reaction to incident electromagnetic radiation. As a result,
+    specialized testing
+
+    techniques and knowledge are needed for the calibration
+
+    of PV devices against cavities. As it calibrates a PV
+
+    device against something that is not a PV device, the
+
+    metrological transfer from the WRR to the first PV
+
+    reference cell in the traceability chain is referred to as a
+
+    primary calibration. After that, the transfer is made
+
+    between more similar PV devices (secondary calibrations), making it easier and,
+    to some extent, more
+
+    economical for a larger range of measurement facilities.
+
+    Figure 2: Schematic diagram of the traceability chain for PV reference devices.
+
+    WSG: World Standard Group − WRR: World Radiometric Reference − IPC: International
+    Pyrheliometer Comparison
+
+    [Source: JRC, 2020]'
+  page_mapped: true
+- page: 16
+  text: '13
+
+    [Lop, 2018]. The determination of the power calibration
+
+    and energy yield [Gra, 2019] for PV devices is influenced
+
+    by two crucial irradiance measurement factors. In order
+
+    to maintain a high level of comparability with other
+
+    facilities, measurements made using cavities and
+
+    spectroradiometers must be made.
+
+    The first is the use of broadband radiation detectors
+
+    (such cavity radiometers) to measure the amount of
+
+    direct normal (beam) sun irradiance (DNI). Such a
+
+    measurement is crucial for the development and deployment of solar energy conversion
+    systems, for improving
+
+    our comprehension of the Earth’s energy budget for
+
+    studies on climate change, and for science and technology applications involving
+    the solar flux, in addition
+
+    to being essential for determining the incident
+
+    irradiance in PV device calibrations.
+
+    The second consideration is how to measure the
+
+    spectral content of incoming real or artificial sunlight
+
+    utilized to evaluate the electrical performance of PV
+
+    systems. This information is essential for the accurate
+
+    characterisation, calibration, and energy yield calculation of PV devices because
+    of the wide range of PV
+
+    technologies now available and their varied spectral
+
+    responsivity (SR) to the incident light.
+
+    Instead, one or more PV reference cells are typically
+
+    used in assessments of the performance of PV devices to
+
+    determine the total irradiance. Irradiance measurement
+
+    calibration is essentially transferred to the test object
+
+    (DUT) (such as a PV module). A spectral mismatch error
+
+    [IEC 60904-7] is introduced in the DUT performance
+
+    measurement because measurements are conducted
+
+    under real or artificial light that will always deviate
+
+    more or less from the reference spectrum because the
+
+    reference device and the device under test generally have
+
+    different SRs. Mathematical a posteriori correction of
+
+    this spectral error is possible, but it necessitates
+
+    knowledge of the SR of the reference device and the
+
+    DUT as well as the spectral makeup of the actual or
+
+    simulated sunlight utilized for the measurement.
+
+    Spectroradiometers can measure the latter. Over time, it
+
+    became clear that precise measurements of the
+
+    spectrum irradiance are far from easy and call for
+
+    cutting-edge tools and expertise. In order to gather and
+
+    disseminate information and best practices in this area,
+
+    the JRC annually organizes the International Spectroradiometer Comparison (ISRC).
+
+    7 Validation and verification of
+
+    PV device performance
+
+    PV technology is developing both continuously and
+
+    quickly. Several times a year, both for new emerging
+
+    technologies such as perovskite solar cells (PSC) and for
+
+    value, creating the World Photovoltaic Scale (WPVS).
+
+    The WPVS was chosen by many labs to be used going
+
+    forward in its own PV calibration chain since it is the
+
+    best reference and offers the highest level of accuracy
+
+    for solar irradiance measurements for PV. Instead, other
+
+    labs chose to use it solely for their proficiency testing (as
+
+    required by [ISO/IEC 17025]), that is, just to make sure
+
+    their own results correspond with the WPVS (within
+
+    declared accuracy).
+
+    It has been validated and demonstrated that the
+
+    techniques for calibrating the irradiance of PV devices
+
+    generate outcomes that are compatible with one another
+
+    within specified measurement accuracy. However, a key
+
+    comparison reference value (KCRV) can be determined
+
+    based on all legitimate measurements taken on the same
+
+    device, as is customary in international metrology at the
+
+    highest level. In most cases, the weighted average is
+
+    employed, with the contributing findings’ measurement
+
+    accuracy serving as the basis for the weighting. As it
+
+    incorporates data from all verified techniques, this will
+
+    produce a value that is more trustworthy than any
+
+    individual value, enhancing the accuracy of the final
+
+    average in the process. The Photovoltaic Solar Energy
+
+    Project (PEP) of the Technology, Growth and Employment Working Group of the G7
+    summit, which was
+
+    executed in the 1990s as a result, served as the
+
+    inspiration for the WPVS [Ost, 1998].
+
+    6 Interlaboratory comparisons in the field
+
+    Sun irradiance measurements, from broadband
+
+    measurements with cavity radiometers to those with
+
+    spectroradiometers to the calibration of PV reference
+
+    cells and modules, are compared across laboratories.
+
+    These measurements serve the objective of periodically
+
+    comparing the laboratory’s measuring techniques and
+
+    results to those of other laboratories in the field. This is
+
+    crucial to ensuring that the outcomes from all reputable
+
+    laboratories are equivalent on a global scale. Additionally,
+
+    as a fact-based quality-control evaluation, participation
+
+    in such inter-laboratory comparisons is mandatory for
+
+    ISO/IEC 17025 accredited laboratories. Peer laboratories include the National
+    Renewable Energy
+
+    Laboratory (NREL) in the United States, the National
+
+    Institute of Advanced Industrial Science and Technology
+
+    (AIST) in Japan, and the Physikalisch-Technische
+
+    Bundesanstalt (PTB) and Fraunhofer Institute for Solar
+
+    Energy Systems (FhG-ISE) in Germany, respectively, for
+
+    reference cell calibration and PV module calibration. A
+
+    reduction over time in the gap between labelled and
+
+    confirmed PV module power is indicative of the impact
+
+    of global standardization and periodic inter-laboratory
+
+    comparisons of PV device performance measurements'
+  page_mapped: true
+- page: 17
+  text: '14
+
+    8 Summary
+
+    Solar energy has the potential to reduce greenhouse gas
+
+    emissions, slow global warming, and improve energy
+
+    efficiency. For instance, solar energy captured via a
+
+    photovoltaic (PV) solar panel installed on the home’s
+
+    roof can be used to heat the water, and solar energy can
+
+    also be used to power faraway homes. Additionally,
+
+    large-scale desalination plants now use solar energy
+
+    instead of electricity to provide necessary power, among
+
+    many other uses in a variety of areas. Because it is a
+
+    renewable resource, solar energy can therefore help to
+
+    alleviate the global energy problems.
+
+    In-depth material and device testing is required for
+
+    solar cell development and manufacture in order to
+
+    increase efficiency and match individual cells for panel
+
+    construction. Fast testing is necessary, but it also calls
+
+    for a full grasp of measurement implications and cell
+
+    physics. Conversion efficiency of PV devices must be
+
+    precisely tested because it directly affects both their
+
+    performance and price in the solar energy sector. The
+
+    foundation for measuring standards for rating PV
+
+    devices is the calibration of reference solar cells, as
+
+    detailed in the IEC 60904 series.
+
+    In addition to having an effect on optical detector
+
+    metrology generally, the ability to primary calibrate
+
+    reference solar cells can be useful for exploring
+
+    technological difficulties in the creation of new photovoltaic materials. National
+    Metrology Institutes (NMIs)
+
+    must pay particular attention to the calibration and
+
+    testing of the reference solar cells under standard test
+
+    conditions (STC) as well as preserving the traceability to
+
+    the World Photo-Voltaic Scale (WPVS) because it has
+
+    been demonstrated that PV measurement uncertainty
+
+    has a substantial economic impact.
+
+    The seventh Sustainable Development Goal (SDG)
+
+    set forth by the United Nations is “to substantially
+
+    increase the share of renewable energy in the global
+
+    energy mix.” It is simple to understand why alternative
+
+    energy sources demand their own SDG because everyone benefits from the switch
+    to renewable energy,
+
+    whether it be in terms of reducing global warming,
+
+    fostering economic growth, or enhancing public health.
+
+    Solar power has quickly risen to the top of the list of
+
+    renewable energy sources due to its adaptability and
+
+    cost. Furthermore, the coronavirus pandemic has
+
+    helped us to better appreciate the worldwide linkages
+
+    that unite us all. According to experts, organizations and
+
+    consumers will now give renewable energy sources even
+
+    higher priority.
+
+    Solar thermal and solar photovoltaic (PV) technology are often thought of as the
+    two main forms of
+
+    solar energy. In simple words, solar PV converts sunlight
+
+    into energy, whereas solar thermal energy captures heat.
+
+    Individual systems for homes and small towns and
+
+    more established technologies such as crystalline
+
+    silicon, claims of a new world record or other outstanding PV device performance
+    are made. Typically, the
+
+    makers of brand new devices make the claims. However,
+
+    it is possible that they lack the tools or the knowledge
+
+    necessary to precisely and credibly gauge the performance of a PV device. Therefore,
+    it is crucial that
+
+    independent calibration laboratories are not only
+
+    impartial to commercial or national interests but also
+
+    possess the necessary measuring technological expertise
+
+    verify such claims.
+
+    Poly-Crystalline Silicon cells
+
+    For PV modules based on conventional crystalline
+
+    silicon technology, advancements are continuously
+
+    being made. A polycrystalline silicon PV module’s
+
+    efficiency at the time of measurement was higher than
+
+    the declared world record efficiency, according to ESTI
+
+    [JRC, 2019].
+
+    Perovskite solar cells
+
+    Perovskite solar cells (PSC) are a newer, developing PV
+
+    technology that was only presented in 2009, however
+
+    since then, it has significantly improved in terms of
+
+    efficiency. Scientists have learned a lot more fascinating
+
+    facts about perovskite since it was first discovered in
+
+    this new form. By altering its composition, it can, for
+
+    instance, absorb a certain range of light wavelengths.
+
+    However, a significant difficulty is how to precisely
+
+    determine these devices’ electrical properties. A PSC
+
+    manufacturer asked ESTI to calibrate and certify the
+
+    performance of perovskite mini-modules that could
+
+    break world records. At ESTI, a novel procedure for
+
+    measuring these devices was created and tested. Three
+
+    different devices have been confirmed to exhibit
+
+    efficiencies that are greater than the current reported
+
+    record value [JRC, 2019].
+
+    Organic solar cells
+
+    One of the newest and most promising PV technologies
+
+    is organic photovoltaics (OPV). An OPV mini-module
+
+    from WAYS/Nanobit/NCU was certified at ESTI to have
+
+    an efficiency of (13.57 ± 0.32) %, which represents a new
+
+    world-record efficiency for this type of device and was
+
+    duly included in the relevant table [Gre 2019b]. It has 16
+
+    series-connected cells and a total designated illumination area of 66.62 cm2 [JRC,
+    2021].'
+  page_mapped: true
+- page: 18
+  text: '15
+
+    9 References
+
+    [1] Policy framework for energy and climate for 2030,
+
+    EU, 2018.
+
+    [2] Jäger-Waldau, A., ‘PV Status Report 2019’,
+
+    EUR 29938 EN ISBN 978-92-76-12607-2 (Print),
+
+    PV Status Report 2019.
+
+    [3] IEC TS 61836, ed. 3, ‘Solar photovoltaic energy
+
+    systems – Terms, definitions and symbols’, 2016.
+
+    [4] IEC 60904-3, ed. 4, ‘Photovoltaic devices -
+
+    Part 3: Measurement principles for terrestrial
+
+    photovoltaic (PV) solar devices with reference
+
+    spectral irradiance data’, 2019.
+
+    [5] IEC 61853-3, ed. 1, ‘Photovoltaic (PV) module
+
+    performance testing and energy rating –
+
+    Part 3: Energy rating of PV modules’, 2018.
+
+    [6] IEC 61853-1, ed. 1, ‘Photovoltaic (PV) module
+
+    performance testing and energy rating –
+
+    Part 1: Irradiance and temperature performance
+
+    measurements and power rating’, 2011.
+
+    [7] IEC 61853-4, ed. 1, ‘Photovoltaic (PV) module
+
+    performance testing and energy rating –
+
+    Part 4: Standard reference climatic profiles’, 2018.
+
+    [8] IEC 60904-4, ed.2 ‘Photovoltaic devices -
+
+    Part 4: Reference solar devices - Procedures for
+
+    establishing calibration traceability-4’, 2019.
+
+    [9] State-of-the-art for assessment of solar energy
+
+    technologies 2019, EU, JRC-ESTI, 2020.
+
+    [10] IEC TS 60904-1-2, ed. 1, ‘Measurement of currentvoltage characteristics of
+    bifacial photovoltaic
+
+    (PV) devices’, 2019.
+
+    [11] Osterwald, C.R., Anevsky, S., Barua, A.K.,
+
+    Bücher, K., Chauduri, P., Dubard, J., Emery, K.,
+
+    King, D., Hansen, B., Metzdorf, J., Nagamine, F.,
+
+    Shimokawa, R., Wang, Y.X., Wittchen, T.,
+
+    Zaaiman, W., Zastrow A., Zhang. J., ‘The results of
+
+    the PEP’93 intercomparison of reference cell
+
+    calibrations and newer technology performance
+
+    measurements: Final report’, National Renewable
+
+    Energy Laboratory Tech. Rep. NREL/TP-520-
+
+    23477, 1998.
+
+    [12] Lopez-Garcia, J. and T. Sample, T., ‘Evolution of
+
+    measured module characteristics vs labelled
+
+    module characteristics of crystalline silicon based
+
+    PV modules and the economical impact’,
+
+    Solar Energy, Vol. 160, 2018, pp. 252-259,
+
+    10.1016/j.solener.2017.12.018.
+
+    [13] A. Gracia-Amillo, J. Lopez-Garcia, R. P. Kenny and
+
+    T. Sample, ‘Energy yield analysis of bifacial PV
+
+    modules: different technologies and
+
+    configurations’, Proc. 36th European PVSEC,
+
+    2019, pp. 1165-1170, 10.4229/EUPVSEC20192019-
+
+    4AV.2.19.
+
+    larger concentrated solar power plants that feed into
+
+    power grids are the two major installation types that are
+
+    used. Given the growing importance of renewable
+
+    energy, it makes sense that the standardization of the
+
+    solar power business is crucial. The fabrication of
+
+    arrays, energy conversion, reflectance or material
+
+    qualities, integrating into the smart grid, and ensuring
+
+    workplace safety all depend on standards.
+
+    Moreover, standards can assist future solar users in
+
+    understanding how to incorporate solar energy into
+
+    their own energy mix as part of an ongoing energy and
+
+    environmental management strategy. This benefits the
+
+    solar sector in turn.
+
+    In order to reduce energy expenditures and carbon
+
+    emissions, organizations wishing to include energy
+
+    efficiency in their daily operations can use the ISO
+
+    50001 framework, for instance. ISO 14001 is a logical
+
+    step up from ISO 50001 and offers recommendations for
+
+    environmental management. It aids companies in
+
+    analyzing their processes to make them more sustainable.
+
+    The International Electrotechnical Commission
+
+    (IEC) offers useful leadership and direction for both
+
+    solar power unit manufacturers and installation when it
+
+    comes to more sector-specific solar standards. International standards are developed
+    by the IEC through a
+
+    consensus-building process comprising 20 000 professionals from business, government,
+    and top testing labs
+
+    such as BSI. For instance, the IEC 61215 series of
+
+    standards for solar PV modules includes key components for evaluating both thin-film
+    amorphous siliconand Cadmium Telluride (CdTe)-based photovoltaic (PV)
+
+    modules. Companies should also take into account
+
+    IEC 61730, which addresses testing and construction
+
+    regulations, and IEC 62108, which outlines the minimal
+
+    requirements for determining whether a product is
+
+    capable of operating for an extended period of time in
+
+    typical open-air conditions.
+
+    IEC 62947 also discusses quality control procedures
+
+    for producing PV modules. This freshly released
+
+    standard describes best practices for product design,
+
+    manufacturing procedures, and the choice and control
+
+    of materials used in the production of PV modules that
+
+    have satisfied all of the aforementioned standards.
+
+    Finally, when it comes to the weather-proofing and
+
+    durability of the device, compliance is necessary on both
+
+    counts. The ability to function and live in a range of
+
+    conditions, including extreme cold and heat, is
+
+    evaluated by the BS EN 60068 family of standards for
+
+    environmental testing of electrical equipment.
+
+    Over the upcoming years, standards will play a
+
+    bigger role in developing the solar power sector as its
+
+    importance in the global energy grid increases. In order
+
+    to inspire consumer and stakeholder confidence as we
+
+    move towards a more sustainable future, certification is
+
+    already a crucial tool. -'
+  page_mapped: true
+- page: 19
+  text: '16
+
+    [29] Galleano, R., et al., ‘Intercomparison campaign of
+
+    spectroradiometers for a correct estimation of
+
+    solar spectral irradiance: Results and potential
+
+    impact on photovoltaic devices calibration’,
+
+    Progress in Photovoltaics Research and
+
+    Applications, Vol. 22, No 11, 2014, pp. 1128-1137,
+
+    10.1002/pip.2361.
+
+    [30] Müllejans, H., Zaaiman, W., Dunlop, E.D.
+
+    ‘Reduction of uncertainties for photovoltaic
+
+    reference cells’, Metrologia, Vol. 52, 2015,
+
+    pp. 646-653, 10.1088/0026-1394/52/5/646.
+
+    [31] H. Müllejans, W. Zaaiman, D. Pavanello,
+
+    E.D. Dunlop, ‘Traceable calibration of photovoltaic
+
+    reference cells using natural sunlight’ Journal
+
+    Physics Conference Series, Vol. 972, 2018,
+
+    pp. 012018, 10.1088/1742-6596/972/1/012018.
+
+    [32] H. Müllejans, E. Salis, ‘Linearity of photovoltaic
+
+    devices: quantitative assessment with N-lamp
+
+    method’, Measurement Science and Technology,
+
+    Vol. 30, 2019, pp. 065008 (9pp), 10.1088/1361-
+
+    6501/ab1231.
+
+    [33] E. Ozkalay, J. Lopez-Garcia, L. Pinero-Prieto,
+
+    A. Gracia-Amillo and R. P. Kenny, ‘Evaluation of
+
+    the Non-Uniformity of Rear-Side Irradiance in
+
+    Outdoor Mounted Bifacial Silicon PV Modules’,
+
+    AIP Conference proceedings, Vol. 2147, 2019,
+
+    020011, 10.1063/1.5123816.
+
+    [34] JCGM 200, ed. 3, ‘International vocabulary of
+
+    metrology – Basic and general concepts and
+
+    associated terms (VIM)’, 2012.
+
+    [35] Guide to Meteorological Instruments and Methods
+
+    of Observation’, WMO-No. 8, 2008.
+
+    [36] Guerrero-Lemus, R., Vega, R., Kim, T., Kimm, A.,
+
+    Shephard, L.E., ‘Bifacial solar photovoltaics -
+
+    A technology review’, Renewable Sustainable
+
+    Energy Rev, Vol. 60, 2016, pp. 1533-1549.
+
+    [37] J Metzdorf, W Möller, Thomas Wittchen,
+
+    D Hünerhoff, Principle and Application of
+
+    Differential Spectroradiometr, Metrologia, 2005.
+
+    [38] S. Winter, J. Metzdorf, K. Emery, F. Fabero,
+
+    Y. Hishikawa, B. Hund, H. Müllejans, A. Sperling,
+
+    W. Warta, ‘The results of the second world
+
+    photovoltaic scale recalibration’, Conference
+
+    Record of the IEEE Photovoltaic Specialists
+
+    Conference · February 2005.
+
+    [39] www.photoclass.ptb.de/eng55-home.html
+
+    [40] www.pv-enerate.ptb.de/
+
+    [14] IEC 60904-7, ed. 4, ‘Photovoltaic devices - Part 7:
+
+    Computation of the spectral mismatch correction
+
+    for measurements of photovoltaic devices’, 2019.
+
+    [15] Green, M. A., Dunlop, E. D., Levi, D. H.,
+
+    Hohl Ebinger, J., Yoshita, M. and Ho Baillie,
+
+    A.W.Y., ‘Solar cell efficiency tables (version 54)’,
+
+    Prog Photovolt Res Appl, Vol. 27, No 7, 2019, pp.
+
+    565–575, 10.1002/pip.3171.
+
+    [16] State-of-the-art for assessment of solar energy
+
+    technologies 2021, EU, JRC-ESTI.
+
+    [17] IEC 60904-9, ed. 2, ‘Photovoltaic devices – Part 9:
+
+    Solar simulator performance requirements’, 2007.
+
+    [18] IEC 60904-10, ed.2, ‘Photovoltaic Devices –
+
+    Part 10: Methods of linearity measurement’, 2009.
+
+    [19] IEC TS 61836, ed. 3, ‘Solar photovoltaic energy
+
+    systems – Terms, definitions and symbols’, 2016.
+
+    [20] IEC 61853-4, ed. 1, ‘Photovoltaic (PV) module
+
+    performance testing and energy rating –
+
+    Part 4: Standard reference climatic profiles’, 2018.
+
+    [21] EC TR 63228, ‘Measurement protocols for
+
+    photovoltaic devices based on organic,
+
+    dye-sensitized or perovskite materials, 2019.
+
+    [22] State-of-the-art for assessment of solar energy
+
+    technologies 2018, EU, JRC-ESTI, 2019.
+
+    [23] ISO/IEC 17025, ed. 3, ‘General requirements for
+
+    the competence of testing and calibration
+
+    laboratories’, 2017.
+
+    [24] ISO/IEC 17043, ed. 1, ‘Conformity assessment –
+
+    General requirements for proficiency testing’,
+
+    2010 (revised version – 2023).
+
+    [25] ISO 13528, ed. 2, ‘Statistical methods for use in
+
+    proficiency testing by interlaboratory
+
+    comparisons’, 2005.
+
+    [26] NREL Pyrheliometer Comparisons: September 23
+
+    – October 4, 2019 (NPC-2019)’, Technical report
+
+    (NREL/TP-1900-75123), 2019, NPC 2019.
+
+    [27] Standardization package, European Standards for
+
+    the 21st Century’, European Commission, COM
+
+    (2016) 358, COM(2016) 358.
+
+    [28] M. Bliss, T. Betts, R. Gottschalg, E. Salis,
+
+    H. Müllejans, S. Winter, I. Kröger, K. Bothe,
+
+    D. Hinken, J. Hohl-Ebinger ‘Interlaboratory
+
+    comparison of short-circuit current versus
+
+    irradiance linearity measurements of photovoltaic
+
+    devices’, Solar Energy, Vol. 182, 2019, pp. 256-263,
+
+    10.1016/j.solener.2019.02.031.'
+  page_mapped: true
+- page: 20
+  text: '1 Abstract
+
+    The global energy supply is gradually increasing to meet
+
+    energy needs, and both conventional and renewable
+
+    energy supplies are needed to meet the demand.
+
+    Although the implementation of solar installations is
+
+    growing faster than all other renewable energy
+
+    resources, environmental and technical issues are
+
+    emerging which cause problems and challenges. In this
+
+    study, the PV optical and thermal performance due to
+
+    dust accumulation was characterized. The optical
+
+    performance was tested over a wavelength range of
+
+    300–1200 nm, which agrees with the spectral response
+
+    of a polycrystalline solar cell. The WACOM solar
+
+    simulator was utilized for both electrical and thermal
+
+    characterization for 45 minutes and thermal
+
+    measurements were collected using Pico logger data. It
+
+    was found that the accumulated soiling influenced the
+
+    optical and thermal performance of the solar cell.
+
+    2 Introduction
+
+    There is a big difference between the levels of energy
+
+    demand and supply due to reasons such as the rapid
+
+    expansion of industry, the way people choose to live, and
+
+    the pace at which the world’s population is rising. The
+
+    disparity between the two has the potential to
+
+    substantially affect economies worldwide. To minimize
+
+    this gap, for instance, there must be a large rise in the
+
+    quantity of energy that is both reliable and
+
+    environmentally friendly, and it must be easily available.
+
+    The phrase “renewable energy” refers to the kind of
+
+    energy that may be obtained from natural sources at a
+
+    rate that exceeds their use rate.
+
+    Among renewable energy sources that have the
+
+    potential to supplant fossil fuels is solar energy. Our
+
+    overdependence on fossil fuels, which are becoming
+
+    scarcer, has a negative effect not only on the quality of
+
+    our natural resources but also on people’s well-being.
+
+    This is because fossil fuels create carbon dioxide, a
+
+    greenhouse gas that contributes to climate change. The
+
+    great majority of developing nations have not yet
+
+    achieved their goal of having regular and consistent
+
+    access to energy, and this lack of access affects the
+
+    development process. Solar technology is one of the
+
+    most useful methods because it is easy to use and can be
+
+    found everywhere [1]. Solar technology is responsible
+
+    for the production of environmentally friendly electricity. Therefore, solar energy
+    conversion devices have
+
+    been encouraged to replace traditional, non-renewable
+
+    energy harvesting systems [2,3] due to their respective
+
+    economic and environmental advantages. Among the
+
+    numerous kinds of renewable energy technologies [4,5],
+
+    solar photovoltaic devices seem to be the most promising clean energy source.
+    It is apparent that the price of
+
+    fossil fuels and their environmental effects are
+
+    continuously increasing and that these consequences
+
+    are likewise growing with time. Therefore, the aim of
+
+    this article is to test the environmental effects on the
+
+    optical and thermal performance of a solar cell.
+
+    3 Materials and methods
+
+    3.1 The solar cell
+
+    A Polycrystalline Si solar cell of 1 cm2 manufactured by
+
+    SUNYIMA was utilized to assess the effect of the soiled
+
+    coupons optically and thermally. The solar cell was
+
+    soldered with a metalized electrical tabbing wire
+
+    employing a solder flux along the busbar of the solar
+
+    cell. The soldering flux works for oxidization by
+
+    applying a temperature of 350 °C generated on the
+
+    soldering tip. Sylgard 184 (silicon resin solution) was
+
+    used to glue the solar cell on the glass coupons by
+
+    maxing with a curing agent solution. Glass coupons,
+
+    which is a low iron, tempered glass of surface area
+
+    5 cm × 5 cm was used to collect dust in outdoor
+
+    SOLAR ENERGY
+
+    Evaluation of the impact of
+
+    environmental dust on the
+
+    optical and thermal
+
+    performance of a solar cell
+
+    ENG. OQAB N. ALOTAIBI
+
+    Thermometry laboratory/National Measurement
+
+    and Calibration Center (NMCC), Saudi Standards,
+
+    Metrology and Quality Organization (SASO),
+
+    Riyadh, Kingdom of Saudi Arabia
+
+    (o.otaibi@saso.gov.sa)
+
+    DR MUSSAD MOHAMMED ALZAHRANI
+
+    Mechanical and Energy Engineering department -
+
+    Imam Abdulrahman Bin Faisal University
+
+    (Mmsalzahrani@iau.edu.sa)
+
+    DR YUSUF N. CHANCHANGI
+
+    Environment and Sustainability Institute (ESI) -
+
+    University of Exeter, United Kingdom
+
+    (y.n.chanchangi@exeter.ac.uk)
+
+    17'
+  page_mapped: true
+- page: 21
+  text: '18
+
+    5 Results and discussion
+
+    5.1 Optical characterization
+
+    The optical performance was evaluated at a wavelength
+
+    of 300–1200 nm, corresponding to the polycrystalline
+
+    solar cell spectral response. First, understanding of the
+
+    optical performance of the incorporated base materials
+
+    is required. This analysis showed the incurring losses
+
+    before considering the soiled coupons. Three soiled
+
+    coupons were evaluated and compared with the clean
+
+    low iron glass coupon to determine the optical
+
+    performance throughout transmittance, T, R and A as
+
+    shown in Figure 1. From this figure, it can be clearly
+
+    seen that:
+
+    the clean coupon represents the highest T value of
+
+    92 % and the lowest R of 12 %;
+
+    Coupon A displayed a T of 77 %, R of 20 %, and A of
+
+    almost zero value.
+
+    On the other hand:
+
+    Coupon B exhibited the highest T of 82 %, the lowest
+
+    R of 18 %, and A of zero value, among other soiled
+
+    coupons;
+
+    Coupon C showed T of 78 %, R of 22 %, and A of zero
+
+    value.
+
+    Throughout this optical characterization, the actual
+
+    quantity of light that will pass through those coupons
+
+    was determined, and this helped to correspond the
+
+    electrical performance with the optical performance of
+
+    the cell.
+
+    5.2 Thermal characterisation
+
+    Thermal measurements help to understand the
+
+    accumulation of heat over a prolonged time. The positioning frame creates a gap
+    between the soiled coupon
+
+    and the solar cell modules. The importance of the gap is
+
+    to avoid contact where undisturbed soil might be
+
+    affected and to create the conductive heat transfer effect
+
+    through the blocked air. Figure 2 shows the thermal
+
+    characterisation for one solar cell using two thermocouples. One was on the back
+    of the solar cell and the
+
+    other for the ambient temperature, where a. is for the
+
+    clean glass coupon, b. for the soiled coupon A, c. for the
+
+    soiled coupon B, and d. for the soiled coupon C. It is
+
+    clear from the figure that the temperature measured at
+
+    the beginning of the experiment for all cases was around
+
+    25 °C. The solar cell started to absorb the sunlight and
+
+    generate current and it can be noticed that the solar cell
+
+    conditions. This type of glass is optically excellent, with
+
+    a transmittance percentage of about 90 % over a
+
+    wavelength range between 200 – 2000 nm and an
+
+    excellent operating temperature up to 200 °C, which is
+
+    compatible with the Sylgard 184 operating temperature.
+
+    4 Instruments
+
+    4.1 Spectrophotometer
+
+    A PerkinElmer LAMBDA 1050+ UV/Vis/NIR spectrophotometer was utilized to measure
+    the optical
+
+    performance of the glass coupons (both the clean and
+
+    the soiled ones). This instrument is capable of
+
+    measuring all the optical products (Transmittance, %),
+
+    reflectance, %), and absorbance, %).
+
+    4.2 Pico logger data collector
+
+    The PicoLog recorder (TC-08) is a thermocouple device
+
+    with eight channels of thermocouples to collect data.
+
+    This device was featured with a live view of collected
+
+    data, 16 where the software is capable of showing
+
+    acquired data in a table or line graph.
+
+    Figure 1: The optical performance (T, R and A)
+
+    of clean and soiled coupons A, B, and C'
+  page_mapped: true
+- page: 22
+  text: '19
+
+    7 References
+
+    [1] Z. Gatugel Usman, S. Abbasoglu, N. Tekbiyik Ersoy,
+
+    M. Fahrioglu, Transforming the Nigerian power
+
+    sector for sustainable development, Energy Policy.
+
+    87 (2015) 429–437. doi:10.1016/j.enpol.2015.09.004.
+
+    [2] E. Fadhil Abbas Al-Showany, The Impact of the
+
+    Environmental Condition on the Performance of
+
+    the Photovoltaic Cell, American Journal of Energy
+
+    Engineering. 4 (2016) 1.
+
+    doi:10.11648/j.ajee.20160401.11.
+
+    [3] S. Mekhilef, R. Saidur, M. Kamalisarvestani,
+
+    Effect of dust, humidity and air velocity on
+
+    efficiency of photovoltaic cells, Renewable and
+
+    Sustainable Energy Reviews. 16 (2012) 2920–2925.
+
+    doi:10.1016/j.rser.2012.02.012.
+
+    [4] V. Gupta, M. Sharma, R.K. Pachauri, K.N. Dinesh
+
+    Babu, Comprehensive review on effect of dust
+
+    on solar photovoltaic system and mitigation
+
+    techniques, Solar Energy. 191 (2019) 596–622.
+
+    doi:10.1016/j.solener.2019.08.079.
+
+    [5] M.M. Fouad, L.A. Shihata, E.I. Morgan,
+
+    An integrated review of factors influencing the
+
+    perfomance of photovoltaic panels, Renewable and
+
+    Sustainable Energy Reviews. 80 (2017) 1499–1511.
+
+    doi:10.1016/j.rser.2017.0.
+
+    temperature (blue line) reached 40 °C after 35 min.
+
+    Meanwhile, for soiled coupons b, c and d the cell
+
+    temperature reached 45 °C after 23, 27 and 28 min
+
+    respectively. This indicates that dust increases the
+
+    electrical resistance of the cell and consequently lowers
+
+    the generated current.
+
+    6 Conclusion
+
+    The impact of dust in the environment on the optical
+
+    and thermal performance of polycrystalline Si solar cells
+
+    was investigated, and the actual quantity of light that
+
+    will pass through soiled coupons was determined.
+
+    A spectrophotometer was used to examine three soiled
+
+    coupons by measuring the transmittance T, A and R.
+
+    Clearly, the clean coupon represents the highest T value
+
+    of 92 % and the lowest R of 12 %. Coupon A displayed a
+
+    T of 77 %, R of 20 %, and an A of almost zero value. On
+
+    the other hand, coupon B exhibited the highest T of
+
+    82 %, the lowest R of 18 %, and an A of zero value,
+
+    among other soiled coupons. Coupon C showed a T of
+
+    78 %, an R of 22 %, and an A of zero value. All the values
+
+    presented are for the wavelength range between 300 and
+
+    1200 nm on average. The thermal measurements are
+
+    used to comprehend the buildup of heat over an
+
+    extended period. The observed temperature of clean
+
+    glass is lower than the temperature of the soiled coupon
+
+    by 17.2 %, 15.7 %, and 14 % for coupons A, B, and C
+
+    respectively. This means that the dust adversely affects
+
+    the current generation of the cell.
+
+    Figure 2: Thermal characterisation for one solar cell using two thermocouples'
+  page_mapped: true
+- page: 23
+  text: '1 Abstract
+
+    Accurate determination of the emission of greenhouse
+
+    gases (GHGs) is fundamental in achieving the goal of
+
+    reducing GHG emissions. Combustion of fossil fuels is
+
+    the main source of GHGs. The emission of carbon
+
+    dioxide (CO2) associated with the use of coal and fuel oil
+
+    in a stationary combustion source (SCS) can be
+
+    determined using the fuel analysis approach. In this
+
+    approach, method 1 determines CO2 emissions using the
+
+    calorific value and emission factors of the fuel; method
+
+    2 uses the carbon content of the fuel and an oxidation
+
+    factor to calculate CO2 emissions. The procedure,
+
+    analytical method, instrumentation, calibration, and
+
+    uncertainty budget of methods 1 and 2 were examined
+
+    in detail in relation to an SCS. The reference
+
+    calorimeter, certified reference materials for calorific
+
+    value and elemental contents, and calibration or
+
+    verification regulations ensure the accuracy and
+
+    consistency of estimations of CO2 emissions.
+
+    Keywords: legal metrology, carbon dioxide, fossil fuel,
+
+    coal, calorific value, carbon content,
+
+    uncertainty
+
+    2 Introduction
+
+    Combustion of fossil fuels, industrial and agricultural
+
+    production, and other human activities release
+
+    tremendous amounts of greenhouse gas (GHG). Such
+
+    gases include carbon dioxide (CO2), methane (CH4), and
+
+    nitrous oxide (N2O), of which CO2 is the primary GHG.
+
+    Every nation has an obligation to reduce its emission of
+
+    GHGs and thus help limit global warming. China
+
+    proposed to strive to reach its peak carbon emissions by
+
+    2030 and to achieve carbon neutrality by 2060.
+
+    Achieving the goal of reducing GHG emissions depends
+
+    largely on the accurate determination of the amount of
+
+    GHGs emitted. In 2006, the Intergovernmental Panel on
+
+    Climate Change (IPCC) [1] published guidelines for
+
+    national GHG inventories to guide governments in
+
+    estimating the GHG emissions of their country. Furthermore, corporations are willing
+    to determine the carbon
+
+    footprint based on the emission of GHGs in order to
+
+    participate in carbon trading in the future. The
+
+    International Organization for Standardization (ISO)
+
+    published its standard ISO 14064 [2] to guide companies
+
+    or organizations in estimating GHG emissions at
+
+    organizational or project levels.
+
+    In 2022, the global emission of GHGs associated
+
+    with fossil fuels, including coal, natural gas, petroleum,
+
+    and petroleum products, was 36.6 billion tons, accounting for approximately 90
+    % of total GHG emissions.
+
+    Therefore, determination of GHG emissions from fossil
+
+    fuels is both fundamental and important.
+
+    Two approaches are available for determining GHG
+
+    emissions from the combustion of fossil fuels: the fuel
+
+    analysis approach and the continuous emission
+
+    monitoring system (CEMS). The CEMS measures the
+
+    flowrate, GHG concentration, and moisture content of
+
+    flue gas, and then determines the GHG emission rate
+
+    continuously. The CEMS is only applicable to a
+
+    stationary combustion source (SCS). Comparatively, the
+
+    fuel analysis approach is used in the determination of
+
+    CO2 emissions not only by SCSs, but also by industries
+
+    that use fossil fuels as raw material. Because the analysis
+
+    of coal employs the same principles, instrumentation,
+
+    and a similar procedure to those used in the analysis of
+
+    fuel oil, the CO2 emissions from both coal and fuel oil
+
+    used in SCSs were examined in the present study.
+
+    3 Fuel analysis approach for determining
+
+    the CO2 emissions from coal
+
+    In the fuel analysis approach, two methods can be used
+
+    to determine CO2 emissions. In method 1, CO2 emission
+
+    (ECO2) is considered the product of coal consumption
+
+    (m, ton), the calorific value (q, TJ/ton), and an emission
+
+    factor (EF, mass of emitted CO2 per unit energy, kg
+
+    CO2/TJ) (Eq. 1) [1].
+
+    In method 2, CO2 emission is considered to be the
+
+    product of m, the carbon content of coal (cC, ton/ton), an
+
+    oxidation factor (OF), and the ratio of the CO2 molecular
+
+    weight to carbon atomic weight (44/12) (Eq. 2) [1].
+
+    CO2 EMISSIONS
+
+    Determination of carbon
+
+    dioxide emissions from coal
+
+    and fuel oil in a stationary
+
+    combustion source using
+
+    the fuel analysis approach
+
+    HAIFENG WANG, XIAOPING SONG, JIA LI
+
+    National Institute of Metrology of China
+
+    (wanghf@nim.ac.cn)
+
+    20'
+  page_mapped: true
+- page: 24
+  text: '21
+
+    The gross sample was crushed into coal particles with a
+
+    diameter less than 10 mm, and then divided into a
+
+    reduced mass of 10 kg. The water content of the residual
+
+    sample was determined using the loss on drying (LOD)
+
+    method and accounted for as the total moisture (Mt
+
+    ). On
+
+    the other hand, the residual sample was crushed again
+
+    and then divided twice, so a sample with a 0.21 mm
+
+    diameter and a mass of 60–300 g was acquired for
+
+    general analysis. The water content of the general
+
+    analysis test sample was also determined using the LOD
+
+    method and accounted for as the air-dried moisture
+
+    (Mad).
+
+    The estimated precision of sampling and specimen
+
+    preparation was related to the variance of the coal, the
+
+    number of samples taken from the lot, the number of
+
+    increments comprising each sample, and the mass of the
+
+    sample relative to the nominal top size. Based on ISO
+
+    13909 [4], the Chinese national standard GB/T
+
+    18666-2002 [5] specifies the MPE of ash and the gross
+
+    calorific value (qgr
+
+    ) of sampling and specimen
+
+    preparation. The MPE of qgr for coal with ash content
+
+    (Ad, %) of <10, 10–20, and >20 was 0.56, 0.056Ad, and
+
+    1.12 MJ/kg, respectively [5]. For example, for coal with a
+
+    value of Ad of 15 %, the MPE of qgr is 0.84 MJ/kg.
+
+    Accordingly, the expanded uncertainty (U) of qgr was
+
+    estimated as 0.56 MJ/kg. Typical bituminous coal has a
+
+    qgr value in the range of 4500–5500 cal/g (18.8–23.0
+
+    MJ/kg); therefore, the relative uncertainty (ur
+
+    ) of the
+
+    calorific value attributable to sampling and specimen
+
+    preparation was estimated as 1.12 %. The MPE and ur of
+
+    carbon content attributable to sampling and preparation
+
+    remain to be explored. In the present study, the
+
+    corresponding value of ur was estimated as being equal
+
+    to that of qgr (1.12 %). Increasing the number of samples
+
+    and increments can decrease the ur of the calorific value
+
+    and the carbon content, which obviously increases the
+
+    cost of sampling.
+
+    It should be noted that the MPE and the uncertainty
+
+    were estimated based on the good practice that all
+
+    processes fully conformed with the standard methods.
+
+    The actual uncertainty might be greater than that
+
+    estimated when the coal is wet by rain, the coal particle
+
+    is oversize, or the coal is mixed artificially.
+
+    3.3 Measurement of the calorific value of the coal
+
+    The calorific value of the coal was measured using a
+
+    bomb calorimeter in accordance with an international
+
+    standard method (ISO 1928: 2020) [6]. The coal was
+
+    ignited and combusted in the bomb filled with oxygen at
+
+    high pressure, and the heat was absorbed by the
+
+    calorimeter. The heat released was calculated using the
+
+    heat capacity and the temperature increase of the
+
+    calorimeter. The heat capacity was determined using the
+
+    ECO2 = m ⋅ q ⋅ E F (Eq. 1)
+
+    ECO2 = m ⋅ cC ⋅ OF ⋅ 44 (Eq. 2)
+
+    12
+
+    3.1 Weighing of coal
+
+    In this study, the coal was weighed using an electronic
+
+    truck scale, railway scale, or belt scale. The Chinese
+
+    national standard GB 17167-2006 [3] specifies that the
+
+    relative maximum permissible error (MPE) of the static
+
+    scale and the dynamic scale should be no more than
+
+    0.1 % and 0.5 %, respectively. For example, the coal in a
+
+    railway carriage was weighed using an electronic truck
+
+    scale, and the relative MPE was 0.1 %. It is hypothesized
+
+    that the error is distributed homogeneously; therefore,
+
+    the relative uncertainty of the mass result (ur
+
+    (m)) of coal
+
+    is 0.06 %.
+
+    3.2 Sampling and preparation of a specimen
+
+    Commercial coal is composed of particles of various
+
+    sizes and its composition is inhomogeneous. ISO 13909
+
+    [4] specifies standard methods for sampling, specimen
+
+    preparation, and the estimation of precision of coal. To
+
+    acquire a representative specimen of coal for analysis,
+
+    primary increments were collected from positions
+
+    distributed over an entire lot. Once an adequate number
+
+    of fuel portions had been collected manually or
+
+    mechanically, they were combined into a gross sample.
+
+    Figure 1: Sampling instrument'
+  page_mapped: true
+- page: 25
+  text: '22
+
+    ensure consistency in the calorific value. The China Coal
+
+    Research Institute (CCRI) developed a series of CRMs of
+
+    coal for the calorific value, C, hydrogen (H), nitrogen
+
+    (N), and sulfur (S) for validation of the analytical
+
+    method (Table 1). The exact determination of qnet used
+
+    the contents of S and H, which were determined using
+
+    an elemental analyzer (EA), as described below.
+
+    3.4 Emission factor
+
+    There are several different types of coal including
+
+    anthracite, bituminous coal, and lignitous coal with
+
+    diverse EFs, and the EF can vary even for coal of the
+
+    same type. The IPCC summarized the EFs of various
+
+    fossil fuels from published data and listed the mean
+
+    value for every type of fuel as its default value together
+
+    with lower and upper limits (Table 2). For method 1, the
+
+    default EF specified by the IPCC is recommended (Table
+
+    2). It should be noted that there might be an obvious
+
+    bias between the default EF and the actual EF, which
+
+    could result in either an overestimation or an
+
+    underestimation of the CO2 emission.
+
+    3.5 Measurement of the carbon content of coal
+
+    The carbon content of coal can be measured using the
+
+    organic EA in accordance with an international
+
+    standard method (ISO 29541: 2010) [8]. In the EA, the
+
+    certified reference material (CRM) of benzoic acid for
+
+    calorific value. The additional heat of the combustion of
+
+    the fuse, the ignition, the formation of nitric acid, and
+
+    the formation of sulfuric acid were subtracted from the
+
+    measured heat, and then qgr was acquired.
+
+    The latent heat of water should be subtracted from
+
+    qgr to acquire the net calorific value (qnet
+
+    ). The calorific
+
+    value measured on the basis of an air-dried (ad) sample
+
+    should be modified to an as-received (ar) value. Thus,
+
+    qnet, ar was calculated according to Eq. 3 [6]. The
+
+    uncertainty of qnet, ar (u) was estimated as 60 J/g.
+
+    (Eq. 3)
+
+    where qnet, ar is the net calorific value of as-received coal,
+
+    (J/g), qgr,ad is the calorific value of air-dried coal (J/g), 206
+
+    is the latent heat per 1 % hydrogen content, Had is the
+
+    hydrogen content of air-dried coal (%), Mt is the total
+
+    moisture, and Mad is the moisture of air-dried coal.
+
+    The CRM of benzoic acid was certified using a
+
+    reference calorimeter calibrated by electric energy; thus,
+
+    the certified value was traceable to SI units of
+
+    temperature, voltage, resistance, and time. The National
+
+    Institute of Metrology (NIM) of China developed the
+
+    CRM of benzoic acid using the reference calorimeter
+
+    (Table 1). This CRM was used not only to calibrate the
+
+    instrument, but also to verify the instrument according
+
+    to the Chinese national verification regulation (JJG 672-
+
+    2018) [7]. NIM of China participated in the international
+
+    comparison of benzoic acid and coal organized by the
+
+    Euro-Asian Metrology Cooperation (COOMET) to
+
+    Table 1: List of CRMs used in fuel analysis
+
+    No. Name Producer Certified value Uncertainty (U)
+
+    GBW 13201 Benzoic acid NIM of China qgr in vacuum: 26436 J/g 6 J/g
+
+    GBW (E) 130035 Benzoic acid NIM of China qgr in air: 26458 J/g 26 J/g
+
+    GBW(E) 130401 Isooctane NIM of China qgr: 47777 J/g 57 J/g
+
+    GBW 06203 Acetanilide NIM of China
+
+    cC: 710.87 mg/g
+
+    cH: 67.12 mg/g
+
+    cN: 103.63 mg/g
+
+    0.03 mg/g
+
+    0.02 mg/g
+
+    0.01 mg/g
+
+    GBW 06204 Dibenzothiop
+
+    hene
+
+    NIM of China
+
+    cC: 782.17 mg/g
+
+    cH: 43.77 mg/g
+
+    cS: 174.03 mg/g
+
+    0.05 mg/g
+
+    0.01 mg/g
+
+    0.05 mg/g
+
+    GBW 11101-11113
+
+    Bituminous
+
+    coal;
+
+    anthracite
+
+    CCRI
+
+    qgr: 21000 - 31000 J/g
+
+    cC: 540 - 810 mg/g
+
+    cH: 9.3 - 47 mg/g
+
+    cS: 3.9 - 41.1 mg/g
+
+    120 J/g
+
+    3.6 mg/g
+
+    1.0 - 1.2 mg/g
+
+    0.4 - 1.2 mg/g
+
+    qgr: gross calorific value, cC: carbon content, cH: hydrogen content, cS: sulfur
+    content'
+  page_mapped: true
+- page: 26
+  text: '23
+
+    metry (GC-MS), and then their content in the CRM was
+
+    determined using GC-MS and a differential scanning
+
+    calorimeter. The purity of the CRM was calculated in
+
+    accordance with the mass balance theory. Then, the
+
+    content of each component was multiplied by the mass
+
+    fraction of carbon in the corresponding molecule.
+
+    Finally, the contributions of each component were
+
+    summed and thus the certified carbon content was
+
+    achieved.
+
+    This certification method and the high purity of the
+
+    CRM endowed these two CRMs with extremely high
+
+    accuracy (Table 1). These two CRMs can also be used to
+
+    verify the EA instrument according to the Chinese
+
+    national calibration specification (JJF 1321-2011) [9].
+
+    Furthermore, the optimal parameters for fuel analysis,
+
+    such as the flowrate and the ventilation time of oxygen
+
+    gas, are different from those of pure organic substances.
+
+    The parameters should be optimized to achieve
+
+    adequate accuracy, which can be validated using the
+
+    CRM of coal with certified elemental contents (Table 1).
+
+    The carbon content measured on the basis of an airdried sample (cC,ad) should
+    be modified to an as-received
+
+    value (cC,ar
+
+    ). The ur of the carbon content result was
+
+    estimated as 0.6 %.
+
+    specimen was combusted at high temperature and the
+
+    impurities (e.g. halides and particles) in the gas
+
+    produced were removed. Nitrogen oxide (NOx) was
+
+    reduced into nitrogen (N2). The products of CO2, water
+
+    (H2O), N2, and possible sulfur dioxide (SO2) were
+
+    separated by individual traps or via a gas chromatography column. Then, the concentration
+    of each
+
+    component was quantified using a thermal conductivity
+
+    detector [8] (Table 3). The products of CO2, H2O, and
+
+    SO2 can also be determined using an infrared detector;
+
+    therefore, no separation process was required for these
+
+    components in the EA of this type (Table 3).
+
+    The EA should be calibrated using the CRM of a pure
+
+    organic substance for elemental content, e.g. acetanilide. NIM of China developed
+    the CRM of acetanilide
+
+    and dibenzothiophene (Table 1). The raw materials of
+
+    CRM were purified using a melting zone in accordance
+
+    with the freezing point depression theory. The
+
+    composition of the CRM was analyzed using multiple
+
+    techniques. The water content was determined using
+
+    Karl Fischer coulometric titration. The content of
+
+    inorganic impurities was determined using the residue
+
+    of ignition method. The organic impurities were
+
+    identified using gas chromatography–mass spectroTable 2: Emission factor of fuels
+    (from IPCC 2006 [1])
+
+    Table 3: Comparison of various elemental analyzers
+
+    Fuel
+
+    Default EF
+
+    (kgCO2/TJ)
+
+    Lower limit
+
+    (kgCO2/TJ)
+
+    Upper limit
+
+    (kgCO2/TJ)
+
+    Relative
+
+    Uncertainty (Ur)
+
+    Anthracite 98300 94600 101000 3.77 %
+
+    Coking coal 94600 87300 101000 7.72 %
+
+    Other bituminous
+
+    coal
+
+    94600 89500 99700 5.40 %
+
+    Crude oil 73300 71100 75500 3.01 %
+
+    Motor gasoline 69300 67500 73000 5.34 %
+
+    Diesel 74100 72600 74800 2.03 %
+
+    Kerosene 71900 70800 73700 2.51 %'
+  page_mapped: true
+- page: 27
+  text: '24
+
+    thus, the relative expanded uncertainty of ECO2
+
+    (Ur
+
+    (ECO2), k = 2) was determined as 8.1 % (Table 5). The
+
+    main source of uncertainty is attributed to the EF.
+
+    The uncertainty of ECO2 in method 2 was evaluated
+
+    using the mathematical model based on Eq. 2. The ur of
+
+    m, cC, and the sampling were 0.06 %, 0.60 %, and 1.12 %,
+
+    respectively (Table 5). The relative expanded uncertainty
+
+    of ECO2 (Ur
+
+    (ECO2), k = 2) was determined as 2.6 %
+
+    (Table 5). The main source of uncertainty is attributed to
+
+    the sampling and specimen preparation, which can be
+
+    reduced by increasing the number of samples and increments.
+
+    The accuracy of ECO2 in method 2 is obviously better
+
+    than that in method 1. Therefore, method 2 is recommended for use by organizations
+    and companies for the
+
+    determination of CO2 emissions in SCSs.
+
+    4 Fuel analysis approach for determining
+
+    the CO2 emission of fuel oil
+
+    The fuel analysis approach can also be used to
+
+    determine the CO2 emission of fuel oil. The volume of
+
+    fuel oil can be measured via a volume tank or the
+
+    flowrate of oil in a pipeline. The volume can then be
+
+    multiplied by the density of oil to determine the mass of
+
+    the oil. The caloric value of fuel oil can also be measured
+
+    using the bomb calorimeter in accordance with the
+
+    standard method (ASTM D4809-18) [11].
+
+    Volatile fuel oil volatilizes during weighing and
+
+    preparation, which results in error regarding determination of the sample mass
+    and incompleteness of
+
+    combustion. ASTM D4809 [11]recommends using
+
+    pressure-sensitive tape to cover the vessel containing
+
+    fuel oil to avoid volatilization. However, the seal made
+
+    by such tape is prone to deterioration attributable to the
+
+    oxygen in the bomb at a pressure of 3.0 MPa.
+
+    Consequently, part of the fuel oil volatilizes in the
+
+    headspace of the bomb, which results in incompleteness
+
+    of combustion. A small ampoule made of polyethylene
+
+    (PE) is recommended to form the container of the fuel
+
+    3.6 Determination of the oxidation factor
+
+    In method 1, the default OF is 1.0. In method 2, the OF
+
+    can be determined using the carbon content and the
+
+    mass of coal, slag, and fly ash according to the mass
+
+    balance theory. However, such measurements involve a
+
+    time-consuming and expensive process. In a modern
+
+    power plant, the OF value of carbon is high and stable.
+
+    Therefore, new guidance regarding GHG emissions by
+
+    the power industry in China specifies that the default OF
+
+    value of carbon for method 2 is 0.99 [10]. It should be
+
+    noted that when coal is combusted in a small-scale
+
+    furnace, the OF value might deviate from the default
+
+    value.
+
+    3.7 Calculation of ECO2
+
+    For example, the CO2 emission (ECO2) of 1 gram coal of
+
+    three coal samples were determined using methods 1
+
+    and 2, respectively. ECO2 of three samples determined
+
+    using method 1 (ECO2, 1) were 2.167 g, 2.534 g, and 2.593
+
+    g, respectively (Table 4). On the other hand, ECO2 of
+
+    three samples determined using method 2 (ECO2, 2) were
+
+    2.254 g, 2.516 g, and 2.525 g, respectively (Table 4). The
+
+    relative bias of ECO2 between two methods of three
+
+    samples were 3.88 %, 0.72 %, and 2.68 %, respectively
+
+    (Table 4). This indicates that when the actual value of
+
+    the emission factor of the sample is close to the default
+
+    value specified by the IPCC, the error of ECO2 using
+
+    method 1 is relatively small.
+
+    3.8 Uncertainty of the CO2 emission
+
+    The uncertainty of ECO2 in method 1 was evaluated using
+
+    the mathematical model based on Eq. 1. The ur of m, q,
+
+    EF, and the sampling and sample preparation were
+
+    0.06 %, 0.29 %, 3.86 %, and 1.12 %, respectively (Table 5).
+
+    All the uncertainty components were combined and
+
+    Table 4: ECO2 results by using methods 1 and 2'
+  page_mapped: true
+- page: 28
+  text: '25
+
+    The cC of fuel oil can also be measured using an EA.
+
+    To avoid volatilization, the fuel oil was sealed in a tin
+
+    (Sn) capsule (Fig. 3). The open end of this capsule was
+
+    sealed by cold-welding (Fig. 3). The fuel oil combusts
+
+    quickly in an EA and therefore a higher flowrate of
+
+    oxygen was needed. A series of CRMs of normal alkanes
+
+    from decane to hexadecane with the certified value of
+
+    the contents of carbon and hydrogen are being
+
+    developed at NIM of China for validation of the
+
+    analytical method.
+
+    The guidance regarding GHG emissions by the
+
+    power industry in China specifies that the default OF
+
+    value of carbon for fuel oil is 0.98 [10]. Therefore, the
+
+    ECO2 of fuel oil can be determined using method 2 and
+
+    with reference to Eq. 2.
+
+    It should be noted that in a mobile combustion
+
+    source such as a motor car, the OF value of carbon might
+
+    deviate markedly from the default value above (0.98).
+
+    Determination of the ECO2 associated with a mobile
+
+    combustion source should be performed by a different
+
+    method with reference to the IPCC guidance [1].
+
+    oil. The tip of a PE transfer pipette was cut, from which
+
+    a PE ampoule was formed. After the PE ampoule was
+
+    weighed, 0.5 mL of fuel oil was injected into the PE
+
+    ampoule. Then, using an alcohol burner, the open end of
+
+    the PE ampoule was heated until soft and then pressed
+
+    and sealed using stainless steel tweezers. The sealed
+
+    ampoule was weighed again and the mass of the fuel oil
+
+    was obtained. This sealed PE ampoule was tied using
+
+    cotton thread for ignition (Fig. 2). This ampoule can
+
+    endure pressure of 3.0 MPa. The calorific value of the
+
+    PE ampoule, which can be measured accurately by the
+
+    calorimeter, is considered in the calculation of the
+
+    calorific value of the fuel oil. Use of the PE ampoule
+
+    represents a convenient procedure for analysis of
+
+    volatile fuel oil that can provide an accurate result.
+
+    Furthermore, NIM of China developed the CRM for the
+
+    calorific value of isooctane for the validation of the
+
+    analytical method (Table 1).
+
+    The ECO2 of fuel oil can be determined using
+
+    method 1 and with reference to Eq. 1. The IPCC
+
+    specifies the default EF of CO2 for several types of fuel
+
+    oil (Table 2) [1].
+
+    Table 5: Uncertainty in the two methods of fuel analysis
+
+    Figure 2: Fuel oil sample sealed in a polyethylene ampoule
+
+    Figure 3: Tin capsule as the fuel oil container
+
+    (Upper: top view of cold-welding tool; lower left, enlarged view of
+
+    tin capsule in cold-welding tool; lower right, sealed tin capsule)'
+  page_mapped: true
+- page: 29
+  text: '26
+
+    7 References
+
+    [1] IPCC, 2006 IPCC guidelines for national
+
+    greenhouse gas inventories.
+
+    [2] ISO, ISO 14064-1 Greenhouse gases - Part 1:
+
+    specification with guidance at the organization
+
+    level for quantification and reporting of
+
+    greenhouse gas emsissions and removals.
+
+    [3] Chinese Standardization Adimistration,
+
+    GB 17167-2006. General principle for equipping
+
+    and managing of the measuring instrument of
+
+    energy in organization of enrgy using.
+
+    [4] ISO, ISO 13909-2:2016, Hard coal and coke —
+
+    Mechanical sampling — Part 2: Coal — Sampling
+
+    from moving streams.
+
+    [5] Chinese Standardization Adimistration, GB/T
+
+    18666-2002, method for quality sport check and
+
+    acceptance of commercial coal.
+
+    [6] ISO, ISO 1928:2020, Coal and coke —
+
+    Determination of gross calorific value.
+
+    [7] Chinese Standardization Adimistration,
+
+    JJG 672-2018, verification regulation of
+
+    bomb calorimeters.
+
+    [8] ISO, ISO 29541:2010, Solid mineral fuels —
+
+    Determination of total carbon, hydrogen and
+
+    nitrogen content — Instrumental method.
+
+    [9] Chinese Standardization Adimistration,
+
+    JJF 1321-2011, calibration specification for
+
+    elemental analyzers.
+
+    [10] Ministry of Ecology and Environment of the
+
+    People’s Republic of China, Accounting method
+
+    and guidance of report of greenhouse gas
+
+    emission of company, power plant.
+
+    [11] ASTM, D4809-18 Standard Test Method for Heat
+
+    of Combustion of Liquid Hydrocarbon Fuels by
+
+    Bomb Calorimeter (Precision Method).
+
+    8 Acknowledgement
+
+    This study was supported by the National Key Research
+
+    and Development Program of China No. 2021YFF0602604.
+
+    5 Discussion
+
+    In the fuel analysis approach, method 2 based on the
+
+    carbon content of fuel has better accuracy than
+
+    method 1. Therefore, the latest guidance regarding the
+
+    GHG emissions of the power industry in China
+
+    recommends using method 2 instead of method 1 [10].
+
+    Moreover, method 2 conforms both with the high-level
+
+    method of the IPCC and with ISO 11064 [1, 2].
+
+    The emissions of CH4 and N2O cannot be determined
+
+    using method 2. In contrast, method 1 is suitable for
+
+    determining the emissions of CH4 and N2O from SCSs
+
+    [1]. The EF of both CH4 and N2O is specified by the IPCC
+
+    2006 guidelines [1].
+
+    The GHG emission described above is contributed
+
+    from the combustion of fossil fuels. In the furnace of a
+
+    power plant, limestone is usually added to reduce the
+
+    SO2 emissions. The extra CO2 emissions due to the
+
+    decomposition of the limestone should be considered in
+
+    the accounting of GHG emissions of power plant
+
+    companies.
+
+    As described above, in the fuel analysis approach,
+
+    the instruments require calibration and verification
+
+    using CRMs, while the analytical methods require
+
+    validation using the CRMs of coal or fuel oil. The
+
+    uncertainty arising from the sampling and preparation
+
+    of specimens needs to be investigated. A new OIML
+
+    Recommendation providing guidance on the verification of an EA for coal and fuel
+    oil is urgently needed.
+
+    6 Conclusions
+
+    The fuel analysis approach was employed in this study
+
+    to determine the CO2 emissions of coal and fuel oil in an
+
+    SCS. In method 1, CO2 emissions were calculated based
+
+    on the calorific value (J/g) and the EF (kg CO2/TJ) of the
+
+    fuel. The calorific value of the coal and that of the fuel
+
+    oil was measured using a bomb calorimeter. The
+
+    uncertainty in the estimation of CO2 emissions using
+
+    method 1 (typically, 8.1 %) is mainly derived from that
+
+    associated with the default EF.
+
+    In method 2, CO2 emissions were calculated based
+
+    on the carbon content (ton/ton) and the oxidation factor
+
+    of the fuel. The carbon content of the fuel was measured
+
+    using an EA. The uncertainty in the estimation of CO2
+
+    emission using method 2 (typically, 2.6 %) is mainly
+
+    derived from that associated with the sampling and
+
+    preparation of specimens. Metrology techniques
+
+    including the reference calorimeter, CRMs for calorific
+
+    value and elemental contents, calibration specification,
+
+    and verification regulations ensure the accuracy and
+
+    consistency of the determination of CO2 emissions.'
+  page_mapped: true
+- page: 30
+  text: 'Abstract
+
+    Photovoltaic (PV) power generation is one of the most
+
+    promising renewable energy technologies. Accurate and
+
+    reliable measurement of PV products’ photo-electric
+
+    performance is critical for their scientific research and
+
+    industrial development. This article introduces the
+
+    establishment of a traceability and dissemination
+
+    system for PV devices in China, which is based on NIM
+
+    (National Institute of Metrology, China). From the
+
+    highest standard cryogenic radiometer in this system to
+
+    PV products, the complete traceability chain for PV
+
+    products in China is presented.
+
+    Key words: Photovoltaic; traceability; dissemination;
+
+    photo-electric performance
+
+    1 Introduction
+
+    Climate change has become the focus of global
+
+    attention, while as a clean energy, the share of photovoltaic energy in global
+    power generation is everincreasing annually. By the end of 2022, the installed
+    PV
+
+    capacity in the world has exceeded a total of 1000 GW.
+
+    To meet the huge demand of industry, we need to
+
+    improve our ability to measure their key parameters.
+
+    However, the deviation in power measurement of PV
+
+    devices has introduced many problems to PV products
+
+    from their development to their application. For
+
+    example, the measurement deviations are greater than
+
+    the power gain brought by the new technology, which
+
+    affects the research and development direction of the
+
+    new technology; inconsistent measurement between
+
+    trading parties can lead to trade friction; and the actual
+
+    power generation greatly deviates from the designed
+
+    value of the PV power station.
+
+    Besides, the PV industry is constantly innovating in
+
+    solar cell materials and manufacturing processes to
+
+    achieve higher power generation efficiency. New-type,
+
+    high-efficiency crystalline silicon PV modules (such as
+
+    PERC, Topcon) have been developed into the mainstream of PV applications. The
+    solar cells made by
+
+    perovskite or other new materials have also been
+
+    intensively studied. New technology and new material
+
+    introduce new characteristics to solar cells such as
+
+    excitation state, response time, capacitance effect and
+
+    spectral response characteristics, which are very
+
+    different from those of conventional crystalline silicon
+
+    solar cells [1-2]. As a result, the measurement uncertainty of the photo-electric
+    performance parameters of
+
+    new-type solar cells is too large to meet the needs for
+
+    product performance evaluation, research and development.
+
+    To resolve the above problems, NIM has conducted
+
+    relevant measurement technique research and
+
+    developed relevant instruments based on the IEC 60904
+
+    series standards [3–6], and established a comparatively
+
+    complete quantity dissemination system of the key
+
+    photo-electric parameters of PV devices, which is
+
+    traceable to the International System of Units (SI). The
+
+    measurement capability of the main PV devices and the
+
+    main equipment for ground and space power generation
+
+    is realized. By analyzing and optimizing the influence
+
+    quantities, the uncertainty has been gradually decreased
+
+    and the measurement capability has been improved [7].
+
+    Through actively participating in the international
+
+    comparison on key PV parameters, and organizing the
+
+    domestic comparison in related fields, NIM has
+
+    contributed to the unification of the quantity value in
+
+    industry, so as to reduce the trade settlement friction, as
+
+    well as relevant academic disputes.
+
+    2 Legislation on metrological traceability
+
+    As Fig. 1 shows, SI units transfer their quantities to
+
+    products through NMIs/DIs, accredited calibration labs,
+
+    testing and industrial labs. From top to bottom is the
+
+    dissemination of the SI units, and from bottom to top is
+
+    the traceability of the SI units.
+
+    The main routes for PV metrology according to IEC
+
+    60904-4 are shown in Fig. 2. The value of the PV
+
+    products’ key parameters should be tied to SI units in an
+
+    unbroken and documented chain of quantity dissemination, including stated uncertainties
+    if necessary.
+
+    References and standards are the bridges to SI units for
+
+    PV products.
+
+    PHOTOVOLTAICS
+
+    Metrology boosts the
+
+    quality of China’s
+
+    photovoltaic products
+
+    HAIFENG MENG, JUNCHAO ZHANG, WENDE LIU, NAN XU,
+
+    LIMIN XIONG, AND HAIYONG GAN
+
+    National Institute of Metrology, P. R. China
+
+    27'
+  page_mapped: true
+- page: 31
+  text: '28
+
+    3.1 Spectral responsivity traceable to the optical
+
+    Watt primary standard based on an absolute
+
+    cryogenic radiometer
+
+    Spectral responsivity traceable to the optical Watt
+
+    primary standard based on an absolute cryogenic radiometer (Fig. 3) is the key
+    value’s source of PV metrology.
+
+    It covers many laser wavelength points and the
+
+    continuous spectrum range of (350~2400) nm. The
+
+    measurement uncertainty of the radiation power can
+
+    reach 2.0 × 10-4 (k = 2). Based on this standard equipment, NIM has participated
+    in international comparisons
+
+    between National Measurement Institutes, obtaining
+
+    international mutual recognition.
+
+    Fig. 4 shows the measurement standard for the
+
+    photo detector’s spectral responsivity in the range from
+
+    200 nm to 1600 nm, which is also the CMC (Calibration
+
+    and Measurement Capability) item. It has participated
+
+    in several international comparisons and achieved good
+
+    consistency, such as the CCPR k2 series key comparisons. Its spectral power responsivity
+    value is traceable to
+
+    the cryogenic radiometer through a trap detector
+
+    (Fig. 3). It is the bridge for our PV values’ traceability to
+
+    the SI units. Hundreds of photo detectors are sent to our
+
+    lab for calibration every year.
+
+    3 Traceability and dissemination system
+
+    in NIM
+
+    NIM’s PV metrology lab focuses on research of
+
+    metrology for photo detectors, solar cells, and PV
+
+    modules, along with traceability and calibration of
+
+    relevant key instruments. We have built several related
+
+    standards and measurement systems for photo detectors
+
+    and the PV industry, and are working on them in order
+
+    to achieve reliable results with smaller uncertainties. To
+
+    date, a relatively complete traceability and dissemination chain for the PV industry
+    has been established in
+
+    NIM, and the components are described below.
+
+    Fig. 2: Main routes for PV metrology according to IEC 60904-4
+
+    Fig. 3: Cryogenic radiometer based on lasers (top)
+
+    and a monochromator (bottom)
+
+    Fig. 1: The traceability pyramid'
+  page_mapped: true
+- page: 32
+  text: '29
+
+    EURAMET.PR-S5 inter-comparison piloted by PTB
+
+    (Germany). We also piloted a bilateral comparison with
+
+    NIST (US). All three comparison results have shown
+
+    good consistencies.
+
+    3.3 Support for industrial solar cells
+
+    and PV modules
+
+    The measurement standard for the calibration of solar
+
+    cells and PV modules, which measures the I-V
+
+    characteristics for solar cells and PV modules based on
+
+    solar simulators, provides important parameters such as
+
+    Isc, Voc, Pmax, FF, Efficiency, etc. For Si solar cells of
+
+    production lines, steady-state solar simulator were
+
+    employed in NIM (Fig. 6). A calibrated spectrometer was
+
+    3.2 Calibration of reference solar cell
+
+    Fig. 5 shows the measurement standard for the primary
+
+    calibration of reference solar cells, which measures the
+
+    spectral responsivity based on DSR (Differential
+
+    Spectral Responsivity) method, and obtain short circuit
+
+    current under standard test conditions by integral
+
+    calculation with the standard spectrum, also called
+
+    calibrated value (CV). Its standard detectors were
+
+    calibrated by the standard equipment shown in Fig. 4,
+
+    and make its value effectively traceable to the cryogenic
+
+    radiometer through the trap detector. Based on this
+
+    standard equipment, we have attended the ILC005
+
+    comparison piloted by AIST (Japan), and
+
+    Fig. 4: Scheme and photo of the measurement standard for photo-detector calibration
+
+    Fig. 5: Standard equipment for primary calibration of reference solar cells
+
+    Fig. 6: Solar cells I-V characteristic measurement system'
+  page_mapped: true
+- page: 33
+  text: '30
+
+    As the pilot laboratory, we have held two comparisons of
+
+    the measurement of PV modules’ photo-electric parameters. More than 50 organizations
+    have participated,
+
+    including PV manufacturers, native quality inspection
+
+    centers and overseas certification authority branches
+
+    located in China. The transmission and comparison of
+
+    reference PV modules have improved the consistency of
+
+    their values between different testing institutes, thereby
+
+    helping to solve trade frictions caused by inaccurate
+
+    measurement of the PV module’s rated power
+
+    generation over the years.
+
+    3.4 Support for outdoor PV power plants
+
+    Technical research on the calibration method of
+
+    absolute radiometers, the solar irradiance measurement
+
+    method, and the performance evaluation method of
+
+    solar radiometer has been carried out.
+
+    Based on correction technology, an accurate
+
+    measurement method for solar irradiance under
+
+    complex outdoor environmental conditions at PV power
+
+    stations was studied and applied to the measurement of
+
+    energy efficiency in PV systems.
+
+    employed to measure the solar simulator’s spectral
+
+    distribution to evaluate its spectral mismatch. A DSRcalibrated mono-silicon reference
+    solar cell was
+
+    employed to calibrate and adjust the solar simulator’s
+
+    irradiance intensity.
+
+    Considering the growing number of finer and finer
+
+    grid lines of solar cells, we use a vacuum-chuck copper
+
+    probe platform with a temperature controller to test the
+
+    solar cells, and proposed an equivalent irradiance
+
+    method for solar cell I-V measurement (invention
+
+    patent: ZL 2019 1 0843722.6). NIM has effectively
+
+    supported the development of the PV industry, and has
+
+    provided calibration of reference solar cells to the
+
+    leading PV enterprises worldwide such as LONGI, Trina,
+
+    JA, Jinko, LG, etc., to ensure the traceability and
+
+    reliability of the nominal power of PV enterprises’
+
+    products. And NIM has also supported the breakthrough
+
+    of new-type crystalline silicon solar cell’s efficiency up to
+
+    26 % for domestic leading PV enterprises in 2022.
+
+    For PV modules’ photo-electric performance
+
+    calibration, pulsed solar simulators were employed
+
+    (Fig. 7), and its responsivity calibration was also
+
+    conducted previously for mismatch factor analysis. PV
+
+    related enterprises and testing institutions send
+
+    reference PV modules to NIM annually for calibration.
+
+    Fig. 7: PV modules measurement system'
+  page_mapped: true
+- page: 34
+  text: '31
+
+    tandem solar cells, a recommended complete procedure
+
+    is shown in Fig. 11. Besides I-V curve scanning, 300
+
+    second steady-state scanning is mandatory for new-type
+
+    research solar cells now. More than 800 groups of tests
+
+    have been conducted by NIM’s PV metrology lab for
+
+    non-silicon new-type solar cell research and development. The related services
+    have been extended to
+
+    countries and regions such as the United States, the
+
+    Republic of Korea, Saudi Arabia, and Hong Kong,
+
+    China. Fig. 12 shows the highest efficiency values of
+
+    various kinds of new-type solar cells measured in our
+
+    laboratory from January 2014 to May 2023. The
+
+    In addition, an outdoor PV measurement system has
+
+    been established to measure the performance of solar
+
+    cells and PV modules in an actual natural environments
+
+    (Fig. 10).
+
+    3.5 Support for scientific research of new-type
+
+    solar cell
+
+    For scientific research of non-silicon new-type solar
+
+    cells such as organic, perovskite, QDs, DSSC and various
+
+    Fig. 9: Schematic map of a PV system energy efficiency measurement device
+
+    Fig. 8: Calibration of the absolute radiometer (left), outdoor transmission of
+    solar irradiance meter (center),
+
+    performance evaluation of the solar irradiance meter (right)'
+  page_mapped: true
+- page: 35
+  text: '32
+
+    measurement results have been applied as the independent third-party testing and
+    verification by national
+
+    scientific and technological projects, and have been
+
+    quoted by international academic journals (e.g. Science,
+
+    Nature Photonics), providing solid metrological support
+
+    for the R&D of efficient PV devices based on new
+
+    materials.
+
+    3.6 Calibration of solar simulators
+
+    Considering that the I-V characteristic parameters of
+
+    solar cells and PV modules are usually measured with a
+
+    pulsed or continuous solar simulator, to avoid the
+
+    miscalculation caused by the solar simulator’s quality,
+
+    we have built a measurement standard to measure the
+
+    three performance parameters of solar simulators.
+
+    According to IEC 60904-9, this includes spectral
+
+    mismatch, non-uniformity of irradiance intensity, and
+
+    instability of irradiance intensity (Fig. 13). Moreover,
+
+    I-V tracer calibration was also conducted.
+
+    Our PV metrology laboratory has provided on-site
+
+    performance calibration and classification evaluation of
+
+    various kinds of solar simulators since 2009, not limited
+
+    to mainland China, which covered most of the Chinese
+
+    total PV production, but also including Germany,
+
+    Switzerland, Australia, TW, China, and HK, China, etc.
+
+    The key PV instrument calibration service provided by
+
+    NIM has reached an annual average of 1 000 units since
+
+    2016.
+
+    Fig. 10: PV outdoor measurement system
+
+    Fig. 11: Schematic diagram for non-silicon new-type solar cells measurement procedure'
+  page_mapped: true
+- page: 36
+  text: '33
+
+    4 Conclusion
+
+    We have established the traceability and dissemination
+
+    system in the PV field to ensure its accuracy of key
+
+    quantities in China. Based on this system, we measure
+
+    the key parameters of PV devices and final PV products,
+
+    to identify the efficiency due to process improvement,
+
+    Fig. 12: The highest efficiency values measured by NIM’s PV metrology lab from
+    January 2014 to May 2023
+
+    Fig. 13: Schematic diagram of solar simulator calibration, spectral mismatch (left)
+    and irradiance intensity uniformity and instability (right)
+
+    References
+
+    [1] Haifeng Meng et. Al., Accurate Measurement of New Type Non-silicon Solar Cells’
+    Photoelectric Conversion
+
+    Efficiency, 2018 J. Phys.: Conf. Ser., 972, 012017.
+
+    [2] Long Ye, et. al., Toward Reliable and Accurate Evaluation of Polymer Solar
+    Cells Based on Low Band Gap
+
+    Polymers J. Mater. Chem. C 2015, 3, 564.
+
+    [3] IEC 60904-1 Photovoltaic devices - Part 1: Measurement of photovoltaic current-voltage
+    characteristics.
+
+    [4] IEC 60904-2 Photovoltaic devices - Part 2: Requirements for photovoltaic reference
+    devices.
+
+    [5] IEC 60904-4 Photovoltaic devices - Part 4: Reference solar devices - Procedures
+    for establishing calibration
+
+    traceability.
+
+    [6] IEC 60904-9 Photovoltaic devices - Part 9: Solar simulator performance requirements.
+
+    [7] ISO/IEC 17025: 2017 General requirements for the competence of testing and
+    calibration laboratories.
+
+    the power PV products generate, and the PV energy we
+
+    buy. Through the establishment of the PV value
+
+    metrology system, NIM has supported the development
+
+    of new PV technology, reduced trade friction, and
+
+    narrowed the difference between the actual power
+
+    generation and the claimed design value of the PV power
+
+    generation system.'
+  page_mapped: true
+- page: 37
+  text: 'Abstract
+
+    Energy meters are the most common and widely
+
+    distributed operating equipment in the power system. As
+
+    a legal measuring instrument for trade settlement, their
+
+    accurate and reliable operation has attracted close
+
+    attention from governments around the world. China
+
+    adopts the method of “first time verification and
+
+    expiration rotation” to ensure the accurate and reliable
+
+    measurement of smart meters. Every year, over 70
+
+    million electricity meters need to be dismantled and
+
+    replaced by new ones, requiring investment of tens of
+
+    billions of yuan and nearly ten thousand manpower. To
+
+    promote the green and high-quality development of the
+
+    economy, this article proposes a method for evaluating
+
+    the operational status of intelligent energy meters based
+
+    on the principle of energy conservation in the substation
+
+    area, which can effectively monitor the operational
+
+    status of intelligent energy meters in real-time and
+
+    remotely. The effectiveness of this method has been
+
+    demonstrated through simulation environment
+
+    verification and on-site verification.
+
+    Through pilot and comprehensive promotion and
+
+    application, the transformation of intelligent energy
+
+    meters from “periodic replacement” to “state
+
+    replacement” has been achieved, assisting in the
+
+    transformation of China’s legal management system for
+
+    measuring instruments, contributing to the OIML’s
+
+    improvement of the international electricity meter
+
+    quality supervision system, improving the production
+
+    quality and operation and maintenance efficiency of
+
+    low-voltage measuring devices in the substation area,
+
+    and playing an important supporting role in serving
+
+    society and people’s livelihoods and the strategy of
+
+    building a strong country with high service quality.
+
+    1 Introduction
+
+    The measurement accuracy of electricity meters is
+
+    directly related to the interests of both parties in trade
+
+    settlement, and governments around the world attach
+
+    great importance to the management of electricity
+
+    meters. Most international supervision methods for
+
+    electricity meters use spot checks and supervision
+
+    methods, which judge the operation status of the entire
+
+    batch of energy meters based on the results of the
+
+    sampling inspection. The OIML’s “Subsequent verification of civilian instruments
+    in use using sampling
+
+    method” suggests that “if the sampling inspection is
+
+    qualified, the validity period can be extended by 50 %”.
+
+    Among them, the United States adopts three sampling
+
+    schemes, namely periodic fixed ratio, variable ratio, and
+
+    statistical sampling of electricity meters. Germany
+
+    stipulates that electricity meters should be sampled by
+
+    5 % starting from the 16th year after installation, and
+
+    then sampled by another 5 % every year thereafter. If
+
+    qualified, they should continue to be used. According to
+
+    UK regulations, electricity meters are sampled starting
+
+    from the 8th year after installation, and sampled once
+
+    every 5 years. According to data from the Electrical
+
+    Innovation Research Institute, as of the end of 2022, the
+
+    coverage rate of smart electricity meters for residents in
+
+    the United States has reached 75 %, and the coverage
+
+    rate of smart electricity meters in 27+3 countries in the
+
+    European Union has exceeded 56 %; According to the
+
+    statistics of Natural Resources Canada, the coverage of
+
+    smart meters for Canadian residents exceeds 82 %. The
+
+    regulatory method for electricity meters in China is
+
+    “first time verification, expiration rotation”, and
+
+    currently the coverage rate of smart electricity meters in
+
+    China exceeds 99.99 %. According to the regulations of
+
+    JJG596-2012 “Electronic AC Energy Meters” [1], the
+
+    verification period is “generally not more than 8 years”.
+
+    Energy meters that have been in use for 8 years must be
+
+    replaced regardless of their actual measurement
+
+    performance. This regulatory approach ensures the
+
+    accuracy and reliability of metrological verification, and
+
+    ensures the fairness and impartiality of both trading
+
+    parties.
+
+    With the advancement of manufacturing technology
+
+    and quality level of electric energy meters, the practice
+
+    of periodic inspection and replacement not only
+
+    increases a series of heavy tasks such as dismantling and
+
+    processing old meters, and purchasing and installing
+
+    new meters, but also wastes financial resources. This
+
+    ENERGY METERS
+
+    Research on the monitoring
+
+    method of intelligent
+
+    energy meter operation
+
+    status based on big data
+
+    analysis technology
+
+    LIU JING, YU HAIBO, CHEN TIANYANG,
+
+    CHEN HAO, GAO BO
+
+    China Electric Power Research Institute,
+
+    P.R. China
+
+    34'
+  page_mapped: true
+- page: 38
+  text: '35
+
+    2 Basic principles
+
+    2.1 Basic model
+
+    For low-voltage substation areas, a substation area is an
+
+    area powered by a transformer, usually corresponding to
+
+    a substation area master meter and multiple user
+
+    meters. The metering point at M0 in the substation area
+
+    master meter provides energy input for the metering
+
+    points at M1,M2,…Mn for the next level of user meters.
+
+    Currently, most research on measurement point
+
+    anomalies is based on this topology [7-9], as shown in
+
+    Figure 1.
+
+    Based on the subordinate relationship of household
+
+    transformers in the substation area and the law of
+
+    energy conservation [10-11], the total and partial
+
+    electricity consumption relationship can be obtained,
+
+    which is “the total meter power supply in the substation
+
+    area = the sum of actual electricity consumption in each
+
+    sub meter + line loss + fixed loss in the substation area”.
+
+    The mathematical relationship is expressed as follows:
+
+    (1)
+
+    Where y(i) represents the total meter power supply
+
+    measurement value for the measurement period i; Φj
+
+    (i)
+
+    represents the electricity consumption measurement
+
+    value of sub meter j for the measurement period i; ej
+
+    represents the estimated measurement error of measurement point j; p represents
+    the total number of sub
+
+    meters in the substation area; LL(i) represents the line
+
+    loss within the metering period i of the substation area;
+
+    e0 represents the fixed loss in the substation area.
+
+    can also cause a large amount of waste of accurately
+
+    measured energy meters, which is not conducive to
+
+    resource conservation. In addition, failure to detect
+
+    damage to the operating energy meter in a timely
+
+    manner also affects fair trading.
+
+    In October 2020, the China State Administration for
+
+    Market Regulation printed and distributed the
+
+    “Announcement of the State Administration of Market
+
+    Supervision on Adjusting the Catalogue of Measuring
+
+    Instruments Subject to Compulsory Management”,
+
+    which proposed to change the regulation on the
+
+    verification cycle of electric energy meters from “all
+
+    periodic verification” to “domestic electric energy
+
+    meters, first time mandatory calibration, limited use,
+
+    expiration rotation or extension based on meter status”.
+
+    The research direction of this article complies with
+
+    Chinese laws and regulations and with the requirements
+
+    for electricity meter quality supervision, and is an
+
+    important reference for the transformation of China’s
+
+    intelligent electricity meter supervision mode.
+
+    At present, China has built the world’s largest
+
+    electricity consumption information collection system
+
+    [2-3], making it possible to remotely evaluate and
+
+    diagnose the status of smart electricity meters. This
+
+    article proposes a method for evaluating and replacing
+
+    the operating status of smart energy meters based on
+
+    real-time collected user electricity consumption data,
+
+    which is based on big data analysis technology. The
+
+    method monitors the operating status of smart energy
+
+    meters in real time, promotes “on-line monitoring,
+
+    accurate analysis and judgment, status evaluation, and
+
+    inaccurate replacement” of smart energy meters,
+
+    establishes a mechanism of “enterprise self-control, user
+
+    supervision, and government supervision”, and provides
+
+    a new legal monitoring mode for measuring instruments. Not only has it saved energy
+    meter replacement
+
+    costs for China, but it has also effectively reduced
+
+    electronic waste pollution [4-6].
+
+    Figure 1: Schematic diagram of the total and part relationship in the substation
+    area'
+  page_mapped: true
+- page: 39
+  text: '36
+
+    to Kirchhoff’s law in the figure, and it is assumed that all
+
+    users in the substation area are resistive loads.
+
+    Next, we will derive the line loss of the substation
+
+    area as shown in Figure 2. Assuming the time period t is
+
+    very short, the line loss LL generated in the schematic
+
+    substation area of Figure 2 during this period is:
+
+    (3)
+
+    Due to the large fluctuations in current and the small
+
+    fluctuations in voltage and power factor, the current is
+
+    written as follows:
+
+    (4)
+
+    Substitute formula (4) into formula (3) to obtain:
+
+    (5)
+
+    Wherein, αjk represents the equivalent resistance of
+
+    each branch in the substation area and is an
+
+    undetermined constant. Due to the fact that
+
+    (1–ej
+
+    )(1–ek)αjk is a constant, so its entirety is denoted as
+
+    βjko. In summary, for a substation area with P user
+
+    meters, the line loss within time period t should be:
+
+    (6)
+
+    When this period t is the frequency of HPLC highfrequency collection for 15 minutes,
+    the line loss LL(i)
+
+    on the day i of the substation area is equal to the sum of
+
+    the line losses generated by 96 15-minute periods on the
+
+    day i. Applying the above expression (6) to each
+
+    15-minute period, the line loss expression for a general
+
+    substation area can be obtained as follows:
+
+    (7)
+
+    The measurement value of the total meter power
+
+    supply y(i) and sub meter electricity consumption Φj
+
+    (i)
+
+    are known quantities, and the measurement error ej and
+
+    fixed loss e0 are undetermined constants. The expression
+
+    of line loss LL(i) is the most crucial part of this equation
+
+    and is also the focus of various studies [7-8,12]. In
+
+    reference [7], the line loss LL(i) is expressed as the
+
+    product of the power supply y(i) and the line loss rate ey,
+
+    where the line loss rate ey is an undetermined constant,
+
+    expressed in mathematical equation as:
+
+    (2)
+
+    Reference [8] regards line loss as system noise and
+
+    uses filtering methods to filter it out reasonably. In
+
+    reference [12], the line loss in the model is treated as an
+
+    implicit variable, and various variables in the model are
+
+    estimated through iterative calculations based on the
+
+    maximum likelihood estimation rule.
+
+    2.2 Optimization of line loss estimation
+
+    Due to the frequent and drastic changes in low voltage
+
+    substation area line losses under actual operating
+
+    conditions, especially when there are significant
+
+    changes in substation area power supply, significant
+
+    changes in electricity consumption characteristics of
+
+    electricity users, or large electricity users at the edge of
+
+    the substation area, the assumed condition in
+
+    formula (2) that “the line loss rate in the substation area
+
+    is a stable constant” deviates significantly from reality.
+
+    Since formula (1) is based on the law of energy
+
+    conservation in the substation area, if the line loss fitting
+
+    is not accurate, it will inevitably affect the error solution
+
+    of the user meters in the model [8-9,12-17].
+
+    At present, the high-frequency data collection
+
+    capability of HPLC can achieve the collection of
+
+    electricity meter operation data every 15 minutes, which
+
+    means there are 96 points of data per day, which is
+
+    conducive to further optimizing the estimation of line
+
+    losses. This article is based on high-frequency data
+
+    acquisition and Kirchhoff’s law to optimize the
+
+    modeling of substation area line losses, which is represented as a physical quantity
+    related to the quadratic
+
+    term of user electricity consumption. Specifically, this
+
+    paper deduces the line loss term LL(i) from the tree
+
+    structure topology diagram of the substation area shown
+
+    in Figure 2, and summarizes the line loss expression
+
+    form of the general substation area, where U0 represents
+
+    the voltage at the total meter of the substation area, U1,
+
+    U2 and U3 represent the voltage at the three sub meters,
+
+    and R represents the line impedance. The current
+
+    relationship of each branch has been marked according'
+  page_mapped: true
+- page: 40
+  text: '37
+
+    tion platform, the accuracy of model calculations under
+
+    various operating conditions on site, such as different
+
+    electricity load characteristics, different substation area
+
+    line losses, different current fluctuations, different
+
+    accuracy of total meters, different scale and type of
+
+    substation areas, were fully simulated. The applicability
+
+    of the model was verified in the simulation environment.
+
+    This simulation verification includes a total of 303
+
+    substation areas, covering various typical electricity
+
+    consumption environments. Based on the real highfrequency data of these substation
+    areas, the simulation
+
+    data of the substation areas are simulated and
+
+    generated. By adjusting the metering value of the
+
+    electricity meter by simulation and conducting blind
+
+    testing verification of the adjusted electricity
+
+    consumption at each metering point (blind testing:
+
+    increasing or decreasing the electricity consumption at a
+
+    certain metering point to simulate the out of tolerance),
+
+    the error of the electricity meter is calculated.
+
+    3.1.1 Simulation data design
+
+    Based on the topology and real high-frequency data of
+
+    the 303 substation areas mentioned above, simulate the
+
+    simulation data of the pilot substation areas in the
+
+    simulation laboratory. The specific simulation process is
+
+    as follows:
+
+    (1) Set the substation area topology and line
+
+    parameters (which can be substituted for on-site
+
+    verification of topology structure, phase, and line
+
+    parameters, or specified from a typical topology
+
+    library);
+
+    (2) Recalculate the operating data of the substation
+
+    area by assuming conditions (such as zero
+
+    measurement error, completely consistent
+
+    collection clock, and constant user load in the
+
+    collection area). Based on the simulated physical
+
+    topology of the substation area and user electricity
+
+    consumption, recalculate and generate the highfrequency electricity data of the
+    substation area
+
+    total meter:
+
+    Once the power supply topology of the substation
+
+    area is determined, the resistance of each branch in the
+
+    substation area has been determined, so it is reasonable
+
+    to establish a system of equations for solving with this
+
+    βjk as an undetermined constant.
+
+    In summary, substituting equation (7) into equation
+
+    (1) we can obtain the expression of the energy
+
+    conservation equation for the i-th day under general
+
+    substation areas as follows:
+
+    (8)
+
+    Where Φj
+
+    (im), U(im) and cosφj
+
+    (im) respectively
+
+    represent the actual electricity consumption, voltage,
+
+    and power factor of the j-th user within the m-th
+
+    15 minutes of the i-th day. By accumulating highfrequency operating data of the
+    total table and user sub
+
+    meters for N days, a system of N equations can be
+
+    established, which is a linear equation system that can
+
+    be solved using commonly used linear regression
+
+    methods.
+
+    3 Model validation
+
+    This article verifies the effectiveness of the model
+
+    through simulation verification and on-site measurement.
+
+    3.1 Simulation environment verification
+
+    This article describes corresponding experiments
+
+    through laboratory equipment, scientifically sets up
+
+    various influencing factors involved in the model,
+
+    configures different parameter files, and efficiently
+
+    simulates the electricity consumption behavior of
+
+    different users under different working conditions in the
+
+    low-voltage substation area. By constructing a simulaFigure 2: Topological diagram
+    of the tree structure in the low voltage substation area'
+  page_mapped: true
+- page: 41
+  text: '38
+
+    3.2.1 Disassembly detection verification
+
+    (1) Verify the selection of electricity meters
+
+    This article comprehensively considers factors such as
+
+    installation time, operating environment, and meter
+
+    type, and conducts verification work on disassembled
+
+    meters. Among them the installation time covers all
+
+    installation years, and the operating environment covers
+
+    typical extreme environments such as high cold, high
+
+    damp heat, high altitude, and high salt mist. The meter
+
+    type covers multiple aspects such as single three-phase,
+
+    different communication methods, different accuracy
+
+    levels, and manufacturers.
+
+    (2) Verification of electricity meter detection
+
+    According to the verification regulation of JJG596-2012
+
+    “Electronic AC Energy Meters”, the basic error of the
+
+    electric energy meter is verified [1]. Since the model
+
+    calculates the error generated by the actual load of the
+
+    electric energy meter during operation, referring to the
+
+    error calculation method for operation quality
+
+    inspection in Section 8.4 of DL/T448-2016 “Technical
+
+    Management Regulations for Electric Energy Measurement Devices” [18], three points
+    are selected as the load
+
+    points for error calibration: Imax, Ib, and 0.2 Ib with a
+
+    power factor of 1.0. The error values of each calibration
+
+    point are weighted and averaged as the error of the
+
+    electric energy meter, namely:
+
+    (9)
+
+    (3) Evaluation of validation results
+
+    The disassembled electricity meter shall be tested
+
+    according to the above method, and take “the missing
+
+    detection rate of the evaluable electricity meter shall not
+
+    exceed 0.1 %” as the verification passing standard.
+
+    Missing detection rate = number of electricity meters
+
+    mistakenly judged as qualified due to non-conformity/
+
+    number of evaluable electricity meters participating in
+
+    validation * 100 %. Based on the current verification
+
+    regulations, measuring points with a long-term average
+
+    daily load less than 0.1 Ib will not be evaluated
+
+    temporarily. Once there is a stable load greater than
+
+    0.1 Ib, they can be included in the evaluation range of
+
+    operating error after running for a certain period of
+
+    time.
+
+    (4) Disassembly verification results
+
+    A total of 20 053 electricity meters were dismantled and
+
+    verified, including electricity meters from all installation
+
+    years from 2010 to 2019. Among them, a total of 5 126
+
+    (2.1) Copy the high-frequency active and reactive
+
+    power data of all sub meter users in the
+
+    substation area, and copy the high-frequency
+
+    voltage data of the total meter in the
+
+    substation area;
+
+    (2.2) Replace the simulated current of the user
+
+    with the average value obtained from the
+
+    calculation of active and reactive power
+
+    under the aforementioned assumed conditions;
+
+    (2.3) In the set substation area topology, calculate
+
+    the comprehensive current of each phase line
+
+    to obtain the line loss value of each branch
+
+    and the voltage value of each sub meter;
+
+    (2.4) Obtain the high-frequency electricity
+
+    consumption simulation data of the total
+
+    meter from the line losses of each branch and
+
+    the electricity consumption of each sub
+
+    meter.
+
+    3.1.2 Simulation data validation
+
+    According to the simulation experiment, a total of
+
+    12 415 meters from 303 substation areas were
+
+    simulated, and the electrical load was not less than 0.1 Ib
+
+    (according to the regulations of DL/T448-2016 “Technical Management Regulations
+    for Electric Energy
+
+    Measurement Devices” [18], Ib is the rated current value,
+
+    and most residential users can reach a load of 0.1 Ib).
+
+    Among them, the user meter in the low-voltage
+
+    substation area is usually a level 2 meter (with an error
+
+    of ± 2 %). Set small amplitude out of tolerance of ± 3 %
+
+    and ± 5 % for blind testing to verify the effectiveness of
+
+    the model. The statistical results are detailed in Table 1.
+
+    The validation results indicate that for electricity
+
+    meters with a power load greater than 0.1 Ib, the model
+
+    can achieve full detection when the out of tolerance is
+
+    ±5 %; For meters with a power load greater than 0.3 Ib,
+
+    the model can achieve full detection when the out of
+
+    tolerance is ± 3 %, indicating the effectiveness of the
+
+    model.
+
+    3.2 Field measurement and verification
+
+    The on-site verification adopts a combination of
+
+    disassembly detection verification and blind sample
+
+    inspection verification (i.e. installing a known out of
+
+    tolerance meter in the actual substation area) to verify
+
+    the applicability of the model in large-scale engineering
+
+    applications in this article.'
+  page_mapped: true
+- page: 42
+  text: '39
+
+    verification results, and the model has a zero missing
+
+    detection rate for evaluable energy meters.
+
+    3.2.2 Blind sample hanging verification
+
+    Blind sample hanging verification is the process of
+
+    installing an energy meter with known out of tolerance
+
+    into the substation area participating in verification as a
+
+    “blind sample”. By identifying the blind sample energy
+
+    meter, the applicable conditions for the engineering
+
+    application of the model are verified. 68 substation areas
+
+    were selected for this blind sample hanging validation,
+
+    with one blind sample meter installed in each substation
+
+    area. The error limits of the blind sample meter were ±
+
+    electricity meters were installed before 2012, accounting
+
+    for 25.56 % of the total, covering the top ten manufacturers in terms of market
+    share and various typical
+
+    extreme operating environments. There are 12 629
+
+    electricity meters that can be evaluated by the model,
+
+    accounting for 62.98 % of all verified electricity meters.
+
+    Among them, the calculation results of the error on-line
+
+    monitoring model are 12 407 normal meters and 222
+
+    abnormal meters. The laboratory calibration error of
+
+    two single-phase electricity meters is unqualified. By
+
+    monitoring model calculation and evaluation, all model
+
+    outputs are out of tolerance meters. Refer to Table 2 for
+
+    details.
+
+    By comparing the verification results of the dismantled energy meter with the
+    model calculation output
+
+    results, the model output is consistent with the
+
+    Table 1: Summary of simulation model validation results
+
+    Table 2: Comparison of output between electric energy meter calibration out-of-tolerance
+    meter and model
+
+    Table 3: Statistics of blind sample hanging detection results'
+  page_mapped: true
+- page: 43
+  text: '40
+
+    “expiration verification” mode of smart energy meters.
+
+    It can quickly calculate the operation error of smart
+
+    energy meters without power outage, achieve on-line
+
+    monitoring and accurate judgment of smart energy
+
+    meters, and change “periodic verification” to “state
+
+    replacement”.
+
+    By the end of 2022, 25 provincial-level market supervision and management departments
+    in China have
+
+    issued local regulations related to the evaluation of the
+
+    status of smart energy meters. A total of 91.4938 million
+
+    smart energy meters have been delayed in use.
+
+    Calculated based on the unit price of smart energy
+
+    meters of about 300 yuan (purchase cost of 200 yuan,
+
+    disassembly cost of 100 yuan), the cumulative savings in
+
+    replacement funds are about 27.4 billion yuan. According to the calculation of
+    approximately 200 g of electronic waste generated when each electric energy meter
+
+    is scrapped, a cumulative reduction of 18 300 tons of
+
+    electronic waste has been achieved, promoting resource
+
+    intensive utilization, avoiding transaction disputes,
+
+    effectively ensuring fair and just measurement,
+
+    improving the quality of power supply services, and
+
+    enhancing customer satisfaction.
+
+    4.2 Future outlook
+
+    In recent years, the technological progress and rapid
+
+    development of the power industry and smart grid have
+
+    driven the prosperity of the electricity metering market,
+
+    and the smart energy meter market has shown a rapid
+
+    growth trend. The intelligent energy meter operation
+
+    quality monitoring technology proposed in this article,
+
+    as an effective technology for on-line supervision of
+
+    power supply networks, can technically achieve realtime monitoring and evaluation
+    of the performance of
+
+    intelligent energy meters throughout their entire life
+
+    cycle, thereby providing data support and guidance for
+
+    the production, installation, operation, maintenance
+
+    and other aspects of intelligent energy meters.
+
+    According to PR Newswire data, the global smart energy
+
+    meter market will be about $11.4 billion in 2022, and is
+
+    expected to reach $15.2 billion by 2026, with a
+
+    compound annual growth rate of 6.7 %. The global
+
+    smart energy meter coverage will further increase,
+
+    which will increase the possibility of global promotion
+
+    of smart energy meter operation status monitoring
+
+    methods based on big data analysis, and have positive
+
+    significance and value for the construction of the global
+
+    smart grid. This can be used as a reference for the OIML
+
+    to improve the quality supervision system of electricity
+
+    meters, and provide an effective means of support for
+
+    the global low-carbon economy and green energy.
+
+    5 % and ± 3 %, and the installation conditions were that
+
+    the daily average load was ≥ 0.1 Ib. The statistical
+
+    analysis of the blind sample results is shown in Table 3.
+
+    From Table 3 it can be seen that the model can detect
+
+    all ±3 % of the blind sample meters when the daily
+
+    average electricity consumption is above 0.3 Ib; and is
+
+    capable of detecting all ± 5 % of the blind sample meters
+
+    at an average daily electricity level of 0.1 Ib or above. The
+
+    verification results of the blind sample meter installation are consistent with
+    the simulation results.
+
+    3.3 Summary
+
+    Through large-scale dismantling and verification of
+
+    electricity meters and blind sample verification, it has
+
+    been shown that the intelligent electricity meter status
+
+    evaluation technology based on remote on-line
+
+    monitoring and big data analysis has engineering
+
+    practicality conditions, and its evaluation results meet
+
+    the standard of evaluable electricity meter missing
+
+    detection rate not exceeding 0.1 %.
+
+    4 Applications and prospects
+
+    With the advancement of energy meter component
+
+    technology and manufacturing processes, the quality
+
+    level and actual lifespan of smart energy meters have
+
+    significantly improved. By implementing supervision
+
+    through the operation quality monitoring technology of
+
+    smart energy meters, the quality and service brought by
+
+    extending the operation time of energy meters can be
+
+    effectively controlled.
+
+    4.1 Application situation
+
+    Since 2019, the State Grid Corporation of China Limited
+
+    has established an intelligent energy meter status
+
+    evaluation system. Based on the technology of
+
+    intelligent energy meter status evaluation and
+
+    replacement, a closed-loop management process and
+
+    vertical maintenance system for abnormal alarm,
+
+    analysis, dispatch, handling, and evaluation have been
+
+    constructed, ensuring the timeliness of abnormal
+
+    disposal.
+
+    So far, this technology product has covered 28
+
+    provinces (autonomous regions, municipalities directly
+
+    under the Central Government) in China, achieving
+
+    daily monitoring of the status of 550 million smart
+
+    energy meters, and greatly improving the original'
+  page_mapped: true
+- page: 44
+  text: '41
+
+    [10] ZHENG Xiaoping, HAN Xiaojun, XU Yong, ZENG
+
+    Xianyou, ZHAO Yantao. Research on Error Selfmonitoring Technology Based on Operating
+    Electricity
+
+    Meter[J]. Electrical Measurement and Instrumentation,
+
+    2022, 59(08): 187-195.
+
+    [11] LIU Fangxing, LIANG Chengbin, HE Qing. Remote
+
+    Malfunctional Smart Meter Detection in Edge
+
+    Computing Environment[J]. IEEE Access, 2020,
+
+    8:67436-67443.
+
+    [12] CHEN Hao, DU Xingang, GE Dehui, YU Haibo.
+
+    A Novel Error Estimation Methodology for Power
+
+    Meters Based on the Expectation-maximization
+
+    Algorithm[J]. China Measurement &Test, 2023, 49(03):
+
+    47-52.
+
+    [13] Du Xingang, Zhao Bing, Ge Dehui, Li Yajie. Abnormal
+
+    user identification in substation area based on
+
+    restricted ridge regression model [S], World Scientific,
+
+    2023, 17(02):17-21.
+
+    [14] LU Da, LIN Fantao, BAI Jingfen. Synchrophasor
+
+    Estimation Using Three-Quarter Fundamental Period
+
+    Least Squares[J]. Power System Technology, 2015,
+
+    39(04): 1139-1145.
+
+    [15] LI Ning, ZHANG Wei, GUO Zelin, YUAN Tiejiang, HAN
+
+    Xinlei. Fault prediction of intelligent electricity meter
+
+    based on multi- classification machine learning
+
+    model[J]. Electrical and Energy Management
+
+    Technology, 2022, 0(02): 6-11.
+
+    [16] LI Guangzhen, LIU Wenying, YUN Huizhou, GAO
+
+    Yuhua. A New Date Preprocessing Method for Bus Load
+
+    Forecasting[J]. Power System Technology, 2010, 34(02):
+
+    149-154.
+
+    [17] DIAO Yinglong, SHENG Wanxing, LIU Keyan, HE
+
+    Kaiyuan, MENG Xiaoli. Research on Online Cleaning
+
+    and Repair Methods of Large-Scale Distribution
+
+    Network Load Data[J]. Power System Technology, 2015,
+
+    39(11): 3134-3140.
+
+    [18] Technical administrative code of electric energy
+
+    metering. DL/T448-2016: National Energy
+
+    Administration, 2016.
+
+    5 References
+
+    [1] Electrical Meters for Measuring Alternating-current
+
+    Electrical Energy. JJG 596-2012: General
+
+    Administration of Quality Supervision, Inspection and
+
+    Quarantine of the People’s Republic of China, 2012.
+
+    [2] YANG Chunbo, LING Song. Smart Grid Analysis and
+
+    Visualization Based on Big Data Framework[J]. Chinese
+
+    Journal of Electron Devices, 2020, 43(05): 1004-1009.
+
+    [3] BAO Fu, HUANG Zuyuan. Intelligent Analysis Method
+
+    for Energy Consumption of Large Customers Based on
+
+    Stream Computing[J]. Power System Protection and
+
+    Control, 2021, 49(11): 148-154.
+
+    [4] JIN Yangxin. Electrical Power Meter Error Overproof
+
+    Calculation Model Based on Fuzzy Neural Network[J].
+
+    Power System Technology,2019,43(06):1962-1968.
+
+    [5] WU Wei. Market capacity forecast and prospect analysis
+
+    of international smart meter industry [J]. Market
+
+    Research, 2015 (01): 43-45.
+
+    [6] GE Xiaoxu, ZHANG Yu. Development Prospect Analysis
+
+    and Market Capacity Prediction of Internet Plus Smart
+
+    Meters[J]. Heilongjiang Electric Power, 2020, 42(01):
+
+    56-60.
+
+    [7] QIU Huadong, WANG Weifeng, CHEN Hao, LIU Jing,
+
+    SHUAI Jinrong, LI Qinqin, QIAN Gensheng. Study on
+
+    Remote Diagnosis Model of Anomaly About
+
+    Measurement Point Based on AMI Data[J]. Power
+
+    System Technology, 2018, 42:1-6.
+
+    [8] KONG Xiangyu, MA Yuying, LI Ye, WANG Chengshan,
+
+    ZHAO Xin. Remote Estimation Method for
+
+    Measurement Error of Smart Meter Based on Limited
+
+    Memory Recursive Least Squares Algorithm[J].
+
+    Proceedings of the CSEE, 2020, 40(07): 2143-
+
+    2151+2394.
+
+    [9] CHEN Hao, QIAO Yanan, LIU Jing, LI Yang, YANG
+
+    Ting. Analysis Method for Operation Error of Smart
+
+    Meter Considering Ill-Conditioned Model[J]. Electric
+
+    Power Construction, 2020, 41(02): 94-100.
+
+    Liu Jing Yu Haibo Chen Tianyang Chen Hao Gao Bo
+
+    The Authors'
+  page_mapped: true
+- page: 45
+  text: '1 Abstract
+
+    A power metrology laboratory is an important part of
+
+    the basic guarantee and supporting role of measurement. But it has a low degree
+    of detection automation,
+
+    insufficient measurement data sharing and other
+
+    problems, resulting in hidden laboratory management
+
+    dangers and integrity risks. The advent of the digital age
+
+    and the development of information technology,
+
+    together with the digital transformation of power
+
+    metrology laboratory has become an inevitable trend.
+
+    In order to improve the efficiency of the inspection
+
+    process and improve the quality of laboratory
+
+    management, the construction framework of a power
+
+    metrology intelligent laboratory is proposed, the control
+
+    and data sharing methods of power metering equipment
+
+    are studied, the application mode of digital calibration
+
+    certificates in the power industry is explored, the value
+
+    of measurement data to support measurement
+
+    supervision is explored, and the construction of power
+
+    metrology intelligent laboratories and other industries
+
+    in various countries provides theoretical and technical
+
+    references.
+
+    Keywords: power metrology intelligent laboratory;
+
+    digital transformation; informatization; construction
+
+    framework
+
+    2 Introduction
+
+    The International Bureau of Metrology (BIPM) and the
+
+    International Organization of Legal Metrology (OIML)
+
+    declared the theme of World Metrology Day 2022 as
+
+    ‘Metrology in the Digital Era’ [1].
+
+    It is proposed to establish an international unit
+
+    system digital framework, promote the digital transformation of measurement, and
+    support the healthy
+
+    development of the digital economy. It is foreseeable
+
+    that the digital transformation of measurements will be
+
+    a major and far-reaching change, which will play a
+
+    greater role in the healthy development of the global
+
+    digital economy[2].
+
+    The power metrology laboratory conducts operations such as verification, calibration,
+    and testing of
+
+    power measurement equipment to ensure the accuracy
+
+    and reliability of electrical quantities, which is the
+
+    technical support for scientific research innovation and
+
+    industrial development in the power industry. Effective
+
+    management and resource utilization of power
+
+    metrology laboratories not only reflect the strength of a
+
+    laboratory’s software and hardware, but also serve as an
+
+    important means for the laboratory to practice legal
+
+    metrology. With the increase in laboratory tasks, power
+
+    metrology laboratories in various countries have
+
+    encountered problems such as a low degree of detection
+
+    automation, insufficient equipment and data sharing,
+
+    and a low level of management informatization; the data
+
+    is time-consuming and is prone to error, and also there
+
+    are management risks and reputation risks.
+
+    In view of the above problems, it is proposed to use
+
+    the Internet of Things (IoT) and other technologies to
+
+    build an intelligent platform for power metrology laboratories. The platform includes
+    a three-tier architecture
+
+    consisting of a perception layer, a network layer, and an
+
+    application layer, which together promote the
+
+    coordination of laboratory personnel, equipment and
+
+    other elements. Relying on the intelligent platform, the
+
+    visualization, automation and paperless laboratory
+
+    detect business are realized, and the informatization
+
+    and intelligence of laboratory management are realized.
+
+    3 Construction content of a power metrology
+
+    intelligent laboratory
+
+    The main workflow of the traditional power metrology
+
+    laboratory can be defined as follows: for the measured
+
+    equipment, personnel operate the equipment to carry
+
+    out detection work, and issue a certificate according to
+
+    the test results. The above workflow involves the fiveelement theory of “human,
+    machine, material, method
+
+    and environment” in the field of laboratory management, and produces corresponding
+    personnel
+
+    management, equipment management, material
+
+    management, sample and system management, and
+
+    environmental control requirements.
+
+    The standard ISO/IEC 17025 “General requirements
+
+    for the competence of testing and calibration
+
+    POWER METROLOGY
+
+    Construction and
+
+    application of a power
+
+    metrology intelligent
+
+    laboratory
+
+    JING MENG, XIAOMENG DUAN, JINGFEN BAI,
+
+    YUBO YANG, BO GAO, HAO CHEN
+
+    China Electric Power Research Institute,
+
+    P.R. China
+
+    42'
+  page_mapped: true
+- page: 46
+  text: '43
+
+    3.1 Power metrology intelligent laboratory
+
+    architecture
+
+    The above standards and guidelines have improved the
+
+    informatization level of the laboratory, but there are still
+
+    some problems in the operation and management of the
+
+    power metrology laboratory.
+
+    The number and variety of power metering
+
+    equipment, the interface and communication mode of
+
+    the equipment are diverse, the operation of the
+
+    equipment and the issuance of the report need to be
+
+    manually input, and the degree of automation of the
+
+    laboratory to carry out the detection activities is low.
+
+    The application mechanism of laboratory resources and
+
+    data sharing is vague, and data sharing lacks real-time
+
+    performance. Laboratory quality supervision and
+
+    control and other quality system management mainly
+
+    rely on manual experience, and so there are security
+
+    risks.
+
+    In response to the above issues, this article proposes
+
+    to use technologies such as the Internet of Things [7-8],
+
+    digital twins [9], and digital calibration certificates to an
+
+    intelligent platform for power metrology laboratories.
+
+    The platform includes a three-layer architecture of
+
+    perception layer, network layer, and application layer, as
+
+    shown in Figure 1:
+
+    The role of the perception layer is to collect
+
+    information on laboratory equipment, personnel, and
+
+    laboratories” stipulates the general requirements for
+
+    laboratory capability, fairness and consistent
+
+    operation[3]. This standard is also applicable to the
+
+    management of power metrology laboratories. For the
+
+    representation of measured values, a data model based
+
+    on the SI units was designed in the European research
+
+    project known as SmartCom 17IND02 [4-6] and a
+
+    prototypical XML data exchange format was developed
+
+    that ensures machine readability. This machine readable
+
+    certificate is called a digital calibration certificate
+
+    (DCC).
+
+    The development and application of DCCs promote
+
+    the transformation of traditional paper calibration
+
+    certificates to machine-readable documents. The
+
+    standard IEEE 1876 “IEEE standard for networked
+
+    smart learning objects for online laboratories”defines
+
+    the method of intelligent interactive learning objects for
+
+    storing, retrieving and accessing online laboratories and
+
+    related data. IEEE 1876 defines the online laboratory
+
+    (Lab) as ‘a laboratory as a service’(LaaS), and also
+
+    defines a standard interface to integrate the online
+
+    laboratory as an intelligent learning object into the
+
+    learning environment and learning object library. The
+
+    guideline ASTM E1578-2018 describes the laboratory
+
+    information processing, which is suitable for the
+
+    development and application of laboratory information
+
+    management systems (LIMS), laboratory execution
+
+    systems(LES), laboratory information systems (LIS),
+
+    and other information systems.
+
+    Figure 1: Intelligent laboratory platform'
+  page_mapped: true
+- page: 47
+  text: '44
+
+    perception of the laboratory is realized. Through the
+
+    control of the equipment and the electronic design of the
+
+    laboratory testing business process, digital calibration
+
+    certificate and mobile terminal application, the
+
+    automation of laboratory testing is achieved.
+
+    3.2.1 Access and control methods for the
+
+    equipment
+
+    To build a laboratory perception layer, the first step is to
+
+    solve the connection problem of the different
+
+    measurement equipment in the laboratory. The
+
+    mainstream multimeter and oscilloscope meters in the
+
+    power metrology laboratory use the GPIB interface and
+
+    Standard Commands for Programmable Instruments
+
+    (SCPI) instruction, such as Fluke, Keysight, and
+
+    Tektronix’s multimeter using SCPI instruction.
+
+    Commonly used standard energy meters, transformers,
+
+    and other equipment often use RS-232 interfaces, and
+
+    Modbus protocols; some new intelligent equipment also
+
+    uses Ethernet interfaces. Based on the current situation
+
+    of different interfaces and communication protocols for
+
+    power metering equipment, in order to achieve automatic control and testing process
+    management of the
+
+    equipment, it is necessary to modify and optimize the
+
+    existing equipment. The implementation methods
+
+    include protocol conversion, WebService, database
+
+    connection, and reading or image data recognition, as
+
+    shown in Figure 2. For newly added equipment, digital
+
+    access and data exchange of power laboratory measurement equipment can be achieved
+    through unified
+
+    software development and unified protocols.
+
+    the environment, and to collect and package data
+
+    such as laboratory environmental variables and
+
+    equipment status to the network layer.
+
+    The network layer solves the problem of
+
+    heterogeneous fusion of equipment and data, and
+
+    standardizes the data collected by the perception layer
+
+    and then transmits it to the application layer.
+
+    The application layer integrates the management of
+
+    various business tasks such as the receiving and
+
+    sending equipment, detection tasks, digital certificates, measurement technology
+    institutions, equipment management, personnel team building and
+
+    management, quality planning, measurement data
+
+    analysis and management. The application layer also
+
+    has functions such as intelligent warning, automatic
+
+    reporting, detection process monitoring, and
+
+    equipment status monitoring.
+
+    The control and supervision of the detection
+
+    business process of the power metrology laboratory are
+
+    realized, which solves the problem of the low degree of
+
+    detection automation and can significantly improve the
+
+    laboratory management efficiency.
+
+    3.2 Comprehensive perception and detection
+
+    automation
+
+    The multi-dimensional perception based on the IoT is
+
+    the sense of the intelligent laboratory. By collecting the
+
+    data information of laboratory equipment, the environment, personnel and other
+    elements, a comprehensive
+
+    Figure 2: Three ways of laboratory equipment interconnection'
+  page_mapped: true
+- page: 48
+  text: '45
+
+    3.3 Data sharing and intelligent applications
+
+    The power metrology intelligent laboratory applies big
+
+    data technology, connecting all elements of the
+
+    laboratory, and providing data support for intelligent
+
+    applications. For example, for paper or electronic
+
+    reports retained in history, text image information
+
+    recognition technology and natural language processing
+
+    technology are applied to realize digital storage and
+
+    structured storage of multi-type report information such
+
+    as paper and image. Laboratory personnel can quickly
+
+    track the whole life cycle data of the equipment, retrieve
+
+    the verification certificate and other data of the
+
+    laboratory equipment in recent years, and provide the
+
+    basis for querying the verification quality and the
+
+    running state of the measuring equipment.
+
+    The intelligent laboratory is oriented to heterogeneous systems and various API
+    interfaces, and
+
+    regularly collects discrete data generated by various
+
+    terminals and sensors. The basic data is processed and
+
+    converted into a unified standard format. After the data
+
+    is structured, the models of personnel dynamics, equipment use dynamics, environmental
+    real-time status, and
+
+    equipment quality evaluation are formed through data
+
+    analysis, rational allocation of personnel and equipment, accurate evaluation
+    of its benefits, and evidencebased personnel assessment. By optimizing the
+
+    allocation of funds, it provides data support for the
+
+    expenditure of purchase and maintenance funds,
+
+    making the allocation of funds more fair and scientific.
+
+    Inappropriate arrangements are corrected to form a
+
+    more reasonable medium-and long-term planning
+
+    through in-depth analysis of the data.
+
+    4 Application and effectiveness
+
+    Based on the three-tier architecture of the perception
+
+    layer, network layer and application layer, an
+
+    intelligence laboratory platform is built in the State Grid
+
+    Corporation of China, forming a digital business chain
+
+    of collecting data, collecting information and forming
+
+    decision-making. Its application has achieved good
+
+    results.
+
+    4.1 Laboratory visualization
+
+    The protocols of electrical energy standard equipment
+
+    such as ZERA-MTS320, Radian-RS913, and GeningYC1893D in the laboratory were analyzed
+    and converted
+
+    based on digital twin technology and IoT; modeling and
+
+    3.2.2 Environment control
+
+    A good laboratory environment is of great significance
+
+    to the laboratory [10]. Intelligent devices such as sensors
+
+    and data collectors are used to monitor the laboratory
+
+    environmental parameters. Equipment such as temperature and humidity sensors,
+    intelligent sockets, infrared
+
+    remote control equipment, humidifiers, and exhaust
+
+    fans are connected through edge networks. According to
+
+    the data obtained by the sensor, it is judged whether the
+
+    current environment meets the detection conditions,
+
+    and the equipment control or early warning message is
+
+    pushed to the laboratory personnel in time. If necessary,
+
+    safe operations such as automatic power cut off can be
+
+    adopted to realize the monitoring and control of
+
+    environmental parameters such as temperature, humidity,
+
+    light and air pressure in the laboratory.
+
+    3.2.3 Application of DCC
+
+    Based on the design specification of DCC, the elements
+
+    and structure of its measurement results part are
+
+    extended, and the electromagnetic measurement metadata model is designed to meet
+    the digital needs of the
+
+    calibration and detection business of all values of the
+
+    electromagnetic field detection carried out by the power
+
+    metrology laboratory. At the same time, the data
+
+    obtained by the perception layer is used to establish the
+
+    digital calibration certificate generation, analysis,
+
+    verification and reading related components in the
+
+    application layer, so as to realize the computer
+
+    readability and verifiability of the digital calibration
+
+    certificate.
+
+    3.2.4 Application of a mobile terminal
+
+    The mobile application is not only the window of the
+
+    content and value of the intelligent laboratory, but also
+
+    the forefront of the communication between users,
+
+    experimental personnel and the power metrology
+
+    laboratory. Mobile applications can be implemented by
+
+    using web pages, mini programs, or specialized APP.
+
+    Mobile applications have changed the customer service
+
+    mode, providing online appointments, progress
+
+    tracking, report queries and other services to gain
+
+    customer trust. The intelligent laboratory develops
+
+    special APP to meet the needs of internal information
+
+    query and equipment management control, reads and
+
+    calls data services through API interfaces, and control
+
+    various equipment based on preset interfaces remotely.'
+  page_mapped: true
+- page: 49
+  text: '46
+
+    4.3 Establish a quantity traceability information
+
+    network
+
+    The intelligent laboratory platform connects the measurement standard and working
+    measurement
+
+    equipment. Based on the data of the overall scale,
+
+    geographical distribution, measurement ability, daily
+
+    maintenance, repeatability stability assessment and
+
+    measurement comparison of measurement equipment
+
+    at all levels, the traceability relationship topology and
+
+    traceability chain network of measurement equipment
+
+    are established. Finally, a traceability information
+
+    network with multiple path information branches,
+
+    traceability information of measurement equipment at
+
+    all levels and information linkage is formed.
+
+    Based on the information network of quantity
+
+    transmission and traceability, the platform can dynamically monitor the quantity
+    traceability of measuring
+
+    equipment in real-time, achieving full lifecycle supervision of the production,
+    verification, and scrapping of
+
+    measuring equipment. The platform collects the
+
+    traceability of all the equipment in the laboratory, and
+
+    fully supports the metrological supervision department
+
+    to grasp the operation of the national value transfer
+
+    traceability system.
+
+    4.4 Data-enabled risk early warning and control
+
+    In addition to generating certificates, the platform
+
+    aggregates and utilizes multi-source metrology data
+
+    resources such as verification, calibration, and process
+
+    control of laboratory power metering equipment, and
+
+    the metrology data is structured to form a clear and
+
+    comprehensive risk frequency and hazard level model
+
+    for various risk factors, which can provide accurate data
+
+    support for risk assessment. Combined with the
+
+    historical traceability, test comparison and stability data
+
+    of standard instruments, the platform dynamically
+
+    monitors the deviation trend of equipment measurement performance, intelligently
+    warns the equipment if
+
+    there is a serious deviation in the trend, and carries out
+
+    adjustment in a timely manner, so as to realize real-time
+
+    monitoring of equipment operation status, advanced
+
+    operation and maintenance. Through multi-dimensional
+
+    collection, analysis and evaluation, the visual
+
+    management and control of power metrology data can
+
+    be realized, and the coverage, accuracy and effectiveness
+
+    of metrology supervision are also improved.
+
+    5 Summary
+
+    The construction architecture, equipment access mode,
+
+    data sharing and application of power metrology
+
+    simulation were conducted on the platform. On this
+
+    basis, the platform can summarize, analyze and predict
+
+    the laboratory operation status such as active personnel,
+
+    online equipment, environmental status, samples under
+
+    test, business analysis and prediction through the
+
+    collation, statistics and in-depth mining of various types
+
+    of data which is displayed through mobile terminals,
+
+    computers and smart screens as shown in Figure 3.
+
+    4.2 Automation and paperless detection
+
+    The electronic process is designed to realize the online
+
+    operation of personnel file management, equipment file
+
+    management and system activities, and the paperless
+
+    laboratory is achieved. The original information and the
+
+    record of the detection that the engineer originally needs
+
+    to fill in manually can be completed online, and the test
+
+    parameters and results can be recorded automatically.
+
+    The detection automation is achieved based on the
+
+    unified access and control of the equipment.
+
+    On the basis of the digital calibration certificate
+
+    designed by the PTB, key elements such as standard
+
+    equipment and traceability information, laboratory
+
+    accreditation information, and their associated relationships have been expanded,
+    and the SGCC-DCC model
+
+    with the characteristics of the State Grid Corporation of
+
+    China was formed. In addition, the application of digital
+
+    calibration certificate generation and verification is
+
+    carried out in the State Grid Corporation of China to
+
+    realize the paperless digital calibration certificate.
+
+    The automation and paperless detection improves
+
+    the efficiency of the metrology laboratory, saves operating expenses, facilitates
+    data statistics and analysis, and
+
+    also reduces the use of paper, thereby saving natural
+
+    resources, reducing environmental pollution and carbon
+
+    emissions. This is in line with the sustainable
+
+    development goals (SDG) and has outstanding
+
+    demonstration effects and social significance.
+
+    Figure 3: Laboratory visualization'
+  page_mapped: true
+- page: 50
+  text: '47
+
+    [3] ISO/IEC 17025:2017 - General requirements for the
+
+    competence of testing and calibration
+
+    laboratories[S]. International Organization for
+
+    Standardization, 2017
+
+    [4] Acˇko B, Weber H, Hutzschenreuter D, et al.
+
+    Communication and validation of metrological
+
+    smart data in IoT-networks[J]. Advances in
+
+    Production Engineering & Management, 2020,
+
+    15(1).
+
+    [5] Heeren W, Müller B, Miele G, et al. SmartCom—
+
+    Key Findings for digitalisation in
+
+    Metrology[C]//2021 IEEE International Workshop
+
+    on Metrology for Industry 4.0 & IoT (MetroInd4.
+
+    0&IoT). IEEE, 2021: 364-369.
+
+    [6] Mustapää T, Nikander P, Hutzschenreuter D, et al.
+
+    Metrological challenges in collaborative sensing:
+
+    Applicability of digital calibration certificates[J].
+
+    Sensors, 2020, 20(17): 4730.
+
+    [7] Perkel J M. The Internet of Things comes to the
+
+    lab[J]. Nature, 2017, 542(7639): 125-126.
+
+    [8] Giles J. The digital lab: lab-management software
+
+    and electronic notebooks are here—and this time,
+
+    it’s more than just talk[J]. Nature, 2012, 481(7382):
+
+    430-432.
+
+    [9] Guc F, Viola J, Chen Y Q. Digital twins enabled
+
+    remote laboratory learning experience for
+
+    mechatronics education[C]//2021 IEEE 1st
+
+    International Conference on Digital Twins and
+
+    Parallel Intelligence (DTPI). IEEE, 2021: 242-245.
+
+    [10]Wilson S, Frey J . The smart Lab: Experimental
+
+    and environmental control and monitoring of the
+
+    chemistry laboratory[C]// International Symposium
+
+    on Collaborative Technologies & Systems. IEEE,
+
+    2009.
+
+    intelligent laboratory still lack guiding documents, and
+
+    this paper has proposed the construction architecture of
+
+    a power metrology intelligent laboratory, which realizes
+
+    the collaboration of all elements in a power metrology
+
+    laboratory, and improves the automation level and the
+
+    quality and efficiency of laboratory management.
+
+    The State Grid Corporation of China will propose the
+
+    Standardization for Laboratory Electromagnetic Equipment Data Exchange Interface
+    in IEC TC85 to further
+
+    standardize the data interface of power metrology
+
+    laboratory equipment. It will also propose an in-depth
+
+    study of digital calibration certificates application for
+
+    OIML R 46 test items and data, and provide technical
+
+    references for the digital transformation of technical
+
+    specifications such as OIML R 46. It will explore the
+
+    metrology data management model, improve the
+
+    technical specification system of metrology data, give
+
+    play to the supporting role of metrology data in
+
+    enterprise production, research and development,
+
+    government supervision and management, and provide
+
+    construction experience for the construction and digital
+
+    transformation of metrology laboratories in power and
+
+    other industries in various countries. -
+
+    6 References
+
+    [1] Lazzari A, Pou J M, Dubois C, et al. Smart
+
+    metrology: the importance of metrology of
+
+    decisions in the big data era[J]. IEEE
+
+    Instrumentation & Measurement Magazine, 2017,
+
+    20(6):22-29.
+
+    [2] Kontic´ L, Vidicki D. Strategy for digital
+
+    organization: Testing a measurement tool for
+
+    digital transformation[J]. Strategic Management,
+
+    2018, 23(1): 29-35.
+
+    Jing Meng Xiaomeng Duan Jingfen Bai Yubo Yang Bo Gao Hao Chen
+
+    The Authors'
+  page_mapped: true
+- page: 51
+  text: '1 Abstract
+
+    Traditional measurement methods have been unable to
+
+    resolve the trade fairness issues caused by the surge in
+
+    the number of charging piles. Therefore, the City of
+
+    Shenzhen, P.R. China, has organized the exploration of
+
+    and research into the compulsory verification management method of electric vehicle
+    charging piles. Based on
+
+    a number of criteria, it was decided that the research
+
+    direction is the “combination of on-site verification and
+
+    big data analysis”, “online measurement data
+
+    verification, offline verification qualification judgment”,
+
+    “measurement data verification + spot check verification” supervision mode. The
+    supervision mode is
+
+    employed not only to achieve comprehensive supervision, but also to carry out
+    real-time monitoring to
+
+    ensure the fairness of charging transactions.
+
+    2 Introduction
+
+    With the growing popularity of new energy vehicles,
+
+    charging piles (as the main source of energy supply for
+
+    new energy vehicles) have become particularly
+
+    important for trade settlement. Charging piles, as
+
+    measuring instruments that must be verified in China,
+
+    are of great significance for trade fairness and to ensure
+
+    measurement accuracy. At present, the usual
+
+    verification method is that the authorized personnel of
+
+    the legal metrology institute take the equipment to the
+
+    scene, and carry out mandatory verification of the
+
+    charging piles one by one.
+
+    However, because of the scattered locations of the
+
+    charging piles, high costs are incurred during on-site
+
+    verification. In this context, research into and application of remote measurement
+    technology becomes
+
+    particularly important. Online metering can transmit
+
+    and monitor the metering data of charging piles in real
+
+    time throughout the network, which not only improves
+
+    the efficiency and effectiveness of supervision, but also
+
+    helps the administrative departments to carry out more
+
+    targeted metering supervision of charging piles.
+
+    Therefore, in order to adapt the rapid development of
+
+    the new energy vehicle market and promote the rapid
+
+    development of the new energy vehicle industry, various
+
+    localities have carried out research and pilot projects.
+
+    This paper focuses on the measurement supervision
+
+    model of “measurement data verification + spot check
+
+    verification” to research the pilot reform of mandatory
+
+    verification management of electric vehicle charging
+
+    piles, and introduces the specific methods, models,
+
+    practices and economic benefits of the pilot work.
+
+    3 Remote metering method of charging piles
+
+    Currently, there are globally two mainstream electricity
+
+    meter verification methods.
+
+    The first method is a remote calibration method
+
+    based on physical standards. Ji Honggang et al.
+
+    proposed a remote verification method for the metering
+
+    devices of DC electric vehicle charging piles. This
+
+    method not only improved the traditional on-site
+
+    verification of the device, it also achieved remote control
+
+    of the device by multi-channel switching to remote
+
+    verification of multiple chargers [1]. Z. Chen et al.
+
+    developed a metering device that can be embedded in
+
+    the charging connector to achieve remote calibration of
+
+    the DC metering device of electric vehicles [2]. Yang Lu
+
+    et al. innovatively used multi-channel synchronous
+
+    remote calibration to achieve intelligent switching
+
+    between the detection and the electrical cycle of smart
+
+    meters [3]. Jebroni Zakariae et al. proposed a new
+
+    structure of smart meters with integrated calibration
+
+    cards, which included a reference voltage independent
+
+    of the grid, and which then wirelessly transmitted the
+
+    test results to the server through the data transmission
+
+    module in order to perform the verification process
+
+    remotely [4,5].
+
+    The second method is based on the data-driven
+
+    measurement accuracy verification method. Liu
+
+    Fangxing et al. proposed a smart meter error estimation
+
+    method, which constructed an instrument data matrix
+
+    with data sets of different energy consumption
+
+    behaviors and calculated the instrument error from the
+
+    solution obtained from the matrix equation to achieve
+
+    EV CHARGING
+
+    Research into an intelligent
+
+    supervision pattern of
+
+    electric vehicle charging
+
+    pile metering
+
+    SHAOHUI CHEN, RUIHENG CHEN, DI ZHOU
+
+    Shenzhen Academy of Metrology & Quality
+
+    Inspection National Electric Vehicle Industry
+
+    Measurement Center, P.R. China
+
+    48'
+  page_mapped: true
+- page: 52
+  text: '49
+
+    estimation of the instrument and the meter, and finally
+
+    realize AC charging remote metrological assessment of
+
+    facilities.
+
+    3.2 Off-board charger
+
+    Select a charging pile from an installation address as the
+
+    metering standard in order to assign the error
+
+    elimination to the BMS (Battery Management System)
+
+    of the electric vehicle by the charging process, and take
+
+    the BMS of the electric vehicle as the standard value
+
+    dissemination. Carry out the value transfer of the
+
+    charging piles, use the online charging process data
+
+    analysis to screen abnormal stations. At the same time,
+
+    install some remote metering devices at different
+
+    installation addresses in order to ensure the reliability of
+
+    the online data.
+
+    Because the chargers may be accessed by many
+
+    users, a single electric vehicle may be charged using
+
+    multiple chargers, and similarly the same charging pile
+
+    will doubtless also be used by multiple electric vehicles.
+
+    At the same time, in order to meet the charging
+
+    requirements, charging operation companies use
+
+    charging pile data platforms to record the charging
+
+    the purpose of remote verification [6]. The method
+
+    introduced in this paper is mainly based on collecting
+
+    interactive charging data on the charging data platform
+
+    to further estimate the electric energy measurement
+
+    error of the charging pile to achieve the purpose of
+
+    remote metering.
+
+    3.1 AC charging pile
+
+    According to the principle of conservation of energy, the
+
+    big data remote metering method of AC charging piles is
+
+    studied, which comes from the online metering method
+
+    of smart electric energy meters.
+
+    In a tree structure, install a main meter and several
+
+    sub-meters. At the same time, without considering the
+
+    line loss, the electric energy passing through the main
+
+    meter is equal to the electric energy flowing into all the
+
+    sub-meters; the electric energy flowing into the main
+
+    meter is equal to the sum of electric energy flowing into
+
+    the sub-meters, and a mathematical equation can be
+
+    established based on this relationship. An equation can
+
+    be established by using the data of multiple measurements, and the error of the
+    meter can be obtained by
+
+    solving this equation. For the problem of line loss, use
+
+    the method of data analysis to complete the error
+
+    Figure 1: Schematic diagram of the big data
+
+    remote metering method
+
+    Figure 2: Schematic diagram of remote metering
+
+    based on mesh charging data'
+  page_mapped: true
+- page: 53
+  text: '50
+
+    calibration equipment to calibrate the current and
+
+    voltage in the charging piles, the current and voltage
+
+    measurement errors in the charging pile are known, and
+
+    the estimated values of the current and voltage
+
+    measurement errors of the electric vehicle BMS system
+
+    can be calculated.
+
+    If the electric vehicle uses another uncertified
+
+    charging pile for the next charging, the current and
+
+    voltage error estimates of the uncertified charging cycle
+
+    can be obtained after the data in the charging process is
+
+    obtained. Thus, the charging behavior of the electric
+
+    vehicle can be used to transmit the standard value to
+
+    each uncertified charging pile, so as to achieve an
+
+    estimation of the measurement error of the current and
+
+    voltage of the uncertified charging pile.
+
+    4 Practice
+
+    According to the technical implementation plan, a
+
+    mandatory verification management platform for
+
+    electric vehicle charging piles in Shenzhen, China
+
+    (hereinafter referred to as the “measurement management platform”) was built.
+    A mathematical equation was
+
+    established to realize the function of real-time online
+
+    measurement data verification of charging piles. The
+
+    combination of online measurement data verification
+
+    and supervision spot check verification was used to
+
+    realize the innovation of the mandatory verification
+
+    management mode, and this was applied to
+
+    7 corporations of electric vehicles charging and
+
+    24 typical charging stations for measurement pilot
+
+    demonstration. By combining the verification of the
+
+    measurement data, offline verification and simulation
+
+    experiments for pilot verification, the supervision mode
+
+    of “measurement data verification + spot check
+
+    verification” is feasible.
+
+    5 Improving the remote measurement
+
+    methods
+
+    The information data of the charging stations in
+
+    Shenzhen have been sorted and summarized, and the
+
+    data of the charging stations are connected to the
+
+    metering management platform to further expand the
+
+    data access of the charging stations. The remote DC and
+
+    AC metering modules have been installed gradually, and
+
+    the consistency among the data provided by the
+
+    operators and the data displayed by the users is checked
+
+    and confirmed, which serves to improve the effectiveness of metering data verification.
+
+    process and the resulting data. Charging piles and
+
+    electric vehicles are also charged in accordance with the
+
+    national standard GB/T 27930-2015 (electric
+
+    communication between the machine and the battery
+
+    management system) for data interaction.
+
+    During the charging process of electric vehicles and
+
+    charging piles, a very large charging network will be
+
+    formed. If some of the charging piles used frequently are
+
+    calibrated to obtain the standard pile, the charging
+
+    behavior of electric vehicles can be used to transfer the
+
+    standard value from standard piles to uncertified
+
+    charging piles. In Figure 2, one of the lines between the
+
+    vehicle and the charging pile means the electric vehicle
+
+    was charged once by the charging pile, and the direction
+
+    of the arrow indicates the transfer direction of the
+
+    standard value.
+
+    The remote metering system of non-vehicle chargers
+
+    uses existing charging process data to estimate the
+
+    measurement error model of the charging machine, and
+
+    obtains the error estimate and estimation uncertainty.
+
+    Assuming that in an error calculation, the relative error
+
+    estimate is δ, the standard uncertainty of this estimate is
+
+    s, and the error limit of the charging pile is δmax, then
+
+    the conclusion can be drawn. If δ + s≤ δmax, the verification is qualified. If
+    δ – s≥ δmax, the verification is unqualified, and if δ – s≤ δmax ≤ δ + s, the
+    result is
+
+    uncertain, so solving the uncertainty evaluation in the
+
+    evaluation process is the key to the system.
+
+    In this article, the error of one measurement system
+
+    relative to another measurement system can be
+
+    estimated by using the measured difference of the same
+
+    physical quantity between the two in the charging
+
+    process data. If the error of one measurement system is
+
+    known, the error of another measurement system can be
+
+    determined. At present, the majority of charging piles
+
+    use smart meters, which can wirelessly transmit
+
+    charging process data to the database in the cloud.
+
+    Therefore, this paper proposes to use charging process
+
+    data uploaded in the database to remotely estimate the
+
+    error of electric energy measurement of the unverified
+
+    charging pile, so as to achieve satisfactory remote
+
+    monitoring.
+
+    After obtaining the charging process data, if the
+
+    current and voltage measurement values of the electric
+
+    vehicle BMS are compared with the measured current
+
+    and voltage values of the charging piles at the same
+
+    time, the current and voltage measurements error of the
+
+    electric vehicle BMS system relative to the charging pile
+
+    at each time can be obtained. If a suitable mathematical
+
+    model is established for the current and voltage errors,
+
+    and the parameters of the model are estimated using the
+
+    current and voltage measurement error data of the
+
+    electric vehicle BMS system relative to the charging pile
+
+    each time, the current and voltage measurement error
+
+    estimate of the electric vehicle BMS system relative to
+
+    the charging pile can be obtained. After using the'
+  page_mapped: true

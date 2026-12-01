@@ -1,0 +1,198 @@
+schema_version: 1
+id: 2023-04
+pubid: OIML Bulletin 2023-04
+dir: 2023/04
+era: digital-pdf
+volume: LXIV
+issue_number: '4'
+published: 2023-10
+languages:
+- en
+- fr
+source_pdfs:
+- 2023-04_oiml_bulletin_october_2023_part1.pdf
+- 2023-04_oiml_bulletin_october_2023_part2.pdf
+toc_source: ocr-sommaire
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2023-04-01
+  slug: compliance-and-enforcement-in-australia
+  title: Compliance and enforcement in Australia
+  authors:
+  - Kerynne Birch
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 9
+    to: 13
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-compliance-and-enforcement-in-australia.md
+- seq: 2
+  pubid: OIML Bulletin 2023-04-02
+  slug: fostering-confidence-in-legal-metrology
+  title: Fostering confidence in legal metrology
+  authors:
+  - Veronica Scotti
+  - Massimo Mai
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 14
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-fostering-confidence-in-legal-metrology.md
+- seq: 3
+  pubid: OIML Bulletin 2023-04-03
+  slug: international-cooperation-to-detect-forged-information
+  title: International cooperation to detect forged information plates and approval
+    marks
+  authors:
+  - Anselm Gittens
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 18
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-international-cooperation-to-detect-forged-information.md
+- seq: 4
+  pubid: OIML Bulletin 2023-04-04
+  slug: legal-metrology-in-saudi-arabia-taqyees-program-and
+  title: 'Legal metrology in Saudi Arabia: Taqyees Program and compliance enforcement'
+  authors:
+  - Nawaf Alshammari
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 20
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-legal-metrology-in-saudi-arabia-taqyees-program-and.md
+- seq: 5
+  pubid: OIML Bulletin 2023-04-05
+  slug: internal-metrological-supervision-an-effective-way-to-ensure
+  title: Internal metrological supervision - an effective way to ensure compliance
+    with metrological requirements
+  authors:
+  - Ruth Genkina
+  - Lev Isaev
+  - Alexander Kuzin
+  - Alexey Kroshkin
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 27
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-internal-metrological-supervision-an-effective-way-to-ensure.md
+- seq: 6
+  pubid: OIML Bulletin 2023-04-06
+  slug: non-metrological-challenges-in-legal-metrology
+  title: Non-metrological challenges in legal metrology
+  authors:
+  - Robert Wynands
+  - Frank Märtens
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 31
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-non-metrological-challenges-in-legal-metrology.md
+- seq: 7
+  pubid: OIML Bulletin 2023-04-07
+  slug: legal-metrology-in-india-compliance-and-enforcement
+  title: 'Legal metrology in India: Compliance and enforcement'
+  authors:
+  - Mukesh Kumar
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 36
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-legal-metrology-in-india-compliance-and-enforcement.md
+- seq: 8
+  pubid: OIML Bulletin 2023-04-08
+  slug: legal-metrology-applications-and-national-quality
+  title: Legal metrology applications and National Quality Infrastructure, and its
+    crucial role in Saudi Vision 2030
+  authors:
+  - Khaled M. Abdelfattah Ahmed
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 41
+    to: 58
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-legal-metrology-applications-and-national-quality.md
+- seq: 9
+  pubid: OIML Bulletin 2023-04-09
+  slug: liaison-activities-expert-group-meetings-on-global-quality
+  title: 'Liaison activities: Expert Group Meetings on Global Quality Tools'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 59
+    to: 64
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-liaison-activities-expert-group-meetings-on-global-quality.md
+- seq: 10
+  pubid: OIML Bulletin 2023-04-10
+  slug: promotion-of-the-oiml-bulletin-become-a-mentor-future
+  title: 'Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 65
+    to: 69
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-promotion-of-the-oiml-bulletin-become-a-mentor-future.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

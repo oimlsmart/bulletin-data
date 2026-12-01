@@ -1,0 +1,74 @@
+schema_version: 1
+id: 1970-01
+pubid: OIML Bulletin 1970-01
+dir: 1970/01
+era: image
+volume: XI
+issue_number: '1'
+published: 1970-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1970-bulletin-39.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1970-01-01
+  slug: poids-cylindriques-belgique-de-1-gramme-a-10-kilogrammes
+  title: Poids cylindriques Belgique de 1 gramme à 10 kilogrammes (de la classe de
+    précision moyenne)
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Poids cylindriques Belgique de 1 gramme à 10 kilogrammes (de la classe
+    de précision moyenne)
+- seq: 2
+  pubid: OIML Bulletin 1970-01-02
+  slug: poids-parallelepipediques-belgique-de-5-a-50-kilogrammes
+  title: Poids parallélépipédiques Belgique de 5 à 50 kilogrammes (de la classe de
+    précision moyenne)
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Poids parallélépipédiques Belgique de 5 à 50 kilogrammes (de la classe
+    de précision moyenne)
+- seq: 3
+  pubid: OIML Bulletin 1970-01-03
+  slug: reglementation-metrologique-r-f-d-allemagne-des
+  title: Réglementation métrologique R.F. d’Allemagne des instruments de pesage et
+    France à fonctionnement non automatique et Commentaires relatifs à la détermination
+    des erreurs des instruments de pesage à indication discontinue
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réglementation métrologique R.F. d’Allemagne des instruments de pesage
+    et France à fonctionnement non automatique et Commentaires relatifs à la détermination
+    des erreurs des instruments de pesage à indication discontinue
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

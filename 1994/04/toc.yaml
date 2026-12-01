@@ -1,0 +1,300 @@
+schema_version: 1
+id: 1994-04
+pubid: OIML Bulletin 1994-04
+dir: 1994/04
+era: image
+volume: XXXV
+issue_number: '4'
+published: 1994-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-oct-1994.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1994-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1994-04-02
+  slug: experimental-research-on-the-material-of-weights-in-china
+  title: Experimental research on the material of weights in China - R. Sun, L. Wang,
+    and Y. Pei
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 8
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1994-04-03
+  slug: uncertainty-of-mass-conventional-mass-and-force-e-debler
+  title: Uncertainty of mass, conventional mass, and force - E. Debler
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 9
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1994-04-04
+  slug: development-of-sensors-for-measuring-concentrations-of-gases
+  title: Development of sensors for measuring concentrations of gases - H. Torvela
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 15
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1994-04-05
+  slug: a-transfer-standard-pyrometer-developed-in-the-republic-of
+  title: A transfer standard pyrometer developed in the Republic of Korea - J. W.
+    Hahn, E. S. Lee, S. N. Park, and Y. S. Yoo
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 21
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1994-04-06
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1994-04-07
+  slug: focus-far-fast
+  title: Focus Far Fast
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1994-04-08
+  slug: a-special-section-featuring-the-metrological-structures
+  title: A special section featuring the metrological structures and activities in
+    the OIML Member States of Japan, Rep. of Korea, D.RR. of Korea, and China through
+    a series of articles covering recent developments and future prospects for metrology
+    in this region.
+  authors: []
+  lang: fr
+  section: evolutions
+  kind: front-matter
+  pages:
+    from: 27
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: A special section featuring the metrological structures and activities
+    in the OIML Member States of Japan, Rep. of Korea, D.RR. of Korea, and China through
+    a series of articles covering recent developments and future prospects for metrology
+    in this region.
+- seq: 9
+  pubid: OIML Bulletin 1994-04-09
+  slug: the-new-measurement-law-and-prospects-for-japan-s
+  title: The new Measurement Law and prospects for Japan's measuring instrument industry
+    - H. Tsuda
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 28
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1994-04-10
+  slug: the-national-calibration-system-in-the-republic-of-korea-j-c
+  title: The National Calibration System in the Republic of Korea - J. C. Ahn
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 37
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1994-04-11
+  slug: the-status-and-prospects-of-the-national-institute-of
+  title: The status and prospects of the National Institute of Metrology in China
+    - B. Pan
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 45
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1994-04-12
+  slug: iso-9000-in-europe-keeping-standards-to-a-common-standard
+  title: 'ISO 9000 in Europe: Keeping standards to a common standard - A. Sharp'
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 52
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1994-04-13
+  slug: foundation-stone-laid-for-new-norwegian-metrology
+  title: Foundation stone laid for new Norwegian metrology laboratories
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 55
+    to: 55
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1994-04-14
+  slug: information-technology-at-biml-e-weber
+  title: Information technology at BIML - E. Weber
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 56
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Information technology at BIML - E. Weber
+- seq: 15
+  pubid: OIML Bulletin 1994-04-15
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 16
+  pubid: OIML Bulletin 1994-04-16
+  slug: oiml-certificate-system-national-metrology-centre-in-vietnam
+  title: OIML Certificate System National Metrology Centre in Vietnam Progress in
+    international metrological cooperation Bibliography
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 58
+    to: 66
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 17
+  pubid: OIML Bulletin 1994-04-17
+  slug: reader-s-correspondence
+  title: Reader’s correspondence
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 67
+    to: 82
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

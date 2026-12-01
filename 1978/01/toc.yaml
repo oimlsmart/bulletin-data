@@ -1,0 +1,248 @@
+schema_version: 1
+id: 1978-01
+pubid: OIML Bulletin 1978-01
+dir: 1978/01
+era: image
+volume: XIX
+issue_number: '1'
+published: 1978-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1978-bulletin-70.pdf
+- 1978-bulletin-73.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1978-01-01
+  slug: republique-federale-allemagne-setup-of-a-laser
+  title: RÉPUBLIQUE FÉDÉRALE ALLEMAGNE — « Setup of a laser inferferomeier for the
+    measurement of fhe beam oscillations of balances »
+  authors:
+  - M. KOCHSIEK, R,. KRÜGER. H. HUNZMANN, P.T.B.
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1978-01-02
+  slug: conclusion-d-un-accord-de-cooperation-entre-l-asmo-et-l-oiml
+  title: Conclusion d'un Accord de coopération entre l'ASMO et l'OIML
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Conclusion d'un Accord de coopération entre l'ASMO et l'OIML
+- seq: 3
+  pubid: OIML Bulletin 1978-01-03
+  slug: conceptions-principales-du-secretariat-pilote-sp-21
+  title: 'Conceptions principales du Secrétariat-Pilote SP.21 : « Normalisation des
+    caractéristiques rnétrologiques des moyens de mesure,ae »'
+  authors:
+  - MA ZEMELMAN, E.V, MIKHAILOV, V.P. KOUZNETZOV
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Conceptions principales du Secrétariat-Pilote SP.21 : « Normalisation
+    des caractéristiques rnétrologiques des moyens de mesure,ae »'
+- seq: 4
+  pubid: OIML Bulletin 1978-01-04
+  slug: enquete-sur-adoption-des-unites-si-a-ray-et-becquerel
+  title: 'Enquête sur ¡’adoption des Unités SI : « a ray et becquerel »'
+  authors:
+  - Z. REFEROWSKI
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Enquête sur ¡’adoption des Unités SI : « a ray et becquerel »'
+- seq: 5
+  pubid: OIML Bulletin 1978-01-05
+  slug: enseignement-de-la-metrologie-aux-pays-bas
+  title: 'Enseignement de la Métrologie : aux Pays-Bas'
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Enseignement de la Métrologie : aux Pays-Bas'
+- seq: 6
+  pubid: OIML Bulletin 1978-01-07
+  slug: 1977-session-of-the-unido-in-plant-group-training
+  title: 1977 Session of the UNIDO In-Plant Group Training Proaramme on Metrology
+    and Mefrological Quality Assurance (USSR, December 1977)
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 7
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1978-01-08
+  slug: compte-rendu-succinct-de-la-reunion-du-groupe-de-travail
+  title: 'Compte rendu succinct de la réunion du Groupe de travail international du
+    Secrétariat-Pilote SP.4 : « Mesures des longueurs, surfaces, angles » (Budapest
+    4-6 octobre 1977)'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 6
+  source_url: null
+  file: null
+  title_fr: 'Compte rendu succinct de la réunion du Groupe de travail international
+    du Secrétariat-Pilote SP.4 : « Mesures des longueurs, surfaces, angles » (Budapest
+    4-6 octobre 1977)'
+- seq: 8
+  pubid: OIML Bulletin 1978-01-09
+  slug: surnmary-report-meeting-of-the-working-group-oiml-sp-5-sr-16
+  title: Surnmary Report — Meeting of the Working Group OiML SP.5 — Sr.16 « Waters
+    meter » (Vienne, Auslria — 13th-14fh october 1977)
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 9
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1978-01-10
+  slug: compte-rendu-succinct-de-ta-premiere-reunion-du
+  title: 'Compte rendu succinct de ta Première réunion du Secrétariat-Pilote SP.27
+    : « Principes généraux de l’utilisation des matières de référence pour ta vérification
+    des appareils de mesure » (Vilnius — URSS, 18/21 octobre 1977) Compte rendu succinct
+    de ta réunion du Secrétariat-rapporteur SP.18 — Sr.1 : « Hurnidimètres pour grains
+    de céréales et graines oléagineuses » (Paris, 2.6/28 octobre 1977)'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 8
+  source_url: null
+  file: null
+  title_fr: 'Compte rendu succinct de ta Première réunion du Secrétariat-Pilote SP.27
+    : « Principes généraux de l’utilisation des matières de référence pour ta vérification
+    des appareils de mesure » (Vilnius — URSS, 18/21 octobre 1977) Compte rendu succinct
+    de ta réunion du Secrétariat-rapporteur SP.18 — Sr.1 : « Hurnidimètres pour grains
+    de céréales et graines oléagineuses » (Paris, 2.6/28 octobre 1977)'
+- seq: 10
+  pubid: OIML Bulletin 1978-01-11
+  slug: nouveaux-membres-du-comite-i-cameroun-inde
+  title: Nouveaux Membres du Comité i Cameroun, Inde
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouveaux Membres du Comité i Cameroun, Inde
+- seq: 11
+  pubid: OIML Bulletin 1978-01-12
+  slug: centre-de-documentation-documents-recus-au-cours-au-1
+  title: 'Centre de documentation : documents reçus au cours au 1 trimestre 1978'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de documentation : documents reçus au cours au 1 trimestre 1978'
+- seq: 12
+  pubid: OIML Bulletin 1978-01-13
+  slug: prochaines-reunions
+  title: Prochaines réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Prochaines réunions
+- seq: 13
+  pubid: OIML Bulletin 1978-01-15
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations internationales : liste complète à jour États-membres de
+    l''Organisation internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations internationales : liste complète à jour États-membres
+    de l''Organisation internationale de Métrologie Légale Membres actuels du Comité
+    International de Métrologie Légale'
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 6
+    fr_seq: 7
+    seqs:
+    - 6
+    - 7
+  - en_seq: 8
+    fr_seq: 9
+    seqs:
+    - 8
+    - 9
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

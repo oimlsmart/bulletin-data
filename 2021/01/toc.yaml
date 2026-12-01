@@ -1,0 +1,169 @@
+schema_version: 1
+id: 2021-01
+pubid: OIML Bulletin 2021-01
+dir: 2021/01
+era: digital-pdf
+volume: LXII
+issue_number: '1'
+published: 2021-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2021.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2021-01-02
+  slug: recent-developments-in-australian-legal-metrology
+  title: Recent developments in Australian legal metrology
+  authors:
+  - Shane Coombe and Tian Liang
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 5
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-recent-developments-in-australian-legal-metrology.md
+- seq: 2
+  pubid: OIML Bulletin 2021-01-04
+  slug: online-55th-ciml-meeting
+  title: Online 55th CIML Meeting
+  authors:
+  - Summary report
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 13
+    to: 15
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-online-55th-ciml-meeting.md
+  title_en: Online 55th CIML Meeting
+- seq: 3
+  pubid: OIML Bulletin 2021-01-05
+  slug: oiml-awards-presented-at-the-online-55th-ciml-meeting
+  title: OIML Awards presented at the Online 55th CIML Meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 16
+    to: 16
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-oiml-awards-presented-at-the-online-55th-ciml-meeting.md
+- seq: 4
+  pubid: OIML Bulletin 2021-01-06
+  slug: report-on-the-ceems-advisory-group-meeting
+  title: Report on the CEEMS Advisory Group meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 17
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-report-on-the-ceems-advisory-group-meeting.md
+- seq: 5
+  pubid: OIML Bulletin 2021-01-07
+  slug: report-on-the-rlmo-round-table-meeting
+  title: Report on the RLMO Round Table meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 20
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-report-on-the-rlmo-round-table-meeting.md
+  title_en: Report on the RLMO Round Table meeting
+- seq: 6
+  pubid: OIML Bulletin 2021-01-08
+  slug: prof-dr-manfred-kochsiek-celebrates-his-80th-birthday
+  title: Prof. Dr. Manfred Kochsiek celebrates his 80th birthday!
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 23
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-prof-dr-manfred-kochsiek-celebrates-his-80th-birthday.md
+- seq: 7
+  pubid: OIML Bulletin 2021-01-09
+  slug: oiml-certification-system-oiml-cs
+  title: OIML Certification System (OIML-CS)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 25
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-oiml-certification-system-oiml-cs.md
+- seq: 8
+  pubid: OIML Bulletin 2021-01-10
+  slug: promotion-of-the-oiml-bulletin-become-a-mentor-future
+  title: 'Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 29
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-promotion-of-the-oiml-bulletin-become-a-mentor-future.md
+- seq: 9
+  pubid: OIML Bulletin 2021-01-11
+  slug: oiml-meeting-new-members-committee-draft-received-by-the
+  title: OIML meeting, New Members, Committee Draft received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 31
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-meeting-new-members-committee-draft-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

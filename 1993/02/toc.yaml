@@ -1,0 +1,248 @@
+schema_version: 1
+id: 1993-02
+pubid: OIML Bulletin 1993-02
+dir: 1993/02
+era: image
+volume: XXXIV
+issue_number: '2'
+published: 1993-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1993-bulletin-131.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1993-02-01
+  slug: norvege-approval-of-an-automatic-weighing-instrument-for
+  title: NORVÈGE - Approval of an automatic weighing instrument for road vehicles,
+    by Thor MYKLEBUST
+  authors:
+  - Thor MYKLEBUST
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 10
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1993-02-02
+  slug: royaume-uni-gas-standards-and-monitoring-techniques-for
+  title: ROYAUME-UNI - Gas standards and monitoring techniques for measurements of
+    vehicles and industrial emissions, workplace exposure and air quality
+  authors:
+  - P.T. WOODS, R.H. PARTRIDGE, M.J
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 11
+    to: 25
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1993-02-03
+  slug: new-structures-and-procedures-for-the-development-of-oiml
+  title: New structures and procedures for the development of OIML International Recommendations
+    and Documents
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 26
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1993-02-04
+  slug: nouvelles-structures-et-procedures-pour-l-elaboration-des
+  title: Nouvelles structures et procédures pour l'élaboration des Recommandations
+    et Documents Internationaux de l'OIML
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 31
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nouvelles structures et procédures pour l'élaboration des Recommandations
+    et Documents Internationaux de l'OIML
+- seq: 5
+  pubid: OIML Bulletin 1993-02-05
+  slug: western-european-calibration-cooperation-scheme-to-build-and
+  title: Western European Calibration Cooperation scheme to build and document mutual
+    confidence in accreditation
+  authors:
+  - J. M
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 36
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1993-02-06
+  slug: 2nd-international-symposium-and-oiml-developing-countries
+  title: 2nd International Symposium and OIML developing countries meeting, Havana,
+    Cuba 23-26 March 1993
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 40
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1993-02-07
+  slug: new-oiml-publications
+  title: New OIML Publications
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 42
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1993-02-08
+  slug: nouvelles-publications-oiml
+  title: Nouvelles publications OIML
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 42
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1993-02-09
+  slug: information
+  title: INFORMATION
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 44
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: INFORMATION
+- seq: 10
+  pubid: OIML Bulletin 1993-02-11
+  slug: publications
+  title: Publications
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages:
+    from: 46
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1993-02-12
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États membres dé l'Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 54
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États membres dé l'Organisation Internationale de Métrologie Légale
+- seq: 12
+  pubid: OIML Bulletin 1993-02-13
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 55
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 13
+  pubid: OIML Bulletin 1993-02-14
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 60
+    to: 65
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages:
+  - page: 42
+    seqs:
+    - 7
+    - 8
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -1,12 +1,15 @@
 ---
 pubid: 2024-04
 issue: 2024/04
+seq: 9
 title: OIML Certification System (OIML-CS)
 authors:
 - BIML
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/oiml-certification-system
+kind: article
+era: fully-digital
 figures: []
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/oiml-certification-system
 ---
 
 ## Introduction

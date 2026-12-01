@@ -1,0 +1,199 @@
+schema_version: 1
+id: 1996-02
+pubid: OIML Bulletin 1996-02
+dir: 1996/02
+era: image
+volume: XXXVII
+issue_number: '2'
+published: 1996-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-april-1996.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1996-02-01
+  slug: zero-and-calibration-stability-of-beltweighers-a
+  title: Zero and calibration stability of beltweighers - A comparison of two beltweighers
+    weighing the same product - P. W. Chase
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 13
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1996-02-02
+  slug: authorized-weigh-in-motion-installations-in-romania-s
+  title: Authorized weigh-in-motion installations in Romania - S. Popovici and 0.
+    Borozan
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 14
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1996-02-03
+  slug: recommendations-for-automatic-weighing-instruments-l-m
+  title: Recommendations for automatic weighing instruments - L. M. Birdseye
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 20
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1996-02-04
+  slug: nmis-in-present-day-metrology-m-kochsiek-and-a-odin
+  title: NMIs in present-day metrology - M. Kochsiek and A. Odin
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 27
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1996-02-05
+  slug: the-belgian-metrology-service-h-piree
+  title: The Belgian Metrology Service - H. Piree
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 33
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1996-02-06
+  slug: the-accreditation-policy-of-eal-r-kaarls
+  title: The accreditation policy of EAL - R. Kaarls
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 38
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1996-02-07
+  slug: oiml-technical-activities
+  title: OIML technical activities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 46
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1996-02-08
+  slug: biml-report-on-activities-1995
+  title: 'BIML report on activities: 1995'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 54
+    to: 55
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1996-02-09
+  slug: oiml-meetings
+  title: OIML meetings
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 56
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1996-02-10
+  slug: oiml-certificate-system
+  title: OIML Certificate System
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 60
+    to: 62
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1996-02-11
+  slug: welmec-the-first-five-years-s-bennett
+  title: 'WELMEC: the first five years - S. Bennett'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 63
+    to: 89
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

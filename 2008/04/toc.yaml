@@ -1,0 +1,470 @@
+schema_version: 1
+id: 2008-04
+pubid: OIML Bulletin 2008-04
+dir: 2008/04
+era: digital-pdf
+volume: XLIX
+issue_number: '4'
+published: 2008-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jul_oct_2008.pdf
+toc_source: ocr-sommaire
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2008-04-01
+  slug: some-simple-considerations-about-the-test-uncertainty
+  title: Some simple considerations about the Test-Uncertainty Ratio (TUR) in legal
+    metrology Giuseppe Ardimento and Emilio Clemente
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 10
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-some-simple-considerations-about-the-test-uncertainty.md
+- seq: 2
+  pubid: OIML Bulletin 2008-04-02
+  slug: suggestions-to-improve-iron-weights-of-oiml-r-47-and-r-52
+  title: Suggestions to improve iron weights of OIML R 47 and R 52 N.K. Singhania
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 11
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-suggestions-to-improve-iron-weights-of-oiml-r-47-and-r-52.md
+- seq: 3
+  pubid: OIML Bulletin 2008-04-03
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2008.02-2008.07'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 23
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 4
+  pubid: OIML Bulletin 2008-04-04
+  slug: list-of-oiml-issuing-authorities-by-country
+  title: List of OIML Issuing Authorities (by Country)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 30
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-list-of-oiml-issuing-authorities-by-country.md
+- seq: 5
+  pubid: OIML Bulletin 2008-04-05
+  slug: accreditation-formally-recognized-daniel-pierre-cofrac
+  title: Accreditation formally recognized - Daniel Pierre, COFRAC
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 33
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-accreditation-formally-recognized-daniel-pierre-cofrac.md
+- seq: 6
+  pubid: OIML Bulletin 2008-04-06
+  slug: oiml-tc-sc-secretariat-training-first-session-report
+  title: OIML TC/SC Secretariat Training (First Session) - Report - Régine Gaucher
+  authors: []
+  lang: fr
+  section: update
+  kind: news
+  pages:
+    from: 34
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-oiml-tc-sc-secretariat-training-first-session-report.md
+- seq: 7
+  pubid: OIML Bulletin 2008-04-07
+  slug: meeting-of-oiml-tc-3-sc-5-report-regine-gaucher
+  title: Meeting of OIML TC 3/SC 5 - Report - Régine Gaucher
+  authors: []
+  lang: fr
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-meeting-of-oiml-tc-3-sc-5-report-regine-gaucher.md
+- seq: 8
+  pubid: OIML Bulletin 2008-04-08
+  slug: meeting-of-oiml-tc-17-sc-7-report-estelle-moens
+  title: Meeting of OIML TC 17/SC 7 - Report - Estelle Moëns
+  authors: []
+  lang: fr
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-meeting-of-oiml-tc-17-sc-7-report-estelle-moens.md
+- seq: 9
+  pubid: OIML Bulletin 2008-04-09
+  slug: cecip-58th-general-assembly-report-michel-turpain
+  title: CECIP 58th General Assembly - Report - Michel Turpain
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 50
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-cecip-58th-general-assembly-report-michel-turpain.md
+- seq: 10
+  pubid: OIML Bulletin 2008-04-10
+  slug: sadcmel-activities-report-brian-beard
+  title: SADCMEL activities - Report - Brian Beard
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 54
+    to: 61
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-sadcmel-activities-report-brian-beard.md
+- seq: 11
+  pubid: OIML Bulletin 2008-04-11
+  slug: announcement-oiml-seminar-on-smart-meters-croatia-june-2009
+  title: 'Announcement: OIML Seminar on smart meters (Croatia, June 2009)'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 62
+    to: 62
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-announcement-oiml-seminar-on-smart-meters-croatia-june-2009.md
+- seq: 12
+  pubid: OIML Bulletin 2008-04-12
+  slug: announcement-14th-international-congress-of-metrology-22
+  title: 'Announcement: 14th International Congress of Metrology (22-25 June 2009)'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 63
+    to: 63
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-announcement-14th-international-congress-of-metrology-22.md
+- seq: 13
+  pubid: OIML Bulletin 2008-04-13
+  slug: new-ciml-members-committee-drafts-received-by-the-biml
+  title: New CIML Members. Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 64
+    to: 64
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-new-ciml-members-committee-drafts-received-by-the-biml.md
+- seq: 14
+  pubid: OIML Bulletin 2008-04-14
+  slug: new-ciml-members-committee-drafts-received-by-the-biml
+  title: New CIML Members, Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 64
+    to: 64
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-new-ciml-members-committee-drafts-received-by-the-biml.md
+- seq: 15
+  pubid: OIML Bulletin 2008-04-15
+  slug: propositions-pour-l-amelioration-des-poids-en-fonte
+  title: Propositions pour l'amélioration des poids en fonte définis dans l'OIML R
+    47 et l'OIML R 52 N.K. Singhania
+  authors: []
+  lang: fr
+  section: technique
+  kind: article
+  pages:
+    from: 11
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-propositions-pour-l-amelioration-des-poids-en-fonte.md
+- seq: 16
+  pubid: OIML Bulletin 2008-04-16
+  slug: systeme-de-certificats-oiml-certificats-enregistres-par-le
+  title: 'Système de Certificats OIML: Certificats enregistrés par le BIML, 2008.02–2008.07'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 23
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-systeme-de-certificats-oiml-certificats-enregistres-par-le.md
+- seq: 17
+  pubid: OIML Bulletin 2008-04-17
+  slug: liste-des-autorites-de-delivrance-de-l-oiml-par-pays
+  title: Liste des Autorités de Délivrance de l'OIML (par Pays)
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 30
+    to: 32
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-liste-des-autorites-de-delivrance-de-l-oiml-par-pays.md
+- seq: 18
+  pubid: OIML Bulletin 2008-04-18
+  slug: l-accreditation-formellement-reconnue-daniel-pierre-cofrac
+  title: L'accréditation formellement reconnue – Daniel Pierre, COFRAC
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 33
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/18-l-accreditation-formellement-reconnue-daniel-pierre-cofrac.md
+- seq: 19
+  pubid: OIML Bulletin 2008-04-19
+  slug: formation-des-secretariats-des-tc-sc-oiml-premiere-session
+  title: Formation des Secrétariats des TC/SC OIML (Première Session) – Rapport –
+    Régine Gaucher
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 34
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/19-formation-des-secretariats-des-tc-sc-oiml-premiere-session.md
+- seq: 20
+  pubid: OIML Bulletin 2008-04-20
+  slug: reunion-de-l-oiml-tc-3-sc-5-rapport-regine-gaucher
+  title: Réunion de l'OIML TC 3/SC 5 – Rapport – Régine Gaucher
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 40
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/20-reunion-de-l-oiml-tc-3-sc-5-rapport-regine-gaucher.md
+- seq: 21
+  pubid: OIML Bulletin 2008-04-21
+  slug: reunion-de-l-oiml-tc-17-sc-7-rapport-estelle-moens
+  title: Réunion de l'OIML TC 17/SC 7 – Rapport – Estelle Moëns
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 48
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/21-reunion-de-l-oiml-tc-17-sc-7-rapport-estelle-moens.md
+- seq: 22
+  pubid: OIML Bulletin 2008-04-22
+  slug: activites-de-sadcmel-rapport-brian-beard
+  title: Activités de SADCMEL – Rapport – Brian Beard
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 54
+    to: 61
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/22-activites-de-sadcmel-rapport-brian-beard.md
+- seq: 23
+  pubid: OIML Bulletin 2008-04-23
+  slug: annonce-seminaire-oiml-portant-sur-les-compteurs
+  title: 'Annonce: Séminaire OIML portant sur les “compteurs intelligents” (Croatie,
+    juin 2009)'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 62
+    to: 62
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/23-annonce-seminaire-oiml-portant-sur-les-compteurs.md
+- seq: 24
+  pubid: OIML Bulletin 2008-04-24
+  slug: annonce-14eme-congres-international-de-metrologie-22-25-juin
+  title: 'Annonce: 14ème Congrès International de Métrologie (22–25 juin 2009)'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 63
+    to: 63
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/24-annonce-14eme-congres-international-de-metrologie-22-25-juin.md
+- seq: 25
+  pubid: OIML Bulletin 2008-04-25
+  slug: nouveaux-membres-du-ciml-projets-de-comite-recus-par-le-biml
+  title: Nouveaux Membres du CIML, Projets de Comité reçus par le BIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 64
+    to: 66
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/25-nouveaux-membres-du-ciml-projets-de-comite-recus-par-le-biml.md
+edge_cases:
+  multi_article_pages:
+  - page: 11
+    seqs:
+    - 2
+    - 15
+  - page: 23
+    seqs:
+    - 3
+    - 16
+  - page: 30
+    seqs:
+    - 4
+    - 17
+  - page: 33
+    seqs:
+    - 5
+    - 18
+  - page: 34
+    seqs:
+    - 6
+    - 19
+  - page: 40
+    seqs:
+    - 7
+    - 20
+  - page: 48
+    seqs:
+    - 8
+    - 21
+  - page: 54
+    seqs:
+    - 10
+    - 22
+  - page: 62
+    seqs:
+    - 11
+    - 23
+  - page: 63
+    seqs:
+    - 12
+    - 24
+  - page: 64
+    seqs:
+    - 13
+    - 14
+    - 25
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

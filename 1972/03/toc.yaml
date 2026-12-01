@@ -1,0 +1,575 @@
+schema_version: 1
+id: 1972-03
+pubid: OIML Bulletin 1972-03
+dir: 1972/03
+era: image
+volume: XIII
+issue_number: '3'
+published: 1972-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1972-bulletin-48.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1972-03-01
+  slug: recommandation-oiml-n-19-manometres-vacuometres
+  title: 'Recommandation OIML N° 19 : « Manomètres-vacuomètres-manovacuomètres « Enregistreurs
+    » à éléments récepteurs élastiques à enregistrements directs par style et diagramme
+    (de la catégorie instruments de travail)'
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandation OIML N° 19 : « Manomètres-vacuomètres-manovacuomètres
+    « Enregistreurs » à éléments récepteurs élastiques à enregistrements directs par
+    style et diagramme (de la catégorie instruments de travail)'
+- seq: 2
+  pubid: OIML Bulletin 1972-03-02
+  slug: comparison-of-international-rockwell-c-and-vickers-hv30
+  title: « Comparison of international Rockwell C and Vickers HV30 hardness scales
+    during 1970 and 1971» par R..S. MARRINER and Jill G. WOOD Metrology Centre, National
+    Physical Laboratory -Great Britain
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 1970
+    to: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: « Comparison of international Rockwell C and Vickers HV30 hardness scales
+    during 1970 and 1971» par R..S. MARRINER and Jill G. WOOD Metrology Centre, National
+    Physical Laboratory -Great Britain
+- seq: 3
+  pubid: OIML Bulletin 1972-03-03
+  slug: le-role-des-taxes-de-verification-dans-un-service-de
+  title: « Le rôle des taxes de vérification dans un Service de métrologie »
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: « Le rôle des taxes de vérification dans un Service de métrologie »
+- seq: 4
+  pubid: OIML Bulletin 1972-03-04
+  slug: aspects-economiques-et-administratifs-par-monsieur-e-menna
+  title: Aspects économiques et administratifs par Monsieur E. MENNA
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Aspects économiques et administratifs par Monsieur E. MENNA
+- seq: 5
+  pubid: OIML Bulletin 1972-03-05
+  slug: capo-dell-ufficio-metrico-parme-italie
+  title: Capo dell' Ufficio Metrico — Parme — Italie
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Capo dell' Ufficio Metrico — Parme — Italie
+- seq: 6
+  pubid: OIML Bulletin 1972-03-07
+  slug: necrologie-monsieur-j-w-beunder-pays-bas
+  title: 'Nécrologie : Monsieur J.W. BEUNDER, Pays-Bas'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nécrologie : Monsieur J.W. BEUNDER, Pays-Bas'
+- seq: 7
+  pubid: OIML Bulletin 1972-03-08
+  slug: inde-reunion-a-londres-du-secretariat-rapporteur-oiml-a-5
+  title: INDE — réunion, à Londres, du Secrétariat-rapporteur OIML A.5
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: INDE — réunion, à Londres, du Secrétariat-rapporteur OIML A.5
+- seq: 8
+  pubid: OIML Bulletin 1972-03-09
+  slug: equipement-des-bureaux-de-metrologie-du-18-au-20-octobre
+  title: « Équipement des bureaux de métrologie », du 18 au 20 octobre 1972.
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: « Équipement des bureaux de métrologie », du 18 au 20 octobre 1972.
+- seq: 9
+  pubid: OIML Bulletin 1972-03-10
+  slug: espagne-demission-et-depart-de-monsieur-de-artigas
+  title: ESPAGNE — démission et départ de Monsieur de ARTIGAS
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ESPAGNE — démission et départ de Monsieur de ARTIGAS
+- seq: 10
+  pubid: OIML Bulletin 1972-03-11
+  slug: son-remplacement-par-monsieur-r-rivas
+  title: son remplacement par Monsieur R. RIVAS
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: son remplacement par Monsieur R. RIVAS
+- seq: 11
+  pubid: OIML Bulletin 1972-03-12
+  slug: finlande-nomination-de-monsieur-l-laitinen-a-la-direction-du
+  title: FINLANDE — nomination de Monsieur L, LAITINEN à la direction du Bureau Central
+    des Poids
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: FINLANDE — nomination de Monsieur L, LAITINEN à la direction du Bureau
+    Central des Poids
+- seq: 12
+  pubid: OIML Bulletin 1972-03-13
+  slug: et-mesures
+  title: et Mesures
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1972-03-14
+  slug: nouvel-etat-membre-etats-unis-d-amerique
+  title: 'Nouvel État-Membre : ÉTATS-UNIS D’AMÉRIQUE,'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Nouvel État-Membre : ÉTATS-UNIS D’AMÉRIQUE,'
+- seq: 14
+  pubid: OIML Bulletin 1972-03-15
+  slug: compte-rendu-de-sa-reunion-du-groupe-de-travail-du
+  title: Compte rendu de Sa réunion du Groupe de travail du Secrétariat-rapporteur
+    OIML P,2 « Pyromètres optiques »
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Compte rendu de Sa réunion du Groupe de travail du Secrétariat-rapporteur
+    OIML P,2 « Pyromètres optiques »
+- seq: 15
+  pubid: OIML Bulletin 1972-03-16
+  slug: a-kharkov-les-16-19-mai-1972
+  title: à Kharkov les 16/19 mai 1972
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: à Kharkov les 16/19 mai 1972
+- seq: 16
+  pubid: OIML Bulletin 1972-03-17
+  slug: quatrieme-conference-internationale-de-metrologie-legale
+  title: Quatrième Conférence Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Quatrième Conférence Internationale de Métrologie Légale
+- seq: 17
+  pubid: OIML Bulletin 1972-03-18
+  slug: londres-23-28-octobre-1972
+  title: Londres — 23/28 octobre 1972
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 18
+  pubid: OIML Bulletin 1972-03-20
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 19
+  pubid: OIML Bulletin 1972-03-21
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l’Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l’Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+- seq: 20
+  pubid: OIML Bulletin 1972-03-22
+  slug: recommandation-oiml-n-16
+  title: 'Recommandation OIML N° 16 :'
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: 'Recommandation OIML N° 16 :'
+- seq: 21
+  pubid: OIML Bulletin 1972-03-23
+  slug: manometres-des-instruments-de-mesure-de-la-tension
+  title: « Manomètres des instruments de mesure de la tension artérielle (sphygmomanomètres)
+    »
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: « Manomètres des instruments de mesure de la tension artérielle (sphygmomanomètres)
+    »
+- seq: 22
+  pubid: OIML Bulletin 1972-03-24
+  slug: recommandation-oiml-n-18-pyrometres-optiques-a-filament
+  title: 'Recommandation OIML N° 18 : « Pyromètres optiques à filament disparaissant
+    »'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandation OIML N° 18 : « Pyromètres optiques à filament disparaissant
+    »'
+- seq: 23
+  pubid: OIML Bulletin 1972-03-25
+  slug: rapport-sur-des-comparaisons-de-durete-internationales
+  title: Rapport sur des comparaisons de dureté internationales
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Rapport sur des comparaisons de dureté internationales
+- seq: 24
+  pubid: OIML Bulletin 1972-03-26
+  slug: travaux-de-m-f-petik-orszagos-meresugyi-hivatal-hongrie-et-m
+  title: Travaux de M, F. PETIK, Orszagos Mérésügyi Hivatal, Hongrie et M. R.S. MARRINER,
+    National Physical Laboratory, Grande-Bretagne
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Travaux de M, F. PETIK, Orszagos Mérésügyi Hivatal, Hongrie et M. R.S.
+    MARRINER, National Physical Laboratory, Grande-Bretagne
+- seq: 25
+  pubid: OIML Bulletin 1972-03-28
+  slug: necrologie-monsieur-r-vieweg-republique-federale-d-allemagne
+  title: Nécrologie — Monsieur R. VIEWEG, République Fédérale d'Allemagne
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Nécrologie — Monsieur R. VIEWEG, République Fédérale d'Allemagne
+- seq: 26
+  pubid: OIML Bulletin 1972-03-29
+  slug: quatrieme-conference-internationale-de-metrologie-legale
+  title: Quatrième Conférence Internationale de Métrologie Légale Londres, 23 au 28
+    octobre 1972 compte rendu résumé
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Quatrième Conférence Internationale de Métrologie Légale Londres, 23 au
+    28 octobre 1972 compte rendu résumé
+- seq: 27
+  pubid: OIML Bulletin 1972-03-30
+  slug: bulletin-de-l-organisation-internationale-de-metrologie
+  title: Bulletin de l’Organisation Internationale de Métrologie Légale nouvelles
+    directives
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Bulletin de l’Organisation Internationale de Métrologie Légale nouvelles
+    directives
+- seq: 28
+  pubid: OIML Bulletin 1972-03-31
+  slug: centre-de-documentation-repertoire-mise-a-jour
+  title: Centre de Documentation — répertoire — mise à jour
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Centre de Documentation — répertoire — mise à jour
+- seq: 29
+  pubid: OIML Bulletin 1972-03-32
+  slug: reunions-prevues-en-1973-secretariats-rapporteurs
+  title: 'Réunions prévues en 1973 : Secrétariats-rapporteurs'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Réunions prévues en 1973 : Secrétariats-rapporteurs'
+- seq: 30
+  pubid: OIML Bulletin 1972-03-33
+  slug: conseil-de-la-presidence
+  title: Conseil de la Présidence
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Conseil de la Présidence
+- seq: 31
+  pubid: OIML Bulletin 1972-03-34
+  slug: comiteinternational-de-metrologie-legale
+  title: ComitéInternational de Métrologie Légale
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ComitéInternational de Métrologie Légale
+- seq: 32
+  pubid: OIML Bulletin 1972-03-35
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 33
+  pubid: OIML Bulletin 1972-03-36
+  slug: metering-apparatus-and-tariffs-for-electricity-supply
+  title: Metering apparatus and Tariffs for Electricity Supply étude des rapports
+    sur la Deuxième Conférence — 1972
+  authors:
+  - E.W. AlIwright
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Metering apparatus and Tariffs for Electricity Supply étude des rapports
+    sur la Deuxième Conférence — 1972
+- seq: 34
+  pubid: OIML Bulletin 1972-03-38
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 35
+  pubid: OIML Bulletin 1972-03-39
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l’Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l’Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

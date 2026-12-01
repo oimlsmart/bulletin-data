@@ -1,12 +1,15 @@
 ---
 pubid: 2024-04
 issue: 2024/04
+seq: 1
 title: Editorial
 authors:
 - Wim Volmer
 lang: en
-source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/editorial
+kind: article
+era: fully-digital
 figures: []
+source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/editorial
 ---
 
 ##### OIML BULLETIN - VOLUME LXV - NUMBER 4 - October 2024
