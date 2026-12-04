@@ -346,7 +346,7 @@ As the heat W is submitted by the heater to the surrounding air, the specific en
 decreases between the inlet and the outlet as it cools down. The measurement of consumed thermal energy
 is based on the specific enthalpy difference ∆ℎ [J/kg] comparing the specific enthalpy (“specific” means
 “per unit of mass”) of the heat medium in inlet hin and outlet hout.
- = � ̇
+ = ∫ ̇
 1
 0
 ∙ ∆ℎ ∙  (1)
@@ -842,7 +842,7 @@ Figure 6-8.
 Figure 6-8: Dynamic modelling of the control valve
 The reference heat energy for hot water generation measured by the ideal thermal energy meter was
 calculated according to:
-,()= �̇,()
+,()= ∫̇,()
 
 0 (5)
 with
