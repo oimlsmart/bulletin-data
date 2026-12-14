@@ -3,28 +3,207 @@ issue_id: 1960-01
 dir: 1960/01
 layout: multi-bulletin
 ocr_file: ocr.md
-status: needs-reocr
-strategy: none
-reason: detected 2 page-reset segments for 3 PDFs
+status: mapped
+strategy: page-reset
+reason: null
 total_pdf_pages: 188
-ocr_lines: 1857
-ocr_chars: 106734
+ocr_lines: 6396
+ocr_chars: 411710
 pdfs:
 - filename: 1960-bulletin-1.pdf
   stem: 1960-bulletin-1
   role: bulletin
   pages: 56
   page_offset: 0
-  ocr_slice: null
+  ocr_slice:
+    start_char: 0
+    end_char: 155812
+    start_line: 1
+    end_line: 1871
+    page_markers:
+    - 0
+    - 4
+    - 6
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    - 55
 - filename: 1960-bulletin-2.pdf
   stem: 1960-bulletin-2
   role: bulletin
   pages: 60
   page_offset: 56
-  ocr_slice: null
+  ocr_slice:
+    start_char: 155812
+    end_char: 284225
+    start_line: 1873
+    end_line: 3569
+    page_markers:
+    - 0
+    - 4
+    - 6
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    - 54
+    - 55
+    - 56
+    - 57
 - filename: 1960-bulletin-4.pdf
   stem: 1960-bulletin-4
   role: bulletin
   pages: 72
   page_offset: 116
-  ocr_slice: null
+  ocr_slice:
+    start_char: 284225
+    end_char: 411710
+    start_line: 3571
+    end_line: 6396
+    page_markers:
+    - 0
+    - 4
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    - 54
+    - 55
+    - 56
+    - 57
+    - 58
+    - 59
+    - 60
+    - 61
+    - 62
+    - 63
+    - 64
+    - 65
+    - 66
+    - 67

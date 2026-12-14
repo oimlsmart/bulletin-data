@@ -3,34 +3,256 @@ issue_id: 1975-01
 dir: 1975/01
 layout: multi-bulletin
 ocr_file: ocr.md
-status: needs-reocr
-strategy: none
-reason: detected 2 page-reset segments for 4 PDFs
+status: mapped
+strategy: page-reset
+reason: null
 total_pdf_pages: 230
-ocr_lines: 1725
-ocr_chars: 92127
+ocr_lines: 7149
+ocr_chars: 375806
 pdfs:
 - filename: 1975-bulletin-58.pdf
   stem: 1975-bulletin-58
   role: bulletin
   pages: 56
   page_offset: 0
-  ocr_slice: null
+  ocr_slice:
+    start_char: 0
+    end_char: 96755
+    start_line: 1
+    end_line: 1713
+    page_markers:
+    - 0
+    - 4
+    - 6
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    - 55
 - filename: 1975-bulletin-59.pdf
   stem: 1975-bulletin-59
   role: bulletin
   pages: 56
   page_offset: 56
-  ocr_slice: null
+  ocr_slice:
+    start_char: 96755
+    end_char: 183839
+    start_line: 1715
+    end_line: 3604
+    page_markers:
+    - 0
+    - 4
+    - 6
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 55
 - filename: 1975-bulletin-60.pdf
   stem: 1975-bulletin-60
   role: bulletin
   pages: 64
   page_offset: 112
-  ocr_slice: null
+  ocr_slice:
+    start_char: 183839
+    end_char: 293153
+    start_line: 3606
+    end_line: 5407
+    page_markers:
+    - 0
+    - 4
+    - 6
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    - 54
+    - 55
+    - 56
+    - 57
+    - 58
+    - 59
+    - 63
 - filename: 1975-bulletin-61.pdf
   stem: 1975-bulletin-61
   role: bulletin
   pages: 54
   page_offset: 176
-  ocr_slice: null
+  ocr_slice:
+    start_char: 293153
+    end_char: 375806
+    start_line: 5409
+    end_line: 7149
+    page_markers:
+    - 0
+    - 2
+    - 3
+    - 4
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50

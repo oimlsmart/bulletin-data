@@ -1,0 +1,36 @@
+schema_version: 1
+issue_id: 1976-01
+dir: 1976/01
+layout: multi-bulletin
+ocr_file: ocr.md
+status: needs-reocr
+strategy: none
+reason: detected 2 page-reset segments for 4 PDFs
+total_pdf_pages: 264
+ocr_lines: 1829
+ocr_chars: 86323
+pdfs:
+- filename: 1976-bulletin-62.pdf
+  stem: 1976-bulletin-62
+  role: bulletin
+  pages: 60
+  page_offset: 0
+  ocr_slice: null
+- filename: 1976-bulletin-63.pdf
+  stem: 1976-bulletin-63
+  role: bulletin
+  pages: 56
+  page_offset: 60
+  ocr_slice: null
+- filename: 1976-bulletin-64.pdf
+  stem: 1976-bulletin-64
+  role: bulletin
+  pages: 60
+  page_offset: 116
+  ocr_slice: null
+- filename: 1976-bulletin-65.pdf
+  stem: 1976-bulletin-65
+  role: bulletin
+  pages: 88
+  page_offset: 176
+  ocr_slice: null
