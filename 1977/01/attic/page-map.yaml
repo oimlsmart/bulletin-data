@@ -1,0 +1,24 @@
+schema_version: 1
+issue_id: 1977-01
+dir: 1977/01
+layout: multi-bulletin
+ocr_file: ocr.md
+status: needs-reocr
+strategy: none
+reason: 'continuous page markers (max=1) have no boundary marker for: 1977-bulletin-68-69.pdf'
+total_pdf_pages: 144
+ocr_lines: 2602
+ocr_chars: 113077
+pdfs:
+- filename: 1977-bulletin-66.pdf
+  stem: 1977-bulletin-66
+  role: bulletin
+  pages: 68
+  page_offset: 0
+  ocr_slice: null
+- filename: 1977-bulletin-68-69.pdf
+  stem: 1977-bulletin-68-69
+  role: bulletin
+  pages: 76
+  page_offset: 68
+  ocr_slice: null

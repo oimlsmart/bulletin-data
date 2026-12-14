@@ -1,0 +1,26 @@
+schema_version: 1
+issue_id: 1972-01
+dir: 1972/01
+layout: multi-bulletin
+ocr_file: ocr.md
+status: needs-reocr
+strategy: none
+reason: segment 2 max page marker 338 exceeds page count 68 for 1972-bulletin-49.pdf;
+  OCR draft spans 2 render windows of 339 pages, more than the 148 pages of the PDFs;
+  re-OCR required
+total_pdf_pages: 148
+ocr_lines: 5624
+ocr_chars: 250809
+pdfs:
+- filename: 1972-bulletin-46.pdf
+  stem: 1972-bulletin-46
+  role: bulletin
+  pages: 80
+  page_offset: 0
+  ocr_slice: null
+- filename: 1972-bulletin-49.pdf
+  stem: 1972-bulletin-49
+  role: bulletin
+  pages: 68
+  page_offset: 80
+  ocr_slice: null

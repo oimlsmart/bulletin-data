@@ -3,22 +3,132 @@ issue_id: 1967-01
 dir: 1967/01
 layout: multi-bulletin
 ocr_file: ocr.md
-status: needs-reocr
-strategy: none
-reason: 'continuous page markers (max=3) have no boundary marker for: 1967-bulletin-30.pdf'
+status: mapped
+strategy: page-reset
+reason: null
 total_pdf_pages: 105
-ocr_lines: 1783
-ocr_chars: 138347
+ocr_lines: 4059
+ocr_chars: 250850
 pdfs:
 - filename: 1967-bulletin-27.pdf
   stem: 1967-bulletin-27
   role: bulletin
   pages: 55
   page_offset: 0
-  ocr_slice: null
+  ocr_slice:
+    start_char: 0
+    end_char: 133836
+    start_line: 1
+    end_line: 1935
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    - 54
 - filename: 1967-bulletin-30.pdf
   stem: 1967-bulletin-30
   role: bulletin
   pages: 50
   page_offset: 55
-  ocr_slice: null
+  ocr_slice:
+    start_char: 133836
+    end_char: 250850
+    start_line: 1937
+    end_line: 4059
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49

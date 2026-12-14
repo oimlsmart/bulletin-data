@@ -3,34 +3,284 @@ issue_id: 1976-01
 dir: 1976/01
 layout: multi-bulletin
 ocr_file: ocr.md
-status: needs-reocr
-strategy: none
-reason: detected 2 page-reset segments for 4 PDFs
+status: mapped
+strategy: page-reset
+reason: null
 total_pdf_pages: 264
-ocr_lines: 1829
-ocr_chars: 86323
+ocr_lines: 8043
+ocr_chars: 461295
 pdfs:
 - filename: 1976-bulletin-62.pdf
   stem: 1976-bulletin-62
   role: bulletin
   pages: 60
   page_offset: 0
-  ocr_slice: null
+  ocr_slice:
+    start_char: 0
+    end_char: 90104
+    start_line: 1
+    end_line: 1951
+    page_markers:
+    - 0
+    - 4
+    - 6
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    - 54
+    - 55
 - filename: 1976-bulletin-63.pdf
   stem: 1976-bulletin-63
   role: bulletin
   pages: 56
   page_offset: 60
-  ocr_slice: null
+  ocr_slice:
+    start_char: 90104
+    end_char: 182202
+    start_line: 1953
+    end_line: 3843
+    page_markers:
+    - 0
+    - 4
+    - 6
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
 - filename: 1976-bulletin-64.pdf
   stem: 1976-bulletin-64
   role: bulletin
   pages: 60
   page_offset: 116
-  ocr_slice: null
+  ocr_slice:
+    start_char: 182202
+    end_char: 305558
+    start_line: 3845
+    end_line: 5383
+    page_markers:
+    - 0
+    - 4
+    - 6
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 52
+    - 53
+    - 54
+    - 55
 - filename: 1976-bulletin-65.pdf
   stem: 1976-bulletin-65
   role: bulletin
   pages: 88
   page_offset: 176
-  ocr_slice: null
+  ocr_slice:
+    start_char: 305558
+    end_char: 461295
+    start_line: 5385
+    end_line: 8043
+    page_markers:
+    - 0
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 12
+    - 14
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    - 54
+    - 55
+    - 56
+    - 57
+    - 58
+    - 59
+    - 60
+    - 61
+    - 62
+    - 63
+    - 64
+    - 65
+    - 66
+    - 67
+    - 68
+    - 69
+    - 70
+    - 71
+    - 72
+    - 73
+    - 74
+    - 75
+    - 76
+    - 77
+    - 78
+    - 79
+    - 80
+    - 81
+    - 82
+    - 83
+    - 84

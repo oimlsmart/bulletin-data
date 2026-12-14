@@ -1,0 +1,24 @@
+schema_version: 1
+issue_id: 1968-01
+dir: 1968/01
+layout: multi-bulletin
+ocr_file: ocr.md
+status: needs-reocr
+strategy: none
+reason: 'continuous page markers (max=16) have no boundary marker for: 1968-bulletin-32-33.pdf'
+total_pdf_pages: 96
+ocr_lines: 1613
+ocr_chars: 88812
+pdfs:
+- filename: 1968-bulletin-31.pdf
+  stem: 1968-bulletin-31
+  role: bulletin
+  pages: 44
+  page_offset: 0
+  ocr_slice: null
+- filename: 1968-bulletin-32-33.pdf
+  stem: 1968-bulletin-32-33
+  role: bulletin
+  pages: 52
+  page_offset: 44
+  ocr_slice: null
