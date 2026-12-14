@@ -1,0 +1,30 @@
+schema_version: 1
+issue_id: 2020-02
+dir: 2020/02
+layout: oversize-parts-only
+ocr_file: ocr.md
+status: needs-reocr
+strategy: none
+reason: detected 5 page-reset segments for 3 PDFs
+total_pdf_pages: 46
+ocr_lines: 1573
+ocr_chars: 145376
+pdfs:
+- filename: oiml_bulletin_april_2020_part1.pdf
+  stem: oiml_bulletin_april_2020_part1
+  role: oversize-part
+  pages: 16
+  page_offset: 0
+  ocr_slice: null
+- filename: oiml_bulletin_april_2020_part2.pdf
+  stem: oiml_bulletin_april_2020_part2
+  role: oversize-part
+  pages: 15
+  page_offset: 16
+  ocr_slice: null
+- filename: oiml_bulletin_april_2020_part3.pdf
+  stem: oiml_bulletin_april_2020_part3
+  role: oversize-part
+  pages: 15
+  page_offset: 31
+  ocr_slice: null

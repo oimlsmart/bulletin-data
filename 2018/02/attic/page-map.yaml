@@ -1,0 +1,24 @@
+schema_version: 1
+issue_id: 2018-02
+dir: 2018/02
+layout: oversize-parts-only
+ocr_file: ocr.md
+status: needs-reocr
+strategy: none
+reason: detected 4 page-reset segments for 2 PDFs
+total_pdf_pages: 43
+ocr_lines: 2283
+ocr_chars: 140458
+pdfs:
+- filename: oiml_bulletin_april_2018_part1.pdf
+  stem: oiml_bulletin_april_2018_part1
+  role: oversize-part
+  pages: 22
+  page_offset: 0
+  ocr_slice: null
+- filename: oiml_bulletin_april_2018_part2.pdf
+  stem: oiml_bulletin_april_2018_part2
+  role: oversize-part
+  pages: 21
+  page_offset: 22
+  ocr_slice: null

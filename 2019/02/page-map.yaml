@@ -7,8 +7,8 @@ status: mapped
 strategy: cumulative-offset
 reason: null
 total_pdf_pages: 39
-ocr_lines: 1574
-ocr_chars: 100187
+ocr_lines: 6667
+ocr_chars: 104939
 pdfs:
 - filename: oiml_bulletin_april_2019.pdf
   stem: oiml_bulletin_april_2019
@@ -17,14 +17,16 @@ pdfs:
   page_offset: 0
   ocr_slice:
     start_char: 0
-    end_char: 100187
+    end_char: 104939
     start_line: 1
-    end_line: 1574
+    end_line: 6667
     page_markers:
     - 0
     - 1
     - 2
+    - 3
     - 4
+    - 5
     - 6
     - 7
     - 8
@@ -65,14 +67,16 @@ pdfs:
   page_offset: 0
   ocr_slice:
     start_char: 0
-    end_char: 46931
+    end_char: 45660
     start_line: 1
-    end_line: 793
+    end_line: 1159
     page_markers:
     - 0
     - 1
     - 2
+    - 3
     - 4
+    - 5
     - 6
     - 7
     - 8
@@ -93,10 +97,10 @@ pdfs:
   pages: 19
   page_offset: 20
   ocr_slice:
-    start_char: 46931
-    end_char: 100187
-    start_line: 795
-    end_line: 1574
+    start_char: 45660
+    end_char: 104939
+    start_line: 1161
+    end_line: 6667
     page_markers:
     - 20
     - 21

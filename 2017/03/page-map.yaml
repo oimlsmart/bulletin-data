@@ -3,9 +3,9 @@ issue_id: 2017-03
 dir: 2017/03
 layout: oversize-parts-only
 ocr_file: ocr.md
-status: needs-reocr
-strategy: none
-reason: detected 3 page-reset segments for 2 PDFs
+status: mapped
+strategy: page_budget_aligned
+reason: null
 total_pdf_pages: 44
 ocr_lines: 1913
 ocr_chars: 109629
@@ -15,10 +15,39 @@ pdfs:
   role: oversize-part
   pages: 22
   page_offset: 0
-  ocr_slice: null
+  ocr_slice:
+    start_char: 0
+    end_char: 72657
+    start_line: 1
+    end_line: 971
+    page_markers:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 7
+    - 8
+    start_page: 0
+    end_page: 21
 - filename: oiml_bulletin_july_2017_part2.pdf
   stem: oiml_bulletin_july_2017_part2
   role: oversize-part
   pages: 22
   page_offset: 22
-  ocr_slice: null
+  ocr_slice:
+    start_char: 72657
+    end_char: 109629
+    start_line: 971
+    end_line: 1913
+    page_markers:
+    - 1
+    - 3
+    - 5
+    - 7
+    - 9
+    - 10
+    - 11
+    start_page: 22
+    end_page: 43

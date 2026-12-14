@@ -1,0 +1,24 @@
+schema_version: 1
+issue_id: 2023-03
+dir: 2023/03
+layout: oversize-parts-only
+ocr_file: ocr.md
+status: needs-reocr
+strategy: none
+reason: detected 9 page-reset segments for 2 PDFs
+total_pdf_pages: 107
+ocr_lines: 3501
+ocr_chars: 382973
+pdfs:
+- filename: 2023-03_oiml_bulletin_july_2023_part1.pdf
+  stem: 2023-03_oiml_bulletin_july_2023_part1
+  role: oversize-part
+  pages: 54
+  page_offset: 0
+  ocr_slice: null
+- filename: 2023-03_oiml_bulletin_july_2023_part2.pdf
+  stem: 2023-03_oiml_bulletin_july_2023_part2
+  role: oversize-part
+  pages: 53
+  page_offset: 54
+  ocr_slice: null
