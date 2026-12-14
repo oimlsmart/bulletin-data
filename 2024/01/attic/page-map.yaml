@@ -1,0 +1,36 @@
+schema_version: 1
+issue_id: 2024-01
+dir: 2024/01
+layout: oversize-parts-only
+ocr_file: ocr.md
+status: needs-reocr
+strategy: none
+reason: detected 3 page-reset segments for 4 PDFs
+total_pdf_pages: 47
+ocr_lines: 1475
+ocr_chars: 142614
+pdfs:
+- filename: oiml_bulletin_jan_2024_p1a.pdf
+  stem: oiml_bulletin_jan_2024_p1a
+  role: oversize-part
+  pages: 8
+  page_offset: 0
+  ocr_slice: null
+- filename: oiml_bulletin_jan_2024_p1b.pdf
+  stem: oiml_bulletin_jan_2024_p1b
+  role: oversize-part
+  pages: 8
+  page_offset: 8
+  ocr_slice: null
+- filename: oiml_bulletin_jan_2024_p1c.pdf
+  stem: oiml_bulletin_jan_2024_p1c
+  role: oversize-part
+  pages: 8
+  page_offset: 16
+  ocr_slice: null
+- filename: oiml_bulletin_jan_2024_part2.pdf
+  stem: oiml_bulletin_jan_2024_part2
+  role: oversize-part
+  pages: 23
+  page_offset: 24
+  ocr_slice: null
