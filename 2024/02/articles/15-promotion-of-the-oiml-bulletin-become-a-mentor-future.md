@@ -102,106 +102,21 @@ Legal metrology compliance and enforcement
 ISSN 0473-2812
 Photo: Succo, Pixabay
 
-5
-8
-u
-p
-d
-a
-t
-e
-O
-I
-M
-L
-B
-U
-L
-L
-E
-T
-I
-N
-V
-O
-L
-U
-M
-E
-L
-X
-V
-•
-N
-U
-M
-B
-E
-R
-2
-•
-A
-P
-R
-I
-L
-2
-0
-2
-4
-2024-05-22
-Edition General key topic Mentor Proposed article submissions
-April/May
-2024 Sustainability Dr Bobjoseph Mathew, CIML President  Legal metrology and sustainability, in the context of World Metrology Day 2024 “We measure today for a sustainable tomorrow”
-July/August
-2024
-International and
-Regional Legal
-Metrology Systems
-Dr Charles Ehrlich,
-CIML First
-Vice-President
-With Dr Mike Nelson,
-NIST
- Update on the targeted amendment of the European MID
- European, American and Asia-Pacific approaches to metrology systems
- OIML D 1 and its relevance to national legal metrology legislation;
-OIML-BIPM joint D 1 project
-October
-2024 Volumetric measurement
-Mr Wim Volmer,
-Authority for Digital
-Infrastructure (RDI),
-Netherlands
-January
-2025 59th CIML Meeting BIML  Meeting reports, speeches, key points, future direction
-April
-2025 Conformity assessment Ms Renée Hansson Mr Marc Schmidt
-July
-2025
-FAIR principles and
-legal metrology (data
-sharing, intellectual
-property)
-Dr Bobjoseph Mathew
-Dr Sascha Eichstädt
-October
-2025
-(Jubilee)
-Presidential Board and
-BIML Director
- Jubilee Year logo on website and Bulletins
-Future Weighing To be identified
- NAWIs, belt weighers, weighbridges, automatic weighing instruments, etc.
- Revisions of Recommendations, e.g. R 51, R 76, etc. Contributions from CECIP / Specific
-problems encountered by CEEMS
+58
 
-59
-OPEN UNTIL 26 JUNE 2024 th
-CALL FOR CALL FOR
-ABSTRACTS ABSTRACTS
-a new metrology for a sustainable
-industry and society
-www.cim-metrology.org info@cfmetrologie.com
-11-14 MARCH
-LYON
+| **Edition** | **General key topic** | **Mentor** | **Proposed article submissions** |
+| --- | --- | --- | --- |
+| April/May 2024 | Sustainability | Dr Bobjoseph Mathew, CIML President | • Legal metrology and sustainability, in the context of World Metrology Day 2024 “We measure today for a sustainable tomorrow” |
+| July/August 2024 | International and Regional Legal Metrology Systems | Dr Charles Ehrlich, CIML First Vice-President; With Dr Mike Nelson, NIST | • Update on the targeted amendment of the European MID • European, American and Asia-Pacific approaches to metrology systems • OIML D 1 and its relevance to national legal metrology legislation; OIML-BIPM joint D 1 project |
+| October 2024 | Volumetric measurement | Mr Wim Volmer, Authority for Digital Infrastructure (RDI), Netherlands | |
+| January 2025 | 59th CIML Meeting | BIML | • Meeting reports, speeches, key points, future direction |
+| April 2025 | Conformity assessment | Ms Renée Hansson; Mr Marc Schmidt | |
+| July 2025 | FAIR principles and legal metrology (data sharing, intellectual property) | Dr Bobjoseph Mathew; Dr Sascha Eichstädt | |
+| October 2025 (Jubilee) | | Presidential Board and BIML Director | • Jubilee Year logo on website and Bulletins |
+| *Future* | Weighing | To be identified | • NAWIs, belt weighers, weighbridges, automatic weighing instruments, etc. • Revisions of Recommendations, e.g. R 51, R 76, etc. Contributions from CECIP / Specific problems encountered by CEEMS |
+
+*2024-05-22*
+
+59 International Metrology Congress CIM 2025
+
+![CIM 2025 International Metrology Congress — Call for Abstracts](../images/15-p059-cim2025-call-for-abstracts.png)

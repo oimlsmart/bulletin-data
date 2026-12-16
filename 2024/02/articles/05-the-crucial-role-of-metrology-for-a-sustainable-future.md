@@ -221,10 +221,10 @@ Goals (SDGs)
  No hunger
 The world’s population has reached 8 billion, and this
 growth requires safe, high-quality food. Metrology,
-e v o l u ti o n s
-Figure 1: The World Metrology Day theme for 2024
 
-![](../figures/fig-p031-01.png)
+![Figure 1: The World Metrology Day theme for 2024](../images/05-fig1-wmd2024-theme.png)
+
+*Figure 1: The World Metrology Day theme for 2024*
 
 of resource utilization across production processes. It
 promotes trash reduction, recycling programs, and the
