@@ -114,7 +114,7 @@ blocks:
     monitor in the middle (*M*) was calibrated in the autumn.
 
 
-    ###### ![Fig 1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/fig-1.png/@@images/af937aab-a1ee-4f98-82ba-a235045c225f.png)
+    ###### ![Fig 1.png](../images/02-fig-1.png)
 
 
     ###### Figure 1: The four regions in which calibration was performed as shown
@@ -132,7 +132,7 @@ blocks:
     ###### Table 1: Calibration results of the four monitors at four regions
 
 
-    ![Table 1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/table-1.png/@@images/b918bd00-dae5-45d9-8f88-d02f51ab2539.png)
+    ![Table 1.png](../images/02-table-1.png)
 
 
     These results are represented graphically in Figure 1. Parts A, B, C, and D of
@@ -142,7 +142,7 @@ blocks:
     four monitors with the corresponding CRM values across the different seasons.
 
 
-    ###### ![Fig 2.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/fig-2.png/@@images/02c09c2b-30d4-44c1-b446-ed6c57601232.png)
+    ###### ![Fig 2.png](../images/02-fig-2.png)
 
 
     ###### Figure 2: Consistency line of each CRM mole fraction with its corresponding
@@ -156,17 +156,17 @@ blocks:
     of freedom *n–2* (*df = 3)* and compared with the t-critical.
 
 
-    ![eq1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/eq1.jpg)
+    ![eq1.jpg](../images/02-eq1.jpg)
 
 
     The slope *b1* and the standard error s(*b1*) were calculated by using equations
     2 and 3 respectively [9,10],
 
 
-    ![eq2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/eq2.jpg)
+    ![eq2.jpg](../images/02-eq2.jpg)
 
 
-    ![eq3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/eq3.jpg)
+    ![eq3.jpg](../images/02-eq3.jpg)
 
 
     where,
@@ -191,7 +191,7 @@ blocks:
     ###### Table 2: t-statistic, t-critical and p-values
 
 
-    ![Table 2.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/table-2.png/@@images/1a26045c-9683-4920-ab2d-96dba07628c8.png)
+    ![Table 2.png](../images/02-table-2.png)
 
 
     From Table 2, it can be seen that the t-statistics for the four CRMs (2200, 3500,
@@ -305,7 +305,7 @@ blocks:
     world.
 
 
-    ![Fig1-APLMF_member_economies.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/fig1-aplmf_member_economies.png)
+    ![Fig1-APLMF_member_economies.png](../images/03-fig1-aplmf_member_economies.png)
 
 
     ##### Figure 1: Geographical view of the APLMF member economies
@@ -357,7 +357,7 @@ blocks:
     in the Philippines (**Photo 1**).
 
 
-    **![Photo1-APLMF30-Group_photo.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo1-aplmf30-group_photo.jpg/@@images/cba24bcd-7ea3-4e5c-8a6c-25f51718745a.jpeg)**
+    **![Photo1-APLMF30-Group_photo.jpg](../images/03-photo1-aplmf30-group_photo.jpg)**
 
 
     ##### Photo 1: 30th APLMF Forum Meeting in the Philippines, 2023
@@ -377,7 +377,7 @@ blocks:
     in the islands.
 
 
-    ##### Table 1: APLMF Member Economies![](https://www.oiml.org/resolveuid/94020aac26f441d4b9d5beb9ed6692b0/@@images/image/large)![Table1-APLMF_member_economies.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/table1-aplmf_member_economies.png)
+    ##### Table 1: APLMF Member Economies![Table1-APLMF_member_economies.png](../images/03-table1-aplmf_member_economies.png)
 
 
     ### 2.3 APLMF Working Groups
@@ -391,7 +391,7 @@ blocks:
     support each WG.
 
 
-    ##### Table 2: APLMF Working Groups (WGs)![](https://www.oiml.org/resolveuid/37c39c6b46d547a58a2679e0640bd992/@@images/image/large)![Table2-APLMF_WGs.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/table2-aplmf_wgs.png)
+    ##### Table 2: APLMF Working Groups (WGs)![Table2-APLMF_WGs.png](../images/03-table2-aplmf_wgs.png)
 
 
     ### 2.4 Information on the APLMF website
@@ -442,7 +442,7 @@ blocks:
     (1996–2000) and Mrs Marian Haire (2001–2021).
 
 
-    ##### Table 3: APLMF Training Courses (TCs) / Seminars / Workshops![](https://www.oiml.org/resolveuid/ab82cd659ad547078836b954b39e634f/@@images/image/large)![Table3-APLMF_train_courses.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/table3-aplmf_train_courses.png)
+    ##### Table 3: APLMF Training Courses (TCs) / Seminars / Workshops![Table3-APLMF_train_courses.png](../images/03-table3-aplmf_train_courses.png)
 
 
     ### 3.2 Support for training
@@ -501,7 +501,7 @@ blocks:
     and e-Learning materials in this field.
 
 
-    ![Photo2ab-Train_NAWI-ID-2005-2016.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo2ab-train_nawi-id-2005-2016.jpg)
+    ![Photo2ab-Train_NAWI-ID-2005-2016.jpg](../images/03-photo2ab-train_nawi-id-2005-2016.jpg)
 
 
     ### 4.2 Measurement of fuel
@@ -531,7 +531,7 @@ blocks:
     Coordinators, is now conducted by the new WG on Measurement of Fuels in Australia.
 
 
-    ![Photo3-Train_fuel_dispensers-TH-2015.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo3-train_fuel_dispensers-th-2015.jpg/@@images/32e9ed0c-09ab-4f83-99a1-5f8a96ae098f.jpeg)
+    ![Photo3-Train_fuel_dispensers-TH-2015.jpg](../images/03-photo3-train_fuel_dispensers-th-2015.jpg)
 
 
     ##### Photo 3: A training course on fuel dispensers in Thailand (2015)
@@ -567,7 +567,7 @@ blocks:
     the DC metering systems for EVSE is an important issue for regulatory authorities.
 
 
-    ![Photo4-Train_water_meters-MY-2019.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo4-train_water_meters-my-2019.jpg/@@images/22e4cc31-9589-4991-a165-0bbc20c33780.jpeg)
+    ![Photo4-Train_water_meters-MY-2019.jpg](../images/03-photo4-train_water_meters-my-2019.jpg)
 
 
     ##### Photo 4: A training course on water meters in Malaysia (2019)
@@ -602,7 +602,7 @@ blocks:
     materials, and surveys on prepackages.
 
 
-    **![](https://www.oiml.org/resolveuid/b48f02a3d6bc4da5a42a3e85f11ac790/@@images/image/large)![photo5ab-Train_prepackages-2006-2015.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo5ab-train_prepackages-2006-2015.jpg)**
+    **![photo5ab-Train_prepackages-2006-2015.jpg](../images/03-photo5ab-train_prepackages-2006-2015.jpg)**
 
 
     ### 4.5 Quality measurement of agricultural products
@@ -631,7 +631,7 @@ blocks:
     the APLMF Guide Document on Rice Moisture Measurement in 2017 [4].
 
 
-    ![](https://www.oiml.org/resolveuid/67327761fd134306a4b3b6591a281e4b/@@images/image/large)![photo6ab-Train_rice_moist-2017-2018.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo6ab-train_rice_moist-2017-2018.jpg)
+    ![photo6ab-Train_rice_moist-2017-2018.jpg](../images/03-photo6ab-train_rice_moist-2017-2018.jpg)
 
 
     ### 4.6 Medical measurement
@@ -653,7 +653,7 @@ blocks:
     and surveys to assess the current situation in the member economies (**Photo 7**).
 
 
-    **![](https://www.oiml.org/resolveuid/012fb5edf27d441fa80a378b486130ad/@@images/image/large)![Photo7ab-Train_sphygmo-2004-2024.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo7ab-train_sphygmo-2004-2024.jpg)**
+    **![Photo7ab-Train_sphygmo-2004-2024.jpg](../images/03-photo7ab-train_sphygmo-2004-2024.jpg)**
 
 
     ### 4.7 Type evaluation and the OIML-CS
@@ -913,7 +913,7 @@ blocks:
     sectors, as well as fostering innovation to enhance product competitiveness.
 
 
-    ![gulfmet article figure 2.jpeg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/second-gulfmet-forum/images/gulfmet-article-figure-2.jpeg/@@images/464b8764-3aaf-4736-a91e-b7df5011c1e1.jpeg)
+    ![gulfmet article figure 2.jpeg](../images/04-gulfmet-article-figure-2.jpeg)
 
 
     One key highlight of the forum was an emphasis on the need for international support
@@ -937,7 +937,7 @@ blocks:
     implementing international best practices.
 
 
-    ![gulfmet article figure 1.jpeg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/second-gulfmet-forum/images/gulfmet-article-figure-1.jpeg/@@images/4238173d-a1c4-41b5-b0a9-9b935c80f240.jpeg)
+    ![gulfmet article figure 1.jpeg](../images/04-gulfmet-article-figure-1.jpeg)
 
 
     The forum featured sessions on the role of metrology in shaping a sustainable
@@ -1098,7 +1098,7 @@ blocks:
     and the respective binding regulations.
 
 
-    **![figure 1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-costa-rican-legal-metrology-system/images/figure-1.png/@@images/fa86726a-a755-48e1-bad8-2d6896f2a000.png)**
+    **![figure 1.png](../images/05-figure-1.png)**
 
 
     ###### Figure 1: Timeline for the implementation of Master Plan 1
@@ -1139,7 +1139,7 @@ blocks:
     among others (8).
 
 
-    ###### ![figure 2.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-costa-rican-legal-metrology-system/images/figure-2.png/@@images/dd74df87-3ed2-463d-8232-c5b91e3ca3c0.png)
+    ###### ![figure 2.png](../images/05-figure-2.png)
 
 
     ###### Figure 2: Conformity assessment stages for legal measuring instruments
@@ -1498,19 +1498,19 @@ blocks:
     of verification.
 
 
-    ![Fig1-a.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments/images/fig1-a.jpg)
+    ![Fig1-a.jpg](../images/06-fig1-a.jpg)
 
 
     (a)
 
 
-    ![fig1-b.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments/images/fig1-b.jpg)
+    ![fig1-b.jpg](../images/06-fig1-b.jpg)
 
 
     (b)
 
 
-    ![fig1-c.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments/images/fig1-c.jpg)
+    ![fig1-c.jpg](../images/06-fig1-c.jpg)
 
 
     (c)
@@ -2518,7 +2518,7 @@ blocks:
     - **Insert 6:** Developing a metrology system for the future
 
 
-    ![Picture8.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/bipm-oiml-joint-knowledge-transfer-initiative/images/picture8.png/@@images/82ec3a50-1bf6-43d3-bf95-ea3f8bd34d72.png)
+    ![Picture8.png](../images/07-picture8.png)
 
 
     The brochure summarizes key elements that should be considered when producing
@@ -2571,7 +2571,7 @@ blocks:
     when legislating for metrology)* .
 
 
-    ![Picture1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/bipm-oiml-joint-knowledge-transfer-initiative/images/picture1.png/@@images/dd2deda9-65c6-40b5-8d49-184e10074d91.png)
+    ![Picture1.png](../images/07-picture1.png)
 
 
     ## 4 Conclusion
@@ -2867,7 +2867,7 @@ blocks:
     course of metrological activities.
 
 
-    ![Fig 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-framework-of-regional-and-international-legal-metrology-systems-in-the-mutual-recognition-of-measurement-results/images/fig-1.jpg/@@images/f1889fff-f71f-4374-8655-4044830ab489.jpeg)
+    ![Fig 1.jpg](../images/08-fig-1.jpg)
 
 
     The system of regulatory and technical documents in Russia in 2021 is presented
@@ -3204,10 +3204,10 @@ blocks:
     used to check axle scales.
 
 
-    ### ![fig 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-1.jpg/@@images/addbcbe7-21cf-454f-9f61-e7651ee4f42a.jpeg)
+    ### ![fig 1.jpg](../images/09-fig-1.jpg)
 
 
-    ![fig 2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-2.jpg/@@images/0af87fc8-2ae4-4f54-86ff-6c095e801cc2.jpeg)
+    ![fig 2.jpg](../images/09-fig-2.jpg)
 
 
     ### 5.2. Verification of weighing scales for gold and precious metals and stones
@@ -3218,10 +3218,10 @@ blocks:
     F1 or F2 according to OIML R 76 and OIML R 111.
 
 
-    ### ![fig 3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-3.jpg/@@images/27c3a674-67a2-45e3-8f8f-f7dc6a81ca7f.jpeg)
+    ### ![fig 3.jpg](../images/09-fig-3.jpg)
 
 
-    ![fig 4.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-4.jpg/@@images/8e0fb166-d36b-4c07-96ca-f795f90593c7.jpeg)
+    ![fig 4.jpg](../images/09-fig-4.jpg)
 
 
     ### 5.3. Verification of liquid fuel dispensers
@@ -3232,7 +3232,7 @@ blocks:
     of 20 L, 10 L and 5 L.
 
 
-    ### ![fig 5.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-5.jpg/@@images/9722e3b2-2ed3-4a22-af83-664b4692e83f.jpeg)
+    ### ![fig 5.jpg](../images/09-fig-5.jpg)
 
 
     ### 5.4. Verification of concrete and asphalts plant scales
@@ -3245,10 +3245,10 @@ blocks:
     are carried out using standard weights of class M2 according to OIML R 76.
 
 
-    ### ![fig 6.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-6.jpg/@@images/a27032d0-22a7-44ce-98db-b54e2bb51b84.jpeg)
+    ### ![fig 6.jpg](../images/09-fig-6.jpg)
 
 
-    ![fig 7.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-7.jpg/@@images/0a297eaf-e338-41c2-a2f2-3d83182e6b5f.jpeg)
+    ![fig 7.jpg](../images/09-fig-7.jpg)
 
 
     ### 5.5. Verification of medium accuracy weighing instruments / commercial scales
@@ -3260,7 +3260,7 @@ blocks:
     them.
 
 
-    ### ![fig 8.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-8.jpg/@@images/c205188b-2976-4f70-abab-478aaf24ff14.jpeg)
+    ### ![fig 8.jpg](../images/09-fig-8.jpg)
 
 
     ### 5.6. Verification of weights of class M1, M2 and M3
@@ -3270,7 +3270,7 @@ blocks:
     comparator in a special laboratory in COSQC using standard weights of class F2.
 
 
-    ## ![fig 9.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-9.jpg/@@images/6f8f9ea7-ead6-4ef1-939d-c507a35559ee.jpeg)
+    ## ![fig 9.jpg](../images/09-fig-9.jpg)
 
 
     ## 6. Future vision of legal metrology in Iraq
@@ -3767,7 +3767,7 @@ blocks:
     3. Governing bodies.
 
 
-    ![Fig 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines/images/fig-1.jpg/@@images/47e09277-d6bc-4d40-986f-ef4555fdf543.jpeg)
+    ![Fig 1.jpg](../images/11-fig-1.jpg)
 
 
     ##### Figure 1: SOLAS Guidelines
@@ -3803,7 +3803,7 @@ blocks:
     Rose Fulbright).
 
 
-    ![Fig 2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines/images/fig-2.jpg/@@images/f4b37907-9d3d-4d64-8917-b79ee32444ec.jpeg)
+    ![Fig 2.jpg](../images/11-fig-2.jpg)
 
 
     ##### Figure 2: Method 1 Weigh the packed container
@@ -3836,7 +3836,7 @@ blocks:
     Rose Fulbright).
 
 
-    ![Fig 3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines/images/fig-3.jpg/@@images/8946c38b-210f-44d5-8253-df4d394df2ce.jpeg)
+    ![Fig 3.jpg](../images/11-fig-3.jpg)
 
 
     ##### Figure 3: Weigh all packages and cargo items

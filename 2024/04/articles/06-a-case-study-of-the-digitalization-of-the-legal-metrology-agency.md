@@ -11,7 +11,7 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/a-case-study-of-the-digitalization-of-the-legal-metrology-agency/images/pic1.jpg/@@images/cad98ca0-2b94-4401-85a9-ee6e7508421f.jpeg
+- src: ../images/06-pic1.jpg
   alt: pic1.jpg
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/a-case-study-of-the-digitalization-of-the-legal-metrology-agency
 ---
@@ -198,7 +198,7 @@ This group represents a minority but highlights the need for comprehensive train
 
 *Bar chart:*
 
-![pic1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/a-case-study-of-the-digitalization-of-the-legal-metrology-agency/images/pic1.jpg/@@images/cad98ca0-2b94-4401-85a9-ee6e7508421f.jpeg)
+![pic1.jpg](../images/06-pic1.jpg)
 
 ## Survey results
 

@@ -12,25 +12,25 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-1.jpg/@@images/cea563ad-b762-4241-9d51-fd31274eb364.jpeg
+- src: ../images/05-fig-1.jpg
   alt: Fig 1.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-2.jpg/@@images/b149d002-95b6-40e0-b17e-bde528746077.jpeg
+- src: ../images/05-fig-2.jpg
   alt: Fig 2.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-3.jpg/@@images/f8d775a1-9e87-4cff-87d6-19f33c3a54e5.jpeg
+- src: ../images/05-fig-3.jpg
   alt: Fig 3.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-4.jpg/@@images/e913f5c7-e3a5-45c2-a23a-c0da22e627bc.jpeg
+- src: ../images/05-fig-4.jpg
   alt: Fig 4.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-5.jpg/@@images/f4af2698-83c7-4b39-8f85-babbe0c189f9.jpeg
+- src: ../images/05-fig-5.jpg
   alt: Fig 5.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/eq-1.jpg
+- src: ../images/05-eq-1.jpg
   alt: Eq 1.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/table-1.jpg/@@images/a17c99c2-c944-4bd3-b8ab-413c56318f00.jpeg
+- src: ../images/05-table-1.jpg
   alt: Table 1.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-6.jpg/@@images/394d377a-5848-4fa8-b339-ebb526908a3d.jpeg
+- src: ../images/05-fig-6.jpg
   alt: Fig 6.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-7.jpg/@@images/0f7700b4-4005-445f-b9b4-e11df3f6ae0e.jpeg
+- src: ../images/05-fig-7.jpg
   alt: Fig 7.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/eq-2-1.jpg
+- src: ../images/05-eq-2-1.jpg
   alt: Eq 2.jpg
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank
 ---
@@ -88,19 +88,19 @@ Therefore, we invite all interested parties, and above all members of OIML TC 8/
 
 The influence linking the readings of an automatic level gauge to the calibration table on liquid volume measurement uncertainty is different for different type of tanks. For smaller tanks, the effect of the same biases on the error of the volume measurements is greater.
 
-![Fig 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-1.jpg/@@images/cea563ad-b762-4241-9d51-fd31274eb364.jpeg)
+![Fig 1.jpg](../images/05-fig-1.jpg)
 
 ##### Figure 1: Influence linking the readings of an ALG to the calibration table on liquid volume measurement uncertainty for a 25 m3 horizontal cylindrical tank
 
 From Figure 1, it can be concluded that for horizontal cylindrical tanks with a capacity of approximately 25 m3, it is desirable that the bias for zero of the calibration table relative to the ALG readings does not exceed 2 mm. Then, the error in the measurement of the volume of liquid does not exceed 25 L in the middle of the tank.
 
-![Fig 2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-2.jpg/@@images/b149d002-95b6-40e0-b17e-bde528746077.jpeg)
+![Fig 2.jpg](../images/05-fig-2.jpg)
 
 ##### Figure 2: Influence linking the readings of an ALG to the calibration table on liquid volume measurement uncertainty for a 600 m3 spherical tank
 
 From Figure 2, it can be concluded that for spherical tanks with a capacity of approximately 600 m3, the bias for zero of the calibration table relative to the ALG readings of nearly 4 mm is satisfactory (error in the measurement of the volume of liquefied gas 0.35 m3). But, if the dimensions of the spherical tank are not determined from measurements, but taken from the drawings, then an error of 20 mm in the geometric dimensions of the tank leads to a significant error in the measurement of the volume of liquefied gas of more than 1.75 m3 in the middle of the tank.
 
-![Fig 3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-3.jpg/@@images/f8d775a1-9e87-4cff-87d6-19f33c3a54e5.jpeg)
+![Fig 3.jpg](../images/05-fig-3.jpg)
 
 ##### Figure 3: Influence linking the readings of an ALG to the calibration table on liquid volume measurement uncertainty for a 1000 m3 vertical cylindrical tank
 
@@ -108,7 +108,7 @@ From Figures 1 and 2 we can see that linking the readings of an ALG to the calib
 
 Figure 4 plots the relative error in the liquid volume measurement that can be caused by the 4 mm error of linking the tank’s calibration table to the ALG readings versus the percentage of tank fill. The blue curve is for a 25 m3 horizontal cylindrical tank (hor), the red curve is for a 600 m3 spherical tank (sph), and the green curve is for a 1000 m3 vertical cylindrical tank (ver).
 
-![Fig 4.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-4.jpg/@@images/e913f5c7-e3a5-45c2-a23a-c0da22e627bc.jpeg)
+![Fig 4.jpg](../images/05-fig-4.jpg)
 
 ##### Figure 4: Volume measurement relative error that can be caused by the error linking the readings of an ALG to the calibration table
 
@@ -128,7 +128,7 @@ During the calibration of the tanks of the first group, it is necessary to ensur
 
 During the calibration of the tanks of the second group, it is necessary to ensure reliable linking of the reference point of the scanner to the ALG flange. An alternative can be only the volumetric linking method described below. Of course, it is possible to determine the geometric dimensions of the tanks, especially spherical and horizontal cylindrical ones, necessary for the installation of ALG, with the help of working drawings of the tanks. But it should be borne in mind that manufacturing errors of such a large structure (for example, the diameter of a spherical tank with a capacity of 1000 m3 is 12.3 m) can be from 10 to 50 mm without harming their operational properties, but unacceptable for accurate linking.
 
-![Fig 5.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-5.jpg/@@images/f4af2698-83c7-4b39-8f85-babbe0c189f9.jpeg)
+![Fig 5.jpg](../images/05-fig-5.jpg)
 
 Figure 5: Scanner reference point height relative dipping datum point for internal tanks calibration
 
@@ -160,7 +160,7 @@ The third group of ALGs includes those that measure the height of unfilled space
 
 The ALG reference height is the distance from the horizontal plane that passes through the dipping datum point of the tank to the horizontal plane that passes through the ALG flange. During the filling of the tank, which belongs to the tanks of the first group, the liquid level is measured with a dipping tape and the height of the unfilled space is measured using ALG. The ALG reference height is calculated by the formula:
 
-![Eq 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/eq-1.jpg)
+![Eq 1.jpg](../images/05-eq-1.jpg)
 
 where
 
@@ -194,7 +194,7 @@ Pour one or more known doses of liquid (e.g. fuel) into the tank through a volum
 
 Table 1 Measurement and processing bias of calibration table
 
-![Table 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/table-1.jpg/@@images/a17c99c2-c944-4bd3-b8ab-413c56318f00.jpeg)
+![Table 1.jpg](../images/05-table-1.jpg)
 
 For a vertical tank, it is necessary to pour several doses through the meter to a height of the liquid level from 50 to 500 mm. This will also allow the bottom to be deformed under the weight of the poured liquid.
 
@@ -210,19 +210,19 @@ To carry out internal measurements and other work in the tank the tank hatch cov
 
 On one side of a special rod a scanner is mounted and on the other side a laser level (crossliner) (Figure 6). The distance *d* from the scanner reference point to the rod end is precisely known from the metrological measurements with an uncertainty better 0.5 mm. The tank is scanned by a scanner mounted on a rod in the upside-down position. After tank scanning, the first reading *r1* is carried out by a level laser beam using a tape scale.
 
-![Fig 6.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-6.jpg/@@images/394d377a-5848-4fa8-b339-ebb526908a3d.jpeg)
+![Fig 6.jpg](../images/05-fig-6.jpg)
 
 ##### Figure 6 Scanning of the horizontal cylindrical underground tank through its hatch
 
 After the tank hatch and the guide pipe are mounted on what is the upper reference point at the gauge hatch, the laser level is mounted on it and the second reading *r2* is performed by a level laser beam using the tape scale (Figure 7). The reference height *H* is measured by the dipping tape.
 
-![Fig 7.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-7.jpg/@@images/0f7700b4-4005-445f-b9b4-e11df3f6ae0e.jpeg)
+![Fig 7.jpg](../images/05-fig-7.jpg)
 
 Figure 7 Laser level at the gauge hatch of the horizontal cylindrical underground tank
 
 The height *h0* of the scanner reference point regarding the tank dipping datum point, when the location of the dipping datum point is unknown, is calculated by the formula:
 
-![Eq 2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/eq-2-1.jpg)
+![Eq 2.jpg](../images/05-eq-2-1.jpg)
 
 where *cD* is the additive constant of the scanner distance range on the results of its calibration.
 

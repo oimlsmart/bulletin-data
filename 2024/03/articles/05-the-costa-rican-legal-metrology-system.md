@@ -9,9 +9,9 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-costa-rican-legal-metrology-system/images/figure-1.png/@@images/fa86726a-a755-48e1-bad8-2d6896f2a000.png
+- src: ../images/05-figure-1.png
   alt: figure 1.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-costa-rican-legal-metrology-system/images/figure-2.png/@@images/dd74df87-3ed2-463d-8232-c5b91e3ca3c0.png
+- src: ../images/05-figure-2.png
   alt: figure 2.png
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-costa-rican-legal-metrology-system
 ---
@@ -48,7 +48,7 @@ The strategic lines of the PEI related to legal metrology have three specific ob
 
 The purpose of this plan is to maintain fair order in commercial transactions, contribute to the advancement of industries and the development of the national economy by establishing regulations for appropriate measurement instruments, and provide the legal basis for regulations in accordance with the guidelines of the OIML. This legal metrology structure is designed to meet the needs and resources of the country, as informed by data from the Ministry of Economy, Industry and Commerce (MEIC). It is proposed to generate the regulatory framework for the development of legal metrology activities in the country through a legal metrology network and its respective regulations for consumer protection, health, safety, and the environment. A proposed product of this effort is a national Legal Metrology Law and the respective binding regulations.
 
-**![figure 1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-costa-rican-legal-metrology-system/images/figure-1.png/@@images/fa86726a-a755-48e1-bad8-2d6896f2a000.png)**
+**![figure 1.png](../images/05-figure-1.png)**
 
 ###### Figure 1: Timeline for the implementation of Master Plan 1
 
@@ -58,7 +58,7 @@ This law under development is based on OIML D 1*National metrology systems* –
 
 LACOMET has responsibility to carry out the approval of the Conformity Assessment Certificates, to determine equivalence with the specific regulations for each measuring instrument, and to issue Type Approval Certificates and the national marking authorizations required for measuring devices to be marketed in Costa Rica. Prior to the use of each legal measuring instrument or import-purchase lot, the (initial) verification must be carried out in accordance with the requirements established in the applicable technical regulations. Once measuring instruments have entered the market (in use), they are systematically monitored through periodic verification, consumer surveillance, and enforcement of sanctions for non-compliance, among others (8).
 
-###### ![figure 2.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-costa-rican-legal-metrology-system/images/figure-2.png/@@images/dd74df87-3ed2-463d-8232-c5b91e3ca3c0.png)
+###### ![figure 2.png](../images/05-figure-2.png)
 
 ###### Figure 2: Conformity assessment stages for legal measuring instruments
 

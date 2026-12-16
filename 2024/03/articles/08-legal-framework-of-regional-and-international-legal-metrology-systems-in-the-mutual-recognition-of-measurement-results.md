@@ -10,7 +10,7 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-framework-of-regional-and-international-legal-metrology-systems-in-the-mutual-recognition-of-measurement-results/images/fig-1.jpg/@@images/f1889fff-f71f-4374-8655-4044830ab489.jpeg
+- src: ../images/08-fig-1.jpg
   alt: Fig 1.jpg
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-framework-of-regional-and-international-legal-metrology-systems-in-the-mutual-recognition-of-measurement-results
 ---
@@ -68,7 +68,7 @@ Metrological activity in the Russian Federation today is included in the general
 
 Based on the state policy in the field of metrology and ensuring the uniformity of measurements [4], the Strategy for the Development of the System for Ensuring the Uniformity of Measurements was formed and approved by the Government of the Russian Federation. Within the framework of the developed Strategy, the tasks of legal metrology are solved, on the one hand, as a legal basis for ensuring the uniformity of measurements, and on the other hand, as a legal basis for solving problems of public administration through the established system of documents. At the same time, the subject of legal metrology is the establishment, implementation and protection of legal and technical norms regulating relations arising in the course of metrological activities.
 
-![Fig 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-framework-of-regional-and-international-legal-metrology-systems-in-the-mutual-recognition-of-measurement-results/images/fig-1.jpg/@@images/f1889fff-f71f-4374-8655-4044830ab489.jpeg)
+![Fig 1.jpg](../images/08-fig-1.jpg)
 
 The system of regulatory and technical documents in Russia in 2021 is presented in the figure.
 

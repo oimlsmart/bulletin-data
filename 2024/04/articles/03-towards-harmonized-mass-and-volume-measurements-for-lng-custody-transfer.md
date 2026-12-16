@@ -11,21 +11,21 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/fig-1.png/@@images/c2061e8c-d9cb-41ad-802f-3f5c0d15a2e6.png
+- src: ../images/03-fig-1.png
   alt: fig-1.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq1.jpg
+- src: ../images/03-eq1.jpg
   alt: eq1.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq1-table.jpg
+- src: ../images/03-eq1-table.jpg
   alt: eq1-table.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/table-1.jpg/@@images/0e863e87-eb63-42b2-8b1e-f24a52ebf499.jpeg
+- src: ../images/03-table-1.jpg
   alt: table-1.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/fig-2.jpg/@@images/7cf96b66-9345-4314-a983-7918f8ff27de.jpeg
+- src: ../images/03-fig-2.jpg
   alt: fig-2.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-a.jpg
+- src: ../images/03-eq2-a.jpg
   alt: eq2-a.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-b.jpg
+- src: ../images/03-eq2-b.jpg
   alt: eq2-b.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-c.jpg
+- src: ../images/03-eq2-c.jpg
   alt: eq2-c.jpg
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer
 ---
@@ -48,7 +48,7 @@ LNG transport takes place when an LNG carrier is being loaded at an LNG producti
 
 Over the past two decades, the use of LNG as fuel for ships and trucks has evolved, driven by the goal set by governments and industry of transitioning to cleaner transportation fuels. Reduced emitted CO2 and sulfuric compounds, and noise reduction from LNG engines in comparison to engines using traditional fuels are commonly mentioned advantages towards cleaner transportation [15]. When transitioning further towards liquefied methane from biomethane or liquefied biogas (bio-LNG), fully decarbonized transportation is envisioned as a readily available solution [16]. Figure 1 shows the transport routes when a carrier containing LNG unloads its cargo at the receiving terminal. When the LNG is received, it is transported either through the natural gas grid (after regasification), or used as a fuel. In the latter application, the LNG is transported through bunkering ships and road tankers. The LNG is then supplied by the bunkering ship to LNG fuelled ships or supplied by the road tanker to LNG refuelling stations, which in turn dispense the LNG to LNG fuelled trucks and buses. The bulk of the LNG is transported into the natural gas grid and a relatively small amount is used as a fuel. Global trade in LNG stood at about 400 megatons per annum (MTPA), which equates to about 500 billion m3 of natural gas at standard conditions (at 15 ºC and 1013 mbar), or 59 % of all globally traded natural gas.
 
-![fig-1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/fig-1.png/@@images/c2061e8c-d9cb-41ad-802f-3f5c0d15a2e6.png)
+![fig-1.png](../images/03-fig-1.png)
 
 ##### Figure 1: Schematic of LNG transport routes for large scale and small-to-mid scale and its end-uses, including estimates of traded LNG amounts. This figure used pictures from Shutterstock (2135901935 & 2329479395) and from the 16ENG09 LNGIII project ([EURAMET website](https://www.euramet.org/research-innovation/search-research-projects/details?tx_eurametctcp_project%5Bproject%5D=1468&cHash=7b29902ab296475662fe33f21c4e067e)). Estimates are based on the GIIGNL 2023 annual report [8].
 
@@ -60,11 +60,11 @@ In this article, custody transfer measurement at the large scale and at the smal
 
 Large scale LNG is customarily traded following the GIIGNL CTH, in which the following formula is employed [14]:
 
-![eq1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq1.jpg)                                                              (1)
+![eq1.jpg](../images/03-eq1.jpg)                                                              (1)
 
 where:
 
-![eq1-table.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq1-table.jpg)
+![eq1-table.jpg](../images/03-eq1-table.jpg)
 
 Note that 1 BTU approximately equals 1.055 kJ and the prefix M indicates 1 × 106.
 
@@ -84,7 +84,7 @@ Thus the determination of *E* requires measurements of LNG volume, density, comp
 
 ##### Table 1: Combined relative measurement uncertainty statement on total LNG energy transferred, or *E* (Table reprocessed from the GIIGNL CTH [14]).
 
-![table-1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/table-1.jpg/@@images/0e863e87-eb63-42b2-8b1e-f24a52ebf499.jpeg)
+![table-1.jpg](../images/03-table-1.jpg)
 
 ## Small-to-mid scale LNG custody transfer
 
@@ -98,7 +98,7 @@ Figure 2 shows VSL’s calibration and test facility for LNG quantity and LNG co
 
 Thus, several opportunities arise to harmonize small-to-mid-scale and large scale LNG measurements.
 
-![fig-2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/fig-2.jpg/@@images/7cf96b66-9345-4314-a983-7918f8ff27de.jpeg)
+![fig-2.jpg](../images/03-fig-2.jpg)
 
 ###### Figure 2: VSL’s calibration and test facility for LNG quantity and LNG composition measurement systems, which is fully traceable to the SI units of measurement. Outline of several main components (top, reprocessed from [21]), LNG composition measurement system (device) under test connection point (lower left, reprocessed from [25]), zoom-in of in-line flow meter test section (lower right, reprocessed from [27]).
 
@@ -106,15 +106,15 @@ Thus, several opportunities arise to harmonize small-to-mid-scale and large scal
 
 Substituting
 
-![eq2-a.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-a.jpg)
+![eq2-a.jpg](../images/03-eq2-a.jpg)
 
 into equation (1), the custody transfer equation is written as [25]:
 
-![eq2-b.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-b.jpg)
+![eq2-b.jpg](../images/03-eq2-b.jpg)
 
 where:
 
-![eq2-c.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-c.jpg) = mass of LNG loaded or unloaded.
+![eq2-c.jpg](../images/03-eq2-c.jpg) = mass of LNG loaded or unloaded.
 
 Other variables are defined with equation (1).
 

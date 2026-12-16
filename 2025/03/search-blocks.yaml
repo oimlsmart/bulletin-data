@@ -393,7 +393,7 @@ blocks:
     ### 2.1 System Architecture
 
 
-    ![Figure 1](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/figure1.png/@@images/06710257-2c67-4ae3-8a8e-7b39b1d391fe.png)
+    ![Figure 1](../images/03-figure1.png)
 
 
     ##### **Figure 1.** Schematic Diagram of the OIML R76 Remote Testing System
@@ -421,7 +421,7 @@ blocks:
     ### 2.2 Test Process of RTL
 
 
-    ![Figure 2. Flowchart of OIML Remote Test](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/figure2.png/@@images/60a7ca3e-ac60-46a2-8165-d9446952c25b.png)
+    ![Figure 2. Flowchart of OIML Remote Test](../images/03-figure2.png)
 
 
     ##### **Figure 2.** Flowchart of OIML Remote Test
@@ -453,8 +453,8 @@ blocks:
     generated.
 
 
-    ![Figure 3a](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/figure3a.png/@@images/bb416a8e-6089-44cb-b267-67872283ca7e.png)
-    ![Figure 3b](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/figure3b.png/@@images/ede453ad-80bd-4fe1-9789-59efbc90ab66.png)
+    ![Figure 3a](../images/03-figure3a.png)
+    ![Figure 3b](../images/03-figure3b.png)
 
 
     ##### Figure 3: OIML R 76 Automated Testing Device
@@ -516,8 +516,8 @@ blocks:
     and management.
 
 
-    ![Figure4a.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/figure4a.png/@@images/ec766869-947e-4f68-a6fc-3d6f7bfff5e6.png)
-    ![Figure4b.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/figure4b.png/@@images/cac69f57-e191-4be3-b40a-8be9191b8a58.png)
+    ![Figure4a.png](../images/03-figure4a.png)
+    ![Figure4b.png](../images/03-figure4b.png)
 
 
     ##### **Figure 4.**The login interface and working interface of the NIM-Test Data
@@ -543,7 +543,7 @@ blocks:
 
     To evaluate the accuracy and reliability of the remote testing system, NIM, the
     OIML test laboratory, selected a non-automatic weighing instrument with an accuracy
-    class of ![accuracy class symbol](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/accuracy-class.png) for
+    class of ![accuracy class symbol](../images/03-accuracy-class.png) for
     validation. Its specifications were: maximum capacity (Max) is 3 kg, minimum capacity
     (Min) is 10 g, verification scale interval (*e*) is 0.5 g, actual scale interval (*d*)
     is 0.5 g and test resolution (*d*r) is 0.05 g.
@@ -576,7 +576,7 @@ blocks:
     the traditional manual testing method.
 
 
-    ![Figure5.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/figure5.png/@@images/929cc393-e810-4f71-b581-2656bf52cf76.png)
+    ![Figure5.png](../images/03-figure5.png)
 
 
     ##### **Figure 5.** Verification Results of Weighing Performance Test
@@ -600,7 +600,7 @@ blocks:
     ##### **Table 1.** Repeatability Test Data in kg
 
 
-    ![Table 1. Repeatability Test Data in kg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/table1.png/@@images/7803085c-6e30-452a-833a-0e78dcdc0e5b.png)
+    ![Table 1. Repeatability Test Data in kg](../images/03-table1.png)
 
 
     ### 3.3 Uncertainty and Data Analysis
@@ -616,7 +616,7 @@ blocks:
     by
 
 
-    ![eqn01.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/eqn01.png)
+    ![eqn01.png](../images/03-eqn01.png)
 
 
     (1)
@@ -626,19 +626,19 @@ blocks:
     of the indication error *u*(*E*) is expressed as [14, 15]:
 
 
-    ![eqn02.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/eqn02.png)
+    ![eqn02.png](../images/03-eqn02.png)
 
 
     (2)
 
 
-    ![eqn03.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/eqn03.png)
+    ![eqn03.png](../images/03-eqn03.png)
 
 
     (3)
 
 
-    ![eqn04.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/eqn04.png)
+    ![eqn04.png](../images/03-eqn04.png)
 
 
     (4)
@@ -662,7 +662,7 @@ blocks:
     The individual uncertainty components are calculated using the following formulas.
 
 
-    ![eqn05.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/eqn05.png)
+    ![eqn05.png](../images/03-eqn05.png)
 
 
     (5)
@@ -671,7 +671,7 @@ blocks:
     *d*r is the test resolution, here *d*r = 0.05 g.
 
 
-    ![eqn06.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/eqn06.png)
+    ![eqn06.png](../images/03-eqn06.png)
 
 
     (6)
@@ -682,32 +682,32 @@ blocks:
     test results on the 1/2Max load point from Table 1.
 
 
-    ![eqn07.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/eqn07.png/@@images/4840a564-6b0a-4ef0-9c62-fbf45ba043d2.png)
+    ![eqn07.png](../images/03-eqn07.png)
 
 
     (7)
 
 
-    where ![after-eqn7-where.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/after-eqn7-where.png).
+    where ![after-eqn7-where.png](../images/03-after-eqn7-where.png).
     *IL*1 is the indication value when the load is placed at the center of the load
     receptor, and *ILi* (*i*=2,3,4,5) are the indication values when the load is placed
     at the other four regions of the load receptor during the eccentricity test.*L*ecc is
     the indication value and corresponding load value during the eccentricity test.
 
 
-    ![eqn08.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/eqn08.png/@@images/6aa3e068-a942-47fd-b98d-e0d841369146.png)
+    ![eqn08.png](../images/03-eqn08.png)
 
 
     (8)
 
 
-    ![eqn09.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/eqn09.png)
+    ![eqn09.png](../images/03-eqn09.png)
 
 
     (9)
 
 
-    ![eqn10.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/eqn10.png/@@images/144df1ce-20c1-4ecb-83aa-9f32acc18503.png)
+    ![eqn10.png](../images/03-eqn10.png)
 
 
     (10)
@@ -723,13 +723,13 @@ blocks:
     presented in Table 2, with a coverage factor of *k*= 2.
 
 
-    ##### Table 2 Test Data and Measurement Uncertainty Analysis ![Table2.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/table2.png/@@images/df994c57-5dd2-478c-bb78-4a4656437ec8.png)
+    ##### Table 2 Test Data and Measurement Uncertainty Analysis ![Table2.png](../images/03-table2.png)
 
 
     According to the formula
 
 
-    ![eqn11.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/eqn11.png/@@images/5a87aa01-e385-4cbb-b62d-974a2b194383.png)
+    ![eqn11.png](../images/03-eqn11.png)
 
 
     (11)
@@ -739,7 +739,7 @@ blocks:
     3.
 
 
-    ##### **Table 3.** *E*n Value at Each Test Load ![Table3.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/digital-transformation-oiml-cs/images/table3.png/@@images/dfd92ffc-083c-4e12-8a47-323ca0b9f6c1.png)
+    ##### **Table 3.** *E*n Value at Each Test Load ![Table3.png](../images/03-table3.png)
 
 
     Table 3 shows that *E*n was less than 1 for all test load points. This indicates
@@ -1488,7 +1488,7 @@ blocks:
     it did even five years ago.
 
 
-    ![Table1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/smart-standards/images/table1.png/@@images/7565fa6f-f954-4908-8e63-e36350417051.png)
+    ![Table1.png](../images/05-table1.png)
 
 
     ##### **Table 1.** IEC levels of digital standards (IEC, 2023).
@@ -1541,10 +1541,10 @@ blocks:
     measured quantity (which is expressed as a volume).”
 
 
-    (a) Natural language requirements ![Table 2a. Natural language requirements](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/smart-standards/images/table2a.png)
+    (a) Natural language requirements ![Table 2a. Natural language requirements](../images/05-table2a.png)
 
 
-    (b) Formal schema![Table 2b. Formal schema](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/smart-standards/images/table2b.png)
+    (b) Formal schema![Table 2b. Formal schema](../images/05-table2b.png)
 
 
     ##### **Table 2.** Representation of "rated operating conditions" [4] in a formal
@@ -1723,13 +1723,13 @@ blocks:
     immediate validation and feedback to the standards developer.
 
 
-    ![Table3.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/smart-standards/images/table3.png/@@images/fc7402df-1d79-4a76-a064-e518c0aa5ff7.png)
+    ![Table3.png](../images/05-table3.png)
 
 
     ##### **Table 3** A semi-structured schema for intensional definitions.
 
 
-    ![Figure1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/smart-standards/images/figure1.png/@@images/868cfcc1-4afd-425d-ae23-b4b3016d1c33.png)
+    ![Figure1.png](../images/05-figure1.png)
 
 
     ##### **Figure 1.** A six-step definitional cycle extracted from the NIST Risk
@@ -1837,7 +1837,7 @@ blocks:
     will reduce duplicate effort and simplify interaction across boundaries.
 
 
-    ![Figure2.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/smart-standards/images/figure2.png/@@images/b32aba92-bcec-43da-a937-e6448f68524c.png)
+    ![Figure2.png](../images/05-figure2.png)
 
 
     ##### **Figure 2.** A modification flagged by version control software.
@@ -2209,7 +2209,7 @@ blocks:
     the compatability with the FAIR principles for type examination certificates.
 
 
-    ![Picture1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/fair-data-structures/images/picture1.png/@@images/a5c3c6a2-b0a0-4886-afd8-314f8389261e.png)
+    ![Picture1.png](../images/06-picture1.png)
 
 
     ## Summary and Outlook
@@ -2468,7 +2468,7 @@ blocks:
     [20] and [21].
 
 
-    ![Figure 1. Functional view of a machine learning-based AI system.](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/european-act-on-artificial-intelligence/images/figure1.png/@@images/6a830b6c-9a02-4231-81a5-eadb9a91d444.png)
+    ![Figure 1. Functional view of a machine learning-based AI system.](../images/07-figure1.png)
 
 
     ##### **Figure 1.** Functional view of a machine learning-based AI system. Synthesis
@@ -2635,7 +2635,7 @@ blocks:
     the ensuing responsibilities.
 
 
-    ![Figure 2. Tiered compliance framework of the AI Act.](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/european-act-on-artificial-intelligence/images/figure2.png/@@images/7753c2d4-8057-4f19-b0ab-883006274141.png)
+    ![Figure 2. Tiered compliance framework of the AI Act.](../images/07-figure2.png)
 
 
     ##### **Figure 2.** Tiered compliance framework of the AI Act.
@@ -2893,7 +2893,7 @@ blocks:
     specifically learning, in measuring instruments.
 
 
-    ![Figure 3. Different ways of AI module adaptation in measuring instruments.](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/european-act-on-artificial-intelligence/images/figure3.png/@@images/7d758938-7524-4c91-8839-2c986b42cceb.png)
+    ![Figure 3. Different ways of AI module adaptation in measuring instruments.](../images/07-figure3.png)
 
 
     ##### **Figure 3.** Different ways of AI module adaptation in measuring instruments.
@@ -3002,7 +3002,7 @@ blocks:
     criminal offences according to Annex III.
 
 
-    ![Figure4.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2025-07/european-act-on-artificial-intelligence/images/figure4.png/@@images/8e9ef22b-f9ce-4f61-b7eb-187a3ffadad9.png)
+    ![Figure4.png](../images/07-figure4.png)
 
 
     ##### **Figure 4 A:** MID instrument encompassing an AI module which uses the

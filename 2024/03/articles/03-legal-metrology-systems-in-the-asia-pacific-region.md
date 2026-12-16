@@ -9,39 +9,27 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/fig1-aplmf_member_economies.png
+- src: ../images/03-fig1-aplmf_member_economies.png
   alt: Fig1-APLMF_member_economies.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo1-aplmf30-group_photo.jpg/@@images/cba24bcd-7ea3-4e5c-8a6c-25f51718745a.jpeg
+- src: ../images/03-photo1-aplmf30-group_photo.jpg
   alt: Photo1-APLMF30-Group_photo.jpg
-- src: https://www.oiml.org/resolveuid/94020aac26f441d4b9d5beb9ed6692b0/@@images/image/large
-  alt: ''
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/table1-aplmf_member_economies.png
+- src: ../images/03-table1-aplmf_member_economies.png
   alt: Table1-APLMF_member_economies.png
-- src: https://www.oiml.org/resolveuid/37c39c6b46d547a58a2679e0640bd992/@@images/image/large
-  alt: ''
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/table2-aplmf_wgs.png
+- src: ../images/03-table2-aplmf_wgs.png
   alt: Table2-APLMF_WGs.png
-- src: https://www.oiml.org/resolveuid/ab82cd659ad547078836b954b39e634f/@@images/image/large
-  alt: ''
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/table3-aplmf_train_courses.png
+- src: ../images/03-table3-aplmf_train_courses.png
   alt: Table3-APLMF_train_courses.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo2ab-train_nawi-id-2005-2016.jpg
+- src: ../images/03-photo2ab-train_nawi-id-2005-2016.jpg
   alt: Photo2ab-Train_NAWI-ID-2005-2016.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo3-train_fuel_dispensers-th-2015.jpg/@@images/32e9ed0c-09ab-4f83-99a1-5f8a96ae098f.jpeg
+- src: ../images/03-photo3-train_fuel_dispensers-th-2015.jpg
   alt: Photo3-Train_fuel_dispensers-TH-2015.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo4-train_water_meters-my-2019.jpg/@@images/22e4cc31-9589-4991-a165-0bbc20c33780.jpeg
+- src: ../images/03-photo4-train_water_meters-my-2019.jpg
   alt: Photo4-Train_water_meters-MY-2019.jpg
-- src: https://www.oiml.org/resolveuid/b48f02a3d6bc4da5a42a3e85f11ac790/@@images/image/large
-  alt: ''
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo5ab-train_prepackages-2006-2015.jpg
+- src: ../images/03-photo5ab-train_prepackages-2006-2015.jpg
   alt: photo5ab-Train_prepackages-2006-2015.jpg
-- src: https://www.oiml.org/resolveuid/67327761fd134306a4b3b6591a281e4b/@@images/image/large
-  alt: ''
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo6ab-train_rice_moist-2017-2018.jpg
+- src: ../images/03-photo6ab-train_rice_moist-2017-2018.jpg
   alt: photo6ab-Train_rice_moist-2017-2018.jpg
-- src: https://www.oiml.org/resolveuid/012fb5edf27d441fa80a378b486130ad/@@images/image/large
-  alt: ''
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo7ab-train_sphygmo-2004-2024.jpg
+- src: ../images/03-photo7ab-train_sphygmo-2004-2024.jpg
   alt: Photo7ab-Train_sphygmo-2004-2024.jpg
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region
 ---
@@ -62,7 +50,7 @@ The modern scientific framework for measurement units/standards began with the M
 
 The term ‘Asia-Pacific’ is generally considered to indicate a region surrounding the Pacific Ocean. However, the region is not precisely defined, and its boundaries vary slightly according to the context of using this term. It is generally composed of Northeastern Asia, Southeastern Asia, Oceania, the Pacific Islands, and North & South America. Referring to the APLMF member economies (**Figure 1**), this region has a total population of 2.8 billion, which covers 35 % of the entire world.
 
-![Fig1-APLMF_member_economies.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/fig1-aplmf_member_economies.png)
+![Fig1-APLMF_member_economies.png](../images/03-fig1-aplmf_member_economies.png)
 
 ##### Figure 1: Geographical view of the APLMF member economies
 
@@ -80,7 +68,7 @@ Considering the diversity in the region, this forum was designed to be a communi
 
 The APLMF President and Secretariat typically come from the same economy. NSC (National Standards Commission) of Australia, which was later reformed as NMIA, initially took over these roles, which were subsequently handed over to Japan (NMIJ) in 2002, P.R. China (SAMR at present) in 2007, New Zealand (MBIE) in 2015, and Malaysia (NMIM) in 2021. Since its establishment, an APLMF Forum Meeting has been held every year. In 2020–2022, however, the meetings had to be held online due to the COVID-19 pandemic. The 30th forum meeting in 2023 was held in-person in the Philippines (**Photo 1**).
 
-**![Photo1-APLMF30-Group_photo.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo1-aplmf30-group_photo.jpg/@@images/cba24bcd-7ea3-4e5c-8a6c-25f51718745a.jpeg)**
+**![Photo1-APLMF30-Group_photo.jpg](../images/03-photo1-aplmf30-group_photo.jpg)**
 
 ##### Photo 1: 30th APLMF Forum Meeting in the Philippines, 2023
 
@@ -88,13 +76,13 @@ The APLMF President and Secretariat typically come from the same economy. NSC (N
 
 APLMF member countries are always referred to as ‘economies’ following the practice of the APEC. The member economies are shown graphically in **Figure 1** and listed in **Table 1**, including their populations, areas, LMAs, NMIs, and status of participation in the international organizations. Chile, Colombia, DPR Korea, and Mexico previously joined as members, though they are not shown. At the 30th Forum Meeting in 2023, the PIMC was approved to be the first Observer. This committee, which was established in 2023 with the 18 economies of the Pacific Islands, actively conducts a development project in metrology to support the quality infrastructure in the islands.
 
-##### Table 1: APLMF Member Economies![](https://www.oiml.org/resolveuid/94020aac26f441d4b9d5beb9ed6692b0/@@images/image/large)![Table1-APLMF_member_economies.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/table1-aplmf_member_economies.png)
+##### Table 1: APLMF Member Economies![Table1-APLMF_member_economies.png](../images/03-table1-aplmf_member_economies.png)
 
 ### 2.3 APLMF Working Groups
 
 There are eight Working Groups (WGs) of experts in the APLMF, each responsible for a specific area of legal metrology and the practical implementations of technical work, survey studies on various legal metrology topics, and training. **Table 2** shows the names, economies responsible for the chair, covered fields, and brief histories of the WGs. Several members/experts from other member economies support each WG.
 
-##### Table 2: APLMF Working Groups (WGs)![](https://www.oiml.org/resolveuid/37c39c6b46d547a58a2679e0640bd992/@@images/image/large)![Table2-APLMF_WGs.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/table2-aplmf_wgs.png)
+##### Table 2: APLMF Working Groups (WGs)![Table2-APLMF_WGs.png](../images/03-table2-aplmf_wgs.png)
 
 ### 2.4 Information on the APLMF website
 
@@ -112,7 +100,7 @@ The APLMF has focused on training activities since its establishment to support 
 
 The former Working Group on Training Coordination had long been responsible for training coordination. After it was disbanded in 2017, its role was transferred to that of Training Coordinator, a member of the Secretariat. NMIA, Australia took this responsibility for a long time with the coordinators, Mrs Kerry Marston (1996–2000) and Mrs Marian Haire (2001–2021).
 
-##### Table 3: APLMF Training Courses (TCs) / Seminars / Workshops![](https://www.oiml.org/resolveuid/ab82cd659ad547078836b954b39e634f/@@images/image/large)![Table3-APLMF_train_courses.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/table3-aplmf_train_courses.png)
+##### Table 3: APLMF Training Courses (TCs) / Seminars / Workshops![Table3-APLMF_train_courses.png](../images/03-table3-aplmf_train_courses.png)
 
 ### 3.2 Support for training
 
@@ -132,7 +120,7 @@ Some economies include automatic weighing instruments (AWIs) in legal metrologic
 
 The APLMF has conducted many training courses in this field since 1997 (**Photo 2**). The WG on Weighing Instruments in Malaysia coordinates training activities and e-Learning materials in this field.
 
-![Photo2ab-Train_NAWI-ID-2005-2016.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo2ab-train_nawi-id-2005-2016.jpg)
+![Photo2ab-Train_NAWI-ID-2005-2016.jpg](../images/03-photo2ab-train_nawi-id-2005-2016.jpg)
 
 ### 4.2 Measurement of fuel
 
@@ -142,7 +130,7 @@ Some economies, such as Malaysia and the USA, utilize CNG (compressed natural ga
 
 The APLMF has conducted many training courses on fuel dispensers for petroleum, LPG, and CNG, as well as bulk flow metering systems (**Photo 3**). The coordination of these activities, which was previously a responsibility held by the Training Coordinators, is now conducted by the new WG on Measurement of Fuels in Australia.
 
-![Photo3-Train_fuel_dispensers-TH-2015.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo3-train_fuel_dispensers-th-2015.jpg/@@images/32e9ed0c-09ab-4f83-99a1-5f8a96ae098f.jpeg)
+![Photo3-Train_fuel_dispensers-TH-2015.jpg](../images/03-photo3-train_fuel_dispensers-th-2015.jpg)
 
 ##### Photo 3: A training course on fuel dispensers in Thailand (2015)
 
@@ -154,7 +142,7 @@ The scheme of metrological control on electricity meters is sometimes different,
 
 The increasing use of smart meters with a communication function is a common topic in electricity metering, and there is a high level of concern about the software used for metering and transferring data. Another recent concern for electricity metering focuses on the charging systems used for electric vehicles, also known as electric vehicle supply equipment (EVSE). In some economies, such as P.R. China, the use of electric vehicles is increasing rapidly, and metrological control of the DC metering systems for EVSE is an important issue for regulatory authorities.
 
-![Photo4-Train_water_meters-MY-2019.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo4-train_water_meters-my-2019.jpg/@@images/22e4cc31-9589-4991-a165-0bbc20c33780.jpeg)
+![Photo4-Train_water_meters-MY-2019.jpg](../images/03-photo4-train_water_meters-my-2019.jpg)
 
 ##### Photo 4: A training course on water meters in Malaysia (2019)
 
@@ -168,7 +156,7 @@ However, there is still considerable diversity in approaches to this topic among
 
 The APLMF conducted many training courses on prepackages (**Photo 5**). The WG on Goods Packed by Measure in Indonesia coordinates training activities, e-Learning materials, and surveys on prepackages.
 
-**![](https://www.oiml.org/resolveuid/b48f02a3d6bc4da5a42a3e85f11ac790/@@images/image/large)![photo5ab-Train_prepackages-2006-2015.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo5ab-train_prepackages-2006-2015.jpg)**
+**![photo5ab-Train_prepackages-2006-2015.jpg](../images/03-photo5ab-train_prepackages-2006-2015.jpg)**
 
 ### 4.5 Quality measurement of agricultural products
 
@@ -178,7 +166,7 @@ In some Southeast Asian economies with grain productions, moisture meters are co
 
 The APLMF has conducted many training courses and workshops on agricultural measurement (**Photo 6**). The WG on Quality Measurement of Agricultural Products in Malaysia coordinates training activities and e-Learning materials. This WG also published the APLMF Guide Document on Rice Moisture Measurement in 2017 [4].
 
-![](https://www.oiml.org/resolveuid/67327761fd134306a4b3b6591a281e4b/@@images/image/large)![photo6ab-Train_rice_moist-2017-2018.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo6ab-train_rice_moist-2017-2018.jpg)
+![photo6ab-Train_rice_moist-2017-2018.jpg](../images/03-photo6ab-train_rice_moist-2017-2018.jpg)
 
 ### 4.6 Medical measurement
 
@@ -186,7 +174,7 @@ Clinical thermometers and sphygmomanometers are two categories of medical device
 
 The APLMF conducted seminars and training courses on medical measurement by the former WG on Medical Measurement chaired by Chinese Taipei. This role has been transferred to P.R. China, and the renewed WG coordinates training activities and surveys to assess the current situation in the member economies (**Photo 7**).
 
-**![](https://www.oiml.org/resolveuid/012fb5edf27d441fa80a378b486130ad/@@images/image/large)![Photo7ab-Train_sphygmo-2004-2024.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-systems-in-the-asia-pacific-region/images/photo7ab-train_sphygmo-2004-2024.jpg)**
+**![Photo7ab-Train_sphygmo-2004-2024.jpg](../images/03-photo7ab-train_sphygmo-2004-2024.jpg)**
 
 ### 4.7 Type evaluation and the OIML-CS
 

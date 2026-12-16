@@ -9,11 +9,11 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments/images/fig1-a.jpg
+- src: ../images/06-fig1-a.jpg
   alt: Fig1-a.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments/images/fig1-b.jpg
+- src: ../images/06-fig1-b.jpg
   alt: fig1-b.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments/images/fig1-c.jpg
+- src: ../images/06-fig1-c.jpg
   alt: fig1-c.jpg
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments
 ---
@@ -79,15 +79,15 @@ The 1971 directive establishes key principles for EEC type approval and initial 
 - When an instrument has successfully completed the EEC type approval examination, the member state that conducted the examination shall draw up an EEC type approval certificate. The applicant must affix the EEC approval mark on each instrument that conforms to the approved pattern. EEC type approval is valid for 10 years, with the possibility of extension.
 - EEC initial verification assesses compliance with the applicable requirements and, in cases of EEC type approval, conformity with the approved pattern. On successful completion, the EEC verification marking is affixed to the instrument. In principle, an initial verification is valid until the end of the year following the date of verification.
 
-![Fig1-a.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments/images/fig1-a.jpg)
+![Fig1-a.jpg](../images/06-fig1-a.jpg)
 
 (a)
 
-![fig1-b.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments/images/fig1-b.jpg)
+![fig1-b.jpg](../images/06-fig1-b.jpg)
 
 (b)
 
-![fig1-c.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/the-european-single-market-for-measuring-instruments/images/fig1-c.jpg)
+![fig1-c.jpg](../images/06-fig1-c.jpg)
 
 (c)
 

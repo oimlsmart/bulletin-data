@@ -9,23 +9,23 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-1.jpg/@@images/addbcbe7-21cf-454f-9f61-e7651ee4f42a.jpeg
+- src: ../images/09-fig-1.jpg
   alt: fig 1.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-2.jpg/@@images/0af87fc8-2ae4-4f54-86ff-6c095e801cc2.jpeg
+- src: ../images/09-fig-2.jpg
   alt: fig 2.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-3.jpg/@@images/27c3a674-67a2-45e3-8f8f-f7dc6a81ca7f.jpeg
+- src: ../images/09-fig-3.jpg
   alt: fig 3.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-4.jpg/@@images/8e0fb166-d36b-4c07-96ca-f795f90593c7.jpeg
+- src: ../images/09-fig-4.jpg
   alt: fig 4.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-5.jpg/@@images/9722e3b2-2ed3-4a22-af83-664b4692e83f.jpeg
+- src: ../images/09-fig-5.jpg
   alt: fig 5.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-6.jpg/@@images/a27032d0-22a7-44ce-98db-b54e2bb51b84.jpeg
+- src: ../images/09-fig-6.jpg
   alt: fig 6.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-7.jpg/@@images/0a297eaf-e338-41c2-a2f2-3d83182e6b5f.jpeg
+- src: ../images/09-fig-7.jpg
   alt: fig 7.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-8.jpg/@@images/c205188b-2976-4f70-abab-478aaf24ff14.jpeg
+- src: ../images/09-fig-8.jpg
   alt: fig 8.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-9.jpg/@@images/6f8f9ea7-ead6-4ef1-939d-c507a35559ee.jpeg
+- src: ../images/09-fig-9.jpg
   alt: fig 9.jpg
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq
 ---
@@ -112,43 +112,43 @@ Verification of legal metrology instruments and devices is carried out in accord
 
 Iraq is a producer or crude oil and has a large agricultural activity, requiring the use of hundreds of weighbridge scales that must be verified periodically using standard weights of class M2. To achieve this, COSQC owns two specialized trucks, each containing standard cages (2500 kg) for verification. The trucks are also used to check axle scales.
 
-### ![fig 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-1.jpg/@@images/addbcbe7-21cf-454f-9f61-e7651ee4f42a.jpeg)
+### ![fig 1.jpg](../images/09-fig-1.jpg)
 
-![fig 2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-2.jpg/@@images/0af87fc8-2ae4-4f54-86ff-6c095e801cc2.jpeg)
+![fig 2.jpg](../images/09-fig-2.jpg)
 
 ### 5.2. Verification of weighing scales for gold and precious metals and stones
 
 These weighing instruments belong to the special accuracy class (I) and the high accuracy class (II); they are verified with a set of standard weights of class F1 or F2 according to OIML R 76 and OIML R 111.
 
-### ![fig 3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-3.jpg/@@images/27c3a674-67a2-45e3-8f8f-f7dc6a81ca7f.jpeg)
+### ![fig 3.jpg](../images/09-fig-3.jpg)
 
-![fig 4.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-4.jpg/@@images/8e0fb166-d36b-4c07-96ca-f795f90593c7.jpeg)
+![fig 4.jpg](../images/09-fig-4.jpg)
 
 ### 5.3. Verification of liquid fuel dispensers
 
 Liquid fuel dispensers are checked periodically to verify the accuracy of their measurements according to OIML R 117 by standard volumetric measures having capacities of 20 L, 10 L and 5 L.
 
-### ![fig 5.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-5.jpg/@@images/9722e3b2-2ed3-4a22-af83-664b4692e83f.jpeg)
+### ![fig 5.jpg](../images/09-fig-5.jpg)
 
 ### 5.4. Verification of concrete and asphalts plant scales
 
 Concrete and asphalt plants contribute to the construction of buildings and roads such as hospitals, schools, bridges and the global Iraqi infrastructure. The accuracy of the weighing scales measurements is of great importance in obtaining safe and coherent results in the long term for all projects. The verification processes are carried out using standard weights of class M2 according to OIML R 76.
 
-### ![fig 6.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-6.jpg/@@images/a27032d0-22a7-44ce-98db-b54e2bb51b84.jpeg)
+### ![fig 6.jpg](../images/09-fig-6.jpg)
 
-![fig 7.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-7.jpg/@@images/0a297eaf-e338-41c2-a2f2-3d83182e6b5f.jpeg)
+![fig 7.jpg](../images/09-fig-7.jpg)
 
 ### 5.5. Verification of medium accuracy weighing instruments / commercial scales
 
 Commercial weighing instruments are widely used in many locations such as markets, shops, stores and factories. The verification processes ensure the rights of both sellers and buyers, and weight sets of classes F2 and M1 or M2 are used to verify them.
 
-### ![fig 8.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-8.jpg/@@images/c205188b-2976-4f70-abab-478aaf24ff14.jpeg)
+### ![fig 8.jpg](../images/09-fig-8.jpg)
 
 ### 5.6. Verification of weights of class M1, M2 and M3
 
 Standard weights of classes M1 and M2 owned by customers are verified by a mass comparator in a special laboratory in COSQC using standard weights of class F2.
 
-## ![fig 9.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/legal-metrology-in-iraq/images/fig-9.jpg/@@images/6f8f9ea7-ead6-4ef1-939d-c507a35559ee.jpeg)
+## ![fig 9.jpg](../images/09-fig-9.jpg)
 
 ## 6. Future vision of legal metrology in Iraq
 

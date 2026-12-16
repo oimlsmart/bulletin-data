@@ -11,13 +11,13 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic1.jpg/@@images/05483943-318c-4b3f-8891-7f922929022c.jpeg
+- src: ../images/04-pic1.jpg
   alt: pic1.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic2.jpg/@@images/9bb98c54-d0b0-4d63-96c2-9ccf2ed71ea9.jpeg
+- src: ../images/04-pic2.jpg
   alt: pic2.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic3.jpg/@@images/43bb88b7-1342-4656-8984-2a36ed7edd20.jpeg
+- src: ../images/04-pic3.jpg
   alt: pic3.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic4.png/@@images/db8d9bee-00b1-4ead-8e89-ca63a4582152.png
+- src: ../images/04-pic4.png
   alt: pic4.png
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter
 ---
@@ -26,7 +26,7 @@ source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1
 
 The winds of change have reached our shores and are here to stay. Mass flow metering (MFM) systems have gained traction in major ports around the world. Although the conventional ullage gauging method is currently the mainstay for volumetric measurement for bunkering, it is inevitable that the more advanced MFM technology will be preferred in bunkering operations. It employs the latest metrology with accuracy and traceability in line with the various international standards, typically OIML, for the global shipping industry.
 
-![pic1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic1.jpg/@@images/05483943-318c-4b3f-8891-7f922929022c.jpeg)
+![pic1.jpg](../images/04-pic1.jpg)
 
 ##### Picture 1: Bunkering operations in process using master meter
 
@@ -50,7 +50,7 @@ Although change is inevitable, many bunker stakeholders remained entrenched in t
 
 The Port of Singapore’s SS 648 requirements for MFMs for custody transfer of bunker fuel stipulates that following an initial calibration, subsequent calibration is needed three years after its approval by the implementing authority. Since there was no local calibration support during the initial stage of implementing, the MFM must be removed from the bunker vessel and sent overseas to the manufacturer’s flow laboratory for this purpose. This results in downtime of the vessel and considerably higher cost incurred due to its non-operational state. In addition, the implementing authority requires the vessel and MFM system to undergo sea trial after re-installation of the calibrated MFM.
 
-![pic2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic2.jpg/@@images/9bb98c54-d0b0-4d63-96c2-9ccf2ed71ea9.jpeg)
+![pic2.jpg](../images/04-pic2.jpg)
 
 ##### Picture 2: The Master Meter is calibrated annually at Endress+Hauser’s flow lab with direct traceability through its highly precision [calibration rig in Reinach, Switzerland](https://www.ch.endress.com/en/instrumentation-services/instrumentation-maintenance-services/Accreditation-on-site-calibration)
 
@@ -64,7 +64,7 @@ Master meter proving which is also referred to as “meter verification” is co
 
 The benefits are very much pro-businesses, as this method increases the operating bunker vessels’ efficiency by reducing the MFM system testing time and logistics from three or more days to a single day without the need for a supporting tanker. Hence, the master meter enables faster turnaround time compared to the acceptance test onsite verification method. This translates into an increased number of bunkering operations performed.
 
-![pic3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic3.jpg/@@images/43bb88b7-1342-4656-8984-2a36ed7edd20.jpeg)
+![pic3.jpg](../images/04-pic3.jpg)
 
 ##### Picture 3: Metcore’s Master Meter at the port for bunkering operations
 
@@ -72,7 +72,7 @@ The benefits are very much pro-businesses, as this method increases the operatin
 
 The bunker MFMs enable electronic recording of the measurement results, thereby translated to a transparent and trusted foundation for digitalisation. Efficient trending of the duty MFMs performance becomes paramount to monitor their performance for bunker fuel custody transfer measurements, are not compromised.
 
-![pic4.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic4.png/@@images/db8d9bee-00b1-4ead-8e89-ca63a4582152.png)
+![pic4.png](../images/04-pic4.png)
 
 ##### Picture 4: Periodic verification of MFM to ensure consistent performance
 
