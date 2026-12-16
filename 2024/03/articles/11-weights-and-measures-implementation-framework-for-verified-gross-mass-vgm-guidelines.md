@@ -10,11 +10,11 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines/images/fig-1.jpg/@@images/47e09277-d6bc-4d40-986f-ef4555fdf543.jpeg
+- src: ../images/11-fig-1.jpg
   alt: Fig 1.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines/images/fig-2.jpg/@@images/f4b37907-9d3d-4d64-8917-b79ee32444ec.jpeg
+- src: ../images/11-fig-2.jpg
   alt: Fig 2.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines/images/fig-3.jpg/@@images/8946c38b-210f-44d5-8253-df4d394df2ce.jpeg
+- src: ../images/11-fig-3.jpg
   alt: Fig 3.jpg
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines
 ---
@@ -116,7 +116,7 @@ The description of the framework of the SOLAS guidelines for verified gross mass
 2. Logistics chain;
 3. Governing bodies.
 
-![Fig 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines/images/fig-1.jpg/@@images/47e09277-d6bc-4d40-986f-ef4555fdf543.jpeg)
+![Fig 1.jpg](../images/11-fig-1.jpg)
 
 ##### Figure 1: SOLAS Guidelines
 
@@ -136,7 +136,7 @@ In the merchant shipping regulation, Method 1 also states:
 
 Figure 2 shows a pictorial description of Method 1 (picture courtesy of Norton Rose Fulbright).
 
-![Fig 2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines/images/fig-2.jpg/@@images/f4b37907-9d3d-4d64-8917-b79ee32444ec.jpeg)
+![Fig 2.jpg](../images/11-fig-2.jpg)
 
 ##### Figure 2: Method 1 Weigh the packed container
 
@@ -150,7 +150,7 @@ The SOLAS guidelines describes Method 2 as follows in paragraphs 5.1.2.3 and 5.1
 
 Figure 3 shows a pictorial description of Method 2 (picture courtesy of Norton Rose Fulbright).
 
-![Fig 3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/weights-and-measures-implementation-framework-for-verified-gross-mass-vgm-guidelines/images/fig-3.jpg/@@images/8946c38b-210f-44d5-8253-df4d394df2ce.jpeg)
+![Fig 3.jpg](../images/11-fig-3.jpg)
 
 ##### Figure 3: Weigh all packages and cargo items
 

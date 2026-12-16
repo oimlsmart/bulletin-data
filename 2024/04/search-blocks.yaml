@@ -199,7 +199,7 @@ blocks:
     all globally traded natural gas.
 
 
-    ![fig-1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/fig-1.png/@@images/c2061e8c-d9cb-41ad-802f-3f5c0d15a2e6.png)
+    ![fig-1.png](../images/03-fig-1.png)
 
 
     ##### Figure 1: Schematic of LNG transport routes for large scale and small-to-mid
@@ -231,14 +231,14 @@ blocks:
     formula is employed [14]:
 
 
-    ![eq1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq1.jpg)                                                             
+    ![eq1.jpg](../images/03-eq1.jpg)                                                             
     (1)
 
 
     where:
 
 
-    ![eq1-table.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq1-table.jpg)
+    ![eq1-table.jpg](../images/03-eq1-table.jpg)
 
 
     Note that 1 BTU approximately equals 1.055 kJ and the prefix M indicates 1 × 106.
@@ -287,7 +287,7 @@ blocks:
     energy transferred, or *E* (Table reprocessed from the GIIGNL CTH [14]).
 
 
-    ![table-1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/table-1.jpg/@@images/0e863e87-eb63-42b2-8b1e-f24a52ebf499.jpeg)
+    ![table-1.jpg](../images/03-table-1.jpg)
 
 
     ## Small-to-mid scale LNG custody transfer
@@ -340,7 +340,7 @@ blocks:
     LNG measurements.
 
 
-    ![fig-2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/fig-2.jpg/@@images/7cf96b66-9345-4314-a983-7918f8ff27de.jpeg)
+    ![fig-2.jpg](../images/03-fig-2.jpg)
 
 
     ###### Figure 2: VSL’s calibration and test facility for LNG quantity and LNG
@@ -357,19 +357,19 @@ blocks:
     Substituting
 
 
-    ![eq2-a.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-a.jpg)
+    ![eq2-a.jpg](../images/03-eq2-a.jpg)
 
 
     into equation (1), the custody transfer equation is written as [25]:
 
 
-    ![eq2-b.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-b.jpg)
+    ![eq2-b.jpg](../images/03-eq2-b.jpg)
 
 
     where:
 
 
-    ![eq2-c.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/towards-harmonized-mass-and-volume-measurements-for-lng-custody-transfer/images/eq2-c.jpg)
+    ![eq2-c.jpg](../images/03-eq2-c.jpg)
     = mass of LNG loaded or unloaded.
 
 
@@ -624,7 +624,7 @@ blocks:
     for the global shipping industry.
 
 
-    ![pic1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic1.jpg/@@images/05483943-318c-4b3f-8891-7f922929022c.jpeg)
+    ![pic1.jpg](../images/04-pic1.jpg)
 
 
     ##### Picture 1: Bunkering operations in process using master meter
@@ -696,7 +696,7 @@ blocks:
     of the calibrated MFM.
 
 
-    ![pic2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic2.jpg/@@images/9bb98c54-d0b0-4d63-96c2-9ccf2ed71ea9.jpeg)
+    ![pic2.jpg](../images/04-pic2.jpg)
 
 
     ##### Picture 2: The Master Meter is calibrated annually at Endress+Hauser’s flow
@@ -744,7 +744,7 @@ blocks:
     operations performed.
 
 
-    ![pic3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic3.jpg/@@images/43bb88b7-1342-4656-8984-2a36ed7edd20.jpeg)
+    ![pic3.jpg](../images/04-pic3.jpg)
 
 
     ##### Picture 3: Metcore’s Master Meter at the port for bunkering operations
@@ -759,7 +759,7 @@ blocks:
     for bunker fuel custody transfer measurements, are not compromised.
 
 
-    ![pic4.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/proven-success-with-the-worlds-first-bunkering-master-meter/images/pic4.png/@@images/db8d9bee-00b1-4ead-8e89-ca63a4582152.png)
+    ![pic4.png](../images/04-pic4.png)
 
 
     ##### Picture 4: Periodic verification of MFM to ensure consistent performance
@@ -946,7 +946,7 @@ blocks:
     volume measurements is greater.
 
 
-    ![Fig 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-1.jpg/@@images/cea563ad-b762-4241-9d51-fd31274eb364.jpeg)
+    ![Fig 1.jpg](../images/05-fig-1.jpg)
 
 
     ##### Figure 1: Influence linking the readings of an ALG to the calibration table
@@ -960,7 +960,7 @@ blocks:
     of the tank.
 
 
-    ![Fig 2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-2.jpg/@@images/b149d002-95b6-40e0-b17e-bde528746077.jpeg)
+    ![Fig 2.jpg](../images/05-fig-2.jpg)
 
 
     ##### Figure 2: Influence linking the readings of an ALG to the calibration table
@@ -977,7 +977,7 @@ blocks:
     of the tank.
 
 
-    ![Fig 3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-3.jpg/@@images/f8d775a1-9e87-4cff-87d6-19f33c3a54e5.jpeg)
+    ![Fig 3.jpg](../images/05-fig-3.jpg)
 
 
     ##### Figure 3: Influence linking the readings of an ALG to the calibration table
@@ -1002,7 +1002,7 @@ blocks:
     curve is for a 1000 m3 vertical cylindrical tank (ver).
 
 
-    ![Fig 4.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-4.jpg/@@images/e913f5c7-e3a5-45c2-a23a-c0da22e627bc.jpeg)
+    ![Fig 4.jpg](../images/05-fig-4.jpg)
 
 
     ##### Figure 4: Volume measurement relative error that can be caused by the error
@@ -1072,7 +1072,7 @@ blocks:
     operational properties, but unacceptable for accurate linking.
 
 
-    ![Fig 5.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-5.jpg/@@images/f4af2698-83c7-4b39-8f85-babbe0c189f9.jpeg)
+    ![Fig 5.jpg](../images/05-fig-5.jpg)
 
 
     Figure 5: Scanner reference point height relative dipping datum point for internal
@@ -1186,7 +1186,7 @@ blocks:
     by the formula:
 
 
-    ![Eq 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/eq-1.jpg)
+    ![Eq 1.jpg](../images/05-eq-1.jpg)
 
 
     where
@@ -1282,7 +1282,7 @@ blocks:
     Table 1 Measurement and processing bias of calibration table
 
 
-    ![Table 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/table-1.jpg/@@images/a17c99c2-c944-4bd3-b8ab-413c56318f00.jpeg)
+    ![Table 1.jpg](../images/05-table-1.jpg)
 
 
     For a vertical tank, it is necessary to pour several doses through the meter to
@@ -1334,7 +1334,7 @@ blocks:
     laser beam using a tape scale.
 
 
-    ![Fig 6.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-6.jpg/@@images/394d377a-5848-4fa8-b339-ebb526908a3d.jpeg)
+    ![Fig 6.jpg](../images/05-fig-6.jpg)
 
 
     ##### Figure 6 Scanning of the horizontal cylindrical underground tank through
@@ -1347,7 +1347,7 @@ blocks:
     height *H* is measured by the dipping tape.
 
 
-    ![Fig 7.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/fig-7.jpg/@@images/0f7700b4-4005-445f-b9b4-e11df3f6ae0e.jpeg)
+    ![Fig 7.jpg](../images/05-fig-7.jpg)
 
 
     Figure 7 Laser level at the gauge hatch of the horizontal cylindrical underground
@@ -1359,7 +1359,7 @@ blocks:
     by the formula:
 
 
-    ![Eq 2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/linking-the-readings-of-an-alg-to-the-calibration-table-of-a-tank/images/eq-2-1.jpg)
+    ![Eq 2.jpg](../images/05-eq-2-1.jpg)
 
 
     where *cD* is the additive constant of the scanner distance range on the results
@@ -1950,7 +1950,7 @@ blocks:
     *Bar chart:*
 
 
-    ![pic1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/a-case-study-of-the-digitalization-of-the-legal-metrology-agency/images/pic1.jpg/@@images/cad98ca0-2b94-4401-85a9-ee6e7508421f.jpeg)
+    ![pic1.jpg](../images/06-pic1.jpg)
 
 
     ## Survey results
@@ -2483,7 +2483,7 @@ blocks:
     technologies and flow computers, presented in Figure 1.
 
 
-    ![Fig 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-1.jpg/@@images/eb746cbd-6fc8-4e3c-95c9-b64aa9abaee6.jpeg)
+    ![Fig 1.jpg](../images/08-fig-1.jpg)
 
 
     ##### Figure 1: Flow computers testing facilities in INMETRO
@@ -2496,25 +2496,25 @@ blocks:
     (c) and Coriolis (d) meters, presented in Figure 2.
 
 
-    ![Fig 2a.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2a.png/@@images/6672af3e-aff2-4a07-9e69-f97ae970dcab.png)
+    ![Fig 2a.png](../images/08-fig-2a.png)
 
 
     ##### Figure 2a
 
 
-    ![Fig 2b.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2b.png/@@images/bc3f74cb-bfea-4c34-a29f-5b0d4d6028bc.png)
+    ![Fig 2b.png](../images/08-fig-2b.png)
 
 
     ##### Figure 2b
 
 
-    ![Fig 2c.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2c.png/@@images/89571d99-3101-44df-b0be-26e6343710a1.png)
+    ![Fig 2c.png](../images/08-fig-2c.png)
 
 
     ##### Figure 2c
 
 
-    ![Fig 2d.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2d.png/@@images/d299f448-ae2b-41f6-9d4d-8caf951a4490.png)
+    ![Fig 2d.png](../images/08-fig-2d.png)
 
 
     ##### Figure 2d
@@ -2551,7 +2551,7 @@ blocks:
     meters and complete metering systems (presented in Figure 3) applied to oil metering.
 
 
-    ![Fig 3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-3.jpg/@@images/af40101f-6c6f-4981-984f-389eda0b993f.jpeg)
+    ![Fig 3.jpg](../images/08-fig-3.jpg)
 
 
     ##### Figure 3: Complete metering system applicable to oil metering
@@ -2606,7 +2606,7 @@ blocks:
     also regulated, but this application was outside the scope of OIML R 137.
 
 
-    ![Fig 4.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-4.png/@@images/2c365af7-6971-47c3-b90d-e8a524b825e8.png)
+    ![Fig 4.png](../images/08-fig-4.png)
 
 
     ##### Figure 4: Diaphragm-type gas meters
@@ -2651,7 +2651,7 @@ blocks:
     first approvals in 2024. Approvals of different technologies are already underway.
 
 
-    ![Fig 5.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-5.png/@@images/77b0116f-de37-454d-a83b-23f644a29e57.png)
+    ![Fig 5.png](../images/08-fig-5.png)
 
 
     ##### Figure 5: Ultrasonic gas meters

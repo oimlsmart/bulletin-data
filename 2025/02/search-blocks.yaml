@@ -151,7 +151,7 @@ blocks:
     for compliance rather than react to failures later in the development cycle.
 
 
-    **Table 1.** Failure mechanisms due to electromagnetic phenomena. ![table1.png](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250201/copy_of_table1.png)
+    **Table 1.** Failure mechanisms due to electromagnetic phenomena. ![table1.png](../images/02-copy_of_table1.png)
 
 
     ## Best practice for EMC compliance
@@ -183,7 +183,7 @@ blocks:
     EMI.
 
 
-    ![figure1.png](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250201/figure1.png/@@images/452e234a-a82c-4d3b-b923-3deb36651560.png)
+    ![figure1.png](../images/02-figure1.png)
 
 
     ### Shielding and grounding strategies
@@ -290,7 +290,7 @@ blocks:
     to navigating the approval process successfully.
 
 
-    ![figure2.png](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250201/figure2.png/@@images/1bec6d1b-be32-4956-9575-a2ee74c00775.png)
+    ![figure2.png](../images/02-figure2.png)
 
 
     For those working through EMC challenges in legal metrology, staying informed
@@ -332,7 +332,7 @@ blocks:
     - a mass meter or so-called hydrostatic tank gauging (HTG) with pressure sensors.
 
 
-    ![Figure 1, showing a static liquid quantity meter](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250202/figure1.png)
+    ![Figure 1, showing a static liquid quantity meter](../images/03-figure1.png)
 
 
     ##### **Figure 1.** A static liquid quantity meter with radar and servo automatic
@@ -729,13 +729,13 @@ blocks:
     partial derivatives are hidden) for different levels:
 
 
-    ![Table 2](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250202/table2.png)
+    ![Table 2](../images/03-table2.png)
 
 
     In these tables, the symbols are defined as follows:
 
 
-    ![symbols.png](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250202/symbols.png)
+    ![symbols.png](../images/03-symbols.png)
 
 
     As seen from the uncertainty calculation, the expanded uncertainty becomes higher
@@ -750,7 +750,7 @@ blocks:
     expanded uncertainty as shown in the following example:
 
 
-    ![Table 3](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250202/table3.png)
+    ![Table 3](../images/03-table3.png)
 
 
     It should be noted that these are only examples and that the above uncertainty
@@ -893,7 +893,7 @@ blocks:
     1).
 
 
-    ![Figure 1](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/picture1.png/@@images/8e1b7043-6346-4165-b7e7-52e5723b7eef.jpeg)
+    ![Figure 1](../images/04-picture1.jpg)
 
 
     ##### **Figure 1.** Number of models of measuring instrument registered in SIMEL
@@ -907,7 +907,7 @@ blocks:
     and 63 % of the companies selling fuel dispensers.
 
 
-    ![Figure 2](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/picture2.png/@@images/f4e10e63-9df2-4844-942c-513492fcfdbe.jpeg)
+    ![Figure 2](../images/04-picture2.jpg)
 
 
     ##### **Figure 2.** Number of companies as of March 2025 using OIML-CS certificates
@@ -928,7 +928,7 @@ blocks:
     approvals issued in the OIML-CS framework.
 
 
-    ![Figure 3](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/picture3.png/@@images/fd02c37d-f787-4fe1-b2b9-dbfa70fd27a9.jpeg)
+    ![Figure 3](../images/04-picture3.jpg)
 
 
     ##### **Figure 3. Number of NAWI in SIMEL as of March 2025 demonstrating conformity
@@ -955,7 +955,7 @@ blocks:
     Republic of China, Republic of Korea, and Brazil (Figure 4).
 
 
-    ![Figure 4](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/picture4.png/@@images/22ae2ba7-e305-41fa-aa5c-d468112fd460.jpeg)
+    ![Figure 4](../images/04-picture4.jpg)
 
 
     ##### **Figure 4.** Countries exporting NAWI to Colombia are shown in red; Colombia
@@ -970,7 +970,7 @@ blocks:
     certificates have been issued after 2016, demonstrating the impact of the regulation.
 
 
-    ##### **![Picture5.png](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/picture5.png/@@images/3442dc60-ff60-4b01-ab30-e9b26b38be11.jpeg)Figure
+    ##### **![Picture5.png](../images/04-picture5.jpg)Figure
     5.**OIML certificates issued to Colombian NAWI manufacturers in the last 10 years.
 
 
@@ -989,7 +989,7 @@ blocks:
     (see Figure 6).
 
 
-    ![Figure 6](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/figure6.jpg/@@images/dd2fd3fb-15a3-47c6-87a9-e28a8acf3632.jpeg)
+    ![Figure 6](../images/04-figure6.jpg)
 
 
     ##### **Figure 6.** Number of fuel dispensers in SIMEL as of March 2025 demonstrating
@@ -1001,7 +1001,7 @@ blocks:
     7).
 
 
-    ![Figure 7](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250203/figure7.jpg/@@images/3de94cdb-487a-4119-bc0b-9f131338bd10.jpeg)
+    ![Figure 7](../images/04-figure7.jpg)
 
 
     ##### **Figure 7.** Countries exporting fuel dispensers to Colombia are shown
@@ -1139,7 +1139,7 @@ blocks:
     institutions, and the public.
 
 
-    ![Picture1.png](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250204/picture1.png)
+    ![Picture1.png](../images/05-picture1.png)
 
 
     ##### **Figure 1.** MMEII/MMAPP QR Code on instruments, information directly on
@@ -1190,7 +1190,7 @@ blocks:
     notified body.
 
 
-    ![Figure 2](https://www.oiml.org/en/publications/oiml-bulletin/2025-02/images/20250204/picture2.png)
+    ![Figure 2](../images/05-picture2.png)
 
 
     ##### **Figure 2.** Example of a conformity marking.

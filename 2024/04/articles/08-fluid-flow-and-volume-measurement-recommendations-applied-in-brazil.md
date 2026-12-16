@@ -10,21 +10,21 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-1.jpg/@@images/eb746cbd-6fc8-4e3c-95c9-b64aa9abaee6.jpeg
+- src: ../images/08-fig-1.jpg
   alt: Fig 1.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2a.png/@@images/6672af3e-aff2-4a07-9e69-f97ae970dcab.png
+- src: ../images/08-fig-2a.png
   alt: Fig 2a.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2b.png/@@images/bc3f74cb-bfea-4c34-a29f-5b0d4d6028bc.png
+- src: ../images/08-fig-2b.png
   alt: Fig 2b.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2c.png/@@images/89571d99-3101-44df-b0be-26e6343710a1.png
+- src: ../images/08-fig-2c.png
   alt: Fig 2c.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2d.png/@@images/d299f448-ae2b-41f6-9d4d-8caf951a4490.png
+- src: ../images/08-fig-2d.png
   alt: Fig 2d.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-3.jpg/@@images/af40101f-6c6f-4981-984f-389eda0b993f.jpeg
+- src: ../images/08-fig-3.jpg
   alt: Fig 3.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-4.png/@@images/2c365af7-6971-47c3-b90d-e8a524b825e8.png
+- src: ../images/08-fig-4.png
   alt: Fig 4.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-5.png/@@images/77b0116f-de37-454d-a83b-23f644a29e57.png
+- src: ../images/08-fig-5.png
   alt: Fig 5.png
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil
 ---
@@ -45,25 +45,25 @@ Brazil is the largest oil producer in South America, and the oil and gas market 
 
 OIML R 117, whose scope includes dynamic measurement systems of fluids other than water, was initially adopted for oil meters in Brazil in 2003, as a reference for the publication of INMETRO Ordinance number 64, from April 11, 2003 [8]. This ordinance included requirements applied to the measuring systems used at petroleum production plants and its parts, including stand-alone flow meters from different technologies and flow computers, presented in Figure 1.
 
-![Fig 1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-1.jpg/@@images/eb746cbd-6fc8-4e3c-95c9-b64aa9abaee6.jpeg)
+![Fig 1.jpg](../images/08-fig-1.jpg)
 
 ##### Figure 1: Flow computers testing facilities in INMETRO
 
 Based on this Ordinance, INMETRO defined that the legal control applied to these instruments includes type approval and verifications. In the beginning, INMETRO started creating type approval processes for stand-alone flow meters. The main technologies used in Brazil include turbines (a), positive displacement (b), ultrasonic (c) and Coriolis (d) meters, presented in Figure 2.
 
-![Fig 2a.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2a.png/@@images/6672af3e-aff2-4a07-9e69-f97ae970dcab.png)
+![Fig 2a.png](../images/08-fig-2a.png)
 
 ##### Figure 2a
 
-![Fig 2b.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2b.png/@@images/bc3f74cb-bfea-4c34-a29f-5b0d4d6028bc.png)
+![Fig 2b.png](../images/08-fig-2b.png)
 
 ##### Figure 2b
 
-![Fig 2c.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2c.png/@@images/89571d99-3101-44df-b0be-26e6343710a1.png)
+![Fig 2c.png](../images/08-fig-2c.png)
 
 ##### Figure 2c
 
-![Fig 2d.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-2d.png/@@images/d299f448-ae2b-41f6-9d4d-8caf951a4490.png)
+![Fig 2d.png](../images/08-fig-2d.png)
 
 ##### Figure 2d
 
@@ -77,7 +77,7 @@ Based on that, requirements that are more specific to flow computers were develo
 
 Such requirements separation allowed the modernization of INMETRO Ordinance number 64, from April 11, 2003. The scope of this ordinance has been redefined, excluding flow computers, thus allowing INMETRO to carry out type approvals of stand-alone meters and complete metering systems (presented in Figure 3) applied to oil metering.
 
-![Fig 3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-3.jpg/@@images/af40101f-6c6f-4981-984f-389eda0b993f.jpeg)
+![Fig 3.jpg](../images/08-fig-3.jpg)
 
 ##### Figure 3: Complete metering system applicable to oil metering
 
@@ -97,7 +97,7 @@ Although it is not part of the scope of this article, it is worth noting that OI
 
 Gas meters were initially regulated by INMETRO in 1997, and during the first few years, especially between 1997 and 2007, Brazil focused on metrological control of smaller gas meters, including diaphragm-type meters (presented in Figure 4), for residential use, and rotary and turbine-type meters, more focused on industrial use. The Coriolis gas meters applied to vehicular compressed natural gas were also regulated, but this application was outside the scope of OIML R 137.
 
-![Fig 4.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-4.png/@@images/2c365af7-6971-47c3-b90d-e8a524b825e8.png)
+![Fig 4.png](../images/08-fig-4.png)
 
 ##### Figure 4: Diaphragm-type gas meters
 
@@ -115,7 +115,7 @@ Natural gas in Brazil is considered a transition fuel for reducing greenhouse ga
 
 Currently, INMETRO is carrying out type approval processes for meters that belong to this new scope, as presented in Figure 5, with the prospect of publishing the first approvals in 2024. Approvals of different technologies are already underway.
 
-![Fig 5.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-10/fluid-flow-and-volume-measurement-recommendations-applied-in-brazil/images/fig-5.png/@@images/77b0116f-de37-454d-a83b-23f644a29e57.png)
+![Fig 5.png](../images/08-fig-5.png)
 
 ##### Figure 5: Ultrasonic gas meters
 

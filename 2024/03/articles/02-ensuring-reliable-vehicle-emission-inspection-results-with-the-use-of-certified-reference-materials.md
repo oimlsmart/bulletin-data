@@ -10,19 +10,19 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/fig-1.png/@@images/af937aab-a1ee-4f98-82ba-a235045c225f.png
+- src: ../images/02-fig-1.png
   alt: Fig 1.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/table-1.png/@@images/b918bd00-dae5-45d9-8f88-d02f51ab2539.png
+- src: ../images/02-table-1.png
   alt: Table 1.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/fig-2.png/@@images/02c09c2b-30d4-44c1-b446-ed6c57601232.png
+- src: ../images/02-fig-2.png
   alt: Fig 2.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/eq1.jpg
+- src: ../images/02-eq1.jpg
   alt: eq1.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/eq2.jpg
+- src: ../images/02-eq2.jpg
   alt: eq2.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/eq3.jpg
+- src: ../images/02-eq3.jpg
   alt: eq3.jpg
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/table-2.png/@@images/1a26045c-9683-4920-ab2d-96dba07628c8.png
+- src: ../images/02-table-2.png
   alt: Table 2.png
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials
 ---
@@ -49,7 +49,7 @@ The CO exhaust monitors used in stations that carry out periodic technical inspe
 
 The CO monitors in the four visited fixed inspection stations were of different models and were calibrated in four geographical regions of Saudi Arabia as shown in Figure 1. Calibration was performed by two individuals, each calibrating two monitors in different seasons. The monitor in the north (*N*) was calibrated in the winter and the monitor in the southwest (*SW*) was calibrated in the summer. Meanwhile, the monitor in the east (*E*) was calibrated in the spring, and the monitor in the middle (*M*) was calibrated in the autumn.
 
-###### ![Fig 1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/fig-1.png/@@images/af937aab-a1ee-4f98-82ba-a235045c225f.png)
+###### ![Fig 1.png](../images/02-fig-1.png)
 
 ###### Figure 1: The four regions in which calibration was performed as shown on a map of the Kingdom of Saudi Arabia
 
@@ -57,23 +57,23 @@ The calibration results were analyzed to see whether they were influenced by fac
 
 ###### Table 1: Calibration results of the four monitors at four regions
 
-![Table 1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/table-1.png/@@images/b918bd00-dae5-45d9-8f88-d02f51ab2539.png)
+![Table 1.png](../images/02-table-1.png)
 
 These results are represented graphically in Figure 1. Parts A, B, C, and D of the figure represent the responses of the four monitors to the CRM mole fractions of 2200 µmol/mol, 3500 µmol/mol, 6800 µmol/mol, and 8200 µmol/mol respectively. This analysis aims to determine the consistency of the response values from the four monitors with the corresponding CRM values across the different seasons.
 
-###### ![Fig 2.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/fig-2.png/@@images/02c09c2b-30d4-44c1-b446-ed6c57601232.png)
+###### ![Fig 2.png](../images/02-fig-2.png)
 
 ###### Figure 2: Consistency line of each CRM mole fraction with its corresponding monitor responses
 
 A two-tailed t-test was carried out in which the critical area of distribution is two-sided. This tests whether a sample is greater than or less than a certain range of values used to test whether the deviation of the slope from zero was significant. The t-statistic defined in equation 1 was calculated using degree of freedom *n–2* (*df = 3)* and compared with the t-critical.
 
-![eq1.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/eq1.jpg)
+![eq1.jpg](../images/02-eq1.jpg)
 
 The slope *b1* and the standard error s(*b1*) were calculated by using equations 2 and 3 respectively [9,10],
 
-![eq2.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/eq2.jpg)
+![eq2.jpg](../images/02-eq2.jpg)
 
-![eq3.jpg](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/eq3.jpg)
+![eq3.jpg](../images/02-eq3.jpg)
 
 where,
 
@@ -89,7 +89,7 @@ In addition, the p-values were calculated by the regression test and the calcula
 
 ###### Table 2: t-statistic, t-critical and p-values
 
-![Table 2.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/ensuring-reliable-vehicle-emission-inspection-results-with-the-use-of-certified-reference-materials/images/table-2.png/@@images/1a26045c-9683-4920-ab2d-96dba07628c8.png)
+![Table 2.png](../images/02-table-2.png)
 
 From Table 2, it can be seen that the t-statistics for the four CRMs (2200, 3500, 6800, and 8200 µmol/mol) calculated based on the responses in Table 1 are all less than or equal to 1. This indicates that the slope of each line consisting of the CRM value and the corresponding response values shown in Figure 1 is not statistically different from zero. In addition the p-value, which represents the probability of observing a t-statistic which is either less extreme than or more extreme than the one calculated, was typically used to assess significance. A common threshold for significance is 0.05. Since all the p-values in Table 2 are greater than 0.05, we can conclude that the response values are not statistically different across the CRM values.
 

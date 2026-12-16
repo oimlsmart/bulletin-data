@@ -9,9 +9,9 @@ lang: en
 kind: article
 era: fully-digital
 figures:
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/bipm-oiml-joint-knowledge-transfer-initiative/images/picture8.png/@@images/82ec3a50-1bf6-43d3-bf95-ea3f8bd34d72.png
+- src: ../images/07-picture8.png
   alt: Picture8.png
-- src: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/bipm-oiml-joint-knowledge-transfer-initiative/images/picture1.png/@@images/dd2deda9-65c6-40b5-8d49-184e10074d91.png
+- src: ../images/07-picture1.png
   alt: Picture1.png
 source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/bipm-oiml-joint-knowledge-transfer-initiative
 ---
@@ -50,7 +50,7 @@ Based on the above-mentioned motivations and demand from CEEMS countries, the BI
 - **Insert 5:** Legislating for metrology
 - **Insert 6:** Developing a metrology system for the future
 
-![Picture8.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/bipm-oiml-joint-knowledge-transfer-initiative/images/picture8.png/@@images/82ec3a50-1bf6-43d3-bf95-ea3f8bd34d72.png)
+![Picture8.png](../images/07-picture8.png)
 
 The brochure summarizes key elements that should be considered when producing policies aimed at developing national metrology systems, setting up institutions dealing with metrology, and drawing up national laws related to metrology. Written in an accessible way, the brochures are aimed at
 
@@ -70,7 +70,7 @@ This self-study course contains five e-learning modules, which have the final go
 - describes what the role of the government should be and the policy options that may be available to national authorities *(**Module 4:**The role of government & policy options for national authorities)* , and finally
 - provides some options when developing legislation for metrology *(**Module 5:**Options when legislating for metrology)* .
 
-![Picture1.png](https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1/2024-07/bipm-oiml-joint-knowledge-transfer-initiative/images/picture1.png/@@images/dd2deda9-65c6-40b5-8d49-184e10074d91.png)
+![Picture1.png](../images/07-picture1.png)
 
 ## 4 Conclusion
 
