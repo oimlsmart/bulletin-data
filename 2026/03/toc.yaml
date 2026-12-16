@@ -16,10 +16,8 @@ articles:
   slug: 20260300-edit
   title: Focus on the International Conference of Weighing 2026 Foreword
   authors:
-  - 1. National Metrology Institute of Japan (NMIJ)
-  - National Institute of Advanced Industrial Science
-  - Technology (AIST)
-  - Japan
+  - Akihiro Ota
+  - Toshiyuki Takatsuji
   lang: en
   section: null
   kind: editorial
@@ -72,8 +70,8 @@ articles:
   slug: '20260303'
   title: 'Pseudo Fundo: An Alternative Test Load for Verification of Automatic Catchweighers'
   authors:
-  - Yoshitada Tanaka 1
-  - Toshiyuki Takatsuji 2
+  - Yoshitada Tanaka
+  - Toshiyuki Takatsuji
   lang: en
   section: null
   kind: article
@@ -134,8 +132,8 @@ articles:
   slug: '20260307'
   title: Meaning of the EU cybersecurity legislation for measuring instruments
   authors:
-  - Luis Cachóni
-  - Hilmar Brunnii
+  - Luis Cachón
+  - Hilmar Brunn
   - Michele Gobbi
   lang: en
   section: null
@@ -157,7 +155,7 @@ articles:
   - CECIP
   lang: en
   section: null
-  kind: front-matter
+  kind: article
   pages: null
   pdf_pages: null
   series_continuation: false
@@ -221,9 +219,7 @@ articles:
   slug: '20260312'
   title: Using corrections to compensate systematic errors in measuring instruments
   authors:
-  - 1. CALINSTREXA S.A. DE C.V
-  - Heroica Puebla de Zaragoza
-  - Mexico
+  - Luis Font Avila
   lang: en
   section: null
   kind: article
@@ -237,5 +233,5 @@ edge_cases:
   multi_article_pages: []
   bilingual_pairs: []
   serialized_articles: []
-  unnumbered_front_matter: true
+  unnumbered_front_matter: false
   supplements: []
