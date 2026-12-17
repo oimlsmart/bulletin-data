@@ -23,8 +23,8 @@ figures:
   - 100.0
   - 496.0
   - 342.0
-  width_px: 309
-  height_px: 202
+  width_px: 450
+  height_px: 422
 - file: figures/fig-p020-01.png
   page: 20
   bbox:
@@ -32,8 +32,8 @@ figures:
   - 481.0
   - 837.0
   - 688.0
-  width_px: 283
-  height_px: 172
+  width_px: 473
+  height_px: 407
 source_pdf: oiml_bulletin_july_2018.pdf
 series_continuation: false
 ---
@@ -331,129 +331,17 @@ The authors would like to thank Dr. Stephan Mieke (PTB) for his preliminary work
 
 **Table 1** Sampling plans $(n, c)$ for different levels of required reliability $p_i$ with $1 - p_i \le \text{LQ}/100$ for the default sampling method (cf. section 2.2), which guarantees regulation (R). The sample size is denoted by $n$ and the criterion for acceptance of the lot by $c$. Values are selectively extracted from Table A1 in [11].
 
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th colspan="2">LQ = 1.69</th>
-      <th colspan="2">LQ = 2.0</th>
-      <th colspan="2">LQ = 2.31</th>
-      <th colspan="2">LQ = 2.7</th>
-      <th colspan="2">LQ = 3.15</th>
-      <th colspan="2">LQ = 3.64</th>
-      <th colspan="2">LQ = 4.17</th>
-    </tr>
-    <tr>
-      <th>Lot size</th>
-      <th>&lt;em&gt;n&lt;/em&gt;</th>
-      <th>&lt;em&gt;c&lt;/em&gt;</th>
-      <th>&lt;em&gt;n&lt;/em&gt;</th>
-      <th>&lt;em&gt;c&lt;/em&gt;</th>
-      <th>&lt;em&gt;n&lt;/em&gt;</th>
-      <th>&lt;em&gt;c&lt;/em&gt;</th>
-      <th>&lt;em&gt;n&lt;/em&gt;</th>
-      <th>&lt;em&gt;c&lt;/em&gt;</th>
-      <th>&lt;em&gt;n&lt;/em&gt;</th>
-      <th>&lt;em&gt;c&lt;/em&gt;</th>
-      <th>&lt;em&gt;n&lt;/em&gt;</th>
-      <th>&lt;em&gt;c&lt;/em&gt;</th>
-      <th>&lt;em&gt;n&lt;/em&gt;</th>
-      <th>&lt;em&gt;c&lt;/em&gt;</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>53 to 90</td>
-      <td>52</td><td>0</td>
-      <td>50</td><td>0</td>
-      <td>50</td><td>0</td>
-      <td>47</td><td>0</td>
-      <td>44</td><td>0</td>
-      <td>38</td><td>0</td>
-      <td>37</td><td>0</td>
-    </tr>
-    <tr>
-      <td>91 to 150</td>
-      <td>81</td><td>0</td>
-      <td>80</td><td>0</td>
-      <td>70</td><td>0</td>
-      <td>65</td><td>0</td>
-      <td>55</td><td>0</td>
-      <td>48</td><td>0</td>
-      <td>46</td><td>0</td>
-    </tr>
-    <tr>
-      <td>151 to 280</td>
-      <td>103</td><td>0</td>
-      <td>95</td><td>0</td>
-      <td>83</td><td>0</td>
-      <td>72</td><td>0</td>
-      <td>65</td><td>0</td>
-      <td>56</td><td>0</td>
-      <td>49</td><td>0</td>
-    </tr>
-    <tr>
-      <td>281 to 500</td>
-      <td>118</td><td>0</td>
-      <td>105</td><td>0</td>
-      <td>88</td><td>0</td>
-      <td>80</td><td>0</td>
-      <td>80</td><td>0</td>
-      <td>59</td><td>0</td>
-      <td>52</td><td>0</td>
-    </tr>
-    <tr>
-      <td>501 to 1200</td>
-      <td>128</td><td>0</td>
-      <td>125</td><td>0</td>
-      <td>110</td><td>0</td>
-      <td>95</td><td>0</td>
-      <td>125</td><td>1</td>
-      <td>103</td><td>1</td>
-      <td>90</td><td>1</td>
-    </tr>
-    <tr>
-      <td>1201 to 3200</td>
-      <td>150</td><td>0</td>
-      <td>200</td><td>1</td>
-      <td>164</td><td>1</td>
-      <td>141</td><td>1</td>
-      <td>125</td><td>1</td>
-      <td>125</td><td>1</td>
-      <td>125</td><td>2</td>
-    </tr>
-    <tr>
-      <td>3201 to 10000</td>
-      <td>227</td><td>1</td>
-      <td>200</td><td>1</td>
-      <td>200</td><td>1</td>
-      <td>200</td><td>2</td>
-      <td>200</td><td>3</td>
-      <td>200</td><td>3</td>
-      <td>200</td><td>4</td>
-    </tr>
-    <tr>
-      <td>10001 to 35000</td>
-      <td>315</td><td>2</td>
-      <td>315</td><td>3</td>
-      <td>315</td><td>3</td>
-      <td>315</td><td>4</td>
-      <td>315</td><td>5</td>
-      <td>315</td><td>7</td>
-      <td>315</td><td>8</td>
-    </tr>
-    <tr>
-      <td>35001 to 150000</td>
-      <td>500</td><td>4</td>
-      <td>500</td><td>5</td>
-      <td>500</td><td>7</td>
-      <td>500</td><td>8</td>
-      <td>500</td><td>10</td>
-      <td>500</td><td>13</td>
-      <td>500</td><td>15</td>
-    </tr>
-  </tbody>
-</table>
+| Lot size | LQ = 1.69 (*n*) | LQ = 1.69 (*c*) | LQ = 2.0 (*n*) | LQ = 2.0 (*c*) | LQ = 2.31 (*n*) | LQ = 2.31 (*c*) | LQ = 2.7 (*n*) | LQ = 2.7 (*c*) | LQ = 3.15 (*n*) | LQ = 3.15 (*c*) | LQ = 3.64 (*n*) | LQ = 3.64 (*c*) | LQ = 4.17 (*n*) | LQ = 4.17 (*c*) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 53 to 90 | 52 | 0 | 50 | 0 | 50 | 0 | 47 | 0 | 44 | 0 | 38 | 0 | 37 | 0 |
+| 91 to 150 | 81 | 0 | 80 | 0 | 70 | 0 | 65 | 0 | 55 | 0 | 48 | 0 | 46 | 0 |
+| 151 to 280 | 103 | 0 | 95 | 0 | 83 | 0 | 72 | 0 | 65 | 0 | 56 | 0 | 49 | 0 |
+| 281 to 500 | 118 | 0 | 105 | 0 | 88 | 0 | 80 | 0 | 80 | 0 | 59 | 0 | 52 | 0 |
+| 501 to 1200 | 128 | 0 | 125 | 0 | 110 | 0 | 95 | 0 | 125 | 1 | 103 | 1 | 90 | 1 |
+| 1201 to 3200 | 150 | 0 | 200 | 1 | 164 | 1 | 141 | 1 | 125 | 1 | 125 | 1 | 125 | 2 |
+| 3201 to 10000 | 227 | 1 | 200 | 1 | 200 | 1 | 200 | 2 | 200 | 3 | 200 | 3 | 200 | 4 |
+| 10001 to 35000 | 315 | 2 | 315 | 3 | 315 | 3 | 315 | 4 | 315 | 5 | 315 | 7 | 315 | 8 |
+| 35001 to 150000 | 500 | 4 | 500 | 5 | 500 | 7 | 500 | 8 | 500 | 10 | 500 | 13 | 500 | 15 |
 
 Table 2: For typical scenarios, values of the factor 1/γ are listed to verify the tighter specification Δ/γ in the efficient sampling method (cf. section 2.3), which guarantee regulation (R). Values are selectively extracted from Table 2 in [8].
 
