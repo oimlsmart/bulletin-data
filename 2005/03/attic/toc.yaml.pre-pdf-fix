@@ -1,0 +1,228 @@
+schema_version: 1
+id: 2005-03
+pubid: OIML Bulletin 2005-03
+dir: 2005/03
+era: digital-pdf
+volume: XLVI
+issue_number: '3'
+published: 2005-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_july_2005.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2005-03-01
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-evolutions.md
+- seq: 2
+  pubid: OIML Bulletin 2005-03-02
+  slug: computer-aided-exhaust-gas-analyzers
+  title: Computer-aided exhaust-gas analyzers
+  authors:
+  - new options for modern measuring instruments - P. Ulbig, H. Wippich
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-computer-aided-exhaust-gas-analyzers.md
+- seq: 3
+  pubid: OIML Bulletin 2005-03-03
+  slug: air-quality-monitoring-the-role-of-the-french-central
+  title: 'Air quality monitoring: The role of the French Central Laboratory'
+  authors:
+  - Gilles Hervouët
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 15
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-air-quality-monitoring-the-role-of-the-french-central.md
+  title_en: 'Air quality monitoring: The role of the French Central Laboratory'
+- seq: 4
+  pubid: OIML Bulletin 2005-03-04
+  slug: thailand-progress-in-legal-metrology
+  title: 'Thailand: Progress in legal metrology'
+  authors:
+  - Manfred Kochsiek
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 20
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-thailand-progress-in-legal-metrology.md
+- seq: 5
+  pubid: OIML Bulletin 2005-03-05
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-update.md
+  title_en: ■ update
+- seq: 6
+  pubid: OIML Bulletin 2005-03-06
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2005.02 -
+    2005.04 Assessment of OIML Activities, 2004'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 22
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 7
+  pubid: OIML Bulletin 2005-03-07
+  slug: the-implementation-of-the-oiml-mutual-acceptance-arrangement
+  title: The implementation of the OIML Mutual Acceptance Arrangement
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 34
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-the-implementation-of-the-oiml-mutual-acceptance-arrangement.md
+  title_en: The implementation of the OIML Mutual Acceptance Arrangement
+- seq: 8
+  pubid: OIML Bulletin 2005-03-08
+  slug: oiml-tc-8-sc-1-meeting
+  title: OIML TC 8/SC 1 Meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-tc-8-sc-1-meeting.md
+- seq: 9
+  pubid: OIML Bulletin 2005-03-09
+  slug: oiml-tc-17-sc-7-meeting
+  title: OIML TC 17/SC 7 Meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 37
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-tc-17-sc-7-meeting.md
+- seq: 10
+  pubid: OIML Bulletin 2005-03-10
+  slug: 17th-sadcmel-meeting
+  title: 17th SADCMEL Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-17th-sadcmel-meeting.md
+- seq: 11
+  pubid: OIML Bulletin 2005-03-11
+  slug: 6th-coomet-tc-2-meeting
+  title: 6th COOMET TC 2 Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-6th-coomet-tc-2-meeting.md
+  title_en: 6th COOMET TC 2 Meeting
+- seq: 12
+  pubid: OIML Bulletin 2005-03-12
+  slug: announcement-third-international-conference-on-metrology
+  title: 'Announcement: Third International Conference on Metrology'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 43
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-announcement-third-international-conference-on-metrology.md
+  title_en: 'Announcement: Third International Conference on Metrology'
+- seq: 13
+  pubid: OIML Bulletin 2005-03-13
+  slug: new-members-oiml-meetings-committee-drafts-received-by-the
+  title: New Members; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-new-members-oiml-meetings-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

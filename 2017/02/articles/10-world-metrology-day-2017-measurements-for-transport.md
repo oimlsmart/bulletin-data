@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 32
-  to: 33
-pdf_pages:
-  from: 33
-  to: 34
 figures:
 - file: figures/fig-p033-01.png
   page: 33
@@ -22,8 +16,15 @@ figures:
   - 640.0
   - 1821.0
   - 2176.0
-  width_px: 906
-  height_px: 1280
+  width_px: 2471
+  height_px: 3479
+  extraction_method: embedded_xobject
+  pixel_width: 2471
+  pixel_height: 3479
+  effective_dpi: 545.19
+  source_pixel_width: 2471
+  source_pixel_height: 3479
+  source_dpi: 545.19
 source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---

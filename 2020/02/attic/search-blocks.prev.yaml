@@ -1,0 +1,2426 @@
+schema_version: 1
+issue_id: 2020-02
+era: digital-pdf
+source: embedded-text
+authoritative: true
+link_level: article
+banner_required: false
+pagefind_weight: 1.0
+block_count: 15
+blocks:
+- page: 0
+  text: 'OIML
+
+    BULLETIN
+
+    VOLUME LXI • NUMBER 1
+
+    APRIL 2020
+
+    Quarterly Journal
+
+    Organisation Internationale de Métrologie Légale
+
+    54th CIML Meeting and Associated Events
+
+    Bratislava, Slovak Republic
+
+    ISSN 0473-2812'
+  page_mapped: true
+- page: 1
+  text: 'OR G A N I S AT I O N I N T E R N AT I O N A L E
+
+    D E MÉ T R O L O G I E L É G A L E
+
+    The Organisation Internationale de Métrologie Légale
+
+    (OIML), established 12 October 1955, is an intergovernmental organization whose
+    principal aim is to
+
+    harmonize the regulations and metrological controls
+
+    applied by the national metrology services of its Members.
+
+    EDITOR- I N -CHIEF: Anthony Donnellan
+
+    EDITOR: Chris Pulham
+
+    THE ONLINE BULLETIN IS FREE OF CHARGE
+
+    ISSN 0473-2812
+
+    PUB LIS H ED ONLINE B Y T H E BIML
+
+    OIML S E C R E TA R I AT
+
+    BU R E A U I N T E R N ATIO N A L
+
+    DE MÉ T ROLOGI E L ÉGA L E (BIML)
+
+    11 RUE TURGOT – 75009 PAR IS – FR ANC E
+
+    T E L: 33 (0)1 4878 1282
+
+    FAX: 33 (0)1 4282 1727
+
+    INT ERNE T: www.oiml.org or www.oiml.int
+
+    www.met rologyinfo.org
+
+    BIML STA FF
+
+    DI R E C TOR
+
+    Anthony Donnellan (anthony.donnellan@oiml.org)
+
+    ASSISTA N T DI R E C TOR S
+
+    Paul Dixon (paul.dixon@oiml.org)
+
+    Ian Dunmill (ian.dunmill@oiml.org)
+
+    STA FF MEMB E R S ( I N A LP H A B E TI C A L ORDE R )
+
+    Jalil Adnani: Database Systems Management
+
+    (jalil.adnani@oiml.org)
+
+    Jean-Christophe Esmiol: IT Systems Management
+
+    (jean-christophe.esmiol@oiml.org)
+
+    Florence Martinie: Administrator, Finance
+
+    (florence.martinie@oiml.org)
+
+    Luis Mussio: Engineer
+
+    (luis.mussio@oiml.org)
+
+    Chris Pulham: Editor/Webmaster
+
+    (chris.pulham@oiml.org)
+
+    Patricia Saint-Germain: Administrator, Members
+
+    (patricia.saint-germain@oiml.org)
+
+    AL B ANIA
+
+    ALGER IA
+
+    AUSTR ALIA
+
+    AUSTR IA
+
+    BE LARUS
+
+    BE LGIUM
+
+    BR AZIL
+
+    BULGAR IA
+
+    CAMBODIA
+
+    CANADA
+
+    P.R. C H INA
+
+    COLOMB IA
+
+    CROATIA
+
+    CUB A
+
+    C Y PRUS
+
+    CZ E C H RE PUB LIC
+
+    DENMARK
+
+    EGY PT
+
+    FINLAND
+
+    FR ANC E
+
+    GERMANY
+
+    GR E E C E
+
+    HUNGARY
+
+    INDIA
+
+    INDONE SIA
+
+    ISLAMIC RE PUB LIC OF IR AN
+
+    IR E LAND
+
+    ISR A E L
+
+    ITALY
+
+    JAPAN
+
+    KAZAK H STAN
+
+    KENYA
+
+    RE P. OF KOR E A
+
+    MONACO
+
+    MOROCCO
+
+    NE T H ER LANDS
+
+    NEW Z E ALAND
+
+    NORT H MAC EDONIA, RE PUB LIC OF
+
+    NORWAY
+
+    PAKISTAN
+
+    POLAND
+
+    PORTUGAL
+
+    ROMANIA
+
+    RUSSIAN F EDER ATION
+
+    SAUDI AR A B IA
+
+    S ER B IA
+
+    SLOVAKIA
+
+    SLOV ENIA
+
+    SOUT H AFR ICA
+
+    SPAIN
+
+    SR I LANKA
+
+    SWEDEN
+
+    SWITZ ER LAND
+
+    TANZANIA
+
+    T H AILAND
+
+    TUNISIA
+
+    TURKE Y
+
+    UNIT ED KINGDOM
+
+    UNIT ED STAT E S OF AMER ICA
+
+    VI E TNAM
+
+    ZAMB IA
+
+    ANGOLA
+
+    ARGENTINA
+
+    AZ ER B AI JAN
+
+    BA H R AIN
+
+    BANGLADE S H
+
+    BAR B ADOS
+
+    BOLI V IA
+
+    BOSNIA AND HER Z EGOV INA
+
+    BOTSWANA
+
+    COSTA RICA
+
+    DOMINICAN RE PUB LIC
+
+    ECUADOR
+
+    ESTONIA
+
+    FI J I
+
+    GEORGIA
+
+    G H ANA
+
+    GUAT EMALA
+
+    GUINE A
+
+    HONG KONG, C H INA
+
+    IC E LAND
+
+    IR AQ
+
+    JORDAN
+
+    KIR I B ATI
+
+    KUWAIT
+
+    KYRGY ZSTAN
+
+    LAT V IA
+
+    LIT H UANIA
+
+    LUXEMBURG
+
+    MADAGASCAR
+
+    MALAWI
+
+    MALAY SIA
+
+    MALI
+
+    MALTA
+
+    MAUR ITIUS
+
+    MEXICO
+
+    MOLDOVA
+
+    MONGOLIA
+
+    MONT ENEGRO
+
+    MOZAMB IQUE
+
+    NAMI B IA
+
+    NE PAL
+
+    NIGER IA
+
+    OMAN
+
+    PANAMA
+
+    PAPUA NEW GUINE A
+
+    PAR AGUAY
+
+    P ERU
+
+    P H ILIPPINE S
+
+    QATAR
+
+    RWANDA
+
+    S E Y C H E LL E S
+
+    SI ER R A L EONE
+
+    SINGAPOR E
+
+    SUDAN
+
+    C H INE S E TAIP E I
+
+    TR INIDAD AND TOB AGO
+
+    UGANDA
+
+    UKR AINE
+
+    UNIT ED AR A B EMIR AT E S
+
+    URUGUAY
+
+    UZ B EKISTAN
+
+    ZIMB A BWE
+
+    VOLUME LXI • NUMBER 1
+
+    AP R IL 2020
+
+    OIML P R E SIDI UM
+
+    A N D P R E SIDE N TI A L COU N C IL
+
+    P R E SIDE N T
+
+    Roman Schwar tz (GERMANY )
+
+    FI R ST VI C E -P R E SIDE N T
+
+    Char les Ehr lich (UNIT ED STAT E S)
+
+    S E CO N D VI C E -P R E SIDE N T
+
+    Bobjoseph Mathew (SWITZ ER LAND)
+
+    MEMB E R S
+
+    Mai read Buckley (IR E LAND)
+
+    Himba Cheelo (ZAMB IA)
+
+    Sergey Golubev (RUSSIAN F EDER ATION)
+
+    Cor inne Lagauter ie (FR ANC E )
+
+    Bill Loizides (AUSTR ALIA)
+
+    Yizhi Qin (P.R. C H INA)
+
+    Anthony Donnellan (DIR E CTOR OF BIML)'
+  page_mapped: true
+- page: 2
+  text: '- t e c h n i q u e
+
+    5 Effectiveness of average speed control: An on-off analysis
+
+    J. Kupper and R. Wynands
+
+    8 Designing the European Metrology Cloud
+
+    Maximilian Dohlus, Martin Nischwitz, Artem Yurchenko, Reinhard Meyer, Jan Wetzlich,
+    Florian Thiel
+
+    18 An Input-Output approach to evaluate economic distortion in trade metrology
+
+    Bruno Amado Rodrigues Filho, Marcos Trevisan Vasconcellos and Rodrigo Franco Gonçalves
+
+    - B r a t i s l a v a 2 0 1 9
+
+    25 54th CIML Meeting - Opening Addresses, Summary Report, Awards
+
+    32 Report on the Workshop on e-Learning
+
+    - u p d a t e
+
+    38 World Metrology Day 2020
+
+    39 OIML Certification System (OIML-CS)
+
+    44 New Members; Committee Drafts received by the BIML
+
+    54TH CIML MEETING AND ASSOCIATED EVENTS
+
+    BRATISLAVA, SLOVAK REPUBLIC
+
+    OIML
+
+    BULLETIN
+
+    VOLUME LXI • NUMBER 1
+
+    APRIL 2020
+
+    - Contents'
+  page_mapped: true
+- page: 3
+  text: '- Editorial
+
+    Des temps difficiles
+
+    I
+
+    l s’agit du premier Bulletin publié depuis juillet 2019,
+
+    après une pause d’environ neuf mois. La difficulté croissante à recevoir des articles
+    de qualité pour le Bulletin a
+
+    été abordée à plusieurs reprises dans le passé, et lors de sa
+
+    54e Réunion à Bratislava, le CIML a pris la résolution n°
+
+    2019/30 dans le but d’identifier des “mentors” pour le
+
+    Bulletin qui prendront la responsabilité d’augmenter
+
+    durablement le nombre d’articles techniques.
+
+    J’ai donc demandé au BIML de préparer, et de rendre
+
+    public, un plan pour identifier les sujets clés pour les huit à
+
+    dix prochaines éditions du Bulletin. Le Bulletin de l’OIML
+
+    est la seule revue internationale au monde qui soit
+
+    consacrée à des sujets de métrologie légale. Par conséquent,
+
+    malgré les temps difficiles et exigeants, dans l’esprit de
+
+    notre Convention, j’encourage tous les Membres du CIML à
+
+    partager leurs expériences en matière de métrologie légale
+
+    avec la communauté de la métrologie légale dans le monde
+
+    entier, et à prendre la responsabilité d’être un “mentor” pour
+
+    l’une des prochaines éditions du Bulletin.
+
+    Je suis reconnaissant à mes collègues de la PTB d’avoir
+
+    ouvert la voie en proposant dans ce numéro des articles
+
+    intéressants sur le “contrôle de la vitesse moyenne” et le
+
+    projet “European Metrology Cloud”.
+
+    S’il y avait eu un éditorial en janvier, il aurait été
+
+    optimiste. J’aurais jeté un regard très positif sur l’année
+
+    2019, ayant bénéficié d’une Journée mondiale de la
+
+    métrologie exceptionnelle en 2019 marquant le lancement
+
+    du SI révisé, d’un atelier d’apprentissage en ligne réussi et
+
+    d’une réunion du CIML très bien organisée à Bratislava avec
+
+    de nombreuses publications nouvelles ou révisées et un
+
+    certain nombre de nouveaux projets approuvés.
+
+    Une perspective positive sur l’année 2020 aurait
+
+    également été présentée, et j’aurais mentionné que je
+
+    rencontrerais le nouveau président du CIPM, le Dr Wynand
+
+    Louw, et le directeur du BIPM, le Dr Martin Milton, pour
+
+    discuter d’une éventuelle coopération plus étroite avec le
+
+    BIPM sur la base de la résolution 2019/12 du CIML. J’aurais
+
+    écrit que plusieurs réunions et ateliers clés étaient prévus,
+
+    tels que le Conseil de la présidence annuel et les réunions
+
+    quadripartites, que la troisième réunion du Comité de
+
+    management de l’OIML-CS se tenait à Delhi, qu’un atelier
+
+    de l’OIML sur la “Transformation numérique en métrologie
+
+    légale” était prévu les 27 et 28 mai 2020 à Berlin, et, très
+
+    important, que notre 16e Conférence se tiendrait à Suzhou,
+
+    en République populaire de Chine, sans parler de tous les
+
+    importants travaux techniques en cours.
+
+    Mais... comme pour beaucoup d’autres dans le monde,
+
+    la “crise de Corona” a considérablement perturbé nos
+
+    projets ! Nous sommes maintenant confrontés à une pandémie mondiale qui affecte
+    et perturbe de plus en plus les
+
+    processus normaux de vie et de travail. Des réunions sont
+
+    annulées, des restrictions et des interdictions de voyage sont
+
+    imposées, ce qui affecte également le travail de l’OIML. La
+
+    réunion du Comité de management de l’OIML-CS a dû être
+
+    annulée (bien qu’il soit prévu d’organiser des réunions
+
+    virtuelles), le Conseil de la présidence et d’autres réunions
+
+    ont été tenues en partie en personne, en partie en ligne, et
+
+    des plans d’urgence doivent être élaborés. Le New York
+
+    Times a même récemment titré “Le virus Corona a mis
+
+    l’économie mondiale en mode de survie”.
+
+    En ces temps difficiles, il est important que nous
+
+    utilisions la vidéoconférence et d’autres moyens en ligne
+
+    pour rester en contact et poursuivre nos travaux techniques,
+
+    les travaux de l’OIML-CS et les activités du CEEMS. Peutêtre que ces temps difficiles
+    et éprouvants peuvent nous
+
+    apprendre à mener notre travail encore plus efficacement
+
+    avec moins de déplacements.
+
+    Gardons donc la tête froide et restons confiants en ces
+
+    temps difficiles ! -'
+  page_mapped: true
+- page: 4
+  text: 'Challenging times
+
+    This is the first Bulletin that has been issued since July
+
+    2019, following a pause of about nine months. The
+
+    increasing difficulty in receiving high quality articles
+
+    for the Bulletin has been addressed several times in the past,
+
+    and at its 54th meeting in Bratislava the CIML took Resolution no. 2019/30 with
+    the aim of identifying “mentors” for
+
+    the Bulletin who will take responsibility for sustainably
+
+    increasing the number of technical articles.
+
+    I have therefore asked the BIML to prepare, and make
+
+    publicly available, a plan to identify key topics for the next
+
+    eight to ten editions of the Bulletin. The OIML Bulletin is
+
+    the only international journal worldwide which is dedicated
+
+    to legal metrology topics. Therefore, despite the challenging
+
+    and demanding times, in the spirit of our Convention
+
+    I encourage all CIML Members to share their legal
+
+    metrology experiences with the legal metrology community
+
+    worldwide, and to take responsibility as a “mentor” for one
+
+    of the next editions of the Bulletin.
+
+    I am grateful that my PTB colleagues have led the way
+
+    by providing interesting articles on “Average speed control”
+
+    and the “European Metrology Cloud” project in this edition.
+
+    Had there been an Editorial in January, it would have
+
+    been an optimistic one. I would have looked back in a very
+
+    positive way on the year 2019, having enjoyed an exceptional World Metrology Day
+    2019 marking the launch of the
+
+    Revised SI, a successful e-Learning Workshop, and a very
+
+    well organized CIML meeting in Bratislava with many new
+
+    or revised publications and a number of new projects
+
+    approved.
+
+    A positive outlook on the year 2020 would also have
+
+    been featured, and I would have mentioned that I would be
+
+    meeting the new CIPM President, Dr Wynand Louw, and the
+
+    BIPM Director, Dr Martin Milton, to discuss the possible
+
+    closer cooperation with the BIPM based on CIML
+
+    Resolution 2019/12. I would have written that several key
+
+    meetings and workshops were planned, such as the annual
+
+    Presidential Council and Quadripartite meetings, that the
+
+    third OIML-CS Management Committee meeting was
+
+    taking place in Delhi, that an OIML Workshop on “Digital
+
+    Transformation in Legal Metrology” was scheduled for 27–
+
+    28 May 2020 in Berlin, and very importantly that our 16th
+
+    Conference would be taking place in Suzhou, P.R. China,
+
+    not to mention all the important ongoing technical work.
+
+    But... as for many across the globe, the “Corona crisis”
+
+    has significantly disturbed our plans! We are now
+
+    confronted with a worldwide pandemic that is increasingly
+
+    affecting and disrupting normal life and work processes.
+
+    Meetings are cancelled, travel restrictions and bans are
+
+    imposed, also affecting the OIML’s work. The OIML-CS
+
+    Management Committee meeting had to be cancelled
+
+    (although there are plans to hold virtual meetings), the
+
+    Presidential Council and other meetings were held partly in
+
+    person, partly online, and contingency plans have to be
+
+    made. The New York Times recently even headlined “The
+
+    Corona virus has put the World’s Economy in survival
+
+    mode”.
+
+    In these challenging times it is important that we use
+
+    videoconferencing and other online facilities to stay in
+
+    touch and continue with our technical work, the OIML-CS
+
+    work, and CEEMS activities. Maybe these difficult and
+
+    challenging times can teach us how to carry out our work
+
+    even more effectively with less travelling.
+
+    So let’s keep a clear head and remain confident in these
+
+    challenging times! -
+
+    ROMAN SCHWARTZ
+
+    CIML PRESIDENT'
+  page_mapped: true
+- page: 6
+  text: 'Introduction
+
+    Average speed control (ASC), or section control, is a very
+
+    effective way of enforcing vehicle speed limits. It works
+
+    by timing the passage of vehicles through a section of
+
+    known length, typically several or even many kilometers
+
+    long [1]. The time of each vehicle’s passage by an
+
+    entrance marker is registered, together with its license
+
+    plate number. If a vehicle arrives at the end of the
+
+    section sooner than would be possible when obeying all
+
+    the speed limits, it can be deduced that the vehicle was
+
+    moving too fast, and the driver can be fined. Several
+
+    manufacturers world-wide offer automated systems,
+
+    where the automation includes the registration of
+
+    vehicles entering and leaving the controlled section and
+
+    the photographic and electronic documentation of
+
+    speeding drivers.
+
+    Many studies exist that demonstrate the effectiveness of average speed control
+    [2, 3]. Typical advantages
+
+    are a significant reduction in the number of accidents
+
+    (sometimes greater than 50 %) and a better flow of
+
+    traffic. These studies typically compare the situation on
+
+    a specific road section before and after ASC has been
+
+    implemented.
+
+    However, in addition to the “before-after” effect,
+
+    longer-term trends must be considered which have a
+
+    bearing on traffic safety. For instance, some of the
+
+    improvements attributed to the implementation of ASC
+
+    on a section of road might have occurred anyway, even
+
+    without ASC, thanks to technical improvements to
+
+    vehicles or changes in traffic or mobility patterns.
+
+    In this article we report briefly on a rather unique
+
+    opportunity to examine the effectiveness of ASC
+
+    separately from other changes in mobility patterns. This
+
+    opportunity arose in the wake of legal disputes after the
+
+    implementation of the first ASC system in Germany,
+
+    which forced it to be shut down shortly after
+
+    implementation. Therefore, in this paper we show data
+
+    related to traffic safety in a road section first without
+
+    ASC, then with ASC, then without again, and finally
+
+    with ASC reinstated. This is the “on-off analysis”
+
+    referred to in the title of this report.
+
+    Not surprisingly, one finds that traffic safety is
+
+    significantly improved when ASC is in operation,
+
+    compared to the periods during which it is switched off,
+
+    and that the changes in driver behavior happen without
+
+    appreciable delay.
+
+    The pilot ASC near Hannover, Germany
+
+    The ASC of interest here is a pilot
+
+    system on a local highway with two
+
+    lanes in each direction, where both
+
+    lanes of one direction are subject to
+
+    ASC over a total length of about 2.2 km
+
+    (Fig. 1). The highway lies just south of
+
+    the city of Hannover in Northern
+
+    Germany and is a route driven daily by
+
+    12 000 vehicles, among which many
+
+    drivers are regular commuters. Being
+
+    the first ASC in Germany, there has
+
+    been intense press coverage. As a result,
+
+    local drivers, and particularly the
+
+    regular commuters, are well informed
+
+    about whether the system is in
+
+    operation or not. In addition, there is a
+
+    large sign placed at the entrance to the
+
+    controlled section notifying drivers of
+
+    the ASC. This sign was installed when
+
+    the ASC first came into operation and
+
+    SPEED CONTROL
+
+    Effectiveness of average
+
+    speed control: An on-off
+
+    analysis
+
+    J. KUPPER AND R. WYNANDS
+
+    Physikalisch-Technische Bundesanstalt (PTB),
+
+    Braunschweig, Germany
+
+    5
+
+    Figure 1: Entrance portal of the first ASC in Germany. The gantry houses the lane
+
+    cameras for vehicle identification and the laser scanners for triggering.'
+  page_mapped: true
+- page: 7
+  text: '6
+
+    provision empowering the police to perform this kind of
+
+    screening. The court followed this line of reasoning and
+
+    ordered the system to be shut down immediately.
+
+    Several months later, the parliament of the State of
+
+    Lower Saxony, where the pilot ASC is located, passed a
+
+    new police law containing a paragraph explicitly
+
+    covering ASC. As a consequence, the court lifted the
+
+    injunction, and the system was subsequently put into
+
+    operation again.
+
+    During this forced “off” phase, the PTB seized the
+
+    opportunity to examine driver behavior now that the
+
+    “threat” of being fined was removed. Surprisingly (or
+
+    maybe not!), within days the driving behavior had
+
+    returned to that observed before any plans about an ASC
+
+    at this site were publicly known.
+
+    After the system was again switched on in December
+
+    2019, within days the driving behavior returned to the
+
+    previous behavior observed when the system was first in
+
+    operation.
+
+    Results and discussion
+
+    Interpretation of the table is obvious even to nonexperts. As soon as drivers
+    are afraid that speeding
+
+    might be sanctioned they reduce their mean speed. Once
+
+    the threat is removed an immediate relaxation of driving
+
+    discipline can be observed. This picture does not change
+
+    when the median velocity instead of the arithmetic
+
+    mean is used.
+
+    A more quantitative analysis is possible using
+
+    surrogate safety measures such as Time-to-Collision or
+
+    Time-Headway [4, 5]. This analysis is not included in
+
+    this overview here. However, one can use the trends
+
+    extracted from studies on the connection between
+
+    speeding and accident rates, as was done in a recent
+
+    study by the European Traffic Safety Council [6].
+
+    According to these figures, the reduction in mean
+
+    velocity from 105 km/h to 97 km/h would amount to a
+
+    was marked as invalid when the ASC was not in
+
+    operation.
+
+    In 2014 the local government and local police in
+
+    Hannover were considering implementing a pilot system
+
+    for ASC, the first in Germany. The PTB offered to
+
+    monitor traffic patterns before, during, and after the
+
+    implementation of the system. A mobile multi-target
+
+    tracking radar, hidden from drivers’ view, was used to
+
+    count vehicles and their speeds at various positions
+
+    along the section. This census was performed repeatedly
+
+    at various stages of the project (see Table 1). Some of
+
+    these results have been published previously and with
+
+    more details, up to the “off” phase [4, 5].
+
+    Before the ASC plans were put into practice, the
+
+    mean speed within the controlled stretch of road was
+
+    locally up to 105 km/h. Up to 70 % of all drivers were
+
+    speeding locally. Considering that the speed limit along
+
+    this section is 100 km/h, the fact that the mean speed lies
+
+    so far above the allowed speed might explain at least
+
+    partially why this stretch of road had previously been an
+
+    accident hotspot – which is why this section was chosen
+
+    for the ASC pilot installation in the first place.
+
+    After the hardware for the ASC system had been
+
+    installed, in particular the gantries carrying the overhead laser scanners and
+    cameras at the entrance and
+
+    exit to the controlled section, driving behavior
+
+    improved, resulting in a mean speed of not more than
+
+    locally 101 km/h and not more than 50 % of drivers still
+
+    speeding. Although this was still above the allowed limit
+
+    it demonstrates that ASC works even when there is no
+
+    enforcement!
+
+    Another improvement could be observed when the
+
+    system went into enforcement mode (see Table 1).
+
+    Why was there an “off” phase after that? Well,
+
+    Germany not only has rules regulating traffic enforcement but also regulating
+    data protection. A driver
+
+    successfully complained in court that he was registered
+
+    upon entry into the system although at that point there
+
+    was no initial evidence against him that he would be
+
+    speeding. In his view, this constituted a violation of his
+
+    rights that could only be justified by an explicit legal
+
+    Table 1: Mean speeds and percentage of speeding drivers during the various phases
+    of the project. Both results
+
+    varied in line with measurement positions (see Fig. 2). Here the term “maximum”
+    indicates that the
+
+    values given refer to the position with highest mean speed and to the position
+    with highest speeding
+
+    rate.'
+  page_mapped: true
+- page: 8
+  text: '7
+
+    References
+
+    [1] D. Lachat, Average speed control, OIML Bulletin,
+
+    Volume LVI Number 1, January 2015
+
+    [2] A. Høye, Speed cameras, section control, and
+
+    kangaroo jumps–a meta-analysis, Accident Analysis
+
+    and Prevention 73, 200-208, 2014
+
+    [3] A. Høye, Safety effects of section control – An
+
+    empirical Bayes evaluation, Accident Analysis and
+
+    Prevention 74, 169-178, 2015
+
+    [4] J. Kupper, Neue Zeitschrift für Verkehrsrecht 5,
+
+    233-234 (2019) (in German)
+
+    [5] J. Kupper, “Section Control in Germany – Findings
+
+    for the first setup –” (submitted for publication)
+
+    [6] European Transport Safety Council, “Reducing
+
+    speeding in Europe”, PIN Flash Report 36,
+
+    February 2019
+
+    [7] R. Elvik. The Power Model of the relationship
+
+    between speed and road safety–Update and new
+
+    analyses. TOI report 1034/2009, Institute of
+
+    Transport Economics, Norwegian Centre for
+
+    Transport Research, 2009
+
+    reduction in injury accident rates by 10 % and a
+
+    reduction in traffic-related deaths by 25 % (revised
+
+    power model according to [7]). If the current “on” phase
+
+    of the system can continue for two or three years one
+
+    might see whether the inferred improvement in traffic
+
+    safety will be confirmed by lower accident rates along
+
+    this stretch of road, and whether it will no longer be an
+
+    accident hotspot now that ASC is installed.
+
+    The results of these traffic flow measurements
+
+    during the on and off phases of Germany’s first ASC
+
+    implementation show that traffic enforcement is an
+
+    important pillar of any traffic safety plan (Fig. 2). It
+
+    complements the other two pillars: education of drivers
+
+    concerning safe behavior, and constructing roads so that
+
+    they are inherently safe and/or suggesting safe behavior
+
+    and appropriate speed to the user.
+
+    Figure 2: Example of the results of hidden traffic flow measurements at several
+    positions along the
+
+    controlled section of road. The open dots show the mean speed before setting up
+    the ASC, and
+
+    the full dots show the mean speed at the beginning of the enforcement phase in
+    January 2019.
+
+    Circles: Fast (left) lane, diamonds: slow (right) lane.'
+  page_mapped: true
+- page: 9
+  text: '8
+
+    Abstract
+
+    Legal metrology defines regulated processes in which
+
+    data are exchanged in order to achieve a specific goal
+
+    while accomplishing the aims of protection in this
+
+    sector. Nowadays, these processes are only partially
+
+    digitized and harmonized, hence their optimization is
+
+    hampered. Many stakeholders employ their own datasystems leading to bottlenecks
+    that hinder process
+
+    efficiency with regard to time and cost. The European
+
+    Metrology Cloud Initiative (EMC), coordinated by the
+
+    Physikalisch-Technische Bundesanstalt (PTB), aims to
+
+    solve these issues by providing the seamless integration
+
+    of all stakeholder systems and by streamlining the
+
+    interactive processes between them. Another goal of this
+
+    approach is the ability to manage future types of
+
+    measuring devices such as IoT-devices and distributed
+
+    measuring systems. This article aims at demonstrating
+
+    how legal and related requirements are translated into
+
+    technical requirements. We present the set of requirements relevant for the EMC
+    and the design decisions we
+
+    extracted from those general demands. Finally, we
+
+    describe in detail the technical solutions we employed to
+
+    comply with all these constraints.
+
+    Introduction
+
+    Legal metrology is the application of legal requirements
+
+    to measurements and measuring instruments. The
+
+    regulatory systems surrounding legal metrology are
+
+    designed to establish a chain of trust aiming at ensuring
+
+    correctness of measurements. Correct and traceable
+
+    measuring instruments can be used for a variety of
+
+    measurement tasks: responding to reasons of public
+
+    interest, public health, safety and order, protection of
+
+    the environment and the consumer, of levying taxes and
+
+    duties and of fair trading, and directly and indirectly
+
+    affect the daily life of citizens in many ways. These
+
+    measurements may require the use of legally controlled
+
+    measuring instruments. To this end, all countries
+
+    employ their own regulatory framework. The task of
+
+    harmonizing the multitude of the world’s regulatory
+
+    systems in legal metrology is carried out and organized
+
+    by the OIML and by regional organizations such as
+
+    WELMEC in Europe. By design, these regulatory
+
+    systems require a lot of data collection, data exchange
+
+    and communication between stakeholders within
+
+    regulated processes.
+
+    Technical documentation that is produced within
+
+    these processes, e.g. for type examination, must be
+
+    identified first and commonly prepared for further
+
+    processing by the examination laboratory of the
+
+    conformity assessment body. In the past, the manufacturer delivered the approval
+    prototype together with its
+
+    paper-written handbook to the examination laboratory.
+
+    Meanwhile, the manufacturers are free to hand over
+
+    documentation (including source code) electronically to
+
+    the laboratory by local storage media or via e-mail (see
+
+    Figure 1).
+
+    Often, documentation comprises several gigabytes.
+
+    Obviously, security and privacy is of vital importance for
+
+    such data. When technical documentation from the
+
+    manufacturer has arrived at the examination laboratory,
+
+    the conformity assessment process starts with the
+
+    formal verification regarding completeness, consistency
+
+    and congruence with the prototype features and against
+
+    the legal metrology requirements (e.g. OIML[1],
+
+    WELMEC[2], EU[3], PTB requirements (PTB-A) and
+
+    federal law[4]). Normally, at this point, questions and
+
+    remarks from the examiner arise and are discussed with
+
+    the manufacturer. This procedure is only completed if a
+
+    high level of compliance against legal metrological
+
+    requirements documentation and prototype specification has been achieved. Finally,
+    a positive test report or
+
+    certificate is released. To support the manufacturer in
+
+    generating software-relevant documents, a couple of
+
+    leaflets have been published by the PTB software group,
+
+    consisting of requirements for writing best reviewable
+
+    documentation to speed up the software type examination ([5]). Nevertheless, tasks
+    carried out manually such
+
+    as the preparation of technical documents and identification of changes in huge
+    document stacks remain timeconsuming and offer an opportunity to simplify, secure
+
+    and speed up the document exchange and preparation,
+
+    e.g. by establishing a standardized secure communication framework between the
+    stakeholders in legal
+
+    metrology conformity assessment.
+
+    Almost all stakeholder organizations in legal
+
+    metrology (manufacturers, user of instruments, Notified
+
+    CLOUD
+
+    Designing the European
+
+    Metrology Cloud
+
+    MAXIMILIAN DOHLUS,MARTIN NISCHWITZ,
+
+    ARTEM YURCHENKO, REINHARD MEYER,
+
+    JAN WETZLICH AND FLORIAN THIEL
+
+    Physikalisch-Technische Bundesanstalt (PTB),
+
+    Berlin, Germany
+
+    This work was done in the context of The European
+
+    Metrology Cloud initiative by the PTB [31].'
+  page_mapped: true
+- page: 10
+  text: '9
+
+    describe in detail our own use case and show why it also
+
+    pertains to many other real-world scenarios. We
+
+    consider that such systems are often influenced by
+
+    policies between participants as well as regulatory
+
+    constraints and not solely by technical optimization.
+
+    For the EMC, there are four requirements set by the
+
+    consortium:
+
+    a secure legal basis for processes involving data
+
+    shared among the participants;
+
+    data privacy, authenticity and integrity;
+
+    secure data transfer and process execution;
+
+    a query-based information system to access all shared
+
+    data.
+
+    In section I, we identify seven major design options
+
+    for an IIS fulfilling all four requirements. Section II
+
+    gives an overview of our solution regarding data
+
+    integration and explains our choices as framed by the
+
+    PACELC [9] theorem. Section III states the requirements
+
+    for the hardware the system is built on and why this is
+
+    an important topic. In section V, a detailed explanation
+
+    of our privacy and data storage solution is given. Finally,
+
+    section VII contains our conclusion and outlook for
+
+    future work.
+
+    I Design options for integrated information
+
+    systems
+
+    Many options for designing an IIS are described in the
+
+    literature. Some of these options contradict each other
+
+    or lack practicality. Thus, we aim to present an overview
+
+    Bodies, market surveillance/verification authorities
+
+    (MS/VA)), [6], have their own internal computer network
+
+    of workstations and data-, compute- or applicationservers as well as peripheral
+    systems. All such interrelated internal processes are already highly digitized
+
+    and thus the data produced is available in the digital
+
+    domain. Since most organizations use their own,
+
+    purpose-built systems, the data generated will differ in
+
+    structure, format, language, encoding, physical units
+
+    used, nomenclature for formulas and thus be, in general,
+
+    highly heterogeneous. Additionally, on the European
+
+    level, regulatory demands might differ from country to
+
+    country due to the concept of the European legal
+
+    framework, which in turn leads to slightly differently
+
+    structured processes. In broad terms, the EMC’s goal
+
+    translates into creating a way for all these systems to be
+
+    easily integrated into a metrology network, to manage
+
+    and streamline processes and exchange related data. In
+
+    research, this subject is mostly referred to as data
+
+    integration (DI) and described as the “800-pound gorilla
+
+    in the corner” [7] by the well-known expert Michael
+
+    Stonebraker. This metaphor stands for the often vastly
+
+    underestimated effort required to integrate even low
+
+    numbers of data sources. The EMC’s goal is thus to
+
+    integrate thousands of data sources and allow for the
+
+    implementation of relevant legal processes such as
+
+    preparing a new measuring device for market
+
+    deployment (type examination, etc.) or updating the
+
+    software of existing measuring instruments (MI) in the
+
+    field.
+
+    In simple terms, the EMC aims to create an
+
+    Integrated Information System (IIS) within the realm of
+
+    legal metrology [6]. We present an overview of the main
+
+    design decisions involved in creating such an IIS,
+
+    Fig. 1 How documentation finds its way to the examination laboratory'
+  page_mapped: true
+- page: 11
+  text: '10
+
+    provide consistent system logs and protocol compliance,
+
+    raises multiple design questions.
+
+    II Data
+
+    A. Data Locality
+
+    Since we assume we have more data than can be stored
+
+    on one single machine (and more than one stakeholder),
+
+    we are left with the need for a network of computers. In
+
+    the past, the only practical solution for data processing
+
+    to be handled efficiently was that those systems needed
+
+    to be physically close together and linked via high
+
+    bandwidth LAN connections [10]. While this still holds
+
+    true for most cutting edge applications, compute arrays
+
+    and web services, thanks to ever-increasing bandwidth
+
+    available over the internet, a number of systems can be
+
+    realized without having to keep the machines close
+
+    together. Some well-known examples of this are peer-topeer networks (p2p) that
+    realize blockchains such as
+
+    Bitcoin, or decentralized applications (dApps). With
+
+    p2p, dApps and similar cloud-based approaches, a
+
+    growing tendency towards decentralized systems exists
+
+    and is likely to continue.
+
+    In our use case, we have to deal with about 2000
+
+    heterogeneous data sources that need to be combined
+
+    into an IIS. Modern data centers (e.g. cloud services
+
+    such as AWS) can easily offer that number of servers and
+
+    deliver very good network bandwidth and minimal
+
+    latency. On the other hand, allowing participants to
+
+    freely choose where to put their machines and securely
+
+    manage the data they want to share with the system is
+
+    an obvious advantage, since it removes the need for
+
+    third-party housing and administration of the hardware.
+
+    Depending on system location, putting all machines in
+
+    one central location also poses risks such as power
+
+    outages and other mostly localized phenomena that
+
+    could be avoided if the nodes are spread over much
+
+    larger distances and connected via the internet instead
+
+    of a LAN. This also avoids creating a central honeypot.
+
+    B. Data Integration type
+
+    When talking about linking heterogeneous data sources,
+
+    the first step is to define a global mediated schema and
+
+    map all sources to that schema. The two main ways of
+
+    doing this are what we call manifested, i.e. translate all
+
+    data once and copy the result into a centralized DataWarehouse (DWH), or virtual,
+    i.e. on-demand by
+
+    deploying so-called local wrappers for each data source
+
+    that translate global queries into local ones and the local
+
+    of current design options and explain how our own
+
+    approach fits within the described range of possible
+
+    configurations.
+
+    From an abstract point of view, data integration (of
+
+    data systems Si
+
+    ) could be described as an IIS T not only
+
+    linking data from all Si to a combined whole (T) but also
+
+    mapping processes from all Si to T and vice versa. In this
+
+    article we discuss the main design decisions to be made
+
+    and how a given use case can be easily classified to find
+
+    the most appropriate system design solution. Assuming
+
+    that we have too much data for one single machine to
+
+    handle, data will be spread over several machines which
+
+    we call nodes. The main degrees of freedom for T are:
+
+    Data Locality: will the machines/servers be physically
+
+    close (i.e. data center) or distributed over various
+
+    locations - this decision mainly affects latency and
+
+    bandwidth between nodes.
+
+    Data Integration: the two main types of data
+
+    integration are virtual and what we call manifested.
+
+    Simply said, virtual data integration means connecting
+
+    existing systems to a virtualized whole while manifested
+
+    means integration into a singular data warehouse
+
+    (DWH) [8]. This decision pertains to implementation
+
+    effort and to less technical effects such as the willingness
+
+    of source system owners to change their systems or give
+
+    data control to third parties.
+
+    PACELC: for distributed systems, PACELC [9] always
+
+    forces us to decide between availability and consistency
+
+    in the partitioned-network case and between latency and
+
+    consistency otherwise – this decision affects things such
+
+    as using or not using (node-/data-) replication as well as
+
+    enforced vs eventual consistency. PACELC is an
+
+    extension of the well-known CAP theorem [30].
+
+    Hardware: which hardware will the system run on, who
+
+    chooses the components, what are the storage capacity
+
+    and other performance indicators – this not only affects
+
+    overall performance but also cost and system security on
+
+    the hardware side.
+
+    Operating System: which Operating System will the
+
+    platform run on, how are the software components
+
+    isolated.
+
+    Storage: how and where logs will be stored, who can
+
+    access what data and which information about other
+
+    participants can be inferred. The latter is especially
+
+    important because having immutable logging is one of
+
+    the main requirements of our system in order to be
+
+    accepted as proof in legal proceedings. Also affected are
+
+    storage access times and network traffic.
+
+    Privacy: multiple competing stakeholders that share
+
+    their databases in one system is only possible if the
+
+    privacy and authenticity of each stakeholder is
+
+    guaranteed. Protecting that privacy while still having
+
+    enough transparency to e.g. manage access rights or'
+  page_mapped: true
+- page: 12
+  text: '11
+
+    way, there is no need for a centralized data cluster and
+
+    every participant can choose what data to share via his
+
+    own node. A node may be shut off at any time, which
+
+    causes the remaining system to lose access to the data
+
+    stored only on that node. If a use case allows for the
+
+    implementation of a centralized authority, this would in
+
+    general be the simpler but less secure solution. This
+
+    effectively manifests the whole dataset in a data
+
+    structure similar to a regular DWH, but instead of being
+
+    hosted by a central authority it can be deployed in a
+
+    distributed manner. These design decisions mainly lead
+
+    to fulfilling requirements (1) and (4) stated in the
+
+    Introduction.
+
+    C. PACELC
+
+    Another degree of freedom for distributed data systems
+
+    is based on the PACELC theorem. It states the following:
+
+    in the case of having network partitioning (P), a system
+
+    designer must choose between availability (A) of the
+
+    system and consistency (C) (of data replicated across
+
+    multiple machines). When there is no network partition
+
+    (E), the designer still must choose between latency (L)
+
+    and consistency (C). The first part is equivalent to the
+
+    well-known CAP-theorem. The reason for this is easily
+
+    explained: to achieve better availability, data can be
+
+    replicated such that when one of the data nodes A gets
+
+    too many calls to handle, some of those requests can be
+
+    transferred to one of its replicas A*
+
+    i
+
+    , thus increasing
+
+    availability. Using replication also means that, in case a
+
+    data change needs to be applied to A, only one replica
+
+    gets the update, which then would need to be
+
+    propagated to all other replicas A*
+
+    i (including A itself).
+
+    This is what introduces the consistency problem where
+
+    systems using replication only get eventual consistency
+
+    or lose out on the availability side of things while the
+
+    system asserts consistency after value updates, which is
+
+    only achieved once all replicas A*
+
+    i again hold the same
+
+    values as A.
+
+    Design decision: PACELC: As consistency of the data is of
+
+    utmost importance to fulfill regulatory demands and
+
+    maintain data integrity, we do not use node-replication.
+
+    What we might have is a situation where two or more
+
+    participants have several data cells or even full relations
+
+    duplicated. In that case, our approach is to solve these
+
+    issues on query execution when the node merging the
+
+    result sets gets conflicting overlapping information from
+
+    other nodes. Thus, we focus on consistency in the nonpartitioned case. When dealing
+    with network
+
+    partitioning, we lose data from other partitions while
+
+    those nodes cannot be reached, only preventing
+
+    processes needing that data from continuing.
+
+    result sets back to the global schema [11], [8]. There are
+
+    two main options for this virtual approach: so called
+
+    global-as-view and local-as-view. The first means
+
+    expressing the global schema in terms of local queries
+
+    while the latter means expressing local systems by
+
+    queries on the global schema. In general, schema refers
+
+    to the data structure of a given database.
+
+    Consider the following simple example: a local field
+
+    “address”, consisting of a street name and a number, is
+
+    represented in the global system as two separate fields,
+
+    one for street name, one for the number. In that specific
+
+    instance, data transformations are required to split or
+
+    concatenate those fields depending on the direction of
+
+    the request. Now consider additional sources for the
+
+    same field, using even more different formats (maybe
+
+    even GPS coordinates) for the semantically same thing:
+
+    a physical location. Even from this simple example, it is
+
+    obvious that those transformations are not trivial and
+
+    may not be automatically derivable, thus requiring
+
+    extensive work by a data expert.
+
+    Design decision: Data Locality and Data Integration type:
+
+    Part of our design goals was to have a system with
+
+    maximum flexibility and security while maintaining
+
+    better-than-average performance and – mostly for
+
+    security and scalability reasons – keeping the
+
+    architecture as distributed and decentralized as
+
+    possible. We chose to base our system on (potentially)
+
+    physically distributable nodes, but use a single schema
+
+    over all nodes.
+
+    We do not use node- or data-replication and thus
+
+    create a distributed database in the exact same way
+
+    relational tables get spread over multiple nodes: by
+
+    slicing relations horizontally as well as vertically and
+
+    distributing the data over all nodes (see Figure 2). That
+
+    Fig. 2 How data will be distributed over the Stakeholders'
+  page_mapped: true
+- page: 13
+  text: '12
+
+    assumed for a certain period of time and this estimate
+
+    can be subject to change. This results in a requirement
+
+    to reduce hardware diversity to a manageable level,
+
+    providing a better overview of the current threats and
+
+    thus enabling faster reaction in terms of software or
+
+    even hardware updates. Unfortunately, the use of typed
+
+    hardware and software also allows the potential attacker
+
+    to completely focus on the given system. The choice
+
+    between typed and non-typed hardware is therefore of a
+
+    political nature. No hardware typing is associated with
+
+    the tacit acceptance of some compromised network
+
+    participants, while highly standardized hardware leads
+
+    to an all or nothing situation. Both variants are found in
+
+    the market: for example, the MacOS operating system
+
+    from Apple requires typed hardware, while Microsoft
+
+    only sets the minimum requirements for their operating
+
+    systems.
+
+    A secure node prevents unauthorized entities from
+
+    gaining access to the user data, but another security risk
+
+    remains, namely the user himself. If the user logs into
+
+    the node from an untrustworthy device, his credentials
+
+    can be stolen and used for extensive manipulations
+
+    according to his authorization level. This would require
+
+    that all devices used to access the node are subject to
+
+    strict security requirements similar to the node itself,
+
+    however, this solution is hardly practical. Therefore, it is
+
+    more convenient to protect the authorization attributes
+
+    by storing the user’s key material on external hardware.
+
+    The hardware itself does not offer any security against
+
+    theft and should therefore be combined with other
+
+    features, such as biometrics, in order to be able to
+
+    assume the physical presence of the person in certain
+
+    situations. Some actions require a higher level of
+
+    authorization than others (e.g. password entry, browser
+
+    cookies, hardware presence, biometric authorization),
+
+    so that a tiered authorization concept is considered
+
+    useful.
+
+    Design decision: Hardware: For our system, the solution
+
+    with typed hardware appears to be the preferred variant,
+
+    as it not only keeps the development and maintenance
+
+    effort within manageable limits, but also makes the
+
+    security of the overall system easier to assess. Due to
+
+    standardized components, the operating system no
+
+    longer needs to support a variety of hardware and can
+
+    therefore be stripped to the core functionalities, further
+
+    reducing the attack surface while increasing the system
+
+    efficiency. In order not to reinvent the wheel, the
+
+    decision was made to develop the hardware token for
+
+    user authentication based on the FIDO2 standard [18],
+
+    [19], tailored to the special requirements of our use case.
+
+    In order to support many different devices, the hardware
+
+    token should offer a USB interface and, if possible, NFC
+
+    or Bluetooth to include mobile devices. The outsourcing
+
+    of key material to secure external hardware allows less
+
+    III Hardware configuration
+
+    Given a decentralized system, every node is an equally
+
+    important security anchor for the overall network. Such
+
+    trusted systems require a special focus on software
+
+    security, but this is not feasible without a secure
+
+    hardware foundation. The commonality of all hardware,
+
+    software and firmware is directly or indirectly securityrelevant and is therefore
+    referred to as a Trusted
+
+    Computing Base.
+
+    Ever since the media-effective publication of the
+
+    processor vulnerability families Spectre [12] and
+
+    Meltdown [13], the issue of hardware security has
+
+    caught the attention of the masses. In most cases,
+
+    exploiting such vulnerabilities requires code execution
+
+    on the affected system, which implies the attacker
+
+    already having direct access to the system. Nevertheless,
+
+    these gaps should not be underestimated. New zero-day
+
+    exploits are discovered on a regular basis, and
+
+    additionally there is a Spectre variant which only
+
+    requires the execution of a malicious JavaScript in the
+
+    browser. Spectre and Meltdown exploit hardware bugs,
+
+    but they are implemented in software and thus can
+
+    potentially be detected by conventional safeguards such
+
+    as antivirus software. Another class of threats, that until
+
+    recently has been assumed to be purely theoretical but
+
+    has become more prevalent since the release of the
+
+    StuxNet Virus, is firmware-affecting malware. This type
+
+    of malware exploits vulnerabilities in the firmware of
+
+    system components and thus bypasses existing
+
+    protective measures. In some cases, implementation
+
+    errors can weaken system security, as was the case with
+
+    a bug in some TPM chips from Infineon [14]. In other
+
+    cases, the firmware vulnerabilities even allow
+
+    unauthorized access to the system, bypassing system
+
+    protection mechanisms, as it happened with recently
+
+    discovered bugs in the Intel Active Management
+
+    Technology [15]. Even permanent modifications of
+
+    firmware, such as UEFI, are possible which can then
+
+    provide stealth functionality for other malicious
+
+    software [16]. Such modifications are very efficient and
+
+    hard to detect. The potential possibilities extend to the
+
+    modification of the microcode loaded into the system
+
+    processors [17], which can be used to influence the
+
+    execution of the commands in the processor on the
+
+    lowest possible level. Due to strong encryption,
+
+    microcode updates for current processors can be
+
+    considered safe. Fortunately, such firmware attacks
+
+    today are often limited to specific hardware/firmware
+
+    versions, but it is to be expected that the number of such
+
+    attacks will increase over time and diversify to different
+
+    hardware configurations.
+
+    These examples are intended to show that without
+
+    secure hardware, integrity of the software cannot be
+
+    achieved. In addition, hardware security can only be'
+  page_mapped: true
+- page: 14
+  text: '13
+
+    To meet requirement (2) and (3) we will combine the
+
+    decision for Linux with the hardware virtualization
+
+    technique on a microkernel-based hypervisor in the
+
+    future when it comes to the distribution of the platform.
+
+    To address the performance issue, high-performance,
+
+    energy-efficient hardware will be used (see section III).
+
+    V Storage and privacy
+
+    The choice for a distributed system with a single data
+
+    schema based on typed node hardware results in no
+
+    further restrictions concerning the storage technology
+
+    for the data itself beside robustness, capacity, etc.,
+
+    although the system logs need to be stored in a different,
+
+    more complex way, i.e. distributed over all nodes. This
+
+    again raises new privacy issues.
+
+    A. Immutable Logging
+
+    To fulfill requirement (1), all interactions in legally
+
+    relevant processes need to be logged. We identified the
+
+    following requirements for such a logging service:
+
+    immutability of logs by any stakeholder and any
+
+    malware;
+
+    availability of logging service;
+
+    persistency of log files over time;
+
+    scalability;
+
+    secure against future developments such as quantum
+
+    computers.
+
+    In general there are three possibilities for immutable
+
+    logging in distributed systems:
+
+    A hardware solution (HS) [21], for example writeonce/read-many (WORM) storage
+    as provided by
+
+    optical drives (physical WORM) or flash storage
+
+    (physical but mostly achieved by a device controller).
+
+    Each node logs its own interactions and keeps the log
+
+    files. The logging devices need a unique and authentic
+
+    identifier, that will be registered. Devices whose
+
+    storage capacity is exhausted have to be stored.
+
+    A trustworthy third party entity (TWE), that keeps
+
+    logbooks about processes that are conducted on the
+
+    platform. All interactions are reported to the TWE
+
+    which creates and maintains a centralized logbook.
+
+    A distributed ledger (DL) [22] under control by the
+
+    consortium shared across all stakeholders, with its
+
+    integrity being provable by cryptographic means.
+
+    Immutability: The first requirement is fulfilled by HSs as
+
+    well as by software solutions such as logbooks kept by a
+
+    TWE or DL under public control.
+
+    trustworthy devices to log into the metrology cloud
+
+    network without greatly compromising security, making
+
+    it more convenient for users. The concepts described lay
+
+    the foundations for data security, authenticity (2) and
+
+    secure data transfer (3).
+
+    IV Operating system
+
+    The approval of a measuring instrument is a trustworthy
+
+    process and accompanied with the processing of
+
+    sensitive technical data in a competitive environment.
+
+    Therefore, the protection of these documents in a
+
+    distributed environment plays a significant role for the
+
+    construction of a digital quality infrastructure in legal
+
+    metrology. Today, the general purpose / multi-user
+
+    operating systems (OS) are equipped with comprehensive tools for remote diagnostic
+    and maintenance.
+
+    Unfortunately from the manufacturer’s data privacy
+
+    perspective, an intrinsic connectivity to proprietary
+
+    cloud systems is mostly configured by default (and
+
+    sometimes cannot be switched off) to share technical
+
+    and customer-specific data with the manufacturer of the
+
+    operating system. Often these systems hide their source
+
+    code completely or partially, which complicates an
+
+    examination of the shared data by the laboratory.
+
+    A second decision that has to be made is whether
+
+    and how to use virtualization to separate and protect
+
+    sensitive data. By default, the underlying OS delivers
+
+    some protection techniques, e.g. memory protection,
+
+    process isolation or sandboxing to avoid unauthorized
+
+    access to the data. With operating system virtualization,
+
+    applications can be more strictly separated, each one or
+
+    a bundle is running in a specified environment, but is
+
+    sharing the same host OS kernel (container) [20]. To go
+
+    one step further, hardware virtualization separates
+
+    programs and data into different operating systems
+
+    (virtual machines), controlled by a hypervisor and thus
+
+    delivers the most flexibility, referring to the underlying
+
+    hardware. Also virtualization solutions often come with
+
+    productive failover-features and provide high portability
+
+    and scalability. A major drawback of virtualization is its
+
+    performance overhead, caused by inter-processcommunication through all layers
+    of the architecture,
+
+    and some effort for the setup and design of the
+
+    virtualization-layer.
+
+    Design decision: Operating systems: We decided to use a
+
+    proven-in-use and widely adopted OS such as Debian
+
+    Linux, which results in less effort and lower costs in
+
+    developing the platform, while its open-source nature
+
+    leaves full control over a large number of fine-grained
+
+    configuration settings, that can be made easily and
+
+    transparently on different aspects such as user
+
+    permissions, network access, etc.'
+  page_mapped: true
+- page: 15
+  text: '14
+
+    process involving sensitive data of a stakeholder is
+
+    written to the blockchain once consensus in the network
+
+    has been established, thus guaranteeing that an
+
+    established lock cannot be removed without permission
+
+    from all lock-holders. Having consensus-based logging
+
+    also implies a certain level of security against quantum
+
+    computer based attacks.
+
+    B. Privacy vs verifiability
+
+    The decision to utilize DL technology to implement
+
+    immutable logging prompts the question of how the
+
+    data is written to the ledger. The data written to the
+
+    blockchain might contain sensitive information about
+
+    the respective stakeholder that should only be visible to
+
+    selected other stakeholders. A possible solution is a
+
+    symmetric encryption scheme in which each authorized
+
+    stakeholder shares the same secret key. To prevent any
+
+    form of invalid transactions from entering the
+
+    blockchain and thus exposing potentially compromised
+
+    nodes, each new block (and therefore every new
+
+    transaction) is verified by at least one other node in the
+
+    network. To enable a node to verify a newly proposed
+
+    block, that node must, at least partially, be able to read
+
+    the transactions in that block. This heavily compromises
+
+    the privacy of each participant, especially considering
+
+    the case that multiple stakeholders could trace all
+
+    transactions of their respective competitors, given their
+
+    node is involved in the verification process. The
+
+    concepts of transparency and privacy are contradictory.
+
+    This is even more important, given that most
+
+    participants in the network are competing business
+
+    entities. Any revelation of sensitive information could
+
+    cause tremendous damage to the participant involved,
+
+    thus rendering participation in such a system
+
+    unappealing. This problem however is well-known and
+
+    existing blockchain technologies already implement
+
+    processes to preserve varying levels of privacy.
+
+    Blockchains can be differentiated into permissioned
+
+    and permission-less blockchains, depending on how
+
+    new nodes are allowed to join the network. In
+
+    permissioned blockchains, the privacy issue can be
+
+    simplified since nodes are assumed to be more
+
+    trustworthy, resulting in a less demanding verification
+
+    process, e.g. in the form of a centralized control. A fully
+
+    decentralized permission-less blockchain, on the other
+
+    hand, always requires the majority of the network to
+
+    verify and approve each transaction. The following list
+
+    gives a short overview of concepts deployed by
+
+    blockchains with the goal of preserving privacy(2):
+
+    Bitcoin [25] utilizes multiple obfuscation schemes to
+
+    hide the complete transaction history of an identity,
+
+    e.g. a user can create multiple accounts (wallets) with
+
+    unique private keys, thus allowing him to divide up
+
+    his transactions. Other approaches are “Bitcoin
+
+    Availability: As processes rely heavily on the logging
+
+    service, a centralized logbook on a single node is a single
+
+    point of failure. HSs require specialized hardware that is
+
+    more costly than software solutions that only require
+
+    more standard hardware.
+
+    Persistency: If the legal frame requires storing of log data
+
+    for an extended period, the storage has to be permanent
+
+    and redundant. HSs would require physical copies as
+
+    offsite backup, which would become costly and a
+
+    logistical challenge. Logbooks by a TWE can be backed
+
+    up with standard archiving software and the archive can
+
+    be stored offsite. DLs are very durable based on their
+
+    intrinsic replication across nodes.
+
+    Scalability: Scalability is needed if the system is expected
+
+    to grow over time but also to satisfy the availability
+
+    requirements while the system is under heavy load. This
+
+    can be achieved in both software and hardware
+
+    solutions. As mentioned before, specialized hardware is
+
+    more costly than software solutions that only require
+
+    more standard hardware.
+
+    Future-proof: Quantum computers are becoming more
+
+    and more reliable and powerful [23], so we have to
+
+    assume that there will be practically usable quantum
+
+    computers within the next three decades. There are wellknown symmetric encryption
+    and hashing schemes
+
+    known to be resistant against quantum computers, but
+
+    until now there are no asymmetric signature/encryption
+
+    schemes that have been proven to be resilient against
+
+    quantum computers and at least as resistant as ECC
+
+    against conventional computers[24]. Therefore a TWE
+
+    cannot be assumed to fulfill this requirement. HS by
+
+    themselves are not assumed to be vulnerable to
+
+    quantum computers, but the bookkeeping of the logging
+
+    devices and the way in which authenticity is proven may
+
+    be vulnerable.
+
+    Design decision: immutable logging: We conclude that a
+
+    DL would fit our use case best, as HS would be too
+
+    expensive, which might prevent stakeholders from
+
+    joining. If a stakeholder decides to e.g. add a file to the
+
+    system, he/she commits a file creation event to the
+
+    ledger. Other stakeholders can now interact with that
+
+    file, depending on their respective access rights. The
+
+    logging is implemented by letting other stakeholders set
+
+    a so-called lock on a committed file or data object,
+
+    assuming they were granted the appropriate rights from
+
+    the owner of that file. Once a file is locked by another
+
+    stakeholder, any changes to that file need to be
+
+    communicated to and approved by every lock-holder. To
+
+    guarantee compliance with these rules, DL technology
+
+    in the form of a blockchain is utilized, i.e. every event or'
+  page_mapped: true

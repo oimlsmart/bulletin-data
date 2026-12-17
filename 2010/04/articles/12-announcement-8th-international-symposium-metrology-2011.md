@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 43
-  to: 43
-pdf_pages:
-  from: 44
-  to: 44
 figures:
 - file: figures/fig-p044-01.png
   page: 44
@@ -22,8 +16,15 @@ figures:
   - 365.0
   - 1227.0
   - 508.0
-  width_px: 474
-  height_px: 119
+  width_px: 713
+  height_px: 179
+  extraction_method: scan_native_render
+  pixel_width: 713
+  pixel_height: 179
+  effective_dpi: 300.0
+  source_pixel_width: 712
+  source_pixel_height: 179
+  source_dpi: 300.0
 - file: figures/fig-p044-02.png
   page: 44
   bbox:
@@ -31,8 +32,15 @@ figures:
   - 965.0
   - 1748.0
   - 1408.0
-  width_px: 543
-  height_px: 369
+  width_px: 814
+  height_px: 554
+  extraction_method: scan_native_render
+  pixel_width: 814
+  pixel_height: 554
+  effective_dpi: 300.0
+  source_pixel_width: 814
+  source_pixel_height: 554
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---

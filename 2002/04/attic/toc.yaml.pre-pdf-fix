@@ -1,0 +1,160 @@
+schema_version: 1
+id: 2002-04
+pubid: OIML Bulletin 2002-04
+dir: 2002/04
+era: digital-pdf
+volume: XLIII
+issue_number: '4'
+published: 2002-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_october_2002.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2002-04-01
+  slug: uncertainty-of-measurement-method-for-calculating-the
+  title: UNCERTAINTY OF MEASUREMENT Method for calculating the coverage factor in
+    calibration
+  authors:
+  - PAWEL FOTOWICZ,
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-uncertainty-of-measurement-method-for-calculating-the.md
+- seq: 2
+  pubid: OIML Bulletin 2002-04-02
+  slug: seminar-2020-the-face-of-legal-metrology-in-south-africa-and
+  title: SEMINAR 2020 The face of legal metrology in South Africa and its possible
+    influence in Africa supporting the New Program for African Development (NEPAD)
+  authors:
+  - STUART CARSTENS
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-seminar-2020-the-face-of-legal-metrology-in-south-africa-and.md
+- seq: 3
+  pubid: OIML Bulletin 2002-04-03
+  slug: seminar-2020-progress-and-our-genius-for-compromise
+  title: SEMINAR 2020 Progress and our genius for compromise
+  authors:
+  - MARTIN BIRDSEYE
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-seminar-2020-progress-and-our-genius-for-compromise.md
+- seq: 4
+  pubid: OIML Bulletin 2002-04-04
+  slug: seminar-2020-pattern-approval-and-pattern-compliance-in-an
+  title: SEMINAR 2020 Pattern approval and pattern compliance in an age of globalisation
+    – The Australian approach
+  authors:
+  - JUDITH BENNETT and ADRIAN CASTER
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-seminar-2020-pattern-approval-and-pattern-compliance-in-an.md
+- seq: 5
+  pubid: OIML Bulletin 2002-04-05
+  slug: oiml-certificate-system-certificates-registered-2002-05-2002
+  title: 'OIML Certificate System: Certificates registered 2002.05–2002.07'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-oiml-certificate-system-certificates-registered-2002-05-2002.md
+- seq: 6
+  pubid: OIML Bulletin 2002-04-06
+  slug: rlmo-meeting-18th-welmec-committee-meeting-vienna-13-14-june
+  title: RLMO MEETING 18th WELMEC Committee Meeting Vienna, 13–14 June 2002
+  authors:
+  - GABRIELE WESSELY
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-rlmo-meeting-18th-welmec-committee-meeting-vienna-13-14-june.md
+  title_en: RLMO MEETING 18th WELMEC Committee Meeting Vienna, 13–14 June 2002
+- seq: 7
+  pubid: OIML Bulletin 2002-04-07
+  slug: cecip-52nd-general-assembly-ermelo-the-netherlands-10-may
+  title: CECIP 52nd General Assembly Ermelo, The Netherlands 10 May 2002
+  authors:
+  - MICHEL TURPAIN
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-cecip-52nd-general-assembly-ermelo-the-netherlands-10-may.md
+- seq: 8
+  pubid: OIML Bulletin 2002-04-08
+  slug: conference-he-first-middle-east-metrology-conference-and
+  title: CONFERENCE he First Middle East Metrology Conference and Exhibition Bahrain
+    6–8 May 2002
+  authors:
+  - MAJEED AL GASSAB
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-conference-he-first-middle-east-metrology-conference-and.md
+- seq: 9
+  pubid: OIML Bulletin 2002-04-09
+  slug: seminar-introduction-to-metrology-abidjan-ivory-coast-4-7
+  title: SEMINAR Introduction to Metrology Abidjan, Ivory Coast 4–7 June 2002
+  authors:
+  - DR. ULRICH DIEKMANN, PTB and IAN DUNMILL
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-seminar-introduction-to-metrology-abidjan-ivory-coast-4-7.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

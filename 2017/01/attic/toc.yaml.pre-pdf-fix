@@ -1,0 +1,258 @@
+schema_version: 1
+id: 2017-01
+pubid: OIML Bulletin 2017-01
+dir: 2017/01
+era: digital-pdf
+volume: LVIII
+issue_number: '1'
+published: 2017-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2017.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2017-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2017-01-02
+  slug: the-impact-of-bipm-amendments-on-romanian-mass-dissemination
+  title: The impact of BIPM amendments on Romanian mass dissemination
+  authors:
+  - Adriana Vâlcu
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-the-impact-of-bipm-amendments-on-romanian-mass-dissemination.md
+- seq: 3
+  pubid: OIML Bulletin 2017-01-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2017-01-04
+  slug: an-overview-of-legal-metrology-activities-in-brazil
+  title: An overview of legal metrology activities in Brazil - Rodrigues Filho B.A.
+    and Soratto A.N
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-an-overview-of-legal-metrology-activities-in-brazil.md
+- seq: 5
+  pubid: OIML Bulletin 2017-01-05
+  slug: strasbourg-2016
+  title: ■ strasbourg 2016
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-strasbourg-2016.md
+- seq: 6
+  pubid: OIML Bulletin 2017-01-06
+  slug: opening-speeches-photos-award
+  title: Opening speeches, photos, Award
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-opening-speeches-photos-award.md
+- seq: 7
+  pubid: OIML Bulletin 2017-01-07
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-update.md
+  title_en: ■ update
+- seq: 8
+  pubid: OIML Bulletin 2017-01-08
+  slug: update-on-the-oiml-certification-system-oiml-cs
+  title: Update on the OIML Certification System (OIML-CS)
+  authors:
+  - Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 24
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update-on-the-oiml-certification-system-oiml-cs.md
+- seq: 9
+  pubid: OIML Bulletin 2017-01-09
+  slug: report-of-the-meeting-of-the-advisory-group-on-matters
+  title: Report of the meeting of the Advisory Group on matters concerning CEEMS
+  authors:
+  - Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 28
+    to: 29
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-report-of-the-meeting-of-the-advisory-group-on-matters.md
+- seq: 10
+  pubid: OIML Bulletin 2017-01-10
+  slug: iso-casco-wg-44-5th-meeting-revision-of-iso-iec-17025
+  title: ISO CASCO WG 44 – 5th meeting (Revision of ISO/IEC 17025)
+  authors:
+  - Kai Stoll-Malke and Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 30
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-iso-casco-wg-44-5th-meeting-revision-of-iso-iec-17025.md
+- seq: 11
+  pubid: OIML Bulletin 2017-01-11
+  slug: the-oiml-and-international-regulatory-cooperation
+  title: The OIML and international regulatory cooperation
+  authors:
+  - Marc Loesewitz
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 32
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-the-oiml-and-international-regulatory-cooperation.md
+  title_en: The OIML and international regulatory cooperation
+- seq: 12
+  pubid: OIML Bulletin 2017-01-12
+  slug: first-announcement-and-call-for-papers-third-ptb-workshop
+  title: 'First announcement and call for papers: Third PTB Workshop 2017: Software
+    and ICT related Challenges in Legal Metrology'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 35
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-first-announcement-and-call-for-papers-third-ptb-workshop.md
+- seq: 13
+  pubid: OIML Bulletin 2017-01-13
+  slug: list-of-oiml-issuing-authorities
+  title: List of OIML Issuing Authorities
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-list-of-oiml-issuing-authorities.md
+- seq: 14
+  pubid: OIML Bulletin 2017-01-14
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2016.09–2016.12
+    44'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 37
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 15
+  pubid: OIML Bulletin 2017-01-15
+  slug: new-member-state-oiml-meetings-committee-drafts-received
+  title: New Member State, OIML meetings, Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-new-member-state-oiml-meetings-committee-drafts-received.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 34
-  to: 34
-pdf_pages:
-  from: 35
-  to: 35
 figures: []
 source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false

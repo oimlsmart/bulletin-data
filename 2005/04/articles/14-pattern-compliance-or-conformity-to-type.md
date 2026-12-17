@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 55
-  to: 55
-pdf_pages:
-  from: 56
-  to: 56
 figures: []
 source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false

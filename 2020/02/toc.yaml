@@ -4,8 +4,8 @@ pubid: OIML Bulletin 2020-02
 dir: 2020/02
 era: digital-pdf
 volume: LXI
-issue_number: '2'
-published: 2020-07
+issue_number: '1'
+published: 2020-04
 languages:
 - en
 - fr
@@ -13,75 +13,131 @@ source_pdfs:
 - oiml_bulletin_april_2020_part1.pdf
 - oiml_bulletin_april_2020_part2.pdf
 - oiml_bulletin_april_2020_part3.pdf
-toc_source: relaton-oracle+ocr
+toc_source: pdf-contents
 articles:
 - seq: 1
-  pubid: OIML Bulletin 2020-02-02
-  slug: evaluation-of-measurement-uncertainty-in-accuracy-tests
-  title: Evaluation of measurement uncertainty in accuracy tests for fuel dispensers
+  pubid: OIML Bulletin 2020-02-01
+  slug: effectiveness-of-average-speed-control-an-on-off-analysis
+  title: 'Effectiveness of average speed control: An on-off analysis'
   authors:
-  - Kunihiko Toda
+  - J. Kupper
+  - R. Wynands
   lang: en
   section: technique
   kind: article
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 5
+    to: 7
+  pdf_pages:
+    from: 6
+    to: 8
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: articles/01-evaluation-of-measurement-uncertainty-in-accuracy-tests.md
+  file: articles/01-effectiveness-of-average-speed-control-an-on-off-analysis.md
 - seq: 2
-  pubid: OIML Bulletin 2020-02-04
-  slug: enabling-legal-control-of-fuel-dispensers-for-hydrogen
-  title: Enabling legal control of fuel dispensers for hydrogen – Fast and efficient
-    revision of OIML R 139:2014
+  pubid: OIML Bulletin 2020-02-02
+  slug: designing-the-european-metrology-cloud
+  title: Designing the European Metrology Cloud
   authors:
-  - Toshiyuki Takatsuji
+  - Maximilian Dohlus
+  - Martin Nischwitz
+  - Artem Yurchenko
+  - Reinhard Meyer
+  - Jan Wetzlich
+  - Florian Thiel
   lang: en
-  section: evolutions
+  section: technique
   kind: article
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 8
+    to: 17
+  pdf_pages:
+    from: 9
+    to: 18
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: articles/02-enabling-legal-control-of-fuel-dispensers-for-hydrogen.md
+  file: articles/02-designing-the-european-metrology-cloud.md
 - seq: 3
-  pubid: OIML Bulletin 2020-02-06
-  slug: revision-and-ciml-approval-of-oiml-d-30
-  title: Revision and CIML approval of OIML D 30
+  pubid: OIML Bulletin 2020-02-03
+  slug: an-input-output-approach-to-evaluate-economic-distortion
+  title: An Input-Output approach to evaluate economic distortion in trade metrology
   authors:
-  - Paul Dixon
+  - Bruno Amado Rodrigues Filho
+  - Marcos Trevisan Vasconcellos
+  - Rodrigo Franco Gonçalves
   lang: en
-  section: update
-  kind: news
-  pages: null
-  pdf_pages: null
+  section: technique
+  kind: article
+  pages:
+    from: 18
+    to: 24
+  pdf_pages:
+    from: 19
+    to: 25
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: articles/03-revision-and-ciml-approval-of-oiml-d-30.md
+  file: articles/03-an-input-output-approach-to-evaluate-economic-distortion.md
 - seq: 4
-  pubid: OIML Bulletin 2020-02-07
-  slug: oiml-certification-system-oiml-cs-management-committee
-  title: OIML Certification System (OIML-CS) Management Committee meetings
-  authors:
-  - Paul Dixon
+  pubid: OIML Bulletin 2020-02-04
+  slug: 54th-ciml-meeting-opening-addresses-summary-report-awards
+  title: 54th CIML Meeting - Opening Addresses, Summary Report, Awards
+  authors: []
+  lang: en
+  section: bratislava 2019
+  kind: news
+  pages:
+    from: 25
+    to: 31
+  pdf_pages:
+    from: 26
+    to: 32
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-54th-ciml-meeting-opening-addresses-summary-report-awards.md
+- seq: 5
+  pubid: OIML Bulletin 2020-02-05
+  slug: report-on-the-workshop-on-e-learning
+  title: Report on the Workshop on e-Learning
+  authors: []
+  lang: en
+  section: bratislava 2019
+  kind: news
+  pages:
+    from: 32
+    to: 37
+  pdf_pages:
+    from: 33
+    to: 38
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-report-on-the-workshop-on-e-learning.md
+- seq: 6
+  pubid: OIML Bulletin 2020-02-06
+  slug: world-metrology-day-2020
+  title: World Metrology Day 2020
+  authors: []
   lang: en
   section: update
   kind: news
   pages:
+    from: 38
+    to: 38
+  pdf_pages:
     from: 39
     to: 39
-  pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: articles/04-oiml-certification-system-oiml-cs-management-committee.md
-- seq: 5
-  pubid: OIML Bulletin 2020-02-08
-  slug: oiml-certification-system
-  title: OIML Certification System
+  file: articles/06-world-metrology-day-2020.md
+- seq: 7
+  pubid: OIML Bulletin 2020-02-07
+  slug: oiml-certification-system-oiml-cs
+  title: OIML Certification System (OIML-CS)
   authors: []
   lang: en
   section: update
@@ -89,29 +145,17 @@ articles:
   pages:
     from: 39
     to: 43
-  pdf_pages: null
+  pdf_pages:
+    from: 40
+    to: 44
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: articles/05-oiml-certification-system.md
-- seq: 6
-  pubid: OIML Bulletin 2020-02-09
-  slug: oiml-awards
-  title: OIML Awards
-  authors: []
-  lang: en
-  section: update
-  kind: news
-  pages: null
-  pdf_pages: null
-  series_continuation: false
-  bilingual_pair: null
-  source_url: null
-  file: articles/06-oiml-awards.md
-- seq: 7
-  pubid: OIML Bulletin 2020-02-10
-  slug: oiml-meeting-new-members-committee-draft-received-by-the
-  title: OIML meeting, New Members, Committee Draft received by the BIML
+  file: articles/07-oiml-certification-system-oiml-cs.md
+- seq: 8
+  pubid: OIML Bulletin 2020-02-08
+  slug: new-members-committee-drafts-received-by-the-biml
+  title: New Members; Committee Drafts received by the BIML
   authors: []
   lang: en
   section: update
@@ -119,25 +163,13 @@ articles:
   pages:
     from: 44
     to: 45
-  pdf_pages: null
+  pdf_pages:
+    from: 45
+    to: 45
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: articles/07-oiml-meeting-new-members-committee-draft-received-by-the.md
-- seq: 8
-  pubid: OIML Bulletin 2020-02-11
-  slug: no-bulletin-published
-  title: No Bulletin published
-  authors: []
-  lang: en
-  section: update
-  kind: news
-  pages: null
-  pdf_pages: null
-  series_continuation: false
-  bilingual_pair: null
-  source_url: null
-  file: articles/08-no-bulletin-published.md
+  file: articles/08-new-members-committee-drafts-received-by-the-biml.md
 edge_cases:
   multi_article_pages:
   - page: 39

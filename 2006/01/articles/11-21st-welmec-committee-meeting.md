@@ -8,12 +8,6 @@ authors:
 lang: en
 kind: article
 era: digital-pdf
-pages:
-  from: 42
-  to: 45
-pdf_pages:
-  from: 43
-  to: 46
 figures:
 - file: figures/fig-p046-01.png
   page: 46
@@ -22,8 +16,15 @@ figures:
   - 1508.0
   - 1728.0
   - 2517.0
-  width_px: 1307
-  height_px: 841
+  width_px: 471
+  height_px: 305
+  extraction_method: embedded_xobject
+  pixel_width: 471
+  pixel_height: 305
+  effective_dpi: 72.01
+  source_pixel_width: 471
+  source_pixel_height: 305
+  source_dpi: 72.01
 source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---

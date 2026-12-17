@@ -1,0 +1,238 @@
+schema_version: 1
+id: 2010-04
+pubid: OIML Bulletin 2010-04
+dir: 2010/04
+era: digital-pdf
+volume: LI
+issue_number: '4'
+published: 2010-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_oct_2010.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2010-04-01
+  slug: technique
+  title: ■technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■technique
+- seq: 2
+  pubid: OIML Bulletin 2010-04-02
+  slug: interpolation-repeatability-of-analog-scales
+  title: Interpolation repeatability of analog scales
+  authors:
+  - Mahesh Chander Gupta
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-interpolation-repeatability-of-analog-scales.md
+- seq: 3
+  pubid: OIML Bulletin 2010-04-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2010-04-04
+  slug: metrology-and-standardization-infrastructure-components-of-a
+  title: 'Metrology and standardization: Infrastructure components of a modern society'
+  authors:
+  - Elvira Buzac and Florica Ionescu
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 8
+    to: 13
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-metrology-and-standardization-infrastructure-components-of-a.md
+- seq: 5
+  pubid: OIML Bulletin 2010-04-05
+  slug: metrological-activities-between-the-tcs-of-the-oiml-and
+  title: Metrological activities between the TCs of the OIML and other International
+    Organizations. Oleh Velychko and Tetyana Gordiyenko
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 14
+    to: 18
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-metrological-activities-between-the-tcs-of-the-oiml-and.md
+- seq: 6
+  pubid: OIML Bulletin 2010-04-06
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-update.md
+  title_en: ■ update
+- seq: 7
+  pubid: OIML Bulletin 2010-04-07
+  slug: meeting-report-oiml-tc-8-sc-7-gas-metering-george-teunisse
+  title: 'Meeting Report: OIML TC 8/SC 7 Gas metering - George Teunisse and Régine
+    Gaucher Joint Committee for Guides in Metrology (JCGM)'
+  authors:
+  - Willem Kool
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 19
+    to: 24
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-meeting-report-oiml-tc-8-sc-7-gas-metering-george-teunisse.md
+- seq: 8
+  pubid: OIML Bulletin 2010-04-08
+  slug: assignment-report-visit-to-the-palestinian-standards
+  title: 'Assignment report: Visit to the Palestinian Standards Institution (PSI)'
+  authors:
+  - Osama Melhem,
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 25
+    to: 25
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-assignment-report-visit-to-the-palestinian-standards.md
+- seq: 9
+  pubid: OIML Bulletin 2010-04-09
+  slug: winner-of-the-2009-oiml-award-for-excellent-contribution
+  title: Winner of the 2009 OIML Award for Excellent Contribution to Legal Metrology
+    in Developing Countries
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 25
+    to: 30
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-winner-of-the-2009-oiml-award-for-excellent-contribution.md
+- seq: 10
+  pubid: OIML Bulletin 2010-04-10
+  slug: article-third-international-metrology-conference-cafmet-2010
+  title: 'Article: Third International Metrology Conference CAFMET 2010 Meeting Report:
+    26th WELMEC Committee Meeting'
+  authors:
+  - Grega Kovacic List of OIML Issuing Authorities
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 31
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-article-third-international-metrology-conference-cafmet-2010.md
+  title_en: 'Article: Third International Metrology Conference CAFMET 2010 Meeting
+    Report: 26th WELMEC Committee Meeting'
+- seq: 11
+  pubid: OIML Bulletin 2010-04-11
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2010.05-2010.08'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 37
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 12
+  pubid: OIML Bulletin 2010-04-12
+  slug: announcement-8th-international-symposium-metrology-2011
+  title: 'Announcement: 8th International Symposium Metrology 2011'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 43
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-announcement-8th-international-symposium-metrology-2011.md
+- seq: 13
+  pubid: OIML Bulletin 2010-04-13
+  slug: new-ciml-members-calendar-of-oiml-meetings-committee
+  title: New CIML Members, Calendar of OIML meetings, Committee Drafts received
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-new-ciml-members-calendar-of-oiml-meetings-committee.md
+edge_cases:
+  multi_article_pages:
+  - page: 25
+    seqs:
+    - 8
+    - 9
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

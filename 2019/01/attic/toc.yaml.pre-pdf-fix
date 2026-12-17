@@ -1,0 +1,208 @@
+schema_version: 1
+id: 2019-01
+pubid: OIML Bulletin 2019-01
+dir: 2019/01
+era: digital-pdf
+volume: LX
+issue_number: '1'
+published: 2019-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2019.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2019-01-02
+  slug: fixed-values-of-fundamental-constants-as-a-base-for-new
+  title: Fixed values of fundamental constants as a base for new definitions of the
+    SI units
+  authors:
+  - K.A. Bronnikov, V.D. Ivashchuk, L.K. Isaev
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-fixed-values-of-fundamental-constants-as-a-base-for-new.md
+- seq: 2
+  pubid: OIML Bulletin 2019-01-03
+  slug: h-a-m-b-u-r-g-2-0-1-8
+  title: h a m b u r g 2 0 1 8
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-h-a-m-b-u-r-g-2-0-1-8.md
+  title_en: h a m b u r g 2 0 1 8
+- seq: 3
+  pubid: OIML Bulletin 2019-01-04
+  slug: introduction
+  title: Introduction
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-introduction.md
+  title_en: Introduction
+- seq: 4
+  pubid: OIML Bulletin 2019-01-05
+  slug: opening-address-by-dr-roman-schwartz
+  title: Opening address by Dr. Roman Schwartz
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-opening-address-by-dr-roman-schwartz.md
+- seq: 5
+  pubid: OIML Bulletin 2019-01-06
+  slug: welcome-speech-by-dr-ole-janssen
+  title: Welcome speech by Dr. Ole Janssen
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-welcome-speech-by-dr-ole-janssen.md
+- seq: 6
+  pubid: OIML Bulletin 2019-01-07
+  slug: welcome-speech-by-dr-torsten-sevecke
+  title: Welcome speech by Dr. Torsten Sevecke
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-welcome-speech-by-dr-torsten-sevecke.md
+- seq: 7
+  pubid: OIML Bulletin 2019-01-08
+  slug: general-report-to-the-ciml-by-dr-roman-schwartz
+  title: General report to the CIML by Dr. Roman Schwartz
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-general-report-to-the-ciml-by-dr-roman-schwartz.md
+- seq: 8
+  pubid: OIML Bulletin 2019-01-09
+  slug: oiml-medals-2018-ceems-award-letters-of-appreciation
+  title: OIML Medals, 2018 CEEMS Award, Letters of Appreciation
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-medals-2018-ceems-award-letters-of-appreciation.md
+- seq: 9
+  pubid: OIML Bulletin 2019-01-10
+  slug: ceems-workshop
+  title: CEEMS Workshop
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-ceems-workshop.md
+- seq: 10
+  pubid: OIML Bulletin 2019-01-11
+  slug: report-photos-by-biml-ptb
+  title: Report/photos by BIML/PTB
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-report-photos-by-biml-ptb.md
+- seq: 11
+  pubid: OIML Bulletin 2019-01-13
+  slug: oiml-systems-certificates-registered-by-the-biml-2018-10
+  title: 'OIML Systems: Certificates registered by the BIML, 2018.10–2018.12'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-systems-certificates-registered-by-the-biml-2018-10.md
+- seq: 12
+  pubid: OIML Bulletin 2019-01-14
+  slug: list-of-oiml-issuing-authorities-and-scopes-list-of-utilizer
+  title: List of OIML Issuing Authorities and scopes / List of Utilizer and Associate
+    scopes
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-list-of-oiml-issuing-authorities-and-scopes-list-of-utilizer.md
+- seq: 13
+  pubid: OIML Bulletin 2019-01-15
+  slug: oiml-meetings-new-members-committee-drafts-received-by-the
+  title: OIML meetings, New Members, Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-oiml-meetings-new-members-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

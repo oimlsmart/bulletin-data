@@ -37,8 +37,12 @@ articles:
   lang: en
   section: null
   kind: article
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 5
+    to: 8
+  pdf_pages:
+    from: 6
+    to: 9
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -67,8 +71,12 @@ articles:
   lang: en
   section: null
   kind: article
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 9
+    to: 10
+  pdf_pages:
+    from: 10
+    to: 11
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -82,8 +90,12 @@ articles:
   lang: en
   section: null
   kind: article
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 11
+    to: 13
+  pdf_pages:
+    from: 12
+    to: 14
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -112,8 +124,12 @@ articles:
   lang: en
   section: null
   kind: news
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 14
+    to: 25
+  pdf_pages:
+    from: 15
+    to: 26
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -145,7 +161,9 @@ articles:
   pages:
     from: 26
     to: 27
-  pdf_pages: null
+  pdf_pages:
+    from: 27
+    to: 28
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -163,7 +181,9 @@ articles:
   pages:
     from: 28
     to: 31
-  pdf_pages: null
+  pdf_pages:
+    from: 29
+    to: 32
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -182,7 +202,9 @@ articles:
   pages:
     from: 32
     to: 40
-  pdf_pages: null
+  pdf_pages:
+    from: 33
+    to: 41
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -198,7 +220,9 @@ articles:
   pages:
     from: 41
     to: 43
-  pdf_pages: null
+  pdf_pages:
+    from: 42
+    to: 44
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -216,7 +240,9 @@ articles:
   pages:
     from: 44
     to: 45
-  pdf_pages: null
+  pdf_pages:
+    from: 45
+    to: 46
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -233,7 +259,9 @@ articles:
   pages:
     from: 46
     to: 46
-  pdf_pages: null
+  pdf_pages:
+    from: 47
+    to: 47
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -249,7 +277,9 @@ articles:
   pages:
     from: 47
     to: 47
-  pdf_pages: null
+  pdf_pages:
+    from: 48
+    to: 48
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -264,8 +294,10 @@ articles:
   kind: news
   pages:
     from: 48
-    to: 48
-  pdf_pages: null
+    to: 51
+  pdf_pages:
+    from: 49
+    to: 51
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -281,7 +313,9 @@ articles:
   pages:
     from: 48
     to: 51
-  pdf_pages: null
+  pdf_pages:
+    from: 49
+    to: 51
   series_continuation: false
   bilingual_pair: null
   source_url: null

@@ -9,12 +9,6 @@ lang: en
 section: technique
 kind: article
 era: digital-pdf
-pages:
-  from: 14
-  to: 17
-pdf_pages:
-  from: 15
-  to: 18
 figures: []
 source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false

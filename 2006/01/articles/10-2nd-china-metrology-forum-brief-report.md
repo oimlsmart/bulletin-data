@@ -7,12 +7,6 @@ authors: []
 lang: en
 kind: article
 era: digital-pdf
-pages:
-  from: 41
-  to: 41
-pdf_pages:
-  from: 42
-  to: 42
 figures: []
 source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false

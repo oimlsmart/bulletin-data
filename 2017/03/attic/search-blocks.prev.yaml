@@ -1,0 +1,1677 @@
+schema_version: 1
+issue_id: 2017-03
+era: digital-pdf
+source: embedded-text
+authoritative: true
+link_level: article
+banner_required: false
+pagefind_weight: 1.0
+block_count: 19
+blocks:
+- page: 0
+  text: 'OIML
+
+    BULLETIN
+
+    VOLUME LVIII • NUMBER 3
+
+    JULY 2017
+
+    Quarterly Journal
+
+    Organisation Internationale de Métrologie Légale
+
+    OIML Certification System (OIML-CS) Seminar
+
+    Second prMC Meeting
+
+    Final OIML MAA CPR Meeting
+
+    ISSN 0473-2812'
+  page_mapped: true
+- page: 1
+  text: 'Q U A RT E R LY J O U R N A L O F T H E
+
+    OR G A N I S AT I O N I N T E R N AT I O N A L E
+
+    D E MÉ T R O L O G I E L É G A L E
+
+    The Organisation Internationale de Métrologie Légale
+
+    (OIML), established 12 October 1955, is an intergovernmental organization whose
+    principal aim is to
+
+    harmonize the regulations and metrological controls
+
+    applied by the national metrology services of its Members.
+
+    EDITOR- I N -CHIEF: Stephen Patoray
+
+    EDITOR: Chris Pulham
+
+    THE ONLINE BULLETIN IS FREE OF CHARGE
+
+    ISSN 0473-2812
+
+    PRINT ED IN FR ANC E
+
+    JOS É MOYARD IMPR IMEUR
+
+    8 RUE ROB ERT SC H UMAN
+
+    10300 SAINT E SAV INE
+
+    OIML S E C R E TA R I AT
+
+    BU R E A U I N T E R N ATIO N A L
+
+    DE MÉ T ROLOGI E L ÉGA L E (BIML)
+
+    11 RUE TURGOT – 75009 PARIS – FR ANC E
+
+    T E L: 33 (0)1 4878 1282
+
+    FAX: 33 (0)1 4282 1727
+
+    INT ERNE T: www.oiml.org or www.oiml.int
+
+    www.met rologyinfo.org
+
+    BIML STA FF
+
+    DI R E C TOR
+
+    Stephen Patoray (stephen.patoray@oiml.org)
+
+    ASSISTA N T DI R E C TOR
+
+    Ian Dunmill (ian.dunmill@oiml.org)
+
+    STA FF MEMB E R S ( I N A LP H A B E TI C A L ORDE R )
+
+    Jalil Adnani: Database Systems Management
+
+    (jalil.adnani@oiml.org)
+
+    Jean-Christophe Esmiol: IT Systems Management
+
+    (jean-christophe.esmiol@oiml.org)
+
+    Florence Martinie: Administrator, Finance
+
+    (florence.martinie@oiml.org)
+
+    Luis Mussio: Engineer
+
+    (luis.mussio@oiml.org)
+
+    Chris Pulham: Editor/Webmaster
+
+    (chris.pulham@oiml.org)
+
+    Patricia Saint-Germain: Administrator, Members
+
+    (patricia.saint-germain@oiml.org)
+
+    AL B ANIA
+
+    ALGER IA
+
+    AUSTR ALIA
+
+    AUSTR IA
+
+    BE LARUS
+
+    BE LGIUM
+
+    BR AZIL
+
+    BULGAR IA
+
+    CAMBODIA
+
+    CAMEROON
+
+    CANADA
+
+    P.R. C H INA
+
+    COLOMB IA
+
+    CROATIA
+
+    CUB A
+
+    C Y PRUS
+
+    CZ E C H RE PUB LIC
+
+    DENMARK
+
+    EGY PT
+
+    FINLAND
+
+    FR ANC E
+
+    GERMANY
+
+    GR E E C E
+
+    HUNGARY
+
+    INDIA
+
+    INDONE SIA
+
+    ISLAMIC RE PUB LIC OF IR AN
+
+    IR E LAND
+
+    ISR A E L
+
+    ITALY
+
+    JAPAN
+
+    KAZAK H STAN
+
+    KENYA
+
+    RE P. OF KORE A
+
+    MAC EDONIA, T H E FORMER YUGOSLAV RE PUB LIC OF
+
+    MONACO
+
+    MOROCCO
+
+    NE T H ER LANDS
+
+    NEW Z E ALAND
+
+    NORWAY
+
+    PAKISTAN
+
+    POLAND
+
+    PORTUGAL
+
+    ROMANIA
+
+    RUSSIAN F EDER ATION
+
+    SAUDI AR A B IA
+
+    S ER B IA
+
+    SLOVAKIA
+
+    SLOV ENIA
+
+    SOUT H AFRICA
+
+    SPAIN
+
+    SR I LANKA
+
+    SWEDEN
+
+    SWITZ ER LAND
+
+    TANZANIA
+
+    T H AILAND
+
+    TUNISIA
+
+    TURKE Y
+
+    UNIT ED KINGDOM
+
+    UNIT ED STAT E S OF AMER ICA
+
+    VI E TNAM
+
+    ZAMB IA
+
+    ANGOLA
+
+    ARGENTINA
+
+    AZ ER B AI JAN
+
+    BA H RAIN
+
+    BANGLADE S H
+
+    BAR B ADOS
+
+    BENIN
+
+    BOSNIA AND HER Z EGOV INA
+
+    BOTSWANA
+
+    COSTA RICA
+
+    DOMINICAN RE PUB LIC
+
+    ECUADOR
+
+    ESTONIA
+
+    FI J I
+
+    GA BON
+
+    GEORGIA
+
+    G H ANA
+
+    GUAT EMALA
+
+    GUINE A
+
+    HONG KONG, C H INA
+
+    IC E LAND
+
+    IR AQ
+
+    JORDAN
+
+    DPR KOR E A
+
+    KUWAIT
+
+    LAT V IA
+
+    LI B ER IA
+
+    LI B YA
+
+    LIT H UANIA
+
+    LUXEMBURG
+
+    MADAGASCAR
+
+    MALAWI
+
+    MALAY SIA
+
+    MALTA
+
+    MAUR ITIUS
+
+    MEXICO
+
+    MOLDOVA
+
+    MONGOLIA
+
+    MONT ENEGRO
+
+    MOZAMB IQUE
+
+    NAMI B IA
+
+    NE PAL
+
+    OMAN
+
+    PANAMA
+
+    PAPUA NEW GUINE A
+
+    PAR AGUAY
+
+    P ERU
+
+    P H ILIPPINE S
+
+    QATAR
+
+    RWANDA
+
+    S E Y C H E LL E S
+
+    SI ER R A L EONE
+
+    SINGAPOR E
+
+    SUDAN
+
+    S YR IA
+
+    C H INE S E TAIP E I
+
+    TRINIDAD AND TOB AGO
+
+    UEMOA
+
+    UGANDA
+
+    UKR AINE
+
+    UNIT ED AR A B EMIR AT E S
+
+    URUGUAY
+
+    UZ B EKISTAN
+
+    Y EMEN
+
+    ZIMB A BWE
+
+    VOLUME LVI1I • NUMBER 3
+
+    J U LY 2017
+
+    OIML P R E SIDI UM
+
+    A N D P R E SIDE N TI A L COU N C IL
+
+    P R E SIDE N T
+
+    Peter Mason (UNIT ED KINGDOM)
+
+    VI C E -P R E SIDE N TS
+
+    Roman Schwar tz (GERMANY )
+
+    Yukinobu Miki (JAPAN)
+
+    MEMB E R S ( I N A LP H A B E TI C A L ORDE R )
+
+    Magdalena Chuwa (TANZANIA)
+
+    Char les D. Ehr lich (UNIT ED STAT E S)
+
+    Sergey Golubev (RUSSIAN F EDER ATION)
+
+    Alan E. Johns ton (CANADA)
+
+    Cor inne Lagauter ie (FR ANC E )
+
+    Anneke van Sprons sen (NE T H ER LANDS)
+
+    Stephen Patoray (DIR E CTOR OF BIML)'
+  page_mapped: true
+- page: 3
+  text: '- t e c h n i q u e
+
+    5 Performance based method for determining the calibration frequency of upright
+    cylindrical tanks
+
+    in custody/royalty service
+
+    James Clyde Hassell and Luiz Gustavo do Val
+
+    13 Controlling the quantity of prepackages using OIML R 87:2016 – Statistical
+    outline of sampling plans
+
+    Hans-Peter Vaterlaus, Tsuyoshi Matsumoto and Hideyuki Tanaka
+
+    - e v o l u t i o n s
+
+    19 Measuring the benefits of legal metrology to place it in the National Quality
+    Infrastructure
+
+    Bruno Amado Rodrigues Filho
+
+    - u p d a t e
+
+    22 List of OIML Issuing Authorities
+
+    23 OIML Systems: Basic and MAA Certificates registered by the BIML, 2017.04–2017.05
+
+    31 OIML Training Workshops for PG Conveners and TC/SC Secretariats
+
+    Gilles Vinet
+
+    32 Update on the OIML Certification System (OIML-CS)
+
+    Paul Dixon
+
+    34 Report on the OIML Certification System (OIML-CS) Seminar
+
+    Paul Dixon
+
+    37 Report on the final OIML MAA CPR meeting
+
+    Luis Mussio
+
+    38 Announcement: International Metrology Congress (CIM 2017)
+
+    40 OIML meetings, new Members, Committee Drafts received by the BIML
+
+    FULL REPORTS:
+
+    SEE PAGES 32-37
+
+    OIML
+
+    BULLETIN
+
+    VOLUME LVIII • NUMBER 3
+
+    JULY 2017
+
+    - Contents'
+  page_mapped: true
+- page: 5
+  text: '- Editorial
+
+    OIML technical work
+
+    I
+
+    n recent years, the OIML has made extensive efforts to
+
+    improve the procedures used in its technical work. This
+
+    has meant significant changes to the Directives for OIML
+
+    technical work (OIML B 6), resulting in revisions in 2012,
+
+    2013. A further revision, based on the experience gained
+
+    over the last three years of operation, will be proposed for
+
+    approval by the CIML in October this year.
+
+    Over the same period, the OIML website has undergone
+
+    a complete overhaul, particularly as far as the facilities
+
+    available to Members are concerned. All Project Group
+
+    membership and management is now handled through
+
+    secure parts of the website, and tools have been developed
+
+    to allow Project Group conveners to communicate and
+
+    consult with their members as well as to archive all
+
+    information relating to their work. Additionally, all Project
+
+    Group and CIML voting now takes place via the website.
+
+    The BIML is committed to ensuring that all those
+
+    responsible for the technical work receive adequate training
+
+    to be able to use these website tools effectively and to fully
+
+    understand the technical work procedures and OIML
+
+    structures described in B 6. A pilot training course was
+
+    conducted in Germany last year, and in this edition of the
+
+    OIML Bulletin you will find a report on a highly successful
+
+    training course held in Saint Petersburg, Russian
+
+    Federation in early June. Within the next year, it is our
+
+    intention to run similar courses elsewhere in Europe, in the
+
+    Americas, in Africa and in Asia.
+
+    The replacement of the existing OIML Basic Certificate
+
+    System and Mutual Acceptance Arrangement by the new
+
+    OIML Certification System (OIML-CS) is also creating a
+
+    need for training to ensure that all stakeholders can take full
+
+    advantage of the new System.
+
+    At the same time, the OIML has been working with the
+
+    ACP EU TBT Programme to develop a comprehensive elearning package on legal metrology.
+    The platform is now in
+
+    place on the OIML’s servers, and can be freely accessed. The
+
+    courses are currently available in English, but French
+
+    translations will be added shortly, and new courses will be
+
+    made available in the future.
+
+    All these developments show that training and keeping
+
+    our Members updated has become a significant activity for
+
+    the OIML at the moment, and is likely to remain so in the
+
+    near future. -
+
+    IAN DUNMILL
+
+    BIML ASSISTANT DIRECTOR'
+  page_mapped: true
+- page: 7
+  text: 'CYLINDRICAL TANKS
+
+    Performance based
+
+    method for determining
+
+    the calibration frequency
+
+    of upright cylindrical tanks
+
+    in custody/royalty service
+
+    JAMES CLYDE HASSELL, Consultant Engineer,
+
+    Saudi Aramco, P&CSD/ PASD/CMU
+
+    LUIZ GUSTAVO DO VAL, Metering Engineer,
+
+    Saudi Aramco, P&CSD/ PASD/CMU
+
+    5
+
+    1 Introduction
+
+    Abstract'
+  page_mapped: true
+- page: 8
+  text: '6
+
+    2 Methodology
+
+    2.1 Determination of the reference
+
+    circumference'
+  page_mapped: true
+- page: 9
+  text: '7
+
+    2.2 Determination of the internal diameter
+
+    2.2.1 Internal circumference of the bottom
+
+    course under strapping conditions
+
+    2.2.2 Internal circumference of the bottom
+
+    course under unstressed condition'
+  page_mapped: true
+- page: 10
+  text: '8
+
+    2.3 Tank bottom course inside diameter variation
+
+    2.2.3 Internal diameter of the bottom course
+
+    under unstressed condition'
+  page_mapped: true
+- page: 11
+  text: '9'
+  page_mapped: true
+- page: 12
+  text: '10
+
+    2.4 Criteria for deciding the volume variation
+
+    of a tank'
+  page_mapped: true
+- page: 13
+  text: '11
+
+    3 Results
+
+    4 Conclusions'
+  page_mapped: true
+- page: 14
+  text: '12
+
+    The Authors
+
+    5 References'
+  page_mapped: true
+- page: 15
+  text: 'Abstract
+
+    Being able to control the actual quantity of product in
+
+    prepackages (see Figure 1) is indispensable in order to
+
+    ensure fair trade, maintain competitive markets, and
+
+    protect consumers against under-filled prepackages. In
+
+    many countries, governmental authorities check packers
+
+    or conduct market surveillance to ensure compliance
+
+    with metrological requirements concerning the quantity
+
+    of product in prepackages.
+
+    The 2016 edition of OIML R 87 Quantity of products
+
+    in prepackages [1] superseded the 2004 edition with
+
+    significant improvements, for example a sound
+
+    statistical basis. This Recommendation also proposes a
+
+    new stepwise sampling plan for the statistical control of
+
+    prepackages. The aim of this procedure is to decrease
+
+    the burden on packers by requiring fewer samples to be
+
+    taken for control inspections, especially in cases of noncritical prepackages
+    under high quality control. In
+
+    addition, this new procedure also saves time and costs of
+
+    both inspectors and packers since fewer prepackages
+
+    have to be opened and destroyed for control purposes.
+
+    This article explains the basic concepts and
+
+    statistical background of the single step sampling plan
+
+    proposed in the main text of OIML R 87:2016. Then, it
+
+    introduces the new stepwise sampling plan proposed in
+
+    its Annex H.
+
+    1 Introduction
+
+    Prepackages are defined as items consisting of a product
+
+    and its packing material made up before being offered
+
+    for sale. Prepackages are filled and sealed in the absence
+
+    of the purchaser. In addition, the quantity of product
+
+    contained in prepackages has a predetermined value
+
+    which cannot be changed without opening or perceptibly modifying the packing material.
+    This predetermined value is called the nominal quantity (Qnom)
+
+    and is declared on the label as prescribed by OIML R 79.
+
+    Legal metrology ensures fair competition between
+
+    packers and also consumer protection by means of
+
+    legislation in the form of metrological requirements for
+
+    prepackaged products.
+
+    The current scope of OIML R 87:2016 covers
+
+    prepackages of the same nominal quantity (Qnom) and
+
+    filled according to a so-called “average principle”. The
+
+    Recommendation specifies:
+
+    a) individual and average metrological requirements for
+
+    prepackages labelled in predetermined quantities of
+
+    weight, volume, length, area or counts, which are
+
+    manufactured under the same conditions, and
+
+    b) sampling plans and procedures used to control
+
+    production lots of prepackages by inspectors through
+
+    statistical means.
+
+    Figure 1 Typical example of prepackages of the same nominal
+
+    quantity (Qnom)
+
+    OIML R 87:2004 was revised and a new version was
+
+    published at the end of 2016. Previously, several experts
+
+    had pointed out inaccuracies in OIML R 87 in the
+
+    statistical model employed in the Recommendation
+
+    [2, 3, 4]. This revision describes in detail the single step
+
+    sampling plan, and a new scheme, the so-called stepwise
+
+    (multistep) sampling plan. The major advantage of the
+
+    stepwise sampling plan over the single step plan lies in
+
+    the fact that fewer samples have to be taken for control
+
+    purposes to establish confidence in terms of both the
+
+    producer’s and the consumer’s risks. This procedure
+
+    thus saves time and cost for both the inspectors and the
+
+    packers, since fewer prepackages have to be opened and
+
+    destroyed for control purposes.
+
+    2 Metrological requirements in R 87
+
+    OIML R 87:2016 states that prepackages shall meet the
+
+    following requirements (often also called the “three
+
+    packer’s rules”) against an inspection lot to be tested:
+
+    R 87
+
+    Controlling the quantity of
+
+    prepackages using OIML
+
+    R 87:2016 – Statistical
+
+    outline of sampling plans
+
+    HANS-PETER VATERLAUS, Federal Institute of
+
+    Metrology METAS, Switzerland
+
+    TSUYOSHI MATSUMOTO and HIDEYUKI TANAKA,
+
+    National Metrology Institute of Japan, AIST
+
+    13'
+  page_mapped: true
+- page: 16
+  text: '14
+
+    has been selected in R 87 although it is originally an
+
+    arbitral parameter often adopted also in other control
+
+    schemes of product. In certain countries therefore, this
+
+    parameter is set to 2 %, which makes the condition on
+
+    the number of rejected prepackages more stringent.
+
+    2.3 Individual requirement on large deviations
+
+    The last rule states that no prepackage shall have a
+
+    quantity less than Qnom – 2T (referred to as the T2 error).
+
+    This rule is expressed in mathematical terms:
+
+    (3)
+
+    2.4 Graphical presentation of errors
+
+    Figure 2 graphically shows an example of errors in
+
+    quantity in an inspection lot assuming a probability
+
+    density of normal distribution. This lot has the
+
+    minimum value of average quantity (µ) and the
+
+    maximum number of products with T1 errors both of
+
+    which are necessary to satisfy the requirements in R 87,
+
+    2.1 and 2.2. It should be noted that the criteria of 2.5 %
+
+    in equation (2) for the T1 error is equivalent to the
+
+    percentile where T/σ = 1.96, with σ representing the
+
+    standard deviation of errors for the entire lot.
+
+    Figure 2 Graphical representation of errors of the actual quantity
+
+    of product in an inspection lot with µ = Qnom, and the
+
+    percentage of T1 or T2 errors (Qi < Qnom – T) equals
+
+    2.5 %.
+
+    2.1 Average requirement
+
+    On average, the quantity of product in prepackages shall
+
+    be at least equal to the nominal quantity (Qnom). If the
+
+    mean value of the quantity of all the products in the
+
+    inspection lot is labeled µ, this requirement can be
+
+    expressed by:
+
+    (1)
+
+    2.2 Individual requirement on small deficiencies
+
+    The actual quantity of product in any individual
+
+    prepackage shall accurately reflect the nominal quantity,
+
+    but tolerable deficiencies, expressed by T are allowed.
+
+    Table 1 gives the current tolerable deficiencies for prepackages labelled by mass
+    or volume according to OIML
+
+    R 87.
+
+    Table 1 Tolerable deficiencies T in OIML R 87
+
+    Another requirement referred to as ‘individual’ is
+
+    therefore defined to control dispersions of the actual
+
+    quantity. In other words, only a small percentage of
+
+    prepackages are allowed to have a quantity between
+
+    (Qnom – 2T) and (Qnom – T), which is called the T1 error.
+
+    This requirement is stated by equation (2) that only
+
+    2.5 % or less of the packages have a T1 error:
+
+    (2)
+
+    where N is the number of prepackages contained in the
+
+    inspection lot, xi is the actual quantity in each product
+
+    and I{ } is an indicator function which gives a value of 1
+
+    (otherwise 0) when the criteria in the parenthesis is
+
+    satisfied. It has to be noted that a value of 0.025 (2.5 %)'
+  page_mapped: true
+- page: 17
+  text: '15
+
+    smaller than 5 % (PR). Another criterion specifies that
+
+    the probability of correctly rejecting a bad inspection
+
+    lot, where 9 % of prepackages has T1 or T2 errors, shall
+
+    be at least 90 % (CR).
+
+    On the basis of the given metrological requirements
+
+    above and the specified producer’s and consumer’s risks,
+
+    the associated statistical tests can be generated. It has to
+
+    be noted that both the average test and the individual
+
+    test are independent of each other. This fact means that
+
+    they will follow separate requirements as outlined
+
+    below.
+
+    3.2 Statistical principles of control by sampling
+
+    To ensure practical application of the criteria in 3.1.1
+
+    and 3.1.2, OIML R 87 proposes the following statistical
+
+    procedures to conduct a sampling inspection:
+
+    3.2.1 Test of average requirement
+
+    R 87 requires rejecting the lot if:
+
+    with (4)
+
+    Here, eave is the average of errors, ei are the
+
+    individual prepackage errors defined by ei = qi – Qnom
+
+    taking into account their signs, qi are the measured
+
+    actual quantities of prepackages in the sample, n is the
+
+    sample size of prepackages, s is the sample standard
+
+    deviation of the individual errors, and SCF is the Sample
+
+    Correction Factor always with a positive sign. The
+
+    criterion in equation (4) guarantees that the probability
+
+    of incorrectly rejecting a good inspection lot is less than
+
+    0.5 %.
+
+    An appropriate value of SCF, which fulfills the
+
+    requirements in OIML R 87 for the identified lot size, is
+
+    calculated using the formula in equation (5):
+
+    (5)
+
+    Here, t0.005, n-1 is the quantile of the Student’s t
+
+    inverse cumulative distribution function with the two
+
+    parameters, the probability p = 0.005 and the degree of
+
+    freedom f = n–1.
+
+    On the other hand, in order to fulfill another
+
+    criterion, which specifies that the probability of
+
+    correctly rejecting a bad inspection lot with an average
+
+    quantity less than Qnom – 0.74σ shall be at least 90 %
+
+    (CR), the criterion in equation (6) shall be satisfied:
+
+    3 Reference test for metrological
+
+    requirements with sampling procedure
+
+    3.1 Introduction of sampling inspection
+
+    In those countries in which OIML R 87 is applied, legal
+
+    metrology officials including inspectors conduct tests to
+
+    determine whether prepackages comply with the
+
+    requirements introduced in 2.1 – 2.3. The tests are
+
+    carried out by statistical means based on random
+
+    sampling of an inspection lot. This inspection lot with a
+
+    size of N is determined based on an hourly production
+
+    number in many cases. Use of such a sampling method
+
+    is highly practical to save time and cost required by the
+
+    inspectors.
+
+    From an inspection lot size N, an inspector randomly
+
+    selects a sample which is composed of a group of
+
+    products with a size of n. The acceptance or rejection of
+
+    the production lot is based on a test on the n items of the
+
+    sample. The number of n is usually much smaller than
+
+    N, what means that only a small portion of the products
+
+    is inspected. This statistical approach inherently introduces a certain risk of
+    incorrectly rejecting a “good lot”
+
+    (i.e. a correct lot fulfilling the criteria). This risk is
+
+    referred to as a “producer’s risk” (PR). On the other
+
+    hand, there is also a certain risk to incorrectly accepting
+
+    a “bad lot” (i.e. an incorrect lot not fulfilling the criteria).
+
+    This risk is called a “consumer’s risk” (CR) [5].
+
+    3.1.1 Average requirements for sampled lots
+
+    Due to such an uncertain nature of a sampling
+
+    inspection, OIML R 87 specifies several probabilistic
+
+    criteria based on statistics. A set of criteria arose from
+
+    the average requirement in 2.1. Among them, one
+
+    criterion specifies that the probability of incorrectly
+
+    rejecting a good inspection lot satisfying equation (1)
+
+    shall be no more than 0.5 % (PR). Another one specifies
+
+    that the probability of correctly rejecting a bad
+
+    inspection lot with an average quantity less than Qnom –
+
+    0.74σ shall be at least 90 % (CR), where σ is the standard
+
+    deviation of the actual quantity of prepackages in the
+
+    inspection lot.
+
+    3.1.2 Individual requirements for sampled lots
+
+    Another set of probabilistic criteria arose from the
+
+    individual requirement in 2.2. One criterion specifies
+
+    that the probability of incorrectly rejecting a good lot,
+
+    where 2.5 % of prepackages has T1 errors, shall be'
+  page_mapped: true
+- page: 18
+  text: '16
+
+    As a general rule in a sampling inspection, the
+
+    inspection lot is accepted if ner is equal to or less than
+
+    the criterion specified as an acceptable number (nac). By
+
+    summing equation (7) in a range of ner from 0 to nac, the
+
+    probability (Pac), where the inspection lot is accepted, is
+
+    given by equation (8):
+
+    It should be recalled that OIML R 87 specifies two
+
+    statistical criteria based on the T1 and T2 errors. The
+
+    practical procedures for obtaining Table 2 therefore
+
+    need two sets of integers; NT1 and NT2, which represent
+
+    the number of prepackages having T1 and T2 errors in
+
+    the inspection lot, respectively, and nT1 and nT2, which
+
+    represent the number of prepackages having T1 and T2
+
+    errors in the sample, respectively. The necessary
+
+    numbers contained in the inspection lot have been
+
+    obtained from the lot size (N), using equations (9) to
+
+    (11):
+
+    NT1 = Round [N {0.025 – NormsDist (2 NormsInv (0.025))}] (9)
+
+    NT2 = Round [N NormsDist {2 NormsInv (0.025)}] (10)
+
+    NT1+T2 = NT1 + NT2 (11)
+
+    where Round ( ) represents a normal rounding function
+
+    which gives an integer J for a value x in the range J – 0.5
+
+    £ x < J + 0.5, NormsDist ( ) represents a normal
+
+    cumulative distribution function, and NormsInv ()
+
+    represents an inverse normal cumulative distribution
+
+    function.
+
+    Equations (7) and (8) are applicable to the T1 (or T2)
+
+    error by replacing Ner with NT1 (or NT2) and replacing ner
+
+    with nT1 (or nT2), respectively. In the case of the T2 error,
+
+    it should be noted that nac is always zero because any
+
+    packages with such a large error shall not be contained
+
+    in the sample (see 2.3). Using the above procedure,
+
+    Table 2 has been obtained analytically.
+
+    Fulfilling the individual requirement in Table 2 thus
+
+    guarantees that the two probabilistic criteria stipulated
+
+    in 3.1.2 will be satisfied. The former guarantees that the
+
+    probability of incorrectly rejecting an acceptable inspection lot will be smaller
+    than 5 % (PR). The latter
+
+    guarantees that an inacceptable lot which has 9 % of
+
+    prepackages having T1 or T2 errors will be correctly
+
+    rejected with a probability of 90 % or more (CR).
+
+    Table 2 shows that for lot sizes (N) less than 20, a
+
+    100 % inspection is needed. In this case, the values of
+
+    SCF become zero. This fact means the value of eave
+
+    cannot be negative, and otherwise, the lot has to be
+
+    (6)
+
+    Based on a statistical analysis however, this criterion
+
+    actually holds in most of the sampling inspections using
+
+    OIML R 87. Therefore, there is effectively no need to
+
+    consider this criterion.
+
+    3.2.2 Test of individual requirements
+
+    The form of statistical criteria given by equations (2)
+
+    and (3) is, however, not convenient for the inspectors.
+
+    A more useful table for providing acceptable numbers of
+
+    inadequate prepackages (nac) in the sample, which have
+
+    T1 errors, is given as Table 2 in R 87. This clause briefly
+
+    introduces basic procedures for obtaining Table 2.
+
+    Table 2 Sampling plans providing number of prepackages allowed
+
+    with T1 error (nac) for lot sizes (N) in R 87 [1]
+
+    This procedure starts with an assumption that an
+
+    inspection lot (size = N) contains Ner prepackages with
+
+    T1 error, and a sample (size = n) is chosen randomly
+
+    from the lot. The number of prepackages with the error
+
+    contained in this sample (ner
+
+    ) shall be in a range
+
+    0 £ ner £ Ner
+
+    . In general, a probability (P), where ner
+
+    prepackages with error is contained in the sample, is
+
+    given by equation (7):
+
+    (7)
+
+    where
+
+    .
+
+    (8)'
+  page_mapped: true
+- page: 19
+  text: '17
+
+    number of packages is allowed to have T1 errors (nac) as
+
+    defined in the last column of Table 3. If the actual
+
+    number of prepackages with T1 errors is below or equal
+
+    to nac, the lot is accepted. If the actual number exceeds
+
+    nac, however, more measurements have to be carried out
+
+    until the full sample size (135 items in the present case)
+
+    is reached.
+
+    Table 3 Stepwise sampling plan for lot size N = 50 000 and
+
+    allowed number (nac) of T1 errors
+
+    Potentially, it is thus possible to accept the lot after
+
+    only 40 measurements, which is considerably less than
+
+    the 98 measurements as foreseen by a single step
+
+    sampling plan (cf. Table 2). Obviously, this plan is very
+
+    efficient in terms of saving time and reducing expenses
+
+    for the inspectors.
+
+    Figure 3 shows the advantage of the stepwise
+
+    sampling plan graphically.
+
+    Figure 3 Expected sample sizes using single and stepwise
+
+    sampling plans obtained with numerical simulations.
+
+    The percentages in parenthesis indicate fractions of
+
+    inadequate prepackages contained in the lot.
+
+    Numerical calculations have been performed to find
+
+    out the size of a minimal required sample size n related
+
+    to the acceptable numbers of prepackages with T1 errors
+
+    rejected. Although this requirement may seem stringent,
+
+    it is inevitable to assure the statistical requirements of
+
+    OIML R 87 for small lots. This table also shows that the
+
+    sample size (n) will be over 80 for lot sizes (N) above
+
+    400. This high number is not only a burden to the packer
+
+    at the time of inspection but also to the inspector,
+
+    especially when destructive testing has to be applied.
+
+    3.3 Stepwise sampling plan
+
+    In order to reduce inconveniences of the packers and
+
+    inspectors, a new stepwise sampling plan has been
+
+    introduced in Annex H of the new OIML R 87. This plan
+
+    is especially appropriate and effective for controlling socalled “low-risk” prepackages
+    under high quality control
+
+    with high hourly production rates. In a sampling
+
+    inspection of such a ‘good’ inspection lot, an inspector
+
+    may easily know empirically that the inspection lot will
+
+    likely pass the test after a small group of prepackages
+
+    has been measured. The normal inspection method
+
+    specified in Table 2, however, requests the inspector to
+
+    inspect all items in the sample regardless of the quality
+
+    of the lot.
+
+    The stepwise sampling plan consists in interrupting
+
+    the measurement on a ‘good’ lot and making a decision
+
+    at an early stage using other numerical criteria provided
+
+    only for this plan. In principle it starts with a limited
+
+    number of measurements and proceeds with additional
+
+    steps of measurements only if the test result is not
+
+    conclusive. At each step, an acceptance criterion for the
+
+    lot is defined with acceptable numbers of prepackages
+
+    with T1 error (nac).
+
+    Unlike the single step sampling plan of Table 2,
+
+    however, the calculation procedures for developing the
+
+    stepwise sampling plan were not simple and it was
+
+    impossible to solve it with an analytical method.
+
+    A lengthy numerical simulation using iterative calculations was therefore employed.
+    In this procedure, many
+
+    values of probabilities against different combinations of
+
+    parameters N, n, nT1, nT2 and nac, were simulated, and
+
+    an assessment was repeated if each of the values fulfilled
+
+    the statistical criteria in 3.1.2.
+
+    The simulation was conducted for the most critical
+
+    cases with an average quantity equivalent to the nominal
+
+    quantity (µ = Qnom) based on the criteria specified in
+
+    OIML R 87. We conducted the simulation for the cases
+
+    with the lot size of every number from 100 to 10 000. For
+
+    the cases from 10 000 to 100 000, the number of every
+
+    100 was simulated for efficiency (e.g. 10 100, 10 200,
+
+    10 300, etc.).
+
+    Taking an example of a packer producing a high
+
+    quantity of prepackages per hour (N = 50 000), Table 3
+
+    shows the procedure using the stepwise sampling plan
+
+    with 7 steps at maximum. At each step, a maximum'
+  page_mapped: true
+- page: 20
+  text: '18
+
+    The revised OIML R 87 presents a new stepwise
+
+    sampling plan that ensures the same level of confidence
+
+    in terms of both the consumer’s and the producer’s risks.
+
+    More importantly, fewer packages have to be measured
+
+    in most cases. This is particularly beneficial for
+
+    inspectors in checking high volume production of
+
+    prepacked goods.
+
+    References
+
+    [1] OIML R 87 Quantity of product in prepackages,
+
+    International Organization of Legal Metrology
+
+    (Edition 2016)
+
+    [2] C H Sim, Requirements and process control for
+
+    quantity of product in prepackages, Metrologia 44
+
+    (2007)
+
+    [3] R. Willink, Report for measurement and product
+
+    safety service on OIML R 87 (2004 E) and other
+
+    documents
+
+    [4] J. Field, OIML R 87 sampling schemes report (2007)
+
+    [5] R. Willink, Sequential statistical test for OIML R 87
+
+    (2014)
+
+    in order to fulfill the statistical requirements correctly.
+
+    The expected sample sizes are shown as results of
+
+    numerical simulations when the single and stepwise
+
+    sampling plans are applied. Results of the stepwise
+
+    sampling plans are given for inspection lots containing
+
+    1 %, 2.5 %, 5 % and 9 % of inadequate prepackages with
+
+    T1 or T2 errors, respectively. These results demonstrate
+
+    that the stepwise sampling plan has a significant
+
+    advantage over the single step plan particularly for a
+
+    high-quality inspection lot which contains inadequate
+
+    prepackages of only 1 %. On the contrary, the sample
+
+    size for an inspection lot which includes a large number
+
+    of inadequate prepackages (5 %) becomes close to that
+
+    of the single step sampling plan.
+
+    4 Conclusion
+
+    Being able to control the quantity of product in
+
+    prepackages is important in order to ensure fair trade,
+
+    maintain competitive markets and protect consumers.
+
+    Traditionally, such controls are performed by using a
+
+    single step sampling scheme or a double sampling plan
+
+    according the EU legislation (Directive 76/211/EEC).
+
+    About the Authors
+
+    Hans-Peter Vaterlaus
+
+    hans-peter.vaterlaus@metas.ch
+
+    hpvat@bluewin.ch
+
+    Federal Institute of Metrology
+
+    METAS, Lindenweg 50,
+
+    3003 Bern-Wabern,
+
+    Switzerland
+
+    Tsuyoshi Matsumoto Hideyuki Tanaka
+
+    ty-matsumoto@aist.go.jp tanaka-hideyuk@aist.go.jp
+
+    National Metrology Institute of Japan (NMIJ), AIST
+
+    1-1-1 Umezono, Tsukuba, Ibaraki 305-8563, Japan'
+  page_mapped: true
+- page: 21
+  text: 'INFRASTRUCTURES
+
+    Measuring the benefits of
+
+    legal metrology to place it
+
+    in the National Quality
+
+    Infrastructure
+
+    BRUNO AMADO RODRIGUES FILHO, D. SC.
+
+    National Institute of Metrology, Quality and
+
+    Technology – INMETRO, Brazil
+
+    19
+
+    e v o l u ti o n s
+
+    Introduction
+
+    One of the biggest problems in order to be able to
+
+    measure the importance of metrology activities
+
+    (especially legal metrology activities) is the difficulty in
+
+    measuring their benefits quantitatively. It is well known
+
+    that legal metrology provides confidence in measurements, affecting both the economy
+    and society by
+
+    ensuring conformity, fair trade and fair competition.
+
+    However, measuring these benefits to demonstrate their
+
+    importance is not trivial.
+
+    The infrastructure required to support consumers
+
+    and the general public is very expensive since it involves
+
+    measurement standards, specialized workforces,
+
+    research, logistics and accreditation – in other words all
+
+    the components of the National Quality Infrastructure.
+
+    For example, in 2014 in Brazil, the budget of the
+
+    Brazilian National Metrology Institute, INMETRO, was
+
+    around USD 245 million (taking into account the
+
+    exchange rate at that time).
+
+    Society and governmental funding bodies constantly
+
+    question national metrology institutes about their
+
+    budgetary allocation. Then, those who make investments in the sector demand results
+    that can be
+
+    expressed quantitatively. As early as in 1832 Charles
+
+    Babbage stated that “The cost to the purchaser is the price
+
+    he pays for any article, added to the cost of verifying the
+
+    fact of its having that degree of goodness for which he
+
+    contracts”.
+
+    Therefore, the costs incurred due to the legal
+
+    metrology component are part of the price of the
+
+    products the activity aims to control, and so they are
+
+    financed by society, directly or indirectly. Consequently,
+
+    the benefits provided by legal metrology must surpass
+
+    the costs. Although the costs are simple to compute, the
+
+    benefits are not.
+
+    Finally, in order to contribute to answering the
+
+    question regarding the place of legal metrology in a
+
+    quality infrastructure, we present the results from a
+
+    range of quantitative impact studies that demonstrate
+
+    the relevance of metrological activities to the economy.
+
+    Measuring the economic impact
+
+    of legal metrology
+
+    Since there are several studies on the impact of either
+
+    metrology or legal metrology, we decided to mention
+
+    only a few of them. We consider their quantitative
+
+    results, the different methodologies used, as well as
+
+    whether they are used as references in other/new
+
+    studies. Although some of the studies evaluated
+
+    metrology as a whole, they also show the impact on the
+
+    economy, and in fact on society as a whole.
+
+    Akerlof, Nobel Prize laureate, discussed what he
+
+    called the “costs of dishonesty” in his studies about
+
+    quality and uncertainty; in some cases, governmental
+
+    intervention may increase the welfare of all parties
+
+    (Akerlof, 1970). In our case, we aimed to evaluate the
+
+    benefits reaped in return for expenditure in the
+
+    infrastructure to prevent market asymmetry. This
+
+    asymmetry, which is also understood as being a lack of
+
+    knowledge of good quality products in a given market,
+
+    may lead to their exclusion due to the societal
+
+    inefficiency of the asymmetric information flow
+
+    (Stiglitz, 2002). An economic approach connected the
+
+    measurement deviations to an amount in monetary
+
+    units, where this money at risk can be treated as a lack
+
+    of information about the product.
+
+    The intention to evaluate the economics of legal
+
+    metrology is not a new subject. In 1973, Stiefel proposed
+
+    a model to measure the monetary value of goods which
+
+    incorrectly change hands due to inaccuracies caused by
+
+    device errors, or so-called economic distortion. His
+
+    model computes the product of the error derived from
+
+    the error distribution of devices, and the monetary value
+
+    of the products traded by the device. However, the main
+
+    limitation was the availability of data at the time.
+
+    Additionally, proxy-models have also been
+
+    extensively applied, as presented by Don Vito, who
+
+    estimated that measurement-related activity comprised
+
+    3.5 % of the US GNP, considering the measurement
+
+    costs incurred in all the sectors of the US economy (Don
+
+    This article was inspired by the paper written by CIML President
+
+    Mr. Peter Mason, published in the April 2017 edition of the OIML
+
+    Bulletin entitled The place of Legal Metrology in National Quality
+
+    Infrastructure.'
+  page_mapped: true

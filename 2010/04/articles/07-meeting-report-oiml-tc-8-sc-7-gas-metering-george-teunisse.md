@@ -10,12 +10,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 19
-  to: 24
-pdf_pages:
-  from: 20
-  to: 25
 figures:
 - file: figures/fig-p021-01.png
   page: 21
@@ -24,8 +18,15 @@ figures:
   - 715.0
   - 1386.0
   - 1531.0
-  width_px: 945
-  height_px: 680
+  width_px: 1418
+  height_px: 1020
+  extraction_method: scan_native_render
+  pixel_width: 1418
+  pixel_height: 1020
+  effective_dpi: 300.0
+  source_pixel_width: 1418
+  source_pixel_height: 1020
+  source_dpi: 300.0
 - file: figures/fig-p021-02.png
   page: 21
   bbox:
@@ -33,8 +34,15 @@ figures:
   - 1523.0
   - 1757.0
   - 2402.0
-  width_px: 946
-  height_px: 733
+  width_px: 1418
+  height_px: 1099
+  extraction_method: scan_native_render
+  pixel_width: 1418
+  pixel_height: 1099
+  effective_dpi: 300.0
+  source_pixel_width: 1419
+  source_pixel_height: 1099
+  source_dpi: 300.0
 - file: figures/fig-p022-01.png
   page: 22
   bbox:
@@ -42,8 +50,15 @@ figures:
   - 1931.0
   - 1726.0
   - 2380.0
-  width_px: 629
-  height_px: 374
+  width_px: 944
+  height_px: 561
+  extraction_method: scan_native_render
+  pixel_width: 944
+  pixel_height: 561
+  effective_dpi: 300.0
+  source_pixel_width: 944
+  source_pixel_height: 561
+  source_dpi: 300.0
 - file: figures/fig-p024-01.png
   page: 24
   bbox:
@@ -51,8 +66,15 @@ figures:
   - 1754.0
   - 1879.0
   - 2310.0
-  width_px: 757
-  height_px: 463
+  width_px: 1135
+  height_px: 696
+  extraction_method: scan_native_render
+  pixel_width: 1135
+  pixel_height: 696
+  effective_dpi: 300.0
+  source_pixel_width: 1135
+  source_pixel_height: 695
+  source_dpi: 300.0
 - file: figures/fig-p025-01.png
   page: 25
   bbox:
@@ -60,8 +82,15 @@ figures:
   - 1154.0
   - 1585.0
   - 1937.0
-  width_px: 909
-  height_px: 652
+  width_px: 1362
+  height_px: 979
+  extraction_method: scan_native_render
+  pixel_width: 1362
+  pixel_height: 979
+  effective_dpi: 300.0
+  source_pixel_width: 1362
+  source_pixel_height: 979
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---

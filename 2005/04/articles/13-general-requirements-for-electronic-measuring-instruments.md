@@ -7,12 +7,6 @@ authors: []
 lang: en
 kind: article
 era: digital-pdf
-pages:
-  from: 51
-  to: 54
-pdf_pages:
-  from: 52
-  to: 55
 figures:
 - file: figures/fig-p052-01.png
   page: 52
@@ -21,8 +15,15 @@ figures:
   - 1681.0
   - 1222.0
   - 2427.0
-  width_px: 447
-  height_px: 621
+  width_px: 164
+  height_px: 243
+  extraction_method: embedded_xobject
+  pixel_width: 164
+  pixel_height: 243
+  effective_dpi: 71.93
+  source_pixel_width: 164
+  source_pixel_height: 243
+  source_dpi: 71.93
 source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---

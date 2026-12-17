@@ -10,12 +10,6 @@ lang: en
 section: evolutions
 kind: article
 era: digital-pdf
-pages:
-  from: 16
-  to: 24
-pdf_pages:
-  from: 17
-  to: 25
 figures: []
 source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false

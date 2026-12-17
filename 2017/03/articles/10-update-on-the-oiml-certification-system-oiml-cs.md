@@ -9,105 +9,172 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 32
-  to: 33
-pdf_pages:
-  from: 21
-  to: 21
 figures: []
 source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-INFRASTRUCTURES
-Measuring the benefits of
-legal metrology to place it
-in the National Quality
-Infrastructure
-BRUNO AMADO RODRIGUES FILHO, D. SC.
-National Institute of Metrology, Quality and
-Technology – INMETRO, Brazil
-19
-e v o l u ti o n s
-Introduction
-One of the biggest problems in order to be able to
-measure the importance of metrology activities
-(especially legal metrology activities) is the difficulty in
-measuring their benefits quantitatively. It is well known
-that legal metrology provides confidence in measurements, affecting both the economy and society by
-ensuring conformity, fair trade and fair competition.
-However, measuring these benefits to demonstrate their
-importance is not trivial.
-The infrastructure required to support consumers
-and the general public is very expensive since it involves
-measurement standards, specialized workforces,
-research, logistics and accreditation – in other words all
-the components of the National Quality Infrastructure.
-For example, in 2014 in Brazil, the budget of the
-Brazilian National Metrology Institute, INMETRO, was
-around USD 245 million (taking into account the
-exchange rate at that time).
-Society and governmental funding bodies constantly
-question national metrology institutes about their
-budgetary allocation. Then, those who make investments in the sector demand results that can be
-expressed quantitatively. As early as in 1832 Charles
-Babbage stated that “The cost to the purchaser is the price
-he pays for any article, added to the cost of verifying the
-fact of its having that degree of goodness for which he
-contracts”.
-Therefore, the costs incurred due to the legal
-metrology component are part of the price of the
-products the activity aims to control, and so they are
-financed by society, directly or indirectly. Consequently,
-the benefits provided by legal metrology must surpass
-the costs. Although the costs are simple to compute, the
-benefits are not.
-Finally, in order to contribute to answering the
-question regarding the place of legal metrology in a
-quality infrastructure, we present the results from a
-range of quantitative impact studies that demonstrate
-the relevance of metrological activities to the economy.
-Measuring the economic impact
-of legal metrology
-Since there are several studies on the impact of either
-metrology or legal metrology, we decided to mention
-only a few of them. We consider their quantitative
-results, the different methodologies used, as well as
-whether they are used as references in other/new
-studies. Although some of the studies evaluated
-metrology as a whole, they also show the impact on the
-economy, and in fact on society as a whole.
-Akerlof, Nobel Prize laureate, discussed what he
-called the “costs of dishonesty” in his studies about
-quality and uncertainty; in some cases, governmental
-intervention may increase the welfare of all parties
-(Akerlof, 1970). In our case, we aimed to evaluate the
-benefits reaped in return for expenditure in the
-infrastructure to prevent market asymmetry. This
-asymmetry, which is also understood as being a lack of
-knowledge of good quality products in a given market,
-may lead to their exclusion due to the societal
-inefficiency of the asymmetric information flow
-(Stiglitz, 2002). An economic approach connected the
-measurement deviations to an amount in monetary
-units, where this money at risk can be treated as a lack
-of information about the product.
-The intention to evaluate the economics of legal
-metrology is not a new subject. In 1973, Stiefel proposed
-a model to measure the monetary value of goods which
-incorrectly change hands due to inaccuracies caused by
-device errors, or so-called economic distortion. His
-model computes the product of the error derived from
-the error distribution of devices, and the monetary value
-of the products traded by the device. However, the main
-limitation was the availability of data at the time.
-Additionally, proxy-models have also been
-extensively applied, as presented by Don Vito, who
-estimated that measurement-related activity comprised
-3.5 % of the US GNP, considering the measurement
-costs incurred in all the sectors of the US economy (Don
-This article was inspired by the paper written by CIML President
-Mr. Peter Mason, published in the April 2017 edition of the OIML
-Bulletin entitled The place of Legal Metrology in National Quality
-Infrastructure.
+26
+R060/2000-NL1-2017.26 (MAA)
+Compression load cell, with strain gauges -
+Type: CC010-**T-C3
+MinebeaMitsumi Inc., 1-1-1 Katase Fujisawa-shi,
+JP-251-853 Kanagawa-ken, Japan
+R060/2000-NL1-2017.27 (MAA)
+Single point load cell, with strain gauges -
+Type: M010 or PR40
+MinebeaMitsumi Inc., 1-1-1 Katase Fujisawa-shi,
+JP-251-853 Kanagawa-ken, Japan
+R060/2000-NL1-2017.28 (MAA)
+Single point load cell, with strain gauges -
+Type: M040 or PR44
+MinebeaMitsumi Inc., 1-1-1 Katase Fujisawa-shi,
+JP-251-853 Kanagawa-ken, Japan
+R060/2000-NL1-2017.29 (MAA)
+Single point load cell, with strain gauges -
+Type: M050 or PR57
+MinebeaMitsumi Inc., 1-1-1 Katase Fujisawa-shi,
+JP-251-853 Kanagawa-ken, Japan
+R060/2000-NL1-2017.30 (MAA)
+Single point load cell, with strain gauges -
+Type: PL001-xx-C3
+MinebeaMitsumi Inc., 1-1-1 Katase Fujisawa-shi,
+JP-251-853 Kanagawa-ken, Japan
+R060/2000-NL1-2017.32 (MAA)
+Compression load cell, with strain gauges -
+Type: WL101S, WL102S
+Acecells instruments Co. Ltd., Dept 400, 61 Pread Street,
+London W2 1NS, United Kingdom
+R060/2000-NL1-2017.33 (MAA)
+Compression load cell, with strain gauges - Type: WL508A
+Acecells instruments Co. Ltd., Dept 400, 61 Pread Street,
+London W2 1NS, United Kingdom
+R060/2000-NL1-2017.34
+Tension (S-type) load cell, with strain gauges -
+Type: WL201A
+Acecells instruments Co. Ltd., Dept 400, 61 Pread Street,
+London W2 1NS, United Kingdom
+R060/2000-NL1-2017.35 (MAA)
+Shear beam load cell, with strain gauges - Type: WL601S
+Acecells instruments Co. Ltd., Dept 400, 61 Pread Street,
+London W2 1NS, United Kingdom
+R060/2000-NL1-2017.36 (MAA)
+Single point load cell, with strain gauges -
+Type: 108DA, 108DH
+Anyload Transducer Co. Ltd., 6994 Greenwood Street,
+Unit 102, Burnaby V5A 1X8 BC, Canada
+R060/2000-NL1-2017.37 (MAA)
+Single point load cell, with strain gauges -
+Type: M030 or PR54
+MinebeaMitsumi Inc., 1-1-1 Katase Fujisawa-shi,
+JP-251-853 Kanagawa-ken, Japan
+R060/2000-NL1-2017.38 (MAA)
+Single point load cell, with strain gauges -
+Type: 108DA, 108DH.
+Anyload Transducer Co. Ltd., 6994 Greenwood Street,
+Unit 102, Burnaby V5A 1X8 BC, Canada
+- Issuing Authority / Autorité de délivrance
+NMRO Certification Services (NMRO),
+United Kingdom
+R060/2000-GB1-2009.10 Rev. 1 (MAA)
+Strain Gauge Compression Load Cell Type T302X
+Avery Weigh-Tronix, Foundry Lane, Smethwick B66 2LP,
+United Kingdom
+R060/2000-GB1-2017.01
+Type: G8R
+Giropes SL., Pol. Emporda Internacional, C/Mollo 15-16,
+ES-17469 Girona, Vilamalla, Spain
+R060/2000-GB1-2017.02
+Type: G4M
+Giropes SL., Pol. Emporda Internacional, C/Mollo 15-16,
+ES-17469 Girona, Vilamalla, Spain
+R060/2000-GB1-2017.03
+Type: G3M
+Giropes SL., Pol. Emporda Internacional, C/Mollo 15-16,
+ES-17469 Girona, Vilamalla, Spain
+R060/2000-GB1-2017.04
+TypeL G4i
+Giropes SL., Pol. Emporda Internacional, C/Mollo 15-16,
+ES-17469 Girona, Vilamalla, Spain
+R060/2000-GB1-2017.05
+Type: GTH
+Giropes SL., Pol. Emporda Internacional, C/Mollo 15-16,
+ES-17469 Girona, Vilamalla, Spain
+R060/2000-GB1-2017.06
+Type: T85
+Thames Side Sensors, Ltd., Unit 10 - io Trade Center,
+Deacon Way, Reading RG30 6AZ, United Kingdom
+
+27
+INSTRUMENT CATEGORY
+CATÉGORIE D’INSTRUMENT
+Automatic gravimetric filling instruments
+Doseuses pondérales à fonctionnement automatique
+R 61 (2004)
+- Issuing Authority / Autorité de délivrance
+NMRO Certification Services (NMRO),
+United Kingdom
+R061/2004-GB1-2017.01
+CI-600 Series
+CAS Corporation, #262, Geurugogae-ro,
+Gwangjeok-myeon, Gyenonggi-do, Korea (R.)
+INSTRUMENT CATEGORY
+CATÉGORIE D’INSTRUMENT
+Nonautomatic weighing instruments
+Instruments de pesage à fonctionnement
+non automatique
+R 76-1 (1992), R 76-2 (1993)
+- Issuing Authority / Autorité de délivrance
+Dansk Elektronik, Lys & Akustik (DELTA),
+Denmark
+R076/1992-DK3-2017.02
+Non-automatic weighing instrument -
+Type: EGE-LED / EGE-M
+Tüm Elektronik Mühendislik San. Ve Tic. Ltd.Sti.,
+Istanbul Deri Organize San. Bölgesi, I. Yol,
+H7 Parsel, Orhanlr, TR-34956 Tuzla, Istanbul, Turkey
+INSTRUMENT CATEGORY
+CATÉGORIE D’INSTRUMENT
+Non-automatic weighing instruments
+Instruments de pesage à fonctionnement
+non automatique
+R 76-1 (2006), R 76-2 (2007)
+- Issuing Authority / Autorité de délivrance
+NMi Certin B.V.,
+The Netherlands
+R076/2006-NL1-2013.11 Rev. 2 (MAA)
+Non-automatic weighing instrument - Type: Magellan 980X
+Datalogic ADC, Inc, 959 Terry Street, 97402 Eugene,
+OR, United States
+R076/2006-NL1-2016.31 Rev. 1 (MAA)
+Non-automatic weighing instrument -
+Type: Sara Plus, Sara 3000, Bolero, Calypso
+ArjoHuntleigh AB, Hans Michelsensgatan 10,
+SP-211 20 Malmö, Sweden
+R076/2006-NL1-2016.64 (MAA)
+Weighing module - Type: ..MBA, . . . ., . .MPD. . . . .,
+. .MMA. . . . .
+Mettler-Toledo AG, Im Langacher 44, CH-8606 Greifensee,
+Switzerland
+R076/2006-NL1-2017.02 (MAA)
+Non-automatic weighing instrument - Type: bMobile, bDrive
+Mettler-Toledo (Changzhou) Measurement Technology
+Ltd, N° 111, West TaiHu Road, ChangZhou XinBei
+District, CN-213125 Jiangsu, P.R. China
+R076/2006-NL1-2017.04 Rev. 1 (MAA)
+Non-automatic weighing instrument -
+Type: Rider 8000 RX81
+Ohaus Corporation, 7, Campus Drive, Suite 310,
+NJ 0705 Parsippany, United States
+R076/2006-NL1-2017.05 (MAA)
+Non-automatic weighing instrument -
+Type: DPS-5600, DPS-5600M
+Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome,
+Ohta-ku, JP-146-858 Tokyo, Japan
+R076/2006-NL1-2017.07 (MAA)
+Non-automatic weighing instrument - Type: DPS 560
+Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome,
+Ohta-ku, JP-146-858 Tokyo, Japan
+Database of all
+OIML Certificates:
+www.oiml.org/en/certificates/registered-certificates -  -

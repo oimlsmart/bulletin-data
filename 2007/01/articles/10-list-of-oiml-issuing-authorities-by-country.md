@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 48
-  to: 50
-pdf_pages:
-  from: 49
-  to: 51
 figures: []
 source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false

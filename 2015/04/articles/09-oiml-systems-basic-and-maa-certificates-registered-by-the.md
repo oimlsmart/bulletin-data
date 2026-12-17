@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 27
-  to: 33
-pdf_pages:
-  from: 28
-  to: 34
 figures:
 - file: figures/fig-p028-01.png
   page: 28
@@ -22,8 +16,15 @@ figures:
   - 760.0
   - 1226.0
   - 827.0
-  width_px: 57
-  height_px: 56
+  width_px: 85
+  height_px: 84
+  extraction_method: scan_native_render
+  pixel_width: 85
+  pixel_height: 84
+  effective_dpi: 300.0
+  source_pixel_width: 85
+  source_pixel_height: 84
+  source_dpi: 300.0
 - file: figures/fig-p028-02.png
   page: 28
   bbox:
@@ -31,8 +32,15 @@ figures:
   - 1772.0
   - 1728.0
   - 2517.0
-  width_px: 1302
-  height_px: 621
+  width_px: 1952
+  height_px: 931
+  extraction_method: scan_native_render
+  pixel_width: 1952
+  pixel_height: 931
+  effective_dpi: 300.0
+  source_pixel_width: 1952
+  source_pixel_height: 931
+  source_dpi: 300.0
 - file: figures/fig-p030-01.png
   page: 30
   bbox:
@@ -40,8 +48,15 @@ figures:
   - 2480.0
   - 1882.0
   - 2531.0
-  width_px: 63
-  height_px: 42
+  width_px: 95
+  height_px: 64
+  extraction_method: scan_native_render
+  pixel_width: 95
+  pixel_height: 64
+  effective_dpi: 300.0
+  source_pixel_width: 95
+  source_pixel_height: 64
+  source_dpi: 300.0
 - file: figures/fig-p032-01.png
   page: 32
   bbox:
@@ -49,8 +64,15 @@ figures:
   - 2479.0
   - 1882.0
   - 2531.0
-  width_px: 64
-  height_px: 43
+  width_px: 97
+  height_px: 65
+  extraction_method: scan_native_render
+  pixel_width: 97
+  pixel_height: 65
+  effective_dpi: 300.0
+  source_pixel_width: 96
+  source_pixel_height: 65
+  source_dpi: 300.0
 - file: figures/fig-p034-01.png
   page: 34
   bbox:
@@ -58,8 +80,15 @@ figures:
   - 1286.0
   - 683.0
   - 1538.0
-  width_px: 244
-  height_px: 210
+  width_px: 366
+  height_px: 314
+  extraction_method: scan_native_render
+  pixel_width: 366
+  pixel_height: 314
+  effective_dpi: 300.0
+  source_pixel_width: 366
+  source_pixel_height: 315
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---

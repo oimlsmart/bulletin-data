@@ -9,12 +9,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 28
-  to: 29
-pdf_pages:
-  from: 29
-  to: 30
 figures: []
 source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false

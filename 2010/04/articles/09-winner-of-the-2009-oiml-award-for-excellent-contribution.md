@@ -9,12 +9,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 25
-  to: 30
-pdf_pages:
-  from: 26
-  to: 31
 figures:
 - file: figures/fig-p026-01.png
   page: 26
@@ -23,8 +17,15 @@ figures:
   - 434.0
   - 1455.0
   - 758.0
-  width_px: 205
-  height_px: 270
+  width_px: 309
+  height_px: 405
+  extraction_method: scan_native_render
+  pixel_width: 309
+  pixel_height: 405
+  effective_dpi: 300.0
+  source_pixel_width: 309
+  source_pixel_height: 405
+  source_dpi: 300.0
 - file: figures/fig-p026-02.png
   page: 26
   bbox:
@@ -32,80 +33,143 @@ figures:
   - 2111.0
   - 1719.0
   - 2464.0
-  width_px: 1301
-  height_px: 294
-- file: figures/fig-p027-01.png
+  width_px: 1953
+  height_px: 441
+  extraction_method: scan_native_render
+  pixel_width: 1953
+  pixel_height: 441
+  effective_dpi: 300.0
+  source_pixel_width: 1952
+  source_pixel_height: 441
+  source_dpi: 300.0
+- file: figures/fig-p027-05.png
   page: 27
   bbox:
   - 519.0
   - 526.0
   - 1562.0
   - 877.0
-  width_px: 870
-  height_px: 293
-- file: figures/fig-p027-02.png
+  width_px: 1303
+  height_px: 439
+  extraction_method: scan_native_render
+  pixel_width: 1303
+  pixel_height: 439
+  effective_dpi: 300.0
+  source_pixel_width: 1304
+  source_pixel_height: 439
+  source_dpi: 300.0
+- file: figures/fig-p027-06.png
   page: 27
   bbox:
   - 254.0
   - 1323.0
   - 772.0
   - 1672.0
-  width_px: 431
-  height_px: 291
-- file: figures/fig-p027-03.png
+  width_px: 647
+  height_px: 436
+  extraction_method: scan_native_render
+  pixel_width: 647
+  pixel_height: 436
+  effective_dpi: 300.0
+  source_pixel_width: 647
+  source_pixel_height: 436
+  source_dpi: 300.0
+- file: figures/fig-p027-07.png
   page: 27
   bbox:
   - 870.0
   - 1319.0
   - 1202.0
   - 1672.0
-  width_px: 277
-  height_px: 294
-- file: figures/fig-p027-04.png
+  width_px: 414
+  height_px: 441
+  extraction_method: scan_native_render
+  pixel_width: 414
+  pixel_height: 441
+  effective_dpi: 300.0
+  source_pixel_width: 415
+  source_pixel_height: 441
+  source_dpi: 300.0
+- file: figures/fig-p027-08.png
   page: 27
   bbox:
   - 1299.0
   - 1319.0
   - 1821.0
   - 1671.0
-  width_px: 435
-  height_px: 293
-- file: figures/fig-p028-01.png
+  width_px: 652
+  height_px: 440
+  extraction_method: scan_native_render
+  pixel_width: 652
+  pixel_height: 440
+  effective_dpi: 300.0
+  source_pixel_width: 652
+  source_pixel_height: 440
+  source_dpi: 300.0
+- file: figures/fig-p028-05.png
   page: 28
   bbox:
   - 160.0
   - 284.0
   - 1724.0
   - 633.0
-  width_px: 1304
-  height_px: 290
-- file: figures/fig-p028-02.png
+  width_px: 1955
+  height_px: 436
+  extraction_method: scan_native_render
+  pixel_width: 1955
+  pixel_height: 436
+  effective_dpi: 300.0
+  source_pixel_width: 1955
+  source_pixel_height: 436
+  source_dpi: 300.0
+- file: figures/fig-p028-06.png
   page: 28
   bbox:
   - 158.0
   - 718.0
   - 1727.0
   - 1074.0
-  width_px: 1307
-  height_px: 297
-- file: figures/fig-p028-03.png
+  width_px: 1961
+  height_px: 445
+  extraction_method: scan_native_render
+  pixel_width: 1961
+  pixel_height: 445
+  effective_dpi: 300.0
+  source_pixel_width: 1961
+  source_pixel_height: 445
+  source_dpi: 300.0
+- file: figures/fig-p028-07.png
   page: 28
   bbox:
   - 159.0
   - 1159.0
   - 1726.0
   - 1512.0
-  width_px: 1306
-  height_px: 294
-- file: figures/fig-p028-04.png
+  width_px: 1959
+  height_px: 441
+  extraction_method: scan_native_render
+  pixel_width: 1959
+  pixel_height: 441
+  effective_dpi: 300.0
+  source_pixel_width: 1959
+  source_pixel_height: 441
+  source_dpi: 300.0
+- file: figures/fig-p028-08.png
   page: 28
   bbox:
   - 159.0
   - 1895.0
   - 1725.0
   - 2244.0
-  width_px: 1306
-  height_px: 291
+  width_px: 1957
+  height_px: 436
+  extraction_method: scan_native_render
+  pixel_width: 1957
+  pixel_height: 436
+  effective_dpi: 300.0
+  source_pixel_width: 1958
+  source_pixel_height: 436
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
@@ -172,13 +236,13 @@ weighing bridges in Palestine (See Figure 6). It was clearly noticed that the le
 that they are capable of manufacturing most kinds of class III balances. An in-depth discussion about OIML R 76,
 and Jordanian and Palestinian regulations took place during the meeting.
 
-![](../figures/fig-p027-01.png)
+![](../figures/fig-p027-05.png)
 
-![](../figures/fig-p027-02.png)
+![](../figures/fig-p027-06.png)
 
-![](../figures/fig-p027-03.png)
+![](../figures/fig-p027-07.png)
 
-![](../figures/fig-p027-04.png)
+![](../figures/fig-p027-08.png)
 
 Figure 4 Birzeit Pharmaceutical Company
 Figure 5 Building Center (Testing Laboratory)
@@ -194,13 +258,13 @@ Figure 7 Photos from the closing meeting
 update
 OIML BULLETIN V OLUME LI • N UMBER 4 • O CTOBER 2010
 
-![](../figures/fig-p028-01.png)
+![](../figures/fig-p028-05.png)
 
-![](../figures/fig-p028-02.png)
+![](../figures/fig-p028-06.png)
 
-![](../figures/fig-p028-03.png)
+![](../figures/fig-p028-07.png)
 
-![](../figures/fig-p028-04.png)
+![](../figures/fig-p028-08.png)
 
 28
 update

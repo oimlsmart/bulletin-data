@@ -1,0 +1,243 @@
+schema_version: 1
+id: 2006-01
+pubid: OIML Bulletin 2006-01
+dir: 2006/01
+era: digital-pdf
+volume: XLVII
+issue_number: '1'
+published: 2006-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2006.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2006-01-01
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-evolutions.md
+- seq: 2
+  pubid: OIML Bulletin 2006-01-02
+  slug: basic-requirements-for-legal-metrology-in-developing
+  title: Basic requirements for legal metrology in Developing economies
+  authors:
+  - Martin Birdseye and Morayo Awasola
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 12
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-basic-requirements-for-legal-metrology-in-developing.md
+- seq: 3
+  pubid: OIML Bulletin 2006-01-03
+  slug: perspectives-on-assurance-of-conformity-to-type
+  title: Perspectives on assurance of conformity to type
+  authors:
+  - Ambler Thompson
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 21
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-perspectives-on-assurance-of-conformity-to-type.md
+- seq: 4
+  pubid: OIML Bulletin 2006-01-04
+  slug: development-of-metrological-devices-for-transferring
+  title: Development of Metrological Devices for Transferring Measured Quantities
+    (DTMQ) associated to bottom loading measuring systems in France
+  authors:
+  - Bruno Debord
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 23
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-development-of-metrological-devices-for-transferring.md
+- seq: 5
+  pubid: OIML Bulletin 2006-01-05
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-update.md
+  title_en: ■ update
+- seq: 6
+  pubid: OIML Bulletin 2006-01-06
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2005.08 -
+    2005.10'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 7
+  pubid: OIML Bulletin 2006-01-07
+  slug: current-thoughts-from-the-national-conference-on-weights-and
+  title: Current thoughts from the National Conference on Weights and Measures (NCWM)
+    and the National Type Evaluation Program (NTEP)
+  authors:
+  - Stephen Patoray
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-current-thoughts-from-the-national-conference-on-weights-and.md
+- seq: 8
+  pubid: OIML Bulletin 2006-01-08
+  slug: meeting-of-oiml-tc-17-sc-8-agricultural-quality-measurements
+  title: 'Meeting of OIML TC 17/SC 8: Agricultural quality measurements ,Grahame Harvey'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-meeting-of-oiml-tc-17-sc-8-agricultural-quality-measurements.md
+- seq: 9
+  pubid: OIML Bulletin 2006-01-09
+  slug: report-working-group-on-conformity-to-type
+  title: 'Report: Working Group on Conformity to Type'
+  authors:
+  - Grahame Harvey
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 40
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-report-working-group-on-conformity-to-type.md
+  title_en: 'Report: Working Group on Conformity to Type'
+- seq: 10
+  pubid: OIML Bulletin 2006-01-10
+  slug: 2nd-china-metrology-forum-brief-report
+  title: '2nd China Metrology Forum: Brief report'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 41
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-2nd-china-metrology-forum-brief-report.md
+  title_en: '2nd China Metrology Forum: Brief report'
+- seq: 11
+  pubid: OIML Bulletin 2006-01-11
+  slug: 21st-welmec-committee-meeting
+  title: 21st WELMEC Committee Meeting
+  authors:
+  - Gabriele Wessely
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 42
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-21st-welmec-committee-meeting.md
+- seq: 12
+  pubid: OIML Bulletin 2006-01-12
+  slug: announcements-milestones-in-metrology
+  title: 'Announcements: Milestones in Metrology;'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 46
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-announcements-milestones-in-metrology.md
+- seq: 13
+  pubid: OIML Bulletin 2006-01-13
+  slug: third-middle-east-metrology-conference-and-exhibition
+  title: Third Middle East Metrology Conference and Exhibition
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 46
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-third-middle-east-metrology-conference-and-exhibition.md
+edge_cases:
+  multi_article_pages:
+  - page: 40
+    seqs:
+    - 8
+    - 9
+  - page: 46
+    seqs:
+    - 12
+    - 13
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

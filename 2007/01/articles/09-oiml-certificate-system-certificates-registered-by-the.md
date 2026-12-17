@@ -8,12 +8,6 @@ lang: en
 section: evolutions
 kind: news
 era: digital-pdf
-pages:
-  from: 42
-  to: 47
-pdf_pages:
-  from: 43
-  to: 48
 figures:
 - file: figures/fig-p043-01.png
   page: 43
@@ -22,8 +16,15 @@ figures:
   - 1042.0
   - 1817.0
   - 1771.0
-  width_px: 1297
-  height_px: 608
+  width_px: 1945
+  height_px: 912
+  extraction_method: scan_native_render
+  pixel_width: 1945
+  pixel_height: 912
+  effective_dpi: 300.0
+  source_pixel_width: 1945
+  source_pixel_height: 911
+  source_dpi: 300.0
 - file: figures/fig-p044-01.png
   page: 44
   bbox:
@@ -31,8 +32,15 @@ figures:
   - 2455.0
   - 1866.0
   - 2531.0
-  width_px: 94
-  height_px: 63
+  width_px: 141
+  height_px: 95
+  extraction_method: scan_native_render
+  pixel_width: 141
+  pixel_height: 95
+  effective_dpi: 300.0
+  source_pixel_width: 141
+  source_pixel_height: 95
+  source_dpi: 300.0
 - file: figures/fig-p046-01.png
   page: 46
   bbox:
@@ -40,8 +48,15 @@ figures:
   - 2455.0
   - 1869.0
   - 2532.0
-  width_px: 98
-  height_px: 64
+  width_px: 147
+  height_px: 96
+  extraction_method: scan_native_render
+  pixel_width: 147
+  pixel_height: 96
+  effective_dpi: 300.0
+  source_pixel_width: 147
+  source_pixel_height: 96
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---

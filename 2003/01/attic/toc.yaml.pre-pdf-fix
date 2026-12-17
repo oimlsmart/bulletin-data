@@ -1,0 +1,211 @@
+schema_version: 1
+id: 2003-01
+pubid: OIML Bulletin 2003-01
+dir: 2003/01
+era: digital-pdf
+volume: XLIV
+issue_number: '1'
+published: 2003-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2003.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2003-01-01
+  slug: seminar-2020
+  title: seminar 2020
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-seminar-2020.md
+- seq: 2
+  pubid: OIML Bulletin 2003-01-02
+  slug: general-introduction-to-the-seminar
+  title: General introduction to the Seminar
+  authors:
+  - Gerard Faber
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-general-introduction-to-the-seminar.md
+- seq: 3
+  pubid: OIML Bulletin 2003-01-03
+  slug: trends-in-legal-metrology-towards-a-global-measurement
+  title: Trends in legal metrology towards a global measurement system
+  authors:
+  - Manfred Kochsiek
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-trends-in-legal-metrology-towards-a-global-measurement.md
+- seq: 4
+  pubid: OIML Bulletin 2003-01-04
+  slug: issues-and-trends-in-legal-metrology-from-a-u-s-perspective
+  title: Issues and trends in legal metrology from a U.S. perspective
+  authors:
+  - Charles Ehrlich and Henry Oppermann
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-issues-and-trends-in-legal-metrology-from-a-u-s-perspective.md
+- seq: 5
+  pubid: OIML Bulletin 2003-01-05
+  slug: seminar-conclusions-and-report-biml
+  title: Seminar Conclusions and Report BIML
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-seminar-conclusions-and-report-biml.md
+- seq: 6
+  pubid: OIML Bulletin 2003-01-06
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-evolutions.md
+- seq: 7
+  pubid: OIML Bulletin 2003-01-07
+  slug: metrology-in-cambodia-meas-phon
+  title: Metrology in Cambodia Meas Phon
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-metrology-in-cambodia-meas-phon.md
+- seq: 8
+  pubid: OIML Bulletin 2003-01-08
+  slug: saint-jean-2002
+  title: ■ Saint-Jean 2002
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-saint-jean-2002.md
+- seq: 9
+  pubid: OIML Bulletin 2003-01-09
+  slug: meeting-of-the-oiml-development-council-amp-report-of-the
+  title: Meeting of the OIML Development Council &amp; Report of the Task Group meeting
+    37th Meeting of the International Committee of Legal Metrology Report on BIML
+    activities, 2001.10 - 2002.09
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-meeting-of-the-oiml-development-council-amp-report-of-the.md
+- seq: 10
+  pubid: OIML Bulletin 2003-01-10
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-update.md
+  title_en: ■ update
+- seq: 11
+  pubid: OIML Bulletin 2003-01-11
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2002.08 -
+    2002.10 Reports: OIML TC 12 meeting'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 12
+  pubid: OIML Bulletin 2003-01-12
+  slug: 12th-coomet-committee-meeting-metric-only-labeling-public
+  title: 12th COOMET Committee Meeting Metric-only Labeling Public Forum (USA)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-12th-coomet-committee-meeting-metric-only-labeling-public.md
+- seq: 13
+  pubid: OIML Bulletin 2003-01-13
+  slug: sadcmel-news-nwml-training-course-announcement-south
+  title: SADCMEL News; NWML Training Course Announcement South Yorkshire Trading Standards
+    Unit International
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-sadcmel-news-nwml-training-course-announcement-south.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

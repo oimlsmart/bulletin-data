@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 51
-  to: 51
-pdf_pages:
-  from: 52
-  to: 52
 figures:
 - file: figures/fig-p052-01.png
   page: 52
@@ -22,8 +16,15 @@ figures:
   - 284.0
   - 651.0
   - 479.0
-  width_px: 294
-  height_px: 162
+  width_px: 442
+  height_px: 244
+  extraction_method: scan_native_render
+  pixel_width: 442
+  pixel_height: 244
+  effective_dpi: 300.0
+  source_pixel_width: 441
+  source_pixel_height: 244
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_jan_2011.pdf
 series_continuation: false
 ---

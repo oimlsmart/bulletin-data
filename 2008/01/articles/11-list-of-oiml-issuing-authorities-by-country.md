@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 42
-  to: 44
-pdf_pages:
-  from: 43
-  to: 45
 figures: []
 source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
@@ -48,6 +42,14 @@ DK2 - FORCE Technology, FORCE-Dantest CERT R 49
  FINLAND
 FI1 - Inspecta Oy R 50 R 51 R 60 R 61 R 76 R 85
 R 106 R 107 R 117/118
+OIML CERTIFICATE SYSTEM
+List of OIML Issuing
+Authorities (by Country)
+The list of OIML Issuing Authorities is published
+in each issue of the OIML Bulletin. For more details,
+please refer to our web site: www.oiml.org/certificates.
+The one change since the October 2007 issue of the
+Bulletin is marked in red.
 
 FRANCE
 FR1 - Bureau de la Métrologie All activities and responsibilities were transferred to FR2 in 2003

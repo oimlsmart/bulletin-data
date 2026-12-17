@@ -8,12 +8,6 @@ lang: en
 section: technique
 kind: article
 era: digital-pdf
-pages:
-  from: 14
-  to: 18
-pdf_pages:
-  from: 15
-  to: 19
 figures:
 - file: figures/fig-p019-01.png
   page: 19
@@ -22,8 +16,15 @@ figures:
   - 1892.0
   - 1612.0
   - 2315.0
-  width_px: 273
-  height_px: 352
+  width_px: 410
+  height_px: 529
+  extraction_method: scan_native_render
+  pixel_width: 410
+  pixel_height: 529
+  effective_dpi: 300.0
+  source_pixel_width: 410
+  source_pixel_height: 529
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---

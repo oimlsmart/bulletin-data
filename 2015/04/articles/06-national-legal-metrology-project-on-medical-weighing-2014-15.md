@@ -9,12 +9,6 @@ lang: en
 section: evolutions
 kind: article
 era: digital-pdf
-pages:
-  from: 20
-  to: 21
-pdf_pages:
-  from: 21
-  to: 22
 figures:
 - file: figures/fig-p021-01.png
   page: 21
@@ -23,8 +17,15 @@ figures:
   - 2175.0
   - 833.0
   - 2465.0
-  width_px: 339
-  height_px: 242
+  width_px: 235
+  height_px: 168
+  extraction_method: embedded_xobject
+  pixel_width: 235
+  pixel_height: 168
+  effective_dpi: 137.33
+  source_pixel_width: 235
+  source_pixel_height: 168
+  source_dpi: 137.33
 - file: figures/fig-p021-02.png
   page: 21
   bbox:
@@ -32,8 +33,15 @@ figures:
   - 282.0
   - 1629.0
   - 572.0
-  width_px: 309
-  height_px: 242
+  width_px: 197
+  height_px: 155
+  extraction_method: embedded_xobject
+  pixel_width: 197
+  pixel_height: 155
+  effective_dpi: 128.42
+  source_pixel_width: 197
+  source_pixel_height: 155
+  source_dpi: 128.42
 - file: figures/fig-p021-03.png
   page: 21
   bbox:
@@ -41,8 +49,15 @@ figures:
   - 1226.0
   - 1604.0
   - 1560.0
-  width_px: 267
-  height_px: 278
+  width_px: 200
+  height_px: 209
+  extraction_method: embedded_xobject
+  pixel_width: 200
+  pixel_height: 209
+  effective_dpi: 149.87
+  source_pixel_width: 200
+  source_pixel_height: 209
+  source_dpi: 149.87
 - file: figures/fig-p022-01.png
   page: 22
   bbox:
@@ -50,8 +65,15 @@ figures:
   - 1514.0
   - 1109.0
   - 1940.0
-  width_px: 277
-  height_px: 355
+  width_px: 205
+  height_px: 264
+  extraction_method: embedded_xobject
+  pixel_width: 205
+  pixel_height: 264
+  effective_dpi: 149.93
+  source_pixel_width: 205
+  source_pixel_height: 264
+  source_dpi: 149.93
 source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---

@@ -1,0 +1,150 @@
+schema_version: 1
+id: 2020-02
+pubid: OIML Bulletin 2020-02
+dir: 2020/02
+era: digital-pdf
+volume: LXI
+issue_number: '2'
+published: 2020-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_april_2020_part1.pdf
+- oiml_bulletin_april_2020_part2.pdf
+- oiml_bulletin_april_2020_part3.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2020-02-02
+  slug: evaluation-of-measurement-uncertainty-in-accuracy-tests
+  title: Evaluation of measurement uncertainty in accuracy tests for fuel dispensers
+  authors:
+  - Kunihiko Toda
+  lang: en
+  section: technique
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-evaluation-of-measurement-uncertainty-in-accuracy-tests.md
+- seq: 2
+  pubid: OIML Bulletin 2020-02-04
+  slug: enabling-legal-control-of-fuel-dispensers-for-hydrogen
+  title: Enabling legal control of fuel dispensers for hydrogen – Fast and efficient
+    revision of OIML R 139:2014
+  authors:
+  - Toshiyuki Takatsuji
+  lang: en
+  section: evolutions
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-enabling-legal-control-of-fuel-dispensers-for-hydrogen.md
+- seq: 3
+  pubid: OIML Bulletin 2020-02-06
+  slug: revision-and-ciml-approval-of-oiml-d-30
+  title: Revision and CIML approval of OIML D 30
+  authors:
+  - Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-revision-and-ciml-approval-of-oiml-d-30.md
+- seq: 4
+  pubid: OIML Bulletin 2020-02-07
+  slug: oiml-certification-system-oiml-cs-management-committee
+  title: OIML Certification System (OIML-CS) Management Committee meetings
+  authors:
+  - Paul Dixon
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 39
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-oiml-certification-system-oiml-cs-management-committee.md
+- seq: 5
+  pubid: OIML Bulletin 2020-02-08
+  slug: oiml-certification-system
+  title: OIML Certification System
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 39
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-oiml-certification-system.md
+- seq: 6
+  pubid: OIML Bulletin 2020-02-09
+  slug: oiml-awards
+  title: OIML Awards
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-oiml-awards.md
+- seq: 7
+  pubid: OIML Bulletin 2020-02-10
+  slug: oiml-meeting-new-members-committee-draft-received-by-the
+  title: OIML meeting, New Members, Committee Draft received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-oiml-meeting-new-members-committee-draft-received-by-the.md
+- seq: 8
+  pubid: OIML Bulletin 2020-02-11
+  slug: no-bulletin-published
+  title: No Bulletin published
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-no-bulletin-published.md
+edge_cases:
+  multi_article_pages:
+  - page: 39
+    seqs:
+    - 4
+    - 5
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

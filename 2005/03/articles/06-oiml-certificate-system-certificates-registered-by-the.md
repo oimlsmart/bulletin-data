@@ -9,12 +9,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 22
-  to: 33
-pdf_pages:
-  from: 22
-  to: 33
 figures:
 - file: figures/fig-p023-01.png
   page: 23
@@ -23,8 +17,15 @@ figures:
   - 2449.0
   - 1883.0
   - 2516.0
-  width_px: 30
-  height_px: 56
+  width_px: 45
+  height_px: 84
+  extraction_method: scan_native_render
+  pixel_width: 45
+  pixel_height: 84
+  effective_dpi: 300.0
+  source_pixel_width: 45
+  source_pixel_height: 84
+  source_dpi: 300.0
 - file: figures/fig-p025-01.png
   page: 25
   bbox:
@@ -32,8 +33,15 @@ figures:
   - 2449.0
   - 1883.0
   - 2516.0
-  width_px: 30
-  height_px: 56
+  width_px: 45
+  height_px: 84
+  extraction_method: scan_native_render
+  pixel_width: 45
+  pixel_height: 84
+  effective_dpi: 300.0
+  source_pixel_width: 45
+  source_pixel_height: 84
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---

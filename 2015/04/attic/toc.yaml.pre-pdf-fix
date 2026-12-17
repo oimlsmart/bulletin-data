@@ -1,0 +1,220 @@
+schema_version: 1
+id: 2015-04
+pubid: OIML Bulletin 2015-04
+dir: 2015/04
+era: digital-pdf
+volume: LVI
+issue_number: '4'
+published: 2015-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_october_2015.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2015-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2015-04-02
+  slug: a-gravimetric-method-to-verify-lpg-road-dispensers
+  title: A gravimetric method to verify LPG road dispensers
+  authors:
+  - Giuseppe Ardimento
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-a-gravimetric-method-to-verify-lpg-road-dispensers.md
+- seq: 3
+  pubid: OIML Bulletin 2015-04-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2015-04-04
+  slug: history-of-scales-part-15-automatic-gravimetric-filling
+  title: 'History of scales: Part 15: Automatic gravimetric filling instruments (AGFIs)
+    - Weighing and bag filling machines for loose bulk products'
+  authors:
+  - Wolfgang Euler
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-history-of-scales-part-15-automatic-gravimetric-filling.md
+- seq: 5
+  pubid: OIML Bulletin 2015-04-05
+  slug: part-16-basic-technical-setup-and-description-of-the
+  title: 'Part 16: Basic technical setup and description of the functions of automatic
+    gravimetric filling instruments according to OIML R 61'
+  authors:
+  - Wolfgang Euler and Reinhold Pottebaum
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-part-16-basic-technical-setup-and-description-of-the.md
+- seq: 6
+  pubid: OIML Bulletin 2015-04-06
+  slug: national-legal-metrology-project-on-medical-weighing-2014-15
+  title: National Legal Metrology Project on Medical Weighing 2014/15
+  authors:
+  - Christine Munteanu
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 20
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-national-legal-metrology-project-on-medical-weighing-2014-15.md
+  title_en: National Legal Metrology Project on Medical Weighing 2014/15
+- seq: 7
+  pubid: OIML Bulletin 2015-04-07
+  slug: innovation-at-the-national-metrology-research-institute
+  title: Innovation at the National Metrology Research Institute (INIMET), Cuba
+  authors:
+  - Ysabel Reyes Ponce
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 22
+    to: 26
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-innovation-at-the-national-metrology-research-institute.md
+- seq: 8
+  pubid: OIML Bulletin 2015-04-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update.md
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 2015-04-09
+  slug: oiml-systems-basic-and-maa-certificates-registered-by-the
+  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2015.06-2015.08'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 27
+    to: 33
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-systems-basic-and-maa-certificates-registered-by-the.md
+- seq: 10
+  pubid: OIML Bulletin 2015-04-10
+  slug: list-of-oiml-issuing-authorities-peter-mason-awarded-the
+  title: List of OIML Issuing Authorities Peter Mason awarded the Mendeleev Grand
+    Gold Medal of the Russian Academy of Metrology
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 34
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-list-of-oiml-issuing-authorities-peter-mason-awarded-the.md
+- seq: 11
+  pubid: OIML Bulletin 2015-04-11
+  slug: announcement-milestones-in-metrology-v
+  title: 'Announcement: Milestones in Metrology V'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-announcement-milestones-in-metrology-v.md
+- seq: 12
+  pubid: OIML Bulletin 2015-04-12
+  slug: container-weighing-seminar-2015
+  title: Container Weighing Seminar 2015
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 38
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-container-weighing-seminar-2015.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles:
+  - seq: 4
+    title: 'History of scales: Part 15: Automatic gravimetric filling instruments
+      (AGFIs) - Weighing and bag filling machines for loose bulk products'
+    continuation: true
+  - seq: 5
+    title: 'Part 16: Basic technical setup and description of the functions of automatic
+      gravimetric filling instruments according to OIML R 61'
+    continuation: true
+  unnumbered_front_matter: true
+  supplements: []

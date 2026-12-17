@@ -7,85 +7,135 @@ authors: []
 lang: en
 kind: article
 era: digital-pdf
-pages:
-  from: 48
-  to: 50
-pdf_pages:
-  from: 49
-  to: 50
 figures:
-- file: figures/fig-p050-01.png
+- file: figures/fig-p050-09.png
   page: 50
   bbox:
   - 126.0
   - 144.0
   - 211.0
   - 225.0
-  width_px: 71
-  height_px: 68
-- file: figures/fig-p050-02.png
+  width_px: 106
+  height_px: 101
+  extraction_method: scan_native_render
+  pixel_width: 106
+  pixel_height: 101
+  effective_dpi: 300.0
+  source_pixel_width: 106
+  source_pixel_height: 101
+  source_dpi: 300.0
+- file: figures/fig-p050-10.png
   page: 50
   bbox:
   - 167.0
   - 426.0
   - 509.0
   - 651.0
-  width_px: 285
-  height_px: 187
-- file: figures/fig-p050-03.png
+  width_px: 203
+  height_px: 135
+  extraction_method: embedded_xobject
+  pixel_width: 203
+  pixel_height: 135
+  effective_dpi: 150.28
+  source_pixel_width: 203
+  source_pixel_height: 135
+  source_dpi: 150.28
+- file: figures/fig-p050-11.png
   page: 50
   bbox:
   - 553.0
   - 784.0
   - 643.0
   - 866.0
-  width_px: 75
-  height_px: 69
-- file: figures/fig-p050-04.png
+  width_px: 113
+  height_px: 102
+  extraction_method: scan_native_render
+  pixel_width: 113
+  pixel_height: 102
+  effective_dpi: 300.0
+  source_pixel_width: 112
+  source_pixel_height: 102
+  source_dpi: 300.0
+- file: figures/fig-p050-12.png
   page: 50
   bbox:
   - 600.0
   - 1066.0
   - 937.0
   - 1289.0
-  width_px: 281
-  height_px: 186
-- file: figures/fig-p050-05.png
+  width_px: 207
+  height_px: 140
+  extraction_method: embedded_xobject
+  pixel_width: 207
+  pixel_height: 140
+  effective_dpi: 149.94
+  source_pixel_width: 207
+  source_pixel_height: 140
+  source_dpi: 149.94
+- file: figures/fig-p050-13.png
   page: 50
   bbox:
   - 993.0
   - 1427.0
   - 1081.0
   - 1511.0
-  width_px: 74
-  height_px: 70
-- file: figures/fig-p050-06.png
+  width_px: 110
+  height_px: 105
+  extraction_method: scan_native_render
+  pixel_width: 110
+  pixel_height: 105
+  effective_dpi: 300.0
+  source_pixel_width: 110
+  source_pixel_height: 105
+  source_dpi: 300.0
+- file: figures/fig-p050-14.png
   page: 50
   bbox:
   - 1102.0
   - 1662.0
   - 1310.0
   - 1942.0
-  width_px: 174
-  height_px: 233
-- file: figures/fig-p050-07.png
+  width_px: 125
+  height_px: 174
+  extraction_method: embedded_xobject
+  pixel_width: 125
+  pixel_height: 174
+  effective_dpi: 150.04
+  source_pixel_width: 125
+  source_pixel_height: 174
+  source_dpi: 150.04
+- file: figures/fig-p050-15.png
   page: 50
   bbox:
   - 1434.0
   - 2070.0
   - 1522.0
   - 2154.0
-  width_px: 73
-  height_px: 70
-- file: figures/fig-p050-08.png
+  width_px: 110
+  height_px: 104
+  extraction_method: scan_native_render
+  pixel_width: 110
+  pixel_height: 104
+  effective_dpi: 300.0
+  source_pixel_width: 110
+  source_pixel_height: 105
+  source_dpi: 300.0
+- file: figures/fig-p050-16.png
   page: 50
   bbox:
   - 1535.0
   - 2308.0
   - 1750.0
   - 2598.0
-  width_px: 179
-  height_px: 242
+  width_px: 269
+  height_px: 363
+  extraction_method: scan_native_render
+  pixel_width: 269
+  pixel_height: 363
+  effective_dpi: 300.0
+  source_pixel_width: 269
+  source_pixel_height: 362
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
@@ -199,18 +249,18 @@ World Metrology Day 2011
 A resounding success!
 ISSN 0473-2812
 
-![](../figures/fig-p050-01.png)
+![](../figures/fig-p050-09.png)
 
-![](../figures/fig-p050-02.png)
+![](../figures/fig-p050-10.png)
 
-![](../figures/fig-p050-03.png)
+![](../figures/fig-p050-11.png)
 
-![](../figures/fig-p050-04.png)
+![](../figures/fig-p050-12.png)
 
-![](../figures/fig-p050-05.png)
+![](../figures/fig-p050-13.png)
 
-![](../figures/fig-p050-06.png)
+![](../figures/fig-p050-14.png)
 
-![](../figures/fig-p050-07.png)
+![](../figures/fig-p050-15.png)
 
-![](../figures/fig-p050-08.png)
+![](../figures/fig-p050-16.png)

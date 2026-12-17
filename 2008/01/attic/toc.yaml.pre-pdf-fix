@@ -1,0 +1,519 @@
+schema_version: 1
+id: 2008-01
+pubid: OIML Bulletin 2008-01
+dir: 2008/01
+era: digital-pdf
+volume: XLIX
+issue_number: '1'
+published: 2008-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2008.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2008-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2008-01-02
+  slug: the-importance-of-accurate-measurement-of-electrical
+  title: The importance of accurate measurement of electrical energy, and the performance
+    of modern electricity meters
+  authors:
+  - Elvira Buzac and Costin Cepisca
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-the-importance-of-accurate-measurement-of-electrical.md
+- seq: 3
+  pubid: OIML Bulletin 2008-01-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2008-01-04
+  slug: extension-of-the-ilac-oiml-memorandum-of-understanding-mou
+  title: Extension of the ILAC/OIML Memorandum of Understanding (MoU) to the IAF
+  authors:
+  - Régine Gaucher
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 10
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-extension-of-the-ilac-oiml-memorandum-of-understanding-mou.md
+- seq: 5
+  pubid: OIML Bulletin 2008-01-05
+  slug: legislating-for-metrology-in-developing-countries
+  title: Legislating for metrology in developing countries
+  authors:
+  - John Birch
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 15
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-legislating-for-metrology-in-developing-countries.md
+- seq: 6
+  pubid: OIML Bulletin 2008-01-06
+  slug: views-from-a-notified-body-towards-global-acceptance
+  title: Views from a notified body towards global acceptance
+  authors:
+  - Pieter van Breugel
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 20
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-views-from-a-notified-body-towards-global-acceptance.md
+- seq: 7
+  pubid: OIML Bulletin 2008-01-07
+  slug: shanghai-2007
+  title: ■ Shanghai 2007
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-shanghai-2007.md
+- seq: 8
+  pubid: OIML Bulletin 2008-01-08
+  slug: opening-speeches-photos-42nd-ciml-meeting-agenda-and
+  title: Opening speeches, Photos, 42nd CIML Meeting Agenda and Decisions, CTT Workshop
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-opening-speeches-photos-42nd-ciml-meeting-agenda-and.md
+- seq: 9
+  pubid: OIML Bulletin 2008-01-09
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-update.md
+  title_en: ■ update
+- seq: 10
+  pubid: OIML Bulletin 2008-01-10
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2007.08 -
+    2007.10'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 36
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 11
+  pubid: OIML Bulletin 2008-01-11
+  slug: list-of-oiml-issuing-authorities-by-country
+  title: List of OIML Issuing Authorities (by Country)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 42
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-list-of-oiml-issuing-authorities-by-country.md
+- seq: 12
+  pubid: OIML Bulletin 2008-01-12
+  slug: joint-iso-tc-22-sc-5-and-oiml-tc-16-sc-1-working-group
+  title: Joint ISO TC 22/SC 5 and OIML TC 16/SC 1 Working Group Meeting report
+  authors:
+  - Gep Engler and Régine Gaucher
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 45
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-joint-iso-tc-22-sc-5-and-oiml-tc-16-sc-1-working-group.md
+- seq: 13
+  pubid: OIML Bulletin 2008-01-13
+  slug: tc-17-sc-1-amp-sc-8-meeting-report
+  title: TC 17/SC 1 &amp; SC 8 meeting report
+  authors:
+  - Régine Gaucher
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 46
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-tc-17-sc-1-amp-sc-8-meeting-report.md
+- seq: 14
+  pubid: OIML Bulletin 2008-01-14
+  slug: new-ciml-members-new-oiml-corresponding-members-oiml
+  title: New CIML Members, New OIML Corresponding Members, OIML Meetings, Committee
+    Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-new-ciml-members-new-oiml-corresponding-members-oiml.md
+- seq: 15
+  pubid: OIML Bulletin 2008-01-15
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-technique.md
+  title_en: ■ technique
+- seq: 16
+  pubid: OIML Bulletin 2008-01-16
+  slug: some-simple-considerations-about-the-test-uncertainty
+  title: Some simple considerations about the Test-Uncertainty Ratio (TUR) in legal
+    metrology
+  authors:
+  - Giuseppe Ardimento and Emilio Clemente
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-some-simple-considerations-about-the-test-uncertainty.md
+- seq: 17
+  pubid: OIML Bulletin 2008-01-17
+  slug: suggestions-to-improve-iron-weights-of-oiml-r-47-and-r-52
+  title: Suggestions to improve iron weights of OIML R 47 and R 52 - N.K. Singhania
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-suggestions-to-improve-iron-weights-of-oiml-r-47-and-r-52.md
+- seq: 18
+  pubid: OIML Bulletin 2008-01-18
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/18-evolutions.md
+- seq: 19
+  pubid: OIML Bulletin 2008-01-19
+  slug: metrology-in-cuba-the-impacts-of-metrology
+  title: 'Metrology in Cuba: The impacts of metrology'
+  authors:
+  - Ysabel Reyes Ponce
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/19-metrology-in-cuba-the-impacts-of-metrology.md
+- seq: 20
+  pubid: OIML Bulletin 2008-01-20
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/20-update.md
+  title_en: ■ update
+- seq: 21
+  pubid: OIML Bulletin 2008-01-21
+  slug: oiml-certificate-system-certificates-registered
+  title: 'OIML Certificate System: Certificates registered'
+  authors:
+  - the BIML, 2008.02-2008.07 List of OIML Issuing Authorities
+  lang: en
+  section: null
+  kind: news
+  pages:
+    from: 36
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/21-oiml-certificate-system-certificates-registered.md
+- seq: 22
+  pubid: OIML Bulletin 2008-01-22
+  slug: accreditation-formally-recognized
+  title: Accreditation formally recognized
+  authors:
+  - Daniel Pierre
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/22-accreditation-formally-recognized.md
+  title_en: Accreditation formally recognized
+- seq: 23
+  pubid: OIML Bulletin 2008-01-23
+  slug: oiml-tc-sc-secretariat-training-first-session
+  title: OIML TC/SC Secretariat Training (First Session)
+  authors:
+  - Report - Régine Gaucher
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/23-oiml-tc-sc-secretariat-training-first-session.md
+- seq: 24
+  pubid: OIML Bulletin 2008-01-24
+  slug: meeting-of-oiml-tc-3-sc-5
+  title: Meeting of OIML TC 3/SC 5
+  authors:
+  - Report - Régine Gaucher
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/24-meeting-of-oiml-tc-3-sc-5.md
+- seq: 25
+  pubid: OIML Bulletin 2008-01-25
+  slug: meeting-of-oiml-tc-17-sc7
+  title: Meeting of OIML TC 17/SC7
+  authors:
+  - Report - Estelle Moëns
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/25-meeting-of-oiml-tc-17-sc7.md
+- seq: 26
+  pubid: OIML Bulletin 2008-01-26
+  slug: cecip-58th-general-assembly
+  title: CECIP 58th General Assembly
+  authors:
+  - Report - Michel Turpain
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/26-cecip-58th-general-assembly.md
+- seq: 27
+  pubid: OIML Bulletin 2008-01-27
+  slug: sadcmel-activities
+  title: SADCMEL activities
+  authors:
+  - Report - Brian Beard
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/27-sadcmel-activities.md
+- seq: 28
+  pubid: OIML Bulletin 2008-01-28
+  slug: 24th-welmec-committee-meeting
+  title: 24th WELMEC Committee Meeting
+  authors:
+  - Report - Gabriele Wessely
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/28-24th-welmec-committee-meeting.md
+  title_en: 24th WELMEC Committee Meeting
+- seq: 29
+  pubid: OIML Bulletin 2008-01-29
+  slug: 93rd-ncwm-annual-meeting
+  title: 93rd NCWM Annual Meeting
+  authors:
+  - Report - Régine Gaucher
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/29-93rd-ncwm-annual-meeting.md
+  title_en: 93rd NCWM Annual Meeting
+- seq: 30
+  pubid: OIML Bulletin 2008-01-30
+  slug: announcement-oiml-seminar-on-smart-meters-croatia-june-2009
+  title: 'Announcement: OIML Seminar on smart meters (Croatia, June 2009)'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/30-announcement-oiml-seminar-on-smart-meters-croatia-june-2009.md
+- seq: 31
+  pubid: OIML Bulletin 2008-01-31
+  slug: announcement-14th-international-congress-of-metrology-22
+  title: 'Announcement: 14th International Congress of Metrology (22-25 June 2009)'
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/31-announcement-14th-international-congress-of-metrology-22.md
+- seq: 32
+  pubid: OIML Bulletin 2008-01-32
+  slug: new-ciml-members-committee-drafts-received-by-the-biml
+  title: New CIML Members, Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/32-new-ciml-members-committee-drafts-received-by-the-biml.md
+edge_cases:
+  multi_article_pages:
+  - page: 36
+    seqs:
+    - 10
+    - 21
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

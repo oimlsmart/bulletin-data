@@ -9,12 +9,6 @@ lang: en
 section: technique
 kind: article
 era: digital-pdf
-pages:
-  from: 21
-  to: 24
-pdf_pages:
-  from: 21
-  to: 24
 figures: []
 source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
