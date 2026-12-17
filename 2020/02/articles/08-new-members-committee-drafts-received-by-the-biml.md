@@ -13,84 +13,59 @@ source_pdf: oiml_bulletin_april_2020_part1.pdf
 series_continuation: false
 ---
 
-Call for papers
- Technical articles on legal metrology
-related subjects
- Features on metrology in your country
- Accounts of Seminars, Meetings, Conferences
- Announcements of forthcoming events, etc.
-OIML Members
-RLMOs
-Liaison Institutions
-Manufacturers’ Associations
-Consumers’ & Users’ Groups, etc.
-The OIML Bulletin is a forum for the publication of
-technical papers and diverse articles addressing metrological
-advances in trade, health, the environment and safety - fields
-in which the credibility of measurement remains a
-challenging priority. The Editors of the Bulletin encourage the
-submission of articles covering topics such as national,
-regional and international activities in legal metrology and
-related fields, evaluation procedures, accreditation and
-certification, and measuring techniques and
-instrumentation. Authors are requested to submit:
-• a titled, typed manuscript in Word or WordPerfect either
-on disk or (preferably) by e-mail;
-• the paper originals of any relevant photos, illustrations,
-diagrams, etc.;
-• a photograph of the author(s) suitable for publication
-together with full contact details: name, position,
-institution, address, telephone, fax and e-mail.
-Note: Electronic images should be minimum 150 dpi, preferably 300 dpi.
-Technical articles selected for publication will be
-remunerated at the rate of 23 € per printed page, provided
-that they have not already been published in other journals.
-The Editors reserve the right to edit contributions for style,
-space and linguistic reasons and author approval is always
-obtained prior to publication. The Editors decline
-responsibility for any claims made in articles, which are the
-sole responsibility of the authors concerned. Please send
-submissions to:
-The Editor, OIML Bulletin
-BIML, 11 Rue Turgot, F-75009 Paris, France
-(chris.pulham@oiml.org)
-OIML
-BULLETIN
-VOLUME LXI • NUMBER 1
-APRIL 2020
-Quarterly Journal
-Organisation Internationale de Métrologie Légale
-54th CIML Meeting and Associated Events
-Bratislava, Slovak Republic
-ISSN 0473-2812
-OIML
-BULLETIN
-VOLUME LX • NUMBER 3
-JULY 2019
-Quarterly Journal
-Organisation Internationale de Métrologie Légale
-Adding Value:
-Quality Infrastructure for Sustainable Development
-ISSN 0473-2812
-1
-QUALITY
-INFRASTRUCTURE
-FOR SUSTAINABLE
-DEVELOPMENT
-OIML
-BULLETIN
-VOLUME LX • NUMBER 2
-APRIL 2019
-Quarterly Journal
-Organisation Internationale de Métrologie Légale
-Volume measurements: Fuel dispenser performance study
-ISSN 0473-2812
-OIML
-BULLETIN
-VOLUME LX • NUMBER 1
-JANUARY 2019
-Quarterly Journal
-Organisation Internationale de Métrologie Légale
-The CIML holds its 53rd Meeting and associated events
-in Hamburg, Germany
-ISSN 0473-2812
+## The OIML is pleased to welcome the following new
+
+## CIML Members
+
+Belarus: Mr. Valentin Tataritsky
+
+Brazil:
+
+Mr. Marcos Trevisan Vasconcellos
+
+Colombia:
+
+Mr Juan Camillo Duran Tellez
+
+Kazakhstan: Mr. Arman Shakkaliyev
+
+Korea (Rep.):
+
+Dr. Wan Bin IM
+
+Romania: Mrs. Dorina Florinela Achim
+
+Poland:
+
+Prof. Radoslaw Wisniewski
+
+Tunisia: Mr. Fethi Fadhli
+
+Turkey:
+
+Mr. Mehmet Bozdemir
+
+Corresponding Member: Mali
+
+United Kingdom: Mr. Will Creswell
+
+## Committee Drafts
+
+Received by the BIML, 2019.08-2020.04
+
+| Revision of OIML R 129: Multi-dimensional measuring instruments | 4.1 CD | TC 7/SC 5/p 1 | AU/CA | 2020-04-08 |
+| --- | --- | --- | --- | --- |
+| Revision of OIML R 54: pH scale for aqueous solutions | 1 CD | TC 17/SC 3/p 1 | RU | 2020-03-20 |
+| New Recommendation: Continuous totalizing automatic weighing instruments of the arched chute type (improved 3CD) | 3 CD | TC 9/SC 2/p 9 | UK | 2020-02-21 |
+| Revision of OIML D 1: National Metrology Systems - Developing the institutional and legislative framework | 2 CD | CEEMS/p 1 | CEEMS AG | 2020-02-07 |
+| Revision of OIML D 10: Guidelines for the determination of recali-bration intervals of measuring equipment used in testing laboratories | 2 CD | TC 4/p 9 | SK | 2020-02-04 |
+| Revision of OIML R 129: Multi-dimensional measuring instruments | 4 CD | TC 7/SC 5/p 1 | AU/CA | 2019-12-20 |
+| New Document: Petroleum measurement tables | 2 CD | TC 8/p 7 | JP | 2019-12-19 |
+| New Document: Pipe provers for testing measuring systems for liquids | 2 CD | TC 8/p 8 | JP | 2019-12-19 |
+| Revision of OIML D 5: Principles for the establishment of hierarchy schemes for measuring instruments | 3 CD | TC 4/p 2 | SK | 2019-12-17 |
+| Revision of OIML D 1: National Metrology Systems - Developing the institutional and legislative framework | 1 CD | CEEMS/p 1 | CEEMS AG | 2019-12-03 |
+| Revision of OIML R 126: Evidential breath alcohol analyzers | 2 CD | TC 17/SC 7/p 3 | DE+FR | 2019-10-10 |
+| Revision of OIML R 16-2: R yyy: Non-invasive automatic sphygmomanometers | 2 CD | TC 18/SC 1/p 2 | CN | 2019-09-27 |
+| Revision of OIML R 16-1: R xxx: Non-invasive non-automatic sphygmomanometers | 3 CD | TC 18/SC 1/p 1 | CN | 2019-09-27 |
+| New Recommendation: Continuous totalizing automatic weighing instruments of the arched chute type | 3 CD | TC 9/SC 2/p 9 | UK | 2019-08-26 |
+| Revision of OIML D 30: Guide for the application of ISO/IEC 17025 to the assessment of Testing Laboratories involved in legal metrology | 1 CD | OIML-CS/SC 7/p 1 | BIML | 2019-06-09 |
