@@ -9,12 +9,6 @@ lang: en
 section: evolutions
 kind: article
 era: digital-pdf
-pages:
-  from: 15
-  to: 19
-pdf_pages:
-  from: 16
-  to: 20
 figures: []
 source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false

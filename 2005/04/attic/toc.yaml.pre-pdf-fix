@@ -1,0 +1,276 @@
+schema_version: 1
+id: 2005-04
+pubid: OIML Bulletin 2005-04
+dir: 2005/04
+era: digital-pdf
+volume: XLVI
+issue_number: '4'
+published: 2005-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_oct_2005.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2005-04-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2005-04-02
+  slug: an-indirect-gravimetric-calibration-technique-for-the
+  title: An indirect gravimetric calibration technique for the verification of fuel
+    dispenser narrow neck test measures
+  authors:
+  - Giuseppe Ardimento, Rosario Gaudiosi, Silvana Iovieno, Liliana Smeraldo, Marco
+    Dell’Isola
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-an-indirect-gravimetric-calibration-technique-for-the.md
+- seq: 3
+  pubid: OIML Bulletin 2005-04-03
+  slug: main-factors-influencing-the-uncertainty-of-cereal
+  title: Main factors influencing the uncertainty of cereal moisture measurement -
+    George Victor Ionescu and Ion. M. Popescu
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-main-factors-influencing-the-uncertainty-of-cereal.md
+- seq: 4
+  pubid: OIML Bulletin 2005-04-04
+  slug: 12th-metrology-congress
+  title: 12th Metrology Congress
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-12th-metrology-congress.md
+- seq: 5
+  pubid: OIML Bulletin 2005-04-05
+  slug: modernization-of-legal-metrology-in-germany
+  title: Modernization of legal metrology in Germany
+  authors:
+  - Wilfried Schulz
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-modernization-of-legal-metrology-in-germany.md
+  title_en: Modernization of legal metrology in Germany
+- seq: 6
+  pubid: OIML Bulletin 2005-04-06
+  slug: 40th-ciml-meeting
+  title: ■ 40th CIML Meeting
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-40th-ciml-meeting.md
+  title_en: ■ 40th CIML Meeting
+- seq: 7
+  pubid: OIML Bulletin 2005-04-07
+  slug: opening-addresses-awards-meeting-account-photos
+  title: Opening addresses; Awards; Meeting account; Photos
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-opening-addresses-awards-meeting-account-photos.md
+- seq: 8
+  pubid: OIML Bulletin 2005-04-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update.md
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 2005-04-09
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2005.05 -
+    2005.07'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 45
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 10
+  pubid: OIML Bulletin 2005-04-10
+  slug: oiml-tc-8-sc-8-meeting
+  title: OIML TC 8/SC 8 Meeting
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 49
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-oiml-tc-8-sc-8-meeting.md
+- seq: 11
+  pubid: OIML Bulletin 2005-04-11
+  slug: application-of-iso-iec-17025-2005-to-peer-assessments
+  title: Application of ISO/IEC 17025:2005 to peer assessments
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 50
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-application-of-iso-iec-17025-2005-to-peer-assessments.md
+- seq: 12
+  pubid: OIML Bulletin 2005-04-12
+  slug: overview-of-the-present-status-of-the-standards-referred
+  title: Overview of the present status of the standards referred to in OIML D 11
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-overview-of-the-present-status-of-the-standards-referred.md
+- seq: 13
+  pubid: OIML Bulletin 2005-04-13
+  slug: general-requirements-for-electronic-measuring-instruments
+  title: General requirements for electronic measuring instruments (2004)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 51
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-general-requirements-for-electronic-measuring-instruments.md
+- seq: 14
+  pubid: OIML Bulletin 2005-04-14
+  slug: pattern-compliance-or-conformity-to-type
+  title: Pattern compliance - or conformity to type
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 55
+    to: 55
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-pattern-compliance-or-conformity-to-type.md
+  title_en: Pattern compliance - or conformity to type
+- seq: 15
+  pubid: OIML Bulletin 2005-04-15
+  slug: 55th-cecip-general-assembly
+  title: 55th CECIP General Assembly
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 56
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-55th-cecip-general-assembly.md
+- seq: 16
+  pubid: OIML Bulletin 2005-04-16
+  slug: new-members-oiml-meetings-committee-drafts-received-by-the
+  title: New Members; OIML Meetings; Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 60
+    to: 62
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-new-members-oiml-meetings-committee-drafts-received-by-the.md
+edge_cases:
+  multi_article_pages:
+  - page: 51
+    seqs:
+    - 12
+    - 13
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -3,18 +3,14 @@ pubid: OIML Bulletin 2014-03-01
 issue: 2014/03
 seq: 1
 title: The application of "In-Service Testing" of domestic type gas and electricity
-  meters in the UK Leighton Burgess and David Moorhouse
-authors: []
+  meters in the UK
+authors:
+- Leighton Burgess
+- David Moorhouse
 lang: en
 section: technique
 kind: article
 era: digital-pdf
-pages:
-  from: 5
-  to: 8
-pdf_pages:
-  from: 6
-  to: 9
 figures:
 - file: figures/fig-p009-01.png
   page: 9
@@ -23,8 +19,15 @@ figures:
   - 2003.0
   - 802.0
   - 2424.0
-  width_px: 278
-  height_px: 351
+  width_px: 206
+  height_px: 264
+  extraction_method: embedded_xobject
+  pixel_width: 206
+  pixel_height: 264
+  effective_dpi: 149.84
+  source_pixel_width: 206
+  source_pixel_height: 264
+  source_dpi: 149.84
 - file: figures/fig-p009-02.png
   page: 9
   bbox:
@@ -32,8 +35,15 @@ figures:
   - 2002.0
   - 1612.0
   - 2424.0
-  width_px: 277
-  height_px: 352
+  width_px: 205
+  height_px: 265
+  extraction_method: embedded_xobject
+  pixel_width: 205
+  pixel_height: 265
+  effective_dpi: 149.72
+  source_pixel_width: 205
+  source_pixel_height: 265
+  source_dpi: 149.72
 source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---

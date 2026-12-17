@@ -8,13 +8,23 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 36
-  to: 41
-pdf_pages:
-  from: 37
-  to: 42
-figures: []
+figures:
+- file: figures/fig-p037-01.png
+  page: 37
+  bbox:
+  - 261.0
+  - 1042.0
+  - 1817.0
+  - 1770.0
+  width_px: 1945
+  height_px: 910
+  extraction_method: scan_native_render
+  pixel_width: 1945
+  pixel_height: 910
+  effective_dpi: 300.0
+  source_pixel_width: 1945
+  source_pixel_height: 910
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
@@ -88,6 +98,18 @@ Système simplifie les processus d’approbation de type pour les constructeurs 
 Système de Certificats OIML:
 Certificats enregistrés 2007.08–2007.10
 Informations à jour (y compris le B 3): www.oiml.org
+OIML Certificate System:
+Certificates registered 2007.08–2007.10
+Up to date information (including B 3): www.oiml.org
+ Issuing Authority / Autorité de délivrance
+Netherlands Measurement Institute (NMi)
+Certin B.V., The Netherlands
+R60/2000-NL1-02.02
+Type 0765 (Class C)
+Mettler-Toledo Inc., 150 Accurate Way,
+Inman, SC 29349, USA
+
+![](../figures/fig-p037-01.png)
 
 Issuing Authority / Autorité de délivrance
 Physikalisch-Technische Bundesanstalt (PTB),

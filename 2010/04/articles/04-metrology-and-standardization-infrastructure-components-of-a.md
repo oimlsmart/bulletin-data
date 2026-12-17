@@ -9,12 +9,6 @@ lang: en
 section: evolutions
 kind: article
 era: digital-pdf
-pages:
-  from: 8
-  to: 13
-pdf_pages:
-  from: 9
-  to: 14
 figures:
 - file: figures/fig-p012-01.png
   page: 12
@@ -23,8 +17,15 @@ figures:
   - 289.0
   - 1651.0
   - 2359.0
-  width_px: 1286
-  height_px: 1725
+  width_px: 1389
+  height_px: 1878
+  extraction_method: embedded_xobject
+  pixel_width: 1389
+  pixel_height: 1878
+  effective_dpi: 216.0
+  source_pixel_width: 1389
+  source_pixel_height: 1878
+  source_dpi: 216.0
 source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---

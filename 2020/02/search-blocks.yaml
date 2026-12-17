@@ -6,7 +6,7 @@ authoritative: true
 link_level: article
 banner_required: false
 pagefind_weight: 1.0
-block_count: 15
+block_count: 45
 blocks:
 - page: 0
   text: 'OIML
@@ -2423,4 +2423,3502 @@ blocks:
     guarantee compliance with these rules, DL technology
 
     in the form of a blockchain is utilized, i.e. every event or'
+  page_mapped: true
+- page: 16
+  text: '15
+
+    relevance to the verification process. This variant can be
+
+    described as a hybrid approach between verifiability and
+
+    privacy.
+
+    VI Current demonstrator state
+
+    Based on the design decisions detailed above, we
+
+    developed a first demonstrator of such an information
+
+    system, which was presented at last year’s EMC
+
+    consortium meeting (see Figure 3). An advanced version
+
+    implementing a number of improvements will be ready
+
+    for test deployment to interested stakeholders sometime
+
+    this year and is going to be demonstrated at our
+
+    consortium meeting in May 2020.
+
+    VII Conclusion
+
+    We showed that our consortial platform setting is a new
+
+    challenge and we developed an appropriate solution for
+
+    it. Some design decisions are cascading (see Figure 4),
+
+    as data locality implies different requirements for all the
+
+    following decisions. We described our solution that
+
+    satisfies all the given requirements, including data
+
+    locality, data integration, a platform trust anchor and
+
+    tamper-proof logging with an emphasis on privacy
+
+    issues.
+
+    laundries”, that allow multiple users to mix their
+
+    transactions, thus obfuscating transaction history.
+
+    Ethereum is working on implementing zeroknowledge succinct non-interactive arguments
+    of
+
+    knowledge (zkSNARKs) in their blockchain, e.g.
+
+    ZoKrates [26]. Based on zero-knowledge proofs, this
+
+    technology allows verification of computations,
+
+    without knowing the actual content of the computation. The same technology is
+    applied in Zcash, a
+
+    blockchain with a focus on zkSNARKs to allow
+
+    “shielded” transactions.
+
+    Monero is implementing RingCT [27], a technology
+
+    based on ring signatures. A ring signature proves that
+
+    the signer’s private key corresponds to one of a set of
+
+    public keys without identifying the specific key.
+
+    Hyperledger Fabric [28] is a permissioned blockchain
+
+    that solves the privacy issue by introducing channels
+
+    that hide the transactions from all peers that are not
+
+    members of the channel the transactions are posted
+
+    to. Only peers participating in the channel can see and
+
+    verify the content of the transactions.
+
+    Preserving privacy in public ledgers is a difficult
+
+    task, since a majority of the network is required to verify
+
+    all transactions to prevent attacks such as doublespending. A general solution
+    to the problem are zeroknowledge proofs. However, the current implementations
+    are still in an early development stage and require
+
+    a lot of resources in deployment [29]. Ethereum is also
+
+    working on implementing zkSNARKs in their blockchain, but due to the Turing-complete
+    virtual machine
+
+    behind the blockchain, the process is even more
+
+    resource-intensive compared to using a zkSNARK for
+
+    specific tasks, as is done in Zcash.
+
+    Preserving privacy on permissioned blockchains on
+
+    the other hand can often be simplified, since the
+
+    participating nodes are more trustworthy.
+
+    Design decision: privacy vs verifiability: Privacy on DLs is
+
+    always based on encryption. Different technologies can
+
+    be applied, resulting in different levels of transparency.
+
+    Ring signatures can be implemented to obfuscate the
+
+    identity in a group or simple symmetric encryption to
+
+    enable only the key owners to see and verify the
+
+    respective transactions. The latter can be used in a
+
+    scheme where consensus is only established if every
+
+    single owner of a group of symmetric key owners has
+
+    signed a transaction encrypted with that key. This could
+
+    be described as an undisclosed ledger. The ideal solution
+
+    would be a low-cost and fast zero-knowledge proof,
+
+    enabling every node to verify every transaction without
+
+    reading the actual content. Applied to our use case: if a
+
+    party e.g. proposes a transaction to delete a file, the
+
+    current verifier only needs to evaluate the fact that no
+
+    other party has an active lock on that file. The identities
+
+    of those involved and the content of the file itself bear no Fig. 3 First demonstrator
+    of the described system approach'
+  page_mapped: true
+- page: 17
+  text: 'References
+
+    [1] OIML, “General requirements for software controlled measuring instruments
+    (OIML D 31), edition 2008,” 2008, last seen:
+
+    2019. [Online]. Available: https://www.oiml.org/en/files/pdf_d/d031-e08.pdf
+
+    [2] WELMEC, “WELMEC 7.2 Software Guide (Measuring Instruments Directive 2014/32/EU),”
+    2015, last seen: 2019.
+
+    [Online]. Available: https://www.welmec.org/documents/guides/72
+
+    [3] European Parliament, “DIRECTIVE 2014/32/EU OF THE EUROPEAN PARLIAMENT AND
+    OF THE COUNCIL of 26
+
+    February 2014 on the Harmonisation of the Laws of the Member States Relating to
+    the Making Available on the Market of
+
+    Measuring Instrument,” 2014, last seen: 2019. [Online]. Available: https://eur-lex.europa.eu/legal-content/
+
+    EN/TXT/PDF/?uri=CELEX:32014L0032&from=EN
+
+    16
+
+    this paper give an overview of what technologies we
+
+    consider appropriate for a consortial platform. There is
+
+    still a lot of room for deciding which specific
+
+    implementations are the most efficient. An evaluation of
+
+    existing and comparable solutions is required in order to
+
+    decide which implementations can be applied to our
+
+    scenario. -
+
+    Designing an IIS for a consortial platform is a
+
+    relevant task for various other scenarios in the industry.
+
+    Combining the varying interests of different
+
+    stakeholders in a system that implements immutable
+
+    logging of processes to be available as legal proof can be
+
+    applied to areas such as healthcare, insurance policies,
+
+    and similar scenarios. The design decisions presented in
+
+    Fig. 4 All design options we identified and the choices we made (red bar).
+
+    Dependencies among decisions are indicated by a chain linking the items.'
+  page_mapped: true
+- page: 18
+  text: '17
+
+    [4] J. Gauck, “Gesetz über das Inverkehrbringen und die Bereitstellung von Messgeräten
+    auf dem Markt, ihre Verwendung
+
+    und Eichung sowie über Fertigpackungen (Mess- und Eichgesetz - MessEG),” 2013,
+    last seen: 2019. [Online]. Available:
+
+    https://www.gesetze-im-internet.de/messeg/ BJNR272300013.html
+
+    [5] Physikalisch-Technische Bundesanstalt (PTB), Working Group Metrological Software,
+    2020, last seen: 2019. [Online].
+
+    Available: https://www.ptb.de/cms/en/ptb/fachabteilungen/abt8/fb-85/ag-851. html#maincontent_informationen_header
+
+    [6] F. Thiel, M. Esche et al., “A digital quality infrastructure for Europe: The
+    European metrology cloud,” PTB-Mitteilungen.
+
+    Volume 127, pp. Issue 4, Page 83 to 97 0030–834, 2017, iSSNX.
+
+    [7] M. Stonebraker, “Big Data, Disruption and the 800-pound Gorilla in the Corner,”
+    2018. [Online]. Available:
+
+    http://web.stanford.edu/class/ ee380/Abstracts/160601-slides.pdf
+
+    [8] P. Ziegler and K.R. Dittrich, Data Integration — Problems, Approaches, and
+    Perspectives. Berlin, Heidelberg: Springer
+
+    Berlin Heidelberg, 2007, pp. 39–58. [Online]. Available: https://doi.org/10. 1007/978-3-540-72677-7_3
+
+    [9] D. Abadi, “Consistency Tradeoffs in Modern Distributed Database System Design:
+    CAP is Only Part of the Story,”
+
+    Computer, vol. 45, no. 2, pp. 37–42, Feb 2012.
+
+    [10] M. Stonebraker, S. Madden et al., “The End of an Architectural Era: (It’s
+    Time for a Complete Rewrite),” in Proceedings of
+
+    the 33rd International Conference on Very Large Data Bases, ser. VLDB ’07. VLDB
+    Endowment, 2007, p. 1150–1160.
+
+    [11] Z. Abedjan, L. Golab, and F. Naumann, “Profiling relational data: a survey,”
+    The VLDB Journal, vol. 24, no. 4, pp. 557–581,
+
+    Aug 2015. [Online]. Available: https://doi.org/10.1007/s00778-015-0389-y
+
+    [12] P. Kocher, D. Genkin et al., “Spectre Attacks: Exploiting Speculative Execution,”
+    arXiv e-prints, p. arXiv:1801.01203, Jan
+
+    2018.
+
+    [13] M. Lipp, M. Schwarz et al., “Meltdown,” 2018.
+
+    [14] “CVE-2017-15361.” Available from MITRE, CVE-ID CVE-2017-15361., Oct. 16 2017.
+    [Online]. Available:
+
+    https://www.cvedetails.com/ cve/CVE-2017-15361/
+
+    [15] “CVE-2017-5689.” Available from MITRE, CVE-ID CVE-2017-5689., Feb. 1 2017.
+    [Online]. Available:
+
+    https://cve.mitre.org/cgi-bin/cvename. cgi?name=CVE-2017-5689
+
+    [16] C. Kallenberg, X. Kovah et al., “Extreme privilege escalation on windows
+    8/uefi systems.” 2014. [Online]. Available:
+
+    https://www.blackhat.com/docs/us-14/materials/ us-14-Kallenberg-Extreme-Privilege-Escalation-On-Windows8-UEFISystems.
+
+    [17] P. Koppe, B. Kollenda et al., “Reverse engineering x86 processor microcode,”
+    in 26th USENIX Security Symposium
+
+    (USENIX Security 17). Vancouver, BC: USENIX Association, Aug. 2017, pp. 1163–1180.
+    [Online]. Available:
+
+    https://www.usenix.org/conference/ usenixsecurity17/technical-sessions/presentation/koppe
+
+    [18] F. Alliance, “FIDO Specifications,” 2019, last seen: 2020. [Online]. Available:
+
+    https://fidoalliance.org/specifications/download/
+
+    [19] W3C, “WebAuthn Specification,” 2019, last seen: 2020. [Online]. Available:
+    https://www.w3.org/TR/webauthn/
+
+    [20] J. M. Murugiah Souppaya and K. Scarfone, “Application Container Security
+    Guide,” NIST Special Publication, pp.
+
+    800–190, 2017. [Online]. Available: http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.
+    pdf, September2017
+
+    [21] B. Laurie, “Network forensics,” Queue, vol. 2, no. 4, p. 50–56, Jun. 2004.
+    [Online]. Available:
+
+    https://doi.org/10.1145/1016978.1016982
+
+    [22] L. Aniello, R. Baldoni et al., “A prototype evaluation of a tamper-resistant
+    high performance blockchain-based transaction
+
+    log for a distributed database,” in 2017 13th European Dependable Computing Conference
+    (EDCC), Sep. 2017, pp. 151–154.
+
+    [23] F. Arute, K. Arya et al., “Quantum supremacy using a programmable superconducting
+    processor,” Nature, vol. 574, pp.
+
+    505–510, 10 2019.
+
+    [24] D. J. Bernstein, Introduction to post-quantum cryptography. Berlin, Heidelberg:
+    Springer Berlin Heidelberg, 2009, pp. 1–
+
+    14. [Online]. Available: https://doi.org/10.1007/978-3-540-88702-7_1
+
+    [25] S. Nakamoto, “Bitcoin: A peer-to-peer electronic cash system,”,” 2008. [Online].
+    Available: http://bitcoin.org/bitcoin.pdf
+
+    [26] J. Eberhardt and S. Tai, “Zokrates - scalable privacy-preserving offchain
+    computations,” in 2018 IEEE International
+
+    Conference on Internet of Things (iThings) and IEEE Green Computing and Communications
+    (GreenCom) and IEEE Cyber,
+
+    Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData), July 2018,
+    pp. 1084–1091.
+
+    [27] S. Noether, “Ring signature confidential transactions for monero,” 2015,
+    https://eprint.iacr.org/2015/1098.
+
+    [28] E. Androulaki, A. Barger et al., “Hyperledger Fabric: A Distributed Operating
+    System for Permissioned Blockchains,” in
+
+    Proceedings of the Thirteenth EuroSys Conference, ser. EuroSys ’18. New York,
+    NY, USA: Association for Computing
+
+    Machinery, 2018. [Online]. Available: https://doi.org/10.1145/3190508.3190538
+
+    [29] E. C. Company, “Cultivating Sapling: Faster Zk-SNARKs,” 2017. [Online]. Available:
+    https://blog.z.cash/cultivating-saplingfaster-zksnarks
+
+    [30] S. Gilbert, N. Lynch, “Brewer’s Conjecture and the Feasibility of Consistent,
+    Available, Partition-Tolerant Web Services” in
+
+    SIGACT News, June 2002, pp. 51-99, doi = 10.1145/564585.564601
+
+    [31] “Digital transformation of legal metrology - The European Metrology Cloud”.
+    OIML Bulletin, vol. LIX, January 2018,
+
+    pp. 10-21)'
+  page_mapped: true
+- page: 19
+  text: '1 Introduction
+
+    Trade involving weights and measures is responsible for
+
+    a significant part of all countries’ GDP. Deviations
+
+    caused by aggregate values of measurements along a
+
+    product supply chain may cause significant distortions
+
+    to the economy. The monetary unit associated with this
+
+    market asymmetry implies financial losses to the
+
+    economy. Studies conducted by several nations have
+
+    demonstrated the relevance of products whose value is
+
+    based on measurements in both local and global
+
+    markets [1–3].
+
+    Legal metrology is responsible for applying
+
+    regulations to measuring instruments that impact both
+
+    the economy and society [4], establishing requirements
+
+    such as maximum permissible errors (MPE) in order to
+
+    provide the necessary accuracy for fair exchange,
+
+    maintaining trade-related measurement errors within
+
+    acceptable levels, and thus assuring confidence in the
+
+    market [5].
+
+    In the 19th century, Charles Babbage [6] realized
+
+    that the transaction costs also include a cost element
+
+    integrated in the final price of verifying the “goodness”
+
+    of what the consumer is purchasing. In trade metrology
+
+    these costs involve the legal metrology activities conducted by the State, such
+    as verifications and surveillance. Products and services related to weights and
+
+    measures are vital to any economy, for example, the
+
+    production and distribution of electricity, whose
+
+    infrastructure corresponds to one of the three highest
+
+    impacting infrastructures in the UK GDP [7].
+
+    Moreover, society and other institutions demand that
+
+    rational use is made of national resources to justify the
+
+    budget applied in legal metrology, and so it is vital to be
+
+    able to quantitatively evaluate the benefit component of
+
+    legal metrological control [8]. Additionally, the impact of
+
+    metrology and measurement technologies are not well
+
+    known, so the budget allocated to research in the field is
+
+    under constant pressure [9]. The economic distortion
+
+    due to measurement deviations can impact the economy
+
+    in both international trade, where deviations in
+
+    standards between the exporter and the importer can
+
+    cause asymmetry, and also the domestic market, where
+
+    the deviation cause a distortion between the buyer and
+
+    the seller, leading to financial losses.
+
+    Such distortion in the economy has been exhaustively studied by laureate economists
+    such as Arrow,
+
+    Akerlof, Spence, Rothschild and Stiglitz [10–14]. In legal
+
+    metrology the study of economic distortion caused by
+
+    inaccuracy of measuring instruments in the market has
+
+    been investigated by studies conducted by Stiefel [8],
+
+    Birch [15] and Usuda and Henson [16]; nevertheless, a
+
+    consolidated model to evaluate the impact of legal
+
+    metrology in the economy is an open issue [17]. A series
+
+    of models are under constant development with the aim
+
+    of having more accurate models to evaluate the impact
+
+    on the economy.
+
+    The Input-Output Model (“I-O Model”), developed by
+
+    Wassily Leontief allows the interconnections among the
+
+    various sectors of economy to be identified due to the
+
+    relation between the output of a sector and the input to
+
+    other sectors of the economy [18]. The idea of the model
+
+    is to consider that deviation in an input also affects the
+
+    interdependent areas on that input, generating a chain
+
+    reaction throughout the sectors which influences the
+
+    whole economy, since the sectors are all interconnected.
+
+    For example, a deviation in the fuel sector affects not
+
+    only the final users, but also all transportation services
+
+    based on fuel. This model has been widely used in a
+
+    range of studies such as oil production, water
+
+    consumption, energy, and CO2 emissions [19–22]. One of
+
+    the main aspects of the model is that it is possible to see
+
+    how the change in one demand affects the entire
+
+    economy.
+
+    While most of the literature that aims to estimate the
+
+    impact of metrology on the economy presents
+
+    theoretical studies, surveys and test cases using
+
+    secondary indicators such as the number of patents,
+
+    expenditure and costs for certification, as already
+
+    reviewed in the paper entitled “Measuring the benefit of
+
+    legal metrology to place it in the National Quality Infrastructure” [23], there
+    are no consolidated models that
+
+    can be applied to every economy in order to identify the
+
+    losses due to measurement deviations in the market,
+
+    allowing comparisons among countries.
+
+    ECONOMIC DISTORTION
+
+    An Input-Output approach
+
+    to evaluate economic
+
+    distortion in trade
+
+    metrology
+
+    BRUNO AMADO RODRIGUES FILHO1
+
+    MARCOS TREVISAN VASCONCELLOS1
+
+    RODRIGO FRANCO GONÇALVES2,
+
+    1 National Institute of Metrology,
+
+    Quality and Technology, Legal Metrology
+
+    Directory, Rio de Janeiro, Brazil
+
+    2 Production Engineering Department,
+
+    Polytechnic School,
+
+    University of São Paulo, Brazil
+
+    18'
+  page_mapped: true
+- page: 20
+  text: '19
+
+    the product output is represented by the final demand
+
+    of products F plus the intermediate consumption of
+
+    industries U, as seen in (1) [27]. V is the productions
+
+    matrix, representing the production for each sector. The
+
+    aggregated products in the sectors are represented by g,
+
+    as shown in (2):
+
+    q = U + F (1)
+
+    g = V (2)
+
+    The basic definitions of the model are given in (3)
+
+    and (4):
+
+    U = B ⋅ g (3)
+
+    V = D ⋅ q (4)
+
+    where represents the product by industry use coefficient
+
+    matrix and the industry by product use coefficient
+
+    matrix. Using (1), (2), (3) and (4), the product output
+
+    and the industry output are given by (5) and (6),
+
+    respectively:
+
+    q = B ⋅ g + F (5)
+
+    g = D ⋅ q (6)
+
+    Combining (5) and (6), the I-O Model is represented
+
+    by (7), where I represents the identity matrix:
+
+    q = [I − B ⋅ D]-1 ⋅ F (7)
+
+    Equation 7 represents the fact that the industry
+
+    output is dependent on the final demand for products.
+
+    The inverse Leontief matrix [I − B ⋅ D]-1 represents
+
+    the interdependence between final demand and the
+
+    industry output matrices. The matrix [B ⋅ D] represents
+
+    the product by the product coefficient matrix. The sum
+
+    of the industry output p is represented in (8):
+
+    (8)
+
+    2.2 An approach to measuring economic distortion
+
+    The I-O analysis shows production related to the
+
+    economy, considering the intermediate consumption by
+
+    the productive sectors and the final demand. The
+
+    proposed model considers that consumers are not only
+
+    represented by the final demand, but also by industry,
+
+    responsible for producing goods to the final demand as
+
+    well as inputs to other productive processes.
+
+    Then, trade is also represented when an industry
+
+    purchases inputs to its process, and during this commercial transaction distortions
+    are also involved. This
+
+    aspect represents the goal of the Leontief analysis and it
+
+    is incorporated into our model when a measurement
+
+    distortion d is applied to the matrices that represent
+
+    either the intermediate consumption of industries U and
+
+    The objective of the present study is to introduce a
+
+    formulation based on the I-O Model to compute the
+
+    economic distortion due to measurement errors of
+
+    instruments used in the market, considering how an
+
+    individual distortion in one economic sector or product
+
+    propagates throughout the various productive sectors
+
+    and thus affects the entire economy. Thus, the goal is to
+
+    use a very consolidated economic model, providing a
+
+    robust database, contributing to the state of art once it
+
+    incorporates the interconnection of the productive
+
+    sector to the economy, since a deviation due to a
+
+    measurement error in one input will affect an output in
+
+    other sectors. The simulation uses the Brazilian I-O
+
+    matrix and was conducted in key sectors of the Brazilian
+
+    economy (fuel, utilities and commodities), in order to
+
+    obtain economic distortion curves based on the
+
+    measurement deviation or measurement error.
+
+    2 Methodology
+
+    2.1 The I-O Model
+
+    The present research was based on the I-O Leontief
+
+    static analysis, detailed in this section. We propose a
+
+    formulation to measure economic distortion, introducing a percentage deviation
+    d, representing a
+
+    measurement deviation, using the classical I-O Model.
+
+    For simplicity, we used only positive deviations.
+
+    Afterwards, the approach was applied to certain key
+
+    products representing major economic sectors: commodities, fuel and utilities.
+    For that, we used the 2015
+
+    Brazilian I-O Tables, published by the Brazilian Institute
+
+    of Geography and Statistics. Finally, simulations were
+
+    conducted using the Scilab version 5.5.2 software. It is
+
+    also worth noting that results were displayed in USD,
+
+    which allowed comparisons among countries. The
+
+    exchange rate is 1.000 USD = 3.3315 BRL, representing
+
+    the average exchange rate in 2015 [24].
+
+    The I-O Model was developed by the Russian economist Leontief, professor at Harvard,
+    during the 1960’s.
+
+    Leontief was awarded the 1973 Nobel Prize for
+
+    Economics for his development of the I-O Model. The
+
+    model was based on the general equilibrium theory by
+
+    Léon Walras [25] and on the assumption that
+
+    production processes are connected, and the findings
+
+    occur whenever the output of one process becomes the
+
+    input to another [18]. This interdependence is
+
+    represented in a matrix equation system, where the
+
+    outputs of processes are represented by the lines, and
+
+    the inputs are represented by the columns. The goal of
+
+    the I-O analysis is to describe economic reality as closely
+
+    as possible [26]. The more basic form of the I-O Model,
+
+    using the industry technology assumption, states that'
+  page_mapped: true
+- page: 21
+  text: '20
+
+    important product in one economy may not be relevant
+
+    to another. Since the formulation is based on the I-O
+
+    Model, the economic distortion can be simulated only
+
+    for those products that are represented as an element in
+
+    the matrix and may be difficult to compare for different
+
+    countries in some specific areas. Another aspect is the
+
+    fact that the model only computes the economic impact
+
+    in monetary units, therefore intangible characteristics
+
+    provided by legal metrology control such as security,
+
+    health and environmental aspects are not considered in
+
+    this formulation.
+
+    2.4 Case study
+
+    The analysis of the economics of trade metrology was
+
+    conducted using the latest I-O report data published by
+
+    the Brazilian Institute of Geography and Statistics,
+
+    representing the economy in 2010 [28]. Resources
+
+    consumed by the production processes U, the demand F,
+
+    the production by product q and the technical
+
+    coefficient matrix D were used as an approach to the
+
+    model.
+
+    Different key products were selected in order to
+
+    understand how a measurement deviation in a product
+
+    would affect the whole economy. The products were
+
+    selected in line with their impact on the Brazilian
+
+    economy, as shown in Table 1. The deviations were set
+
+    from 0.5 % to 10 % in order to obtain the economic
+
+    distortion curve for each product.
+
+    Table 1 Products simulated to compute the economic distortion
+
+    In order to identify the impact curve for each
+
+    product individually, the matrices d ⋅ F and d ⋅ U were
+
+    obtained for the k − th product according to (10) and
+
+    (11). For the Brazilian I-O matrix, m = 127 and n = 67.
+
+    The Scilab version 5.5.2 software was used to simulate
+
+    the economic distortion of the products shown in
+
+    Table 1. The code is shown in Figure 1.
+
+    The algorithm developed considers the given
+
+    matrixes D, q, Un and Fn. For systems where D is not
+
+    given, it can also be easily computed according to (4).
+
+    It is also worth noting that the coefficient matrix B is
+
+    dependent on the distortion d, differently to D.
+
+    the final demand of products F. Both matrices are given
+
+    in monetary units and represent the amount of money
+
+    spent by the productive sectors and the final consumer.
+
+    Here, the deviation d is applied to whichever product
+
+    represents the average error of the measuring instruments used in the sector,
+    aggregating not only
+
+    systematic errors, but also external factors that may
+
+    affect a measurement such as weather conditions,
+
+    operator expertise and others. The deviation applied to
+
+    U and F is represented in (9):
+
+    q’ = d ⋅ U + d ⋅ F (9)
+
+    Consequently, the I-O Model with the d matrix is
+
+    represented by (10), where g’ represents the industry
+
+    output considering the deviation. The elements of the
+
+    matrices d ⋅ U and d ⋅ F can be represented by (10),
+
+    applying a deviation d to the k − th element:
+
+    (10)
+
+    (11)
+
+    Consequently, the I-O Model with the d matrix is
+
+    represented by (12), where g’ represents the industry
+
+    output considering the distortion of the deviations:
+
+    q’ = [I − B’ ⋅ D]-1 ⋅ F’ (12)
+
+    The sum of industrial output considering the
+
+    distortion d, p’ is representing by (13):
+
+    (13)
+
+    Finally, the economy distortion due to measurement
+
+    errors in the proposed model is given by the difference
+
+    between the sum of the production vectors p and p’, as
+
+    shown in (14):
+
+    (14)
+
+    2.3 Limitation of the model
+
+    Products and sectors are inserted into the I-O table
+
+    according to their relevance to the local economy, so an'
+  page_mapped: true
+- page: 22
+  text: '21
+
+    other sensitive area that can spread extra costs to the
+
+    production sector processes. Related to grain
+
+    production, errors in soybean measurement represent
+
+    higher costs to industry than for coffee, for example,
+
+    mainly due to the use of soybean in a longer production
+
+    chain than coffee.
+
+    4 Conclusion
+
+    The proposed model using distortion applied to the
+
+    Leontief I-O Model allowed the economic distortion due
+
+    to measurement errors to be determined in products
+
+    whose value is based on measurements subject to legal
+
+    metrology requirements.
+
+    The goal of the proposed model is to compute all the
+
+    interconnections in each sector of the economy, thus
+
+    allowing the economic distortion in the whole economy
+
+    to be evaluated. It also shows that the model is
+
+    appropriate to national economies once the intermediate processes besides the
+    final demand are
+
+    considered when measuring the economic distortion
+
+    due to deviations. Another contribution is the use of the
+
+    model to identify those products that demand more
+
+    accurate metrological control, resulting in better
+
+    formulation of metrology policies and budgets.
+
+    The resulting economic distortion shows the
+
+    importance of ensuring that an adequate national
+
+    3 Results and discussion
+
+    A linear feature curve, as seen in Figure 1 (R2), was
+
+    obtained for each product, given the economic
+
+    distortion as a function of the deviation. Additionally,
+
+    Table 2 shows the economic distortion for all the
+
+    simulations carried out. Electricity, gas and utilities are
+
+    displayed as a single product as well as Water, sewerage
+
+    and waste management, representing a single element in
+
+    the Brazilian I-O Matrix. The linear dependence is also
+
+    given in Table 3.
+
+    Electricity, gas and utilities have the greatest impact
+
+    amongst all the simulated products, followed by diesel,
+
+    biodiesel, gasoline, soybean, ethanol and other biofuels,
+
+    water, sewerage and waste management, corn, and finally
+
+    coffee.
+
+    Identifying economically relevant products is an
+
+    important aspect of the proposed model, allowing the
+
+    national governments to strategically allocate resources
+
+    to those products that have more influence on the local
+
+    economy, enhancing legal metrology control and
+
+    consequently national competitiveness as well as fair
+
+    competition at the national level, reducing losses due to
+
+    measurement errors.
+
+    As can be seen from Figure 2, costs for electricity, gas
+
+    and utilities suffer a high impact from measurement
+
+    errors, that can spread along the whole production
+
+    chain linked to them. Diesel and biodiesel represent
+
+    Figure 1 Scilab code simulating the economic distortion'
+  page_mapped: true
+- page: 23
+  text: '22
+
+    Table 2 Economic distortion for each simulated values and product
+
+    Table 3 Linear approaches for each product'
+  page_mapped: true
+- page: 24
+  text: '23
+
+    Figure 2 Linear curve representing the ED as a function of the deviations for
+    each product
+
+    [2] Sanders R. Why do we regulate measuring instruments
+
+    used for trade. OIML Bulletin 2011; LII: 13–15.
+
+    [3] Swann P. The economics of metrology and measurement.
+
+    United Kingdom: National Measurement Office.
+
+    [4] OIML. International Vocabulary of Metrology: Basic and
+
+    General Concepts and Associated Terms (VIM). BIPM,
+
+    Bureau International des Poids et Mesures, 2012.
+
+    [5] Birch J. Economic and social benefits of legal metrology.
+
+    OIML Bulletin 2004; XLV: 10–13.
+
+    [6] Babbage C. On the Economy of Machinery and
+
+    Manufactures. London: Charles Knight Pall Mall East,
+
+    1832.
+
+    [7] Kelly S, Tyler P, Crawford-Brown D. Exploring
+
+    Vulnerability and Interdependency of UK Infrastructure
+
+    Using Key-Linkages Analysis. Netw Spat Econ 2016; 16:
+
+    865–892.
+
+    [8] Stiefel SW. Management assistance for weights and
+
+    measures progress, measuring inaccuracy’s economic
+
+    distortion. In: Report of the ... National Conference on
+
+    Weights and Measures. The Bureau, 1973.
+
+    [9] Bowns S, Bradley I, Knee P, et al. Measuring the
+
+    economic benefits from R&D: improvements in the MMI
+
+    model of the United Kingdom National Measurement
+
+    System. Res Policy 2003; 32: 991–1002.
+
+    [10] Arrow K. The Limits of Organization. New York: W. W.
+
+    Nortorn, 1974.
+
+    [11] Akerlof GA. The Market for ‘Lemons’: Quality
+
+    Uncertainty and the Market Mechanism. Q J Econ 1970;
+
+    84: 488–500.
+
+    system is in place to control and monitor the
+
+    measurement deviations in view of the impact on the
+
+    economy of a single product. A linear dependence was
+
+    also observed between the economic distortion and the
+
+    measurement error, where the I-O simulations allow the
+
+    angular inclination of the curve to be obtained,
+
+    permitting the determination of which distortion on
+
+    measurements of products have more impact on the
+
+    economy. The model may also support national
+
+    regulations in order to set maximum permissible errors
+
+    according to economic distortion, or even distinct MPEs
+
+    for different segments of the production sector and the
+
+    final demand, in order to minimize losses to the
+
+    economy.
+
+    The main disadvantage of the model remains the fact
+
+    that not all products are represented in the I-O matrices,
+
+    for example in the utility sector product simulated,
+
+    where electricity, water, gas and sewerage are computed
+
+    as a single product for the Brazilian case.
+
+    References
+
+    [1] Birch J. Benefit of legal metrology for the economy and
+
+    society - A study for the International Committee of Legal
+
+    Metrology. Paris, France: International Organization of
+
+    Legal Metrology - OIML.'
+  page_mapped: true
+- page: 25
+  text: '[24] Institute of Applied Economic Research - IPEA,
+
+    http://www.ipeadata.gov.br/ExibeSerie.aspx?serid=31924
+
+    &module=M&chart=ChartsImage40417902344583176
+
+    (accessed 3 June 2020).
+
+    [25] Guilhoto J. Input-Output Analysis: Theory and
+
+    Foundations (Análise de Insumo-Produto: Teoria e
+
+    Fundamentos). SSRN Scholarly Paper ID 1900073,
+
+    Rochester, NY: Social Science Research Network,
+
+    https://papers.ssrn.com/abstract=1900073 (1 August
+
+    2011, accessed 5 May 2017).
+
+    [26] Davar E. LeontiefF and Walras: Input-Output and
+
+    Reality. Macerata, Italy, p. 12 p.
+
+    [27] Handbook of Input-output Table Compilation and
+
+    Analysis. UN, 1999.
+
+    [28] IBGE. IBGE | Biblioteca | Detalhes | Matriz de insumoproduto : Brasil : 2010.
+    Rio de Janeiro: IBGE,
+
+    h t t p : / / b i b l i o t e c a . i b g e . g o v. b r / b i b l i o t e c a
+    -
+
+    catalogo?view=detalhes&id=298180 (2016, accessed 5
+
+    May 2017).
+
+    Author contact details:
+
+    Bruno Amado Rodrigues Filho (+55) 11 3581-2322
+
+    National Institute of Metrology,
+
+    Quality and Technology
+
+    Legal Metrology Directorate
+
+    Nossa Senhora das Graças Av.
+
+    50 Xerém - Duque de Caxias
+
+    RJ 25250-020
+
+    Brazil
+
+    bafilho@inmetro.gov.br
+
+    [12] Spence M. Job Market Signaling. Q J Econ 1973; 87:
+
+    355–374.
+
+    [13] Rothschild M, Stiglitz J. Equilibrium in Competitive
+
+    Insurance Markets: An Essay on the Economics of
+
+    Imperfect Information. Q J Econ 1976; 90: 629–649.
+
+    [14] Stiglitz JE. Globalization and Its Discontents. W. W.
+
+    Norton, 2003.
+
+    [15] Birch J. Benefit of Legal Metrology for the Economy and
+
+    Society. Expert Report, Paris, France: OIML, 2003.
+
+    [16] Usuda T, Henson A. Economic Impact of Equivalence of
+
+    Measure Standards. NCSL Int Meas 2012; 7: 62–70.
+
+    [17] Rodrigues Filho BA, Gonçalves RF. Legal metrology, the
+
+    economy and society: A systematic literature review.
+
+    Measurement 2015; 69: 155–163.
+
+    [18] Leontief W. Structure of the world economy: Outline of a
+
+    simple input-output formulation. Proc IEEE 1975; 63:
+
+    345–351.
+
+    [19] Kerschner C, Hubacek K. Assessing the suitability of
+
+    input–output analysis for enhancing our understanding
+
+    of potential economic effects of Peak Oil. Energy 2009;
+
+    34: 284–290.
+
+    [20] Arbex M, Perobelli FS. Solow meets Leontief: Economic
+
+    growth and energy consumption. Energy Econ 2010; 32:
+
+    43–53.
+
+    [21] Velázquez E. An input–output model of water
+
+    consumption: Analysing intersectoral water
+
+    relationships in Andalusia. Ecol Econ 2006; 56: 226–240.
+
+    [22] Su B, Huang HC, Ang BW, et al. Input–output analysis of
+
+    CO2 emissions embodied in trade: The effects of sector
+
+    aggregation. Energy Econ 2010; 32: 166–175.
+
+    [23] Rodrigues Filho. Measuring the benefits of legal
+
+    metrology to place it in the National Quality
+
+    Infrastructure. OIML Bulletin 2017; LVIII: 19–21.
+
+    24'
+  page_mapped: true
+- page: 26
+  text: '25
+
+    Br a tisl a v a 2 0 1 9
+
+    Bratislava 2019
+
+    The 54th CIML Meeting and
+
+    associated events were held at
+
+    the Hotel Doubletree by
+
+    Hilton in Bratislava, Slovak
+
+    Republic, during the week of
+
+    21–25 October 2019.
+
+    The Guest Speaker was Dr Vojtech Ferencz,
+
+    First State Secretary of the Ministry
+
+    of Economy of the Slovak Republic. His
+
+    welcome speech is reproduced in full.
+
+    CIML President Dr Roman Schwartz also
+
+    gave an opening address and delivered a full
+
+    report to the CIML.
+
+    The Resolutions of the 54th CIML Meeting
+
+    are available on the OIML website under the
+
+    “Structure” section.
+
+    Bratislava Castle
+
+    Hotel Doubletree by Hilton'
+  page_mapped: true
+- page: 27
+  text: "26\nBr a tisl a v a 2 0 1 9\nState Secretary of the Ministry of Economy of\
+    \ the\nSlovak Republic, who has kindly agreed to give us an\nopening address today.\n\
+    Beforehand let me briefly introduce Dr Ferencz:\n\x05 He studied economics at\
+    \ the respective universities in\nPrague, Bratislava and Košice, received a Master\n\
+    degree in 1995, and a PhD in Business Economics in\n2010;\n\x05 His political\
+    \ career started in 2007, when he became\nDirector General of the Strategy Section\
+    \ of the\nMinistry of Economy of the Slovak Republic;\n\x05 In 2010 he became\
+    \ Deputy Director for Economy of\nthe Slovak Water Management Enterprise in Košice;\n\
+    and\n\x05 In 2012 State Secretary of the Ministry of the\nEnvironment;\n\x05 Since\
+    \ 2016 he is the First State Secretary of the\nMinistry of Economy of the Slovak\
+    \ Republic.\nDr Ferencz, we feel very honoured having you with\nus today. May\
+    \ I now invite you to the stage, please, to\naddress our meeting. \x05\nOpening\
+    \ address by\nDr Vojtech Ferencz,\nFirst State Secretary of the Ministry\nof Economy\
+    \ of the Slovak Republic\nMr President, Mr Director, Ladies and Gentlemen,\nAs\
+    \ the State Secretary of the Ministry of Economy, of the\nSlovak Republic, I am\
+    \ very pleased to be taking part in\nthe opening of the Fifty-fourth meeting of\
+    \ the\nInternational Committee of Legal Metrology, which is\nOpening address by\n\
+    Dr Roman Schwartz, CIML President\nLadies and Gentlemen, dear Colleagues and Friends,\n\
+    distinguished guests,\nIt is my great pleasure to welcome you to the Fiftyfourth\
+    \ Meeting of the International Committee of Legal\nMetrology. Welcome to Slovakia\
+    \ – welcome to\nBratislava!\nThank you to our hosts and thank you all for coming!\n\
+    Again we have an excellent participation with about\n150 attendees, with more\
+    \ than 50 Member States\npresent or represented, with 15 Corresponding\nMembers,\
+    \ with several organisations in liaison and\nmanufacturer’s associations.\nWe\
+    \ will again have a very busy Committee meeting\nwith a number of important items\
+    \ and decisions on the\nagenda, for instance, the election of the CIML Second\n\
+    Vice-President.\nIt is now my pleasure to extend a special welcome to\na distinguished\
+    \ guest, namely Dr Vojtech Ferencz, First\nDr Schwartz gives his opening address\
+    \ Dr Ferencz gives his opening address\nBRATISLAVA 2019\n54th CIML Meeting\n22–25\
+    \ October 2019\nBratislava, Slovak Republic"
+  page_mapped: true
+- page: 28
+  text: "27\nBr a tisl a v a 2 0 1 9\nmetrology, both in the field of calibration\
+    \ of measuring\ninstruments, and in the field of metrological verification\nof\
+    \ measuring instruments.\nTo secure the functioning of metrology, the Slovak\n\
+    Republic has established a separate office, the Slovak\nOffice of Standards, Metrology,\
+    \ and Testing, that is\ndirectly sub-ordinated to the government of the Slovak\n\
+    Republic. The office submits draft legislative regulations\nto the government\
+    \ of the Slovak Republic, and issues\nbinding technical regulations and decrees\
+    \ in the field of\nmetrology.\nLadies and gentlemen, I wish you a very beneficial\n\
+    event, fruitful discussions, either here at the meeting, or\nduring personal meetings,\
+    \ many new interesting findings in the field of metrology, and of course I wish\
+    \ you a\npleasant stay in the capital city of the Slovak Republic\nhere in Bratislava,\
+    \ and in the whole of Slovakia which\ncertainly has a lot to offer. Thank you\
+    \ very much. \x05\nbeing held this year in my beautiful country.\nOn behalf of\
+    \ the Slovak Government I would like to\nwelcome all members of the CIML, with\
+    \ their delegations, together with the representatives of major cooperating organisations,\
+    \ and associations.\nThe government of the Slovak Republic is aware of\nthe importance\
+    \ of metrology and all its pillars\n(scientific, legal, and industrial metrology)\
+    \ for all areas\nof the national economy. The goal of metrology, as well\nas of\
+    \ the Slovak Republic, is to ensure protection within\ntrade relations, health,\
+    \ and environmental protection,\ntransportation safety, and protection in other\
+    \ areas of\nhuman activities, for the benefit of citizens, the\nenvironment, state\
+    \ and business entities.\nSlovakia is an export orientated country focused on\n\
+    industrial production, where the automobile industry\nrepresents an especially\
+    \ important sector. Therefore,\nSlovakia needs to have internationally accepted\n\
+    Delegates attending the 54th CIML Meeting"
+  page_mapped: true
+- page: 29
+  text: '28
+
+    Br a tisl a v a 2 0 1 9
+
+    Summary report
+
+    Fifty-fourth Meeting of the
+
+    International Committee of Legal
+
+    Metrology (CIML)
+
+    Bratislava, Slovak Republic
+
+    22–25 October 2019
+
+    The 54th CIML Meeting was held from 22–25
+
+    October 2019 in Bratislava, Slovak Republic and
+
+    was hosted by the Slovak Office of Standards,
+
+    Metrology and Testing (UNMS). 52 Member States were
+
+    present or represented together with 11 Corresponding
+
+    Members, and representatives from organisations in
+
+    liaison.
+
+    The CIML President Dr Schwartz reported on OIML
+
+    activities during the last year and presented his vision
+
+    for the future of the Organisation.
+
+    A key event during the meeting was the election of Dr
+
+    Mathew (Switzerland) as CIML Second Vice-President
+
+    for a six-year term.
+
+    BIML Director Mr Donnellan reported on the
+
+    activities and achievements of the Bureau and its staff,
+
+    particularly the efforts to improve the effectiveness of
+
+    OIML technical work and activities in favour of
+
+    Countries and Economies with Emerging Metrology
+
+    Systems (CEEMS), the OIML Certification System
+
+    (OIML-CS), World Metrology Day, and work with liaison
+
+    organisations. Mr Donnellan also emphasised the costsaving measures the Bureau
+    has achieved.
+
+    The OIML currently has 61 Member States and 61
+
+    Corresponding Members and efforts are ongoing to
+
+    encourage new economies to join the Organisation.
+
+    The accounts for 2018 were approved and Mr
+
+    Donnellan reported that the Organisation continues to
+
+    be in a strong financial position.
+
+    Rapport succinct
+
+    Cinquante-quatrième Réunion du
+
+    Comité International de Métrologie
+
+    Légale (CIML)
+
+    Bratislava, République slovaque
+
+    22–25 octobre 2019
+
+    La 54ème Réunion du CIML s’est tenue du 22 au
+
+    25 octobre 2019 à Bratislava (République
+
+    slovaque), accueillie par l’Office slovaque des
+
+    normes, de la métrologie et des essais (UNMS).
+
+    52 Etats Membres étaient présents ou représentés,
+
+    ainsi que 11 Membres Correspondants et des représentants des organisations en
+    liaison.
+
+    Le Dr Schwartz, Président du CIML, a rendu
+
+    compte des activités de l’OIML au cours de l’année
+
+    écoulée et a présenté sa vision de l’avenir de
+
+    l’Organisation.
+
+    L’un des évènements marquants de cette réunion
+
+    a été l’élection du Dr Mathew (Suisse) en tant que
+
+    Second Vice-Président du CIML pour un mandat de
+
+    six ans.
+
+    Le Directeur du BIML, M. Donnellan, a rendu
+
+    compte des activités et des réalisations du Bureau et
+
+    de son personnel, notamment des efforts visant à
+
+    améliorer l’efficacité des travaux techniques de
+
+    l’OIML et des activités en faveur des Pays et Economies dotés de Systèmes de Métrologie
+    Emergents
+
+    (CEEMS), du Système de Certification de l’OIML
+
+    (OIML -CS), de la Journée Mondiale de la Métrologie,
+
+    et de la collaboration avec les organisations en liaison.
+
+    M. Donnellan a également souligné les mesures
+
+    d’économie réalisées par le Bureau.
+
+    L’OIML compte actuellement 61 Etats Membres et
+
+    61 Membres Correspondants et des efforts sont en
+
+    cours pour encourager de nouvelles économies à
+
+    rejoindre l’Organisation.
+
+    Les comptes de l’année 2018 ont été approuvés et
+
+    M. Donnellan a indiqué que la situation financière de
+
+    l’Organisation restait solide.
+
+    Le BIML a rendu compte de ses activités avec les
+
+    organisations en liaison. En outre, le Dr Miki a
+
+    présenté un résumé des discussions tenues lors de la
+
+    Table Ronde des Organisations Régionales de
+
+    Métrologie Légale (RLMO) qui s’est tenue le matin du
+
+    22 octobre. Le Dr Milton, Directeur du BIPM, a
+
+    présenté un rapport détaillé sur les activités du BIPM
+
+    au cours de l’année écoulée, en mettant l’accent sur la
+
+    révision très réussie du SI et sur la collaboration du
+
+    BRATISLAVA 2019
+
+    54th CIML Meeting
+
+    22–25 October 2019
+
+    Bratislava, Slovak Republic'
+  page_mapped: true
+- page: 30
+  text: "29\nBr a tisl a v a 2 0 1 9\nThe BIML reported on its activities with\norganisations\
+    \ in liaison. In addition, Dr Miki presented\na summary of the discussions held\
+    \ during the Regional\nLegal Metrology Organisations (RLMO) Round Table\nheld\
+    \ on the morning of 22 October. Dr Milton, BIPM\nDirector, presented a detailed\
+    \ report on the BIPM’s\nactivities over the past year, focussing on the very\n\
+    successful revision of the SI and the BIPM’s collaboration with the BIML, most\
+    \ notably World Metrology Day.\nOther organisations in liaison (CECIP, IAF, ILAC,\n\
+    OECD and UNIDO) also reported on their activities.\nThe CIML approved the following\
+    \ publications:\n\x05 Revision of D 31 General requirements for softwarecontrolled\
+    \ measuring instruments\n\x05 New Document D 33 Reference standard liquids\n(Newtonian\
+    \ viscosity standard for the calibration and\nverification of viscometers)\n\x05\
+    \ New Document D 34 Conformity to Type (CTT) - Premarket conformity assessment\
+    \ of measuring\ninstruments\n\x05 Revision of B 6 Directives for OIML technical\
+    \ work\n\x05 New Basic Publication B 20 Rules for the use of\nOIML logos\n\x05\
+    \ New Basic Publication B 21 Framework for OIML\nTraining Centers and OIML Training\
+    \ Events\n\x05 Revision of R 117 Dynamic measuring instruments\nfor liquids other\
+    \ than water\nThe CIML approved the following new projects:\n\x05 Revision of\
+    \ D 31 General requirements for software\ncontrolled measuring instruments\n\x05\
+    \ New publication: R 87 prepackage template\n\x05 Revision of R 142 Automated\
+    \ refractometers: Methods\nand means of verification\n\x05 New publication Rotary\
+    \ viscometers - Determination\nof dynamic viscosity - Verification method\n\x05\
+    \ Revision of B 11 Rules governing the translation,\ncopyright and distribution\
+    \ of OIML Publications\nThe BIML gave a report on the work of high-priority\n\
+    projects and provided a summary of the training\nprogramme organised by the BIML\
+    \ for Project Group\nconveners.\nA discussion took place on the OIML Bulletin\
+    \ and\nthe need for more contributions from the Membership\nin the form of articles.\n\
+    Mr Mason, vice-chairperson of the CEEMS Advisory\nGroup (AG), delivered a report\
+    \ on the activities of the\nAG, including the meeting held on 21 October. His\n\
+    report focussed on progress related to the 2018 CIML\nresolution concerning CEEMS.\
+    \ In addition, Mr Mason\nprovided a report on the outcomes of the e-Learning\n\
+    Workshop held on 21 October. Following the resignation\nBIPM avec le BIML, notamment\
+    \ sur la Journée\nMondiale de la Métrologie.\nD’autres organisations en liaison\
+    \ (CECIP, IAF,\nILAC, OCDE et ONUDI) ont également rendu compte\nde leurs activités.\n\
+    Le CIML a approuvé les publications suivantes :\n\x05 Révision de la D 31 Exigences\
+    \ générales pour les\ninstruments de mesure contrôlés par logiciel\n\x05 Nouveau\
+    \ Document D 33 Liquides de référence\n(étalon de viscosité newtonien pour l’étalonnage\
+    \ et la\nvérification des viscosimètres)\n\x05 Nouveau Document D 34 Conformité\
+    \ au Type\n(CTT) - Evaluation de la conformité avant la\ncommercialisation des\
+    \ instruments de mesure\n\x05 Révision de la B6 Directives pour les travaux\n\
+    techniques de l’OIML\n\x05 Nouvelle Publication de Base B 20 Règles pour\nl’utilisation\
+    \ des logos OIML\n\x05 Nouvelle Publication de Base B 21 Cadre pour les\nCentres\
+    \ de Formation OIML et les Evènements de\nFormation OIML\n\x05 Révision de la\
+    \ R 117 Ensembles de mesurage\ndynamique de liquides autres que l’eau\nLe CIML\
+    \ a approuvé les nouveaux projets suivants :\n\x05 Révision du D 31 Exigences\
+    \ générales pour les\ninstruments de mesure contrôlés par logiciel\n\x05 Nouvelle\
+    \ Publication : R 87 Feuille de relevés pour\nles préemballages\n\x05 Révision\
+    \ de la R 142 Réfractomètres automatiques\n: Méthodes et moyens de vérification\n\
+    \x05 Nouvelle Publication Viscosimètres rotatifs -\nDétermination de la viscosité\
+    \ dynamique - Méthode\nde vérification\n\x05 Révision de la B 11 Règles relatives\
+    \ à la traduction,\naux droits d’auteur et à la distribution des\nPublications\
+    \ de l’OIML\nLe BIML a présenté un rapport sur les travaux des\nprojets hautement\
+    \ prioritaires et a résumé le\nprogramme de formation organisé par le BIML à\n\
+    l’intention des organisateurs de Groupes de Projet.\nUne discussion a eu lieu\
+    \ sur le Bulletin de l’OIML\net sur la nécessité de nouvelles contributions de\
+    \ la\npart des Membres sous forme d’articles.\nM. Mason, Vice-président du Groupe\
+    \ consultatif\npour les CEEMS, a présenté un rapport sur les\nactivités de celui-ci,\
+    \ y compris la réunion du 21\noctobre. Son rapport s’est concentré sur les progrès\n\
+    liés à la résolution de 2018 du CIML concernant les\nCEEMS. En outre, M. Mason\
+    \ a présenté un rapport\nsur les résultats de l’atelier e-Learning qui s’est tenu\
+    \ le\n21 octobre. A la suite de la démission de M. Pu"
+  page_mapped: true
+- page: 31
+  text: "30\nBr a tisl a v a 2 0 1 9\n(République populaire de Chine), M. Mason a\
+    \ été\nnommé Président du Groupe consultatif pour les\nCEEMS et M. Ulbig (Allemagne)\
+    \ a été nommé Viceprésident.\nM. Oosterman, Président du Comité de\nManagement\
+    \ de l’OIML-CS a rendu compte des\nactivités de l’OIML-CS, notamment lors de la\n\
+    réunion du MC en mars 2019. Son rapport a mis\nen évidence la participation accrue\
+    \ à l’OIML-CS,\nles activités de promotion et de sensibilisation et\nles questions\
+    \ clés que le Comité de Management\ntraitera à l’avenir.\nDes Médailles OIML ont\
+    \ été décernées à Mme\nLagauterie (France), au Dr Borzyminski (Pologne) et\nau\
+    \ Dr Miki (Japon) en reconnaissance de leurs\ncontributions exceptionnelles à\
+    \ la métrologie légale\ninternationale. M. Oosterman a reçu une Lettre\nd’appréciation\
+    \ en reconnaissance de son travail en\ntant que Président du Comité de Management\
+    \ de\nl’OIML-CS.\nLa 16ème Conférence Internationale et la 55ème\nRéunion du CIML\
+    \ se tiendront à Suzhou, en\nRépublique populaire de Chine, en octobre 2020.\n\
+    Les Résolutions, documents et présentations de la\n54ème Réunion du CIML sont\
+    \ disponibles sur le site de\nl’OIML à l’adresse suivante :\nhttps://www.oiml.org/fr/structure/ciml/sites\
+    \ \x05\nof Mr Pu (P.R. China), Mr Mason was appointed as\nchairperson of the CEEMS\
+    \ AG, and Dr Ulbig (Germany)\nwas appointed as vice-chairperson.\nMr Oosterman,\
+    \ OIML-CS Management Committee\n(MC) Chairperson reported on the activities of\
+    \ the\nOIML-CS, including the MC meeting held in March\n2019. His report highlighted\
+    \ the increased participation\nin the OIML-CS, promotion and awareness-raising\n\
+    activities and the key issues that the MC will be\naddressing in the future.\n\
+    OIML medals were awarded to Mrs Lagauterie\n(France), to Dr Borzyminski (Poland)\
+    \ and to Dr Miki\n(Japan) in recognition of their outstanding contributions to\
+    \ international legal metrology. A Letter of\nAppreciation was presented to Mr\
+    \ Oosterman in\nrecognition of his work as OIML-CS MC Chairperson.\nThe 16th International\
+    \ Conference and 55th CIML\nMeeting will be held in Suzhou, P.R. China, in October\n\
+    2020.\nThe 54th CIML Meeting Resolutions, documents and\npresentations can be\
+    \ found on the OIML website at:\nhttps://www.oiml.org/en/structure/ciml/sites\
+    \ \x05\nDelegates attending the 54th CIML Meeting"
+  page_mapped: true
+- page: 32
+  text: '31
+
+    Br a tisl a v a 2 0 1 9
+
+    OIML Awards
+
+    During the Bratislava CIML Meeting three OIML Medals and one
+
+    Letter of Appreciation were presented.
+
+    OIML Medal: Dr Yukinobu Miki
+
+    OIML Medal: Mrs Corinne Lagauterie
+
+    - OIML Medal: Dr Jerzy Borzyminski
+
+    OIML Letter of Appreciation: Mr Cock Oosterman'
+  page_mapped: true
+- page: 33
+  text: "32\nBr a tisl a v a 2 0 1 9\nacross geographically dispersed locations.\n\
+    He stated that e-Learning could improve the OIML’s\nability to provide training\
+    \ programmes to a wide target\naudience, and this was in line with Objective 4\
+    \ of OIML\nB 15:2011 OIML Strategy:\n“To promote and facilitate the exchange of\n\
+    knowledge and competencies within the legal\nmetrology community worldwide.”\n\
+    He concluded that the aim of the Workshop was to\nexamine how the OML could make\
+    \ the most of eLearning to achieve this objective by considering the\nneeds and\
+    \ priorities of its members, and by considering\nthe various platforms and material\
+    \ which were already\navailable.\nSession 2 – What already exists today?\nThis\
+    \ session examined a number of e-Learning\nplatforms which had already been made\
+    \ available by\ndifferent organisations, and which used different\napproaches.\
+    \ The aim was to give participants some idea\nof the possibilities when considering\
+    \ future options for\nthe OIML.\nAPLMF (Asia-Pacific Legal Metrology Forum)\n\
+    Mr Phil Sorrell, Trading\nStandards Team Leader,\nCompliance and Inspection,\n\
+    of MBIE, New Zealand\npresented the work they had\ndone on developing eLearning\
+    \ material aimed at\nTrading Standards Officers\nand Accredited Persons. The\n\
+    current course covers class\nIII and IIII non-automatic\nweighing instruments\n\
+    (NAWI) with a capacity of up to 300 kg.\nHe explained that the course aimed to\
+    \ provide a\nlearning resource and single source of technical\ninformation for\
+    \ all parties, as well as being a training\nand competence screening tool for\
+    \ Accredited Persons\nand Trading Standards Officers.\nHe demonstrated some samples\
+    \ of the course, which\nconsisted of written test procedures and short animations\
+    \ demonstrating those procedures. The knowledge\nacquired was then checked by\
+    \ means of quizzes and\nassessments.\nMr Sorrell said that the course had been\
+    \ introduced\nto all Accredited Persons over a six-month implementation period,\
+    \ and that initial feedback had been very\npositive.\nAn OIML e-Learning Workshop\
+    \ was held during the\nweek of the 54th CIML Meeting. Its aims were:\n\x04 to\
+    \ examine various online training systems which had\nalready been made available\
+    \ by different\norganisations;\n\x04 to assess the e-Learning needs and priorities\
+    \ of\neconomies within the OIML membership; and\n\x04 to make recommendations\
+    \ on what the OIML should\ndo in this area in the future.\nThe Workshop was attended\
+    \ by around 140\nparticipants from OIML Member States, Corresponding\nMembers,\
+    \ and liaison organisations.\nSession 1 – Introduction\nDr Bobjoseph Mathew\n\
+    (METAS, Switzerland) set\nthe scene for the Workshop\nby explaining that eLearning\
+    \ could be\nconsidered to be a learning\nenvironment outside a\ntraditional classroom\
+    \ using\ndigital technology as a\nplatform for teaching\ncourses, programmes and\n\
+    learning activities. He said\nthat its advantages included:\n\x04 requiring only\
+    \ an internet connection and basic\ncomputer skills;\n\x04 being a cost-effective\
+    \ method for delivering a large\namount of content to a large community; and\n\
+    \x04 the ability for courses to be customised and to be ondemand, self-paced,\
+    \ or instructor-led.\nIt was therefore a very effective method for\ndelivering\
+    \ customised training to a wide target audience\nBRATISLAVA 2019\nWorkshop on\
+    \ e-Learning\n21 October 2019\nBratislava, Slovak Republic"
+  page_mapped: true
+- page: 34
+  text: "33\nBr a tisl a v a 2 0 1 9\nMs Nati explained that the content was freely\n\
+    accessible subject to registration, and demonstrated the\nQuality Infrastructure\
+    \ & Trade module in detail. Each\nmodule includes a final test in order to obtain\
+    \ a completion certificate, and the platform provides discussion\nforum facilities.\
+    \ She explained the rationale behind the\ndevelopment of the platform, details\
+    \ of the phases which\nhad been used in the development of training modules,\n\
+    and the way in which the necessary human resources\nfitted into this process.\
+    \ It had been decided to host the\nsystem on UNIDO servers for ease of future\
+    \ development and for monitoring/reporting purposes. A UNIDO\npublication Methodological\
+    \ guide for impactful online\ntraining had also been produced, to ensure consistency\n\
+    of approach. She described some of the challenges\nwhich had been encountered\
+    \ during the platform’s\ndevelopment and explained the measures that had been\n\
+    put in place to deal with these.\nMs Nati concluded by saying that the main lessons\n\
+    learnt from the establishment of the UNIDO TII eLearning platform were that planning\
+    \ was key to the\nsuccess of the project, and that the human and time\nresources\
+    \ required should not be underestimated.\nThe experience had taught them some\
+    \ valuable\nlessons:\n\x04 the need for a methodical approach;\n\x04 the importance\
+    \ of vendor selection;\n\x04 the need for an “editor friendly” platform; and\n\
+    \x04 the importance of universally acceptable animations,\nimages and language.\n\
+    As a result, APLMF Guide 8 How to develop an\neLearning Module had been produced\
+    \ to guide future\nefforts. These would include further modules covering\nother\
+    \ classes and capacities of NAWI, as well as covering\nthe verification procedures\
+    \ in OIML R 76 Nonautomatic weighing instruments.\nMr Sorrell then gave an overview\
+    \ of APLMF Guide 8,\nwhich he said covered the following:\n\x04 a document control\
+    \ system;\n\x04 a timeline linked process flow;\n\x04 a system of templates; and\n\
+    \x04 an appendix with worked examples.\nThe Guide can be downloaded from the APLMF\n\
+    website at www.aplmf.org.\nSample test animation\nAccuracy of the zero-setting\
+    \ device\nUNIDO (United Nations Industrial Development\nOrganization)\nMs Dorina\
+    \ Nati gave a short\nintroduction to the work of\nUNIDO and its Trade\nInvestment\
+    \ and Innovation\n(TII) Division. She went on\nto explain that a lot of their\n\
+    information was shared\nthrough the TII Knowledge\nHub (https://tii.unido.org),\n\
+    and that an e-learning\nplatform had recently been\nadded to this."
+  page_mapped: true
+- page: 35
+  text: "34\nBr a tisl a v a 2 0 1 9\n\x04 IECEE Electrical and electronic equipment;\n\
+    \x04 IECEx Hazardous environments;\n\x04 IECRE Renewable energy; and\n\x04 IECQ\
+    \ Electronic components.\nHe explained that the courses were organised into\n\
+    several “levels”, but that level 0 was freely available to\nall. The IEC had taken\
+    \ a different approach to those\ndescribed previously, and each level consisted\
+    \ of a\nnarrated PowerPoint slideshow and an accompanying\nannotated PDF file.\
+    \ This had enabled comparatively\nquick development of e-learning courses based\
+    \ on\nexisting training material.\nMr Dunmill also demonstrated similar general\n\
+    awareness-raising material on the IEC, which formed\npart of the IEC Young Professionals\
+    \ training course.\nIEC (International Electrotechnical Commission)\nSince the\
+    \ IEC had been\nunable to attend the\nWorkshop, Mr Ian Dunmill\n(BIML) gave an\
+    \ overview of\nthe e-Learning system this\norganisation had put in place\nto further\
+    \ IEC Affiliate\nCountry participants’ understanding and involvement in\nIEC Conformity\
+    \ Assessment\nactivities. He explained that\ncourses were available on\nfour IEC\
+    \ schemes:"
+  page_mapped: true
+- page: 36
+  text: "35\nBr a tisl a v a 2 0 1 9\nas well as to facilitate maintenance. The platform\
+    \ was\nfreely available (subject to registration) and was based\non Moodle, which\
+    \ is a widely used open-source product.\nThere had so far been nearly 1600 distinct\
+    \ users from\n140 countries, with up to almost 200 logins per day.\nMr Dunmill\
+    \ said that the materials were currently\navailable in English, but had also been\
+    \ translated into\nFrench and Spanish. This had exposed some problems\nin the\
+    \ English version, so the translations had not yet\nbeen implemented. Problems\
+    \ had also been encountered\ndue to the limited time which had been available\
+    \ for the\ndevelopment and testing of the courses, as well as the\nfact that the\
+    \ material, which had come from face-to-face\ntraining courses, had not been designed\
+    \ for “virtual”\ndelivery.\nMr Dunmill concluded by giving an overview of one\n\
+    of the courses, as well as its quizzes and final test.\nOIML (ACP EU TBT Programme\
+    \ platform)\nMr Dunmill explained that the OIML’s current eLearning platform had\
+    \ been developed in association\nwith the ACP EU TBT Programme following the seminar\n\
+    “Developing an OIML package for assistance to Countries\nand Economies with Emerging\
+    \ Metrology Systems\n(CEEMS)” which had been held at the time of the 50th\nCIML\
+    \ Meeting in Arcachon, France in 2015. He said that\ntwo regional organisations,\
+    \ AFRIMETS (Africa) and\nCROSQ (Caribbean) had been involved, and that the\nwork\
+    \ had been done by experts contracted by the ACP\nEU TBT Programme, using some\
+    \ material from previous\nAFRIMETS metrology schools.\nHe explained that the platform\
+    \ was hosted on an\nOIML server to ensure the sustainability of the platform\n\
+    after the end of the ACP EU TBT Programme’s funding,\nThis 75-minute session of\
+    \ the\nWorkshop was led by Dr\nPeter Ulbig (PTB, Germany)\nand was organised into\n\
+    twelve breakout groups,\nwhich considered the\nfollowing questions:\n\x04 Who\
+    \ do you think should be the target audience for\nOIML e-Learning in the future?\n\
+    \x04 What current OIML publications should be covered\nby e-Learning tools and\
+    \ why?\n\x04 What additional topics should be covered?\nThe breakout groups were\
+    \ also asked to provide their\ntop five priorities, and to indicate whether they\
+    \ might be\nable to help in addressing these. Facilitators were\navailable to\
+    \ guide the groups and to answer questions.\nSession 3 – What are the needs and\
+    \ priorities of economies?"
+  page_mapped: true
+- page: 37
+  text: '36
+
+    Br a tisl a v a 2 0 1 9
+
+    1- R 76 Non-automatic weighing instruments
+
+    (aimed at verification officers/inspectors,
+
+    manufacturers, consumers)
+
+    2- R 117 Dynamic measuring systems for liquids other
+
+    than water (specifically for fuel dispensers in
+
+    this case)
+
+    (aimed at verification officers/inspectors,
+
+    manufacturers, consumers)
+
+    3- D 31 General requirements for software-controlled
+
+    measuring instruments
+
+    (aimed at verification officers/inspectors, test
+
+    laboratories, manufacturers)
+
+    4- Basic legal metrology, including D 1
+
+    Considerations for a Law on Metrology
+
+    (aimed at students, law makers)
+
+    5- Prepackages
+
+    (aimed at verification officers/inspectors)
+
+    Session 4 – What should we do in the future?
+
+    Representatives of each of the breakout groups gave a
+
+    short presentation of their findings and priorities, and
+
+    participants in the Workshop were able to ask questions
+
+    and discuss these results. Dr Mathew and Dr Ulbig then
+
+    provided an overview of the common priorities (see
+
+    opposite). These priorities cover a wide range of subjects
+
+    and the need for each subject to be addressed at a
+
+    number of levels.
+
+    - Breakout groups were asked
+
+    to provide their top five
+
+    priorities'
+  page_mapped: true
+- page: 38
+  text: '37
+
+    Br a tisl a v a 2 0 1 9
+
+    Session 5 – Summary and closing remarks
+
+    Dr Mathew explained that the needs and priorities
+
+    identified by Workshop participants would be presented
+
+    to that afternoon’s CEEMS Advisory Group (AG)
+
+    meeting, which would develop a proposal to be
+
+    presented to the CIML during its meeting the same
+
+    week. If the CIML could then adopt a resolution on this
+
+    subject, it would mean that the OIML then had a clear
+
+    mandate on which to base its future development of the
+
+    e-Learning platform.
+
+    He concluded the Workshop by thanking the
+
+    participants, the speakers and the organising team, and
+
+    reassuring participants that their work would be very
+
+    valuable for the future of the OIML’s training facilities.
+
+    Full details of the Workshop as well as the
+
+    presentations mentioned in this report can be found on
+
+    the OIML website at:
+
+    http://bratislava.oiml.org/workshop.html
+
+    Delegates attending the e-Learning Workshop
+
+    Post-Workshop developments
+
+    The outcome of the Workshop was discussed at the CEEMS AG held on the afternoon
+    of 21 October 2019. A draft resolution
+
+    was put forward to the 54th CIML Meeting which met from 22–25 October. Resolution
+    2019/18 was approved under agenda
+
+    item 8.1 as follows:
+
+    The Committee,
+
+    Thanks Dr Bobjoseph Mathew, Dr Peter Ulbig, and the BIML for having organised
+    the Workshop on e-Learning which took place on
+
+    Monday 21 October 2019,
+
+    Thanks Ms Dorina Nati (UNIDO) and Mr Phil Sorrell (New Zealand) for their excellent
+    presentations at this Workshop,
+
+    Considers that the development of an e-Learning concept for the benefit of the
+    legal metrology community and others should be a
+
+    priority activity for the Organisation,
+
+    Requests the CEEMS Advisory Group to establish one or more ad hoc working groups
+    to develop, with the assistance of the Bureau,
+
+    an e-Learning concept taking into account the following elements:
+
+    1 a summary, analysis and prioritisation of the outcomes of the e-Learning seminar,
+
+    2 the optimum means of capturing expert input from Technical Committees and Subcommittees
+    in developing and maintaining
+
+    high quality content,
+
+    3 collaboration with other appropriate organisations,
+
+    4 consideration of the appropriate platform and technology for the e-Learning
+    concept,
+
+    5 consideration of appropriate funding mechanisms and sources,
+
+    Instructs the BIML Director to take into account this e-Learning concept when
+    preparing the budget for the 2021–2024 financial
+
+    period.
+
+    To begin the follow up of this Resolution, a meeting was held on 24 January 2020
+    between Dr Mathew, Dr Ulbig, Mr Juan
+
+    Pablo Davila (UNIDO) and Mr Dunmill to consider the outcome of the breakout groups
+    in detail and to develop more detailed
+
+    proposals on how work on e-Learning should progress. The outcome of this meeting
+    was then presented for discussion and
+
+    endorsement at the Presidential Council meeting on 10–11 March 2020. The BIML
+    is now working to put the proposals into
+
+    action, and updates will be provided as this work progresses.'
+  page_mapped: true
+- page: 39
+  text: "38\n\x13\x13\x1D\x13\x13\nNJ\n.FBTVSFNFOUTGPSHMPCBMUSBEF\n8PSME.FUSPMPHZ%BZ\n\
+    \x13\x11.BZ\x13\x11\x13\x11\nXXX\x0FXPSMENFUSPMPHZEBZ\x0FPSH\x13\x11\x13\x11\x0E\
+    #*1.\x0E0*.-"
+  page_mapped: true
+- page: 40
+  text: '39
+
+    OIML Certification System (OIML-CS)
+
+    Introduction
+
+    The OIML-CS is a system for issuing, registering and
+
+    using OIML Certificates and their associated OIML type
+
+    evaluation reports for types of measuring instruments
+
+    (including families of measuring instruments, modules,
+
+    or families of modules), based on the requirements of
+
+    OIML Recommendations.
+
+    The OIML-CS comprises two Schemes: Scheme A
+
+    and Scheme B. Competence of the OIML Issuing
+
+    Authorities and their Test Laboratories is demonstrated
+
+    through self-declaration under Scheme B and accreditation or peer assessment under
+    Scheme A.
+
+    The aim of the OIML-CS is to facilitate, accelerate
+
+    and harmonize the work of national and regional bodies
+
+    that are responsible for type evaluation and approval of
+
+    measuring instruments subject to legal metrological
+
+    control. In the same way, instrument manufacturers,
+
+    who are required to obtain type approval in some
+
+    countries in which they wish to sell their products,
+
+    should benefit from the OIML-CS as it will provide
+
+    evidence that their instrument type complies with the
+
+    requirements of the relevant OIML Recommendation(s).
+
+    It is a voluntary system and OIML Member States
+
+    and Corresponding Members are free to participate.
+
+    Participating in the OIML-CS commits, in principle, the
+
+    signatories to abide by the rules of the OIML-CS that are
+
+    established in OIML B 18:2018 Framework for the OIML
+
+    Certification System (OIML-CS). Signatories voluntarily
+
+    accept and utilize OIML type evaluation and test
+
+    reports, when associated with an OIML Certificate
+
+    issued by an OIML Issuing Authority, for type approval
+
+    or recognition in their national or regional metrological
+
+    controls.
+
+    The OIML-CS was launched on 1 January 2018 and
+
+    has replaced the former OIML Basic Certificate System
+
+    and the OIML Mutual Acceptance Arrangement (MAA).
+
+    Further information can be found at:
+
+    www.oiml.org/en/oiml-cs
+
+    For enquiries regarding the OIML-CS, please contact
+
+    the OIML-CS Executive Secretary Paul Dixon
+
+    (executive.secretary@oiml.org).
+
+    OIML certificates
+
+    OIML certificates issued under Scheme A and Scheme B
+
+    can be downloaded from the database on the OIML
+
+    website at:
+
+    https://www.oiml.org/en/oiml-cs/certificat_view
+
+    The database also includes certificates issued under
+
+    the former OIML Basic Certificate System and the MAA.
+
+    Although these two systems are no longer in operation,
+
+    the certificates remain valid.
+
+    OIML Issuing Authorities, Utilizers and Associates
+
+    A summary of the approved OIML Issuing Authorities is
+
+    given on the page opposite, and on the following pages a
+
+    summary is published of those Utilizers and Associates
+
+    that have declared that they will accept OIML
+
+    certificates and/or OIML type evaluation reports as the
+
+    basis for a national or regional approval.
+
+    Transition update
+
+    OIML Recommendations R 51 Automatic catchweighers
+
+    and R 117 Liquids other than water transitioned from
+
+    Scheme B to Scheme A on 1 July 2019.
+
+    R 46 Active electrical energy meters and R 137 Gas
+
+    meters transitioned from Scheme B to Scheme A on
+
+    1 January 2020.
+
+    R 61 Automatic gravimetric filling instruments, R 85
+
+    Level gauges for stationary storage tanks and R 129
+
+    Multi-dimensional measuring instruments will transition
+
+    from Scheme B to Scheme A on 1 July 2020.
+
+    Recent OIML-CS events
+
+    The third OIML-CS Management Committee meeting
+
+    and associated events were due to be held in New Delhi,
+
+    India in March 2020, but were cancelled due to the
+
+    COVID-19 pandemic. However, there are plans to hold
+
+    virtual meetings on 19 May and 2 June 2020.'
+  page_mapped: true
+- page: 41
+  text: '40
+
+    OIML Certification System (OIML-CS)
+
+    List of OIML Issuing Authorities
+
+    and their scopes
+
+    The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin
+
+    and can be downloaded at www.oiml.org/oiml-cs/oiml-issuing-authorities
+
+
+    7
+
+    2
+
+    6
+
+    3
+
+
+    1
+
+    3
+
+    4
+
+    6
+
+    0
+
+    7
+
+    4
+
+    7
+
+
+    11
+
+    2
+
+    2
+
+    6
+
+    8
+
+    8
+
+
+    12
+
+    06
+
+    00
+
+    98
+
+    07
+
+    95
+
+    07
+
+
+    8
+
+    1
+
+    1
+
+    4
+
+    12
+
+
+    AU1 National M
+
+    CH1 Federal Ins
+
+    CN2 National In
+
+    CZ1 Czech Met
+
+    DE1 Physikalisch
+
+
+    Measurement Institute Australia (
+
+    stitute of Metrology (METAS)
+
+    nstitute of Metrology, China (NIM
+
+    etrology Institute (CMI)
+
+    sch-Technische Bundesanstalt (
+
+
+    201 49: R
+
+    200 49: R
+
+    201 46: R
+
+    200 21: R
+
+    a (NMIA)
+
+    M)
+
+
+    PTB)
+
+
+    17 20 61: R
+
+    200 61: R
+
+    201 60: R
+
+    200 60: R
+
+    200 51: R
+
+    201 50: R
+
+    201 49: R
+
+
+    20 106: R
+
+    200 99: R
+
+    200 85: R
+
+    200 76: R
+
+    199 76: R
+
+    200 75: R
+
+
+    20 137: R
+
+    20 134: R
+
+    20 129: R
+
+    19 126: R
+
+    20 117: R
+
+    19 117: R
+
+    20 107: R
+
+
+    20 139: R
+
+    20 139: R
+
+    20 137: R
+
+
+    y
+
+    DK2 FORCE Ce
+
+    FR2 Laboratoir
+
+    GB1 NMO
+
+    JP1 NMIJ/AIST
+
+    NL1 NMi Certin
+
+    SE1 Research I
+
+    SK1 Slovak Lega
+
+
+    (
+
+    ertification A/S
+
+    e National de Métrologie et d’E
+
+    T
+
+    n B.V.
+
+    h Institutes of Sweden (RISE)
+
+    egal Metrology (SLM)
+
+
+    )
+
+    ssais (LNE)
+
+
+    Updated: 2020-03-26'
+  page_mapped: true
+- page: 42
+  text: '41
+
+    OIML Certification System (OIML-CS)
+
+    List of Utilizers, Associates
+
+    and their scopes
+
+    The list of Utilizer and Associate scopes is published in each issue of the OIML
+    Bulletin
+
+    and can be downloaded at www.oiml.org/oiml-cs/utilizers-and-associates
+
+
+    1 = Scheme A only
+
+
+    5 = Scheme B only
+
+
+    y
+
+
+    6
+
+    3
+
+    200
+
+    7
+
+    2
+
+    200
+
+    7 200
+
+    2 200
+
+
+    4 200
+
+    0
+
+    7
+
+    200
+
+    8
+
+    6
+
+    199
+
+    6 200
+
+    4
+
+
+    8 199
+
+    8 200
+
+    8 199
+
+    6 200
+
+    2 199
+
+    2 200
+
+    7
+
+
+    8 200
+
+    9 199
+
+    8 199
+
+
+    4 = Scheme A, B an
+
+    3 = Scheme A and B
+
+    2 = Scheme A and M
+
+    AU National Measur
+
+    BE Federal Public S
+
+    CA Measurement Ca
+
+    CH Federal Institute
+
+    CN State Administrat
+
+    CO Superintendenci
+
+    CU Oficina Nacional
+
+
+    nd MAA
+
+    B
+
+    MAA
+
+    rement Institute, Australia (NMIA)
+
+    Service Economy
+
+    anada
+
+    of Metrology (METAS)
+
+    ation for Market Regulation (SAMR)
+
+    ia de Industria y Comercio (SIC)
+
+    al de Normalizacion (NC)
+
+
+    201 9: 4 R
+
+    200 9: 4 R
+
+    201 6: 4 R
+
+    200 5: 3 R
+
+    200 1: 2 R
+
+    200 6: 1 R
+
+    2
+
+    3 33
+
+    122
+
+    34 3 4
+
+    3 3 3 1 1
+
+
+    200 1: 6 R
+
+    201 0: 6 R
+
+    200 0: 6 R
+
+    201 9: 5 R
+
+    199 8: 5 R
+
+    200 1: 5 R
+
+    201 0: 5 R
+
+    2
+
+    3 13 3
+
+    2 1
+
+    11 2 1
+
+    1 2 1 1
+
+    3 23 3
+
+    3 1 3 3 1 1 3
+
+
+    199 8: 8 R
+
+    200 5: 8 R
+
+    199 1: 8 R
+
+    200 6: 7 R
+
+    199 6: 7 R
+
+    200 5: 7 R
+
+    201 1: 6 R
+
+    2 2
+
+    3 13
+
+    1 2
+
+    12
+
+    1 2 2
+
+    33 2 2
+
+    3 3 1 3 3 3
+
+
+    200 9: 9 R
+
+    199 3: 9 R
+
+    199 8: 8 R
+
+    3
+
+    3
+
+    3 3
+
+
+    CU Oficina Nacional
+
+    CZ Czech Metrology
+
+    DE Physikalisch-Tec
+
+    DK FORCE Certifica
+
+    FR Laboratoire Nati
+
+    GB NMO Certificatio
+
+    IN Legal Metrology
+
+    JP NMIJ/AIST
+
+    KE Weights and Me
+
+    KH National Metrolog
+
+    KI Ministry of Comm
+
+
+    al de Normalizacion (NC)
+
+    y Institute (CMI)
+
+    chnische Bundesanstalt (PTB)
+
+    ation A/S
+
+    onal de Métrologie et d’Essais (LNE)
+
+    on
+
+    Division, Department of Consumer Affai
+
+    asures Department
+
+    ogy Centre (NMC)
+
+    merce, Industry and Cooperatives
+
+
+    airs
+
+
+    3 3 3 1 1
+
+    1
+
+    5 3 3 4
+
+    2 2
+
+    1 1 1 1
+
+    34 4
+
+    3 3 4
+
+    3 3 4 4
+
+    3 3 3 3
+
+    5 5 5 5 1 1
+
+
+    3 1 3 3 1 1 3
+
+    3 3 2 3
+
+    1 21 1
+
+    1 1 1 1
+
+    3 23 3
+
+    3 3 2 3
+
+    2
+
+    3 4 4 3
+
+    3 13 3
+
+    5 1 5 1 1 5
+
+
+    3 3 1 3 3 3
+
+    1
+
+    3 2
+
+    2 2
+
+    1 1 1 1
+
+    23 2
+
+    3 2 3
+
+    2 2
+
+    3 4 4 3
+
+    33 1 1
+
+    5 5 1 1 5 5
+
+
+    3 3
+
+    5
+
+    1
+
+    3
+
+
+    KI Ministry of Comm
+
+    KR Korea Testing C
+
+    LV LNMC Ltd. Metrol
+
+    NA Namibian Stand
+
+    NL NMi Certin B.V.
+
+    NZ Trading Standar
+
+    RU VNIIMS
+
+    RW Rwanda Standa
+
+    SA SASO (Saudi St
+
+    SE RISE Research
+
+
+    merce, Industry and Cooperatives
+
+    Certification (KTC)
+
+    ology Bureau
+
+    ards Institution
+
+    ards (Ministry of Business, Innovation and
+
+    rds Board
+
+    andards, Metrology and Quality Organiz
+
+    Institutes of Sweden AB
+
+
+    nd Employment) (MBIE)
+
+    zation)
+
+
+    5 5 5 5 1 1
+
+    3 4 4
+
+    3 3 3 4
+
+    4 4
+
+    3 3 3 3 3 3
+
+    3 1
+
+
+    5 1 5 1 1 5
+
+    3 23 3
+
+    3 3 2 3
+
+    32 3
+
+    3 3 3 1 1 3
+
+    1
+
+    3 213
+
+
+    5 5 1 1 5 5
+
+    2 2
+
+    43 4
+
+    3 1 2 3
+
+    23 2
+
+    31 1
+
+    1
+
+    23
+
+
+    3
+
+    3
+
+
+    SK Slovak Legal Me
+
+    TN National Agency
+
+    UG Uganda National
+
+    US National Conferenc
+
+    ZA NRCS: Legal Met
+
+    ZM Zambia Metrolog
+
+
+    etrology (SLM)
+
+    y of Metrology (ANM)
+
+    al Bureau of Standards (UNBS)
+
+    ence on Weights and Measures (NCWM
+
+    etrology
+
+    gy Agency
+
+
+    M)
+
+
+    32 3 2
+
+    3 1 3
+
+    3 3
+
+    33 3 3
+
+
+    3 23 3
+
+    1 1
+
+    2
+
+    3 1
+
+    3 13 3
+
+
+    2
+
+    23 2
+
+    1 1
+
+    1 1 3
+
+    33 1 1
+
+
+    3
+
+    Updated: 2020-03-26'
+  page_mapped: true
+- page: 43
+  text: '42
+
+    Updated: 2020-03-26
+
+    OIML Certification System (OIML-CS)
+
+    List of Utilizers, Associates
+
+    and their scopes (Cont’d)
+
+    The list of Utilizer and Associate scopes is published in each issue of the OIML
+    Bulletin
+
+    and can be downloaded at www.oiml.org/oiml-cs/utilizers-and-associates
+
+
+    1 = Scheme A only
+
+
+    5 = Scheme B only
+
+
+    1995
+
+    1994
+
+    2007
+
+    2011
+
+    1993
+
+    1992
+
+
+    2002
+
+    2000
+
+    2000
+
+    1998
+
+    1996
+
+    2019
+
+    2007
+
+
+    2013
+
+    2009
+
+    2018
+
+    2014
+
+    2012
+
+    2004
+
+    2006
+
+
+    2016
+
+    2015
+
+    2013
+
+
+    4 = Scheme A, B and
+
+    3 = Scheme A and B
+
+    2 = Scheme A and M
+
+    AU National Measur
+
+    BE Federal Public S
+
+    CA Measurement Ca
+
+    CH Federal Institute
+
+    CN State Administrat
+
+    CO Superintendenci
+
+    CU Oficina Nacional
+
+
+    d MAA
+
+    AA
+
+    rement Institute, Australia (NMIA)
+
+    Service Economy
+
+    anada
+
+    of Metrology (METAS)
+
+    ation for Market Regulation (SAMR)
+
+    ia de Industria y Comercio (SIC)
+
+    al de Normalizacion (NC)
+
+
+    1995 117: R
+
+    1994 110: R
+
+    2007 107: R
+
+    2011 106: R
+
+    1993 104: R
+
+    1992 102: R
+
+    3 3
+
+    1 1
+
+    33 3
+
+    3 3 3 3 3
+
+
+    2002 133: R
+
+    2000 129: R
+
+    2000 128: R
+
+    1998 126: R
+
+    1996 122: R
+
+    2019 117: R
+
+    2007 117: R 33
+
+    11
+
+    3 33
+
+    3 3 3 3 3 3
+
+
+    2013 144: R
+
+    2009 143: R
+
+    2018 139: R
+
+    2014 139: R
+
+    2012 137: R
+
+    2004 136: R
+
+    2006 134: R
+
+    3 3
+
+    11
+
+    3 3 3
+
+    3 3 3 3 3 3 3
+
+
+    2016 146: R
+
+    2015 145: R
+
+    2013 144: R 3 3 3
+
+
+    CU Oficina Nacional
+
+    CZ Czech Metrology
+
+    DE Physikalisch-Tec
+
+    DK FORCE Certifica
+
+    FR Laboratoire Nati
+
+    GB NMO Certification
+
+    IN Legal Metrology
+
+    JP NMIJ/AIST
+
+    KE Weights and Me
+
+    KH National Metrolog
+
+    KI Mi i t of C
+
+
+    al de Normalizacion (NC)
+
+    y Institute (CMI)
+
+    chnische Bundesanstalt (PTB)
+
+    ation A/S
+
+    onal de Métrologie et d’Essais (LNE)
+
+    on
+
+    Division, Department of Consumer Affai
+
+    asures Department
+
+    ogy Centre (NMC)
+
+    I dust d C ati
+
+
+    airs
+
+
+    3 3 3 3 3
+
+    1 3
+
+    1 1
+
+    1 1
+
+    33 3
+
+    1 3
+
+    3 3
+
+    33 3
+
+    5 5 1
+
+
+    3 3 3 3 3 3
+
+    3 3
+
+    1
+
+    1 1 1
+
+    33
+
+    3 3
+
+    3 3
+
+    3 33
+
+    1 5
+
+
+    3 3 3 3 3 3 3
+
+    1 5 3
+
+    3
+
+    1 1 1
+
+    3
+
+    1 3 3
+
+    3 3 3 3 3
+
+    33 3
+
+    5 5 5 5
+
+
+    3 3 3
+
+
+    KI Ministry of Comm
+
+    KR Korea Testing C
+
+    LV LNMC Ltd. Metrol
+
+    NA Namibian Standa
+
+    NL NMi Certin B.V.
+
+    NZ Trading Standar
+
+    RU VNIIMS
+
+    RW Rwanda Standa
+
+    SA SASO (Saudi St
+
+    SE RISE Research
+
+
+    merce, Industry and Cooperatives
+
+    Certification (KTC)
+
+    ology Bureau
+
+    dards Institution
+
+    ards (Ministry of Business, Innovation and
+
+    rds Board
+
+    andards, Metrology and Quality Organiz
+
+    Institutes of Sweden AB
+
+
+    nd Employment) (MBIE)
+
+    zation)
+
+
+    5 5 1
+
+    33 3
+
+    3 3 3
+
+    33 3
+
+    3
+
+    33 3 3 3
+
+    3
+
+
+    1 5
+
+    3
+
+    3 33
+
+    3 3 3
+
+    33
+
+    3
+
+    33 33 3
+
+    3
+
+    3
+
+
+    5 5 5 5
+
+    3
+
+    3
+
+    3 3 3
+
+    3
+
+    33 3 3
+
+
+    33
+
+
+    SK Slovak Legal Me
+
+    TN National Agency
+
+    UG Uganda National
+
+    US National Conferenc
+
+    ZA NRCS: Legal Met
+
+    ZM Zambia Metrolog
+
+
+    etrology (SLM)
+
+    y of Metrology (ANM)
+
+    al Bureau of Sandards
+
+    ence on Weights and Measures (NCWM
+
+    etrology
+
+    gy Agency
+
+
+    M)
+
+
+    33 3
+
+    1
+
+    3 3
+
+    33 3
+
+
+    3 33
+
+    1 3
+
+    3 3 3 3
+
+    3 33 3
+
+
+    3 33
+
+    3 3
+
+    3 3 3
+
+    33 3'
+  page_mapped: true
+- page: 44
+  text: '43
+
+    - Belarus:
+
+    Mr. Valentin Tataritsky
+
+    - Brazil:
+
+    Mr. Marcos Trevisan Vasconcellos
+
+    - Colombia:
+
+    Mr Juan Camillo Duran Tellez
+
+    - Kazakhstan:
+
+    Mr. Arman Shakkaliyev
+
+    - Korea (Rep.):
+
+    Dr. Wan Bin IM
+
+    - Poland:
+
+    Prof. Radoslaw Wisniewski
+
+    - Romania:
+
+    Mrs. Dorina Florinela Achim
+
+    - Tunisia:
+
+    Mr. Fethi Fadhli
+
+    - Turkey:
+
+    Mr. Mehmet Bozdemir
+
+    - United Kingdom:
+
+    Mr. Will Creswell
+
+    - Committee Drafts Received by the BIML, 2019.08 – 2020.04
+
+    Revision of OIML R 129: Multi-dimensional measuring instruments 4.1 CD TC 7/SC
+    5/p 1 AU/CA 2020-04-08
+
+    Revision of OIML R 54: pH scale for aqueous solutions 1 CD TC 17/SC 3/p 1 RU 2020-03-20
+
+    New Recommendation: Continuous totalizing automatic weighing 3 CD TC 9/SC 2/p
+    9 UK 2020-02-21
+
+    instruments of the arched chute type (improved 3CD)
+
+    Revision of OIML D 1: National Metrology Systems - Developing 2 CD CEEMS/p 1 CEEMS
+    AG 2020-02-07
+
+    the institutional and legislative framework
+
+    Revision of OIML D 10: Guidelines for the determination of recali- 2 CD TC 4/p
+    9 SK 2020-02-04
+
+    bration intervals of measuring equipment used in testing laboratories
+
+    Revision of OIML R 129: Multi-dimensional measuring instruments 4 CD TC 7/SC 5/p
+    1 AU/CA 2019-12-20
+
+    New Document: Petroleum measurement tables 2 CD TC 8/p 7 JP 2019-12-19
+
+    New Document: Pipe provers for testing measuring systems for liquids 2 CD TC 8/p
+    8 JP 2019-12-19
+
+    Revision of OIML D 5: Principles for the establishment of hierarchy 3 CD TC 4/p
+    2 SK 2019-12-17
+
+    schemes for measuring instruments
+
+    Revision of OIML D 1: National Metrology Systems - Developing the 1 CD CEEMS/p
+    1 CEEMS AG 2019-12-03
+
+    institutional and legislative framework
+
+    Revision of OIML R 126: Evidential breath alcohol analyzers 2 CD TC 17/SC 7/p
+    3 DE+FR 2019-10-10
+
+    Revision of OIML R 16-2: R yyy: Non-invasive automatic 2 CD TC 18/SC 1/p 2 CN
+    2019-09-27
+
+    sphygmomanometers
+
+    Revision of OIML R 16-1: R xxx: Non-invasive non-automatic 3 CD TC 18/SC 1/p 1
+    CN 2019-09-27
+
+    sphygmomanometers
+
+    New Recommendation: Continuous totalizing automatic weighing 3 CD TC 9/SC 2/p
+    9 UK 2019-08-26
+
+    instruments of the arched chute type
+
+    Revision of OIML D 30: Guide for the application of ISO/IEC 17025 1 CD OIML-CS/SC
+    7/p 1 BIML 2019-06-09
+
+    to the assessment of Testing Laboratories involved in legal metrology
+
+    The OIML is pleased to welcome the following new
+
+    - CIML Members
+
+    - Corresponding Member: Mali'
+  page_mapped: true
+- page: 45
+  text: 'Call for papers
+
+    Technical articles on legal metrology
+
+    related subjects
+
+    Features on metrology in your country
+
+    Accounts of Seminars, Meetings, Conferences
+
+    Announcements of forthcoming events, etc.
+
+    OIML Members
+
+    RLMOs
+
+    Liaison Institutions
+
+    Manufacturers’ Associations
+
+    Consumers’ & Users’ Groups, etc.
+
+    The OIML Bulletin is a forum for the publication of
+
+    technical papers and diverse articles addressing metrological
+
+    advances in trade, health, the environment and safety - fields
+
+    in which the credibility of measurement remains a
+
+    challenging priority. The Editors of the Bulletin encourage the
+
+    submission of articles covering topics such as national,
+
+    regional and international activities in legal metrology and
+
+    related fields, evaluation procedures, accreditation and
+
+    certification, and measuring techniques and
+
+    instrumentation. Authors are requested to submit:
+
+    • a titled, typed manuscript in Word or WordPerfect either
+
+    on disk or (preferably) by e-mail;
+
+    • the paper originals of any relevant photos, illustrations,
+
+    diagrams, etc.;
+
+    • a photograph of the author(s) suitable for publication
+
+    together with full contact details: name, position,
+
+    institution, address, telephone, fax and e-mail.
+
+    Note: Electronic images should be minimum 150 dpi, preferably 300 dpi.
+
+    Technical articles selected for publication will be
+
+    remunerated at the rate of 23 € per printed page, provided
+
+    that they have not already been published in other journals.
+
+    The Editors reserve the right to edit contributions for style,
+
+    space and linguistic reasons and author approval is always
+
+    obtained prior to publication. The Editors decline
+
+    responsibility for any claims made in articles, which are the
+
+    sole responsibility of the authors concerned. Please send
+
+    submissions to:
+
+    The Editor, OIML Bulletin
+
+    BIML, 11 Rue Turgot, F-75009 Paris, France
+
+    (chris.pulham@oiml.org)
+
+    OIML
+
+    BULLETIN
+
+    VOLUME LXI • NUMBER 1
+
+    APRIL 2020
+
+    Quarterly Journal
+
+    Organisation Internationale de Métrologie Légale
+
+    54th CIML Meeting and Associated Events
+
+    Bratislava, Slovak Republic
+
+    ISSN 0473-2812
+
+    OIML
+
+    BULLETIN
+
+    VOLUME LX • NUMBER 3
+
+    JULY 2019
+
+    Quarterly Journal
+
+    Organisation Internationale de Métrologie Légale
+
+    Adding Value:
+
+    Quality Infrastructure for Sustainable Development
+
+    ISSN 0473-2812
+
+    1
+
+    QUALITY
+
+    INFRASTRUCTURE
+
+    FOR SUSTAINABLE
+
+    DEVELOPMENT
+
+    OIML
+
+    BULLETIN
+
+    VOLUME LX • NUMBER 2
+
+    APRIL 2019
+
+    Quarterly Journal
+
+    Organisation Internationale de Métrologie Légale
+
+    Volume measurements: Fuel dispenser performance study
+
+    ISSN 0473-2812
+
+    OIML
+
+    BULLETIN
+
+    VOLUME LX • NUMBER 1
+
+    JANUARY 2019
+
+    Quarterly Journal
+
+    Organisation Internationale de Métrologie Légale
+
+    The CIML holds its 53rd Meeting and associated events
+
+    in Hamburg, Germany
+
+    ISSN 0473-2812'
   page_mapped: true

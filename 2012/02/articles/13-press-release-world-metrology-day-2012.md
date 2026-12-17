@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 41
-  to: 41
-pdf_pages:
-  from: 42
-  to: 42
 figures:
 - file: figures/fig-p042-01.png
   page: 42
@@ -22,8 +16,15 @@ figures:
   - 288.0
   - 492.0
   - 462.0
-  width_px: 255
-  height_px: 145
+  width_px: 189
+  height_px: 104
+  extraction_method: embedded_xobject
+  pixel_width: 189
+  pixel_height: 104
+  effective_dpi: 150.01
+  source_pixel_width: 189
+  source_pixel_height: 104
+  source_dpi: 150.01
 - file: figures/fig-p042-02.png
   page: 42
   bbox:
@@ -31,8 +32,15 @@ figures:
   - 275.0
   - 1794.0
   - 495.0
-  width_px: 204
-  height_px: 183
+  width_px: 306
+  height_px: 275
+  extraction_method: scan_native_render
+  pixel_width: 306
+  pixel_height: 275
+  effective_dpi: 300.0
+  source_pixel_width: 306
+  source_pixel_height: 275
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---

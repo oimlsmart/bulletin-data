@@ -9,12 +9,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 34
-  to: 35
-pdf_pages:
-  from: 35
-  to: 36
 figures:
 - file: figures/fig-p036-01.png
   page: 36
@@ -23,8 +17,15 @@ figures:
   - 511.0
   - 1727.0
   - 796.0
-  width_px: 317
-  height_px: 237
+  width_px: 237
+  height_px: 177
+  extraction_method: embedded_xobject
+  pixel_width: 237
+  pixel_height: 177
+  effective_dpi: 149.58
+  source_pixel_width: 237
+  source_pixel_height: 177
+  source_dpi: 149.58
 - file: figures/fig-p036-02.png
   page: 36
   bbox:
@@ -32,8 +33,15 @@ figures:
   - 1062.0
   - 1878.0
   - 1600.0
-  width_px: 617
-  height_px: 448
+  width_px: 462
+  height_px: 336
+  extraction_method: embedded_xobject
+  pixel_width: 462
+  pixel_height: 336
+  effective_dpi: 149.99
+  source_pixel_width: 462
+  source_pixel_height: 336
+  source_dpi: 149.99
 - file: figures/fig-p036-03.png
   page: 36
   bbox:
@@ -41,8 +49,15 @@ figures:
   - 1673.0
   - 1877.0
   - 2273.0
-  width_px: 617
-  height_px: 500
+  width_px: 463
+  height_px: 377
+  extraction_method: embedded_xobject
+  pixel_width: 463
+  pixel_height: 377
+  effective_dpi: 150.16
+  source_pixel_width: 463
+  source_pixel_height: 377
+  source_dpi: 150.16
 source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---

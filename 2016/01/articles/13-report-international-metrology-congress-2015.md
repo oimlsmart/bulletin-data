@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 38
-  to: 39
-pdf_pages:
-  from: 39
-  to: 40
 figures:
 - file: figures/fig-p039-01.png
   page: 39
@@ -22,8 +16,15 @@ figures:
   - 259.0
   - 740.0
   - 415.0
-  width_px: 425
-  height_px: 130
+  width_px: 300
+  height_px: 92
+  extraction_method: embedded_xobject
+  pixel_width: 300
+  pixel_height: 92
+  effective_dpi: 141.5
+  source_pixel_width: 300
+  source_pixel_height: 92
+  source_dpi: 141.5
 - file: figures/fig-p040-01.png
   page: 40
   bbox:
@@ -31,8 +32,15 @@ figures:
   - 259.0
   - 1745.0
   - 416.0
-  width_px: 423
-  height_px: 131
+  width_px: 300
+  height_px: 92
+  extraction_method: embedded_xobject
+  pixel_width: 300
+  pixel_height: 92
+  effective_dpi: 141.45
+  source_pixel_width: 300
+  source_pixel_height: 92
+  source_dpi: 141.45
 source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---

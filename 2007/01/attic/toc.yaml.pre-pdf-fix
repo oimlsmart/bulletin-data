@@ -1,0 +1,236 @@
+schema_version: 1
+id: 2007-01
+pubid: OIML Bulletin 2007-01
+dir: 2007/01
+era: digital-pdf
+volume: XLVIII
+issue_number: '1'
+published: 2007-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2007.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2007-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2007-01-02
+  slug: calibration-of-non-automatic-weighing-instruments
+  title: Calibration of non-automatic weighing instruments
+  authors:
+  - Adriana Vâlcu
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-calibration-of-non-automatic-weighing-instruments.md
+- seq: 3
+  pubid: OIML Bulletin 2007-01-03
+  slug: method-for-calibrating-line-standards-with-marks-with
+  title: 'Method for calibrating line standards with marks, with nominal length up
+    to 1000 mm: Uncertainty budget'
+  authors:
+  - Elena Dugheanu
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-method-for-calibrating-line-standards-with-marks-with.md
+- seq: 4
+  pubid: OIML Bulletin 2007-01-04
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-evolutions.md
+- seq: 5
+  pubid: OIML Bulletin 2007-01-05
+  slug: the-economic-importance-of-legal-metrology-in-pre-packaging
+  title: The economic importance of legal metrology in pre-packaging
+  authors:
+  - John Birch
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-the-economic-importance-of-legal-metrology-in-pre-packaging.md
+  title_en: The economic importance of legal metrology in pre-packaging
+- seq: 6
+  pubid: OIML Bulletin 2007-01-06
+  slug: cape-town-2006
+  title: ■ cape town 2006
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-cape-town-2006.md
+  title_en: ■ cape town 2006
+- seq: 7
+  pubid: OIML Bulletin 2007-01-07
+  slug: summary-opening-addresses-41st-ciml-agenda-photos
+  title: Summary, Opening addresses, 41st CIML Agenda, Photos, Decisions, Pre-packaging
+    Seminar report, WG on Conformity to Type report
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-summary-opening-addresses-41st-ciml-agenda-photos.md
+- seq: 8
+  pubid: OIML Bulletin 2007-01-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update.md
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 2007-01-09
+  slug: oiml-certificate-system-certificates-registered-by-the
+  title: 'OIML Certificate System: Certificates registered by the BIML, 2006.08 -
+    2006.10'
+  authors: []
+  lang: en
+  section: evolutions
+  kind: news
+  pages:
+    from: 42
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-oiml-certificate-system-certificates-registered-by-the.md
+- seq: 10
+  pubid: OIML Bulletin 2007-01-10
+  slug: list-of-oiml-issuing-authorities-by-country
+  title: List of OIML Issuing Authorities (by Country)
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-list-of-oiml-issuing-authorities-by-country.md
+- seq: 11
+  pubid: OIML Bulletin 2007-01-11
+  slug: press-release-13th-international-metrology-congress
+  title: 'Press release: 13th International Metrology Congress'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-press-release-13th-international-metrology-congress.md
+- seq: 12
+  pubid: OIML Bulletin 2007-01-12
+  slug: new-ciml-members-oiml-meetings
+  title: New CIML Members OIML Meetings
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 52
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-new-ciml-members-oiml-meetings.md
+- seq: 13
+  pubid: OIML Bulletin 2007-01-13
+  slug: new-oiml-publication
+  title: New OIML Publication
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-new-oiml-publication.md
+  title_en: New OIML Publication
+- seq: 14
+  pubid: OIML Bulletin 2007-01-14
+  slug: committee-drafts-received-by-the-biml
+  title: Committee Drafts received by the BIML
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-committee-drafts-received-by-the-biml.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

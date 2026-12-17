@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 40
-  to: 40
-pdf_pages:
-  from: 41
-  to: 41
 figures:
 - file: figures/fig-p041-01.png
   page: 41
@@ -22,8 +16,15 @@ figures:
   - 690.0
   - 1642.0
   - 1417.0
-  width_px: 1004
-  height_px: 606
+  width_px: 752
+  height_px: 454
+  extraction_method: embedded_xobject
+  pixel_width: 752
+  pixel_height: 454
+  effective_dpi: 149.91
+  source_pixel_width: 752
+  source_pixel_height: 454
+  source_dpi: 149.91
 source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---

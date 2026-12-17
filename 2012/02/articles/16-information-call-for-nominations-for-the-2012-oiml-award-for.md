@@ -9,12 +9,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 47
-  to: 47
-pdf_pages:
-  from: 48
-  to: 48
 figures:
 - file: figures/fig-p048-01.png
   page: 48
@@ -23,8 +17,15 @@ figures:
   - 1828.0
   - 1628.0
   - 2484.0
-  width_px: 250
-  height_px: 547
+  width_px: 184
+  height_px: 437
+  extraction_method: embedded_xobject
+  pixel_width: 184
+  pixel_height: 437
+  effective_dpi: 143.52
+  source_pixel_width: 184
+  source_pixel_height: 437
+  source_dpi: 143.52
 source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---

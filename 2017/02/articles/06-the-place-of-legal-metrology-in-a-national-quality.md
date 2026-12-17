@@ -9,12 +9,6 @@ lang: en
 section: evolutions
 kind: article
 era: digital-pdf
-pages:
-  from: 25
-  to: 27
-pdf_pages:
-  from: 26
-  to: 28
 figures:
 - file: figures/fig-p027-01.png
   page: 27
@@ -23,8 +17,15 @@ figures:
   - 253.0
   - 1763.0
   - 1230.0
-  width_px: 1222
-  height_px: 814
+  width_px: 1006
+  height_px: 672
+  extraction_method: embedded_xobject
+  pixel_width: 1006
+  pixel_height: 672
+  effective_dpi: 164.45
+  source_pixel_width: 1006
+  source_pixel_height: 672
+  source_dpi: 164.45
 - file: figures/fig-p028-01.png
   page: 28
   bbox:
@@ -32,8 +33,15 @@ figures:
   - 260.0
   - 1493.0
   - 1038.0
-  width_px: 881
-  height_px: 648
+  width_px: 857
+  height_px: 643
+  extraction_method: embedded_xobject
+  pixel_width: 857
+  pixel_height: 643
+  effective_dpi: 194.82
+  source_pixel_width: 857
+  source_pixel_height: 643
+  source_dpi: 194.82
 source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---

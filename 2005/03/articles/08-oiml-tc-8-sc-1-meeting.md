@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 36
-  to: 36
-pdf_pages:
-  from: 36
-  to: 36
 figures:
 - file: figures/fig-p036-01.png
   page: 36
@@ -22,8 +16,15 @@ figures:
   - 1994.0
   - 1008.0
   - 2520.0
-  width_px: 755
-  height_px: 438
+  width_px: 274
+  height_px: 160
+  extraction_method: embedded_xobject
+  pixel_width: 274
+  pixel_height: 160
+  effective_dpi: 72.07
+  source_pixel_width: 274
+  source_pixel_height: 160
+  source_dpi: 72.07
 source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---

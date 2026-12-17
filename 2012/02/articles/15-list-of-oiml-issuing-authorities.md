@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 46
-  to: 46
-pdf_pages:
-  from: 47
-  to: 47
 figures: []
 source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false

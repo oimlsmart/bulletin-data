@@ -37,8 +37,12 @@ articles:
   lang: en
   section: null
   kind: article
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 5
+    to: 7
+  pdf_pages:
+    from: 6
+    to: 8
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -69,7 +73,9 @@ articles:
   pages:
     from: 8
     to: 13
-  pdf_pages: null
+  pdf_pages:
+    from: 9
+    to: 14
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -86,7 +92,9 @@ articles:
   pages:
     from: 14
     to: 18
-  pdf_pages: null
+  pdf_pages:
+    from: 15
+    to: 19
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -119,7 +127,9 @@ articles:
   pages:
     from: 19
     to: 24
-  pdf_pages: null
+  pdf_pages:
+    from: 20
+    to: 25
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -135,8 +145,10 @@ articles:
   kind: article
   pages:
     from: 25
-    to: 25
-  pdf_pages: null
+    to: 30
+  pdf_pages:
+    from: 26
+    to: 31
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -153,7 +165,9 @@ articles:
   pages:
     from: 25
     to: 30
-  pdf_pages: null
+  pdf_pages:
+    from: 26
+    to: 31
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -171,7 +185,9 @@ articles:
   pages:
     from: 31
     to: 36
-  pdf_pages: null
+  pdf_pages:
+    from: 32
+    to: 37
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -189,7 +205,9 @@ articles:
   pages:
     from: 37
     to: 42
-  pdf_pages: null
+  pdf_pages:
+    from: 38
+    to: 43
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -205,7 +223,9 @@ articles:
   pages:
     from: 43
     to: 43
-  pdf_pages: null
+  pdf_pages:
+    from: 44
+    to: 44
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -221,7 +241,9 @@ articles:
   pages:
     from: 44
     to: 46
-  pdf_pages: null
+  pdf_pages:
+    from: 45
+    to: 46
   series_continuation: false
   bilingual_pair: null
   source_url: null

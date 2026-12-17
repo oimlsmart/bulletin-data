@@ -3,18 +3,15 @@ pubid: OIML Bulletin 2014-03-04
 issue: 2014/03
 seq: 4
 title: Results of the evaluation and preliminary validation of a primary LNG mass
-  flow standard Mijndert van der Beek, Peter Lucas and Oswin Kerkhof
-authors: []
+  flow standard
+authors:
+- Mijndert van der Beek
+- Peter Lucas
+- Oswin Kerkhof
 lang: en
 section: technique
 kind: article
 era: digital-pdf
-pages:
-  from: 20
-  to: 34
-pdf_pages:
-  from: 21
-  to: 35
 figures:
 - file: figures/fig-p022-01.png
   page: 22
@@ -23,8 +20,15 @@ figures:
   - 276.0
   - 1870.0
   - 909.0
-  width_px: 736
-  height_px: 528
+  width_px: 547
+  height_px: 397
+  extraction_method: embedded_xobject
+  pixel_width: 547
+  pixel_height: 397
+  effective_dpi: 150.01
+  source_pixel_width: 547
+  source_pixel_height: 397
+  source_dpi: 150.01
 - file: figures/fig-p022-02.png
   page: 22
   bbox:
@@ -32,8 +36,15 @@ figures:
   - 1023.0
   - 1873.0
   - 1598.0
-  width_px: 752
-  height_px: 480
+  width_px: 560
+  height_px: 358
+  extraction_method: embedded_xobject
+  pixel_width: 560
+  pixel_height: 358
+  effective_dpi: 149.92
+  source_pixel_width: 560
+  source_pixel_height: 358
+  source_dpi: 149.92
 - file: figures/fig-p022-03.png
   page: 22
   bbox:
@@ -41,8 +52,15 @@ figures:
   - 1760.0
   - 815.0
   - 2473.0
-  width_px: 547
-  height_px: 594
+  width_px: 408
+  height_px: 445
+  extraction_method: embedded_xobject
+  pixel_width: 408
+  pixel_height: 445
+  effective_dpi: 149.87
+  source_pixel_width: 408
+  source_pixel_height: 445
+  source_dpi: 149.87
 - file: figures/fig-p022-04.png
   page: 22
   bbox:
@@ -50,8 +68,15 @@ figures:
   - 1761.0
   - 1727.0
   - 2470.0
-  width_px: 727
-  height_px: 591
+  width_px: 545
+  height_px: 445
+  extraction_method: embedded_xobject
+  pixel_width: 545
+  pixel_height: 445
+  effective_dpi: 149.87
+  source_pixel_width: 545
+  source_pixel_height: 445
+  source_dpi: 149.87
 - file: figures/fig-p025-01.png
   page: 25
   bbox:
@@ -59,8 +84,15 @@ figures:
   - 280.0
   - 1734.0
   - 1038.0
-  width_px: 1168
-  height_px: 632
+  width_px: 873
+  height_px: 474
+  extraction_method: embedded_xobject
+  pixel_width: 873
+  pixel_height: 474
+  effective_dpi: 150.03
+  source_pixel_width: 873
+  source_pixel_height: 474
+  source_dpi: 150.03
 - file: figures/fig-p026-01.png
   page: 26
   bbox:
@@ -68,8 +100,15 @@ figures:
   - 279.0
   - 1617.0
   - 1020.0
-  width_px: 1146
-  height_px: 617
+  width_px: 861
+  height_px: 465
+  extraction_method: embedded_xobject
+  pixel_width: 861
+  pixel_height: 465
+  effective_dpi: 149.94
+  source_pixel_width: 861
+  source_pixel_height: 465
+  source_dpi: 149.94
 - file: figures/fig-p026-02.png
   page: 26
   bbox:
@@ -77,8 +116,15 @@ figures:
   - 1196.0
   - 1613.0
   - 1939.0
-  width_px: 1069
-  height_px: 619
+  width_px: 803
+  height_px: 466
+  extraction_method: embedded_xobject
+  pixel_width: 803
+  pixel_height: 466
+  effective_dpi: 149.94
+  source_pixel_width: 803
+  source_pixel_height: 466
+  source_dpi: 149.94
 - file: figures/fig-p027-01.png
   page: 27
   bbox:
@@ -86,8 +132,15 @@ figures:
   - 286.0
   - 1672.0
   - 1030.0
-  width_px: 1077
-  height_px: 620
+  width_px: 808
+  height_px: 467
+  extraction_method: embedded_xobject
+  pixel_width: 808
+  pixel_height: 467
+  effective_dpi: 149.86
+  source_pixel_width: 808
+  source_pixel_height: 467
+  source_dpi: 149.86
 - file: figures/fig-p028-01.png
   page: 28
   bbox:
@@ -95,8 +148,15 @@ figures:
   - 283.0
   - 1574.0
   - 991.0
-  width_px: 1049
-  height_px: 590
+  width_px: 789
+  height_px: 447
+  extraction_method: embedded_xobject
+  pixel_width: 789
+  pixel_height: 447
+  effective_dpi: 149.99
+  source_pixel_width: 789
+  source_pixel_height: 447
+  source_dpi: 149.99
 - file: figures/fig-p028-02.png
   page: 28
   bbox:
@@ -104,8 +164,15 @@ figures:
   - 1108.0
   - 1722.0
   - 1827.0
-  width_px: 1299
-  height_px: 599
+  width_px: 974
+  height_px: 452
+  extraction_method: embedded_xobject
+  pixel_width: 974
+  pixel_height: 452
+  effective_dpi: 149.97
+  source_pixel_width: 974
+  source_pixel_height: 452
+  source_dpi: 149.97
 - file: figures/fig-p029-01.png
   page: 29
   bbox:
@@ -113,17 +180,15 @@ figures:
   - 241.0
   - 1685.0
   - 993.0
-  width_px: 1090
-  height_px: 626
-- file: figures/fig-p034-01.png
-  page: 34
-  bbox:
-  - 321.0
-  - 282.0
-  - 1576.0
-  - 769.0
-  width_px: 1045
-  height_px: 406
+  width_px: 819
+  height_px: 475
+  extraction_method: embedded_xobject
+  pixel_width: 819
+  pixel_height: 475
+  effective_dpi: 150.03
+  source_pixel_width: 819
+  source_pixel_height: 475
+  source_dpi: 150.03
 source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
@@ -717,141 +782,3 @@ of Economic Affairs and through the European
 Metrology Research Programme (EMRP) which is
 jointly funded by the EMRP participating countries
 within EURAMET and the European Union.
-
-30
-Summary
-
-31
-Cross reference table between the two versions of D 11
-
-32
-Cross reference table between the two versions of D 11 (cont’d)
-
-33
-requirements and tests for the electronics were lacking
-in legislation. Requirements and tests on climatic and
-mechanical influences were already implemented.
-In the meantime, OIML D 11 has grown to become a
-catalog of just about all generic environmental test
-methods. It can, therefore, in principle be applied when
-selecting tests for every kind of measuring instrument,
-including also purely mechanical instruments.
-This extension of the scope, thus covering all
-measuring instruments, is not expected to have major
-implications, while test methods are only to be selected
-for influence quantities which are considered to be
-applicable to the specific type of measuring instrument
-concerned in the Recommendation.
-2.2 Amending terminology
-Some of the terms used in OIML D 11 are often referred
-to in Recommendations. OIML D 11, however, is not
-intended to be referred to as a vocabulary and therefore
-the latest edition (2013) of the VIML [1] took over a
-number of the general terms defined in the D 11
-terminology section.
-In a good cooperative exercise between the VIML [1]
-and D 11 conveners, some of the terms which appeared
-sometimes to be misinterpreted, were amended. As a
-consequence of this cooperation and thanks to the
-simultaneous publication of both revised publications,
-any discrepancies between the two have been
-eliminated. Also all the VIM [2] defined terms applied in
-OIML D 11 were reviewed and amended if necessary, to
-become exact copies of those in the VIM:2012 [2].
-The main amendment to the OIML D 11 terminology
-section concerns the term “significant fault” which
-tended to be applied for both the occurrence of crossing
-a limit (“Yes” or “No”) as well as for the value of the
-applicable limit. In order to distinguish between the two
-different meanings a new term “fault limit” was
-introduced and defined.
-A cross reference between the terminologies of
-OIML D 11, the VIM [2] and the VIML [1] was produced.
-2.3 Extension of tests and test levels
-When speaking about electromagnetic environment it
-will be evident that more and more line-bound and
-radiation-based transmission technologies become
-available and demands from both the public and private
-sectors for their application are increasing rapidly, if not
-exponentially.
-This causes radio spectrum regulators to facilitate
-the extended use of the available radio frequency
-spectrum in both the higher and lower frequencies. As a
-result, emissions in both zones tend to increase.
-Moreover, the exponential increase of the use of mobile
-phones and their base stations and also of numerous
-other wireless connections (wifi, Bluetooth, etc.) causes
-an increasing risk of exposure to higher levels of field
-strength.
-A fast increase can also be observed in the use of
-mains power line-bound communication; this concerns
-the (tele-) communications referred to as PLC/PLT. But
-the most problematic issue in these lower frequency
-ranges is the huge increase in disturbances caused by
-reactive loads and rapid switching converters which
-tend to generate residual steep slope surges on the
-mains. Examples are adapters, LEDs, dimmers,
-converters for photovoltaic cells, etc.
-Many instruments powered by the mains require
-transformers or adaptors that often include rectifiers
-Figure 1 EM frequency spectrum
-
-![](../figures/fig-p034-01.png)
-
-34
-and stabilizers. This kind of converting devices will
-attenuate power line disturbances. However, such a
-reduction in the risk of interference is not applicable for
-those instruments which, because of their application,
-necessarily require a direct connection to the unfiltered
-mains (e.g. electrical energy meters).
-The 2013 edition of OIML D 11 now offers test
-methods and advice on the selection of test levels
-concerning the testing of immunity to these additional
-lower frequency phenomena and is based on the latest
-standards. This includes immunity tests to mains
-harmonics and to line-to-line (= differential mode)
-pulses on voltage and current.
-It is widely known that measuring instruments may
-be influenced by radiated radio frequency fields such as
-those mentioned above, generated for mobile communication purposes. The exponential growth in the use of
-mobile technology during the past decennia made it
-necessary to extend the applied bandwidth in the RF
-spectrum and to, more intensively, make use of free
-bands in the higher frequency range (e.g. Bluetooth). In
-the past decennium industry and other stakeholders
-have amended applicable standards to also cover these
-additional ranges and levels of exposure.
-In order to comply with those most recent standards
-the frequency range for testing specified in D 11
-therefore had to be extended This implies that in the
-published version the upper limit of the frequency range
-is shifted from 2 GHz to 6 GHz, with a note that the
-highest risk on interaction will be in the range below
-3 GHz, thus covering the “unlimited” microwave and
-Bluetooth frequency (2.45 GHz).
-2.4 Tests applicable to vehicle mounted
-instruments (mobile measuring instruments)
-There will always be an incentive for more
-flexible/mobile application of measuring instruments.
-Today the options for designing measuring instruments
-dedicated to mobile applications are widely extended as
-a consequence of reductions in instruments’ dimensions
-and in their energy consumption. The application of
-mobile instruments on vehicles, however, will cause
-these to become exposed to a wide variety of environments. And, because in general such mobile measuring
-instruments will be vehicle battery powered, their
-exposure to power supply influences and disturbances
-will be different from those instruments connected to
-the electrical mains power network.
-For these reasons, and also in order to synchronize
-the approach with the MID [3], a specific new class (E3)
-was introduced which concerns the electromagnetic
-environment of vehicle battery powered instruments.
-This class therefore includes tests related to battery
-powered instruments rather than tests for mains power
-influence quantities and generally speaking this class
-covers all the kinds of environments where mobile
-measuring instruments may be expected (excluded those
-considered hazardous for the general public).
-3 Conclusion

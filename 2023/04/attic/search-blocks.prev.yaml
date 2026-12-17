@@ -1,0 +1,4870 @@
+schema_version: 1
+issue_id: 2023-04
+era: digital-pdf
+source: embedded-text
+authoritative: true
+link_level: article
+banner_required: false
+pagefind_weight: 1.0
+block_count: 34
+blocks:
+- page: 0
+  text: 'OIML
+
+    BULLETIN
+
+    VOLUME LXIV • NUMBER 4
+
+    OCTOBER 2023
+
+    Quarterly Journal
+
+    Organisation Internationale de Métrologie Légale
+
+    Legal metrology compliance and enforcement
+
+    ISSN 0473-2812
+
+    Photo: Succo, Pixabay'
+  page_mapped: true
+- page: 1
+  text: 'OR G A N I S AT I O N I N T E R N AT I O N A L E
+
+    D E MÉ T R O L O G I E L É G A L E
+
+    The Organisation Internationale de Métrologie Légale
+
+    (OIML), established 12 October 1955, is an intergovernmental organization whose
+    principal aim is to
+
+    harmonize the regulations and metrological controls
+
+    applied by the national metrology services of its Members.
+
+    EDITOR- I N -CHIEF: Anthony Donnellan
+
+    EDITOR: Chris Pulham
+
+    THE OIML BULLETIN IS FREE OF CHARGE
+
+    PUB LIS H ED ONLINE B Y T H E BIML
+
+    OIML S E C R E TA R I AT
+
+    BU R E A U I N T E R N ATIO N A L
+
+    DE MÉ T ROLOGI E L ÉGA L E (BIML)
+
+    11 RUE TURGOT – 75009 PAR IS – FR ANC E
+
+    T E L: 33 (0)1 4878 1282
+
+    FAX: 33 (0)1 4282 1727
+
+    INT ERNE T: www.oiml.org or www.oiml.int
+
+    www.met rologyinfo.org
+
+    BIML STA FF
+
+    DI R E C TOR
+
+    Anthony Donnellan (anthony.donnellan@oiml.org)
+
+    ASSISTA N T DI R E C TOR S
+
+    Paul Dixon (paul.dixon@oiml.org)
+
+    Ian Dunmill (ian.dunmill@oiml.org)
+
+    STA FF MEMB E R S ( I N A LP H A B E TI C A L ORDE R )
+
+    Jalil Adnani: Database Systems Management
+
+    (jalil.adnani@oiml.org)
+
+    Jean-Christophe Esmiol: IT Systems Management
+
+    (jean-christophe.esmiol@oiml.org)
+
+    Florence Martinie: Administrator, Finance
+
+    (florence.martinie@oiml.org)
+
+    Luis Mussio: Engineer
+
+    (luis.mussio@oiml.org)
+
+    Chris Pulham: Editor/Webmaster
+
+    (chris.pulham@oiml.org)
+
+    Patricia Saint-Germain: Administrator, Members
+
+    (patricia.saint-germain@oiml.org)
+
+    AL B ANIA
+
+    ALGER IA
+
+    AUSTR ALIA
+
+    AUSTR IA
+
+    BE LARUS
+
+    BE LGIUM
+
+    BR AZIL
+
+    BULGAR IA
+
+    CAMBODIA
+
+    CANADA
+
+    P.R. C H INA
+
+    COLOMB IA
+
+    CROATIA
+
+    CUB A
+
+    C Y PRUS
+
+    CZ E C H RE PUB LIC
+
+    DENMARK
+
+    EGY PT
+
+    ET H IOPA
+
+    FINLAND
+
+    FR ANC E
+
+    GERMANY
+
+    GR E E C E
+
+    HUNGARY
+
+    INDIA
+
+    INDONE SIA
+
+    ISLAMIC RE PUB LIC OF IR AN
+
+    IR E LAND
+
+    ISR A E L
+
+    ITALY
+
+    JAPAN
+
+    KAZAK H STAN
+
+    KENYA
+
+    RE P. OF KOR E A
+
+    MONACO
+
+    MONT ENEGRO
+
+    MOROCCO
+
+    NE T H ER LANDS
+
+    NEW Z E ALAND
+
+    NORT H MAC EDONIA, RE PUB LIC OF
+
+    NORWAY
+
+    PAKISTAN
+
+    POLAND
+
+    PORTUGAL
+
+    ROMANIA
+
+    RUSSIAN F EDER ATION
+
+    SAUDI AR A B IA
+
+    S ER B IA
+
+    SLOVAKIA
+
+    SLOV ENIA
+
+    SOUT H AFR ICA
+
+    SPAIN
+
+    SR I LANKA
+
+    SWEDEN
+
+    SWITZ ER LAND
+
+    TANZANIA
+
+    T H AILAND
+
+    TUNISIA
+
+    TURKE Y
+
+    UKR AINE
+
+    UNIT ED KINGDOM
+
+    UNIT ED STAT E S OF AMER ICA
+
+    VI E TNAM
+
+    ZAMB IA
+
+    ANGOLA
+
+    ARGENTINA
+
+    AZ ER B AI JAN
+
+    BA H R AIN
+
+    BANGLADE S H
+
+    BAR B ADOS
+
+    BENIN
+
+    BOLI V IA
+
+    BOSNIA AND HER Z EGOV INA
+
+    BOTSWANA
+
+    COSTA RICA
+
+    DOMINICAN RE PUB LIC
+
+    ECUADOR
+
+    ESTONIA
+
+    FI J I
+
+    GA BON
+
+    GEORGIA
+
+    G H ANA
+
+    GUAT EMALA
+
+    GUINE A
+
+    GUYANA
+
+    HONG KONG, C H INA
+
+    IC E LAND
+
+    IR AQ
+
+    JORDAN
+
+    KIR I B ATI
+
+    KUWAIT
+
+    KYRGY ZSTAN
+
+    LAT V IA
+
+    LIT H UANIA
+
+    LUXEMBURG
+
+    MADAGASCAR
+
+    MALAWI
+
+    MALAY SIA
+
+    MALI
+
+    MALTA
+
+    MAUR ITIUS
+
+    MEXICO
+
+    MOLDOVA
+
+    MONGOLIA
+
+    MOZAMB IQUE
+
+    NAMI B IA
+
+    NE PAL
+
+    NIGER IA
+
+    OMAN
+
+    PANAMA
+
+    PAPUA NEW GUINE A
+
+    PAR AGUAY
+
+    P ERU
+
+    P H ILIPPINE S
+
+    QATAR
+
+    RWANDA
+
+    SAINT LUCIA
+
+    S E Y C H E LL E S
+
+    SI ER R A L EONE
+
+    SINGAPOR E
+
+    SUDAN
+
+    C H INE S E TAIP E I
+
+    TR INIDAD AND TOB AGO
+
+    UGANDA
+
+    UNIT ED AR A B EMIR AT E S
+
+    URUGUAY
+
+    UZ B EKISTAN
+
+    VOLUME LXIV • NUMBER 3
+
+    OCT O B E R 2023
+
+    OIML P R E SIDI UM
+
+    A N D P R E SIDE N TI A L COU N C IL
+
+    P R E SIDE N T
+
+    Bobjoseph Mathew (SWITZ ER LAND)
+
+    FI R ST VI C E -P R E SIDE N T
+
+    Char les Ehr lich (UNIT ED STAT E S)
+
+    S E CO N D VI C E -P R E SIDE N T
+
+    Bill Loizides (AUSTR ALIA)
+
+    MEMB E R S
+
+    Renée Hans son (SWEDEN)
+
+    Liu Hongbin (P.R. C H INA)
+
+    Rober t Lambregts (NE T H ER LANDS)
+
+    Toshiyuki Takatsuji (JAPAN)
+
+    S E C R E TA RY
+
+    Anthony Donnellan (DIR E CTOR OF BIML)'
+  page_mapped: true
+- page: 2
+  text: '- t e c h n i q u e
+
+    5 Propagation of conformity statements in weighing procedures for law enforcement
+
+    Gisa Foyer, Katy Klauenberg, John Greenwood
+
+    - e v o l u t i o n s
+
+    9 Compliance and enforcement in Australia
+
+    Kerynne Birch
+
+    14 Fostering confidence in legal metrology
+
+    Veronica Scotti, Massimo Mai
+
+    18 International cooperation to detect forged information plates and approval
+    marks
+
+    Anselm Gittens
+
+    20 Legal metrology in Saudi Arabia: Taqyees Program and compliance enforcement
+
+    Nawaf Alshammari
+
+    27 Internal metrological supervision - an effective way to ensure compliance
+
+    with metrological requirements
+
+    Ruth Genkina, Lev Isaev, Alexander Kuzin, Alexey Kroshkin
+
+    31 Non-metrological challenges in legal metrology
+
+    Robert Wynands, Frank Märtens
+
+    36 Legal metrology in India: Compliance and enforcement
+
+    Mukesh Kumar
+
+    41 Legal metrology applications and National Quality Infrastructure, and its crucial
+    role
+
+    in Saudi Vision 2030
+
+    Khaled M. Abdelfattah Ahmed
+
+    - u p d a t e
+
+    49 OIML Training Event (OTE): Prepackaged goods according to OIML R 79 and OIML
+    R 87
+
+    52 OIML TC 9/SC 2/p 10 meeting: Revision of OIML R 51:2006 Automatic catchweighing
+    instruments
+
+    56 Liaison activities: IAF-ILAC Annual Meetings
+
+    57 Liaison activities: IECEx Management Committee Meeting
+
+    58 Liaison activities: 2023 Renewal of the OIML-IEC MoU
+
+    59 Liaison activities: Expert Group Meetings on Global Quality Tools
+
+    61 OIML Certification System (OIML-CS)
+
+    65 Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions
+
+    67 OIML meeting, New Members, Committee Drafts received
+
+    by the BIML, Obituary LEGAL METROLOGY
+
+    COMPLIANCE AND ENFORCEMENT
+
+    OIML
+
+    BULLETIN
+
+    VOLUME LXIV • NUMBER 4
+
+    OCTOBER 2023
+
+    - Contents'
+  page_mapped: true
+- page: 3
+  text: 'Legal metrology: Regulatory compliance and enforcement
+
+    Cost of living pressures are a global issue affecting both
+
+    consumers and business. Now, more than ever, the
+
+    work programs of legal metrology regulators are
+
+    critical to building up trust and facilitating trade in OIML
+
+    member economies. While regulation of legal metrology is
+
+    typically an activity that takes place “behind the scenes”¸
+
+    it is nevertheless of vital importance and is generally
+
+    accepted as automatically occurring in the background by
+
+    consumers because consumers “assume” – rightly so – that
+
+    they are getting value for money and that the transactions
+
+    they engage in represent fair value for money.
+
+    Instantaneous access to information is globally
+
+    prevalent, which goes hand-in-hand with community expectations about government
+    regulators delivering effective
+
+    outcomes. Modern regulators have responsibilities associated with timely and accurate
+    access to information about
+
+    their regulatory program outputs. The options available for
+
+    reaching communities are vast, particularly options relating
+
+    to engagement via social media. Legal metrology regulators
+
+    must monitor available options to ensure maximum reach
+
+    and timeliness when sharing information.
+
+    Fit-for-purpose engagement with regulated entities
+
+    carries significant importance and is a common expectation
+
+    of modern regulators. In addition to engaging with the
+
+    community, we must also find the right “fit” for the type of
+
+    engagement to ensure success. Expectations about the
+
+    outcomes of the engagement must be clear and coupled
+
+    with a fitting engagement mechanism. Such engagements
+
+    can have positive impacts in increasing industry compliance via raising awareness
+    about legislative responsibilities
+
+    and practical ways to comply. Online mechanisms to
+
+    engage, inform, consult and educate have flourished and
+
+    can be balanced with face-to-face meetings.
+
+    Regulatory approaches of governments across the globe
+
+    can vary widely. From self-regulation and education to
+
+    strong financial penalty deterrents, or prescriptive vs
+
+    outcome-focused approaches, regulators today have a
+
+    myriad of choice when designing their regulatory approach.
+
+    Legal metrology regulators must select appropriate
+
+    regulatory approaches that balance government priorities,
+
+    the consumer, and business expectations, while identifying
+
+    and allowing for risks. Modern regulatory approaches must
+
+    also evolve with technological developments, which are
+
+    occurring at a rapid rate. Regulators of legal metrology face
+
+    many challenges associated with new technologies for
+
+    emerging renewable fuel markets and net zero priorities, to
+
+    name but two. Keeping pace with technological advancements will ensure regulations
+    are effective and fit for
+
+    purpose, reduce barriers to trade, and maintain trust.
+
+    This edition of the OIML Bulletin, mentored by the
+
+    National Measurement Institute Australia (NMIA) presents
+
+    a number of case studies and practical thoughts on various
+
+    legal metrology regulatory approaches, and describes
+
+    challenges facing OIML Members. We hope you enjoy
+
+    reading it, and invite you to share your own compliance and
+
+    enforcement challenges – and how you resolved them – with
+
+    the readers of the Bulletin. -
+
+    KERYNNE BIRCH
+
+    Manager, Legal Metrology Branch,
+
+    Programs and Governance
+
+    National Measurement Institute, Australia
+
+    (NMIA)
+
+    - Editorial'
+  page_mapped: true
+- page: 4
+  text: 'Métrologie légale : Conformité réglementaire et application de la loi
+
+    Les pressions liées au coût de la vie sont un problème
+
+    mondial qui affecte à la fois les consommateurs et les
+
+    entreprises. Aujourd’hui, plus que jamais, les programmes de travail des organismes
+    de réglementation de la
+
+    métrologie légale sont essentiels pour instaurer la confiance
+
+    et faciliter les échanges dans les économies membres de
+
+    l’OIML. Bien que la réglementation de la métrologie légale
+
+    soit généralement une activité qui se déroule « en
+
+    coulisses »¸ elle est néanmoins d’une importance vitale et est
+
+    généralement acceptée comme se produisant automatiquement en arrière-plan par
+    les consommateurs parce que
+
+    ceux-ci « supposent » – à juste titre – qu’ils en ont pour leur
+
+    argent et que les transactions qu’ils effectuent représentent
+
+    un juste rapport qualité/prix.
+
+    L’accès instantané à l’information est monnaie courante
+
+    dans le monde entier, ce qui va de pair avec les attentes de
+
+    la communauté à l’égard des régulateurs gouvernementaux
+
+    pour qu’ils fournissent des résultats efficaces. Les régulateurs modernes ont
+    des responsabilités liées à l’accès
+
+    opportun et précis à l’information sur les résultats de leur
+
+    programme de réglementation. Les options disponibles
+
+    pour atteindre les communautés sont vastes, en particulier
+
+    les options relatives à l’engagement via les médias sociaux.
+
+    Les organismes de réglementation de la métrologie légale
+
+    doivent surveiller les options disponibles afin de garantir
+
+    une portée maximale et un partage de l’information en
+
+    temps opportun.
+
+    Un engagement adapté aux objectifs avec les entités
+
+    réglementées revêt une grande importance et constitue une
+
+    attente commune des régulateurs modernes. Outre l’engagement avec la communauté,
+    nous devons également trouver
+
+    le bon « ajustement » pour le type d’engagement afin d’en
+
+    assurer le succès. Les attentes concernant les résultats de
+
+    l’engagement doivent être claires et associées à un
+
+    mécanisme d’engagement approprié. De tels engagements
+
+    peuvent avoir un impact positif sur la conformité de
+
+    l’industrie en la sensibilisant aux responsabilités législatives
+
+    et aux moyens pratiques de s’y conformer. Les mécanismes
+
+    en ligne d’engagement, d’information, de consultation et
+
+    d’éducation ont prospéré et peuvent être équilibrés par des
+
+    réunions en face à face.
+
+    Les approches réglementaires des gouvernements du
+
+    monde entier varient considérablement. De l’autorégulation
+
+    et de l’éducation à des sanctions financières dissuasives, en
+
+    passant par des approches prescriptives ou axées sur les
+
+    résultats, les régulateurs disposent aujourd’hui d’une
+
+    myriade de choix pour concevoir leur approche réglementaire. Les autorités de
+    réglementation de la métrologie
+
+    légale doivent choisir des approches réglementaires
+
+    appropriées qui concilient les priorités gouvernementales,
+
+    les attentes des consommateurs et des entreprises, tout en
+
+    identifiant et en prenant en compte les risques. Les
+
+    approches réglementaires modernes doivent également
+
+    évoluer avec les développements technologiques, qui se
+
+    produisent à un rythme rapide. Les régulateurs de la
+
+    métrologie légale sont confrontés à de nombreux défis liés
+
+    aux nouvelles technologies pour les marchés émergents des
+
+    carburants renouvelables et les priorités « net zéro », pour
+
+    n’en citer que deux. En suivant le rythme des avancées
+
+    technologiques, les réglementations seront efficaces et
+
+    adaptées à leur objectif, elles réduiront les obstacles au
+
+    commerce, et maintiendront la confiance.
+
+    Cette édition du Bulletin de l’OIML, parrainée par le
+
+    National Measurement Institute Australia (NMIA), présente
+
+    un certain nombre d’études de cas et de réflexions pratiques
+
+    sur diverses approches réglementaires en matière de
+
+    métrologie légale, et décrit les défis auxquels sont
+
+    confrontés les Membres de l’OIML. Nous vous souhaitons
+
+    une bonne lecture et vous invitons à partager avec les
+
+    lecteurs du Bulletin vos propres défis en matière de
+
+    conformité et d’application de la réglementation, ainsi que
+
+    la manière dont vous les avez résolus. -
+
+    KERYNNE BIRCH
+
+    Manager, Division Métrologie Légale,
+
+    Programmes et Gouvernance
+
+    Institut National de la Mesure, Australie
+
+    (NMIA)'
+  page_mapped: true
+- page: 6
+  text: '1 Abstract
+
+    In some practical cases direct weighing is not feasible
+
+    and weights have to be calculated from several weighing
+
+    results. For most legal purposes, a risk-based evaluation
+
+    of the non-conformance is still necessary. This paper
+
+    focuses on the use of decision rules to derive conformity
+
+    statements and technical rules that comply with ISO
+
+    17025 in these cases.
+
+    2 Introduction
+
+    The main aim of legal metrology is to ensure trust and
+
+    fairness in measurements covering consumer protection, health, safety, and other
+    areas [1]. One of the
+
+    cornerstones of reaching this aim is a general acceptability of measurement results,
+    which can, among other
+
+    things, be established by statements of conformity. Such
+
+    statements are made according to ISO/IEC 17025:2017
+
+    [2] and are based on measurement uncertainty and risk
+
+    evaluation as described in JCGM 106:2012 [3].
+
+    Some use cases require the combination of several
+
+    measurement results, each with limited conformity
+
+    information, to come to an overall measurement result,
+
+    as well as a statement of conformity about this.
+
+    Reference [4] gives an overview of the propagation of
+
+    conformity statements in accordance with [2], [3], [6]
+
+    when linearly combining quantities. For instance, it is
+
+    argued and demonstrated in [4] that simply combining
+
+    specification limits might lead, in the worst case
+
+    scenario, to the wrong acceptance of the combined
+
+    measurement results. The guidance provided and the
+
+    decision rules developed in [4] enable the risk of the
+
+    non-conformance of linearly combined quantities to be
+
+    calculated.
+
+    This summary paper gives an overview of the results
+
+    found in [4] and focusses on their practical application
+
+    in developing technical rules for legally regulated
+
+    measuring instruments. Conformity statements in legal
+
+    metrology generally include a minimum amount of
+
+    information, without additional information on the
+
+    measurement uncertainty and the corresponding
+
+    probability distribution, complicating their dissemination. This is discussed
+    in [4] with reference among
+
+    others to OIML G 19:2017 [5]. The example of weighing
+
+    long trucks for law enforcement purposes as taken from
+
+    [4] clarifies these conditions. Weighing procedures for
+
+    long trucks and rules for the propagation of conformity
+
+    statements are developed on a national level and are
+
+    influenced by national laws and regulations. The main
+
+    question to be answered in this summary paper is
+
+    whether guidance provided in [4] on new decision rules
+
+    is sufficient to determine the acceptance of a linearly
+
+    combined measurement result in advance of the execution of each input measurement.
+    Moreover, can such
+
+    guidance be considered in the decision-making process
+
+    for new technical rules?
+
+    3 Summary of options to propagate
+
+    conformity
+
+    In [4] the topic of propagating conformity statements is
+
+    discussed. In particular, statements of conformity are
+
+    investigated for linear combinations of quantities for
+
+    which, in turn, conformity statements are available. In
+
+    [4] the development of decision rules on how to
+
+    propagate conformity statements is performed in two
+
+    steps:
+
+    i) classifying the scenario based on the amount and
+
+    quality of the knowledge on the input statements of
+
+    conformity, and
+
+    ii) mathematically deriving the risk of nonconformance for common scenarios.
+
+    Let us summarise both steps in the following.
+
+    Knowledge on input statements of conformity can
+
+    vary greatly. This might range from the complete
+
+    measurement results including probability distributions
+
+    on all inputs to just conformity to specification statements. In [4] four main
+    cases are distinguished,
+
+    resulting in different approaches. A brief overview of the
+
+    four cases and general guidance on risk calculation is
+
+    summarised in Table 1.
+
+    CONFORMITY
+
+    Propagation of conformity
+
+    statements in weighing
+
+    procedures for law
+
+    enforcement
+
+    GISA FOYER1, KATY KLAUENBERG2, JOHN GREENWOOD3
+
+    1 Physikalisch-Technische Bundesanstalt,
+
+    Bundesallee 100, 38116 Braunschweig, Germany
+
+    2 Physikalisch-Technische Bundesanstalt,
+
+    Abbestr. 2-12, 10587 Berlin, Germany
+
+    3 United Kingdom Accreditation Service (UKAS),
+
+    2 Pine Trees, Chertsey Lane, Staines-uponThames, TW18 3HR, United Kingdom
+
+    5'
+  page_mapped: true
+- page: 7
+  text: '6
+
+    instructions for different weighing procedures exist
+
+    worldwide, for example in Germany [9], Australia [10],
+
+    and the United Kingdom [11]. In the German document,
+
+    the specification that the truck weight is said to conform
+
+    to is the sum of the specifications for each input measurement e.g. the maximum
+    permissible error (MPE) in
+
+    service. The other two documents do not give any
+
+    specifications that the sum of the input measurements
+
+    must conform to. The risk of non-conformance is not
+
+    quantified in any of the documents even though [2]
+
+    requires risk-based statements.
+
+    In the following, the risk of the calculated truck
+
+    weight not conforming to the sum of the in-service
+
+    specifications for each input measurement is calculated
+
+    for different weighing procedures, which are shown in
+
+    Figure 1. It should be noted that this paper focuses
+
+    solely on the impact of the propagation of conformity
+
+    statements and not on any metrological effects the
+
+    described procedures might be involved with, e.g.
+
+    shifting of loads during moving of the vehicle or
+
+    influences of the alignment of the weighing instruments.
+
+    First of all, procedures a)-d) have to be classified into
+
+    one of the cases of G, C, S, or M from [4]. Therefore, the
+
+    amount and quality of knowledge on the weighing
+
+    instruments has to be analysed. For all four procedures,
+
+    it is assumed that weighing instruments are used that
+
+    Cases S and M are the prevailing ones in the use of
+
+    measuring instruments in legal metrology. Reference [4]
+
+    gives general guidance for stating conformity in the
+
+    cases of G, C, S and M. It also provides two sets of
+
+    examples, one of which is presented and discussed in
+
+    more detail in the following section.
+
+    4 Example of weighing for law enforcement
+
+    purposes
+
+    The propagation of statements of conformity may in
+
+    general be avoided by directly using measurement
+
+    results for which a statement of conformity is available.
+
+    One such instance might be the reading on a
+
+    conformity-assessed weighing instrument. However, in
+
+    some cases this is not possible practically, for example,
+
+    when weighing very long trucks especially for law
+
+    enforcement purposes. Trucks may be too long to fit on
+
+    a single weighbridge (e.g. due to having loaded long
+
+    logs) or no suitable weighing instrument may be
+
+    available. The issue of non-compatibility between the
+
+    weighing instrument and the object to be weighed is
+
+    neither new nor specific to a single nation. Furthermore,
+
+    Table 1: Four main cases (G,C, S, and M) of risk calculation for the propagation
+    of conformity
+
+    statements and a summary of the methods to calculate the risk of non-conformance
+
+    (based on [4])
+
+    Figure 1: Different weighing procedures for weighing a long vehicle. a) Sequential
+    weighing on the same instrument. b) Simultaneous
+
+    weighing on different instruments of the same type (axle weighers). c) Simultaneous
+    weighing on different instruments of the
+
+    same type (short bridge). d) Simultaneous weighing on different instruments of
+    different types'
+  page_mapped: true
+- page: 8
+  text: '7
+
+    The results in Table 1 show large differences in the
+
+    risks of non-conformance between the four scenarios.
+
+    Case M1 stands out in particular because the input risks
+
+    accumulate. The resulting risk thus increases with the
+
+    number of input quantities, which is not expected for
+
+    the other cases. However, case M1 is the only one applicable for correlated input
+    quantities whose correlation is
+
+    unknown. The assumption of independence needed for
+
+    the scenarios in case S is thus a vital one and should be
+
+    valid.
+
+    5 Application of results in developing
+
+    technical rules
+
+    Knowledge on the risk of non-conformance can be used
+
+    for developing technical rules in several ways. These
+
+    include evaluating existing rules and determining the
+
+    most suitable procedures, as well as more detailed
+
+    requirements. One common approach for propagating
+
+    conformity statements for all cases and measurement
+
+    scenarios is however not possible as this depends on the
+
+    measurement procedure and the purpose of the measurement, as well as legal or
+    technical restrictions.
+
+    In the following, a few examples of the requirements
+
+    needed for technical rules when weighing very long
+
+    trucks are given along with further details.
+
+    Procedure a) with the highest risk of nonconformance might be considered for very
+    specific
+
+    purposes, such as weighing clearly heavily overloaded
+
+    and dangerous vehicles. The risk of harm to others
+
+    may outweigh the risk of wrongly accusing someone
+
+    of overloading in this case. Therefore, a description of
+
+    the measurement scenario, the protection goal and
+
+    the mathematical methods used for the risk analysis
+
+    should be included in the decision for a technical rule.
+
+    are conformity assessed in line with OIML Recommendation R 76 [12]. The relevant
+    metrological specification
+
+    for the displayed weight during initial or subsequent
+
+    verification is given in the form of an MPE, and the
+
+    conformity is established using weights with expanded
+
+    uncertainty (k = 2), being smaller than or equal to 1/3 of
+
+    the MPE. For procedures b)-d), a sufficient degree of
+
+    independence can be assumed between the input
+
+    measurements, thus allowing the application of the
+
+    decision rules of case S. In contrast, procedure a)
+
+    requires the classification of the decision rules in case M
+
+    as the input measurement values are clearly correlated
+
+    (cf. [4] for details).
+
+    Within case S, several scenarios permit a particularly
+
+    simple evaluation of the risk of non-conformance, two of
+
+    which are important for the example: scenario S1 when
+
+    the MPEs for all measurement inputs are identical, and
+
+    scenario S2 when MPEs for all but one measurement are
+
+    identical. Assuming an evenly distributed weight on the
+
+    trucks in Figure 1, procedures b) and c) can be classified
+
+    as S1 and procedure d), as S2. For cases S1 and S2, the
+
+    relation m between the standard uncertainty of the
+
+    weights that were used to establish conformity and the
+
+    in-service MPEs is needed. As the relation between the
+
+    initial and the in-service MPE is 2, m ≤ 12 (cf. [4] for
+
+    details). Additionally, for case S2, the ratio between the
+
+    MPE of the different instruments (short bridge and axle
+
+    weigher) is needed. This is assumed to be 0.4.
+
+    Table 1 summarises the appropriate cases and
+
+    assumptions for all the procedures shown in Figure 1 to
+
+    give the resulting risk of non-conformance for in-service
+
+    MPEs. For comparison, the results of a single weighing
+
+    on a suitable weighbridge are given as well using case
+
+    S0. For this case, the assumptions of case S apply, and
+
+    an online app [8] was used to calculate the risk of nonconformance based on distributional
+    assumptions
+
+    taking into account MPE and measurement uncertainty
+
+    information (see Theorem 1 in [4]).
+
+    Table 2: Resulting risk of non-conformance for the linear combination in different
+    weighing procedures'
+  page_mapped: true
+- page: 9
+  text: '8
+
+    [2] ISO/CASCO Committe on Conformity Assessment,
+
+    “ISO/IEC 17025:2017 General requirements for the
+
+    competence of testing and calibration
+
+    laboratories,” 2017.
+
+    [3] Joint Committee for Guides in Metrology,
+
+    “JCGM 106 - Evaluation of Measurement Data:
+
+    The Role of Measurement Uncertainty in
+
+    Conformity Assessment.” 2012.
+
+    [4] K. Klauenberg, J. Greenwood, and G. Foyer,
+
+    “Propagation of conformity statements in
+
+    compliance with the GUM and ISO 17025,”
+
+    Metrologia, 2023, doi: 10.1088/1681-7575/acf3eb.
+
+    [5] OIML, “OIML Guide G 19 Edition 2017 ‘The role
+
+    of measurement uncertainty in conformity
+
+    assessment decision in legal metrology,’” 2017.
+
+    [Online]. Available:
+
+    https://www.oiml.org/en/files/pdf_g/g019-e17.pdf.
+
+    [6] Joint Committee for Guides in Metrology, “JCGM
+
+    100 - Evaluation of measurement data — Guide to
+
+    the expression of uncertainty in measurement,”
+
+    2008.
+
+    [7] Joint Committee for Guides in Metrology, “JCGM
+
+    101 Supplement 1 – Propagation of distributions
+
+    using a Monte Carlo method,” vol. 1. p. 90, 2008.
+
+    [8] K. Klauenberg, “Propagation of conformity
+
+    statements in compliance with the GUM and ISO
+
+    17025 - Decision rule S0,” R Shiny App version 1.0,
+
+    2023.
+
+    https://klauenberg.shinyapps.io/PropagatingConfor
+
+    mity.
+
+    [9] BTE-Wäge-Team, “Rund um das Wägen von
+
+    Kraftfahrzeugen nicht nur im Rahmen der
+
+    Verkehrsüberwachung,” BTE Wäge-Broschüre
+
+    vol 2022, 2022.
+
+    www.bte.dbb.de/fileadmin/user_upload/www_bte_
+
+    dbb_de/pdf/magazin/220901_waegebroschuere202
+
+    2-1.pdf.
+
+    [10] National Measurement Institute, “Weighbridge
+
+    Operators Manual: A Guide for Operators who
+
+    Conduct Public Weighings,” 5 th ed, 2013.
+
+    www.industry.gov.au/sites/default/files/2019-
+
+    03/weighbridgeoperatorsmanual.pdf.
+
+    [11] Driver and Vehicle Standards Agency and Legal
+
+    Metrology Expert Panel, “Guidance - Consolidated
+
+    code of practice: enforcement weighing of
+
+    vehicles,” 2014.
+
+    www.gov.uk/government/publications/weighingvehicles-for-enforcement-consolidated-code-ofpractice.
+
+    [12] OIML, “OIML Recommendation R 76-1 Edition
+
+    2006 ‘Non automatic weighing instruments -
+
+    Part 1: Metrological and technical requirements -
+
+    Tests,’” 2006.
+
+    A technical rule might restrict the number of input
+
+    values for procedure a) to limit the increase in the risk
+
+    of non-conformance.
+
+    A technical rule might comprise conditions for
+
+    procedures b)-d) as regards the input values. This
+
+    might be a recorded assessment or even proof of the
+
+    independence of the input values.
+
+    A technical rule for any procedure should require a
+
+    statement on the risk of non-conformance for each
+
+    output value similar to what is required in [2].
+
+    All these are only options and are hypothetical, but
+
+    they clearly show the benefit of risk calculations when
+
+    developing technical rules, as well as laws, and
+
+    regulations for statements of conformity on linear
+
+    combinations of quantities.
+
+    6 Summary and outlook
+
+    The research presented in [4] has been summarised.
+
+    It gives an overview of approaches to assess the
+
+    conformity of linear combinations of quantities, for
+
+    which conformity statements with different kinds of
+
+    information are available. The guidelines provided and
+
+    the decision rules developed enable a risk calculation for
+
+    the non-conformance of linear combined quantities.
+
+    These can be used to enable risk-based decisions on
+
+    which measurement procedures fulfil legal and technical requirements and on where
+    additional knowledge
+
+    is needed to safely use measuring instruments. With the
+
+    help of the online app [8], which is also supplied in [4],
+
+    further scenarios are easy to calculate.
+
+    This paper demonstrated that the guidance given in
+
+    [4] is sufficient to allow very concrete technical rules.
+
+    The example also shows that assumptions that are made
+
+    in the process of risk calculations have to be checked for
+
+    their validity as they can have a large effect on the result.
+
+    This applies especially to the independence of the input
+
+    values.
+
+    Even though this summary, as well as the original
+
+    paper [4], focusses on examples from weighing, it is
+
+    expected that the research results can be used for other
+
+    measuring scenarios as well. Such scenarios include
+
+    electrical metering, where not all sources and rates of
+
+    consumption are measured separately. -
+
+    7 References
+
+    [1] OIML, “OIML Document D 1 - National metrology
+
+    systems-Developing the institutional and
+
+    legislative framework,” OIML.org. 2020.'
+  page_mapped: true
+- page: 10
+  text: 'Abstract
+
+    This article describes how legal metrology compliance
+
+    and enforcement is administered in Australia, with a
+
+    focus on the benefits of enforceable undertakings as an
+
+    enforcement tool. It also presents how the National
+
+    Measurement Institute, Australia (NMIA) is making a
+
+    once in a generation change to the legislation that
+
+    administers legal metrology.
+
+    1 Introduction
+
+    The NMIA is a Division of the Department of Industry,
+
+    Science and Resources and is the top-level body
+
+    responsible for maintaining Australia’s measurement
+
+    system through administration of the National Measurement Act 1960. NMIA administers
+    the measurement
+
+    legislation and undertakes various activities to support a
+
+    vision of trusted measurement for Australia. As a
+
+    national authority on measurement, NMIA plays a
+
+    fundamental role in underpinning the Australian
+
+    economy by:
+
+    maintaining and regulating Australia’s measurement
+
+    system;
+
+    developing and maintaining national measurement
+
+    standards;
+
+    delivering world-class measurement products and
+
+    client services; and
+
+    ensuring that Australian consumers and industry can
+
+    rely on trusted measurements for fair trade in goods
+
+    and services.
+
+    More than $1 trillion worth of goods, services and
+
+    utilities are estimated to be traded each year in Australia
+
+    based on measurement. Reliable representations of
+
+    measurements help consumers and businesses to make
+
+    informed purchasing decisions, which more broadly,
+
+    support the efficient operation of the markets.
+
+    In planning and undertaking our regulatory
+
+    responsibilities, NMIA recognises that reducing regulatory burden on industry
+    can lower costs to businesses
+
+    and facilitate innovation. We also note the importance of
+
+    ensuring that the regulatory environment strikes the
+
+    right balance between efficient markets and community
+
+    expectations.
+
+    2 Regulation of legal metrology in Australia
+
+    2.1 Trade measurement inspectors
+
+    NMIA employs a workforce of highly skilled trade
+
+    measurement inspectors located in most capital cities in
+
+    Australia and some regional locations (see Figure 1,
+
+    page 10). A presence in both metropolitan and regional
+
+    locations is essential to manage unique risks associated
+
+    with different locations. Even with an expansive
+
+    coverage of officers, challenges still exist relating to
+
+    coverage of some regional and remote areas. This is
+
+    primarily due to the size of the Australian continent
+
+    which, for example, is several times the size of Europe.
+
+    Inspection programmes in regional and remote
+
+    locations require significant planning to ensure success.
+
+    Trade measurement inspectors spend up to 18
+
+    months undertaking specialised training before being
+
+    appointed under the National Measurement Act 1960.
+
+    Once appointed, their role is to ensure that traders
+
+    comply with the legislation and adopt correct trading
+
+    practices by checking that:
+
+    measuring instruments (for example, weighing
+
+    instruments, fuel dispensers and weighbridges) are
+
+    accurate;
+
+    pre-packaged goods contain the correct amount of
+
+    product;
+
+    trader practices do not disadvantage consumers (i.e.
+
+    taring practices); and
+
+    authorised third parties conduct their business in
+
+    accordance with legislative requirements.
+
+    NMIA’s trade measurement inspectors provide advice
+
+    and guidance to businesses on better measurement
+
+    practice, and they enforce legislative requirements. They
+
+    also undertake targeted audits as part of market
+
+    surveillance activity to monitor traders’ and licensees’
+
+    compliance with their obligations under the legislation.
+
+    COMPLIANCE
+
+    Legal metrology compliance
+
+    and enforcement in
+
+    Australia
+
+    KERYNNE BIRCH
+
+    Manager, Legal Metrology Branch,
+
+    Programs and Governance
+
+    National Measurement Institute, Australia (NMIA)
+
+    9
+
+    e v o l u ti o n s'
+  page_mapped: true
+- page: 11
+  text: '3 Compliance and enforcement approach
+
+    NMIA’s compliance and enforcement approach is
+
+    supported by the best practice principles of proportionality, consistency, and
+    transparency. Observing these
+
+    principles is coupled with a risk-based approach that
+
+    aims to minimise harm, while at the same time avoiding
+
+    creating unnecessary compliance costs or burdens for
+
+    business.
+
+    2.2 Measuring instruments
+
+    The National Measurement Act 1960
+
+    regulates measuring instruments used
+
+    for trade purposes. This framework is
+
+    consistent with international best
+
+    practice. Key components of this framework are pattern approval and
+
+    instrument verification.
+
+    2.2.a Pattern approval
+
+    Measuring instruments must be
+
+    manufactured according to an approved
+
+    pattern (design). The pattern approval
+
+    process determines whether a measuring
+
+    instrument is suitable for its intended
+
+    uses. It also ensures that the instruments
+
+    will operate within the prescribed allowable limits of
+
+    error over a range of environmental and usage
+
+    conditions.
+
+    2.2.b Instrument verification
+
+    The pattern-approved instrument must be tested by a
+
+    licensed third-party organisation (service licensee). NMI
+
+    licenses more than 300 external third party organisations which employ more than
+    1 200 verifiers. These
+
+    verifiers on average verify between 85 000 and 110 000
+
+    measuring instruments per year.
+
+    e v o l u ti o n s
+
+    PERTH (Malaga) SYDNEY (Lindfield) / Londonderry
+
+    CANBERRA
+
+    PORT MELBOURNE
+
+    BRISBANE (Geebung)
+
+    HOBART
+
+    ADELAIDE (Edwardstown)
+
+    Devonport
+
+    Bendigo
+
+    Wollongong
+
+    Tamworth
+
+    Lismore
+
+    Coolum Beach
+
+    Townsville
+
+    Keysborough
+
+    x Newcastle
+
+    Figure 1: NMIA office locations
+
+    Image 1: A trade measurement inspector
+
+    testing a retail weighing instrument used for trade'
+  page_mapped: true
+- page: 12
+  text: 'able to competently discharge their regulatory responsibilities. NMIA is
+    registered by the Australian Skills
+
+    Quality Authority under the Australian Quality Training
+
+    Framework, so participants who meet all the requirements of a relevant assessment
+    are awarded a nationally
+
+    recognised statement of attainment. Verifiers employed
+
+    by Servicing Licensees are required to hold statements
+
+    of attainment for each of the subclasses of measuring
+
+    instruments they verify. It is a condition on all Public
+
+    Weighbridge Licensees that at least one registered
+
+    public weighbridge operator must hold a statement of
+
+    attainment for weighbridge operations.
+
+    Servicing licensees are required to maintain a quality
+
+    management system (QMS) that outlines appropriate
+
+    processes, procedures, equipment and competency
+
+    documentation needed to correctly verify measuring
+
+    instruments. QMS documents must be submitted with
+
+    an application for issue or renewal of a servicing licence.
+
+    They can also be subject to an on-site audit by a trade
+
+    measurement inspector. As a condition of their appointment, Verifying, Certifying
+    and Approving Authorities
+
+    and Utility Meter Verifiers must demonstrate their
+
+    competence to perform specific types of testing,
+
+    inspection, calibration, and other related activities. This
+
+    is usually through appropriate accreditation from the
+
+    National Association of Testing Authorities (NATA).
+
+    3.2.b Compliance response
+
+    Where non-compliance results in a low level of harm
+
+    and there is minimal likelihood of continued noncompliance, a trade measurement
+    inspector will issue a
+
+    non-compliance notice and may provide education if
+
+    appropriate. A follow-up visit will check that any issues
+
+    identified have been corrected. This is the most common
+
+    enforcement action. In addition to non-compliance
+
+    notices, where follow-up inspections identify continued
+
+    non-compliance or the level of non-compliance detected
+
+    in initial audits results in more significant harm,
+
+    possible enforcement options include:
+
+    letters of warning; and/or
+
+    infringement notices (which currently include a fine
+
+    of AUD1 565 per offence).
+
+    Where non-compliance and infringement notices
+
+    have not deterred traders or licensees from breaching
+
+    measurement legislation or where monitoring activities
+
+    detect more serious issues, further enforcement options
+
+    include:
+
+    NMIA entering into an enforceable undertaking with
+
+    the trader; and/or
+
+    referring matters to the Commonwealth Director of
+
+    Public Prosecutions for consideration of injunction or
+
+    prosecution.
+
+    NMIA measures risk in terms of the harm and likelihood of regulatory non-compliance.
+    Some of the factors
+
+    used to determine harm include:
+
+    impact on confidence in the measurement system;
+
+    extent of financial detriment to consumers or
+
+    industry;
+
+    impact on maintaining a level playing field for
+
+    business competition; and
+
+    ability of consumers to make informed purchasing
+
+    decisions.
+
+    In assessing risk, we consider the impact of any
+
+    single instance and/or the cumulative effect of many
+
+    individual instances of non-compliance. We use a riskbased approach when:
+
+    prioritising the development and maintenance of the
+
+    legal metrology infrastructure (for example, pattern
+
+    approval standards, National Instrument Test Procedures, and appointment of authorised
+    third parties);
+
+    targeting compliance activities; and
+
+    determining the appropriate and proportionate
+
+    regulatory response where non-compliance is identified.
+
+    3.1 Program-driven compliance
+
+    NMIA combines market intelligence, consumer
+
+    complaints and stakeholder feedback with compliance
+
+    history to plan and implement national annual and
+
+    targeted inspection programs. Trade measurement
+
+    inspectors use program plans to inform inspection
+
+    planning as well as responding to complaints or in-field
+
+    intelligence. NMIA may also work closely with traders
+
+    who require specialist advice or support to meet their
+
+    measurement regulation responsibilities. These requests
+
+    may inform future inspection effort within the program
+
+    planning period.
+
+    Annual programs occur throughout the financial
+
+    year period, whilst targeted programs occur within oneweek timeframes. Targeted
+    programs involve all trade
+
+    measurement inspectors across Australia to focus on
+
+    one trader type during the program week.
+
+    3.2 Authorising framework and compliance
+
+    response
+
+    3.2.a Authorised third parties
+
+    NMIA has developed a package of assessment products
+
+    for verifiers and weighbridge operators to ensure individuals operating under
+    licences issued by NMIA are
+
+    e v o l u ti o n s'
+  page_mapped: true
+- page: 13
+  text: 'a matter relating to compliance under the National
+
+    Measurement Act 1960. Following identification of noncompliance, NMIA works with
+    the trader on requirements to achieve compliance. Such requirements may
+
+    include:
+
+    ensuring all instruments under control of the trader
+
+    are tested and verified;
+
+    development and implementation of internal audit
+
+    programs;
+
+    update to or improvement of internal quality
+
+    management systems;
+
+    staff training relating to legislative requirements;
+
+    reporting requirements to ensure compliance; and
+
+    monitoring requirements.
+
+    By entering an enforceable undertaking with the
+
+    organisation, NMIA can affect meaningful outcomes
+
+    that are often organisation-wide, rather than outcomes
+
+    limited to an individual trader. This often has a broad
+
+    geographical impact if the organisation has multiple
+
+    sites in different locations. Enforceable undertaking
+
+    requirements also set the foundation for sustained
+
+    compliance, resulting in the potential for reduced repeat
+
+    non-compliance.
+
+    Between 2017 and 2018, NMIA undertook targeted
+
+    inspections of major supermarket chains in Australia
+
+    which resulted in high levels of minor non-compliance.
+
+    The NMIA accepted two formal enforceable
+
+    undertakings which included requirements to:
+
+    Additional disciplinary action can also be taken
+
+    against servicing and public weighbridge licensees and
+
+    utility meter verifiers, including:
+
+    varying the conditions of their licence/appointment;
+
+    suspending their licence/appointment for up to
+
+    12 months; and/or
+
+    cancelling their licence/appointment.
+
+    Continued non-compliance may also warrant
+
+    increased intervention via programmed inspection
+
+    activities by trade measurement inspectors.
+
+    The NMIA processes enforcement actions via a
+
+    central team to ensure a consistent approach. This
+
+    central team is engaged from the time at which the noncompliance is identified.
+    Each instance of noncompliance that may warrant escalated enforcement
+
+    action is moderated for consistency.
+
+    Figure 2 demonstrates the range of compliance
+
+    options currently available to NMIA and how they relate
+
+    to the risk of the identified non-compliance.
+
+    3.2.c Enforceable undertakings
+
+    Enforceable undertakings are an effective tool used to
+
+    work collaboratively with the organisation, via
+
+    agreement, to achieve compliance. Enforceable undertakings are given in person
+    to NMIA in connection with
+
+    e v o l u ti o n s
+
+    Figure 2: NMIA compliance response commensurate to risk'
+  page_mapped: true
+- page: 14
+  text: 'continue providing a platform for businesses to
+
+    operate on a level playing field.
+
+    The legislative reforms will modernise the approach
+
+    to compliance and enforcement by expanding the
+
+    current compliance and enforcement tools. This will
+
+    better target different degrees of non-compliance.
+
+    Options currently under consideration include:
+
+    civil penalty provisions;
+
+    tailored infringement notices with scalable penalties;
+
+    the introduction of additional permits and corrective
+
+    notices (for example, improvement notices and
+
+    prohibition notices);
+
+    the ability to publish details of non-compliance (the
+
+    legislation currently prohibits this);
+
+    court orders, for example, adverse publicity orders
+
+    and non-punitive orders;
+
+    mechanisms to enable enforceable industry codes of
+
+    conduct;
+
+    recalls of measuring instruments and packaged
+
+    products; and
+
+    a defence for businesses that have exercised due
+
+    diligence to prevent a contravention. -
+
+    introduce quality assurance processes to test
+
+    accuracy;
+
+    verify the status and cleanliness of non-automatic
+
+    weighing instruments;
+
+    train staff relating to tare allowances and trading
+
+    practices and improved quality assurance checks on
+
+    pre-packaged and bakery goods.
+
+    During a targeted program in December 2020, the
+
+    inspection pass rate increased by up to 42 %, with
+
+    improvements in compliance across four inspection
+
+    types, indicating that the enforceable undertakings
+
+    resulted in organisation-wide improvements.
+
+    4 Australian Measurement Law reform
+
+    Australia’s current measurement legislation supports
+
+    consumer confidence in our measurement system;
+
+    however, it is prescriptive, lacks flexibility, and does not
+
+    support the adoption of new technology.
+
+    NMIA is reforming Australia’s measurement
+
+    legislation to help our country keep pace with changing
+
+    business practices as well as evolving measurement
+
+    needs. Following reform, Australia’s measurement
+
+    legislation aims to:
+
+    be more principles-based and flexible;
+
+    boost industry investment confidence;
+
+    increase the speed to market for new technologies;
+
+    provide enhanced confidence that consumers and
+
+    business obtain what they pay for; and
+
+    e v o l u ti o n s
+
+    Image 2: Use of micro-weights to assess compliance'
+  page_mapped: true
+- page: 15
+  text: '14
+
+    e v o l u ti o n s
+
+    Abstract
+
+    Legal metrology has established various regulations,
+
+    especially in the context of international agreements, to
+
+    provide a set of rules and specifications. This ensures
+
+    fair and equitable conditions, which may sometimes be
+
+    disregarded in technical standards because standards
+
+    may sometimes not take the legal (or ethical) aspects
+
+    into full account.
+
+    However, the mission of legal metrology may be at
+
+    risk if the established rules provide recommendations
+
+    aimed only at regulating the placing on the market of an
+
+    instrument, without considering how to ensure that its
+
+    performance is maintained over time. While initial
+
+    compliance with requirements is declared by the manufacturers that assure instruments’
+    reliability, based on
+
+    certification bodies’ initial verifications, homogeneous
+
+    and compulsory rules are needed to periodically
+
+    evaluate whether performance is maintained over time.
+
+    OIML Guides and Recommendations on testing
+
+    measuring instruments during their operative life
+
+    should represent the basis for the advancement of legal
+
+    metrology, aiming at ensuring fair treatment globally in
+
+    order to instill a new confidence in measurements and
+
+    avoid conflicts.
+
+    1 Introduction
+
+    The need to measure is inherent to human beings, who
+
+    from the very beginning have sought to understand
+
+    everything that surrounds them, including themselves,
+
+    through measurement. In ancient times, measurement
+
+    units were predominantly based on parts of the human
+
+    body and aimed at meeting basic needs within small
+
+    communities settled in limited territories.
+
+    Subsequently, with the development of civilization
+
+    which led to the intensification of commercial exchanges,
+
+    the need arose to establish more complex systems of
+
+    measurement. Initially, these systems were devised by
+
+    individuals engaged in trade, but they soon became the
+
+    subject of legal regulations.
+
+    Kings and rulers soon realized how important is was
+
+    to regulate measurements, which played a very
+
+    significant role on two levels:
+
+    they allowed the determination of taxes to be applied
+
+    to goods;
+
+    they prevented conflicts between parties related to
+
+    quantitative differences (or, in some cases, an
+
+    opportunity to resolve conflicts).
+
+    For a long time the standardization of measurements
+
+    has been, and to some extent still is, a complex issue
+
+    because it involves elements that are strongly influenced
+
+    by territorial communities, almost like a component of
+
+    the identity of a particular population. It is easy to
+
+    imagine the reluctance of countries conquered by the
+
+    Romans to substitute their own measurement units in
+
+    favor of those imposed by the conquerors, just as we
+
+    cannot forget the challenges faced after the French
+
+    Revolution and during the 18th century Industrial
+
+    Revolution, which aimed at promoting the standardization of weights and measures.
+    Even today, we observe
+
+    the use of legal measurements in official documents
+
+    together with different measurement units applied in
+
+    practice in specific areas, which may not be consistent
+
+    with regulations. Additionally, we cannot forget the
+
+    coexistence (legally authorized) of the SI and the
+
+    Imperial System.
+
+    On the international stage, significant progress has
+
+    certainly been made towards the standardization of
+
+    weights and measures through the conclusion of treaties
+
+    and the establishment of permanent organizations
+
+    aimed at ensuring uniformity in measurement systems;
+
+    however, there are still aspects that require further
+
+    development.
+
+    2 Legal metrology today
+
+    Today’s legal metrology faces modern challenges, partly
+
+    stemming from the complexity and sophistication of
+
+    measuring instruments, which are more susceptible to
+
+    wear and tear compared to ancient instruments
+
+    (constructed with obviously different materials and
+
+    technologies), which were less accurate in their
+
+    CONFIDENCE
+
+    Fostering confidence
+
+    in legal metrology
+
+    VERONICA SCOTTI, Lawyer and contract professor at
+
+    Politecnico di Milano, Member of the Committee
+
+    of Metrology of the Order of Engineers in Milan
+
+    MASSIMO MAI, Secretary of the Committee of
+
+    Metrology of the Order of Engineers in Milan,
+
+    Member of LMG of CECIP, Metrology teacher for
+
+    the Italian association Comufficio'
+  page_mapped: true
+- page: 16
+  text: 'e v o l u ti o n s
+
+    specific notification by the Member State in which they
+
+    are based. This ensures that the conformity assessment
+
+    is carried out according to the typical scheme used for
+
+    voluntary certifications, but still remains subject to
+
+    supervision by the public administration. In this field,
+
+    technical standards play a significant role as they serve
+
+    as the foundation for manufacturers when designing
+
+    and selecting the most suitable technical solutions to
+
+    meet the requirements prescribed by the legislator.
+
+    The Directives, in this regard, establish a reference
+
+    framework consisting of essential requirements, which
+
+    are mandatory and non-negotiable elements. These
+
+    essential requirements can be met through the application of harmonized technical
+    standards or normative
+
+    technical documents prepared by the OIML1. Ultimately,
+
+    manufacturers may also choose to implement their own
+
+    technical solutions to meet these requirements, provided
+
+    that they are themselves capable of demonstrating the
+
+    suitability of these solutions. The legal metrology
+
+    framework outlined by the European Directives
+
+    primarily emphasizes the initial requirements that
+
+    measuring instruments must adhere to when they are
+
+    placed on the market, first distributed and put into
+
+    service (making available on the market, placing on the
+
+    market and putting into use), regardless of the subsequent product life cycle.
+    The main issue, here, is that the
+
+    EU Directives cover only the initial technical
+
+    specifications, which, although they should include
+
+    durability as determined by the manufacturer based on
+
+    the characteristics of the produced instrument, are not
+
+    subject to subsequent controls aimed at verifying that
+
+    the expected performance is maintained over time, up to
+
+    the declared durability (which is, in this case, also
+
+    experimentally assessed). The subsequent metrological
+
+    verifications on measuring instruments are not at all
+
+    covered by the Directives, as any regulation on this
+
+    matter is left to the discretion of the Member States.
+
+    This means that the Member States are free to define or
+
+    not define the criteria, periodicity, and methods for
+
+    periodic verifications.
+
+    3 Differences in periodic verifications
+
+    This regulatory gap does not allow the European Union
+
+    to verify the preservation of the characteristics of the
+
+    measuring instruments used in each Member State, nor
+
+    does it enable the initiation of infringement procedures
+
+    measurements but more robust; for this reason, the
+
+    performance requirements of measuring instruments
+
+    should not only be defined by binding regulations that
+
+    specify the performance they must comply with to be
+
+    placed on the market, but also verified through universally applicable methods
+    and mandatory periodic
+
+    assessments.
+
+    An important development has occurred in the
+
+    European context, where specific measures have been
+
+    taken in order to ensure that minimum requirements
+
+    are met for certain measuring instruments, especially
+
+    for widely used instruments such as scales, electricity
+
+    and gas meters, and other instruments.
+
+    Manufacturers and certification bodies are
+
+    responsible for evaluating and certifying the conformity
+
+    of the products manufactured in accordance with these
+
+    requirements. The best-known regulations are Directive
+
+    2014/31/EU of the European Parliament and of the
+
+    Council of 26 February 2014 on the harmonization of
+
+    the laws of the Member States relating to the making
+
+    available on the market of non-automatic weighing
+
+    instruments, and Directive 2014/32/EU of the European
+
+    Parliament and of the Council of 26 February 2014 on the
+
+    harmonization of the laws of the Member States relating
+
+    to the making available on the market of measuring
+
+    instruments, which establish obligations for
+
+    manufacturers and other similar entities such as authorized representatives and
+    agents, as well as additional
+
+    obligations for importers and distributors of the
+
+    products. These steps can be summarized as follows:
+
+    Produce products that comply with the Directives
+
+    while adhering to and satisfying the defined
+
+    requirements.
+
+    Submit the products to the appropriate procedures
+
+    for conformity assessment.
+
+    Prepare the EU Declaration of Conformity for the
+
+    product (mandatory for manufacturers).
+
+    Maintain documentation related to measuring
+
+    instruments for at least 10 years (e.g. declarations of
+
+    conformity or user manuals, etc.).
+
+    Cooperate with the authorities of each Member State
+
+    in case the product poses risks.
+
+    The European Union utilizes the well-established
+
+    mechanism of the New Approach Directives in
+
+    regulating measuring instruments. This approach aims
+
+    at moving away from the traditional “command and
+
+    control” model, with the perspective of providing greater
+
+    freedom to manufacturers in terms of product design.
+
+    However, manufacturers are still required to fulfill
+
+    specific obligations while ensuring that they meet the
+
+    minimum performance and safety requirements
+
+    established for the various products involved. The
+
+    evaluation procedure is entrusted to certification bodies
+
+    that are integrated into the European system through
+
+    1 This is explicitly specified in Directive 2014/32/EU where a
+
+    normative document is defined as a document containing
+
+    technical specifications adopted by the OIML.'
+  page_mapped: true
+- page: 17
+  text: 'e v o l u ti o n s
+
+    forth in the metrological Directives. This circumstance
+
+    might seemingly undermine attempts to integrate legal
+
+    regulations by the entities responsible for drafting
+
+    technical standards or normative documents. However,
+
+    it is crucial not to underestimate the strength that the
+
+    legislator attributes to explicitly referenced standards.
+
+    In fact, when a manufacturer applies harmonized
+
+    standards or OIML normative documents, they benefit
+
+    from a presumption of conformity. This advantage
+
+    granted to the application of standards and normative
+
+    documents is crucial in the selection of technical
+
+    solutions, since it exempts the manufacturer from
+
+    having to provide evidence of conformity of their
+
+    products because, in the case of a dispute, the party
+
+    challenging conformity of the products must prove its
+
+    case, while the manufacturer can simply declare
+
+    conformity based on the relevant standards or
+
+    normative documents for that type of measuring
+
+    instrument. This implies that manufacturers are
+
+    unlikely to adopt technical solutions that are different
+
+    from those offered by the standards already issued for
+
+    that product. As a result, either standards or normative
+
+    documents become the preferred option. This gives
+
+    them additional strength beyond what has already been
+
+    granted by the European legislators, primarily due to
+
+    their widespread use and acceptance.
+
+    Now, while the de facto application of these standards does not elevate them to
+    the status of legally
+
+    binding rules, it does provide a pathway to embark on a
+
+    more comprehensive approach to measuring instruments. This approach can encompass
+    not only initial
+
+    performance but also in-service performance, ensuring
+
+    the long-term maintenance of the metrological characteristics of the instrument.
+
+    Clearly, defining at least the fundamental aspects of
+
+    periodic verifications on instruments in service would
+
+    indeed help to restore users’ confidence in legal
+
+    metrology, which has sometimes seen its credibility
+
+    diminished due to misbehavior or errors resulting from
+
+    a lack of oversight by institutions.
+
+    Furthermore, the introduction of common provisions for periodic verifications
+    could also help overcome
+
+    inconsistent national regulations issued in this regard. If
+
+    faithfully applied, such regulations could risk generating
+
+    inequities, as seen with a national Italian regulation that
+
+    governs subsequent metrological verifications on
+
+    instruments in service.
+
+    In particular, in 2017, Italy issued Decree No.
+
+    93/2017, which not only established methods and timeframes for periodic verifications
+    but also introduced a
+
+    different type of control, namely random control or
+
+    control at the request of a party involved in the verification. The distinction
+    between the two categories of
+
+    controls, while conceptually sensible, appears to have an
+
+    anomalous regulation because “the maximum permissible errors in random or requested
+    controls are
+
+    against a Member State, as this is an area that is devoid
+
+    of specific regulations. The potential consequences of
+
+    such a scenario are easily foreseeable: the periodic
+
+    verification of instruments in service, which varies in
+
+    terms of periodicity and methods in each EU Country2,
+
+    could lead to different and potentially discriminatory
+
+    treatment, undermining the equality and harmonization
+
+    that the European Union painstakingly promotes.
+
+    From a legal perspective, in order to achieve better
+
+    effectiveness, supplementary legislation to the metrological Directives that addresses
+    subsequent controls
+
+    would also be necessary. However, given the current
+
+    situation, where there are still some minor discrepancies
+
+    in some national transpositions of the Directives, such a
+
+    prospect appears somewhat far from being applicable.
+
+    Despite the gaps left by the European legislator, a
+
+    suitable remedy could indeed be provided by technical
+
+    standards, both those issued by standardization bodies
+
+    and normative documents issued by international
+
+    organizations such as the OIML. These standards could
+
+    fill the gap by including specific technical requirements
+
+    that also encompass a basic regulation for subsequent
+
+    checks on instruments in service.
+
+    A similar path for standards can be a challenge
+
+    because such standards, before being recognized as
+
+    being useful for ensuring the compliance of measuring
+
+    instruments with the established regulations, must pass
+
+    through the scrutiny of European institutions. This is
+
+    explicitly stated in the relevant legislation:
+
+    1. Measuring instruments which are in conformity with
+
+    harmonized standards or parts thereof, the references
+
+    of which have been published in the Official Journal
+
+    of the European Union shall be presumed to be in
+
+    conformity with the essential requirements set out in
+
+    Annex I and in the relevant instrument-specific
+
+    Annexes covered by those standards or parts thereof.
+
+    2. Measuring instruments which are in conformity with
+
+    parts of normative documents, the list of which has
+
+    been published in the Official Journal of the
+
+    European Union, shall be presumed to be in conformity with the essential requirements
+    set out in Annex I
+
+    and in the relevant instrument-specific Annexes
+
+    covered by those parts of normative documents
+
+    [Directive 2014/32/EU).
+
+    Furthermore, it is worth noting that manufacturers
+
+    may still choose alternative solutions to ensure their
+
+    product’s compliance with the essential requirements set
+
+    2 For instance, in France periodic verification of energy meters is
+
+    performed every 10 years while in Italy it is every 15 years.'
+  page_mapped: true
+- page: 18
+  text: 'e v o l u ti o n s
+
+    to the overall life of the instrument, an interval for
+
+    performing verifications. This proactive approach can
+
+    help to address some of the challenges and
+
+    inconsistencies in the absence of comprehensive legal
+
+    regulations. Such provisions could indeed encourage
+
+    manufacturers to include those clarifications in the
+
+    documentation accompanying measuring instruments.
+
+    Consequently, in EU Member States, it would no longer
+
+    be possible to impose different or more stringent
+
+    controls than those indicated by the manufacturers, as
+
+    any adopted national regulations would be in conflict
+
+    with the European provisions, which always hold
+
+    superior legal authority compared to national ones
+
+    when they are in contradiction with European
+
+    Directives.
+
+    In this way, legal metrology could potentially regain
+
+    its role in guaranteeing public trust and fairness in
+
+    transactions, which is currently threatened by divergent
+
+    national measures that are detached from the European
+
+    legal framework aimed at harmonization.
+
+    The alignment of standards and documentation
+
+    across EU Member States could contribute to a more
+
+    consistent and reliable system of legal metrology
+
+    throughout the European Union. -
+
+    more than 50 percent higher than those established for
+
+    periodic verification”. It is clear that the application of
+
+    such a provision, besides being entirely illogical, often
+
+    leads to inequitable treatments; in light of this, all
+
+    controls other than periodic verifications are effectively
+
+    preemptively excluded, as users are discouraged from
+
+    making such requests due to the risk of having an
+
+    instrument confirmed to meet tolerance levels when, if
+
+    subjected to a periodic verification rather than a random
+
+    check, it might have been declared non conform and,
+
+    consequently, taken out of service.
+
+    4 Conclusion
+
+    A definitive solution to these kinds of situations would
+
+    indeed require legislative intervention. However, until
+
+    that happens, it is essential for organizations operating
+
+    in the field of legal metrology and standardization
+
+    bodies to take a proactive role by including aspects
+
+    related to in-service verifications in their documents.
+
+    They can suggest manufacturers to consider, in addition'
+  page_mapped: true
+- page: 19
+  text: '18
+
+    e v o l u ti o n s
+
+    Background
+
+    Saint Lucia is a Small Island Developing State located in
+
+    the Caribbean region of the Americas with an area of
+
+    616 km2. The Saint Lucia Bureau of Standards (SLBS)
+
+    was established in 1991 and is the national metrology
+
+    institute, national legal metrology institute, and national
+
+    standards body of Saint Lucia. The Metrology Department of the SLBS was a recipient
+    of the OIML CEEMS
+
+    Award in 2015 and Saint Lucia is a Corresponding
+
+    Member of the OIML.
+
+    The SLBS has always confirmed that a weighing
+
+    instrument has a valid type/pattern approval before we
+
+    proceed with an initial or in-service verification. We
+
+    search for proof of type approval by downloading online
+
+    U.S. NTEP, Measurement Canada, NMI Australia or EC
+
+    Type Examination certificates of conformity, and check
+
+    that the instrument has a valid OIML certificate of
+
+    conformity with the applicable OIML Recommendation(s). This article, which is
+    based on an incident that
+
+    occurred in June 2018, demonstrates the effectiveness of
+
+    the use of online type approval databases and
+
+    international cooperation among national legal metrology institutes to achieve
+    legal metrology compliance.
+
+    Determination of pattern approval status and
+
+    detection of a forged information plate
+
+    Legal metrology personnel from the SLBS visited a
+
+    packaging business in Saint Lucia in June 2018 to
+
+    conduct a verification of a digital non-automatic
+
+    weighing instrument. The legal metrology inspectors
+
+    observed that this weighing instrument displayed its
+
+    model number as being HW-200KGL, manufactured in
+
+    Australia, and it had an information plate with a
+
+    Measurement Canada AM-5404 approval mark.
+
+    However, when SLBS downloaded the AM-5404 Notice
+
+    of Approval we realized that the approval was issued for
+
+    a model HV-200KGL and not for the HW-200KGL
+
+    model. Oddly, the information plate bore the name of a
+
+    manufacturer which did not match the name of the
+
+    manufacturer on the Canadian type approval certificate.
+
+    The information plate also had an Industry Canada
+
+    initial examination mark so at this point we reached out
+
+    to our counterparts at Measurement Canada since we
+
+    were concerned that an unknown entity had fabricated
+
+    a forged information plate.
+
+    An official from Measurement Canada provided a
+
+    prompt response with the following comments:
+
+    “This device’s model is truly a HW-200KGL and it was
+
+    not approved in Canada. The main reason for not
+
+    being approved is that class III devices in Canada are
+
+    limited to 10 000 intervals. With this device, when
+
+    used with metric units, there are, as you mentioned,
+
+    11 000 intervals. That is above the maximum that is
+
+    legally allowed.”
+
+    “The scale is truly an A&D scale. The manufacturer,
+
+    on the information plate, is Mettler-Toledo. This
+
+    would be a non-compliance if found like this, in the
+
+    field, in Canada. On computing scales, metallic
+
+    information plates are typically riveted to the device.
+
+    This one is not.”
+
+    “The Industry Canada sticker on the information plate
+
+    is what we call an initial examination mark. Normally,
+
+    there is rigorous control on these Industry Canada
+
+    stickers. Only Measurement Canada inspectors have
+
+    them and they affix one of them on a device when it is
+
+    successfully examined for the first time. Unfortunately, the serial number on
+    the sticker (25076) is not
+
+    traceable for us.”
+
+    “Pacific Industrial Scale Co. Ltd. used to be one of our
+
+    Authorized Service Providers who had the ability to
+
+    perform initial examination of scales in Canada. In
+
+    this particular case, we do not have a trace that an
+
+    initial examination was performed by Measurement
+
+    Canada or by any Authorized Service Provider on this
+
+    scale (serial number M7300479). In other words,
+
+    according to our national database, this scale does not
+
+    exist.”
+
+    “The fact that the device is manufactured in Australia
+
+    is very odd. In Canada, we mostly get devices manufactured in the US or in Europe.”
+
+    The Measurement Canada official theorised that the
+
+    weighing instrument, manufactured in Australia, was
+
+    FORGED PLATE
+
+    International cooperation
+
+    to detect forged
+
+    information plates and
+
+    approval marks
+
+    ANSELM GITTENS
+
+    Metrology Department
+
+    Saint Lucia Bureau of Standards (SLBS)'
+  page_mapped: true
+- page: 20
+  text: 'e v o l u ti o n s
+
+    Conclusion
+
+    The forged information plate was removed from the
+
+    weighing instrument and is stored in the Metrology
+
+    Department of the SLBS as an exhibit.
+
+    This incident highlights how conformity assessment
+
+    procedures and international cooperation among
+
+    national legal metrology bodies, which utilize publications from the OIML, can
+    thwart potential fraud
+
+    schemes in the use of weighing instruments for commercial transactions. -
+
+    Disclaimer:
+
+    Any information about, or mention of a manufacturer or service
+
+    provider in this article does not imply endorsement by the SLBS
+
+    or Measurement Canada of the products or services
+
+    of the manufacturers or service providers.
+
+    sold in Canada via the Internet. The Canadian who
+
+    bought it tried to have it examined for trade but could
+
+    not do so because it is not approved for trade. At that
+
+    point, he/she was stuck with a scale that could not be
+
+    certified for trade in Canada, so, he/she put it back on
+
+    the Internet for sale and sold it to a customer in Saint
+
+    Lucia with a forged information plate to make it look
+
+    like it was approved for trade in Canada. The Industry
+
+    Canada initial examination mark was probably taken off
+
+    another scale, in Canada, and put on this Mettler Toledo
+
+    plate. Lastly, even though the scale has a sticker from
+
+    Pacific Industrial Scale, it is impossible to say whether
+
+    the scale was sold by them.
+
+    The Canadian official thought that this was an
+
+    isolated case since in Canada they already have many
+
+    monitoring activities to ensure that such an altered scale
+
+    does not last in the Canadian market. Unfortunately,
+
+    Canada cannot control scales outside its borders but was
+
+    appreciative of the time the SLBS spent in bringing this
+
+    potential fraud scheme to their attention.
+
+    Picture of a forged information plate'
+  page_mapped: true
+- page: 21
+  text: '20
+
+    e v o l u ti o n s
+
+    Abstract
+
+    Legal metrology is a cornerstone in ensuring equitable
+
+    trade practices and safeguarding public safety, spanning
+
+    various sectors. This article thoroughly explores the
+
+    legal metrology landscape in the Kingdom of Saudi
+
+    Arabia, with a particular focus on the transformative
+
+    “Taqyees” Program, a key initiative integrated into the
+
+    National Transformation Program 2020.
+
+    Spearheaded by Saudi Standards, Metrology and
+
+    Quality Organization (SASO), the Taqyees Program
+
+    represents a pivotal stride toward bolstering consumer
+
+    trust, streamlining international trade, and validating
+
+    the accuracy of diverse measuring instruments. In
+
+    addition, this article provides in-depth insights into the
+
+    broader framework of legal metrology compliance and
+
+    enforcement mechanisms within Saudi Arabia. It underscores the critical significance
+    of stringent standards,
+
+    rigorous type approval processes, and robust consumer
+
+    protection measures. These measures serve not only to
+
+    protect the interests of consumers but also to fortify the
+
+    overall integrity of the marketplace.
+
+    This article also aims to shed light on the
+
+    multifaceted aspects of legal metrology in Saudi Arabia,
+
+    emphasizing the proactive measures taken by SASO to
+
+    foster a conducive environment for trade and commerce. By delving into Taqyees
+    Program and the broader
+
+    compliance framework, this article contributes to a
+
+    more profound understanding of the pivotal role played
+
+    by legal metrology in promoting fairness, accuracy, and
+
+    trust in the Saudi Arabia marketplace. Ultimately, these
+
+    efforts advance the nation’s economic goals and
+
+    underscore its commitment to public safety.
+
+    1 Introduction
+
+    Legal metrology encompasses regulations and standards
+
+    that govern measurements and measuring instruments,
+
+    ensuring their accuracy, fairness, and consumer
+
+    protection in commercial transactions. In Saudi Arabia,
+
+    the Taqyees Program is a significant initiative under the
+
+    National Transformation Program 2020, administered
+
+    by the Saudi Standards, Metrology, and Quality Organization (SASO). It aims to
+    promote faire trade by
+
+    focusing on verifying the correctness of measuring
+
+    instruments such as fuel dispensers, non-automatic
+
+    weighing instruments, electricity meters, and water
+
+    meters.
+
+    1.1 Overview of the Taqyees “Legal Metrology
+
+    Program”
+
+    The Taqyees Program, also known as the “Legal
+
+    Metrology Program”, is one of the initiatives of SASO
+
+    which aims to ensure that legal measuring instruments
+
+    conform to a set of standard specifications to ensure the
+
+    correctness of the amounts of product sold by conducting technical checks and
+    field verification. It stands as
+
+    the vanguard of legal metrology in Saudi Arabia,
+
+    addressing various aspects of daily life such as commerce, economics, industry,
+    environment, and health,
+
+    by ensuring accurate measurements.
+
+    1.2 Legal metrology framework in Saudi Arabia
+
+    The services provided by Taqyees are listed below:
+
+    National type approval: This crucial phase involves
+
+    the evaluation and approval of measuring instruments to ensure they meet established
+    standards and
+
+    specifications. Instruments that successfully undergo
+
+    national type approval are deemed fit for use in commercial transactions.
+
+    Initial verification: Before entering the market,
+
+    measuring instruments undergo initial verification to
+
+    confirm their accuracy and compliance with legal
+
+    metrology regulations. This step acts as a safeguard to
+
+    prevent inaccurate measurements that could harm
+
+    consumers or impede fair trade.
+
+    Periodic verification: Regular reassessment of measuring instruments is essential
+    to maintain their
+
+    accuracy over time. Periodic verification helps
+
+    identify any deviations from standards and ensures
+
+    ongoing accuracy in commercial transactions.
+
+    ENFORCEMENT
+
+    Legal metrology in Saudi
+
+    Arabia: Taqyees Program
+
+    and compliance
+
+    enforcement
+
+    NAWAF ALSHAMMARI
+
+    Legal Metrology Program, SASO,
+
+    Kingdom of Saudi Arabia'
+  page_mapped: true
+- page: 22
+  text: 'e v o l u ti o n s
+
+    1.3 Import controls
+
+    SASO implements robust import controls to ensure that
+
+    only measuring instruments that comply with Saudi
+
+    Arabia legal metrology standards enter the domestic
+
+    market. This control mechanism is crucial in preventing
+
+    the influx of non-compliant devices that could compromise the accuracy and fairness
+    of trade within the
+
+    Kingdom.
+
+    By monitoring imports of measuring instruments,
+
+    SASO effectively creates a level playing field for
+
+    businesses operating in Saudi Arabia. These controls
+
+    protect domestic industries and bolster consumer
+
+    confidence in the products available in the local market.
+
+    2 Workshops, awareness and training
+
+    Taqyees also conducts workshops for manufacturers,
+
+    importers, and establishment owners to educate them
+
+    about the importance of type approval, initial verifica-
+
+    After-maintenance verification: Measuring instruments often require maintenance
+    or repairs. After any
+
+    servicing operation, these instruments must undergo
+
+    verification to confirm that their accuracy has been
+
+    restored and that they continue to meet legal
+
+    metrology requirements.
+
+    Market surveillance: To maintain the integrity of the
+
+    marketplace, the Taqyees Program conducts market
+
+    surveillance activities to monitor the use of measuring
+
+    instruments in the field. This includes inspecting
+
+    instruments in use at various businesses to ensure
+
+    compliance with established standards.
+
+    Qualification of the verification body: The Program
+
+    also oversees the qualification of the verification
+
+    bodies that are responsible for conducting inspections
+
+    and verifications. This ensures that only competent
+
+    bodies are entrusted with these critical tasks.
+
+    Qualification of the maintenance body: maintenance
+
+    bodies must meet specific qualifications to carry out
+
+    maintenance and repair work on measuring instruments. This ensures that instruments
+    are serviced by
+
+    professionals who understand legal metrology
+
+    requirements.
+
+    Figure 1: The traditional areas covered by legal metrology
+
+    Figure 2: Sequence of legal metrology activities'
+  page_mapped: true
+- page: 23
+  text: 'e v o l u ti o n s
+
+    understand and meet legal metrology standards effectively. Additionally, ongoing
+    training programs ensure
+
+    stakeholders stay updated with evolving regulations and
+
+    emerging technologies, reinforcing the commitment to
+
+    transparency and consumer protection in the marketplace.
+
+    SASO recognizes the importance of education and
+
+    capacity-building in promoting legal metrology standards
+
+    and requirements. To achieve this, SASO regularly
+
+    conducts workshops and training programs to educate
+
+    various stakeholders, including manufacturers, importers,
+
+    retailers, and regulatory authorities.
+
+    By enhancing stakeholders’ understanding of legal
+
+    metrology, SASO creates a more transparent and equitable marketplace in Saudi
+    Arabia. These workshops
+
+    and training programs are instrumental in fostering a
+
+    culture of compliance and quality in the measuring
+
+    industry within the Kingdom.
+
+    tion, and periodic verification. These efforts aim to
+
+    ensure compliance with Saudi standards and environmental conditions.
+
+    2.1 Awareness and training
+
+    Awareness and training programs are pivotal in
+
+    cultivating a culture of compliance with legal metrology
+
+    standards among manufacturers, traders, and regulators. These programs serve as
+    a bridge to ensure that
+
+    all stakeholders possess the requisite knowledge and
+
+    skills to navigate the complex landscape of measurement regulations.
+
+    Awareness initiatives offer comprehensive guidance
+
+    on compliance requirements and verification procedures. They empower individuals
+    and organizations to
+
+    Figure 4: Field verifications conducted by the Taqyees Program to verify the accuracy
+    of measuring instruments
+
+    Number of measuring instruments verified since the beginning of the Taqyees Program
+
+    Figure 3: Services offered by the Taqyees Program'
+  page_mapped: true
+- page: 24
+  text: 'e v o l u ti o n s
+
+    instruments, which is crucial for commercial transactions.
+
+    By combining the efforts of SASO and Taqyees,
+
+    Saudi Arabia is actively working to educate and
+
+    empower stakeholders in the measuring industry,
+
+    thereby contributing to a more transparent, reliable, and
+
+    compliant marketplace.
+
+    2.3 Advertising and awareness campaigns
+
+    In its pursuit of promoting legal metrology standards,
+
+    SASO recognizes the importance of effective communication. Beyond workshops, advertising
+    and awareness
+
+    campaigns are pivotal in reaching a broader audience.
+
+    These campaigns are strategically designed to educate
+
+    manufacturers, importers, business owners and
+
+    consumers about the significance of legal metrology in
+
+    their daily lives. Through various media channels
+
+    including television, radio, and digital platforms, SASO
+
+    spreads the message of precision, fairness, and
+
+    consumer protection. Eye-catching advertisements and
+
+    2.2 Taqyees workshops
+
+    Taqyees has also played a significant role in promoting
+
+    compliance with legal metrology standards in Saudi
+
+    Arabia. The Program has conducted 19 workshops to
+
+    educate manufacturers and importers about the prerequisites for acquiring a national
+    type approval certificate
+
+    and the necessary steps for initiating the verification
+
+    process for measuring instruments via the Taqyees
+
+    website. This process mandates that the measuring
+
+    instruments possess both a national type approval
+
+    certificate and an initial verification label. It aligns with
+
+    the Saudi standard specifications, ensuring the instrument’s functionality in
+    local environmental conditions
+
+    and compliance with all requirements, affirming its
+
+    reliability and performance.
+
+    Taqyees has also organized 12 workshops for
+
+    business owners who are under the obligation to acquire
+
+    an acceptable label. They achieve this by submitting an
+
+    annual request for the periodic verification of the
+
+    measuring instruments they employ. This practice
+
+    ensures the accuracy and precision of their measuring
+
+    Figure 6: Some publications launched by the Taqyees Program to raise awareness
+    of consumers, manufacturers and importers
+
+    Figure 5: Process for approving measuring instruments to enter the Kingdom’s markets'
+  page_mapped: true
+- page: 25
+  text: 'e v o l u ti o n s
+
+    Regulatory bodies play a pivotal role in overseeing these
+
+    standards. Manufacturers, importers, and measuring
+
+    device users are responsible for ensuring compliance
+
+    with a complex framework of rules and specifications.
+
+    To achieve this compliance, various processes are
+
+    employed such as type approval, initial verifications,
+
+    and periodic verification. Type approval is a pivotal
+
+    stage wherein manufacturers must meticulously demonstrate that their measuring
+    instruments meet the
+
+    stringent accuracy and quality standards stipulated by
+
+    the regulatory authorities. This rigorous assessment
+
+    ensures that only devices that meet the exacting criteria
+
+    are permitted entry into the market.
+
+    3.2 Consumer protection
+
+    In trade, legal metrology is intricately linked to
+
+    protecting consumers’ rights and interests. At its core, it
+
+    guarantees that consumers receive accurate quantities
+
+    of goods or services during commercial transactions.
+
+    Price transparency and fair trade are also integral to
+
+    consumer protection within the legal metrology
+
+    framework.
+
+    Legal metrology fosters consumer trust by ensuring
+
+    that measuring instruments are accurate and reliable,
+
+    promoting fair and equitable transactions. It empowers
+
+    consumers by preventing fraudulent practices and
+
+    deceptive pricing, ultimately contributing to a more
+
+    transparent marketplace.
+
+    At its core, Saudi Arabia’s legal metrology regulations are designed to protect
+    consumers. By ensuring
+
+    the accuracy of measurements during purchases, these
+
+    regulations empower consumers to make informed
+
+    decisions and trust the fairness of trade transactions.
+
+    Consumers can have confidence that the products they
+
+    purchase meet the highest standards of quality and
+
+    accuracy. This commitment to consumer protection is a
+
+    central pillar of SASO’s mission, reflecting the
+
+    organization’s dedication to fostering a marketplace
+
+    where consumers’ interests are prioritized and upheld.
+
+    To safeguard consumers, several communication
+
+    channels have been established to enable them to report
+
+    any instances of encountering a measuring instrument
+
+    during a commercial transaction that lacks a valid and
+
+    informative content are disseminated to ensure that
+
+    individuals are well-informed about their rights and the
+
+    standards they can expect when engaging in commercial
+
+    transactions.
+
+    By leveraging advertising and awareness campaigns,
+
+    the legal metrology Taqyees Program strives to create a
+
+    public awareness and accountability culture. These
+
+    efforts empower consumers to make informed choices
+
+    and motivate businesses to adhere to the highest
+
+    measurement standards. As a result, advertising
+
+    campaigns connect the regulatory framework with the
+
+    hearts and minds of the people, reinforcing the
+
+    overarching goal of enhancing trust and fairness in the
+
+    Saudi marketplace.
+
+    3 Legal metrology compliance and
+
+    enforcement in Saudi Arabia
+
+    This introduces the concept of advertising and
+
+    awareness campaigns within legal metrology and
+
+    emphasizes their role in educating and engaging the
+
+    public. It connects seamlessly with the subsequent
+
+    section, which delves deeper into legal metrology
+
+    compliance and enforcement in Saudi Arabia.
+
+    SASO is the primary regulatory body in Saudi Arabia
+
+    responsible for legal metrology compliance and
+
+    enforcement. SASO, represented by the Taqyees
+
+    Program, ensures accuracy in measurements, fairness in
+
+    trade, and consumer protection through various measures, including type approval,
+    types of verifications,
+
+    and awareness campaigns.
+
+    Legal metrology compliance and enforcement are
+
+    essential components of maintaining a transparent
+
+    marketplace and protecting consumers. This section
+
+    outlines key elements of compliance.
+
+    3.1 Compliance assessment
+
+    Compliance assessment is a fundamental aspect of legal
+
+    metrology, serving as the cornerstone for maintaining
+
+    the integrity of measurement standards and regulations.
+
+    Figure 7: Steps for submitting a consumer complaint and field visits for verification'
+  page_mapped: true
+- page: 26
+  text: 'e v o l u ti o n s
+
+    Enforcement actions can take various forms,
+
+    including imposing fines on non-compliant entities,
+
+    confiscating measuring devices that fail to meet
+
+    standards, revoking licenses or permits, and even pursuing legal action against
+    those who persistently violate
+
+    legal metrology regulations. This multifaceted approach
+
+    ensures that compliance remains a paramount concern
+
+    for all stakeholders in the marketplace.
+
+    This enforcement framework underscores SASO’s
+
+    commitment to maintaining the integrity of legal
+
+    metrology in Saudi Arabia. It is a deterrent, discouraging businesses from flouting
+    regulations while safeguarding consumers from potential harm or deception.
+
+    acceptable verification label or does not function
+
+    accurately. Upon receiving a consumer’s report, Taqyees
+
+    initiates a field visit and conducts an immediate
+
+    verification process to ensure that the measuring instrument possesses a valid
+    verification label and that it
+
+    operates accurately.
+
+    3.3 Enforcement actions
+
+    In the event of violations of legal metrology regulations,
+
+    regulatory authorities have the power to initiate enforcement actions. These actions
+    are pivotal in maintaining
+
+    the efficacy of the legal metrology system and deterring
+
+    potential wrongdoers.
+
+    Figure 8: Verification flowchart “Case 1”: In Case 1, when a measuring instrument
+    has not been verified previously, it undergoes
+
+    the sequence as shown.
+
+    Figure 9: Verification flowchart “Case 2”: In Case 2, Taqyees focuses on measuring
+    instruments that are being used with expired
+
+    verification marks, utilizing instruments with rejection marks, or removing metrology
+    marks without SASO permission.
+
+    In response to these violations, the action taken involves confiscating the measuring
+    instruments and escalating the violation
+
+    to the court, which can result in fines.'
+  page_mapped: true
+- page: 27
+  text: 'e v o l u ti o n s
+
+    In an era where trust and reliability are paramount
+
+    in the global marketplace, Saudi Arabia’s dedication to
+
+    rigorous legal metrology standards and regulations is a
+
+    beacon of transparency. The accurate measurement of
+
+    goods and services, supported by robust regulations,
+
+    instils confidence in buyers and sellers and bolsters the
+
+    nation’s credibility on the international stage. Through
+
+    steadfast compliance, Saudi Arabia cultivates an
+
+    environment where business transactions are conducted
+
+    with integrity and fairness, ensuring consumers receive
+
+    what they pay for. Businesses compete on a level playing
+
+    field. By proactively engaging with this information and
+
+    detailed guidance on legal metrology practices,
+
+    standards, and regulations, we can collectively contribute to the continued growth
+    of a transparent, accountable, and reliable marketplace in Saudi Arabia and
+
+    beyond. As exemplified by the Taqyees Program and
+
+    SASO’s efforts, legal metrology stands as an enduring
+
+    pillar supporting the Kingdom’s economic progress and
+
+    global engagement. -
+
+    3.4 Enforcement framework
+
+    Taqyees has various methods to target non-conforming
+
+    measuring instruments. Firstly, data utilization from the
+
+    Taqyees platform, which displays measuring instruments that have not been verified.
+    Secondly, conducting
+
+    market visits with legal inspectors to identify noncompliant instruments. Lastly,
+    the Program relies on
+
+    complaints raised by consumers to identify potential
+
+    issues.
+
+    In terms of the enforcement framework, there are
+
+    two cases to consider, which are shown in Figures 8 and 9.
+
+    4 Conclusions
+
+    Legal metrology plays a pivotal role in preserving the
+
+    integrity of commercial transactions, fostering equitable
+
+    competition, and safeguarding public welfare. This
+
+    cornerstone of modern commerce is exemplified in
+
+    Saudi Arabia through the Taqyees Program and the
+
+    unwavering regulatory endeavors of the Saudi
+
+    Standards, Metrology and Quality Organization (SASO).
+
+    These initiatives stand as a testament to the Kingdom’s
+
+    commitment to accuracy, consumer protection, and the
+
+    facilitation of international trade.'
+  page_mapped: true
+- page: 28
+  text: 'Abstract
+
+    This article considers the general principles of the
+
+    organization of state metrological supervision as it is
+
+    carried out in the Russian Federation. It demonstrates
+
+    that despite recent changes in the federal legislation and
+
+    improvements made to the general approach and the
+
+    liberalization of some mandatory requirements, the
+
+    overall efficiency of state supervision remains low. At the
+
+    same time, the functionality of the state supervision can
+
+    be significantly supplemented and expanded by socalled internal metrological supervision,
+    which is carried
+
+    out on a voluntary basis by the metrological services
+
+    (metrological departments) of the enterprises
+
+    themselves. The basic principles of the organization of
+
+    internal metrological supervision at the enterprises are
+
+    considered.
+
+    Keywords
+
+    State metrological supervision, internal metrological
+
+    supervision, legal metrology, metrological requirements,
+
+    risk-oriented approach
+
+    Introduction: State supervision in the
+
+    Russian Federation
+
+    State supervision is an important part of any state’s
+
+    activity both to protect the interests of the state itself
+
+    and to observe the constitutional rights of its citizens.
+
+    State supervision in the Russian Federation comprises
+
+    the activities of supervisory authorities aimed at
+
+    preventing, detecting and suppressing violations of
+
+    mandatory requirements, eliminating their consequences, and restoring the legal
+    situation that existed
+
+    before the occurrence of such violations. In the Russian
+
+    Federation in different types of state supervision the
+
+    terms “supervision” and “control” are used, which are
+
+    almost identical in their semantic meaning. However,
+
+    for better perception of information we will only use the
+
+    term “supervision” in this article.
+
+    The Federal Law [1] (hereinafter - the Law), which
+
+    came into force on July 1, 2021, was intended to
+
+    eliminate the shortcomings of the current legal
+
+    regulation of state supervision, including nonsystematic provisions and gaps in
+    regulations,
+
+    insufficient prevention of violations of mandatory requirements, as well as unjustified
+    emphasis on inspections of
+
+    the business entities and enterprises. The specific
+
+    objectives of the Law were as follows:
+
+    reduction of excessive administrative pressure on
+
+    business entities and citizens;
+
+    ensuring compliance of business entities and citizens
+
+    with mandatory requirements;
+
+    concentration of the efforts of the supervisory
+
+    authorities on those entities that pose the greatest risk
+
+    of causing harm (damage) to legally protected wealth;
+
+    and
+
+    increasing the efficiency of the use of material,
+
+    financial and other resources allocated to ensure the
+
+    supervisory activities of the state.
+
+    The essence of the new approach to the organization
+
+    of state supervision is the transition from inspections
+
+    and penalties to monitoring and prevention. For the first
+
+    time, the law introduced the concept of preventive
+
+    measures, among which we can highlight informing,
+
+    generalization of law enforcement practice, announcement of warnings, self-inspection,
+    and preventive visits.
+
+    The Law also proclaimed a risk-oriented approach to the
+
+    organization of supervision, which implies that supervision should be based on
+    the management of the risks of
+
+    causing damage to legally protected values, namely the
+
+    interests of the state and its citizens. At the same time,
+
+    preventive measures aimed at reducing the risk of harm
+
+    should be prioritized over supervisory measures.
+
+    State metrological supervision
+
+    On the basis of the Law, which defines the basic
+
+    principles of organization of all types of state
+
+    supervision in the Russian Federation, in 2021 the
+
+    Regulation on State Metrological Supervision [2]
+
+    SUPERVISION
+
+    Internal metrological
+
+    supervision - an effective
+
+    way to ensure compliance
+
+    with metrological
+
+    requirements
+
+    RUTH GENKINA, LEV ISAEV, ALEXANDER KUZIN,
+
+    ALEXEY KROSHKIN
+
+    VNIIMS, Russian Federation
+
+    27
+
+    e v o l u ti o n s'
+  page_mapped: true
+- page: 29
+  text: 'nation of the consequences of violations of mandatory metrological requirements.
+
+    3. Even if ideally organized, state metrological supervision cannot fully ensure
+    a risk-oriented approach due
+
+    to the fact that employees of supervisory authorities
+
+    are not experts in a particular area of economic
+
+    activity and, accordingly, cannot reliably determine
+
+    the damage value and manage the risk of its
+
+    occurrence for each business entity.
+
+    Internal metrological supervision
+
+    For the above reasons, in addition to the state metrological supervision, the
+    so-called internal metrological
+
+    supervision is actively developing in the Russian
+
+    Federation, which is carried out on a voluntary basis by
+
+    the metrological services (departments) of the
+
+    enterprises themselves.
+
+    Internal metrological supervision is not defined
+
+    within the framework of modern metrological legislation, although at the turn
+    of 2012–2015 a number of
+
+    standards and recommendations on its organization and
+
+    implementation were developed [3-5].
+
+    On the basis of the National Institute of Legal
+
+    Metrology (VNIIMS) the System of Metrological Supervision (in Russian abbreviation
+    – SMN) [6] was created
+
+    and successfully operates; it unites the enterprises
+
+    which, on a voluntary basis, have introduced internal
+
+    metrological supervision in practice and carry it out on
+
+    a permanent basis. Participation in this system helps
+
+    enterprises to acquire and confirm their competence in
+
+    the organization and implementation of internal
+
+    metrological supervision on the basis of common
+
+    principles, rules and norms accepted in the SMN. The
+
+    members of the SMN are both separate production
+
+    enterprises and large vertically integrated companies
+
+    and holdings. Membership in the SMN helps enterprises
+
+    to increase the degree of confidence on the part of
+
+    customers in the quality of their products or services.
+
+    Let us consider the main principles and approaches
+
+    on which internal metrological supervision is based. The
+
+    three-level scheme of supervision organization is
+
+    recommended to SMN members to ensure maximum
+
+    coverage of all objects of metrological supervision
+
+    (hereinafter - OMS) and minimum risk of damage
+
+    caused by their non-compliance with metrological
+
+    requirements (see Figure 1).
+
+    When organizing internal metrological supervision
+
+    at the enterprise, the first thing to do is to identify all the
+
+    OMS’s that may cause potential damage, and to assess
+
+    the risk of damage for each OMS, i.e. the probability of
+
+    non-compliance of the OMS with metrological requirements. It is recommended to
+    draw up two separate lists
+
+    (hereinafter - the Regulation) was developed, regulating
+
+    supervisory activities in the field of legal metrology. This
+
+    document specified the provisions of the Law in relation
+
+    to the supervision of the business entities (enterprises),
+
+    the duties of which includes compliance with mandatory metrological requirements.
+
+    The Regulation provides for the supervisory
+
+    authorities to conduct traditional supervisory activities,
+
+    such as monitoring purchases, inspection visits, raid
+
+    inspections, field inspections, etc. However, such activities are strictly regulated
+    on the basis of the damage risk
+
+    management system. The priority direction of the state
+
+    metrological supervision is now preventive measures, in
+
+    particular self-inspection. Such an event is carried out
+
+    by the business entities on a voluntary basis. In the
+
+    course of self-inspection, the business entity independently assesses compliance
+    with mandatory metrological requirements at its services and facilities according
+
+    to a special program.
+
+    In the event of positive results of such selfinspection, the enterprise has the
+    right to issue a Declaration, which is registered by the authorized state body
+
+    - the Federal Agency for Technical Regulating and
+
+    Metrology (Rosstandart). Business entities that have
+
+    issued a Declaration based on the results of selfinspection have a higher degree
+    of confidence on the
+
+    part of supervisory authorities, and such enterprises are
+
+    less subject to traditional types of supervisory activities.
+
+    Despite the progressive changes in the organization
+
+    of state metrological supervision and, as a consequence,
+
+    the increased efficiency of such supervision, it is not
+
+    able to fully implement the tasks assigned to it, namely
+
+    guaranteed compliance with mandatory metrological
+
+    requirements and minimization of the risk of causing
+
+    damage to the legally protected interests of the state and
+
+    its citizens, for a number of reasons:
+
+    1. The area of responsibility of state metrological
+
+    supervision is limited to the sphere of legal
+
+    metrology. At the same time, a large number of
+
+    measurements are carried out outside this sphere, for
+
+    example, in many types of production, including food
+
+    production, in scientific research and development,
+
+    in education, information technologies, nanotechnologies, quality management,
+    etc. Inaccurate results
+
+    of such measurements also carry an essential risk of
+
+    causing damage.
+
+    2. State metrological supervision has limited resources.
+
+    At present there are just over 300 inspectors involved
+
+    in the structure of the relevant executive authorities,
+
+    which is clearly quite insufficient for a country such
+
+    as the Russian Federation. The real degree of
+
+    coverage of business entities performing measurements in the sphere of legal metrology
+    is less than
+
+    1 %. Funds received from administrative penalties
+
+    (fines) can provide neither prevention nor elimie v o l u ti o n s'
+  page_mapped: true
+- page: 30
+  text: 'production line, etc.). A special metrology inspector is in
+
+    charge of supervision at this level. The inspector’s main
+
+    task is to control the monitoring performed by those
+
+    responsible at the first level. Such control can be carried
+
+    out in different ways depending on the specifics of the
+
+    enterprise, including checking the completion of monitoring logbooks, spot checks
+    of OMS’s, etc. The
+
+    inspector also collects statistics and analyses the
+
+    effectiveness of the OMS’s monitoring, eliminates minor
+
+    deficiencies, and adjusts, if necessary, the frequency and
+
+    content of monitoring. Depending on the specifics of the
+
+    enterprise, an inspector may manage from one or two to
+
+    several dozen persons responsible for the state and
+
+    application of the OMS’s, which carry out first-level
+
+    monitoring.
+
+    Metrology inspectors of the second level report to the
+
+    representative of the enterprise management, who is
+
+    responsible for the general management of internal
+
+    metrological supervision. Depending on the internal
+
+    organizational structure, this may be the chief metrologist, quality manager or
+    other official responsible for
+
+    the general state of metrological support at the
+
+    enterprise. The duties of this official include general
+
+    management of internal supervision, development of
+
+    supervisory guidance documents (enterprise standards,
+
+    regulations, manuals, etc.) and instructions for all participants of supervisory
+    activities, summarizing reports
+
+    from structural subdivisions, management of nonconformities, development of control
+    and corrective
+
+    actions, preparation of certificates and reports for the
+
+    for OMS’s applied within and outside the sphere of legal
+
+    metrology. Objects within the sphere of legal metrology
+
+    may also be objects for state metrological supervision,
+
+    while those outside this sphere may be objects for
+
+    internal metrological supervision only. The objects of
+
+    metrological supervision may be not only measuring
+
+    instruments, measurement standards and reference
+
+    materials, but also measurement (calibration, verification, etc.) procedures,
+    measurement results, measurement
+
+    units, methods of determination and expression of
+
+    uncertainty, and other objects to which metrological
+
+    requirements are applicable. All identified and listed
+
+    OMS’s are subject to continuous periodic monitoring
+
+    (control).
+
+    The frequency and content of monitoring is
+
+    determined by expert judgement on a case-by-case basis,
+
+    based on the damage value and the probability of its
+
+    occurrence. Monitoring of OMS’s is carried out by those
+
+    responsible for the state and use of OMS’s. As a rule,
+
+    these are regular operating personnel in charge of the
+
+    facilities which contain OMS’s. If necessary, these
+
+    personnel undergo additional briefings and trainings on
+
+    compliance with metrological requirements. The results
+
+    of OMS’s monitoring are recorded in specially designed
+
+    logbooks. Such activities on the organization and
+
+    conduct of regular monitoring constitute the first (main)
+
+    level of internal metrological supervision.
+
+    The second level of internal metrological supervision
+
+    is organized within the structural subdivision of the
+
+    enterprise (workshop, division, technological complex,
+
+    e v o l u ti o n s
+
+    Figure 1: Three-level scheme of internal metrological supervision'
+  page_mapped: true
+- page: 31
+  text: 'metrological supervision, it cannot fully ensure
+
+    guaranteed compliance with metrological requirements
+
+    by all subjects of economic activity. This is a consequence of its limited scope
+    of application (only in the
+
+    sphere of legal metrology), low coverage of objects of
+
+    metrological supervision (less than 1 %), limited resources
+
+    of supervisory authorities, impossibility to fully implement in practice a preventive
+    approach, and a number of
+
+    other factors.
+
+    The shortcomings of the state metrological supervision can be significantly compensated
+    by internal
+
+    metrological supervision organized and carried out
+
+    voluntarily by metrological services of the enterprises
+
+    themselves. The system of metrological supervision
+
+    (SMN), functioning on the basis of VNIIMS, helps
+
+    enterprises to achieve competence in terms of the
+
+    organization of internal metrological supervision.
+
+    Competently organized and conscientiously carried out
+
+    internal metrological supervision provides almost 100 %
+
+    coverage of the objects of supervision, guaranteed
+
+    compliance with metrological requirements and, as a
+
+    consequence, minimization of risks of damage to legally
+
+    protected values. -
+
+    References
+
+    [1] Federal Law of July 31, 2020 No. 248-FZ “On state
+
+    control (supervision) and municipal control in the
+
+    Russian Federation”
+
+    [2] Resolution of the Government of the Russian
+
+    Federation of June 29, 2021 No. 1053 “Regulation
+
+    on federal state metrological control (supervision)”
+
+    [3] Interstate standard GOST 8.612-2012 “State system
+
+    for ensuring the uniformity of measurements.
+
+    Organization and procedure for ensuring internal
+
+    metrological supervision at enterprises with
+
+    industrially hazardous facilities”
+
+    [4] National standard of the Russian Federation GOST
+
+    8.884-2015 “State system for ensuring the
+
+    uniformity of measurements. Metrological
+
+    supervision carried out by metrological services of
+
+    legal entities. Basic provisions”
+
+    [5] Recommendation on metrology R 50.2.095-2015
+
+    “State system for ensuring the uniformity of
+
+    measurements. Requirements for metrological
+
+    services of legal entities performing metrological
+
+    supervision”
+
+    [6] Guidance document RD SMN 01-2015 “Procedure
+
+    for organizing the activities of the System of
+
+    assessment and confirmation of competence of
+
+    metrological services of legal entities in terms of
+
+    internal metrological supervision”
+
+    management of the enterprise. Such an official
+
+    represents the third, upper level of internal metrological
+
+    supervision at the enterprise.
+
+    In the case where an enterprise is part of a large
+
+    holding, industrial group or vertically integrated
+
+    company, an additional corporate level of supervision
+
+    management may be organized at the level of the
+
+    holding, whose tasks include the establishment of the
+
+    general procedure and rules for the organization of
+
+    supervision activities among the enterprises of the
+
+    group.
+
+    The above approach to the organization of internal
+
+    metrological supervision, which has been accepted by
+
+    the participants of the SMN system, has been tested by
+
+    many years of practice and has proved its effectiveness.
+
+    The main features of internal metrological supervision
+
+    compared to state metrological supervision are identified below:
+
+    1. Internal supervision potentially provides coverage of
+
+    100 % of OMS’s used both within and outside the
+
+    sphere of legal metrology.
+
+    2. Internal supervision is conducted on a regular basis,
+
+    the frequency and content of internal supervision is
+
+    not determined by regulatory documents, but by
+
+    expert judgement based on a risk-oriented approach.
+
+    3. Internal supervision is carried out by motivated
+
+    personnel directly involved in production activities
+
+    and interested in the final result: the quality of
+
+    products manufactured or services rendered.
+
+    Due to the above-mentioned features, internal
+
+    metrological supervision has a preventive character and
+
+    is aimed not at fixing, but at preventing violations.
+
+    If properly organized, internal supervision provides
+
+    guarantees of compliance with metrological requirements and, accordingly, minimizes
+    the risk of damage to
+
+    legally protected wealth. In addition, properly organized
+
+    internal (interior) supervision practically guarantees the
+
+    absence of claims from the state supervisory authorities
+
+    in the event that the enterprise is subjected to inspection
+
+    under the state metrological supervision.
+
+    Conclusion
+
+    Thus, the state metrological supervision is an important
+
+    function of the state, designed to ensure compliance
+
+    with mandatory metrological requirements by subjects
+
+    carrying out activities in the sphere of legal metrology,
+
+    thereby ensuring the protection of both citizens and the
+
+    state from the negative consequences of unreliable
+
+    measurement results.
+
+    However, despite a number of progressive changes in
+
+    recent years in legislation and in the practice of state
+
+    e v o l u ti o n s'
+  page_mapped: true
+- page: 32
+  text: 'Abstract
+
+    Enforcement of legal metrology rules is essential to
+
+    maintain trust of its stakeholders in the basic promise of
+
+    legal metrology: Correct measurement results. This is
+
+    particularly important when legal metrology is applied
+
+    in the enforcement of other rules, as we discuss here for
+
+    the case of traffic rule enforcement in Germany.
+
+    1 Introduction
+
+    Every year, more than 1.25 million people are killed in
+
+    traffic on the world’s roads [1, 2]. Legal metrology can
+
+    play an important role in reducing that death toll, by
+
+    providing trusted measurement results to document and
+
+    sanction unsafe behavior such as speeding, tail-gating,
+
+    or running red lights. Trust in those measurement
+
+    results, however, relies on trust in the correct functioning of the measurement
+    devices deployed. It is here
+
+    where enforcement of legal metrology rules comes into
+
+    play: to ensure that the devices in actual use function
+
+    correctly.
+
+    Speed enforcement is a prime example of the
+
+    necessity and usefulness of legal metrology. Because the
+
+    measurement of a particular vehicle’s speed cannot be
+
+    repeated and in general cannot be checked independently with comparable accuracy
+    afterwards, the
+
+    checking is shifted from the individual measurement to
+
+    the device itself: The device is tested thoroughly, to
+
+    ensure that its measurement results can be trusted.
+
+    But it is not enough that all the metrological rules
+
+    are followed. In addition, all stakeholders must be
+
+    convinced that this is, indeed, the case. This includes the
+
+    trust that legal metrology rules are enforced. In
+
+    particular, the judges presiding over court trials for
+
+    traffic violations must be convinced that metrological
+
+    rules and their enforcement work as intended. In the
+
+    following, we describe some of the approaches used to
+
+    strengthen the trust in devices covered by legal
+
+    metrology rules, including their enforcement, within the
+
+    German legal system for enforcing traffic rules.
+
+    2 Traffic and speed in Germany
+
+    Not everybody obeys speed limits, sometimes violating
+
+    them willingly or at least knowingly, and sometimes due
+
+    to negligence. With inappropriate or excessive speed
+
+    being a major cause of traffic fatalities [1, 3], it is a
+
+    public duty to enforce speed limits to save lives. In
+
+    Germany, speed measuring instruments have been
+
+    helping in this effort since 1958 [4], by objectively
+
+    detecting and documenting speed violations and
+
+    therefore superseding previous, less objective methods
+
+    of speed assessment [5].
+
+    Statistics for speed violations in Germany are hard
+
+    to obtain because not only the police in each of the 16
+
+    federal states but also local communities can be
+
+    authorized to enforce the limits. A rough estimate is
+
+    about 30 million speeding tickets per year. Most ticketed
+
+    drivers pay the fines, but a small minority contest the
+
+    ticket all the way to court. Every year, 350 000 trials for
+
+    traffic violations are held in Germany [6], although it is
+
+    not known what percentage of these is for speeding and
+
+    what percentage is for parking or other offences. Even
+
+    when assuming that all the trials were for speeding, one
+
+    finds that only 1 % of all ticketed drivers go to court.
+
+    Or in other words, 99 % of them trust the measurement
+
+    – and therefore the quality control mechanisms of legal
+
+    metrology.
+
+    Of those 350 000 trials, only about 2 % end in an
+
+    acquittal (mostly due to formal reasons not connected to
+
+    the measurement itself) [6]. However, until recently,
+
+    about 21 % were discontinued without a verdict, i.e.,
+
+    with the driver neither formally acquitted nor convicted
+
+    (Figure 1). Part of the reason for this high rate could be
+
+    that the judges were not convinced about the reliability
+
+    of the measurement result and therefore could not
+
+    decide either way. In the mid-2010’s we therefore
+
+    started, together with other actors from the police and
+
+    the legal system, to work on improving knowledge of
+
+    legal metrology in the legal system, with the goal of
+
+    increasing trust in the measurement results. As seen in
+
+    Figure 1, this effort has contributed to a 25 % decrease
+
+    ENFORCEMENT CHALLENGES
+
+    Non-metrological challenges
+
+    in legal metrology
+
+    ROBERT WYNANDS1, FRANK MÄRTENS
+
+    Physikalisch-Technische Bundesanstalt (PTB),
+
+    Braunschweig, Germany
+
+    31
+
+    e v o l u ti o n s
+
+    1 ORCID number (https://orcid.org): 0000-0002-4518-9703'
+  page_mapped: true
+- page: 33
+  text: 'Within a few months of starting this website, there
+
+    were hundreds of downloads of those essays per month.
+
+    In part, this may be due to the promotion in the form of
+
+    a “calling card” that can be distributed during meetings
+
+    and events (Figure 2). But it also shows that those
+
+    publicly available essays written by the national
+
+    metrology institute as a neutral agent fill a need that was
+
+    not filled before.
+
+    Of particular importance for the acceptance of our
+
+    essays is that each of them can be traced by an individual, fixed digital object
+    identifier (DOI), linking it to
+
+    a permanent document repository. When one of the
+
+    essays is updated, both the previous and the new version
+
+    are archived and cross-linked with each other. A court
+
+    citing one of those essays in its verdict can be assured
+
+    that the document and the link to it will remain
+
+    accessible and valid permanently.
+
+    We consider it a huge success that nowadays in the
+
+    legal literature the content of the essays on our special
+
+    website is considered as “obvious facts”. This means that
+
+    they can be used in trials freely, without having to justify
+
+    their use, and that they can be treated as proven,
+
+    without having to question or check their validity.
+
+    3.2 Workshops with judges
+
+    Another useful tool is the organization of workshops
+
+    with the judges responsible for traffic cases. In this
+
+    format, the lower-court judges of the precinct of a Court
+
+    of Appeal meet for a one-day event with a PTB expert.
+
+    A PTB presentation on legal metrology in the traffic
+
+    measurement context opens the program, followed by
+
+    talks about specific technical subjects that are of current
+
+    interest in everyday court practice. Examples include:
+
+    the security of the cryptographic signatures attached
+
+    to the electronic evidence files produced by the speed
+
+    measuring device;
+
+    in trials that were discontinued without a verdict. This
+
+    corresponds to an additional 90 000 drivers caught
+
+    speeding at check points (typically at accident hotspots
+
+    or near schools, retirement homes, and other sensitive
+
+    areas) who are effectively admonished by society to
+
+    respect life and limb of their fellow citizens.
+
+    3 Increasing trust and understanding
+
+    of legal metrology mechanisms
+
+    In the following we present some of the activities we
+
+    started or intensified to reach the goal of deeper trust in
+
+    measurement results. These actions were supported by
+
+    our technical competence and our authority as
+
+    Germany’s national metrology institute, i.e., as a neutral
+
+    agent without commercial interests.
+
+    3.1 Special website
+
+    A special website was set up to distribute general
+
+    knowledge about legal metrology [7]. The website
+
+    collects essays on the principles of legal metrology and
+
+    its quality control, as well as answers and explanations
+
+    to frequently encountered technical questions in court
+
+    proceedings. Everything is presented in a language
+
+    intended to be understood by people without a technical
+
+    background. We make use of analogies from everyday
+
+    life, put in explanatory graphics, and avoid the use of
+
+    equations as much as possible.
+
+    e v o l u ti o n s
+
+    Figure 1: Percentage of all trials for traffic violations (not just
+
+    speeding) that were discontinued without a decision.
+
+    The rate of acquittals remained constant at only 2 %
+
+    over the whole period.
+
+    2002 2006 2010 2014 2018 2022
+
+    10 %
+
+    12 %
+
+    14 %
+
+    16 %
+
+    18 %
+
+    20 %
+
+    22 %
+
+    24 %
+
+    2
+
+    5
+
+    %
+
+    Year Figure 2: The “calling card” that links to the special website for
+
+    technical experts and judges
+
+    PTB-Stellungnahmen
+
+    zu technischen Grundsatzfragen bei
+
+    der Geschwindigkeitsüberwachung
+
+
+    www.ptb.de/geschwindigkeit_stellungnahmen'
+  page_mapped: true
+- page: 34
+  text: 'successful can be seen by the fact that higher courts of
+
+    law have quoted them in their verdicts. It is a very
+
+    special feeling to see one’s work as a physicist or
+
+    engineer published in a law journal!
+
+    3.4 Publicizing the technical competence for
+
+    type approval
+
+    Much of the trust in a speed measurement is based on
+
+    the trust that the type approval was performed
+
+    thoroughly and carefully. In our communications with
+
+    the legal system, we therefore emphasize the various
+
+    levels of quality control that a national metrology
+
+    institute makes use of: Working according to IEC/ISO
+
+    17025, yearly audits by the International Meter
+
+    Convention, peer visits from other national metrology
+
+    institutes, etc.
+
+    Moreover, we have formally published the technical
+
+    evidence for our competence. This includes a refereed
+
+    publication on the national standard for road vehicle
+
+    speed that PTB operates, including a detailed documentation of its measurement
+    uncertainty [10]. Another
+
+    publication describes the speed measurement comparisons with our colleagues in
+    the national metrology
+
+    institutes of Switzerland and Austria [11]. Both
+
+    publications serve as proof of metrological traceability
+
+    of our standard.
+
+    Emphasizing our technical competence is important
+
+    because in a typical court case the speeding driver hires
+
+    a private technical expert to check the measurement;
+
+    there are no formal requirements to call oneself a
+
+    “technical expert” and offer technical services to ticketed
+
+    drivers. The opinion of the driver’s private expert often
+
+    stands against the facts presented by the national
+
+    metrology institute. It is therefore important that the
+
+    court can form an idea of the relative technical competences of privately hired
+    experts on the one hand and the
+
+    experts at the national metrology institute on the other
+
+    hand. This can help the court decide which arguments
+
+    to base its verdict on.
+
+    3.5 Improving technical recommendations
+
+    The OIML community is well acquainted with the
+
+    concept of technical Recommendations, for instance
+
+    R 91 for speed measuring devices [8]. In Germany, there
+
+    are national documents that are similar in content to
+
+    R 91 but in many details even stricter, the so-called
+
+    “PTB-Anforderungen” (PTB-A) [12]. In recent years, we
+
+    have fully revised all of them and split them into individual documents for each
+    type of traffic measurement
+
+    device. For instance, PTB-A 12.04 is for Doppler radar
+
+    the role of measurement uncertainty and the resulting
+
+    practice of subtracting the permissible error limit
+
+    from the measured value, to obtain the speed value
+
+    that the driver is charged with;
+
+    the effect of opaque or reflecting objects or of moving
+
+    vegetation in the field of view of different speed
+
+    measuring devices: radar, lidar, etc.;
+
+    the working principle of new device types that have
+
+    come into use recently; and
+
+    many other specialized subjects, on request by the
+
+    audience.
+
+    This format is highly successful because the direct
+
+    interaction makes it possible to bridge the language gap
+
+    between us – as scientists and engineers with a technical
+
+    mindset – and the judges with their legal training.
+
+    A typical result is that the judges gain a much better
+
+    understanding about (and usually also more trust in) the
+
+    quality control measures built into legal metrology:
+
+    1 Testing of the prototype by the manufacturer during
+
+    the development of the device;
+
+    2 Testing of the type specimen by the conformity
+
+    assessment body;
+
+    3 Testing of each individual device during conformity
+
+    assessment (previously the initial verification);
+
+    4 Periodic re-verification of each individual device;
+
+    5 Enforcement by market surveillance authorities; and
+
+    6 Inspection testing in case of a suspected device malfunction.
+
+    In our experience, it comes as a surprise to the
+
+    audience that there are so many levels of testing and
+
+    enforcement, and that the type testing comprises many
+
+    thousands of real-life speed measurements under
+
+    different (including unfavorable) conditions. Electromagnetic compatibility testing,
+    dust and water spray
+
+    testing, temperature tests, software testing including
+
+    parts of the source code, etc. [8, 9] – the large array of
+
+    testing performed before a device is allowed in traffic
+
+    enforcement is not normally known, either.
+
+    In addition, we ourselves profit from these workshops. We come into direct contact
+    with our
+
+    “customers” in the legal system, i.e., the target group of
+
+    our website essays (see section 3.1) and the recipients of
+
+    our official expert statements (see section 3.7 below),
+
+    and obtain feedback about whether these are considered
+
+    helpful in their scope, depth and level of technical
+
+    language or where they could be improved in principle.
+
+    3.3 Publications in legal journals
+
+    To further the reach of our essays (see section 3.1) we
+
+    have published adapted versions of some of them as
+
+    articles in a traffic law journal. That this strategy was
+
+    e v o l u ti o n s'
+  page_mapped: true

@@ -1,0 +1,172 @@
+schema_version: 1
+id: 2002-03
+pubid: OIML Bulletin 2002-03
+dir: 2002/03
+era: digital-pdf
+volume: XLIII
+issue_number: '3'
+published: 2002-07
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_july_2002.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2002-03-01
+  slug: consumer-protection-surveillance-policies-on-weighing-and
+  title: CONSUMER PROTECTION Surveillance policies on weighing and measuring instruments
+  authors:
+  - GIUSEPPE ARDIMENTO and EMILIO CLEMENTE
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-consumer-protection-surveillance-policies-on-weighing-and.md
+- seq: 2
+  pubid: OIML Bulletin 2002-03-02
+  slug: intercomparisons-nawi-intercomparison-carried-out-by-the
+  title: INTERCOMPARISONS NAWI intercomparison carried out by the APLMF
+  authors:
+  - IAN HOERLEIN
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-intercomparisons-nawi-intercomparison-carried-out-by-the.md
+- seq: 3
+  pubid: OIML Bulletin 2002-03-03
+  slug: definitions-in-prepackaging-consistent-definitions-in
+  title: DEFINITIONS IN PREPACKAGING Consistent definitions in prepackaging and their
+    relationship - DR. W. FRANKVOORT and J.M. ROMMERTS
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-definitions-in-prepackaging-consistent-definitions-in.md
+- seq: 4
+  pubid: OIML Bulletin 2002-03-04
+  slug: r-111-data-registration-and-quality-management-on
+  title: R 111 Data registration and quality management on examination of high accuracy
+    class weights
+  authors:
+  - ROBERT MATZINGER and DETLEF SCHEIDT
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-r-111-data-registration-and-quality-management-on.md
+- seq: 5
+  pubid: OIML Bulletin 2002-03-05
+  slug: assessment-of-oiml-activities-2001
+  title: Assessment of OIML Activities 2001
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-assessment-of-oiml-activities-2001.md
+- seq: 6
+  pubid: OIML Bulletin 2002-03-06
+  slug: oiml-certificate-system-certificates-registered-2002-02-2002
+  title: 'OIML Certificate System: Certificates registered 2002.02–2002.04'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-oiml-certificate-system-certificates-registered-2002-02-2002.md
+- seq: 7
+  pubid: OIML Bulletin 2002-03-07
+  slug: rlmo-meeting-report-on-the-11th-sadcmel-meeting-8-9-april
+  title: RLMO MEETING Report on the 11th SADCMEL Meeting 8–9 April 2002 Mahé, Seychelles
+  authors:
+  - BRIAN BEARD, SABS
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-rlmo-meeting-report-on-the-11th-sadcmel-meeting-8-9-april.md
+- seq: 8
+  pubid: OIML Bulletin 2002-03-08
+  slug: joint-meeting-cooperation-with-the-metre-convention-ilac-and
+  title: JOINT MEETING Cooperation with the Metre Convention, ILAC and other International
+    Organizations
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-joint-meeting-cooperation-with-the-metre-convention-ilac-and.md
+- seq: 9
+  pubid: OIML Bulletin 2002-03-09
+  slug: trilingual-dictionary-english-french-german-of-the-technical
+  title: Trilingual dictionary (English-French-German) of the technical terms and
+    idioms used in the field of static and dynamic measurement of quantities of liquids
+    and gases
+  authors:
+  - DETLEV MENCKE
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-trilingual-dictionary-english-french-german-of-the-technical.md
+- seq: 10
+  pubid: OIML Bulletin 2002-03-10
+  slug: basic-metrology-for-iso-9000-certification
+  title: Basic Metrology for ISO 9000 Certification
+  authors:
+  - G.M.S. DE SILVA, Quantum IT LLC, New Jersey
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-basic-metrology-for-iso-9000-certification.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 34
-  to: 43
-pdf_pages:
-  from: 35
-  to: 44
 figures:
 - file: figures/fig-p035-01.png
   page: 35
@@ -22,8 +16,15 @@ figures:
   - 761.0
   - 1322.0
   - 827.0
-  width_px: 56
-  height_px: 55
+  width_px: 83
+  height_px: 83
+  extraction_method: scan_native_render
+  pixel_width: 83
+  pixel_height: 83
+  effective_dpi: 300.0
+  source_pixel_width: 84
+  source_pixel_height: 83
+  source_dpi: 300.0
 - file: figures/fig-p035-02.png
   page: 35
   bbox:
@@ -31,8 +32,15 @@ figures:
   - 1770.0
   - 1820.0
   - 2517.0
-  width_px: 1305
-  height_px: 623
+  width_px: 1956
+  height_px: 934
+  extraction_method: scan_native_render
+  pixel_width: 1956
+  pixel_height: 934
+  effective_dpi: 300.0
+  source_pixel_width: 1956
+  source_pixel_height: 934
+  source_dpi: 300.0
 - file: figures/fig-p036-01.png
   page: 36
   bbox:
@@ -40,8 +48,15 @@ figures:
   - 2466.0
   - 1882.0
   - 2532.0
-  width_px: 80
-  height_px: 55
+  width_px: 121
+  height_px: 83
+  extraction_method: scan_native_render
+  pixel_width: 121
+  pixel_height: 83
+  effective_dpi: 300.0
+  source_pixel_width: 120
+  source_pixel_height: 83
+  source_dpi: 300.0
 - file: figures/fig-p038-01.png
   page: 38
   bbox:
@@ -49,8 +64,15 @@ figures:
   - 2464.0
   - 1883.0
   - 2532.0
-  width_px: 81
-  height_px: 57
+  width_px: 123
+  height_px: 85
+  extraction_method: scan_native_render
+  pixel_width: 123
+  pixel_height: 85
+  effective_dpi: 300.0
+  source_pixel_width: 122
+  source_pixel_height: 85
+  source_dpi: 300.0
 - file: figures/fig-p040-01.png
   page: 40
   bbox:
@@ -58,8 +80,15 @@ figures:
   - 2466.0
   - 1883.0
   - 2533.0
-  width_px: 81
-  height_px: 56
+  width_px: 122
+  height_px: 84
+  extraction_method: scan_native_render
+  pixel_width: 122
+  pixel_height: 84
+  effective_dpi: 300.0
+  source_pixel_width: 121
+  source_pixel_height: 84
+  source_dpi: 300.0
 - file: figures/fig-p042-01.png
   page: 42
   bbox:
@@ -67,8 +96,15 @@ figures:
   - 2465.0
   - 1882.0
   - 2533.0
-  width_px: 80
-  height_px: 57
+  width_px: 121
+  height_px: 85
+  extraction_method: scan_native_render
+  pixel_width: 121
+  pixel_height: 85
+  effective_dpi: 300.0
+  source_pixel_width: 120
+  source_pixel_height: 85
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: false
 ---

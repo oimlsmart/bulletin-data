@@ -9,12 +9,6 @@ authors:
 lang: en
 kind: article
 era: digital-pdf
-pages:
-  from: 30
-  to: 36
-pdf_pages:
-  from: 31
-  to: 37
 figures:
 - file: figures/fig-p031-01.png
   page: 31
@@ -23,8 +17,15 @@ figures:
   - 1902.0
   - 1017.0
   - 2519.0
-  width_px: 762
-  height_px: 514
+  width_px: 573
+  height_px: 390
+  extraction_method: embedded_xobject
+  pixel_width: 573
+  pixel_height: 390
+  effective_dpi: 149.94
+  source_pixel_width: 573
+  source_pixel_height: 390
+  source_dpi: 149.94
 - file: figures/fig-p033-01.png
   page: 33
   bbox:
@@ -32,8 +33,15 @@ figures:
   - 1848.0
   - 1635.0
   - 2519.0
-  width_px: 996
-  height_px: 559
+  width_px: 751
+  height_px: 420
+  extraction_method: embedded_xobject
+  pixel_width: 751
+  pixel_height: 420
+  effective_dpi: 149.99
+  source_pixel_width: 751
+  source_pixel_height: 420
+  source_dpi: 149.99
 - file: figures/fig-p034-01.png
   page: 34
   bbox:
@@ -41,8 +49,15 @@ figures:
   - 1454.0
   - 1663.0
   - 2213.0
-  width_px: 1201
-  height_px: 632
+  width_px: 902
+  height_px: 477
+  extraction_method: embedded_xobject
+  pixel_width: 902
+  pixel_height: 477
+  effective_dpi: 149.92
+  source_pixel_width: 902
+  source_pixel_height: 477
+  source_dpi: 149.92
 - file: figures/fig-p035-01.png
   page: 35
   bbox:
@@ -50,8 +65,15 @@ figures:
   - 1689.0
   - 1563.0
   - 2518.0
-  width_px: 889
-  height_px: 690
+  width_px: 666
+  height_px: 522
+  extraction_method: embedded_xobject
+  pixel_width: 666
+  pixel_height: 522
+  effective_dpi: 149.95
+  source_pixel_width: 666
+  source_pixel_height: 522
+  source_dpi: 149.95
 - file: figures/fig-p037-01.png
   page: 37
   bbox:
@@ -59,8 +81,15 @@ figures:
   - 1160.0
   - 1821.0
   - 1902.0
-  width_px: 1432
-  height_px: 618
+  width_px: 1074
+  height_px: 465
+  extraction_method: embedded_xobject
+  pixel_width: 1074
+  pixel_height: 465
+  effective_dpi: 149.96
+  source_pixel_width: 1074
+  source_pixel_height: 465
+  source_dpi: 149.96
 source_pdf: oiml_bulletin_jan_2013.pdf
 series_continuation: false
 ---

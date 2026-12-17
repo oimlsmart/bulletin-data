@@ -9,12 +9,6 @@ lang: en
 section: evolutions
 kind: article
 era: digital-pdf
-pages:
-  from: 20
-  to: 21
-pdf_pages:
-  from: 20
-  to: 21
 figures:
 - file: figures/fig-p020-01.png
   page: 20
@@ -23,8 +17,15 @@ figures:
   - 278.0
   - 1786.0
   - 734.0
-  width_px: 570
-  height_px: 380
+  width_px: 205
+  height_px: 137
+  extraction_method: embedded_xobject
+  pixel_width: 205
+  pixel_height: 137
+  effective_dpi: 72.01
+  source_pixel_width: 205
+  source_pixel_height: 137
+  source_dpi: 72.01
 - file: figures/fig-p020-02.png
   page: 20
   bbox:
@@ -32,8 +33,15 @@ figures:
   - 849.0
   - 1783.0
   - 1300.0
-  width_px: 566
-  height_px: 375
+  width_px: 204
+  height_px: 137
+  extraction_method: embedded_xobject
+  pixel_width: 204
+  pixel_height: 137
+  effective_dpi: 71.96
+  source_pixel_width: 204
+  source_pixel_height: 137
+  source_dpi: 71.96
 - file: figures/fig-p020-03.png
   page: 20
   bbox:
@@ -41,8 +49,15 @@ figures:
   - 1414.0
   - 1562.0
   - 2009.0
-  width_px: 384
-  height_px: 496
+  width_px: 137
+  height_px: 179
+  extraction_method: embedded_xobject
+  pixel_width: 137
+  pixel_height: 179
+  effective_dpi: 71.98
+  source_pixel_width: 137
+  source_pixel_height: 179
+  source_dpi: 71.98
 source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---

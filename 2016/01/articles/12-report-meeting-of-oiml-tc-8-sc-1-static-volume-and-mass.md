@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 37
-  to: 37
-pdf_pages:
-  from: 38
-  to: 38
 figures:
 - file: figures/fig-p038-01.png
   page: 38
@@ -22,8 +16,15 @@ figures:
   - 1684.0
   - 1874.0
   - 2272.0
-  width_px: 753
-  height_px: 490
+  width_px: 565
+  height_px: 370
+  extraction_method: embedded_xobject
+  pixel_width: 565
+  pixel_height: 370
+  effective_dpi: 149.87
+  source_pixel_width: 565
+  source_pixel_height: 370
+  source_dpi: 149.87
 source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---

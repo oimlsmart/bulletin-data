@@ -11,12 +11,6 @@ lang: en
 section: evolutions
 kind: article
 era: digital-pdf
-pages:
-  from: 19
-  to: 26
-pdf_pages:
-  from: 20
-  to: 27
 figures:
 - file: figures/fig-p021-01.png
   page: 21
@@ -25,8 +19,15 @@ figures:
   - 276.0
   - 1006.0
   - 776.0
-  width_px: 628
-  height_px: 417
+  width_px: 471
+  height_px: 311
+  extraction_method: embedded_xobject
+  pixel_width: 471
+  pixel_height: 311
+  effective_dpi: 150.1
+  source_pixel_width: 471
+  source_pixel_height: 311
+  source_dpi: 150.1
 - file: figures/fig-p021-02.png
   page: 21
   bbox:
@@ -34,8 +35,15 @@ figures:
   - 282.0
   - 1823.0
   - 768.0
-  width_px: 632
-  height_px: 405
+  width_px: 486
+  height_px: 315
+  extraction_method: embedded_xobject
+  pixel_width: 486
+  pixel_height: 315
+  effective_dpi: 149.88
+  source_pixel_width: 486
+  source_pixel_height: 315
+  source_dpi: 149.88
 - file: figures/fig-p021-03.png
   page: 21
   bbox:
@@ -43,8 +51,15 @@ figures:
   - 896.0
   - 1756.0
   - 1304.0
-  width_px: 518
-  height_px: 340
+  width_px: 388
+  height_px: 257
+  extraction_method: embedded_xobject
+  pixel_width: 388
+  pixel_height: 257
+  effective_dpi: 150.09
+  source_pixel_width: 388
+  source_pixel_height: 257
+  source_dpi: 150.09
 - file: figures/fig-p021-04.png
   page: 21
   bbox:
@@ -52,8 +67,15 @@ figures:
   - 1405.0
   - 1755.0
   - 1867.0
-  width_px: 520
-  height_px: 385
+  width_px: 387
+  height_px: 288
+  extraction_method: embedded_xobject
+  pixel_width: 387
+  pixel_height: 288
+  effective_dpi: 149.9
+  source_pixel_width: 387
+  source_pixel_height: 288
+  source_dpi: 149.9
 - file: figures/fig-p023-01.png
   page: 23
   bbox:
@@ -61,8 +83,15 @@ figures:
   - 290.0
   - 883.0
   - 919.0
-  width_px: 456
-  height_px: 524
+  width_px: 340
+  height_px: 396
+  extraction_method: embedded_xobject
+  pixel_width: 340
+  pixel_height: 396
+  effective_dpi: 149.94
+  source_pixel_width: 340
+  source_pixel_height: 396
+  source_dpi: 149.94
 - file: figures/fig-p023-02.png
   page: 23
   bbox:
@@ -70,8 +99,15 @@ figures:
   - 1064.0
   - 1041.0
   - 1520.0
-  width_px: 657
-  height_px: 380
+  width_px: 491
+  height_px: 287
+  extraction_method: embedded_xobject
+  pixel_width: 491
+  pixel_height: 287
+  effective_dpi: 149.89
+  source_pixel_width: 491
+  source_pixel_height: 287
+  source_dpi: 149.89
 - file: figures/fig-p025-01.png
   page: 25
   bbox:
@@ -79,8 +115,15 @@ figures:
   - 282.0
   - 1783.0
   - 790.0
-  width_px: 537
-  height_px: 423
+  width_px: 400
+  height_px: 318
+  extraction_method: embedded_xobject
+  pixel_width: 400
+  pixel_height: 318
+  effective_dpi: 149.79
+  source_pixel_width: 400
+  source_pixel_height: 318
+  source_dpi: 149.79
 - file: figures/fig-p025-02.png
   page: 25
   bbox:
@@ -88,8 +131,15 @@ figures:
   - 892.0
   - 1766.0
   - 1407.0
-  width_px: 530
-  height_px: 429
+  width_px: 393
+  height_px: 323
+  extraction_method: embedded_xobject
+  pixel_width: 393
+  pixel_height: 323
+  effective_dpi: 149.99
+  source_pixel_width: 393
+  source_pixel_height: 323
+  source_dpi: 149.99
 - file: figures/fig-p025-03.png
   page: 25
   bbox:
@@ -97,8 +147,15 @@ figures:
   - 1514.0
   - 1759.0
   - 2013.0
-  width_px: 514
-  height_px: 415
+  width_px: 377
+  height_px: 313
+  extraction_method: embedded_xobject
+  pixel_width: 377
+  pixel_height: 313
+  effective_dpi: 149.89
+  source_pixel_width: 377
+  source_pixel_height: 313
+  source_dpi: 149.89
 - file: figures/fig-p026-01.png
   page: 26
   bbox:
@@ -106,8 +163,15 @@ figures:
   - 278.0
   - 917.0
   - 784.0
-  width_px: 632
-  height_px: 421
+  width_px: 482
+  height_px: 321
+  extraction_method: embedded_xobject
+  pixel_width: 482
+  pixel_height: 321
+  effective_dpi: 149.95
+  source_pixel_width: 482
+  source_pixel_height: 321
+  source_dpi: 149.95
 - file: figures/fig-p026-02.png
   page: 26
   bbox:
@@ -115,8 +179,15 @@ figures:
   - 940.0
   - 911.0
   - 1457.0
-  width_px: 626
-  height_px: 431
+  width_px: 476
+  height_px: 324
+  extraction_method: embedded_xobject
+  pixel_width: 476
+  pixel_height: 324
+  effective_dpi: 149.81
+  source_pixel_width: 476
+  source_pixel_height: 324
+  source_dpi: 149.81
 source_pdf: oiml_bulletin_jan_2014.pdf
 series_continuation: false
 ---

@@ -1,0 +1,298 @@
+schema_version: 1
+id: 2012-01
+pubid: OIML Bulletin 2012-01
+dir: 2012/01
+era: digital-pdf
+volume: LIII
+issue_number: '1'
+published: 2012-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2012.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2012-01-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-technique.md
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 2012-01-02
+  slug: natural-gas-metrology-in-bolivia-and-peru
+  title: Natural gas metrology in Bolivia and Peru
+  authors:
+  - José Dajes and Juan Carlos Castillo
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-natural-gas-metrology-in-bolivia-and-peru.md
+- seq: 3
+  pubid: OIML Bulletin 2012-01-03
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-evolutions.md
+- seq: 4
+  pubid: OIML Bulletin 2012-01-04
+  slug: adoption-of-the-international-system-of-units-si-in-a
+  title: Adoption of the International System of Units (SI) in a Small Island Developing
+    State
+  authors:
+  - Anselm Gittens
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-adoption-of-the-international-system-of-units-si-in-a.md
+- seq: 5
+  pubid: OIML Bulletin 2012-01-05
+  slug: nobomet-a-european-platform-for-notified-bodies-working-in
+  title: 'NoBoMet: A European platform for Notified Bodies working in Legal Metrology'
+  authors:
+  - Cock Oosterman and Paul Dixon
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-nobomet-a-european-platform-for-notified-bodies-working-in.md
+- seq: 6
+  pubid: OIML Bulletin 2012-01-06
+  slug: prague-2011
+  title: ■ prague 2011
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-prague-2011.md
+  title_en: ■ prague 2011
+- seq: 7
+  pubid: OIML Bulletin 2012-01-07
+  slug: opening-speeches-46th-ciml-meeting-agenda-and-resolutions
+  title: Opening Speeches - 46th CIML Meeting Agenda and Resolutions
+  authors:
+  - Medals and Awards
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-opening-speeches-46th-ciml-meeting-agenda-and-resolutions.md
+- seq: 8
+  pubid: OIML Bulletin 2012-01-08
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-update.md
+  title_en: ■ update
+- seq: 9
+  pubid: OIML Bulletin 2012-01-09
+  slug: conformity-to-type-a-new-oiml-technical-subcommittee-on-ctt
+  title: 'Conformity to Type: A new OIML Technical Subcommittee on CTT'
+  authors:
+  - 'Willem Kool Meeting Report: OIML TC 8/SC 5 and the'
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 26
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-conformity-to-type-a-new-oiml-technical-subcommittee-on-ctt.md
+- seq: 10
+  pubid: OIML Bulletin 2012-01-10
+  slug: joint-iso-cen-oiml-working-group-morayo-awosola-and
+  title: 'Joint ISO/CEN/OIML Working Group - Morayo Awosola and Michael Reader-Harris
+    Meeting Report: OIML TC 9'
+  authors:
+  - John Barton
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 28
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-joint-iso-cen-oiml-working-group-morayo-awosola-and.md
+- seq: 11
+  pubid: OIML Bulletin 2012-01-11
+  slug: meeting-report-committees-on-participation-review-cprs
+  title: 'Meeting Report: Committees on Participation Review (CPRs) - Luis Mussio
+    BIML structure: Staff changes at the BIML - Stephen Patoray OIML Systems: Basic
+    and MAA Certificates registered by the BIML, 2011.10-2011.12 List of OIML Issuing
+    Authorities'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages:
+    from: 32
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-meeting-report-committees-on-participation-review-cprs.md
+- seq: 12
+  pubid: OIML Bulletin 2012-01-12
+  slug: joint-bipm-oiml-ilac-and-iso-declaration-on-metrological
+  title: Joint BIPM, OIML, ILAC and ISO Declaration on Metrological Traceability
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 41
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-joint-bipm-oiml-ilac-and-iso-declaration-on-metrological.md
+- seq: 13
+  pubid: OIML Bulletin 2012-01-13
+  slug: report-12th-coomet-tc2-annual-meeting-and-seminar
+  title: 'Report: 12th COOMET TC2 Annual Meeting and Seminar “Experiences and Developments
+    in Legal Metrology”'
+  authors:
+  - Olaf Kühn
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 44
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-report-12th-coomet-tc2-annual-meeting-and-seminar.md
+- seq: 14
+  pubid: OIML Bulletin 2012-01-14
+  slug: report-cecip-general-assembly
+  title: 'Report: CECIP General Assembly'
+  authors:
+  - Valentina Mauri
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 46
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-report-cecip-general-assembly.md
+- seq: 15
+  pubid: OIML Bulletin 2012-01-15
+  slug: information-milestones-in-metrology-iv
+  title: 'Information: “Milestones in Metrology IV”'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 47
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-information-milestones-in-metrology-iv.md
+- seq: 16
+  pubid: OIML Bulletin 2012-01-16
+  slug: new-corresponding-members-calendar-of-oiml-meetings
+  title: New Corresponding Members, Calendar of OIML meetings,
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 48
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-new-corresponding-members-calendar-of-oiml-meetings.md
+- seq: 17
+  pubid: OIML Bulletin 2012-01-17
+  slug: committee-drafts-received-obituary
+  title: Committee Drafts received, Obituary
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 48
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/17-committee-drafts-received-obituary.md
+edge_cases:
+  multi_article_pages:
+  - page: 48
+    seqs:
+    - 16
+    - 17
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

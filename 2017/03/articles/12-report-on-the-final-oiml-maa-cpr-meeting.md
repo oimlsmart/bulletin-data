@@ -9,105 +9,89 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 37
-  to: 37
-pdf_pages:
-  from: 21
-  to: 21
-figures: []
+figures:
+- file: figures/fig-p033-01.png
+  page: 33
+  bbox:
+  - 970.0
+  - 1115.0
+  - 1726.0
+  - 1505.0
+  width_px: 946
+  height_px: 487
+  extraction_method: scan_native_render
+  pixel_width: 946
+  pixel_height: 487
+  effective_dpi: 300.0
+  source_pixel_width: 945
+  source_pixel_height: 488
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-INFRASTRUCTURES
-Measuring the benefits of
-legal metrology to place it
-in the National Quality
-Infrastructure
-BRUNO AMADO RODRIGUES FILHO, D. SC.
-National Institute of Metrology, Quality and
-Technology – INMETRO, Brazil
-19
-e v o l u ti o n s
-Introduction
-One of the biggest problems in order to be able to
-measure the importance of metrology activities
-(especially legal metrology activities) is the difficulty in
-measuring their benefits quantitatively. It is well known
-that legal metrology provides confidence in measurements, affecting both the economy and society by
-ensuring conformity, fair trade and fair competition.
-However, measuring these benefits to demonstrate their
-importance is not trivial.
-The infrastructure required to support consumers
-and the general public is very expensive since it involves
-measurement standards, specialized workforces,
-research, logistics and accreditation – in other words all
-the components of the National Quality Infrastructure.
-For example, in 2014 in Brazil, the budget of the
-Brazilian National Metrology Institute, INMETRO, was
-around USD 245 million (taking into account the
-exchange rate at that time).
-Society and governmental funding bodies constantly
-question national metrology institutes about their
-budgetary allocation. Then, those who make investments in the sector demand results that can be
-expressed quantitatively. As early as in 1832 Charles
-Babbage stated that “The cost to the purchaser is the price
-he pays for any article, added to the cost of verifying the
-fact of its having that degree of goodness for which he
-contracts”.
-Therefore, the costs incurred due to the legal
-metrology component are part of the price of the
-products the activity aims to control, and so they are
-financed by society, directly or indirectly. Consequently,
-the benefits provided by legal metrology must surpass
-the costs. Although the costs are simple to compute, the
-benefits are not.
-Finally, in order to contribute to answering the
-question regarding the place of legal metrology in a
-quality infrastructure, we present the results from a
-range of quantitative impact studies that demonstrate
-the relevance of metrological activities to the economy.
-Measuring the economic impact
-of legal metrology
-Since there are several studies on the impact of either
-metrology or legal metrology, we decided to mention
-only a few of them. We consider their quantitative
-results, the different methodologies used, as well as
-whether they are used as references in other/new
-studies. Although some of the studies evaluated
-metrology as a whole, they also show the impact on the
-economy, and in fact on society as a whole.
-Akerlof, Nobel Prize laureate, discussed what he
-called the “costs of dishonesty” in his studies about
-quality and uncertainty; in some cases, governmental
-intervention may increase the welfare of all parties
-(Akerlof, 1970). In our case, we aimed to evaluate the
-benefits reaped in return for expenditure in the
-infrastructure to prevent market asymmetry. This
-asymmetry, which is also understood as being a lack of
-knowledge of good quality products in a given market,
-may lead to their exclusion due to the societal
-inefficiency of the asymmetric information flow
-(Stiglitz, 2002). An economic approach connected the
-measurement deviations to an amount in monetary
-units, where this money at risk can be treated as a lack
-of information about the product.
-The intention to evaluate the economics of legal
-metrology is not a new subject. In 1973, Stiefel proposed
-a model to measure the monetary value of goods which
-incorrectly change hands due to inaccuracies caused by
-device errors, or so-called economic distortion. His
-model computes the product of the error derived from
-the error distribution of devices, and the monetary value
-of the products traded by the device. However, the main
-limitation was the availability of data at the time.
-Additionally, proxy-models have also been
-extensively applied, as presented by Don Vito, who
-estimated that measurement-related activity comprised
-3.5 % of the US GNP, considering the measurement
-costs incurred in all the sectors of the US economy (Don
-This article was inspired by the paper written by CIML President
-Mr. Peter Mason, published in the April 2017 edition of the OIML
-Bulletin entitled The place of Legal Metrology in National Quality
-Infrastructure.
+31
+Aseries of OIML training workshops has been
+launched to assist OIML Project Group (PG)
+conveners and Technical Committee/Subcommittee (TC/SC) secretariats. A first training workshop
+had been conducted by Mr. Ian Dunmill, BIML Assistant
+Director, in 2016 in Germany.
+At its 51st annual meeting in Strasbourg, the CIML
+directed the BIML to intensify such training activities in
+order to assist countries assuming convenership/
+secretariat responsibilities for OIML PGs or TCs/SCs.
+The need for such training has increased over the
+last few years, as several new persons have been
+appointed as PG conveners. In addition, the OIML
+website has been significantly modified. For example,
+online voting tools have been improved and PG
+workspaces have been created to allow PGs, TCs and
+SCs to conduct work and share information in their own
+dedicated work area (PG Workspace) on the OIML
+website. Furthermore, OIML B 6 (which establishes the
+rules for conducting technical work) was revised in
+December 2013 and further revisions are expected to be
+approved by the CIML in October 2017. These rules
+clarify how PG conveners and members, as well as
+TC/SC secretariats and members, are expected to
+conduct OIML technical work.
+The increasing need for such training, combined
+with an OIML budget surplus, led the CIML, at its 51st
+meeting, to instruct the BIML to conduct such training
+over the next 24 months and to fund training expenses
+for PG conveners and TC/SC secretariats.
+A two-day training workshop was conducted on 6–7
+June 2017 in St. Petersburg, Russia. Ian Dunmill and
+Gilles Vinet delivered this training workshop to 25
+participants from Russia.
+The workshop covered the following aspects of
+OIML technical work:
+ OIML structure and publications;
+ Role and responsibilities of PGs and TCs/SCs;
+ Role and responsibilities of PG conveners and
+members;
+ OIML rules, processes and tools that PG conveners
+need to know to lead an OIML project;
+ OIML website – where to find things and how to use
+it; and
+ PG workspace – how to use it.
+The training was very successful and well organized
+by our Russian colleagues who also arranged a visit to
+the VNIIM Institute of Metrology laboratories and to
+their Metrology Museum which was a short 10-minute
+walk from the training venue.
+Additional training workshops will be conducted in
+2017 and 2018 for all OIML Member States which have
+a Project Group convenership or Technical Committee/
+Subcommittee secretariat. In order to proceed in a costeffective manner for the OIML (i.e. reduce overall travel
+costs), training workshops will be conducted in Asia,
+Europe, and the USA. -
+TRAINING
+OIML Training Workshops
+for PG Conveners and
+TC/SC Secretariats
+GILLES VINET, BIML
+Ian Dunmill (Left) and Gilles Vinet (Right) during the June 2017
+training session in St. Petersburg, Russia
+
+![](../figures/fig-p033-01.png)

@@ -3,18 +3,13 @@ pubid: OIML Bulletin 2014-03-03
 issue: 2014/03
 seq: 3
 title: A complete and accurate system for the measurement of speed and acceleration
-  based on piezoelectric wires and applied to road traffic Agustin Falcón López
-authors: []
+  based on piezoelectric wires and applied to road traffic
+authors:
+- Agustín Falcón López
 lang: en
 section: technique
 kind: article
 era: digital-pdf
-pages:
-  from: 14
-  to: 19
-pdf_pages:
-  from: 15
-  to: 20
 figures:
 - file: figures/fig-p015-01.png
   page: 15
@@ -23,8 +18,15 @@ figures:
   - 291.0
   - 1817.0
   - 688.0
-  width_px: 627
-  height_px: 331
+  width_px: 471
+  height_px: 247
+  extraction_method: embedded_xobject
+  pixel_width: 471
+  pixel_height: 247
+  effective_dpi: 149.85
+  source_pixel_width: 471
+  source_pixel_height: 247
+  source_dpi: 149.85
 - file: figures/fig-p016-01.png
   page: 16
   bbox:
@@ -32,8 +34,15 @@ figures:
   - 281.0
   - 1656.0
   - 1029.0
-  width_px: 1187
-  height_px: 624
+  width_px: 886
+  height_px: 469
+  extraction_method: embedded_xobject
+  pixel_width: 886
+  pixel_height: 469
+  effective_dpi: 149.89
+  source_pixel_width: 886
+  source_pixel_height: 469
+  source_dpi: 149.89
 - file: figures/fig-p016-02.png
   page: 16
   bbox:
@@ -41,8 +50,15 @@ figures:
   - 1256.0
   - 915.0
   - 1625.0
-  width_px: 630
-  height_px: 307
+  width_px: 472
+  height_px: 230
+  extraction_method: embedded_xobject
+  pixel_width: 472
+  pixel_height: 230
+  effective_dpi: 149.97
+  source_pixel_width: 472
+  source_pixel_height: 230
+  source_dpi: 149.97
 - file: figures/fig-p016-03.png
   page: 16
   bbox:
@@ -50,8 +66,15 @@ figures:
   - 1122.0
   - 1785.0
   - 1624.0
-  width_px: 639
-  height_px: 418
+  width_px: 491
+  height_px: 312
+  extraction_method: embedded_xobject
+  pixel_width: 491
+  pixel_height: 312
+  effective_dpi: 149.85
+  source_pixel_width: 491
+  source_pixel_height: 312
+  source_dpi: 149.85
 - file: figures/fig-p017-01.png
   page: 17
   bbox:
@@ -59,8 +82,15 @@ figures:
   - 283.0
   - 1822.0
   - 1121.0
-  width_px: 1308
-  height_px: 698
+  width_px: 981
+  height_px: 525
+  extraction_method: embedded_xobject
+  pixel_width: 981
+  pixel_height: 525
+  effective_dpi: 150.04
+  source_pixel_width: 981
+  source_pixel_height: 525
+  source_dpi: 150.04
 - file: figures/fig-p018-01.png
   page: 18
   bbox:
@@ -68,8 +98,15 @@ figures:
   - 311.0
   - 1687.0
   - 1082.0
-  width_px: 1209
-  height_px: 643
+  width_px: 896
+  height_px: 495
+  extraction_method: embedded_xobject
+  pixel_width: 896
+  pixel_height: 495
+  effective_dpi: 150.06
+  source_pixel_width: 896
+  source_pixel_height: 495
+  source_dpi: 150.06
 - file: figures/fig-p018-02.png
   page: 18
   bbox:
@@ -77,8 +114,15 @@ figures:
   - 1936.0
   - 1632.0
   - 2464.0
-  width_px: 468
-  height_px: 440
+  width_px: 349
+  height_px: 332
+  extraction_method: embedded_xobject
+  pixel_width: 349
+  pixel_height: 332
+  effective_dpi: 150.09
+  source_pixel_width: 349
+  source_pixel_height: 332
+  source_dpi: 150.09
 - file: figures/fig-p019-01.png
   page: 19
   bbox:
@@ -86,8 +130,15 @@ figures:
   - 283.0
   - 1008.0
   - 776.0
-  width_px: 755
-  height_px: 411
+  width_px: 567
+  height_px: 309
+  extraction_method: embedded_xobject
+  pixel_width: 567
+  pixel_height: 309
+  effective_dpi: 149.87
+  source_pixel_width: 567
+  source_pixel_height: 309
+  source_dpi: 149.87
 - file: figures/fig-p019-02.png
   page: 19
   bbox:
@@ -95,8 +146,15 @@ figures:
   - 283.0
   - 1821.0
   - 1282.0
-  width_px: 629
-  height_px: 832
+  width_px: 471
+  height_px: 625
+  extraction_method: embedded_xobject
+  pixel_width: 471
+  pixel_height: 625
+  effective_dpi: 150.0
+  source_pixel_width: 471
+  source_pixel_height: 625
+  source_dpi: 150.0
 - file: figures/fig-p019-03.png
   page: 19
   bbox:
@@ -104,8 +162,15 @@ figures:
   - 1419.0
   - 1008.0
   - 1915.0
-  width_px: 628
-  height_px: 414
+  width_px: 471
+  height_px: 312
+  extraction_method: embedded_xobject
+  pixel_width: 471
+  pixel_height: 312
+  effective_dpi: 149.99
+  source_pixel_width: 471
+  source_pixel_height: 312
+  source_dpi: 149.99
 - file: figures/fig-p019-04.png
   page: 19
   bbox:
@@ -113,8 +178,15 @@ figures:
   - 1418.0
   - 1821.0
   - 1915.0
-  width_px: 628
-  height_px: 414
+  width_px: 472
+  height_px: 313
+  extraction_method: embedded_xobject
+  pixel_width: 472
+  pixel_height: 313
+  effective_dpi: 149.86
+  source_pixel_width: 472
+  source_pixel_height: 313
+  source_dpi: 149.86
 - file: figures/fig-p019-05.png
   page: 19
   bbox:
@@ -122,8 +194,31 @@ figures:
   - 2016.0
   - 1008.0
   - 2470.0
-  width_px: 628
-  height_px: 378
+  width_px: 472
+  height_px: 284
+  extraction_method: embedded_xobject
+  pixel_width: 472
+  pixel_height: 284
+  effective_dpi: 149.92
+  source_pixel_width: 472
+  source_pixel_height: 284
+  source_dpi: 149.92
+- file: figures/fig-p020-01.png
+  page: 20
+  bbox:
+  - 162.0
+  - 987.0
+  - 1725.0
+  - 2136.0
+  width_px: 979
+  height_px: 719
+  extraction_method: embedded_xobject
+  pixel_width: 979
+  pixel_height: 719
+  effective_dpi: 150.02
+  source_pixel_width: 979
+  source_pixel_height: 719
+  source_dpi: 150.02
 source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
@@ -426,3 +521,32 @@ The Spanish Center of Metrology (CEM) has permanent
 and modern facilities with the following specifications:
  they are equipped with an automatic and accurate
 reference system for measuring speed and
+acceleration;
+ they are suitable for carrying out all kinds of
+metrological control tests, validations and
+calibrations of other measurement systems in the
+field;
+ they have tubes, supply and data preinstallations for
+the speedometers that shall be checked. This
+significantly reduces the time required for
+installation, preparation and adjustment, by limiting
+the operation to “connect and measure” (plug and
+play);
+ they are prepared for the equipment and for reducing
+the risk to personnel;
+ they have built-in surveillance and security
+systems. -
+Fig. 10 CEM’s facilities in Horcajo de la Sierra (Madrid), for speed measurements
+Rest area
+Control
+building
+Piezoelectrics
+exit
+Central
+piezoelectrics
+Speedometer
+cabin
+Piezoelectrics
+entrance
+
+![](../figures/fig-p020-01.png)

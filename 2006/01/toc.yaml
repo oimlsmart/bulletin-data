@@ -13,6 +13,25 @@ source_pdfs:
 - oiml_bulletin_jan_2006.pdf
 toc_source: relaton-oracle+ocr
 articles:
+- seq: 0
+  pubid: OIML Bulletin 2006-01-00
+  slug: uncertainty-in-type-approval-and-verification
+  title: Uncertainty in type approval and verification
+  authors:
+  - H. Morinaka
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 11
+  pdf_pages:
+    from: 6
+    to: 12
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/00-uncertainty-in-type-approval-and-verification.md
 - seq: 1
   pubid: OIML Bulletin 2006-01-01
   slug: evolutions
@@ -39,7 +58,9 @@ articles:
   pages:
     from: 12
     to: 20
-  pdf_pages: null
+  pdf_pages:
+    from: 13
+    to: 21
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -56,7 +77,9 @@ articles:
   pages:
     from: 21
     to: 22
-  pdf_pages: null
+  pdf_pages:
+    from: 22
+    to: 23
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -73,8 +96,10 @@ articles:
   kind: article
   pages:
     from: 23
-    to: 35
-  pdf_pages: null
+    to: 30
+  pdf_pages:
+    from: 24
+    to: 31
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -103,8 +128,12 @@ articles:
   lang: en
   section: null
   kind: news
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 31
+    to: 35
+  pdf_pages:
+    from: 32
+    to: 36
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -122,7 +151,9 @@ articles:
   pages:
     from: 36
     to: 39
-  pdf_pages: null
+  pdf_pages:
+    from: 37
+    to: 40
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -138,7 +169,9 @@ articles:
   pages:
     from: 40
     to: 40
-  pdf_pages: null
+  pdf_pages:
+    from: 41
+    to: 41
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -155,7 +188,9 @@ articles:
   pages:
     from: 40
     to: 40
-  pdf_pages: null
+  pdf_pages:
+    from: 41
+    to: 41
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -172,7 +207,9 @@ articles:
   pages:
     from: 41
     to: 41
-  pdf_pages: null
+  pdf_pages:
+    from: 42
+    to: 42
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -190,7 +227,9 @@ articles:
   pages:
     from: 42
     to: 45
-  pdf_pages: null
+  pdf_pages:
+    from: 43
+    to: 46
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -206,7 +245,9 @@ articles:
   pages:
     from: 46
     to: 46
-  pdf_pages: null
+  pdf_pages:
+    from: 47
+    to: 47
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -222,7 +263,9 @@ articles:
   pages:
     from: 46
     to: 50
-  pdf_pages: null
+  pdf_pages:
+    from: 47
+    to: 50
   series_continuation: false
   bilingual_pair: null
   source_url: null

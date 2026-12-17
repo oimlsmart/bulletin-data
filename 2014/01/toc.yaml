@@ -37,8 +37,12 @@ articles:
   lang: en
   section: null
   kind: article
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 5
+    to: 12
+  pdf_pages:
+    from: 6
+    to: 13
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -69,7 +73,9 @@ articles:
   pages:
     from: 13
     to: 18
-  pdf_pages: null
+  pdf_pages:
+    from: 14
+    to: 19
   series_continuation: true
   bilingual_pair: null
   source_url: null
@@ -88,7 +94,9 @@ articles:
   pages:
     from: 19
     to: 26
-  pdf_pages: null
+  pdf_pages:
+    from: 20
+    to: 27
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -119,7 +127,9 @@ articles:
   pages:
     from: 27
     to: 27
-  pdf_pages: null
+  pdf_pages:
+    from: 28
+    to: 28
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -136,7 +146,9 @@ articles:
   pages:
     from: 28
     to: 35
-  pdf_pages: null
+  pdf_pages:
+    from: 29
+    to: 36
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -153,7 +165,9 @@ articles:
   pages:
     from: 36
     to: 39
-  pdf_pages: null
+  pdf_pages:
+    from: 37
+    to: 40
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -170,7 +184,9 @@ articles:
   pages:
     from: 40
     to: 42
-  pdf_pages: null
+  pdf_pages:
+    from: 41
+    to: 42
   series_continuation: false
   bilingual_pair: null
   source_url: null

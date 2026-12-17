@@ -9,12 +9,6 @@ lang: en
 section: evolutions
 kind: article
 era: digital-pdf
-pages:
-  from: 22
-  to: 26
-pdf_pages:
-  from: 23
-  to: 27
 figures:
 - file: figures/fig-p023-01.png
   page: 23
@@ -23,8 +17,15 @@ figures:
   - 1812.0
   - 1007.0
   - 2467.0
-  width_px: 753
-  height_px: 546
+  width_px: 567
+  height_px: 414
+  extraction_method: embedded_xobject
+  pixel_width: 567
+  pixel_height: 414
+  effective_dpi: 150.01
+  source_pixel_width: 567
+  source_pixel_height: 414
+  source_dpi: 150.01
 - file: figures/fig-p024-01.png
   page: 24
   bbox:
@@ -32,8 +33,15 @@ figures:
   - 283.0
   - 1811.0
   - 904.0
-  width_px: 697
-  height_px: 517
+  width_px: 526
+  height_px: 391
+  extraction_method: embedded_xobject
+  pixel_width: 526
+  pixel_height: 391
+  effective_dpi: 149.99
+  source_pixel_width: 526
+  source_pixel_height: 391
+  source_dpi: 149.99
 - file: figures/fig-p025-01.png
   page: 25
   bbox:
@@ -41,8 +49,15 @@ figures:
   - 1368.0
   - 1011.0
   - 2466.0
-  width_px: 630
-  height_px: 915
+  width_px: 471
+  height_px: 686
+  extraction_method: embedded_xobject
+  pixel_width: 471
+  pixel_height: 686
+  effective_dpi: 150.0
+  source_pixel_width: 471
+  source_pixel_height: 686
+  source_dpi: 150.0
 - file: figures/fig-p025-02.png
   page: 25
   bbox:
@@ -50,8 +65,15 @@ figures:
   - 289.0
   - 1689.0
   - 940.0
-  width_px: 408
-  height_px: 542
+  width_px: 306
+  height_px: 411
+  extraction_method: embedded_xobject
+  pixel_width: 306
+  pixel_height: 411
+  effective_dpi: 149.93
+  source_pixel_width: 306
+  source_pixel_height: 411
+  source_dpi: 149.93
 - file: figures/fig-p027-01.png
   page: 27
   bbox:
@@ -59,8 +81,15 @@ figures:
   - 1763.0
   - 1425.0
   - 2430.0
-  width_px: 648
-  height_px: 556
+  width_px: 469
+  height_px: 405
+  extraction_method: embedded_xobject
+  pixel_width: 469
+  pixel_height: 405
+  effective_dpi: 144.08
+  source_pixel_width: 469
+  source_pixel_height: 405
+  source_dpi: 144.08
 source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---

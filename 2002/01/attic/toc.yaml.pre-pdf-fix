@@ -1,0 +1,263 @@
+schema_version: 1
+id: 2002-01
+pubid: OIML Bulletin 2002-01
+dir: 2002/01
+era: digital-pdf
+volume: XLIII
+issue_number: '1'
+published: 2002-01
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_jan_2002.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2002-01-01
+  slug: linear-regression-a-different-means-of-obtaining-a-best
+  title: LINEAR REGRESSION A different means of obtaining a best fit line
+  authors:
+  - JOSÉ BRENES ANDRÉ
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-linear-regression-a-different-means-of-obtaining-a-best.md
+- seq: 2
+  pubid: OIML Bulletin 2002-01-02
+  slug: fluid-measurement-some-practical-aspects-regarding-the
+  title: FLUID MEASUREMENT Some practical aspects regarding the traceability of systems
+    measuring large quantities of fluids
+  authors:
+  - ION FLORIAN CRETU
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-fluid-measurement-some-practical-aspects-regarding-the.md
+- seq: 3
+  pubid: OIML Bulletin 2002-01-03
+  slug: a-development-council-meeting-a-rlmo-meeting-a-36th-ciml
+  title: A Development Council Meeting A RLMO Meeting A 36th CIML Meeting, Moscow
+    (Russian Federation), 24–27 September 2001
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-a-development-council-meeting-a-rlmo-meeting-a-36th-ciml.md
+- seq: 4
+  pubid: OIML Bulletin 2002-01-04
+  slug: moscow-2001-development-council-24-september-2001
+  title: MOSCOW 2001 Development Council, 24 September 2001
+  authors:
+  - REPORT BY CHRIS PULHAM
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-moscow-2001-development-council-24-september-2001.md
+- seq: 5
+  pubid: OIML Bulletin 2002-01-05
+  slug: oiml-development-council-work-program-report
+  title: OIML Development Council,Work Program Report
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-oiml-development-council-work-program-report.md
+  title_en: OIML Development Council,Work Program Report
+- seq: 6
+  pubid: OIML Bulletin 2002-01-06
+  slug: 36th-ciml-meeting-opening-address
+  title: 36TH CIML MEETING Opening address
+  authors:
+  - Mr. V. Hristenko, Deputy Prime Minister of the Government of the Russian Federation,
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-36th-ciml-meeting-opening-address.md
+- seq: 7
+  pubid: OIML Bulletin 2002-01-07
+  slug: 36th-ciml-meeting-opening-address
+  title: 36TH CIML MEETING Opening address
+  authors:
+  - Mr. Voronin
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-36th-ciml-meeting-opening-address.md
+- seq: 8
+  pubid: OIML Bulletin 2002-01-08
+  slug: 36th-ciml-meeting-opening-address
+  title: 36TH CIML MEETING Opening address
+  authors:
+  - Gerard J. Faber, President
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-36th-ciml-meeting-opening-address.md
+- seq: 9
+  pubid: OIML Bulletin 2002-01-09
+  slug: 36th-ciml-meeting-moscow-25-27-september-2001
+  title: 36TH CIML MEETING Moscow, 25–27 September 2001
+  authors:
+  - REPORT BY CHRIS PULHAM
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-36th-ciml-meeting-moscow-25-27-september-2001.md
+- seq: 10
+  pubid: OIML Bulletin 2002-01-10
+  slug: oiml-certificate-system-certificates-registered-2001-08-2001
+  title: 'OIML Certificate System: Certificates registered 2001.08–2001.10'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-oiml-certificate-system-certificates-registered-2001-08-2001.md
+- seq: 11
+  pubid: OIML Bulletin 2002-01-11
+  slug: oiml-tc-8-sc-5-meeting-water-meters-brussels-9-october-2001
+  title: OIML TC 8/SC 5 Meeting Water Meters, Brussels, 9 October 2001
+  authors:
+  - JIM WILLIAMSON
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-oiml-tc-8-sc-5-meeting-water-meters-brussels-9-october-2001.md
+- seq: 12
+  pubid: OIML Bulletin 2002-01-12
+  slug: oiml-tc-9-sc-2-meeting-automatic-instruments-for-weighing
+  title: OIML TC 9/SC 2 Meeting, Automatic instruments for weighing road vehicles
+    in motion
+  authors:
+  - Part B, Teddington, 7–9 November 2001 - PAUL DIXON, NWML
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-oiml-tc-9-sc-2-meeting-automatic-instruments-for-weighing.md
+- seq: 13
+  pubid: OIML Bulletin 2002-01-13
+  slug: europe-international-meeting-on-new-challenges-to-legal
+  title: EUROPE International meeting on “New challenges to legal metrology in Europe”,
+    Berlin, 7–8 November 2001
+  authors:
+  - HARTMUT APEL, PTB, Brauschweig
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/13-europe-international-meeting-on-new-challenges-to-legal.md
+- seq: 14
+  pubid: OIML Bulletin 2002-01-14
+  slug: african-regional-workshop-checking-the-net-content-in
+  title: AFRICAN REGIONAL WORKSHOP, Checking the net content in prepackages Tunis,
+    Tunisia, 29 October – 2 November 2001
+  authors:
+  - GHAÏET-EL-MOUNA ANNABI, Ministry of Commerce
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/14-african-regional-workshop-checking-the-net-content-in.md
+- seq: 15
+  pubid: OIML Bulletin 2002-01-15
+  slug: what-will-legal-metrology-be-in-the-year-2020
+  title: What will Legal Metrology be in the Year 2020?
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/15-what-will-legal-metrology-be-in-the-year-2020.md
+  title_en: What will Legal Metrology be in the Year 2020?
+- seq: 16
+  pubid: OIML Bulletin 2002-01-16
+  slug: action-plan-revised-version-november-2001
+  title: ACTION PLAN REVISED VERSION, NOVEMBER 2001
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/16-action-plan-revised-version-november-2001.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

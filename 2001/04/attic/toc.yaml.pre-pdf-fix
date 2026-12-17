@@ -1,0 +1,202 @@
+schema_version: 1
+id: 2001-04
+pubid: OIML Bulletin 2001-04
+dir: 2001/04
+era: digital-pdf
+volume: XLII
+issue_number: '4'
+published: 2001-10
+languages:
+- en
+- fr
+source_pdfs:
+- oiml_bulletin_october_2001.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 2001-04-01
+  slug: uncertainty-uncertainty-of-measurements-made-by-calibrated
+  title: UNCERTAINTY Uncertainty of measurements made by calibrated equipment
+  authors:
+  - JOSÉ BRENES ANDRÉ,
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/01-uncertainty-uncertainty-of-measurements-made-by-calibrated.md
+- seq: 2
+  pubid: OIML Bulletin 2001-04-02
+  slug: calibration-calibration-of-weighing-instruments-and
+  title: CALIBRATION Calibration of weighing instruments and uncertainty of calibration
+  authors:
+  - TEUVO LAMMI
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/02-calibration-calibration-of-weighing-instruments-and.md
+- seq: 3
+  pubid: OIML Bulletin 2001-04-03
+  slug: oiml
+  title: OIML
+  authors:
+  - OVERVIEW
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/03-oiml.md
+  title_en: OIML
+- seq: 4
+  pubid: OIML Bulletin 2001-04-04
+  slug: the-history-of-the-international-organization-of-legal
+  title: The history of the International Organization of Legal Metrology - BERNARD
+    ATHANÉ, Director of the International Bureau of Legal Metrology, 1974–2001
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/04-the-history-of-the-international-organization-of-legal.md
+- seq: 5
+  pubid: OIML Bulletin 2001-04-05
+  slug: oiml-certificate-system-certificates-registered-2001-05-2001
+  title: 'OIML Certificate System: Certificates registered 2001.05–2001.07'
+  authors: []
+  lang: en
+  section: null
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-oiml-certificate-system-certificates-registered-2001-05-2001.md
+- seq: 6
+  pubid: OIML Bulletin 2001-04-06
+  slug: instrument-category-fuel-dispensers-for-motor-vehicles-r-117
+  title: INSTRUMENT CATEGORY Fuel dispensers for motor vehicles, R 117 (1995) [+ R
+    118 (1995)]
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/06-instrument-category-fuel-dispensers-for-motor-vehicles-r-117.md
+- seq: 7
+  pubid: OIML Bulletin 2001-04-07
+  slug: 51st-general-assembly-bratislava-slovak-republic-25-may-2001
+  title: 51st General Assembly Bratislava (Slovak Republic) 25 May 2001
+  authors:
+  - MICHEL TURPAIN
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-51st-general-assembly-bratislava-slovak-republic-25-may-2001.md
+- seq: 8
+  pubid: OIML Bulletin 2001-04-08
+  slug: oiml-meeting-oiml-tc-17-sc-1-humidity-berlin-22-june-2001
+  title: OIML MEETING OIML TC 17/SC 1 “Humidity” Berlin, 22 June 2001, BIML
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-oiml-meeting-oiml-tc-17-sc-1-humidity-berlin-22-june-2001.md
+- seq: 9
+  pubid: OIML Bulletin 2001-04-09
+  slug: welmec-wg8-meeting-prague-19-20-april-2001
+  title: WELMEC WG8 Meeting, Prague, 19–20 April 2001
+  authors:
+  - GÉRARD LAGAUTERIE
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/09-welmec-wg8-meeting-prague-19-20-april-2001.md
+  title_en: WELMEC WG8 Meeting, Prague, 19–20 April 2001
+- seq: 10
+  pubid: OIML Bulletin 2001-04-10
+  slug: road-transport-southeast-european-cooperative-initiative
+  title: ROAD TRANSPORT, Southeast European Cooperative Initiative (SECI) Regional
+    Road Transport Committee, Istanbul (Turkey), 11–12 June 2001
+  authors:
+  - IAN DUNMILL
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/10-road-transport-southeast-european-cooperative-initiative.md
+- seq: 11
+  pubid: OIML Bulletin 2001-04-11
+  slug: account-emlmf-meeting-held-28-29-june-2001
+  title: ACCOUNT EMLMF, Meeting held 28–29 June 2001
+  authors:
+  - NICOLE RENARD
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/11-account-emlmf-meeting-held-28-29-june-2001.md
+  title_en: ACCOUNT EMLMF, Meeting held 28–29 June 2001
+- seq: 12
+  pubid: OIML Bulletin 2001-04-12
+  slug: the-first-middle-east-metrology-conference-and-exhibition
+  title: The First Middle East Metrology Conference and Exhibition
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/12-the-first-middle-east-metrology-conference-and-exhibition.md
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

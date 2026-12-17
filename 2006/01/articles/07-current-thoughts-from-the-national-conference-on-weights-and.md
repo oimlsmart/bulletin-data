@@ -10,12 +10,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 36
-  to: 39
-pdf_pages:
-  from: 37
-  to: 40
 figures:
 - file: figures/fig-p040-01.png
   page: 40
@@ -24,8 +18,15 @@ figures:
   - 1270.0
   - 649.0
   - 1696.0
-  width_px: 279
-  height_px: 355
+  width_px: 100
+  height_px: 129
+  extraction_method: embedded_xobject
+  pixel_width: 100
+  pixel_height: 129
+  effective_dpi: 72.1
+  source_pixel_width: 100
+  source_pixel_height: 129
+  source_dpi: 72.1
 source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---

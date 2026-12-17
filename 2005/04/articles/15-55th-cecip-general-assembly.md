@@ -7,12 +7,6 @@ authors: []
 lang: en
 kind: article
 era: digital-pdf
-pages:
-  from: 56
-  to: 59
-pdf_pages:
-  from: 57
-  to: 60
 figures:
 - file: figures/fig-p057-01.png
   page: 57
@@ -21,8 +15,15 @@ figures:
   - 258.0
   - 575.0
   - 359.0
-  width_px: 84
-  height_px: 84
+  width_px: 122
+  height_px: 122
+  extraction_method: embedded_xobject
+  pixel_width: 122
+  pixel_height: 122
+  effective_dpi: 300.02
+  source_pixel_width: 122
+  source_pixel_height: 122
+  source_dpi: 300.02
 - file: figures/fig-p058-01.png
   page: 58
   bbox:
@@ -30,8 +31,15 @@ figures:
   - 287.0
   - 1294.0
   - 390.0
-  width_px: 86
-  height_px: 86
+  width_px: 122
+  height_px: 122
+  extraction_method: embedded_xobject
+  pixel_width: 122
+  pixel_height: 122
+  effective_dpi: 300.02
+  source_pixel_width: 122
+  source_pixel_height: 122
+  source_dpi: 300.02
 source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---

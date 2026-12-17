@@ -8,12 +8,6 @@ lang: en
 section: update
 kind: news
 era: digital-pdf
-pages:
-  from: 42
-  to: 45
-pdf_pages:
-  from: 43
-  to: 46
 figures:
 - file: figures/fig-p043-01.png
   page: 43
@@ -22,8 +16,15 @@ figures:
   - 761.0
   - 1322.0
   - 827.0
-  width_px: 56
-  height_px: 55
+  width_px: 83
+  height_px: 83
+  extraction_method: scan_native_render
+  pixel_width: 83
+  pixel_height: 83
+  effective_dpi: 300.0
+  source_pixel_width: 84
+  source_pixel_height: 83
+  source_dpi: 300.0
 - file: figures/fig-p043-02.png
   page: 43
   bbox:
@@ -31,8 +32,15 @@ figures:
   - 1769.0
   - 1820.0
   - 2517.0
-  width_px: 1305
-  height_px: 624
+  width_px: 1956
+  height_px: 935
+  extraction_method: scan_native_render
+  pixel_width: 1956
+  pixel_height: 935
+  effective_dpi: 300.0
+  source_pixel_width: 1956
+  source_pixel_height: 935
+  source_dpi: 300.0
 - file: figures/fig-p044-01.png
   page: 44
   bbox:
@@ -40,8 +48,15 @@ figures:
   - 2466.0
   - 1882.0
   - 2532.0
-  width_px: 80
-  height_px: 55
+  width_px: 121
+  height_px: 83
+  extraction_method: scan_native_render
+  pixel_width: 121
+  pixel_height: 83
+  effective_dpi: 300.0
+  source_pixel_width: 120
+  source_pixel_height: 83
+  source_dpi: 300.0
 source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---

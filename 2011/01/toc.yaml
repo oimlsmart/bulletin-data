@@ -15,18 +15,24 @@ toc_source: relaton-oracle+ocr
 articles:
 - seq: 1
   pubid: OIML Bulletin 2011-01-01
-  slug: evolutions
-  title: ■evolutions
-  authors: []
+  slug: editorial
+  title: Editorial
+  authors:
+  - Alan E. Johnston
+  - Stephen Patoray
   lang: en
-  section: null
-  kind: article
-  pages: null
-  pdf_pages: null
+  section: editorial
+  kind: editorial
+  pages:
+    from: 5
+    to: 6
+  pdf_pages:
+    from: 3
+    to: 6
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: articles/01-evolutions.md
+  file: articles/01-editorial.md
 - seq: 2
   pubid: OIML Bulletin 2011-01-02
   slug: the-challenge-for-legal-metrology-of-operating-systems
@@ -36,8 +42,12 @@ articles:
   lang: en
   section: null
   kind: article
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 7
+    to: 16
+  pdf_pages:
+    from: 8
+    to: 17
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -66,8 +76,12 @@ articles:
   lang: en
   section: null
   kind: news
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 17
+    to: 33
+  pdf_pages:
+    from: 18
+    to: 34
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -99,7 +113,9 @@ articles:
   pages:
     from: 34
     to: 35
-  pdf_pages: null
+  pdf_pages:
+    from: 35
+    to: 36
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -116,7 +132,9 @@ articles:
   pages:
     from: 36
     to: 37
-  pdf_pages: null
+  pdf_pages:
+    from: 37
+    to: 38
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -134,7 +152,9 @@ articles:
   pages:
     from: 38
     to: 42
-  pdf_pages: null
+  pdf_pages:
+    from: 39
+    to: 43
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -150,7 +170,9 @@ articles:
   pages:
     from: 43
     to: 49
-  pdf_pages: null
+  pdf_pages:
+    from: 44
+    to: 50
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -166,7 +188,9 @@ articles:
   pages:
     from: 50
     to: 50
-  pdf_pages: null
+  pdf_pages:
+    from: 51
+    to: 51
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -182,7 +206,9 @@ articles:
   pages:
     from: 51
     to: 51
-  pdf_pages: null
+  pdf_pages:
+    from: 52
+    to: 52
   series_continuation: false
   bilingual_pair: null
   source_url: null
@@ -198,7 +224,9 @@ articles:
   pages:
     from: 52
     to: 54
-  pdf_pages: null
+  pdf_pages:
+    from: 53
+    to: 54
   series_continuation: false
   bilingual_pair: null
   source_url: null

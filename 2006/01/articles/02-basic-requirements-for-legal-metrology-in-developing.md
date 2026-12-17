@@ -9,12 +9,6 @@ lang: en
 section: evolutions
 kind: article
 era: digital-pdf
-pages:
-  from: 12
-  to: 20
-pdf_pages:
-  from: 13
-  to: 21
 figures:
 - file: figures/fig-p021-01.png
   page: 21
@@ -23,8 +17,15 @@ figures:
   - 1517.0
   - 799.0
   - 1943.0
-  width_px: 278
-  height_px: 355
+  width_px: 100
+  height_px: 128
+  extraction_method: embedded_xobject
+  pixel_width: 100
+  pixel_height: 128
+  effective_dpi: 72.0
+  source_pixel_width: 100
+  source_pixel_height: 128
+  source_dpi: 72.0
 - file: figures/fig-p021-02.png
   page: 21
   bbox:
@@ -32,8 +33,15 @@ figures:
   - 1511.0
   - 1606.0
   - 1945.0
-  width_px: 280
-  height_px: 362
+  width_px: 100
+  height_px: 128
+  extraction_method: embedded_xobject
+  pixel_width: 100
+  pixel_height: 128
+  effective_dpi: 72.0
+  source_pixel_width: 100
+  source_pixel_height: 128
+  source_dpi: 72.0
 source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
