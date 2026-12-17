@@ -92,43 +92,25 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-The International Metrology Congress is organized every
-two years by the French College for Metrology.
+# 2007 NCSL International Workshop &amp; Symposium
+
+The International Metrology Congress is organized every two years by the French College for Metrology.
+
 The aim of the Congress is to:
- Bring forth and to highlight new techniques
-of measurement and calibration that have been
-or are being developed.
- Present the evolution of metrology, and its implications in
-industry, research, the environment, safety, the economy
-and quality at national and international levels.
-The Congress gathers together over 800 people from 45
-different countries and from every circle concerned with
-measurement:
- Metrologists from companies,
- Metrologists from calibration, analysis and testing
-laboratories,
- Manufacturers and users of metrological equipment,
- Quality managers,
- Teachers and researchers.
-13th
-International national
-Metrology
-Congress
--
-Lille, France Lille, France
-June 2007 June 2007
-www.cfmetr .cfmetrologie.com ologie.com
-54
-update
-OIML BULLETIN V OLUME XLVII • N UMBER 4 • O CTOBER 2006
+
+Bring forth and to highlight new techniques of measurement and calibration that have been or are being developed.
+
+Present the evolution of metrology, and its implications in industry, research, the environment, safety, the economy and quality at national and international levels.
+
+The Congress gathers together over 800 people from 45 different countries and from every circle concerned with measurement:
+
+Metrologists from companies, Metrologists from calibration, analysis and testing laboratories, Manufacturers and users of metrological equipment, Quality managers, Teachers and researchers.
+
+13th International national Metrology Congress - Lille, France Lille, France June 2007 June 2007 www.cfmetr .cfmetrologie.com ologie.com
 
 ![](../figures/fig-p055-03.png)
 
 ![](../figures/fig-p055-04.png)
-
-55
-update
-OIML BULLETIN V OLUME XLVII • N UMBER 4 • O CTOBER 2006
 
 ![](../figures/fig-p056-04.png)
 

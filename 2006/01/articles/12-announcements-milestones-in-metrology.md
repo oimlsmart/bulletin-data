@@ -13,6 +13,8 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
+# Announcements: Milestones in Metrology;
+
 Following the success of the first Milestones in Metrology Congress in 2003, NMi (The Netherlands) has decided to organize a second event which will take place on 14-17 May 2006 at the Martiniplaza in Groningen:
 
 Leonard Springerlaan 2

@@ -157,124 +157,51 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
+# New Members, Committee Drafts received by the BIML, Calendar of OIML meetings
+
 56
-- OIML meetings
-September 2014
-TC 6/p 2: Revision of R 79
-TC 6/ p 3: Revision of R 87
-TC 6/p 5: New publication: Guidance for defining the system
-requirements for a certification system for prepackages
-15-19 September - Seoul, Rep. Korea
-TC 17/SC 7/p 3: Revision of R 126
-24-25 September - Paris, France
-November 2014
-49th CIML Meeting and Associated Events
-3-6 November - Auckland, New Zealand
-December 2014
-TC 8/SC 1/p 6: Revision of R 80
-Date to be confirmed - Braunschweig, Germany
-The OIML is pleased to welcome
-the following new
+
+- OIML meetings September 2014 TC 6/p 2: Revision of R 79 TC 6/ p 3: Revision of R 87 TC 6/p 5: New publication: Guidance for defining the system requirements for a certification system for prepackages 15-19 September - Seoul, Rep. Korea TC 17/SC 7/p 3: Revision of R 126 24-25 September - Paris, France November 2014 49th CIML Meeting and Associated Events 3-6 November - Auckland, New Zealand December 2014 TC 8/SC 1/p 6: Revision of R 80 Date to be confirmed - Braunschweig, Germany The OIML is pleased to welcome the following new
+
 - CIML Members
+
 - Republic of Croatia:
+
 Mr. Bozidar Ljubic
+
 - Turkey:
+
 Mr. Mehmet Karaoglu
-- Committee Drafts Received by the BIML, 2014.01 – 2014.05
-New OIML publication: Conformity to type (CTT) - E 1 CD TC 3/SC 6/p 1 NZ
-Pre-market conformity assessment of
-measuring instruments
-OIML R 139-3: Compressed gaseous fuel E 1 CD TC 8/SC 7/p 4 NL
-measuring systems for vehicles. Part 3: OIML
-Report format for type evaluation
-Revision of OIML R 87: Quantity of product E 3 CD TC 6/p 3 ZA
-in prepackages
-General requirements for the program of E 1 CD TC 3/SC 3/p 7 RU
-reference material certification
-The role of measurement uncertainty in conformity E 2 CD TC 3/SC 5/p 2 US
-assessment decisions in legal metrology
-Bulletin online:
-Did you know that the OIML Bulletin
-is now available online free of charge?
+
+- Committee Drafts Received by the BIML, 2014.01 – 2014.05 New OIML publication: Conformity to type (CTT) - E 1 CD TC 3/SC 6/p 1 NZ Pre-market conformity assessment of measuring instruments OIML R 139-3: Compressed gaseous fuel E 1 CD TC 8/SC 7/p 4 NL measuring systems for vehicles. Part 3: OIML Report format for type evaluation Revision of OIML R 87: Quantity of product E 3 CD TC 6/p 3 ZA in prepackages General requirements for the program of E 1 CD TC 3/SC 3/p 7 RU reference material certification The role of measurement uncertainty in conformity E 2 CD TC 3/SC 5/p 2 US assessment decisions in legal metrology Bulletin online:
+
+Did you know that the OIML Bulletin is now available online free of charge?
+
 oiml.org/en/publications/bulletin
 
 ![](../figures/fig-p057-01.png)
 
-Call for papers
- Technical articles on legal metrology
-related subjects
- Features on metrology in your country
- Accounts of Seminars, Meetings, Conferences
- Announcements of forthcoming events, etc.
-OIML Members
-RLMOs
-Liaison Institutions
-Manufacturers’ Associations
-Consumers’ & Users’ Groups, etc.
-The OIML Bulletin is a forum for the publication of
-technical papers and diverse articles addressing metrological
-advances in trade, health, the environment and safety - fields
-in which the credibility of measurement remains a
-challenging priority. The Editors of the Bulletin encourage the
-submission of articles covering topics such as national,
-regional and international activities in legal metrology and
-related fields, evaluation procedures, accreditation and
-certification, and measuring techniques and
-instrumentation. Authors are requested to submit:
-• a titled, typed manuscript in Word or WordPerfect either
-on disk or (preferably) by e-mail;
-• the paper originals of any relevant photos, illustrations,
-diagrams, etc.;
-• a photograph of the author(s) suitable for publication
-together with full contact details: name, position,
-institution, address, telephone, fax and e-mail.
-Note: Electronic images should be minimum 150 dpi, preferably 300 dpi.
-Technical articles selected for publication will be
-remunerated at the rate of 23 € per printed page, provided
-that they have not already been published in other journals.
-The Editors reserve the right to edit contributions for style,
-space and linguistic reasons and author approval is always
-obtained prior to publication. The Editors decline
-responsibility for any claims made in articles, which are the
-sole responsibility of the authors concerned. Please send
-submissions to:
-The Editor, OIML Bulletin
-BIML, 11 Rue Turgot, F-75009 Paris, France
-(chris.pulham@oiml.org)
-OIML
-BULLETIN VOLUME LV • NUMBER 2/3
-APRIL/JULY 2014
-Quarterly Journal
-Organisation Internationale de Métrologie Légale
-Measurements and the 2014 global energy challenge
-Metrology
-World Metrology Day
-20 May www.worldmetrologyday.org
+Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
+
+OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+
+The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
+
+- a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
+
+- the paper originals of any relevant photos, illustrations, diagrams, etc.;
+
+- a photograph of the author(s) suitable for publication together with full contact details: name, position, institution, address, telephone, fax and e-mail.
+
+Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Technical articles selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to:
+
+The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org) OIML BULLETIN VOLUME LV • NUMBER 2/3 APRIL/JULY 2014 Quarterly Journal Organisation Internationale de Métrologie Légale Measurements and the 2014 global energy challenge Metrology World Metrology Day
+
+## 20 May www.worldmetrologyday.org
+
 World Metrology Day 2014:
-Measurements and the global energy challenge
-ISSN 0473-2812
-OIML
-BULLETIN VOLUME LV • NUMBER 1
-JANUARY 2014
-Quarterly Journal
-Organisation Internationale de Métrologie Légale
-CIML meets in Ho Chi Minh City,
-Viet Nam for its 48th meeting
-ISSN 0473-2812
-OIML
-BULLETIN VOLUME LIV • NUMBER 4
-OCTOBER 2013
-Quarterly Journal
-Organisation Internationale de Métrologie Légale
-The new www.oiml.org revealed
-ISSN 0473-2812
-OIML
-BULLETIN VOLUME LIV • NUMBER 3
-JULY 2013
-Quarterly Journal
-Organisation Internationale de Métrologie Légale
-New BIML conference facilities
-ISSN 0473-2812
+
+Measurements and the global energy challenge ISSN 0473-2812 OIML BULLETIN VOLUME LV • NUMBER 1 JANUARY 2014 Quarterly Journal Organisation Internationale de Métrologie Légale CIML meets in Ho Chi Minh City, Viet Nam for its 48th meeting ISSN 0473-2812 OIML BULLETIN VOLUME LIV • NUMBER 4 OCTOBER 2013 Quarterly Journal Organisation Internationale de Métrologie Légale The new www.oiml.org revealed ISSN 0473-2812 OIML BULLETIN VOLUME LIV • NUMBER 3 JULY 2013 Quarterly Journal Organisation Internationale de Métrologie Légale New BIML conference facilities ISSN 0473-2812
 
 ![](../figures/fig-p058-01.png)
 

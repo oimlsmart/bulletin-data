@@ -91,27 +91,13 @@ source_pdf: oiml_bulletin_jul_2007.pdf
 series_continuation: false
 ---
 
-42
-update
-OIML BULLETIN V OLUME XLVIII • N UMBER 3 • J ULY 2007
-Welcome to the web site of special interest to Developing Countries:
-http://workgroups.oiml.org/developing_countries
-Dear Readers,
-You may have read the article Modern BIML communication methods: Information Technology at the
-Service of OIML Members published in the October 2006 OIML Bulletin. As mentioned by the authors, JeanFrancois Magana, BIML Director and Chris Pulham, Editor and WebMaster, the BIML’s main priority for a
-number of years has been to improve communication with Members.
-I am pleased to inform you that part of this initiative is the new Virtual Forum on Developing Countries.
-It is our aim to provide a platform for the exchange of ideas, for questions and answers and for news of
-special interest and importance to Developing Countries.
-In addition to what has been published so far on this brand new web site, further possibilities for dynamic
-interaction will be available, which means you may (after receiving the necessary access rights) upload your
-comments or files.
-We anticipate a more vivid exchange of communication on subjects of high interest. The success of course
-will depend on your contributions and on your readiness to use the information available for your legal
-metrology activities.
-Eberhard Seiler
-Chairman, OIML Permanent Working Group on Developing Countries (PWGDC)
-New web site of special interest to Developing Countries
+# Meeting with the UNIDO Director-General
+
+Welcome to the web site of special interest to Developing Countries: http://workgroups.oiml.org/developing_countries Dear Readers, You may have read the article Modern BIML communication methods: Information Technology at the Service of OIML Members published in the October 2006 OIML Bulletin. As mentioned by the authors, JeanFrancois Magana, BIML Director and Chris Pulham, Editor and WebMaster, the BIML’s main priority for a number of years has been to improve communication with Members. I am pleased to inform you that part of this initiative is the new Virtual Forum on Developing Countries. It is our aim to provide a platform for the exchange of ideas, for questions and answers and for news of special interest and importance to Developing Countries. In addition to what has been published so far on this brand new web site, further possibilities for dynamic interaction will be available, which means you may (after receiving the necessary access rights) upload your comments or files.
+
+We anticipate a more vivid exchange of communication on subjects of high interest. The success of course will depend on your contributions and on your readiness to use the information available for your legal metrology activities.
+
+Eberhard Seiler Chairman, OIML Permanent Working Group on Developing Countries (PWGDC) New web site of special interest to Developing Countries
 
 ![](../figures/fig-p043-01.png)
 

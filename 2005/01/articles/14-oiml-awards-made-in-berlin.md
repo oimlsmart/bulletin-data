@@ -55,15 +55,9 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-53
-update
-OIML BULLETIN V OLUME XLVI • N UMBER 1 • J ANUARY 2005
-OIML Presents Awards
-to Key Metrologists in Berlin
-John Anthony
-Klaus Brinkmann
-Gerard Faber
-Hajime Onoda
+# OIML Awards made in Berlin
+
+OIML Presents Awards to Key Metrologists in Berlin John Anthony Klaus Brinkmann Gerard Faber Hajime Onoda
 
 ![](../figures/fig-p053-01.png)
 

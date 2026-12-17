@@ -29,22 +29,10 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-17
-Moscow 2001
-OIML BULLETIN V OLUME XLIII • N UMBER 1 • J ANUARY 2002
-A Development Council Meeting
-A RLMO Meeting
-A 36th CIML Meeting
-Moscow (Russian Federation)
-24–27 September 2001
-At the invitation of the Government
-of the Russian Federation, three
-meetings were held at the Intourist
-Hotel, located in central Moscow.
-A The OIML Development Council met for a full day on Monday 24 September,
-A A meeting of Regional Legal Metrology Organizations was held during the
-morning of Tuesday 25 September, and
-A The International Committee of Legal Metrology held its Thirty-Sixth Meeting
-from 25 through 27 September.
+# A Development Council Meeting A RLMO Meeting A 36th CIML Meeting, Moscow (Russian Federation), 24–27 September 2001
+
+17 Moscow 2001 A Development Council Meeting A RLMO Meeting A 36th CIML Meeting Moscow (Russian Federation) 24–27 September 2001 At the invitation of the Government of the Russian Federation, three meetings were held at the Intourist Hotel, located in central Moscow.
+
+A The OIML Development Council met for a full day on Monday 24 September, A A meeting of Regional Legal Metrology Organizations was held during the morning of Tuesday 25 September, and A The International Committee of Legal Metrology held its Thirty-Sixth Meeting from 25 through 27 September.
 
 ![](../figures/fig-p012-01.png)

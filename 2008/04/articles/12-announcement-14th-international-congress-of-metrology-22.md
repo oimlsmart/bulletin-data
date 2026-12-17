@@ -28,47 +28,28 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-As the science of measurement, Metrology is a
-vital quality factor and a source of performance
-for a growing number of business activities.
-The International Congress of Metrology, held every
-two years, is to date the only event of its kind in
-Europe, with a large number of lecturers and
-participants attending from many industrial sectors.
-The Congress is a meeting place for specialists in
-metrology from industry and scientific laboratories
-through:
- 6 industrial round table sessions, and about 180
-presentations,
- 90 exhibition booths of equipment and services,
- technical visits to companies. The aim of the Congress is to contribute to the
-improvement of measurement in industry and
-research.
-The audience of the Congress: 800 to 1 000
-participants from 50 different countries.
-The Congress is organized by the CFM in partnership
-with:
- major industrial users of metrology: Eurocopter,
-Renault;
- technical centers and providers: Acac, BEA
-Métrologie, Cetiat, Cetim, IMQ;
- the following national Institutes of Metrology:
+# Announcement: 14th International Congress of Metrology (22-25 June 2009)
+
+As the science of measurement, Metrology is a vital quality factor and a source of performance for a growing number of business activities.
+
+The International Congress of Metrology, held every two years, is to date the only event of its kind in Europe, with a large number of lecturers and participants attending from many industrial sectors. The Congress is a meeting place for specialists in metrology from industry and scientific laboratories through:
+
+6 industrial round table sessions, and about 180 presentations, 90 exhibition booths of equipment and services, technical visits to companies. The aim of the Congress is to contribute to the improvement of measurement in industry and research.
+
+The audience of the Congress: 800 to 1 000 participants from 50 different countries.
+
+The Congress is organized by the CFM in partnership with:
+
+major industrial users of metrology: Eurocopter, Renault;
+
+technical centers and providers: Acac, BEA Métrologie, Cetiat, Cetim, IMQ;
+
+the following national Institutes of Metrology:
+
 LNE (FR), NPL (UK);
- representatives from universities; and
- key European and international metrology
-organizations: EA, Euramet, BIPM, OIML.
-Call
-for
-Papers
-14TH INTERNATIONAL
-CONGRESS OF METROLOGY
-Added value through better
-measurement
-22-25 June 2009
-Paris, France
-63
-update
-OIML BULLETIN V OLUME XLIX • N UMBERS 3-4 • J ULY-O CTOBER 2008
-www.cfmetrologie.com
+
+representatives from universities; and key European and international metrology organizations: EA, Euramet, BIPM, OIML.
+
+Call for Papers 14TH INTERNATIONAL CONGRESS OF METROLOGY Added value through better measurement 22-25 June 2009 Paris, France www.cfmetrologie.com
 
 ![](../figures/fig-p064-01.png)

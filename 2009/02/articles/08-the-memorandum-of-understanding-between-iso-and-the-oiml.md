@@ -56,63 +56,43 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-The Memorandum of
-Understanding between
-ISO and the OIML
-SAMUEL JUST, Project Leader, BIML
+# The Memorandum of Understanding between ISO and the OIML
 
-41
-evolutions
-OIML BULLETIN V OLUME L • N UMBER 2 • A PRIL 2009
-this transfer of responsibility it will be possible for ISO
-to publish (and sell) these “ex-OIML” Publications as
-ISO Standards, under ISO rules. The foreword of such
-an ISO Standard includes an indication of the OIML
-Publication as the source, with its equivalent OIML
-designation.
-It should be noted that the ISO Fast-track Procedure
-does not automatically convert an OIML Publication
-into an ISO Standard. The relevance of the OIML
-Publication is analyzed during the procedure, and it may
-be concluded that the Publication is not relevant and
-should in fact not be published by ISO.
-Conclusion
-Even though this revised MoU was only signed recently,
-it has already been applied when publishing the new
-OIML R 99. A second direct application is the revision of
-OIML R 49, carried out in collaboration with ISO which
-is also revising its ISO 4064 Standard in order to arrive
-at a new “Jointly Developed Publication”.
-OIML TCs and SCs are therefore invited to
-strengthen their relations with the relevant ISO TCs/SCs
-with which they enjoy liaisons, via the respective BIML
-contact persons.
+**Samuel Just**
+
+The Memorandum of Understanding between ISO and the OIML SAMUEL JUST, Project Leader, BIML
+
+this transfer of responsibility it will be possible for ISO to publish (and sell) these “ex-OIML” Publications as ISO Standards, under ISO rules. The foreword of such an ISO Standard includes an indication of the OIML Publication as the source, with its equivalent OIML designation.
+
+It should be noted that the ISO Fast-track Procedure does not automatically convert an OIML Publication into an ISO Standard. The relevance of the OIML Publication is analyzed during the procedure, and it may be concluded that the Publication is not relevant and should in fact not be published by ISO.
+
+## Conclusion
+
+Even though this revised MoU was only signed recently, it has already been applied when publishing the new OIML R 99. A second direct application is the revision of OIML R 49, carried out in collaboration with ISO which is also revising its ISO 4064 Standard in order to arrive at a new “Jointly Developed Publication”.
+
+OIML TCs and SCs are therefore invited to strengthen their relations with the relevant ISO TCs/SCs with which they enjoy liaisons, via the respective BIML contact persons.
+
 V 3 Hardness testing dictionary (quadrilingual);
-R 9 Verification and calibration of Brinell hardness
-standardized blocks;
-R 10 Verification and calibration of Vickers hardness
-standardized blocks;
-R 11 Verification and calibration of Rockwell B
-hardness standardized blocks;
-R 12 Verification and calibration of Rockwell C
-hardness standardized blocks;
-R 36 Verification of indenters for hardness testing
-machines;
-R 37 Verification of hardness testing machines
-(Brinell system);
-R 38 Verification of hardness testing machines
-(Vickers system);
+
+R 9 Verification and calibration of Brinell hardness standardized blocks;
+
+R 10 Verification and calibration of Vickers hardness standardized blocks;
+
+R 11 Verification and calibration of Rockwell B hardness standardized blocks;
+
+R 12 Verification and calibration of Rockwell C hardness standardized blocks;
+
+R 36 Verification of indenters for hardness testing machines;
+
+R 37 Verification of hardness testing machines (Brinell system);
+
+R 38 Verification of hardness testing machines (Vickers system);
+
 R 39 Rockwell hardness machines.
-Without the signature of the MoU, this would have
-led to a loss of information since withdrawn publications are not available for download on the OIML web
-site. Applying the ISO Fast-track Procedure to these
-Publications will allow their responsibility to be
-transferred from OIML TC 10/SC 5 to the relevant ISO
-TC or SC.
-In the case of OIML TC 10/SC 5 Publications, it
-could be expected that ISO TC 164 or TC 164/SC 3 will
-become responsible for these nine Publications. After
-Alan Johnston Alan Bryden
+
+Without the signature of the MoU, this would have led to a loss of information since withdrawn publications are not available for download on the OIML web site. Applying the ISO Fast-track Procedure to these Publications will allow their responsibility to be transferred from OIML TC 10/SC 5 to the relevant ISO TC or SC.
+
+In the case of OIML TC 10/SC 5 Publications, it could be expected that ISO TC 164 or TC 164/SC 3 will become responsible for these nine Publications. After Alan Johnston Alan Bryden
 
 ![](../figures/fig-p042-01.png)
 
@@ -121,15 +101,3 @@ Alan Johnston Alan Bryden
 ![](../figures/fig-p042-03.png)
 
 ![](../figures/fig-p042-04.png)
-
-42
-evolutions
-OIML BULLETIN V OLUME L • N UMBER 2 • A PRIL 2009
-
-43
-evolutions
-OIML BULLETIN V OLUME L • N UMBER 2 • A PRIL 2009
-
-44
-evolutions
-OIML BULLETIN V OLUME L • N UMBER 2 • A PRIL 2009

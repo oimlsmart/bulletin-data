@@ -91,80 +91,31 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-40
-update
-OIML BULLETIN V OLUME XLIX • N UMBER 2 • A PRIL 2008
- OIML Meetings
-8–11 April 2008 - Douai, France (Ecole des Mines)
-Training Seminar (first session) for OIML TC/SC Secretariats
-27–30 May 2008 - BIPM, Sèvres, France
-TC 3/SC 5 Conformity assessment
-The OIML is pleased to welcome
-the following new
- CIML Members
- Switzerland:
-Dr. Philippe Richard
- France:
-Mr. Roger Flandrin
-www.oiml.org
-Stay informed
-www.metrologyinfo.org
-Joint BIPM-BIML Web Portal
- Committee Drafts Received by the BIML, 2007.12 – 2008.02
-General requirements for software controlled measuring instruments E 2 CD TC 5/SC 2 DE+BIML
-Blackbody radiators for the temperature range E 2 CD TC 11/SC 3 RU
-from –50 °C to +2500 °C
-Bulletin Subscribers:
-Did you know that the OIML Bulletin is
-available online? If you are a Subscriber
-and do not yet have a login or password,
-please contact us:
+# New CIML Members, OIML Meetings, Committee Drafts received by the BIML
+
+OIML Meetings 8–11 April 2008 - Douai, France (Ecole des Mines) Training Seminar (first session) for OIML TC/SC Secretariats 27–30 May 2008 - BIPM, Sèvres, France TC 3/SC 5 Conformity assessment The OIML is pleased to welcome the following new CIML Members Switzerland:
+
+Dr. Philippe Richard France:
+
+Mr. Roger Flandrin www.oiml.org Stay informed www.metrologyinfo.org Joint BIPM-BIML Web Portal Committee Drafts Received by the BIML, 2007.12 – 2008.02 General requirements for software controlled measuring instruments E 2 CD TC 5/SC 2 DE+BIML Blackbody radiators for the temperature range E 2 CD TC 11/SC 3 RU from –50 °C to +2500 °C Bulletin Subscribers:
+
+Did you know that the OIML Bulletin is available online? If you are a Subscriber and do not yet have a login or password, please contact us:
+
 bulletin@oiml.org
 
-Call for papers
- Technical articles on legal metrology
-related subjects
- Features on metrology in your country
- Accounts of Seminars, Meetings, Conferences
- Announcements of forthcoming events, etc.
-OIML Members
-RLMOs
-Liaison Institutions
-Manufacturers’ Associations
-Consumers’ & Users’ Groups, etc.
-The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological
-advances in trade, health, the environment and safety - fields
-in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional
-and international activities in legal metrology and related
-fields, evaluation procedures, accreditation and certification,
-and measuring techniques and instrumentation. Authors are
-requested to submit:
-• a titled, typed manuscript in Word or WordPerfect either
-on disk or (preferably) by e-mail;
-• the paper originals of any relevant photos, illustrations,
-diagrams, etc.;
-• a photograph of the author(s) suitable for publication
-together with full contact details: name, position, institution, address, telephone, fax and e-mail.
-Note: Electronic images should be minimum 150 dpi, preferably 300 dpi.
-Papers selected for publication will be remunerated at the
-rate of 23 € per printed page, provided that they have not
-already been published in other journals. The Editors reserve
-the right to edit contributions for style, space and linguistic
-reasons and author approval is always obtained prior to
-publication. The Editors decline responsibility for any claims
-made in articles, which are the sole responsibility of the
-authors concerned. Please send submissions to:
-The Editor, OIML Bulletin
-BIML, 11 Rue Turgot, F-75009 Paris, France
-(chris.pulham@oiml.org)
-OIML
-BULLETIN
-VOLUME XLIX • NUMBER 2
-APRIL 2008
-Quarterly Journal
-Software in Legal Metrology
-Organisation Internationale de Métrologie Légale
-ISSN 0473-2812
+Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
+
+OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+
+The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
+
+- a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
+
+- the paper originals of any relevant photos, illustrations, diagrams, etc.;
+
+- a photograph of the author(s) suitable for publication together with full contact details: name, position, institution, address, telephone, fax and e-mail. Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Papers selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to:
+
+The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org) OIML BULLETIN VOLUME XLIX • NUMBER 2 APRIL 2008 Quarterly Journal Software in Legal Metrology Organisation Internationale de Métrologie Légale ISSN 0473-2812
 
 ![](../figures/fig-p042-01.png)
 

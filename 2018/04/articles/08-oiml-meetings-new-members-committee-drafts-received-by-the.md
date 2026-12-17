@@ -113,26 +113,10 @@ www.oiml.org/en/publications/bulletin
 
 **Received by the BIML, 2018.07 – 2018.10**
 
-<table>
-  <tr>
-    <td>Revision of OIML D 31:2008 General requirements for software controlled measuring instruments</td>
-    <td>2 CD</td>
-    <td>TC 5/SC 2/p 3</td>
-    <td>DE</td>
-  </tr>
-  <tr>
-    <td>Revision of OIML R 129 Multi-dimensional measuring instruments</td>
-    <td>3 CD</td>
-    <td>TC 7/SC 5/p 1</td>
-    <td>AU</td>
-  </tr>
-  <tr>
-    <td>New Document: Premarket surveillance activities</td>
-    <td>4 CD</td>
-    <td>TC 3/SC 6/p 1</td>
-    <td>NZ+BIML</td>
-  </tr>
-</table>
+| Revision of OIML D 31:2008 General requirements for software controlled measuring instruments | 2 CD | TC 5/SC 2/p 3 | DE |
+| --- | --- | --- | --- |
+| Revision of OIML R 129 Multi-dimensional measuring instruments | 3 CD | TC 7/SC 5/p 1 | AU |
+| New Document: Premarket surveillance activities | 4 CD | TC 3/SC 6/p 1 | NZ+BIML |
 
 # Call for papers
 

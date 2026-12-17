@@ -93,14 +93,9 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-OIML BULLETIN V OLUME XLVI • N UMBER 3 • J ULY 2005 43
-update
-Third International Conference on
-METROLOGY
-Trends and Applications
-in Calibration and Testing Laboratories
-Tel Aviv, Israel
-November 14 - 16, 2006
+# Announcement: Third International Conference on Metrology
+
+Third International Conference on METROLOGY Trends and Applications in Calibration and Testing Laboratories Tel Aviv, Israel November 14 - 16, 2006
 
 ![](../figures/fig-p043-01.png)
 

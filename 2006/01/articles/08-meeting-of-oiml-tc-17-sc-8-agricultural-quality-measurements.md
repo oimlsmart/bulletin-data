@@ -2,7 +2,7 @@
 pubid: OIML Bulletin 2006-01-08
 issue: 2006/01
 seq: 8
-title: Meeting of OIML TC 17/SC 8: Agricultural quality measurements ,Grahame Harvey
+title: 'Meeting of OIML TC 17/SC 8: Agricultural quality measurements ,Grahame Harvey'
 authors: []
 lang: en
 section: null
