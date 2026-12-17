@@ -1,7 +1,7 @@
 ---
 pubid: OIML Bulletin 2018-04-09
 issue: 2018/04
-seq: 6
+seq: 5
 title: 2018 Renewal of the Joint BIPM, OIML, ILAC, and ISO Declaration on Metrological
   Traceability
 authors:
@@ -24,8 +24,8 @@ figures:
   - 168.0
   - 859.0
   - 687.0
-  width_px: 559
-  height_px: 432
+  width_px: 2790
+  height_px: 1931
 - file: figures/fig-p032-01.png
   page: 32
   bbox:
@@ -33,8 +33,8 @@ figures:
   - 390.0
   - 918.0
   - 710.0
-  width_px: 658
-  height_px: 267
+  width_px: 1116
+  height_px: 766
 source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---

@@ -1,7 +1,7 @@
 ---
 pubid: OIML Bulletin 2018-04-05
 issue: 2018/04
-seq: 3
+seq: 2
 title: Information technology in legal metrology activities in Brazil
 authors:
 - Alexandre Soratto, D.Sc., Bruno A. Rodrigues Filho, D.Sc. and Léssio L. Nunes
@@ -23,8 +23,8 @@ figures:
   - 632.0
   - 511.0
   - 877.0
-  width_px: 379
-  height_px: 204
+  width_px: 1446
+  height_px: 1105
 - file: figures/fig-p015-01.png
   page: 15
   bbox:
@@ -32,8 +32,12 @@ figures:
   - 334.0
   - 829.0
   - 500.0
-  width_px: 549
-  height_px: 139
+  width_px: 802
+  height_px: 1049
+- file: figures/fig-p015-01b.png
+  page: 15
+  width_px: 792
+  height_px: 738
 - file: figures/fig-p015-02.png
   page: 15
   bbox:
@@ -41,8 +45,8 @@ figures:
   - 588.0
   - 822.0
   - 876.0
-  width_px: 578
-  height_px: 240
+  width_px: 3071
+  height_px: 1846
 - file: figures/fig-p016-01.png
   page: 16
   bbox:
@@ -50,8 +54,8 @@ figures:
   - 210.0
   - 504.0
   - 421.0
-  width_px: 309
-  height_px: 176
+  width_px: 1346
+  height_px: 1125
 - file: figures/fig-p016-02.png
   page: 16
   bbox:
@@ -59,8 +63,8 @@ figures:
   - 427.0
   - 896.0
   - 479.0
-  width_px: 280
-  height_px: 43
+  width_px: 1354
+  height_px: 283
 - file: figures/fig-p017-01.png
   page: 17
   bbox:
@@ -135,6 +139,8 @@ Using the field information, the system provides management reports such as broa
 
 ![](../figures/fig-p015-01.png)
 
+![](../figures/fig-p015-01b.png)
+
 **Figure 2** Data collector and interface used by the metrologists in the field
 
 ![](../figures/fig-p015-02.png)
@@ -186,43 +192,14 @@ Table 1 shows the number of additional establishments to be visited by RBMLQ in 
 
 **Table 1** Additional establishments identified using SIMCS in 2017
 
-<table>
-  <thead>
-    <tr>
-      <th>Economic Activity</th>
-      <th>Additinal Identified Establishments 2017</th>
-      <th>Measuring Instrument</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Hypermarkets, supermarkets and minimarkets</td>
-      <td>43 622</td>
-      <td rowspan="5">Non-Automatic Weighing Instruments - NAWI Class III and IV Capacity up to 350 kg</td>
-    </tr>
-    <tr>
-      <td>Bakeries</td>
-      <td>19 811</td>
-    </tr>
-    <tr>
-      <td>Butcheries and fish markets</td>
-      <td>6 378</td>
-    </tr>
-    <tr>
-      <td>Greengrocers</td>
-      <td>5 496</td>
-    </tr>
-    <tr>
-      <td>Farming stores and petshops</td>
-      <td>14 918</td>
-    </tr>
-    <tr>
-      <td>Compounding pharmacies</td>
-      <td>2 890</td>
-      <td>NAWI Class I and II</td>
-    </tr>
-  </tbody>
-</table>
+| Economic Activity | Additinal Identified Establishments 2017 | Measuring Instrument |
+| --- | --- | --- |
+| Hypermarkets, supermarkets and minimarkets | 43 622 | Non-Automatic Weighing Instruments - NAWI Class III and IV Capacity up to 350 kg |
+| Bakeries | 19 811 |  |
+| Butcheries and fish markets | 6 378 |  |
+| Greengrocers | 5 496 |  |
+| Farming stores and petshops | 14 918 |  |
+| Compounding pharmacies | 2 890 | NAWI Class I and II |
 
 INMETRO has been using SIMCS to:
 
