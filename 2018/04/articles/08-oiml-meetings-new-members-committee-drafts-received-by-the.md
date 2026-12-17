@@ -1,7 +1,7 @@
 ---
 pubid: OIML Bulletin 2018-04-12
 issue: 2018/04
-seq: 9
+seq: 8
 title: OIML meetings, New Members, Committee Drafts received by the BIML
 authors:
 - DO INMETRO NOS ESTADOS
@@ -32,8 +32,8 @@ figures:
   - 33.0
   - 295.0
   - 280.0
-  width_px: 207
-  height_px: 206
+  width_px: 440
+  height_px: 628
 - file: figures/fig-p043-02.png
   page: 43
   bbox:
@@ -41,8 +41,8 @@ figures:
   - 262.0
   - 511.0
   - 508.0
-  width_px: 208
-  height_px: 205
+  width_px: 440
+  height_px: 628
 - file: figures/fig-p043-03.png
   page: 43
   bbox:
@@ -50,8 +50,8 @@ figures:
   - 491.0
   - 732.0
   - 737.0
-  width_px: 207
-  height_px: 205
+  width_px: 440
+  height_px: 628
 - file: figures/fig-p043-04.png
   page: 43
   bbox:
@@ -59,8 +59,8 @@ figures:
   - 720.0
   - 952.0
   - 966.0
-  width_px: 206
-  height_px: 205
+  width_px: 440
+  height_px: 628
 source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---

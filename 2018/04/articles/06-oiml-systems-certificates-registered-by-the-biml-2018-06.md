@@ -1,7 +1,7 @@
 ---
 pubid: OIML Bulletin 2018-04-10
 issue: 2018/04
-seq: 7
+seq: 6
 title: 'OIML Systems: Certificates registered by the BIML, 2018.06–2018.09'
 authors:
 - DO INMETRO NOS ESTADOS
@@ -23,8 +23,8 @@ figures:
   - 628.0
   - 871.0
   - 899.0
-  width_px: 659
-  height_px: 226
+  width_px: 1430
+  height_px: 690
 - file: figures/fig-p039-01.png
   page: 39
   bbox:

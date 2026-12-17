@@ -1,7 +1,7 @@
 ---
 pubid: OIML Bulletin 2018-04-07
 issue: 2018/04
-seq: 4
+seq: 3
 title: Historic Revision of the SI at the 26th CGPM
 authors:
 - DO INMETRO NOS ESTADOS
@@ -23,8 +23,8 @@ figures:
   - 232.0
   - 369.0
   - 375.0
-  width_px: 165
-  height_px: 119
+  width_px: 2480
+  height_px: 2479
 - file: figures/fig-p019-02.png
   page: 19
   bbox:
@@ -32,8 +32,8 @@ figures:
   - 646.0
   - 806.0
   - 867.0
-  width_px: 210
-  height_px: 184
+  width_px: 1217
+  height_px: 1505
 - file: figures/fig-p020-01.png
   page: 20
   bbox:
@@ -41,8 +41,8 @@ figures:
   - 100.0
   - 510.0
   - 411.0
-  width_px: 318
-  height_px: 259
+  width_px: 1719
+  height_px: 1972
 - file: figures/fig-p021-01.png
   page: 21
   bbox:
@@ -50,8 +50,8 @@ figures:
   - 100.0
   - 872.0
   - 424.0
-  width_px: 320
-  height_px: 270
+  width_px: 1807
+  height_px: 2157
 - file: figures/fig-p025-01.png
   page: 25
   bbox:
@@ -59,8 +59,8 @@ figures:
   - 580.0
   - 838.0
   - 870.0
-  width_px: 541
-  height_px: 242
+  width_px: 2835
+  height_px: 1790
 source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---

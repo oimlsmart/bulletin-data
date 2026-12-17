@@ -1,7 +1,7 @@
 ---
 pubid: OIML Bulletin 2018-04-11
 issue: 2018/04
-seq: 8
+seq: 7
 title: List of OIML Issuing Authorities and scopes / List of Utilizer and Associate
   scopes
 authors:
