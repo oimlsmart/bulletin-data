@@ -64,27 +64,15 @@ source_pdf: oiml_bulletin_apr_2004.pdf
 series_continuation: false
 ---
 
-✍☎☎☎☎Certificate ✍
-The International Organization
-of Legal Metrology
-expresses its gratitude to
-.................................
-for his outstanding contribution to the development
-of international legal metrology
-Gerard Faber CIML President
-4 November 2003
-63
-update
-OIML BULLETIN V OLUME XLV • N UMBER 2 • APRIL 2004
-The OIML made
-awards to four
-people in recognition
-of their outstanding
-contribution to
-legal metrology
-Knut Birkeland
-Ian Hoerlein
-Gep Engler Jim Williamson
+# Presentation of OIML Awards
+
+✍☎☎☎☎Certificate ✍ The International Organization of Legal Metrology expresses its gratitude to .................................
+
+for his outstanding contribution to the development of international legal metrology Gerard Faber CIML President
+
+## 4 November 2003
+
+The OIML made awards to four people in recognition of their outstanding contribution to legal metrology Knut Birkeland Ian Hoerlein Gep Engler Jim Williamson
 
 ![](../figures/fig-p063-01.png)
 

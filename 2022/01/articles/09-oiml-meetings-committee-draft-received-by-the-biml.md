@@ -79,7 +79,15 @@ CIML Members and Corresponding Member Representatives who would like to be a "Me
 
 ![](../figures/fig-p026-04.png)
 
-<table><tr><td>Edition</td><td>General key topic</td><td>Mentor</td><td>Article submission #1</td><td>Article submission #2</td><td>Article submission #3</td><td>Other</td></tr><tr><td>January 2022</td><td>16th Conference/56th CIML Meeting</td><td>BIML</td><td>Summary reports, photos, awards</td><td>RLMO RT account(30 Sept 2021 meeting)</td><td></td><td>New website</td></tr><tr><td>April 2022</td><td>Measurement related to traffic</td><td>PTB and METAS</td><td>DE/AT/CH:Measurement comparisons on road vehicle speed</td><td>Evidential breath analysers-Background and application of R126</td><td>Autonomous Driving-Overview and challenges</td><td>E-vehicle charging</td></tr><tr><td>July 2022</td><td>Metrology for a sustainable environment/climate change</td><td>METAS</td><td>Soot particle measurement-PTB/METAS joint article</td><td>Particulate matter-PR China</td><td>Circular economy-METAS</td><td>Smart metering</td></tr><tr><td>October 2022</td><td>Training of inspectors/verification officers</td><td>CEEMS AG Chair?</td><td>E-Learning material already available</td><td>Revised OIML D14</td><td>DAM</td><td>Summary of CEEMS AG achievements and outlook</td></tr><tr><td rowspan="3">Future editions</td><td>National/Regional Metrology Systems</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Pre-packages/Statistical control</td><td>Some RLMOs?</td><td>Theoretical principles/basics</td><td>Various systems in different regions</td><td>Report on OTE(July 2023) in Bad Reichenhall(DE)</td><td></td></tr><tr><td>Intellectual property</td><td></td><td>Role of patents in legal metrology</td><td></td><td></td><td></td></tr></table>
+| Edition | General key topic | Mentor | Article submission #1 | Article submission #2 | Article submission #3 | Other |
+| --- | --- | --- | --- | --- | --- | --- |
+| January 2022 | 16th Conference/56th CIML Meeting | BIML | Summary reports, photos, awards | RLMO RT account(30 Sept 2021 meeting) |  | New website |
+| April 2022 | Measurement related to traffic | PTB and METAS | DE/AT/CH:Measurement comparisons on road vehicle speed | Evidential breath analysers-Background and application of R126 | Autonomous Driving-Overview and challenges | E-vehicle charging |
+| July 2022 | Metrology for a sustainable environment/climate change | METAS | Soot particle measurement-PTB/METAS joint article | Particulate matter-PR China | Circular economy-METAS | Smart metering |
+| October 2022 | Training of inspectors/verification officers | CEEMS AG Chair? | E-Learning material already available | Revised OIML D14 | DAM | Summary of CEEMS AG achievements and outlook |
+| Future editions | National/Regional Metrology Systems |  |  |  |  |  |
+| Pre-packages/Statistical control | Some RLMOs? | Theoretical principles/basics | Various systems in different regions | Report on OTE(July 2023) in Bad Reichenhall(DE) |  |  |
+| Intellectual property |  | Role of patents in legal metrology |  |  |  |  |
 
 ## info
 

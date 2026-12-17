@@ -77,71 +77,21 @@ The problem of choosing a sample size is not new and there are many different re
 
 ![](../figures/fig-p006-01.png)
 
-<table>
-  <thead>
-    <tr>
-      <th>Class</th>
-      <th>Mass of load</th>
-      <th>Number of test weighings</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="4">X(x)</td>
-      <td>m ≤ 10 kg</td>
-      <td>60</td>
-    </tr>
-    <tr>
-      <td>10 kg &lt; m ≤ 25 kg</td>
-      <td>32</td>
-    </tr>
-    <tr>
-      <td>25 kg &lt; m ≤ 100 kg</td>
-      <td>20</td>
-    </tr>
-    <tr>
-      <td>100 kg &lt; m</td>
-      <td>10</td>
-    </tr>
-    <tr>
-      <td>Y(y)</td>
-      <td colspan="2">Minimum 10 for any load</td>
-    </tr>
-  </tbody>
-</table>
+| Class | Mass of load | Number of test weighings |
+| --- | --- | --- |
+| X(x) | m ≤ 10 kg | 60 |
+| 10 kg < m ≤ 25 kg | 32 |  |
+| 25 kg < m ≤ 100 kg | 20 |  |
+| 100 kg < m | 10 |  |
+| Y(y) | Minimum 10 for any load |  |
 
-<table>
-  <thead>
-    <tr>
-      <th>Category</th>
-      <th>Load</th>
-      <th>Number of test weighings</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="4">X</td>
-      <td>&lt;em&gt;m&lt;/em&gt; ≤ 1 kg</td>
-      <td>60</td>
-    </tr>
-    <tr>
-      <td>1 kg &lt; &lt;em&gt;m&lt;/em&gt; ≤ 10 kg</td>
-      <td>30</td>
-    </tr>
-    <tr>
-      <td>10 kg &lt; &lt;em&gt;m&lt;/em&gt; ≤ 20 kg</td>
-      <td>20</td>
-    </tr>
-    <tr>
-      <td>20 kg &lt; &lt;em&gt;m&lt;/em&gt;</td>
-      <td>10</td>
-    </tr>
-    <tr>
-      <td>Y</td>
-      <td colspan="2">Minimum of 10 for any load</td>
-    </tr>
-  </tbody>
-</table>
+| Category | Load | Number of test weighings |
+| --- | --- | --- |
+| X | m ≤ 1 kg | 60 |
+| 1 kg < m ≤ 10 kg | 30 |  |
+| 10 kg < m ≤ 20 kg | 20 |  |
+| 20 kg < m | 10 |  |
+| Y | Minimum of 10 for any load |  |
 
 **Figure 1:** Comparison of the prescribed sample size between OIML R 51:1996 (top) and OIML R 51:2006 (bottom). The load and number of test weighings (the sample size) have changed, in some cases dramatically, without a statistical justification.
 
@@ -233,163 +183,40 @@ The investigated data shows no obvious outliers. However, one might still want t
 
 Table 1: The ratios of correct and wrong decisions (with respect to the decision at a sample size of 60) based on real data.
 
-<table>
-<thead>
-<tr>
-<th rowspan="2">worst-case risk of&lt;br&gt;false decision</th>
-<th colspan="3">Only passing instruments&lt;br&gt;(Figure 4a)</th>
-<th colspan="3">Passing and failing instruments&lt;br&gt;(Figure 4b)</th>
-</tr>
-<tr>
-<th>5.0 %</th>
-<th>1.0 %</th>
-<th>0.1 %</th>
-<th>5.0 %</th>
-<th>1.0 %</th>
-<th>0.1 %</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>&lt;strong&gt;average &lt;em&gt;n&lt;/em&gt;&lt;/strong&gt;</td>
-<td>21</td>
-<td>28</td>
-<td>36</td>
-<td>26</td>
-<td>33</td>
-<td>40</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;correct passes&lt;/strong&gt;</td>
-<td>99.800 %</td>
-<td>99.978 %</td>
-<td>99.997 %</td>
-<td>88.430 %</td>
-<td>88.991 %</td>
-<td>89.124 %</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;correct fails&lt;/strong&gt;</td>
-<td>0.000 %</td>
-<td>0.000 %</td>
-<td>0.000 %</td>
-<td>10.810 %</td>
-<td>10.812 %</td>
-<td>10.811 %</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;wrong passes&lt;/strong&gt;</td>
-<td>0.000 %</td>
-<td>0.000 %</td>
-<td>0.000 %</td>
-<td>0.000 %</td>
-<td>0.000 %</td>
-<td>0.000 %</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;wrong fails&lt;/strong&gt;</td>
-<td>0.200 %</td>
-<td>0.022 %</td>
-<td>0.003 %</td>
-<td>0.760 %</td>
-<td>0.197 %</td>
-<td>0.065 %</td>
-</tr>
-</tbody>
-</table>
+| worst-case risk offalse decision | Only passing instruments(Figure 4a) | Passing and failing instruments(Figure 4b) |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 5.0 % | 1.0 % | 0.1 % | 5.0 % | 1.0 % | 0.1 % |  |
+| average n | 21 | 28 | 36 | 26 | 33 | 40 |
+| correct passes | 99.800 % | 99.978 % | 99.997 % | 88.430 % | 88.991 % | 89.124 % |
+| correct fails | 0.000 % | 0.000 % | 0.000 % | 10.810 % | 10.812 % | 10.811 % |
+| wrong passes | 0.000 % | 0.000 % | 0.000 % | 0.000 % | 0.000 % | 0.000 % |
+| wrong fails | 0.200 % | 0.022 % | 0.003 % | 0.760 % | 0.197 % | 0.065 % |
 
 Table 2: Tabulated values for acceptance and rejection boundaries for mean error and standard deviation and for different risks and sample sizes. These values can be interpreted as factors for a maximum permissible value (e.g. the MPSD) to yield the acceptance and rejection boundary for that decision task. The boundaries are not generally located symmetrically around the 1 since, for example, the distribution of standard deviations is not symmetric.
 
-<table>
-<thead>
-<tr>
-<th rowspan="3">&lt;em&gt;n&lt;/em&gt;</th>
-<th colspan="6">mean error</th>
-<th colspan="6">standard deviation</th>
-</tr>
-<tr>
-<th colspan="2">risk = 0.1 %</th>
-<th colspan="2">risk = 1 %</th>
-<th colspan="2">risk = 5 %</th>
-<th colspan="2">risk = 0.1 %</th>
-<th colspan="2">risk = 1 %</th>
-<th colspan="2">risk = 5 %</th>
-</tr>
-<tr>
-<th>acc.</th>
-<th>rej.</th>
-<th>acc.</th>
-<th>rej.</th>
-<th>acc.</th>
-<th>rej.</th>
-<th>acc.</th>
-<th>rej.</th>
-<th>acc.</th>
-<th>rej.</th>
-<th>acc.</th>
-<th>rej.</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>&lt;strong&gt;10&lt;/strong&gt;</td><td>0.051</td><td>1.978</td><td>0.264</td><td>1.730</td><td>0.483</td><td>1.518</td><td>0.357</td><td>1.782</td><td>0.482</td><td>1.548</td><td>0.607</td><td>1.369</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;20&lt;/strong&gt;</td><td>0.315</td><td>1.685</td><td>0.480</td><td>1.517</td><td>0.632</td><td>1.366</td><td>0.537</td><td>1.522</td><td>0.634</td><td>1.379</td><td>0.730</td><td>1.259</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;30&lt;/strong&gt;</td><td>0.441</td><td>1.558</td><td>0.576</td><td>1.421</td><td>0.698</td><td>1.300</td><td>0.619</td><td>1.420</td><td>0.700</td><td>1.305</td><td>0.782</td><td>1.210</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;40&lt;/strong&gt;</td><td>0.511</td><td>1.489</td><td>0.632</td><td>1.367</td><td>0.739</td><td>1.260</td><td>0.664</td><td>1.361</td><td>0.741</td><td>1.264</td><td>0.813</td><td>1.182</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;50&lt;/strong&gt;</td><td>0.563</td><td>1.442</td><td>0.668</td><td>1.326</td><td>0.767</td><td>1.233</td><td>0.696</td><td>1.324</td><td>0.768</td><td>1.237</td><td>0.833</td><td>1.163</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;60&lt;/strong&gt;</td><td>0.607</td><td>1.398</td><td>0.700</td><td>1.299</td><td>0.787</td><td>1.213</td><td>0.722</td><td>1.294</td><td>0.787</td><td>1.216</td><td>0.848</td><td>1.149</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;70&lt;/strong&gt;</td><td>0.632</td><td>1.373</td><td>0.722</td><td>1.278</td><td>0.803</td><td>1.197</td><td>0.744</td><td>1.268</td><td>0.803</td><td>1.200</td><td>0.858</td><td>1.138</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;80&lt;/strong&gt;</td><td>0.656</td><td>1.345</td><td>0.741</td><td>1.258</td><td>0.816</td><td>1.184</td><td>0.761</td><td>1.250</td><td>0.816</td><td>1.186</td><td>0.867</td><td>1.129</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;90&lt;/strong&gt;</td><td>0.679</td><td>1.322</td><td>0.754</td><td>1.244</td><td>0.827</td><td>1.172</td><td>0.775</td><td>1.237</td><td>0.827</td><td>1.175</td><td>0.875</td><td>1.122</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;100&lt;/strong&gt;</td><td>0.690</td><td>1.306</td><td>0.768</td><td>1.233</td><td>0.835</td><td>1.164</td><td>0.785</td><td>1.221</td><td>0.836</td><td>1.166</td><td>0.882</td><td>1.115</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;200&lt;/strong&gt;</td><td>0.781</td><td>1.218</td><td>0.835</td><td>1.165</td><td>0.883</td><td>1.116</td><td>0.847</td><td>1.155</td><td>0.884</td><td>1.117</td><td>0.917</td><td>1.081</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;300&lt;/strong&gt;</td><td>0.821</td><td>1.178</td><td>0.865</td><td>1.135</td><td>0.905</td><td>1.095</td><td>0.873</td><td>1.127</td><td>0.905</td><td>1.095</td><td>0.932</td><td>1.067</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;400&lt;/strong&gt;</td><td>0.844</td><td>1.152</td><td>0.883</td><td>1.116</td><td>0.918</td><td>1.082</td><td>0.892</td><td>1.111</td><td>0.918</td><td>1.082</td><td>0.941</td><td>1.058</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;500&lt;/strong&gt;</td><td>0.861</td><td>1.138</td><td>0.896</td><td>1.105</td><td>0.926</td><td>1.074</td><td>0.902</td><td>1.098</td><td>0.927</td><td>1.074</td><td>0.948</td><td>1.052</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;600&lt;/strong&gt;</td><td>0.873</td><td>1.126</td><td>0.904</td><td>1.096</td><td>0.932</td><td>1.067</td><td>0.910</td><td>1.090</td><td>0.933</td><td>1.067</td><td>0.952</td><td>1.047</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;700&lt;/strong&gt;</td><td>0.884</td><td>1.117</td><td>0.912</td><td>1.089</td><td>0.938</td><td>1.062</td><td>0.917</td><td>1.082</td><td>0.938</td><td>1.062</td><td>0.956</td><td>1.044</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;800&lt;/strong&gt;</td><td>0.891</td><td>1.108</td><td>0.917</td><td>1.083</td><td>0.942</td><td>1.058</td><td>0.923</td><td>1.077</td><td>0.942</td><td>1.058</td><td>0.959</td><td>1.041</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;900&lt;/strong&gt;</td><td>0.896</td><td>1.103</td><td>0.922</td><td>1.077</td><td>0.945</td><td>1.055</td><td>0.928</td><td>1.073</td><td>0.945</td><td>1.055</td><td>0.961</td><td>1.039</td>
-</tr>
-<tr>
-<td>&lt;strong&gt;1000&lt;/strong&gt;</td><td>0.901</td><td>1.098</td><td>0.926</td><td>1.074</td><td>0.948</td><td>1.052</td><td>0.931</td><td>1.069</td><td>0.948</td><td>1.052</td><td>0.963</td><td>1.037</td>
-</tr>
-</tbody>
-</table>
+| n | mean error | standard deviation |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| risk = 0.1 % | risk = 1 % | risk = 5 % | risk = 0.1 % | risk = 1 % | risk = 5 % |  |  |  |  |  |  |  |
+| acc. | rej. | acc. | rej. | acc. | rej. | acc. | rej. | acc. | rej. | acc. | rej. |  |
+| 10 | 0.051 | 1.978 | 0.264 | 1.730 | 0.483 | 1.518 | 0.357 | 1.782 | 0.482 | 1.548 | 0.607 | 1.369 |
+| 20 | 0.315 | 1.685 | 0.480 | 1.517 | 0.632 | 1.366 | 0.537 | 1.522 | 0.634 | 1.379 | 0.730 | 1.259 |
+| 30 | 0.441 | 1.558 | 0.576 | 1.421 | 0.698 | 1.300 | 0.619 | 1.420 | 0.700 | 1.305 | 0.782 | 1.210 |
+| 40 | 0.511 | 1.489 | 0.632 | 1.367 | 0.739 | 1.260 | 0.664 | 1.361 | 0.741 | 1.264 | 0.813 | 1.182 |
+| 50 | 0.563 | 1.442 | 0.668 | 1.326 | 0.767 | 1.233 | 0.696 | 1.324 | 0.768 | 1.237 | 0.833 | 1.163 |
+| 60 | 0.607 | 1.398 | 0.700 | 1.299 | 0.787 | 1.213 | 0.722 | 1.294 | 0.787 | 1.216 | 0.848 | 1.149 |
+| 70 | 0.632 | 1.373 | 0.722 | 1.278 | 0.803 | 1.197 | 0.744 | 1.268 | 0.803 | 1.200 | 0.858 | 1.138 |
+| 80 | 0.656 | 1.345 | 0.741 | 1.258 | 0.816 | 1.184 | 0.761 | 1.250 | 0.816 | 1.186 | 0.867 | 1.129 |
+| 90 | 0.679 | 1.322 | 0.754 | 1.244 | 0.827 | 1.172 | 0.775 | 1.237 | 0.827 | 1.175 | 0.875 | 1.122 |
+| 100 | 0.690 | 1.306 | 0.768 | 1.233 | 0.835 | 1.164 | 0.785 | 1.221 | 0.836 | 1.166 | 0.882 | 1.115 |
+| 200 | 0.781 | 1.218 | 0.835 | 1.165 | 0.883 | 1.116 | 0.847 | 1.155 | 0.884 | 1.117 | 0.917 | 1.081 |
+| 300 | 0.821 | 1.178 | 0.865 | 1.135 | 0.905 | 1.095 | 0.873 | 1.127 | 0.905 | 1.095 | 0.932 | 1.067 |
+| 400 | 0.844 | 1.152 | 0.883 | 1.116 | 0.918 | 1.082 | 0.892 | 1.111 | 0.918 | 1.082 | 0.941 | 1.058 |
+| 500 | 0.861 | 1.138 | 0.896 | 1.105 | 0.926 | 1.074 | 0.902 | 1.098 | 0.927 | 1.074 | 0.948 | 1.052 |
+| 600 | 0.873 | 1.126 | 0.904 | 1.096 | 0.932 | 1.067 | 0.910 | 1.090 | 0.933 | 1.067 | 0.952 | 1.047 |
+| 700 | 0.884 | 1.117 | 0.912 | 1.089 | 0.938 | 1.062 | 0.917 | 1.082 | 0.938 | 1.062 | 0.956 | 1.044 |
+| 800 | 0.891 | 1.108 | 0.917 | 1.083 | 0.942 | 1.058 | 0.923 | 1.077 | 0.942 | 1.058 | 0.959 | 1.041 |
+| 900 | 0.896 | 1.103 | 0.922 | 1.077 | 0.945 | 1.055 | 0.928 | 1.073 | 0.945 | 1.055 | 0.961 | 1.039 |
+| 1000 | 0.901 | 1.098 | 0.926 | 1.074 | 0.948 | 1.052 | 0.931 | 1.069 | 0.948 | 1.052 | 0.963 | 1.037 |
 
 is flexible enough to include the possibility of outliers into its decision-making. This would be very complicated with an analytical approach. But the Monte Carlo simulation can easily be changed to simulate a certain portion of outliers for the worst-case instrument which, in turn, will influence the decision boundaries. It should, however, be kept in mind that the assumption of outliers necessarily makes any decisions less confident and, therefore, increases the average sample size at the final decision.
 

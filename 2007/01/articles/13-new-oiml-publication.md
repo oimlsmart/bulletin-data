@@ -140,61 +140,27 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
-52
-update
-OIML BULLETIN V OLUME XLVIII • N UMBER 1 • J ANUARY 2007
- OIML Meetings
-8–9 March 2007 - Vienna, Austria (To be confirmed)
-TC 8/SC 1 Static volume and mass measurement
-October 2007 - Shanghai, P.R. China (Dates to be confirmed)
-42nd CIML Meeting and Associated Events
-The OIML is pleased to welcome
-the following new
- CIML Members
- China:
-Mr. Pu Changcheng
- Cyprus:
-Mr. Ntinos Hadjiconstantinou
- India:
-Mr. Mathurbootham
-www.oiml.org
-Stay informed
- Committee Drafts Received by the BIML, 2006.08 – 2006.11
-Revision R 59: Moisture meters for cereal grains and oilseeds E 4 CD TC 17/SC 1 CN
-Revision D 16: Principles of assurance of metrological control E 1 WD TC 3/SC 2 CZ
-Revision of ISO 3930/R 99-1 and ISO 3930/R 99-2 E 1 WD TC 16/SC 1 NL
-Automated refractometers: Methods and means of verification E 2 CD TC 17/SC 2 RU
-Revision R 80: Road and rail tankers with level gauging. E 3 CD TC 8/SC 1 AT
-Part 1: Technical and metrological requirements
-www.oiml.org/publications
-Now available in English and French:
- OIML E 5 (Edition 2006)
-Overview of the present status of the Standards referred to in OIML D 11
-General Requirements for Electronic Measuring Instruments (2004)
+# New OIML Publication
 
-The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological
-advances in trade, health, the environment and safety - fields
-in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional
-and international activities in legal metrology and related
-fields, evaluation procedures, accreditation and certification,
-and measuring techniques and instrumentation. Authors are
-requested to submit by e-mail:
-• a titled, typed manuscript in Word;
-• any relevant photos, illustrations, diagrams, etc.;
-• a photograph of the author(s) suitable for publication
-together with full contact details: name, position, institution, address, telephone, fax and e-mail.
-Note: Electronic images should be minimum 150 dpi, preferably 300 dpi.
-Papers selected for publication will be remunerated at the
-rate of 23 € per printed page, provided that they have not
-already been published in other journals. The Editors reserve
-the right to edit contributions for style, space and linguistic
-reasons and author approval is always obtained prior to
-publication. The Editors decline responsibility for any claims
-made in articles, which are the sole responsibility of the
-authors concerned. Please send submissions to:
-The Editor, OIML Bulletin
-BIML, 11 Rue Turgot, F-75009 Paris, France
-(chris.pulham@oiml.org)
+OIML Meetings 8–9 March 2007 - Vienna, Austria (To be confirmed) TC 8/SC 1 Static volume and mass measurement October 2007 - Shanghai, P.R. China (Dates to be confirmed) 42nd CIML Meeting and Associated Events The OIML is pleased to welcome the following new CIML Members China:
+
+Mr. Pu Changcheng Cyprus:
+
+Mr. Ntinos Hadjiconstantinou India:
+
+Mr. Mathurbootham www.oiml.org Stay informed Committee Drafts Received by the BIML, 2006.08 – 2006.11 Revision R 59: Moisture meters for cereal grains and oilseeds E 4 CD TC 17/SC 1 CN Revision D 16: Principles of assurance of metrological control E 1 WD TC 3/SC 2 CZ Revision of ISO 3930/R 99-1 and ISO 3930/R 99-2 E 1 WD TC 16/SC 1 NL Automated refractometers: Methods and means of verification E 2 CD TC 17/SC 2 RU Revision R 80: Road and rail tankers with level gauging. E 3 CD TC 8/SC 1 AT Part 1: Technical and metrological requirements www.oiml.org/publications Now available in English and French:
+
+OIML E 5 (Edition 2006) Overview of the present status of the Standards referred to in OIML D 11 General Requirements for Electronic Measuring Instruments (2004)
+
+The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit by e-mail:
+
+- a titled, typed manuscript in Word;
+
+- any relevant photos, illustrations, diagrams, etc.;
+
+- a photograph of the author(s) suitable for publication together with full contact details: name, position, institution, address, telephone, fax and e-mail. Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Papers selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to:
+
+The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org)
 
 ![](../figures/fig-p054-01.png)
 

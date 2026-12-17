@@ -100,118 +100,47 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
+# OIML meetings, New Members, Committee Drafts received by the BIML
+
 39
-- OIML meetings
-July 2019
-OIML/APLMF Seminar on the OIML-CS
-15–17 July 2019
-Hangzhou, P.R. China
-October 2019
-54th CIML Meeting and Associated Events
-21–25 October 2019
-Bratislava, Slovak Republic
-The OIML is pleased to welcome
-the following new
+
+- OIML meetings July 2019 OIML/APLMF Seminar on the OIML-CS 15–17 July 2019 Hangzhou, P.R. China October 2019 54th CIML Meeting and Associated Events 21–25 October 2019 Bratislava, Slovak Republic The OIML is pleased to welcome the following new
+
 - CIML Members
+
 - Belgium:
+
 Mr. Dirk Bils
+
 - Romania:
+
 Mr. Stancu Filip
+
 - Cambodia:
+
 H.E. Mr. BY Pitou
-- Committee Drafts Received by the BIML, 2019.05 – 2019.07
-New Document: Pipe provers 1 CD TC 8/p 8 JP
-New Document: Petroleum measurement tables 1 CD TC 8/p 7 JP
-Revision of D 10: Guidelines for the determination
-of recalibration intervals of measuring equipment
-used in testing laboratories 1 CD TC 4/p 9 SK
-Bulletin online
-Download the OIML Bulletin
-free of charge
-www.oiml.org/en/publications/bulletin
+
+- Committee Drafts Received by the BIML, 2019.05 – 2019.07 New Document: Pipe provers 1 CD TC 8/p 8 JP New Document: Petroleum measurement tables 1 CD TC 8/p 7 JP Revision of D 10: Guidelines for the determination of recalibration intervals of measuring equipment used in testing laboratories 1 CD TC 4/p 9 SK Bulletin online Download the OIML Bulletin free of charge www.oiml.org/en/publications/bulletin
 
 ![](../figures/fig-p040-01.png)
 
-Call for papers
- Technical articles on legal metrology
-related subjects
- Features on metrology in your country
- Accounts of Seminars, Meetings, Conferences
- Announcements of forthcoming events, etc.
-OIML Members
-RLMOs
-Liaison Institutions
-Manufacturers’ Associations
-Consumers’ & Users’ Groups, etc.
-The OIML Bulletin is a forum for the publication of
-technical papers and diverse articles addressing metrological
-advances in trade, health, the environment and safety - fields
-in which the credibility of measurement remains a
-challenging priority. The Editors of the Bulletin encourage the
-submission of articles covering topics such as national,
-regional and international activities in legal metrology and
-related fields, evaluation procedures, accreditation and
-certification, and measuring techniques and
-instrumentation. Authors are requested to submit:
-• a titled, typed manuscript in Word or WordPerfect either
-on disk or (preferably) by e-mail;
-• the paper originals of any relevant photos, illustrations,
-diagrams, etc.;
-• a photograph of the author(s) suitable for publication
-together with full contact details: name, position,
-institution, address, telephone, fax and e-mail.
-Note: Electronic images should be minimum 150 dpi, preferably 300 dpi.
-Technical articles selected for publication will be
-remunerated at the rate of 23 € per printed page, provided
-that they have not already been published in other journals.
-The Editors reserve the right to edit contributions for style,
-space and linguistic reasons and author approval is always
-obtained prior to publication. The Editors decline
-responsibility for any claims made in articles, which are the
-sole responsibility of the authors concerned. Please send
-submissions to:
-The Editor, OIML Bulletin
-BIML, 11 Rue Turgot, F-75009 Paris, France
-(chris.pulham@oiml.org)
-OIML
-BULLETIN
-VOLUME LX • NUMBER 3
-JULY 2019
-Quarterly Journal
-Organisation Internationale de Métrologie Légale
-Adding Value:
-Quality Infrastructure for Sustainable Development
-ISSN 0473-2812
-1
-QUALITY
-INFRASTRUCTURE
-FOR SUSTAINABLE
-DEVELOPMENT
-OIML
-BULLETIN
-VOLUME LX • NUMBER 2
-APRIL 2019
-Quarterly Journal
-Organisation Internationale de Métrologie Légale
-Volume measurements: Fuel dispenser performance study
-ISSN 0473-2812
-OIML
-BULLETIN
-VOLUME LX • NUMBER 1
-JANUARY 2019
-Quarterly Journal
-Organisation Internationale de Métrologie Légale
-The CIML holds its 53rd Meeting and associated events
-in Hamburg, Germany
-ISSN 0473-2812
-OIML
-BULLETIN
-VOLUME LIX • NUMBER 4
-OCTOBER 2018
-Quarterly Journal
-Organisation Internationale de Métrologie Légale
-Historic revision of the SI at the 26th CGPM
-ISSN 0473-2812
+Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
+
+OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+
+The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
+
+- a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
+
+- the paper originals of any relevant photos, illustrations, diagrams, etc.;
+
+- a photograph of the author(s) suitable for publication together with full contact details: name, position, institution, address, telephone, fax and e-mail.
+
+Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Technical articles selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to:
+
+The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org) OIML BULLETIN VOLUME LX • NUMBER 3 JULY 2019 Quarterly Journal Organisation Internationale de Métrologie Légale Adding Value:
+
+Quality Infrastructure for Sustainable Development ISSN 0473-2812 1 QUALITY INFRASTRUCTURE FOR SUSTAINABLE DEVELOPMENT OIML BULLETIN VOLUME LX • NUMBER 2 APRIL 2019 Quarterly Journal Organisation Internationale de Métrologie Légale Volume measurements: Fuel dispenser performance study ISSN 0473-2812 OIML BULLETIN VOLUME LX • NUMBER 1 JANUARY 2019 Quarterly Journal Organisation Internationale de Métrologie Légale The CIML holds its 53rd Meeting and associated events in Hamburg, Germany ISSN 0473-2812 OIML BULLETIN VOLUME LIX • NUMBER 4 OCTOBER 2018 Quarterly Journal Organisation Internationale de Métrologie Légale Historic revision of the SI at the 26th CGPM ISSN 0473-2812
 
 ![](../figures/fig-p041-01.png)
 

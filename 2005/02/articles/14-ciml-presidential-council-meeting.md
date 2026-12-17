@@ -28,19 +28,14 @@ source_pdf: oiml_bulletin_apr_2005.pdf
 series_continuation: false
 ---
 
-OIML BULLETIN V OLUME XLVI • N UMBER 2 • A PRIL 2005 55
-update
-The Presidential Council met in Paris on 8 and 9 March 2005
-and welcomed two new members: Mr. Grahame Harvey (Australia) and
-Mr. Bruno Vaucher (Switzerland).
+# CIML Presidential Council Meeting
+
+The Presidential Council met in Paris on 8 and 9 March 2005 and welcomed two new members: Mr. Grahame Harvey (Australia) and Mr. Bruno Vaucher (Switzerland).
+
 The meeting addressed several key issues:
-J Strategy and Action Plan J Financial issues
-J Implementation of the MAA J Liaisons and RLMOs.
-In addition, a detailed review of the progress of the ongoing TC/SC projects
-was conducted and actions to be taken were discussed.
-CIML Presidential Council
-Meeting
-Paris, France
-8–9 March 2005
+
+J Strategy and Action Plan J Financial issues J Implementation of the MAA J Liaisons and RLMOs.
+
+In addition, a detailed review of the progress of the ongoing TC/SC projects was conducted and actions to be taken were discussed. CIML Presidential Council Meeting Paris, France 8–9 March 2005
 
 ![](../figures/fig-p055-01.png)

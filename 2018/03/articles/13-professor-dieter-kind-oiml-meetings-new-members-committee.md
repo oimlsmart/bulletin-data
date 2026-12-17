@@ -92,9 +92,8 @@ Hamburg, Germany
 
 **Received by the BIML, 2018.04 – 2018.06**
 
-<table>
-<tr><td>New Recommendation: Continuous totalizing automatic weighing instruments of the arched chute type</td><td>1CD</td><td>TC 9/SC 2/p 9</td><td>UK</td></tr>
-</table>
+| New Recommendation: Continuous totalizing automatic weighing instruments of the arched chute type | 1CD | TC 9/SC 2/p 9 | UK |
+| --- | --- | --- | --- |
 
 ## Professor Dieter Kind
 

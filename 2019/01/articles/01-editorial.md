@@ -15,7 +15,39 @@ pages:
 pdf_pages:
   from: 3
   to: 6
-figures: []
+figures:
+- file: figures/fig-p004-01.png
+  page: 4
+  bbox:
+  - 1520.0
+  - 192.0
+  - 1852.0
+  - 619.0
+  width_px: 206
+  height_px: 266
+  extraction_method: embedded_xobject
+  pixel_width: 206
+  pixel_height: 266
+  effective_dpi: 150.25
+  source_pixel_width: 206
+  source_pixel_height: 266
+  source_dpi: 150.25
+- file: figures/fig-p006-01.png
+  page: 6
+  bbox:
+  - 1521.0
+  - 294.0
+  - 1851.0
+  - 714.0
+  width_px: 207
+  height_px: 266
+  extraction_method: embedded_xobject
+  pixel_width: 207
+  pixel_height: 266
+  effective_dpi: 150.33
+  source_pixel_width: 207
+  source_pixel_height: 266
+  source_dpi: 150.33
 source_pdf: oiml_bulletin_jan_2019.pdf
 series_continuation: false
 ---
@@ -50,7 +82,7 @@ Ceci dit, j'aimerais féliciter le BIPM d'avoir procédé avec succès à la ré
 
 À Hambourg, l'Atelier d'Outils IQ s'est très bien déroulé et comportait des visites de sites et des sessions pratiques. Le présent Bulletin contient un article sur les issues de cet événement unique, ainsi que sur les autres aspects de nos réunions à Hambourg.
 
-![](page=4,bbox=[1520, 192, 1852, 619])
+![](../figures/fig-p004-01.png)
 
 ROMAN SCHWARTZ
 
@@ -74,11 +106,7 @@ Dernier point mais non des moindres : Toutes les modifications du personnel ayan
 
 Pour terminer, j'aimerais remercier tous nos Membres et le personnel du BIML pour leur soutien et leurs contributions, étant donné que l'OIML poursuit ses efforts pour promouvoir l'harmonisation globale de la métrologie légale et pour aider les Membres à relever le défi visant à élaborer des programmes de métrologie légale dans les économies mondiales actuelles. D'avance, je me réjouis de la 54ème Réunion du CIML à Bratislava et vous souhaite une bonne année ainsi qu'une bonne santé.
 
-<div align="center">
-
 # Editorial
-
-</div>
 
 As we progress towards the 65th Anniversary of the OIML in 2020, it is important that we not only reflect upon and celebrate all of the achievements of the OIML so far, but that we also develop a strategic vision and purpose in order to embrace the future with enthusiasm and foresight.
 
@@ -94,7 +122,7 @@ A l'approche du 65ème anniversaire de l'OIML en 2020, il est important que nous
 
 Il y aura également quelques annonces importantes cette année, avec la Redéfinition du SI qui entrera en vigueur lors de la Journée Mondiale de la Métrologie, le 20 mai 2019. Le BIML travaille déjà étroitement avec le BIPM en préparation de ce grand jour.
 
-![](page=6,bbox=[1521, 294, 1851, 714])
+![](../figures/fig-p006-01.png)
 
 We will also be working with Member States on a needs analysis, feeding into broader work to improve the impact and penetration of the work that the OIML performs. As part of this process, a priority of mine is to develop a closer working relationship with you and your Ministries. Furthermore, we do much critical work with international standard-setting, rule-making, trade policy and development organizations (through International Organizations and RLMOs), with industry and with end-users of measurement technology and processes, as well as the consumer. All of these should not be forgotten as part of the OIML's varied and complex network of stakeholders to engage.
 

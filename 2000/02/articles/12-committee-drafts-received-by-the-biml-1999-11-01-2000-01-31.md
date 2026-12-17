@@ -44,44 +44,21 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-55
-update
-OIML BULLETIN V OLUME XLI • N UMBER 2 • APRIL 2000
-INTERNATIONAL CONFERENCE
-Committee Drafts received by the BIML
-1999.11.01–2000.01.31
-Papers on:
-• Industrial Weighing
-• Weighing Machine Design
-• Mass Calibration
-• Accreditation
-• Weights and Measures Legislation
-The Conference will include speakers
-from Industry, Government, Calibration
-Laboratories and Manufacturers
-SOUTH YORKSHIRE TRADING STANDARDS UNIT
-Thorncliffe Lane, Chapeltown, Sheffield S35 3XX, United Kingdom
-Tel: +44 (0)114 246 3491 Fax: +44 (0)114 240 2536
-For further details contact Jenny Bashforth (e-mail: jenny@sytsu.co.uk)
-or Doug Palmer (e-mail: doug@sytsu.co.uk). Web site: www.sytsu.co.uk
-Title Language CD n° TC/SC Country
-Polymethylmethacrylate (PMMA) dosimetry E 2 CD TC 15/SC 2 USA
-system for measuring ionizing radiations
-absorbed dose in materials and products
-Alanine (EPR) dosimetry system for E 2 CD TC 15/SC 2 USA
-measuring ionizing radiations
-absorbed dose in materials and products
-Mutual acceptance agreement E 5 CD TC 3/SC 5 USA
-on OIML pattern evaluations
-Revision of R 118, plus proposals E - TC 8/SC 3 Germany
-concerning modification of R 117 and
-combination of R 117 and R 105
-Recording electrocardiographs E 1 CD TC 18/SC 4 Russia
-Annex C (Test report format) to OIML R 90
-Gas metering: “Measuring systems E 1 CD TC 8/SC 7 Belgium/France
-for gaseous fuel”
-WEIGHING 2000
-13 –14 June 2000
+# Committee Drafts received by the BIML 1999.11.01–2000.01.31
+
+INTERNATIONAL CONFERENCE Committee Drafts received by the BIML 1999.11.01–2000.01.31 Papers on:
+
+- Industrial Weighing
+
+- Weighing Machine Design
+
+- Mass Calibration
+
+- Accreditation
+
+- Weights and Measures Legislation The Conference will include speakers from Industry, Government, Calibration Laboratories and Manufacturers SOUTH YORKSHIRE TRADING STANDARDS UNIT Thorncliffe Lane, Chapeltown, Sheffield S35 3XX, United Kingdom Tel: +44 (0)114 246 3491 Fax: +44 (0)114 240 2536 For further details contact Jenny Bashforth (e-mail: jenny@sytsu.co.uk) or Doug Palmer (e-mail: doug@sytsu.co.uk). Web site: www.sytsu.co.uk Title Language CD n° TC/SC Country Polymethylmethacrylate (PMMA) dosimetry E 2 CD TC 15/SC 2 USA system for measuring ionizing radiations absorbed dose in materials and products Alanine (EPR) dosimetry system for E 2 CD TC 15/SC 2 USA measuring ionizing radiations absorbed dose in materials and products Mutual acceptance agreement E 5 CD TC 3/SC 5 USA on OIML pattern evaluations Revision of R 118, plus proposals E - TC 8/SC 3 Germany concerning modification of R 117 and combination of R 117 and R 105 Recording electrocardiographs E 1 CD TC 18/SC 4 Russia Annex C (Test report format) to OIML R 90 Gas metering: “Measuring systems E 1 CD TC 8/SC 7 Belgium/France for gaseous fuel”
+
+WEIGHING 2000 13 –14 June 2000
 
 ![](../figures/fig-p051-01.png)
 

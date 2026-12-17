@@ -237,76 +237,21 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---
 
-NMi presents
-MILESTONES IN METROLOGY V
-FUTURE-PROOF
-From 25 to 27 May 2016, the futuristic EYE building in
-Amsterdam forms the spectacular scenery for the Milestones
-in Metrology V conference.
-Its fifth anniversary is not to be missed for those who are eager
-to learn about future developments in legal and industrial
-metrology. Since many years, MiM forms a high-profile
-knowledge sharing platform where the major worldwide
-stakeholders exchange ideas in an inspiring atmosphere. The
-conference offers extensive networking opportunities during
-breaks and social evening events in the heart of Amsterdam.
-MiM V is set up around four markets in which measuring
-instruments play an important role: Oil & Gas, Weighing,
-Utility and Mobility. In addition to plenary speeches and
-panel discussions with overlapping topics, attendees will break
-out to their own business fields.
-“The concept of future-proofing is the process of anticipating
-the future and developing methods of minimizing the effects
-of shocks and stresses of future events.”
-Technology behind measuring instruments has grown up. In
-the 21st century world, constant and rapid progress of design
-and applications is the new normal. Legal requirements and
-testing methods are evolving accordingly. It is therefore of
-invaluable importance to be prepared by evaluating the
-upcoming changes from different angles and points of view.
-Milestones in Metrology V offers manufacturers, designers,
-end-users, regulators and metrologists the possibility to share
-their vision and to create innovative, future-proof solutions.
-Don’t miss it!
-www.milestonesinmetrology.nl
-twitter @NMi_Milestones
-facebook Milestones in Metrology
-linkedin Milestones in Metrology
-25-27 May 2016 Amsterdam, the Netherlands
-MILESTONES IN METROLOGY V
-PROOF
-From 25 to 27 May 2016, the futuristic EYE building in
-Amsterdam forms the spectacular scenery for the Milestones
-Its fifth anniversary is not to be missed for those who are eager
-to learn about future developments in legal and industrial
-metrology. Since many years, MiM forms a high-profile
-Amsterdam, the Netherlands
-Sponsoring
-During Milestones in
-Metrology V, you can raise
-your corporate profile
-and build your business
-relationships in various
-ways. Check out the
-MiMV website to learn
-more about the different
-packages of sponsorship
-that provide widespread
-exposure prior to and
-during the three days of
-the conference.
-Milestones in Metrology V
-end-users, regulators and metrologists the possibility to share
-their vision and to create innovative, future-proof solutions.
-Don’t miss it!
-www.milestonesinmetrology.nl
-twitter @NMi_Milestones
-facebook Milestones in Metrology
-linkedin Milestones in Metrology
-that provide widespread
-exposure prior to and
-during the three days of
-the conference.
+# Announcement: Milestones in Metrology V
+
+NMi presents MILESTONES IN METROLOGY V FUTURE-PROOF From 25 to 27 May 2016, the futuristic EYE building in Amsterdam forms the spectacular scenery for the Milestones in Metrology V conference.
+
+Its fifth anniversary is not to be missed for those who are eager to learn about future developments in legal and industrial metrology. Since many years, MiM forms a high-profile knowledge sharing platform where the major worldwide stakeholders exchange ideas in an inspiring atmosphere. The conference offers extensive networking opportunities during breaks and social evening events in the heart of Amsterdam. MiM V is set up around four markets in which measuring instruments play an important role: Oil & Gas, Weighing, Utility and Mobility. In addition to plenary speeches and panel discussions with overlapping topics, attendees will break out to their own business fields.
+
+“The concept of future-proofing is the process of anticipating the future and developing methods of minimizing the effects of shocks and stresses of future events.”
+
+Technology behind measuring instruments has grown up. In the 21st century world, constant and rapid progress of design and applications is the new normal. Legal requirements and testing methods are evolving accordingly. It is therefore of invaluable importance to be prepared by evaluating the upcoming changes from different angles and points of view. Milestones in Metrology V offers manufacturers, designers, end-users, regulators and metrologists the possibility to share their vision and to create innovative, future-proof solutions. Don’t miss it!
+
+www.milestonesinmetrology.nl twitter @NMi_Milestones facebook Milestones in Metrology linkedin Milestones in Metrology 25-27 May 2016 Amsterdam, the Netherlands MILESTONES IN METROLOGY V PROOF From 25 to 27 May 2016, the futuristic EYE building in Amsterdam forms the spectacular scenery for the Milestones Its fifth anniversary is not to be missed for those who are eager to learn about future developments in legal and industrial metrology. Since many years, MiM forms a high-profile Amsterdam, the Netherlands Sponsoring During Milestones in Metrology V, you can raise your corporate profile and build your business relationships in various ways. Check out the MiMV website to learn more about the different packages of sponsorship that provide widespread exposure prior to and during the three days of the conference.
+
+Milestones in Metrology V end-users, regulators and metrologists the possibility to share their vision and to create innovative, future-proof solutions. Don’t miss it!
+
+www.milestonesinmetrology.nl twitter @NMi_Milestones facebook Milestones in Metrology linkedin Milestones in Metrology that provide widespread exposure prior to and during the three days of the conference.
 
 ![](../figures/fig-p037-01.png)
 
@@ -323,89 +268,44 @@ the conference.
 ![](../figures/fig-p037-07.png)
 
 Dedicated topics per industry
-• Future-proof smart
-meter roll out: lifetime
-reliability, power
-quality, privacy and
-security, interoperability
-/traceability of
-components
-• International market
-access and testing
-possibilities
-• From smart meters to
-smart devices
-• New evolutions in
-metering
-• Future-proof products:
-software (downloads)
-& security, modular
-approach
-• Regulatory
-developments that
-facilitate international
-trade
-• International market
-access: (OIML) Mutual
-Acceptance
-• Arrangements,
-New standards and
-acceptance of test
-results
-• Future-proof:
-diagnostics as a smart
-metrology tool
-• Measurement in the
-supply chain of new
-fuels: LNG/CNG/H2
-• Metrological asset
-management of
-brownfield installations
-• International market
-access: (OIML)
-Mutual Acceptance
-Arrangements &
-acceptance of test
-results
-• Future-proof mobility:
-increasing road safety
-& road management by
-measuring traffic flow
-• Choices in dynamic
-speed enforcement:
-various countries,
-different applications
-• Technical challenges for
-product development
-in police measuring
-equipment
-U
-TILIT
-Y
-W
-EIG
-HIN
-G
-OIL
-&
-G
-A
-S
-M
-O
-BILIT
-Y
-NMi is proud to announce
-that the conference will be
-opened by astronaut André
-Kuipers. Mr. Kuipers offers
-a unique look behind the
-scenes of international human
-spaceflight. He shares his story
-about his exceptional view of
-our planet and the importance
-of measurement during his space
-missions.
+
+- Future-proof smart meter roll out: lifetime reliability, power quality, privacy and security, interoperability /traceability of components
+
+- International market access and testing possibilities
+
+- From smart meters to smart devices
+
+- New evolutions in metering
+
+- Future-proof products:
+
+software (downloads) & security, modular approach
+
+- Regulatory developments that facilitate international trade
+
+- International market access: (OIML) Mutual Acceptance
+
+- Arrangements, New standards and acceptance of test results
+
+- Future-proof:
+
+diagnostics as a smart metrology tool
+
+- Measurement in the supply chain of new fuels: LNG/CNG/H2
+
+- Metrological asset management of brownfield installations
+
+- International market access: (OIML) Mutual Acceptance Arrangements & acceptance of test results
+
+- Future-proof mobility:
+
+increasing road safety & road management by measuring traffic flow
+
+- Choices in dynamic speed enforcement:
+
+various countries, different applications
+
+- Technical challenges for product development in police measuring equipment U TILIT Y W EIG HIN G OIL & G A S M O BILIT Y NMi is proud to announce that the conference will be opened by astronaut André Kuipers. Mr. Kuipers offers a unique look behind the scenes of international human spaceflight. He shares his story about his exceptional view of our planet and the importance of measurement during his space missions.
 
 ![](../figures/fig-p038-01.png)
 

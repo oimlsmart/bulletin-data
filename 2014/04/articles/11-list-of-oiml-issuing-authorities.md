@@ -19,9 +19,6 @@ source_pdf: oiml-bulletin-october-2014.pdf
 series_continuation: false
 ---
 
-47
-V O L U M E LV
-•
-•
-O C T O B E R 2 0 1 4
-OIML CERTIFICATE SYSTEM
+# List of OIML Issuing Authorities
+
+47 V O L U M E LV • • O C T O B E R 2 0 1 4 OIML CERTIFICATE SYSTEM

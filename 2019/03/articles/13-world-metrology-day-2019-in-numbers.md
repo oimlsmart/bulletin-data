@@ -28,27 +28,18 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-37
-NJ
-P
-V
-. $
-PRO
-FG
-XXXXPSMENFUSPMPHZEBZPSH %,302,0/
-.BZ
-)XQGDPHQWDOO\EHWWHU
-7KH,QWHUQDWLRQDO
-6\VWHPRI8QLWV
-8PSME.FUSPMPHZ%BZ
-World Metrology Day 2019
-in numbers
+# World Metrology Day 2019 in numbers
+
+37 NJ P V . $ PRO FG XXXXPSMENFUSPMPHZEBZPSH %,302,0/ .BZ )XQGDPHQWDOO\EHWWHU 7KH,QWHUQDWLRQDO 6\VWHPRI8QLWV 8PSME.FUSPMPHZ%BZ World Metrology Day 2019 in numbers
+
 - 9 000 website visitors on 20 May 2019
+
 - 19 200 website visitors in May 2019
+
 - 84 Gb total bandwidth
+
 - 32 Poster versions
-- 43 International Events published
-On behalf of the BIPM/OIML WMD Team,
-thank you for your support!
+
+- 43 International Events published On behalf of the BIPM/OIML WMD Team, thank you for your support!
 
 ![](../figures/fig-p038-01.png)
