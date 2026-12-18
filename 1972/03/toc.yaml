@@ -28,7 +28,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-recommandation-oiml-n-19-manometres-vacuometres.md
   title_fr: 'Recommandation OIML N° 19 : « Manomètres-vacuomètres-manovacuomètres
     « Enregistreurs » à éléments récepteurs élastiques à enregistrements directs par
     style et diagramme (de la catégorie instruments de travail)'
@@ -49,7 +49,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-comparison-of-international-rockwell-c-and-vickers-hv30.md
   title_fr: « Comparison of international Rockwell C and Vickers HV30 hardness scales
     during 1970 and 1971» par R..S. MARRINER and Jill G. WOOD Metrology Centre, National
     Physical Laboratory -Great Britain
@@ -66,7 +66,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-le-role-des-taxes-de-verification-dans-un-service-de.md
   title_fr: « Le rôle des taxes de vérification dans un Service de métrologie »
 - seq: 4
   pubid: OIML Bulletin 1972-03-04
@@ -81,7 +81,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-aspects-economiques-et-administratifs-par-monsieur-e-menna.md
   title_fr: Aspects économiques et administratifs par Monsieur E. MENNA
 - seq: 5
   pubid: OIML Bulletin 1972-03-05
@@ -96,7 +96,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-capo-dell-ufficio-metrico-parme-italie.md
   title_en: Capo dell' Ufficio Metrico — Parme — Italie
 - seq: 6
   pubid: OIML Bulletin 1972-03-07
@@ -111,7 +111,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-necrologie-monsieur-j-w-beunder-pays-bas.md
   title_fr: 'Nécrologie : Monsieur J.W. BEUNDER, Pays-Bas'
 - seq: 7
   pubid: OIML Bulletin 1972-03-08
@@ -126,7 +126,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-inde-reunion-a-londres-du-secretariat-rapporteur-oiml-a-5.md
   title_fr: INDE — réunion, à Londres, du Secrétariat-rapporteur OIML A.5
 - seq: 8
   pubid: OIML Bulletin 1972-03-09
@@ -141,7 +141,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-equipement-des-bureaux-de-metrologie-du-18-au-20-octobre.md
   title_fr: « Équipement des bureaux de métrologie », du 18 au 20 octobre 1972.
 - seq: 9
   pubid: OIML Bulletin 1972-03-10
@@ -156,7 +156,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-espagne-demission-et-depart-de-monsieur-de-artigas.md
   title_fr: ESPAGNE — démission et départ de Monsieur de ARTIGAS
 - seq: 10
   pubid: OIML Bulletin 1972-03-11
@@ -171,7 +171,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-son-remplacement-par-monsieur-r-rivas.md
   title_fr: son remplacement par Monsieur R. RIVAS
 - seq: 11
   pubid: OIML Bulletin 1972-03-12
@@ -187,7 +187,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-finlande-nomination-de-monsieur-l-laitinen-a-la-direction-du.md
   title_fr: FINLANDE — nomination de Monsieur L, LAITINEN à la direction du Bureau
     Central des Poids
 - seq: 12
@@ -203,7 +203,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-et-mesures.md
 - seq: 13
   pubid: OIML Bulletin 1972-03-14
   slug: nouvel-etat-membre-etats-unis-d-amerique
@@ -217,7 +217,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-nouvel-etat-membre-etats-unis-d-amerique.md
   title_fr: 'Nouvel État-Membre : ÉTATS-UNIS D’AMÉRIQUE,'
 - seq: 14
   pubid: OIML Bulletin 1972-03-15
@@ -233,7 +233,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-compte-rendu-de-sa-reunion-du-groupe-de-travail-du.md
   title_fr: Compte rendu de Sa réunion du Groupe de travail du Secrétariat-rapporteur
     OIML P,2 « Pyromètres optiques »
 - seq: 15
@@ -249,7 +249,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-a-kharkov-les-16-19-mai-1972.md
   title_fr: à Kharkov les 16/19 mai 1972
 - seq: 16
   pubid: OIML Bulletin 1972-03-17
@@ -264,7 +264,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-quatrieme-conference-internationale-de-metrologie-legale.md
   title_fr: Quatrième Conférence Internationale de Métrologie Légale
 - seq: 17
   pubid: OIML Bulletin 1972-03-18
@@ -279,7 +279,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-londres-23-28-octobre-1972.md
 - seq: 18
   pubid: OIML Bulletin 1972-03-20
   slug: etudes-metrologiques-entreprises
@@ -293,7 +293,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 19
   pubid: OIML Bulletin 1972-03-21
@@ -309,7 +309,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l’Organisation Internationale de Métrologie Légale Membres
     actuels du Comité International de Métrologie Légale
 - seq: 20
@@ -325,7 +325,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-recommandation-oiml-n-16.md
   title_en: 'Recommandation OIML N° 16 :'
 - seq: 21
   pubid: OIML Bulletin 1972-03-23
@@ -341,7 +341,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-manometres-des-instruments-de-mesure-de-la-tension.md
   title_fr: « Manomètres des instruments de mesure de la tension artérielle (sphygmomanomètres)
     »
 - seq: 22
@@ -358,7 +358,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/22-recommandation-oiml-n-18-pyrometres-optiques-a-filament.md
   title_fr: 'Recommandation OIML N° 18 : « Pyromètres optiques à filament disparaissant
     »'
 - seq: 23
@@ -374,7 +374,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/23-rapport-sur-des-comparaisons-de-durete-internationales.md
   title_fr: Rapport sur des comparaisons de dureté internationales
 - seq: 24
   pubid: OIML Bulletin 1972-03-26
@@ -390,7 +390,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/24-travaux-de-m-f-petik-orszagos-meresugyi-hivatal-hongrie-et-m.md
   title_fr: Travaux de M, F. PETIK, Orszagos Mérésügyi Hivatal, Hongrie et M. R.S.
     MARRINER, National Physical Laboratory, Grande-Bretagne
 - seq: 25
@@ -406,7 +406,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/25-necrologie-monsieur-r-vieweg-republique-federale-d-allemagne.md
   title_fr: Nécrologie — Monsieur R. VIEWEG, République Fédérale d'Allemagne
 - seq: 26
   pubid: OIML Bulletin 1972-03-29
@@ -422,7 +422,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/26-quatrieme-conference-internationale-de-metrologie-legale.md
   title_fr: Quatrième Conférence Internationale de Métrologie Légale Londres, 23 au
     28 octobre 1972 compte rendu résumé
 - seq: 27
@@ -439,7 +439,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/27-bulletin-de-l-organisation-internationale-de-metrologie.md
   title_fr: Bulletin de l’Organisation Internationale de Métrologie Légale nouvelles
     directives
 - seq: 28
@@ -455,7 +455,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/28-centre-de-documentation-repertoire-mise-a-jour.md
   title_fr: Centre de Documentation — répertoire — mise à jour
 - seq: 29
   pubid: OIML Bulletin 1972-03-32
@@ -470,7 +470,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/29-reunions-prevues-en-1973-secretariats-rapporteurs.md
   title_fr: 'Réunions prévues en 1973 : Secrétariats-rapporteurs'
 - seq: 30
   pubid: OIML Bulletin 1972-03-33
@@ -485,7 +485,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/30-conseil-de-la-presidence.md
   title_fr: Conseil de la Présidence
 - seq: 31
   pubid: OIML Bulletin 1972-03-34
@@ -500,7 +500,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/31-comiteinternational-de-metrologie-legale.md
   title_fr: ComitéInternational de Métrologie Légale
 - seq: 32
   pubid: OIML Bulletin 1972-03-35
@@ -515,7 +515,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/32-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 33
   pubid: OIML Bulletin 1972-03-36
@@ -532,7 +532,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/33-metering-apparatus-and-tariffs-for-electricity-supply.md
   title_fr: Metering apparatus and Tariffs for Electricity Supply étude des rapports
     sur la Deuxième Conférence — 1972
 - seq: 34
@@ -548,7 +548,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/34-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 35
   pubid: OIML Bulletin 1972-03-39
@@ -564,7 +564,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/35-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l’Organisation Internationale de Métrologie Légale Membres
     actuels du Comité International de Métrologie Légale
 edge_cases:

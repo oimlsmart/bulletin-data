@@ -29,7 +29,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-recommandation-internationale-oiml-n-7-thermometres-medicaux.md
   title_fr: 'Recommandation internationale OIML n” 7: Thermomètres médicaux (à mercure,
     en verre, avec dispositif à maximum)'
 - seq: 2
@@ -48,7 +48,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-ordonnance-concernant-les-declarations-qui-valent-engagement.md
   title_fr: Ordonnance concernant les déclarations qui valent engagement dans le commerce
     des biens en quantités mesurables Loi Suisse
 - seq: 3
@@ -67,7 +67,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-examination-of-domestic-gas-meters-in-the-united-kingdom.md
 - seq: 4
   pubid: OIML Bulletin 1971-03-05
   slug: extrari-du-report-of-the-55th-national-conference-on-weights
@@ -84,7 +84,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-extrari-du-report-of-the-55th-national-conference-on-weights.md
   title_fr: Extrari du « Report of the 55th National Conference on 'Weights and Measures
     19/0 » — USA
 - seq: 5
@@ -101,7 +101,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-allocution-de-mr-aj-van-male-president-du-comite.md
   title_fr: Allocution de Mr AJ. van MALE, Président du Comité International de Métrologie
     Légale.
 - seq: 6
@@ -120,7 +120,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-note-sur-la-reunion-du-secretariat-rapporteur-compteurs-de.md
   title_fr: Note sur la réunion du Secrétariat-rapporteur « Compteurs de liquides
     autres que beau — Braunschweig - juin 1971.
 - seq: 7
@@ -136,7 +136,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-etudes-metrologiques-entreprises.md
   title_fr: Etudes métrologiques entreprises
 - seq: 8
   pubid: OIML Bulletin 1971-03-10
@@ -152,7 +152,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-etats-membres-de-1-organisgtion-internationale-de-metrologie.md
   title_fr: Etats-membres de 1'OrganisGtion internationale de Métrologie Légale Membres
     actuels du Comité International de Métrologie Légale
 edge_cases:

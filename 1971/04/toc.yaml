@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-recommandation-internationale-n-8-methode-etalon-de.md
   title_fr: 'Recommandation internationale n° 8: Méthode étalon de travail destinée
     à la Vérification des instruments de mesurage du degré d''humidité des grains
     Recommandation internationale n° 15 : Instruments de mesure de la masse à l’hectolitre
@@ -52,7 +52,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-onzieme-reunion-du-comite-international-de-metrologie-legale.md
   title_fr: Onzième réunion du Comité international de Métrologie Légale 1 et 2 octobre
     1971 — Paris
 - seq: 3
@@ -68,7 +68,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-compte-rendu-succinct.md
 - seq: 4
   pubid: OIML Bulletin 1971-04-05
   slug: calendrier-provisoire-des-reunions-oiml-en-1972
@@ -84,7 +84,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-calendrier-provisoire-des-reunions-oiml-en-1972.md
   title_fr: Calendrier provisoire des réunions OIML en 1972
 - seq: 5
   pubid: OIML Bulletin 1971-04-07
@@ -99,7 +99,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 6
   pubid: OIML Bulletin 1971-04-08
@@ -115,7 +115,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-etats-membres-de-organisation-internationale-de-metrologie.md
   title_fr: États-membres de ¡'Organisation Internationale de Métrologie Légale Membres
     actuels du Comité International de Métrologie Légale
 edge_cases:

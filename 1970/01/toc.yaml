@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-poids-cylindriques-belgique-de-1-gramme-a-10-kilogrammes.md
   title_fr: Poids cylindriques Belgique de 1 gramme à 10 kilogrammes (de la classe
     de précision moyenne)
 - seq: 2
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-poids-parallelepipediques-belgique-de-5-a-50-kilogrammes.md
   title_fr: Poids parallélépipédiques Belgique de 5 à 50 kilogrammes (de la classe
     de précision moyenne)
 - seq: 3
@@ -62,7 +62,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-reglementation-metrologique-r-f-d-allemagne-des.md
   title_fr: Réglementation métrologique R.F. d’Allemagne des instruments de pesage
     et France à fonctionnement non automatique et Commentaires relatifs à la détermination
     des erreurs des instruments de pesage à indication discontinue
