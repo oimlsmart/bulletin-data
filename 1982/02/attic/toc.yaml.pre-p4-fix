@@ -1,0 +1,336 @@
+schema_version: 1
+id: 1982-02
+pubid: OIML Bulletin 1982-02
+dir: 1982/02
+era: image
+volume: XXIII
+issue_number: '2'
+published: 1982-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1982-bulletin-87.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1982-02-01
+  slug: bref-compte-rendu-de-la-18e-reunion-du-comite
+  title: Bref compte rendu de la 18e réunion du Comité International de Métrologie
+    Légale
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 6
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Bref compte rendu de la 18e réunion du Comité International de Métrologie
+    Légale
+- seq: 2
+  pubid: OIML Bulletin 1982-02-02
+  slug: summary-of-the-18th-meeting-of-the-international-committee
+  title: Summary of the 18th meeting of the International Committee of Legal Metrology
+    (GIML)
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1982-02-03
+  slug: biml-previsions-des-travaux-des-secretariats-oiml-1982
+  title: BIML — Prévisions des travaux des Secrétariats OIML - 1982
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 4
+  source_url: null
+  file: null
+  title_fr: BIML — Prévisions des travaux des Secrétariats OIML - 1982
+- seq: 4
+  pubid: OIML Bulletin 1982-02-04
+  slug: biml-forecast-of-work-of-the-oiml-secretariats-1982
+  title: BIML — Forecast of work of the OIML Secretariats - 1982
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 13
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 3
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1982-02-05
+  slug: reunion-du-conseil-de-developpement-de-l-oiml-18
+  title: Réunion du Conseil de Développement de l’OIML 18
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 18
+    to: 19
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 6
+  source_url: null
+  file: null
+  title_fr: Réunion du Conseil de Développement de l’OIML 18
+- seq: 6
+  pubid: OIML Bulletin 1982-02-06
+  slug: meeting-of-the-oiml-development-council
+  title: Meeting of the OIML Development Council
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 20
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 5
+  source_url: null
+  file: null
+  title_en: Meeting of the OIML Development Council
+- seq: 7
+  pubid: OIML Bulletin 1982-02-07
+  slug: unesco-assistance-to-the-developing-countries-in-the-field
+  title: UNESCO — Assistance to the developing countries in the field of metrology
+    within UNESCO’s programme
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 22
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 8
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1982-02-08
+  slug: onudi-unido-activities-in-the-field-of-metrology-in-the
+  title: ONUDI — UNIDO activities in the field of metrology in the developing countries,
+    par A.G. EVSTAVIEV
+  authors:
+  - A.G. EVSTAVIEV
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 24
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 7
+  source_url: null
+  file: null
+  title_fr: ONUDI — UNIDO activities in the field of metrology in the developing countries,
+    par A.G. EVSTAVIEV
+- seq: 9
+  pubid: OIML Bulletin 1982-02-09
+  slug: commonwealth-science-council-metrology-for-developing
+  title: 'COMMONWEALTH SCIENCE COUNCIL •— Metrology for developing countries : A CSC
+    approach, par M.N.G.A. KHAN'
+  authors:
+  - M.N.G.A. KHAN
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 28
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'COMMONWEALTH SCIENCE COUNCIL •— Metrology for developing countries :
+    A CSC approach, par M.N.G.A. KHAN'
+- seq: 10
+  pubid: OIML Bulletin 1982-02-10
+  slug: imeko-the-contribution-of-imeko-to-the-application-of
+  title: IMEKO — The contribution of IMEKO to the application of science and technology
+    to development, par J. BOZICEVIC
+  authors:
+  - J. BOZICEVIC
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 37
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: IMEKO — The contribution of IMEKO to the application of science and technology
+    to development, par J. BOZICEVIC
+- seq: 11
+  pubid: OIML Bulletin 1982-02-12
+  slug: francais-vice-presidence-du-comite-membre-du-comite-nouveaux
+  title: 'FRANÇAIS : Vice-Présidence du Comité, Membre du Comité, Nouveaux Membres
+    Correspondants'
+  authors:
+  - République Fédérale d’Allemagne, France, Royaume-Uni
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 42
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'FRANÇAIS : Vice-Présidence du Comité, Membre du Comité, Nouveaux Membres
+    Correspondants'
+- seq: 12
+  pubid: OIML Bulletin 1982-02-13
+  slug: english-vice-presidency-of-the-committee-committee-member
+  title: 'ENGLISH : Vice-Presidency of the Committee, Committee Member, New Corresponding
+    Members, Federal Republic of Germany, France, United Kingdom, IMEKO'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 45
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1982-02-14
+  slug: reunions
+  title: Réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 47
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions
+- seq: 14
+  pubid: OIML Bulletin 1982-02-16
+  slug: centre-de-documentation-documents-recus-au-cours-du-2e
+  title: 'Centre de Documentation : Documents reçus au cours du 2e trimestre 1982'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 49
+    to: 55
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 2e trimestre 1982'
+- seq: 15
+  pubid: OIML Bulletin 1982-02-17
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations Internationales : Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 56
+    to: 58
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations Internationales : Liste complète à jour'
+- seq: 16
+  pubid: OIML Bulletin 1982-02-18
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 59
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 17
+  pubid: OIML Bulletin 1982-02-19
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 60
+    to: 65
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 4
+    fr_seq: 3
+    seqs:
+    - 3
+    - 4
+  - en_seq: 6
+    fr_seq: 5
+    seqs:
+    - 5
+    - 6
+  - en_seq: 7
+    fr_seq: 8
+    seqs:
+    - 7
+    - 8
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

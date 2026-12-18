@@ -1,0 +1,282 @@
+schema_version: 1
+id: 1992-02
+pubid: OIML Bulletin 1992-02
+dir: 1992/02
+era: image
+volume: XXXIII
+issue_number: '2'
+published: 1992-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1992-bulletin-127.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1992-02-01
+  slug: allemagne-development-and-tasks-of-ptb-by-h-g-gillar-and-m
+  title: ALLEMAGNE - Development and tasks of PTB, by H.G. GILLAR and M. KOCHSIEK
+    3
+  authors:
+  - H.G. GILLAR
+  - M. KOCHSIEK
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1992-02-02
+  slug: chine-development-of-the-capacitance-type-electronic-crane
+  title: CHINE - Development of the capacitance type electronic crane scale, by XU
+    PINGJUN
+  authors:
+  - XU PINGJUN
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 18
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1992-02-03
+  slug: chine-a-survey-of-the-progress-in-in-motion-rail
+  title: CHINE - A survey of the progress in In-motion rail-weighbridges, by WANG
+    JINGLIN
+  authors:
+  - WANG JINGLIN
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 24
+    to: 31
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1992-02-04
+  slug: inde-adjustment-of-standard-weights-ni-cr-alloy-by-electrode
+  title: INDE - Adjustment of standard weights (Ni-Cr alloy) by electrode position
+    of rhodium, by M.L. DAS and S.V. GUPTA
+  authors:
+  - M.L. DAS
+  - S.V. GUPTA
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 32
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1992-02-05
+  slug: wecc-international-inter-laboratory-comparisons-a-tool-for
+  title: WECC - International inter-laboratory comparisons - a tool for gaining mutual
+    confidence in calibration and test results, by K. BRINKMANN
+  authors:
+  - K. BRINKMANN
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 35
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1992-02-06
+  slug: biml-a-standardized-gravity-formula-by-a-thulin
+  title: BIML - A "standardized" gravity formula, by A. THULIN
+  authors:
+  - A. THULIN
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 45
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1992-02-07
+  slug: a-short-history-of-western-european-metrology
+  title: A short history of Western European Metrology Organizations, by Paul DEAN
+  authors:
+  - Paul DEAN
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 46
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1992-02-08
+  slug: euromet
+  title: EUROMET
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 48
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: EUROMET
+- seq: 9
+  pubid: OIML Bulletin 1992-02-09
+  slug: wecc
+  title: WECC
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 49
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: WECC
+- seq: 10
+  pubid: OIML Bulletin 1992-02-10
+  slug: welmec
+  title: WELMEC
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 50
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: WELMEC
+- seq: 11
+  pubid: OIML Bulletin 1992-02-12
+  slug: membres-du-ciml
+  title: Membres du CIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres du CIML
+- seq: 12
+  pubid: OIML Bulletin 1992-02-14
+  slug: publications
+  title: Publications
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages:
+    from: 52
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 13
+  pubid: OIML Bulletin 1992-02-15
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États membres de l'Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 60
+    to: 60
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États membres de l'Organisation Internationale de Métrologie Légale
+- seq: 14
+  pubid: OIML Bulletin 1992-02-16
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 61
+    to: 65
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1992-02-17
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 66
+    to: 69
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -77,7 +77,7 @@ articles:
   authors: []
   lang: fr
   section: informations
-  kind: news
+  kind: section
   pages:
     from: 33
     to: 33

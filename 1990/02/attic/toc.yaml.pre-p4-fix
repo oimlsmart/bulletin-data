@@ -1,0 +1,259 @@
+schema_version: 1
+id: 1990-02
+pubid: OIML Bulletin 1990-02
+dir: 1990/02
+era: image
+volume: XXXI
+issue_number: '2'
+published: 1990-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1990-bulletin-119.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1990-02-01
+  slug: portugal-la-metrologie-aujourd-hui-au-portugal-par-a-cruz
+  title: PORTUGAL — La métrologie aujourd’hui au Portugal, par A. CRUZ
+  authors:
+  - A. CRUZ
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 6
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: PORTUGAL — La métrologie aujourd’hui au Portugal, par A. CRUZ
+- seq: 2
+  pubid: OIML Bulletin 1990-02-02
+  slug: republique-federale-d-allemagne-planning-and-equipping
+  title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Planning and equipping laboratories for
+    electrical metrology, by H. BACHMAIR
+  authors:
+  - H. BACHMAIR
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1990-02-03
+  slug: republique-federale-d-allemagne-the-new-verification
+  title: REPUBLIQUE FEDERALE D’ALLEMAGNE — The new verification ordinance in the Federal
+    Republic of Germany — Obligations of the manufacturers and users of medical measuring
+    Instruments, by R. NINK
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1990-02-04
+  slug: laboratories-for-force-metrology-by-f-petik
+  title: Laboratories for force-metrology, by F. PETIK
+  authors:
+  - F. PETIK
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 29
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1990-02-05
+  slug: royaume-uni-manufacturing-load-ceils-consistently-to-meet
+  title: ROYAUME-UNI — Manufacturing load ceils consistently to meet OIML R 60 requirements,
+    by D. GREEN
+  authors:
+  - D. GREEN
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 39
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1990-02-07
+  slug: francais
+  title: Français
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 47
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Français
+- seq: 7
+  pubid: OIML Bulletin 1990-02-08
+  slug: english
+  title: English
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 48
+    to: 48
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1990-02-09
+  slug: workshop-on-medical-measuring-instruments-april-1991-f-r-g
+  title: Workshop on medical measuring instruments, April 1991, F.R.G
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 49
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1990-02-10
+  slug: quelques-evenements-a-venir-some-coming-events
+  title: Quelques événements à venir — Some coming events
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 50
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Quelques événements à venir — Some coming events
+- seq: 10
+  pubid: OIML Bulletin 1990-02-11
+  slug: reunions-oiml
+  title: Réunions OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions OIML
+- seq: 11
+  pubid: OIML Bulletin 1990-02-13
+  slug: publications-liste-completea-jour
+  title: Publications; Liste complèteà jour
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 52
+    to: 58
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Publications; Liste complèteà jour
+- seq: 12
+  pubid: OIML Bulletin 1990-02-14
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 59
+    to: 59
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 13
+  pubid: OIML Bulletin 1990-02-15
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 60
+    to: 64
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 14
+  pubid: OIML Bulletin 1990-02-16
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 65
+    to: 69
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -119,7 +119,7 @@ articles:
   authors: []
   lang: fr
   section: informations
-  kind: news
+  kind: section
   pages:
     from: 56
     to: 57
@@ -136,7 +136,7 @@ articles:
   authors: []
   lang: en
   section: informations
-  kind: news
+  kind: section
   pages:
     from: 58
     to: 60

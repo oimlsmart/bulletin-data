@@ -1,0 +1,265 @@
+schema_version: 1
+id: 1993-01
+pubid: OIML Bulletin 1993-01
+dir: 1993/01
+era: image
+volume: XXXIV
+issue_number: '1'
+published: 1993-01
+languages:
+- en
+- fr
+source_pdfs:
+- 1993-bulletin-130.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1993-01-01
+  slug: clean-air-measurement
+  title: CLEAN AIR MEASUREMENT
+  authors:
+  - INTERLAKEN, 28 SEPTEMBER-1 OCTOBER 1992
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1993-01-02
+  slug: allemagne-gas-analyzer-with-excellent-long-term-stability
+  title: ALLEMAGNE - Gas analyzer with excellent long-term stability for measurement
+    of exhaust gases from Otto engines and turbidity measuring equipment for Diesel
+    engines, by Dr. K. WENDT
+  authors:
+  - Dr. K. WENDT
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1993-01-03
+  slug: etats-unis-d-amerique-measurement-traceability-vs-legal
+  title: ÉTATS-UNIS D'AMÉRIQUE - Measurement traceability vs. legal traceability in
+    air quality measurements, by H. L. ROOK
+  authors:
+  - H. L. ROOK
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 15
+    to: 18
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ÉTATS-UNIS D'AMÉRIQUE - Measurement traceability vs. legal traceability
+    in air quality measurements, by H. L. ROOK
+- seq: 4
+  pubid: OIML Bulletin 1993-01-04
+  slug: suede-environmental-charge-on-nitrogen-oxide-emissions-the
+  title: SUÈDE - Environmental charge on nitrogen oxide emissions - the Swedish experience,
+    by R. SVEDBERG
+  authors:
+  - R. SVEDBERG
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 19
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: SUÈDE - Environmental charge on nitrogen oxide emissions - the Swedish
+    experience, by R. SVEDBERG
+- seq: 5
+  pubid: OIML Bulletin 1993-01-05
+  slug: suede-continuous-monitoring-systems-for-s02-and-nqx-emission
+  title: SUÈDE - Continuous monitoring systems for S02 and NQX emission control, by
+    Dr. G. NYQUIST
+  authors:
+  - Dr. G. NYQUIST
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 23
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1993-01-06
+  slug: autriche-a-universal-standard-verification-instrument-for
+  title: AUTRICHE - A universal standard verification instrument for sphygmomanometers,
+    by R. LEWISCH
+  authors:
+  - R. LEWISCH
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 28
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1993-01-07
+  slug: travaux-de-l-oiml
+  title: Travaux de l'OIML
+  authors:
+  - OIML Activities 1992-1993
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Travaux de l'OIML
+- seq: 8
+  pubid: OIML Bulletin 1993-01-08
+  slug: reunion-du-conseil-de-la-presidence-de-l-oiml
+  title: Réunion du Conseil de la Présidence de l'OIML
+  authors:
+  - OIML Presidential Council Meeting
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 47
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunion du Conseil de la Présidence de l'OIML
+- seq: 9
+  pubid: OIML Bulletin 1993-01-09
+  slug: welmec-holds-its-fifth-committee-meeting-in-brussels
+  title: WELMEC holds its fifth committee meeting in Brussels
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 51
+    to: 52
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 10
+  pubid: OIML Bulletin 1993-01-10
+  slug: information
+  title: INFORMATION
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 53
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: INFORMATION
+- seq: 11
+  pubid: OIML Bulletin 1993-01-12
+  slug: publications
+  title: Publications
+  authors: []
+  lang: en
+  section: documentation
+  kind: news
+  pages:
+    from: 54
+    to: 61
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 12
+  pubid: OIML Bulletin 1993-01-13
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États membres de l'Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 62
+    to: 62
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États membres de l'Organisation Internationale de Métrologie Légale
+- seq: 13
+  pubid: OIML Bulletin 1993-01-14
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 63
+    to: 67
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 14
+  pubid: OIML Bulletin 1993-01-15
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 68
+    to: 73
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

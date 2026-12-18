@@ -159,7 +159,7 @@ articles:
   authors: []
   lang: en
   section: null
-  kind: article
+  kind: section
   pages:
     from: 44
     to: 45
@@ -176,7 +176,7 @@ articles:
   authors: []
   lang: en
   section: documentation
-  kind: news
+  kind: section
   pages:
     from: 46
     to: 53

@@ -1,0 +1,184 @@
+schema_version: 1
+id: 1995-02
+pubid: OIML Bulletin 1995-02
+dir: 1995/02
+era: image
+volume: XXXVI
+issue_number: '2'
+published: 1995-04
+languages:
+- en
+- fr
+source_pdfs:
+- oiml-bulletin-april-1995.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1995-02-01
+  slug: technique
+  title: ■ technique
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ technique
+- seq: 2
+  pubid: OIML Bulletin 1995-02-02
+  slug: fabry-perot-correlation-photometer-for-gas-analysis-m
+  title: 'Fabry-Perot: Correlation photometer for gas analysis - M. Zochbauer'
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 5
+    to: 14
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1995-02-03
+  slug: kriss-high-pressure-gas-flow-standard-system
+  title: KRISS high pressure gas flow standard system
+  authors:
+  - D. Chi, K. Park
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 15
+    to: 20
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1995-02-04
+  slug: mobile-mass-comparator-for-verification-and-calibration-of
+  title: Mobile mass comparator for verification and calibration of weights - T. Myklebust
+  authors: []
+  lang: en
+  section: technique
+  kind: article
+  pages:
+    from: 21
+    to: 23
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1995-02-05
+  slug: evolutions
+  title: ■ evolutions
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1995-02-07
+  slug: oiml-long-term-policy-part-1-metrology
+  title: 'OIML long-term policy: Part 1 Metrology'
+  authors: []
+  lang: en
+  section: editorial
+  kind: editorial
+  pages:
+    from: 24
+    to: 25
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: 'OIML long-term policy: Part 1 Metrology'
+- seq: 7
+  pubid: OIML Bulletin 1995-02-08
+  slug: oiml-long-term-policy-part-3-oiml-strategy
+  title: 'OIML long-term policy: Part 3 OIML strategy'
+  authors: []
+  lang: en
+  section: editorial
+  kind: editorial
+  pages:
+    from: 26
+    to: 35
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1995-02-09
+  slug: asia-pacific-legal-metrology-forum-j-birch
+  title: Asia Pacific Legal Metrology Forum - J. Birch
+  authors: []
+  lang: en
+  section: editorial
+  kind: editorial
+  pages:
+    from: 36
+    to: 75
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1995-02-10
+  slug: update
+  title: ■ update
+  authors: []
+  lang: en
+  section: editorial
+  kind: editorial
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: ■ update
+- seq: 10
+  pubid: OIML Bulletin 1995-02-11
+  slug: oiml-annual-reports-for-1994-biml-report-on-1994
+  title: OIML Annual Reports for 1994 BIML report on 1994 activities OIML meetings
+    OIML Certificate System Liaison activities Calendar
+  authors: []
+  lang: en
+  section: editorial
+  kind: editorial
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles:
+  - seq: 6
+    title: 'OIML long-term policy: Part 1 Metrology'
+    continuation: false
+  - seq: 7
+    title: 'OIML long-term policy: Part 3 OIML strategy'
+    continuation: true
+  unnumbered_front_matter: true
+  supplements: []

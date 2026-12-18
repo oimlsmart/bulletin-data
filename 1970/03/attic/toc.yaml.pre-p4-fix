@@ -1,0 +1,292 @@
+schema_version: 1
+id: 1970-03
+pubid: OIML Bulletin 1970-03
+dir: 1970/03
+era: image
+volume: XI
+issue_number: '3'
+published: 1970-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1970-bulletin-41.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1970-03-01
+  slug: recommandation-internationale-n-4-fioles-jaugees-a-un
+  title: 'Recommandation internationale n° 4 : Fioles jaugées (à un trait) en verre,
+    « Le développement de la législation Néerlandaise en matière de Métrologie »'
+  authors:
+  - M. AJ. van MALE
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandation internationale n° 4 : Fioles jaugées (à un trait) en verre,
+    « Le développement de la législation Néerlandaise en matière de Métrologie »'
+- seq: 2
+  pubid: OIML Bulletin 1970-03-02
+  slug: directeur-en-chef-du-service-de-la-metrologie-des-pays-bas
+  title: Directeur en Chef du Service de la Métrologie des Pays-Bas
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Directeur en Chef du Service de la Métrologie des Pays-Bas
+- seq: 3
+  pubid: OIML Bulletin 1970-03-03
+  slug: loi-neerlandaise-portant-nouvelle-reglementation-en
+  title: Loi Néerlandaise portant nouvelle réglementation en matière de poids, de
+    mesures, d’instruments de pesage et d'instruments de mesurage.
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Loi Néerlandaise portant nouvelle réglementation en matière de poids,
+    de mesures, d’instruments de pesage et d'instruments de mesurage.
+- seq: 4
+  pubid: OIML Bulletin 1970-03-04
+  slug: activites-of-the-egyptien-organization-for-standardization
+  title: Activités of the Egyptien Organization for Standardization in the field of
+    Metrology
+  authors:
+  - le Dr A. GENEIDY
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1970-03-05
+  slug: importance-de-la-metrologie-dans-la-lutte-internationale
+  title: Importance de la Métrologie dans la lutte internationale contre la pollution
+    de l’air article de M. BOSAN, Membre monégasque du Comité International de Métrologie
+    Légale.
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Importance de la Métrologie dans la lutte internationale contre la pollution
+    de l’air article de M. BOSAN, Membre monégasque du Comité International de Métrologie
+    Légale.
+- seq: 6
+  pubid: OIML Bulletin 1970-03-06
+  slug: metrologie-algebrique-par-m-jacob-ancien-president-et-membre
+  title: Métrologie algébrique, par M. JACOB, ancien Président et Membre d'Honneur
+    du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Métrologie algébrique, par M. JACOB, ancien Président et Membre d'Honneur
+    du Comité International de Métrologie Légale
+- seq: 7
+  pubid: OIML Bulletin 1970-03-07
+  slug: bibliographie
+  title: BIBLIOGRAPHIE
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: BIBLIOGRAPHIE
+- seq: 8
+  pubid: OIML Bulletin 1970-03-08
+  slug: bureau-international-des-poids-et-mesures
+  title: Bureau international des Poids et Mesures.
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Bureau international des Poids et Mesures.
+- seq: 9
+  pubid: OIML Bulletin 1970-03-09
+  slug: le-systeme-international-d-unites
+  title: Le Système International d’Unités.
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Le Système International d’Unités.
+- seq: 10
+  pubid: OIML Bulletin 1970-03-10
+  slug: p-t-b-prufregein-regles-pour-la-verification-rep-fed-d
+  title: P.T.B. Prüfregein — Règles pour la vérification (Rép, Féd. d’Allemagne)
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: P.T.B. Prüfregein — Règles pour la vérification (Rép, Féd. d’Allemagne)
+- seq: 11
+  pubid: OIML Bulletin 1970-03-11
+  slug: instructions-pour-ia-verification-de-certains-instruments-de
+  title: Instructions pour ia vérification de certains instruments de mesurage (Roumanie).
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Instructions pour ia vérification de certains instruments de mesurage
+    (Roumanie).
+- seq: 12
+  pubid: OIML Bulletin 1970-03-13
+  slug: comparaisons-des-etalons-de-resistance-electrique-au
+  title: Comparaisons des étalons de résistance électrique au National Bureau of Standards
+    (U.S.A.)..
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Comparaisons des étalons de résistance électrique au National Bureau of
+    Standards (U.S.A.)..
+- seq: 13
+  pubid: OIML Bulletin 1970-03-14
+  slug: cooperation-franco-sovietique-normalisation-et-metrologie
+  title: Coopération franco-soviétique — Normalisation et Métrologie (informations
+    transmises par M. JACOB, Belgique).
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Coopération franco-soviétique — Normalisation et Métrologie (informations
+    transmises par M. JACOB, Belgique).
+- seq: 14
+  pubid: OIML Bulletin 1970-03-15
+  slug: distinction-honorifique-m-s-abbott-royaume-uni
+  title: Distinction honorifique (M. S. ABBOTT, Royaume-Uni)
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 15
+  pubid: OIML Bulletin 1970-03-16
+  slug: calendrier-des-reunions-o-i-m-l-prevues-pour-1971
+  title: Calendrier des réunions O.I.M.L. prévues pour 1971
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Calendrier des réunions O.I.M.L. prévues pour 1971
+- seq: 16
+  pubid: OIML Bulletin 1970-03-17
+  slug: documentation-etudes-metrologiques-entreprises
+  title: DOCUMENTATION Etudes métrologiques entreprises
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: DOCUMENTATION Etudes métrologiques entreprises
+- seq: 17
+  pubid: OIML Bulletin 1970-03-18
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats-membres de l'Organisation Internationale de Métrologie Léga
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats-membres de l'Organisation Internationale de Métrologie Léga
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

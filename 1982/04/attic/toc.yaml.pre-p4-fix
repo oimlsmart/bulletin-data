@@ -1,0 +1,231 @@
+schema_version: 1
+id: 1982-04
+pubid: OIML Bulletin 1982-04
+dir: 1982/04
+era: image
+volume: XXIII
+issue_number: '4'
+published: 1982-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1982-bulletin-89.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1982-04-01
+  slug: republique-federale-d-allemagne-experience-gained-in-the
+  title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Experience gained in the inspection of
+    prepackages, par W. GÔGGE
+  authors:
+  - W. GÖGGE
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: REPUBLIQUE FEDERALE D’ALLEMAGNE — Experience gained in the inspection
+    of prepackages, par W. GÔGGE
+- seq: 2
+  pubid: OIML Bulletin 1982-04-02
+  slug: danemark-legal-metrology-in-denmark-1683-1982
+  title: DANEMARK — Legal metrology in Denmark 1683-1982
+  authors:
+  - H. BLICHFELDT
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 13
+    to: 21
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: DANEMARK — Legal metrology in Denmark 1683-1982
+- seq: 3
+  pubid: OIML Bulletin 1982-04-03
+  slug: roumanie-deadweight-standard-machines-for-static-torque
+  title: ROUMANIE — Deadweight standard machines for static torque moment reproduction,
+    par V. LAMBERT et N. FÎNTÎNARU
+  authors:
+  - V. LAMBERT et N. FİNTİNARU
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 22
+    to: 34
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ROUMANIE — Deadweight standard machines for static torque moment reproduction,
+    par V. LAMBERT et N. FÎNTÎNARU
+- seq: 4
+  pubid: OIML Bulletin 1982-04-04
+  slug: enseignement-de-la-metrologie-litterature
+  title: ENSEIGNEMENT DE LA METROLOGIE — Littérature
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 35
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ENSEIGNEMENT DE LA METROLOGIE — Littérature
+- seq: 5
+  pubid: OIML Bulletin 1982-04-05
+  slug: metrology-education-literature
+  title: METROLOGY EDUCATION — Literature
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 36
+    to: 36
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: METROLOGY EDUCATION — Literature
+- seq: 6
+  pubid: OIML Bulletin 1982-04-07
+  slug: seminar-on-precision-measuring-instruments-in-engineering
+  title: Seminar on precision measuring instruments in engineering industries — ECE
+    (United Nations)
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 37
+    to: 39
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 7
+  pubid: OIML Bulletin 1982-04-08
+  slug: metrology-research-organised-by-the-commission-of-the
+  title: Metrology research organised by the Commission of the European Community
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 40
+    to: 41
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1982-04-09
+  slug: reunions
+  title: Réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 42
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions
+- seq: 9
+  pubid: OIML Bulletin 1982-04-11
+  slug: centre-de-documentation-documents-recus-au-cours-du-4e
+  title: 'Centre de Documentation : Documents reçus au cours du 4e trimestre 1982'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 43
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 4e trimestre 1982'
+- seq: 10
+  pubid: OIML Bulletin 1982-04-12
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations Internationales: Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 47
+    to: 49
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations Internationales: Liste complète à jour'
+- seq: 11
+  pubid: OIML Bulletin 1982-04-13
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 50
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 12
+  pubid: OIML Bulletin 1982-04-14
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité international de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 51
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité international de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

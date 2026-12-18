@@ -13,6 +13,22 @@ source_pdfs:
 - oiml-bulletin-april-1995.pdf
 toc_source: relaton-oracle+ocr
 articles:
+- seq: 0
+  pubid: OIML Bulletin 1995-02-06
+  slug: editorial
+  title: Editorial
+  authors: []
+  lang: en
+  section: editorial
+  kind: editorial
+  pages:
+    from: 4
+    to: 4
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
 - seq: 1
   pubid: OIML Bulletin 1995-02-01
   slug: technique

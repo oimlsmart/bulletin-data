@@ -1,0 +1,348 @@
+schema_version: 1
+id: 1989-04
+pubid: OIML Bulletin 1989-04
+dir: 1989/04
+era: image
+volume: XXX
+issue_number: '4'
+published: 1989-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1989-bulletin-117.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1989-04-01
+  slug: cipm-ciml-ceremonie-commemorative-de-la-creation-du
+  title: CIPM - CIML Cérémonie commémorative de la création du Système Métrique
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 3
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: CIPM - CIML Cérémonie commémorative de la création du Système Métrique
+- seq: 2
+  pubid: OIML Bulletin 1989-04-02
+  slug: seminaire-de-l-oiml-sur-la-planification-de-laboratoires
+  title: Séminaire de l’OIML sur la planification de laboratoires de métrologie et
+    d’essais et Réunion du Conseil de Développement de l’OIML
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 4
+    to: 6
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 3
+  source_url: null
+  file: null
+  title_fr: Séminaire de l’OIML sur la planification de laboratoires de métrologie
+    et d’essais et Réunion du Conseil de Développement de l’OIML
+- seq: 3
+  pubid: OIML Bulletin 1989-04-03
+  slug: oiml-seminar-on-planning-and-equipping-metrology-and-testing
+  title: OIML Seminar on planning and equipping metrology and testing laboratories
+    and Meeting of OIML Development Council
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 7
+    to: 9
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 2
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1989-04-04
+  slug: unido-activities-of-unido-in-the-field-of-metrology-and
+  title: UNIDO — Activities of UNIDO in the field of metrology and quality assurance,
+    by M.H.A. HA'MDY
+  authors:
+  - M.H.A. HAMDY
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 10
+    to: 12
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 5
+  pubid: OIML Bulletin 1989-04-05
+  slug: efta-intercomparison-tests-of-electronic-non-automatic
+  title: EFTA — Intercomparison tests of electronic non-automatic weighing instruments
+    according to OIML R 76, by H. KÂLLGREN and R. OH LON
+  authors:
+  - H. KÄLLGREN
+  - R. OHLON
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 13
+    to: 15
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 6
+  pubid: OIML Bulletin 1989-04-06
+  slug: republique-federale-d-allemagne-planning-and-experience-of-a
+  title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Planning and experience of a regional metrology
+    laboratory, by W. GOGGE
+  authors:
+  - W. GOGGE
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 16
+    to: 22
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: REPUBLIQUE FEDERALE D’ALLEMAGNE — Planning and experience of a regional
+    metrology laboratory, by W. GOGGE
+- seq: 7
+  pubid: OIML Bulletin 1989-04-07
+  slug: republique-de-coree-in-situ-direct-determination-of-air
+  title: REPUBLIQUE DE COREE — In situ direct determination of air density using Pt-lr
+    and stainless steel kilogram standards
+  authors:
+  - J.Y. DO
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 23
+    to: 27
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 8
+  pubid: OIML Bulletin 1989-04-08
+  slug: etats-unis-d-amerique-the-thermometry-standards-laboratory
+  title: ETATS-UNIS D’AMERIQUE — The thermometry standards laboratory, by H.E. SOSTMANN
+  authors:
+  - H.E. SOSTMANN
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 28
+    to: 37
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ETATS-UNIS D’AMERIQUE — The thermometry standards laboratory, by H.E.
+    SOSTMANN
+- seq: 9
+  pubid: OIML Bulletin 1989-04-09
+  slug: suisse-a-special-weight-set-for-the-determination-of-oiml
+  title: SUISSE — A special weight set for the determination of OIML weight sets and
+    its use, by J.-G. ULRICH
+  authors:
+  - J.-G. ULRICH
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 38
+    to: 45
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: SUISSE — A special weight set for the determination of OIML weight sets
+    and its use, by J.-G. ULRICH
+- seq: 10
+  pubid: OIML Bulletin 1989-04-10
+  slug: cooperations-metrologiques-en-europe-suite
+  title: Coopérations métrologiques en Europe [suite)
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 46
+    to: 47
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Coopérations métrologiques en Europe [suite)
+- seq: 11
+  pubid: OIML Bulletin 1989-04-11
+  slug: metrological-cooperation-in-europe-continued
+  title: Metrological cooperation in Europe (continued) .
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 48
+    to: 48
+  pdf_pages: null
+  series_continuation: true
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_en: Metrological cooperation in Europe (continued) .
+- seq: 12
+  pubid: OIML Bulletin 1989-04-13
+  slug: francais
+  title: Français
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 49
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Français
+- seq: 13
+  pubid: OIML Bulletin 1989-04-14
+  slug: english
+  title: English
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 52
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 14
+  pubid: OIML Bulletin 1989-04-15
+  slug: reunions-oiml
+  title: Réunions OIML
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 54
+    to: 54
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions OIML
+- seq: 15
+  pubid: OIML Bulletin 1989-04-17
+  slug: publications-liste-completea-jour
+  title: 'Publications: Liste complèteà jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 55
+    to: 61
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Publications: Liste complèteà jour'
+- seq: 16
+  pubid: OIML Bulletin 1989-04-18
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l’Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 62
+    to: 62
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
+- seq: 17
+  pubid: OIML Bulletin 1989-04-19
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 63
+    to: 67
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+- seq: 18
+  pubid: OIML Bulletin 1989-04-20
+  slug: adresses-des-services-des-membres-correspondants
+  title: Adresses des Services des Membres Correspondants
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 68
+    to: 73
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Adresses des Services des Membres Correspondants
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs:
+  - en_seq: 3
+    fr_seq: 2
+    seqs:
+    - 2
+    - 3
+  serialized_articles:
+  - seq: 11
+    title: Metrological cooperation in Europe (continued) .
+    continuation: true
+  unnumbered_front_matter: true
+  supplements: []
