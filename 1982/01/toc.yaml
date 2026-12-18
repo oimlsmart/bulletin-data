@@ -154,7 +154,7 @@ articles:
   authors: []
   lang: fr
   section: informations
-  kind: news
+  kind: section
   pages:
     from: 38
     to: 39

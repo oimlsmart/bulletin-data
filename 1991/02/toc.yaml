@@ -127,7 +127,7 @@ articles:
   authors: []
   lang: en
   section: documentation
-  kind: news
+  kind: section
   pages:
     from: 44
     to: 50

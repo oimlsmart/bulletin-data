@@ -10,235 +10,211 @@ languages:
 - en
 source_pdfs:
 - oiml_bulletin_july_1999.pdf
-toc_source: ocr-serial-scan
+toc_source: pdf-embedded
 articles:
 - seq: 1
   pubid: OIML Bulletin 1999-03-01
   slug: editorial
   title: Editorial
-  authors: []
+  authors:
+  - BIML
   lang: en
-  section: null
+  section: editorial
   kind: editorial
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 4
+    to: 4
+  pdf_pages:
+    from: 0
+    to: 0
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-editorial.md
 - seq: 2
   pubid: OIML Bulletin 1999-03-02
   slug: type-testing-facilities-for-load-cells-in-the-netherlands
   title: Type testing facilities for load cells in The Netherlands
-  authors: []
+  authors:
+  - Kees van Willenswaard
   lang: en
-  section: null
+  section: technique
   kind: article
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 5
+    to: 11
+  pdf_pages:
+    from: 1
+    to: 7
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-type-testing-facilities-for-load-cells-in-the-netherlands.md
 - seq: 3
   pubid: OIML Bulletin 1999-03-03
-  slug: qualifying-measuring-instruments-based-on-the-quadratic
-  title: Qualifying measuring instruments based on the quadratic approach of the Guide
-    to the Expression of Uncertainty in Measurement
+  slug: statistical-qualification-of-measuring-instruments
+  title: Statistical qualification of measuring instruments
   authors: []
   lang: en
-  section: null
+  section: technique
   kind: article
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 12
+    to: 15
+  pdf_pages:
+    from: 8
+    to: 11
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-statistical-qualification-of-measuring-instruments.md
 - seq: 4
   pubid: OIML Bulletin 1999-03-04
-  slug: technological-developments
-  title: TECHNOLOGICAL DEVELOPMENTS
-  authors: []
-  lang: en
-  section: null
-  kind: article
-  pages: null
-  pdf_pages: null
-  series_continuation: false
-  bilingual_pair: null
-  source_url: null
-  file: null
-- seq: 5
-  pubid: OIML Bulletin 1999-03-05
   slug: security-of-computerized-instruments
   title: Security of computerized instruments
   authors: []
   lang: en
-  section: null
+  section: evolutions
   kind: article
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 16
+    to: 23
+  pdf_pages:
+    from: 12
+    to: 19
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-security-of-computerized-instruments.md
+- seq: 5
+  pubid: OIML Bulletin 1999-03-05
+  slug: training-in-legal-metrology-aplmf
+  title: Training in legal metrology (APLMF)
+  authors: []
+  lang: en
+  section: evolutions
+  kind: article
+  pages:
+    from: 24
+    to: 27
+  pdf_pages:
+    from: 20
+    to: 23
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/05-training-in-legal-metrology-aplmf.md
 - seq: 6
   pubid: OIML Bulletin 1999-03-06
-  slug: a-legal-metrology-training-program-in-the-asia-pacific
-  title: A legal metrology training program in the Asia-Pacific Region
-  authors: []
-  lang: en
-  section: null
-  kind: article
-  pages: null
-  pdf_pages: null
-  series_continuation: false
-  bilingual_pair: null
-  source_url: null
-  file: null
-- seq: 7
-  pubid: OIML Bulletin 1999-03-07
-  slug: metrological-infrastructures
-  title: METROLOGICAL INFRASTRUCTURES
-  authors: []
-  lang: en
-  section: null
-  kind: article
-  pages: null
-  pdf_pages: null
-  series_continuation: false
-  bilingual_pair: null
-  source_url: null
-  file: null
-- seq: 8
-  pubid: OIML Bulletin 1999-03-08
   slug: 75-years-of-trade-metrology-in-south-africa
   title: 75 Years of Trade Metrology in South Africa
-  authors: []
+  authors:
+  - Stuart Carstens
   lang: en
-  section: null
+  section: evolutions
   kind: article
-  pages: null
-  pdf_pages: null
+  pages:
+    from: 28
+    to: 33
+  pdf_pages:
+    from: 24
+    to: 29
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-75-years-of-trade-metrology-in-south-africa.md
+- seq: 7
+  pubid: OIML Bulletin 1999-03-07
+  slug: oiml-tc-13-measuring-instruments-for-acoustics-and-vibration
+  title: 'OIML TC 13: Measuring instruments for acoustics and vibration (Frankfurt,
+    5 March 1999)'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 34
+    to: 36
+  pdf_pages:
+    from: 30
+    to: 32
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/07-oiml-tc-13-measuring-instruments-for-acoustics-and-vibration.md
+- seq: 8
+  pubid: OIML Bulletin 1999-03-08
+  slug: coomet-9th-committee-meeting-moscow-12-13-may-1999
+  title: 'COOMET: 9th Committee Meeting (Moscow, 12–13 May 1999)'
+  authors: []
+  lang: en
+  section: update
+  kind: news
+  pages:
+    from: 37
+    to: 42
+  pdf_pages:
+    from: 33
+    to: 38
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: articles/08-coomet-9th-committee-meeting-moscow-12-13-may-1999.md
 - seq: 9
   pubid: OIML Bulletin 1999-03-09
-  slug: excerpts-from-the-speech-given-at-the-banquet-by-mr-g
-  title: Excerpts from the speech given at the banquet by Mr. G. Faber, CIML President
+  slug: oiml-certificate-system-certificates-registered-1999-02-1999
+  title: 'OIML Certificate System: Certificates registered 1999.02–1999.04'
   authors: []
   lang: en
-  section: null
-  kind: article
-  pages: null
-  pdf_pages: null
+  section: update
+  kind: news
+  pages:
+    from: 43
+    to: 46
+  pdf_pages:
+    from: 39
+    to: 42
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-oiml-certificate-system-certificates-registered-1999-02-1999.md
 - seq: 10
   pubid: OIML Bulletin 1999-03-10
-  slug: 9th-coomet-committee-meeting-12-13-may-1999-moscow
-  title: 9th COOMET Committee Meeting 12-13 May 1999, Moscow
-  authors: []
+  slug: biml-annual-report-the-role-and-responsibilities-of-the-oiml
+  title: BIML Annual Report / The Role and Responsibilities of the OIML
+  authors:
+  - Knut Birkeland
   lang: en
-  section: null
-  kind: article
-  pages: null
-  pdf_pages: null
+  section: update
+  kind: news
+  pages:
+    from: 47
+    to: 51
+  pdf_pages:
+    from: 43
+    to: 47
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-biml-annual-report-the-role-and-responsibilities-of-the-oiml.md
 - seq: 11
   pubid: OIML Bulletin 1999-03-11
-  slug: coomet-activity-in-the-period-between-meetings-and-tasks
-  title: COOMET activity in the period between meetings and tasks relating to the
-    increase in the effectiveness of cooperation
+  slug: new-oiml-publications-announcements-and-directories
+  title: New OIML Publications, Announcements and Directories
   authors: []
   lang: en
-  section: null
-  kind: article
-  pages: null
-  pdf_pages: null
+  section: update
+  kind: news
+  pages:
+    from: 52
+    to: 55
+  pdf_pages:
+    from: 48
+    to: 51
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
-- seq: 12
-  pubid: OIML Bulletin 1999-03-12
-  slug: dam-workshop-on-checking-the-net-content-in-prepackages
-  title: DAM Workshop on Checking the net content in prepackages
-  authors: []
-  lang: en
-  section: null
-  kind: article
-  pages: null
-  pdf_pages: null
-  series_continuation: false
-  bilingual_pair: null
-  source_url: null
-  file: null
-- seq: 13
-  pubid: OIML Bulletin 1999-03-13
-  slug: april-22-30-1999-munich-germany
-  title: April 22-30,1999 Munich, Germany
-  authors: []
-  lang: en
-  section: null
-  kind: article
-  pages: null
-  pdf_pages: null
-  series_continuation: false
-  bilingual_pair: null
-  source_url: null
-  file: null
-- seq: 14
-  pubid: OIML Bulletin 1999-03-14
-  slug: new-oiml-publication
-  title: New OIML Publication
-  authors: []
-  lang: en
-  section: null
-  kind: article
-  pages: null
-  pdf_pages: null
-  series_continuation: false
-  bilingual_pair: null
-  source_url: null
-  file: null
-- seq: 15
-  pubid: OIML Bulletin 1999-03-15
-  slug: international-conference-on-metrology-trends-and
-  title: International Conference on Metrology - Trends and Applications in Calibration
-    and Testing Laboratories
-  authors: []
-  lang: en
-  section: null
-  kind: article
-  pages: null
-  pdf_pages: null
-  series_continuation: false
-  bilingual_pair: null
-  source_url: null
-  file: null
-- seq: 16
-  pubid: OIML Bulletin 1999-03-16
-  slug: the-oiml-is-pleased-to-welcome-the-following-new-ciml
-  title: 'The OIML is pleased to welcome the following new CIML Members for:'
-  authors: []
-  lang: en
-  section: null
-  kind: article
-  pages: null
-  pdf_pages: null
-  series_continuation: false
-  bilingual_pair: null
-  source_url: null
-  file: null
+  file: articles/11-new-oiml-publications-announcements-and-directories.md
 edge_cases:
   multi_article_pages: []
   bilingual_pairs: []

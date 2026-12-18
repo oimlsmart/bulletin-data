@@ -1,0 +1,295 @@
+schema_version: 1
+id: 1983-03
+pubid: OIML Bulletin 1983-03
+dir: 1983/03
+era: image
+volume: XXIV
+issue_number: '3'
+published: 1983-07
+languages:
+- en
+- fr
+source_pdfs:
+- 1983-bulletin-92.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1983-03-01
+  slug: avertissement
+  title: Avertissement
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 2
+    to: 2
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 2
+  pubid: OIML Bulletin 1983-03-02
+  slug: republique-federale-d-allemagne-electrical-clinical
+  title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Electrical clinical thermometers
+  authors:
+  - H
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 3
+    to: 10
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 3
+  pubid: OIML Bulletin 1983-03-03
+  slug: republique-democratique-allemande-dynamische-eigenschaften
+  title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — Dynamische Eigenschaften von Medizinischen
+    Quecksilberglasthermometern mit Maximumvorrichtung, par G.M. KESSLER
+  authors:
+  - G.M. KESSLER
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 11
+    to: 17
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — Dynamische Eigenschaften von Medizinischen
+    Quecksilberglasthermometern mit Maximumvorrichtung, par G.M. KESSLER
+- seq: 4
+  pubid: OIML Bulletin 1983-03-04
+  slug: pays-bas-disposable-clinical-thermometers-par-g-j-c-nipper
+  title: PAYS-BAS — Disposable clinical thermometers,par G.J.C. NIPPER
+  authors:
+  - G.J.C. NIPPER
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 18
+    to: 28
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: PAYS-BAS — Disposable clinical thermometers,par G.J.C. NIPPER
+- seq: 5
+  pubid: OIML Bulletin 1983-03-05
+  slug: roumanie-a-general-classification-of-the-methods-of
+  title: ROUMANIE — A general classification of the methods of measurement, par A.
+    MILLEA
+  authors:
+  - A. MILLEA
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 29
+    to: 35
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: ROUMANIE — A general classification of the methods of measurement, par
+    A. MILLEA
+- seq: 6
+  pubid: OIML Bulletin 1983-03-06
+  slug: metrologie-historique-legal-metrology-in-denmark-1283-1683
+  title: METROLOGIE HISTORIQUE — Legal metrology in Denmark 1283-1683, par A. HAEGSTAD
+  authors:
+  - A. HAEGSTAD
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 36
+    to: 38
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: METROLOGIE HISTORIQUE — Legal metrology in Denmark 1283-1683, par A. HAEGSTAD
+- seq: 7
+  pubid: OIML Bulletin 1983-03-07
+  slug: biml-retentissement-des-activites-de-i-oiml-dans-la-presse
+  title: BIML — Retentissement des activités de I’OIML dans la presse technique
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages:
+    from: 39
+    to: 40
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 8
+  source_url: null
+  file: null
+  title_fr: BIML — Retentissement des activités de I’OIML dans la presse technique
+- seq: 8
+  pubid: OIML Bulletin 1983-03-08
+  slug: biml-echoes-of-oiml-activities-in-the-technical-press
+  title: BIML — Echoes of OIML activities in the technical press
+  authors: []
+  lang: en
+  section: null
+  kind: article
+  pages:
+    from: 41
+    to: 42
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 7
+  source_url: null
+  file: null
+- seq: 9
+  pubid: OIML Bulletin 1983-03-10
+  slug: francais-republique-federale-d-allemagne-litterature
+  title: 'FRANÇAIS : République Fédérale d''Allemagne — Littérature'
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 43
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 10
+  source_url: null
+  file: null
+  title_fr: 'FRANÇAIS : République Fédérale d''Allemagne — Littérature'
+- seq: 10
+  pubid: OIML Bulletin 1983-03-11
+  slug: english-federal-republic-of-germany-literature
+  title: 'ENGLISH : Federal Republic of Germany — Literature'
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages:
+    from: 43
+    to: 43
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: 9
+  source_url: null
+  file: null
+- seq: 11
+  pubid: OIML Bulletin 1983-03-12
+  slug: reunions
+  title: Réunions
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 44
+    to: 44
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Réunions
+- seq: 12
+  pubid: OIML Bulletin 1983-03-14
+  slug: centre-de-documentation-documents-recus-au-cours-du-3e
+  title: 'Centre de Documentation : Documents reçus au cours du 3e trimestre 1983'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 45
+    to: 46
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Centre de Documentation : Documents reçus au cours du 3e trimestre 1983'
+- seq: 13
+  pubid: OIML Bulletin 1983-03-15
+  slug: recommandations-internationales-liste-complete-a-jour
+  title: 'Recommandations Internationales : Liste complète à jour'
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages:
+    from: 47
+    to: 50
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandations Internationales : Liste complète à jour'
+- seq: 14
+  pubid: OIML Bulletin 1983-03-16
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: Etats membres de l'Organisation Internationale de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 51
+    to: 51
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Etats membres de l'Organisation Internationale de Métrologie Légale
+- seq: 15
+  pubid: OIML Bulletin 1983-03-17
+  slug: membres-actuels-du-comite-international-de-metrologie-legale
+  title: Membres actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages:
+    from: 52
+    to: 57
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Membres actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages:
+  - page: 43
+    seqs:
+    - 9
+    - 10
+  bilingual_pairs:
+  - en_seq: 8
+    fr_seq: 7
+    seqs:
+    - 7
+    - 8
+  - en_seq: 10
+    fr_seq: 9
+    seqs:
+    - 9
+    - 10
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

@@ -261,7 +261,7 @@ articles:
   authors: []
   lang: fr
   section: informations
-  kind: news
+  kind: section
   pages: null
   pdf_pages: null
   series_continuation: false

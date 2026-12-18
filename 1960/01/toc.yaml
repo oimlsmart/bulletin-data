@@ -31,7 +31,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-l-organisation-internationale-de-metrologie-legale.md
   title_fr: L'Organisation Internationale de Métrologie Légale
 - seq: 2
   pubid: OIML Bulletin 1960-01-02
@@ -44,12 +44,12 @@ articles:
   kind: article
   pages:
     from: 13
-    to: 23
+    to: 16
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-le-service-sovietique-de-metrologie-legale.md
   title_fr: Le Service Soviétique de Métrologie Légale
 - seq: 3
   pubid: OIML Bulletin 1960-01-03
@@ -62,13 +62,13 @@ articles:
   section: null
   kind: article
   pages:
-    from: 24
+    from: 17
     to: 32
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-des-grandeurs-et-unites-de-mesure-notes-posthumes-de-z.md
   title_fr: Des Grandeurs et Unités de mesure, Notes posthumes de Z. RAUSZER (Pologne
     Projet de Décret relatif aux Unités de mesure et au contrôle des Instruments de
     mesure, Service des Instruments de mesure (France)
@@ -89,7 +89,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-motorisation-des-services-de-metrologie-legale-bureau-de.md
   title_fr: Motorisation des Services de Métrologie légale. — Bureau de Vérification
     ambulant
 - seq: 5
@@ -108,7 +108,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-creation-d-un-centre-de-documentation-par-microfiches.md
   title_fr: Création d’un Centre de Documentation par microfiches
 - seq: 6
   pubid: OIML Bulletin 1960-01-07
@@ -126,7 +126,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-travaux-de-l-organisation-internationale-de-metrologie.md
   title_fr: Travaux de l'Organisation Internationale de Métrologie Légale
 - seq: 7
   pubid: OIML Bulletin 1960-01-08
@@ -144,7 +144,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-Membres de l’Organisation Internationale de Métrologie Légale
 - seq: 8
   pubid: OIML Bulletin 1960-01-09
@@ -156,12 +156,12 @@ articles:
   kind: news
   pages:
     from: 52
-    to: 52
+    to: 56
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-membres-du-comite-international-de-metrologie-legale.md
   title_fr: Membres du Comité International de Métrologie Légale
 - seq: 9
   pubid: OIML Bulletin 1960-01-10
@@ -172,12 +172,14 @@ articles:
   lang: fr
   section: documentation
   kind: news
-  pages: null
+  pages:
+    from: 7
+    to: 15
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-importance-d-un-laboratoire-national-de-metrologie-legale.md
   title_fr: Importance d'un Laboratoire national de Métrologie légale
 - seq: 10
   pubid: OIML Bulletin 1960-01-11
@@ -188,12 +190,14 @@ articles:
   lang: fr
   section: documentation
   kind: news
-  pages: null
+  pages:
+    from: 16
+    to: 16
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-nomination-election-de-m-le-professeur-r-vieweg-membre-du.md
   title_fr: Nomination. — Élection de M. le professeur R. VIEWEG, Membre du Comité
     international de Métrologie légale, à la présidence du Comité international des
     Poids et Mesures
@@ -205,12 +209,14 @@ articles:
   lang: fr
   section: documentation
   kind: news
-  pages: null
+  pages:
+    from: 17
+    to: 21
   pdf_pages: null
   series_continuation: true
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-des-grandeurs-et-unites-de-mesure-suite.md
   title_fr: Des Grandeurs et Unités de mesure (suite),
 - seq: 12
   pubid: OIML Bulletin 1960-01-13
@@ -222,12 +228,12 @@ articles:
   kind: news
   pages:
     from: 17
-    to: 32
+    to: 21
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-notes-posthumes-de-z-rauszer-pologne.md
 - seq: 13
   pubid: OIML Bulletin 1960-01-14
   slug: projet-de-decret-relatif-aux-unites-de-mesure-et-au-controle
@@ -237,12 +243,14 @@ articles:
   lang: fr
   section: documentation
   kind: news
-  pages: null
+  pages:
+    from: 22
+    to: 28
   pdf_pages: null
   series_continuation: true
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-projet-de-decret-relatif-aux-unites-de-mesure-et-au-controle.md
   title_fr: Projet de Décret relatif aux Unités de mesure et au contrôle des instruments
     de mesure (suite et fin),
 - seq: 14
@@ -253,12 +261,14 @@ articles:
   lang: fr
   section: documentation
   kind: news
-  pages: null
+  pages:
+    from: 22
+    to: 28
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-service-des-instruments-de-mesure-france.md
   title_fr: Service des Instruments de mesure (France)
 - seq: 15
   pubid: OIML Bulletin 1960-01-16
@@ -268,12 +278,14 @@ articles:
   lang: fr
   section: documentation
   kind: news
-  pages: null
+  pages:
+    from: 29
+    to: 29
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-mouvelle-definition-du-metre.md
   title_fr: Mouvelle définition du “ Mètre "
 - seq: 16
   pubid: OIML Bulletin 1960-01-17
@@ -286,13 +298,13 @@ articles:
   section: documentation
   kind: news
   pages:
-    from: 33
-    to: 33
+    from: 30
+    to: 34
   pdf_pages: null
   series_continuation: true
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-motorisation-des-services-de-metrologie-legale-bureau-de.md
   title_fr: Motorisation des Services de Métrologie légale. — Bureau de Vérification
     ambulant (suite et fin)
 - seq: 17
@@ -306,13 +318,13 @@ articles:
   section: informations
   kind: news
   pages:
-    from: 7
-    to: 7
+    from: 35
+    to: 37
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-accord-entre-l-organisation-des-nations-unies-pour-l.md
   title_fr: Accord entre l’Organisation des Nations Unies pour l'Éducation, la Science
     et la Culture, et l'Organisation internationale de Métrologie légale
 - seq: 18
@@ -324,12 +336,14 @@ articles:
   lang: fr
   section: informations
   kind: news
-  pages: null
+  pages:
+    from: 38
+    to: 38
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-necrologie-deces-de-m-a-perard-directeur-honoraire-du-bureau.md
   title_fr: Nécrologie. — Décès de M. A. PÉRARD, Directeur honoraire du Bureau international
     des
 - seq: 19
@@ -343,13 +357,13 @@ articles:
   section: informations
   kind: news
   pages:
-    from: 7
-    to: 7
+    from: 38
+    to: 38
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-poids-et-mesures-promoteur-de-l-organisation.md
   title_fr: Poids et Mesures, promoteur de l'Organisation internationale de Métrologie
     légale
 - seq: 20
@@ -362,13 +376,13 @@ articles:
   section: documentation
   kind: news
   pages:
-    from: 7
-    to: 7
+    from: 39
+    to: 52
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-travaux-de-l-organisation-internationale-de-metrologie.md
   title_fr: 'Travaux de l''Organisation internationale de Métrologie légale :'
 - seq: 21
   pubid: OIML Bulletin 1960-01-24
@@ -378,12 +392,14 @@ articles:
   lang: fr
   section: documentation
   kind: news
-  pages: null
+  pages:
+    from: 39
+    to: 41
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-reunion-des-groupes-de-travail-mesures-des-masses.md
   title_fr: Réunion des groupes de travail « Mesures des Masses »
 - seq: 22
   pubid: OIML Bulletin 1960-01-25
@@ -393,12 +409,14 @@ articles:
   lang: fr
   section: documentation
   kind: news
-  pages: null
+  pages:
+    from: 42
+    to: 44
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/22-travaux-du-secretariat-rapporteur-s-r-b-1-et-2-poids.md
   title_fr: Travaux du Secrétariat-rapporteur S R B 1 et 2 « Poids »
 - seq: 23
   pubid: OIML Bulletin 1960-01-26
@@ -408,12 +426,14 @@ articles:
   lang: fr
   section: documentation
   kind: news
-  pages: null
+  pages:
+    from: 45
+    to: 50
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/23-liste-des-etudes-entreprises-et-des-sujets-restant-proposes.md
   title_fr: Liste des Études entreprises et des sujets restant proposés
 - seq: 24
   pubid: OIML Bulletin 1960-01-27
@@ -423,12 +443,14 @@ articles:
   lang: fr
   section: documentation
   kind: news
-  pages: null
+  pages:
+    from: 51
+    to: 52
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/24-constitution-et-methode-de-travail-des-secretariats.md
   title_fr: Constitution et méthode de travail des Secrétariats-rapporteurs
 - seq: 25
   pubid: OIML Bulletin 1960-01-28
@@ -438,12 +460,14 @@ articles:
   lang: fr
   section: documentation
   kind: news
-  pages: null
+  pages:
+    from: 53
+    to: 53
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/25-nouvel-etat-membre-de-l-organisation-indonesie.md
   title_fr: 'Nouvel État-Membre de l’Organisation : Indonésie'
 - seq: 26
   pubid: OIML Bulletin 1960-01-29
@@ -456,13 +480,13 @@ articles:
   section: documentation
   kind: news
   pages:
-    from: 7
+    from: 53
     to: 187
   pdf_pages: null
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/26-etat-membres-de-l-organisation-internationale-de.md
   title_fr: État-Membres de l'Organisation internationale de Métrologie légale Membres
     du Comité international de Métrologie légale
 edge_cases:
