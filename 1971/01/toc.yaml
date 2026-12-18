@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-recommandation-internationale-n-5.md
   title_en: 'Recommandation internationale n° 5 :'
 - seq: 2
   pubid: OIML Bulletin 1971-01-02
@@ -41,7 +41,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-compteurs-de-liquides-autres-que-l-eau-a-chambres-mesureuses.md
   title_fr: Compteurs de liquides (autres que l’eau) à chambres mesureuses
 - seq: 3
   pubid: OIML Bulletin 1971-01-03
@@ -56,7 +56,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-japan-measurement-law-resume.md
   title_fr: 'Japan : Measurement Law (résumé)'
 - seq: 4
   pubid: OIML Bulletin 1971-01-04
@@ -71,7 +71,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 5
   pubid: OIML Bulletin 1971-01-05
@@ -87,7 +87,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-10-000-jahre-wagestucke-als-vergleichskorper-bei-der.md
 - seq: 6
   pubid: OIML Bulletin 1971-01-06
   slug: utiuia-e-industria-della-misara
@@ -102,7 +102,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-utiuia-e-industria-della-misara.md
 - seq: 7
   pubid: OIML Bulletin 1971-01-08
   slug: resume-des-deliberations
@@ -116,7 +116,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-resume-des-deliberations.md
   title_fr: résumé des délibérations
 - seq: 8
   pubid: OIML Bulletin 1971-01-09
@@ -131,7 +131,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-reunion-du-groupe-de-travail-a-5-a-new-delhi.md
   title_fr: Réunion du Groupe de travail A.5 à New-Delhi
 - seq: 9
   pubid: OIML Bulletin 1971-01-10
@@ -146,7 +146,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-republique-populaire-de-bulgarie-modification-dans-le.md
   title_fr: République Populaire de Bulgarie — Modification dans le service de métrologie
 - seq: 10
   pubid: OIML Bulletin 1971-01-11
@@ -162,7 +162,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-conference-metering-apparatus-and-tariffs-for-electricity.md
 - seq: 11
   pubid: OIML Bulletin 1971-01-12
   slug: londres-26-au-29-septembre-1972
@@ -176,7 +176,7 @@ articles:
   series_continuation: false
   bilingual_pair: 12
   source_url: null
-  file: null
+  file: articles/11-londres-26-au-29-septembre-1972.md
 - seq: 12
   pubid: OIML Bulletin 1971-01-13
   slug: conference-sur-le-systeme-des-anciennes-mesures-d-europe
@@ -191,7 +191,7 @@ articles:
   series_continuation: false
   bilingual_pair: 11
   source_url: null
-  file: null
+  file: articles/12-conference-sur-le-systeme-des-anciennes-mesures-d-europe.md
   title_fr: Conférence sur le Système des anciennes mesures d’Europe Centrale — Institut
     Histoire de l’Académie Yougoslave des Sciences et Arts Zagreb — 24 au 26 mai 1971
 - seq: 13
@@ -207,7 +207,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-etudes-mefroiogiques-entreprises.md
   title_fr: Études méfroiogiques entreprises
 - seq: 14
   pubid: OIML Bulletin 1971-01-16
@@ -223,7 +223,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats-membres de l’Organisation internationale de Métrologie Légale Membres
     actuels du Comité International de Métrologie Légale
 edge_cases:

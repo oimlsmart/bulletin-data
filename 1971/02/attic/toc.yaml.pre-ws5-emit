@@ -1,0 +1,118 @@
+schema_version: 1
+id: 1971-02
+pubid: OIML Bulletin 1971-02
+dir: 1971/02
+era: image
+volume: XII
+issue_number: '2'
+published: 1971-04
+languages:
+- en
+- fr
+source_pdfs:
+- 1971-bulletin-43.pdf
+toc_source: relaton-oracle
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1971-02-01
+  slug: recommandation-internationale-n-6-prescriptions-generales
+  title: 'Recommandation internationale n° 6: Prescriptions générales pour les compteurs
+    de volume de gaz.'
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandation internationale n° 6: Prescriptions générales pour les
+    compteurs de volume de gaz.'
+- seq: 2
+  pubid: OIML Bulletin 1971-02-02
+  slug: belgique-loi-sur-les-unites-etalons-et-instruments-de-mesure
+  title: 'Belgique : Loi sur les unités, étalons et instruments de mesure'
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Belgique : Loi sur les unités, étalons et instruments de mesure'
+- seq: 3
+  pubid: OIML Bulletin 1971-02-03
+  slug: u-r-s-s-basic-tasks-of-metrology-and-the-metrological
+  title: 'U.R.S.S. : Basic tasks of Metrology and the metrological Service and the
+    structure of the metrological Service in the USSR'
+  authors:
+  - Dr Vitale QGREESOV, Member of Committee of Standards
+  lang: en
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1971-02-04
+  slug: la-metrologie-et-la-vie-textes-divers-de-mr-m-jacob-ancien
+  title: La Métrologie.,, et la vie textes divers de Mr M. JACOB, Ancien Président
+    et Membre d’Honneur du Comité
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: La Métrologie.,, et la vie textes divers de Mr M. JACOB, Ancien Président
+    et Membre d’Honneur du Comité
+- seq: 5
+  pubid: OIML Bulletin 1971-02-06
+  slug: etudes-metroiogiques-entreprises
+  title: Études métroiogiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métroiogiques entreprises
+- seq: 6
+  pubid: OIML Bulletin 1971-02-07
+  slug: etats-membres-de-l-organisation-internationale-de-metrologie
+  title: États-membres de l'Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de l'Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []

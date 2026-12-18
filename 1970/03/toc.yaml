@@ -28,7 +28,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-recommandation-internationale-n-4-fioles-jaugees-a-un.md
   title_fr: 'Recommandation internationale n° 4 : Fioles jaugées (à un trait) en verre,
     « Le développement de la législation Néerlandaise en matière de Métrologie »'
 - seq: 2
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-directeur-en-chef-du-service-de-la-metrologie-des-pays-bas.md
   title_fr: Directeur en Chef du Service de la Métrologie des Pays-Bas
 - seq: 3
   pubid: OIML Bulletin 1970-03-03
@@ -60,7 +60,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-loi-neerlandaise-portant-nouvelle-reglementation-en.md
   title_fr: Loi Néerlandaise portant nouvelle réglementation en matière de poids,
     de mesures, d’instruments de pesage et d'instruments de mesurage.
 - seq: 4
@@ -78,7 +78,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-activites-of-the-egyptien-organization-for-standardization.md
 - seq: 5
   pubid: OIML Bulletin 1970-03-05
   slug: importance-de-la-metrologie-dans-la-lutte-internationale
@@ -94,7 +94,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-importance-de-la-metrologie-dans-la-lutte-internationale.md
   title_fr: Importance de la Métrologie dans la lutte internationale contre la pollution
     de l’air article de M. BOSAN, Membre monégasque du Comité International de Métrologie
     Légale.
@@ -112,7 +112,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-metrologie-algebrique-par-m-jacob-ancien-president-et-membre.md
   title_fr: Métrologie algébrique, par M. JACOB, ancien Président et Membre d'Honneur
     du Comité International de Métrologie Légale
 - seq: 7
@@ -128,7 +128,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 8
   pubid: OIML Bulletin 1970-03-08
@@ -143,7 +143,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-bureau-international-des-poids-et-mesures.md
   title_fr: Bureau international des Poids et Mesures.
 - seq: 9
   pubid: OIML Bulletin 1970-03-09
@@ -158,7 +158,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-le-systeme-international-d-unites.md
   title_fr: Le Système International d’Unités.
 - seq: 10
   pubid: OIML Bulletin 1970-03-10
@@ -173,7 +173,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-p-t-b-prufregein-regles-pour-la-verification-rep-fed-d.md
   title_fr: P.T.B. Prüfregein — Règles pour la vérification (Rép, Féd. d’Allemagne)
 - seq: 11
   pubid: OIML Bulletin 1970-03-11
@@ -188,7 +188,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-instructions-pour-ia-verification-de-certains-instruments-de.md
   title_fr: Instructions pour ia vérification de certains instruments de mesurage
     (Roumanie).
 - seq: 12
@@ -205,7 +205,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-comparaisons-des-etalons-de-resistance-electrique-au.md
   title_fr: Comparaisons des étalons de résistance électrique au National Bureau of
     Standards (U.S.A.)..
 - seq: 13
@@ -222,7 +222,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-cooperation-franco-sovietique-normalisation-et-metrologie.md
   title_fr: Coopération franco-soviétique — Normalisation et Métrologie (informations
     transmises par M. JACOB, Belgique).
 - seq: 14
@@ -238,7 +238,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-distinction-honorifique-m-s-abbott-royaume-uni.md
 - seq: 15
   pubid: OIML Bulletin 1970-03-16
   slug: calendrier-des-reunions-o-i-m-l-prevues-pour-1971
@@ -252,7 +252,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-calendrier-des-reunions-o-i-m-l-prevues-pour-1971.md
   title_fr: Calendrier des réunions O.I.M.L. prévues pour 1971
 - seq: 16
   pubid: OIML Bulletin 1970-03-17
@@ -282,7 +282,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats-membres de l'Organisation Internationale de Métrologie Léga
 edge_cases:
   multi_article_pages: []

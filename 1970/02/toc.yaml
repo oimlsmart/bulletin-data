@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-recommandation-internationale-n-3-reglementation.md
   title_fr: 'Recommandation internationale n° 3 : Réglementation « métrologique »
     des instruments de pesage à fonctionnement non automatique Loi sur la Métrologie
     et la vérification des Poids et Mesures de la République Fédérale d’Allemagne'
@@ -49,7 +49,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-a-30-kg-mass-comparator-par-j-g-tuinder-du-laboratoire.md
   title_fr: « A 30 kg Mass comparator », par J.G. TUINDER du Laboratoire Central de
     Métrologie des Pays-Bas
 - seq: 3
@@ -69,7 +69,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-cooperation-metrologique-des-etats-membres-du-conseil-d.md
   title_fr: Coopération métrologique des Etats-membres du Conseil d’Assistance Economique
     Mutuelle (COMECOM ou SEV)
 - seq: 4
@@ -87,7 +87,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-metrologie-legale.md
   title_fr: Métrologie Légale
 - seq: 5
   pubid: OIML Bulletin 1970-02-06
@@ -104,7 +104,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-nouvel-etat-membre-la-republique-federale-du-cameroun.md
   title_fr: 'Nouvel Etat-Membre : la République Fédérale du CAMEROUN'
 - seq: 6
   pubid: OIML Bulletin 1970-02-07
@@ -121,7 +121,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-reunion-du-conseil-de-la-presidence.md
   title_fr: Réunion du Conseil de la Présidence
 edge_cases:
   multi_article_pages:

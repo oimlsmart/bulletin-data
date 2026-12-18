@@ -1,0 +1,126 @@
+schema_version: 1
+id: 1971-04
+pubid: OIML Bulletin 1971-04
+dir: 1971/04
+era: image
+volume: XII
+issue_number: '4'
+published: 1971-10
+languages:
+- en
+- fr
+source_pdfs:
+- 1971-bulletin-45.pdf
+toc_source: relaton-oracle+ocr
+articles:
+- seq: 1
+  pubid: OIML Bulletin 1971-04-01
+  slug: recommandation-internationale-n-8-methode-etalon-de
+  title: 'Recommandation internationale n° 8: Méthode étalon de travail destinée à
+    la Vérification des instruments de mesurage du degré d''humidité des grains Recommandation
+    internationale n° 15 : Instruments de mesure de la masse à l’hectolitre des céréales
+    stalt, Braunschweig — Rép. Féd, d’Allemagne Membre du Comité International de
+    Métrologie Légale'
+  authors: []
+  lang: fr
+  section: null
+  kind: article
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: 'Recommandation internationale n° 8: Méthode étalon de travail destinée
+    à la Vérification des instruments de mesurage du degré d''humidité des grains
+    Recommandation internationale n° 15 : Instruments de mesure de la masse à l’hectolitre
+    des céréales stalt, Braunschweig — Rép. Féd, d’Allemagne Membre du Comité International
+    de Métrologie Légale'
+- seq: 2
+  pubid: OIML Bulletin 1971-04-03
+  slug: onzieme-reunion-du-comite-international-de-metrologie-legale
+  title: Onzième réunion du Comité international de Métrologie Légale 1 et 2 octobre
+    1971 — Paris
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 39
+    to: 53
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Onzième réunion du Comité international de Métrologie Légale 1 et 2 octobre
+    1971 — Paris
+- seq: 3
+  pubid: OIML Bulletin 1971-04-04
+  slug: compte-rendu-succinct
+  title: compte rendu succinct.
+  authors: []
+  lang: en
+  section: informations
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+- seq: 4
+  pubid: OIML Bulletin 1971-04-05
+  slug: calendrier-provisoire-des-reunions-oiml-en-1972
+  title: Calendrier provisoire des réunions OIML en 1972
+  authors: []
+  lang: fr
+  section: informations
+  kind: news
+  pages:
+    from: 54
+    to: 77
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Calendrier provisoire des réunions OIML en 1972
+- seq: 5
+  pubid: OIML Bulletin 1971-04-07
+  slug: etudes-metrologiques-entreprises
+  title: Études métrologiques entreprises
+  authors: []
+  lang: fr
+  section: documentation
+  kind: news
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: Études métrologiques entreprises
+- seq: 6
+  pubid: OIML Bulletin 1971-04-08
+  slug: etats-membres-de-organisation-internationale-de-metrologie
+  title: États-membres de ¡'Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+  authors: []
+  lang: fr
+  section: documentation
+  kind: front-matter
+  pages: null
+  pdf_pages: null
+  series_continuation: false
+  bilingual_pair: null
+  source_url: null
+  file: null
+  title_fr: États-membres de ¡'Organisation Internationale de Métrologie Légale Membres
+    actuels du Comité International de Métrologie Légale
+edge_cases:
+  multi_article_pages: []
+  bilingual_pairs: []
+  serialized_articles: []
+  unnumbered_front_matter: true
+  supplements: []
