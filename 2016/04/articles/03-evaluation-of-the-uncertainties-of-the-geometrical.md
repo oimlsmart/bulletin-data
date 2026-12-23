@@ -21,8 +21,6 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-# Evaluation of the uncertainties of the geometrical parameters and capacity of spherical tanks
-
 **Oleksandr Samoylenko and Volodymyr Zaets**
 
 SPHERICAL TANKS Evaluation of the uncertainties of the geometrical parameters and capacity of spherical tanks OLEKSANDR SAMOYLENKO and VOLODYMYR ZAETS Institute of Geometrical, Mechanical and Vibraacoustical Measurements, Kiev, Ukraine 10
@@ -33,29 +31,17 @@ SPHERICAL TANKS Evaluation of the uncertainties of the geometrical parameters an
 
 geometrical parameters not using the covariance matrix of the point coordinates at the tank wall surface
 
-11
-
-12
-
 ## 3 Measurement model for the spherical
 
 tank total and interval capacities
-
-13
-
-14
 
 ## 4 Evaluation of the uncertainty of
 
 the spherical tank total and interval capacities
 
-15
-
 ## 5 Evaluation of the liquid volume in the
 
 spherical tank and its uncertainty
-
-16
 
 ## References
 

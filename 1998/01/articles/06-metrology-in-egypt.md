@@ -33,10 +33,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-# METROLOGICAL INFRASTRUCTURES
-
-# Metrology in Egypt
-
 DR. A. B. EL-SEBAI, President, Egyptian Organization for Standardization and Quality Control, Cairo - CIML Member
 
 In our modern society which has been created on the basis of the progress achieved in the field of natural sciences, technology and international trade, measurements are of utmost importance.

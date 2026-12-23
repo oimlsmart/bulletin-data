@@ -111,8 +111,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-# Uncertainty of measurement and error limits in legal metrology
-
 **Wilfried Schulz, Klaus-Dieter Sommer**
 
 ## Abstract

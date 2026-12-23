@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-# Technical Barriers to Trade, (TBT) – Results and Scope - PROF. HENRI SCHWAMM
-
 Technical Barriers to Trade (TBT) – Results and Scope PROF.HENRI SCHWAMM, Honorary Professor of Economics, University of Geneva Why was there a need for a Triennial Review of the operation and implementation of the WTO Agreement on Technical Barriers to Trade?
 
 In the first place, such a Review provides answers to why the Agreement was set up and how it has functioned up to the present time. It offers members of the WTO a chance to ask for clarifications on the functioning of the Agreement, and also allows them to agree on improvements that should be made to it. It is an opportunity for the active participation of ISO (as an Observer) in the discussions.

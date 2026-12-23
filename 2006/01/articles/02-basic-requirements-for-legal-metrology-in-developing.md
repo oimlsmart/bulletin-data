@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-# Basic requirements for legal metrology in Developing economies
-
 MARTIN BIRDSEYE AND MORAYO AWASOLA NWML, United Kingdom
 
 ## Abstract

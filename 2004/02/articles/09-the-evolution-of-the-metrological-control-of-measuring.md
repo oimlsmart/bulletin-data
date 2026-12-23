@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_apr_2004.pdf
 series_continuation: false
 ---
 
-# The evolution of the metrological control of measuring instruments in France (The new professions in legal metrology)
-
 **Gérard Lagauterie**
 
 25 seminar 2020
@@ -74,7 +72,7 @@ This English translation by the author is an abridged version of the French orig
 
 ![](../figures/fig-p025-01.png)
 
-26 seminar 2020 Unexpected visit (of surveillance) Unexpected visit of an operator, mainly intended to check the competence of staff in real situations, and to check that the staff fulfils the obligations and commitments of the operator in the presence or in the absence of the state officers as well.
+seminar 2020 Unexpected visit (of surveillance) Unexpected visit of an operator, mainly intended to check the competence of staff in real situations, and to check that the staff fulfils the obligations and commitments of the operator in the presence or in the absence of the state officers as well.
 
 Global description of the situation The 2001 decree prescribes three categories of operators: J private bodies in charge of certification (designated or agreed);
 
@@ -108,7 +106,7 @@ In depth visit (of surveillance) Visit, in general expected, made at the head of
 
 In depth visits may be considered as small intermediate audits.
 
-27 seminar 2020 gram takes into consideration the size of the body. The DRIREs reinforce the surveillance of a body according to their own observations, or at the request of the pilotDRIRE. Audits The initial agreement is issued after the conclusion of an audit has been positive. Periodic audits are subsequently performed every two years and the agreement is renewed every four years (complete re-instruction). If necessary, intermediate audits may be performed.
+seminar 2020 gram takes into consideration the size of the body. The DRIREs reinforce the surveillance of a body according to their own observations, or at the request of the pilotDRIRE. Audits The initial agreement is issued after the conclusion of an audit has been positive. Periodic audits are subsequently performed every two years and the agreement is renewed every four years (complete re-instruction). If necessary, intermediate audits may be performed.
 
 The audit team shall have competence in quality assurance aspects, legal metrology and the specific instrumental technology. In some cases, the team may include only one person, provided that he/she has all these competencies.
 
@@ -122,7 +120,7 @@ The conclusions of each visit are recorded on a specific report. Unexpected surv
 
 Surveillance of designated bodies in charge of certification (or French notified bodies) The surveillance of bodies designated by the Ministry of Industry is similar to that of agreed bodies, with the principal difference that the Sous-direction de la Métrologie (SDM), representing the central administration, plays the role of the pilot-DRIRE. The surveillance of the LNE is adapted taking into consideration the quasi-permanent relationship between the LNE and the SDM.
 
-28 seminar 2020 Repairers and installers Repairers and installers are also subject to an appropriate surveillance in order to check that they respect their obligations (see French text for more details).
+seminar 2020 Repairers and installers Repairers and installers are also subject to an appropriate surveillance in order to check that they respect their obligations (see French text for more details).
 
 Surveillance of instruments in service The surveillance of instruments in service consists essentially in verifying that:
 
@@ -164,7 +162,7 @@ The conclusions of each visit are recorded in a specific report. If appropriate,
 
 Manufacturers having an approved QAS are subject to specific attention in order to determine if the designated body in charge of the approval has taken all appropriate provisions in order to ensure that the manufacturer respects its obligations, in particular concerning conformity to type.
 
-29 seminar 2020 J they have been subjected to the applicable metrological control; J sealings are present;
+seminar 2020 J they have been subjected to the applicable metrological control; J sealings are present;
 
 J instruments are in an apparent statutory state;
 
@@ -204,7 +202,7 @@ J in an occasional way for non systematic activities; J on request of the pilot-
 
 J by any DRIRE on its own initiative, with or without particular reason.
 
-30 seminar 2020 activity could provide information for other ones.
+seminar 2020 activity could provide information for other ones.
 
 Factors for success and difficulties to overcome New professions and competencies By no longer performing controls themselves, state officers will necessarily globally lose some competence. However, it is not a fundamental handicap if appropriate precautions are taken to maintain a level of competence sufficient for the new forms of surveillance. To that aim, as a first step, the new professions must be defined and may be classified as follows:
 
@@ -252,7 +250,7 @@ J verificators for initial or subsequent activities; J verificator and repairer;
 
 J operator intervening on several categories of instruments. Information obtained from the surveillance of an
 
-31 seminar 2020 competencies for specialists, which results in appropriate training programs. Reflections on rules of qualification for state officers are in progress.
+seminar 2020 competencies for specialists, which results in appropriate training programs. Reflections on rules of qualification for state officers are in progress.
 
 In addition, it is also suggested that one way for maintaining competencies is to have state officers trained by certification bodies, by the LNE in particular. Sanctions Confidence in the new metrological control system implemented in France will require that the state implements appropriate surveillance, and that it rigorously applies the intended sanctions against contraveners. The DRIREs have received instructions in order to correctly perform the new forms of surveillance referred to above, to apply the appropriate administrative and penal sanctions and to make the results of their action known.
 

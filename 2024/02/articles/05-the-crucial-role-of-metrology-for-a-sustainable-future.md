@@ -73,8 +73,6 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-# The crucial role of metrology for a sustainable future
-
 ## 1 Metrology: The science of measurement
 
 The main goal of metrology is to ensure accuracy in measurements. Although cracking the mysteries of the atmosphere may seem more glamourous, metrology is just as intriguing and essential to day-to-day life. Metrology provides us with a common understanding of measurement units and is used all across the world to preserve the accuracy of the readings produced by measurement equipment. To ensure the precision of the measurements we rely on every day, from the moment we wake up until the time we go to bed, metrology is used subtly in the background. It is necessary for a wide range of sectors, including industry, scientific research, engineering, and healthcare. Metrology ensures that measurements accurately reflect the quantities under evaluation by employing a range of methods, tools, and standards.
@@ -159,9 +157,15 @@ e v o l u ti o n s
 
 ![](../figures/fig-p033-02.png)
 
-[4] Rab, S., Brown, R.J.C. Metrology for a sustainable future. Nat. Phys. (2024).
+## 9 References
 
-https://doi.org/10.1038/s41567-024-02503-2.
+[1] UNIDO Brochure: “The role of metrology in the context of the 2030 Sustainable Development Goals “, https://www.unido.org/sites/default/files/2017-05/SDG_Metrology_brochure_FINAL_pages_0.pdf
+
+[2] Quinn, T. La Rivista del Nuovo Cimento 42, 261–311 (2019).
+
+[3] Milton, M. J. & Fellag Ariouet, C. The metric system, the Metre Convention and the BIPM. In Proceedings of the International School of Physics “Enrico Fermi” Vol. 206 (eds. Milton, M. J. T, Wiersma, D. S., Williams, C. J. & Sega, M.) 155–174 (IOS Press, 2021).
+
+[4] Rab, S., Brown, R.J.C. Metrology for a sustainable future. Nat. Phys. (2024). https://doi.org/10.1038/s41567-024-02503-2.
 
 [5] https://www.bipm.org/en/-/2024-05-19-wmd-2024 {Accessed 20 April 2024, 11 AM}
 
@@ -171,16 +175,6 @@ https://doi.org/10.1038/s41567-024-02503-2.
 
 [8] https://www.vision2030.gov.sa/en/ {Accessed 20 April 2024, 11 AM}
 
-## 9 References
-
-[1] UNIDO Brochure: “The role of metrology in the context of the 2030 Sustainable Development Goals “, https://www.unido.org/sites/default/files/2017- 05/SDG_Metrology_brochure_FINAL_pages_0.pdf
-
-[2] Quinn, T. La Rivista del Nuovo Cimento 42, 261–311 (2019).
-
-[3] Milton, M. J. & Fellag Ariouet, C. The metric system, the Metre Convention and the BIPM. In Proceedings of the International School of Physics “Enrico Fermi” Vol. 206 (eds. Milton, M. J. T, Wiersma, D. S., Williams, C. J. & Sega, M.) 155–174 (IOS Press, 2021).
-
 e v o l u ti o n s Figure 3: KAUST Circular Carbon Initiative (Source: KAUST website)
-
 ![](../figures/fig-p034-01.png)
-
 ![](../figures/fig-p034-02.png)

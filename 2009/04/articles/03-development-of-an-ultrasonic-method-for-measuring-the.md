@@ -110,8 +110,6 @@ source_pdf: oiml_bulletin_oct_2009.pdf
 series_continuation: false
 ---
 
-# Development of an ultrasonic method for measuring the moisture content of wood
-
 **Rusmin Amin, Amoranto Trisnobudi, Deddy Kurniadi**
 
 ## Abstract

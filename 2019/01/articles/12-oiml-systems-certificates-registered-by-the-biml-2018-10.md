@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_jan_2019.pdf
 series_continuation: false
 ---
 
-# OIML Systems: Certificates registered by the BIML, 2018.10–2018.12
-
 26
 
 - Issuing Authority NMi Certin B.V., The Netherlands R76/2006-A-NL1-2018.01 Non-automatic weighing instrument - Type: KS-JPOS Dibal S.A., Astintze Kalea 24, Pol. Ind. Neinver, ES-48160 Derio - Vizcaya, Spain This list is classified by OIML Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Netherlands) with the ISO code “NL”

@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jul_2010.pdf
 series_continuation: false
 ---
 
-# The optimization of multifunctional national metrological systems
-
 **Oleh Velychko**
 
 ## Abstract

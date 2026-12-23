@@ -28,9 +28,7 @@ source_pdf: oiml_bulletin_jan_2021.pdf
 series_continuation: false
 ---
 
-# Report on the RLMO Round Table meeting
-
-20 The first online Regional Legal Metrology Organisations (RLMO) Round Table meeting was held two weeks prior to the 55th CIML Meeting. Dr Ehrlich had taken over the chair of the RLMO Round Table from the previous RLMO Chairperson, who had also been the CIML’s First and Second Vice-President, Dr Miki from Japan.
+The first online Regional Legal Metrology Organisations (RLMO) Round Table meeting was held two weeks prior to the 55th CIML Meeting. Dr Ehrlich had taken over the chair of the RLMO Round Table from the previous RLMO Chairperson, who had also been the CIML’s First and Second Vice-President, Dr Miki from Japan.
 
 Historically, the Round Table has served as a place to gather and share information about what had taken place in each RLMO during the previous year. Whilst Dr Miki had been interested in exploring the possibilities of expanding the role of the Round Table, time limitations during in-person Round Table meetings had usually limited what could be discussed. Although the COVID-19 pandemic had been terrible this year for many reasons, it had provided the opportunity to explore the use of the online meeting format, such as was being done for the 55th CIML Meeting. This had meant that at the Round Table meeting, in addition to receiving updates from RLMO representatives, it was possible to spend some time discussing what form an expanded role for the Round Table might take.
 

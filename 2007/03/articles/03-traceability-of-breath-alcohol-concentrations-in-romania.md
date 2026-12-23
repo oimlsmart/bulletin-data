@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_jul_2007.pdf
 series_continuation: false
 ---
 
-# Traceability of breath alcohol concentrations in Romania
-
 **Mirela Adelaida Anghel**
 
 ## Abstract

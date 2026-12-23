@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_july_2002.pdf
 series_continuation: false
 ---
 
-# INTERCOMPARISONS NAWI intercomparison carried out by the APLMF
-
 **IAN HOERLEIN**
 
 Intercomparisons in the field of legal metrology An intercomparison on non-automatic weighing instruments (NAWI) carried out by the Asia-Pacific Legal Metrology Forum (APLMF) General introduction on intercomparisons in the field of legal metrology One important element to facilitate international trade is the acceptance of measurement results since the price of goods and services is based on a number of quantitative and qualitative parameters, many of which are determined through measurements.
@@ -43,7 +41,7 @@ conditions) issue an OIML certificate and a test report for a particular measuri
 
 The instruments were of the same pattern:
 
-Manufacturer: ................................... CAS Corporation Model: ................................................ CAS AP-1 Class: ................................................. 3 Maximum capacity: .......................... 15 kg Verification scale interval (e): .......... 0.005 kg Temperature range: .......................... –10 °C to +40 °C Nominal voltage: ............................... 220 V
+Manufacturer: — CAS Corporation Model: — CAS AP-1 Class: — 3 Maximum capacity: — 15 kg Verification scale interval (e): — 0.005 kg Temperature range: — –10 °C to +40 °C Nominal voltage: — 220 V
 
 4. Instructions for the intercomparison Detailed instructions were provided to all participants in order to eliminate deviations in the examination and testing that might result in inconsistencies in the evaluation results. These instructions mainly covered: J a visual inspection of the equipment when received, its initial set-up and calibration;
 

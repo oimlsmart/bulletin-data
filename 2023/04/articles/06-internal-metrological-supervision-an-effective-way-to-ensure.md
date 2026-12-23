@@ -40,8 +40,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part1.pdf
 series_continuation: false
 ---
 
-# Internal metrological supervision - an effective way to ensure compliance with metrological requirements
-
 **Ruth Genkina, Lev Isaev, Alexander Kuzin, Alexey Kroshkin**
 
 ## Abstract

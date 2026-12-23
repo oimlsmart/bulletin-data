@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# Nouveaux Membres du CIML, Projets de Comité reçus par le BIML
-
 The OIML is pleased to welcome the following new CIML Members Norway:
 
 Mrs. Ellen Stokstad Poland:

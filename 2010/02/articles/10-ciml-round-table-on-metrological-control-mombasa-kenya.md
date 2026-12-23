@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-# CIML Round Table on Metrological Control (Mombasa, Kenya)
-
 **Manfred Kochsiek**
 
 Eighty participants from 55 countries and economies participated in the CIML Round Table on Metrological Control in Mombasa, held in conjunction with the 44th CIML Meeting in October

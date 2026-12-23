@@ -13,8 +13,6 @@ source_pdf: 1972-bulletin-46.pdf
 series_continuation: false
 ---
 
-# CALENDRIER des RÉUNIONS O.I.M.L. en 1972
-
 SECRÉTARIATS-RAPPORTEURS
 
 | A. 2 | — Pologne | Vocabulaire de métrologie légale | Varsovie | 25-30 mai |

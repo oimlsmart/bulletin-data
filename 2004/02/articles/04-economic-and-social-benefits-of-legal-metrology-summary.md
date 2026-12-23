@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_apr_2004.pdf
 series_continuation: false
 ---
 
-# Economic and Social Benefits of Legal Metrology Summary Report and Conclusions ,John Birch
-
 ## Abstract
 
 This paper summarises a study conducted for the CIML to review previous studies on the economics of metrology with a particular focus on legal metrology. Some 150 publications were reviewed covering the period from the mid 1960’s and including studies on the economics of the national measurement system, programs of metrology authorities and industry case studies. The paper provides a description of the economic and social benefits of trade and regulatory metrology and considers a variety of methodologies that have been used for quantifying these benefits.

@@ -77,8 +77,6 @@ source_pdf: oiml_bulletin_july_2002.pdf
 series_continuation: false
 ---
 
-# JOINT MEETING Cooperation with the Metre Convention, ILAC and other International Organizations
-
 On February 27th, the annual coordination meeting between the OIML, the Metre Convention and ILAC was held at the BIPM. Again this year, the meeting served to demonstrate that the three organizations have very similar concerns and priorities, and also that a considerable number of fields were indeed common to all of them: two general issues were identified as being worked on in the three organizations in a similar way and are consequently considered as being important fields for cooperation:
 
 J Studies on the economic impact of metrology and accreditation worldwide, especially on the cost to countries of technical barriers to trade, will be the object of mutual information and consultation, J Government awareness of the issues developed by the three organizations, together with coordination with standard-setting bodies and Regional Organizations, are major prerequisites for the joint projects of the three organizations to be successful, J All three organisations either have or are in the process of agreeing and implementing Mutual Recognition Arrangements/Agreements and the global consistency of these arrangements is an important issue for their coordination.

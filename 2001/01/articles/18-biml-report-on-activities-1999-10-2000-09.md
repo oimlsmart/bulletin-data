@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# BIML Report on Activities 1999.10 – 2000.09
-
 BIML Report on Activities 1999.10 – 2000.09 Activities
 
 - Finalization of preparations in close cooperation with the NWML

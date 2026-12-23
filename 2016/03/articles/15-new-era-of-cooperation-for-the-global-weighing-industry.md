@@ -92,8 +92,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: false
 ---
 
-# New Era of Cooperation for the global Weighing Industry
-
 **CECIP 66th General Assembly List of OIML Issuing Authorities**
 
 33 CECIP, the European Weighing Industry, representing the Weighing Industry of 14 European Countries, holds its General Assembly in a different member country each year. This year, we chose Vienna as our venue. The CECIP General Assembly is the biggest event of the year for the European Weighing Industry, serving the largest forum for exchange in expertise and experiences for CECIP Members. Over the course of three days, all CECIP expert working groups, the Business and Trade Group, the Legal Metrology Group, and the International Cooperation Group meet, holding seminars on current issues, including acclaimed guest speakers who speak about current issues in metrology. This year the topics at the Seminar were the latest changes in the European Commission’s Blue Guide on the implementation of EU product rules, Software and Risk Assessment, as well as the challenges faced by the weighing industry regarding Container Weighing under the IMO/SOLAS Convention.
@@ -134,7 +132,7 @@ CECIP President Mr. Urs Widmer Picture 4: CECIP International Cooperation Group 
 
 ![](../figures/fig-p035-03.png)
 
-35 problems. It will focus on such matters as how we can coordinate the implementation of new industry trends and new technologies, and, for example, the work completed in OIML TC 5/SC 2 Software, looking at how the weighing industry can find software solutions for cloud computing, big data and the internet.
+problems. It will focus on such matters as how we can coordinate the implementation of new industry trends and new technologies, and, for example, the work completed in OIML TC 5/SC 2 Software, looking at how the weighing industry can find software solutions for cloud computing, big data and the internet.
 
 Finally, cooperation at the OIML level of all key players on a global scale must ultimately lead to one goal: that the future of legal metrology is organized more and more globally so that issued OIML certificates can be used globally.
 

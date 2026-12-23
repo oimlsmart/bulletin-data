@@ -17,8 +17,6 @@ source_pdf: 1960-bulletin-2.pdf
 series_continuation: false
 ---
 
-16
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 nécessités d'exportation et d'importation. Comme de multiples expériences le montrent, même des Instituts encore en gestation peuvent apporter une précieuse contribution à la collaboration internationale. Cependant, le fond permettant d'obtenir des résultats de valeur est toujours la très haute capacité scientifique des physiciens et ingénieurs et la compétence des techniciens spécialisés. En ce qui concerne l'équipement des laboratoires, on ne peut éviter certaines acquisitions onéreuses d'appareils adaptés au dernier mot des techniques.

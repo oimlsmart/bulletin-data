@@ -19,10 +19,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-# OIML meeting, New Members, Committee Drafts received by the BIML, Obituary
-
-67
-
 - OIML meeting 6-7 March 2024 Ninth OIML-CS Management Committee meeting New Delhi, India
 
 - CIML Members

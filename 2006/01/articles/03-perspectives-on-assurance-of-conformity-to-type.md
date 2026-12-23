@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-# Perspectives on assurance of conformity to type
-
 AMBLER THOMPSON
 
 NIST, USA

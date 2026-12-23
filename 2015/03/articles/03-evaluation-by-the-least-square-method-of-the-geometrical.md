@@ -21,8 +21,6 @@ source_pdf: oiml_bulletin_july_2015.pdf
 series_continuation: false
 ---
 
-# Evaluation by the least square method of the geometrical parameters and capacity of all tank types by the results of laser scanning
-
 **Oleksandr Samoylenko and Volodymyr Zaets**
 
 TANK CAPACITY Evaluation by the least square method of the geometrical parameters and capacity of all tank types by the results of laser scanning OLEKSANDR SAMOYLENKO and VOLODYMYR ZAETS, Ukrmetrteststandard, Ukraine 14
@@ -31,33 +29,21 @@ TANK CAPACITY Evaluation by the least square method of the geometrical parameter
 
 ## 2 Identifying the problem
 
-15
-
 ## 3 Evaluation of the geometrical
 
 parameters of the tank without the use of the covariance matrix of the point coordinates at the tank wall surface
-
-16
-
-17
 
 ## 4 Covariance matrix of the point
 
 coordinates that are defined by the polar intersection of the total station or scanner
 
-18
-
 ## 5 Evaluation of the geometrical
 
 parameters of the tank with the use of the covariance matrix of the point coordinates at the tank wall surface
 
-19
-
 ## 6 Evaluation of the total and interval
 
 capacities of the tank and its uncertainty
-
-20
 
 21 To contact the Authors:
 

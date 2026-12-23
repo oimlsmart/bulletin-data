@@ -63,8 +63,6 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
-# Article: Third International Metrology Conference CAFMET 2010 Meeting Report: 26th WELMEC Committee Meeting
-
 **Grega Kovacic List of OIML Issuing Authorities**
 
 CAFMET Third International Metrology Conference CAFMET 2010 Cairo, Egypt - 19–23 April 2010 REPORT BY CAFMET The 4th International Conference of Metrology will take place in 2012 in Marrakech, Morocco With the organization of the Third International Conference of Metrology in Cairo, the African Committee of Metrology was able to develop its activity at a pace above and beyond its expectations: 117 scientific papers, 90 selected oral presentations (compared to 80 in 2008), 16 training workshops (compared to 8 in 2008), a variety of exhibitors, nearly 200 registered individuals from 50 different countries (compared to 25 countries represented in 2008). These factors guaranteed the success of this event.

@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-# Road safety and metrology: What's the binomial
-
 **Maria do Céu Ferreira and António Cruz**
 
 ## Abstract

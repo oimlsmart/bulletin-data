@@ -48,8 +48,6 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-# Digital Transformation in (Legal) Metrology – The View of the BIPM-OIML Joint Task Group
-
 **Roman Schwartz**
 
 OIML-PTB WEBINAR DIGITAL TRANSFORMATION IN LEGAL METROLOGY
@@ -90,7 +88,7 @@ Below the metrology institutes, the standardization bodies, and the accreditatio
 
 DIGITAL TRANSFORMATION Digital Transformation in (Legal) Metrology – The View of the BIPM-OIML Joint Task Group DR ROMAN SCHWARTZ CIML President 5
 
-6 the life cycle of a product. The life cycle of a product (i.e. the measuring instrument) begins with the manufacturer, who is responsible for the product design and the production line. There, a third party takes care of the conformity assessment steps, comprising type examination and the surveillance of the quality system for production. These two steps, accompanied by market surveillance activities, guarantee that the products which are placed on the market are in conformity with the approved type. These activities are often designated as pre market activities.
+the life cycle of a product. The life cycle of a product (i.e. the measuring instrument) begins with the manufacturer, who is responsible for the product design and the production line. There, a third party takes care of the conformity assessment steps, comprising type examination and the surveillance of the quality system for production. These two steps, accompanied by market surveillance activities, guarantee that the products which are placed on the market are in conformity with the approved type. These activities are often designated as pre market activities.
 
 Once the customer has bought the product and put it into use, the customer becomes responsible for its correct installation and use. The customer must ensure that a qualified body performs the required verification, maintenance, repair, and software updates. These activities are often designated as post-market activities. In some countries, market surveillance is referred to as post market activity.
 
@@ -108,7 +106,7 @@ A real challenge, especially for legal metrology, is the digital transformation 
 
 ![](../figures/fig-p007-01.png)
 
-7 smart measuring instrument is marked electronically, for example with a digital plate, which forms part of the data stored as a digital representation. The certification body (or other responsible authority) takes care of either peer assessment or accreditation of the manufacturer, the supervision of the manufacturer’s quality system for production, and also the conformity assessment of a new type of measuring instrument (which could be done remotely in the future). The certificate of conformity – and of course the test report – may be stored electronically, for example via a digital certificate of conformity, which is again stored as a digital representation, applied to other metrology activities such as calibration. The blue circle represents the internet of things and where data are stored in a secure cloud; the box in the center represents a physical smart measuring instrument and its digital representation. The digital representation of the physical instrument contains not all, but the relevant data of the individual instrument throughout its lifetime.
+smart measuring instrument is marked electronically, for example with a digital plate, which forms part of the data stored as a digital representation. The certification body (or other responsible authority) takes care of either peer assessment or accreditation of the manufacturer, the supervision of the manufacturer’s quality system for production, and also the conformity assessment of a new type of measuring instrument (which could be done remotely in the future). The certificate of conformity – and of course the test report – may be stored electronically, for example via a digital certificate of conformity, which is again stored as a digital representation, applied to other metrology activities such as calibration. The blue circle represents the internet of things and where data are stored in a secure cloud; the box in the center represents a physical smart measuring instrument and its digital representation. The digital representation of the physical instrument contains not all, but the relevant data of the individual instrument throughout its lifetime.
 
 The life cycle starts again with the manufacturer, who is responsible for the production of the measuring instrument, its remote control, its remote maintenance, as well as the continuous analysis of incoming data. The Figure 2 – Exchange of FAIR + T digital data during the life cycle of a product; FAIR + T means: Findable, Accessible, Interoperable, Re-usable and Traceable to the SI Figure 3 – Detailed view of a fully digitalized life cycle of a product (measuring instrument) with its digital representation
 

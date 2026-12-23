@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-# Views from a notified body towards global acceptance
-
 **Pieter van Breugel**
 
 ## Abstract

@@ -126,8 +126,6 @@ source_pdf: oiml_bulletin_jan_2003.pdf
 series_continuation: false
 ---
 
-# Meeting of the OIML Development Council &amp; Report of the Task Group meeting 37th Meeting of the International Committee of Legal Metrology Report on BIML activities, 2001.10 - 2002.09
-
 32 Saint-Jean 2002 SAINT-JEAN 2002 37th CIML Meeting Opening Address GERARD FABER, CIML President Ladies and Gentlemen, It is indeed my pleasure to welcome you to this 37th Meeting of our Committee and I thank you in advance for your participation which, I am sure, will be as positive and fruitful as usual. The venue of this meeting is rather unusual, as Saint-Jean-de-Luz is not one of the large international cities in which we are used to meeting. We shall have the opportunity to become acquainted with this region, which has a very specific culture and which provides attractive sites and landscapes.
 
 According to tradition, I would like to start with some words concerning our new Members. We have the pleasure to have a new Member, Albania having changed its position of Corresponding Member to full membership. The OIML now has 58 Member States, and the perspectives of increasing the membership of the OIML are rather good. Concerning Corresponding Members, Libya has been relisted and shows interest in our work, while the Philippines have asked to be delisted. Concerning the composition of our Committee, I have the pleasure to welcome the following new Members:

@@ -94,8 +94,6 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-# The importance of accurate measurement of electrical energy, and the performance of modern electricity meters
-
 **Elvira Buzac and Costin Cepisca**
 
 ## Abstract

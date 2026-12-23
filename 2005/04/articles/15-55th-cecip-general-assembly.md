@@ -44,8 +44,6 @@ source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---
 
-# 55th CECIP General Assembly
-
 CECIP, the European Committee of Weighing Instruments Manufacturers, held its 55th General Assembly in Katowice, Poland, at the invitation of the Polish Federation. The General Assembly took place at the Qubus Hotel.
 
 A number of guests and members of CECIP gave presentations on a wide range of topics concerning our activity:

@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# METROLOGICAL INFRASTRUCTURES New directions for measurement in New Zealand
-
 **JOHN BARKER**
 
 Measurement and the economy - overview New Zealand is a South Pacific nation with a developed economy. Its population is just under 4 million, made up of the indigenous Maori people, Europeans from the British settlement in the nineteenth century, and subsequent immigration, a proportion of which is from Pacific Island states.

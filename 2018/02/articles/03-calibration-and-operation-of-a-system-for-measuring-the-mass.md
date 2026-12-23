@@ -21,8 +21,6 @@ source_pdf: oiml_bulletin_april_2018_part1.pdf
 series_continuation: false
 ---
 
-# Calibration and operation of a system for measuring the mass of liquids in tanks
-
 **Oleksandr Samoylenko**
 
 ## 1 Introduction

@@ -45,8 +45,6 @@ source_pdf: 1971-bulletin-42.pdf
 series_continuation: false
 ---
 
-# 10 000 JAHRE WÄGESTÜCKE ALS VERGLEICHSKÖRPER
-
 BEI DER MASSEBESTIMMUNG
 
 (Dix mille ans de poids à peser)

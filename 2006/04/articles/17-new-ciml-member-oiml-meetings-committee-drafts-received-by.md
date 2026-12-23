@@ -140,8 +140,6 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-# New CIML Member; OIML Meetings; Committee Drafts received by the BIML
-
 OIML Meetings
 
 ## 21 November 2006 - London, UK

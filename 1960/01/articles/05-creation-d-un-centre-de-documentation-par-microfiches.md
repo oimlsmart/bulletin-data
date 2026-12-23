@@ -46,8 +46,6 @@ Ce serait alors le Bureau qui se chargerait de faire exécuter la reproduction d
 
 CRÉATION D'UN CENTRE DE DOCUMENTATION PAR MICROFICHES
 
-37
-
 Exemple de microfiche
 
 En revanche, le Centre du Bureau serait à la disposition de tous les centres nationaux.
@@ -57,8 +55,6 @@ Il semble que, pendant encore longtemps, il faudra utiliser ces procédés qui p
 De ce rapport, il résulte en effet qu'il serait possible, d'ici quatre ou cinq ans, de disposer d'une machine électronique suffisamment puissante pour enregistrer, « digérer » et restituer tous les documents voulus. L'originalité de ce système résiderait dans le fait que les documents pourraient être intégralement gardés en mémoire par la machine. Après les avoir recherchés, la machine pourrait donc les restituer sans qu'il soit nécessaire de passer par l'intermédiaire d'une bibliothèque « conventionnelle ».
 
 D'autre part, pour l'utiliser, il ne serait pas nécessaire d'être auprès d'elle : un double réseau — Télex et Bélino — permettrait aux chercheurs situés à distance de recevoir dans leurs laboratoires les textes et les schémas des documents que la machine aurait, sur leur demande, recherchés et retrouvés dans sa « mémoire ».
-
-38
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 

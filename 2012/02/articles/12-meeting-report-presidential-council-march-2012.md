@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-# Meeting Report: Presidential Council (March 2012)
-
 - Review of the schedule and agendas for the 14th OIML Conference and 47th CIML Meeting
 
 - Review of the 2011 accounts and discussion of the draft 2013–2016 budget

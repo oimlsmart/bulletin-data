@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_oct_2004.pdf
 series_continuation: false
 ---
 
-# New Members; OIML Meetings; Committee Drafts received by the BIML
-
 K OIML Meetings
 
 ## 5 October 2004 - Paris, France

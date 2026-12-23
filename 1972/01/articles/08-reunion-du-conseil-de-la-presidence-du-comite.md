@@ -14,8 +14,6 @@ source_pdf: 1972-bulletin-46.pdf
 series_continuation: false
 ---
 
-# RÉUNION du CONSEIL de la PRÉSIDENCE du 1er au 5 février 1972
-
 Le Conseil de la Présidence du Comité International de Métrologie Légale s'est réuni, du mardi 1er février au samedi 5 février, au Bureau International de Métrologie Légale à Paris, sur convocation de Monsieur le Président du Comité.
 
 Étaient présents :

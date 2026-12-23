@@ -64,8 +64,6 @@ source_pdf: oiml_bulletin_july_2003.pdf
 series_continuation: false
 ---
 
-# Confidence levels of measurement-based decisions - Jos G.M. van der Grinten
-
 ## Abstract
 
 Metrological decisions are based on measurements that have uncertainties. Examples are car velocity measurements for law enforcement, tests, verifications and inspections that lead to the decision to approve or reject an instrument, and the significance of differences found during intercomparisons. This paper shows for each of these examples the relationship between acceptance criterion, tolerance, uncertainty and confidence level. From the discussion of these examples it can be concluded that uncertainties must be known in order to evaluate the risk on an erroneous decision. Confidence levels are associated with decisions for which it is impossible to achieve 100 % confidence.
@@ -188,20 +186,6 @@ Intercomparisons The last example of taking decisions concerns intercomparisons 
 
 ![](../figures/fig-p010-01.png)
 
-[5] Eadie, W.T., D. Drijard, F.E. James, M. Roos, B. Sadoulet (1971): Statistical methods in experimental physics, North-Holland Publishing Company, Amsterdam – London.
-
-[6] See the website of the Dutch Openbaar Ministerie (Prosecution Counsel):
-
-www.om.nl/beleidsregels/dbase/verkfrm.htm document www.om.nl/beleidsregels/docs/2002a014.htm (in Dutch)
-
-[7] Private communication with Mr. Paul Kok of NMi Certin.
-
-[8] Sommer, K.D. and M. Kochsiek (2002): Role of measurement uncertainty in deciding conformance in legal metrology, OIML Bulletin Vol. 18, No. 2, pp. 19–24.
-
-[9] Private communications with Mr. Aart Kooiman and Mr. Ed van Römer of Verispect.
-
-[10] European Accreditation (1996): EA Interlaboratory Comparison (previously EAL-P7), document EA-2/03, rev. 01, March 1996.
-
 Contact Info Dr. ir. Jos G.M. van der Grinten NMi Certin B.V.
 
 P.O. Box 394 3300 AJ Dordrecht The Netherlands Tel.: +31 78 633 2368 Fax: +31 78 613 4647 E-mail: JvanderGrinten@nmi.nl About the Author Jos van der Grinten has a background in applied physics. Within NMi he has worked in the national standards laboratory on gas and liquid flow standards and measurement uncertainty. Presently, he works in the legal metrology section of NMi in the field of utility metering and industrial gas metering.
@@ -222,14 +206,23 @@ K With respect to the acceptable risks of metrological decisions there are diffe
 
 [1] Grinten, J.G.M. van der and Charles M.E.E Peters (1994): Trend analysis, general model and application to high-pressure gas flow standards, in: Proceedings of the IMEKO XIII conference, September 1994, Turin, Italy, pp. 1161–1164a.
 
-[2] BIPM/IEC/IFCC/ISO/IUPAC/IUPAP/OIML (1993):
-
-Guide to the expression of uncertainty in measurement (GUM), First Edition, ISO 1993.
+[2] BIPM/IEC/IFCC/ISO/IUPAC/IUPAP/OIML (1993): Guide to the expression of uncertainty in measurement (GUM), First Edition, ISO 1993.
 
 [3] European Accreditation (1999): Expression of the uncertainty of measurement in calibration, document EA-4/02, December 1999.
 
 [4] Grinten, P.M.E.M. van der and J.M.H. Lenoir (1973): Statistische procesbeheersing (Statistical process control), Uitgeverij Het Spectrum B.V.
 
-Utrecht / Antwerpen.
+[5] Eadie, W.T., D. Drijard, F.E. James, M. Roos, B. Sadoulet (1971): Statistical methods in experimental physics, North-Holland Publishing Company, Amsterdam – London.
 
+[6] See the website of the Dutch Openbaar Ministerie (Prosecution Counsel): www.om.nl/beleidsregels/dbase/verkfrm.htm document www.om.nl/beleidsregels/docs/2002a014.htm (in Dutch)
+
+[7] Private communication with Mr. Paul Kok of NMi Certin.
+
+[8] Sommer, K.D. and M. Kochsiek (2002): Role of measurement uncertainty in deciding conformance in legal metrology, OIML Bulletin Vol. 18, No. 2, pp. 19–24.
+
+[9] Private communications with Mr. Aart Kooiman and Mr. Ed van Römer of Verispect.
+
+[10] European Accreditation (1996): EA Interlaboratory Comparison (previously EAL-P7), document EA-2/03, rev. 01, March 1996.
+
+Utrecht / Antwerpen.
 ![](../figures/fig-p011-01.png)

@@ -13,6 +13,4 @@ source_pdf: 1972-bulletin-46.pdf
 series_continuation: false
 ---
 
-# Balance Poids-Prix par J. TRAMUS, ingénieur en Chef du Service français des Instruments de Mesure
-
 *(Consult the scanned PDF `1972-bulletin-46.pdf` for this entry.)*

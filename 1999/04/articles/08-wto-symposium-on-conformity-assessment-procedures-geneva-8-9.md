@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-# WTO Symposium on Conformity Assessment Procedures (Geneva, 8–9 June 1999)
-
 Following the First Triennial Review of the Agreement on Technical Barriers to Trade (TBT) the WTO TBT Committee decided at its meeting on
 
 ## 31 March 1999 to organize a Symposium on Conformity

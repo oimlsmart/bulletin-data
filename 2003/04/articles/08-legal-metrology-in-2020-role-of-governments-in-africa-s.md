@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_oct_2003.pdf
 series_continuation: false
 ---
 
-# Legal metrology in 2020 - Role of governments in Africa's developing countries
-
 **Jackai Derrick Mosima**
 
 30 seminar 2020
@@ -73,7 +71,7 @@ Impact of globalization Following the demise of communism about fifteen years ag
 
 ![](../figures/fig-p030-01.png)
 
-31 seminar 2020 the expansion of cross-border flows of ideas and information, goods and services, technology and capital, has advanced rapidly and broadly in Africa.
+seminar 2020 the expansion of cross-border flows of ideas and information, goods and services, technology and capital, has advanced rapidly and broadly in Africa.
 
 Most African developing countries have realized that in order to facilitate their progressive integration into the world economy, they have to:
 
@@ -137,7 +135,7 @@ J Urge metrologists to provide them with analysis and guidance on realistic infr
 
 It should be noted that the above-mentioned duties are related to legislating and regulating metrology. On the other hand, enforcement can no longer be a government monopoly and should be carried out by government services, para-statals and private bodies. The lack of the capacity to invest in the enforcement of laws and regulations in modern fields of metrology
 
-32 seminar 2020 bility to enforce mandatory technical and legal requirements. The aim here is to ensure and guarantee uniformity of enforcement; J The secretariat of a national metrology council or any national forum set up to promote consensus, debates, discussions, consultations, cooperation, and good relations between all legal metrology bodies in the country; J The drawing up of guidelines and the implementation of measures aimed at providing appropriate training and education in legal metrology;
+seminar 2020 bility to enforce mandatory technical and legal requirements. The aim here is to ensure and guarantee uniformity of enforcement; J The secretariat of a national metrology council or any national forum set up to promote consensus, debates, discussions, consultations, cooperation, and good relations between all legal metrology bodies in the country; J The drawing up of guidelines and the implementation of measures aimed at providing appropriate training and education in legal metrology;
 
 J Advise the government on the following aspects relevant to the needs of legislation: measurement standards, calibration programs, traceability and accreditation; J Representation of the government in all regional and international cooperation matters and organizations; J Sensitization of national public opinion as to the importance of legal metrology in the socio-economic development of the country;
 

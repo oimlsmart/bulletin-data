@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_jul_2011.pdf
 series_continuation: false
 ---
 
-# Announcement: 15th International Metrology Congress
-
 15th International Metrology Congress (Paris, 3–6 October 2011) Economic recovery is on the horizon and new projects are seeing the light in sectors in which there had recently been a slowdown. Headhunters are looking to recruit metrology personnel, which is a sign that the global economy is picking up. Measurement is an essential element in any quality process and is the basis for decision-making. To reinforce this notion, the 15th Congress is the place for technical exchange between experts, manufacturers and industrial users in the field of metrology. It aims to demonstrate that measurement is a tool for improving industrial processes. 6 round tables for industry are scheduled on the following topics:
 
 Temperature control in the health field Medical biology and accreditation: the keys to success Tomorrow’s careers in metrology R&D, production and metrology: skills to conciliate Controlling and saving energy in industry Better measurement for lower costs Press Contact:

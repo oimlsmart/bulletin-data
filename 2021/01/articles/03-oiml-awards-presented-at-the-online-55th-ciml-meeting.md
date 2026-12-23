@@ -37,8 +37,6 @@ source_pdf: oiml_bulletin_jan_2021.pdf
 series_continuation: false
 ---
 
-# OIML Awards presented at the Online 55th CIML Meeting
-
 16 OIML Awards presented at the Online 55th CIML Meeting At its Online 55th Meeting, the Committee made the following awards:
 
 An OIML Medal, for his contribution to the work of the OIML, to:

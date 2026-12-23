@@ -38,11 +38,7 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-# InterWeighing Exhibition - P.R. China
-
 **Paul Dixon**
-
-31
 
 ## Introduction
 

@@ -65,8 +65,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: false
 ---
 
-# Continuous totalizing weighing instruments of the arched chute type
-
 **Vincent van der Wel**
 
 ## Summary

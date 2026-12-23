@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# OIML TC 11 - INSTRUMENTS FOR MEASURING TEMPERATURE AND ASSOCIATED QUANTITIES, Revision of OIML R 75, PTB, 2001.01.16–17
-
 **DIETER STUCK**
 
 Recommendation. A similar questionnaire distributed to European countries was evaluated by the PTB.

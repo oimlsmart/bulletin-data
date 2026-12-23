@@ -218,8 +218,6 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-# A test procedure for the performance of infrared ear thermometers - T. Fukuzaki and K. Neda
-
 ## Abstract
 
 The development of infrared (IR) ear thermometers started in the 1990s. Since around 1997 these instruments have been widely used not only in medical institutes but also in the home because they are quick and safe to operate and do not create a risk for the environment since mercury and glass are not used.

@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-# New CIML Members, OIML Meetings, Committee Drafts received by the BIML
-
 OIML Meeting 15-16 November 2007 - Hamburg, Germany (To be confirmed) TC 8/SC 1 Static volume and mass measurement The OIML is pleased to welcome the following new CIML Members Albania:
 
 Mrs Myrete Pazaj Brazil:

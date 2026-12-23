@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_apr_2013.pdf
 series_continuation: false
 ---
 
-# Information: Call for nominations for the 2013 OIML Award for Excellent Achievements in Legal Metrology in Developing Countries
-
 32 ANNOUNCING THE Fifth OIML Award for Excellent contributions from Developing Countries to legal metrology Background Many developing countries suffer from a lack of resources for the operation of a sound legal metrology system.
 
 Although these resources cannot be provided by the OIML, the Organization supports initiatives for the development of legal metrology. To highlight the importance of metrology activities in developing countries, and to provide an incentive for their improvement, in 2009 the OIML established an Award for “Excellent contributions from developing countries to legal metrology”.

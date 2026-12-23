@@ -13,6 +13,4 @@ source_pdf: 1970-bulletin-41.pdf
 series_continuation: false
 ---
 
-# Distinction honorifique (M. S. ABBOTT, Royaume-Uni)
-
 *(Consult the scanned PDF `1970-bulletin-41.pdf` for this entry.)*

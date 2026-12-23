@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---
 
-# OIML Certificates: www.oiml.org/en/oiml-cs
-
 ## Certificates registered 2018.06–2018.09
 
 ### The OIML Certification System (OIML-CS)

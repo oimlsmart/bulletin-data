@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-# CUBA Regulations for the metrological control of measuring instruments in the Republic of Cuba - DR. YSABEL REYES PONCE
-
 This paper was presented at the 13th International Fair of Medical Techniques “Health For All” held in Havana, Cuba, on April 23–27, 2001.
 
 Although still considered a developing economy, Cuba is recognized by many countries as being an authority in the medical domain on account of a number of factors:

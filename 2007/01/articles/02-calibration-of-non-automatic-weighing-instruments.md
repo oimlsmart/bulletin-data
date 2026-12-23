@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
-# Calibration of non-automatic weighing instruments
-
 **Adriana Vâlcu**
 
 ## Abstract

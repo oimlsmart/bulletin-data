@@ -158,8 +158,6 @@ source_pdf: oiml_bulletin_jan_2014.pdf
 series_continuation: false
 ---
 
-# New Members, Committee Drafts received
-
 **the BIML**
 
 40

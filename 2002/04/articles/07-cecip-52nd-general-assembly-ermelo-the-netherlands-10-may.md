@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
-# CECIP 52nd General Assembly Ermelo, The Netherlands 10 May 2002
-
 **MICHEL TURPAIN**
 
 CECIP, the European Committee of Weighing Instrument Manufacturers, held its 52nd General Assembly in Ermelo, The Netherlands, at the invitation of the Dutch Federation FHI Weeginstrumenten.

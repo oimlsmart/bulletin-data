@@ -285,8 +285,6 @@ source_pdf: oiml_bulletin_jan_2013.pdf
 series_continuation: false
 ---
 
-# The proposed new SI and consequences for legal metrology
-
 **Roman Schwartz, Philippe Richard**
 
 ## 1 Introduction

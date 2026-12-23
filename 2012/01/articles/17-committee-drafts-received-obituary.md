@@ -156,8 +156,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-# Committee Drafts received, Obituary
-
 - Committee Drafts Received by the BIML, 2011.10 – 2011.12 International system for the certification of E 3 CD TC 6 ZA prepackages as complying with requirements for the quantity of product and associated labelling (Provisional title - New Draft OIML Basic Publication) Revision of OIML R 79: E 2 CD TC 6 ZA Labelling requirements for prepackaged products Hartmut Apel It is with deep regret that we inform the international legal metrology community of the passing away of Hartmut Apel on 2 October 2011 shortly before his 69th birthday. Hartmut Apel joined the PTB in 1975 and became a dedicated promoter of legal metrology. In the context of his responsibility for international cooperation he visited many countries and made many friends around the world. He strongly supported the OIML and its activities and even after his retirement in 2004 he continued as Secretary of OIML TC 3/SC 4 Application of statistical methods. Hartmut will be missed by many, and we extend our deepest sympathy to his family and friends.
 
 ![](../figures/fig-p049-01.png)

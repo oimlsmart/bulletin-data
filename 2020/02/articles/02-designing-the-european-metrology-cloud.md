@@ -83,8 +83,6 @@ source_pdf: oiml_bulletin_april_2020_part1.pdf
 series_continuation: false
 ---
 
-# Designing the European Metrology Cloud
-
 MAXIMILIAN DOHLUS, MARTIN NISCHWITZ, ARTEM YURCHENKO, REINHARD MEYER, JAN WETZLICH AND FLORIAN THIEL
 
 Physikalisch-Technische Bundesanstalt (PTB), Berlin, Germany

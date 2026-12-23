@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_oct_2003.pdf
 series_continuation: false
 ---
 
-# The metrology system in Chile: Present situation and outlook
-
 **Hartmut Apel and Ignacio Lira**
 
 ## Introduction
@@ -107,14 +105,6 @@ The current operation of the NMN beyond its initial, successful phase can in the
 
 It is hoped that the Chilean Government will assume its role as a custodian of the national metrological infrastructure for the benefit of its stakeholders, thus promoting international recognition of the certificates issued under the NMN system and contributing to eliminating the barriers to trade. K Notes and references
 
-[1] Bachmair, H.: “The impact of globalization on today’s metrology,” paper presented at the Second International Conference on Industrial Metrology and Quality, Concepción, Chile, April 25–27, 2001.
-
-[2] Lira, I.: “Current developments in the Chilean metrology situation”, Cal Lab, 3, 35–37 (1996).
-
-[3] See Resolution 10 (Metrology in Chemistry) adopted by the 21st Conférence Générale des Poids et Mesures (CGPM), October 11–15, 1999.
-
-[4] A Chilean institute participates in the working groups of the Consultative Committee for Amount of Substance – Metrology in Chemistry (CCQM).
-
 However, this institute is not part of the NMN.
 
 The Authors Hartmut Apel Head of Section “Legal Metrology” of the PTB, Braunschweig, seconded to the Ministry of Economics and Labour, Berlin Ignacio Lira Department of Mechanical Engineering, Pontificia Universidad Católica de Chile, Santiago, Chile some 300 companies have been certified). Since certification auditors are generally not familiar with metrological requirements, there are companies in Chile and other countries that are certified but whose equipment cannot boast traceability. The awareness of the usefulness of calibrations in industry is exceedingly low. Most clients of the NMN hardly appear to use the information contained in calibration certificates for their measurement purposes. It rather seems that they would only need the certificates to present them at the request of auditors for the aim of their quality system. For all these reasons, the demand for calibrations is not as high as in other economies of a similar industrial development level.
@@ -122,3 +112,13 @@ The Authors Hartmut Apel Head of Section “Legal Metrology” of the PTB, Braun
 Prospects for the National Metrology System It is generally recognized that maintaining a metrological infrastructure is a very costly undertaking. Even industrialized countries with a long-standing tradition in technology nowadays cut down their budgets for their national institutes and attempt to outsource their measurement tasks or even privatize their testing facilities. In comparison with these developments, it has to be recognized that Chile has been able to set up a metrological infrastructure that developed from almost zero ten years ago into an operational system which today can satisfy the most pressing needs of a large number of its users. It consists for the time being of five independent but centrally coordinated National Laboratories. An accreditation agency has also been created providing acceptability for certificates issued by some 30 secondary calibration laboratories. Further, plans are under way to create additional National Laboratories in charge of other measurement standards - among them three National Laboratories for chemical quantities in the areas of food products, mining and environmental protection.
 
 This apparently growth-oriented perspective does not, however, reveal the deficiencies and vulnerabilities of the whole system particularly in terms of financial solidity and technological progress - key factors for maintaining the technical competence which is vital to the system. Given the level of precision required by clients from industry, it is not necessary for the Custodian Laboratories of the National Standards to spearhead international development but it is sufficient for them to be - at least technically - one step ahead of them, thus providing adequate services to the majority of its clients. These are mainly the small and mediumsized companies which are generally not able to fund the metrological activities that are necessary for their technical development and international recognition, but which are somehow in contradiction to their immediate goal of business performance.
+
+## References
+
+[1] Bachmair, H.: “The impact of globalization on today’s metrology,” paper presented at the Second International Conference on Industrial Metrology and Quality, Concepción, Chile, April 25–27, 2001.
+
+[2] Lira, I.: “Current developments in the Chilean metrology situation”, Cal Lab, 3, 35–37 (1996).
+
+[3] See Resolution 10 (Metrology in Chemistry) adopted by the 21st Conférence Générale des Poids et Mesures (CGPM), October 11–15, 1999.
+
+[4] A Chilean institute participates in the working groups of the Consultative Committee for Amount of Substance – Metrology in Chemistry (CCQM).

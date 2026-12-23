@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# Meeting of OIML TC 3/SC 5 - Report - Régine Gaucher
-
 ## 1 Context and opening addresses
 
 The context and the reasons for planning a four-day meeting were the following:

@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
-# Metrology and standardization: Infrastructure components of a modern society
-
 **Elvira Buzac and Florica Ionescu**
 
 ## Introduction

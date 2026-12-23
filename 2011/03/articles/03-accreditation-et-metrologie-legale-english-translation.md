@@ -39,8 +39,6 @@ source_pdf: oiml_bulletin_jul_2011.pdf
 series_continuation: false
 ---
 
-# Accréditation et métrologie légale (English translation published in the April 2011 Bulletin)
-
 **Gérard Lagauterie and Gilles Pecchioli**
 
 ## 1 Objet

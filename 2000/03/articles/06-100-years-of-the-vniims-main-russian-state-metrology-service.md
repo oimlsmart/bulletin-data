@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-# 100 YEARS OF THE VNIIMS, Main Russian State Metrology Service, Scientific Center commemorates centenary
-
 **ALEXANDR ASTASHENKOV, Director of VNIIMS (Gosstandart of Russia)**
 
 Metrology as a science and as a measurementrelated activity only emerged in the majority of states in the middle of the 19th to the beginning of the 20th centuries.

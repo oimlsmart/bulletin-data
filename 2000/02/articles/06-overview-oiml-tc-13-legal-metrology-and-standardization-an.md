@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-# OVERVIEW - OIML TC 13 Legal metrology and standardization: an effective cooperation in acoustics
-
 **KLAUS BRINKMANN and UTZ RICHTER**
 
 ## 1 Acoustics and legal metrology

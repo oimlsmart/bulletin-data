@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-# Implementation of the European Directive on Measuring Instruments in Ukraine
-
 **Oleh Velychko and Tetyana Gordiyenko**
 
 ## Abstract
@@ -170,43 +168,7 @@ Conformity assessment procedure B+F is used for the realization of state testing
 
 - OIML Bulletin, Vol. XLI, Number 2, April 2000, pp. 19–24
 
-[5] DSTU 3400:2006. Metrology. State testing of measuring instruments. Basic principle, organization, and consideration of results
-
-[6] DSTU 2708:2006. Metrology. Verification of measuring instruments. Organization and procedures
-
-[7] DSTU 3215-95. Metrology. Metrological certification of measuring instruments. Organization and procedures
-
-[8] Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring instruments – Official Journal of the European Union, L 135/1. 30.4.2004
-
-[9] Commission Communication 2006/C 269/01 in the framework of the implementation of Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring instruments – Official Journal of the European Union, C 269/1. 4.11.2006
-
-[10] Commission Communication 2006/C 313/14 in the framework of the implementation of Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring instruments – Official Journal of the European Union, C 313/14. 20.12.2006
-
-[11] Commission Communication 2007/C 162/13 in the framework of the implementation of Directive 2004/22/EC of the European Parliament and of the Council on measuring instruments – Official Journal of the European Union, C 162/13. 14.7.2007
-
-[12] Commission Communication 2008/C 29/06 in the framework of the implementation of Directive 2004/22/EC of the European Parliament and of the Council on measuring instruments – Official Journal of the European Union, C 29/8. 1.2.2008
-
-[13] OIML R 49-1:2006. Water meters for the metering of cold potable water and hot water, Part 1:
-
 Metrological and technical requirements
-
-[14] OIML R 49-2:2004. Water meters for the metering of cold potable water and hot water, Part 2: Test methods
-
-[15] EN 14154-1:2005. Water meters, Part 1: General requirements
-
-[16] EN 14154-2:2005. Water meters, Part 2: Installation and conditions of use
-
-[17] EN 14154-3:2005. Water meters, Part 3: Test methods and equipment
-
-[18] EN 1359:1998. Gas meters, Diaphragm gas meters
-
-[19] EN 12261:2002. Gas meters, Turbine gas meters
-
-[20] EN 12405-1:2005. Gas meters, Conversion devices, Part 1: Volume conversion
-
-[21] EN 12480:2002. Gas meters, Rotary displacement gas meters
-
-[22] EN 14236:2007. Ultrasonic domestic gas meters assessment procedure, the type of measuring instrument must be included in the State Register of Measuring Instruments of Ukraine in application of national standard DSTU 3400, and must have a verification certificate in application of national standard DSTU 2708, and must have a verification mark in application of national standard DSTU 3968 [45].
 
 Conformity assessment procedure G+F is used for the realization of state metrological certification of measuring instruments in application of national standard DSTU 3215, and for periodic verification in application of national standard DSTU 2708. For this conformity assessment procedure each measuring instrument must pass state metrological certification and hence obtain a verification certificate in application of national standard DSTU 2708.
 
@@ -228,27 +190,41 @@ Below are the conclusions obtained from this investigation:
 
 [4] O. Velychko. Harmonization of the legislative acts and normative documents on metrology in Ukraine
 
-[35] OIML R 51-1:2006. Automatic catchweighing instruments, Part 1: Metrological and technical requirements, Tests
+[5] DSTU 3400:2006. Metrology. State testing of measuring instruments. Basic principle, organization, and consideration of results
 
-[36] OIML R 61-1:2004. Automatic gravimetric filling instruments, Part 1: Metrological and technical requirements, Tests
+[6] DSTU 2708:2006. Metrology. Verification of measuring instruments. Organization and procedures
 
-[37] OIML R 106-1:1997. Automatic rail-weighbridges, Part 1: Metrological and technical requirements, Tests
+[7] DSTU 3215-95. Metrology. Metrological certification of measuring instruments. Organization and procedures
 
-[38] OIML R 107-1:1997. Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers), Part 1: Metrological and technical requirements, Tests
+[8] Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring instruments – Official Journal of the European Union, L 135/1. 30.4.2004
 
-[39] OIML R 29:1979. Capacity serving measures
+[9] Commission Communication 2006/C 269/01 in the framework of the implementation of Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring instruments – Official Journal of the European Union, C 269/1. 4.11.2006
 
-[40] OIML R 66:1985. Length measuring instruments
+[10] Commission Communication 2006/C 313/14 in the framework of the implementation of Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring instruments – Official Journal of the European Union, C 313/14. 20.12.2006
 
-[41] OIML R 129:2000. Multi-dimensional measuring instruments
+[11] Commission Communication 2007/C 162/13 in the framework of the implementation of Directive 2004/22/EC of the European Parliament and of the Council on measuring instruments – Official Journal of the European Union, C 162/13. 14.7.2007
 
-[42] OIML R 136-1:2004. Instruments for measuring the areas of leathers
+[12] Commission Communication 2008/C 29/06 in the framework of the implementation of Directive 2004/22/EC of the European Parliament and of the Council on measuring instruments – Official Journal of the European Union, C 29/8. 1.2.2008
 
-[43] OIML R 99:2000/ISO 3930. Instruments for measuring vehicle exhaust emissions (joint publication)
+[13] OIML R 49-1:2006. Water meters for the metering of cold potable water and hot water, Part 1:
 
-[44] Council Decision 93/465/EEC of 22 July 1993 concerning the modules for the various phases of the conformity assessment procedures and the rules for the affixing and use of the CE conformity marking, which are intended to be used in the technical harmonization directives – Official Journal of the European Union, L 220. 30.08.1993
+[14] OIML R 49-2:2004. Water meters for the metering of cold potable water and hot water, Part 2: Test methods
 
-[45] DSTU 3968-2000. Metrology. Verification and calibration marks. The rules of making, using and storing
+[15] EN 14154-1:2005. Water meters, Part 1: General requirements
+
+[16] EN 14154-2:2005. Water meters, Part 2: Installation and conditions of use
+
+[17] EN 14154-3:2005. Water meters, Part 3: Test methods and equipment
+
+[18] EN 1359:1998. Gas meters, Diaphragm gas meters
+
+[19] EN 12261:2002. Gas meters, Turbine gas meters
+
+[20] EN 12405-1:2005. Gas meters, Conversion devices, Part 1: Volume conversion
+
+[21] EN 12480:2002. Gas meters, Rotary displacement gas meters
+
+[22] EN 14236:2007. Ultrasonic domestic gas meters assessment procedure, the type of measuring instrument must be included in the State Register of Measuring Instruments of Ukraine in application of national standard DSTU 3400, and must have a verification certificate in application of national standard DSTU 2708, and must have a verification mark in application of national standard DSTU 3968 [45].
 
 [23] EN 50470-1:2006. Electricity metering equipment (a.c.), Part 1: General requirements, tests and test conditions, Metering equipment (class indexes A, B and C)
 
@@ -274,6 +250,27 @@ Below are the conclusions obtained from this investigation:
 
 [34] OIML R 50-1:1997. Continuous totalizing automatic weighing instruments (belt weighers), Part 1: Metrological and technical requirements, Tests Oleh Velychko, Director of Institute of State Enterprise “Ukrmetrteststandard”, Kyiv, Ukraine Tetyana Gordiyenko, Head of Department of State Enterprise “UkrSREC”, Kyiv, Ukraine
 
-![](../figures/fig-p030-01.png)
+[35] OIML R 51-1:2006. Automatic catchweighing instruments, Part 1: Metrological and technical requirements, Tests
 
+[36] OIML R 61-1:2004. Automatic gravimetric filling instruments, Part 1: Metrological and technical requirements, Tests
+
+[37] OIML R 106-1:1997. Automatic rail-weighbridges, Part 1: Metrological and technical requirements, Tests
+
+[38] OIML R 107-1:1997. Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers), Part 1: Metrological and technical requirements, Tests
+
+[39] OIML R 29:1979. Capacity serving measures
+
+[40] OIML R 66:1985. Length measuring instruments
+
+[41] OIML R 129:2000. Multi-dimensional measuring instruments
+
+[42] OIML R 136-1:2004. Instruments for measuring the areas of leathers
+
+[43] OIML R 99:2000/ISO 3930. Instruments for measuring vehicle exhaust emissions (joint publication)
+
+[44] Council Decision 93/465/EEC of 22 July 1993 concerning the modules for the various phases of the conformity assessment procedures and the rules for the affixing and use of the CE conformity marking, which are intended to be used in the technical harmonization directives – Official Journal of the European Union, L 220. 30.08.1993
+
+[45] DSTU 3968-2000. Metrology. Verification and calibration marks. The rules of making, using and storing
+
+![](../figures/fig-p030-01.png)
 ![](../figures/fig-p030-02.png)

@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-# New CIML Members, Calendar of OIML meetings, Committee Drafts received
-
 OIML Meetings OIML TC 8/SC 7 Gas metering Meeting scheduled for 30 June–2 July 2010 - Verispect (Delft, The Netherlands) 45th CIML Meeting 21–24 September 2010 - Orlando (Florida, USA)) TC 1 Terminology Meeting scheduled for 29–30 September 2010 - GUM (Warsaw, Poland) TC 3/SC 5 Conformity assessment Meeting scheduled for October 2010 (Dates and venue to be confirmed shortly) The OIML is pleased to welcome the following new CIML Members Islamic Republic of Iran:
 
 Mr. Hossein Azareshi Italy:

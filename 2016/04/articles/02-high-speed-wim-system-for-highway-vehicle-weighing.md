@@ -83,8 +83,6 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-# High speed WIM system for highway vehicle weighing
-
 **Morteza Pooyan**
 
 ## Abstract
@@ -112,8 +110,6 @@ a flexible pavement consists of a surface layer constructed of flexible ingredie
 Each of these pavement types has specific failure mechanisms and each failure mechanism is caused by specific factors. Examples of such failure mechanisms include fatigue damage and roughness of rigid and flexible pavements, and rutting of flexible pavements. These failure mechanisms are caused by heavy vehicle loads, climate change, material properties, and inadequate layer thicknesses [1]. Among these factors, heavy vehicle loads are the major cause of damage. The size and configuration of vehicle loads together with the environment have a significant effect on induced tensile stresses within flexible pavements [3]. Heavy vehicle loads subject the pavement to high stress, which causes damage. However, not all trucks have the same damaging effects; the damage to the road depends on the speed of the vehicle, wheel loads, number and location of axles, load distributions, type of suspension, number of wheels, tire types, inflation pressure and other factors [2].
 
 A correct estimation of truck-induced damage is important for regulators since the fees and penalties applied to truck operators for using the roads are related to the damage caused to the roads. Regulators need to attribute costs to vehicle operators in accordance with VEHICLE WEIGHING High speed WIM system for highway vehicle weighing MORTEZA POOYAN Towzin Electric Company (TEC), Tehran, Iran 5
-
-6
 
 ## 2 High speed WIM system designed for
 
@@ -144,8 +140,6 @@ According to Tomas Winnerholt of the Swedish Road Administration, it was clarifi
 Figure 1: Effect of vehicle overloading on our roads
 
 ![](../figures/fig-p007-01.png)
-
-7
 
 ## 3 Data analysis and weight estimation
 
@@ -209,37 +203,9 @@ The residue r(t) = x(t) − c(t) is then treated as the new data subject of the 
 
 ![](../figures/fig-p009-01.png)
 
-9
-
-[2] Gillespie, T.D., Karamihas, S.M, Cebon, D., Sayers, M.W., Nasim, M.A., Hansen, W., and N. Ehsan (1993), Effects of Heavy Vehicle Characteristics on Pavement Response and Performance, National Cooperative Highway Research Program Report 353, Transportation Research Board,National Research Council, Washington, DC, 150
-
-[3] Yu, H.T., Khazanovich, L., Darter, M.L., and Ardani, A. (1998), Analysis of concrete pavemenet Responses to Tempertaure and Wheel Load Measured From Instrunmented Slabs. Journal of Treansportation Reaserch Record, 1639, Transportation Research Board, National Research Council ,Washington ,D.C., pp.94-101
-
-[4] Zaghloul, S. and White, T.D. (1994), Guidelines for permitting overloads – Part 1: Effect of overloaded vehicles on the Indiana highway network.
-
 FHWA/IN/JHRP-93–5. Purdue University, West Lafayette, Indiana, USA.
 
-[5] Chen, H., Dere, Y., Sotelino E., and Archer G.
-
-(2002), Mid-Panel Cracking of Portland Cement Concrete Pavements in Indiana, FHWA/IN/JTRP2001/14, Final Report .
-
-[6] Xianzhao Y., Cheng G., and Liu H., (2014) “Improved Empirical Mode Decomposition Algorithm of Processing Complex Signal for IoT Application”, International Journal of Distributed Sensor Networks, 2015.
-
-[7] Y. Sun, Y. Zhao, Y. Bao, and D. Guo, “A novel adaptive-feed rate interpolation method for NURBS tool path with drive constraints,”
-
-International Journal of Machine Tools and Manufacture, vol. 77, pp. 74–81, 2014.
-
-[8] http://www.irdinc.com/projects.html/?
-
 country=&alpha=&its_solutions_id=&per_page=3
-
-[9] Federal Highway Administration, “States’ Successful Practices Weigh-in-Motion Handbook”
-
-[10] R. Bushman, A.J. Pratt, “Weigh In Motion Technology - Economics and Performance”
-
-[11] www.irdinc.com
-
-[12] www.itsinternational.com
 
 ## 5 TEC-WIM software output
 
@@ -268,3 +234,25 @@ The results have shown that the dynamic impact load of wheels can be used to est
 ## 7 References
 
 [1] Hudson, W.R., Monismith, C.L., Dougan, C.E., and Visser, W. (2003), Use Performance Management System Data for Monitoring Performance: Example with Superpave, Transportation Research Record 1853, TRB, Washington D.C.
+
+[2] Gillespie, T.D., Karamihas, S.M, Cebon, D., Sayers, M.W., Nasim, M.A., Hansen, W., and N. Ehsan (1993), Effects of Heavy Vehicle Characteristics on Pavement Response and Performance, National Cooperative Highway Research Program Report 353, Transportation Research Board,National Research Council, Washington, DC, 150
+
+[3] Yu, H.T., Khazanovich, L., Darter, M.L., and Ardani, A. (1998), Analysis of concrete pavemenet Responses to Tempertaure and Wheel Load Measured From Instrunmented Slabs. Journal of Treansportation Reaserch Record, 1639, Transportation Research Board, National Research Council ,Washington ,D.C., pp.94-101
+
+[4] Zaghloul, S. and White, T.D. (1994), Guidelines for permitting overloads – Part 1: Effect of overloaded vehicles on the Indiana highway network.
+
+[5] Chen, H., Dere, Y., Sotelino E., and Archer G. (2002), Mid-Panel Cracking of Portland Cement Concrete Pavements in Indiana, FHWA/IN/JTRP2001/14, Final Report .
+
+[6] Xianzhao Y., Cheng G., and Liu H., (2014) “Improved Empirical Mode Decomposition Algorithm of Processing Complex Signal for IoT Application”, International Journal of Distributed Sensor Networks, 2015.
+
+[7] Y. Sun, Y. Zhao, Y. Bao, and D. Guo, “A novel adaptive-feed rate interpolation method for NURBS tool path with drive constraints,” International Journal of Machine Tools and Manufacture, vol. 77, pp. 74–81, 2014.
+
+[8] http://www.irdinc.com/projects.html/?
+
+[9] Federal Highway Administration, “States’ Successful Practices Weigh-in-Motion Handbook”
+
+[10] R. Bushman, A.J. Pratt, “Weigh In Motion Technology - Economics and Performance”
+
+[11] www.irdinc.com
+
+[12] www.itsinternational.com

@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-# ITALIAN HISTORY The decimal units system and San Giovanni Bosco: A singular meeting between science and pedagogy
-
 **SILVANA IOVIENO and LILIANA SMERALDO**
 
 One of Don Bosco’s most noteworthy pieces of work is of particular relevance to the teaching of metrology: “Il sistema metrico decimale ridotto a semplicità preceduto dalle quattro operazioni dell’aritmetica ad uso degli artigiani e della gente di campagna” (literal translation: “The decimal metric system reduced to simplicity, preceded by the four arithmetical operations of use to craftsmen and country people”), published by Paravia, Turin in 1846.

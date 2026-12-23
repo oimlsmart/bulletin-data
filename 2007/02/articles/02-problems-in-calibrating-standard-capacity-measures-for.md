@@ -119,8 +119,6 @@ source_pdf: oiml_bulletin_apr_2007.pdf
 series_continuation: false
 ---
 
-# Problems in calibrating standard capacity measures for liquids other than water
-
 **M. Dell'Isola, A. Frattolillo**
 
 ## Abstract

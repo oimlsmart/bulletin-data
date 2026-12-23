@@ -92,10 +92,6 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
-# New CIML Members, New Corresponding Member, Calendar of OIML meetings, Committee Drafts received
-
-48
-
 - OIML Meeting TC 8/SC 5 (Water meters) 8–10 November (NIST, Gaithersburg, MD, USA) The OIML is pleased to welcome the following new
 
 - CIML Members

@@ -100,10 +100,6 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-# OIML meetings, New Members, Committee Draft received by the BIML
-
-71
-
 - OIML meetings
 
 ## 28 September 2021

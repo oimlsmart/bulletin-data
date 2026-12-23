@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# WTO MEETING First informal meeting on developing country participation in standard-setting activities and their TBT-related technical assistance needs, WTO, Geneva, 2001.01.23
-
 **IAN DUNMILL**
 
 WTO MEETING First informal meeting on developing country participation in standard-setting activities and their TBT-related technical assistance needs WTO, Geneva, 2001.01.23 IAN DUNMILL, BIML Background Since May 2000, the WTO’s General Council has been examining the concerns raised by various developing countries regarding what they consider to be the inadequate implementation of some WTO agreements. With regard to the Agreement on the Application of Sanitary and Phytosanitary Measures (the SPS Agreement) and the Agreement on Technical Barriers to Trade (the TBT Agreement), developing countries proposed, inter alia, that:

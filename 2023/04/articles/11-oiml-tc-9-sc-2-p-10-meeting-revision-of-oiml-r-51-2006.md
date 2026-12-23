@@ -4,7 +4,8 @@ issue: 2023/04
 seq: 11
 title: 'OIML TC 9/SC 2/p 10 meeting: Revision of OIML R 51:2006 Automatic catchweighing
   instruments'
-authors: []
+authors:
+- Morayo Awosola
 lang: en
 section: update
 kind: news
@@ -19,8 +20,6 @@ figures: []
 source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
-
-# OIML TC 9/SC 2/p 10 meeting: Revision of OIML R 51:2006 Automatic catchweighing instruments
 
 ## 1 Introduction
 
@@ -54,11 +53,7 @@ A periodic review of OIML R 51:2006 was conducted in TC 9/SC 2 between 19 Novemb
 
 The required 2/3 majority of P-Members was therefore reached to recommend to the 53rd CIML meeting that OIML R 51:2006 should be revised. The reasons provided for a revision of OIML R 51:2006 were: to analyse the available new technologies in the field of legal metrology for digital displays, cloud storage systems, communication systems, remote monitoring, etc.;
 
-OIML TC 9/SC 2/P 10 Revision of OIML R 51:2006 Automatic catchweighing instruments 6–9 November 2023 Online MORAYO AWOSOLA CENG MIET (UNITED KINGDOM) Secretariat, OIML TC 9/SC 2 Automatic weighing instruments Convener, OIML TC 9/SC 2/p 10 Revision of OIML R 51:2006 Automatic catchweighing instruments
-
-## 6 TC 9/SC 2/p 10 main technical discussions
-
-and creation of subgroups
+## 6 TC 9/SC 2/p 10 main technical discussions and creation of subgroups
 
 ### 6.1 Minimum number of consecutive test
 

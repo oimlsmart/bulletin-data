@@ -20,8 +20,6 @@ source_pdf: 2023-03_oiml_bulletin_july_2023_part1.pdf
 series_continuation: false
 ---
 
-# Construction and application of a power metrology intelligent laboratory Jing Meng, Xiaomeng Duan, Jingfen Bai, Yubo Yang, Bo Gao, Hao Chen
-
 ## 1 Abstract
 
 A power metrology laboratory is an important part of the basic guarantee and supporting role of measurement. But it has a low degree of detection automation, insufficient measurement data sharing and other problems, resulting in hidden laboratory management dangers and integrity risks. The advent of the digital age and the development of information technology, together with the digital transformation of power metrology laboratory has become an inevitable trend. In order to improve the efficiency of the inspection process and improve the quality of laboratory management, the construction framework of a power metrology intelligent laboratory is proposed, the control and data sharing methods of power metering equipment are studied, the application mode of digital calibration certificates in the power industry is explored, the value of measurement data to support measurement supervision is explored, and the construction of power metrology intelligent laboratories and other industries in various countries provides theoretical and technical references.
@@ -46,8 +44,6 @@ intelligent laboratory The main workflow of the traditional power metrology labo
 
 The standard ISO/IEC 17025 “General requirements for the competence of testing and calibration POWER METROLOGY Construction and application of a power metrology intelligent laboratory JING MENG, XIAOMENG DUAN, JINGFEN BAI, YUBO YANG, BO GAO, HAO CHEN China Electric Power Research Institute, P.R. China 42
 
-43
-
 ### 3.1 Power metrology intelligent laboratory
 
 architecture The above standards and guidelines have improved the informatization level of the laboratory, but there are still some problems in the operation and management of the power metrology laboratory.
@@ -62,7 +58,7 @@ The development and application of DCCs promote the transformation of traditiona
 
 Figure 1: Intelligent laboratory platform
 
-44 perception of the laboratory is realized. Through the control of the equipment and the electronic design of the laboratory testing business process, digital calibration certificate and mobile terminal application, the automation of laboratory testing is achieved.
+perception of the laboratory is realized. Through the control of the equipment and the electronic design of the laboratory testing business process, digital calibration certificate and mobile terminal application, the automation of laboratory testing is achieved.
 
 ### 3.2.1 Access and control methods for the
 
@@ -81,8 +77,6 @@ The control and supervision of the detection business process of the power metro
 ### 3.2 Comprehensive perception and detection
 
 automation The multi-dimensional perception based on the IoT is the sense of the intelligent laboratory. By collecting the data information of laboratory equipment, the environment, personnel and other elements, a comprehensive Figure 2: Three ways of laboratory equipment interconnection
-
-45
 
 ### 3.3 Data sharing and intelligent applications
 
@@ -112,8 +106,6 @@ The mobile application is not only the window of the content and value of the in
 
 Mobile applications have changed the customer service mode, providing online appointments, progress tracking, report queries and other services to gain customer trust. The intelligent laboratory develops special APP to meet the needs of internal information query and equipment management control, reads and calls data services through API interfaces, and control various equipment based on preset interfaces remotely.
 
-46
-
 ### 4.3 Establish a quantity traceability information
 
 network The intelligent laboratory platform connects the measurement standard and working measurement equipment. Based on the data of the overall scale, geographical distribution, measurement ability, daily maintenance, repeatability stability assessment and measurement comparison of measurement equipment at all levels, the traceability relationship topology and traceability chain network of measurement equipment are established. Finally, a traceability information network with multiple path information branches, traceability information of measurement equipment at all levels and information linkage is formed.
@@ -136,27 +128,7 @@ On the basis of the digital calibration certificate designed by the PTB, key ele
 
 Figure 3: Laboratory visualization
 
-47
-
-[3] ISO/IEC 17025:2017 - General requirements for the competence of testing and calibration laboratories[S]. International Organization for Standardization, 2017
-
-[4] Acˇko B, Weber H, Hutzschenreuter D, et al.
-
 Communication and validation of metrological smart data in IoT-networks[J]. Advances in Production Engineering & Management, 2020, 15(1).
-
-[5] Heeren W, Müller B, Miele G, et al. SmartCom— Key Findings for digitalisation in Metrology[C]//2021 IEEE International Workshop on Metrology for Industry 4.0 & IoT (MetroInd4.
-
-0&IoT). IEEE, 2021: 364-369.
-
-[6] Mustapää T, Nikander P, Hutzschenreuter D, et al. Metrological challenges in collaborative sensing:
-
-Applicability of digital calibration certificates[J]. Sensors, 2020, 20(17): 4730.
-
-[7] Perkel J M. The Internet of Things comes to the lab[J]. Nature, 2017, 542(7639): 125-126.
-
-[8] Giles J. The digital lab: lab-management software and electronic notebooks are here—and this time, it’s more than just talk[J]. Nature, 2012, 481(7382): 430-432.
-
-[9] Guc F, Viola J, Chen Y Q. Digital twins enabled remote laboratory learning experience for mechatronics education[C]//2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI). IEEE, 2021: 242-245.
 
 [10]Wilson S, Frey J . The smart Lab: Experimental and environmental control and monitoring of the chemistry laboratory[C]// International Symposium on Collaborative Technologies & Systems. IEEE, 2009.
 
@@ -169,5 +141,19 @@ The State Grid Corporation of China will propose the Standardization for Laborat
 [1] Lazzari A, Pou J M, Dubois C, et al. Smart metrology: the importance of metrology of decisions in the big data era[J]. IEEE Instrumentation & Measurement Magazine, 2017, 20(6):22-29.
 
 [2] Kontic´ L, Vidicki D. Strategy for digital organization: Testing a measurement tool for digital transformation[J]. Strategic Management, 2018, 23(1): 29-35.
+
+[3] ISO/IEC 17025:2017 - General requirements for the competence of testing and calibration laboratories[S]. International Organization for Standardization, 2017
+
+[4] Acˇko B, Weber H, Hutzschenreuter D, et al.
+
+[5] Heeren W, Müller B, Miele G, et al. SmartCom— Key Findings for digitalisation in Metrology[C]//2021 IEEE International Workshop on Metrology for Industry 4.0 & IoT (MetroInd4. 0&IoT). IEEE, 2021: 364-369.
+
+[6] Mustapää T, Nikander P, Hutzschenreuter D, et al. Metrological challenges in collaborative sensing: Applicability of digital calibration certificates[J]. Sensors, 2020, 20(17): 4730.
+
+[7] Perkel J M. The Internet of Things comes to the lab[J]. Nature, 2017, 542(7639): 125-126.
+
+[8] Giles J. The digital lab: lab-management software and electronic notebooks are here—and this time, it’s more than just talk[J]. Nature, 2012, 481(7382): 430-432.
+
+[9] Guc F, Viola J, Chen Y Q. Digital twins enabled remote laboratory learning experience for mechatronics education[C]//2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI). IEEE, 2021: 242-245.
 
 Jing Meng Xiaomeng Duan Jingfen Bai Yubo Yang Bo Gao Hao Chen The Authors

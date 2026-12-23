@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-# Catch the motion: measurement of PIR sensor detection range in the sensLAB at METAS Sumita Pommerol, Florian Stuker
-
 ## Abstract
 
 Nowadays, saving electricity and energy is more important than ever. The analysis of electricity consumption in Switzerland in 2021 showed that 11 % of total electricity was used for lighting [1]. With the use of sensor technology, it is possible to ensure that lights only switch on and off at the right time and only in the places where light is required. This way, even more energy can be saved in the future.
@@ -50,7 +48,7 @@ measurement of PIR sensor detection range in the sensLAB at METAS SUMITA POMMERO
 
 * Figure 1: Off the shelf PIR sensors for ceiling and wall mounting Contact: sumita.pommerol@metas.ch
 
-13 As the ceiling height of the laboratory is less than 5 m, scaled dummies are used to simulate greater heights and distances. Dummies of size 1:1, 1:2 and 1:5 are available to simulate mounting heights &gt; 3.75 m and ranges &gt; 13 m (Figure 4).
+As the ceiling height of the laboratory is less than 5 m, scaled dummies are used to simulate greater heights and distances. Dummies of size 1:1, 1:2 and 1:5 are available to simulate mounting heights &gt; 3.75 m and ranges &gt; 13 m (Figure 4).
 
 The following main measurements are performed in the sensLAB according to sensNORM:
 
@@ -80,7 +78,7 @@ IEC 63180 standard Although the IEC community took the sensNORM as a baseline to
 
 The sensLAB at METAS offers both options to characterize the sensors according to sensNORM or according to IEC 63180 and provides the corresponding measurement certificates.
 
-15 probability of no trigger is less than 15 %. Figure 8 shows the measurement and the fit of a tangential measurement. The circular fit radius is 15.5 m. Figure 9 shows the minor motion measurement on a grid. The green points indicate a detection. Here the circular fit radius is 6.0 m.
+probability of no trigger is less than 15 %. Figure 8 shows the measurement and the fit of a tangential measurement. The circular fit radius is 15.5 m. Figure 9 shows the minor motion measurement on a grid. The green points indicate a detection. Here the circular fit radius is 6.0 m.
 
 The sensor manufacturer will use these parameters for the specification sheets, or provide them to the lighting planner who will use these fitted shapes in the design software to efficiently choose and arrange the detectors.
 
@@ -88,13 +86,11 @@ The sensor manufacturer will use these parameters for the specification sheets, 
 
 The measurement data are approximated with an idealized geometric shape, for example a circle or a square. The parameters for the shape (radius, length) are determined in such a way that a maximum of 15 % of the measurement may have no detection. Figure 7 shows some data of a radial measurement in green. The circular fit in blue indicates a radius of 4.2 m. This means that at a distance of 4.2 m from the sensor the Figure 5: Top view of test configuration for radial (1), tangential (2) and minor motion (3) detection. Source:[4] Figure 6: Test arm movement 1 to 3 according to sensNORM. Source:[3]
 
-16 large discrepancies between the data provided in the user manual and the actual measurement results. This demonstrates the need for a standardized and independent characterization method so that the lighting designer can compare the different sensors correctly and choose the most efficient solution for each specific
+large discrepancies between the data provided in the user manual and the actual measurement results. This demonstrates the need for a standardized and independent characterization method so that the lighting designer can compare the different sensors correctly and choose the most efficient solution for each specific
 
 ## 5 Conclusion
 
 In the meantime, METAS has characterized a multitude of motion sensors from different manufacturers and the measurement results show that sometimes there are Figure 7: Radial measurement data with circular fit Figure 8: Tangential measurement data with circular fit Figure 9: Minor motion measurement data with circular fit
-
-17
 
 ## 7 References
 

@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
-# CONFERENCE he First Middle East Metrology Conference and Exhibition Bahrain 6–8 May 2002
-
 **MAJEED AL GASSAB**
 
 The Ministry of Commerce & Industry - Directorate of Standards and Consumer Protection - organized the First Middle East Metrology Conference and Exhibition from 6 to 8 May 2002 at the Gulf International Convention Centre, Gulf Hotel, Bahrain.

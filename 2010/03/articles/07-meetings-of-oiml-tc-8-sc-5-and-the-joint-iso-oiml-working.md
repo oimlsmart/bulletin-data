@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jul_2010.pdf
 series_continuation: false
 ---
 
-# Meetings of OIML TC 8/SC 5 and the Joint ISO/OIML Working Group
-
 **Morayo Awosola Meeting of OIML TC 6 - Willem Kool**
 
 The fourth meeting of the joint ISO/TC 30/SC 7, OIML/TC 8/SC 5 and CEN/TC 92 water meters standards working group was held at AFNOR, Paris on 19–22 April, 2010, courtesy of Fabrice Baron of AFNOR who welcomed the delegation to Paris.

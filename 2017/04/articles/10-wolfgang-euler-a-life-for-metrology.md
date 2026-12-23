@@ -37,9 +37,7 @@ source_pdf: oiml_bulletin_october_2017.pdf
 series_continuation: false
 ---
 
-# Wolfgang Euler – A Life for Metrology
-
-39 On 1 July 2017, at the age of 74, our friend Wolfgang Euler passed away.
+On 1 July 2017, at the age of 74, our friend Wolfgang Euler passed away.
 
 Ever since he gained his apprenticeship as an electrical engineer in 1957, Wolfgang Euler worked for 48 years at Chronos-Werke in Hennef / Sieg (Germany). He worked as a design engineer, Sales Manager, product manager, head of Assembly, as well as from 1988 in legal metrology. During this time the company went through multiple changes of ownership – and indeed the name of the traditional company founded in 1881 as the “Hennefer Maschinen-Fabrik C. Reuther & Reisert”
 

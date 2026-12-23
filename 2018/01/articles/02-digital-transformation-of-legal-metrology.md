@@ -101,8 +101,6 @@ source_pdf: oiml_bulletin_jan_2018.pdf
 series_continuation: false
 ---
 
-# Digital transformation of legal metrology
-
 **The European Metrology Cloud - Florian Thiel**
 
 ## Abstract

@@ -92,11 +92,7 @@ source_pdf: oiml_bulletin_apr_2013.pdf
 series_continuation: false
 ---
 
-# New Members, Committee Drafts received
-
 **the BIML**
-
-40
 
 - OIML Meetings 23−25 July 2013 TC 17/SC 1/p1 Revision of R 59 (Moisture meters for cereal grains and oilseeds) and TC 17/SC 8/p1 New Recommendation (Protein measuring instruments for cereal grains and oilseeds) NIST, Gaithersburg, USA 23−27 September 2013 TC 6 (Prepackaged products) METAS, Bern, Switzerland 7−11 October 2013 48th CIML Meeting and Associated Events Ho Chi Minh City, Viet Nam The OIML is pleased to welcome the following new
 

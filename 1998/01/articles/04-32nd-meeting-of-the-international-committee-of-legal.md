@@ -272,8 +272,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-# 32 $ ^{nd} $ meeting of the International Committee of Legal Metrology
-
 Rio de Janeiro, 29-31 October 1997
 
 At the invitation of the Brazilian Government, the 32nd meeting of the International Committee of Legal Metrology was held in Rio de Janeiro, Brazil, from 29 to 31 October 1997.

@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-# Report: Working Group on Conformity to Type
-
 **Lyon, France — 17 June 2005**  
 **Grahame Harvey**, NSC, Australia
 

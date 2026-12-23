@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_oct_2009.pdf
 series_continuation: false
 ---
 
-# The role of Portuguese legal metrology in the field of oenology
-
 **Maria do Ceu Ferreira**
 
 ## Abstract

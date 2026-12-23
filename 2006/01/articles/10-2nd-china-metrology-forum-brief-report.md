@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-# 2nd China Metrology Forum
-
 9-10 July 2005 Kunming, China
 
 Adapted and edited from a report in the CHINA INSPECTION AND QUARANTINE TIMES 12 JULY 2005,

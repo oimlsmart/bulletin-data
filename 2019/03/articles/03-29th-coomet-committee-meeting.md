@@ -38,11 +38,9 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-# 29th COOMET Committee meeting
-
 **Nadezhda Liakhova**
 
-12 The 29th COOMET Committee meeting was held on 3–4 April 2019 in Dresden, Germany. Specialists from 16 countries (Armenia, Belarus, Bosnia and Herzegovina, China, Cuba, Georgia, Germany, Kazakhstan, Kyrgyzstan, Lithuania, Moldova, Russia, Slovakia, Tajikistan, Ukraine and Uzbekistan) took part in the event, as well as representatives from the BIPM, OIML, EURAMET, WELMEC and APMP. Representatives of the State Etalons Centre of the Major State Service “Turkmenstandartlary” attended the meeting as guests. The COOMET Committee approved the Regulation on the Working Group for the Preparation of the COOMET Development Strategy and its membership.
+The 29th COOMET Committee meeting was held on 3–4 April 2019 in Dresden, Germany. Specialists from 16 countries (Armenia, Belarus, Bosnia and Herzegovina, China, Cuba, Georgia, Germany, Kazakhstan, Kyrgyzstan, Lithuania, Moldova, Russia, Slovakia, Tajikistan, Ukraine and Uzbekistan) took part in the event, as well as representatives from the BIPM, OIML, EURAMET, WELMEC and APMP. Representatives of the State Etalons Centre of the Major State Service “Turkmenstandartlary” attended the meeting as guests. The COOMET Committee approved the Regulation on the Working Group for the Preparation of the COOMET Development Strategy and its membership.
 
 A draft COOMET Development Strategy will be prepared in November 2019.
 

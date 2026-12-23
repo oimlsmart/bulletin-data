@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-# COMMUNIQUÉ Meeting of the South Pacific Legal Metrology Forum (SPLMF), 15–16 November 2001
-
 Officials from trade measurement and legal metrology authorities in Cook Islands, Kiribati, Fiji, Papua New Guinea, Samoa, Solomon Islands and Tonga met together on 15 and 16 November 2001 to discuss regional cooperation in trade measurement and legal metrology in the Pacific Region. The officials had attended the 8th Meeting of the Asia Pacific Legal Metrology Forum (APLMF) held in Auckland on 13–15 November which had discussed harmonization of legal metrology requirements in the Asia Pacific region in support of the APEC free trade agenda.
 
 Officials noted that most Pacific nations have established trade measurement (weights and measures) systems that focus on consumer protection, however an effective trade measurement system can provide significant economic benefits and greatly assist the efficient operation of markets. Benefits would include:

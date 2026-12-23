@@ -55,7 +55,6 @@ source_pdf: oiml_bulletin_jan_2021.pdf
 series_continuation: false
 ---
 
-29
 The OIML Bulletin is one, if not the only, international
 publication dedicated to legal metrology topics.
 In accordance with CIML Resolutions 2019/30 and 2020/21, there
@@ -142,7 +141,6 @@ ISSN 0473-2812
 
 ![](../figures/fig-p030-04.png)
 
-30
 E
 ditio
 n

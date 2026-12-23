@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-# OIML Certificate System: Certificates registered 2001.08–2001.10
-
 E Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R61/1996 - NL1 - 00.01 Type MP ... (Class X(1)) Atoma GmbH, Traunreuter Straße 2-4, D-84478 Waldkraiburg, Germany This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.

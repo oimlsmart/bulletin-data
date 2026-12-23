@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# ANNOUNCEMENT AND CALL FOR PAPERS, International Conference on Metrology celebrating the 50th Anniversary of the Romanian National Institute of Metrology, BUCHAREST, 18–20 SEPTEMBER, 2001
-
 ANNOUNCEMENT AND CALL FOR PAPERS International Conference on Metrology celebrating the 50th Anniversary of the Romanian National Institute of Metrology BUCHAREST, 18–20 SEPTEMBER, 2001 K MINISTRY OF TRADE AND INDUSTRY K ROMANIAN BUREAU OF LEGAL METROLOGY K NATIONAL INSTITUTE OF METROLOGY K ROMANIAN MEASUREMENT SOCIETY ORGANIZED BY:
 
 A brief history In 1883, Romania adhered to the Meter Convention. In 1889 the Central Service of Weights and Measures was created and operated up to 1951; afterwards, legal metrology was entrusted to the General Directorate for Metrology, Norms and Inventions, and later to the General State Inspectorate for Quality Control, until

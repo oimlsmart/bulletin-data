@@ -165,8 +165,6 @@ source_pdf: oiml_bulletin_oct_2009.pdf
 series_continuation: false
 ---
 
-# Evaluation of the influence of the liquid used in the verification of fuel dispensers and their standard calibration
-
 **Nelson Almeida, Elsa Batista**
 
 ## Abstract

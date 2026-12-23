@@ -19,8 +19,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-# Liaison activities: IAF-ILAC Annual Meetings
-
 Mr Paul Dixon, BIML Assistant Director, represented the OIML at the IAF-ILAC Annual Meetings held in Montreal, Canada. He participated in a number of technical meetings, including the ILAC Accreditation Committee (AIC), the AIC Metrology Working Group, and the ILAC Inspection Committee (IC) meetings. Mr Dixon gave presentations at both of the AIC and the IC meetings, providing members of those committees with an update on OIML activities.
 
 In addition, Mr Dixon attended the IAF Technical Committee meeting and the IAF MLA Committee meeting. Attending these meetings provided an excellent opportunity to discuss with relevant IAF colleagues the OIML application for a scope extension of the IAF MLA to include the OIML-CS.

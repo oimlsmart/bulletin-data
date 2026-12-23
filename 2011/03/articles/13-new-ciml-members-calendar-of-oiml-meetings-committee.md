@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_jul_2011.pdf
 series_continuation: false
 ---
 
-# New CIML Members, Calendar of OIML meetings, Committee Drafts received
-
 OIML Meetings TC 6 (Prepackaged products) 26–30 September (NIST, Gaithersburg, MD, USA) 46th CIML Meeting and associated events 10–14 October (Prague, Czech Republic) TC 8/SC 5 (Water meters) 8–10 November (NIST, Gaithersburg, MD, USA) The OIML is pleased to welcome the following new CIML Members Cuba Eng. Fernando Antonio Arruza Rodriguez Republic of Kazakhstan Mr. Ryskeldy Satbayev Akhmetkaliyevich Russian Federation Dr. Sergey A. Kononogov www.oiml.org Stay informed www.metrologyinfo.org Joint BIPM-BIML Web Portal Committee Drafts Received by the BIML, 2011.03 – 2011.05 Blackbody radiators for calibration of radiation thermometers. E 3CD TC 11/SC 3 RU Calibration and verification procedure Instruments for continuous measuring CO, NOx in stationary source emissions E 1CD TC 16/SC 1 NL Revision R 49-1, -2, -3 Water meters intended for the metering of cold E 2 CD TC 8/SC 5 UK potable water and hot water
 
 - Part 1: Metrological and technical requirements

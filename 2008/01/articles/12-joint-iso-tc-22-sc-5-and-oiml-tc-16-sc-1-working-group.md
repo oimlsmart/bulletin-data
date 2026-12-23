@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-# Joint ISO TC 22/SC 5 and OIML TC 16/SC 1 Working Group Meeting report
-
 **Gep Engler and Régine Gaucher**
 
 OIML TC 16/SC 1 Air pollution, together with ISO TC 22/SC 5, is responsible for revising the joint Publication ISO 3930/OIML R 99 Instruments for measuring vehicle exhaust emissions.

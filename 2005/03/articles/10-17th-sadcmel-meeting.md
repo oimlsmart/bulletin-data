@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-# 17th SADCMEL Meeting
-
 ## Introduction
 
 The SADCMEL meeting was attended by all member states except Zambia who unfortunately could not attend. Representatives from the following international bodies and donor organisations also attended:

@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-# METROLOGIA-2000 METROLOGIA-2000, São Paulo, SP, Brazil 4–7 December 2000, An international event organized by the Brazilian Society of Metrology
-
 To further its mission of promoting the development of Brazilian Metrology, encouraging the adoption of modern practices and international tendencies, bringing people and institutions together and instigating the interchange of national and international specialists and experiences, the Brazilian Society of Metrology (SBM) has great satisfaction in announcing METROLOGIA-2000, an international version of the II Brazilian Congress of Metrology, to be held in the city of São Paulo (Brazil) from 4 to 7 December 2000.
 
 METROLOGIA-2000 is being organized in the context of important celebrations related to the 500th anniversary of the discovery of Brazil.

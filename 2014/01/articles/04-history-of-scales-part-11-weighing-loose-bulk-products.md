@@ -206,8 +206,6 @@ source_pdf: oiml_bulletin_jan_2014.pdf
 series_continuation: true
 ---
 
-# History of scales - Part 11: Weighing loose bulk products
-
 **Wolfgang Euler and Werner Braun**
 
 ## 1 OIML R 107 Discontinuous totalizing

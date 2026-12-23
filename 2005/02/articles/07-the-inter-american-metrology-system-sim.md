@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_apr_2005.pdf
 series_continuation: false
 ---
 
-# The Inter-American Metrology System (SIM)
-
 **Dianne Lalla-Rodrigues**
 
 Overview Although efforts to form a metrological cooperation in the western hemisphere in the 1960’s were thwarted, this did not deter the dedicated metrologists of the region who were given new hope when the fourth meeting of the Inter-American Council for Education, Science and Culture (Consejo Inter-Americano para la Educación, la Ciencia y la Cultura, CIECC), in Mar del Plata, Argentina, in 1972, passed Resolution #174, establishing a regional system for metrology and calibration (Sistema Inter-Americano de Metrología y Calidad, SIMYC).

@@ -125,8 +125,6 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-# The impact of BIPM amendments on Romanian mass dissemination
-
 **Adriana Vâlcu**
 
 ## Abstract

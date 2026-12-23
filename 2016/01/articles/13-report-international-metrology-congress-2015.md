@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-# Report: International Metrology Congress 2015
-
 38 30 % were representatives of major national and international organizations: the national laboratories of the large European countries, ministries, accreditation bodies, international organizations, etc., 10 % were academics or researchers, 3 % come from other backgrounds: hospitals, training organizations, consultants, the press, etc.
 
 The Collège Français de Métrologie, the event organiser, wishes to extend its warm thanks to everyone who attended and all the partners of the Congress:

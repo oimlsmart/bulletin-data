@@ -29,11 +29,7 @@ source_pdf: oiml_bulletin_jan_2018.pdf
 series_continuation: false
 ---
 
-# Launch of the OIML Certification System (OIML-CS)
-
 **Paul Dixon**
-
-46
 
 ## Introduction
 

@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_july_2004.pdf
 series_continuation: false
 ---
 
-# New Members; OIML Meetings; Committee Drafts received by the BIML
-
 K OIML Meetings 15–16 September 2004 - Braunschweig, Germany (Exact venue to be confirmed later) TC 3/SC 4 Application of statistical methods
 
 ## 5 October 2004 - Paris, France

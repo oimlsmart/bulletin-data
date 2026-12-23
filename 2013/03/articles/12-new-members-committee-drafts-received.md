@@ -92,11 +92,7 @@ source_pdf: oiml_bulletin_july_2013.pdf
 series_continuation: false
 ---
 
-# New Members, Committee Drafts received
-
 **the BIML**
-
-40
 
 - OIML Meetings 16−18 July 2013 TC 7/SC 4/p3 Revision of R 91 (Radar equipment for the measurement of the speed of vehicles) NIST, Gaithersburg, USA 23−25 July 2013 TC 17/SC 1/p1 Revision of R 59 (Moisture meters for cereal grains and oilseeds) and TC 17/SC 8/p1 New Recommendation (Protein measuring instruments for cereal grains and oilseeds) NIST, Gaithersburg, USA 4−5 September 2013 TC 7 (Measuring instruments for length and associated quantities) and R 35 (Material measures of length for general use) NMO, Teddington, UK 23−27 September 2013 TC 6 (Prepackaged products) METAS, Bern, Switzerland 7−11 October 2013 48th CIML Meeting and Associated Events Ho Chi Minh City, Viet Nam The OIML is pleased to welcome the following new
 

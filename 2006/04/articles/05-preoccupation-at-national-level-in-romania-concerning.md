@@ -79,8 +79,6 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-# Preoccupation at national level, in Romania, concerning standardization in the field of electrical energy
-
 **Fanel Iacobescu, Elvira Buzac**
 
 ## Abstract

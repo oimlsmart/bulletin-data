@@ -100,8 +100,6 @@ source_pdf: oiml_bulletin_apr_2007.pdf
 series_continuation: false
 ---
 
-# Charter: Joint Committee for Guides in Metrology (JCGM)
-
 1. The Joint Committee The Joint Committee for Guides in Metrology (hereafter referred to as the Joint Committee) is composed of broadly-based international organizations working in the field of metrology.
 
 2. Terms of reference The Joint Committee’s terms of reference are the following: to develop and maintain, at the international level, guidance documents addressing the general metrological needs of science and technology, and to consider arrangements for their dissemination; in particular, the Joint Committee shall take responsibility for maintaining and updating the International vocabulary of basic and general terms in metrology (VIM) and the Guide to the expression of uncertainty in measurement (GUM) in their two versions (English and French); to promote worldwide adoption and implementation of the results of its work; to provide advice, when requested, on questions related to the implementation of its guidance documents; and to be responsible for the overall monitoring of its work and its associated Working Groups. Charter Joint Committee for ommittee for Guides in uides in Metrology (JCGM)

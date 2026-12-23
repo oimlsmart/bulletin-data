@@ -73,8 +73,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# Réunion de l'OIML TC 17/SC 7 – Rapport – Estelle Moëns
-
 ESTELLE MOËNS Department for Certification of Measuring Instruments LNE, France OIML TC 17/SC 7 Secretariat
 
 OIML TC 17/SC 7 Breath testers P-Members: 14 - O-Members: 14 Responsibility:

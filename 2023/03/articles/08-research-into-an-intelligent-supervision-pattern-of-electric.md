@@ -20,8 +20,6 @@ source_pdf: 2023-03_oiml_bulletin_july_2023_part1.pdf
 series_continuation: false
 ---
 
-# Research into an intelligent supervision pattern of electric vehicle charging pile metering Shaohui Chen, Ruiheng Chen, Di Zhou
-
 ## 1 Abstract
 
 Traditional measurement methods have been unable to resolve the trade fairness issues caused by the surge in the number of charging piles. Therefore, the City of Shenzhen, P.R. China, has organized the exploration of and research into the compulsory verification management method of electric vehicle charging piles. Based on a number of criteria, it was decided that the research direction is the “combination of on-site verification and big data analysis”, “online measurement data verification, offline verification qualification judgment”, “measurement data verification + spot check verification” supervision mode. The supervision mode is employed not only to achieve comprehensive supervision, but also to carry out real-time monitoring to ensure the fairness of charging transactions.
@@ -44,7 +42,7 @@ proposed a remote verification method for the metering devices of DC electric ve
 
 The second method is based on the data-driven measurement accuracy verification method. Liu Fangxing et al. proposed a smart meter error estimation method, which constructed an instrument data matrix with data sets of different energy consumption behaviors and calculated the instrument error from the solution obtained from the matrix equation to achieve EV CHARGING Research into an intelligent supervision pattern of electric vehicle charging pile metering SHAOHUI CHEN, RUIHENG CHEN, DI ZHOU Shenzhen Academy of Metrology & Quality Inspection National Electric Vehicle Industry Measurement Center, P.R. China 48
 
-49 estimation of the instrument and the meter, and finally realize AC charging remote metrological assessment of facilities.
+estimation of the instrument and the meter, and finally realize AC charging remote metrological assessment of facilities.
 
 ### 3.2 Off-board charger
 
@@ -58,7 +56,7 @@ According to the principle of conservation of energy, the big data remote meteri
 
 In a tree structure, install a main meter and several sub-meters. At the same time, without considering the line loss, the electric energy passing through the main meter is equal to the electric energy flowing into all the sub-meters; the electric energy flowing into the main meter is equal to the sum of electric energy flowing into the sub-meters, and a mathematical equation can be established based on this relationship. An equation can be established by using the data of multiple measurements, and the error of the meter can be obtained by solving this equation. For the problem of line loss, use the method of data analysis to complete the error Figure 1: Schematic diagram of the big data remote metering method Figure 2: Schematic diagram of remote metering based on mesh charging data
 
-50 calibration equipment to calibrate the current and voltage in the charging piles, the current and voltage measurement errors in the charging pile are known, and the estimated values of the current and voltage measurement errors of the electric vehicle BMS system can be calculated.
+calibration equipment to calibrate the current and voltage in the charging piles, the current and voltage measurement errors in the charging pile are known, and the estimated values of the current and voltage measurement errors of the electric vehicle BMS system can be calculated.
 
 If the electric vehicle uses another uncertified charging pile for the next charging, the current and voltage error estimates of the uncertified charging cycle can be obtained after the data in the charging process is obtained. Thus, the charging behavior of the electric vehicle can be used to transmit the standard value to each uncertified charging pile, so as to achieve an estimation of the measurement error of the current and voltage of the uncertified charging pile.
 

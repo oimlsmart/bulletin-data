@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: false
 ---
 
-# Meeting Report: 26th SADCMEL meeting
-
 **Brian Beard**
 
 30

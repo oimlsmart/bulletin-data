@@ -47,11 +47,9 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-# Report on the OIML Legal Metrology Management System Seminar
-
 **Su Guo**
 
-24 An international Legal Metrology Management System Seminar, jointly organized by AQSIQ and the OIML, was held on 9–11 August 2016 in Guangzhou, P.R. China. It was attended by over 100 participants from 16 economies.
+An international Legal Metrology Management System Seminar, jointly organized by AQSIQ and the OIML, was held on 9–11 August 2016 in Guangzhou, P.R. China. It was attended by over 100 participants from 16 economies.
 
 Metrology, as an important part of the national quality infrastructure (QI), has a unique role in promoting scientific and technological progress, serving innovation, and promoting industrial restructuring.
 

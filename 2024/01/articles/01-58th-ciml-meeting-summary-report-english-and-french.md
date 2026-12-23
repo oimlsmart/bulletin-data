@@ -18,8 +18,6 @@ source_pdf: oiml_bulletin_jan_2024_p1a.pdf
 series_continuation: false
 ---
 
-# 58th CIML Meeting Summary Report (English and French)
-
 Summary report Fifty-eighth meeting of the International Committee of Legal Metrology 17–19 October 2023 Chiang Mai, Kingdom of Thailand The Fifty-eighth meeting of the International Committee of Legal Metrology (CIML) was held on 17–19 October 2023 in Chiang Mai, Kingdom of Thailand, as an in-person meeting. 54 Member States were present or represented so the quorum was reached. In addition, there were representatives from five Corresponding Members and one Organisation in Liaison.
 
 The OIML was warmly welcomed to Chiang Mai by Mr Wattanasak Sur-iam (Director General of the Department of Internal Trade and CIML Member for Thailand), Mr Wiraphong Rhitrot (Vice Governor of Chiang Mai) and Mr Keerati Rushchano (Permanent Secretary of the Ministry of Commerce).
@@ -48,6 +46,6 @@ New Basic Publication OIML B 22 Policy and rules for the reimbursement of travel
 
 CHIANG MAI 58th CIML Meeting, Chiang Mai, Thailand 17–19 October 2023 BUREAU INTERNATIONAL DE MÉTROLOGIE LÉGALE (BIML) c h i a n g ma i
 
-6 c h i a n g ma i including the MC meeting held at METAS, Switzerland in March 2023. He welcomed India as the newest OIML Issuing Authority to join the OIML-CS, and he spoke about plans for the growth and future development of the OIML-CS. Mr Panesar’s term as MC Chairperson and Mr Bill Loizides’ term as MC Deputy Chairperson both come to an end on 31 December 2023. Mr Marc Schmidt was appointed as the new MC Deputy Chairperson and he will take on the role of Acting MC Chairperson for a 12-month period from 1 January 2024. A new MC Chairperson will be appointed at the 59th CIML Meeting in 2024. OIML R 111:2004 Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3 and M3 has been added to the scope of the OIML-CS.
+c h i a n g ma i including the MC meeting held at METAS, Switzerland in March 2023. He welcomed India as the newest OIML Issuing Authority to join the OIML-CS, and he spoke about plans for the growth and future development of the OIML-CS. Mr Panesar’s term as MC Chairperson and Mr Bill Loizides’ term as MC Deputy Chairperson both come to an end on 31 December 2023. Mr Marc Schmidt was appointed as the new MC Deputy Chairperson and he will take on the role of Acting MC Chairperson for a 12-month period from 1 January 2024. A new MC Chairperson will be appointed at the 59th CIML Meeting in 2024. OIML R 111:2004 Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3 and M3 has been added to the scope of the OIML-CS.
 
 Mr Jaco Marneweck, CEEMS Advisory Group (CEEMS AG) Chairperson, gave an update on the activities of the CEEMS AG. Mr Chakra Yodmani (Deputy Director General of the Department of Internal Trade) presented details of the NEXT (Novelty and

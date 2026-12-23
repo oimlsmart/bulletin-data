@@ -60,8 +60,6 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-# OIML Presidential Council
-
 A OIML Presidential Council The OIML Presidential Council met at the BIML on 21 and 22 February 2000.
 
 Present were Gerard Faber, CIML President, Sam Chappell and Manfred Kochsiek, Vice-Presidents, Seton Bennett, John Birch, Lev Issaev, Jean-François Magana and Bernard Athané, Council Members. Li Chuanqing was unable to attend and was represented by Han Jianping. BIML Assistant Directors Attila Szilvássy and Ian Dunmill, Engineer Edouard Weber and Editor Chris Pulham also attended.

@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-# CECIP: 49th General Assembly / 49ème Assemblée Générale (Budapest, 14 May 1999)
-
 Le CECIP, Comité Européen des Constructeurs d’Instruments de Pesage, vient de tenir sa 49ème Assemblée Générale à Budapest en Hongrie, à l’invitation de la Fédération Hongroise, MATE, Méréstechnikai és Automatizálási Tudományos Egyesület. Ce grand événement annuel pour les industriels du pesage, permet aux treize Fédérations adhérentes à ce jour, de se retrouver, de faire le bilan de l’année écoulée, et de préparer l’avenir. Ces Fédérations représentent les pays suivants:
 
 Allemagne, Belgique, Espagne, Finlande, France, Hongrie, Italie, Pays Bas, Pologne, Royaume-Uni, République Slovaque, Suisse et République Tchèque.

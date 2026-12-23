@@ -16,12 +16,6 @@ source_pdf: 1960-bulletin-2.pdf
 series_continuation: false
 ---
 
-# ÉTUDES ENTREPRISES
-
-# ET
-
-# SUJETS DONT L'ÉTDUE RESTE PROPOSÉE
-
 ## A. — GÉNÉRALITÉS.
 
 ## Secrétariats-Rapporteurs
@@ -39,39 +33,39 @@ Définition de la masse commerciale. A. 10 BELGIQUE.
 
 ## B. — MESURES DES MASSES.
 
-Poids servant aux transactions dans industrie et commerce ..... B. 1 BELGIQUE.
-Poids pour laboratoires, poids pour mesures de précision ..... B. 2 BELGIQUE.
-Balances et bascules d'inclinaison ..... B. 3 ALLEMAGNE.
-À p'pareils de pesage de grande portée ..... B. 4 FRANCE.
-À p'pareils de pesage électronique ..... B. 5 ALLEMAGNE.
-Dispositifs d'impression sur appareils de pesage ..... B. 6 FRANCE.
-Pesons ou dynamomètres pour très lourdes charges ..... B. 7 AUTRICHE.
-Peseuses totalisatrices ..... B. 8 AUTRICHE.
-Peseuses empaqueteuses ou ensacheuses ..... B. 9 AUTRICHE.
-Balances ménagères, pi se-bébés et pi se-personnes ..... B. 10 AUTRICHE.
-Balances pour pierres et matières précieuses ..... B. 11 AUTRICHE.
+Poids servant aux transactions dans industrie et commerce — B. 1 BELGIQUE.
+Poids pour laboratoires, poids pour mesures de précision — B. 2 BELGIQUE.
+Balances et bascules d'inclinaison — B. 3 ALLEMAGNE.
+À p'pareils de pesage de grande portée — B. 4 FRANCE.
+À p'pareils de pesage électronique — B. 5 ALLEMAGNE.
+Dispositifs d'impression sur appareils de pesage — B. 6 FRANCE.
+Pesons ou dynamomètres pour très lourdes charges — B. 7 AUTRICHE.
+Peseuses totalisatrices — B. 8 AUTRICHE.
+Peseuses empaqueteuses ou ensacheuses — B. 9 AUTRICHE.
+Balances ménagères, pi se-bébés et pi se-personnes — B. 10 AUTRICHE.
+Balances pour pierres et matières précieuses — B. 11 AUTRICHE.
 
 ## C. — MESURES DES LONGUEURS.
 
-Mètres et doubles-mètres. ..... C. 1 BELGIQUE.
-Taximètres. ..... C. 2 ALLEMAGNE.
-Appareils de mesure de la longueur des tissus ..... C. 3 FRANCE.
-Mesures en ruban ou fil pour grandes longueurs. ..... C. 4 HONGRIE.
+Mètres et doubles-mètres — C. 1 BELGIQUE.
+Taximètres — C. 2 ALLEMAGNE.
+Appareils de mesure de la longueur des tissus — C. 3 FRANCE.
+Mesures en ruban ou fil pour grandes longueurs — C. 4 HONGRIE.
 
 ## D. — MESURES DES VOLUMES DE LIQUIDES.
 
-Distributeurs et compteurs d'hydrocarbures ..... D. 1 ALLEMAGNE, + FRANCE.
-Mesurages des hydrocarbures dans les réservoirs de stockage ..... D. 2 SUEDE.
-Mesurage des hydrocarbures dans les camions et les wagons-eiternes ..... D. 3 ROUMANIE + FRANCE.
-Mesurage des hydrocarbures dans les péniches, les navires pétroliers ..... D. 4 FRANCE.
-Elfet de la température et de l'évaporation dans le mesurage des hydrocarbures ..... D. 5 SUEDE.
-Tonneaux et futailles ..... D. 6 SUISSE.
-Verrerie à boire ..... D. 7 SUISSE.
-Bouteilles considérées comme récipients-mesures ..... D. 8 FRANCE.
-Mesures de volume de laboratoire et butyromètres ..... D. 9 BELGIQUE.
-Compteurs d'eau ..... D. 10 ESPAGNE.
-Mesurage des hydrocarbures en réservoirs sous pression, phases liquides et gazcuses ..... D. 11 ESPAGNE.
-Mesurage des hydrocarbures distribués par pipe-line ..... Moyens de contrôle des distributions par pipe-line ..... Embouteilleuses .....
+Distributeurs et compteurs d'hydrocarbures — D. 1 ALLEMAGNE, + FRANCE.
+Mesurages des hydrocarbures dans les réservoirs de stockage — D. 2 SUEDE.
+Mesurage des hydrocarbures dans les camions et les wagons-eiternes — D. 3 ROUMANIE + FRANCE.
+Mesurage des hydrocarbures dans les péniches, les navires pétroliers — D. 4 FRANCE.
+Elfet de la température et de l'évaporation dans le mesurage des hydrocarbures — D. 5 SUEDE.
+Tonneaux et futailles — D. 6 SUISSE.
+Verrerie à boire — D. 7 SUISSE.
+Bouteilles considérées comme récipients-mesures — D. 8 FRANCE.
+Mesures de volume de laboratoire et butyromètres — D. 9 BELGIQUE.
+Compteurs d'eau — D. 10 ESPAGNE.
+Mesurage des hydrocarbures en réservoirs sous pression, phases liquides et gazcuses — D. 11 ESPAGNE.
+Mesurage des hydrocarbures distribués par pipe-line — Moyens de contrôle des distributions par pipe-line — Embouteilleuses
 
 # ÉTUDES ENTREPRISES
 
@@ -156,8 +150,6 @@ A.2. — Indications de masse ou volume sur les produits conditionnés.
 A.9. — Poinconnage et marquage des poids et appareils de pesage.
 
 États collaborateurs : Allemagne, Autriche, Bulgarie, Danemark, Hongrie, Inde, Norvège, Pays-Bas, Pologne, Roumanie, Suède, Suisse, U. R. S. S., Yougoslavie.
-
-48
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -253,8 +245,6 @@ J.1. — Appareils à mesurer les cuirs et peaux.
 
 TRAVAUX DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
-49
-
 ### ROUMANIE.
 
 A.6. — Contrôle par échantillonnage.
@@ -331,7 +321,7 @@ Peseuses empaquetees ou ensacheuses ....
 
 Peseuses totalisatrices.
 
-Balances ménagères, pèse-bébés, pèse-personnes. ....
+Balances ménagères, pèse-bébés, pèse-personnes
 
 Balances pour pierres et matières précieuses ....
 
@@ -345,9 +335,9 @@ Bulgarie, Finlande, Suède.
 
 ## MESURES DES VOLUMES DE LIQUIDES : D.
 
-Mesurage des hydrocarbures distribués par pipe-line.....
+Mesurage des hydrocarbures distribués par pipe-line
 
-Moyens de contrôle des distributions par pipe-line.....
+Moyens de contrôle des distributions par pipe-line
 
 Mesurage des hydrocarbures sous pression à phases liquides et gazeuses.
 

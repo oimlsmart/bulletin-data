@@ -65,8 +65,6 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-# Blockchains and legal metrology: applications and possibilities - Wilson S. Melo Jr.
-
 10 OIML-PTB WEBINAR DIGITAL TRANSFORMATION IN LEGAL METROLOGY
 
 ## 5 MAY 2021
@@ -93,8 +91,6 @@ The possibilities of applying blockchains to digital transformation processes ar
 
 Brazilian National Institute of Metrology, Quality, and Technology (INMETRO)
 
-11
-
 ## 2 Blockchains in a nutshell
 
 One can define blockchains as a distributed append-only data structure (called a ledger) that can store data and self-executed software called smart contracts [10], [11], [13]. These features make blockchains not only a storage solution but also a complete service-oriented platform. Moreover, blockchains provide a mechanism to reach trust among parts that do not trust each other without the need for a third trusted party (TTP). This last aspect leads to the two main reasons for adopting blockchains: a) there is no available TTP, or b) the cost regarding a TTP is prohibitive [14].
@@ -111,7 +107,7 @@ Figure 1: Blockchain’s primary mechanism
 
 ![](../figures/fig-p012-01.png)
 
-12 when measurements and legally relevant information are targets of cyberattacks by malicious entities [6], [17], [18].
+when measurements and legally relevant information are targets of cyberattacks by malicious entities [6], [17], [18].
 
 Different countries have different concerns about the cybersecurity of measuring instruments. For instance, the USA may worry about cyberterrorism against critical infrastructures that depend on sensors and the reliability of meters. On the other hand, Europe often discusses privacy issues once meters can expose sensitive consumer information. In many developing countries, measurement fraud is the principal challenge that demands continuous action on the part of the notified bodies. In all these scopes, blockchains can effectively increase the reliability of measuring instruments and protect legally relevant software and parameters.
 
@@ -135,7 +131,7 @@ However, BFT is also more complex and resists collusion attacks of no more than 
 
 Trust is an essential requirement in legal metrology. It is also the precise intersection point with blockchain technology. Although legal metrology has efficient methods for obtaining measurements with low uncertainty, digital information processing can be a problem
 
-13 tion could not be suitable in scenarios with a large number of low-cost devices (e.g., IoT devices and measuring instruments). In contrast, a blockchainbased PKI can constitute a cheaper alternative to provide the same services without depending on CAs [23]. In a blockchain-based PKI, if a device has its public key stored in the ledger, other participants can access it and check the authenticity and integrity of any signed information. Further, the immutable ledger provides irrefutability without the need for a digital certificate. Figure 2 depicts a blockchain-based PKI architecture implemented by Moni et al. [23]. In their proposal, Permissioned Endorsers (e.g. notified bodies) are responsible for checking any new measuring instrument, extracting its public key, and inserting it into the blockchain. Once the public key is there, the instrument can sign any legally relevant information using the respective private key. Any entity with access to the blockchain can invoke a smart contract to verify this signature without the need for a CA or any other TTP.
+tion could not be suitable in scenarios with a large number of low-cost devices (e.g., IoT devices and measuring instruments). In contrast, a blockchainbased PKI can constitute a cheaper alternative to provide the same services without depending on CAs [23]. In a blockchain-based PKI, if a device has its public key stored in the ledger, other participants can access it and check the authenticity and integrity of any signed information. Further, the immutable ledger provides irrefutability without the need for a digital certificate. Figure 2 depicts a blockchain-based PKI architecture implemented by Moni et al. [23]. In their proposal, Permissioned Endorsers (e.g. notified bodies) are responsible for checking any new measuring instrument, extracting its public key, and inserting it into the blockchain. Once the public key is there, the instrument can sign any legally relevant information using the respective private key. Any entity with access to the blockchain can invoke a smart contract to verify this signature without the need for a CA or any other TTP.
 
 This kind of application can be essential for smart meters. Different instruments already use public-key cryptography to ensure the integrity and authenticity of measurements and legally relevant data. However, without digital certificates, one cannot claim the irrefutability of a measurement performed by an instrument under legal control. A blockchain-based PCI can bridge this gap practically and efficiently.
 
@@ -151,7 +147,7 @@ CA-based PKIs are often costly due to the need for management, verification, and
 
 ![](../figures/fig-p014-01.png)
 
-14 process data and provides measurements using legally (LR) and non legally relevant (NLR) software modules installed as a cloud service but still under the control of one specific entity (i.e. the cloud service owner). In contrast, the blockchain-based DMS implements LR and NLR software as smart contracts. Different peers from independent organizations execute the same smart contracts (this procedure is part of the blockchains redundancy) and must agree about the exact measurement result. Further, smart contracts are written into the ledger, ensuring its integrity and protection against tampering.
+process data and provides measurements using legally (LR) and non legally relevant (NLR) software modules installed as a cloud service but still under the control of one specific entity (i.e. the cloud service owner). In contrast, the blockchain-based DMS implements LR and NLR software as smart contracts. Different peers from independent organizations execute the same smart contracts (this procedure is part of the blockchains redundancy) and must agree about the exact measurement result. Further, smart contracts are written into the ledger, ensuring its integrity and protection against tampering.
 
 A blockchain-based DMS works as follows. The manufacturer implements its measuring instrument from two basic modules: a secure hardware module that senses a physical quantity and sends it to the blockchain in the format of a transaction, and a smart contract that implements the measurement computation (usually performed by the legally relevant software). After proceeding with type approval for both modules, the notified body writes the smart contract on the blockchain, so any hardware module in use can submit its transactions. The blockchain is responsible for performing the entire measurement computation. It also ensures software integrity since the code becomes an immutable, legally relevant smart contract in the ledger.
 
@@ -183,7 +179,7 @@ Regrettably, fraud in measurements is a disseminated practice, and the problem o
 
 ![](../figures/fig-p016-01.png)
 
-16 this happens, oracles will need measurements to describe the physical asset and provide information about it. We can illustrate this concept from the following blockchain-based applications:
+this happens, oracles will need measurements to describe the physical asset and provide information about it. We can illustrate this concept from the following blockchain-based applications:
 
 Energy trade: Several works have proposed blockchains as a platform for free trading among microgenerators in a smart grid. However, the blockchain needs a “physical attestation” about the existence of the traded energy amount. In practice, this attestation will emanate from a smart energy meter that works as an oracle and informs the blockchain how much energy the seller indeed produced.
 
@@ -209,7 +205,7 @@ Although most people clearly understand why blockchains are necessary to legal m
 
 Blockchains are very good at managing digital assets (e.g. a cryptocurrency wallet, a document, a certificate). Still, these assets are often a digital representation of something in the physical world: a tangible asset. Many times, this tangible asset is also a physical asset. When
 
-17 consensus, performance, privacy, and oracles’ authentication.
+consensus, performance, privacy, and oracles’ authentication.
 
 ### 5.1 What consensus should we use?
 
@@ -231,7 +227,7 @@ First of all, blockchains can ask for new features that standard smart meters do
 
 Blockchain is still a young technology. Thus there are many doubts and concerns about how this technology will change until it reaches maturity. This uncertainty also affects any application in the legal metrology field. Unavoidably, we must deal with these issues before blockchain applications become a more predictable alternative. At the same time, these challenges constitute singular opportunities for research and investigation by metrology scientists worldwide. In the following subsection, we highlight four of these challenges:
 
-18 this study faces tough challenges since homomorphic encryption still demands a significant spend of computational resources and can be prohibitive in many practical scenarios.
+this study faces tough challenges since homomorphic encryption still demands a significant spend of computational resources and can be prohibitive in many practical scenarios.
 
 ### 5.4 How can I prove that my meter is a
 
@@ -259,7 +255,7 @@ auditability, transparency) with privacy constraints (e.g. secrecy, access contr
 
 Access control is a feature that many permissioned blockchain platforms already include by default. For instance, in Hyperledger Fabric, peers can compose different channels (i.e. different ledger instances) and define specific access policies for each of them [16]. However, privacy policies can demand more restrictive constraints than access policies. In this case, cryptography directives are the more suitable alternative. The PTB has developed a pioneer investigation line that embraces fully homomorphic encryption systems for privacy assurance [18], [24]. These mechanisms enable the data computation in the cryptographic domain (i.e. we can mathematically operate over data without decrypting it), having applications in cloud systems and blockchains. Despite its promising aspects,
 
-19 strengthen the trustworthiness of blockchains and boost digital transformation in legal metrology processes that essentially depend on information immutability, reliability, and decision automation. -
+strengthen the trustworthiness of blockchains and boost digital transformation in legal metrology processes that essentially depend on information immutability, reliability, and decision automation. -
 
 ## 7 References
 

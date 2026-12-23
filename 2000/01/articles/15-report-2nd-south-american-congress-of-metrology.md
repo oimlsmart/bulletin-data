@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# REPORT 2nd South American Congress of Metrology
-
 **METROSUL ‘99**
 
 The Second METROSUL ‘99 South American Metrology Congress took place from 9–11 August 1999 near the Iquazu Falls, Brazil, jointly organized by the metrology organizations of the South Cone and promoted by the Brazilian Society of Metrology, a technical metrology organization comprising some 1300 Brazilian metrologists and major companies dedicated to metrology in Brazil.

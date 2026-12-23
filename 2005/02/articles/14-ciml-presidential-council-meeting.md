@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_apr_2005.pdf
 series_continuation: false
 ---
 
-# CIML Presidential Council Meeting
-
 The Presidential Council met in Paris on 8 and 9 March 2005 and welcomed two new members: Mr. Grahame Harvey (Australia) and Mr. Bruno Vaucher (Switzerland).
 
 The meeting addressed several key issues:

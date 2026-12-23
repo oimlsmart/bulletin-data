@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_jan_2010.pdf
 series_continuation: false
 ---
 
-# Strategy used in implementing the new Federal Law on the assurance of measurement uniformity ,S.A. Kononogov
-
 Background The new Law on the Assurance of measurement uniformity was adopted on 26 June 2008. A large amount of preparatory work first had to be carried out before it could be implemented, focusing on three strategic directions:
 
 1- First direction: Preparation of proposals concerning the introduction of changes in the legal and normative legal acts of the Government of the Russian Federation. Based on the provisions of the Law, a series of draft Government regulations are to be elaborated.

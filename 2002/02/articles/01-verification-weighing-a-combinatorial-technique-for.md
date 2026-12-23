@@ -173,8 +173,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-# VERIFICATION/WEIGHING A combinatorial technique for weighbridge verification
-
 **MARK T. CLARKSON**
 
 ## Abstract

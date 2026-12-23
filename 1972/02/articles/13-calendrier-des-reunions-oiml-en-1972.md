@@ -13,6 +13,4 @@ source_pdf: 1972-bulletin-47.pdf
 series_continuation: false
 ---
 
-# Calendrier des réunions OIML en 1972.
-
 *(Consult the scanned PDF `1972-bulletin-47.pdf` for this entry.)*

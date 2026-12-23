@@ -78,8 +78,6 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---
 
-# National Legal Metrology Project on Medical Weighing 2014/15
-
 **Christine Munteanu**
 
 Since 1st January 2003 medical weighing equipment used in the practice of medicine has been prescribed under the Non Automatic Weighing Instruments Directive (NAWI) across the European Economic Area and Switzerland. This brought the weighing of patients and the prescribing of medicines within legal control for the first time in the UK and was a key step towards ensuring accurate measurements in medicine. Measurements are used throughout medicine and are often fundamental to treatments or interventions. For example, weight is used to determine treatment and dosage in many medical situations and often the measurement is critical for determining this, for example chemotherapy doses for small children and babies. Even weight gain/loss in infants and the elderly is critical for deciding what treatment or medical interventions may or may not be necessary. If measurements are wrong things could be missed or unnecessary interventions made.

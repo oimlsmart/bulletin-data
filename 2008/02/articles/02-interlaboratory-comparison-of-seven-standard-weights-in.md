@@ -83,8 +83,6 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-# Interlaboratory comparison of seven standard weights in several Romanian laboratories
-
 **Adriana Valcu**
 
 ## 1 Introduction

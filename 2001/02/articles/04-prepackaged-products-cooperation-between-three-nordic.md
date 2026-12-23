@@ -78,8 +78,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# PREPACKAGED PRODUCTS Cooperation between three Nordic countries on market surveillance of e-marked prepackaged goods
-
 **HILLEVI STEIN, KELD PALNER JACOBSEN**
 
 Preface This report has been produced jointly by the monitoring authorities of three Nordic countries: Sweden, Denmark and Finland. The authorities involved were the Swedish Board for Accreditation and Conformity Assessment (SWEDAC), the Danish Agency for Trade and Industry (EFS) and the Safety Technology Authority (TUKES) in Finland. In order to maintain the credibility and the status of the e-mark, supervision in one form or another is necessary. From a Nordic point of view, it is important to ensure that the e-marking system leads to a common level of application all over the EU. Supervision is a safeguard for consumer protection but also for trade and industry, particularly as companies in the Nordic countries pay for the assessment that is necessary in order to obtain permission to use the e-mark. In some other countries in Europe this procedure is funded by the state.

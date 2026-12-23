@@ -192,8 +192,6 @@ source_pdf: oiml_bulletin_jan_2014.pdf
 series_continuation: false
 ---
 
-# NMIJ test facility for immunity to radiated electromagnetic interference used for type approval testing of measuring instruments in conformity with international requirements
-
 **Tomoko Fukuzaki, Katsuhiko Harada**
 
 ## Abstract

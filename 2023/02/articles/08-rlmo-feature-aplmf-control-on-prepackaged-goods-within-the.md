@@ -24,8 +24,8 @@ figures:
   - 100.0
   - 767.0
   - 366.0
-  width_px: 483
-  height_px: 222
+  width_px: 924
+  height_px: 597
 - file: figures/fig-p042-02.png
   page: 42
   bbox:
@@ -33,8 +33,8 @@ figures:
   - 415.0
   - 735.0
   - 616.0
-  width_px: 432
-  height_px: 167
+  width_px: 2617
+  height_px: 1437
 - file: figures/fig-p042-03.png
   page: 42
   bbox:
@@ -42,8 +42,8 @@ figures:
   - 659.0
   - 787.0
   - 869.0
-  width_px: 514
-  height_px: 175
+  width_px: 3117
+  height_px: 1512
 - file: figures/fig-p043-01.png
   page: 43
   bbox:
@@ -51,8 +51,8 @@ figures:
   - 99.0
   - 511.0
   - 290.0
-  width_px: 384
-  height_px: 159
+  width_px: 1103
+  height_px: 677
 - file: figures/fig-p046-01.png
   page: 46
   bbox:
@@ -60,8 +60,8 @@ figures:
   - 99.0
   - 948.0
   - 700.0
-  width_px: 723
-  height_px: 500
+  width_px: 2153
+  height_px: 2109
 - file: figures/fig-p047-01.png
   page: 47
   bbox:
@@ -69,8 +69,8 @@ figures:
   - 683.0
   - 919.0
   - 882.0
-  width_px: 659
-  height_px: 166
+  width_px: 600
+  height_px: 212
 source_pdf: oiml_bulletin_april_2023.pdf
 series_continuation: false
 ---

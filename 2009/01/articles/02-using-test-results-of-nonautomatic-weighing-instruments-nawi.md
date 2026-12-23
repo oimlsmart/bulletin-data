@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-# Using test results of nonautomatic weighing instruments (NAWI) for automatic weighing instruments (AWI)
-
 **Karsten Schulz**
 
 ## Introduction

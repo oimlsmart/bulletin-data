@@ -16,8 +16,6 @@ source_pdf: 1960-bulletin-2.pdf
 series_continuation: false
 ---
 
-# CONSTITUTION ET MÉTHODE DE TRAVAIL DES SECRÉTARIATS-RAPPORTEURS
-
 Bien que toute liberté soit laissée aux États-membres qui ont accepté la charge d'un ou plusieurs Secrétariats-Rapporteurs et des groupes d'études correspondants, il apparaît cependant nécessaire de donner quelques prescriptions au sujet de la constitution et du mode de travail de ces organismes.
 
 ## LES ÉTATS-MEMBRES.
@@ -51,8 +49,6 @@ Il est normal que ces offres de collaboration soient accueillies en première in
 Elles ne sont cependant pas limitatives et les Secrétariats-Rapporteurs peuvent provoquer de nouvelles offres de collaboration qui leur sembleraient utiles en s'adressant directement à d'autres États-membres. (Toutes liaisons, correspondances, démarches doivent, évidemment, avoir lieu par l'intermédiaire des membres intéressés du Comité International de Métrologie légale).
 
 Ainsi se trouvent constitués les groupes d'étude nécessaires à l'élaboration d'une solution internationale de chacun des problèmes posés par l'Organisation (la composition des groupes : Pays, Secrétariats-Rapporteurs et Pays Collaborateurs — noms, qualités, adresses des personnalités membres, du Président et du Secrétaire — est communiquée au Bureau International) (1).
-
-52
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 

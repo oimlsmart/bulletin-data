@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_jan_2011.pdf
 series_continuation: false
 ---
 
-# Meeting Report: OIML TC 1 Terminology
-
 **Willem Kool**
 
 Following the publication of the third edition of the International Vocabulary of Metrology (VIM)1 OIML TC 1 Terminology started the project to revise the International Vocabulary of legal Metrology (VIML)2.

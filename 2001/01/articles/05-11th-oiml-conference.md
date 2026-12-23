@@ -125,8 +125,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# 11TH OIML CONFERENCE
-
 **Report CHRIS PULHAM**
 
 11TH OIML CONFERENCE Opening Address - Dr. Kim Howells (MP) MINISTER FOR CONSUMERS AND CORPORATE AFFAIRS assessment of symptoms and accurate measurement of doses, whether of medicine or of radiation.

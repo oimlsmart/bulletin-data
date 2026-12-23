@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
-# OIML TC 8/SC 1 Meeting reports
-
 **Richard Goblirsch**
 
 Following a merger of OIML TC 8/SC 1 Static volume measurement and OIML TC 8/SC 2 Static mass measurement the BEV Metrology Service (Austria) together with the German Co-secretariat Eichdirektion-Nord recently took over the responsibility for the Secretariat of the new TC 8/SC 1 Static volume and mass measurement.

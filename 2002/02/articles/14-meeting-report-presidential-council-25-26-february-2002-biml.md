@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-# MEETING REPORT Presidential Council, 25–26 February 2002 (BIML)
-
 **JEAN-FRANÇOIS MAGAÑA**
 
 K Financial matters

@@ -142,8 +142,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-# FLUID MEASUREMENT Some practical aspects regarding the traceability of systems measuring large quantities of fluids
-
 **ION FLORIAN CRETU**
 
 ## Abstract

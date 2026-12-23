@@ -156,8 +156,6 @@ source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: false
 ---
 
-# Poster, Directors' Message and accounts of the 2012 World Metrology Day events
-
 22 WM D 2 0 1 2 www.worldmetrologyday.org Metrology World Metrology Day
 
 ## 20 May 2012

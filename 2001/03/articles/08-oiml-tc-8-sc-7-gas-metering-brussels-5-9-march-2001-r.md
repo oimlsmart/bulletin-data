@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-# OIML TC 8/SC 7, Gas metering, Brussels, 5–9 March 2001 - R. EGGERMONT
-
 Participation:
 
 Australia, Belgium, Canada, France, Germany, Israel, Japan, Netherlands, United Kingdom, United States Liaison institutions:

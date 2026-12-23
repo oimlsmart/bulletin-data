@@ -100,10 +100,6 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-# OIML meetings, New Members, Committee Drafts received by the BIML
-
-39
-
 - OIML meetings July 2019 OIML/APLMF Seminar on the OIML-CS 15–17 July 2019 Hangzhou, P.R. China October 2019 54th CIML Meeting and Associated Events 21–25 October 2019 Bratislava, Slovak Republic The OIML is pleased to welcome the following new
 
 - CIML Members

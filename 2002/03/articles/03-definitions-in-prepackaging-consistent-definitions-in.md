@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_july_2002.pdf
 series_continuation: false
 ---
 
-# DEFINITIONS IN PREPACKAGING Consistent definitions in prepackaging and their relationship - DR. W. FRANKVOORT and J.M. ROMMERTS
-
 ## 1 Summary
 
 In prepackaging, a prepackage is defined as the combination of a product and the packing material in which it is prepacked. The product is defined through the definition of “packing material” as everything that is intended to be left over after use, except for items naturally in the product. Use includes consumption or subjecting to a treatment.

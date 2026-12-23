@@ -157,8 +157,6 @@ source_pdf: oiml_bulletin_jan_2013.pdf
 series_continuation: false
 ---
 
-# New Members, Calendar of OIML meetings
-
 44
 
 - OIML Meetings 23-27 September 2013 TC 6 (Prepackaged products) METAS, Bern, Switzerland 6-11 October 2013 48th CIML Meeting Hochiminh City, Vietnam The OIML is pleased to welcome the following new

@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-# Uncertainty analysis of custody transfer operations with upright cylindrical tanks
-
 **Luiz Gustavo do Val and Abdullah Saleh Al-Hijji**
 
 ## 1 Abstract

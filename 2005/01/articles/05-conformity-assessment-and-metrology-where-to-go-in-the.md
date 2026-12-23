@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-# Conformity assessment and metrology: Where to go in the future
-
 **Pavel Klenovsky**
 
 ## Abstract

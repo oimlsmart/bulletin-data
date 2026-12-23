@@ -20,10 +20,6 @@ source_pdf: 2023-03_oiml_bulletin_july_2023_part1.pdf
 series_continuation: false
 ---
 
-# Review: Photovoltaics metrology and related international standards: Towards improved energy efficiency Khaled M. Ahmed
-
-10
-
 ## 1 Introduction
 
 The goal of authorities around the world is to increase the security, accessibility, and sustainability of the energy supply for citizens as this can indirectly improve the global strategy for securing a sustainable and reliable energy supply for all. A review clause allowing an upward revision of the EU level objective by 2023 and a commitment to reach a 32 % proportion of renewables by 2030 are both already in place as part of this policy framework for energy and climate for 2030 [EU, 2018]. Being the renewable energy technology with the greatest potential for cost reduction (five-fold over the last ten years) and efficiency advances, photovoltaics (PV) is predicted to significantly contribute to reaching these goals. The price per watt approach, or euros per watt-peak of the PV modules’ rated electrical power, now governs the PV industry. The methods and standards for calibrating the power of PV modules and systems are crucial for determining if PV is economically viable, given that the annual world PV output reached 120 GW in 2019 [Jäg, 2019] and that the market value of just the PV module components would approach €30 billion.
@@ -46,8 +42,6 @@ Photovoltaics metrology and related international standards:
 
 Towards improved energy efficiency ASS. PROF. KHALED M. AHMED (PHD) SASO, Saudi Arabia
 
-11
-
 ## 3 PV Traceability standards
 
 The traceability chain of the solar irradiance measurements for photovoltaics is described in the international standard [IEC 60904-4]. Under the direction of the JRC, this standard was initially created and most recently amended. The second edition was released in November 2019. The prerequisites for traceability are laid out in IEC 60904-4, along with several paths to achieving it. Additionally, its annex provides a thorough description of typical implementations of methods that are currently on the market. In essence, the measurement of irradiance can be traced to either the World Radiometric Reference (WRR), a traditional detector-based measurement standard for direct natural sunlight, or to the International System (SI) irradiance scale, through standard detectors, spectroradiometers, standard lamps, and black-body sources (Figure 2). The WRR needs measurements to be taken outside in proper conditions and has total and spectral irradiance that is similar to the prescribed PV reference spectrum [IEC 60904-3]. The other approaches require more work during the metrological transfer to PV devices in terms of linearity and spectral mismatch because they are laboratory-based, often have significantly lower irradiance intensities, and have highly different spectral irradiance compared to the reference spectrum.
@@ -69,8 +63,6 @@ Emerging photovoltaics.
 There are about 28 separate subcategories represented by recognizable colored symbols in the chart.
 
 A flag with the efficiency and the symbol of the technology is displayed along the right edge, highlighting the most recent world record for each technology. Each most recent record’s device manufacturer is highlighted in bold on the plot (refer to Figure 1). Figure 1: Best Research-Cell Efficiencies [Source: NREL, website accessed on 5 June 5 2023]
-
-12
 
 ## 4 World Radiometric Reference (WRR)
 
@@ -102,8 +94,6 @@ It has been validated and demonstrated that the techniques for calibrating the i
 
 Sun irradiance measurements, from broadband measurements with cavity radiometers to those with spectroradiometers to the calibration of PV reference cells and modules, are compared across laboratories. These measurements serve the objective of periodically comparing the laboratory’s measuring techniques and results to those of other laboratories in the field. This is crucial to ensuring that the outcomes from all reputable laboratories are equivalent on a global scale. Additionally, as a fact-based quality-control evaluation, participation in such inter-laboratory comparisons is mandatory for ISO/IEC 17025 accredited laboratories. Peer laboratories include the National Renewable Energy Laboratory (NREL) in the United States, the National Institute of Advanced Industrial Science and Technology (AIST) in Japan, and the Physikalisch-Technische Bundesanstalt (PTB) and Fraunhofer Institute for Solar Energy Systems (FhG-ISE) in Germany, respectively, for reference cell calibration and PV module calibration. A reduction over time in the gap between labelled and confirmed PV module power is indicative of the impact of global standardization and periodic inter-laboratory comparisons of PV device performance measurements
 
-14
-
 ## 8 Summary
 
 Solar energy has the potential to reduce greenhouse gas emissions, slow global warming, and improve energy efficiency. For instance, solar energy captured via a photovoltaic (PV) solar panel installed on the home’s roof can be used to heat the water, and solar energy can also be used to power faraway homes. Additionally, large-scale desalination plants now use solar energy instead of electricity to provide necessary power, among many other uses in a variety of areas. Because it is a renewable resource, solar energy can therefore help to alleviate the global energy problems.
@@ -121,8 +111,6 @@ Poly-Crystalline Silicon cells For PV modules based on conventional crystalline 
 Perovskite solar cells Perovskite solar cells (PSC) are a newer, developing PV technology that was only presented in 2009, however since then, it has significantly improved in terms of efficiency. Scientists have learned a lot more fascinating facts about perovskite since it was first discovered in this new form. By altering its composition, it can, for instance, absorb a certain range of light wavelengths. However, a significant difficulty is how to precisely determine these devices’ electrical properties. A PSC manufacturer asked ESTI to calibrate and certify the performance of perovskite mini-modules that could break world records. At ESTI, a novel procedure for measuring these devices was created and tested. Three different devices have been confirmed to exhibit efficiencies that are greater than the current reported record value [JRC, 2019].
 
 Organic solar cells One of the newest and most promising PV technologies is organic photovoltaics (OPV). An OPV mini-module from WAYS/Nanobit/NCU was certified at ESTI to have an efficiency of (13.57 ± 0.32) %, which represents a new world-record efficiency for this type of device and was duly included in the relevant table [Gre 2019b]. It has 16 series-connected cells and a total designated illumination area of 66.62 cm2 [JRC, 2021].
-
-15
 
 ## 9 References
 
@@ -163,8 +151,6 @@ IEC 62947 also discusses quality control procedures for producing PV modules. Th
 Finally, when it comes to the weather-proofing and durability of the device, compliance is necessary on both counts. The ability to function and live in a range of conditions, including extreme cold and heat, is evaluated by the BS EN 60068 family of standards for environmental testing of electrical equipment.
 
 Over the upcoming years, standards will play a bigger role in developing the solar power sector as its importance in the global energy grid increases. In order to inspire consumer and stakeholder confidence as we move towards a more sustainable future, certification is already a crucial tool. -
-
-16
 
 [29] Galleano, R., et al., ‘Intercomparison campaign of spectroradiometers for a correct estimation of solar spectral irradiance: Results and potential impact on photovoltaic devices calibration’, Progress in Photovoltaics Research and Applications, Vol. 22, No 11, 2014, pp. 1128-1137, 10.1002/pip.2361.
 

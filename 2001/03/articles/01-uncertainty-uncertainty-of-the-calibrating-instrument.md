@@ -142,8 +142,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-# UNCERTAINTY Uncertainty of the calibrating instrument, confidence in the measurement process and the relation between them
-
 **TADEUSZ SKWIRCZYN´SKI**
 
 ## Abstract

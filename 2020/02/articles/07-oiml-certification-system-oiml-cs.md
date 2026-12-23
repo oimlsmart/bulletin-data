@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_april_2020_part1.pdf
 series_continuation: false
 ---
 
-# OIML Certification System (OIML-CS)
-
 ![](../figures/fig-p040-01.png)
 
 ## Introduction

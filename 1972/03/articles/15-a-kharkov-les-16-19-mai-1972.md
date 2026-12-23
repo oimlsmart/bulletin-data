@@ -13,8 +13,6 @@ source_pdf: 1972-bulletin-48.pdf
 series_continuation: false
 ---
 
-# tenue à Kharkov les 16-19 mai 1972
-
 PROCES-VERBAL ABRÉGÉ
 
 Étaient présents à la réunion les représentants des États-membres ci-après :

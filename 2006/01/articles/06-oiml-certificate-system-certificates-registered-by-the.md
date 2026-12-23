@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-# OIML Certificate System: Certificates registered 2005.08-2005.10 Up to date information (including B 3): www.oiml.org
-
 The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
 
 The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument type complies with the requirements of relevant OIML International Recommendations.

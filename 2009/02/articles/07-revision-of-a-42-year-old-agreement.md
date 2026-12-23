@@ -18,8 +18,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-# Revision of a 42 year-old Agreement:
-
 ## Introduction
 
 Since its establishment in 1955, the International Organization of Legal Metrology has always endeavored to conclude agreements with other international organizations whenever necessary, with a view to strengthening collaboration and international harmonization. To this end, the International Organization for Standardization (ISO) and the OIML signed a first Memorandum of Understanding on 10 June 1966, some 42 years ago.

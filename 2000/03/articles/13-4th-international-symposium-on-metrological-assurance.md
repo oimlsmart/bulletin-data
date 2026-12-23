@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-# 4th International Symposium on Metrological Assurance Metrología 2000, La Habana, Cuba 28–30 March 2000
-
 - The law of metrology in Cuba
 
 - Quality systems for the accreditation of calibration laboratories

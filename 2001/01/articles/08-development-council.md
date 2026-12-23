@@ -77,8 +77,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# DEVELOPMENT COUNCIL
-
 **Report**
 
 Development Council Meeting Round Table on “Mutual Recognition”

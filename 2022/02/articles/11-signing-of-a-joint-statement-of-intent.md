@@ -28,10 +28,6 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-# Signing of a Joint Statement of Intent
-
-51
-
 ### 8.2 World Metrology Day (20 May 2022)
 
 Mr Donnellan mentioned the theme of this year’s World Metrology Day, “Metrology in the Digital Era”.

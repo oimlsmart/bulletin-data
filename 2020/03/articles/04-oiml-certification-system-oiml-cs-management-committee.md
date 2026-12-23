@@ -28,10 +28,6 @@ source_pdf: oiml_bulletin_july_2020.pdf
 series_continuation: false
 ---
 
-# OIML Certification System (OIML-CS) Management Committee meetings
-
-26
-
 ## Introduction
 
 The third OIML-CS Management Committee (MC) meeting and associated events were scheduled to take place in New Delhi, India during week commencing

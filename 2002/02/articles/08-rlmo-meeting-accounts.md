@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-# RLMO MEETING ACCOUNTS
-
 **8th APLMF Meeting, Meeting of the Regional Groups 12–16 November 2001, Auckland (New Zealand), AYAKO TANIGUCHI**
 
 Eighth Meeting of the Asia-Pacific Legal Metrology Forum (APLMF) November 13 to 15, 2001 The Eighth Asia-Pacific Legal Metrology Forum (APLMF) and Working Group (WG) meetings were held in the Hyatt Regency Hotel, Auckland, New Zealand, from November 13 to 15, 2001, hosted by the Ministry of Consumer Affairs, New Zealand. A total of 76 delegates and observers attended the meetings.

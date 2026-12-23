@@ -65,8 +65,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-# NEW OIML PUBLICATIONS
-
 NOUVELLES PUBLICATIONS OIML
 
 R 58 Sound level meters Temporarily only available in English

@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-# Report: OIML-BIPM-UNESCO World Metrology Day Launch Event 2024
-
 The World Metrology Day Launch Event 2024 was held on 14 May 2024 at the headquarters of the United Nations Educational, Scientific and Cultural Organization (UNESCO) in collaboration with the Bureau International des Poids et Mesures (BIPM) in central Paris.
 
 Around 200 high-level participants, both in-person and online, heard about the importance of metrology, its contribution to humankind, and how it is crucial to addressing our shared global challenges.

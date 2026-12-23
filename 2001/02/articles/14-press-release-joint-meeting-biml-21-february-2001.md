@@ -76,8 +76,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# PRESS RELEASE, Joint Meeting, (BIML, 21 February 2001)
-
 P RESS RELEASE Atotal of 14 persons - made up of the Presidents, Vice-Presidents, Steering Committee Secretaries, Council Members and Bureau Directors - representing the Meter Convention, the International Laboratory Accreditation Cooperation (ILAC) and the International Organization of Legal Metrology met at the OIML headquarters in Paris on Wednesday 21 February 2001 in order to discuss matters of common interest and initiate joint actions whenever appropriate. Many of the participants are also active within other international or regional bodies such as IMEKO, the Asia-Pacific Metrology Program or the European Accreditation Cooperation.
 
 Meter Convention/OIML meetings have been held annually for some five years, with a view to developing cooperation between the two intergovernmental metrology organizations as an alternative to a merger, which has transpired not to be feasible at least for the next five or ten years. The necessity to associate ILAC in these meetings has increasingly become clear, owing to the role of metrology as a technical basis for accreditation and to the increasing cooperation between ILAC and both the BIPM and the OIML in many fields.

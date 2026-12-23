@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2011.pdf
 series_continuation: false
 ---
 
-# Meeting Report: OIML TC 3/SC 5 Conformity assessment
-
 **BIML**
 
 OIML TC 3/SC 5 Conformity assessment met in Paris, France, on 4 & 5 October 2010. Participants were welcomed by Mrs. Régine Gaucher and by Mr. Willem Kool. Attendees introduced themselves, following which TC 3/SC 5 Secretariat Dr. Charles Ehrlich (USA) pointed out that as only 13 P-members (out of 26) were present, the quorum had not been established and therefore in order to be valid, decisions would have to be submitted to all P-members for vote. The agenda was approved.

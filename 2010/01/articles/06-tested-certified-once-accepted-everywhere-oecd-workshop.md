@@ -273,8 +273,6 @@ source_pdf: oiml_bulletin_jan_2010.pdf
 series_continuation: false
 ---
 
-# Tested/certified once, accepted everywhere (OECD Workshop and Policy Dialogue on TBT)
-
 **Merih Malmqvist Nilsson**
 
 ## Introduction

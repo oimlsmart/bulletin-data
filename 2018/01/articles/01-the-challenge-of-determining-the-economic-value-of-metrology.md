@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_jan_2018.pdf
 series_continuation: false
 ---
 
-# The challenge of determining the economic value of metrology
-
 **N.A. Cristaudo**
 
 ## Abstract
@@ -88,20 +86,6 @@ Fiscal benefits associated with decreases in death and serious injury as a resul
 
 Electricity prices are continuing to increase in Australia and are a significant financial cost for households and businesses. Accurate measurement of electrical energy usage ensures equity in trade for e v o l u ti o n s
 
-[4] Birch, J.A. Benefits of Legal Metrology for the Economy and Society, A study for the International Committee of Legal Metrology. OIML Expert Report E 2 (2003).
-
-[5] Rodrigues Filho, B.A. and Gonçalves R.F. Legal metrology, the economy and society: A systematic literature review Measurement 69 (2015) 155–163.
-
-[6] Robertson, K. and Swanepoel J.A. The economics of metrology Research Paper 6/2015 Office of the Chief Economist (2015).
-
-[7] Bureau of Infrastructure, Transport and Regional Economics (BITRE) 2014, Impact of road trauma and measures to improve outcomes, Report 140, December, Canberra.
-
-[8] Birch, J.A. The economic importance of legal metrology in pre-packaging OIML Bulletin XLVIII
-
-(1) (2007) 19–24.
-
-[9] Kleppin, R., et al. Resource Control by use of belt weighers in the fishing industry OIML Bulletin XXXVIII (4) (1997) 24–28.
-
 spent conducting an analysis of the economic value of metrology to Australia, then the desire would be to attempt to account for all aspects of metrology in as much of a quantitative fashion as possible. While there are still likely to be limitations to this analysis it would be valuable for the NMIA to have a complete picture of the value of metrology to the economy and society that can be used to inform the review of the legislation as well as future analysis of metrological activities.
 
 ## References
@@ -111,5 +95,17 @@ spent conducting an analysis of the economic value of metrology to Australia, th
 [2] Rodrigues Filho, B.A. Measuring the benefits of legal metrology to place it in the National Quality Infrastructure, OIML Bulletin LVIII (3) (2017) 19– 21.
 
 [3] Swann, P. G.M. The Economic of Metrology and Measurement. Report for National Measurement Office, Department for Business, Innovation and Skills. Innovative Economics Limited. 2009.
+
+[4] Birch, J.A. Benefits of Legal Metrology for the Economy and Society, A study for the International Committee of Legal Metrology. OIML Expert Report E 2 (2003).
+
+[5] Rodrigues Filho, B.A. and Gonçalves R.F. Legal metrology, the economy and society: A systematic literature review Measurement 69 (2015) 155–163.
+
+[6] Robertson, K. and Swanepoel J.A. The economics of metrology Research Paper 6/2015 Office of the Chief Economist (2015).
+
+[7] Bureau of Infrastructure, Transport and Regional Economics (BITRE) 2014, Impact of road trauma and measures to improve outcomes, Report 140, December, Canberra.
+
+[8] Birch, J.A. The economic importance of legal metrology in pre-packaging OIML Bulletin XLVIII (1) (2007) 19–24.
+
+[9] Kleppin, R., et al. Resource Control by use of belt weighers in the fishing industry OIML Bulletin XXXVIII (4) (1997) 24–28.
 
 e v o l u ti o n s The Authors N.A. Cristaudo, J.J. Mayo and P.E. Mitchell National Measurement Institute Measurement Law Review Section GPO Box 2013 Canberra ACT 2601 Australia measurementlawreview@industry.gov.au

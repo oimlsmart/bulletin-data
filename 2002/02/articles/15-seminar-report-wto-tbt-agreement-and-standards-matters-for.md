@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-# SEMINAR REPORT WTO/TBT Agreement and Standards Matters for Caribbean Countries, 19–21 February 2002, Castries, Saint Lucia
-
 **IAN DUNMILL**
 
 The Seminar on the WTO/TBT Agreement and Standards Matters for Caribbean Countries took place as part of the WTO’s technical assistance activities linked to the Technical Barriers to Trade (TBT) Agreement. It was the result of requests from the secretariats of the Caribbean Community (CARICOM) and the Organization of Eastern Caribbean States (OECS).

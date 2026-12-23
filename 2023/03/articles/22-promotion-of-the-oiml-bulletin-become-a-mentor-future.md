@@ -19,8 +19,6 @@ source_pdf: 2023-03_oiml_bulletin_july_2023_part1.pdf
 series_continuation: false
 ---
 
-# Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions
-
 50 calibration equipment to calibrate the current and voltage in the charging piles, the current and voltage measurement errors in the charging pile are known, and the estimated values of the current and voltage measurement errors of the electric vehicle BMS system can be calculated.
 
 If the electric vehicle uses another uncertified charging pile for the next charging, the current and voltage error estimates of the uncertified charging cycle can be obtained after the data in the charging process is obtained. Thus, the charging behavior of the electric vehicle can be used to transmit the standard value to each uncertified charging pile, so as to achieve an estimation of the measurement error of the current and voltage of the uncertified charging pile.

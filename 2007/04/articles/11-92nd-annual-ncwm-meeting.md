@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-# 92nd Annual NCWM Meeting
-
 **Régine Gaucher**
 
 The 92nd Annual NCWM Meeting took place in Salt Lake City, USA, from 8-12 July 2007 and brought together government officials and representatives from business, industry, and trade organizations for the purpose of hearing and discussing subjects related to weights and measures technology and administration.

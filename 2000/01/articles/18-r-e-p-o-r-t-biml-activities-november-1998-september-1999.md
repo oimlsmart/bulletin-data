@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# R E P O R T BIML Activities, November 1998 – September 1999
-
 Subject Activities Follow-up to the 33rd CIML meeting • Editing and distribution of the Decisions
 
 - Editing and distribution of the minutes, including a full transcript of the discussions concerning the Birkeland Report

@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_apr_2004.pdf
 series_continuation: false
 ---
 
-# New CIML Member; OIML Meetings; Committee Drafts received by the BIML
-
 K OIML Meetings April/May 2004 - Sydney, Australia (Date and venue to be confirmed) TC 17/SC 8 Instruments for quality analysis of agricultural products June 2004 - Dubrovnik (Date and venue to be confirmed) TC 18/SC 2 Medical thermometers 25–29 October 2004 - Berlin, Germany Development Council Meeting 39th CIML Meeting 12th International Conference on Legal Metrology 2-3 December 2004 - Vienna TC 8/SC 1 Static volume measurement The OIML is pleased to welcome the following new K CIML Member K D.P.R. Korea Mr. JO Hui Kon www.oiml.org www.oiml.org Stay informed K Committee Drafts Received by the BIML, 2003.11.01 – 2004.01.31 Automatic instruments for weighing road vehicles in motion. E 4 CD TC 9/SC 2 UK Total mass and axle load (Revision R 134) Instruments for measuring the area of leathers E 6 CD TC 7/SC 3 UK J Bulletin J Calendar J Certificates J Events J Liaisons J Member Listings J News J OIML Structures J Orders J Publications J TCs and SCs
 
 Call for papers K Technical articles on legal metrology related subjects K Features on metrology in your country K Accounts of Seminars, Meetings, Conferences K Announcements of forthcoming events, etc.

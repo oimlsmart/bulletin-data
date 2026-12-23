@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
-# New CIML Members OIML Meetings
-
 OIML Meetings 8–9 March 2007 - Vienna, Austria (To be confirmed) TC 8/SC 1 Static volume and mass measurement October 2007 - Shanghai, P.R. China (Dates to be confirmed) 42nd CIML Meeting and Associated Events The OIML is pleased to welcome the following new CIML Members China:
 
 Mr. Pu Changcheng Cyprus:

@@ -22,8 +22,8 @@ figures:
   - 100.0
   - 919.0
   - 899.0
-  width_px: 659
-  height_px: 666
+  width_px: 638
+  height_px: 907
 - file: figures/fig-p042-01.png
   page: 42
   bbox:
@@ -31,8 +31,8 @@ figures:
   - 98.0
   - 700.0
   - 152.0
-  width_px: 305
-  height_px: 45
+  width_px: 772
+  height_px: 160
 - file: figures/fig-p042-02.png
   page: 42
   bbox:
@@ -40,8 +40,8 @@ figures:
   - 549.0
   - 243.0
   - 594.0
-  width_px: 61
-  height_px: 37
+  width_px: 184
+  height_px: 158
 - file: figures/fig-p042-03.png
   page: 42
   bbox:
@@ -49,8 +49,8 @@ figures:
   - 550.0
   - 547.0
   - 597.0
-  width_px: 56
-  height_px: 40
+  width_px: 190
+  height_px: 159
 - file: figures/fig-p042-04.png
   page: 42
   bbox:
@@ -58,8 +58,8 @@ figures:
   - 553.0
   - 871.0
   - 583.0
-  width_px: 127
-  height_px: 25
+  width_px: 514
+  height_px: 130
 - file: figures/fig-p042-05.png
   page: 42
   bbox:
@@ -67,8 +67,8 @@ figures:
   - 667.0
   - 268.0
   - 693.0
-  width_px: 102
-  height_px: 21
+  width_px: 520
+  height_px: 141
 - file: figures/fig-p042-06.png
   page: 42
   bbox:
@@ -76,8 +76,8 @@ figures:
   - 660.0
   - 542.0
   - 700.0
-  width_px: 48
-  height_px: 33
+  width_px: 134
+  height_px: 134
 - file: figures/fig-p042-07.png
   page: 42
   bbox:
@@ -85,8 +85,8 @@ figures:
   - 662.0
   - 835.0
   - 693.0
-  width_px: 82
-  height_px: 25
+  width_px: 519
+  height_px: 237
 - file: figures/fig-p042-08.png
   page: 42
   bbox:
@@ -94,8 +94,8 @@ figures:
   - 793.0
   - 254.0
   - 830.0
-  width_px: 84
-  height_px: 31
+  width_px: 346
+  height_px: 174
 - file: figures/fig-p042-09.png
   page: 42
   bbox:
@@ -103,8 +103,8 @@ figures:
   - 801.0
   - 586.0
   - 826.0
-  width_px: 120
-  height_px: 21
+  width_px: 629
+  height_px: 134
 - file: figures/fig-p042-10.png
   page: 42
   bbox:
@@ -112,8 +112,8 @@ figures:
   - 794.0
   - 850.0
   - 828.0
-  width_px: 105
-  height_px: 28
+  width_px: 478
+  height_px: 173
 source_pdf: oiml_bulletin_jan_2023.pdf
 series_continuation: false
 ---

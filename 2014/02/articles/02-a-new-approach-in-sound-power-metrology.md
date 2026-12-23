@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-# A new approach in sound power metrology
-
 **Volker Wittstock**
 
 ## Abstract
@@ -120,29 +118,7 @@ LW,TS = LW,PS + Lp,TS – Lp,PS (2) The Editors of the OIML Bulletin are gratefu
 
 13
 
-[12] M. Vorländer, G. Raabe: Calibration of reference sound sources. ACUSTICA 81 (1995), 247 - 263
-
-[13] ISO 9614-1 Acoustics — Determination of sound power levels of noise sources using sound intensity — Part 1: Measurement at discrete points, 1993
-
-[14] ISO 9614-2 Acoustics — Determination of sound power levels of noise sources using sound intensity — Part 2: Measurement by scanning, 1996
-
-[15] ISO 9614-3 Acoustics — Determination of sound power levels of noise sources using sound intensity — Part 3: Precision method for measurement by scanning, 2002
-
-[16] Jonasson, H.G.: Determination of emission sound pressure level and sound power level in situ. SP Report 1999:18, Project SMT-CT 96-2051, Boras, 1999
-
-[17] Wittstock, V.: Uncertainty determination of sound emission measures by round robins. Proceedings of InterNoise 2010, CDROM, Lisbon, June, 2010
-
-[18] HÜBNER, G.; Eine Betrachtung zur Physik der Schallabstrahlung, Acustica Vol. 75 (1991), S. 130-144
-
-[19] Hübner, G.; Gerlach, A.; Zusammenhang der DFEMSchallleistungsbeschreibung mit der Rayleighschen Schallfelddarstellung ebener Strahler. Proc. of DAGA 1998, Zurich
-
-[20] Wittstock, V.; Schmelzer, M.; Bethke, C.:
-
 Establishing traceability for the quantity sound power. Proceedings of Internoise 2013 on CDROM, Innsbruck, September 2013
-
-[21] Völkel, K.; Schmelzer, M.; Wittstock, V.: Analytical and Numerical Investigation of the Sound Power Emission of a Vibrating Baffled Piston Into a HemiAnechoic Room. Proceedings of DAGA 2014 on CDROM, Oldenburg, March, 2014
-
-[22] Brezas, S.; Wittstock, V.: Properties of aerodynamic reference sound sources. Proceedings of DAGA 2014 on CDROM, Oldenburg, March, 2014
 
 ## References
 
@@ -167,3 +143,25 @@ Establishing traceability for the quantity sound power. Proceedings of Internois
 [10] ISO 3743-1 Acoustics — Determination of sound power levels and sound energy levels of noise sources using sound pressure — Engineering methods for small movable sources in reverberant fields — Part 1: Comparison method for a hard-walled test room, 2010
 
 [11] ISO 6926 Acoustics — Requirements for the performance and calibration of reference sound sources used for the determination of sound power levels, 1999
+
+[12] M. Vorländer, G. Raabe: Calibration of reference sound sources. ACUSTICA 81 (1995), 247 - 263
+
+[13] ISO 9614-1 Acoustics — Determination of sound power levels of noise sources using sound intensity — Part 1: Measurement at discrete points, 1993
+
+[14] ISO 9614-2 Acoustics — Determination of sound power levels of noise sources using sound intensity — Part 2: Measurement by scanning, 1996
+
+[15] ISO 9614-3 Acoustics — Determination of sound power levels of noise sources using sound intensity — Part 3: Precision method for measurement by scanning, 2002
+
+[16] Jonasson, H.G.: Determination of emission sound pressure level and sound power level in situ. SP Report 1999:18, Project SMT-CT 96-2051, Boras, 1999
+
+[17] Wittstock, V.: Uncertainty determination of sound emission measures by round robins. Proceedings of InterNoise 2010, CDROM, Lisbon, June, 2010
+
+[18] HÜBNER, G.; Eine Betrachtung zur Physik der Schallabstrahlung, Acustica Vol. 75 (1991), S. 130-144
+
+[19] Hübner, G.; Gerlach, A.; Zusammenhang der DFEMSchallleistungsbeschreibung mit der Rayleighschen Schallfelddarstellung ebener Strahler. Proc. of DAGA 1998, Zurich
+
+[20] Wittstock, V.; Schmelzer, M.; Bethke, C.:
+
+[21] Völkel, K.; Schmelzer, M.; Wittstock, V.: Analytical and Numerical Investigation of the Sound Power Emission of a Vibrating Baffled Piston Into a HemiAnechoic Room. Proceedings of DAGA 2014 on CDROM, Oldenburg, March, 2014
+
+[22] Brezas, S.; Wittstock, V.: Properties of aerodynamic reference sound sources. Proceedings of DAGA 2014 on CDROM, Oldenburg, March, 2014

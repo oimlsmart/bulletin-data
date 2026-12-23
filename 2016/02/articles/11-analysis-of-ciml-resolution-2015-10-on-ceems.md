@@ -20,11 +20,7 @@ source_pdf: oiml_bulletin_april_2016.pdf
 series_continuation: false
 ---
 
-# Analysis of CIML Resolution 2015/10 on CEEMS
-
 **Peter Mason**
-
-46
 
 ## Introduction
 
@@ -59,8 +55,6 @@ The significance of some of these items – for instance the support for Bureau 
 - is that they endorse current activities without proposing a significant change in the amount of activity. Work on some of the other items – development of the OIML website as a resource to be used by everyone with an interest in CEEMS issues, use of the Bulletin as well as the website to share new ideas more widely and use of the Special Fund approved in 2012 to promote relevant research – has also already started, but the resolution makes it clear that there is scope to do more, even within the resources currently available. Finally, there is one specific proposal – the creation of a public database of experts available to work with the CEEMS community – which is entirely new, but which is something that has been widely requested.
 
 CEEMS Analysis of CIML Resolution 2015/10 PETER MASON, CIML President
-
-47
 
 ## 2 Direction of technical work
 

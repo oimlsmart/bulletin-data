@@ -39,8 +39,6 @@ source_pdf: oiml_bulletin_april_2021.pdf
 series_continuation: false
 ---
 
-# Monitoring the validity of reported results in weighing operations according to ISO/IEC 17025:2017
-
 **Adriana Vâlcu**
 
 ## Abstract
@@ -83,7 +81,7 @@ field of NAWI
 
 Intermediate checking is the process of verifying the calibration status of a measuring instrument between calibrations. This is done in order to verify whether there is any drift in the indication of the instrument over a period of time. For this reason, the place where a WEIGHING Monitoring the validity of reported results in weighing operations according to ISO/IEC 17025:2017 DR. ENG. ADRIANA VÂLCU Formerly, National Institute of Metrology Dr. Eng., Romanian Accreditation AssociationNational Accreditation Body Bucharest, Romania 5
 
-6 the air temperature at the place where the balance is located should be determined and recorded at the beginning and completion of the calibration (or at least once during the calibration);
+the air temperature at the place where the balance is located should be determined and recorded at the beginning and completion of the calibration (or at least once during the calibration);
 
 dirtied or contaminated standards should be avoided, therefore the cleanliness of both the balance and the place in which it is located should be carefully checked;
 
@@ -134,8 +132,6 @@ Example: a weight having a nominal value equal to 50 g is placed many times on t
 Fig.2: Intermediate check of a NAWI using control, alert and action limits
 
 ![](../figures/fig-p008-01.png)
-
-8
 
 ### 4.1 Comparing the calculated mass differences
 
@@ -238,8 +234,6 @@ In the field of NAWI, the performance of the participating laboratories is calcu
 Where:
 
 xi represents the results (or the average of the results) reported by a participant for the measurement, X is the assigned value, and s ^ is the standard deviation for the proficiency assessment. According to section 9.4.2 from [11], the performance evaluation of the participating laboratories is based on the following criteria:
-
-11
 
 ## References
 

@@ -173,8 +173,6 @@ source_pdf: oiml_bulletin_july_2015.pdf
 series_continuation: false
 ---
 
-# Realization of the project “Development of a system for prepackage control”
-
 **Branka Radanov**
 
 ## 1 Introduction

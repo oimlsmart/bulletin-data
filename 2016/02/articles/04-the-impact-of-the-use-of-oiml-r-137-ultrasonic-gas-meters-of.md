@@ -39,8 +39,6 @@ source_pdf: oiml_bulletin_april_2016.pdf
 series_continuation: false
 ---
 
-# The impact of the use of OIML R 137 ultrasonic gas meters of class 0.5 in the hydrocarbon industry
-
 **Luiz Gustavo do Val**
 
 ## Abstract
@@ -241,7 +239,7 @@ Assuming a European international price for natural gas of USD 6/MMBTU (5.69 × 
 
 The numbers presented in Table 4 represent a scenario that assumes the use of ultrasonic meters only with flow conditioners, or in other words, a scenario with the lowest pressure drop that can be produced with the actual technologies adopted in pipelines to measure the flow. In reality, the hydrocarbon industry applies a mix of the following technologies: ultrasonic meters with flow conditioners, orifice plates with flow conditioners, and turbine meters with flow conditioners. The last two methods produce a pressure drop which is worse than ultrasonic meters with flow conditioners. So, it is expected that the figures will be higher than those presented in Table 4.
 
-29 are solely due to a reduction in the installation error of 0.1 % that newer state-of-the-art ultrasonic gas flow meters designs are capable of complying with.
+are solely due to a reduction in the installation error of 0.1 % that newer state-of-the-art ultrasonic gas flow meters designs are capable of complying with.
 
 For a single country such as Germany the loss of potential revenue represents almost USD 18 million per year or USD 444 million over 25 years.
 
@@ -265,7 +263,7 @@ Assuming that all the countries in Table 5 change the 860 meters for newer ones 
 
 Another point to be highlighted for class 0.5 meters approved as per OIML R 137 is the maximum allowable deviation due to the installation error caused by flow disturbances in the field. As per Section 2 of this paper, the vendor shall demonstrate that the meter will not deviate by more than ±0.3 % in the case of AGA-9 and ISO 17089 or by more than ±0.17 % in the case of OIML R 137 class 0.5. This is an improvement of around ±0.1 % compared to the standards AGA-9 and ISO 17089. Tables 6 and 7 translate this improvement in terms of “losses of potential revenue or financial exposure” for pipeline operators if all the gas volumes of Table 2 were measured by the newer state-of-the-art ultrasonic meters according to OIML R 137 class 0.5. Table 5: Cost due to the use of flow conditioners – gas price of USD 11.62/MMBTU Table 7: Loss of potential revenue due to the installation error – gas price of USD 11.62/MMBTU Table 6: Loss of potential revenue due to the installation error – gas price of USD 6/MMBTU Analyzing the “Total” row of Table 6, we can see globally that the losses of potential revenue for the 10 countries represent a value around USD 466 million per year or almost USD 12 billion in 25 years. These figures
 
-30 For a single country, e.g. Germany, the cost of gas represents around USD 3 million per year or almost USD 80 million over 25 years.
+For a single country, e.g. Germany, the cost of gas represents around USD 3 million per year or almost USD 80 million over 25 years.
 
 The loss of potential revenue due to the non-use of ultrasonic gas meters approved as per OIML R 137 class 0.5 for the 10 countries represents a value around USD 904 million per year or USD 22.5 billion over 25 years. For this case the pay-back period would be 0.06 years.
 
@@ -314,8 +312,6 @@ For a single country, e.g. Germany, the loss of potential revenue represents alm
 ii) Natural gas price of USD 11.62/MMBTU We could see that globally the cost of gas consumed by the gas turbines due to the use of flow conditioners for the 10 countries represents a value of around USD 86 million per year or USD 2 billion over 25 years.
 
 Assuming that all the countries in Table 5 change the 860 meters for state-of-the-art ultrasonic meters without flow conditioners, the pay-back period would be 0.65 years.
-
-31
 
 [16] EPA, Environmental Protection Agency, United States, AP 42, Fifth Edition, Volume I, Compilation of air pollutant emission factors, chapter 3: Stationary internal combustion sources.
 

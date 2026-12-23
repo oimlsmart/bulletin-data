@@ -77,8 +77,6 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
-# UNCERTAINTY OF MEASUREMENT Method for calculating the coverage factor in calibration
-
 **PAWEL FOTOWICZ,**
 
 ## 1 Introduction

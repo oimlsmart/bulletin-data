@@ -350,8 +350,6 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: true
 ---
 
-# History of scales: Part 15: Automatic gravimetric filling instruments (AGFIs) - Weighing and bag filling machines for loose bulk products
-
 **Wolfgang Euler**
 
 Scales have regulated the flow of money and goods for thousands of years. Without these measuring instruments, an orderly economic cycle could not exist today for trade and markets.

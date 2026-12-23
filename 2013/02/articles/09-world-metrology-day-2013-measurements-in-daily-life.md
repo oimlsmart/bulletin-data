@@ -91,9 +91,7 @@ source_pdf: oiml_bulletin_apr_2013.pdf
 series_continuation: false
 ---
 
-# World Metrology Day 2013: Measurements in daily life
-
-30 www.worldmetrologyday.org Metrology World Metrology Day
+www.worldmetrologyday.org Metrology World Metrology Day
 
 ## 20 May
 

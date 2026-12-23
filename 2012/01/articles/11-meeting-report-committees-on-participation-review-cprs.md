@@ -110,8 +110,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-# Meeting Report: Committees on Participation Review (CPRs) - Luis Mussio BIML structure: Staff changes at the BIML - Stephen Patoray OIML Systems: Basic and MAA Certificates registered by the BIML, 2011.10-2011.12 List of OIML Issuing Authorities
-
 32 As part of the renewal process of the DoMCs for OIML R 49 Water meters intended for the metering of cold potable water and hot water, R 60 Metrological regulation for load cells and R 76 Non-automatic weighing instruments, a joint meeting of the three CPRs was held in Braunschweig, Germany, on 21–23 September
 
 2011. The location and facilities for the meeting were provided by the Physikalisch-Technische Bundesanstalt (PTB).

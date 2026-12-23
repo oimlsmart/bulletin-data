@@ -65,8 +65,6 @@ source_pdf: oiml_bulletin_october_2017.pdf
 series_continuation: false
 ---
 
-# A more effective approach to the legal metrological control of sphygmomanometers - Célio H. M. Fraga and Rafael F. Farias
-
 ## 1 Introduction
 
 Like any public service, legal metrological control should be capable of resolving clearly identified problems in society, i.e. it must be effective [1].
@@ -101,7 +99,7 @@ a) Measurement of a quantity (blood pressure);
 
 b) Comparison of the measurement result with requirements (Table 1); c) Decision on the action to be taken (medical decision). SPHYGMOMANOMETERS A more effective approach to the legal metrological control of sphygmomanometers CÉLIO H. M. FRAGA and RAFAEL F. FARIAS Legal Metrology Directorate National Institute of Metrology, Quality and Technology (Inmetro), Brazil 5
 
-6 At this point the first advantage of this proposal can be noted: the direct and clear linking of legal metrological control with the needs of society. Once the international medical community changes the values in Table 1, the maximum permissible measurement error should also be changed. As a consequence, the medical community, which is the main user of the measurement results of a sphygmomanometer, becomes an important player in the elaboration or revision of the Recommendation. With this in mind, the rest of the Recommendation should present the steps to determine the values of U and Bmax.
+At this point the first advantage of this proposal can be noted: the direct and clear linking of legal metrological control with the needs of society. Once the international medical community changes the values in Table 1, the maximum permissible measurement error should also be changed. As a consequence, the medical community, which is the main user of the measurement results of a sphygmomanometer, becomes an important player in the elaboration or revision of the Recommendation. With this in mind, the rest of the Recommendation should present the steps to determine the values of U and Bmax.
 
 ### 3.1 Determination of U
 
@@ -125,7 +123,7 @@ Table 1: Blood pressure classification (Values in mmHg) Figure 1: Acceptance int
 
 ![](../figures/fig-p007-01.png)
 
-7 instrument is subjected to influence quantities and, therefore, this component must be added into equation 4. In order to transform this component of the indication error (static pressure) into a blood pressure error (dynamic pressure) an experiment was carried out in which each sphygmomanometer was tested with the arrangement shown in Figure 2. The test consists in introducing a residual static pressure in the instrument during zero adjustment and then obtaining the indication of the arterial pressure using a blood pressure simulator. Using linear regression, the relation between the static and dynamic pressures can be determined.
+instrument is subjected to influence quantities and, therefore, this component must be added into equation 4. In order to transform this component of the indication error (static pressure) into a blood pressure error (dynamic pressure) an experiment was carried out in which each sphygmomanometer was tested with the arrangement shown in Figure 2. The test consists in introducing a residual static pressure in the instrument during zero adjustment and then obtaining the indication of the arterial pressure using a blood pressure simulator. Using linear regression, the relation between the static and dynamic pressures can be determined.
 
 Figure 2: Block diagram of the experiment to determinate the relationship between static and dynamic errors Equation 5 shows the insertion of this component into equation 4:
 
@@ -151,7 +149,7 @@ To answer this question, it is necessary to apply the model of equation 4 to sph
 
 ![](../figures/fig-p008-01.png)
 
-8 maximum permissible measurement error, because the random components have low values, which corroborates the reputation that this type of sphygmomanometer has when it presents good reproducibility and, therefore, be the most suitable for use in the diagnosis of hypertension [3].
+maximum permissible measurement error, because the random components have low values, which corroborates the reputation that this type of sphygmomanometer has when it presents good reproducibility and, therefore, be the most suitable for use in the diagnosis of hypertension [3].
 
 ## 5 Conclusion
 
@@ -166,8 +164,6 @@ Since the sphygmomanometer should be considered as approved if it meets the crit
 Thus, the measurement error would comply with the Table 2: Implementation of the new approach on approved sphygmomanometers
 
 ![](../figures/fig-p009-01.png)
-
-9
 
 ## 7 The Authors
 

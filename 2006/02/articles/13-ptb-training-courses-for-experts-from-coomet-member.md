@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-# PTB Training courses for experts from COOMET Member Countries
-
 **Apel, K. Herrmann, W. Sabuga and H-D. Velfe BIPM, OIML**
 
 ## Introduction

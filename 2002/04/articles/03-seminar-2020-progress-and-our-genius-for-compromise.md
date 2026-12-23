@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
-# SEMINAR 2020 Progress and our genius for compromise
-
 **MARTIN BIRDSEYE**
 
 20 seminar 2020 Metrological regulation is done largely by the control of measuring instruments and so it is concerned with the precise disciplines of metrology and engineering. In the development work of the OIML we also find a quite different discipline that depends on judgement and a long-term view of progress rather than a precise solution. In the global harmonisation of legal metrology there are compromises to be made. The acceptable solution is not always the best solution, but it is necessary to find the approach that will meet people’s needs and aspirations. It is then possible to move forward, to make some progress.

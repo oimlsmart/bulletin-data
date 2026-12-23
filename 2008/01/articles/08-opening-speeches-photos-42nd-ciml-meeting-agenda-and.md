@@ -268,8 +268,6 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-# Opening speeches, Photos, 42nd CIML Meeting Agenda and Decisions, CTT Workshop
-
 The Administration of Quality Supervision, Inspection and Quarantine (AQSIQ) hosted the following Meetings in the Grand Ballroom at the Okura Garden Hotel, Shanghai, from 22 through 26 October 2007:
 
 42nd CIML Meeting, Seminar on OIML D 1 “Law on Metrology”, OIML Working Group on Conformity to Type, and RLMOs Workshop.

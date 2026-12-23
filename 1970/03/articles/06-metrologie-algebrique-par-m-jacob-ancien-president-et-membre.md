@@ -13,6 +13,4 @@ source_pdf: 1970-bulletin-41.pdf
 series_continuation: false
 ---
 
-# Métrologie algébrique, par M. JACOB, ancien Président et Membre d'Honneur du Comité International de Métrologie Légale
-
 *(Consult the scanned PDF `1970-bulletin-41.pdf` for this entry.)*

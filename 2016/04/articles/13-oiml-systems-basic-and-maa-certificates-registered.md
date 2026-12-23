@@ -146,11 +146,7 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-# OIML Systems: Basic and MAA Certificates registered
-
 **the BIML, 2016.06–2016.08 40 New CIML Members, OIML meetings**
-
-33
 
 - Issuing Authority Institut fédéral de métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
 
@@ -220,8 +216,6 @@ Mettler-Toledo (Changzhou) Precision Instruments Ltd., 5, Middle HuaShan Road, X
 
 Mettler-Toledo AG, Im Langacher 44, CH-8606 Greifensee, Switzerland
 
-37
-
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R076/2006-NL1-2016.10 (MAA) Non-automatic weighing instrument - Type: FreshBase or FB . . .
 
 Mettler-Toledo GmbH, Im Langacher 44, CH-8606 Greifensee, Switzerland R076/2006-NL1-2016.24 (MAA) Indicator - Type: AD-4401A A&D Instruments Ltd., 24 Blacklands Way, Abingdon Business Park, Abingdon OX14 1DY, United Kingdom R076/2006-NL1-2016.27 (MAA) Non-automatic weighing instrument - Type bCom Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road, ChangZhou XinBei District, CN-213125 Jiangsu, P.R. China R076/2006-NL1-2016.34 (MAA) Non-automatic weighing instrument - Type: bPlus Mettler-Toledo GmbH, Im Langacher 44, CH-8606 Greifensee, Switzerland R076/2006-NL1-2016.35 (MAA) Analog data processing device (ADPD) - Type: PAD-400xA Hottinger Baldwin Messtechnik GmbH, Im Tiefen See 45, DE-64293 Darmstadt, Germany R076/2006-NL1-2016.36 (MAA) Non-automatic weighing instrument - Type: Hill-Rom 900 series hospital beds Hill-Rom S.A.S., ZI de Talhouet, FR-56330 Pluvigner, France R076/2006-NL1-2016.37 (MAA) Non-automatic weighing instrument - Type: RU-series Ohaus Corporation, 7, Campus Drive, Suite 310, 07054 Parsippany - NJ, United States R076/2006-NL1-2016.39 (MAA) Non-automatic weighing instrument - Type: SM-5600 Teraoka Weigh-System PTE Ltd., 4 Leng Kee Road, #05-03/04/05 & 11, SIS Building, SG-159088 Singapore R076/2006-NL1-2016.41 (MAA) Non-automatic weighing instrument - Type: PFD series Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road, ChangZhou XinBei District, CN-213125 Jiangsu, P.R. China R076/2006-NL1-2016.43 (MAA) Indicator - Type: IND570 Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road, ChangZhou XinBei District, CN-213125 Jiangsu, P.R. China R076/2006-NL1-2016.44 (MAA) Non-automatic weighing instrument - Type: DPS-560 Teraoka Seiko Co. Ltd., 13-12 Kugahara, 5-Chome, Ohta-ku, JP-146-8580 Tokyo, Japan
@@ -255,8 +249,6 @@ INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Gas meters Compteurs de gaz R 137 
 www.oiml.org/en/certificates/registered-certificates
 
 ![](../figures/fig-p040-01.png)
-
-40
 
 - OIML meeting October 2016 15th International Conference, 51st CIML Meeting and associated events Week of 17 October 2016 Strasbourg, France The OIML is pleased to welcome the following new
 

@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2010.pdf
 series_continuation: false
 ---
 
-# AFRIMETS (Intra-Africa Metrology System)
-
 **Stuart Carstens**
 
 Background At the Seminar in Saint Jean de Luz in 2002 a presentation was made on “Legal metrology in Africa in the year 2020”. One of the areas addressed was the need to form at least four regional bodies in Africa to deal with the harmonisation process of legal metrology technical regulations. After seeing the presentation on the OIML web site Mr. Martin Kaiser, PTB, suggested that there was indeed a need for an over arching body on which regional bodies would be represented. In conjunction with the National Measurement Institute of South Africa (NMISA), through Dr. Musarurwa (who at the time was responsible for Regional affairs and who had established a contact with the NEPAD secretariat) Mr. Kaiser presented his idea to the secretariat and the project was given the green light.
@@ -253,7 +251,7 @@ the transfer of measurement standards over borders.
 
 Progress to date An Executive Committee was elected at the meeting in 2007, representing all the sub-regions in Africa, with members as follows:
 
-Chairman Dr. Wynand Louw (SADCMET) Vice-Chair (Legal) Mr. Geraldo Albasini (SADCMEL) Vice-Chair (Ind/Sci) Dr. Mohamed Berrada (MAGMET) Members Ms Noura Laroussi....................(MAGMET) Mr. Joel Kioko............................(EAMET) Mr. Njiru.....................................(SOAMET) Mr. Lionel Ngwessy-Malaga......(CEMACMET) Mr. Stuart Carstens....................(Head: Secretariat) Mr. Karim Khalil .......................(NEPAD) AFRIMETS has to date held a second GA held in Tunis, Tunisia in July 2008 and the EXCOM has met in South Africa, Morocco and Tunisia.
+Chairman Dr. Wynand Louw (SADCMET) Vice-Chair (Legal) Mr. Geraldo Albasini (SADCMEL) Vice-Chair (Ind/Sci) Dr. Mohamed Berrada (MAGMET) Members Ms Noura Laroussi — (MAGMET) Mr. Joel Kioko — (EAMET) Mr. Njiru — (SOAMET) Mr. Lionel Ngwessy-Malaga — (CEMACMET) Mr. Stuart Carstens — (Head: Secretariat) Mr. Karim Khalil — (NEPAD) AFRIMETS has to date held a second GA held in Tunis, Tunisia in July 2008 and the EXCOM has met in South Africa, Morocco and Tunisia.
 
 There are project plans in place for both the metrology legs.
 
@@ -297,7 +295,7 @@ One of the operational problems is the fact that we have indicated in the MoU th
 
 As the AFIMETS Secretariat we intend to supply a report for publication in the OIML Bulletin after each GA.
 
-List of abbreviations AFRIMETS ...Inter-Africa Metrology System BIPM .............International Bureau of Weights and Measures EXCOM.........Executive Committee GA..................General Assembly LMO ..............Legal Metrology Organisations MOU..............Memorandum of Understanding NEPAD ..........New Partnership for Africa’s Development NMI ...............Metrology Institute OIML.............International Organization of Legal Metrology RMO..............Regional Metrology Organisation RLMO............Regional Legal Metrology Organisation SI ...................International System of Units SIM................Inter-American Metrology System SRMO............Sub-regional Metrology Organisation SRLMO .........Sub-regional Legal Metrology Organisation TC1 A:......Metre Convention issues TC1 B:......OIML issues TC2 A:......Metrology Education and Training – Industrial Metrology TC2 B: ....Metrology Education and Training – Legal Metrology TC3: .........Metrology Infrastructure Development TC4: .........Metrology Legislation TC5: .........Metrology Awareness In the legal metrology field an environmental scan is currently underway to establish the status of legal metrology in all counties in Africa. This will enable us to put together a project clearly aimed at meeting the needs of members.
+List of abbreviations AFRIMETS ...Inter-Africa Metrology System BIPM — International Bureau of Weights and Measures EXCOM — Executive Committee GA — General Assembly LMO — Legal Metrology Organisations MOU — Memorandum of Understanding NEPAD — New Partnership for Africa’s Development NMI — Metrology Institute OIML — International Organization of Legal Metrology RMO — Regional Metrology Organisation RLMO — Regional Legal Metrology Organisation SI — International System of Units SIM — Inter-American Metrology System SRMO — Sub-regional Metrology Organisation SRLMO — Sub-regional Legal Metrology Organisation TC1 A: — Metre Convention issues TC1 B: — OIML issues TC2 A: — Metrology Education and Training – Industrial Metrology TC2 B: ....Metrology Education and Training – Legal Metrology TC3: — Metrology Infrastructure Development TC4: — Metrology Legislation TC5: — Metrology Awareness In the legal metrology field an environmental scan is currently underway to establish the status of legal metrology in all counties in Africa. This will enable us to put together a project clearly aimed at meeting the needs of members.
 
 An SC structure mirroring the OIML TC structure will be formed under TC 4. We have prioritized the areas which should be addressed to put a basic Legal Metrology infrastructure in place. Once the environmental scan has been completed we will revisit our priorities and amend if necessary.
 

@@ -190,8 +190,6 @@ source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---
 
-# OIML Systems: Basic and MAA Certificates registered
-
 **the BIML, 2017.01–2017.03 40 OIML meetings**
 
 OIML SYSTEMS Basic and MAA Certificates registered 2017.01–2017.02 35 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Taximeters Taximètres R 21 (2007)

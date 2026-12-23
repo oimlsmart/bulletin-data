@@ -17,6 +17,4 @@ source_pdf: 1971-bulletin-44.pdf
 series_continuation: false
 ---
 
-# Note sur la réunion du Secrétariat-rapporteur « Compteurs de liquides autres que beau — Braunschweig - juin 1971.
-
 *(Consult the scanned PDF `1971-bulletin-44.pdf` for this entry.)*

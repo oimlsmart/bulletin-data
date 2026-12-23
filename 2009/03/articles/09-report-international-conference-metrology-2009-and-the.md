@@ -48,8 +48,6 @@ source_pdf: oiml_bulletin_jul_2009.pdf
 series_continuation: false
 ---
 
-# Report: International Conference “Metrology 2009” and the Competition for the “Best Young Metrologist of COOMET”
-
 **Manfred Kochsiek**
 
 V.N. Koreshkov, President of Gosstandart Belarus, welcomed over 200 participants from 9 countries to the scientific Conference “Metrology 2009” (see Fig. 1). The event, dedicated to the 175th anniversary of the birth of D.I. Medeleyev, was held in Minsk, the Belarus capital. The presentations dealt with current developments in the fields of fundamental, applied and legal metrology and the development or improvement of the metrological infrastructures in former Soviet countries. The opening session was held in the presence of the contest participants, who then started their competition in a parallel session.

@@ -17,8 +17,6 @@ source_pdf: 1960-bulletin-2.pdf
 series_continuation: false
 ---
 
-# L'IMPORTANCE D'UN LABORATOIRE NATIONAL DE MÉTROLOGIE LÉGALE POUR L'ÉCONOMIE ET LA TECHNIQUE D'UN PAYS
-
 Par M. le Professeur Docteur R. VIEWEG
 
 Président de la Physikalisch-Technische Bundesanstalt, Braunschweig et Berlin
@@ -35,8 +33,6 @@ und diese wieder hatte die Präzisionsmessung zur Vorbedingung. Es ist ein bemer
 
 So wird es verständlich, dass der wirtschaftliche Wohlstand, die industrielle Leistungsfähigkeit eines Landes und die persönliche Sicherheit seiner Bürger heute ohne eine aufs äußerste verfeinerte Messtechnik nicht mehr denkbar sind. Zu solcher Wirksamkeit sind die hochpräzise Festlegung der Grundgrößen und Einheiten so unerläßlich wie eine umfassende Normung. Immer mehr setzt sich auch die Erkenntnis durch, daß der Staat selbst die Pflicht hat, seiner Industrie, seinen Behörden und nationalen Diensten und jedem seiner Bürger richtiges Maß zur Verfügung zu stellen und gesetzlich zu sichern. Die Sorge dafür, dass richtig gemessen werden kann, übernehmen heute im allgemeinen physikalisch-technische Staatslaboratorien.
 
-8
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 Wenn in diesem Aufsatz die Bedeutung des Staatslaboratoriums für Wirtschaft und Technik eines Landes umrissen werden soll, so muß um Nachsicht gebeten werden, daß der Verfasser seine Beispiele meist den Erfahrungen der von ihm geleiteten Physikalisch-Technischen Bundesanstalt (PTB) entnimmt. Es ist wohl berechtigt, von dieser auszugehen, weil ihre Vorgängerin, die Physikalisch-Technische Reichsanstalt (PTR) bei ihrer Gründung 1887 eine epochemachende Neuschöpfung darstellte und später mehreren Ländern, insbesondere dem Vereinigten Königreich von Großbritannien und Nordirland und den Vereinigten Staaten von Amerika, bei der Schaffung eigener Einrichtungen als Muster gedient hat. Es spielt dabei keine Rolle, welche Maßysteme in den betreffenden Ländern gelten und wie das Verhältnis zwischen dem wissenschaftlichen Staatslaboratorium und den Ämtern der Eichpraxis im einzelnen geregelt war. Auch heute noch zeigt sich, daß das Meßwesen in Ländern mit einer, wie man sagt, freien oder liberalen Wirtschaft und in solchen mit einer sogenannten Plan- oder gesellschaftlich gelenkten Wirtschaft doch weithin nach gleichen Regeln arbeiten kann, so daß eine internationale Verständigung über viele Fragen trotz der tief erscheinenden Gegensätze in den Wirtschaftsformen möglich ist. Wir berühren mit dieser Feststellung das Fundament der wirksamen Internationalität der Organisation Internationale de Métrologie Légale (OIML). Schon die Unabhängigkeit von den Organisationsformen zeigt, daß es einige grundlegende Gedanken geben muß, die für das Wirken der beteiligten Staatslaboratorien ganz allgemein maßgebend sind. Diese Prinzipien sollen uns hier allein interessieren.
@@ -46,8 +42,6 @@ Als übergeordnete Aufgabe deuteten wir schon an, die Grundlagen zu schaffen, da
 Neben der genannten Grundaufgabe, die Messmöglichkeiten zu schaffen, gab es von altersher, wenn auch oft viel enger in Bereich und Wirkung die Messpflicht für bestimmte Einrichtungen. Hier geht es mit anderen Worten nicht darum, daß richtig gemessen werden kann, sondern daß dies geschehen muss. Unter den Gesichtspunkten, die einen gesetzlichen Eichzwang veranlassen, steht der Schutz des einfachen Bürgers obenan, der Wunsch, ihm richtiges Maß bei dem Bedarf des täglichen Lebens zu gewährleisten. Es gibt auch noch andere Anlässe, insbesondere Fragen des öffentlichen Interesses z.B. der Sicherheit und der Gesundheit. Mit diesen Betrachtungen bietet sich uns ein weiteres sehr allgemeines Prinzip für das gesetzliche Meßwesen dar, das seines ständigen Wachstums und seiner Anpassung an die sich wandelnden und sich ausdehnenden Erfordernisse der Technik. Für den Fachmann mag die Erwähnung dieser Umstände als entbehrlich erscheinen, weil sie selbstverständlich sind. Wenn man aber für die Einrichtung neuer und kostspieliger Laboratorien öffentliche Mittel erbitten muß, ist es notwendig, auf die nie endende Evolution in Wissenschaft und Technik hinzuweisen.
 
 IMPORTANCE D'UN LABORATOIRE NATIONAL DE MÉTROLOGIE LÉGALE
-
-9
 
 Kommen wir noch einmal zurück auf die Gründung der PTR. Ihr eifrigster Befürworter war der sowohl durch eigene bedeutende Erfindungen wie als Gründer großer Werke der Elektrotechnik weltbekannte Werner von Siemens.
 
@@ -61,15 +55,11 @@ Die Kennworte der Abteilungen und Unterabteilungen, die ihrerseits wieder in Lab
 
 Die Aufgaben lassen sich in vier große Gruppen zusammenfassen. Fundamentalpflicht ist die Darstellung, Bewahrung und Entwicklung der physikalisch-technischen Grundgrößen und Einheiten, und zwar nicht nur der als Basis dienenden, etwa der 6 Einheiten des « Système International » (SI), sondern auch der abgeleiteten. Aus dieser Pflicht erwächst die Sorge für die Einheitlichkeit des Messens im ganzen Lande. Zum zweiten ist die PTB technische Oberbehörde für das Meß- und Eichwesen. Sie gehört zum Dienstbereich des Bundesministeriums für Wirtschaft, wirkt jedoch über diesen Bereich hinaus. Ihre Partner bei den Bundesländern sind die 12 Landesiechdirektionen, die personell und administrativ den Ländern unterstehen, aber technisch an die Direktiven der PTB im Rahmen des Maß- und Gewichtsgesetzes gebunden sind. Den Landes-eichdirektionen unterstehen dann weiter die Eichämter. Der PTB obliegt die Prüfung der Bauarten von Meßgeräten und ihre Zulassung zur Eichung. In besonderen, z.B. meßtechnisch schwierigen Fällen führt die PTB auch selbst Eichungen aus. Auch die Ausarbeitung von Empfehlungen- und Gesetzentwürfen auf dem Gebiet des Meßwesens ist Sache der PTB, ebenso die Bekanntgabe technischer Instruktionen für das Eichwesen. Die Zusammenarbeit mit den Eichaufsichtsbehörden der Länder ist u.a. durch eine als « Vollversammlung » bezeichnete alljährliche Tagung intensiv gestaltet und ermöglicht günstigen Austausch der praktischen Erfahrungen und eine rasche Anpassung der Vorschriften an aktuelle Bedürfnisse.
 
-10
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 Schema der Organisation der PTB
 
 IMPORTANCE D'UN LABORATOIRE NATIONAL DE MÉTROLOGIE LÉGALE
-
-11
 
 Als dritter Aufgabenkreis der PTB sei ihre beratende Funktion für Regierung und Behörden und die Zusammenarbeit mit nationalen und internationalen Verbänden und Organisationen genannt. Die Vertretung des Staates in internationalen Gremien wie der Meterkonvention und der OIML gehört hierher. Der vierte Pflichtenkomplex sei auch nur kurz angedeutet: die für die erstgenannten Aufgaben nötigen Laboratorien und ihre vielgestaltigen, nicht selten einzigartigen Einrichtungen erlauben es, auch Prüfungen auf Antrag von Behörden, Firmen oder Einzelpersonen auszuführen. Hiermit wird ein Teil der geschilderten hohen Idee von der Bereithaltung der Meßmöglichkeit durch den Staat erfüllt.
 
@@ -78,8 +68,6 @@ Schon zu den ersten Pflichten ist noch zu betonen, daß sie hochrangige wissensc
 Mit diesen Betrachtungen wird schon einem Einwand begegnet, den man leicht aus finanziellen Gründen gegen Umfang und Wachstum eines Staatsinstituts erheben kann. Gewiß sind erhebliche Aufwendungen nötig; aber die Zwangsläufigkeit des technischen Evolutionsprozesses läßt wohl keine Wahl. Offen bleibt natürlich für Länder, die mit ihrer Technisierung und Industrialisierung im Anfang stehen, der zunächst abzusteckende Rahmen. Er wird von den klassischen Grundgebieten der Metrologie ausgehend sich allmählich auf die Gebiete ausweiten müssen, die nach den natürlichen Entwicklungsmöglichkeiten des Landes und seinen Export- und Importbedürfnissen zu bevorzugen sind. Auch kleinere Institute können, wie die vielfältige Erfahrung lehrt, wertvolle Beiträge für ihr Land und für die internationale Zusammenarbeit leisten, Stets sind hohe wissenschaftliche Fähigkeiten der beteiligten Physiker und Ingenieure und großes fachliches Können der Techniker Voraussetzungen für den Erfolg. Bei den Laboratoriumseinrichtungen sind manche dem letzten Stande des Gerätebaues entsprechende kostspielige Anschaffungen nicht zu umgehen.
 
 In einigen Ländern hat man versucht, durch Dezentralisation, in concreto durch Verteilung von Aufgaben auf mehrere Einzelinstitute, z. B. auf solche an wissenschaftlichen Hochschulen, zu Ersparnissen zu gelangen. Gewiß gibt es auch in solchen Fällen Beispiele hoher Leistungen einzelner Persönlichkeiten, im ganzen aber dürfte als erwiesen gelten, daß die Delegierung der skizzierten Aufgaben leicht den Verzicht auf souveräne und intensive Gesamtförderung der Metrologie bedeuten kann. Schon die Koordinierbarkeit setzt wenigstens ein leistungsfähiges Zentralbüro voraus. Auf der anderen Seite erfahren alle Staatsinstitute die hohe innere Kraft, die aus dem Zusammenwirken ihrer Laboratorien mit der großen Spezialerfahrung erwächst.
-
-12
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -96,8 +84,6 @@ C'est dans les premières décades du XIX&lt;sup&gt;e&lt;/sup&gt; siècle que d�
 L'extension des possibilités de travail qui gagnait de nouvelles forces grâce aux machines thermiques, hydrauliques et électriques dut être accompagnée de l'amélioration de la qualité des produits fabriqués. Ce fut une contribution essentielle au relèvement du standing de vie.
 
 IMPORTANCE D'UN LABORATOIRE NATIONAL DE MÉTROLOGIE LÉGALE
-
-13
 
 Un des faits marquants à la base de cette ascension verticale de la technique fut le développement de la production de précision et sa condition préalable fut la mesure de précision. C'est par un remarquable phénomène que les deux problèmes : produire en grande série et fabriquer des produits et pièces techniques avec la plus haute précision ont pu être résolus, non seulement chacun en ce qui le concerne mais aussi en même temps pour le même produit. Les concepts « production de masse » et « précision » ne sont pas contradictoires et ne s'excluent pas l'un l'autre ; ils sont même compatibles et utiles l'un à l'autre. C'est de l'harmonie entre la précision et la normalisation qu'est née la production des pièces interchangeables après que les deux concepts fussent tombés dans le domaine de la pensée spécifiquement technique. C'est seulement en se basant sur la précision que la tendance actuelle à l'automation peut se développer.
 
@@ -120,7 +106,5 @@ Ces considérations nous amènent à un autre principe très général de la mé
 Revenons encore à la fondation de la PTR. Celui qui a recommandé le plus ardemment cette institution est Werner von Siemens, aussi connu dans le monde par ses importantes inventions que par l'établissement de grandes usines électrotechniques. Dans un rapport de l'année 1883, il exposé : « la recherche scientifique expérimentale constitue toujours la base du progrès technique et l'industrie d'un pays ne pourra jamais acquérir une position internationale de premier plan et s'y maintenir si le pays n'est pas en même temps à la pointe du progrès scientifique. La recherche de ce résultat est le meilleur moyen de favoriser l'industrie ». Il est étonnant de voir avec quelle clarté a été ainsi prévu le développement en gestation, c'est-à-dire l'importance des sciences physiques et surtout celle de la technique de mesure.
 
 IMPORTANCE D'UN LABORATOIRE NATIONAL DE MÉTROLOGIE LÉGALE
-
-15
 
 Schéma de l'Organisation de la PTB

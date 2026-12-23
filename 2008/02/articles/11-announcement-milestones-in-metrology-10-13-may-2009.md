@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-# Announcement: Milestones in Metrology (10-13 May, 2009)
-
 The Third Milestones in Metrology congress will be held in Rotterdam, The Netherlands in May 2009.
 
 This Congress is the international platform for a meeting between manufacturers, metrology institutes and regulators to discuss the future of legal metrology. This time, the Organizers would also like to introduce the knowledge and experience of professional end-users. After two successful editions, in 2003 and 2006, we can start to talk about a tradition. On the occasion of the last edition of Milestones, no less than 90 % of the visitors voted in favor of holding a 3rd Congress. So here it is! Main themes Legal metrology covers all measuring instruments used for trade, public health, safety and environmental issues. Within this scope, the following four main themes will be covered by the 3rd Milestones in Metrology Congress:

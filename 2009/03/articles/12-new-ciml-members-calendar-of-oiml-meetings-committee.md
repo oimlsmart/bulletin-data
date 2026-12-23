@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_jul_2009.pdf
 series_continuation: false
 ---
 
-# New CIML Members, Calendar of OIML meetings, Committee Drafts received
-
 OIML Meetings 17–18 September 2009, NIST, Gaithersburg, Maryland (USA) OIML TC 17/SC 7 26–30 October 2009, Mombasa, Kenya 44th CIML Meeting and Associated Events The OIML is pleased to welcome the following new CIML Members Belgium:
 
 Mr. Frans Deleu Croatia:

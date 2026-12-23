@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-# The implementation of the OIML Mutual Acceptance Arrangement
-
 ## Introduction
 
 The framework of the OIML Mutual Acceptance Arrangement (MAA) is defined in OIML Publications B 10-1 Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations (MAA) and B 10-2 Checklists for Issuing Authorities and Testing Laboratories carrying out OIML Type Evaluations which may both be freely downloaded from the OIML web site.

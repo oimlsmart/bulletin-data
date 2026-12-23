@@ -55,9 +55,7 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-# Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions
-
-53 The OIML Bulletin is one, if not the only, international publication dedicated to legal metrology topics.
+The OIML Bulletin is one, if not the only, international publication dedicated to legal metrology topics.
 
 In accordance with CIML Resolutions 2019/30 and 2020/21, there is a clear desire for the Bulletin to be an attractive publication for legal metrology worldwide, and for it to be an excellent advertisement for our Organisation.
 
@@ -83,10 +81,10 @@ Become a Mentor OIML BULLETIN VOLUME LXIII • NUMBER 2 APRIL 2022 Quarterly Jou
 
 ![](../figures/fig-p054-04.png)
 
-54 2022-04-06 E ditio n G e n e r al k e y to pic M e nto r P r o p ose d a rticle su b missio ns July 2 0 2 2 M etrolo g y for a sustain a ble e n viro n m e nt / clim ate ch a n g e M E T AS  S o ot particle measurement (P T B/M E T A S joint article)  Particulate matter (P.R. C hina)  Circular eco n o my (M E T A S)  S mart meterin g  Digital Transformatio n in the Q uality Infrastructure - C hallen ges an d o p p ortu nities Octo b er 2 0 2 2 Trainin g of insp ectors / v erificatio n officers C E E MS A G C h air?
+54 2022-04-06 E ditio n G e n e r al k e y to pic M e nto r P r o p ose d a rticle su b missio ns July 2 0 2 2 M etrolo g y for a sustain a ble e n viro n m e nt / clim ate ch a n g e M E T AS • S o ot particle measurement (P T B/M E T A S joint article) • Particulate matter (P.R. C hina) • Circular eco n o my (M E T A S) • S mart meterin g • Digital Transformatio n in the Q uality Infrastructure - C hallen ges an d o p p ortu nities Octo b er 2 0 2 2 Trainin g of insp ectors / v erificatio n officers C E E MS A G C h air?
 
- E-Learnin g material already available  Revisio n of OIM L D 14 Trainin g a n d q u alificatio n of leg al metrolo gy perso n nel  D A M (Deutsche A kademie für Metrolo gie)  S u m mary of C E E M S A G achievements an d o utlo o k F uture e ditio ns N atio n al / R e gio n al M etrolo g y Syste ms Pre-p ack a g es / Statistical co ntrol R L M Os?
+• E-Learnin g material already available • Revisio n of OIM L D 14 Trainin g a n d q u alificatio n of leg al metrolo gy perso n nel • D A M (Deutsche A kademie für Metrolo gie) • S u m mary of C E E M S A G achievements an d o utlo o k F uture e ditio ns N atio n al / R e gio n al M etrolo g y Syste ms Pre-p ack a g es / Statistical co ntrol R L M Os?
 
- T heoretical principles / basics  Vario us systems in different regio ns  Rep ort o n O T E (July
+• T heoretical principles / basics • Vario us systems in different regio ns • Rep ort o n O T E (July
 
-2023) in Bad Reichen hall (D E) Intellectu al pro p erty  R ole of patents in legal metrolo g y
+2023) in Bad Reichen hall (D E) Intellectu al pro p erty • R ole of patents in legal metrolo g y

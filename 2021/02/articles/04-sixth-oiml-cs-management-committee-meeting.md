@@ -20,11 +20,7 @@ source_pdf: oiml_bulletin_april_2021.pdf
 series_continuation: false
 ---
 
-# Sixth OIML-CS Management Committee meeting
-
 **Paul Dixon**
-
-50
 
 ## Introduction
 

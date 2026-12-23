@@ -15,8 +15,6 @@ source_pdf: oiml_bulletin_july_2002.pdf
 series_continuation: false
 ---
 
-# Trilingual dictionary (English-French-German) of the technical terms and idioms used in the field of static and dynamic measurement of quantities of liquids and gases
-
 **DETLEV MENCKE**
 
 Trilingual dictionary (English-French-German) of the technical terms and idioms used in the field of static and dynamic measurement of quantities of liquids and gases DETLEV MENCKE Based on International Recommendations and Documents of the OIML, ISO Standards and other sources, and compiled by Dr. Detlev Mencke (formerly PTB Braunschweig) The scope of this dictionary, which contains over 3600 terms and idioms, is a result of the wide scope of the technical area involved. It comprises simple volume measures (bottles, capacity serving measures, casks), fixed storage tanks with automatic level gauges, the different types of volume and mass flowmeters both for liquids and gases, their combination with other devices (gas separators, pumps, valves) to form a measuring system, electronic devices as components of this equipment, modern telecommunication devices, the designations of petroleum products and of other liquids, the terms of metrology, mathematics, mechanical and electrical engineering, finance and typography as well as the test methods and test facilities both for mechanical and electronic devices, etc.

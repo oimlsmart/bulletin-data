@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---
 
-# Metrological support of gas flowrate measurement in the Russian Federation
-
 **Viktor Fafurin and Ilya Isaev**
 
 ## 1 Introduction

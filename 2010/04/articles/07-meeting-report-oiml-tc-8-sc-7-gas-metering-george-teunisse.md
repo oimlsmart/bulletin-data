@@ -95,8 +95,6 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
-# Meeting Report: OIML TC 8/SC 7 Gas metering - George Teunisse and Régine Gaucher Joint Committee for Guides in Metrology (JCGM)
-
 **Willem Kool**
 
 The TC 8/SC 7 meeting was held on 1 and 2 July, preceded on 29 and 30 June by a WG meeting, effectively resulting in two 2-day sessions.

@@ -206,8 +206,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# Calibration and verification: Two procedures having comparable objectives and results
-
 **KLAUS-DIETER SOMMER, SAMUEL E. CHAPPELL**
 
 ## Abstract

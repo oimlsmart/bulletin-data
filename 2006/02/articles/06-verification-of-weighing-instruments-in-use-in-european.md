@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-# Verification of weighing instruments in use in European countries
-
 **Michel Turpain**
 
 ## Abstract

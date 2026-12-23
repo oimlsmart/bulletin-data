@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_apr_2011.pdf
 series_continuation: false
 ---
 
-# Accreditation and legal metrology in France
-
 **Gérard Lagauterie and Gilles Pecchioli**
 
 ## 1 Subject

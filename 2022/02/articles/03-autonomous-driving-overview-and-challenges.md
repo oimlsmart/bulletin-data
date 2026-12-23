@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-# Autonomous driving − Overview and challenges
-
 **Stefan Kothe, Sascha Meyne**
 
 16 Imagine you are sitting alone in your car, enjoying your favorite book, while your car smoothly navigates through traffic-filled roads and takes you safely home...
@@ -70,7 +68,7 @@ TRAFFIC Autonomous driving − Overview and challenges STEFAN KOTHE, SASCHA MEYN
 
 Stefan Kothe: 0000-0001-6255-3581 Sascha Meyne: 0000-0002-0347-1663 Robert Wynands: 0000-0002-4518-9703 Thorsten Schrader: 0000-0002-7073-2106
 
-17 there are different numbers of potential victims involved in each action’s prospect? Will the safety of the vehicle’s passengers be rated more highly by the vehicle? Is it possible to anticipate these situations on an abstract level and pre-decide them on a technical level? Should this even be done? These moral dilemmas are the focus of complex ethical discussions [9] and cannot be answered in this article. However, they are crucially important for the future development of legislation and also to ensure public acceptance of this new technology. An example of a law which addresses these situations is given in the German Act on Autonomous Driving which states that the vehicle’s system must not take any personal attributes into account when deciding on a course of action ([5] Section 1e, Paragraph 2 (2c)). In addition to these ethical questions, there are also legal aspects to be considered. The international acceptance of vehicle type approvals rests on the 1968 Vienna Convention on Road Traffic [10]. It stipulates that every vehicle shall have a driver in control of the vehicle. The German law therefore requires a technical supervisor (in the vehicle or in a remote location) who can control the vehicle if needed [5], but one could argue that in the long run maybe the Convention needs to be adapted to allow fully driverless operation. Traditionally, the driver carries a large part of the responsibility regarding liability. But who will assume this responsibility in the case of accidents involving vehicles driven in fully autonomous mode? The vehicle’s owner, the manufacturer as a company, or the programmer who developed the algorithms guiding the vehicle?
+there are different numbers of potential victims involved in each action’s prospect? Will the safety of the vehicle’s passengers be rated more highly by the vehicle? Is it possible to anticipate these situations on an abstract level and pre-decide them on a technical level? Should this even be done? These moral dilemmas are the focus of complex ethical discussions [9] and cannot be answered in this article. However, they are crucially important for the future development of legislation and also to ensure public acceptance of this new technology. An example of a law which addresses these situations is given in the German Act on Autonomous Driving which states that the vehicle’s system must not take any personal attributes into account when deciding on a course of action ([5] Section 1e, Paragraph 2 (2c)). In addition to these ethical questions, there are also legal aspects to be considered. The international acceptance of vehicle type approvals rests on the 1968 Vienna Convention on Road Traffic [10]. It stipulates that every vehicle shall have a driver in control of the vehicle. The German law therefore requires a technical supervisor (in the vehicle or in a remote location) who can control the vehicle if needed [5], but one could argue that in the long run maybe the Convention needs to be adapted to allow fully driverless operation. Traditionally, the driver carries a large part of the responsibility regarding liability. But who will assume this responsibility in the case of accidents involving vehicles driven in fully autonomous mode? The vehicle’s owner, the manufacturer as a company, or the programmer who developed the algorithms guiding the vehicle?
 
 Finally, we would like to raise a question that is intended to encourage discussion among the readers of this edition of the OIML Bulletin and indeed among all OIML stakeholders:
 
@@ -94,38 +92,30 @@ Nevertheless, situations in which people will be injured are inevitable. This ra
 
 ![](../figures/fig-p018-01.png)
 
-18
-
-[6] Federal Ministry for Digital and Transport, 2021, Germany will be the world leader in autonomous driving, available at: https://www.bmvi.de/ SharedDocs/EN/Articles/DG/act-on-autonomousdriving.html, accessed 2022-02-15.
-
-[7] Wang, Zhangjing; Wu, Yu; Niu, Qingqing; 2020, Multi-Sensor Fusion in Automated Driving:
-
 A Survey; IEEE Access, Vol. 8 p. 2847-2868.
-
-[8] Rösener, Christian; Sauerbier, Jan; Zlocki, Adrian; Eckstein, Lutz; Hennecke, Friederike; Kemper, Dirk, Oeser, Markus; 2019, Potenzieller gesellschaftlicher Nutzen durch zunehmende Fahrzeugautomatisierung, Berichte der Bundesanstalt für Straßenwesen, Fahrzeugtechnik, Heft F 128, available at: https://bast.opus.hbznrw.de/opus45-bast/frontdoor/deliver/index/docId/ 2140/file/F128_barrierefr+ELBA+PDF+neu.pdf, accessed 2022-02-15.
-
-[9] Federal Ministry for Digital and Transport, EthikKommission: Automatisiertes und vernetztes Fahren, 2017, available at:
-
-https://www.bmvi.de/SharedDocs/DE/Publikatione n/DG/bericht-der-ethik-kommission.pdf?__ blob=publicationFile, accessed 2022-02-17.
-
-[10] Convention on Road Traffic, Nov. 8, 1968, 1042 U.N.T.S. 15705, available at: https://treaties.un.org/ Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no =XI-B-19&chapter=11&Temp=mtdsg3&lang=en, accessed 2022-02-15.
 
 ## 6 References
 
 [1] SAE International (2018). Surface vehicle recommended practice – Taxonomy and definitions for terms related to driving automation systems for on-road motor vehicles. USA; 2018.
 
-J3016_201806.
-
-[2] Kraftfahrtbundesamt, 2021, KBA erteilt erste Genehmigung zum automatisierten Fahren, Pressemitteilung Nr. 49/2021, available at:
-
-https://www.kba.de/DE/Presse/Pressemitteilungen/ Allgemein/2021/pm49_2021_erste_Genehmigung_a utomatisiertes_Fahren.html, accessed 2022-02-14.
+[2] Kraftfahrtbundesamt, 2021, KBA erteilt erste Genehmigung zum automatisierten Fahren, Pressemitteilung Nr. 49/2021, available at: https://www.kba.de/DE/Presse/Pressemitteilungen/Allgemein/2021/pm49_2021_erste_Genehmigung_a utomatisiertes_Fahren.html, accessed 2022-02-14.
 
 [3] UN Regulation No. 157 - Automated Lane Keeping Systems (ALKS), 2021, Uniform provisions concerning the approval of vehicles with regard to Automated Lane Keeping Systems, Revision 3, E/ECE/TRANS/505/Rev.3/Add.156.
 
-[4] VMAD - 23rd session, 2022, New Assessment/Test Method for Automated Driving (NATM), UNECE Wiki, available at https://wiki.unece.org/display/ trans/VMAD+-+23rd+session, accessed 2022-02-17.
+[4] VMAD - 23rd session, 2022, New Assessment/Test Method for Automated Driving (NATM), UNECE Wiki, available at https://wiki.unece.org/display/trans/VMAD+-+23rd+session, accessed 2022-02-17.
 
 [5] Gesetz zur Änderung des Straßenverkehrsgesetzes und des Pflichtversicherungsgesetzes – Gesetz zum autonomen Fahren, Bundesgesetzblatt Teil 1, Nr. 48 vom 27.07.2021.
 
-Photo: PTB
+[6] Federal Ministry for Digital and Transport, 2021, Germany will be the world leader in autonomous driving, available at: https://www.bmvi.de/SharedDocs/EN/Articles/DG/act-on-autonomousdriving.html, accessed 2022-02-15.
 
+[7] Wang, Zhangjing; Wu, Yu; Niu, Qingqing; 2020, Multi-Sensor Fusion in Automated Driving:
+
+[8] Rösener, Christian; Sauerbier, Jan; Zlocki, Adrian; Eckstein, Lutz; Hennecke, Friederike; Kemper, Dirk, Oeser, Markus; 2019, Potenzieller gesellschaftlicher Nutzen durch zunehmende Fahrzeugautomatisierung, Berichte der Bundesanstalt für Straßenwesen, Fahrzeugtechnik, Heft F 128, available at: https://bast.opus.hbznrw.de/opus45-bast/frontdoor/deliver/index/docId/2140/file/F128_barrierefr+ELBA+PDF+neu.pdf, accessed 2022-02-15.
+
+[9] Federal Ministry for Digital and Transport, EthikKommission: Automatisiertes und vernetztes Fahren, 2017, available at: https://www.bmvi.de/SharedDocs/DE/Publikatione n/DG/bericht-der-ethik-kommission.pdf?__ blob=publicationFile, accessed 2022-02-17.
+
+[10] Convention on Road Traffic, Nov. 8, 1968, 1042 U.N.T.S. 15705, available at: https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no =XI-B-19&chapter=11&Temp=mtdsg3&lang=en, accessed 2022-02-15.
+
+J3016_201806.
+Photo: PTB
 ![](../figures/fig-p019-01.png)

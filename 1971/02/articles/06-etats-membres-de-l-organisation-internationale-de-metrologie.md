@@ -70,7 +70,7 @@ C. — LOIS ET REGLEMENTS SUR LA METROLOGIE.
 
 ## F1. — MESURES DES VOLUMES DES LIQUIDES.
 
-1. Mesures de volumes de laboratoire . . . . .
+1. Mesures de volumes de laboratoire
 
 RÉP. PÉD. d'ALLEMAGNE + FRANCE.
 
@@ -94,7 +94,7 @@ TCHÉCOSLOVAQUIE. AUTRICHE.
 
 ## Fg. --- MESURES DES VOLUMES GAZEUX.
 
-1. Compteurs de gaz à parois déformables. . . . . 
+1. Compteurs de gaz à parois déformables
 
 PAYS-BAS.
 
@@ -104,7 +104,7 @@ RÉP. FÉD. d'ALLEMAGNE.
 
 1. Masse usuelle des corps et des poids ... B.I.M.L.
 
-2. Poids servant aux transactions dans l'industrie et le commerce . . . . .
+2. Poids servant aux transactions dans l'industrie et le commerce
 
 6. instruments de pesage à équilibre non automatique ...
 
@@ -114,7 +114,7 @@ RÉP. FÉD. d'ALLEMAGNE
 
 + FRANCE.
 
-9. Peseuses empaqueteuses ou ensacheuses . . . . .
+9. Peseuses empaqueteuses ou ensacheuses
 
 FRANCE +
 
@@ -188,7 +188,7 @@ X. — MESURES DES POLLUTIONS ET DES MELANGES.
 
 ## Y. - MESURES DES CARACTERISTIQUES DES CORPS.
 
-1. Détermination du degré d'humidité des grains . . . . .
+1. Détermination du degré d'humidité des grains
 
 Z. — REGLEMENTATION DES PRODUITS CONDITIONNES.
 

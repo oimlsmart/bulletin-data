@@ -20,11 +20,7 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-# Seventh OIML-CS Management Committee meeting, March 2022
-
 **Paul Dixon**
-
-41
 
 ## Introduction
 

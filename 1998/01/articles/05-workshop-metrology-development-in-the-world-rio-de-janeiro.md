@@ -112,8 +112,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-# METROLOGY DEVELOPMENT IN THE WORLD
-
 Rio de Janeiro, 27th October 1997
 
 In conjunction with the 32nd CIML meeting, INMETRO organized a workshop entitled Metrology Development in the World and a meeting of the Sistema Interamericano de Metrologia (SIM) in the hotel Le Méridien on Monday 27th October 1997. The objective was to exchange views on recent developments in the field of metrology, particularly legal metrology, regional or international harmonization and cooperation, certification and accreditation. A brief report is given below for each of the lectures.

@@ -20,8 +20,6 @@ source_pdf: 2023-03_oiml_bulletin_july_2023_part1.pdf
 series_continuation: false
 ---
 
-# Evaluation of the impact of environmental dust on the optical and thermal performance of a solar cell Oqab N. Alotaibi, Mussad Mohammed Alzahrani, Yusuf N. Chanchangi
-
 ## 1 Abstract
 
 The global energy supply is gradually increasing to meet energy needs, and both conventional and renewable energy supplies are needed to meet the demand.
@@ -39,8 +37,6 @@ Among renewable energy sources that have the potential to supplant fossil fuels 
 ### 3.1 The solar cell
 
 A Polycrystalline Si solar cell of 1 cm2 manufactured by SUNYIMA was utilized to assess the effect of the soiled coupons optically and thermally. The solar cell was soldered with a metalized electrical tabbing wire employing a solder flux along the busbar of the solar cell. The soldering flux works for oxidization by applying a temperature of 350 °C generated on the soldering tip. Sylgard 184 (silicon resin solution) was used to glue the solar cell on the glass coupons by maxing with a curing agent solution. Glass coupons, which is a low iron, tempered glass of surface area 5 cm × 5 cm was used to collect dust in outdoor SOLAR ENERGY Evaluation of the impact of environmental dust on the optical and thermal performance of a solar cell ENG. OQAB N. ALOTAIBI Thermometry laboratory/National Measurement and Calibration Center (NMCC), Saudi Standards, Metrology and Quality Organization (SASO), Riyadh, Kingdom of Saudi Arabia (o.otaibi@saso.gov.sa) DR MUSSAD MOHAMMED ALZAHRANI Mechanical and Energy Engineering department - Imam Abdulrahman Bin Faisal University (Mmsalzahrani@iau.edu.sa) DR YUSUF N. CHANCHANGI Environment and Sustainability Institute (ESI) - University of Exeter, United Kingdom (y.n.chanchangi@exeter.ac.uk) 17
-
-18
 
 ## 5 Results and discussion
 
@@ -75,8 +71,6 @@ A PerkinElmer LAMBDA 1050+ UV/Vis/NIR spectrophotometer was utilized to measure 
 The PicoLog recorder (TC-08) is a thermocouple device with eight channels of thermocouples to collect data. This device was featured with a live view of collected data, 16 where the software is capable of showing acquired data in a table or line graph.
 
 Figure 1: The optical performance (T, R and A) of clean and soiled coupons A, B, and C
-
-19
 
 ## 7 References
 

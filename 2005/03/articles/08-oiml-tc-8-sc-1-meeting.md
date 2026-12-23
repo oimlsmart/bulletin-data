@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-# OIML TC 8/SC 1 Meeting
-
 I nitially, the meeting of OIML TC 8/SC 1 Static Volume Measurement was planned for December 2004, but due to the death of Mr. Aart Kooiman from The Netherlands, convener of WG2, it was postponed to 21–22 April 2005.
 
 Before starting discussions, the participants held a minute of silence in commemoration of Aart. Despite his severe illness, he had still managed to prepare new drafts of R 71 and R 85, and he had started to work on the new projects.

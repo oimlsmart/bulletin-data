@@ -74,8 +74,6 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-# National metrology law as a driver for digital transformation
-
 **S. Golubev**
 
 OIML-PTB WEBINAR DIGITAL TRANSFORMATION IN LEGAL METROLOGY
@@ -118,7 +116,7 @@ certification of reference materials.
 
 In the Russian Federation, legal metrology is mainly based on the verification procedure of measuring instruments. Now this procedure is in many ways close to the traditional understanding of calibration. Usually, the result is not only a conclusion as to the suitability or unsuitability of the measuring instrument, but also DIGITAL TRANSFORMATION National metrology law as a driver for digital transformation S. GOLUBEV, A. KUZIN Federal Agency on Technical Regulating and Metrology (Rosstandart) 21
 
-22 As this data is often used for legal actions, for example in legal courts, and another important technical issue is that the legal significance of the data on the platform requires, first of all, digital signatures. In the case of verifications, this is the signature of the verification authority. Also, the information must be protected against unauthorized changes, including hacker attacks.
+As this data is often used for legal actions, for example in legal courts, and another important technical issue is that the legal significance of the data on the platform requires, first of all, digital signatures. In the case of verifications, this is the signature of the verification authority. Also, the information must be protected against unauthorized changes, including hacker attacks.
 
 ## 3 Strategy for realization
 
@@ -146,7 +144,7 @@ Figure 1 Number of standards and measuring instruments in the Russian Federation
 
 ![](../figures/fig-p023-02.png)
 
-23 As practice has shown, the three-step cycle of developing technical legislation in the Russian Federation takes about three years:
+As practice has shown, the three-step cycle of developing technical legislation in the Russian Federation takes about three years:
 
 the first step in the development cycle is to work out the legislative framework with the professional community;
 
@@ -170,7 +168,7 @@ The technical platform development by the outsourced company was started a short
 
 Table 1 Approximate timescale of coordination of the technical platform development and the changes in legislation in the Russian Federation
 
-24 is implemented. This can be achieved both through files of a specific format, and through a special API of the technical platform.
+is implemented. This can be achieved both through files of a specific format, and through a special API of the technical platform.
 
 The important issue is whether the system contains information about metrological tasks completed before
 
@@ -181,8 +179,6 @@ law, it was decided not to require the participants of the digital infrastructur
 For large organizations that perform many metrological tasks, the mechanism of packet data transmission Figure 3 Main login page to the platform
 
 ![](../figures/fig-p025-01.png)
-
-25
 
 ## 5 Current participants of the developed
 
@@ -202,7 +198,7 @@ All the datasets on the platform are not just a volume, they are structured and 
 
 ![](../figures/fig-p026-01.png)
 
-26 An environment for risk-oriented metrological supervision, as one of the tasks of Rosstandart, will make the digitization process very efficient.
+An environment for risk-oriented metrological supervision, as one of the tasks of Rosstandart, will make the digitization process very efficient.
 
 For the verification authorities, this is an opportunity to work with the results in real time. Accordingly, this allows them to increase their customer focus. The problem of forged or fake documents in metrology also exists. Many authorities are regularly required to prove their innocence related to such fake information, but thanks to the data on the platform, this problem has now been eliminated.
 

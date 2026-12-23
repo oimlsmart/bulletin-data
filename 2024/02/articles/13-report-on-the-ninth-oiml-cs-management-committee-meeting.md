@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-# Report on the Ninth OIML-CS Management Committee meeting
-
 ## Introduction
 
 The Ninth OIML-CS Management Committee meeting was held at the Bharat Mandapam Convention Centre, New Delhi, India on 6–7 March 2024. The meeting was successfully hosted by the Legal Metrology Division, Department of Consumer Affairs, Government of India. Holding the Management Committee meeting in-person provided an excellent opportunity for Management Committee members to discuss a number of key issues and to build on the success of the previous in-person meeting held in March 2023.

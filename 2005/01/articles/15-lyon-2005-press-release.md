@@ -37,8 +37,6 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-# Lyon 2005: Press Release
-
 J An exhibition of 70 stands with professional firms in the voluntary or regulated measurements domains.
 
 Fees: Between 350 and 700 euros (VAT not included) according the number of participation days (reduction for CFM members).

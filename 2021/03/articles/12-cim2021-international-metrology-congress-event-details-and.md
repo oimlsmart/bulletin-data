@@ -37,8 +37,6 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-# CIM2021: International Metrology Congress (event details and programme)
-
 68 Trust your measurements!
 
 CIM2021 Programme The International Metrology Congress will be held on 7-9 September in Lyon (France), in partnership with Measurement World exhibition and on the same dates and location as Global Industrie exhibition.

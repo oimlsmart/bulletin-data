@@ -27,8 +27,6 @@ source_pdf: oiml_bulletin_july_2013.pdf
 series_continuation: false
 ---
 
-# 16th International Congress of Metrology
-
 39 Measurement and production, one challenge!
 
 As an essential step in any quality approach, measurement is an element of decision-making: it is an essential vector of performance, it allows industrial risk to be controlled and it leads to credibility of production.

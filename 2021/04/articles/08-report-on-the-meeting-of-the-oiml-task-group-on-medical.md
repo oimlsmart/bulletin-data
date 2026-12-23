@@ -19,9 +19,7 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-# Report on the meeting of the OIML Task Group on Medical devices
-
-47 During the 55th CIML Meeting in October 2020, OIML members expressed the need for more guidance at the international level on the regulation of medical devices with a measuring function in the context of the COVID-19 pandemic. An OIML Task Group was therefore set up to consider how the OIML could respond to these needs, and 14 people attended its first online meeting on 16 April 2021.
+During the 55th CIML Meeting in October 2020, OIML members expressed the need for more guidance at the international level on the regulation of medical devices with a measuring function in the context of the COVID-19 pandemic. An OIML Task Group was therefore set up to consider how the OIML could respond to these needs, and 14 people attended its first online meeting on 16 April 2021.
 
 Roman Schwartz, CIML President, and Ian Dunmill, BIML Assistant Director, gave some introductory remarks about the background to setting up this Task Group and participants then discussed the problems and possible OIML strategies and solutions which could be followed.
 

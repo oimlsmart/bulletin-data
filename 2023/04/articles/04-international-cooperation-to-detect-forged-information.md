@@ -21,8 +21,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part1.pdf
 series_continuation: false
 ---
 
-# International cooperation to detect forged information plates and approval marks
-
 **Anselm Gittens**
 
 Background Saint Lucia is a Small Island Developing State located in the Caribbean region of the Americas with an area of 616 km2. The Saint Lucia Bureau of Standards (SLBS) was established in 1991 and is the national metrology institute, national legal metrology institute, and national standards body of Saint Lucia. The Metrology Department of the SLBS was a recipient of the OIML CEEMS Award in 2015 and Saint Lucia is a Corresponding Member of the OIML.

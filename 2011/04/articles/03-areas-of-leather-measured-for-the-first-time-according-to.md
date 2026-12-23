@@ -65,8 +65,6 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
-# Areas of leather measured for the first time according to OIML R 136 - Rudolf Mascherek, Ingo Lohse, Frank Püschel, Michael Krystek, and Jürgen Hirsch
-
 ## Introduction
 
 OIML R 136 [1] describes in detail the technical requirements for area measuring machines for the independent measurement of leather. Because leathers mainly comprise irregularly shaped areas, the technical and mathematical requirements for the exact determination of the area are very stringent. In addition, two types of leather are distinguished in the OIML Recommendation: hard and soft leather. Within the scope of the recommended tests, both leather types are to be tested at different ambient conditions, which partially deviates greatly from the conditions that usually prevail in test laboratories.
@@ -89,7 +87,7 @@ Fig. 4 x-y coordinates of the reference leather area “leather07”
 
 ![](../figures/fig-p015-03.png)
 
-15 reach the measurement uncertainties which are typical of CMMs in the micrometer or submicrometer range also for material measures of leather, parts of the CMM as well as the measuring strategy were adapted especially to the requirements.
+reach the measurement uncertainties which are typical of CMMs in the micrometer or submicrometer range also for material measures of leather, parts of the CMM as well as the measuring strategy were adapted especially to the requirements.
 
 In the second step, the x-y coordinates determined as above had to be evaluated by the coordinate measuring machine in such a way that an area could be calculated from these measurement values by integration.
 
@@ -111,7 +109,7 @@ To test a machine for measuring the areas of leather within the scope of R 136, 
 
 To determine as exact reference values as possible, in the first step the x-y coordinates (see Fig. 4) on the circumferences of the leather areas which clearly differ in their type, color, size and thickness, were measured (see also Fig. 3). The measurements were carried out under laboratory conditions (approx. 20 °C, 40 % relative air humidity) on a coordinate measuring machine (CMM) with optical probing. To approximately Fig. 5 Algorithm implemented in C programming language
 
-16 leather types made in OIML R 136-1 does not exert any influence on the result and that the error limit of ± 1 % required according to R 136 is clearly understepped. Another metrological property is the thickness measurement of the leather areas, which R 136 does not cover. In addition, the high-resolution optics and the special evaluation software allow defects to be detected and localized - an important auxiliary means for quality assurance and the optimal cut-out of exclusive materials. Discussions and, possibly, additional tests on the basis of these additional properties, are needed by industrial companies.
+leather types made in OIML R 136-1 does not exert any influence on the result and that the error limit of ± 1 % required according to R 136 is clearly understepped. Another metrological property is the thickness measurement of the leather areas, which R 136 does not cover. In addition, the high-resolution optics and the special evaluation software allow defects to be detected and localized - an important auxiliary means for quality assurance and the optimal cut-out of exclusive materials. Discussions and, possibly, additional tests on the basis of these additional properties, are needed by industrial companies.
 
 ## Acknowledgement
 

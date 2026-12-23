@@ -1627,7 +1627,7 @@ C. — LOIS ET REGLEMENTS SUR LA METROLOGIE.
 
 6. Compteurs d'eau. ... ESPAGNE + ROYAU
 
-7. Distributeurs et compteurs de liquides autres que l'eau... ... ... 
+7. Distributeurs et compteurs de liquides autres que l'eau
 
 RÉP. FÉD. d'ALLEMAGNE. + FRANCE.
 
@@ -1639,7 +1639,7 @@ TCHÉCOSLOVAQUIE. AUTRICHE.
 
 ## Fg. — MESURES DES VOLUMES GAZEUX.
 
-1. Compteurs de gaz à parois déformables ... ...
+1. Compteurs de gaz à parois déformables
 
 2. Compteurs de gaz à pistons rotatifs et compteurs de gaz non-volumétriques
 
@@ -1729,7 +1729,7 @@ U. — MESURES DES MANIFESTATIONS OPTIQUES DE LA LUMIERE.
 
 W. — MESURES DE LA RADIOACTIVITE.
 
-1. Dosimétrie et protection. . . . . 
+1. Dosimétrie et protection
 
 X. — MESURES DES POLLUTIONS ET DES MELANGES.
 

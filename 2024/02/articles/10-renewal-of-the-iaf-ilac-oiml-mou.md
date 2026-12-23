@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-# Renewal of the IAF/ILAC/OIML MoU
-
 A renewed IAF/ILAC/OIML MoU has been signed by Ms Etty Feller (ILAC Chair), Mr Emanuele Riva (IAF Chair), and Dr Bobjoseph Mathew (CIML President) The International Laboratory Accreditation Cooperation (ILAC), the International Accreditation Forum (IAF), and the International Organization of Legal Metrology (OIML) renewed their tripartite Memorandum of Understanding (MoU), which was first signed on 28 October 2007. The latest version, signed on
 
 ## 8 February 2024, marks over 16 years of formalised

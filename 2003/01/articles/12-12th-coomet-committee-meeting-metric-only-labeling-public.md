@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_jan_2003.pdf
 series_continuation: false
 ---
 
-# 12th COOMET Committee Meeting Metric-only Labeling Public Forum (USA)
-
 The 12th COOMET Committee meeting was held on 25–26 May, 2002 in Habana (Republic of Cuba) and was attended by representatives from Belarus, Cuba, Germany, Romania, Russia, Slovakia and Ukraine.
 
 Participants also welcomed Mr. J.F. Magaña from the BIML and thanked him for his valuable contribution to the meeting.

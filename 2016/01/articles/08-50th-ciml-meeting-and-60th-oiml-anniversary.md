@@ -188,8 +188,6 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-# 50th CIML Meeting and 60th OIML Anniversary
-
 c i m l 2 0 1 5 The International Committee of Legal Metrology held its 50th meeting in Arcachon, France, from 20 to 22 October 2015.
 
 In this article we publish the welcome speech by Mme Notter, Director of Regional Business, Competition, Consumer Affairs, Work and Employment Management and the general report by Mr. Peter Mason, CIML President.

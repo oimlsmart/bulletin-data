@@ -21,8 +21,6 @@ source_pdf: 2023-03_oiml_bulletin_july_2023_part1.pdf
 series_continuation: false
 ---
 
-# Determination of carbon dioxide emissions from coal and fuel oil in a stationary combustion source using the fuel analysis approach Haifeng Wang, Xiaoping Song, Jia Li
-
 ## 1 Abstract
 
 Accurate determination of the emission of greenhouse gases (GHGs) is fundamental in achieving the goal of reducing GHG emissions. Combustion of fossil fuels is the main source of GHGs. The emission of carbon dioxide (CO2) associated with the use of coal and fuel oil in a stationary combustion source (SCS) can be determined using the fuel analysis approach. In this approach, method 1 determines CO2 emissions using the calorific value and emission factors of the fuel; method 2 uses the carbon content of the fuel and an oxidation factor to calculate CO2 emissions. The procedure, analytical method, instrumentation, calibration, and uncertainty budget of methods 1 and 2 were examined in detail in relation to an SCS. The reference calorimeter, certified reference materials for calorific value and elemental contents, and calibration or verification regulations ensure the accuracy and consistency of estimations of CO2 emissions.
@@ -47,7 +45,7 @@ In method 2, CO2 emission is considered to be the product of m, the carbon conte
 
 CO2 EMISSIONS Determination of carbon dioxide emissions from coal and fuel oil in a stationary combustion source using the fuel analysis approach HAIFENG WANG, XIAOPING SONG, JIA LI National Institute of Metrology of China (wanghf@nim.ac.cn) 20
 
-21 The gross sample was crushed into coal particles with a diameter less than 10 mm, and then divided into a reduced mass of 10 kg. The water content of the residual sample was determined using the loss on drying (LOD) method and accounted for as the total moisture (Mt ). On the other hand, the residual sample was crushed again and then divided twice, so a sample with a 0.21 mm diameter and a mass of 60–300 g was acquired for general analysis. The water content of the general analysis test sample was also determined using the LOD method and accounted for as the air-dried moisture (Mad).
+The gross sample was crushed into coal particles with a diameter less than 10 mm, and then divided into a reduced mass of 10 kg. The water content of the residual sample was determined using the loss on drying (LOD) method and accounted for as the total moisture (Mt ). On the other hand, the residual sample was crushed again and then divided twice, so a sample with a 0.21 mm diameter and a mass of 60–300 g was acquired for general analysis. The water content of the general analysis test sample was also determined using the LOD method and accounted for as the air-dried moisture (Mad).
 
 The estimated precision of sampling and specimen preparation was related to the variance of the coal, the number of samples taken from the lot, the number of increments comprising each sample, and the mass of the sample relative to the nominal top size. Based on ISO 13909 [4], the Chinese national standard GB/T 18666-2002 [5] specifies the MPE of ash and the gross calorific value (qgr ) of sampling and specimen preparation. The MPE of qgr for coal with ash content (Ad, %) of &lt;10, 10–20, and &gt;20 was 0.56, 0.056Ad, and
 
@@ -73,7 +71,7 @@ Commercial coal is composed of particles of various sizes and its composition is
 
 [4] specifies standard methods for sampling, specimen preparation, and the estimation of precision of coal. To acquire a representative specimen of coal for analysis, primary increments were collected from positions distributed over an entire lot. Once an adequate number of fuel portions had been collected manually or mechanically, they were combined into a gross sample. Figure 1: Sampling instrument
 
-22 ensure consistency in the calorific value. The China Coal Research Institute (CCRI) developed a series of CRMs of coal for the calorific value, C, hydrogen (H), nitrogen (N), and sulfur (S) for validation of the analytical method (Table 1). The exact determination of qnet used the contents of S and H, which were determined using an elemental analyzer (EA), as described below.
+ensure consistency in the calorific value. The China Coal Research Institute (CCRI) developed a series of CRMs of coal for the calorific value, C, hydrogen (H), nitrogen (N), and sulfur (S) for validation of the analytical method (Table 1). The exact determination of qnet used the contents of S and H, which were determined using an elemental analyzer (EA), as described below.
 
 ### 3.4 Emission factor
 
@@ -89,7 +87,7 @@ The latent heat of water should be subtracted from qgr to acquire the net calori
 
 anthracite CCRI qgr: 21000 - 31000 J/g cC: 540 - 810 mg/g cH: 9.3 - 47 mg/g cS: 3.9 - 41.1 mg/g 120 J/g 3.6 mg/g 1.0 - 1.2 mg/g 0.4 - 1.2 mg/g qgr: gross calorific value, cC: carbon content, cH: hydrogen content, cS: sulfur content
 
-23 metry (GC-MS), and then their content in the CRM was determined using GC-MS and a differential scanning calorimeter. The purity of the CRM was calculated in accordance with the mass balance theory. Then, the content of each component was multiplied by the mass fraction of carbon in the corresponding molecule.
+metry (GC-MS), and then their content in the CRM was determined using GC-MS and a differential scanning calorimeter. The purity of the CRM was calculated in accordance with the mass balance theory. Then, the content of each component was multiplied by the mass fraction of carbon in the corresponding molecule.
 
 Finally, the contributions of each component were summed and thus the certified carbon content was achieved.
 
@@ -99,7 +97,7 @@ specimen was combusted at high temperature and the impurities (e.g. halides and 
 
 The EA should be calibrated using the CRM of a pure organic substance for elemental content, e.g. acetanilide. NIM of China developed the CRM of acetanilide and dibenzothiophene (Table 1). The raw materials of CRM were purified using a melting zone in accordance with the freezing point depression theory. The composition of the CRM was analyzed using multiple techniques. The water content was determined using Karl Fischer coulometric titration. The content of inorganic impurities was determined using the residue of ignition method. The organic impurities were identified using gas chromatography–mass spectroTable 2: Emission factor of fuels (from IPCC 2006 [1]) Table 3: Comparison of various elemental analyzers Fuel Default EF (kgCO2/TJ) Lower limit (kgCO2/TJ) Upper limit (kgCO2/TJ) Relative Uncertainty (Ur) Anthracite 98300 94600 101000 3.77 % Coking coal 94600 87300 101000 7.72 % Other bituminous coal 94600 89500 99700 5.40 % Crude oil 73300 71100 75500 3.01 % Motor gasoline 69300 67500 73000 5.34 % Diesel 74100 72600 74800 2.03 % Kerosene 71900 70800 73700 2.51 %
 
-24 thus, the relative expanded uncertainty of ECO2 (Ur (ECO2), k = 2) was determined as 8.1 % (Table 5). The main source of uncertainty is attributed to the EF.
+thus, the relative expanded uncertainty of ECO2 (Ur (ECO2), k = 2) was determined as 8.1 % (Table 5). The main source of uncertainty is attributed to the EF.
 
 The uncertainty of ECO2 in method 2 was evaluated using the mathematical model based on Eq. 2. The ur of m, cC, and the sampling were 0.06 %, 0.60 %, and 1.12 %, respectively (Table 5). The relative expanded uncertainty of ECO2 (Ur (ECO2), k = 2) was determined as 2.6 % (Table 5). The main source of uncertainty is attributed to the sampling and specimen preparation, which can be reduced by increasing the number of samples and increments. The accuracy of ECO2 in method 2 is obviously better than that in method 1. Therefore, method 2 is recommended for use by organizations and companies for the determination of CO2 emissions in SCSs.
 
@@ -123,7 +121,7 @@ For example, the CO2 emission (ECO2) of 1 gram coal of three coal samples were d
 
 The uncertainty of ECO2 in method 1 was evaluated using the mathematical model based on Eq. 1. The ur of m, q, EF, and the sampling and sample preparation were 0.06 %, 0.29 %, 3.86 %, and 1.12 %, respectively (Table 5). All the uncertainty components were combined and Table 4: ECO2 results by using methods 1 and 2
 
-25 The cC of fuel oil can also be measured using an EA. To avoid volatilization, the fuel oil was sealed in a tin (Sn) capsule (Fig. 3). The open end of this capsule was sealed by cold-welding (Fig. 3). The fuel oil combusts quickly in an EA and therefore a higher flowrate of oxygen was needed. A series of CRMs of normal alkanes from decane to hexadecane with the certified value of the contents of carbon and hydrogen are being developed at NIM of China for validation of the analytical method.
+The cC of fuel oil can also be measured using an EA. To avoid volatilization, the fuel oil was sealed in a tin (Sn) capsule (Fig. 3). The open end of this capsule was sealed by cold-welding (Fig. 3). The fuel oil combusts quickly in an EA and therefore a higher flowrate of oxygen was needed. A series of CRMs of normal alkanes from decane to hexadecane with the certified value of the contents of carbon and hydrogen are being developed at NIM of China for validation of the analytical method.
 
 The guidance regarding GHG emissions by the power industry in China specifies that the default OF value of carbon for fuel oil is 0.98 [10]. Therefore, the ECO2 of fuel oil can be determined using method 2 and with reference to Eq. 2.
 
@@ -134,8 +132,6 @@ oil. The tip of a PE transfer pipette was cut, from which a PE ampoule was forme
 The ECO2 of fuel oil can be determined using method 1 and with reference to Eq. 1. The IPCC specifies the default EF of CO2 for several types of fuel oil (Table 2) [1].
 
 Table 5: Uncertainty in the two methods of fuel analysis Figure 2: Fuel oil sample sealed in a polyethylene ampoule Figure 3: Tin capsule as the fuel oil container (Upper: top view of cold-welding tool; lower left, enlarged view of tin capsule in cold-welding tool; lower right, sealed tin capsule)
-
-26
 
 ## 7 References
 

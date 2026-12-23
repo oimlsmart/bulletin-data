@@ -218,8 +218,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# Propositions pour l'amélioration des poids en fonte définis dans l'OIML R 47 et l'OIML R 52 N.K. Singhania
-
 N.K. SINGHANIA, Shanker Wire Products Industries, Deoghar (Jharkhand), India
 
 ## 1 The “maund” is a traditional unit of weight in India and

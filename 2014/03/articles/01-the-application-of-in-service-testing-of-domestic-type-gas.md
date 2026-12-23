@@ -48,8 +48,6 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-# The application of "In-Service Testing" of domestic type gas and electricity meters in the UK
-
 **Leighton Burgess, David Moorhouse**
 
 UTILITY METERS The application of “In-Service Testing”

@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_apr_2011.pdf
 series_continuation: false
 ---
 
-# Meeting Report: AFRIMETS 2011 Metrology School
-
 **Ian Dunmill Meeting Report: SADCMEL - Brian Beard**
 
 The first of its kind, the 2011 AFRIMETS Metrology School aimed to give young metrologists from Africa an introduction to the components that make up a sound measurement system for a country, and to give them hands-on experience in a number of technical fields. It was designed to introduce standards, quality, accreditation and metrology in a balanced way over ten days. The School was therefore an opportunity to equip a younger generation of metrologists with the knowledge necessary to build the African metrology infrastructure to an internationally accepted level. The School was officially opened with welcome messages from the Norwegian Ambassador to Kenya – Per Ludvig Magnus, UNIDO’s Director of the Capacity Building Branch – Lalith Goonatilake, UNIDO’s representative in Nairobi – Ola Alterå, Managing Director of the Kenyan Bureau of Standards – Joseph Koskey and AFRIMETS Chairperson – Wynand Louw. A keynote speech by the Kenyan Assistant Minister of Industrialisation – Ndiritu Mureithi, completed the opening ceremony.

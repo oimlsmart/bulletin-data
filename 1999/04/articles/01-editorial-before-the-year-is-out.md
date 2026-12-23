@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-# Editorial: Before the year is out...
-
 **Chris Pulham**
 
 to enable specific regional issues to be resolved. Full reports of all three meetings will of course be published in the January 2000 issue of the Bulletin.

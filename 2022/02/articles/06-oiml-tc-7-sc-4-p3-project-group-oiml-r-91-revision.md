@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-# OIML TC 7/SC 4/p3 Project Group – OIML R 91 Revision
-
 **Roman Flegar**
 
 Introduction:

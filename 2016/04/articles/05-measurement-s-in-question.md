@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-# Measurement(s) in question
-
 **Marie-Ange Cotteret**
 
 ## Introduction

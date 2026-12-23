@@ -18,8 +18,6 @@ source_pdf: 1960-bulletin-2.pdf
 series_continuation: false
 ---
 
-# ACCORD ENTRE L'ORGANISATION DES NATIONS-UNIES POUR L'ÉDUCATION, LA SCIENCE ET LA CULTURE ET L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
-
 Les activités de l'Organisation des Nations-Unies pour l'Éducation, la Science et la Culture se rapprochent assez, dans leur esprit général, des buts techniques de l'Organisation Internationale de Métrologie Légale.
 
 Pour amorcer une collaboration internationale fructueuse, les deux Institutions ont décidé de conclure un protocole de reconnaissance mutuelle de caractère très large désignant l'O. I. M. L. comme instance internationale de Métrologie légale.
@@ -29,8 +27,6 @@ Ce texte prévoit des liaisons et consultations réciproques et permet des accor
 Il a été signé le 18 février 1960 par Monsieur V. VERONESE, Directeur général de l'U. N. E. S. C. O. et par Monsieur M. JACOB, Président de l'O. I. M. L. et il est ainsi devenu un texte international réglant les relations entre les deux Organisations.
 
 Le texte de cet accord est reproduit ci-après.
-
-36
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -69,8 +65,6 @@ Des représentants de l'O. I. M. L. seront invités à assister aux réunions de
 Sous réserve de toutes dispositions qui seraient nécessaires pour préserver le caractère confidentiel de certains documents, les deux Organisations se communiqueront, dans les plus brefs délais, des informations et des documents concernant les problèmes qui les intéressent l'une et l'autre.
 
 ACCORD ENTRE L'O. N. U. ET L'O. I. M. L.
-
-37
 
 L'O. I. M. L. tiendra l'Unesco au courant de ceux de ses travaux qui seraient de nature à intéresser l'Unesco.
 

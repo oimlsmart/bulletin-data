@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# ROUND TABLE, Mutual recognition
-
 **ATTILA SZILVÁSSY**
 
 London 2000 Program for the week’s meetings Monday 9 October 08:00 – 09:00 Registration, CIML 09:00 – 12:30 CIML Meeting 13:30 – 14:30 Registration, Conference 14:30 – 17:30 Conference, opening and plenary session Tuesday 10 October 09:30 – 11:30 Conference, plenary session 11:30 – 12:30 CIML Meeting 14:30 – 17:30 Conference, plenary session 18:30 – 21:00 OIML Concert and Reception Wednesday 11 October 09:30 – 12:30 Development Council 14:30 – 16:30 Round Table: Mutual recognition 16:30 – 18:00 CIML Meeting Thursday 12 October 08:00 – 09:30 Finance Commission 09:30 – 11:00 Technical work Commission 11:00 – 12:00 CIML Meeting 14:30 – 17:30 Conference, plenary session 18:00 – 19:30 UK Government Reception Friday 13 October 09:00 – 10:30 Conference, plenary session, approval of Decisions and Resolutions, closure 11:00 – 12:00 CIML Meeting 12:00 – 18:00 Technical visit 22 00 00 L NDON L NDON ELEVENTH INTERNATIONAL CONFERENCE OF LEGAL METROLOGY LONDON, UK 9–13 OCTOBER 2000 Delegates attending the Conference

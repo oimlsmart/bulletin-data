@@ -37,8 +37,6 @@ source_pdf: oiml_bulletin_apr_2005.pdf
 series_continuation: false
 ---
 
-# OIML TC 3/SC 4 Working Group Meeting
-
 ## Introduction
 
 The TC 3/SC 4 Working Group on the Extension of the period of validity of the verification of utility meters on the basis of sampling inspections met on 15 and 16 September 2004 at the Physikalisch-Technische Bundesanstalt (PTB) in Braunschweig, Germany. The aim of this first international meeting was to discuss the 1st Committee Draft (1 CD), which had been sent out to P- and O-members in April 2004. 22 countries submitted a total of over 280 comments and although some members agreed in general terms to the text of the 1 CD version as presented, quite a few remarks were not only controversial but even tackled fundamental questions of legal metrology in the context of the scope of statistical surveillance and the possible level of consumer protection. Attendance The meeting was attended by 16 participants from six OIML Member States and also by a representative of a German Verification Directorate specializing in statistical control procedures, and BIML Assistant Director Mr. A. Szilvássy. The majority of the delegates represented National Metrology Institutes, however, four members contributed to the meeting with their knowledge and experience from the sectors of industry (measuring instrument production), the energy distribution network and the public energy supply to private households.

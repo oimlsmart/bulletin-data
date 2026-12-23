@@ -60,8 +60,6 @@ source_pdf: oiml_bulletin_jan_2003.pdf
 series_continuation: false
 ---
 
-# Seminar Conclusions and Report BIML
-
 14 seminar 2020 International agreements for calibration and testing are also anticipated to improve worldwide efficiency for type approval and surveillance. New means of ensuring that production meets type will be developed. From a regulatory perspective the use of marketplace surveys to assess the compliance of commodities and measuring instruments will be useful in developing sound enforcement procedures and policies, and hopefully in providing information that can be used to persuade elected officials to reverse the current trend of declining operating resources in the United States. K Reference
 
 [1] Mr. David W. Quinn, President, Weighing Consultants, Inc.

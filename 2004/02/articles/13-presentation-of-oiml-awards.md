@@ -64,9 +64,7 @@ source_pdf: oiml_bulletin_apr_2004.pdf
 series_continuation: false
 ---
 
-# Presentation of OIML Awards
-
-✍☎☎☎☎Certificate ✍ The International Organization of Legal Metrology expresses its gratitude to .................................
+✍☎☎☎☎Certificate ✍ The International Organization of Legal Metrology expresses its gratitude to
 
 for his outstanding contribution to the development of international legal metrology Gerard Faber CIML President
 

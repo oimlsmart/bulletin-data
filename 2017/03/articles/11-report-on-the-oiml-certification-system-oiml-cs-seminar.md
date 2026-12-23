@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-# Report on the OIML Certification System (OIML-CS) Seminar
-
 **Paul Dixon**
 
 R076/2006-NL1-2017.08 (MAA) Non-automatic weighing instrument - Type: AS. . ./R2. . .,AS. . ./X2. . .,PS. . ./R2. . .,PS. . ./X2. . . Radwag Wagi Elektroniczne Witold Lewandowski, ul. Bracka 28, PL-26-600 Radom, Poland R076/2006-NL1-2017.08 Rev. 1 (MAA) Non-automatic weighing instrument - Type: AS. . ./R2. . .,AS. . ./X2. . .,PS. . ./R2. . .,PS. . ./X2. . . Radwag Wagi Elektroniczne Witold Lewandowski, ul. Bracka 28, PL-26-600 Radom, Poland R076/2006-NL1-2017.09 (MAA) Non-automatic weighing instrument - Type: MYA. . .4Y. .,UYA. . .4Y. .,XA. . .4Y. .

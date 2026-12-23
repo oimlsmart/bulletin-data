@@ -16,8 +16,6 @@ source_pdf: 1960-bulletin-1.pdf
 series_continuation: false
 ---
 
-# L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
-
 Par M. JACOB, Docteur ès sciences physiques mathématiques, Métrologiste en Chef, Directeur du Service Belge de la Métrologie, Président du Comité International de Métrologie Légale
 
 Une première réalisation internationale en matière de métrologie fut la création du Système Métrique à Paris, à la fin du XVIII&lt;sup&gt;e&lt;/sup&gt; siècle, avec la collaboration de savants de divers pays.
@@ -35,8 +33,6 @@ Ces interventions étaient d'abord limitées à des questions particulières de 
 C'est pourquoi le Gouvernement soviétique émit en 1933, à la 8&lt;sup&gt;e&lt;/sup&gt; Conférence générale des Poids et Mesures, le vœu de voir constituer un Comité consultatif de Métrologie appliquée auprès du Comité International des Poids et Mesures (ou éventuellement un organisme mieux approprié pour le but à atteindre, à savoir l'examen systématique sur le plan intergouvernemental des questions de métrologie appliquée). La Conférence accepta le principe de la mise à l'étude par le Comité International des Poids et Mesures de la création d'un tel organisme.
 
 De cette étude, il apparut clairement que le Bureau International des Poids et Mesures et ses instances supérieures devaient fatalement limiter leur activité au domaine hautement scientifique des unités et étalons fondamentaux. C'est ainsi que le Gouvernement
-
-8
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -60,8 +56,6 @@ Le résultat de cette situation est le suivant : si dans un pays on exige que le
 
 L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
-9
-
 De telles barrières ne paraissent pas souhaitables. Les exigences d'ordre technique doivent être conditionnées par de sérieuses raisons d'ordre technique et non par un souci de protectionnisme camouflé.
 
 Les raisons d'ordre technique sont en général indépendantes du pays. Pour la plupart des questions de métrologie légale, il s'agit de problèmes communs. A ces problèmes communs, il faut des solutions communes. Il s'agit non seulement de trouver en commun la solution la plus rationnelle et la plus avantageuse pour le public utilisateur mais aussi d'éviter des exigences arbitraires de détail qui entravent la circulation des instruments de mesure entre les divers pays.
@@ -79,8 +73,6 @@ C'est ainsi que furent créés des Instituts nationaux (1), indépendants des in
 En raison de la qualité du personnel et du matériel nécessaires pour leur tâche fondamentale, les bureaux nationaux des étalons s'adjoignirent toute une série de travaux et d'études de haute précision, y compris la vérification à titre obligatoire ou facultatif d'instruments spéciaux de mesure qu'il ne serait pas rationnel de faire effectuer par les
 
 (1) ce qui existait avant eux avait un caractère fragmentaire et occasionnel.
-
-10
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -103,8 +95,6 @@ C'est le fabricant qui doit posséder le matériel nécessaire pour effectuer un
 En général, ni à la fabrication, ni a fortiori à l'importation éventuelle et à aucun stade ultérieur du circuit de la distribution des produits, il n'est plus possible en pratique de contrôler l'exactitude des remplissages sur chacun des emballages individuellement. Ce contrôle individuel doit être remplacé par un contrôle statistique par prélèvement. Pour être significatif, ce contrôle par échantillonnage doit obéir à une série de règles qui
 
 L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
-
-11
 
 sont actuellement pratiquement au point, mais dont la connaissance et l'application ne sont pas encore assez répandues. De nouveau, ces règles ne sont pas spéciales à un pays déterminé. Nous avons eu le plaisir de constater que celles que nous avions élaborées en Belgique pour certains contrôles concordaient en principe avec les règles tenues secrètes pendant la guerre par les Américains pour le contrôle des fabrications militaires.
 
@@ -129,8 +119,6 @@ Comme il est stipulé dans la Convention diplomatique qui la crée, cette organi
 2° de traduire et d'éditer les textes des prescriptions légales sur les instruments de mesure et leur utilisation, en vigueur dans les différents États, avec tous commentaires basés sur le droit constitutionnel et le droit administratif de ces États, nécessaires à la complète compréhension de ces prescriptions ;
 
 3° de déterminer les principes généraux de la métrologie légale ;
-
-12
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 

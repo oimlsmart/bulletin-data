@@ -57,8 +57,6 @@ source_pdf: oiml_bulletin_october_2017.pdf
 series_continuation: false
 ---
 
-# Investigation of domestic water meters with regard to their measuring stability during installation in communal water supply networks
-
 **Gudrun Wendt, Henning Schonlau, Thilo Oldörp**
 
 ## 1 Introduction
@@ -82,8 +80,6 @@ In the meantime, not only has the state of the art of water meters been technica
 A further issue is that a considerable proportion of the meters in the water supply network in Germany was not covered by the former investigations at all. This concerns, in particular, meters in sub-distributions, hot water meters and cartridge meters which have consequently been excluded from sampling inspections up to now. It can be assumed that this is currently the case for more than 20 million meters.
 
 WATER METERS Investigation of domestic water meters with regard to their measuring stability during installation in communal water supply networks GUDRUN WENDT, HENNING SCHONLAU, THILO OLDÖRP, DANIEL SCHUMANN, TORSTEN JAHN PTB, Germany 10
-
-11
 
 ## 4 Investigation results
 
@@ -129,7 +125,7 @@ Removed from: Hamburg water supply network; different, but constant over time wa
 
 Meter size and type: multi-jet cartridge meters Qn 1.5 from various manufacturers. Removed from: Hamburg water supply network; different, but constant over time water qualities Table 3: Hot water meters installed in sub-distributions for individual flats Number of meters examined: 2064 Meter size and type: multi-jet cartridge meters Qn 1.5 from various manufacturers Removed from: Hamburg water supply network; different, but constant over time water qualities
 
-13 by incrustations, impurities or other foreign substances which only became loose when the meters were dismantled or transported. As a matter of course, these “blocked” meters are also included in the rows above. In order to verify the results which, to date, have only been available for the catchment area of Hamburg Wasser, the investigations are currently being extended to meters of other suppliers with other water qualities. The initial results obtained in this context confirm the statements to the fullest extent, as the example below shows.
+by incrustations, impurities or other foreign substances which only became loose when the meters were dismantled or transported. As a matter of course, these “blocked” meters are also included in the rows above. In order to verify the results which, to date, have only been available for the catchment area of Hamburg Wasser, the investigations are currently being extended to meters of other suppliers with other water qualities. The initial results obtained in this context confirm the statements to the fullest extent, as the example below shows.
 
 A total of more than 5800 water meters from subdistributions for individual flats which had previously been excluded from sampling inspections were subjected to the afore-mentioned examinations. Of these meters, 99.4 % still comply with the maximum permissible in-service errors after the verification period has expired. Even when they were outside the maximum permissible in-service errors, none of these meters indicated values which would have been to the enduser’s disadvantage. Because the main objective of the investigations was to find out whether the sampling inspection can be extended to water meters in sub-distributions including, in particular, also hot water and cartridge meters, the following descriptions will concentrate on the results of these types and sizes of water meters called, for convenience only, sub-meters.
 
@@ -141,7 +137,7 @@ consumption during the service life of the meter In addition, the measurement de
 
 ![](../figures/fig-p014-02.png)
 
-14 When the measurements were carried out in the usual test sequence (i.e. not beginning with Qmin), all meter readouts were within the maximum permissible verification errors.
+When the measurements were carried out in the usual test sequence (i.e. not beginning with Qmin), all meter readouts were within the maximum permissible verification errors.
 
 No significant differences in the measurement results were found between the meters which were mounted vertically and those which were mounted horizontally.
 
@@ -159,7 +155,7 @@ Differences in the behavior of the meters in the two mounting positions were onl
 
 Table 5: Cold water sub-meters tested in horizontal position Number of examined meters: 100 Meter size and type: multi-jet cartridge meters Qn 1.5 Removed from: Water supply network of the city of XX; different water qualities Table 6: Cold water sub-meters tested in vertical position (same meters as in Table 5) Number of examined meters: 100 Meter size and type: multi-jet cartridge meters Qn 1.5 Removed from: Water supply network of the city of XX; different water qualities
 
-15 their behavior under real conditions of use. It was possible to demonstrate that, from a metrological point of view, using this type of meter does not bring about any disadvantages. On the contrary, it was shown that cartridge water meters are nearly insensitive to impurities and deposits of any kind due to their specific design [6].
+their behavior under real conditions of use. It was possible to demonstrate that, from a metrological point of view, using this type of meter does not bring about any disadvantages. On the contrary, it was shown that cartridge water meters are nearly insensitive to impurities and deposits of any kind due to their specific design [6].
 
 ## 6 Summary
 
@@ -179,12 +175,6 @@ To assess the measurement behavior of domestic water meters under practical oper
 
 ![](../figures/fig-p016-01.png)
 
-16
-
-[3] H. Schonlau, H. Rubach: Wasserzähler auf dem Prüfstand – Sind die vorgeschriebenen Eichfristen noch zeitgemäß? gwf Wasser/Abwasser, 2014
-
-[4] Technische Richtlinie W20 der PTB: Prüfungen an gebrauchten Hauswasserzählern, PTB 01/82 Other publications on the results of the W20 investigations:
-
 - W. Schulz: Richtigkeitsprüfungen an Kaltwasserzählern nach Ablauf der Eichgültigkeitsdauer. PTB-Mitt. 95 (1985), pp.102-108
 
 - Prüfungen an gebrauchten Hauswasserzählern.
@@ -193,18 +183,20 @@ PTB-Mitteilungen 95 (1985), p. 345 and 96 (1986), p. 348
 
 - G. Wendt et al.: Transfernormale für strömendes Wasser. PTB Report MA-82, 2007, pp. 8-9
 
-[5] Directive 2014/32/EC of the European Parliament and of the Council of 26 February 2014 on measuring instruments (MID) (OJ L 96, p. 149
-
-[6] G. Wendt et al.: Untersuchung und Entwicklung strömungsprofilunempfindlicher Wasser- und Wärmezähler und deren mechanischer Schnittstellen. PTB Report MA-90, 2012
-
-[7] Verfahren zur Stichprobenprüfung von Kaltwasserzählern. PTB-Mitteilungen 102 4/92, pp. 295-296 first sampling inspections also for sub-meters for cold and hot water and of the cartridge type.
-
 In general, even though the verification of water meters is not regulated at the international level, profound recommendations concerning, for instance, reasonable lifetimes of water meters in communal water supply networks may derive sustainable benefits for water consumers, water meter manufacturers and the environment.
 
 ## 7 References
 
 [1] Act concerning the placement and provision of measuring instruments on the market, their use and verification, and also on prepackages (Measures and Verification Act [Mess- und Eichgesetz – MessEG]) dated 25.07.2013 (Federal Law Gazette. I p. 2722)
 
-[2] Ordinance concerning the placement and provision of measuring instruments on the market, their use and verification (Measures and Verification Ordinance – MessEV) dated 11.12.2014 (Federal Law Gazette I, No. 58, pp.
+[2] Ordinance concerning the placement and provision of measuring instruments on the market, their use and verification (Measures and Verification Ordinance – MessEV) dated 11.12.2014 (Federal Law Gazette I, No. 58, pp. 2010, 2011);
 
-2010, 2011);
+[3] H. Schonlau, H. Rubach: Wasserzähler auf dem Prüfstand – Sind die vorgeschriebenen Eichfristen noch zeitgemäß? gwf Wasser/Abwasser, 2014
+
+[4] Technische Richtlinie W20 der PTB: Prüfungen an gebrauchten Hauswasserzählern, PTB 01/82 Other publications on the results of the W20 investigations:
+
+[5] Directive 2014/32/EC of the European Parliament and of the Council of 26 February 2014 on measuring instruments (MID) (OJ L 96, p. 149
+
+[6] G. Wendt et al.: Untersuchung und Entwicklung strömungsprofilunempfindlicher Wasser- und Wärmezähler und deren mechanischer Schnittstellen. PTB Report MA-90, 2012
+
+[7] Verfahren zur Stichprobenprüfung von Kaltwasserzählern. PTB-Mitteilungen 102 4/92, pp. 295-296 first sampling inspections also for sub-meters for cold and hot water and of the cartridge type.

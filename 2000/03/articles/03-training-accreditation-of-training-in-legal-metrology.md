@@ -77,8 +77,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-# TRAINING Accreditation of training in legal metrology
-
 **KERRY MARSTON, Regional Training Coordinator**
 
 I n recent years, the Australian technical training system has undergone a massive change in focus after Australian industry expressed concern that the courses being offered no longer developed the understanding and skills in graduating students that were required by industry. In effect, the training courses were not in tune with the current needs and requirements of industry, a situation intolerable for any industrialized nation. The response was the development of a method of training called Competency Based Training or CBT which is able to identify and respond to the training needs of any industry.

@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-# UNCERTAINTY Uncertainty of measurements made by calibrated equipment
-
 **JOSÉ BRENES ANDRÉ,**
 
 The very important problem of finding the best fit line to interpret the readings of any calibrated equipment was

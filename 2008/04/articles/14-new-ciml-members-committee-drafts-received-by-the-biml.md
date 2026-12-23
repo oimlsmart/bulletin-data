@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# New CIML Members, Committee Drafts received by the BIML
-
 CIML Members Norway:
 
 Mrs. Ellen Stokstad Poland:

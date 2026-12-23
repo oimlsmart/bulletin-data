@@ -83,11 +83,7 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-# OIML-APLMF Seminar on the OIML-CS - P.R. China
-
 **Paul Dixon and Phil Sorrell**
-
-32
 
 ## Introduction
 
@@ -103,7 +99,7 @@ This was followed by a series of presentations from Cock Oosterman (on behalf of
 
 ![](../figures/fig-p033-02.png)
 
-33 second at identifying how each of the economies could utilise the OIML-CS. These sessions were very interactive, with delegates working in small groups and then presenting their findings to all of the participants in feedback sessions. Delegates each had the opportunity to share information on the type approval controls in their economies and to identify actions relating to how the OIML-CS could support them in developing and harmonising their metrological capability and controls. Technical visits As part of the program of activities, delegates also visited the metrology museum at the Jiliang University and Chint Group, a manufacturer of utility meters which has benefitted from OIML certification of their meters. The delegates were provided with a tour of the Chint Group facility in Hangzhou, followed by a presentation on the Chint Group activities and their use of OIML certification.
+second at identifying how each of the economies could utilise the OIML-CS. These sessions were very interactive, with delegates working in small groups and then presenting their findings to all of the participants in feedback sessions. Delegates each had the opportunity to share information on the type approval controls in their economies and to identify actions relating to how the OIML-CS could support them in developing and harmonising their metrological capability and controls. Technical visits As part of the program of activities, delegates also visited the metrology museum at the Jiliang University and Chint Group, a manufacturer of utility meters which has benefitted from OIML certification of their meters. The delegates were provided with a tour of the Chint Group facility in Hangzhou, followed by a presentation on the Chint Group activities and their use of OIML certification.
 
 ## Summary
 

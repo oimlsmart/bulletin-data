@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
-# OIML Certificate System: Certificates registered 2002.05–2002.07
-
 E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.

@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_jan_2003.pdf
 series_continuation: false
 ---
 
-# SADCMEL News; NWML Training Course Announcement South Yorkshire Trading Standards Unit International
-
 LEGAL METROLOGY TRAINING COURSE 23rd June - 9th July 2003 - Teddington, UK Our knowledge and experience is your advantage...
 
 NWML is an international centre of excellence in legal metrology. It is responsible for maintaining confidence in measurement in the UK by ensuring accurate fair and legal measures. Our course is designed for officers of national metrology services who wish to benefit from the UK’s expertise in the theory and practical application of Legal Metrology. The course is led by Mr Chris Rosenberg, NWML’s Director of Metrology & Quality who has over 30 years’ experience in this field. The course covers:

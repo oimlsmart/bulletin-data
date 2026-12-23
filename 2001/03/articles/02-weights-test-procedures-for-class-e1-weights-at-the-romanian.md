@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-# WEIGHTS Test procedures for Class E1 weights at the Romanian National Institute of Metrology: Calibration of mass standards by subdivision of the kilogram
-
 **ADRIANA VÂLCU**
 
 ## Abstract

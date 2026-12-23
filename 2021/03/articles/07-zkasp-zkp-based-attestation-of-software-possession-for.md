@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-# ZKASP: ZKP-based attestation of software possession for measuring instruments
-
 **Luís Brandão, Carlos Galhardo**
 
 ## Abstract
@@ -127,8 +125,6 @@ Hash function [FIPS 180-4]. A hash function H takes as input any string M, of ar
 
 “challenge” step in the generation of π.
 
-50
-
 2. Response. The instrument starts by checking that the received Xi (inside Ct ) is indeed the instrument’s public key. Then it checks the validity of the auditor’s signature σj .
 
 ## 4 If the verification fails, then the
@@ -177,8 +173,6 @@ vendor to sign the same element.
 
 checking that the timestamp is acceptable.
 
-51
-
 ### 4.1 Foreseen ZKASP deployment
 
 An adoption of the ZKASP approach is expected to be suitable for deployment in instruments with microcontrollers running without an operating system. These micro-controllers, used in “built-for-purpose measuring instruments” (a type P computer, as specified by WELMEC 7.2 [WEL19]), would be chosen to support a chosen ZKPoK implementation5. Instruments such as fuel dispensers (gas pumps), utility meters, grain moisture meters, and non-automatic weighing instruments (grocery store scales) are examples of measuring instruments that could benefit from ZKASP. It is worth noting that ZKASP is a hybrid device attestation protocol [SL16] that depends on software and specialized hardware to secure the instrument’s secret signing key.
@@ -219,8 +213,6 @@ ZKASP is a proposal for verifying the possession of software by measuring instru
 
 5 General-purpose computers, running an operating system, are more flexible for other attestation approaches [PPST15].
 
-52
-
 ### 5.2 Some adversarial considerations
 
 The following paragraphs discuss what can(not) be achieved by an adversary without the software, with respect to forging proofs. The considerations are intended as clarifying comments to convey intuition about security properties. However, they are not a proof of security. Concrete protocols following the ZKASP approach (i.e., building on fresh, transferable ZKPs of software possession) should be accompanied by a specific formulation of the properties intended of the system model (possibly derived from a so-called ideal model) and how they are achieved by the proposed concrete protocol.
@@ -251,7 +243,7 @@ Verifiable freshness. The use of public randomness from a randomness beacon bind
 
 A formal security analysis should consider an idealization of security, such as in the ideal-real simulation paradigm, e.g., in the universal composability (UC) framework [Can01].
 
-53 than only to the public key, in a way that prevents the malicious auditor from building the proof alone. In other words, the idea would be to require a much higher interaction between the holder of the key and the holder of the software. A proof of software possession would still be possible via an interactive secure computation between the instrument and the malicious auditor, each with the corresponding secret (private key and software, respectively). While this would not eliminate the possibility of the attack (after all, the pair of colluding parties knows the entire secret needed to produce the proof), it would increase the practical difficulty / deterrent for collusion.
+than only to the public key, in a way that prevents the malicious auditor from building the proof alone. In other words, the idea would be to require a much higher interaction between the holder of the key and the holder of the software. A proof of software possession would still be possible via an interactive secure computation between the instrument and the malicious auditor, each with the corresponding secret (private key and software, respectively). While this would not eliminate the possibility of the attack (after all, the pair of colluding parties knows the entire secret needed to produce the proof), it would increase the practical difficulty / deterrent for collusion.
 
 ## 6 Conclusions
 

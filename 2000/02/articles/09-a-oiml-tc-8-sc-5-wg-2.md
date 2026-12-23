@@ -60,8 +60,6 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-# A OIML TC 8/SC 5/WG 2
-
 A OIML TC 8/SC 5/WG 2
 
 accompanied by a letter from the CIML President underlining the fundamental aspects of this role.

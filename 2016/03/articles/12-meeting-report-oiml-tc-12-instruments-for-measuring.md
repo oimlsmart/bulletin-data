@@ -37,10 +37,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: false
 ---
 
-# Meeting report: OIML TC 12 Instruments for measuring electrical quantities
-
-28
-
 ## Introduction
 
 An OIML TC 12 meeting was held on 30–31 May in Dordrecht, Netherlands. There were 18 participants representing 13 P-members. This TC most recently developed OIML R 46 Active electrical energy meters, and there are currently no active projects.
@@ -63,7 +59,7 @@ The issue of scope is related to technology and use of the meter. For instance, 
 
 ![](../figures/fig-p029-01.png)
 
-29 all levels of metering in the distribution chain? What about data centre metering? Electric vehicle charging stations? Individual street light metering, or individual appliance metering?
+all levels of metering in the distribution chain? What about data centre metering? Electric vehicle charging stations? Individual street light metering, or individual appliance metering?
 
 On the theme of adaptability, the meeting discussed that a review of OIML R 46 could look at creating a standard that provides greater flexibility or options for different technologies or applications.
 

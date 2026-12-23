@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-# Announcement: Third International Conference on Metrology
-
 Third International Conference on METROLOGY Trends and Applications in Calibration and Testing Laboratories Tel Aviv, Israel November 14 - 16, 2006
 
 ![](../figures/fig-p043-01.png)

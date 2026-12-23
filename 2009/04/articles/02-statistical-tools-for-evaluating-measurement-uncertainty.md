@@ -74,8 +74,6 @@ source_pdf: oiml_bulletin_oct_2009.pdf
 series_continuation: false
 ---
 
-# Statistical tools for evaluating measurement uncertainty
-
 **Teuvo Lammi**
 
 ## Summary

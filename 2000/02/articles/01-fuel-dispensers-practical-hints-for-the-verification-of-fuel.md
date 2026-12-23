@@ -173,8 +173,6 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-# FUEL DISPENSERS Practical hints for the verification of fuel dispensers - W. GÖGGE and E. SCHÄFER
-
 ## Introduction
 
 Measuring equipment for gas stations has to be verified, since firstly customers have no means of checking whether they really receive the quantity shown on the fuel dispenser indicator, and secondly gas station owners cannot control whether they receive the correct sales revenue for the quantity of fuel delivered. So both the former and the latter must be able to trust the fuel dispensers concerned to function correctly within a predefined maximum permissible error; incorrect or inaccurate functioning can lead to a significant advantage or disadvantage for either trading partner. Testing and verification Prior to being installed in the field, fuel dispensers should undergo a pattern approval test, i.e. every type of fuel dispenser has to be tested if both the accuracy and durability of measurements are to be guaranteed. Only after having received such a pattern approval certificate by a competent authority should the manufacturer begin batch production.

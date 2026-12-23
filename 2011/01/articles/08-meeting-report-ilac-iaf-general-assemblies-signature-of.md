@@ -222,8 +222,6 @@ source_pdf: oiml_bulletin_jan_2011.pdf
 series_continuation: false
 ---
 
-# Meeting Report: ILAC/IAF General Assemblies; Signature of the revisedMoU-Willem Kool
-
 From 20 to 29 October 2010 the Chinese National Accreditation Service for Conformity Assessment (CNAS) hosted the ILAC/IAF joint annual meetings in Shanghai. The ILAC/IAF Joint General Assembly was held in conjunction with a series of committee and working group meetings of both organizations. The CIML President gave a presentation to the Joint General Assembly and a new Memorandum of Understanding (MoU) between ILAC, the IAF and the OIML was signed. The MoU is the basis for the cooperation between the three organizations and is of particular interest to the OIML in the development and maintenance of the OIML Systems, such as the MAA (Mutual Acceptance Arrangement for type approval test results).
 
 Cooperation with ILAC The cooperation with ILAC is in full operation in accreditation and in peer assessment in the framework of the OIML MAA. The OIML maintains a list of technical and metrological experts, validated by the OIML Committees on Participation Review in the MAA.

@@ -47,11 +47,9 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-# III International Congress on legal metrology
-
 **Bogota - Ian Dunmill**
 
-35 The importance of metrological control and its effects on industry, commerce and consumers, was the central theme of the Third International Congress of Legal Metrology and OIML seminar organized by the Superintendence of Industry and Commerce (SIC), the Colombian national authority for legal metrology.
+The importance of metrological control and its effects on industry, commerce and consumers, was the central theme of the Third International Congress of Legal Metrology and OIML seminar organized by the Superintendence of Industry and Commerce (SIC), the Colombian national authority for legal metrology.
 
 Superintendent Andrés Barreto González highlighted the fact that it had been seven years since Colombia had joined the OIML, and this has allowed the country to reach high standards in the quality control of measurement results. He also highlighted the impact of legal metrology on the daily lives of consumers, which is why the SIC monitors standards to protect transport, the environment, international trade, the use of infrastructure, the payment of taxes and other issues related to legality.
 
@@ -73,7 +71,7 @@ OIML-CS EVENTS III International Congress on legal metrology Bogota, Colombia 29
 
 ![](../figures/fig-p036-02.png)
 
-36 The National Quality System in Colombia established metrological requirements for measuring instruments to ensure that measurements used daily by consumers are correct and that instruments involved in the measurement process are reliable.
+The National Quality System in Colombia established metrological requirements for measuring instruments to ensure that measurements used daily by consumers are correct and that instruments involved in the measurement process are reliable.
 
 In addition, the Superintendence of Industry and Commerce, Colombia, as the regulator of legal metrology, issued Resolution 77506 of 2016, modified by Resolution 67759 of 2019, establishing the metrological control of non-automatic weighing instruments. It also issued Resolution 77507 of 2016, modified by Resolution 67760 of 2018 establishing the metrological control of liquid fuel pumps, dispensers and meters.
 

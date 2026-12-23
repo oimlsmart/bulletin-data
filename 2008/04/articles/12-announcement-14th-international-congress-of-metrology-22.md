@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# Announcement: 14th International Congress of Metrology (22-25 June 2009)
-
 As the science of measurement, Metrology is a vital quality factor and a source of performance for a growing number of business activities.
 
 The International Congress of Metrology, held every two years, is to date the only event of its kind in Europe, with a large number of lecturers and participants attending from many industrial sectors. The Congress is a meeting place for specialists in metrology from industry and scientific laboratories through:

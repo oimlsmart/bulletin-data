@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# 11TH OIML CONFERENCE, Opening Address
-
 **Dr. Kim Howells (MP)**
 
 Dr. Kim Howells MP, welcoming Delegates in his opening speech London 2000 Dr. Faber, Ladies and Gentlemen, I am delighted to welcome you to London - to the Queen Elizabeth II Conference Centre - and to the 11th International Conference of Legal Metrology.

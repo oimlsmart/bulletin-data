@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# SUMMARY PROCEEDINGS Legal Metrology Seminar for the Americas, 16–20 July 2000
-
 **S.E. CHAPPELL, C.D. EHRLICH**
 
 SUMMARY PROCEEDINGS Legal Metrology Seminar for the Americas 16–20 July 2000 S.E. CHAPPELL Consultant to NIST C.D. EHRLICH Chief, Technical Standards Activities Program, Office of Standards Services, NIST K.S. BUTCHER Senior Standards Specialist, Technical Standards Activities Program, Office of Standards Services, NIST

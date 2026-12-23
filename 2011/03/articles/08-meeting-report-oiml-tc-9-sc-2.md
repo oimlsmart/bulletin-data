@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jul_2011.pdf
 series_continuation: false
 ---
 
-# Meeting Report: OIML TC 9/SC 2
-
 **Morayo Awosola**
 
 ## 1 Goals of the meeting

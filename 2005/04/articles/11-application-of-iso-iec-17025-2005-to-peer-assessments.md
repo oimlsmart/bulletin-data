@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---
 
-# Application of ISO/IEC 17025:2005 to peer assessments
-
 ## Introduction
 
 According to the framework of the OIML Mutual Acceptance Arrangement (MAA), designated Testing Laboratories of an Issuing Authority which perform type evaluation examination and/or testing shall be assessed either by accreditation or by peer assessment using criteria that comply with ISO/IEC 17025.

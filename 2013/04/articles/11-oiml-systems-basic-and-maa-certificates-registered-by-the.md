@@ -55,10 +55,6 @@ source_pdf: oiml_bulletin_oct_2013.pdf
 series_continuation: false
 ---
 
-# OIML Systems: Basic and MAA Certificates registered by the BIML, 2013.06-2013.08
-
-32
-
 - Issuing Authority Office Fédéral de Métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
 
 For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
@@ -101,8 +97,6 @@ OIML Systems Basic and MAA Certificates registered 2013.06–2013.08 Information
 
 ![](../figures/fig-p034-01.png)
 
-34
-
 - Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R051/2006-GB1-2008.01 Rev. 8 CW3 Checkweigher Loma Systems Group and ITW Group, Southwood, Farnborough, Hampshire GU14 0NY, United Kingdom
 
 - Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R051/2006-DE1-2013.01 Checkweigher - Type: KWE6xxx / KWI6xxx / KPI3xxx Robert BOSCH GmbH, Stuttgarter Straße 130, DE-71332 Waiblingen, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000)
@@ -129,8 +123,6 @@ OIML Systems Basic and MAA Certificates registered 2013.06–2013.08 Information
 
 ![](../figures/fig-p036-01.png)
 
-36
-
 - Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R076/1992-GB1-2013.04 (MAA) Type: Motorola MP62xx & MP65xx, where xx denotes alternative approved models Motorola Solutions, Inc., One Motorola Plaza, 11742-1300 Holtsville, NY, United States R076/1992-GB1-2013.05 (MAA) Non-automatic weighing instruments - Type: FW500 Series CAS Corporation, #19, Ganap-Ri, Gwangjuk-Myoun, Yangju-Si, KR-482-841 Kyunggi-Do, Korea (R.)
 
 - Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R076/1992-DE1-1995.02 Rev. 4 Non-automatic electromechanical weighing instrument - Type: BC BC 100, KA BC 100, MB BC 100, BA BC 200, BD BC 200, MA BC 200 and MD BC 200 Sartorius Industrial Scales GmbH & Co. KG, Leinetal 2, DE-37120 Bovenden, Germany R076/1992-DE1-1998.04 Rev. 4 Non-automatic electromechanical weighing instrument - Type BD BH 110, DS BH 310, DT BH 210, DT BH 310 Sartorius Lab Instruments GmbH & Co. KG, Weender Landstr. 94-108, DE-37075 Gottingen, Germany R076/1992-DE1-2000.09 Rev. 8 Non-automatic electromechanical weighing instrument - Type: iso-TEST:
@@ -146,8 +138,6 @@ Bizerba GmbH & Co. KG, Wilhelm-Kraut-Strasse 65, DE-72336 Balingen, Germany R076
 CWB7/CWBR7/CWB22/CWBR22/CPB9 Changzhou Newton Force Weighing System Co., Ltd., Wujin Minghuang Southern Industrial Area, Changzhou, Jiangsu, P.R. China R076/2006-DK3-2013.03 Non-automatic weighing instrument - Type:
 
 CWT7/CWT22/CPT10/CPT20 Changzhou Newton Force Weighing System Co., Ltd., Wujin Minghuang Southern Industrial Area, Changzhou, Jiangsu, P.R. China
-
-37
 
 - Issuing Authority / Autorité de délivrance State General Administration for Quality Supervision and Inspection and Quarantine (AQSIQ), China R076/2006-CN1-2013.04 (MAA) Price Computing Scale - Type: ACS-6-JJ(F902), ACS-15- JJ(F902), ACS-30-JJ(F902) Jiangsu Honsta Electric Manufacturing Co., Ltd, Xihu Road 118, Wujin Hi-tech Industry Zone, Changzhou, 213161 Jiangsu, P.R. China R076/2006-CN1-2013.05 Weighing Indicator - Type: XK3190-A12, XK3190-A12E Shanghai Yaohua Weighing System Co., Ltd, No. 4059, Shangnan Road, Pudong District, CN-200124 Shanghai, P.R. China
 

@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-# Conformity to Type: A new OIML Technical Subcommittee on CTT
-
 **Willem Kool Meeting Report: OIML TC 8/SC 5 and the**
 
 26 Generally, measuring instruments under legal control are subjected to conformity assessment before they may be legally used. Traditionally, such conformity assessment is in two stages: type approval and verification.

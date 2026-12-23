@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
-# COOMET: 15 years of collaboration
-
 **Nikolai Zhagora**
 
 History of Euro-Asian cooperation between national metrological institutions Foundation of COOMET COOMET was established just before the discharge of the Council for Mutual Economic Assistance (CMEA).

@@ -221,8 +221,6 @@ source_pdf: oiml_bulletin_jan_2019.pdf
 series_continuation: false
 ---
 
-# OIML meetings, New Members, Committee Drafts received by the BIML
-
 36
 
 - OIML meetings February 2019 OIML TC 17/SC 7/p 3 Revision of R 126 13–15 February 2019 LNE, Paris October 2019 54th CIML Meeting and Associated Events 21–25 October 2019 Bratislava, Slovak Republic

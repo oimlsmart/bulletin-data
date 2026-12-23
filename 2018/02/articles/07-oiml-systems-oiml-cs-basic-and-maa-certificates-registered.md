@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_april_2018_part1.pdf
 series_continuation: false
 ---
 
-# OIML Systems: OIML-CS, Basic and MAA Certificates registered by the BIML, 2017.12–2018.02
-
 20 This standard deviation comprises the errors of the measurement standard, the errors of the measuring System, the nonlinearity of the tank deformation due to the liquid pressure, other nonlinear characteristics, etc. The uncertainty evaluations of the System parameters are calculated by the equations:
 
 (18) where Qjj are the diagonal terms of the matrix inverted to the matrix of the normal equations from (13).

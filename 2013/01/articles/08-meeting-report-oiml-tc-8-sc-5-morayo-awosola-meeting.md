@@ -94,8 +94,6 @@ source_pdf: oiml_bulletin_jan_2013.pdf
 series_continuation: false
 ---
 
-# Meeting Report: OIML TC 8/SC 5 - Morayo Awosola Meeting Report: OIML TC 6 - Willem Kool Meeting Report: OIML TC 18/SC 1
-
 **Ian Dunmill Meeting Report: OIML TC 8/SC 3 - Ralph Richter**
 
 Participating countries/organisations:

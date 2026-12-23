@@ -39,8 +39,6 @@ source_pdf: oiml_bulletin_april_2015.pdf
 series_continuation: false
 ---
 
-# Metrological confirmation of volume measuring systems installed at PETROBRAS' fuel road tanker loading terminals
-
 **Crhistian Raffaelo Baldo and Erico Vieira Porto**
 
 ## Introduction
@@ -64,8 +62,6 @@ Volume meter verification using a proving tank comprises comparing the volume de
 Where:
 
 VVM Volume indicated by the meter at t0SCM °C VSCM Volume of the standard capacity measure at t0SCM °C t0SCM Reference temperature of the standard capacity measure (20 °C) tSCM Temperature of the standard capacity measure shell, in °C t1.VM Temperature of the liquid in the volume meter, in °C t1.SCM Temperature of the liquid in the standard capacity measure, in °C gSCM Coefficient of cubical thermal expansion of the standard capacity measure material, in °C-1 c1.VM Correction factor for the effect of pressure on the liquid bL Coefficient of cubical thermal expansion of the liquid, in °C-1 dVres Resolution of the standard capacity measure, in dm3 dVrep Volume meter repeatability, in dm3 dVadd Additional uncertainty factors, in dm3 VOLUME Metrological confirmation of volume measuring systems installed at PETROBRAS’ fuel road tanker loading terminals CRHISTIAN RAFFAELO BALDO and ÉRICO VIEIRA PORTO 17
-
-18
 
 ### 1.2 Volume meter verification using a compact
 
@@ -93,7 +89,7 @@ Typically, volume meter verification involves three repeated readings for partic
 
 verification using a proving tank Table 1 shows the uncertainty budget relative to the volume meter verification against a proving tank. The input values correspond to common conditions observed at fuel-loading terminals. From the uncertainty budget, one can observe a combined standard uncertainty of 3.1 dm3 and an expanded uncertainty of 6.2 dm3 (k = 2) with a relative uncertainty of 0.12 %. Since the volume meter proving is not performed at the reference temperature, the measured volume will be biased by 3.9 dm3. For those situations in which the known correction for systematic temperature effect is not applied, that bias is added to the expanded uncertainty, resulting in a “relative total uncertainty” of 0.20 %.
 
-19 custody transfer from distribution to the filling station. The nominal volume defined by the verified compartment of the road tanker is taken as the conventional volume. That means there is an additional uncertainty contribution related to the lack of fuel delivered if the temperature is above the reference temperature. In Table 4, the effect of an uncorrected fuel volume is illustrated (considering 25 °C). There is a bias of 23.8 dm3 ± 10.6 dm3.
+custody transfer from distribution to the filling station. The nominal volume defined by the verified compartment of the road tanker is taken as the conventional volume. That means there is an additional uncertainty contribution related to the lack of fuel delivered if the temperature is above the reference temperature. In Table 4, the effect of an uncorrected fuel volume is illustrated (considering 25 °C). There is a bias of 23.8 dm3 ± 10.6 dm3.
 
 ## 3 Discussion and concluding remarks
 
@@ -122,8 +118,6 @@ However, the fuel volume is not corrected to the reference temperature when fill
 21 Table 2 Uncertainty budget related to the volume meter proving process using a compact prover
 
 22 Table 3 Uncertainty budget related to the fuel-loading operation using an in-line volume meter
-
-23
 
 ## References
 

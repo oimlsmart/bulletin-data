@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-# COOMET: 9th Committee Meeting (Moscow, 12–13 May 1999)
-
 Introduction to COOMET Established in Warsaw in June 1991, COOMET (from Coopération Métrologique) is an organization made up of the national metrological institutions of a number of Central and Eastern European States, including CIS countries (presently Bulgaria, Belarus, Germany, Kazakhstan, Cuba, Lithuania, Moldavia, Poland, Romania, Russia, Slovakia and Ukraine). It is open to the national metrological institutions of countries of other regions, which may join as Associate Members.
 
 The basis for COOMET was its Members’ declared intention to cooperate in the fields of measurement standards, legal metrology and calibration services. COOMET offers a forum for discussing cooperative projects in these fields.

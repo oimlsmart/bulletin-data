@@ -13,10 +13,6 @@ source_pdf: 1971-bulletin-43.pdf
 series_continuation: false
 ---
 
-# RECOMMANDATION INTERNATIONALE N° 6
-
-# PRESCRIPTIONS GÉNÉRALES
-
 pour les COMPTEURS de VOLUME de GAZ
 
 Secrétariats-rapporteurs OIML :

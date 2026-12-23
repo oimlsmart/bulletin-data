@@ -54,7 +54,7 @@ C. — LOIS ET REGLEMENTS SUR LA METROLOGIE.
 
 4. Précision légale des mesures faites par un appareil contrôlé. ESPAGNE.
 
-5. Apposition des marques de vérification sur les mesures et les instruments de mesurage . . . . .
+5. Apposition des marques de vérification sur les mesures et les instruments de mesurage
 
 6. Contrôle par échantillonnage ESPAGNE + ROYAUME. UNI.
 

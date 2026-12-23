@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2018.pdf
 series_continuation: false
 ---
 
-# Announcement: XIV Moscow International Innovation Forum and Exhibition: Accurate measurements ‒ the basis of quality and safety
-
 **S.S. Golubev, A. Yu. Kuzin**
 
 43 I n the age of economic globalization, the development of specialization and cooperation as well the demand for high-technology products requires conformity assessment at all stages of their life cycle, and scientific and technological progress requires assurance of measurement uniformity in an individual country or on an international scale.
@@ -54,7 +52,7 @@ Accurate measurements ‒ the basis of quality and safety 15–17 May, 2018 S.S.
 
 ![](../figures/fig-p044-01.png)
 
-44 held under the motto “Measurements and the Global Energy Challenges” (the mottos for World Metrology Day are traditionally proposed by the OIML and the BIPM and are accompanied by messages from their Directors).
+held under the motto “Measurements and the Global Energy Challenges” (the mottos for World Metrology Day are traditionally proposed by the OIML and the BIPM and are accompanied by messages from their Directors).
 
 A detailed professional business program of the first All-Russian Congress of Metrologists and Instrument Makers (2016) aimed at sharing information with interested groups, enterprises and organizations (forum and exhibition participants) was developed, based on a survey conducted by the Metrology Department of Rosstandart together with the VNIIMS (All-Russian Scientific and Research Institute for Metrological Service).
 

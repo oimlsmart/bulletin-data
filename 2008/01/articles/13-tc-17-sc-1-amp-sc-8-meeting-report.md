@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-# TC 17/SC 1 &amp; SC 8 meeting report
-
 **Régine Gaucher**
 
 OIML TC 17/SC 1, which is responsible for the revision of OIML R 59 Moisture meters for cereal grains and oilseeds, held a two-day meeting on 24 and 25 September 2007.

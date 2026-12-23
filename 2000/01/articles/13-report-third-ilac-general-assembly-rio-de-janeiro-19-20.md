@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# REPORT Third ILAC General Assembly, Rio de Janeiro (19–20 October 1999)
-
 I LAC, the international cooperation between various laboratory accreditation schemes operated throughout the world, was founded over twenty years ago and formalized as a cooperation when 44 national bodies signed the MoU in 1996 in Amsterdam.
 
 In her report to the General Assembly, Mrs. Collins (Chair) gave a summary of activities since the previous GA and focused on key issues such as the permanent secretariat, closer liaison with IAF, facilitation of a global MRA of accreditation body competence and the admission of new Members.

@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-# Report: Meeting of OIML TC 8/SC 1 Static volume and mass measurement
-
 37 A meeting of OIML TC 8/SC 1 Static volume and mass measurement was hosted by Endress+Hauser on 2–4 December 2015 in Schopfheim, Germany. Eighteen delegates from China, Czech Republic, Germany, Netherlands, Slovenia, Sweden and the USA partici - pated in the meeting, and proxies were received from Australia, Austria, France and South Africa. Also attending were a delegate from CECOD and Mr. Luis Mussio from the BIML.
 
 The conveners and the participants wish to thank Endress+Hauser for their outstanding hospitality and for providing a factory tour of their facility in Maulburg, Germany.

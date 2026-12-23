@@ -28,10 +28,6 @@ source_pdf: oiml_bulletin_october_2000.pdf
 series_continuation: false
 ---
 
-# Certificate System: Certificates registered by the BIML 2000.05.01–2000.07.31
-
-34
-
 - Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R61/1996 - NL - 00.01 Type MP ... (Class X(1)) Atoma GmbH, Traunreuter Straße 2-4, D-84478 Waldkraiburg, Germany This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
@@ -64,8 +60,6 @@ Certificates registered 2000.05–2000.07 For up to date information: www.oiml.o
 
 ![](../figures/fig-p034-01.png)
 
-35
-
 - Issuing Authority / Autorité de délivrance Sous-direction de la Métrologie, France R51/1996-FR1-00.01 Modèle BINWEIGH BL 01 (Class Y(a)) Société PME FRANCE, Z.A. du Champ du Caillou, 10, rue de Gally, 78450 Chavenay, France
 
 - Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R51/1996-GB1-00.01 APEX ACW... (Class X(1)) Ward Bekker Systems Ltd, Combi House, Spring Lane Industrial Estate, Malvern, Worcestershire WR14 1AJ, United Kingdom
@@ -78,8 +72,6 @@ Certificates registered 2000.05–2000.07 For up to date information: www.oiml.o
 
 - Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R60/1991-GB1-00.03 Telemecanique model SM2PZ.... (Class C3) Schneider Electrics S.A., 33 bis, avenue de Chatou, F-92002 Nanterre Cedex, France R60/1991-GB1-00.04 Model TB5 (Class C3) Raute Precision Oy, Mestarinkatu 10, 15800 Lahti, Finland R60/1991-GB1-00.05 Model TB5 (Class C3) Raute Precision Oy, Mestarinkatu 10, 15800 Lahti, Finland R60/1991-GB1-00.06 Telemecanique model SM2PZ.... (Class C3) Schneider Electrics S.A., 33 bis, avenue de Chatou, F-92002 Nanterre Cedex, France INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic catchweighing instruments Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique R 51 (1996) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Load cells Cellules de pesée R 60 (1991), Annex A (1993)
 
-36
-
 - Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/1991-NL1-98.21 Rev. 1 Type SCL ... (Class C) Precia-Molen, Teteringsedijk 53, 4817 MA Breda, The Netherlands
 
 - Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-00.07 Type 3540 (Class C) Tedea Huntleigh Europe Ltd., 37 Portmanmoor Road, Cardiff CF24 5HE, United Kingdom R60/2000-NL1-00.08 Type CMI (Class C) Société Precia Molen, BP 106, F-07001 Privas cedex, France R60/2000-NL1-00.09 PW6K. ../.. K (Class C) Hottinger Baldwin Messtechnic Wägetechnik GmbH, Im Tiefen See 45, D-64293 Darmstadt, Germany
@@ -89,8 +81,6 @@ Certificates registered 2000.05–2000.07 For up to date information: www.oiml.o
 - Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R61/1996-NL1-00.03 Type BOS-**-** (Class X(1)) Precia-Molen, Teteringsedijk 53, 4817 MA Breda, The Netherlands R61/1996-NL1-00.04 Type ADW-*XX****/***/*** (Class Ref(1)) Yamato Scale GmbH, Hanns-Martin-Schleyer Straße 13, D-47877 Willich, Germany
 
 - Issuing Authority / Autorité de délivrance Swedish National Testing and Research Institute AB, Sweden R61/1996-SE-99.01 Type BF-PA-PP 100-1500 W (Class Ref(0,5)) Korsnäs Strömsnäs AB, SE-287 81 Strömsnäsbruk, Sweden R61/1996-SE-99.02 Type BF-PA-PP 100-1500 S (Class Ref(0,5)) Korsnäs Strömsnäs AB, SE-287 81 Strömsnäsbruk, Sweden INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic gravimetric filling instruments Doseuses pondérales à fonctionnement automatique R 61 (1996)
-
-37
 
 - Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R76/1992-DE-98.04 Rev. 2 Nonautomatic electromechanical weighing instrument, types: BD BH 110 (Class I), DT BH 210 (Class II) and DS BH 310, DT BH 310 (Class III) Sartorius A.G., Postfach 32 43, D-37070 Göttingen, Germany R76/1992-DE-00.01 Types 320 XB and 320 XT (Classes I and II) Precisa Instruments A.G., Moosmattstraße 32, CH 8953 Dietikon, Switzerland
 

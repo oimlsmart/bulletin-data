@@ -31,8 +31,6 @@ source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---
 
-# Report on the COOMET Seminar on the Status Quo of Legal Metrology in COOMET Member Countries
-
 **Peter Ulbig**
 
 31 I n conjunction with the annual meeting of COOMET TC 2 Legal Metrology, a seminar on the status quo of legal metrology in COOMET member countries was held from 27 to 28 September 2016 in Tashkent, Uzbekistan. It was supported by Uzstandard.

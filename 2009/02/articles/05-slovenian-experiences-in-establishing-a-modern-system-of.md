@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-# Slovenian experiences in establishing a modern system of legal metrology - Natasa Mejak Vukovic and Dr. Igor Kovse
-
 ## 1 Introduction
 
 This paper addresses one of the most important elements of legal metrology in Slovenia, namely the system and experiences in the area of verifications. Before June 1991, when Slovenia gained its independence, the metrology system was established and directed from the former federal level. The scope of legal metrology was very broad, containing more than 300 regulations for practically all measuring instruments which were subject to mandatory type approval and verification. The system was highly over-regulated, which was common practice in the region in that period. The procedures for all type approvals, initial and subsequent verifications and in-service metrological inspection were centralized and performed by the Federal Institute for Measures and Precious Metals, which had its verification offices dispersed around the country.

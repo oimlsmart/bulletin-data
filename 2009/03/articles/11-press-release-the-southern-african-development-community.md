@@ -66,8 +66,6 @@ source_pdf: oiml_bulletin_jul_2009.pdf
 series_continuation: false
 ---
 
-# Press Release: The Southern African Development Community Accreditation Service (SADCAS) OIML Certificate System: Certificates registered
-
 **the BIML, 2009.03-2009.05 List of OIML Issuing Authorities**
 
 The Southern African Development Community Accreditation Service (SADCAS) was launched on 23 April 2009 at the Grand Palm Hotel, Gaborone, Botswana. The occasion was graced by dignitaries from the SADC member states, diplomats from various countries and the SADC Executive Secretary Dr. Tomaz Augusto Salomao. The Botswana Minister of Trade and Industry Honourable Daniel Neo Moroka was the guest of honor.

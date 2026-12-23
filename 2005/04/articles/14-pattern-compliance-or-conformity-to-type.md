@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---
 
-# Pattern compliance - or conformity to type
-
 For many years, testing authorities around the world have believed that instruments submitted for type approval are carefully selected and tested instruments - often referred to as “gold plated instruments”. However, there is little evidence to support this perception, despite the fact that it was unlikely that a manufacturer would submit for type testing an instrument in which he did not have a certain degree of confidence that it would perform satisfactorily. Many testing authorities required manufacturers to provide test results in support of their application, again ensuring that the instrument submitted would be a good quality one.
 
 In the late 1980’s the then National Standards Commission of Australia (NSC) (now the National Measurement Institute) was requested to carry out testing on some approved load cells that were to be used in weighbridge upgrades in one of the small countries in the South Pacific Region. Sixteen load cells from different manufacturers (all approved in Australia and in various other countries) were tested and only one met the performance requirements necessary for the number of scale intervals that their approvals allowed. Some performed at less than 20 % of the required standard for their existing approval.

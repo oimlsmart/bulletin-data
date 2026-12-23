@@ -146,8 +146,6 @@ source_pdf: oiml_bulletin_oct_2013.pdf
 series_continuation: false
 ---
 
-# Comparison on the verification of fuel dispensers
-
 **E. Batista, A. Almeida, N. Almeida**
 
 ## Abstract
@@ -188,7 +186,7 @@ The experimental procedure was included in the protocol sent to the participants
 
 FUEL DISPENSERS Comparison on the verification of fuel dispensers E. BATISTA, A. ALMEIDA, N. ALMEIDA, C. REIS AND E. FILIPE Instituto Português da Qualidade (IPQ) Caparica, Portugal 19
 
-20 For the sake of confidentiality, the names of the participant entities are not presented and are replaced by codes, for example PE1.
+For the sake of confidentiality, the names of the participant entities are not presented and are replaced by codes, for example PE1.
 
 The characteristics of the volume standards used by each participant are presented in Figures 3 and 4 and in Table 2.
 
@@ -211,8 +209,6 @@ Figure 1 Fuel dispenser used in the comparison Figure 2 Measurements performed o
 ![](../figures/fig-p021-03.png)
 
 ![](../figures/fig-p021-04.png)
-
-21
 
 ### 3.2 Reference value determination
 
@@ -290,7 +286,7 @@ Table 2 Characteristics of the volume standards used by the different participan
 
 ![](../figures/fig-p023-08.png)
 
-23 For 20 L, it is not possible to make the same conclusion regarding the largest uncertainty component contribution. The value of the combined uncertainty is different between the participants. The reference laboratory and one of the participants used a volume standard with a better scale resolution and consequently better uncertainty – it was a carbon fiber volume standard.
+For 20 L, it is not possible to make the same conclusion regarding the largest uncertainty component contribution. The value of the combined uncertainty is different between the participants. The reference laboratory and one of the participants used a volume standard with a better scale resolution and consequently better uncertainty – it was a carbon fiber volume standard.
 
 ## 6 Comparison of results at different
 
@@ -319,8 +315,6 @@ For 5 L, the largest source of uncertainty is the resolution of the fuel dispens
 ![](../figures/fig-p024-01.png)
 
 ![](../figures/fig-p024-02.png)
-
-24
 
 ## 8 References
 

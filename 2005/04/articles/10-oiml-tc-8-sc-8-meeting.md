@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---
 
-# OIML TC 8/SC 8 Meeting
-
 The TC 8/SC 8 Working Group for the combined revision of the International Recommendations on Gas meters (OIML R 6, R 31 and R 32) held a one and a half day meeting on 2 and 3 June 2005 in Delft, The Netherlands. Thirty-two delegates from twelve countries (11 P-Members and 1 O-Member) and two liaisons attended the meeting, which took place in NMi’s new office in Delft.
 
 The draft of the Recommendation on Gas meters is intended to replace the existing R 6, R 31 and R 32 and this First Committee Draft aims to modernize the existing Recommendations with respect to technology and metrology, taking into account the increasing pace of technological developments and the liberalization of the gas markets in the different parts of the world.

@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2015.pdf
 series_continuation: false
 ---
 
-# Ideas, guidelines, and aspects on the series “The History of Weights and Scales”
-
 **Wolfgang Euler**
 
 The series of articles “The History of Weights and Scales” published in the OIML Bulletin is characterized by two specific aspects.

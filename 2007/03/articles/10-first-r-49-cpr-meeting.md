@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_jul_2007.pdf
 series_continuation: false
 ---
 
-# First R 49 CPR Meeting
-
 The R 49 CPR held its first meeting on 24-25 May 2007 in Brøndby, Denmark at the FORCE Technology premises.
 
 Eight countries applied for participation in the R 49 Declaration of Mutual Confidence (DoMC), among which three applied to participate as Issuing Participants. Four of the eight CPR representatives who were appointed attended the meeting, thus the quorum was reached (as defined in the Amendment - approved in October 2006 - to OIML B 10-1 Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations).

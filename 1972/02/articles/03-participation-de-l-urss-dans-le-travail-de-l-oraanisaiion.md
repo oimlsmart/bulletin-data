@@ -13,8 +13,6 @@ source_pdf: 1972-bulletin-47.pdf
 series_continuation: false
 ---
 
-# PARTICIPATION de l'URSS dans le TRAVAIL
-
 de l'ORGANISATION INTERNATIONALE
 
 de MÉTROLOGIE LÉGALE

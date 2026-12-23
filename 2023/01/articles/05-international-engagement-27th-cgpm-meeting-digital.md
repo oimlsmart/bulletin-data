@@ -24,8 +24,8 @@ figures:
   - 100.0
   - 918.0
   - 279.0
-  width_px: 318
-  height_px: 150
+  width_px: 2252
+  height_px: 1485
 - file: figures/fig-p017-02.png
   page: 17
   bbox:
@@ -33,8 +33,8 @@ figures:
   - 675.0
   - 474.0
   - 884.0
-  width_px: 250
-  height_px: 175
+  width_px: 437
+  height_px: 425
 - file: figures/fig-p018-01.png
   page: 18
   bbox:
@@ -42,8 +42,8 @@ figures:
   - 100.0
   - 322.0
   - 517.0
-  width_px: 200
-  height_px: 348
+  width_px: 1428
+  height_px: 3504
 - file: figures/fig-p018-02.png
   page: 18
   bbox:
@@ -51,8 +51,8 @@ figures:
   - 100.0
   - 948.0
   - 413.0
-  width_px: 459
-  height_px: 261
+  width_px: 577
+  height_px: 462
 - file: figures/fig-p018-03.png
   page: 18
   bbox:
@@ -60,8 +60,8 @@ figures:
   - 569.0
   - 948.0
   - 881.0
-  width_px: 659
-  height_px: 260
+  width_px: 1312
+  height_px: 735
 - file: figures/fig-p019-01.png
   page: 19
   bbox:
@@ -69,13 +69,11 @@ figures:
   - 100.0
   - 860.0
   - 289.0
-  width_px: 224
-  height_px: 158
+  width_px: 2481
+  height_px: 2454
 source_pdf: oiml_bulletin_jan_2023.pdf
 series_continuation: false
 ---
-
-# 27th CGPM Meeting
 
 **15–18 November 2022**
 **Versailles, France**

@@ -109,8 +109,6 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-# A way to stimulate public awareness
-
 **Rifan Ardianto**
 
 ## Introduction

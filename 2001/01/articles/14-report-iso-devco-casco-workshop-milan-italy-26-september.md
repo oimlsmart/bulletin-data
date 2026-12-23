@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# REPORT ISO DEVCO/CASCO *, workshop Milan, Italy, 26 September 2000
-
 **IAN DUNMILL**
 
 In opening this workshop on the theme Facilitating recognition of conformity assessment activities in the 21st century, Fabio Tobón (Executive Director, ICONTEC, Colombia) said that the issues of accreditation, certification, testing, inspection and calibration, all covered by the term “conformity assessment activities”, were becoming increasingly urgent in a world where trade was of primary importance for world peace and prosperity.

@@ -48,8 +48,6 @@ source_pdf: oiml_bulletin_july_2022.pdf
 series_continuation: false
 ---
 
-# Deep integration of metrology into environment monitoring for reducing pollution and carbon emissions in China
-
 **Zhe Bi**
 
 ## 1 Abstract
@@ -72,7 +70,7 @@ In China, the metrological technical regulations in environmental monitoring hav
 
 Besides, the scope of metrology has extended to measurement data management, not merely the calibration standard management role that it had in the past. The function and tasks of legal metrology have expanded from domestic environmental monitoring data comparability to international mutual recognition. To support the transformation of legal metrology, the NIM and the CNEMC worked together on scientific metrology research and legal technical regulations, both of which will provide scientific evidence and counseling for reducing pollution and carbon emissions in China. ENVIRONMENT Deep integration of metrology into environment monitoring for reducing pollution and carbon emissions in China ZHE BI, XIAO XU, HONGHONG WANG NIM, P.R. China 25
 
-26 deployed both manually and automatically. The demands of environmental metrology turned to the reference materials with the quantities conforming to environmental quality standards, as well as verification and calibration for samplers and monitors.
+deployed both manually and automatically. The demands of environmental metrology turned to the reference materials with the quantities conforming to environmental quality standards, as well as verification and calibration for samplers and monitors.
 
 As a response, new reference materials were developed and verification regulations were established or modified. Research into the primary certified reference materials of SO2, NO and NO2 for chromatography or spectroscopy, and modifications of “Verification Regulation of Gas Chromatographs”, “Verification Regulation of Liquid Chromatographs”, and “Verification Regulation of Ion Chromatographs”
 
@@ -130,7 +128,7 @@ Figure 1: Ozone measurement standard and traceability system
 
 ![](../figures/fig-p028-01.png)
 
-28 real environmental samples are low concentration and high humidity. The measurement errors caused by the dilution of gas standards and the drying of environmental samples were seldom evaluated in the past. Therefore, it is necessary to evaluate the impacts of the above factors from the perspective of measurement.
+real environmental samples are low concentration and high humidity. The measurement errors caused by the dilution of gas standards and the drying of environmental samples were seldom evaluated in the past. Therefore, it is necessary to evaluate the impacts of the above factors from the perspective of measurement.
 
 NIM has developed ozone precursors gas standards (57 components of mixture), and took part in the Asia Pacific Metrology Programme (APMP) comparison of APMP.S14 to verify the preparation capacity of such substances. On this basis, NIM and CNEMC have jointly developed a standard gas humidification and dilution system, which can dynamically generate standard gas with specific concentrations and simulate atmospheric humidity. The system can further achieve a 2000:1 dilution ratio in one step, with humidity simulation ranging from 0 % R.H. to 80 % R.H. See Figure 3.
 
@@ -149,8 +147,6 @@ Figure 3: Dynamic dilution and humidifying system CNEMC NIM
 ![](../figures/fig-p029-01.png)
 
 ![](../figures/fig-p029-02.png)
-
-29
 
 ## 5 Conclusion
 

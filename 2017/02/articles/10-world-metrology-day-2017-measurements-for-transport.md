@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---
 
-# World Metrology Day 2017: Measurements for transport
-
 32 World Metrology Day 2017:
 
 Measurements for transport May 20 is World Metrology Day, commemorating the anniversary of the signing of the Metre Convention in 1875. This treaty provides the basis for a coherent measurement system worldwide that underpins scientific discovery and innovation, industrial manufacturing and international trade, as well as the improvement of the quality of life and the protection of the global environment.

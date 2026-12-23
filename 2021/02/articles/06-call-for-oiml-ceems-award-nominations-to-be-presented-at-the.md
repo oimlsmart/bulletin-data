@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_april_2021.pdf
 series_continuation: false
 ---
 
-# Call for OIML CEEMS Award nominations to be presented at the 56th CIML Meeting
-
 55 Countries and Economies with Emerging Metrology Systems (CEEMS) 2 0 2 1 O I M L C E E M S AWA R D Background Many countries and economies with emerging metrology systems suffer from a lack of resources for the operation of a sound legal metrology system. Although these resources cannot be provided by the OIML, the Organisation supports initiatives for the development of legal metrology. To highlight the importance of metrology activities in CEEMS, and to provide an incentive for their improvement, in 2009 the OIML established an Award for “Excellent achievements in legal metrology in Developing Countries”. Following the establishment of the Advisory Group on matters of Countries and Economies with Emerging Metrology Systems (CEEMS), and an increased focus on OIML activities in this area, it was decided to rename the Award the “OIML CEEMS Award” from 2018. The OIML CEEMS Award is intended to raise the awareness of, and create a more favourable environment for legal metrology and to promote the work of the OIML. The Award intends: “to acknowledge and honour new and outstanding activities achieved by individuals, national services or regional legal metrology organisations contributing significantly to legal metrology objectives on national or regional levels.”
 
 Selection criteria and procedure The criteria which will be used to assess the candidates’ contribution or achievement will include:

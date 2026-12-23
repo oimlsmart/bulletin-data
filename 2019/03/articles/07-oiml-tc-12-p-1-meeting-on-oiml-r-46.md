@@ -38,11 +38,9 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-# OIML TC 12/p 1 meeting on OIML R 46
-
 **Phillip Mitchell**
 
-23 The Project Group for OIML TC 12/p 1, Revision of OIML R 46 Electricity meters, met from 22 to 24 May 2019. The meeting was chaired by the Project Group convener, Dr Phillip Mitchell, National Measurement Institute, Australia.
+The Project Group for OIML TC 12/p 1, Revision of OIML R 46 Electricity meters, met from 22 to 24 May 2019. The meeting was chaired by the Project Group convener, Dr Phillip Mitchell, National Measurement Institute, Australia.
 
 The meeting was hosted by the Finnish Safety and Chemicals Agency, Tukes, in Helsinki, and included a site visit and laboratory tour of VTT Mikes, the National Metrology Institute of Finland.
 

@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# Meeting of representatives, of RLMOs, 14 October 2000
-
 **SETON BENNETT, Chief Executive**
 
 The growth of regionalisation and the growing importance of regional economic groupings are increasingly influencing the development of legal metrology. Most, if not all, OIML members are also participants in regional legal metrology organisations (RLMOs), which are proving to be effective organisations for the discussion and resolution of regional issues. The nine or ten existing RLMOs have different agendas, reflecting the political, commercial, and technical priorities in their respective regions. These regional issues (some common - some specific) are also of interest to the rest of the OIML.

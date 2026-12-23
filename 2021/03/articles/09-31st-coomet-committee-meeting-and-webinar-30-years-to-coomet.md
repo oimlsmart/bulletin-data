@@ -83,8 +83,6 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-# 31st COOMET Committee meeting and Webinar “30 years to COOMET”
-
 **Valery Hurevich and Nadezhda Liakhova**
 
 60 2021 is the year of the 30th anniversary of COOMET’s establishment because on 12 June 1991 the COOMET Memorandum of Understanding was signed in Warsaw, Poland.
@@ -123,7 +121,7 @@ VALERY HUREVICH, COOMET President NADEZHDA LIAKHOVA, Head of COOMET Secretariat
 
 ![](../figures/fig-p061-01.png)
 
-61 peer reviews of QMS of COOMET NMIs/DIs was approved (new auditor: Viktoriya Skachyok, BelGIM, Belarus).
+peer reviews of QMS of COOMET NMIs/DIs was approved (new auditor: Viktoriya Skachyok, BelGIM, Belarus).
 
 For their considerable personal contribution to the work and activities of COOMET, the Distinguished Title “Honorary Metrologist of COOMET” was given to the following experts of the organizations of COOMET member countries: Azer Gurbanov (Azerbaijan); Petr Krivonos (Belarus); Teodor Birsa (Moldova); Nikolay Moiseev (Russia).
 
@@ -199,7 +197,7 @@ Update of information about the legal metrology systems in COOMET member countri
 
 Preparation of a COOMET Plan for translation of OIML publications into Russian (a draft plan is an integral part of the Work Program of TC2 for 2021–2023) – currently work on translation of the following publications has started: OIML D 1:2020, ILAC-G24/OIML D 10:2007, OIML D 11:2013, OIML D 30:2020, OIML D 31:2019, OIML D 32:2018, OIML D 33:2019, OIML R 75-3:2006, OIML R 125:1998, OIML R 137-1/2:2012 with Amendment to OIML R 137-1/2 (2014), OIML R 137-3:2014, OIML G 14:2011. The translation of OIML publications should be the highest priority for TC2, since translations prepared by COOMET can further be used for the development of COOMET Recommendations
 
-63 which will be posted on the official COOMET YouTube channel.
+which will be posted on the official COOMET YouTube channel.
 
 Representatives of national metrology organizations, which are COOMET members, presented information about the state of metrological activities in their countries.
 

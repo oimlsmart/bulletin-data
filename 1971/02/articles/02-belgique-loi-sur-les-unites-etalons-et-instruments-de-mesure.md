@@ -12,8 +12,6 @@ source_pdf: 1971-bulletin-43.pdf
 series_continuation: false
 ---
 
-# SUR LES UNITÉS, ÉTALONS et INSTRUMENTS de MESURE
-
 (Moniteur Belge du 2 septembre 1970)
 
 BAUDOUIN, Roi des Belges,

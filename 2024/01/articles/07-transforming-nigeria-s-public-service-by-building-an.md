@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2024_p1a.pdf
 series_continuation: false
 ---
 
-# Transforming Nigeria’s public service by building an efficient and effective national quality infrastructure: Focus on the regulatory enforcement environment
-
 **Salim Muktar Mohammed**
 
 6 c h i a n g ma i including the MC meeting held at METAS, Switzerland in March 2023. He welcomed India as the newest OIML Issuing Authority to join the OIML-CS, and he spoke about plans for the growth and future development of the OIML-CS. Mr Panesar’s term as MC Chairperson and Mr Bill Loizides’ term as MC Deputy Chairperson both come to an end on 31 December 2023. Mr Marc Schmidt was appointed as the new MC Deputy Chairperson and he will take on the role of Acting MC Chairperson for a 12-month period from 1 January 2024. A new MC Chairperson will be appointed at the 59th CIML Meeting in 2024. OIML R 111:2004 Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3 and M3 has been added to the scope of the OIML-CS.

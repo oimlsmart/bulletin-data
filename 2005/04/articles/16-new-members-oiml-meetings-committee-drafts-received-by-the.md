@@ -141,8 +141,6 @@ source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---
 
-# New Members; OIML Meetings; Committee Drafts received by the BIML
-
 K OIML Meetings Last Quarter of 2005 (Measurement Canada, Ottawa, Canada - Date to be confirmed) TC 12 Instruments for measuring electrical quantities Revision of R 46 9–10 March 2006 - BEV, Vienna, Austria (to be confirmed) TC 8/SC 1 Static volume measurement Drafts of revisions of R 71, R 80 and R 81 Note: Possible alternative dates are 11–12 May 2006 in Vienna The OIML is pleased to welcome the following new K CIML Members K Spain:
 
 Mr. Fernando Ferrer Margalef K Turkey:

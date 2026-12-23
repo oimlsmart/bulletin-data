@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-# New CIML Members, Calendar of OIML meetings, Committee Drafts received
-
 OIML Meetings 5–8 May 2009, Douai, France TC/SC Secretariat Training - Second Session 11–15 May 2009, Ottawa, Canada OIML TC 8/SC 5 - ISO TC 30/SC 7 2–5 June 2009, Veliki Brijun Island, Croatia OIML Seminar on smart meters 17, 18 and 19 June 2009, METAS, Switzerland Combined R 49/R 60/R 76 CPR Meeting The OIML is pleased to welcome the following new CIML Members Republic of Kenya:
 
 Mr. Salesio Paul Njiru Republic of Korea:

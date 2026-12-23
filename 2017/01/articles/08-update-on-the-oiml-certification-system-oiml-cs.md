@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-# Update on the OIML Certification System (OIML-CS)
-
 **Paul Dixon**
 
 24

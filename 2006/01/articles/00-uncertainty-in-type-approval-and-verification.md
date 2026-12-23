@@ -132,8 +132,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-# Uncertainty in type approval and verification
-
 **H. Morinaka**  
 National Metrology Institute of Japan / AIST
 

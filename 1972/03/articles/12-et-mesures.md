@@ -15,7 +15,7 @@ series_continuation: false
 
 4. Précision légale des mesures faites par un appareil contrôle. ESPAGNE.
 
-5. Apposition des marques de vérification sur les mesures et les instruments de mesurage . . . . .
+5. Apposition des marques de vérification sur les mesures et les instruments de mesurage
 
 6. Contrôle par échantillonnage . ESPAGNE + ROYAUME. UNI.
 
@@ -33,7 +33,7 @@ D. — MESURES DES LONGUEURS.
 
 ## F1. — MESURES DES VOLUMES DES LIQUIDES.
 
-1. Mesures de volumes de laboratoire . . . . .
+1. Mesures de volumes de laboratoire
 
 7. Distributeurs et compteurs de liquides autres que l'eau ...
 

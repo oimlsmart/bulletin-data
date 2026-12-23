@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-# Report: OIML Workshop on the participation of SIM countries in the work of the OIML
-
 30
 
 ## Introduction

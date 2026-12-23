@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-# NoBoMet: A European platform for Notified Bodies working in Legal Metrology
-
 **Cock Oosterman and Paul Dixon**
 
 ## Introduction

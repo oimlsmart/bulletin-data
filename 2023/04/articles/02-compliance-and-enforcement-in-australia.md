@@ -52,8 +52,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part1.pdf
 series_continuation: false
 ---
 
-# Compliance and enforcement in Australia
-
 **Kerynne Birch**
 
 ## Abstract

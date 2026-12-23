@@ -141,8 +141,6 @@ source_pdf: oiml_bulletin_jan_2011.pdf
 series_continuation: false
 ---
 
-# New CIML Members, Calendar of OIML meetings, Committee Drafts received
-
 OIML Meeting TC 6 Prepackaged products 11–15 April 2011 (Tokyo, Japan) TC 9/SC 2 Automatic weighing instruments 18–19 April 2011 (NMO, Teddington, United Kingdom) The OIML is pleased to welcome the following new CIML Member Slovenia:
 
 Mr. Samo Kopacˇ www.oiml.org Stay informed www.metrologyinfo.org Joint BIPM-BIML Web Portal Committee Drafts Received by the BIML, 2010.09 – 2010.10 Evaluation of measurement data - Supplement 2 to the "Guide to the E 1 CD JCGM Various expression of uncertainty in measurement" - Extension to any number of output quantities Pressure transmitters with elastic sensing elements E 3 CD TC 10/SC 2 RU Revision R 126: Breath alcohol analyzers E 7 CD TC 17/SC 7 FR OIML R 137 Gas meters E 2 CD TC 8/SC 7 NL

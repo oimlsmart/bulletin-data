@@ -253,8 +253,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-# 36TH CIML MEETING Moscow, 25–27 September 2001
-
 **REPORT BY CHRIS PULHAM**
 
 29 Moscow 2001 The International Committee of Legal Metrology was convened by its President, Mr. Gerard Faber, and met from 25th through 27th September 2001 in the conference room of the Intourist Hotel, Moscow. Opening addresses were given by Mr. Podufalov, on behalf of the Russian Government, Mr. Voronin, Chairman of Gosstandart and Gerard Faber, CIML President. These are printed in full in this Bulletin. Forty-seven CIML Members were present or represented out of fifty-seven and it was established that the statutory quorum of three-quarters was therefore reached. Following the approval of the minutes of the 35th CIML Meeting (Item 1) Mr. Faber reviewed the decisions and resolutions of the Eleventh Conference (Item 2) and commented on the extent to which they were being implemented, or if not yet implemented then which actions the Committee still had to carry out, especially on the occasion of this 36th Meeting. The Committee expressed its satisfaction for the progress that had already been made.

@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-# ISO CASCO, 17th Plenary Meeting, 29–30 November 2001, (Geneva)
-
 In opening the meeting, Dr. Eicher, ISO SecretaryGeneral, recalled that conformity assessment had been an important topic in the 2001 ISO General Assembly. CASCO’s future role would be more influential and would need to be strengthened: one of the challenges was the integrity of conformity assessment operations, since these have a direct impact on the image of ISO. Key points on the agenda which are relevant to current OIML work included the following:
 
 WG 11: Mutual recognition agreements Draft ISO/IEC Guide 68 Arrangements for the recognition and acceptance of conformity assessment results would be circulated early in 2002.

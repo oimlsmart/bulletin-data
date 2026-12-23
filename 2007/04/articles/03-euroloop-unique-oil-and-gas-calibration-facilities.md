@@ -74,8 +74,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-# EUROLOOP: Unique oil and gas calibration facilities
-
 **Wim Volmer**
 
 ## 1 Introduction

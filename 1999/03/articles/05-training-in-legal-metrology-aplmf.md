@@ -109,8 +109,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-# Training in legal metrology (APLMF)
-
 TRAINING A legal metrology training program in the Asia-Pacific Region KERRY MARSTON, Regional Training Coordinator, APLMF
 
 ## Introduction

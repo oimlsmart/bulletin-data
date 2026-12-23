@@ -38,11 +38,9 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-# Ninth International Competition: “The Best Young Metrologist of COOMET 2021”
-
 **Pavel Neyezhmakov and Yuliya Bunyayeva**
 
-64 The Ninth International Competition “The Best Young Metrologist of COOMET” was held online from 21–22 April 2021.
+The Ninth International Competition “The Best Young Metrologist of COOMET” was held online from 21–22 April 2021.
 
 The history of the competition dates back to 2005, and is open to specialists up to and including the age of 35 who work in the field of scientific and applied metrology at NMIs or other metrology institutions of COOMET Member Countries, independently of their academic degree and position.
 
@@ -72,7 +70,7 @@ PROF. PAVEL NEYEZHMAKOV, COOMET Vice-President MRS. YULIYA BUNYAYEVA, National C
 
 ![](../figures/fig-p065-01.png)
 
-65 The evaluation of the papers was carried out according to five criteria, grouped into two categories – innovation of the paper (relevance and scientific novelty of the paper (implementation); practical significance of the paper; practical use and implementation of the results of the paper), as well as the quality of its design and presentation.
+The evaluation of the papers was carried out according to five criteria, grouped into two categories – innovation of the paper (relevance and scientific novelty of the paper (implementation); practical significance of the paper; practical use and implementation of the results of the paper), as well as the quality of its design and presentation.
 
 The winners of the competition are determined by two nominations: in the field of scientific metrology and in the field of applied metrology.
 

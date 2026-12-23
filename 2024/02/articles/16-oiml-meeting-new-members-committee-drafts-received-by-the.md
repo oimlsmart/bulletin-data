@@ -28,10 +28,6 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-# OIML meeting, New Members, Committee Drafts received by the BIML
-
-60
-
 - OIML meetings 3-6 June 2024 - Online OIML TC 9/SC 2/p 10 - Revision of OIML R 51:2006 Automatic catchweighing instruments 9 and 12 September 2024 - Online OIML TC 7/SC 4/p 3 - Revision of R 91:1990 Radar equipment for the measurement of the speed of vehicles 22-24 October 2024 - Online 59th CIML Meeting
 
 - Committee Drafts Received by the BIML, 2024.01 – 2024.05 TC 9/SC 1/p 1: R 76-1, -2, -3, -4, -5 1.1 CD circulated to PG on 2024-04-30 Non-automatic weighing instruments TC 18/SC 2/p 4: New Recommendation 1 CD circulated to PG on 2024-05-28 Contact clinical thermometers The OIML is pleased to welcome the following new

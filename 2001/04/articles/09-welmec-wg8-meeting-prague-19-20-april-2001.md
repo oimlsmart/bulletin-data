@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-# WELMEC WG8 Meeting, Prague, 19–20 April 2001
-
 **GÉRARD LAGAUTERIE**
 
 A Welcome and opening by Mr. Pavel Klenovsky´, CMI Director A Adoption of the Agenda A Report on the last meeting by Messrs. Lagauterie and Freistetter J The outcome of the last meeting on the MID was very useful for Council discussions J A report concerning WG8 activity was distributed to WELMEC Committee members J Mr. Freistetter reiterated the remaining issues to be discussed concerning Annex I: direct sales, and marking.

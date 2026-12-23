@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
-# Legal metrological control over measuring instruments in use: current situation
-
 **Pavel Klenovsky**
 
 ## Abstract

@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_jul_2010.pdf
 series_continuation: false
 ---
 
-# Working across cultures in OIML TCs and SCs
-
 **Morayo Awosola**
 
 ## Introduction

@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-# New CIML Member, Calendar of OIML meetings
-
 OIML Meetings 4-5 February 2009, NWML, United Kingdom (To be confirmed) OIML TC 9/SC 2 “Automatic weighing instruments”
 
 17-20 March 2009, South Africa (Venue to be confirmed) OIML TC 6 “Prepackaged products”

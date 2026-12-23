@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-# Opening speeches, photos, Award
-
 16 st r a s b o u r g 2 0 1 6 Strasbourg 2016 OIML Award for Excellent Achievements in Legal Metrology in Developing Countries The Eighth OIML Award for Excellent Achievements in Legal Metrology in Developing Countries went to the Institute of Trade Standards Administration, Kenya The Guest Speaker was Mme Danièle Giuganti, Director of the Regional Directorate for Enterprise, Competition, Consumer Affairs, Labour and Employment of the Grand Est Region.
 
 Her Welcome Speech is reproduced in full and we also provide a BIML translation of her speech into English.

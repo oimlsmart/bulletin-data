@@ -110,8 +110,6 @@ source_pdf: oiml_bulletin_july_2004.pdf
 series_continuation: false
 ---
 
-# New method and instrument for heat metering and billing
-
 **Paul Darvariu**
 
 This paper contains some results of studies carried out by the author over five years, in the field of heat metering and billing. The method and instrument used for consumption-based heat energy billing are described in some national and international applications for patent.
@@ -272,6 +270,22 @@ apartment no. 3.2 (no HCAs installed) and apartment no. 5.1 (the tenant opted ou
 
 3. The TCL billing method does not intend to dispense
 
+- Periodica Polytechnica Ser. Mech. Eng. Vol. 44 No. 2, pp. 227- 236 (2000) with the “classical” methods, but it seems to be the most appropriate alternative for Romania and other Eastern countries.
+
+4. The TCL billing method and its appropriate instrument can significantly limit or even eliminate heat wastage, poor energetic behavior, the tendency towards opting out of the district heating services, conflicts between residents and authorities, etc.
+
+5. The significant cost of the development of the TCL billing method and instrument can be totally offset by the huge potential of the market, and by substantial energy savings.
+
+## References
+
+[1] Office Féderal de l’Energie - Planification et realisation du décompte individuel des frais de chauffage (DIFC) avec étude exemplaire- Ed. Office Féderal de l’Energie, Berne, October 1992
+
+[2] P. Dârvariu - Contorizarea energiei termice s¸i repartizarea individuala˘ a cheltuielilor pentru înca˘lzire la blocurile de locuint¸e (pa˘rt¸ile 1, 2 s¸i 3) - Metrologie no. 3,4/2000 s¸i 1/2001
+
+[3] HG 1.275/2000 - Hota˘râre privind aprobarea Normelor metodologice pentru punerea în aplicare a prevederilor Legii locuint¸ei nr. 114/1996, republicata˘, cu modifica˘rile s¸i completa˘rile ulterioare- MO no. 690/2000
+
+[4] HG 366/2001 - Hota˘râre privind modificarea Normelor metodologice pentru punerea în aplicare a prevederilor Legii locuint¸ei no. 114/1996, aprobate prin Hota˘rârea Guvernului nr. 1.275/2000 - MO no. 178/2001 The Author welcomes comments to his article and can be contacted as below:
+
 [5] U. Anderes, H. P. Behnd, R. Hotz, H.J. von Eisenhart - Repartiteur de frais de chauffage monté sur radiateurs - Heizung und Luftung/Chauffage et ventilation 3/85
 
 [6] U. Anderes, H. P. Behnd - Le décompte de chauffage en fonction de la consommation dans la pratique Heizung und Luftung/Chauffage et ventilation 6/85
@@ -290,24 +304,5 @@ apartment no. 3.2 (no HCAs installed) and apartment no. 5.1 (the tenant opted ou
 
 [13] Istvan Csoknyai - Methods of Heat Cost Allocation
 
-- Periodica Polytechnica Ser. Mech. Eng. Vol. 44 No. 2, pp. 227- 236 (2000) with the “classical” methods, but it seems to be the most appropriate alternative for Romania and other Eastern countries.
-
-4. The TCL billing method and its appropriate instrument can significantly limit or even eliminate heat wastage, poor energetic behavior, the tendency towards opting out of the district heating services, conflicts between residents and authorities, etc.
-
-5. The significant cost of the development of the TCL billing method and instrument can be totally offset by the huge potential of the market, and by substantial energy savings.
-
-## References
-
-[1] Office Féderal de l’Energie - Planification et realisation du décompte individuel des frais de chauffage (DIFC) avec étude exemplaire- Ed. Office Féderal de l’Energie, Berne, October 1992
-
-[2] P. Dârvariu - Contorizarea energiei termice s¸i repartizarea individuala˘ a cheltuielilor pentru înca˘lzire la blocurile de locuint¸e (pa˘rt¸ile 1, 2 s¸i 3) - Metrologie no. 3,4/2000 s¸i 1/2001
-
-[3] HG 1.275/2000 - Hota˘râre privind aprobarea Normelor metodologice pentru punerea în aplicare a prevederilor Legii locuint¸ei nr. 114/1996, republicata˘, cu modifica˘rile s¸i completa˘rile ulterioare- MO no. 690/2000
-
-[4] HG 366/2001 - Hota˘râre privind modificarea Normelor metodologice pentru punerea în aplicare a prevederilor Legii locuint¸ei no. 114/1996, aprobate prin Hota˘rârea Guvernului nr. 1.275/2000
-
-- MO no. 178/2001 The Author welcomes comments to his article and can be contacted as below:
-
 Paul Darvariu Romanian Bureau of Legal Metrology (BRML) Technical Department Sos. Vitan Barzesti nr. 11 Sector 4 042122 Bucuresti, Romania E-mail: drn@brml.ro darvariu@hotmail.com
-
 ![](../figures/fig-p013-01.png)

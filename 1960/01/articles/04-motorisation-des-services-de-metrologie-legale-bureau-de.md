@@ -44,8 +44,6 @@ Le choix s'est porté sur le type tracteur avec semi-remorque. Les raisons de ce
 
 1° L'équipement complet du bureau de vérification devra non seulement être transporté mais installé à bord du véhicule. Les opérations techniques de vérification exigeant un espace disponible important, il aurait fallu prévoir un grand châssis, du genre omnibus. La mobilité de ces omnibus est limitée par la distance entre essieux ; dans le cas de semi-remorque à trois essieux, les distances sont réduites et la mobilité relative du véhicule se trouvera améliorée. Les charges par essieu peuvent également être diminuées pour une semi-remorque.
 
-34
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 Vue générale du véhicule
@@ -57,8 +55,6 @@ Le remplacement d'une garniture de roue, dans le cas actuel, ne doit pas être c
 3° Le tracteur, partie de l'ensemble automoteur, pour les raisons qui seront exposées plus loin, porte la partie la plus importante des masses utilisées pour la vérification des ponts-bascules. Cette disposition permet, à l'occasion de l'utilisation du véhicule par le personnel pour des opérations techniques de vérification dans la remorque, de procéder
 
 MOTORISATION DES SERVICES DE MÉTROLOGIE LÉGALE
-
-35
 
 en même temps à la vérification des ponts-bascules, bascules décimales de forte portée ou bascules automatiques.
 

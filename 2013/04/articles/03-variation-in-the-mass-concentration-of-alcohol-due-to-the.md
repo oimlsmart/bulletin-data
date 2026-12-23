@@ -137,8 +137,6 @@ source_pdf: oiml_bulletin_oct_2013.pdf
 series_continuation: false
 ---
 
-# Variation in the mass concentration of alcohol due to the temperature of exhaled breath - Mirela-Adelaida Anghel and Prof. Fanel Iacobescu
-
 ## Abstract
 
 Breath alcohol analyzers are widely accepted as legal measuring instruments used for the determination of the mass concentration of alcohol in exhaled breath. Nowadays, the Road Traffic Department of the Romanian Ministry of the Interior uses over 1 000 electronic devices for testing breath alcohol concentration. Alcohol addiction is extremely costly to individuals and to society throughout the world, contributing to the mortality rate and to a host of economic, interpersonal and societal problems. Over one year, statistics have shown that in Romania in roughly 75 % of fatal road accidents a vehicle driven by an alcohol-impaired person was involved.
@@ -189,7 +187,7 @@ The Alcotest 9510 breath analyzer, using dual IR & EC technology [3], manufactur
 
 ![](../figures/fig-p014-04.png)
 
-14 the mass concentration of alcohol, a number of repeated measurement were made at 32 °C, 33 °C, 34 °C, 35 °C and 36 °C. The measurement data are presented in Table 2, for each LNE-CRM value presented in Table 1. 20 repeated measurements were made for each mass concentration of alcohol and for each temperature in the table. The averages of these data, gm, were calculated and are presented in Table 2.
+the mass concentration of alcohol, a number of repeated measurement were made at 32 °C, 33 °C, 34 °C, 35 °C and 36 °C. The measurement data are presented in Table 2, for each LNE-CRM value presented in Table 1. 20 repeated measurements were made for each mass concentration of alcohol and for each temperature in the table. The averages of these data, gm, were calculated and are presented in Table 2.
 
 From the results presented in Table 2, a synthesis of data is presented in Table 3. A temperature variation of 1 °C, for the 6 levels of mass concentration of alcohol in exhaled breath used in the experiments, leads to a variation of between 0.75 % and 6.75 % in the measured mass concentration of alcohol, while a temperature variation of 2 °C leads to a variation of between 0.53 % and 6.29 % in the measured mass concentration of alcohol.
 
@@ -233,7 +231,7 @@ The measurement results show that a 1 °C temperature variation produces an alco
 
 The results were extended for 37 °C using prediction tools. The temperature of a healthy human being is about 37 °C while the exhaled breath temperature varies around 34 °C. That means that a difference of about 3 °C was found between the air temperature from alveoli and the breath exhaled temperature. Taking into consideration that the body’s temperature can, in extreme conditions, be about 40 °C, the experiment was conducted for five different temperatures. Using the measurement results, the calibration curves were drawn for each of these five temperatures and a prediction for 37 °C was calculated. The measurement results are presented in Figures 7–12. The predictions of mass concentrations of alcohol for an exhaled breath temperature of about 37 °C were:
 
-16 temperature, on the concentration of alcohol using the AlcoCal simulator system.
+temperature, on the concentration of alcohol using the AlcoCal simulator system.
 
 For the purpose of this study the following experimental system was designed consisting of:
 
@@ -285,7 +283,17 @@ Special thanks for technical support and collaboration provided by Dräger speci
 
 ![](../figures/fig-p018-06.png)
 
-18
+## References
+
+[1] Anghel, M. 2009 Metrology of mass concentration of alcohol in exhaled breath Printech, ISBN 978-606- 521-282-4
+
+[2] Anghel, M. and Iacobescu, F., 2012 Quality Assurance of Breath Alcohol Measurements IMEKO Conference Busan-Korea
+
+[3] Anghel, M. and Iacobescu, F., 2012 The influence of CO2 in the measurements of mass concentration of alcohol in exhaled breath using a dual IR&EC Technology EPE Conference Iasi Romania 805–809
+
+[4] Anghel, M,. 2012 Statistical inference of breath alcohol concentration measurement EPE Conference Iasi Romania 816-819
+
+[5] Anghel, M. and Iacobescu, F., 2011 Uncertainty budget for mass concentration of exhaled breath alcohol Congress of Metrology, Paris France PROF. FANEL IACOBESCU General Director, Romanian Bureau of Legal Metrology
 
 [6] Pratzler, S., Knopf, D., 2012 Preparation of calibration gas mixtures for the measurement of breath alcohol concentration Journal of Breath Research 09
 
@@ -300,17 +308,5 @@ Special thanks for technical support and collaboration provided by Dräger speci
 [11] OIML R 126:1998 Evidential breath analyzers
 
 [12] Anghel M 2009 Traceability of mass concentration of exhaled breath alcohol measurements and associated uncertainty evaluation in Romania,
-
-## References
-
-[1] Anghel, M. 2009 Metrology of mass concentration of alcohol in exhaled breath Printech, ISBN 978-606- 521-282-4
-
-[2] Anghel, M. and Iacobescu, F., 2012 Quality Assurance of Breath Alcohol Measurements IMEKO Conference Busan-Korea
-
-[3] Anghel, M. and Iacobescu, F., 2012 The influence of CO2 in the measurements of mass concentration of alcohol in exhaled breath using a dual IR&EC Technology EPE Conference Iasi Romania 805–809
-
-[4] Anghel, M,. 2012 Statistical inference of breath alcohol concentration measurement EPE Conference Iasi Romania 816-819
-
-[5] Anghel, M. and Iacobescu, F., 2011 Uncertainty budget for mass concentration of exhaled breath alcohol Congress of Metrology, Paris France PROF. FANEL IACOBESCU General Director, Romanian Bureau of Legal Metrology
 
 ![](../figures/fig-p019-01.png)

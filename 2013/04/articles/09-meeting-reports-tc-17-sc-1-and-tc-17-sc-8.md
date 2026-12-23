@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_oct_2013.pdf
 series_continuation: false
 ---
 
-# Meeting reports: TC 17/SC 1 and TC 17/SC 8
-
 30 Consecutive meetings of TC 17/SC 1 and TC 17/SC 8 were hosted by the National Institute of Standards and Technology (NIST) on 23–25 July 2013 in Gaithersburg. OIML TC 17/SC 1 is responsible for the revision of OIML R 59 Moisture meters for cereal grains and oilseeds and TC 17/SC 8 is responsible for the development of a new OIML Recommendation on protein measuring instruments.
 
 Fourteen delegates from Australia, China, Germany, Japan and the USA attended, in addition to Mr. Luis Mussio, BIML contact for both Project Groups.

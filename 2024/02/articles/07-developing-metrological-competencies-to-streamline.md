@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-# Developing metrological competencies to streamline innovation and promote sustainable development in Cuba
-
 ## Abstract
 
 The Cuban experience in the establishment and implementation of public policies and legal norms on standardization, metrology, quality and accreditation, including the formation and upgrading of potential human competencies in these fields and complement a governance management system built on science and innovation to guarantee decision-making based on data derived from safe, reliable and comparable measurements of various aspects of sustainability and to meet the Sustainable Development Goals, is presented. Keywords: Science, innovation, metrology, sustainable development, sustainability

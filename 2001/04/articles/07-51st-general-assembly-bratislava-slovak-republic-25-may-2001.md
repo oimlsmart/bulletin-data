@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-# 51st General Assembly Bratislava (Slovak Republic) 25 May 2001
-
 **MICHEL TURPAIN**
 
 In line with CECIP’s policy of openness to the world and following the invitation of a Chinese delegation in 2000, this year CECIP’s guest was the President of the United States Scale Manufacturers Association, Mr.

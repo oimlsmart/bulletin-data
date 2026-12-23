@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-# Electricity metering regulation in Australia
-
 **Valerie Villiere**
 
 ## Introduction

@@ -91,9 +91,7 @@ source_pdf: oiml_bulletin_july_2015.pdf
 series_continuation: false
 ---
 
-# OIML Seminar in Chengdu, P.R. China: Metrology in daily life
-
-40 At the 49th CIML Meeting in Auckland, New Zealand in October 2014, the OIML advisory group on countries and economies with emerging metrology systems, chaired by Mr. Pu Changcheng of the P.R. China, announced that it intended to organize a seminar on the theme of Metrology in daily life in the coming year. This event was held in Chengdu, P.R. China on 14–15 May 2015.
+At the 49th CIML Meeting in Auckland, New Zealand in October 2014, the OIML advisory group on countries and economies with emerging metrology systems, chaired by Mr. Pu Changcheng of the P.R. China, announced that it intended to organize a seminar on the theme of Metrology in daily life in the coming year. This event was held in Chengdu, P.R. China on 14–15 May 2015.
 
 The event was publicized by means of e-mails addressed to all Member States and Corresponding Members, and through the OIML website. The recipients of the OIML Award for Excellent Achievements in Legal Metrology in Developing Countries were also individually invited to attend so they could share with other attendees the experiences which had led to their receiving the Award.
 
@@ -133,7 +131,7 @@ Pu Changcheng and Peter Mason conclude the Seminar Full room for one of the plen
 
 ![](../figures/fig-p042-02.png)
 
-42 The second group work session was dedicated to the planning of concrete actions. The participants continued in the same groups, developing actions addressing the challenges they had discussed in the first session.
+The second group work session was dedicated to the planning of concrete actions. The participants continued in the same groups, developing actions addressing the challenges they had discussed in the first session.
 
 To give the groups some framework to work with, CIML President Peter Mason had suggested that the list of proposed actions should be organized into three categories:
 
@@ -149,7 +147,7 @@ The ideas put forward by the Seminar participants open many avenues for future a
 
 ![](../figures/fig-p043-02.png)
 
-43 The participants were split into three Englishspeaking and three Chinese-speaking groups to discuss the challenges facing CEEMS
+The participants were split into three Englishspeaking and three Chinese-speaking groups to discuss the challenges facing CEEMS
 
 ![](../figures/fig-p044-01.png)
 

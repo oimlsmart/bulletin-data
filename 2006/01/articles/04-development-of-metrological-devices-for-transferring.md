@@ -95,8 +95,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-# Development of Metrological Devices for Transferring Measured Quantities (DTMQ) associated to bottom loading measuring systems in France
-
 BRUNO DEBORD
 
 Laboratoire National de Métrologie

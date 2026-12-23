@@ -109,8 +109,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# Système de Certificats OIML: Certificats enregistrés par le BIML, 2008.02–2008.07
-
 Système de Certificats OIML:
 
 Certificats enregistrés 2008.02–2008.07 Informations à jour (y compris le B 3): www.oiml.org OIML Certificate System:

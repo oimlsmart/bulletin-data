@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_jan_2021.pdf
 series_continuation: false
 ---
 
-# Report on the CEEMS Advisory Group meeting
-
 17 Mr Mason, Chairperson of the CEEMS Advisory Group (CEEMS AG), welcomed participants and commented that this had been his first experience of a large international Zoom meeting, and he thought it had been very successful.
 
 He began by thanking everyone who had worked on CEEMS activities during the past year, which had obviously been an extremely challenging one. Some of the CEEMS activities had necessarily fallen down the list of priorities compared to many of the other challenges which colleagues had had to face, but he had been extremely grateful for the contributions of the CEEMS AG Vice-Chairperson, Dr Ulbig, of Mr Dunmill and Mr Guo Su within the BIML; he also wanted to specifically thank two of the co-opted experts, Dr Kochsiek and Mr Henson. All these people had worked extremely hard on the main feature of the past year’s work, which had been the revision of D 1 National metrology systems – Developing the institutional and legislative framework. He thought that the resulting Final Draft Document would be extremely useful.
@@ -48,7 +46,7 @@ The progress on D 14 Training and qualification of legal metrology personnel and
 
 ![](../figures/fig-p018-01.png)
 
-18 being considered how D 14 might be reflected in a future edition of the Bulletin.
+being considered how D 14 might be reflected in a future edition of the Bulletin.
 
 At the AG meeting on 6 October it was also decided that, subject to finding a convener, the revision process would be started for D 20 Initial and subsequent verification of measuring instruments and processes. Mr Mason reported that this Document was 30 years out of date and in definite need of updating; he took the opportunity to ask any Member State who felt they would be able to take on the convenership of this project to contact him. He underlined that as soon as they had a convener they would be able to start work on the revision, and would be able to apply the lessons learnt recently about how to speed up the process of developing and agreeing these Documents.
 
@@ -68,7 +66,7 @@ Mr Mason highlighted that one of the other significant points in the AG meeting 
 
 During the debate and discussions, Mr Mason had identified that a number of good ideas were already available. However, it had been felt that it was really necessary to bring these together and prioritise them, so that the limited resources available could be used as efficiently as possible. It had been felt that the CEEMS AG was ideally placed to conduct this bringing together of ideas, and what they should do was to set up an adhoc project group which would develop a strategy on the application of online technology to capacity building and other CEEMS activities. This group would work using all the traditional tools he had mentioned earlier and analyse how these could be conducted in an online world. The CEEMS AG had felt that this was something which should be given high priority during the following year, and that they should have the results of this study available well before the 2021 CIML meeting. Mr Mason underlined that they had to get away from the idea that everything worked over a 12-month timescale, adding
 
-19 processes had worked effectively, and Mr Mason considered that they ought to be asking how these processes could be introduced into the way the CEEMS AG operated.
+processes had worked effectively, and Mr Mason considered that they ought to be asking how these processes could be introduced into the way the CEEMS AG operated.
 
 This had a degree of urgency, since Dr Ulbig had declared that he would be standing down later in the current year, so there would be a vacancy for the CEEMS AG Vice-Chairperson position the following year. Arrangements definitely needed to be put in place to enable the CEEMS AG to select a successor to Dr Ulbig in time for the next CIML meeting. An ad-hoc group had been established to look at procedures, in particular how to apply the procedures developed in the OIML-CS MC, and to consider how this might be transferred to the CEEMS AG framework. This would also be an important piece of work during the following year. - that the world into which they were now moving required them to be prepared to look for results and to share those results more quickly than this.
 

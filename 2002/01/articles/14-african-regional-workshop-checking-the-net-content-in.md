@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-# AFRICAN REGIONAL WORKSHOP, Checking the net content in prepackages Tunis, Tunisia, 29 October – 2 November 2001
-
 **GHAÏET-EL-MOUNA ANNABI, Ministry of Commerce**
 
 AWorkshop entitled Checking the net content in prepackages was held in Tunis from 29 October to 2 November 2001, jointly organized by the Tunisian Ministry of Commerce - Sous-Direction de la Métrologie Légale - and the PTB. The main objectives of this Workshop were:

@@ -29,11 +29,9 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-# OIML TC 8/SC 3/p 4 meeting on OIML R 117
-
 **Ralph Richter and Luis Mussio**
 
-22 The Project Group for the revision of OIML R 117 Dynamic measuring systems for liquids other than water (TC 8/SC 3/p 4) met on 26–29 March 2019 in Cape Town, South Africa.
+The Project Group for the revision of OIML R 117 Dynamic measuring systems for liquids other than water (TC 8/SC 3/p 4) met on 26–29 March 2019 in Cape Town, South Africa.
 
 The meeting was well attended and was hosted by the National Regulator for Compulsory Specifications, Legal Metrology Department (NRCS). 20 of the 25 Member States that serve as P-members on the Project Group were represented at the meeting, either in person or through a proxy (80 % participation).
 

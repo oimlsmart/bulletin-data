@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_jan_2024_p1a.pdf
 series_continuation: false
 ---
 
-# NEXT (Novelty and innovation – Enhancement in protection and services – EXperiences and intelligence – Transparency and accountability) Legal Metrology Systems (LMS) programme (“Chiang Mai Declaration”)
-
 innovation – Enhancement in protection and services – EXperiences and intelligence – Transparency and accountability) Legal Metrology Systems (LMS) programme, called the “Chiang Mai Declaration”. The Committee welcomed the proposal and tasked the CEEMS AG with working on its implementation.
 
 The Chairperson of the OIML Digitalisation Task Group (DTG), Dr Sascha Eichstädt, reported on the Seminar held on 16 September 2023 “The future of the OIML in the digital era”. The outcome of this Seminar will enable the DTG to develop a roadmap for the OIML’s work in this area.

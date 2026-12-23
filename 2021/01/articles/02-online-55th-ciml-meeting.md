@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_jan_2021.pdf
 series_continuation: false
 ---
 
-# Online 55th CIML Meeting
-
 **Summary report**
 
 13 Summary report The 55th CIML Meeting was held from 20–22 October 2020 as an online meeting due to the COVID-19 pandemic. There were over 200 participants, from 54 Member States, OIML Corresponding Members, organisations in liaison and observers from prospective member economies.
@@ -84,7 +82,7 @@ The 55th CIML Meeting Resolutions, documents and presentations can be found on t
 
 ![](../figures/fig-p015-01.png)
 
-15 minimiser l’impact de la pandémie et assurer la continuité des activités. Enfin, il a également présenté les efforts en cours pour encourager de nouvelles économies à rejoindre l’Organisation, qui compte actuellement 61 États Membres et 63 Membres Correspondants.
+minimiser l’impact de la pandémie et assurer la continuité des activités. Enfin, il a également présenté les efforts en cours pour encourager de nouvelles économies à rejoindre l’Organisation, qui compte actuellement 61 États Membres et 63 Membres Correspondants.
 
 Une proposition a été élaborée, puis approuvée par le CIML, afin d’adopter un processus par lequel les résolutions (couvrant des points tels que l’approbation des comptes et des publications nouvelles ou révisées, et les nominations à certains postes) sont approuvées à l’aide d’un outil de vote en ligne après la réunion du CIML.
 

@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_jan_2011.pdf
 series_continuation: false
 ---
 
-# The challenge for legal metrology of operating systems embedded in measuring instruments - F. Thiel, U. Grottker, and D. Richter
-
 Key Words: Operating systems, Embedded systems, Software validation, Common Criteria, Protection profile, OIML, D 31, ISO/IEC 15408, Measuring Instruments Directive (MID), WELMEC Guide 7.2, U Type Instrument
 
 ## Abstract

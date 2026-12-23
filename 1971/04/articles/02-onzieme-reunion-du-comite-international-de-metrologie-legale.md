@@ -269,45 +269,45 @@ Adjoint au Directeur.
 
 MEMBRES du COMITÉ EXCUSÉS... Messieurs :
 
-REP. ARABE UNIE . . . . . . . : le Directeur Général A. GENEIDY
+REP. ARABE UNIE — : le Directeur Général A. GENEIDY
 
-AUSTRALIE . . . . . . . . . . . : le Secrétaire A.F.A. HARPER
+AUSTRALIE — : le Secrétaire A.F.A. HARPER
 
 (délégation de voix à M. ABBOTT)
 
-BELGIQUE . . . . . . . . . . . : le Métrologiste en Chef J. CLAESEN
+BELGIQUE — : le Métrologiste en Chef J. CLAESEN
 
 (délégation de voix à M. van MALE)
 
-BULGARIE . . . . . . . . . . . : le Président A. DIMITROV
+BULGARIE — : le Président A. DIMITROV
 
 (délégation de voix à M. KARAGUIOSOV)
 
-REP. de CUBA . . . . . . . . . . . : le Directeur LEMUR LAUZAN
+REP. de CUBA — : le Directeur LEMUR LAUZAN
 
 (délégation de voix à M. ERMAKOV)
 
-ESPAGNE . . . . . . . . . . . : le Président J.A. de ARTIGAS
+ESPAGNE — : le Président J.A. de ARTIGAS
 
 (délégation de voix à M. RIVAS)
 
-FINLANDE . . . . . . . . . . . : le Directeur I. SAJANIEMI
+FINLANDE — : le Directeur I. SAJANIEMI
 
 (remplacé par M. LAITINEN)
 
-INDE . . . . . . . . . . . : le Directeur V.B. MAINKAR
+INDE — : le Directeur V.B. MAINKAR
 
 (délégation de voix à M. MÜHE)
 
-ISRAËL . . . . . . . . . . . : le Directeur S. ZEEVI
+ISRAËL — : le Directeur S. ZEEVI
 
 (délégation de voix à M. CLAESEN)
 
-LIBAN. . . . . . . . . . . . : le Directeur M. HEDARI
+LIBAN — : le Directeur M. HEDARI
 
 (délégation de voix à M. GOLDNER)
 
-POLOGNE . . . . . . . . . . . : le Président Z. OSTROWSKI
+POLOGNE — : le Président Z. OSTROWSKI
 
 (délégation de voix à M. PODGORSKI)
 
@@ -323,7 +323,7 @@ NOUVEAUX MEMBRES du COMITÉ :
 
 BULGARIE . . . . Mr A. DIMITROV, Président du Comité de la Qualité, de la Normalisation et de la Métrologie (en remplacement de Mr K.N. KOEV).
 
-MAROC. . . . . . . Mr M. BENKIRANE, Directeur du Service des Instruments de Mesure (en remplacement de Mr J. HARRADI)
+MAROC — Mr M. BENKIRANE, Directeur du Service des Instruments de Mesure (en remplacement de Mr J. HARRADI)
 
 CAMEROUN (nouvel État-membre) — Mr E. NDOUGOU, Chef du Service des Poids et Mesures.
 

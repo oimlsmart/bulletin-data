@@ -210,8 +210,6 @@ source_pdf: oiml-bulletin-october-2014.pdf
 series_continuation: false
 ---
 
-# Investigation and characterization of water meter behavior under different flow conditions
-
 **Gudrun Wendt**
 
 ## Abstract
@@ -232,7 +230,7 @@ The LDA technique as a contactless optical method measures the local velocity of
 
 The window chamber enables optical access to the pipe section under investigation. Its special design and modular structure (Figure 2) offer a high degree of variability to ensure an optimum adaptation to the respective measuring situation. The outer connecting flanges, the inner glass tube and its adapter can be flexibly configured so that they provide an exact fitting to the surrounding pipe work. That way, additional WATER METERS Investigation and characterization of water meter behavior under different flow conditions GUDRUN WENDT, Physikalisch-Technische Bundesanstalt (PTB), Braunschweig, Germany 5
 
-6 influences of the window chamber on the flow under test are minimized. The main body is water filled. The critical transit of the laser beams from air to glass and water takes place on the surface of a plane-parallel glass plate. This, altogether, essentially reduces possible refraction effects and guarantees the proper operation of the laser beam-backtracking system.
+influences of the window chamber on the flow under test are minimized. The main body is water filled. The critical transit of the laser beams from air to glass and water takes place on the surface of a plane-parallel glass plate. This, altogether, essentially reduces possible refraction effects and guarantees the proper operation of the laser beam-backtracking system.
 
 The laser Doppler anemometry is a punctual method. It provides the local flow velocity only within the point of intersection of the laser beams and only for the velocity component perpendicular to the crossing plane of the beams. To obtain information on the complete three-dimensional velocity distribution over the whole pipe cross section, two separate work steps have to be carried out:
 
@@ -253,8 +251,6 @@ Figure 1 Experimental setup of a pipe configuration with window chamber and trav
 ![](../figures/fig-p007-02.png)
 
 ![](../figures/fig-p007-03.png)
-
-7
 
 ## 3 Measuring programs and
 
@@ -283,8 +279,6 @@ A detailed description of the definition and interpretation of the following par
 ![](../figures/fig-p008-02.png)
 
 ![](../figures/fig-p008-03.png)
-
-8
 
 ### 4.3 Turbulence factor Ktu
 
@@ -318,7 +312,7 @@ in %. (2) Figure 7 Normalized velocity profiles along the 10 diameters of the me
 
 ![](../figures/fig-p009-01.png)
 
-9 as the water meter, had to be adapted to the new measuring situation. The cartridge was completely replaced by special glass tubes exactly simulating the real water flow through the cartridge (see Figure 9).
+as the water meter, had to be adapted to the new measuring situation. The cartridge was completely replaced by special glass tubes exactly simulating the real water flow through the cartridge (see Figure 9).
 
 ### 5.2 Adaptation of the LDA system
 
@@ -342,7 +336,7 @@ Due to a current source of interest, it was decided to start such investigations
 
 ![](../figures/fig-p010-01.png)
 
-10 The data processing and evaluation were modified, as well. Figure 12 shows an example of a distribution of the axial velocity component inside the ring gap (top view). Here, the incoming flow is completely unaffected by any disturbance. It enters the meter housing horizontally from the left, splits and circulates through the lower ring channel, turns in the upright direction and then moves towards the observer.
+The data processing and evaluation were modified, as well. Figure 12 shows an example of a distribution of the axial velocity component inside the ring gap (top view). Here, the incoming flow is completely unaffected by any disturbance. It enters the meter housing horizontally from the left, splits and circulates through the lower ring channel, turns in the upright direction and then moves towards the observer.
 
 ### 5.3 Definition of a further dimensionless flowcharacterizing parameter
 
@@ -366,7 +360,7 @@ Figure 10 New construction of the window chamber allowing optical access to the 
 
 ![](../figures/fig-p011-03.png)
 
-11 appropriate weighing factor, increasing from inside to out. Moreover, a better impression of the active distribution of the flow across the ring gap will be reached looking at the mean values of the radial sectors around the gap. Figure 14 shows the final diagram of the weighted normalized sectoral mean zmean,j along each traverse j inside the ring gap depending on their angular position, starting at the water inlet on the left and moving anti-clockwise around the ring gap. In accordance with the given measuring grid (see Figure 11), the angular distance amounts to 5°.
+appropriate weighing factor, increasing from inside to out. Moreover, a better impression of the active distribution of the flow across the ring gap will be reached looking at the mean values of the radial sectors around the gap. Figure 14 shows the final diagram of the weighted normalized sectoral mean zmean,j along each traverse j inside the ring gap depending on their angular position, starting at the water inlet on the left and moving anti-clockwise around the ring gap. In accordance with the given measuring grid (see Figure 11), the angular distance amounts to 5°.
 
 The desired, preferably uniform flow distribution across the ring gap requires that the normalized means of Figure 14 are as close as possible to the red line at zmean = 1. Therefore, the homogeneity factor Fh can be defined as:
 
@@ -390,7 +384,7 @@ Figure 12 Distribution of the axial velocity component of an undisturbed incomin
 
 ![](../figures/fig-p012-04.png)
 
-12 The (in-)dependence of such a gap flow on the flowrate can be demonstrated by the presentations given in Figure 17. The flowrates vary between 30 L/h and 1200 L/h without changes in the measuring installation. The diagrams look quite similar.
+The (in-)dependence of such a gap flow on the flowrate can be demonstrated by the presentations given in Figure 17. The flowrates vary between 30 L/h and 1200 L/h without changes in the measuring installation. The diagrams look quite similar.
 
 The respective homogeneity factors amount to 0.229 at 60 L/h, 0.206 at 300 L/h, 0.245 at 600 L/h, 0.247 at 1200 L/h.
 
@@ -431,8 +425,6 @@ DE standardized swirl generator according to [3] RK double bend out of plane ung
 ![](../figures/fig-p014-01.png)
 
 ![](../figures/fig-p014-02.png)
-
-14
 
 ## 7 References
 

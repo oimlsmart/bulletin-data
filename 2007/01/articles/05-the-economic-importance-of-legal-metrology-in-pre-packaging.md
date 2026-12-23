@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
-# The economic importance of legal metrology in pre-packaging
-
 **John Birch**
 
 ## 1 Summary
@@ -181,13 +179,29 @@ An MAA for pre-packaged goods would reduce multiple testing of products, speed u
 
 The UNCTAD specialist workshop on commodity exports of LDCs held in 2002 (21) recognised the
 
+## 9 Conclusion
+
+Pre-packaging and international trade have been two relatively neglected areas of OIML activities in proportion to their economic importance. In many countries, enforcement of pre-packaging is not the responsibility of the trade measurement authority and national measurement legislation is often limited to domestic trade, with limited jurisdiction over international trade transactions. However, the increasing economic importance of pre-packed goods in international trade requires the OIML to give greater prominence to introducing systems to facilitate trade in this areas of legal metrology.
+
+## References
+
+[1] J.A. Birch: Benefit of Legal Metrology for the Economy and Society, a study for the CIML. OIML Expert Report E 2 (2003)
+
+[2] Raymond C Sangster: Final Summary Report Study of the National Measurement System 1972- 75, NBSIR 75-925 December 1976,1-35
+
+[3] Pasqual A. Don Vito: Estimates of the cost of measurement in the US Economy, November 1984 Planning Report 21 NBS p 1-42
+
+[4] Barry W Poulson: Economic Analysis of the National Measurement System, September 1977, a report from the 1972-75 Study of the National Measurement System by the NBS Institute for Basic Standards, p1-37
+
+[5] R.G. Knapp: Case Study of the proportion of Gross National Product subject to legal metrology measurement standards, 1997 2 page note
+
+[6] J.A. Birch: The Scope of Legal Metrology and its role in Economic Development, ASEAN Workshop on Legal Metrology, Surabaya, Indonesia, 1997.
+
 [7] Correspondence from Tina Butcher: Economic Impact of Weights and Measures in the US, January 1998
 
 [8] Christopher Spencer and Geoffrey Williams: The scope and dimensions of measurement activity in Europe, Eoropean Measurement Project,, July 2002, 1-47
 
-[9] DTI (UK): Weights and Measures Enforcement:
-
-Project to Assess Consumer Detriment from Short Measure, September 2003
+[9] DTI (UK): Weights and Measures Enforcement: Project to Assess Consumer Detriment from Short Measure, September 2003
 
 [10] European Commission: Metrological Requirements for Prepackages, Working Document
 
@@ -216,23 +230,5 @@ Project to Assess Consumer Detriment from Short Measure, September 2003
 [22] APLMF, Survey of Current Legislation for Goods Packed by Measure in APLMF Economies, 2003
 
 [23] Study for the Pacific Islands Forum Secretariat to establish a Metrology Framework to support the Standards and Conformance Infrastructure in the Forum Island countries, March 2006 countries, enterprises and farmers. An OIML MAA on pre-packaged goods could assist developing countries to overcome some of these difficulties.
-
-## 9 Conclusion
-
-Pre-packaging and international trade have been two relatively neglected areas of OIML activities in proportion to their economic importance. In many countries, enforcement of pre-packaging is not the responsibility of the trade measurement authority and national measurement legislation is often limited to domestic trade, with limited jurisdiction over international trade transactions. However, the increasing economic importance of pre-packed goods in international trade requires the OIML to give greater prominence to introducing systems to facilitate trade in this areas of legal metrology.
-
-## References
-
-[1] J.A. Birch: Benefit of Legal Metrology for the Economy and Society, a study for the CIML. OIML Expert Report E 2 (2003)
-
-[2] Raymond C Sangster: Final Summary Report Study of the National Measurement System 1972- 75, NBSIR 75-925 December 1976,1-35
-
-[3] Pasqual A. Don Vito: Estimates of the cost of measurement in the US Economy, November 1984 Planning Report 21 NBS p 1-42
-
-[4] Barry W Poulson: Economic Analysis of the National Measurement System, September 1977, a report from the 1972-75 Study of the National Measurement System by the NBS Institute for Basic Standards, p1-37
-
-[5] R.G. Knapp: Case Study of the proportion of Gross National Product subject to legal metrology measurement standards, 1997 2 page note
-
-[6] J.A. Birch: The Scope of Legal Metrology and its role in Economic Development, ASEAN Workshop on Legal Metrology, Surabaya, Indonesia, 1997.
 
 Published in Workshop Proceedings

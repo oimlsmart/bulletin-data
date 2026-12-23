@@ -119,8 +119,6 @@ source_pdf: oiml_bulletin_oct_2012.pdf
 series_continuation: false
 ---
 
-# Meeting Report: Sixth AFRIMETS General Assembly
-
 **Ian Dunmill New Members, Calendar of OIML meetings**
 
 The Sixth AFRIMETS General Assembly and associated meetings took place from 10–14 September 2012 at the Bénin Marina Hotel in Cotonou, Bénin.
@@ -162,8 +160,6 @@ Sierra Leone (+ Gambia which was accepted at the 2012 General Assembly)
 ![](../figures/fig-p036-02.png)
 
 ![](../figures/fig-p036-03.png)
-
-36
 
 - OIML Meetings 47th CIML Meeting, 14th Conference & Associated Events 1–5 October 2012 (Bucharest, Romania) TC 6 (Prepackaged products) 22–26 October 2012 (Tokyo, Japan) TC 18/SC 1/p 1 (Blood pressure instruments) 22–26 October 2012 (PTB, Berlin, Germany) TC 8/SC 3 (Dynamic volume and mass measurement - liquids other than water) 13–15 November 2012 (Paris, France) The OIML is pleased to welcome the following new
 

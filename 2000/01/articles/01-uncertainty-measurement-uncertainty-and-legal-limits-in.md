@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# UNCERTAINTY Measurement uncertainty and legal limits in analytical measurements
-
 **MIRELLA BUZOIANU**
 
 ## 1 Introduction

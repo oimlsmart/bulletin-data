@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# SEMINAR REPORT Conclusions of the EuroMediterranean Seminar on metrology serving economic and social development, 2000.11.30 – 2000.12.01
-
 **JEAN-FRANÇOIS MAGAÑA**
 
 Aseminar was organized by the French Secretariat of State to Industry on 30 November and 1 December 2000, under the aegis of the WTO, UNIDO and the OIML. This seminar, opened by Mr.

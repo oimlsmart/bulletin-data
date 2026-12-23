@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-# OIML TC 17/SC 8: Agricultural quality measurements
-
 **Berlin, Germany — 27–28 June 2005**  
 **Grahame Harvey**, TC 17/SC 8 Secretariat, NSC, Australia
 

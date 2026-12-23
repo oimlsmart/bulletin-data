@@ -13,6 +13,4 @@ source_pdf: 1972-bulletin-48.pdf
 series_continuation: false
 ---
 
-# Rapport sur des comparaisons de dureté internationales
-
 *(Consult the scanned PDF `1972-bulletin-48.pdf` for this entry.)*

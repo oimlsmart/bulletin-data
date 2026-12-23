@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-# The First Middle East Metrology Conference and Exhibition
-
 The Ministry of Commerce & Industry - Directorate of Standards and Consumer Protection - is organizing the First Middle East Metrology Conference and Exhibition from 6th to 8th May 2002 at the Gulf International Convention Centre, Gulf Hotel, Bahrain. The First Middle East Metrology Conference and Exhibition The event will be held under the patronage of HE Ali Bin Saleh Al Saleh and the Conference Chairman is Mr. Ahmed Isa Bubshait, Assistant Undersecretary for Standards & Consumer Protection, Ministry of Commerce & Industry.
 
 The Ministry of Commerce & Industry has decided to organize this event because there is a crucial need to provide up-to-date information on international metrology and standardization of measurements to the ME commerce, industry and science in preparation for an anticipated strong wave of industrial development in the coming years in the entire Middle East region.

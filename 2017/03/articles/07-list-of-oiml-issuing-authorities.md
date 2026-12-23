@@ -44,8 +44,6 @@ source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-# List of OIML Issuing Authorities
-
 ## 22 List of OIML Issuing Authorities
 
 - Editorial OIML technical work I n recent years, the OIML has made extensive efforts to improve the procedures used in its technical work. This has meant significant changes to the Directives for OIML technical work (OIML B 6), resulting in revisions in 2012,

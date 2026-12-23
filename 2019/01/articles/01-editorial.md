@@ -52,8 +52,6 @@ source_pdf: oiml_bulletin_jan_2019.pdf
 series_continuation: false
 ---
 
-5
-
 Happy New Year!
 
 January is the traditional time to reflect on the accomplishments of the past 12 months and to consider our priorities for the New Year. 2018 was again a productive year for the OIML with many important events, decisions and actions which provide a sound basis for an optimistic approach to 2019.

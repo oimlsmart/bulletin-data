@@ -65,8 +65,6 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-# Influential factors on the calibration accuracy of ventilators
-
 **Jie Sun, Xiang Ding**
 
 ## Abstract
@@ -92,8 +90,6 @@ Ventilator testers are used to test the metrological performance of ventilators 
 HEALTH Influential factors on the calibration accuracy of ventilators JIE SUN, XIANG DING, WENLI LIU Center for Medical Metrology, National Institute of Metrology, P.R. China 5 Figure 1: NIM-HC-03 ventilator tester
 
 ![](../figures/fig-p006-01.png)
-
-6
 
 ### 2.2.1 Correction mode
 
@@ -123,13 +119,11 @@ Figure 2: Principle of the differential pressure sensor
 
 ![](../figures/fig-p007-01.png)
 
-7 conditions of room temperature, standard atmospheric pressure, and dry air. The results are shown in Table 1. The software interface of the ASL5000 is shown in Figure 3 and the device was operated in ATP mode.
+conditions of room temperature, standard atmospheric pressure, and dry air. The results are shown in Table 1. The software interface of the ASL5000 is shown in Figure 3 and the device was operated in ATP mode.
 
 It can be observed from Table 1 that the results of the tidal volume obtained by four ventilator testers are strongly dependent on the correction mode. If the Table 1: Results of tidal volume at different correction modes (Unit: mL) Figure 3: Software interface of the ASL5000 at a tidal volume of 500 mL ventilator testers are set to the same mode as the ASL5000, the testers give similar results to the test lung. Otherwise, there is a large error in the measurement of tidal volume and it increases as the tidal volume increases. It is indicated that the correction mode of the ventilator testers should be set to be the same mode as the ventilator under calibration.
 
 ![](../figures/fig-p008-01.png)
-
-8
 
 ### 2.3 The influence on the oxygen concentration
 
@@ -149,7 +143,7 @@ It can be observed from Table 2 that the gas type has a strong impact on the mea
 
 Table 2: Results of tidal volume vs. different gas type (Unit: mL) Table 3: Measurement results of oxygen concentration
 
-9 airway resistance R is defined as the pressure generated in per unit flow rate.
+airway resistance R is defined as the pressure generated in per unit flow rate.
 
 The compliance and the elastic resistance are reciprocal. A larger elastic resistance means that the elastic tissue is harder to expand and corresponds to lower compliance, and vice versa.
 
@@ -181,7 +175,7 @@ The gas has to overcome the ventilation resistance to enter or exit the pulmonar
 
 ![](../figures/fig-p010-01.png)
 
-10 compliance at each calibration point. The larger the tidal volume is, the greater is the impact of the compliance on the result.
+compliance at each calibration point. The larger the tidal volume is, the greater is the impact of the compliance on the result.
 
 ### 3.2.2 Calibration results of different ventilators at
 
@@ -226,8 +220,6 @@ It is necessary to calibrate ventilators periodically to ensure the accuracy of 
 4) The filter should be in good condition and have adequate ventilation performance.
 
 Table 6: Calibration results of three ventilators at a calibration point of 500 mL Table 7: Results of tidal volume of different ventilators
-
-12
 
 [6] Hopster Klaus, Bertone Cristina, Driessen Bernd. Evaluation of the effects of gas volume and composition on accuracy of volume measurement by two flow sensors and delivery by a piston-driven large-animal ventilator.[J] American Journal of Veterinary Research, 2019, 80(2): p135-143
 

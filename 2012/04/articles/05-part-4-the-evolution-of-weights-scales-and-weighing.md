@@ -244,8 +244,6 @@ source_pdf: oiml_bulletin_oct_2012.pdf
 series_continuation: true
 ---
 
-# Part 4: The evolution of weights, scales and weighing
-
 **Wolfgang Euler and Heinz Weisser**
 
 In Part 2 we stated (among other points) that the equal armed beam scale also works on the analogue principle. A greater or lesser weight on the scale results in a proportionally larger or smaller movement of the pointer.

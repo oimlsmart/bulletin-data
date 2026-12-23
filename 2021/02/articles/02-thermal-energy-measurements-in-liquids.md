@@ -273,8 +273,6 @@ source_pdf: oiml_bulletin_april_2021.pdf
 series_continuation: false
 ---
 
-# Thermal energy measurements in liquids
-
 **Heat and cooling meters in legal metrology - Sebastian Baack, Jürgen Rose, Martin Straka**
 
 H
@@ -305,7 +303,7 @@ The principle of measuring thermal energy can be described using the example of 
 
 ![](../figures/fig-p014-01.png)
 
-14 As the volume flow is easier to measure compared to the mass flow, the volume flow ̇ and the inlet and outlet temperatures in and out are measured. However, the direct consequence of measuring volume flow instead of mass flow introduces temperature dependency. Consequently, one of the temperature sensors has to be installed directly at the volume flow meter. The heat output W is finally calculated using the pressureand temperature-dependent heat coefficient k, which is a function of the specific heat capacity at a constant pressure cp() and the density ρ() of the heat-conveying medium at the inlet and the outlet. Thus, the following technical working equation can be given for a thermal energy meter: = (, , ) ∙ ( −) ∙ (3) Note, that ( −) &gt; 0 applies if heat is withdrawn from the heat-conveying liquid, while ( −) &lt;0 applies if heat is supplied to the heat-conveying liquid. According to equation (3), a thermal energy meter basically consists of three functional groups responsible for:
+As the volume flow is easier to measure compared to the mass flow, the volume flow ̇ and the inlet and outlet temperatures in and out are measured. However, the direct consequence of measuring volume flow instead of mass flow introduces temperature dependency. Consequently, one of the temperature sensors has to be installed directly at the volume flow meter. The heat output W is finally calculated using the pressureand temperature-dependent heat coefficient k, which is a function of the specific heat capacity at a constant pressure cp() and the density ρ() of the heat-conveying medium at the inlet and the outlet. Thus, the following technical working equation can be given for a thermal energy meter: = (, , ) ∙ ( −) ∙ (3) Note, that ( −) &gt; 0 applies if heat is withdrawn from the heat-conveying liquid, while ( −) &lt;0 applies if heat is supplied to the heat-conveying liquid. According to equation (3), a thermal energy meter basically consists of three functional groups responsible for:
 
 1. volume flow measurement;
 
@@ -333,7 +331,7 @@ Different measurement principles may lead to varying influences that can affect 
 
 Typical deviations from the fully developed, axis-symmetric and turbulent flow profile (see Figure 4-1, left) are asymmetric velocity distributions (see Figure 4-1, middle) and swirl. Flow disturbances may occur in incorrectly installed meters or in faulty pipe configurations. Common types of disturbance develop downstream of bend configurations, reducers or tees but are also related to partially closed valves or badly installed flange gaskets. Once a flow profile disturbance occurs, the effect on the sensor is hard to foresee.
 
-15 It may over-read or under-read, based on its measurement principle. Usually, certain lengths of straight inlet and outlet pipe are recommended by flowmeter manufacturers. Flow straighteners or conditioners are alternative options if the piping design of the application is limited in space. Figure 4-1: LDV-Data of a fully developed turbulent flow profile for Re=500000 (left) and a disturbed profile (middle) 2.4 diameters downstream of a single 90° bend. The graph on the right side depicts the velocity distribution along the pipe radius for fully developed flow (red) and disturbed (green) in comparison to the analytical reference by Gersten and Herwig (black) [49].
+It may over-read or under-read, based on its measurement principle. Usually, certain lengths of straight inlet and outlet pipe are recommended by flowmeter manufacturers. Flow straighteners or conditioners are alternative options if the piping design of the application is limited in space. Figure 4-1: LDV-Data of a fully developed turbulent flow profile for Re=500000 (left) and a disturbed profile (middle) 2.4 diameters downstream of a single 90° bend. The graph on the right side depicts the velocity distribution along the pipe radius for fully developed flow (red) and disturbed (green) in comparison to the analytical reference by Gersten and Herwig (black) [49].
 
 Principles which are often applied when it comes to metering thermal energy are turbine meters (impeller or Woltmann flowmeters) and ultrasonic flowmeters. These principles will be briefly introduced in following chapters.
 
@@ -349,7 +347,7 @@ Turbine meters use the kinetic energy of the flowing liquid to propel an impelle
 
 ![](../figures/fig-p016-03.png)
 
-16 disturbances. They consist of several inlet and outlet flow channels, thus improving bearing friction and making them more robust to disturbances.
+disturbances. They consist of several inlet and outlet flow channels, thus improving bearing friction and making them more robust to disturbances.
 
 Typical applications of turbine-type flow sensors include common domestic and industrial water supply but also measuring fluids such as heating oil, fuels and natural gas.
 
@@ -366,8 +364,6 @@ Typical applied principles of temperature measurement are platinum resistance th
 The most used types for thermal energy metering are industrial platinum resistance thermometers and platinum temperature sensors which are classified into tolerance classes according to IEC 60751 [7] or OIML R 84 [8]. These are based on platinum’s temperature-dependent electrical resistance, which can be described by the Callendar-Van Dusen equation:
 
 = 0(1+A + 2 +C(− 100)3), (4) where Rϑ is the resistance at the temperature  in °C and R0 is the resistance at 0 °C. For thermal energy meters, temperature sensors of at least tolerance class B are recommended [4]. Typical nominal resistances for industrial use are Pt100, Pt500 and Pt1000 (the number after Pt corresponds to the nominal resistance in Ohms at 0 °C, e.g. a Pt100 has nominal value of 100 Ω at 0 °C). Semiconductor temperature sensors work comparable to platinum resistance thermometers: the temperature dependency of a certain material’s electrical resistance is used to determine the temperature. Compared to platinum, the temperature-dependency of such materials is less linear than that of a Pt, which limits the semiconductor’s field of use as well as its uncertainty.
-
-17
 
 ### 4.3 Calculator
 
@@ -388,8 +384,6 @@ To improve energy efficiency, the European Union released the Directive 2012/27/
 - H1 (conformity based on full quality assurance plus design examination). After passing conformity assessment, the manufacturer provides the required labelling of the device and declares conformity. Once the meter is put on the market, nationally implemented regulations apply for the surveillance of meters.
 
 Measuring instruments which are in conformity with harmonized standards or normative documents are presumed to be in conformity with the essential requirements set out by the MID. The applicable standard for thermal energy metering is the harmonized European Standard EN1434 [13]. The combined parts of EN 1434-1 to 1434-6 define general and constructional requirements, data exchange, type approval and initial verification testing, as well as installation, monitoring and maintenance. OIML R 75:2002/2006 is a normative document regarding heat meters. It is based on parts of EN 1434 as of 1997. Although not every requirement of the MID is covered [14][15] in this OIML Recommendation, it is widely used around the globe.
-
-18
 
 ### 5.2 America
 
@@ -412,8 +406,6 @@ The Asian continent with its booming countries such as China and India is the wo
 - heat stations as well as piping must be renovated to deal with greater expected variations in heat demand; and
 
 - heat providers who block reforms as profit margins may shrink. Currently, the approach to use the heated area for proportional billing is more common than measuring the actual consumption. Furthermore, the climate varies across China, leading to the situation that heating in winter is mostly concentrated in northern parts of the country, while heating in the southern parts of the country is unusual. There are also differences between less developed rural and more developed urban areas. In the end, heat metering is mainly present in northern cities. There are several standards that can be referred to. JGJ 173-2009[29] defines the technical specifications for heat metering of district heating systems. The national standard for heat meters is GB/T 32224-2015 [30], which is based on parts 1, 2 and 3 of EN 1434. Verification and approval of heat meters are also carried out in accordance with parts 4 and 5 of EN 1434 and are described in JJG225-2001 [31], which adopted OIML R 75.
-
-19
 
 ## 6 Current challenges
 
@@ -444,8 +436,6 @@ Figure 6-2: Influence of measurement deviations for hot water generation in mult
 ![](../figures/fig-p021-01.png)
 
 ![](../figures/fig-p021-02.png)
-
-21
 
 - Response time (τ0.5): max. 6 s for long temperature sensors; max. 2.5 s for short temperature sensors;
 
@@ -480,8 +470,6 @@ Symbols and abbreviations HEX Heat exchanger circle K Fitting parameter heat exc
 Figure 6-3: Modularized and dynamical modelling and simulation of hot water tapping, hot water generation and thermal energy calculation Regarding the tapping profile, to reflect real applications, it was chosen to distinguish between (i) residential (multi-family) buildings and (ii) non-residential buildings. Both are assumed to come with differently frequented tapping situations which should result in differing tapping profiles. The respective daily tapping profile for a time interval of 24 h is modelled using a resolution of one second per time step. The heating system for hot water generation includes the heat exchanger as well as the control valve. Furthermore, inertness of these components has been considered by including parameterized response times into the process of modelling their dynamic behavior. A reference thermal energy meter model (“THEM,REF”) with continuous measuring of flow and temperatures and continuous integration has been developed. Inertness of temperature sensors as well as the characteristics of the flow sensor are considered. Thus, influences regarding flow measurement and temperature difference measurement are included, while the calculator (which is responsible for sampling, integration, and parameter adaption) is assumed to work continuously and flawlessly. It represents the ideal metering device for dynamic processes and serves as the reference to compare “real” meter readings to. The modelled thermal energy meter “THEM” with time discrete sampling of flow and temperatures also reflects the respective discrete numeric integration and its influences on thermal energy calculation. Thus, discontinuous sampling with discrete integration and energy calculation are included to model real metering processes. Tapping modelling Regarding the modelling of the tapping profiles, a flexible method for generating daily tapping profiles has been developed to analyze the influence of the behavior of different consumers. Basically, a daily tapping profile is considered as a sequence within a daily 24 h cycle of different tapping events resulting from hand washing, dish washing, other tapping events or showering. A Swedish profile (“SWE”) from RISE Institute and Swedish Building Regulations (BBR) with slightly deviating tapping events with typically longer tapping durations has also been incorporated. While the tapping temperature is generally assumed to be 40 °C, the different tapping events are defined as follows:
 
 ![](../figures/fig-p024-01.png)
-
-24
 
 - Hand washing: 15 … 30 s at a flow rate of 8 L/min
 
@@ -613,8 +601,6 @@ The modularized modelling and simulation approach developed can adapt to differe
 
 ![](../figures/fig-p030-01.png)
 
-30
-
 ### 6.2 New disturbance generator developments by Martin Straka
 
 Martin Straka belongs to the scientific staff of the PTB’s working group 7.53 “Flow Analysis for Thermal Energy Measurement”. His scientific work includes the characterization of pipe flow conditions with numerical and laser-optical methods.
@@ -635,7 +621,7 @@ A first large-scale research with the new disturbance generator was conducted by
 
 Subsequently, Straka et al. [36] researched the flow development in the near-field range at a smallest possible distance of around 2 × DN to specify implementation provisions for the revision of the flow test in the EN 1434. Due to the insufficient degree of asymmetry in the near field, an optimized geometry for the asymmetric swirl generator with a segment height of 16.5 % × DN was introduced. A maximum degree of resemblance with the near-field flow conditions of the double bend was found 7 × DN downstream of the
 
-31 optimized disturbance generator (see Figure 6-12), at which the real disturbance is reproduced at a distance of approximately 5 × DN. In addition, a total of four relative angular orientations between the disturbance generator and the meter under test were determined to account for the angular dependency of commonly used flow meters. Consequently, the expected value of the detected measurement error could be increased to approximately 90 % of the maximum possible error. Figure 6-12: Flow profiles downstream of a double bend out-of-plane (top) and the asymmetric swirl generator (bottom), measured with a laser Doppler anemometer. Shown is the axial flow component w, normalized by the volumetric velocity , at different measuring positions. The axial distance z is given as a multiple of the pipe diameter D.
+optimized disturbance generator (see Figure 6-12), at which the real disturbance is reproduced at a distance of approximately 5 × DN. In addition, a total of four relative angular orientations between the disturbance generator and the meter under test were determined to account for the angular dependency of commonly used flow meters. Consequently, the expected value of the detected measurement error could be increased to approximately 90 % of the maximum possible error. Figure 6-12: Flow profiles downstream of a double bend out-of-plane (top) and the asymmetric swirl generator (bottom), measured with a laser Doppler anemometer. Shown is the axial flow component w, normalized by the volumetric velocity , at different measuring positions. The axial distance z is given as a multiple of the pipe diameter D.
 
 ### 6.2.4 Outline
 
@@ -646,8 +632,6 @@ The new asymmetric swirl generator as proposed for the 2020 revision of EN 1434 
 Dr. Jürgen Rose is the head of the PTB’s Working Group 7.51 “Thermal Energy Measurement”, which deals mainly with conformity assessment and testing of thermal energy meters and their sub-assemblies in the legally regulated area. He is a leading member of all relevant national and international committees in the field of thermal energy metrology (e.g. CEN TC 176 WG 2, OIML TC 11/p 1 and Welmec WG 11/WG 13).
 
 ![](../figures/fig-p032-01.png)
-
-32
 
 ### 6.3.1 Political background, efforts and benefits
 
@@ -677,8 +661,6 @@ Water has the largest specific heat capacity cp [kJ/kg/K] of all practical appli
 
 CEN TC 176, which is accountable for working on amendments to EN 1434, approached the topic of liquids other than water by officially listing it as a high priority work item. After years of active research, the knowledge obtained has been incorporated into the current draft of EN 1434 which is nearing final ratification. General basics will be discussed in the following chapters.
 
-34
-
 ### 6.4.2 Basics
 
 Glycol mixtures are typically made on a basis of mono ethylene glycol (MEG) or mono propylene glycol (MPG). But these mixtures are seldomly used as pharmaceutical or technical plain solutions because of their aggressive chemical and environmental behavior and toxicity. Commercial products contain cocktails of additives (blending) such as corrosion inhibitors, oxygen scavenger, biocides, anti-toxic and anti-fouling products in limited quantities. Even in small doses, these additives may change the physical quantities disproportionally to their concentration. Besides, ifself-mixing concentrates are being used instead of readyto-use products, the water quality used is a supplementary concern. Furthermore, ageing of one or more of its components will add another unknown instability factor. For an adequate thermal energy transport calculation, thorough knowledge of the heat content and transport phenomena of the thermal energy conveying liquid must be present. Therefore, the density ρ [kg/m3 ], the specific heat capacity cp [kJ/kg/K], and the kinematic viscosity ν [m2 /s] should be available as a function of both temperature () and volume fraction (α) for their ranges of interest. The exchanged thermal energy measurement (the so-called enthalpy difference ∆H [kJ]) strongly depends on these quantities. Exchanged can either mean thermal energy delivered (heating) or taken away (cooling). This enthalpy difference consists for about 97 % of thermal energy difference and for the other 3 % of compensation of hydrodynamical transportation energy losses within the section considered (comparable to the electrical case).
@@ -687,7 +669,7 @@ Figure 6-13: Density ρ, kinematic viscosity ν and specific heat capacity cp of
 
 ![](../figures/fig-p035-01.png)
 
-35 energy metering. That the density and specific heat partially compensate is just coincidence here, but that could also be different.
+energy metering. That the density and specific heat partially compensate is just coincidence here, but that could also be different.
 
 Table 6-2: Concentration variations and their impact on physical properties of PG-based liquid = 20 °C Water MPG 25 % MPG 30 % MPG 35 % MPG 40 % MPG 42 % kinematic viscosity [mm²/s] ~ 0.98 2.56 3.09 3.71 4.44 ~ 4.76 spec. heat capacity [kJ/kg/K] ~ 4.18 3.96 3.91 3.83 3.72 ~ 3.68 density [kg/m³] ~ 1000 1025.01 1030.41 1035.35 1039.88 ~ 1041.70 heat coefficient [kWh/kg/K] ~ 1.162 1.129 1.118 1.101 1.074 ~ 1.065 The manufacturers and blenders of thermal conveying liquids should guarantee and be liable for the correctness of supplied physical product data to the thermal energy meter companies for the indispensable traceability. Incomplete or invalid data have a direct influence on the billing. The obligatory material safety data sheets (MSDS) do not provide this physical information at all. The following is required in order to ensure correct enthalpy calculation:
 
@@ -757,7 +739,7 @@ Several influences have already been dealt with in the previous parts of this se
 
 As shown, metering liquids other than water is possible on a reliable basis if the proposed measures are implemented. This includes traceable measurements of liquid data (density, viscosity and specific heat capacity), increased effort in characterizing the flow sensor with regard to the liquid’s flow behavior and its
 
-39 influence on the specific measuring instrument, but also monitoring of the liquid in field use. EN 1434, which is currently in the process of being ratified, incorporated scientific findings to define special requirements with regard to liquids other than water concerning general requirements (Part 1) construction (Part 2), approval testing (Part 4), initial verification (Part 5) and monitoring (Part 6). Thus, billing thermal energy with liquids other than water could be allowed once EN 1434 is published. Further developments could possibly improve the process of metering liquids other than water. Especially the thermal energy meter’s additional capability to conclude the liquid type and concentration via online measurements of liquid data could be beneficial. On the one hand, the aforementioned inevitable monitoring of liquid concentration could run in real time. On the other hand, this capability could be the foundation for meter adaptations to a changing liquid, e.g. by adjusting enthalpy coefficients and flow sensor calibration factors.
+influence on the specific measuring instrument, but also monitoring of the liquid in field use. EN 1434, which is currently in the process of being ratified, incorporated scientific findings to define special requirements with regard to liquids other than water concerning general requirements (Part 1) construction (Part 2), approval testing (Part 4), initial verification (Part 5) and monitoring (Part 6). Thus, billing thermal energy with liquids other than water could be allowed once EN 1434 is published. Further developments could possibly improve the process of metering liquids other than water. Especially the thermal energy meter’s additional capability to conclude the liquid type and concentration via online measurements of liquid data could be beneficial. On the one hand, the aforementioned inevitable monitoring of liquid concentration could run in real time. On the other hand, this capability could be the foundation for meter adaptations to a changing liquid, e.g. by adjusting enthalpy coefficients and flow sensor calibration factors.
 
 ## 7 Summary
 
@@ -778,8 +760,6 @@ Finally, the possibility of metering thermal energy with liquids other than wate
 [5] OIML International Recommendation R 75:2002: Heat Meters, Part 1: General Requirements https://www.oiml.org/en/files/pdf_r/r075-1-e02.pdf/view
 
 [6] Strömungs- und Durchflußmeßtechnik; O. Fiedler; R. Oldenbourg Verlag GmbH; München; 1992; ISBN: 9783486221190
-
-40
 
 [7] IEC 60751:2008 Industrial platinum resistance thermometers and platinum temperature sensors; IEC; https://webstore.iec.ch/publication/3400
 
@@ -812,8 +792,6 @@ Finally, the possibility of metering thermal energy with liquids other than wate
 [21] Weights and Measures Act, Government of Canada, 2019; https://lawslois.justice.gc.ca/eng/acts/w-6/FullText.html
 
 [22] Weights and Measures Regulations; Government of Canada; 2019; https://lawslois.justice.gc.ca/eng/regulations/C.R.C.%2C_c._1605/FullText.html
-
-41
 
 [23] Terms and conditions for the approval of thermal energy meters; Government of Canada; 2018; https://www.ic.gc.ca/eic/site/mc-mc.nsf/eng/lm04902.html
 
@@ -856,8 +834,6 @@ https://www.chinesestandard.net/PDF/English.aspx/JJG225-2001
 [41] EN 1434-4, 2015. Heat meters - Part 4: Pattern approval tests; standard; https://standards.cen.eu
 
 [42] Gegenüberstellung des Profils von Swirl-Generator und Raumkrümmer; Wendt, G.; 3. EMATEMSommerschule; 2007
-
-42
 
 [43] Downstream relaxation of velocity profiles in pipe-flow with swirl disturbances; Graner, S.; Hinz, D.F.; Breitsamter, C.; Tech. Mess. 83; 2016
 

@@ -14,6 +14,4 @@ source_pdf: 1970-bulletin-39.pdf
 series_continuation: false
 ---
 
-# Réglementation métrologique R.F. d’Allemagne des instruments de pesage et France à fonctionnement non automatique et Commentaires relatifs à la détermination des erreurs des instruments de pesage à indication discontinue
-
 *(Consult the scanned PDF `1970-bulletin-39.pdf` for this entry.)*

@@ -158,8 +158,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-# First approach towards a global reference value for natural gas flow measurement at high pressure
-
 **D. Dopheide, B. Mickan, R. Kramer, H.-J. Hotze, M. van der Beek, G. Blom**
 
 ## Abstract
@@ -336,9 +334,19 @@ Figure 9 Calibration of an ultrasonic meter (Instromet G1000) turbine transfer s
 
 ![](../figures/fig-p011-02.png)
 
-[5] M.P. van der Beek, I.J. Landheer and H.H.
-
 Dijstelbergen: Developments in the Realization of Traceability for high pressure gas flow measurements, International Gas Research Conference (IGRC) 2001, Amsterdam, The Netherlands
+
+## References
+
+[1] D. Dopheide, CCM.FF-K5a: Comparison of flow rates for natural gas at high pressure, Metrologia, 2006, 43, Tech. Suppl., 07001, Technical Supplement of Metrologia 2006, No. 43: online publication: CCM.FF-K5a Comparison of flow rates for natural gas at high pressure click on: http://www.iop.org/EJ/abstract/0026-1394/43/1A/07001/
+
+[2] M.G. Cox: “The evaluation of key comparison data”. Metrologia, 2002, 39, pp. 589-595
+
+[3] M.J. van der Beek , I.J. Landheer, B. Mickan, R. Kramer and D. Dopheide: Unit of volume for natural gases at operational conditions: PTB and NMi-VSL disseminate “Harmonized Reference Values”, FLOMEKO 2003 Groningen, CD-ROM Conference proceedings
+
+[4] D. Dopheide, B. Mickan, R. Kramer, M. van der Beek, G. Blom: The harmonized high-pressure natural gas cubic meter in Europe and its benefit for user and metrology. Conference proc. FLOMEKO 2004 Guilin, China, 14-17 September 2004 Author contact details:
+
+[5] M.P. van der Beek, I.J. Landheer and H.H.
 
 [6] B. Mickan, R. Kramer, H.- J. Hotze, D. Dopheide: Pigsar- the extended test facility and new German National Primary Standard for high pressure natural gas, FLOMEKO 2003 Groningen, CD-ROM conference proceedings
 
@@ -352,34 +360,10 @@ Dijstelbergen: Developments in the Realization of Traceability for high pressure
 
 [11] J.-P. Vallet, C.Windenberger, O. Gorieu, F. Vulovic: Traceability Chain and Uncertainty Budget Calculation for the French High Pressure Gas Measurement Laboratory LNE-LADG, 6th ISFFM 2006, Querétaro, Mexico
 
-## References
-
-[1] BIPM web site Key Comparison Data Bank (KCDB): Results for natural gas comparisons available at:
-
-http://kcdb.bipm.org/AppendixB/KCDB_ApB_search.asp and then search for CCM.FF-K5.a to obtain access to all KC data including the full report. Click on CCM.FF-K5.a Final Report. to obtain the final report on the CIPM Key Comparisons for Natural gas at high pressure or
-
-[1] D. Dopheide, CCM.FF-K5a: Comparison of flow rates for natural gas at high pressure, Metrologia, 2006, 43, Tech. Suppl., 07001, Technical Supplement of Metrologia 2006, No. 43: online publication: CCM.FF-K5a Comparison of flow rates for natural gas at high pressure click on:
-
-http://www.iop.org/EJ/abstract/0026-1394/43/1A/07001/
-
-[2] M.G. Cox: “The evaluation of key comparison data”. Metrologia, 2002, 39, pp. 589-595
-
-[3] M.J. van der Beek , I.J. Landheer, B. Mickan, R. Kramer and D. Dopheide: Unit of volume for natural gases at operational conditions: PTB and NMi-VSL disseminate “Harmonized Reference Values”, FLOMEKO 2003 Groningen, CD-ROM Conference proceedings
-
-[4] D. Dopheide, B. Mickan, R. Kramer, M. van der Beek, G. Blom: The harmonized high-pressure natural gas cubic meter in Europe and its benefit for user and metrology. Conference proc.
-
-FLOMEKO 2004 Guilin, China, 14-17 September 2004 Author contact details:
-
 PTB-pigsar:
-
 D. Dopheide, B. Mickan, R. Kramer, H.-J. Hotze:
-
 Dietrich.Dopheide@ptb.de NMi-VSL:
-
 M. van der Beek, G. Blom:
-
 Mvanderbeek@NMi.nl LNE-LADG:
-
 J.-P. Vallet, O. Gorieu:
-
 CESAME@univ-poitiers.fr

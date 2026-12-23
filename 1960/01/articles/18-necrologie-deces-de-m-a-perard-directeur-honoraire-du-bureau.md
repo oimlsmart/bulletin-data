@@ -17,8 +17,6 @@ source_pdf: 1960-bulletin-2.pdf
 series_continuation: false
 ---
 
-# NÉCROLOGIE
-
 La Science Métrologique vient d'éprouver une perte cruelle en la personne de
 
 Monsieur Albert PÉRARD,

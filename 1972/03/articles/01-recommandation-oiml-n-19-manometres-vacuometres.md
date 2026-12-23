@@ -14,6 +14,4 @@ source_pdf: 1972-bulletin-48.pdf
 series_continuation: false
 ---
 
-# Recommandation OIML N° 19 : « Manomètres-vacuomètres-manovacuomètres « Enregistreurs » à éléments récepteurs élastiques à enregistrements directs par style et diagramme (de la catégorie instruments de travail)
-
 *(Consult the scanned PDF `1972-bulletin-48.pdf` for this entry.)*

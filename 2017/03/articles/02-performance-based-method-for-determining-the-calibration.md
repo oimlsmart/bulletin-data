@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-# Performance based method for determining the calibration frequency of upright cylindrical tanks in custody/royalty service
-
 **James Clyde Hassell and Luiz Gustavo do Val**
 
 Q U A RT E R LY J O U R N A L O F T H E OR G A N I S AT I O N I N T E R N AT I O N A L E D E MÉ T R O L O G I E L É G A L E The Organisation Internationale de Métrologie Légale (OIML), established 12 October 1955, is an intergovernmental organization whose principal aim is to harmonize the regulations and metrological controls applied by the national metrology services of its Members. EDITOR- I N -CHIEF: Stephen Patoray EDITOR: Chris Pulham THE ONLINE BULLETIN IS FREE OF CHARGE ISSN 0473-2812 PRINT ED IN FR ANC E JOS É MOYARD IMPR IMEUR

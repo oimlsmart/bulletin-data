@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-# WORKSHOP Metrology and testing systems
-
 **Catalysts for economic and social development 4–6 December 2001, Ouagadougou**
 
 ## Introduction

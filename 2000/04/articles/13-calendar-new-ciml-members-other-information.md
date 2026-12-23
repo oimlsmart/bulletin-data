@@ -37,11 +37,9 @@ source_pdf: oiml_bulletin_october_2000.pdf
 series_continuation: false
 ---
 
-# Calendar, new CIML Members, other information
-
 40 November 2000 9–10 TC 8/SC 5 Water meters PARIS December 2000/January 2001 TBA TC 11 Instruments for measuring temperature BERLIN and associated quantities January/February 2001 TBA TC 8/SC 7 Gas metering BRUSSELS Committee Drafts received by the BIML, 2000.05.01 – 2000.07.31 Revision of D 18: “The use of certified reference materials English 2 CD TC 3/SC 3 Russia in the fields covered by the State Metrological Control. Basic Principles”.
 
-Absorption spectrometers for medical laboratories English 1 CD TC 18/SC 5 Germany Liquid-in-glass thermometers English 2 CD TC 11/SC 2 USA The OIML is pleased to welcome the following new CIML Members Belgium ....... Mr. Eggermont Egypt ....................... Mr. Eisa Romania ........ Mr. Iacobescu Sweden ......... Mr. Björkqvist USA ..................... Mr. Ehrlich OIML Meetings www.oiml.org Your regularly updated information source News - Calendar - OIML Structures - Members - Publications - Certificate System - Related Web Sites
+Absorption spectrometers for medical laboratories English 1 CD TC 18/SC 5 Germany Liquid-in-glass thermometers English 2 CD TC 11/SC 2 USA The OIML is pleased to welcome the following new CIML Members Belgium — Mr. Eggermont Egypt — Mr. Eisa Romania — Mr. Iacobescu Sweden — Mr. Björkqvist USA — Mr. Ehrlich OIML Meetings www.oiml.org Your regularly updated information source News - Calendar - OIML Structures - Members - Publications - Certificate System - Related Web Sites
 
 Let us SHARE your experience and work by PUBLISHING it in the OIML Bulletin. Please send submissions to:
 

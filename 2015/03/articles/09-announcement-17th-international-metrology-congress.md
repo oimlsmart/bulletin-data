@@ -37,8 +37,6 @@ source_pdf: oiml_bulletin_july_2015.pdf
 series_continuation: false
 ---
 
-# Announcement: 17th International Metrology Congress
-
 38 Measure, analyze and innovate:
 
 an ongoing challenge!

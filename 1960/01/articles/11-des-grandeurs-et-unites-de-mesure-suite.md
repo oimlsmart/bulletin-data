@@ -16,8 +16,6 @@ source_pdf: 1960-bulletin-2.pdf
 series_continuation: false
 ---
 
-# DES GRANDEURS ET UNITÉS DE MESURE
-
 Notes posthumes de M. Z. RAUSZER
 
 Directeur du Bureau National des Mesures de Pologne
@@ -55,8 +53,6 @@ vont se trouver associées par l'équation 22.3.
 Les équations à l'aide desquelles on les associe s'appellent des équations « de définition ».
 
 Ces équations, en raison de leur caractère associant, n'ont pas de coefficient numérique (qui sont appelés en métrologie : coefficients parasites).
-
-18
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -112,8 +108,6 @@ Par contre, l'équation 22.2 est empirique et est exprimée par des unités prat
 
 DES GRANDEURS ET UNITÉS DE MESURE
 
-19
-
 En remplaçant dans celle-ci kp par dn/0,102 10⁵, kg par 10³ g et hGI par 10²GI, on trouve l'équation : anF = gm . gia ;
 
 soit Force exprimée en dynes égale masse en grammes multiplié par accélération en gals. En la comparant avec le groupe 1), on trouve trois équations dans le système CGS.
@@ -146,8 +140,6 @@ Les abréviations des unités secondaires se composent d'une abréviation du pr�
 
 (1) Depuis 1949, les unités électriques internationales sont remplacées par les unités absolues, c'est-à-dire : provenant du système MKS.
 
-20
-
 BULLETIN DE L'ORGANISATION INTERNATIONLAE DE MÉTROLOGIE LÉGALE
 
 principale forment un seul mot comprenant les termes entiers et les termes abrégés, Les abréviations sont écrites toujours sans point à la fin. Les abréviations qui viennent des noms de famille commencent par une grande lettre (même quand cette unité « en toutes lettres » commence par une lettre minuscule) :
@@ -178,8 +170,6 @@ Indépendamment du classement en unités de base et en unités dérivées, on cl
 
 DES GRANDEURS ET UNITÉS DE MESURE
 
-21
-
-<table><tr><td colspan="3">Multiples</td></tr><tr><td>Préfixe</td><td>Valeur</td><td>Symbole</td></tr><tr><td>tera......</td><td>\( 10^{12} \)</td><td>T</td></tr><tr><td>giga......</td><td>\( 10^9 \)</td><td>G</td></tr><tr><td>mega......</td><td>\( 10^6 \)</td><td>M</td></tr><tr><td>miria......</td><td>\( 10^4 \)</td><td>mr</td></tr><tr><td>kilo......</td><td>\( 10^3 \)</td><td>k</td></tr><tr><td>hecto......</td><td>\( 10^2 \)</td><td>h</td></tr><tr><td>deca......</td><td>10</td><td>dc</td></tr><tr><td colspan="3">Sous-multiples</td></tr><tr><td>deci......</td><td>\( 10^{-1} \)</td><td>d</td></tr><tr><td>centi......</td><td>\( 10^{-2} \)</td><td>c</td></tr><tr><td>mili......</td><td>\( 10^{-3} \)</td><td>m</td></tr><tr><td>micro......</td><td>\( 10^{-6} \)</td><td>μ</td></tr><tr><td>nano......</td><td>\( 10^{-9} \)</td><td>n</td></tr><tr><td>pico......</td><td>\( 10^{-12} \)</td><td>p</td></tr></table>
+<table><tr><td colspan="3">Multiples</td></tr><tr><td>Préfixe</td><td>Valeur</td><td>Symbole</td></tr><tr><td>tera — </td><td>\( 10^{12} \)</td><td>T</td></tr><tr><td>giga — </td><td>\( 10^9 \)</td><td>G</td></tr><tr><td>mega — </td><td>\( 10^6 \)</td><td>M</td></tr><tr><td>miria — </td><td>\( 10^4 \)</td><td>mr</td></tr><tr><td>kilo — </td><td>\( 10^3 \)</td><td>k</td></tr><tr><td>hecto — </td><td>\( 10^2 \)</td><td>h</td></tr><tr><td>deca — </td><td>10</td><td>dc</td></tr><tr><td colspan="3">Sous-multiples</td></tr><tr><td>deci — </td><td>\( 10^{-1} \)</td><td>d</td></tr><tr><td>centi — </td><td>\( 10^{-2} \)</td><td>c</td></tr><tr><td>mili — </td><td>\( 10^{-3} \)</td><td>m</td></tr><tr><td>micro — </td><td>\( 10^{-6} \)</td><td>μ</td></tr><tr><td>nano — </td><td>\( 10^{-9} \)</td><td>n</td></tr><tr><td>pico — </td><td>\( 10^{-12} \)</td><td>p</td></tr></table>
 
 à suivre...

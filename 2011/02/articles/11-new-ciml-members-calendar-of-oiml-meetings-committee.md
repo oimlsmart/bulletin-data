@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_apr_2011.pdf
 series_continuation: false
 ---
 
-# New CIML Members, Calendar of OIML meetings, Committee Drafts received
-
 OIML Meetings TC 9/SC 2 Automatic weighing instruments 18–19 April 2011 (NMO, Teddington, United Kingdom) TC 3/SC 4 (Statistical methods)
 
 ## 21 June - afternoon (BIS Conference Centre, London, UK)

@@ -38,8 +38,6 @@ source_pdf: 2023-03_oiml_bulletin_july_2023_part1.pdf
 series_continuation: false
 ---
 
-# Digital sampled value stream calibrator for performing metrological work at digital substations Kiselev V.V., Kutsobin A.A., Dubrovskaya T.A.
-
 ## Abstract
 
 The present article describes a digital sampled value (SV) stream calibrator. The instrument is designed to generate signals transmitted according to the IEC 61850-9-2 [2] standard communication protocol in order to perform verification of measuring instruments and commissioning of digital substations (DS). Its principle of operation, scope of application, and the metrological and technical characteristics are described, and a study of the calibrator was carried out and its characteristics determined. The results are relevant for the assessment of the metrological characteristics of digital intelligent measuring devices, metering devices, and for the quality control of the electrical energy used in the power industry.
@@ -58,7 +56,7 @@ Currently, various companies continue to develop and implement various solutions
 
 VNIIMS, Russian Federation 5
 
-6 calibrator accuracy class for active and reactive energy: 0.03;
+calibrator accuracy class for active and reactive energy: 0.03;
 
 generation of calibrated values of active and reactive electric energy of forward and reverse directions and four-quadrant reactive energy;
 
@@ -112,7 +110,7 @@ Table 2: Technical characteristics of the SV-stream calibrator Figure 1: Softwar
 
 ![](../figures/fig-p010-01.png)
 
-8 parameters of the stream and interfaces for which the stream is issued;
+parameters of the stream and interfaces for which the stream is issued;
 
 signal parameters, depending on the generation mode.
 
@@ -141,8 +139,6 @@ The interface module is capable of representing reference information about the 
 Figure 2: The SV-stream calibrator
 
 ![](../figures/fig-p011-01.png)
-
-9
 
 ## 5 Bibliography
 

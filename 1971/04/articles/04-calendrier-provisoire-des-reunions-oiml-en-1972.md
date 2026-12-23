@@ -16,6 +16,4 @@ source_pdf: 1971-bulletin-45.pdf
 series_continuation: false
 ---
 
-# Calendrier provisoire des réunions OIML en 1972
-
 *(Consult the scanned PDF `1971-bulletin-45.pdf` for this entry.)*

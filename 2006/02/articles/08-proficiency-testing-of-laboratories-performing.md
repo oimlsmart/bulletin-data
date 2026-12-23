@@ -94,8 +94,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-# Proficiency testing of laboratories performing verification of measuring instruments
-
 **Edi Kulderknup and Rein Laaneots**
 
 12th Metrology Congress

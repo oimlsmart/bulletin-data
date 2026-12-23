@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_oct_2013.pdf
 series_continuation: false
 ---
 
-# Metrology and the various forms of non-state employment
-
 ## Introduction
 
 In many countries, small and medium sized enterprises (SMEs) in the private sector play an important role in economic, technological and social development.

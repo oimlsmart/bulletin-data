@@ -92,8 +92,6 @@ source_pdf: oiml_bulletin_october_2000.pdf
 series_continuation: false
 ---
 
-# New standard measurement transmission device for standard track scales
-
 **Chen-Senlin**
 
 ## Abstract

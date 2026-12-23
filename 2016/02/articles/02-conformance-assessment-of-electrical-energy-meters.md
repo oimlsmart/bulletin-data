@@ -276,9 +276,7 @@ investigated by risk analysis – a case study
 HELGE KARLSSON, Justervesenet, Norway
 ÅGE ANDREAS FALNES OLSEN, Justervesenet, Norway
 LESLIE PENDRILL, SP, Sweden
-5
 
-6
 In this paper we present a much more detailed computation of the costs based on a large national database of test
 results. The database provides details about every sampled unit, such as its measurement errors at various loads,
 whether the unit failed the test, and whether the batch it belonged to failed the test. In addition we use detailed hourly
@@ -315,7 +313,6 @@ Red bars: “Maximum cost errors” for different types of utilities in NOK, red
 
 ![](../figures/fig-p007-01.png)
 
-7
 have no incentive to report errors in their favour. The regulation prescribes statistical acceptance sampling of
 uniform batches, with tolerances directed both towards the performance of individual devices, and towards entire
 batches in terms of the proportion of non-conforming items in the batch. Batches are retested at predetermined
@@ -363,7 +360,6 @@ Welmec recommendation results in many more rejections. The difference is particu
 devices, where the number of rejected batches is significantly higher than the corresponding numbers using the
 sampling parameters from the Norwegian regulation.
 
-8
 3 Cost of measurement errors
 The cost errors of two different decisions
 The cost of rejecting a batch and replacing the meters is the purchase of a new device, typically NOK 500, plus the
@@ -394,7 +390,6 @@ Table 2: The number of failing batches, and the number of units they represent, 
 the Norwegian regulation. The average accumulated cost is the cost of the measurement errors for a batch if left to measure for
 8 years, weighted by the size of the batches. See the cost section for more.
 
-9
 Repeating calculations of equation (2) for 2×106 randomly selected triplets of data sets (measurement errors,
 scaled power profiles and price profiles) results in a distribution of the annual cost errors for a random meter in the
 batch. From Hafslund Energy, we have received 38 qualified power profiles for the period August 2011 – July 2012,
@@ -429,7 +424,6 @@ replacement on the producer side and the accumulated cost of measurement errors 
 
 ![](../figures/fig-p010-03.png)
 
-10
 4 Specific risk analysis
 The computed cost is an average whose value is based on the assumption that the observed measurement errors are
 representative of the actual performance of all units in the batch. We can relax this assumption by feeding the cost
@@ -460,7 +454,6 @@ Figure 4: Left: Probability density distributions for the true error rate, p, at
 
 ![](../figures/fig-p011-02.png)
 
-11
 Finding the probability of conformance PC(^p) and non-conformance PNC(^p) is now straightforwardly achieved by
 integrating f(p; n, M) between appropriate limits:
 (7)
@@ -498,7 +491,6 @@ batch sizes referred to in Table 4 and compare which method is more strict; the 
 
 ![](../figures/fig-p012-02.png)
 
-12
 The Norwegian regulation allows more non-conforming units than a pure comparison of probabilities for
 conformance / non-conformance for all sampling plans, except for the second part of the smallest batch, where the
 Norwegian sampling plan is just slightly stricter than the probability perspective calculated from the observed error
@@ -526,7 +518,6 @@ rate, we display cost risk curves directly as functions of M, see Figure 7.
 
 ![](../figures/fig-p013-03.png)
 
-13
 We see that for our example of n1 = 50 and n2 = 100, the specific cost risk is higher for the producer than the
 consumer at M1 = 2 (^p1 = 4 %) and M2 = 4 (^p2 = 4 %). We avoid the higher risk if we decide to accept the batch at
 such observations of M: hence, adding in the cost modifies the test decision we would have taken from a purely
@@ -562,7 +553,6 @@ average annual invoice error of NOK 133 and 8 years until next test.
 
 ![](../figures/fig-p014-02.png)
 
-14
 Figures 8 and 9 summarise the results in the preceding sections. The number of rejected batches (Figure 8) is
 strongly dependent on the analysis method, with a similar tendency for the number of units the batches represent
 (Figure 9). Regarding the two traditional sampling plans (left pane in both figures) the Welmec recommendations
@@ -587,7 +577,6 @@ characterize the methods according to the rejection ratio, which we will call st
 
 ![](../figures/fig-p015-02.png)
 
-15
 The strictness clearly varies greatly between the rejection criteria, and yet the observations so far do not offer any
 guidance as to which method is most appropriate. In fact, there are a number of other parameters which could have
 been varied, such as the period between tests, the number of sampled units, the acceptance/rejection thresholds, and
@@ -631,7 +620,6 @@ Black: Total number of batches investigated.
 
 ![](../figures/fig-p016-01.png)
 
-16
 regime not only circumvents the test frequency conundrum, but would also retain the attractive ease of use in
 tabulated acceptance thresholds while also taking a cost perspective into account, which is updated according to the
 observations after a test. The time to the next test, t, may be defined as the ratio between the producer risk and the
@@ -675,7 +663,6 @@ with much more diligent analysis than the press release indicated.
 
 ![](../figures/fig-p017-01.png)
 
-17
 6 Conclusion
 We propose to make accept/reject decisions for each individual batch after legal metrological testing is completed
 according to simple statistical rules described by the sampling plans in Welmec Guide 8.10 or similar plans modified
@@ -706,31 +693,9 @@ the regulation. Stefan Svensson (SP) has commented on our calculations of excess
 measurements, and Francesca Pennecchi (INRIM) has proof read and commented on parts of this paper in its various
 stages.
 8 References
-[1] Pendrill, Leslie. Optimized Measurement Uncertainty and Decision-Making in Conformity Assessment.
-Measure, Vol 2, 2007, Vol. 2007, 2.
-[2] Operating ‘cost’ characteristics in sampling by variable and attribute. Accreditation and Quality Assurance,
-Volume 13, Issue 11, 2008.
-[3] Using measurement uncertainty in decision-making &conformity assessment. Metrologia 51, 2014.
-[4] Welmec Guide 8.10 Measuring Instruments Directive (2004/22/EC): Guide for generating sampling plans for
-statistical verification according to Annex F and F1 of MID 2004/22/EC. 1, 2011.
-[5] Montgomery, Douglas C. Introduction to Statistical Quality Control. s.l.: John Wiley & Sons, Inc, 2009.
 ISBN 978-0-470-16992-6.
-[6] ‘MID’: Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring
-instruments. EU. 2004.
-[7] EN 50470:2006 Electricity metering equipment (a.c.) Part 1, Part 2, Part 3. CEN. s.l.: CEN, 2006.
-[8] OIML R 46-1 & -2:2012 Active electrical energy meters, Part 1, Part 2. OIML. s.l.: OIML, 2012.
 
-18
-[9] OIML G 1-100:2008 ‘GUM’ Evaluation of measurement data - Guide to the expression of uncertainty in
-measurement, 2008.
-[10] OIML G 1-106:2012 Evaluation of measurement data - The role of measurement uncertainty in conformity
-assessment, 2012.
-[11] ISO 2859-1 /-2 Sampling procedures for inspection by attributes, Part 1, Part 2. ISO. 1999.
-[12] Donald J. Wheeler, David S. Chambers. Understanding Statistical Process Control. Knoxville : SPC Press, 2010.
 ISBN 978-0-945320-69-2.
-[13] L.R. Pendrill, H. Karlsson, N. Fischer, S. Demeyer, A. Allard. A guide to decision-making and conformity
-assessment. Deliverable 3 3 1, EMRP project (2012-5) NEW04 Novel mathematical and statistical approaches
-to uncertainty evaluation. s.l. : Euramet, 2015.
 Annex - The dataset, computation of costs
 Figure A1 presents the measurement error curve for one particular electrical energy meter. We see that all the errors
 are negative, and that they lie within the specifications. When both positive and negative measurement errors are
@@ -749,7 +714,6 @@ periodicity of ca. 32 hours. Also, some profiles showed constant power for sever
 
 ![](../figures/fig-p019-02.png)
 
-19
 Figure A3 presents the distribution of the annual consumption of electrical energy for private households. The
 distribution of the annual consumption is highly skewed, with some excessively high consumptions. This curve is
 based on 500 000 electrical energy meters, all from one vendor, limited to eastern Norway, including Oslo. The annual
@@ -775,7 +739,6 @@ higher cost errors.
 
 ![](../figures/fig-p020-02.png)
 
-20
 There are two shortcomings in our cost estimates: We have assumed a perfect power supply, measurement errors
 due to a phase difference between current and voltage are neglected, as well as measurement errors due to a voltage
 different from the standard value 230 V. Secondly, we have scaled a low number (38) of real example consumption
@@ -798,3 +761,31 @@ The Authors:
 ![](../figures/fig-p021-02.png)
 
 ![](../figures/fig-p021-03.png)
+
+## References
+
+[1] Pendrill, Leslie. Optimized Measurement Uncertainty and Decision-Making in Conformity Assessment. Measure, Vol 2, 2007, Vol. 2007, 2.
+
+[2] Operating ‘cost’ characteristics in sampling by variable and attribute. Accreditation and Quality Assurance, Volume 13, Issue 11, 2008.
+
+[3] Using measurement uncertainty in decision-making &conformity assessment. Metrologia 51, 2014.
+
+[4] Welmec Guide 8.10 Measuring Instruments Directive (2004/22/EC): Guide for generating sampling plans for statistical verification according to Annex F and F1 of MID 2004/22/EC. 1, 2011.
+
+[5] Montgomery, Douglas C. Introduction to Statistical Quality Control. s.l.: John Wiley & Sons, Inc, 2009.
+
+[6] ‘MID’: Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring instruments. EU. 2004.
+
+[7] EN 50470:2006 Electricity metering equipment (a.c.) Part 1, Part 2, Part 3. CEN. s.l.: CEN, 2006.
+
+[8] OIML R 46-1 & -2:2012 Active electrical energy meters, Part 1, Part 2. OIML. s.l.: OIML, 2012.
+
+[9] OIML G 1-100:2008 ‘GUM’ Evaluation of measurement data - Guide to the expression of uncertainty in measurement, 2008.
+
+[10] OIML G 1-106:2012 Evaluation of measurement data - The role of measurement uncertainty in conformity assessment, 2012.
+
+[11] ISO 2859-1 /-2 Sampling procedures for inspection by attributes, Part 1, Part 2. ISO. 1999.
+
+[12] Donald J. Wheeler, David S. Chambers. Understanding Statistical Process Control. Knoxville : SPC Press, 2010.
+
+[13] L.R. Pendrill, H. Karlsson, N. Fischer, S. Demeyer, A. Allard. A guide to decision-making and conformity assessment. Deliverable 3 3 1, EMRP project (2012-5) NEW04 Novel mathematical and statistical approaches to uncertainty evaluation. s.l. : Euramet, 2015.

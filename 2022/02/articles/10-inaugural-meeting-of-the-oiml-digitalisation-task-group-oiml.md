@@ -20,11 +20,7 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-# Inaugural meeting of the OIML Digitalisation Task Group (OIML DTG)
-
 **Chris Pulham**
-
-48
 
 ## 1 Welcome and introduction of the
 
@@ -69,8 +65,6 @@ Dr Schwartz said he was glad that the CIML approved the proposal to set up an OI
 Dr Schwartz handed the floor to Dr Sascha Eichstädt, who gave a short technical introduction and overview of the challenges and opportunities entitled Digital Transformation in the Quality Infrastructure – Challenges and opportunities.
 
 OIML DTG Inaugural meeting of the OIML Digitalisation Task Group (OIML DTG) CHRIS PULHAM, BIML
-
-49
 
 ## 3 Current status and planned signature
 

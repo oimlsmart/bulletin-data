@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-# New post: Facilitator on Developing Country Matters
-
 **Eberhard Seiler**
 
 ## 1 Background

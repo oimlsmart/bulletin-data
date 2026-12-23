@@ -75,8 +75,6 @@ source_pdf: oiml_bulletin_oct_2013.pdf
 series_continuation: false
 ---
 
-# Calibration results of a new generation capillary type thermal mass flowmeter for natural gas
-
 **Furio Cascetta**
 
 ## Abstract
@@ -149,7 +147,7 @@ Figure 1 Basic elements of a by-pass capillary thermal mass flowmeter Figure 2 T
 
 ![](../figures/fig-p007-02.png)
 
-7 tions: i.e. volume at reference conditions (or base conditions or standard conditions) – is inferred from the measurement of the mass flow rate (by density conversion).
+tions: i.e. volume at reference conditions (or base conditions or standard conditions) – is inferred from the measurement of the mass flow rate (by density conversion).
 
 The percentage error e (%) (also called deviation) is defined as follows:
 

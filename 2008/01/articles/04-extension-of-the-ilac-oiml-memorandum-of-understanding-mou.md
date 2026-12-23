@@ -126,8 +126,6 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-# Extension of the ILAC/OIML Memorandum of Understanding (MoU) to the IAF
-
 **Régine Gaucher**
 
 ## Introduction

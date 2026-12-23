@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-# Modern BIML communication methods: Information Technology at the service of OIML Members
-
 Modern BIML communication methods:
 
 Information technology at the service of OIML Members

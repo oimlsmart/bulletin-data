@@ -205,8 +205,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-# Natural gas metrology in Bolivia and Peru
-
 **José Dajes and Juan Carlos Castillo**
 
 I n Latin America, the use of natural gas as an energy resource is of growing importance in both domestic and industrial applications.

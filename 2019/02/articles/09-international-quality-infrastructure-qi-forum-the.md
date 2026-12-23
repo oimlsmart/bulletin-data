@@ -24,8 +24,8 @@ figures:
   - 99.0
   - 950.0
   - 229.0
-  width_px: 384
-  height_px: 108
+  width_px: 2154
+  height_px: 861
 - file: figures/fig-p008-06.png
   page: 8
   bbox:
@@ -33,8 +33,8 @@ figures:
   - 271.0
   - 950.0
   - 402.0
-  width_px: 384
-  height_px: 109
+  width_px: 2156
+  height_px: 851
 - file: figures/fig-p008-07.png
   page: 8
   bbox:
@@ -42,8 +42,8 @@ figures:
   - 434.0
   - 950.0
   - 570.0
-  width_px: 384
-  height_px: 113
+  width_px: 2082
+  height_px: 855
 - file: figures/fig-p008-08.png
   page: 8
   bbox:
@@ -51,8 +51,8 @@ figures:
   - 615.0
   - 950.0
   - 749.0
-  width_px: 384
-  height_px: 112
+  width_px: 2081
+  height_px: 841
 - file: figures/fig-p009-03.png
   page: 9
   bbox:
@@ -60,8 +60,8 @@ figures:
   - 99.0
   - 765.0
   - 253.0
-  width_px: 431
-  height_px: 128
+  width_px: 2006
+  height_px: 857
 - file: figures/fig-p009-04.png
   page: 9
   bbox:
@@ -69,8 +69,8 @@ figures:
   - 286.0
   - 765.0
   - 439.0
-  width_px: 431
-  height_px: 128
+  width_px: 2018
+  height_px: 844
 - file: figures/fig-p012-03.png
   page: 12
   bbox:
@@ -78,8 +78,8 @@ figures:
   - 435.0
   - 680.0
   - 666.0
-  width_px: 500
-  height_px: 193
+  width_px: 3099
+  height_px: 1677
 - file: figures/fig-p012-04.png
   page: 12
   bbox:
@@ -87,8 +87,8 @@ figures:
   - 654.0
   - 948.0
   - 898.0
-  width_px: 500
-  height_px: 203
+  width_px: 3004
+  height_px: 1727
 - file: figures/fig-p013-02.png
   page: 13
   bbox:
@@ -96,8 +96,8 @@ figures:
   - 100.0
   - 813.0
   - 408.0
-  width_px: 570
-  height_px: 257
+  width_px: 1699
+  height_px: 1080
 - file: figures/fig-p014-03.png
   page: 14
   bbox:
@@ -105,8 +105,8 @@ figures:
   - 100.0
   - 765.0
   - 408.0
-  width_px: 571
-  height_px: 257
+  width_px: 1699
+  height_px: 1080
 - file: figures/fig-p014-04.png
   page: 14
   bbox:
@@ -114,8 +114,8 @@ figures:
   - 489.0
   - 735.0
   - 824.0
-  width_px: 545
-  height_px: 279
+  width_px: 3058
+  height_px: 2212
 - file: figures/fig-p015-02.png
   page: 15
   bbox:
@@ -123,8 +123,8 @@ figures:
   - 100.0
   - 872.0
   - 386.0
-  width_px: 620
-  height_px: 239
+  width_px: 1846
+  height_px: 1003
 - file: figures/fig-p017-02.png
   page: 17
   bbox:
@@ -132,8 +132,8 @@ figures:
   - 643.0
   - 647.0
   - 899.0
-  width_px: 496
-  height_px: 213
+  width_px: 1474
+  height_px: 894
 - file: figures/fig-p018-02.png
   page: 18
   bbox:
@@ -141,8 +141,8 @@ figures:
   - 727.0
   - 948.0
   - 882.0
-  width_px: 383
-  height_px: 129
+  width_px: 1519
+  height_px: 723
 - file: figures/fig-p019-03.png
   page: 19
   bbox:
@@ -150,8 +150,8 @@ figures:
   - 742.0
   - 509.0
   - 899.0
-  width_px: 381
-  height_px: 131
+  width_px: 2053
+  height_px: 985
 - file: figures/fig-p019-04.png
   page: 19
   bbox:
@@ -159,8 +159,8 @@ figures:
   - 100.0
   - 862.0
   - 340.0
-  width_px: 224
-  height_px: 200
+  width_px: 965
+  height_px: 1219
 - file: figures/fig-p020-03.png
   page: 20
   bbox:
@@ -168,8 +168,8 @@ figures:
   - 589.0
   - 750.0
   - 641.0
-  width_px: 115
-  height_px: 43
+  width_px: 283
+  height_px: 145
 - file: figures/fig-p020-04.png
   page: 20
   bbox:
@@ -177,8 +177,8 @@ figures:
   - 679.0
   - 948.0
   - 899.0
-  width_px: 383
-  height_px: 183
+  width_px: 5358
+  height_px: 3622
 - file: figures/fig-p021-03.png
   page: 21
   bbox:
@@ -186,8 +186,8 @@ figures:
   - 693.0
   - 509.0
   - 858.0
-  width_px: 381
-  height_px: 138
+  width_px: 1133
+  height_px: 579
 - file: figures/fig-p021-04.png
   page: 21
   bbox:
@@ -195,8 +195,8 @@ figures:
   - 571.0
   - 892.0
   - 899.0
-  width_px: 273
-  height_px: 273
+  width_px: 2480
+  height_px: 3507
 - file: figures/fig-p022-03.png
   page: 22
   bbox:
@@ -204,8 +204,8 @@ figures:
   - 100.0
   - 948.0
   - 345.0
-  width_px: 383
-  height_px: 205
+  width_px: 1138
+  height_px: 859
 - file: figures/fig-p022-04.png
   page: 22
   bbox:
@@ -213,8 +213,8 @@ figures:
   - 468.0
   - 831.0
   - 771.0
-  width_px: 594
-  height_px: 252
+  width_px: 2960
+  height_px: 1780
 - file: figures/fig-p024-01.png
   page: 24
   bbox:
@@ -222,8 +222,8 @@ figures:
   - 680.0
   - 705.0
   - 899.0
-  width_px: 382
-  height_px: 182
+  width_px: 1399
+  height_px: 938
 - file: figures/fig-p024-02.png
   page: 24
   bbox:
@@ -231,8 +231,8 @@ figures:
   - 869.0
   - 949.0
   - 900.0
-  width_px: 114
-  height_px: 26
+  width_px: 518
+  height_px: 154
 - file: figures/fig-p025-01.png
   page: 25
   bbox:
@@ -240,8 +240,8 @@ figures:
   - 708.0
   - 919.0
   - 899.0
-  width_px: 319
-  height_px: 159
+  width_px: 1244
+  height_px: 878
 - file: figures/fig-p026-01.png
   page: 26
   bbox:
@@ -249,8 +249,8 @@ figures:
   - 418.0
   - 947.0
   - 645.0
-  width_px: 381
-  height_px: 190
+  width_px: 1587
+  height_px: 1111
 - file: figures/fig-p026-02.png
   page: 26
   bbox:
@@ -258,8 +258,8 @@ figures:
   - 694.0
   - 947.0
   - 885.0
-  width_px: 381
-  height_px: 160
+  width_px: 1886
+  height_px: 1108
 source_pdf: oiml_bulletin_april_2019.pdf
 series_continuation: false
 ---

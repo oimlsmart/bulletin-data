@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_oct_2012.pdf
 series_continuation: false
 ---
 
-# Announcement: 16th International Metrology Congress
-
 33 THEMES CONTROL OF MEASUREMENT, ANALYSIS AND TESTING PROCESSES measurement uncertainties, traceability, interlaboratory comparisons, calibration, verification, accreditation, training and qualification of staff, cost optimisation, certification, modelling and numerical methods, organisation of the metrology function, standardisation PHYSICAL AND CHEMICAL MEASUREMENTS mass, force, flow, pressure, dimensional, electricity-magnetism, timefrequency, temperature, hygrometry, optics and photonics, chemical metrology, materials, ionising radiation, acoustics, gravimetry. REGULATION, LEGAL METROLOGY, INTERNATIONAL RECOGNITION NEW METROLOGY AND NEW SECTORS biotechnology, environment, nanotechnology, health and medicine, sensory metrology, expectation and perception.
 
 ROUND TABLES Metrology challenges for nanotechnologies The metrological requirements specific to high-tech trades (automotive, aerospace, medical) Medical biology and accreditation The importance of metrology in food processing Risk management in assessing the product conformity How measurement supports the development of low carbon technologies For more information and to submit a paper:

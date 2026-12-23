@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_jul_2010.pdf
 series_continuation: false
 ---
 
-# Seminar on metrology and conformity assessment - Natasa Mejak-Vukovic and Leslie Pendrill List of OIML Issuing Authorities
-
 ## Abstract
 
 Metrology and conformity assessment for the benefit of European Neighborhood Policy (ENP) countries (Algeria, Armenia, Azerbaijan, Belarus, Egypt, Georgia, Israel, Jordan, Lebanon, Libya, Moldova, Morocco, Palestinian Authority, Syria, Tunisia and Ukraine) and Russia were addressed in a seminar jointly organized by the European metrology organizations EURAMET and WELMEC in Brussels in March 2010 for Ministry of Trade and National Metrological Institute representatives from 16 countries. Lecturers from EURAMET, WELMEC, plus EC DG Enterprise and Industry, EMLMF and COOMET, gave presentations covering both scientific, industrial and legal metrology as well as conformity assessment, and the links between these. Liaison with the African regional metrology organization AFRIMETS to which several ENP countries belong was also made. Among seminar conclusions were a number of topics and suggested mechanisms for future work, including the strengthening of metrological and quality infrastructure in these European Neighborhood Policy countries, as formulated in group discussions by the participants themselves. The seminar was made in co-operation with the Directorate General for Enterprise and Industry and supported by TAIEX, the Technical Assistance Information Exchange Instrument of the European Commission.

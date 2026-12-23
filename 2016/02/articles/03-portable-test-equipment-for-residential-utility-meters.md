@@ -84,8 +84,6 @@ source_pdf: oiml_bulletin_april_2016.pdf
 series_continuation: true
 ---
 
-# Portable test equipment for residential utility meters. Part 2: Portable test equipment for residential gas meters
-
 **Dug-Ki Lee**
 
 ## 1 General
@@ -114,7 +112,7 @@ HEAT METERS Portable test equipment for residential utility meters Part 2: Porta
 
 ![](../figures/fig-p022-02.png)
 
-22 The sonic nozzle type uses sonic nozzles to measure flow, while rotary type utilizes rotary meters to measure flow.
+The sonic nozzle type uses sonic nozzles to measure flow, while rotary type utilizes rotary meters to measure flow.
 
 The sonic nozzle type has a better flow rate range and is more accurate than the rotary type. Both types have a test bench that can examine three pieces of gas meters at the same time. They are both provided in different sizes of G1.6, G2.5, and G4.0, while offering testing for both left-handed and right-handed types. Although portability is important since they are not used in a laboratory, given the substantial sizes and weights of most gas meters and their compo nents, such as com - pressors, filters, and dryers, con venience and accuracy are prioritized over porta bility.
 
@@ -130,7 +128,7 @@ Table 2: Specifications of rotary type portable gas meter test equipment Table 1
 
 ![](../figures/fig-p023-02.png)
 
-23 on-site visit, time and financial savings can be made and consumer complaints can be promptly resolved as a result.
+on-site visit, time and financial savings can be made and consumer complaints can be promptly resolved as a result.
 
 Second, when the managing agency utilizes the present equipment, independent performance inspec - tion can be conducted for the gas meter when the effective calibration period arrives, enabling accurate predictions to be made regarding the replacement of the measuring instrument.
 

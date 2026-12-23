@@ -16,8 +16,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-# 31 $ ^{st} $ ISO/DEVCO meeting
-
 The $ 31^{\mathrm{st}} $ meeting of the ISO Committee on matters concerning Developing Countries (DEVCO) was held on 20-21 September 1997 in Geneva in conjunction with a workshop and the ISO General Assembly in commemoration of the $ 50^{\mathrm{th}} $ anniversary of this organization.
 
 The DEVCO meeting was attended by 130 delegates from 62 national bodies, plus international, regional and specialized technical assistance bodies including ITC UNCTAD/WTO, OIML, UNIDO, World Bank, AIDMO, ARSO, COPANT and Resource. ISO policy committees CASCO, COPOLCO, REMCO, INFCO were also represented at the meeting.
@@ -55,6 +53,8 @@ A representative of the BIML reported on the activities of the OIML Development 
 Detailed information on ISO/DEVCO and OIML Development Council may be obtained as follows:
 
 Contact points:
+
+## References
 
 [1] ISO Central Secretariat Dr. Anwar El-Tawil Director, ISO Development Program 1, rue de Varembé Geneva, Switzerland Tel: (+41) 22-749 01 11 Fax: (+41) 22-733 34 30
 

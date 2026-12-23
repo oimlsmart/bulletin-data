@@ -200,7 +200,7 @@ N. — MESURES DES PRESSIONS.
 
 ## Qe. — MESURES D'ENERGIE ELECTRIQUE.
 
-1. Compteurs d'énergie électrique ménagers . . . . .
+1. Compteurs d'énergie électrique ménagers
 
 Qc. — MESURES D'ENERGIE CALORIFIQUE.
 
@@ -228,7 +228,7 @@ X. — MESURES DES POLLUTIONS ET DES MELANGES.
 
 ## Y. --- MESURES DES CARACTERISTIQUES DES CORPS.
 
-1. Détermination du degré d'humidité des grains . . . . .
+1. Détermination du degré d'humidité des grains
 
 Z. — REGLEMENTATION DES PRODUITS CONDITIONNES.
 

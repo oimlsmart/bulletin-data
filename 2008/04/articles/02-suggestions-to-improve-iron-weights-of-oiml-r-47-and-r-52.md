@@ -217,8 +217,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# Suggestions to improve iron weights of OIML R 47 and R 52 N.K. Singhania
-
 ## Abstract
 
 The author has been engaged exclusively in the design and development of cast iron weights since 1961, and has been following the relevant OIML International Recommendations since 1973. He has noted what he considers to be certain shortfalls in OIML R 47 Standard weights for testing of high capacity weighing machines and R 52 Hexagonal weights - Metrological and technical requirements. In the author’s opinion, while in some cases sufficient design details of weights are not provided in the Recommendation, in other cases the existing design technically exposes the weights to the possibility of alteration of their calibration accuracy without this being properly visible. This can lead to a lack of confidence amongst users.

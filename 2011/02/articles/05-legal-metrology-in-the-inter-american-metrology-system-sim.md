@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_apr_2011.pdf
 series_continuation: false
 ---
 
-# Legal metrology in the Inter-American Metrology System (SIM) - Marcos J. H. Senna
-
 ## Introduction
 
 Organized in five subregions (Noramet, Carimet, Camet, Andimet and Suramet), SIM is comprised of the National Metrology Institutes from 34 countries in the Americas.

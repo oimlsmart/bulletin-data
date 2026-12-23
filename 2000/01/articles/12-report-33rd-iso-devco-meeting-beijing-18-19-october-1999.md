@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# REPORT 33rd ISO DEVCO Meeting, Beijing (18–19 October 1999)
-
 The 33rd meeting of the ISO Committee on Developing Country Matters (DEVCO) was held at the Beijing International Convention Centre, Beijing from 18–19 October 1999. Key points are summarized below.
 
 Chairman’s Virtual Advisory Group (CVAG):

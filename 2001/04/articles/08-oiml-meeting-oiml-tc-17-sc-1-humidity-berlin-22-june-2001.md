@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-# OIML MEETING OIML TC 17/SC 1 “Humidity” Berlin, 22 June 2001, BIML
-
 Over the past two years, preparatory activity under the leadership of the TC 17/SC 1 Secretariat (China) included conducting inquiries and sending out questionnaires on the revisions of OIML R 59, R 92 and R 121, and also on the scope of future activities.
 
 The first Subcommittee meeting was convened and hosted by the PTB (Berlin) on behalf of the Chinese Secretariat on 22 June 2001; the discussion topic was the scheduled revision of R 59 Moisture meters for cereal grain and oilseeds, as the priority project of OIML TC 17/SC 1.

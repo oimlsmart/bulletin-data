@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-# SADCMEL Meeting, Gaborone, Botswana, 10 April 2000
-
 SADCMEL Meeting Gaborone, Botswana
 
 ## 10 April 2000

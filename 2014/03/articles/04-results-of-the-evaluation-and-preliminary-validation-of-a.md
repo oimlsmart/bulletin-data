@@ -193,8 +193,6 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-# Results of the evaluation and preliminary validation of a primary LNG mass flow standard
-
 **Mijndert van der Beek, Peter Lucas, Oswin Kerkhof**
 
 Keywords: LNG, calibration, flow, flowmeter, custody transfer, measurement, uncertainty, accuracy, transport fuel, standard

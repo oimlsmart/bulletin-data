@@ -101,8 +101,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# Formation des Secrétariats des TC/SC OIML (Première Session) – Rapport – Régine Gaucher
-
 ## Introduction
 
 Further to the conclusions of the March 2006 Presidential Council Meeting, the BIML was requested to schedule the organization of Training Seminars for the Secretariats of OIML Technical Committees and Subcommittees (TCs/SCs) in order to improve the efficiency and consistency of OIML technical work.

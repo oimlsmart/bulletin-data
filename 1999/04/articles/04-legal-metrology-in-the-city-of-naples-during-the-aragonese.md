@@ -126,8 +126,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-# Legal metrology in the city of Naples during the Aragonese domination (1442–1503)
-
 **Silvana Iovieno**
 
 The Aragonese were faced with a complex situation in the field of weights and measures in so far as the ancient traditional measures used in trade were very disparate due to the presence of a number of “independent” measurement standards, to the lack of any effective control on the part of the authorities and even, in some cases, to outright abuse by these authorities in implementing checking procedures.

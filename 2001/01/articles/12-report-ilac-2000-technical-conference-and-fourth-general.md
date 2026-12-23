@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# REPORT ILAC 2000 Technical, Conference and Fourth General Assembly, 30 October–4 November 2000, Washington D.C
-
 **ATTILA SZILVÁSSY**
 
 The four-day ILAC 2000 Technical Conference for Testing and Laboratory Professionals was held in conjunction with the Fourth ILAC General Assembly.

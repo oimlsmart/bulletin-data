@@ -21,8 +21,6 @@ source_pdf: oiml_bulletin_jul_2009.pdf
 series_continuation: false
 ---
 
-# Report: TBT Committee Workshop on the role of international standards in economic development
-
 **Xueyan Guo**
 
 The TBT Committee held a Workshop on The Role of International Standards in Economic Development on 16 and 17 March 2009. Participation was high, and some 70 developing country capitalbased officials were sponsored by the WTO through the DDA Global Trust Fund. In total, over 200 TBT experts attended. The Workshop provided opportunity for delegations to share experiences on the development and use of international standards.

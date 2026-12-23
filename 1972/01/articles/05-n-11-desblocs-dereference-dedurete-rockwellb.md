@@ -12,6 +12,4 @@ source_pdf: 1972-bulletin-46.pdf
 series_continuation: false
 ---
 
-# N° 11— desblocs deRéference deDureté« ROCKWELLB»
-
 *(Consult the scanned PDF `1972-bulletin-46.pdf` for this entry.)*

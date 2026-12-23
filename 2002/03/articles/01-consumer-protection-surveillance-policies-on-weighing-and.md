@@ -77,8 +77,6 @@ source_pdf: oiml_bulletin_july_2002.pdf
 series_continuation: false
 ---
 
-# CONSUMER PROTECTION Surveillance policies on weighing and measuring instruments
-
 **GIUSEPPE ARDIMENTO and EMILIO CLEMENTE**
 
 ## 1 Introduction

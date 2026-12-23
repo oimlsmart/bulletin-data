@@ -44,8 +44,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# REPORT Presidential Council Meeting, BIML, 2001.02.19–20
-
 REPORT Presidential Council Meeting BIML, 2001.02.19–20 The Presidential Council, the composition of which was significantly modified following the 35th CIML Meeting in October 2000, met at the BIML on Monday 19 and Tuesday 20 February 2001.
 
 ## Introduction

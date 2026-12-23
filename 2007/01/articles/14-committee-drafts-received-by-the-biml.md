@@ -140,8 +140,6 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
-# Committee Drafts received by the BIML
-
 Committee Drafts Received by the BIML, 2006.08 – 2006.11 Revision R 59: Moisture meters for cereal grains and oilseeds E 4 CD TC 17/SC 1 CN Revision D 16: Principles of assurance of metrological control E 1 WD TC 3/SC 2 CZ Revision of ISO 3930/R 99-1 and ISO 3930/R 99-2 E 1 WD TC 16/SC 1 NL Automated refractometers: Methods and means of verification E 2 CD TC 17/SC 2 RU Revision R 80: Road and rail tankers with level gauging. E 3 CD TC 8/SC 1 AT Part 1: Technical and metrological requirements www.oiml.org/publications Now available in English and French:
 
 OIML E 5 (Edition 2006) Overview of the present status of the Standards referred to in OIML D 11 General Requirements for Electronic Measuring Instruments (2004)

@@ -120,8 +120,6 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-# Traceability of the mass concentration of exhaled breath alcohol measurements and associated uncertainty evaluation in Romania
-
 **Mirela Adelaida Anghel and Mirella Buzoianu**
 
 ## Abstract

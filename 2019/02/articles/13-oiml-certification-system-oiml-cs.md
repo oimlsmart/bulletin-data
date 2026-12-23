@@ -22,13 +22,11 @@ figures:
   - 165.0
   - 596.0
   - 268.0
-  width_px: 120
-  height_px: 85
+  width_px: 708
+  height_px: 708
 source_pdf: oiml_bulletin_april_2019.pdf
 series_continuation: false
 ---
-
-# OIML Certification System (OIML-CS)
 
 ![](../figures/fig-p031-01.png)
 

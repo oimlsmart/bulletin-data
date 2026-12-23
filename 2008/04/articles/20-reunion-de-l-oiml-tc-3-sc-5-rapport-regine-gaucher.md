@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# Réunion de l'OIML TC 3/SC 5 – Rapport – Régine Gaucher
-
 RÉGINE GAUCHER OIML TC 3/SC 5 Co-secretariat, BIML
 
 in OIML B 3. Consequently, the Working Group on Conformity to Type should consider conformity to type from the very beginning (ability of the manufacturer to produce instruments which conform to the evaluated type).

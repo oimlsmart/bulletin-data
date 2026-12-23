@@ -65,8 +65,6 @@ source_pdf: oiml_bulletin_april_2016.pdf
 series_continuation: false
 ---
 
-# UK legal metrology project on milk measurement processes from farm to dairy
-
 **Christine Munteanu**
 
 Following concerns raised by dairy farmers, the UK’s legal metrology authorities carried out a factfinding enquiry to establish whether a problem existed that was sufficient to warrant government intervention, new regulation, or further testing work to be carried out in the milk measurement process.

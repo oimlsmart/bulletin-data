@@ -396,8 +396,6 @@ source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---
 
-# Opening addresses; Awards; Meeting account; Photos
-
 25 lyon 2005 40th CIML Meeting, Lyon, June 2005 Agenda Opening addresses Roll-call - Quorum Approval of the agenda
 
 ## 1 Approval of the minutes of the 39th CIML Meeting

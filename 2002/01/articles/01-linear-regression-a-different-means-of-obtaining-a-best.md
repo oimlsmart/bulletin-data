@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-# LINEAR REGRESSION A different means of obtaining a best fit line
-
 **JOSÉ BRENES ANDRÉ**
 
 The best fit line is a common tool in metrological analysis, fundamentally during the calibration process at any level. It is regularly used by assuming that all the uncertainties can be loaded onto the independent variable, a practice that can now be considered as the standard method for its widespread use. A way to derive the least square fit is presented, and applied to several special cases. A comparison between the results thus obtained and those predicted by the ordinary least square are discussed. Ordinary Least Square (OLS) from a physical point of view The Ordinary Least Square (OLS) procedure is usually presented in a rather mathematical way, whereby the sum of the squares of the uncertainties of each point S(m,b) = Σ (y – mx – b)2 is set to a minimum by the right choice of the slope m and the intercept b of a straight line, considered as the best fit line, i.e. the appropriate derivatives are taken and set equal to zero:

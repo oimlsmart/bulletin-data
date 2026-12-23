@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-# Fundamental constants: Metrology and physics - S.A. Kononogov
-
 ## 1 Introduction
 
 Measurements play an increasing role in all areas of modern life: in science, industry, agriculture, trade, public health services, environmental protection, criminology, etc. The science of measurements - metrology - was created as an independent science, with its own object of research, methods and area of application in the 20th century. However, some problems related to the very foundations of metrology have not yet been resolved [1].

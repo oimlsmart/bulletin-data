@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-# 6th COOMET TC 2 Meeting
-
 The Regional Organization for European-Asian Cooperation of National Metrological Institutions (COOMET) presently comprises 14 Member Countries and is composed of four Committees, one of which is TC 2 Legal Metrology.
 
 The sixth international meeting of TC 2 was held on 27–28 April 2005 at the All-Russian Scientific Research Institute of Metrology Service (VNIIMS), Moscow.

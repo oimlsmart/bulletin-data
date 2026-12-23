@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: false
 ---
 
-# Meeting Report: 34th ISO COPOLCO Plenary meeting and workshop
-
 **John Birch**
 
 Traditionally, consumer protection was the major rationale for weights and measures systems, and informed consumers performed an important role in market surveillance. However technological change, the expanding scope of legal metrology, regulatory reform and changing expenditure patterns have contributed to a decline in consumer interest in metrology and currently there is no direct consumer input into the technical work of the OIML.

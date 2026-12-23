@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_july_2020.pdf
 series_continuation: false
 ---
 
-# Enabling legal control of fuel dispensers for hydrogen Fast and efficient revision of OIML R 139:2014 Toshiyuki Takatsuji
-
 ## 1 Introduction
 
 Environmental protection and optimization of energy resources are urgent issues for humankind, hence individuals should make every contribution they can to resolve them. Metrologists can improve the reliability of those metrological elements that are relevant to the environment and the use of energy. Additionally, legal metrologists should implement these outcomes in the legal metrology framework and execute them as effective measures.

@@ -158,8 +158,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# RESOURCE MANAGEMENT A proposal for targeting weighing and measuring devices to optimize local metrology authorities’ resources
-
 **GIUSEPPE ARDIMENTO, ROSARIO GIOVANNI AUDIOSI**
 
 ## Introduction
@@ -366,9 +364,9 @@ Notes:
 
 [5] Leavenworth-Grant: Statistical quality control, McGraw-Hill
 
-[6] NCWM Course 302: Retail motor-fuel dispensers and consoles K SILVANA IOVIENO GIUSEPPE ARDIMENTO ROSARIO GIOVANNI GAUDIOSI AQL* Pa ** 1 % 95 % 5 % 31 % 10 % 5 % 25 % 0.02 % 50 % 0 % ........ ........
+[6] NCWM Course 302: Retail motor-fuel dispensers and consoles K SILVANA IOVIENO GIUSEPPE ARDIMENTO ROSARIO GIOVANNI GAUDIOSI AQL* Pa ** 1 % 95 % 5 % 31 % 10 % 5 % 25 % 0.02 % 50 % 0 %
 
-AQL* Pa ** 1 % 95 % 5 % 54 % 10 % 24 % 25 % 2 % 50 % 0 % ........ ........
+AQL* Pa ** 1 % 95 % 5 % 54 % 10 % 24 % 25 % 2 % 50 % 0 %
 
 The authors wish to thank Mr. Craig Leisy, Supervisor, Weights & Measures, Seattle Licenses and Consumer Affairs, who kindly gave the authors permission to use the 1997 Seattle Weights & Measures Plan as inspiration for this article.
 

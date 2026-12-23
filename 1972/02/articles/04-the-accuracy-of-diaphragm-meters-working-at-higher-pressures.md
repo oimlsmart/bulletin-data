@@ -141,8 +141,6 @@ source_pdf: 1972-bulletin-47.pdf
 series_continuation: false
 ---
 
-# The accuracy of diaphragm meters working at higher pressures (3-8 bar)
-
 by C.P. HOEKS, Service of Metrology, The Netherlands
 
 ## Introduction

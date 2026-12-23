@@ -57,8 +57,6 @@ source_pdf: oiml_bulletin_april_2015.pdf
 series_continuation: false
 ---
 
-# A simple method for the in-field control of standard capacity measures used by licensed verifiers of fuel dispensing devices
-
 **Giuseppe Ardimento**
 
 ## Introduction
@@ -139,8 +137,6 @@ Applying equation (2) to the reference standard and to the working standard, we 
 
 (5) Considering as assumed that tR =tS = t, the reading on the sight glass of the working standard, if it were exact, would be:
 
-15
-
 ## Conclusions
 
 In order to have a working standard which complies with the TUR (Test Uncertainty Ratio) rule, i.e.:
@@ -168,8 +164,6 @@ Choosing a coverage factor k= 2, the expanded uncertainty is U = 2uc.
 Table: Uncertainty components
 
 ![](../figures/fig-p016-01.png)
-
-16
 
 ## References
 

@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-# NAWI A strain-load methodology for fast verification of medium capacity nonautomatic weighing instruments - DOTT. ING. GIUSEPPE ARDIMENTO
-
 ## Introduction
 
 The classification adopted by a Local Authority for nonautomatic weighing instruments (NAWI’s) that are within its jurisdiction often depends on the type and quantity of standard weights required to carry out their verification.

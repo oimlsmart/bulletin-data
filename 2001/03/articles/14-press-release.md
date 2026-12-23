@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-# Press Release
-
 Up until now the Ministry of Economic Affairs had been the sole shareholder of Holland Metrology. Mr.
 
 Kees Gouwens, currently managing director of TNO Building and Construction Research Institute, will be appointed as director general of Holland Metrology N.V. and NMi B.V. per March 1, 2001. Dutch parliament approved the acquisition on 6 February.

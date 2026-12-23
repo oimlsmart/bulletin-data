@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_october_2022.pdf
 series_continuation: false
 ---
 
-# The development of the OIML’s CEEMS activities
-
 **Peter Mason**
 
 Introduction and background There is a long history of efforts within the OIML aimed at making its work more relevant to the needs of less developed economies. For many years, there was a Permanent Working Group on Developing Countries, which met at the same time as the CIML. In 2008 the Conference dissolved that Permanent Working Group and established the position of “Facilitator on developing country matters”. In 2009, on the Facilitator’s recommendation, the CIML established an Award for “Excellent achievements in legal metrology in developing countries” (now the OIML CEEMS Award).

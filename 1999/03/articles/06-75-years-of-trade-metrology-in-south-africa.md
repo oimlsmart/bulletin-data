@@ -110,8 +110,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-# 75 Years of Trade Metrology in South Africa
-
 **Stuart Carstens**
 
 ## Introduction

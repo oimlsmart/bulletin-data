@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-# LEGAL METROLOGY INFRASTRUCTURES Harmonization of the legislative acts and normative documents on metrology in Ukraine
-
 **OLEG VELYCHKO**
 
 This article describes the modern metrological legislative and normative bases in Ukraine, as well as the primary tasks to be undertaken for their harmonization. Ukraine has been an OIML Corresponding Member since January 1997. Modern metrology is distinguished by close worldwide collaboration and cooperation, since no individual country can resolve the whole set of metrological issues alone. This is why cooperation is increasing between the various national metrological services both multilaterally and bilaterally, accompanied by key mutual exchanges of experience and information.

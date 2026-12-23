@@ -56,7 +56,7 @@ ments de mesurage ... FRANCE.
 
 4. Précision légale des mesures faites par un appareil contrôle. ESPAGNE.
 
-5. Apposition des marques de vérification sur les mesures et les instruments de mesurage . . . . .
+5. Apposition des marques de vérification sur les mesures et les instruments de mesurage
 
 6. Contrôle par échantillonnage ... ESPAGNE + ROYAUME-UNL
 
@@ -112,7 +112,7 @@ TCHÉCOSLOVAQUIE. AUTRICHE.
 
 Fg. — MESURES DES VOLUMES GAZEUX.
 
-1. Compteurs de gaz à parois déformables. . . . . 
+1. Compteurs de gaz à parois déformables
 
 PAYS-BAS.
 

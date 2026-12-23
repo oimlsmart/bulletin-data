@@ -15,8 +15,6 @@ source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---
 
-# First experiences with national metrology legislation – a benchmark test to OIML D 1:2012 Considerations for a Law on Metrology
-
 **Manfred Kochsiek and Hans-Dieter Velfe**
 
 ## 1 Introduction

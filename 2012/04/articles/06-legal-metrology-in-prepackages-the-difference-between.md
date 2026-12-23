@@ -57,8 +57,6 @@ source_pdf: oiml_bulletin_oct_2012.pdf
 series_continuation: false
 ---
 
-# Legal metrology in prepackages - The difference between declared quantity and actual quantity
-
 **Jeroen Rommerts**
 
 Metrology becomes legal metrology when fair competition and the interests of consumers are at risk in the absence of government intervention. Government must lay down the rules for prepackages in legislation and take care of the enforcement of the rules, which must cover:

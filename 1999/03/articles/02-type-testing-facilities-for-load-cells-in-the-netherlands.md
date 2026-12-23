@@ -174,8 +174,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-# Type testing facilities for load cells in The Netherlands
-
 **Kees van Willenswaard**
 
 ## 1 Introduction

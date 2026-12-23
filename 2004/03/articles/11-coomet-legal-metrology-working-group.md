@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_july_2004.pdf
 series_continuation: false
 ---
 
-# COOMET: Legal Metrology Working Group
-
 Over the past year, the Southern African Development Community Cooperation in Legal Metrology (SADCMEL) has held two general meetings, a meeting of TC1 (which deals with the sale of goods) and a seminar on tolerances for the sale of goods. This report briefly covers these events.
 
 14th SADCMEL Meeting The 14th SADCMEL meeting was held in Lilongwe, Malawi on 24 November 2003. It was attended by 23 delegates from 12 member countries. The following is a summary of main agenda items.

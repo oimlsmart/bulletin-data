@@ -44,8 +44,6 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-# Committee Drafts received by the BIML 1999.11.01–2000.01.31
-
 INTERNATIONAL CONFERENCE Committee Drafts received by the BIML 1999.11.01–2000.01.31 Papers on:
 
 - Industrial Weighing

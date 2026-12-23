@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: true
 ---
 
-# History of scales: Part 20: Conclusions and goodbye
-
 **Sigurd Reinhard**
 
 Ladies and Gentlemen, Esteemed readers, To all of those who have accompanied us on the path of international legal metrology, Around five years ago in December of 2011, the city of Detmold bore happy witness to a comingtogether (via divergent paths) of several minds who were actively working in international metrology. It quickly became apparent that we shared a common goal

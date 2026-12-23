@@ -77,8 +77,6 @@ source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---
 
-# Uncertainty contribution due to eccentricity
-
 **Pablo Canalejo Cabrera and Augusto Maury Toledo**
 
 ## Abstract

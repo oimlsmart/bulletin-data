@@ -48,8 +48,6 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-# Determining the measurement uncertainty of hospital and healthcare centre weighing systems
-
 **A study survey in Ruvuma - Henry Geoffrey Maeda**
 
 ## Abstract
@@ -98,8 +96,6 @@ Uncertainty and error of measurement always surface and they are often incorrect
 
 ![](../figures/fig-p037-01.png)
 
-37
-
 ### 1.1.2 Research objective
 
 (i) General objective The general objective is to investigate the accuracy and measurement uncertainty of weighing devices in providing reliable indications of patient mass measurements in healthcare. (ii) Specific objectives to test and verify conditions of hospital weighing scales devices;
@@ -133,8 +129,6 @@ The model diagram below shows the framework for the proposed legal control requi
 (ii) Are regulators capable of implementing metrological control on healthcare measuring devices? The picture shows the weighing of children under the age of 5years old at the clinic centre at Songea municipality in Ruvuma. Children’s weight is important for the determination of the growth curve.
 
 ![](../figures/fig-p038-01.png)
-
-38
 
 ### 2.1 Related work
 
@@ -176,7 +170,7 @@ Studies have been conducted in medical metrology which led to further studies to
 
 bodily part functions.
 
-39 improving mass-for-height assessment and classification of nutritional status, and it also described the improvement of weighing systems as an equal tool for monitoring children’s progress towards nutritional recovery.
+improving mass-for-height assessment and classification of nutritional status, and it also described the improvement of weighing systems as an equal tool for monitoring children’s progress towards nutritional recovery.
 
 The objective of this study is an attempt to highlight the scientific facts of the situation and investigate the damage which might occur if simple systems and the proper medical metrological framework are not installed in a country’s health sector.
 
@@ -224,43 +218,9 @@ treatment of disease and the action of remedial agents.
 
 accuracy which are used by the regulatory authority to verify any measuring device used in a commercial, industrial, medical, etc. situation.
 
-40
-
-[5] Siekmann L. Metrological traceability – a concept for standardization in laboratory medicine. Clin Chem Lab Med. 2013;51(5):953-957.
-
-doi:https://doi.org/10.1515/cclm-2012-0710
-
-[6] Vesper HW, Thienpont LM. Traceability in laboratory medicine. Clin Chem. 2009;55(6):1067- 1075.
-
-[7] Ward JR, Clarkson PJ. An analysis of medical device-related errors: prevalence and possible solutions. J Med Eng Technol. 2004;28(1):2-21.
-
-doi:10.1080/0309190031000123747
-
-[8] Balka E, Doyle-Waters M, Lecznarowicz D, FitzGerald JM. Technology, governance and patient safety: systems issues in technology and patient safety. Int J Med Inform. 2007;76:S35-S47.
-
-[9] Organization WH. Medical device—full definition. 2016.
-
-[10] ISO 13485. A practical guide ISO 13485 : 2016.
-
-2016.
-
-[11] Vosk T, Emery AF. Forensic Metrology: Scientific Measurement and Inference for Lawyers, Judges, and Criminalists. CRC Press; 2014.
-
-[12] Ferrero A, Scotti V. Forensic metrology: a new application field for measurement experts across techniques and ethics. IEEE Instrum Meas Mag.
-
-2013;16(1):14-17.
-
-[13] Bich W, Cox MG, Dybkaer R, et al. Revision of the ‘Guide to the Expression of Uncertainty in Measurement.’ Metrologia. 2012;49(6):702.
-
-[14] BIPM IEC, IFCC I, ISO I. IUPAP and OIML 2011.
-
 Eval Meas Data—Supplement 2 to ‘Guide to Expr Uncertain Meas with any Number Output Quant.
 
 2011.
-
-[15] Fuentes-Arderiu X. Uncertainty of measurement in clinical laboratory sciences. Clin Chem.
-
-2000;46(9):1437-1439.
 
 ## 4 Data analysis and simulation
 
@@ -270,45 +230,35 @@ The output of the data will be determined based on the data science concepts of 
 
 ## 5 References
 
-[1] Armbruster D, Miller RR. The Joint Committee for Traceability in Laboratory Medicine (JCTLM): a global approach to promote the standardisation of clinical laboratory test results. Clin Biochem Rev.
+[1] Armbruster D, Miller RR. The Joint Committee for Traceability in Laboratory Medicine (JCTLM): a global approach to promote the standardisation of clinical laboratory test results. Clin Biochem Rev. 2007;28(3):105.
 
-2007;28(3):105.
-
-[2] Jones GRD, Jackson C. The Joint Committee for Traceability in Laboratory Medicine (JCTLM) – its history and operation. Clin Chim Acta.
-
-2016;453:86-94.
-
-doi:https://doi.org/10.1016/j.cca.2015.11.016
+[2] Jones GRD, Jackson C. The Joint Committee for Traceability in Laboratory Medicine (JCTLM) – its history and operation. Clin Chim Acta. 2016;453:86-94. doi:https://doi.org/10.1016/j.cca.2015.11.016
 
 [3] Beastall GH, Brouwer N, Quiroga S, Myers GL.
 
-Traceability in laboratory medicine: a global driver for accurate results for patient care. Clin Chem Lab Med. 2017;55(8):1100-1108.
-
-doi:https://doi.org/10.1515/cclm-2017-0060
-
 [4] Braga F, Panteghini M. Verification of in vitro medical diagnostics (IVD) metrological traceability: responsibilities and strategies. Clin Chim Acta. 2014;432:55-61.
 
-Table 1: Summary of methodology
+[5] Siekmann L. Metrological traceability – a concept for standardization in laboratory medicine. Clin Chem Lab Med. 2013;51(5):953-957. doi:https://doi.org/10.1515/cclm-2012-0710
 
-41
+[6] Vesper HW, Thienpont LM. Traceability in laboratory medicine. Clin Chem. 2009;55(6):1067- 1075.
 
-[25] World Health Organization WHO Group M centre GRS. WHO Child Growth Standards based on length/height, weight and age. Acta Paediatr (Oslo, Norw 1992) Suppl. 2006;450:76.
+[7] Ward JR, Clarkson PJ. An analysis of medical device-related errors: prevalence and possible solutions. J Med Eng Technol. 2004;28(1):2-21. doi:10.1080/0309190031000123747
 
-[26] Stein RJ, Haddock CK, Poston WSC, Catanese D, Spertus JA. Precision in weighing: a comparison of scales found in physician offices, fitness centers, and weight loss centers. Public Health Rep. 2005;120(3):266-270.
+[8] Balka E, Doyle-Waters M, Lecznarowicz D, FitzGerald JM. Technology, governance and patient safety: systems issues in technology and patient safety. Int J Med Inform. 2007;76:S35-S47.
 
-[27] Charani E, Gharbi M, Hickson M, et al. Lack of weight recording in patients being administered narrow therapeutic index antibiotics: a prospective cross-sectional study. BMJ Open.
+[9] Organization WH. Medical device—full definition. 2016.
 
-2015;5(4):e006092.
+[10] ISO 13485. A practical guide ISO 13485 : 2016. 2016.
 
-[28] Harris HE, Ellison GTH, Holliday M, Nickson C.
+[11] Vosk T, Emery AF. Forensic Metrology: Scientific Measurement and Inference for Lawyers, Judges, and Criminalists. CRC Press; 2014.
 
-How accurate are antenatal weight measurements? A survey of hospital and community clinics in a South Thames Region NHS Trust. Paediatr Perinat Epidemiol.
+[12] Ferrero A, Scotti V. Forensic metrology: a new application field for measurement experts across techniques and ethics. IEEE Instrum Meas Mag. 2013;16(1):14-17.
 
-1998;12(2):163-175.
+[13] Bich W, Cox MG, Dybkaer R, et al. Revision of the ‘Guide to the Expression of Uncertainty in Measurement.’ Metrologia. 2012;49(6):702.
 
-[29] Kerac M, Seal A, Blencowe H, Bunn J. Improved assessment of child nutritional status using target weights and a novel, low-cost, weight-for-height slide chart. Trop Doct. 2009;39:23-26.
+[14] BIPM IEC, IFCC I, ISO I. IUPAP and OIML 2011.
 
-doi:10.1258/td.2008.080096
+[15] Fuentes-Arderiu X. Uncertainty of measurement in clinical laboratory sciences. Clin Chem. 2000;46(9):1437-1439.
 
 [16] Tanzania Digital Health Strategy. 2019.
 
@@ -316,24 +266,32 @@ doi:10.1258/td.2008.080096
 
 [18] OIML G 1-100:2008 Evaluation of measurement data – Guide to the expression of uncertainty in measurement, BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML.
 
-[19] Karaböce B, Durmu HO, Çetin E. The Importance of Metrology in Medicine. In: International Conference on Medical and Biological Engineering.
-
-Springer; 2019:443-450.
+[19] Karaböce B, Durmu HO, Çetin E. The Importance of Metrology in Medicine. In: International Conference on Medical and Biological Engineering. Springer; 2019:443-450.
 
 [20] Advisory PA-PPS, 2009 undefined. Medication errors: significance of accurate patient weights.
 
 [21] Squara P, Imhoff M, Cecconi M. Metrology in medicine: from measurements to decision, with specific reference to anesthesia and intensive care. Anesth Analg. 2015;120(1):66.
 
-[22] Shirmohammadi S, Barbe K, Grimaldi D, Rapuano S, Grassini S. Instrumentation and measurement in medical, biomedical, and healthcare systems. IEEE Instrum Meas Mag.
-
-2016;19(5):6-12.
+[22] Shirmohammadi S, Barbe K, Grimaldi D, Rapuano S, Grassini S. Instrumentation and measurement in medical, biomedical, and healthcare systems. IEEE Instrum Meas Mag. 2016;19(5):6-12.
 
 [23] Badnjevi A, Gurbeta L, Boškovi D, Džemi Z.
 
+[24] Should Doctors Consider Body Size When Prescribing Drugs? - The New York Times. https://www.nytimes.com/2018/06/08/well/drugdose-weight-size-doctors-prescriptionsmedications.html. Accessed July 1, 2020. The Author Henry Geoffrey Maeda Metrologist, Weights and Measures Tanzania
+
+[25] World Health Organization WHO Group M centre GRS. WHO Child Growth Standards based on length/height, weight and age. Acta Paediatr (Oslo, Norw 1992) Suppl. 2006;450:76.
+
+[26] Stein RJ, Haddock CK, Poston WSC, Catanese D, Spertus JA. Precision in weighing: a comparison of scales found in physician offices, fitness centers, and weight loss centers. Public Health Rep. 2005;120(3):266-270.
+
+[27] Charani E, Gharbi M, Hickson M, et al. Lack of weight recording in patients being administered narrow therapeutic index antibiotics: a prospective cross-sectional study. BMJ Open. 2015;5(4):e006092.
+
+[28] Harris HE, Ellison GTH, Holliday M, Nickson C.
+
+[29] Kerac M, Seal A, Blencowe H, Bunn J. Improved assessment of child nutritional status using target weights and a novel, low-cost, weight-for-height slide chart. Trop Doct. 2009;39:23-26. doi:10.1258/td.2008.080096
+
+Traceability in laboratory medicine: a global driver for accurate results for patient care. Clin Chem Lab Med. 2017;55(8):1100-1108.
+doi:https://doi.org/10.1515/cclm-2017-0060
+Table 1: Summary of methodology
+How accurate are antenatal weight measurements? A survey of hospital and community clinics in a South Thames Region NHS Trust. Paediatr Perinat Epidemiol.
+1998;12(2):163-175.
 Medical devices in legal metrology. In: 2015 4th Mediterranean Conference on Embedded Computing (MECO). IEEE; 2015:365-367.
-
-[24] Should Doctors Consider Body Size When Prescribing Drugs? - The New York Times.
-
-https://www.nytimes.com/2018/06/08/well/drugdose-weight-size-doctors-prescriptionsmedications.html. Accessed July 1, 2020. The Author Henry Geoffrey Maeda Metrologist, Weights and Measures Tanzania
-
 ![](../figures/fig-p042-01.png)

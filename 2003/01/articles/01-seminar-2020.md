@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_jan_2003.pdf
 series_continuation: false
 ---
 
-# seminar 2020
-
 5 seminar 2020 The first question that springs to mind at the outset of this Seminar is “Why choose the year 2020?”
 
 Well, one of the advantages of choosing such a date is that it is absolutely impossible to extrapolate from what we are doing now. It is really a matter of using our sense of logic based on past experience, and then develop this logic by using our feeling to identify the trends we notice in the evolution of society.

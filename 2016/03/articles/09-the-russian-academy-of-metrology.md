@@ -65,8 +65,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: false
 ---
 
-# The Russian Academy of Metrology
-
 **Vladimir Okrepilov**
 
 The Russian Academy of Metrology is Russia’s, and perhaps the world’s largest association of leading scientists and experts in the field of ensuring the uniformity of measurements, dedicated to advancing science and technology, modernizing the economy and improving the quality of goods and services.

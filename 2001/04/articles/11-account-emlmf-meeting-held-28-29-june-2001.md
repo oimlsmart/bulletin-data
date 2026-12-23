@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-# ACCOUNT EMLMF, Meeting held 28–29 June 2001
-
 **NICOLE RENARD**
 
 Rapport des organisations en liaison Pour l’OIML, M. Dunmill présente un rapport sur les points suivants:

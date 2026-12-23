@@ -200,8 +200,6 @@ source_pdf: oiml_bulletin_apr_2013.pdf
 series_continuation: false
 ---
 
-# A new guidance document on measurement uncertainty and conformity assessment - W. Tyler Estler and D. Brynn Hibbert
-
 I n 1997 a Joint Committee for Guides in Metrology (JCGM) was formed, chaired by the Director of the BIPM – the International Bureau of Weights and Measures. The JCGM has two Working Groups: WG1 is focussed on maintenance and support of the GUM (Evaluation of measurement data - Guide to the expression of uncertainty in measurement [1]); WG2 supports the VIM (International vocabulary of metrology
 
 - Basic and general concepts and associated terms [2]). Activities of the WGs include the production of associated guidance documents, necessary revisions and supplemental materials to promote the broad use of the GUM and the VIM.
@@ -247,8 +245,6 @@ http://www.oiml.org/publications.
 ![](../figures/fig-p016-02.png)
 
 ![](../figures/fig-p016-03.png)
-
-16
 
 3. BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML. Evaluation of measurement data – The role of measurement uncertainty in conformity assessment, JCGM 106:2012. (Published by the OIML as OIML G 1-106:2012).
 

@@ -74,8 +74,6 @@ source_pdf: oiml_bulletin_jul_2011.pdf
 series_continuation: false
 ---
 
-# Meeting Report: 20 years of COOMET
-
 **Pavel Neyezhmakov**
 
 ## 1 Background and areas of COOMET

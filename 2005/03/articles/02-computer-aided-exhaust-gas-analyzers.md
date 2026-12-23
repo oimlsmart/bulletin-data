@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-# Computer-aided exhaust-gas analyzers
-
 **new options for modern measuring instruments - P. Ulbig, H. Wippich**
 
 ## 1 Introduction
