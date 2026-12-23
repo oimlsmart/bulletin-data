@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# OIML MEETING REPORT TC 8/SC 5, Paris, 9–10 November 2000
-
 **JIM WILLIAMSON**
 
 The meeting, which was chaired by Dr. Michael Reader-Harris (NEL, UK), was held at the offices of AFNOR, Paris La Défense. 22 delegates attended representing 12 Member States.

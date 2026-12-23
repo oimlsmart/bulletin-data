@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-# Report on the final OIML MAA CPR meeting
-
 **Luis Mussio**
 
 31 Aseries of OIML training workshops has been launched to assist OIML Project Group (PG) conveners and Technical Committee/Subcommittee (TC/SC) secretariats. A first training workshop had been conducted by Mr. Ian Dunmill, BIML Assistant Director, in 2016 in Germany.

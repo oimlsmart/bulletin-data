@@ -29,8 +29,6 @@ source_pdf: oiml-bulletin-october-2014.pdf
 series_continuation: false
 ---
 
-# The development and transformation of national metrology legislation in Ukraine
-
 **Oleh Velychko**
 
 ## 1 Introduction
@@ -83,7 +81,7 @@ The main objectives of the DTR focus on implementing common scientific and techn
 
 The NSC “IM” is a leading center for assuring the uniformity of measurements in Ukraine. Its role is to carry out fundamental and applied research in the field of metrology, organize the development, maintenance and improvement of national and secondary measurement standards used in traceability schemes, carry out state testing of measuring instruments in designated fields of measurements, carry out verification and metrological certification of measuring instruments in designated fields of measurements, and develop normative documents in the field of metrology.
 
-e v o l u ti o n s gas analyzers: ....................................1 year medical glass thermometers: ...........¥ tonometers: .......................................1 year fuel dispensers: .................................1 year manometers: .....................................1 year dosimeters: ........................................1 year alcoholometers at exhalation: .........1 year instruments for checking velocity:...1 year
+e v o l u ti o n s gas analyzers: — 1 year medical glass thermometers: — ¥ tonometers: — 1 year fuel dispensers: — 1 year manometers: — 1 year dosimeters: — 1 year alcoholometers at exhalation: — 1 year instruments for checking velocity:...1 year
 
 ## 5 The main ways of transforming national
 
@@ -109,7 +107,7 @@ Measuring instruments which fall within the scope of the SMS, and which are in o
 
 In Ukraine, the mandatory condition for type approval and the verification and re-verification intervals for the most widespread measuring instruments are as follows [10, 11]:
 
-trade scales: .......................................1 year gas meters: .........................................5 years water meters: .....................................2 years heat meters: ......................................2 years electricity meters: .............................8–16 years taximeters: ........................................1 year noise meters: .....................................1 year
+trade scales: — 1 year gas meters: — 5 years water meters: — 2 years heat meters: — 2 years electricity meters: — 8–16 years taximeters: — 1 year noise meters: — 1 year
 
 e v o l u ti o n s III dated 2001-05-17) in accordance with the requirements of ISO/IEC 17025 (article 10) [16].
 

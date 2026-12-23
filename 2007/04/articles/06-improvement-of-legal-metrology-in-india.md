@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-# Improvement of legal metrology in India
-
 **Manfred Kochsiek**
 
 I ndia, with its 1.1 billion inhabitants, is not only the second most populous country in the world, it also belongs to the circle of the ten greatest national economies. In a number of fields it has attained the highest level internationally. Within the framework of globalization, it is adjusting from considering only its domestic market to the context of world trade.

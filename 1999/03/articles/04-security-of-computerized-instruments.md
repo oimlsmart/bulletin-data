@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-# Security of computerized instruments
-
 ## Introduction
 
 The objective of legal metrology is to ensure a sufficient level of confidence in measurement results. Measuring instruments must have well-suited metrological characteristics (i.e. accuracy, reliability, sensitivity and durability) such that they give exact measurement results during their life-cycle. In addition, they must either not be affected by external influences which may distort these results, or be protected against such influences, or even clearly indicate those factors which might alter the measurements.

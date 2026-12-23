@@ -24,8 +24,8 @@ figures:
   - 625.0
   - 841.0
   - 881.0
-  width_px: 531
-  height_px: 213
+  width_px: 1250
+  height_px: 710
 - file: figures/fig-p020-01.png
   page: 20
   bbox:
@@ -33,8 +33,8 @@ figures:
   - 101.0
   - 794.0
   - 358.0
-  width_px: 533
-  height_px: 214
+  width_px: 1265
+  height_px: 720
 source_pdf: oiml_bulletin_april_2023.pdf
 series_continuation: false
 ---

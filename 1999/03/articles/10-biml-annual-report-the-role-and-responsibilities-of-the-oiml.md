@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-# BIML Annual Report / The Role and Responsibilities of the OIML
-
 **Knut Birkeland**
 
 BUREAU I NTERNATIONAL DE MÉTROLOGIE L ÉGALE 11, RUE TURGOT, 75009 PARIS, FRANCE TEL: 33 (0)1 48 78 12 82 OR 33 (0)1 42 85 27 11 FAX: 33 (0)1 42 82 17 27 E-MAIL: biml@oiml.org INTERNET: www.oiml.org Assessment of OIML Activities for 1998
@@ -144,7 +142,7 @@ Twenty-five categories of measuring instruments are covered by the following OIM
 
 ## 7 Cumulative number of registered OIML certificates in 1998
 
-Category: Automatic catchweighing instruments (R 51): 36 Load cells (R 60): 168 Automatic gravimetric filling instruments (R 61): 14 Nonautomatic weighing instruments (R 76): 209 Clinical electrical thermometers (R 115): 1 Fuel dispensers for motor vehicles (Rs 117/118): 19 Gas meters (R 31) 1 Automatic weighing instruments (R 107) 4 Cumulative total, as at the end of 1998: 452 Total number of categories 1995 1996 1997 1998 14 16 21 25 + 14 % + 31 % + 19 % Cumulative number of registered certificates 1995 1996 1997 1998 158 226 318 452 + 43 % + 40 % + 42 % R 76: ............. 209 R 60: ............. 168 R 51: ............... 36 R 117/118: ...... 19 R 61: ............... 14 R 107: .................4 R 31: ................. 1 R 115: .............. 1 OIML certificates by category R 76 R 51 R 117/118 R 115 R 31 R 107 R 61 R 60
+Category: Automatic catchweighing instruments (R 51): 36 Load cells (R 60): 168 Automatic gravimetric filling instruments (R 61): 14 Nonautomatic weighing instruments (R 76): 209 Clinical electrical thermometers (R 115): 1 Fuel dispensers for motor vehicles (Rs 117/118): 19 Gas meters (R 31) 1 Automatic weighing instruments (R 107) 4 Cumulative total, as at the end of 1998: 452 Total number of categories 1995 1996 1997 1998 14 16 21 25 + 14 % + 31 % + 19 % Cumulative number of registered certificates 1995 1996 1997 1998 158 226 318 452 + 43 % + 40 % + 42 % R 76: — 209 R 60: — 168 R 51: — 36 R 117/118: — 19 R 61: — 14 R 107: — 4 R 31: — 1 R 115: — 1 OIML certificates by category R 76 R 51 R 117/118 R 115 R 31 R 107 R 61 R 60
 
 ![](../figures/fig-p046-01.png)
 

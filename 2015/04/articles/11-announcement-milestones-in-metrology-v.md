@@ -237,8 +237,6 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---
 
-# Announcement: Milestones in Metrology V
-
 NMi presents MILESTONES IN METROLOGY V FUTURE-PROOF From 25 to 27 May 2016, the futuristic EYE building in Amsterdam forms the spectacular scenery for the Milestones in Metrology V conference.
 
 Its fifth anniversary is not to be missed for those who are eager to learn about future developments in legal and industrial metrology. Since many years, MiM forms a high-profile knowledge sharing platform where the major worldwide stakeholders exchange ideas in an inspiring atmosphere. The conference offers extensive networking opportunities during breaks and social evening events in the heart of Amsterdam. MiM V is set up around four markets in which measuring instruments play an important role: Oil & Gas, Weighing, Utility and Mobility. In addition to plenary speeches and panel discussions with overlapping topics, attendees will break out to their own business fields.

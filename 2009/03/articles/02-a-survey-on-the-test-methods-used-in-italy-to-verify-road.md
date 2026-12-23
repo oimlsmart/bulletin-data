@@ -227,8 +227,6 @@ source_pdf: oiml_bulletin_jul_2009.pdf
 series_continuation: false
 ---
 
-# A survey on the test methods used in Italy to verify road tankers
-
 **Giuseppe Ardimento**
 
 ## Introduction
@@ -739,13 +737,11 @@ Additional functionalities Device Functionality under legal metrological control
 
 - if used for billing, and
 
-- when the customer cannot verify himself in situ Two way (secured) communication system ... ...
+- when the customer cannot verify himself in situ Two way (secured) communication system
 
-Demand metering ... ...
+Demand metering
 
-Excess power measurement ... ...
-
-... ... ...
+Excess power measurement
 
 Information on ASEAN ASEAN is the Association of Southeast Asian Nations and was established in 1967. Today, ASEAN is composed of the following ten countries:
 

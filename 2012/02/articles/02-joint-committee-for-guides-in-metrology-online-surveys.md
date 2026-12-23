@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-# Joint Committee for Guides in Metrology - Online surveys seeking the views of VIM and GUM users
-
 **Willem Kool**
 
 The tasks of the Joint Committee for Guides in Metrology (JCGM), of which the OIML is a member Organization, are to maintain and promote the use of two basic guidance documents in the field of metrology:

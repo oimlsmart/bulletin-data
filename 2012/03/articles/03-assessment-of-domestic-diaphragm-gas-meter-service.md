@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: false
 ---
 
-# Assessment of domestic diaphragm gas meter service lifetime - F. Cascetta and G. Rotondo
-
 ## Abstract
 
 This paper presents the experimental results of exhaustive metrological analysis aimed at correlating the percentage measurement errors for G4 diaphragm domestic gas meters and their in-service time period (service lifetime). The results refer to diaphragm gas meters with synthetic membrane (rubber-on-cloth) that are used for domestic metering (for cooking use only, or for both heating and cooking). The assessment of the average errors allows useful inter-relations and indications to be obtained in order to determine the “Operating Mean Lifetime” (OML) of this type of gas meter.

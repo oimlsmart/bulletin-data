@@ -47,11 +47,9 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-# Report on the first OIML NAWI training course
-
 **Su Guo**
 
-22 The OIML Pilot Training Center (OPTC), located on the Changping Campus of the National Institute of Metrology, China, was officially opened on 18 July
+The OIML Pilot Training Center (OPTC), located on the Changping Campus of the National Institute of Metrology, China, was officially opened on 18 July
 
 2016. This is the first ever such OIML Training Center in the world.
 
@@ -65,7 +63,7 @@ The NAWI training course comprised thematic lectures, on-site training and group
 
 ![](../figures/fig-p023-01.png)
 
-23 their comments and experience of legal metrology training policies and mechanisms as well as issues relating to NAWIs according to their own roles. The Advisory Group will evaluate the assessment and will report back during the 51st CIML Meeting in October. Generally, the participants responded that they appreciated this NAWI training course because it had a modular curriculum design and because the content was good, rich and diverse. In particular, it invited senior experts to give concrete guidelines. Because all the participants came from well-known research institutes and enterprises, the course offered them both a global vision as well as a combination of specific tangible work practice, so they found it very rewarding. Secondly, participants found the training effective as it succeeded in building a high-level international platform of metrology cooperation, it addressed key issues during the discussions and it allowed those present to exchange experiences, each participant describing the situation in their own country. Participants agreed that through this training they were able to further deepen their understanding of legal metrology, of the OIML, and notably of OIML R 76.
+their comments and experience of legal metrology training policies and mechanisms as well as issues relating to NAWIs according to their own roles. The Advisory Group will evaluate the assessment and will report back during the 51st CIML Meeting in October. Generally, the participants responded that they appreciated this NAWI training course because it had a modular curriculum design and because the content was good, rich and diverse. In particular, it invited senior experts to give concrete guidelines. Because all the participants came from well-known research institutes and enterprises, the course offered them both a global vision as well as a combination of specific tangible work practice, so they found it very rewarding. Secondly, participants found the training effective as it succeeded in building a high-level international platform of metrology cooperation, it addressed key issues during the discussions and it allowed those present to exchange experiences, each participant describing the situation in their own country. Participants agreed that through this training they were able to further deepen their understanding of legal metrology, of the OIML, and notably of OIML R 76.
 
 Finally, participants agreed that the Training Center is very important, especially for the CEEMS community. China, as Chair of the OIML Advisory Group, will follow the needs of everyone involved, not only to promote training on NAWIs but also to promote other legal measuring instruments. The organizers hope that the OPTC will be a model that will rapidly be used as the basis for establishing more centers as a network in the world.
 

@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-# COOMET Working Group on Legal Metrology, Braunschweig, Germany 5–7 April 2000
-
 COOMET Working Group on Legal Metrology Braunschweig, Germany 5–7 April 2000 The meeting of the recently established WG was attended by 19 participants (of whom 5 are CIML Members) from 10 COOMET member countries, plus Mr. Klenovsky´ (Czech Rep.) and Mr. Szilvássy (BIML) as observers.
 
 Prof. Dr. M. Kochsiek opened the meeting and emphasized that the PTB intends to continue active cooperation with COOMET in the future.

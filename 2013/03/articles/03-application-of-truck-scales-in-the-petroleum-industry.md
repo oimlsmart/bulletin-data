@@ -218,8 +218,6 @@ source_pdf: oiml_bulletin_july_2013.pdf
 series_continuation: false
 ---
 
-# Application of truck scales in the petroleum industry
-
 **Luiz Gustavo do Val**
 
 ## Abstract
@@ -246,7 +244,7 @@ Most truck scales are located outdoors. That means they must be able to withstan
 
 TRUCK SCALES Application of truck scales in the petroleum industry LUIZ GUSTAVO DO VAL Metering Engineer Saudi Aramco, P&CSD/ PASD/CMU 12
 
-13 make a pit scale more practical, because there is no possibility of the truck driving off the edge of the scale. Another situation calling for a pit is when one is faced with height restrictions. Let’s say, for instance, that a new scale will be used to control a bulk filling process. The overhead filling structures may already be in place and cannot be moved. The maximum allowable elevation of the scale’s deck is at grade, and the only place to go is down.
+make a pit scale more practical, because there is no possibility of the truck driving off the edge of the scale. Another situation calling for a pit is when one is faced with height restrictions. Let’s say, for instance, that a new scale will be used to control a bulk filling process. The overhead filling structures may already be in place and cannot be moved. The maximum allowable elevation of the scale’s deck is at grade, and the only place to go is down.
 
 Some site-owners find that pitless designs are easier for a number of reasons:
 
@@ -304,7 +302,7 @@ Figure 3 Steel deck [3] Figure 4 Concrete deck [3]
 
 ![](../figures/fig-p015-02.png)
 
-15 in use, each cell constantly measures variables, such as temperature, loading history and loading time. The built-in algorithms then neutralize the effect of those factors on the weight reading. The final results are consistent and accurate weight measurements, regardless of extreme or changing environmental conditions.
+in use, each cell constantly measures variables, such as temperature, loading history and loading time. The built-in algorithms then neutralize the effect of those factors on the weight reading. The final results are consistent and accurate weight measurements, regardless of extreme or changing environmental conditions.
 
 ### 2.4 Calculator/indicator device
 
@@ -340,7 +338,7 @@ Digital load cells These are load cells that generate an analog voltage, which i
 
 Nowadays, the digital load cells can have a proprietary compensation algorithm that is built into the microprocessors in each load cell. Each cell is individually programmed during manufacturing based on its own individual characteristics. Once the cells are
 
-16 the standards that the truck scales must meet for commercial applications. That includes vehicle scales and their components, such as load cells [5, 6, 7].
+the standards that the truck scales must meet for commercial applications. That includes vehicle scales and their components, such as load cells [5, 6, 7].
 
 The OIML is an independent international organization that develops standards for adoption by individual countries. Its main task is harmonizing the regulations and metrological controls applied by the national metrological services in the countries that are OIML members. There are two main types of OIML publications:
 
@@ -364,7 +362,7 @@ In many countries around the word, truck scales to be used in commercial transac
 
 In the European Union, type approval for truck scales is given by designated bodies (notified bodies) according to requirements in a European Directive (Non-automtaic weighing instruments Directive, or NAWI Directive). The technical and metrological requirements in the NAWI Directive are taken from Recommendations published by the OIML that provide mpe For loads, m, expressed in verification scale intervals, e ±0.5 e 0 ≤_ m ≤_ 500 e ±1.0 e 500 e &lt; m ≤_ 2 000 e ±1.5 e 2 000 e &lt; m ≤_ 10 000 e Table 1 – OIML maximum permissible error (mpe) - Class III Table 2 – NIST maximum permissible error (mpe) - Class III mpe For loads, m, expressed in verification scale intervals, e ±0.5 e 0 ≤_ m ≤_ 500 e ±1.0 e 500e &lt; m ≤_ 2 000 e ±1.5 e 2 000e &lt; m ≤_ 4 000 e ±2.5 e m &gt; 4000 e
 
-17 The minimum requirements to be considered for a specification are described below.
+The minimum requirements to be considered for a specification are described below.
 
 a) Scope of supply The vendor should supply a fully assembled permanent truck scale system.
 
@@ -514,8 +512,6 @@ The measurement uncertainty using the truck scale is estimated according to the 
 
 Table 3 − Air buoyancy correction factor table Density (rps) at 15 °C (kg/m3) Air buoyancy factor (CBW) 500.0 to 520.1 1.00225 520.2 to 543.2 1.00215 543.3 to 568.4 1.00205 568.5 to 596.0 1.00195 596.1 to 626.5 1.00185 626.6 to 660.3 1.00175 660.4 to 698.0 1.00165 698.1 to 740.2 1.00155 740.3 to 787.9 1.00145 788.0 to 842.1 1.00135 842.2 to 904.4 1.00125 904.5 to 976.6 1.00115 976.7 to 1061.4 1.00105 1061.5 to 1100.0 1.00095 Note: This table shall be entered with the product density at 15 °C
 
-20
-
 ### 7.3 Measurement uncertainty of net weight in
 
 vacuum using truck scale The standard uncertainties to take into account during the weighing operation are the uncertainties due to the scale nonlinearity, indication error determination, scale resolution, scale repeatability, scale eccentricity, ambient temperature and air buoyancy correction factor.
@@ -566,7 +562,7 @@ weight in vacuum (NWV) The final results of the “net weight in vacuum” and t
 
 Table 4 – Net weight in vacuum uncertainty – first scenario Cases CBW TW (kg) GW (kg) NWV (kg) U (kg) U (%) Case 1 1.00115 20 000 40 000 20 023 12 0.06 Case 2 1.0115 20 000 40 000 20 023 17 0.08 Table 5 – Net weight in vacuum uncertainty – second scenario Cases CBW TW (kg) GW (kg) NWV (kg) U (kg) U (%) Case 1 1.00115 20 000 40 000 20 023 17 0.08 Case 2 1.0115 20 000 40 000 20 023 21 0.10
 
-22 given load at least monthly. The cross-check should agree with the tolerance (Tol) defined by Eq. (22) or Eq. (23), in kg, with a confidence level of 99.73 % of probability.
+given load at least monthly. The cross-check should agree with the tolerance (Tol) defined by Eq. (22) or Eq. (23), in kg, with a confidence level of 99.73 % of probability.
 
 (22) (23) where uc2 s1 and uc2 s2 are the combined standard uncertainties for the truck scale number 1 (s1) and truck scale number 2 (s2), respectively, defined by Eq. (18), Eq. (19), Eq. (20) and Eq. (21).
 

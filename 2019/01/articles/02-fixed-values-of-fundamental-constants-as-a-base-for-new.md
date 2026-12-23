@@ -15,8 +15,6 @@ source_pdf: oiml_bulletin_jan_2019.pdf
 series_continuation: false
 ---
 
-# Fixed values of fundamental constants as a base for new definitions of the SI units
-
 **K.A. Bronnikov, V.D. Ivashchuk, L.K. Isaev**
 
 7
@@ -61,15 +59,31 @@ The new definition of the ampere was proposed to be introduced on the basis of a
 
 The main requirement for the SI revision is that the situation for any user should not be worse than with the current SI. This means, above all, continuity with respect to the existing SI, i.e., using the same set of units and the same values of these units within the accepted
 
+The Authors K. A. Bronnikov a,b, V. D. Ivashchuk a,b, L. K. Isaev a, M. I. Kalinin a, and V. V. Khruschov a,c a VNIIMS, Ozyornaya ul. 46, Moscow 119361, Russia b Institute of Gravitation and Cosmology, Peoples’ Friendship University of Russia (RUDN University), ul. Miklukho-Maklaya 6, Moscow 117198, Russia c National Research Centre “Kurchatov Institute”, Ak. Kurchatov Square 1, Moscow 123182, Russia of the electron, R∞ is the Rydberg constant, α is the fine structure constant, c is the speed of light in vacuum. Due to Eq. (3), the molar mass constant Mu in the Revised SI is a physical quantity to be determined experimentally. After redefining the SI units, its value will be Mu = 1,000000000 × 10-3 kg mol-1 with a relative standard uncertainty ur = 7,0 × 10-10.
+
+## 4 Conclusions
+
+In the preceding version of the SI, the definitions of the kilogram, ampere, mole and kelvin were based on fixed values of the mass of the International prototype of the kilogram (IPK) m(K), the magnetic constant μ0, the triple point of water Ttpw, and the molar mass of the main isotope of carbon 12C, M(12C). In the Revised SI, the definitions of these units are based on fixed values of four defining constants h, e, k, NA. The advantages of this set of DCs is above all a translation of the fixed values of the Josephson and von Klitzing constants KJ =2e/h and RK =h/e2 to the category of permanent SI values, which is important for accurate electromagnetic measurements. In addition, the definitions of the kilogram and the mole become independent from each other, the mole is defined only by a numerical value of the Avogadro constant. However, this variant of overriding the base SI units has a shortcoming: rejection of fixed values of the molar mass constant Mu, the electric constant ε0, and the magnetic constant μ0. We can note that version C of the SI revision, with the “atomic kilogram” is free from this shortcoming [16].
+
+## References
+
+[1] Draft of the ninth SI Brochure, 5 February 2018 https://www.bipm.org/utils/en/pdf/si-revisedbrochure/Draft-SI-Brochure-2018.pdf
+
+[2] I.M. Mills et al., “Redefinition of the kilogram, ampere, kelvin and mole: a proposed approach to implementing CIPM recommendation 1 (CI-2005)”, Metrologia 43, 227-246 (2006).
+
+[3] M. J. T. Milton, R. Davis, and N. Fletcher, “Towards a new SI: a review of progress made since 2011”, Metrologia 51, R21–R30 (2014).
+
+[4] R. Davis, “Proposed change to the definition of the kilogram: Consequences for legal metrology”,
+
+[5] Y. Reyes-Ponce, A. R. Hernandez-Leonard, “Reasons for, concerns about and prospects of the new International System of Units (SI)”, OIML Bulletin, Volume LIX, No. 1, 25-30 (2018).
+
 [6] G. Girard, “The third periodic verification of nationals prototypes of the kilogram”, Metrologia 31, 317–336 (1994).
 
 [7] B. N. Taylor and P. J. Mohr, “On the redefinition of the kilogram”, Metrologia 36, 63-66 (1999).
 
 [8] D.B. Newell at al., “The CODATA 2017 Values of h, e, k, and NA for the revision of the SI”, Metrologia 55, L13–L16 (2018).
 
-[9] Resolution 1 of the CGPM (2018): On the revision of the International System of Units (SI).
-
-https://www.bipm.org/en/CGPM/db/26/1/
+[9] Resolution 1 of the CGPM (2018): On the revision of the International System of Units (SI). https://www.bipm.org/en/CGPM/db/26/1/
 
 [10] C.A. Sanchez et al., “A determination of Planck’s constant using the NRC watt balance”, Metrologia 51, S5—S14 (2014); Corrigendum: 52, L23 (2015).
 
@@ -90,21 +104,3 @@ https://www.bipm.org/en/CGPM/db/26/1/
 [18] N. Fletcher, R.S. Davis, M. Stock, and M.J.T. Milton, “Modernizing the SI implications of recent progress with the fundamental constants”, arXiv: 1510.08324.
 
 [19] V.V. Khruschov, “Alternative set of defining constants for redefinition of four SI units”, arXiv: 1607.02280.
-
-The Authors K. A. Bronnikov a,b, V. D. Ivashchuk a,b, L. K. Isaev a, M. I. Kalinin a, and V. V. Khruschov a,c a VNIIMS, Ozyornaya ul. 46, Moscow 119361, Russia b Institute of Gravitation and Cosmology, Peoples’ Friendship University of Russia (RUDN University), ul. Miklukho-Maklaya 6, Moscow 117198, Russia c National Research Centre “Kurchatov Institute”, Ak. Kurchatov Square 1, Moscow 123182, Russia of the electron, R∞ is the Rydberg constant, α is the fine structure constant, c is the speed of light in vacuum. Due to Eq. (3), the molar mass constant Mu in the Revised SI is a physical quantity to be determined experimentally. After redefining the SI units, its value will be Mu = 1,000000000 × 10-3 kg mol-1 with a relative standard uncertainty ur = 7,0 × 10-10.
-
-## 4 Conclusions
-
-In the preceding version of the SI, the definitions of the kilogram, ampere, mole and kelvin were based on fixed values of the mass of the International prototype of the kilogram (IPK) m(K), the magnetic constant μ0, the triple point of water Ttpw, and the molar mass of the main isotope of carbon 12C, M(12C). In the Revised SI, the definitions of these units are based on fixed values of four defining constants h, e, k, NA. The advantages of this set of DCs is above all a translation of the fixed values of the Josephson and von Klitzing constants KJ =2e/h and RK =h/e2 to the category of permanent SI values, which is important for accurate electromagnetic measurements. In addition, the definitions of the kilogram and the mole become independent from each other, the mole is defined only by a numerical value of the Avogadro constant. However, this variant of overriding the base SI units has a shortcoming: rejection of fixed values of the molar mass constant Mu, the electric constant ε0, and the magnetic constant μ0. We can note that version C of the SI revision, with the “atomic kilogram” is free from this shortcoming [16].
-
-## References
-
-[1] Draft of the ninth SI Brochure, 5 February 2018 https://www.bipm.org/utils/en/pdf/si-revisedbrochure/Draft-SI-Brochure-2018.pdf
-
-[2] I.M. Mills et al., “Redefinition of the kilogram, ampere, kelvin and mole: a proposed approach to implementing CIPM recommendation 1 (CI-2005)”, Metrologia 43, 227-246 (2006).
-
-[3] M. J. T. Milton, R. Davis, and N. Fletcher, “Towards a new SI: a review of progress made since 2011”, Metrologia 51, R21–R30 (2014).
-
-[4] R. Davis, “Proposed change to the definition of the kilogram: Consequences for legal metrology”,
-
-[5] Y. Reyes-Ponce, A. R. Hernandez-Leonard, “Reasons for, concerns about and prospects of the new International System of Units (SI)”, OIML Bulletin, Volume LIX, No. 1, 25-30 (2018).

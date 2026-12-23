@@ -63,8 +63,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-# Joint ISO/CEN/OIML Working Group - Morayo Awosola and Michael Reader-Harris Meeting Report: OIML TC 9
-
 **John Barton**
 
 28 Background The reasons for the harmonisation of CEN/ISO 4064 / OIML R 49 and for the revision of OIML R 49 are as follows:

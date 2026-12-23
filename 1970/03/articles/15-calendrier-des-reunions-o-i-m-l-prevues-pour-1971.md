@@ -13,6 +13,4 @@ source_pdf: 1970-bulletin-41.pdf
 series_continuation: false
 ---
 
-# Calendrier des réunions O.I.M.L. prévues pour 1971
-
 *(Consult the scanned PDF `1970-bulletin-41.pdf` for this entry.)*

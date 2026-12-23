@@ -100,10 +100,6 @@ source_pdf: oiml_bulletin_april_2021.pdf
 series_continuation: false
 ---
 
-# OIML meeting, New Members, Committee Draft received by the BIML
-
-58
-
 - OIML meetings 20-21 April 2021 TC 9/SC 2/p 11: Revision of R 134:2006
 
 ## 5 May 2021

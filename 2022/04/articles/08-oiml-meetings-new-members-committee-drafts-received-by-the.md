@@ -100,10 +100,6 @@ source_pdf: oiml_bulletin_october_2022.pdf
 series_continuation: false
 ---
 
-# OIML meetings, New Members, Committee Drafts received by the BIML
-
-44
-
 - OIML meeting 23-24 November 2022 TC 9/SC 2/p 10: Revision of R 51:2006 Automatic catchweighing instruments
 
 - Bulgaria:

@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-# Announcement: XVI IMEKO World Congress (Vienna, 25–28 September 2000)
-
 Scope of the World Congress
 
 - Education and Training in Measurement and Instrumentation

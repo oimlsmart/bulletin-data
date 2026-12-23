@@ -46,9 +46,7 @@ source_pdf: oiml-bulletin-october-2014.pdf
 series_continuation: false
 ---
 
-# ASEAN Working Group on Legal Metrology - Manfred Kochsiek and C. Sanetra
-
-38 The best practice in metrology law development for ASEAN Consultative Committee on Standards and Quality - Working Group on Legal Metrology (ACCSQ - WG 3) Within the scope of the Physikalisch-Technische Bundesanstalt (PTB) technical cooperation project “Improving Quality Infrastructure in ASEAN”, PTB and the ASEAN Consultative Committee on Standards and Quality - Working Group on Legal Metrology (ACCSQ - WG 3) agreed to hold a workshop on June 2, 2014 in Siem Reap, Cambodia.
+The best practice in metrology law development for ASEAN Consultative Committee on Standards and Quality - Working Group on Legal Metrology (ACCSQ - WG 3) Within the scope of the Physikalisch-Technische Bundesanstalt (PTB) technical cooperation project “Improving Quality Infrastructure in ASEAN”, PTB and the ASEAN Consultative Committee on Standards and Quality - Working Group on Legal Metrology (ACCSQ - WG 3) agreed to hold a workshop on June 2, 2014 in Siem Reap, Cambodia.
 
 Since 2009, PTB has supported the ACCSQ and its Related Bodies through consultancy and technical trainings concerning quality infrastructure – a collective term for all measures that are necessary to prove the compliance of goods and services with the directives of the state for the protection of its citizens (based on technical regulations) or the compliance with the standards which are required by the customers. The workshop on Best Practice In Metrology Law Development supports the efforts of WG 3 towards a harmonized legal metrology legislation and administration in the region.
 
@@ -88,7 +86,7 @@ Nowadays, legal metrology responsibilities are extended into various fields such
 
 - although tasks of legal metrology are a national issue, nowadays challenges through global trade require REGIONAL NEWS ASEAN Working Group on Legal Metrology meeting M. KOCHSIEK, CIML-Past President and PTB Consultant C. SANETRA, PTB Consultant
 
-39 more and more harmonization of criteria and implementation in the field of legal metrology;
+more and more harmonization of criteria and implementation in the field of legal metrology;
 
 - global harmonization of requirements is mostly completed, however the comparable implementation is not yet reaching satisfactory level. New options are more and more applied, such as through the conformity assessment bodies.
 
@@ -142,7 +140,7 @@ The ASEAN Economic Community (AEC) shall be the goal of regional economic integr
 
 ![](../figures/fig-p040-01.png)
 
-40 working under different ministries and different provisions. The new approach following OIML D 1 establishes a coordinated metrological infrastructure, which assures collaboration and complementarity between NMI and LMO. Viet Nam achieved this approach through the recently established new metrology law and Indonesia is in the process of introducing this concept. Following the presentations, the participants formed discussion groups on the following questions:
+working under different ministries and different provisions. The new approach following OIML D 1 establishes a coordinated metrological infrastructure, which assures collaboration and complementarity between NMI and LMO. Viet Nam achieved this approach through the recently established new metrology law and Indonesia is in the process of introducing this concept. Following the presentations, the participants formed discussion groups on the following questions:
 
 i) A measuring instrument is being exported from one AMS to another AMS, one with a type approval certificate and one without a type approval certificate. What is the procedure?
 

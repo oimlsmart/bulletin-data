@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-# Controlling the quantity of prepackages using OIML R 87:2016 – Statistical outline of sampling plans
-
 **Hans-Peter Vaterlaus**
 
 - t e c h n i q u e 5 Performance based method for determining the calibration frequency of upright cylindrical tanks in custody/royalty service James Clyde Hassell and Luiz Gustavo do Val 13 Controlling the quantity of prepackages using OIML R 87:2016 – Statistical outline of sampling plans Hans-Peter Vaterlaus, Tsuyoshi Matsumoto and Hideyuki Tanaka

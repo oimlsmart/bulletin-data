@@ -55,8 +55,6 @@ source_pdf: oiml_bulletin_apr_2004.pdf
 series_continuation: false
 ---
 
-# Kyoto 2003: OIML Development Council and 38th CIML Meeting accounts
-
 tures by pooling expertise, providing information and raising the level of awareness, thus encouraging sustainable economic development through supporting and enhancing the existing activities within these organizations. Information modules would be developed, and web-based information resources would be employed as much as possible. So far the Committee had held three meetings, and a fourth was planned.
 
 The actions which had so far been undertaken or considered by this Committee were:

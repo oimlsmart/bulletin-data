@@ -221,8 +221,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# 35TH CIML MEETING, Opening Address
-
 **Mr. Gerard Faber, PRESIDENT**
 
 London 2000 My Dear Colleagues, It is my pleasure to welcome you to this, the Thirty-Fifth Meeting of the International Committee of Legal Metrology held in London in conjunction with our Organization’s Eleventh Conference.

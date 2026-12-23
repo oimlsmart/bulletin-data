@@ -20,8 +20,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part1.pdf
 series_continuation: false
 ---
 
-# Legal metrology in Saudi Arabia: Taqyees Program and compliance enforcement
-
 **Nawaf Alshammari**
 
 ## Abstract

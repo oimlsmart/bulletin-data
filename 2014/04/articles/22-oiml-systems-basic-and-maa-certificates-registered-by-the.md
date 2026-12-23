@@ -55,8 +55,6 @@ source_pdf: oiml-bulletin-october-2014.pdf
 series_continuation: false
 ---
 
-# OIML Systems: Basic and MAA Certificates registered by the BIML, 2014.06-2014.08 List of OIML Issuing Authorities
-
 OIML Systems Basic and MAA Certificates registered 2014.06–2014.08 Information: www.oiml.org section “OIML Systems”
 
 ![](../figures/fig-p042-01.png)

@@ -92,11 +92,7 @@ source_pdf: oiml_bulletin_oct_2013.pdf
 series_continuation: false
 ---
 
-# New Members, Committee Drafts received
-
 **the BIML**
-
-40
 
 - OIML Meetings 1−3 October 2013 TC 8/SC 3/p2 (R 117-2) NMO, Teddington, UK 7−11 October 2013 48th CIML Meeting and Associated Events Ho Chi Minh City, Viet Nam 22−23 October 2013 TC 17/SC 7 (Breath testers) PTB, Berlin The OIML is pleased to welcome the following new
 

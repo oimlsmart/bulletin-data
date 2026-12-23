@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-# Report on the first meeting of OIML TC 5/SC 2 “Software”
-
 **Samuel Just**
 
 OIML TC 5/SC 2 Software was established at the end of 1999 in application of the decision of the 34th CIML Meeting, held in Tunis. Its Secretariat is held jointly by Germany (PTB, represented by Ulrich Grottker) and the BIML (represented by Samuel Just). This Technical Subcommittee is responsible for the key task of drawing up the first OIML International Document related to software. It is composed of 20 P-Members and 14 O-Members (see table) and Liaisons such as CECIP or CECOD.

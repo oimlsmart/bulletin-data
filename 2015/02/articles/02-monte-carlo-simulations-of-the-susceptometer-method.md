@@ -209,8 +209,6 @@ source_pdf: oiml_bulletin_april_2015.pdf
 series_continuation: false
 ---
 
-# Monte Carlo simulations of the susceptometer method
-
 **Frank Scholz**
 
 ## 1 Introduction
@@ -226,8 +224,6 @@ The schematic experimental setup of a susceptometer is shown in Figure 1 [3-5]. 
 MONTE CARLO METHOD Monte Carlo simulations of the susceptometer method FRANK SCHOLZ Physikalisch-Technische Bundesanstalt (PTB), Braunschweig 5 Table 1: Upper limits of the volume magnetic susceptibility χ recommended for the weight classes E1 to F2 depending on the nominal value m of the test weight [3] Figure 1: Schematic experimental setup of a susceptometer according to Davis [3-5] Table 2: Maximum absolute values of the permanent magnetic polarization pz in µT recommended for the weight classes E1 to M3 [3] The north pole of the permanent magnet points downwards, the balance is tared and the weight under test (A) is positioned on top of the span centrally above the magnet. Due to the magnetic interactions between the weight and the permanent magnet, a force is exerted
 
 ![](../figures/fig-p006-01.png)
-
-6
 
 ## 4 Geometrical approximation of weights
 
@@ -247,7 +243,7 @@ The volume magnetic susceptibility χ and the (vertical component of the) perman
 
 (1) and (2) Here m1 and m2 are the balance indications with the north pole of the magnet pointing downwards and upwards, respectively, g is the gravitational acceleration at the place of measurement, Md is the magnetic moment of the permanent magnet, Z0 is the vertical distance between the mid-height of the magnet and the upper side of the span, BEZ is the vertical component of the magnetic induction in the environment of the susceptometer and μ0 = 4π ⋅ 10−7 N A−2 is the magnetic constant.
 
-7 As an example Figure 2 shows the schematic cross section of a cylindrical weight with a recessed base according to OIML R 111 [3]. The most characteristic dimensions are the diameter D1 and the height H1 of the cylindrical weight body, the diameter D1
+As an example Figure 2 shows the schematic cross section of a cylindrical weight with a recessed base according to OIML R 111 [3]. The most characteristic dimensions are the diameter D1 and the height H1 of the cylindrical weight body, the diameter D1
 
 * of the cylindrical part without rounded edges, the diameter D2 of the knob, the diameter D2
 
@@ -277,7 +273,7 @@ Figure 3 and Figure 4 illustrate how the external shape of such an OIML weight i
 
 ![](../figures/fig-p008-11.png)
 
-8 upper side of the span when no gauge blocks are in operation. Note that Z0 min should not be smaller than approx. 15 mm, so that the spherical approximation of the cylindrical permanent magnet still holds [5].
+upper side of the span when no gauge blocks are in operation. Note that Z0 min should not be smaller than approx. 15 mm, so that the spherical approximation of the cylindrical permanent magnet still holds [5].
 
 For the evaluation of the vertical spacing Z0 min all gauge blocks are removed, a cylindrical susceptibility standard with known volume magnetic susceptibility χS is placed on the span and the balance indications mS 1 and mS 2 are recorded as described in section 2. The distance Z0 min is then calculated from the following equation which was derived from equation (1):
 
@@ -303,7 +299,7 @@ It must be emphasized that the geometrical approximation can be much more extens
 
 Sophisticated procedures for the evaluation of the magnetic moment Md and the vertical spacing Z0 can be found in the literature [5, 7]. At the PTB, however, we use a calibrated permanent magnet, while the determination of Z0 is based on the following submodel: (7) Here ZB is the height of the gauge blocks being used during the measurements (see Figure 1) and Z0 min is the distance between the mid-height of the magnet and the Table 3: Diameters, heights and signs of single cylinders used for the approximation of the external shape of an OIML weight in an upright position (see Figures 3 and 4)
 
-9 best estimates X1, ..., X25, the associated standard uncertainties u(x1), ..., u(x25) and the probability distribution functions (PDFs) assigned to the input quantities X1, ..., X25. With these data, adaptive Monte Carlo simulations according to the GUM [10] were performed using Microsoft Excel. The correlations between the systematic components of the geometric measures were considered by means of a multivariate Gaussian distribution [10].
+best estimates X1, ..., X25, the associated standard uncertainties u(x1), ..., u(x25) and the probability distribution functions (PDFs) assigned to the input quantities X1, ..., X25. With these data, adaptive Monte Carlo simulations according to the GUM [10] were performed using Microsoft Excel. The correlations between the systematic components of the geometric measures were considered by means of a multivariate Gaussian distribution [10].
 
 Figure 5 shows the scaled frequency distribution of the vertical spacing Zmin 0 obtained from 105 trials of the Monte Carlo simulation. Hereby, each single sample of Zmin 0 was calculated in accordance with equation (8) following the iteration procedure given by Davis [5]. The Monte Carlo simulation leads to the best estimate Zmin 0 = 18.350 mm with an associated standard uncertainty u(Zmin 0 ) = 0.038 mm (see Table 5). Although the gravitational acceleration g was estimated rather conservatively (see Table 4), the correlation coefficient r(Zmin 0 , g) between Zmin 0 and g is negligibly small (r(Zmin 0 , g) ≈ − 0.07). On the other hand, the correlation coefficient r(Zmin 0 , Md) between the magnetic moment Md of the permanent magnet and Zmin 0 is r(Zmin 0 , Md) ≈ 0.57 and should be taken into account if further samplings are desired.
 
@@ -329,7 +325,7 @@ The scaled frequency distributions of the volume magnetic susceptibility χ and 
 
 ![](../figures/fig-p011-06.png)
 
-11 Finally, the most important results of the Monte Carlo method (MCM) are summarized and compared with the uncertainty determination based on the GUM uncertainty framework (GUF) [9]1 in Table 5. As can easily be seen, the outcome of the Monte Carlo procedure agrees very well with the “classical”
+Finally, the most important results of the Monte Carlo method (MCM) are summarized and compared with the uncertainty determination based on the GUM uncertainty framework (GUF) [9]1 in Table 5. As can easily be seen, the outcome of the Monte Carlo procedure agrees very well with the “classical”
 
 uncertainty analysis according to the GUM [9] within a negligibly small numerical tolerance for the volume χ and the permanent magnetic polarization pZ.
 
@@ -345,19 +341,29 @@ and a more detailed description will be presented elsewhere [13].
 
 ![](../figures/fig-p012-02.png)
 
-12
+## Summary
 
-[6] Chung, J. W.; Ryu K. S.; Davis, R. S.: Uncertainty analysis of the BIPM susceptometer. Metrologia 38
+The susceptometer developed by Davis is a very suitable instrument for determining the magnetic properties of stainless steel weights. The uncertainties resulting from the susceptometer method were evaluated using Monte Carlo simulations. Hereby, the external shape of the test object was approximated with outer and inner cylinders, respectively. The results obtained from the Monte Carlo simulations agree very well with the uncertainty analysis based on the classical GUM uncertainty framework.
 
-(2001) pp. 535-541
+## References
+
+[1] Gläser, M.: Magnetic interactions between weights and weighing instruments. Meas. Sci. Technol. 12 (2001), pp. 709-715
+
+[2] Davis, R.; Gläser, M.: Magnetic properties of weights, their measurements and magnetic interactions between weights and balances. Metrologia 40 (2003) pp. 339-355
+
+[3] OIML R 111 (2004): Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3, M3. Part 1: metrological and technical requirements. Paris: International Organization of Legal Metrology (OIML)
+
+[4] Davis, R. S.: New method to measure magnetic susceptibility. Meas. Sci. Technol. 4 (1993) pp. 141-147
+
+[5] Davis, R. S.: Determining the magnetic properties of 1 kg mass standards. J. Res. Natl. Inst. Stand. Technol. 100 (1995) pp. 209-225; Davis, R. S.:
+
+[6] Chung, J. W.; Ryu K. S.; Davis, R. S.: Uncertainty analysis of the BIPM susceptometer. Metrologia 38 (2001) pp. 535-541
 
 [7] Oblak, M.; Grum, M.: Improved methods for determining the susceptibility of weights. Meas. Sci. Technol. 17 (2006) pp. 901-907
 
 [8] Lietz, S. (2004): Untersuchungen am Suszeptometer. Ilmenau: Technical University of Ilmenau
 
-[9] JCGM (BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML) (2008): Evaluation of the measurement data – Guide to the expression of uncertainty in measurement. Sèvres: International Bureau of Weights and Measures (BIPM).
-
-Published by the OIML as OIML G 1-100:2008
+[9] JCGM (BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML) (2008): Evaluation of the measurement data – Guide to the expression of uncertainty in measurement. Sèvres: International Bureau of Weights and Measures (BIPM). Published by the OIML as OIML G 1-100:2008
 
 [10] JCGM (BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML) (2008): Evaluation of the measurement data – Supplement 1 to the “Guide to the expression of uncertainty in measurement” – Propagation of distributions using a Monte Carlo method. Sèvres: International Bureau of Weights and Measures (BIPM). Published by the OIML as OIML G 1-101:2008
 
@@ -367,26 +373,5 @@ Published by the OIML as OIML G 1-100:2008
 
 [13] In preparation
 
-## Summary
-
-The susceptometer developed by Davis is a very suitable instrument for determining the magnetic properties of stainless steel weights. The uncertainties resulting from the susceptometer method were evaluated using Monte Carlo simulations. Hereby, the external shape of the test object was approximated with outer and inner cylinders, respectively. The results obtained from the Monte Carlo simulations agree very well with the uncertainty analysis based on the classical GUM uncertainty framework.
-
-## References
-
-[1] Gläser, M.: Magnetic interactions between weights and weighing instruments. Meas. Sci. Technol. 12 (2001), pp. 709-715
-
-[2] Davis, R.; Gläser, M.: Magnetic properties of weights, their measurements and magnetic interactions between weights and balances.
-
-Metrologia 40 (2003) pp. 339-355
-
-[3] OIML R 111 (2004): Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3, M3. Part 1: metrological and technical requirements. Paris: International Organization of Legal Metrology (OIML)
-
-[4] Davis, R. S.: New method to measure magnetic susceptibility. Meas. Sci. Technol. 4 (1993) pp. 141-147
-
-[5] Davis, R. S.: Determining the magnetic properties of 1 kg mass standards. J. Res. Natl. Inst. Stand.
-
-Technol. 100 (1995) pp. 209-225; Davis, R. S.:
-
 Erratum: determining the magnetic properties of 1 kg mass standards. J. Res. Natl. Inst. Stand.
-
 Technol. 109 (2004) p. 303

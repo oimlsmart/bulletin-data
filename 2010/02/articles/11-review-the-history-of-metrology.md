@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-# Review: The history of metrology
-
 **New book published - Hartmut Apel**
 
 The Portuguese Institute for Quality (IPQ), which also accommodates the national institute for metrology, has published a richly pictorial, illustrated book with the title Weights and Measures in Portugal. The author is António Cruz, the director of the Metrology Department of this Institute. Contrary to what the title implies, not only is the history of the development of metrology in Portugal described, but this history is in fact embedded in the universal history of metrology. It begins with well-founded assumptions about ancient times and leads up to the networks of international cooperation, as it represents itself today under the sign of globalization.

@@ -65,8 +65,6 @@ source_pdf: oiml_bulletin_july_2018.pdf
 series_continuation: false
 ---
 
-# info
-
 The OIML is pleased to welcome the following new
 
 ## CIML Members

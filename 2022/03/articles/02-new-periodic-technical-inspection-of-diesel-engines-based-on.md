@@ -31,8 +31,6 @@ source_pdf: oiml_bulletin_july_2022.pdf
 series_continuation: false
 ---
 
-# New periodic technical inspection of diesel engines based on particle number concentration measurements
-
 **Konstantina Vasilatou, Paul Kok, Sonja Pratzler, Andreas Nowak, Anza Waheed, Pascal Buekenhoudt**
 
 ## Abstract
@@ -53,7 +51,7 @@ Countries such as Switzerland, Germany, the Netherlands and Belgium have recentl
 
 Metrology METAS, Bern 3003, Switzerland 2 NMi Certin B.V., Thijsseweg 11, 2629 JA Delft, The Netherlands 3 Physikalisch-Technische Bundesanstalt, Braunschweig 38116, Germany 4 GOCA Vlaanderen, Technologiestraat 21-25, 1082 Brussels, Belgium 11
 
-12 The first PN-PTI instrument approved by METAS was the Nanoparticle Emission Tester Model 3795 (NPET, TSI Inc., USA) in 2015. Recently, three instruments, the HEPaC (University of Applied Sciences Northwestern Switzerland, Switzerland), the CAP3070 (Capelec, France) and the DiTEST Counter (AVL, Austria) were also approved according to Swiss Regulation SR 941.242. More type-approvals are currently under way.
+The first PN-PTI instrument approved by METAS was the Nanoparticle Emission Tester Model 3795 (NPET, TSI Inc., USA) in 2015. Recently, three instruments, the HEPaC (University of Applied Sciences Northwestern Switzerland, Switzerland), the CAP3070 (Capelec, France) and the DiTEST Counter (AVL, Austria) were also approved according to Swiss Regulation SR 941.242. More type-approvals are currently under way.
 
 ### 2.1.2 Technical requirements according to Swiss
 
@@ -91,8 +89,6 @@ This article summarizes the current legislation in Switzerland, Germany, the Net
 
 A vehicle registered in Switzerland must be inspected regularly. During the official follow-up checks, tests are also carried out to ensure that the exhaust-relevant equipment does not have any defects. Since the opacity and filter measurement methods prescribed so far are not sensitive enough to detect every defect in the particle filters, in the future a more accurate measurement procedure based on PN concentration measurements will be used for vehicles with a mandatory diesel particulate filter. This ensures that defective particulate filters in exhaust gas purification systems are detected quickly and reliably. The Federal Department of the Environment, Transport, Energy and Communications (DETEC) has amended the Ordinance on the Maintenance and Re-inspection of Motor Vehicles concerning Exhaust and Smoke Emissions (SR 741.437) accordingly. The amendment will come into force on 1 January 2023 [7]. The PN limit values are 2.5 × 105 cm-3 at 2 000 revolutions min-1 and no load, or 1 × 105 cm-3 at low idle conditions. The measurement must be performed using a particle counter approved under Swiss Regulation SR 941.242 [8]. This regulation, first adopted in 2013, was originally developed for PN testers for non-road mobile machinery in Switzerland and subsequently revised three times.
 
-13
-
 ### 2.2.2 Belgian regulations
 
 GOCA, the association of PTI centres in Belgium, also participated in the VERT association. Their research was focused on the detection of defective and manipulated DPFs. After an extensive 18-month study commissioned by the Flemish, Walloon and BrusselsCapital Region in Belgium, it was concluded that a new emission measurement that uses PN measurement instruments can reliably assess the quality of the DPF during the periodic technical inspection (PTI) of diesel vehicles. With the cooperation of the inspection centres, GOCA and its members evaluated 1006 diesel vehicles with a Euro 5 or higher Euro standard.
@@ -109,7 +105,7 @@ These conclusions were the outcome of the study, together with an implementation
 
 Official measurement The mean value is obtained from three measured values which are determined as follows:
 
-15 seconds waiting time, 5 seconds measurement time 1 (value #1), 5 seconds pause, 5 seconds measurement time 2 (value #2), 5 seconds pause, 5 seconds measurement time 3 (value #3).
+seconds waiting time, 5 seconds measurement time 1 (value #1), 5 seconds pause, 5 seconds measurement time 2 (value #2), 5 seconds pause, 5 seconds measurement time 3 (value #3).
 
 ### 2.2 Regulations in the Netherlands and Belgium
 
@@ -120,8 +116,6 @@ The Netherlands took part in the VERT association and performed research (TNO) o
 That made the ministry of Transport and Water management decide that DPF checking during vehicle PTI is necessary. During the VERT project, NMi proposed to draft a Proposal (based on OIML R 99 Instruments for measuring vehicle exhaust emissions) for Particulate Number Counters. The VERT group drafted a Proposal for Particulate Number Counters in 2 parts (Part 1 Metrological and technical requirements, Part 2 Metrological controls and performance tests) [10]. The Proposal Particulate Number Counters Part 1 is implemented in Regeling voertuigen (Regulation vehicles) which regulates the PTI in The Netherlands including the measuring instruments needed for the PTI [11]. The Requirements for Particulate Number Counters were published in January 2019 and November 2020 and came into force on 1 January 2021. Type approval for Particulate Number Counters started immediately after this. The obligation to check the DPF during PTI was fixed at 1 July 2022 in order to allow sufficient time for manufacturers to obtain type approvals and subsequently produce sufficient PNCs for PTI stations to be able to purchase them.
 
 At the time of writing this text (April 2022), 10 types of Particulate Number Counters have already received a Dutch national type approval certificate.
-
-14
 
 ### 2.3 Regulations in Germany
 
@@ -177,7 +171,7 @@ Maximum permissible error The maximum permissible error must be ±25 000 or ±25
 
 Official measurement Limit 1 000 000 cm-3.
 
-15 seconds stabilization time, 15 seconds recording time, average over recording time.
+seconds stabilization time, 15 seconds recording time, average over recording time.
 
 Fast fail if value exceeds 2 times the limit (2 000 000 cm-3).
 
@@ -221,84 +215,47 @@ fi ze 23 nm ting efficiency 20 % ounting efficiency 60 %
 
 ![](../figures/fig-p016-01.png)
 
-16
-
-[8] VAMV, “Verordnung des EJPD über Abgasmessmittel für Verbrennungsmotoren (VAMV),” 2018. [Online]. Available:
-
-https://www.fedlex.admin.ch/eli/cc/2006/251/de.
-
-[9] OIML, “OIML D 11: General requirements for measuring instruments - Environmental conditions,” 2013.
-
-[10] “Proposal Particulate Number Counters.” [Online]. Available: https://nmi.nl/special-particle-numbercounters/.
-
-[11] “Regeling voertuigen 2019/328/NL,” 2019.
-
-[Online]. Available:
-
-https://ec.europa.eu/growth/toolsdatabases/tris/en/search/?trisaction=search.detail& year=2019&num=328.
-
-[12] “Directive 2014/45/EU of the European Parliament and of the Council of 3 April 2014 on periodic roadworthiness tests for motor vehicles and their trailers.” [Online]. Available: https://eurlex.europa.eu/legalcontent/EN/TXT/?uri=celex%3A32014L0045.
-
-[13] “Belgisch Staatsblad 24255,” 2022. [Online].
-
-Available:
-
-http://www.ejustice.just.fgov.be/eli/arrete/2022/01/1 4/2022030822/moniteur.
-
-[14] “Belgisch Staatsblad 24273,” 2022. [Online].
-
-Available:
-
-http://www.ejustice.just.fgov.be/eli/arrete/2022/02/1 7/2022031016/moniteur.
-
-[15] “Belgisch Staatsblad 35106,” 2022. [Online].
-
-Available:
-
-http://www.ejustice.just.fgov.be/eli/besluit/2022/03/ 10/2022031548/moniteur.
-
-[16] “Richtlinie für die Durchführung der Untersuchung der Abgase von Kraftfahrzeugen nach Nummer 4.8.2 der Anlage VIIIa StVZO und für die Durchführung von Abgasuntersuchungen an Kraftfahrzeugen nach § 47a StVZO (AURichtlinie) (Stand 2021).”.
-
-[17] PTB, “PTB-Anforderungen 12.16 „Partikelzähler“ (05/2021).,” 2021. [Online]. Available:
-
-https://doi.org/10.7795/510.20210623.
-
-[18] “Verordnung über das Inverkehrbringen und die Bereitstellung von Messgeräten auf dem Markt sowie über ihre Verwendung und Eichung (Messund Eichverordnung - MessEV),” 2021. [Online]. Available: https://www.gesetze-iminternet.de/messev/BJNR201100014.html.
-
-[19] WELMEC, “WELMEC 7.2 Software Guide” 2020.
-
-[20] “COMMISSION REGULATION (EU) 2017/1154.”
-
-[Online]. Available: https://eur-lex.europa.eu/legalcontent/EN/TXT/?uri=celex%3A32017R1154. and instrument manufacturers have already started to develop new portable and cost-efficient instruments for PTI procedures (PN-PTI instruments). Several countries such as Switzerland, Germany, the Netherlands and Belgium have recently introduced national legislation for periodic technical inspection (PTI) of vehicle emissions based on the measurement of particle number (PN) concentration. National legislations differ in key aspects, such as the required counting efficiency profile of the instruments or the measurement protocol used in the field. The lack of standardization and harmonization of regulations in Europe causes confusion among endusers. To ensure fair implementation of the regulations, the Joint Research Centre of the European Union is currently working on the harmonization of the regulations in Europe. The OIML TC 16/SC 1/p 4 Project Group will also aim to contribute to the international harmonization of PN-PTI requirements in the future.
-
 ## References
 
-[1] E. J. Highwood and R. P. Kinnersley, “When smoke gets in our eyes: The multiple impacts of atmospheric black carbon on climate, air quality and health,” Environ. Int., vol. 32, no. 4, pp.
+[1] E. J. Highwood and R. P. Kinnersley, “When smoke gets in our eyes: The multiple impacts of atmospheric black carbon on climate, air quality and health,” Environ. Int., vol. 32, no. 4, pp. 560–566, May 2006.
 
-560–566, May 2006.
-
-[2] A. Rohr and J. McDonald, “Health effects of carbon-containing particulate matter: focus on sources and recent research program results,” Crit.
-
-Rev. Toxicol., vol. 46, no. 2, pp. 91–137, 2016.
+[2] A. Rohr and J. McDonald, “Health effects of carbon-containing particulate matter: focus on sources and recent research program results,” Crit. Rev. Toxicol., vol. 46, no. 2, pp. 91–137, 2016.
 
 [3] WHO, “Review of evidence on health aspects of air pollution – REVIHAAP Project,” 2013.
 
 [4] F. R. Cassee, M.-E. Héroux, M. E. Gerlofs-Nijland, and F. J. Kelly, “Particulate matter beyond mass:
 
-recent health evidence on the role of fractions, chemical constituents and sources of emission,”
-
-Inhal. Toxicol., vol. 25, no. 14, pp. 802–812, 2013.
-
 [5] V. Masson-Delmotte et al., “Working Group I Contribution to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change Edited by,” 2021.
 
-[6] H. Burtscher, T. Lutz, and A. Mayer, “A New Periodic Technical Inspection for Particle Emissions of Vehicles,” Emiss. Control Sci.
+[6] H. Burtscher, T. Lutz, and A. Mayer, “A New Periodic Technical Inspection for Particle Emissions of Vehicles,” Emiss. Control Sci. Technol. 2019 53, vol. 5, no. 3, pp. 279–287, Jul. 2019.
 
-Technol. 2019 53, vol. 5, no. 3, pp. 279–287, Jul.
+[7] ASTRA, “Verbesserte Messmethode für Abgasnachkontrollen bei Dieselfahrzeugen,” 2022. [Online]. Available: https://www.astra.admin.ch/astra/de/home/dokumentation/medienmitteilungen/anzeigemeldungen.msg-id-87385.html. [Accessed: 11-Mar2022]. Correspondence to: Konstantina Vasilatou (Konstantina.vasilatou@metas.ch)
 
-2019.
+[8] VAMV, “Verordnung des EJPD über Abgasmessmittel für Verbrennungsmotoren (VAMV),” 2018. [Online]. Available: https://www.fedlex.admin.ch/eli/cc/2006/251/de.
 
-[7] ASTRA, “Verbesserte Messmethode für Abgasnachkontrollen bei Dieselfahrzeugen,” 2022.
+[9] OIML, “OIML D 11: General requirements for measuring instruments - Environmental conditions,” 2013.
 
-[Online]. Available:
+[10] “Proposal Particulate Number Counters.” [Online]. Available: https://nmi.nl/special-particle-numbercounters/.
 
-https://www.astra.admin.ch/astra/de/home/dokume ntation/medienmitteilungen/anzeigemeldungen.msg-id-87385.html. [Accessed: 11-Mar2022]. Correspondence to: Konstantina Vasilatou (Konstantina.vasilatou@metas.ch)
+[11] “Regeling voertuigen 2019/328/NL,” 2019. [Online]. Available: https://ec.europa.eu/growth/toolsdatabases/tris/en/search/?trisaction=search.detail& year=2019&num=328.
+
+[12] “Directive 2014/45/EU of the European Parliament and of the Council of 3 April 2014 on periodic roadworthiness tests for motor vehicles and their trailers.” [Online]. Available: https://eurlex.europa.eu/legalcontent/EN/TXT/?uri=celex%3A32014L0045.
+
+[13] “Belgisch Staatsblad 24255,” 2022. [Online]. Available: http://www.ejustice.just.fgov.be/eli/arrete/2022/01/1 4/2022030822/moniteur.
+
+[14] “Belgisch Staatsblad 24273,” 2022. [Online]. Available: http://www.ejustice.just.fgov.be/eli/arrete/2022/02/1 7/2022031016/moniteur.
+
+[15] “Belgisch Staatsblad 35106,” 2022. [Online]. Available: http://www.ejustice.just.fgov.be/eli/besluit/2022/03/10/2022031548/moniteur.
+
+[16] “Richtlinie für die Durchführung der Untersuchung der Abgase von Kraftfahrzeugen nach Nummer 4.8.2 der Anlage VIIIa StVZO und für die Durchführung von Abgasuntersuchungen an Kraftfahrzeugen nach § 47a StVZO (AURichtlinie) (Stand 2021).”.
+
+[17] PTB, “PTB-Anforderungen 12.16 „Partikelzähler“ (05/2021).,” 2021. [Online]. Available: https://doi.org/10.7795/510.20210623.
+
+[18] “Verordnung über das Inverkehrbringen und die Bereitstellung von Messgeräten auf dem Markt sowie über ihre Verwendung und Eichung (Messund Eichverordnung - MessEV),” 2021. [Online]. Available: https://www.gesetze-iminternet.de/messev/BJNR201100014.html.
+
+[19] WELMEC, “WELMEC 7.2 Software Guide” 2020.
+
+[20] “COMMISSION REGULATION (EU) 2017/1154.” [Online]. Available: https://eur-lex.europa.eu/legalcontent/EN/TXT/?uri=celex%3A32017R1154. and instrument manufacturers have already started to develop new portable and cost-efficient instruments for PTI procedures (PN-PTI instruments). Several countries such as Switzerland, Germany, the Netherlands and Belgium have recently introduced national legislation for periodic technical inspection (PTI) of vehicle emissions based on the measurement of particle number (PN) concentration. National legislations differ in key aspects, such as the required counting efficiency profile of the instruments or the measurement protocol used in the field. The lack of standardization and harmonization of regulations in Europe causes confusion among endusers. To ensure fair implementation of the regulations, the Joint Research Centre of the European Union is currently working on the harmonization of the regulations in Europe. The OIML TC 16/SC 1/p 4 Project Group will also aim to contribute to the international harmonization of PN-PTI requirements in the future.
+
+recent health evidence on the role of fractions, chemical constituents and sources of emission,”
+Inhal. Toxicol., vol. 25, no. 14, pp. 802–812, 2013.

@@ -81,8 +81,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-# The role of metrology in economic and social development
-
 Metrology, the art of measurement, has to follow the economic and political developments which are characterized by liberalization of markets, globalization of trade and industrial activities, and ever faster technological innovations. Reliable measurements are a prerequisite for fair trade, quality assurance and certificates acceptable at international level; they are equally important for protecting both citizens and the environment against the harmful effects of these developments. Metrology is also necessary for the implementation of the fundamental program of action for achieving sustainable development (Agenda 21) adopted by the Rio Earth Summit in 1992.
 
 Coherent development of metrological infrastructures at national, regional and international levels is one of the challenges for the years to come. Especially developing countries and countries in transition towards a market economy have to respond to this trend in order to become competitive on the world markets.

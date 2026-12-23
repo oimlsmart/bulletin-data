@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# RLMO MEETING, Seventh meeting of the Asia-Pacific Legal Metrology Forum (APLMF), 2–4 October 2000, Grand Hotel Taipei, Chinese Taipei
-
 **MRS. LOON KHOO**
 
 The Seventh meeting of the Asia-Pacific Legal Metrology Forum and Working Group meetings were held at the Grand Hotel, Taipei, Chinese Taipei on 2–4 October 2000.

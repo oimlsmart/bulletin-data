@@ -57,8 +57,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-# An “a posteriori” control of weighbridges in self-certification schemes: a “Round Robin” approach
-
 **Giuseppe Ardimento**
 
 ## Abstract

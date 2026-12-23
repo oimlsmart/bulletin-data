@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---
 
-# A gravimetric method to verify LPG road dispensers
-
 **Giuseppe Ardimento**
 
 ## Introduction
@@ -93,8 +91,6 @@ rl is the LPG density Vl is the LPG volume amount delivered into the bombola mLP
 
 Thus, the volume delivered in usual environmental conditions is:
 
-[7] This has to be compared with the device indication Vm, and the relative error is as follows:
-
 7 where the standard uncertainty for the density measurement, according to current technological standards, is supposed to be 0.5 kg/m3 and 530 kg/m3 is the average LPG density.
 
 ur (W) is the standard relative uncertainty due to the repeatability characteristics of the weighing instrument because the linearity has been supposed to hold by means of the linear weighing equations. We thus accept that repeatability is bound within the 1.5 ⋅ e values for weighing instruments for legal use in trade. The 1.5 ⋅ e values are conservative because the weighing instrument must bear a dead load capacity that counterbalances the bombola weight when empty and thus the weighing range used can be small relative to the subtractive tare effect. We can assume that the most probable field of use of the weighing instrument is near to the mid-point of the second precision interval in a class III instrument with service error. Assuming a rectangular distribution for that error, we can estimate the relative uncertainty value as follows:
@@ -107,24 +103,18 @@ Ur (Vl ) = 0.19 % From the calculus above we can say that the method is fit for 
 
 ## References
 
-Review of LPG Flow Measurement Technologies and Measurement Issues (A Report for the national Measurement System – Department of Trade & Industry) – November 2006 J. Goellner, Survey of methods used in Europe for the verification of LPG Dispensers (OIML Bulletin No. 114, March 1989 OIML R 111 Weights of classes E1, E2, F1, F2, M1, M1–2, M2, M2–3 and M3. Part 1: Metrological and technical requirements In the case of uncorrelated terms, Equation [11] becomes:
-
-Thus it can be said that, in the case of uncorrelated input terms, the variance of the output quantity is the weighted sum by means of the derivative of the input quantity variances.
-
-Formally, in this case, the output standard uncertainty can be calculated by means of the differential form of the output equation and substituting to the input differential the homologous standard uncertainty with a “plus” sign.
-
-Considering Equation [7] we can thus calculate the differential of Vl :
+[7] This has to be compared with the device indication Vm, and the relative error is as follows:
 
 [12] Considering the relative terms, Equation [12] becomes:
 
 [13] Thus, from Equation [13] we can express, for the relative standard uncertainties:
 
+Review of LPG Flow Measurement Technologies and Measurement Issues (A Report for the national Measurement System – Department of Trade & Industry) – November 2006 J. Goellner, Survey of methods used in Europe for the verification of LPG Dispensers (OIML Bulletin No. 114, March 1989 OIML R 111 Weights of classes E1, E2, F1, F2, M1, M1–2, M2, M2–3 and M3. Part 1: Metrological and technical requirements In the case of uncorrelated terms, Equation [11] becomes:
+Thus it can be said that, in the case of uncorrelated input terms, the variance of the output quantity is the weighted sum by means of the derivative of the input quantity variances.
+Formally, in this case, the output standard uncertainty can be calculated by means of the differential form of the output equation and substituting to the input differential the homologous standard uncertainty with a “plus” sign.
+Considering Equation [7] we can thus calculate the differential of Vl :
 [14]
-
 ## 4 Final analysis of the output variance
-
 Let us analyze the terms of the right hand side of the equality [14]:
-
 ur (P) is the relative standard uncertainty of the standard mass used to calibrate the weighing instrument:
-
 where mpe is the tolerance for M1 class weights from [3] and the factor 1/√3 depends on the application of a type B estimate of the standard uncertainty due to the weight tolerance.

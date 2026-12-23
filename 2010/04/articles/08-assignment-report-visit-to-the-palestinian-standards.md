@@ -141,8 +141,6 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
-# Assignment report: Visit to the Palestinian Standards Institution (PSI)
-
 **Osama Melhem,**
 
 ## 1 Introduction

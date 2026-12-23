@@ -140,8 +140,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# A Round Table on Euro-Mediterranean Cooperation
-
 A Round Table on Euro-Mediterranean Cooperation
 
 Mr. President of CIML, Mr. Director of BIML, Representatives of OIML Member States, Honorable guests, Ladies and Gentlemen, Allow me first of all to express my pride and happiness in delivering the inaugural speech at this, the 34th CIML meeting, that is this year being held in Tunis. I would like to take this opportunity to express my gratitude to the OIML for having chosen Tunisia to host its meeting.

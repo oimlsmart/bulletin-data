@@ -65,8 +65,6 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-# Joint ILAC/IAF General Assembly
-
 **Report - Régine Gaucher**
 
 On the occasion of the joint ILAC/IAF/OIML Meeting held on 6 March 2008, it was agreed that the OIML should give a presentation at the joint General Assembly in particular on the current status of cooperation between the OIML and ILAC and IAF.

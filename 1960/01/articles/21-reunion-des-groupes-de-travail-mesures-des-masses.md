@@ -16,8 +16,6 @@ source_pdf: 1960-bulletin-2.pdf
 series_continuation: false
 ---
 
-# TRAVAUX DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
-
 RÉUNION DES GROUPES DE TRAVAIL « MESURES DES MASSES ».
 BRAUNSCHWEIG — Allemagne : 17-20 mai 1960.
 
@@ -38,8 +36,6 @@ B.6. — Dispositifs d'impression sur les appareils de pesage,
 Secrétariat-rapporteur : France.
 
 et d'échanger des idées sur les questions techniques de pesage non encore prises en charge par des Secrétariats : dynamomètres, balances ménagères, bascules pèse-personnes, balances pour matières précieuses, peseuses unitaires, peseuses totalisatrices.
-
-40
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -72,8 +68,6 @@ JACOB - Belgique — S.-R. — B.1. — poids industriels et commerciaux.
 WELWITSCH - Autriche — S.-R. — B.6. — dispositifs d'impression.
 
 TRAVAUX DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
-
-41
 
 Pour chaque sujet les rapporteurs ont résumé la réglementation spéciale de leur pays et exposé les projets de recommendation internationale que leurs Secrétariats-rapporteurs avaient élaborés.
 

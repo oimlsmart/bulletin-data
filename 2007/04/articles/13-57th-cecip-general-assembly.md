@@ -55,8 +55,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-# 57th CECIP General Assembly
-
 **Michel Turpain**
 
 CECIP, the European Committee of Weighing Instruments Manufacturers, held its 57th General Assembly in London, at the invitation of the United Kingdom Weighing Federation, UKWF.

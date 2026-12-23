@@ -37,9 +37,7 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: false
 ---
 
-# COOMET's 25th Anniversary
-
-27 The Memorandum establishing the foundation of COOMET, a new regional metrological organization, was signed on June 12, 1991 in Warsaw. It was a result of the desire of metrologists from Central and Eastern Europe to continue the multilateral cooperation of many years in the changing geopolitical situation of the time.
+The Memorandum establishing the foundation of COOMET, a new regional metrological organization, was signed on June 12, 1991 in Warsaw. It was a result of the desire of metrologists from Central and Eastern Europe to continue the multilateral cooperation of many years in the changing geopolitical situation of the time.
 
 Twenty-five years have passed since that memorable day!
 

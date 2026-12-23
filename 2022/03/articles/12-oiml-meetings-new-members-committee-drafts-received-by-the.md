@@ -100,10 +100,6 @@ source_pdf: oiml_bulletin_july_2022.pdf
 series_continuation: false
 ---
 
-# OIML meetings, New Members, Committee Drafts received by the BIML
-
-52
-
 - OIML meeting 18–20 October 2022 57th CIML Meeting
 
 - Egypt:

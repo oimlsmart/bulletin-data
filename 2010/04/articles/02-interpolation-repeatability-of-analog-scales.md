@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
-# Interpolation repeatability of analog scales
-
 **Mahesh Chander Gupta**
 
 ## Abstract
@@ -107,6 +105,42 @@ The reading is estimated as the measured value. For example, when the pointer fa
 
 (iii) the error reduces with an increase in the line width;
 
+(ii) The interpolation (relative estimate) as well as the reading (absolute estimate) fit best at 1:4, 1:5, 1:2. However, 1:2 is most favorable for an absolute estimate, even if the l /x condition is violated.
+
+(iii) For 1:10, as a general rule, the line spacing should be 10 times the line width.
+
+(iv) The repeatability increases if a magnifier is used because the parallax is reduced.
+
+## References
+
+[1] BS EN837-1:1998 Pressure gauges part 1:
+
+[2] OIML R 23:1975(E) Tire pressure gauges for motor vehicles
+
+[3] OIML R 109:1993(E) Pressure gauges and vacuum gauges with elastic elements (Standard instruments)
+
+[4] DKD-R-6-1 Calibration of pressure gauges Ed. 1/2003 (p. 24)
+
+[5] ISO 376:2004 Metallic materials calibration of force-proving instruments used for the verification of uniaxial testing machines
+
+[6] ISO 7500-1:2004 Metallic material verification of static uni-axial testing machines. (Part 1:
+
+[7] OIML R 65:2006(E) Force measuring system of uniaxial material testing machines
+
+[8] BS 907:2008 Specification for dial gauges for linear measurement
+
+[9] BS 870:2008 Specification for external micrometers
+
+[10] JIS B7502:1994 Micrometer calipers
+
+[11] ISO3611:1978 Micrometer calipers for external measurement
+
+[12] BS 887:2008 Precision vernier calipers - Requirements and test methods
+
+[13] JISB7507:1994 Vernier, dial and digital calipers
+
+[14] OIML R 98:1991(E) High-precision line measures of length About the Author Mahesh Chander Gupta Retired from NPL India as Head of National Calibration Services – Ph.D. from I.I.T. Delhi in 1973 – Currently working at the metrology section at DCL, Dubai, UAE as Principal Quality Officer Email: mcgupta@dm.gov.ae
+
 [15] JIS B7516:1987 Metal rules
 
 [16] JIS B7541:1973 Standard scales
@@ -125,13 +159,9 @@ The reading is estimated as the measured value. For example, when the pointer fa
 
 [23] OIML R 41:1981(E) Standard burettes for verification officers
 
-[24] E.N. Romanov Utilization of the concepts of interpolation within an interval and reading within an interval of a graduated rule.
+[24] E.N. Romanov Utilization of the concepts of interpolation within an interval and reading within an interval of a graduated rule. Measurement Techniques, Vol. 15 No. 1 Jan. 1972, pp. 168–169
 
-Measurement Techniques, Vol. 15 No. 1 Jan. 1972, pp. 168–169
-
-[25] Grether, Walter F; Williams Jr. A C.: Psychological factors in instrument reading. II. The accuracy of pointer position interpolation as a function of the distance between scale marks and illumination - Journal of Applied Psychology. Vol. 33(6), Dec.
-
-1949, pp. 594–604
+[25] Grether, Walter F; Williams Jr. A C.: Psychological factors in instrument reading. II. The accuracy of pointer position interpolation as a function of the distance between scale marks and illumination - Journal of Applied Psychology. Vol. 33(6), Dec. 1949, pp. 594–604
 
 [26] Levett Jr; Charles Martin: Errors of interpolation in instrument reading and setting. Journal of Applied Psychology. Vol. 36(1), Feb 1952, pp. 49–52
 
@@ -141,48 +171,7 @@ Measurement Techniques, Vol. 15 No. 1 Jan. 1972, pp. 168–169
 
 [29] Yu. S. Mironov, Error in reading scales of measuring instruments, Measurement Techniques, Vol. 12 No. 5 May 1969 pp. 611–615 line width (x) / scale interval (l) = = decimal fraction of interpolation (readability) (scale interval &gt; line width) Accordingly, the readability should be l : x.
 
-(ii) The interpolation (relative estimate) as well as the reading (absolute estimate) fit best at 1:4, 1:5, 1:2. However, 1:2 is most favorable for an absolute estimate, even if the l /x condition is violated.
-
-(iii) For 1:10, as a general rule, the line spacing should be 10 times the line width.
-
-(iv) The repeatability increases if a magnifier is used because the parallax is reduced.
-
-## References
-
-[1] BS EN837-1:1998 Pressure gauges part 1:
-
 Bourdon tube pressure gauges - dimensions.
-
 Metrology, requirements and testing
-
-[2] OIML R 23:1975(E) Tire pressure gauges for motor vehicles
-
-[3] OIML R 109:1993(E) Pressure gauges and vacuum gauges with elastic elements (Standard instruments)
-
-[4] DKD-R-6-1 Calibration of pressure gauges Ed.
-
-1/2003 (p. 24)
-
-[5] ISO 376:2004 Metallic materials calibration of force-proving instruments used for the verification of uniaxial testing machines
-
-[6] ISO 7500-1:2004 Metallic material verification of static uni-axial testing machines. (Part 1:
-
 Tension/compression testing machines - Verification and calibration of force-measuring system) section 6.2.1, Page 3
-
-[7] OIML R 65:2006(E) Force measuring system of uniaxial material testing machines
-
-[8] BS 907:2008 Specification for dial gauges for linear measurement
-
-[9] BS 870:2008 Specification for external micrometers
-
-[10] JIS B7502:1994 Micrometer calipers
-
-[11] ISO3611:1978 Micrometer calipers for external measurement
-
-[12] BS 887:2008 Precision vernier calipers - Requirements and test methods
-
-[13] JISB7507:1994 Vernier, dial and digital calipers
-
-[14] OIML R 98:1991(E) High-precision line measures of length About the Author Mahesh Chander Gupta Retired from NPL India as Head of National Calibration Services – Ph.D. from I.I.T. Delhi in 1973 – Currently working at the metrology section at DCL, Dubai, UAE as Principal Quality Officer Email: mcgupta@dm.gov.ae
-
 ![](../figures/fig-p008-01.png)

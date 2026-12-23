@@ -14,8 +14,6 @@ source_pdf: 1971-bulletin-42.pdf
 series_continuation: false
 ---
 
-# CONFÉRENCE sur le SYSTEME des ANCIENNES MESURES d'EUROPE CENTRALE
-
 Dans chaque pays, des historiens ont étudié les « anciennes mesures » et en ont donné de nombreuses descriptions.
 
 En particulier, en Europe Centrale, il semble qu'en rapprochant les études effectuées sur ces mesures dans les différentes contrées qui forment cette partie du continent, il soit possible de découvrir qu'elles dérivaient d'un « système » unique préfigurant un système international universel.

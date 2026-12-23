@@ -14,4 +14,4 @@ source_pdf: 1972-bulletin-46.pdf
 series_continuation: false
 ---
 
-# CONFÉRENCE de l'ORGANISATION des NATIONS UNIES pour le DÉVELOPPEMENT INDUSTRIEL sur la MÉTROLOGIE des PAYS ASIATIQUES en voie de développement
+

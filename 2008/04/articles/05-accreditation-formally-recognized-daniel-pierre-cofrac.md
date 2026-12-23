@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# Accreditation formally recognized - Daniel Pierre, COFRAC
-
 Good news indeed! The recent European regulation on accreditation (EC) No. 765/2008 of the European Parliament and of the Council of 9 July 2008(1) notably stipulates that:
 
 accreditation should be considered as a public service, and can be granted in both a voluntary and a mandatory manner;

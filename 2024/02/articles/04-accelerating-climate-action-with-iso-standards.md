@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-# Accelerating climate action with ISO standards
-
 ISO and the OIML have forged a decades-long partnership that has profoundly influenced precision and fairness across industries. Today, the two organizations are strengthening this collaboration with a new MoU. On this year’s World Metrology Day, ISO and the OIML stand shoulder to shoulder in working to ensure a sustainable future for all. From trade facilitation to consumer protection, their joint efforts ripple across continents. Here, the ISO SecretaryGeneral, Sergio Mujica, delves deeper into ISO’s vision, illuminating its groundbreaking climate commitment and the power of standards to bring about tangible, lasting change.
 
 Sustainability challenges We live in turbulent times. Our world currently faces a number of huge, interconnected challenges, with food shortages, the energy crisis and the effects of global warming causing widespread chaos and suffering. The most vulnerable and unprepared communities are often disproportionately affected.

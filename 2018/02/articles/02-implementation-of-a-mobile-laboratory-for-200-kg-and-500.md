@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_april_2018_part1.pdf
 series_continuation: false
 ---
 
-# Implementation of a mobile laboratory for 200 kg and 500 kg mass standards
-
 **Aline de Souza Pinto**
 
 ## Abstract
@@ -54,7 +52,7 @@ To overcome this difficulty, this study presents the implementation of a mobile 
 
 Instituto Nacional de Metrologia, Qualidade e Tecnologia – Inmetro 12
 
-13 Furthermore, the logistics for calibration of the mass standards used for verification in weighing instruments, for the scope of this study, involve high costs as the transportation processes for standards of 200 kg and 500 kg are not simple, demanding heavy machinery and special trucks.
+Furthermore, the logistics for calibration of the mass standards used for verification in weighing instruments, for the scope of this study, involve high costs as the transportation processes for standards of 200 kg and 500 kg are not simple, demanding heavy machinery and special trucks.
 
 In order to resolve the main difficulties encountered in calibrating the standards of the verification trucks, in 2007 Inmetro implemented a mobile calibration laboratory (ML) to cater for the demand for in situ calibrations, decreasing logistics costs due to transportation and out-of-service time. The laboratory consists of an infrastructure to calibrate mass standards of 500 kg, 200 kg and 20 kg, comprising all the necessary environmental, technical, methodological and traceable components required to maintain the unbroken traceability chain when compared to the national standards. An overview of the mobile laboratory is shown in Figure 2.
 
@@ -70,7 +68,7 @@ Regardless of its continental area, Brazil concentrates most of its industry in 
 
 Figure 1 Verification trucks and mass standards used in the verification tests Figure 2 Mobile laboratory overview and calibration process
 
-14 The mobile laboratory uses 200 kg and 500 kg transfer measurement standards and a mass comparator for the calibration process. Traceability is established through the primary standards maintained at Inmetro facilities. Figure 3 shows the calibration standards used to establish traceability.
+The mobile laboratory uses 200 kg and 500 kg transfer measurement standards and a mass comparator for the calibration process. Traceability is established through the primary standards maintained at Inmetro facilities. Figure 3 shows the calibration standards used to establish traceability.
 
 Figure 4 shows the routes the verification trucks take to the accredited laboratories in order to have their mass standards calibrated. The distances are from the verification truck to the closest capital where an accredited laboratory is located. The long distances between verification trucks and accredited laboratories were the main problem for traceability in the sector.
 
@@ -83,8 +81,6 @@ To compute the economic advantage of the ML over private laboratories, the costs
 Figure 3 Transfer and primary standards Figure 4 Distance and location of accredited laboratories in order to calibrate the mass standards of the verification trucks Logistics of the verification trucks to the closest accredited laboratory:
 
 Route to the closest accredited laboratory Road distance between capitals (km) Verification trucks Accredited laboratory ML route Verification trucks Each node represents a stop Figure 5 Mobile laboratory logistics in 2017 and 2018 Calibration of the standards used in the verification trucks for weighing instruments tests:
-
-15
 
 ## 4 Conclusion
 

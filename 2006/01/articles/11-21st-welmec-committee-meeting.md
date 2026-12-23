@@ -125,8 +125,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-# 21st WELMEC Committee Meeting
-
 Edinburgh, UK
 
 11-12 May 2005

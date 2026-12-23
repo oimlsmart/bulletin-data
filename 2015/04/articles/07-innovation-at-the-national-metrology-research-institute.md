@@ -94,8 +94,6 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---
 
-# Innovation at the National Metrology Research Institute (INIMET), Cuba
-
 **Ysabel Reyes Ponce**
 
 ## Introduction

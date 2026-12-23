@@ -100,10 +100,6 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-# OIML meetings, New Members, Committee Drafts received by the BIML
-
-55
-
 - OIML meetings 20–21 April 2022 TC 9/SC 2/p 10 Revision of R 51:2006 Automatic catchweighing instruments 27–28 April 2022 TC 9/SC 2/p 11 Revision of R 134:2006 Automatic instruments for weighing road vehicles in motion and measuring axle loads 18–20 October 2022 57th CIML Meeting
 
 - Indonesia:

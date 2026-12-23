@@ -28,9 +28,7 @@ source_pdf: oiml_bulletin_april_2016.pdf
 series_continuation: false
 ---
 
-# Meeting report: OIML TC 6 Prepackaged products
-
-45 The CIML preliminary ballot on the revision of OIML R 87 Quantity of product in prepackages closed on 24 September 2015. The result was that a sufficient majority of CIML Members supported the Draft Recommendation; however, two issues concerning sample sizes and the statistical requirements for sampling were identified that needed to be resolved before the Final Draft Recommendation could be submitted to the CIML for final approval.
+The CIML preliminary ballot on the revision of OIML R 87 Quantity of product in prepackages closed on 24 September 2015. The result was that a sufficient majority of CIML Members supported the Draft Recommendation; however, two issues concerning sample sizes and the statistical requirements for sampling were identified that needed to be resolved before the Final Draft Recommendation could be submitted to the CIML for final approval.
 
 The BIML discussed this matter with both the CIML Member for South Africa, Mr. T. Madzivhe and the Convener of the Project Group, Mr Jaco Marneweck, at the time of the 50th CIML Meeting in Arcachon and it was proposed that the Secretariat arrange a “reconciliation meeting” with experts from those countries that brought up these issues (Brazil and Switzerland) and also Japan, which proposed new tables and sample sizes.
 

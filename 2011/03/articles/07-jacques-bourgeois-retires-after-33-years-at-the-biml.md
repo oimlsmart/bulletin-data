@@ -109,8 +109,6 @@ source_pdf: oiml_bulletin_jul_2011.pdf
 series_continuation: false
 ---
 
-# Jacques Bourgeois retires after 33 years at the BIML
-
 BIML: Meet the Team Stephen Patoray (Director):
 
 As Secretary to the Conference, the Committee, and the President, the Director is: Accountable for all work of the Bureau and all services provided to OIML Members; Responsible for the preparation of the budget, collection of revenue, and conscientious management of the Organization’s funds;

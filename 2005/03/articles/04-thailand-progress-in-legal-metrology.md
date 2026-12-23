@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-# Thailand: Progress in legal metrology
-
 **Manfred Kochsiek**
 
 Thailand, an OIML Corresponding Member, is an emerging economy in South East Asia with 62 million inhabitants, and benefits from a large agricultural area measuring 2000 km North–South by 800 km East–West; its GNP in 2004 was approximately 2000 USD per capita. A further increase in GNP of about 40 % is expected within the next five years.

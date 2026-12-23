@@ -47,8 +47,6 @@ source_pdf: oiml-bulletin-october-2014.pdf
 series_continuation: false
 ---
 
-# Metrology and globalization
-
 **Ysabel Reyes Ponce**
 
 ## Introduction

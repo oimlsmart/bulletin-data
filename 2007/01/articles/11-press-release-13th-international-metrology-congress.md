@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
-# Press release: 13th International Metrology Congress
-
 www.cfmetr .cfmetrologie.com ologie.com T he French College of Metrology is organizing the 13th International Metrology Congress with the support of the National Metrology and Testing Laboratory (LNE) and the Nederlands Meetinstituut (NMi) from 18 through 21 June 2007.
 
 In the wake of the outstanding success of the 2005 event, the ambitious attendance objective for 2007 is between 800 and 1000 European and International participants, including specific partnerships with a number of Dutch, Belgian, Swedish and UK bodies and, once again, the backing of the OIML.

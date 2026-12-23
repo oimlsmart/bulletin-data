@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-# Sustainability - What does it mean to metrology
-
 ## 1 Introduction
 
 Sustainability is a term that is commonly used in our daily lives, but does anyone really know what it means or is it just another buzz word that everyone uses?

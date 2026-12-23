@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-# OIML Systems: Basic and MAA Certificates registered by the BIML, 2016.09–2016.12 44
-
 OIML SYSTEMS Basic and MAA Certificates registered 2016.09–2016.12 37 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Taximeters Taximètres R 21 (2007)
 
 - Issuing Authority / Autorité de délivrance NMRO Certification Services (NMRO), United Kingdom R021/2007-GB1-2016.04 Type: F2 Italtax S.r.l., Via dell’Industria, 16, IT-62017 Porto Recanati (MC), Italy R021/2007-GB1-2016.05 Type: F3 PLUS Italtax S.r.l., Via dell’Industria, 16, IT-62017 Porto Recanati (MC), Italy INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters intended for the metering of cold potable water and hot water Compteurs d’eau pour le mesurage de l’eau potable froide et de l’eau chaude R 49 (2006)

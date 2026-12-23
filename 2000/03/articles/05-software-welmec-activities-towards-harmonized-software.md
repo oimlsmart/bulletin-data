@@ -110,8 +110,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-# SOFTWARE WELMEC activities towards harmonized software requirements and software examination for measuring instruments under legal control
-
 **ROMAN SCHWARTZ and ULRICH GROTTKER**
 
 ## 1 WELMEC - A short introduction

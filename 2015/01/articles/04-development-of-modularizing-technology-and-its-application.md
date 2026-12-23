@@ -235,8 +235,6 @@ source_pdf: oiml_bulletin_jan_2015.pdf
 series_continuation: false
 ---
 
-# Development of modularizing technology and its application
-
 **Naoya Shinozaki, Kohei Okamoto, Masaru Ikeshima**
 
 Keywords:
@@ -321,7 +319,7 @@ Figure 3 DETF resonator Figure 4 Relation between force (F) and frequency (f)
 
 ![](../figures/fig-p023-02.png)
 
-23 explosive atmospheres (IEC60079: Ex ia IIB T4) [7], which are hard to follow for scales with electrical resistance or force balance sensors in the category of accuracy class II (OIML R 76:2006) or higher standards. Explosion-proof tuning fork scales with high accuracy have been made into products [5, 6].
+explosive atmospheres (IEC60079: Ex ia IIB T4) [7], which are hard to follow for scales with electrical resistance or force balance sensors in the category of accuracy class II (OIML R 76:2006) or higher standards. Explosion-proof tuning fork scales with high accuracy have been made into products [5, 6].
 
 The temperature increase by self-heating in a DETF sensor is negligibly small so that the sensor has a shorter warm-up time and can be used within one minute after switching on the electrical power, which is of benefit on site.
 
@@ -345,7 +343,7 @@ A further advantage of tuning fork scales is that the scales can be explosion-pr
 
 ![](../figures/fig-p024-04.png)
 
-24 When the maximum capacity is applied, the frequency of the DETF sensor changes by Df / f ≈ 10 %, whereas the resistance change rate of a SG load cell is DR / R ≈ 0.2 %. This explains why the output signal variation rate of the DETF sensor is 50 times greater than that of a SG load cell, resulting in higher repeatability. To ensure its metrological properties remain intact while maintaining water and dustproof performance high, the DETF sensor unit and the case are attached with a diaphragm made of silicon rubber. Also, a breathable and water and dustproof sheet is installed at the bottom of the case to eliminate the internal and external pressure differences of the case. The water and dustproof performance conforms to IP65 (IEC/EN60529)[8].
+When the maximum capacity is applied, the frequency of the DETF sensor changes by Df / f ≈ 10 %, whereas the resistance change rate of a SG load cell is DR / R ≈ 0.2 %. This explains why the output signal variation rate of the DETF sensor is 50 times greater than that of a SG load cell, resulting in higher repeatability. To ensure its metrological properties remain intact while maintaining water and dustproof performance high, the DETF sensor unit and the case are attached with a diaphragm made of silicon rubber. Also, a breathable and water and dustproof sheet is installed at the bottom of the case to eliminate the internal and external pressure differences of the case. The water and dustproof performance conforms to IP65 (IEC/EN60529)[8].
 
 The signal of the applied load is processed in a builtin electronic circuit to output digital signal. The maximum capacity of a tuning fork load cell varies within the range 30 kg–300 kg. DETF sensors, DETF sensor units and tuning fork load cells have been granted patents in Japan and abroad.
 
@@ -379,7 +377,7 @@ Photo 3 Outline of a tuning fork load cell Figure 8 Diagram of a DETF sensor uni
 
 ![](../figures/fig-p025-02.png)
 
-25 During the test, air was circulated in the temperature-controlled chamber to keep the temperature constant. A wind protection sheet enveloped the deadweights to prevent them from swinging, which would cause dispersion in the measured values.
+During the test, air was circulated in the temperature-controlled chamber to keep the temperature constant. A wind protection sheet enveloped the deadweights to prevent them from swinging, which would cause dispersion in the measured values.
 
 The deadweights were calibrated using weights of class E2. Loads were applied to the tuning fork load cell by adding weights in the order of 10 kg, 20 kg, 20 kg, 20 kg and 30 kg.
 
@@ -403,7 +401,7 @@ Figures 12 to 15 show the determined errors of the load cell. Figure 11 shows ke
 
 ![](../figures/fig-p026-07.png)
 
-26 at every temperature. Temperature effects on span, linearity and hysteresis, whose characteristics depend on temperature changes, varied at a negligible level on the basis of the standards.
+at every temperature. Temperature effects on span, linearity and hysteresis, whose characteristics depend on temperature changes, varied at a negligible level on the basis of the standards.
 
 Table 3 shows the repeatability errors determined in the test. It was also confirmed that each maximum error was below one third of the maximum permissible error (MPE) at each test temperature. The maximum errors did not vary by temperature or load. In this test, large errors were found while testing with a load of 70 kg at 40 °C and with a load of 10 kg at a temperature returned to 20 °C, respectively. A cause of the errors could be a condition under which the deadweights swung along with the loading jig that was blown by the air in the chamber. The errors would be smaller if the swing could be suppressed.
 
@@ -424,8 +422,6 @@ The test results proved that the performance of the tuning fork load cell confor
 Currently, 15 organizations are registered as issuing authorities regarding OIML R 60:2000. Among them, seven organizations, including Germany and Japan, are appointed as issuing authorities for OIML MAA Figure 16 Creep Table 4 Minimum dead load output return (DR) Table 3 Repeatability error Table 5 Temperature effect on DR
 
 ![](../figures/fig-p027-01.png)
-
-27
 
 ## 5 Acknowledgments
 

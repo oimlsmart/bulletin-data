@@ -78,8 +78,6 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
-# Method for calibrating line standards with marks, with nominal length up to 1000 mm: Uncertainty budget
-
 **Elena Dugheanu**
 
 ## Abstract
@@ -280,16 +278,6 @@ Eachiz = vretroreflector ⋅ Δt / 20 = 0.012 μm (8) e) Error due to the electr
 
 According to the errors which appear in the measurement of the line standards using the longitudinal Table 1 Comparative results between the BIPM and INM certificates
 
-[5] BIPM Meter bar round robin reports (1987)
-
-[6] J.A. Stone, S.D. Phillips and G.A. Mandolfo, Corrections for Wavelength Variation in Precision Interferometric Displacement Measurements, J.Res.Natl.Inst.Std and Technol. (US) pp. 101 (5) (1996)
-
-[7] Journal of Research of the National Institute of Standards and Technology, Volume 104, Number 3, May-June 1999
-
-[8] Aguilar, J.J.; Torres, F., Calibracion de Camaras CCD para su uso en Estereometria. V Congreso Internacional de Metrologia Industrial, Zaragoza, (1991)
-
-[9] Alberto Herrero, Miguel Carrera, Roberto Calvo, Carmen Mantilla, Nieves Medina, Salustiano Ruiz, Calculo de incertidumbres, Metrologia, Zaragoza, 11-13 May 2005 ator, we can obtain high accuracy measurements for line standards with marks, which demonstrate the Romanian Length Laboratory’s capability to carry out this kind of measurements.
-
 ## References
 
 [1] Guide to the expression of uncertainty in measurement (GUM), SR ENV 13005:2003
@@ -299,5 +287,15 @@ According to the errors which appear in the measurement of the line standards us
 [3] K.P. Birch and M.J. Downs, An updated Edlen equation for the refractive index of air, Metrologia 30, pp. 155-162 (1993)
 
 [4] J.S. Beers and W.P. Penzes, NIST Length Scale Interferometer Measurement Assurance, National Institute of Standards and Technology NISTIR 4998 (1992) Author contact details Elena Dugheanu Head of Length Group Length Laboratory National Institute of Metrology Sos, Vitan Barzesti nr. 11, Sect. 4, cod 042122 Bucharest Romania elena.dugheanu@inm.ro
+
+[5] BIPM Meter bar round robin reports (1987)
+
+[6] J.A. Stone, S.D. Phillips and G.A. Mandolfo, Corrections for Wavelength Variation in Precision Interferometric Displacement Measurements, J.Res.Natl.Inst.Std and Technol. (US) pp. 101 (5) (1996)
+
+[7] Journal of Research of the National Institute of Standards and Technology, Volume 104, Number 3, May-June 1999
+
+[8] Aguilar, J.J.; Torres, F., Calibracion de Camaras CCD para su uso en Estereometria. V Congreso Internacional de Metrologia Industrial, Zaragoza, (1991)
+
+[9] Alberto Herrero, Miguel Carrera, Roberto Calvo, Carmen Mantilla, Nieves Medina, Salustiano Ruiz, Calculo de incertidumbres, Metrologia, Zaragoza, 11-13 May 2005 ator, we can obtain high accuracy measurements for line standards with marks, which demonstrate the Romanian Length Laboratory’s capability to carry out this kind of measurements.
 
 ![](../figures/fig-p019-01.png)

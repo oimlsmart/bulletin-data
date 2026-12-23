@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_july_2002.pdf
 series_continuation: false
 ---
 
-# R 111 Data registration and quality management on examination of high accuracy class weights
-
 **ROBERT MATZINGER and DETLEF SCHEIDT**
 
 The Verification Authority of Rhineland-Palatinate (located in Bad Kreuznach, Germany) owns an air-conditioned weighing laboratory equipped with seven comparator weighing machines, in which the examination (calibration or verification) of weights of accuracy classes F1 and E2 takes place using the substitution method in accordance with OIML Recommendation R 111. In the laboratory the following weights are examined:

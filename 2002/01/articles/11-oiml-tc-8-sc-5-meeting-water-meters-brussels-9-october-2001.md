@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-# OIML TC 8/SC 5 Meeting Water Meters, Brussels, 9 October 2001
-
 **JIM WILLIAMSON**
 
 Ameeting of OIML TC 8/SC 5 Water meters was hosted by Mr. R. Eggermont at the Metrology Department, Ministry of Economic Affairs, Brussels on 9 October 2001. The meeting, which was chaired by Dr Michael Reader-Harris, was attended by 27 delegates, representing 11 countries.

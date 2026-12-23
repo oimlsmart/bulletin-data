@@ -57,8 +57,6 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
-# Report: Workshop “20th Anniversary of COOMET” and the Competition for the “Best Young Metrologist of COOMET - 2011”
-
 **Manfred Kochsiek**
 
 46 COOMET, the Euro-Asian Cooperation of National Metrology Institutions, comprises the NMIs of 18 countries, mainly members of the former COMECON block.

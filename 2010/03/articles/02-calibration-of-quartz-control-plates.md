@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_jul_2010.pdf
 series_continuation: false
 ---
 
-# Calibration of quartz control plates
-
 **high resolution polarimetry - Ana Paula D. Alvarenga, Natacha Cristina E.Pereira, Luiz Vicente G. Tarelho**
 
 ## Abstract
@@ -178,26 +176,22 @@ For IP882 and 883, although their mean values differ from the PTB’s by 0.002°
 
 ![](../figures/fig-p010-01.png)
 
-[4] Alvarenga, A.D., Souza, K., Borges, E.M., França, R.S., Belaidi, H., “Cálculo da incerteza de medição do ângulo de rotação do plano de polarização da luz por um padrão de quartzo”; Enqualab 2008 - Congresso da Qualidade em Metrologia-REMESP, 9–12 June 2008, São Paulo, Brazil.
-
-[5] Bünnagel, R. and Oehring, H.A., “Messung der Rotationdispersion an einem Quartz für die polarimetrische Bestimmung optischer Schwerpuntke”, Zeitschrift für angewandte Physik, Vol. 20, pp. 419–423, 1966.
-
-[6] Zander, K., Seiler, W., Bunnagel R., “Precision measurements of the rotational dispersion of aqueous sucrose solutions from 18°C to 30 °C as a basis for the International Sugar Scale”, Zucker Vol. 27, pp. 642–647, 1974.
-
-[7] Emmerich, A., Keitel, J., Mosche, M., Seiler, W., “Rotatory dispersion of sucrose solutions and quartz in the near infrared”, Zuckerindustrie Vol.
-
-123, pp. 329–339, 1998.
-
 ## Acknowledgements
 
 A.D. Alvarenga and N.C.E. Pereira are grateful for the personal support and research grants from CNPq/ Projeto Prometro 554178/2006-0. N.C.E. Pereira is also grateful for the personal support received from FAPERJ E-26/101.099/2009.
 
 ## References
 
-[1] OIML R 14:1995 Polarimetric saccharimeters graduated in accordance with the ICUMSA International Sugar Scale.
-
-ICUMSA Specification and Standard SPS-1(1998).
+[1] OIML R 14:1995 Polarimetric saccharimeters graduated in accordance with the ICUMSA International Sugar Scale. ICUMSA Specification and Standard SPS-1(1998).
 
 [2] Alvarenga, A.D., Erin, M., França, R.S., Luna, F.R.T., Belaidi, H., Couceiro I.B., “A new polarimeter applied to sugar industry in Brazil”, proceedings of the “Metrology 2005” International Conference, Lyon, France, 2005.
 
 [3] Schulz, M., Fricke, A., Stock, K., Alvarenga, A.D., Belaidi, H., “High accuracy polarimetric calibration of quartz control plates”, proceedings of the “IMEKO XVIII World Congress 2006”, September 17–22, 2006, Rio de Janeiro, Brazil.
+
+[4] Alvarenga, A.D., Souza, K., Borges, E.M., França, R.S., Belaidi, H., “Cálculo da incerteza de medição do ângulo de rotação do plano de polarização da luz por um padrão de quartzo”; Enqualab 2008 - Congresso da Qualidade em Metrologia-REMESP, 9–12 June 2008, São Paulo, Brazil.
+
+[5] Bünnagel, R. and Oehring, H.A., “Messung der Rotationdispersion an einem Quartz für die polarimetrische Bestimmung optischer Schwerpuntke”, Zeitschrift für angewandte Physik, Vol. 20, pp. 419–423, 1966.
+
+[6] Zander, K., Seiler, W., Bunnagel R., “Precision measurements of the rotational dispersion of aqueous sucrose solutions from 18°C to 30 °C as a basis for the International Sugar Scale”, Zucker Vol. 27, pp. 642–647, 1974.
+
+[7] Emmerich, A., Keitel, J., Mosche, M., Seiler, W., “Rotatory dispersion of sucrose solutions and quartz in the near infrared”, Zuckerindustrie Vol. 123, pp. 329–339, 1998.

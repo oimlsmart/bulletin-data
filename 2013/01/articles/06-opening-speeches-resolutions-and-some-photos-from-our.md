@@ -220,8 +220,6 @@ source_pdf: oiml_bulletin_jan_2013.pdf
 series_continuation: false
 ---
 
-# Opening speeches, Resolutions and some photos from our Bucharest meetings
-
 22 b u c h a r e st 2 0 1 2 The following meetings took place at the Radisson Blu Hotel, Bucharest (Romania) from Monday 1 through Friday 5 October 2012:
 
 14th International Conference on Legal Metrology 47th Meeting of the International Committee of Legal Metrology Regional Legal Metrology Organization Round Table BUCHAREST 2012 14th Conference 47th CIML Meeting and Associated Events Bucharest, Romania 1–5 OCTOBER 2012

@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-# List of OIML Issuing Authorities (by Country)
-
 K AUSTRALIA AU1 - National Measurement Institute R 50 R 51 R 60 R 76 R 85 R 106 R 107 R 117/118 R 126 R 129 K AUSTRIA AT1 - Bundesamt für Eich- und Vermessungswesen R 50 R 51 R 58 R 61 R 76 R 85 R 88 R 97 R 98 R 102 R 104 R 106 R 107 R 110 R 114 R 115 R 117/118 K BELGIUM BE1 - Metrology Division R 76 R 97 R 98 K BRAZIL BR1 - Instituto Nacional de Metrologia, Normalização e R 76 Qualidade Industrial K BULGARIA BG1 - State Agency for Metrology and Technical Surveillance R 76 R 98 K CHINA CN1 - State General Administration for Quality Supervision R 60 R 76 R 97 R 98 and Inspection and Quarantine K CZECH REPUBLIC CZ1 - Czech Metrology Institute R 76 R 117/118 K DENMARK DK1 - The Danish Accreditation and Metrology Fund R 50 R 51 R 60 R 61 R 76 R 98 R 105 R 106 R 107 R 117/118 R 129 DK2 - FORCE Technology, FORCE-Dantest CERT R 49 K FINLAND FI1 - Inspecta Oy R 50 R 51 R 60 R 61 R 76 R 85 R 106 R 107 R 117/118 OIML CERTIFICATE SYSTEM List of OIML Issuing Authorities (by Country) The list of OIML Issuing Authorities will now be published in each issue of the OIML Bulletin. For more details, please refer to our web site:
 
 www.oiml.org/certificates

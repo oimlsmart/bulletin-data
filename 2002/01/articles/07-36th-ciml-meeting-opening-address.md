@@ -109,8 +109,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-# 36TH CIML MEETING Opening address
-
 **Mr. Voronin**
 
 36TH CIML MEETING Opening address by Mr. V. Hristenko Deputy Prime Minister of the Government of the Russian Federation (Speech delivered by Mr. Podufalov, Director, Department of Culture, Education and Science, Government of the Russian Federation)

@@ -141,8 +141,6 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-# New Members; OIML Meetings; Committee Drafts received by the BIML
-
 K OIML Meeting
 
 ## 4 October 2005 (Date & venue to be confirmed)

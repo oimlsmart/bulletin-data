@@ -28,9 +28,7 @@ source_pdf: oiml_bulletin_october_2017.pdf
 series_continuation: false
 ---
 
-# Call for candidates – BIML Director
-
-37 At its 52nd Meeting on October 9, 2017, the International Committee of Legal Metrology (CIML) discussed the conclusion of the term of the current BIML Director Mr. Stephen Patoray and passed the following resolution:
+At its 52nd Meeting on October 9, 2017, the International Committee of Legal Metrology (CIML) discussed the conclusion of the term of the current BIML Director Mr. Stephen Patoray and passed the following resolution:
 
 “The Committee decides that the vacant position of the BIML Director be advertised at the conclusion of the 52nd CIML Meeting, following the respective regulations set out in OIML B 7:2013 BIML Staff regulations, and OIML B 13:2004 Procedure for the appointment of the BIML Director and Assistant Director, with a view that a new BIML Director be appointed at the 53rd CIML Meeting which will be held in Hamburg, Germany from October 8–12, 2018”.
 

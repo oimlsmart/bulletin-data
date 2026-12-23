@@ -171,8 +171,6 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-# Speeches, Resolutions, Photos
-
 The National Measurement Institute (NMI) hosted the following Meetings at the Star City Hotel, Sydney, Australia, from 28 through 31 October 2008: 13th International Conference, 43rd CIML Meeting, Round Table of RLMOs, and OIML Working Group on Conformity to Type.
 
 SYDNEY 13th International Conference 43rd CIML Meeting and Associated Events Sydney,Australia 28–31 OCTOBER 2008 29 Sydney 2008

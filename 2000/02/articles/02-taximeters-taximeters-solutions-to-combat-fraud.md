@@ -269,8 +269,6 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-# TAXIMETERS Taximeters - solutions to combat fraud
-
 **CLAUDE RICARD and MICHEL LE FAOU**
 
 ## Introduction

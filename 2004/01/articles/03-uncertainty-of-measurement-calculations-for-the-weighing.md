@@ -57,8 +57,6 @@ source_pdf: oiml_bulletin_jan_2004.pdf
 series_continuation: false
 ---
 
-# Uncertainty of measurement calculations for the “Weighing Performance Test” under OIML R 76
-
 **Richard Sanders and Christine Munteanu**
 
 ## Abstract

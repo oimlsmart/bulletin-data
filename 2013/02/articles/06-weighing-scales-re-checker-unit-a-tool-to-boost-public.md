@@ -147,8 +147,6 @@ source_pdf: oiml_bulletin_apr_2013.pdf
 series_continuation: false
 ---
 
-# Weighing scales re-checker unit: a tool to boost public awareness and encourage participation in legal metrological control
-
 **Rifan Ardianto**
 
 Over the last five years, domestic trade in Indonesia – similarly to other countries – has been faced with tough challenges. The economic crisis has had effects worldwide, including effects on the dynamics of trade exchanges within many economies, in particular in developing countries. Prices have risen sharply both for food and other basic products such as fuel and electricity.

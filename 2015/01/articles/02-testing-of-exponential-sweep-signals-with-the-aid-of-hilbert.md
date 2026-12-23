@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_jan_2015.pdf
 series_continuation: false
 ---
 
-# Testing of exponential sweep signals with the aid of Hilbert transform
-
 **Ingolf Bork**
 
 ## Abstract
@@ -82,7 +80,7 @@ FREQUENCY Testing of exponential sweep signals with the aid of Hilbert transform
 
 ![](../figures/fig-p006-01.png)
 
-6 When applying the Hilbert transform to the signal x(t) (eq.(4)) some minor artifacts occur due to the start and stop process of the sweep in the Fourier transform which are discussed in [2] in more detail. In the following, an example is given of how a deviation from these requirements can be detected and to which extent the application of an inaccurate exponential swept sine x(t) can lead to a wrong judgement of a correct working filter bank.
+When applying the Hilbert transform to the signal x(t) (eq.(4)) some minor artifacts occur due to the start and stop process of the sweep in the Fourier transform which are discussed in [2] in more detail. In the following, an example is given of how a deviation from these requirements can be detected and to which extent the application of an inaccurate exponential swept sine x(t) can lead to a wrong judgement of a correct working filter bank.
 
 Check of a generator sweep In practice, signal generators are still in use which generate the exponential sweep by piecewise linear approximation. Figure 2 shows the result of calculation of the instantaneous frequency of such a generator signal (generator: HP3325A). For a better identification of the linear sections, the frequency axis here is linear scaled.
 
@@ -108,7 +106,7 @@ f(t) = arctan(x’(t)/x(t)) (7) The instantaneous frequency f inst (t) can be ca
 
 f inst (t) = . (8) Equations (6) and (8) provide the required timedependent quantities magnitude |z(t)| and instantaneous frequency f inst (t).
 
-7 distributed on a logarithmic frequency scale, which for example is necessary for evaluations in fractional octave band filters.
+distributed on a logarithmic frequency scale, which for example is necessary for evaluations in fractional octave band filters.
 
 In modern FFT analyzers or signal processing systems the Hilbert transform is often implemented but unfortunately, the properties of the instantaneous frequency are hardly exploited. If the imaginary part x’(t) of the analytic signal (eq. (5)) is available, it is possible to calculate the instantaneous frequency applying equations (7) and (8). See [6] for applications in musical acoustics.
 

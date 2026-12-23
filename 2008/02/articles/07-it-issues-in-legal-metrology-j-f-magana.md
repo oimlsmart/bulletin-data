@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-# IT issues in legal metrology - J.F. Magana
-
 Electronic devices appeared in measuring instruments subject to legal metrology control in the 1970’s. At that time these devices were not programmable and were mainly composed of rather simple components.
 
 The engineers in charge of type approval identified the reliability of components as being the main issue to address: what was the behavior of analog components under ambient temperature changes, what was the longterm stability and the drift of these analog components, what was the failure rate of digital components and the effect of surges, bursts, etc., and how to detect and act upon failure of a component. Measurement results were elaborated and displayed in real time; they were not stored in electronic memories and the storing of cumulative results was performed by electro-mechanical displays. Examining the electronic schemes of an instrument was sufficient to understand its operation, and examining an instrument’s electronic boards was sufficient to appreciate its conformity to type.

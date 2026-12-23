@@ -74,8 +74,6 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-# Metrological surveillance in public utilities measurements
-
 **Paul Darvariu**
 
 Foreword The International Vocabulary of Terms in Legal Metrology defines metrological surveillance as a “control exercised in respect of the manufacture, import, installation, use, maintenance and repair of measuring instruments, performed in order to check that they are used correctly as regards the observance of metrology laws and regulations” [1]. On first reading this definition appears contradictory: how can one obtain information on the correct use of a measuring instrument by exercising controls over its manufacturer or importer? In fact though, the definition becomes clear when metrological surveillance is perceived as an overall activity performed after measuring instruments have been placed on the market, including both market surveillance and surveillance of instruments in service. There is a distinction between the two components: since the aim of market surveillance is to be sure that manufacturers and importers have only placed instruments on the market which meet legal requirements, in service surveillance is essentially targeted at the user, who is responsible for the suitability of the instrument to the process, its installation and maintenance, data acquisition, processing and use in transactions involving the public [2] [3].
@@ -208,6 +206,14 @@ Although the volume metering is quite simple, the heat metering requires some sp
 
 a) Errors in the temperature difference measurement Contrary to the heat metering in a secondary heating circuit, the temperature difference has higher values (20…30) K, that puts to advantage the measurement of the heat used to prepare domestic warm water. The only source of significant additional errors is the difference between the cold water temperatures measured in the thermal substation and in the block’s basement, respectively. In the present case study, the mean daily variation was + 0.35 °C, which is much lower than the Intrinsic error of the pair of temperature sensors ± 0.68 % ± 2.3 % Additional error of temperature sensors given by operating conditions (± 0.5 K) ± 1 % ± 10 % Intrinsic error of the flow sensor ± 3 % ± 3 % “Under-measurement” error – 1 % – 1 % Flow disturbances - ± 1 % Temporary blocking of the flow sensor - (– 2 ± 1) % Intrinsic error of the calculator ± 0.56 % ± 1.1 % Additional calculator error given by operating conditions - ± 1.5 % Temporary blocking of the calculator - (– 1.5 ± 0.75) % Combined uncertainty (– 1 ± 5.2) % (– 4.5 ± 20.7) % Primary (∆Θmed = 50 K) Where the measurement is performed Sources of uncertainty Secondary (∆Θmed = 5 K) Table 1 Combined uncertainty in heat measurement
 
+## References
+
+[1] International Vocabulary of Terms in Legal Metrology, Edition 2000
+
+[2] Manfred Kochsiek and Wilfried Schulz - Modernization of legal metrology in Germany, 2004
+
+[3] Gerard Lagauterie, The evolution of the metrological control of measuring instruments in France (The new professions in legal metrology), Sources of uncertainty Values Intrinsic error of the pair of temperature sensors ± 0.95 % Additional error because of the change in cold water temperature (+ 0.35 K) (– 0.7 ± 0.7)% Intrinsic error of the flow sensor ± 3 % “Under-measurement” error – 1 % Flow disturbances ± 1 % Temporary blocking of the flow sensor (– 2.5 ± 1.5)% Insensitiveness to water leakages (– 9 ± 6)% Intrinsic error of the calculator ± 0.6 % Additional calculator error given by operating conditions ± 1.5 % Temporary blocking of the calculator (– 1.5 ± 0.75)% Combined uncertainty (– 14.7 ± 16)% Table 2 Combined uncertainty in warm water metering The Author welcomes comments to his article and can be contacted as below:
+
 [4] Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on Measuring Instruments
 
 [5] Hartmut Apel, European Directive for Measuring Instruments - A new challenge to industry and to the state OIML Bulletin Volume XLI, Number 4, October 2000
@@ -218,14 +224,5 @@ a) Errors in the temperature difference measurement Contrary to the heat meterin
 
 [8] Hansruedi Lingg, “Wie die Wahl des Wärmezählerparks die Ökonomie des Fernwärmeunternehmens beeinflußt”, Euroheat & Power Jg. 24 (1995) important source of uncertainty is the insensitiveness of flow sensors to water leakages. Only using better flow sensors and having a larger flow rate range could substantially improve the measurement accuracy. K
 
-## References
-
-[1] International Vocabulary of Terms in Legal Metrology, Edition 2000
-
-[2] Manfred Kochsiek and Wilfried Schulz - Modernization of legal metrology in Germany, 2004
-
-[3] Gerard Lagauterie, The evolution of the metrological control of measuring instruments in France (The new professions in legal metrology), Sources of uncertainty Values Intrinsic error of the pair of temperature sensors ± 0.95 % Additional error because of the change in cold water temperature (+ 0.35 K) (– 0.7 ± 0.7)% Intrinsic error of the flow sensor ± 3 % “Under-measurement” error – 1 % Flow disturbances ± 1 % Temporary blocking of the flow sensor (– 2.5 ± 1.5)% Insensitiveness to water leakages (– 9 ± 6)% Intrinsic error of the calculator ± 0.6 % Additional calculator error given by operating conditions ± 1.5 % Temporary blocking of the calculator (– 1.5 ± 0.75)% Combined uncertainty (– 14.7 ± 16)% Table 2 Combined uncertainty in warm water metering The Author welcomes comments to his article and can be contacted as below:
-
 Paul Darvariu Romanian Bureau of Legal Metrology (BRML) Technical Department Sos. Vitan Barzesti nr. 11 Sector 4 042122 Bucuresti, Romania E-mail: drn@brml.ro darvariu@hotmail.com
-
 ![](../figures/fig-p011-01.png)

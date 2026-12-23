@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-# A critical review of Indian Packaged Commodities Rules 2011
-
 **Gopishetty Srikkanth**
 
 ## 1 Introduction
@@ -66,7 +64,7 @@ In the United Kingdom, the Weights and Measures Act 1985 and the Weights and Mea
 
 So how are these declarations as per Rule 6 to be made on the prepackaged product? The rules provide the method and manner in which the mandatory declaration is to be made. Every package shall contain a label securely affixed to the package, visible to the consumer. The information has to be grouped together in one place or the pre-printed information could be grouped together and given in one place and online information grouped together in another place; this area is called the “principal display panel”.
 
-7 The rules are limited specifically to prepackaged goods for retail and wholesale trade. These rules also stipulate that certain products (mentioned in Second Schedule of the Rules) such as baby foods, biscuits, breads, cereals, tea, oil, etc., are to be sold only in standardised size packages.
+The rules are limited specifically to prepackaged goods for retail and wholesale trade. These rules also stipulate that certain products (mentioned in Second Schedule of the Rules) such as baby foods, biscuits, breads, cereals, tea, oil, etc., are to be sold only in standardised size packages.
 
 Previously, it was allowed to pack a non-standard size by making a disclaimer declaration such as “Not a standard pack size under prepackaged goods rules”, but this is no longer allowed. The objective of this rule is to protect the consumer against a reduction of the net weight of the product in the event of an increase in the price (MRP). It was noticed by the authorities that if the price of the product increased, then certain manufacturers maintained the same price (MRP) but reduced the quantity in order to avoid the consumer realising that there had been a price change. Accordingly, certain basic products mentioned in the Second Schedule shall conform to the standard pack size so that the consumer can make an informed decision in the event of any price increase.
 

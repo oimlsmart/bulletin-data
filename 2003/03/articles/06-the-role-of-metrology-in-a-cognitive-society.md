@@ -65,11 +65,9 @@ source_pdf: oiml_bulletin_july_2003.pdf
 series_continuation: false
 ---
 
-# The role of metrology in a cognitive society
-
 **Thierry Gaudin**
 
-18 seminar 2020 Most of the work I will present was carried out for the French Ministry for Research in order to gain a foresight into the 21st century. The first point I will stress is the speed of change. But we do not believe in the acceleration of history - let me give an example. At the time of the French Revolution, for the first time hot air balloons could transport people. At last man could fly, and thus century-long dreams became reality. One hundred and twenty years later airships were invented, and it was only after another hundred years that the first useful application was conceived in Germany - a cargo-lifter, which was in fact an airship used as a crane which transformed rescue operations and was also of use in the construction industry.
+seminar 2020 Most of the work I will present was carried out for the French Ministry for Research in order to gain a foresight into the 21st century. The first point I will stress is the speed of change. But we do not believe in the acceleration of history - let me give an example. At the time of the French Revolution, for the first time hot air balloons could transport people. At last man could fly, and thus century-long dreams became reality. One hundred and twenty years later airships were invented, and it was only after another hundred years that the first useful application was conceived in Germany - a cargo-lifter, which was in fact an airship used as a crane which transformed rescue operations and was also of use in the construction industry.
 
 So the lead time for concrete technical changes to happen in this example was over two centuries.
 
@@ -91,7 +89,7 @@ Networking this civilization requires a much greater quantity of information tha
 
 ![](../figures/fig-p018-03.png)
 
-19 seminar 2020 The classical economic theory is no longer valid because this theory assumes that there is a need for perfect information and, in this ocean of information, information is mostly imperfect. The basis affects day to day life; this is of course a characteristic.
+seminar 2020 The classical economic theory is no longer valid because this theory assumes that there is a need for perfect information and, in this ocean of information, information is mostly imperfect. The basis affects day to day life; this is of course a characteristic.
 
 On the Internet one can find medical images modeling the brain, showing the amount of knowledge which is immediately accessible. But of course technology also creates barriers between human beings. All sciences both now and in the past have relied on metrology. But now, we have the femto-second system.
 

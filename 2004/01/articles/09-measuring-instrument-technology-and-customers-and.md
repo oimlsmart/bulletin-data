@@ -30,11 +30,9 @@ source_pdf: oiml_bulletin_jan_2004.pdf
 series_continuation: false
 ---
 
-# Measuring instrument technology and customers and contractors of legal metrology in the mid 21st century
-
 **Mitsuru Tanaka**
 
-29 seminar 2020 This presentation relates to what will doubtless be new territory for the OIML in 2020.
+seminar 2020 This presentation relates to what will doubtless be new territory for the OIML in 2020.
 
 Let us first briefly consider the relationship between metrology and the activity of society’s economic players (individuals, industry, associations), who each have their own strategies. Metrology plays an important role, since measurement results allow evaluation. Then the players predict, and play according to their predictions. The results of their actions will be applied again to the measurements which become optimized, and this sequence continues for as long as the players continue to play in the economy.
 
@@ -58,7 +56,7 @@ The basic idea is the following: society in 2020 will still have both an existin
 
 ![](../figures/fig-p030-01.png)
 
-30 seminar 2020 of cost, time and dependability. Attention must also be paid to global production and marketing systems, deregulation, and flexible certification for personal activity. Now the metrological needs originating from such new technology can be discussed.
+seminar 2020 of cost, time and dependability. Attention must also be paid to global production and marketing systems, deregulation, and flexible certification for personal activity. Now the metrological needs originating from such new technology can be discussed.
 
 Conventional metrology involved the application of objects to measuring instruments, measuring instruments themselves, their operation, and the display and transmission of the measurement data.
 
@@ -90,7 +88,7 @@ Before discussing what possible future implications these new R&D products will 
 
 Conventional metrology was supported for its features such as mass production and harmonized instructions for the use of products, and measurements were mainly intended to ensure quality control for the uniformity and stability of production. Since the new economy will be based on such features as high value added product, market research, short technology life cycle and a wide product range, new metrology must meet these requirements in terms
 
-31 seminar 2020 J Simulation technology will improve both the precision and speed of pattern evaluation; and J Robotics and e-measurements (measurements based on electronic information technology) will be useful in avoiding human errors in verification and testing.
+seminar 2020 J Simulation technology will improve both the precision and speed of pattern evaluation; and J Robotics and e-measurements (measurements based on electronic information technology) will be useful in avoiding human errors in verification and testing.
 
 If two players are involved in a transaction, they may wish to evaluate each others’ products. However, it is difficult for each to evaluate the other alone and the assistance of a consultant might be sought so a transaction occurs between each player and their consultant. This continues until dependability is guaranteed by the authority.
 

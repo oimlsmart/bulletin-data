@@ -156,8 +156,6 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-# 22nd WELMEC Committee Meeting
-
 based [Note: See the WELMEC Committee Meeting report in this Bulletin]. He recommended referring to the various WELMEC Guides in which correspondence between OIML requirements and the essential requirements of the MID were detailed.
 
 Mrs. Anneke van Spronssen of the Dutch Ministry of Economic Affairs presented the Dutch vision of the national Metrology Law.

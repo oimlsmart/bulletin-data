@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# REPORT PEFIM Preparatory Workshop at the PTB, Braunschweig, Germany (14–16 September 1999)
-
 **Dr. Hans-Dieter Velfe, PTB**
 
 As a result of an EC assessment of the status of the metrology systems currently in force in Central European Countries (CEC), there is clearly a need to further transform these systems according to the requirements of industry. Bearing in mind the ultimate goal of full EU membership, the recommendations of EUROMET were:

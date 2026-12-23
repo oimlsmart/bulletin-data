@@ -49,8 +49,6 @@ source_pdf: oiml_bulletin_october_2022.pdf
 series_continuation: false
 ---
 
-# The Quality Infrastructure for Sustainable Development Index – A standardised tool for measuring and tracking the performance of national QI in achieving the SDGs
-
 **William Becker, Juan Pablo Davila Sanchez**
 
 ## Introduction

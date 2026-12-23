@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-# World Metrology Day 2014 - Press Release
-
 54 Measurements and the 2014 global energy challenge Metrology World Metrology Day
 
 ## 20 May www.worldmetrologyday.org

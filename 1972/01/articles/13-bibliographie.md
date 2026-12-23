@@ -13,10 +13,10 @@ source_pdf: 1972-bulletin-46.pdf
 series_continuation: false
 ---
 
-Comité International de Métrologie Légale ..... 44
+Comité International de Métrologie Légale — 44
 BIBLIOGRAPHIE
 Metering apparatus and Tariffs for Electricity Supply
 étude des rapports sur la Deuxième Conférence — 1972
-par E.W. Allwright, BIML ..... 45
+par E.W. Allwright, BIML — 45
 
 ### DOCUMENTATION

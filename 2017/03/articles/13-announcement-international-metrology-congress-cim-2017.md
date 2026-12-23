@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-# Announcement: International Metrology Congress (CIM 2017)
-
 32
 
 ## Introduction

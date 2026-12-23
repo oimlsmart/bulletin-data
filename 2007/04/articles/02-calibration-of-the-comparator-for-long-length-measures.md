@@ -57,8 +57,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-# Calibration of the comparator for long length measures used for the verification/calibration of tape measures with high accuracy
-
 **Elena Dugheanu**
 
 ## Abstract

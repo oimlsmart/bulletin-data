@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-# Re-thinking Legal Metrology
-
 **Peter Mason**
 
 14 I t is widely accepted that the resources available to virtually all legal metrology authorities across the world are under significant pressure. One of the features of this pressure is that many of us are required to explain to policy-makers elsewhere in our govern - ments the economic value of the work carried out under the heading of “Legal Metrology”. Very often, however, it is first necessary to consider how we should understand this subject of legal metrology in such discussions. It is widely accepted that metrology can be conven - iently separated into one of three branches – scientific metrology, industrial metrology and legal metrology. But are we clear where those boundaries lie, and indeed does it matter?

@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
-# Metrological traceability and uncertainty of measurement:
-
 ## 1 Introduction
 
 The meaning of the concept of quality has always been similar to that of performance, rigor, competence, and value, whether we are talking about the quality of products and services, work, the environment, or indeed life in general.

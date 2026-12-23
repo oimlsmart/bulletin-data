@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-# New OIML Publications, Announcements and Directories
-
 R 127 Radiochromic film dosimetry system for ionizing radiation processing of materials and products R 127 Systèmes de dosimétrie par film radiochromique pour le traitement par rayonnement ionisant de matériaux et de produits Radiochromic film dosimetry system for ionizing radiation processing of materials and products Systèmes de dosimétrie par film radiochromique pour le traitement par rayonnement ionisant de matériaux et de produits OIML R 127 Edition 1999 (E) ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE INTERNATIONAL ORGANIZATION OF LEGAL METROLOGY INTERNATIONAL RECOMMENDATION Committee drafts r Committee drafts received by the BIML, eceived by the BIML, 1999.03.01 – 1999.05.31 1999.03.01 – 1999.05.31 Title Language CD n° TC/SC Country Revision of R 111:
 
 Weights of classes E1, E2, F1, F2, M1, M2 and M3 E 1 CD TC 9/SC 3 USA International Vocabulary of Terms in Legal Metrology (VIML) E 4 CD TC 1 Poland Automatic instruments for weighing road vehicles in motion.

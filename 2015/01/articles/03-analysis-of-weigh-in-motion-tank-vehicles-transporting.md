@@ -281,8 +281,6 @@ source_pdf: oiml_bulletin_jan_2015.pdf
 series_continuation: false
 ---
 
-# Analysis of weigh-in-motion tank vehicles transporting liquid cargo on highways - Luciano Bruno Faruolo and Fernando Augusto de Noronha Castro Pinto
-
 ## Abstract
 
 In order to avoid accidents and limit damage to the road surface it is important to prevent the presence of overweight trucks. The traffic regulations stipulate the Gross Vehicle Weight (GVW) and the vehicle axle load. This paper analyzes the dynamic behavior of the force exerted on the ground by the axles of a tanker vehicle carrying liquid during weigh-in-motion and the application of weight surveillance using OIML R 134. Field measurements were carried out using various types of vehicles and liquid loads on different types of roads and weighing instruments up to 6 km/h.
@@ -363,7 +361,7 @@ To observe the movement of the liquid, two acrylic cargo tanks were built, one w
 
 ![](../figures/fig-p013-01.png)
 
-13 The prototypes with the two types of tanks were compared to the reference values obtained from a static balance. The results for the total weight are shown in Figure 14 for the tank without baffles and in Figure 15 for the tank with baffles. The dynamically measured values are higher than the static mass. The vehicle is accelerated from its rest position, passing over the sensors before the fluid has time to settle down, so the fluid is still being accelerated.
+The prototypes with the two types of tanks were compared to the reference values obtained from a static balance. The results for the total weight are shown in Figure 14 for the tank without baffles and in Figure 15 for the tank with baffles. The dynamically measured values are higher than the static mass. The vehicle is accelerated from its rest position, passing over the sensors before the fluid has time to settle down, so the fluid is still being accelerated.
 
 The laboratory measurements show the dynamic effect of the liquid load during the measurement of force in the WIM system. The difference between the reference values of the GVW and the dynamically measured values corresponds to the effect of impacts legislation. The two tanks were built with the same dimensions, but the tank with baffles has a lower transport capacity due to the space taken up by the internal partitions. The tanks were installed on a prototype similar to the six-axle vehicle, as shown in Figure 13, for axle weight measurements under different conditions.
 
@@ -433,8 +431,6 @@ Force (N) Force (N) Table 11 Gross vehicle weight for the six vehicle axles for 
 
 ![](../figures/fig-p018-06.png)
 
-18
-
 ## 4 Conclusion
 
 The field accuracy in the fixed instrument is better than in the portable scales. For the fixed WIM the maximum GVW errors were –3.06 %, 2.41 % and for the axle –4.73 %, 1.88 %. For the portable WIM the max GVW error was 4.72 % and for the axle it was 7.79 %. The uncertainties obtained were 0.08 % up to 0.51 %.
@@ -459,39 +455,7 @@ INMETRO - National Institute of Metrology, Quality and Technology, Brazil ANTT -
 
 ![](../figures/fig-p019-02.png)
 
-19
-
-[17] Faruolo Luciano Bruno, Análise da pesagem de veículos em movimento com cargas líquidas, 1st International Seminar of Weigh in Motion Florianópolis - Santa Catarina – Brazil, April 3–7, 2011
-
-[18] Luciano Bruno Faruolo, M.T. e Paulo José Brochado Martha, 2008, Medição dinâmica da massa de veículos rodoviários em transporte de cargas líquidas para aplicação de trânsito I – CIMMEC (Congresso Internacional de Metrologia Mecânica), Rio de Janeiro
-
-[19] OIML R 134 Automatic instruments for weighing road vehicles in motion, International Organization of Legal Metrology, 2006
-
-[20] ASTM–E1318, Standard Specification for Highway WeighIn-Motion (WIM) Systems with User Requirements and Test Methods, 2002
-
-[21] COST 323 – European specification for weighing vehicles in motion, 1997
-
-[22] Marcio Michiharu Tsukamoto, Liang-Yee Cheng, Kazuo Nishimoto, 2011, Analytical and numerical study of the effects of an elastically-linked body on sloshing, journal homepage: www.elsevier.com/locate/compfluid, Computers & Fluids 49 pp. 1–21
-
-[23] Wu Chih-Hua, Chen Bang-Fuh, Hung Tin-Kan, 2013, Hydrodynamic forces induced by transient sloshing in a 3D rectangular tank due to oblique horizontal excitation, Computers and Mathematics with Applications 65 pp.
-
 1163–1186
-
-[24] Mahmut Reyhanoglu e Jaime Rubio Hervas, 2012 - Mahmut Reyhanoglu, Jaime Rubio Hervas, 2012, Nonlinear dynamics and control of space vehicles with multiple fuel slosh modes, Control Engineering Practice 20 pp. 912–918
-
-[25] Kane, Thomas, 1985 Dynamics: Theory and Applications, Mc Graw Hill Book Company, USA
-
-[26] Lesser, Martim, The Analysis of Complex Nonlinear Mechanical Systems A Computer Algebra Assisted Approach, World Scientific, New Jersey, 1995
-
-[27] Meirovitch, Leonard, Element of Vibration analysis, Mc Graw-Hill, USA, 1985
-
-[28] Yongjie Lu, Shaopu Yang , Shaohua Li , Liqun Chen, Numerical and experimental investigation on stochastic dynamic load of a heavy duty vehicle, Journal homepage: www.elsevier.com/locate/apm, 2010
-
-[29] FARUOLO, L. B. BROCHADO, M.R. ROCHA, A. C. – Analysis of Reliability for the Weigh-in-motion Vehicles with Monte Carlo Simulation, 16th IMEKO TC4 Symposium Exploring New Frontiers of Instrumentation and Methods for Electrical and Electronic Measurements, Florence, Italy, 2008
-
-[30] FARUOLO, L. B. FERNANDES, J. L. BROCHADO, M.R. – Análise do efeito do excesso de peso dos veículos nas estradas, XIV – Congresso pan-americano – engenharia, tráfego e transporte – Las Palmas de Gran Canária, Espanha, 2006(a)
-
-[31] FARUOLO, L. B. FERNANDES, J. L. BROCHADO, M.R. – key factors in road vehicles weigh-in-motion, XVII – IMEKO – World Congress, Rio de Janeiro, 2006(b)
 
 ## References
 
@@ -507,9 +471,7 @@ INMETRO - National Institute of Metrology, Quality and Technology, Brazil ANTT -
 
 [6] Ordinance Inmetro nº 375, de 24 de julho de 2013 and Ordinance Inmetro nº 403, de 15 de agosto de 2013
 
-[7] Bernard Jacob, Véronique Feypell-de La Beaumelle, Improving truck safety:
-
-Potential of weigh-in-motion technology, www.elsevier.com/wps/locate/iatssr, 2010
+[7] Bernard Jacob, Véronique Feypell-de La Beaumelle, Improving truck safety: Potential of weigh-in-motion technology, www.elsevier.com/wps/locate/iatssr, 2010
 
 [8] EMIL DOUPAL, DAVID CORNU, IVAN KRIZ, Base for enforcement WIM systems, 1st International Seminar of Weigh in Motion Florianópolis, Santa Catarina, Brazil, April 3–7, 2011
 
@@ -528,3 +490,33 @@ Potential of weigh-in-motion technology, www.elsevier.com/wps/locate/iatssr, 201
 [15] Abbas Mahmoudabadi, Seyed Mohammad Seyedhosseini, Improving the efficiency of weigh in motion systems through optimized allocating truck checking oriented procedure, IATSS Research 36, 2013 pp. 123–128
 
 [16] SHENFANG YUAN, FAHARD ANSARI, XIAOHUI LIU, YANG ZHAO, Optic fiber-based dynamic pressure sensor for WIM system, Sensors and Actuators A 120, 2005 pp. 53–58
+
+[17] Faruolo Luciano Bruno, Análise da pesagem de veículos em movimento com cargas líquidas, 1st International Seminar of Weigh in Motion Florianópolis - Santa Catarina – Brazil, April 3–7, 2011
+
+[18] Luciano Bruno Faruolo, M.T. e Paulo José Brochado Martha, 2008, Medição dinâmica da massa de veículos rodoviários em transporte de cargas líquidas para aplicação de trânsito I – CIMMEC (Congresso Internacional de Metrologia Mecânica), Rio de Janeiro
+
+[19] OIML R 134 Automatic instruments for weighing road vehicles in motion, International Organization of Legal Metrology, 2006
+
+[20] ASTM–E1318, Standard Specification for Highway WeighIn-Motion (WIM) Systems with User Requirements and Test Methods, 2002
+
+[21] COST 323 – European specification for weighing vehicles in motion, 1997
+
+[22] Marcio Michiharu Tsukamoto, Liang-Yee Cheng, Kazuo Nishimoto, 2011, Analytical and numerical study of the effects of an elastically-linked body on sloshing, journal homepage: www.elsevier.com/locate/compfluid, Computers & Fluids 49 pp. 1–21
+
+[23] Wu Chih-Hua, Chen Bang-Fuh, Hung Tin-Kan, 2013, Hydrodynamic forces induced by transient sloshing in a 3D rectangular tank due to oblique horizontal excitation, Computers and Mathematics with Applications 65 pp.
+
+[24] Mahmut Reyhanoglu e Jaime Rubio Hervas, 2012 - Mahmut Reyhanoglu, Jaime Rubio Hervas, 2012, Nonlinear dynamics and control of space vehicles with multiple fuel slosh modes, Control Engineering Practice 20 pp. 912–918
+
+[25] Kane, Thomas, 1985 Dynamics: Theory and Applications, Mc Graw Hill Book Company, USA
+
+[26] Lesser, Martim, The Analysis of Complex Nonlinear Mechanical Systems A Computer Algebra Assisted Approach, World Scientific, New Jersey, 1995
+
+[27] Meirovitch, Leonard, Element of Vibration analysis, Mc Graw-Hill, USA, 1985
+
+[28] Yongjie Lu, Shaopu Yang , Shaohua Li , Liqun Chen, Numerical and experimental investigation on stochastic dynamic load of a heavy duty vehicle, Journal homepage: www.elsevier.com/locate/apm, 2010
+
+[29] FARUOLO, L. B. BROCHADO, M.R. ROCHA, A. C. – Analysis of Reliability for the Weigh-in-motion Vehicles with Monte Carlo Simulation, 16th IMEKO TC4 Symposium Exploring New Frontiers of Instrumentation and Methods for Electrical and Electronic Measurements, Florence, Italy, 2008
+
+[30] FARUOLO, L. B. FERNANDES, J. L. BROCHADO, M.R. – Análise do efeito do excesso de peso dos veículos nas estradas, XIV – Congresso pan-americano – engenharia, tráfego e transporte – Las Palmas de Gran Canária, Espanha, 2006(a)
+
+[31] FARUOLO, L. B. FERNANDES, J. L. BROCHADO, M.R. – key factors in road vehicles weigh-in-motion, XVII – IMEKO – World Congress, Rio de Janeiro, 2006(b)

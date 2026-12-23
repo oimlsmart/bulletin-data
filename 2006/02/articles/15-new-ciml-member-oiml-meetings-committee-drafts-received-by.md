@@ -141,8 +141,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-# New CIML Member; OIML Meetings; Committee Drafts received by the BIML
-
 K OIML Meetings 11–12 May 2006 - Hamburg, Germany TC 8/SC 1 Static volume and mass measurement
 
 - Revision of OIML R 80 and R 85 14–20 October 2006 - Sheraton Hotel, Cape Town, South Africa (Date to be confirmed)

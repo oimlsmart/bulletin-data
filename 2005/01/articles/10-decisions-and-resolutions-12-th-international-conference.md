@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-# Decisions and Resolutions: 12 th International Conference
-
 ## 1 Organization of the Meeting
 
 ### 1.1 The Conference took note of opening and

@@ -66,8 +66,6 @@ source_pdf: oiml_bulletin_july_2013.pdf
 series_continuation: false
 ---
 
-# Improvement of the calibration process for class E1 weights using an adaptive subdivision method
-
 **Adriana Valcu**
 
 ## Abstract
@@ -108,7 +106,7 @@ The main objective in the search for better designs was to find a calibration sc
 
 * The content of this paper was presented at the “Fourth International Conference on Adaptive and Self-Adaptive Systems and Applications - ADAPTIVE 2012”.
 
-6 automatic comparator, the diameter of the disc weights (so that a group of OIML weights can be placed over) and the efficiency of the design matrix.
+automatic comparator, the diameter of the disc weights (so that a group of OIML weights can be placed over) and the efficiency of the design matrix.
 
 This article is divided into 6 sections as follows:
 
@@ -162,7 +160,7 @@ Fig. 1 Reference standard of 1 kg, Ni81 Fig. 2 Weights of class E1 Fig. 3 Refere
 
 ![](../figures/fig-p007-03.png)
 
-7 chosen, having 13 equations of condition, since the value for the efficiency was greater, namely 1.04.
+chosen, having 13 equations of condition, since the value for the efficiency was greater, namely 1.04.
 
 The efficiency was calculated in the following manner. Once all weighings are completed, the first step is to form the design matrix, “X”, which contains the information on the equations used (the weighing design).
 
@@ -206,7 +204,7 @@ Fig. 4 The combination of the weights from the 4th determination Table II Possib
 
 ![](../figures/fig-p008-01.png)
 
-8 It can be seen that, in the first case (Table III), a higher efficiency was obtained, which indicates that the standard deviations are smaller. Therefore, this weighing design was finally chosen to calculate the mass of the unknown and the uncertainty of calibration.
+It can be seen that, in the first case (Table III), a higher efficiency was obtained, which indicates that the standard deviations are smaller. Therefore, this weighing design was finally chosen to calculate the mass of the unknown and the uncertainty of calibration.
 
 B. Mass results obtained in the calibration of weights If the weighing of the reference weight is denoted by (A) and the weighing of the test weight by (B), an ABBA weighing cycle represents the sequence in which the two weights are measured to determine the mass difference of a comparison in a design matrix.
 
@@ -304,7 +302,7 @@ The diagonal elements of (KT ⋅ K) -1 represent the type A variance of the unkn
 
 An evaluation procedure has been presented, used for the calibration of a set of weights by subdivision (similar considerations were published by the author in [9]). This calibration procedure for the determination of the conventional mass of the weights was developed in the Mass Laboratory of the National Institute of Metrology, and can lead to an improvement of CMCs (Calibration and Measurement Capabilities), approved and published in the BIPM database.
 
-10 that for the disc weights there are no sufficient calibration data to perform a statistical control according to [1], the method of normalized error En was chosen, which takes into account the result and its uncertainty from the last calibration.
+that for the disc weights there are no sufficient calibration data to perform a statistical control according to [1], the method of normalized error En was chosen, which takes into account the result and its uncertainty from the last calibration.
 
 The results obtained for the disc weights in this subdivision procedure are compared with data from their calibration certificates [7, 9]. The differences in values are normalized using formula [8]:
 
@@ -342,7 +340,7 @@ As shown, for the calibration of the E1 weights, disc weights of 500 g and 100 g
 
 To see if the mass values obtained for the disc weights are consistent with previous values, it is necessary to perform a statistical control. The purpose of the check standard is to assure the validity of individual calibrations. A history of values on the check standard is required for this purpose [1]. Considering (17) (18) (21) (20) Table V Comparison of measurement results of disc weights, obtained by the subdivision method and results from the calibration certificate
 
-11 The main feature of this kilogram subdivision method is represented by the fact that the calibration of the weights (whose shape is in accordance with OIML R 111) is performed using an automatic mass comparator. Uncertainties obtained using this method for the unknown weights are better than those usually occuring for E1 (when only manual measurements are possible: 0.060 mg for the 500 g weight, 0.03 mg for the 200 g and 0.017 mg for the 100 g), being at the level obtained for reference standards (marked with NA).
+The main feature of this kilogram subdivision method is represented by the fact that the calibration of the weights (whose shape is in accordance with OIML R 111) is performed using an automatic mass comparator. Uncertainties obtained using this method for the unknown weights are better than those usually occuring for E1 (when only manual measurements are possible: 0.060 mg for the 500 g weight, 0.03 mg for the 200 g and 0.017 mg for the 100 g), being at the level obtained for reference standards (marked with NA).
 
 The comparison of results obtained for the disc weights by the subdivision method with those from the calibration certificate using the normalized errors En, confirms the consistency of the results.
 

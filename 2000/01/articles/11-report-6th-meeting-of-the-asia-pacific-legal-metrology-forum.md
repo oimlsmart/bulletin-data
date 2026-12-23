@@ -109,8 +109,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# REPORT 6th Meeting of the Asia-Pacific Legal Metrology Forum Nusa Dua, Bali, Indonesia (7–9 September 1999), Loon Hooi, APLMF Secretariat
-
 The Sixth meeting of the Asia-Pacific Legal Metrology Forum (APLMF) was held at the Hotel Putri Bali, Nusa Dua, in Bali (Indonesia) from 7–9 September 1999. Forum Working Groups on mutual acceptance arrangements, training, goods packed by measure, utility meters and rice moisture measurement were held prior to the Forum meetings.
 
 The Forum meeting was hosted by the Indonesian Directorate of Metrology and chaired by Mr. Bambang Hadiwiardjo, Deputy Director General for Accreditation and International Cooperation, National Standardization Agency of Indonesia - BSN. The Forum and Working Group meetings were attended by over forty delegates and observers from Australia, Canada, People’s Republic of China, Hong Kong China, Indonesia, Japan, Republic of Korea, Malaysia, Mongolia, New Zealand, Papua New Guinea, Philippines, Russian Federation, Chinese Taipei, Thailand, USA and Vietnam. In addition Mr. Bernard Athané, BIML Director and Dr. Knut Birkeland, CIML Immediate Past President, attended the Forum meetings.

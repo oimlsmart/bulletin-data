@@ -125,8 +125,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# VOLUME Mobile calibration rig for volumetric testing
-
 **ROGER KLEPPAN**
 
 ## Introduction

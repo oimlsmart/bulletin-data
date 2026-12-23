@@ -269,8 +269,6 @@ source_pdf: oiml_bulletin_jan_2019.pdf
 series_continuation: false
 ---
 
-# Introduction
-
 10 h a m b u r g 2 0 1 8 Hamburg 2018 The Guest Speakers were Dr. Ole Janssen, Deputy Director General, Directorate “Innovation and Technology Policies”, Federal Ministry for Economic Affairs and Energy (BMWI) and Dr. Torsten Sevecke, State Counsel of the Hamburg Ministry of Economy, Transport and Innovation.
 
 Their Welcome Speeches are reproduced in full.

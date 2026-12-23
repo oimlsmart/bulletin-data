@@ -382,8 +382,6 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: true
 ---
 
-# Part 16: Basic technical setup and description of the functions of automatic gravimetric filling instruments according to OIML R 61
-
 **Wolfgang Euler and Reinhold Pottebaum**
 
 gravimetric filling instruments (AGFIs) - Weighing and bag filling machines for loose bulk products WOLFGANG EULER, Hennef/Sieg A B C D A = Decimal balance - invented in 1821 by Friedrich Alois Quintenz B = Gross weighing and bag-filling machine, equal-arm beam balance (left side: with transmission propulsion) C = Dial-type weighing scale, Chronos/Tacho-Berkel type D = Electronic gross weigher GE 55 DS (including load cell) E = Electronic indicator E

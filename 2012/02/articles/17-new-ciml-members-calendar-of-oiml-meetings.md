@@ -141,8 +141,6 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-# New CIML Members, Calendar of OIML meetings,
-
 48
 
 - OIML Meetings 47th CIML Meeting, 14th Conference & Associated Events 1–5 October (Bucharest, Romania) TC 6 (Prepackaged products) 22–26 October (Tokyo, Japan) The OIML is pleased to welcome the following new

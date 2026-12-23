@@ -38,11 +38,7 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-# AFRIMETS General Assembly and associated meetings
-
 **Wynand Louw**
-
-30
 
 ## Introduction
 

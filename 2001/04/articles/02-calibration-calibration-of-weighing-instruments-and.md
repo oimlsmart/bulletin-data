@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-# CALIBRATION Calibration of weighing instruments and uncertainty of calibration
-
 **TEUVO LAMMI**
 
 ## Summary
@@ -135,11 +133,11 @@ Let “0” be the zero indication after operation of the tare device. Plot “0
 
 A) Selection of weights For the weighing test the standard weights are selected as follows (OIML R 76-1, 3.7.1).
 
-Verified weights The sum of the absolute values of the maximum permissible errors (mpe’s) of the weights (≤ 50 kg) shall not be greater than 1/3 of the MTE  of the instrument for the applied load.
+Verified weights The sum of the absolute values of the maximum permissible errors (mpe’s) of the weights (≤ 50 kg) shall not be greater than 1/3 of the |MTE | of the instrument for the applied load.
 
 Weights ≥ 50 kg, such as 500 kg and 1000 kg, are selected so that Max/f of the instrument is less than or equal to the n marked on the weights.
 
-Calibrated weights If the indications of the instrument are not corrected for the errors of the weights, the sum of the absolute values of the errors of the weights shall not be greater than 1/3 of the MTE  of the instrument for the applied load. If the indications of the instrument are corrected for the errors of the weights, the sum of the absolute values of the uncertainties of the weights shall not be greater than 1/3 of the MTE  of the instrument for the applied load.
+Calibrated weights If the indications of the instrument are not corrected for the errors of the weights, the sum of the absolute values of the errors of the weights shall not be greater than 1/3 of the |MTE | of the instrument for the applied load. If the indications of the instrument are corrected for the errors of the weights, the sum of the absolute values of the uncertainties of the weights shall not be greater than 1/3 of the |MTE | of the instrument for the applied load.
 
 Preferably 1/5 should be used instead of 1/3 above (see 4.2.2, Note 1).
 
@@ -157,17 +155,17 @@ The uncertainty of calibration of a weighing instrument consists of different co
 
 ### 3.3 Practical meaning of uncertainty
 
-### 3.3.1 Relationship between  E ≤  MTE and
+### 3.3.1 Relationship between | E| ≤ | MTE| and
 
- “true” E ≤  MTE Let us restrict ourselves to the case where the absolute values of the errors E obtained in the calibration are within the MTE’s  E≤ MTE for all the loads. The question is: how well the condition  “true” E≤ MTE can be estimated from  E≤ MTE when U takes on different values?
+| “true” E| ≤ | MTE| Let us restrict ourselves to the case where the absolute values of the errors E obtained in the calibration are within the MTE’s | E|≤| MTE| for all the loads. The question is: how well the condition | “true” E|≤| MTE| can be estimated from | E|≤| MTE| when U takes on different values?
 
-A) U ≤ 1/3 x  MTE If  E≤ 2/3 x  MTE and U ≤ 1/3 x  MTE, then inserting these values of  E and U in E ± U (which includes
+A) U ≤ 1/3 x | MTE| If | E|≤ 2/3 x | MTE| and U ≤ 1/3 x | MTE|, then inserting these values of | E| and U in E ± U (which includes
 
-the “true” E) it is easy to see that  “true” E≤ MTE is true.
+the “true” E) it is easy to see that | “true” E|≤| MTE| is true.
 
-In general, if  E ≤  MTE and U≤ 1/3 x  MTE, the probability P that the condition  “true” E|≤ MTE  is true is approximated by the fraction  MTE / ( MTE +1/3 x  MTE). Now  MTE is half the length of the interval where the “true” E should be and  MTE + 1/3 x  MTE that where it is. If U &lt; 1/3 x  MTE, P is greater than the fraction and if U =1/3 x  MTE, P equals the fraction. So P ≥ MTE / ( MTE + 1/3 x  MTE) =  MTE / (4/3 x  MTE) = 75 % B) U &lt;  MTE U = k x  MTE (k &lt; 1). Such as in A) the probability P that the condition  “true” E ≤ MTE is true is P =  MTE / ( MTE + k x  MTE) = 1 / (1 + k) &gt; 50 % (k &lt; 1) Example: Let the observed E be E= + 0.4 x MTE. If k = 0.9, then the “true” E is in the interval E ± 0.9 x  MTE (its length is 1.8 x  MTE). In order for the condition  “true” E ≤ MTE to be true, the “true” E should be in the interval from – 0.5 x  MTE to  MTE the length of which is 1.5 x  MTE (– 0.5 x  MTE = 0.4 x  MTE – 0.9 x  MTE). Thus P = 1.5 x  MTE / (1.8 x  MTE) ≈ 83 %. C) U ≥  MTE U = k x  MTE (k ≥ 1). The probability P that the condition  “true” E ≤ MTE is true is P =  MTE / ( MTE + k x  MTE) = 1 / (1 + k) ≤ 50 % (k ≥ 1) 3.3.2 “Suitable” values of U Here values of U &lt;  MTE are regarded as suitable, i.e., a probability P &gt; 50 % that the condition  “true” E≤  MTE is true is preferred. Values of U ≤ 1/3 x  MTE are ideal but may sometimes be difficult to achieve (see 4.2.2, Note 1).
+In general, if | E| ≤ | MTE| and U≤ 1/3 x | MTE|, the probability P that the condition | “true” E|≤| MTE | is true is approximated by the fraction | MTE| / (| MTE| +1/3 x | MTE|). Now | MTE| is half the length of the interval where the “true” E should be and | MTE| + 1/3 x | MTE| that where it is. If U &lt; 1/3 x | MTE|, P is greater than the fraction and if U =1/3 x | MTE|, P equals the fraction. So P ≥| MTE| / (| MTE| + 1/3 x | MTE|) = | MTE| / (4/3 x | MTE|) = 75 % B) U &lt; | MTE| U = k x | MTE| (k &lt; 1). Such as in A) the probability P that the condition | “true” E| ≤| MTE| is true is P = | MTE| / (| MTE| + k x | MTE|) = 1 / (1 + k) &gt; 50 % (k &lt; 1) Example: Let the observed E be E= + 0.4 x| MTE|. If k = 0.9, then the “true” E is in the interval E ± 0.9 x | MTE| (its length is 1.8 x | MTE|). In order for the condition | “true” E| ≤| MTE| to be true, the “true” E should be in the interval from – 0.5 x | MTE| to | MTE| the length of which is 1.5 x | MTE| (– 0.5 x | MTE| = 0.4 x | MTE| – 0.9 x | MTE|). Thus P = 1.5 x | MTE| / (1.8 x | MTE|) ≈ 83 %. C) U ≥ | MTE| U = k x | MTE| (k ≥ 1). The probability P that the condition | “true” E| ≤| MTE| is true is P = | MTE| / (| MTE| + k x | MTE|) = 1 / (1 + k) ≤ 50 % (k ≥ 1) 3.3.2 “Suitable” values of U Here values of U &lt; | MTE| are regarded as suitable, i.e., a probability P &gt; 50 % that the condition | “true” E|≤ | MTE| is true is preferred. Values of U ≤ 1/3 x | MTE| are ideal but may sometimes be difficult to achieve (see 4.2.2, Note 1).
 
-If U ≥ MTE, there is a need to take measures to reduce U. It is possible if the instrument is giving service and if errors such as the repeatability and the eccentric errors (4.2 and 4.5.1) of the instrument can be made as small as possible. An alternative is if the values of the  MTE’s can be increased.
+If U ≥| MTE|, there is a need to take measures to reduce U. It is possible if the instrument is giving service and if errors such as the repeatability and the eccentric errors (4.2 and 4.5.1) of the instrument can be made as small as possible. An alternative is if the values of the | MTE|’s can be increased.
 
 ### 3.4 Methods of evaluation of uncertainty
 
@@ -233,9 +231,9 @@ The “large” test load LR is LR ≥ 0.5 x Max. At least five weighings should
 
 The rounding errors included in digital indication of the weighings with LR should be eliminated. If this is not done and if the result R = 0 is obtained, it should be replaced by R = d (the worst case). However, this value of R can result in values of U, which are too large (see 3.1 to 3.3).
 
-Note 1 A) Suppose that the MTE’s take on the values ±0.5 f and ±1 f. If 1) R meets the condition R ≤ 0.35 f and 2) the weights for the weighing test are chosen so that 1/5 is used instead of 1/3 (2.3.4 A) and 3) the other uncertainty components are insignificant, then U ≤ 1/3 x MTE.
+Note 1 A) Suppose that the MTE’s take on the values ±0.5 f and ±1 f. If 1) R meets the condition R ≤ 0.35 f and 2) the weights for the weighing test are chosen so that 1/5 is used instead of 1/3 (2.3.4 A) and 3) the other uncertainty components are insignificant, then U ≤ 1/3 x |MTE|.
 
-B) If the MTE’s take on the values ± 0.5 f, ±1 f and ±1.5 f and if R &lt; 0.55 f and 2) and 3) above are met, then U ≤ 1/3 x MTE. However, if the weights are chosen so that 1/3 is used, R should be R &lt; 0.4 f and 3) above should be met in order that U ≤ 1/3 x MTE.
+B) If the MTE’s take on the values ± 0.5 f, ±1 f and ±1.5 f and if R &lt; 0.55 f and 2) and 3) above are met, then U ≤ 1/3 x |MTE|. However, if the weights are chosen so that 1/3 is used, R should be R &lt; 0.4 f and 3) above should be met in order that U ≤ 1/3 x |MTE|.
 
 Note 2 With the aid of R, variations in some other quantities which have influence on U can be taken into account. Examples are the variations in the hysteresis and that given in 4.6.1. In order to explain the variations in the hysteresis imagine that the weighing test is repeated under the same conditions. It is likely that the location of the weighing curve of each weighing test is slightly different. For a certain load the changes of the locations will indicate the variations in the hysteresis. It should be emphasized that the hysteresis as such cannot be regarded as an uncertainty component but the variations in it can. However, they can be included in R for all the loads so that with the aid of R the variations in the hysteresis can be taken into account without any other measures.
 
@@ -257,7 +255,7 @@ u is the standard deviation of the errors of the weights for a “large” load 
 
 ### 4.4.1 Verified weights
 
-u = 0.4 x (the sum W of the absolute values of the mpe’s (2.3.4 A) of the weights in LRw) Motivation All the verified weights are here supposed to be adjusted so that their errors are within the limits ± 2/3 xmpe. So the actual error of the weights in LRw can be estimated as being in the interval [–2/3 W, +2/3 W]. The error is uniformly distributed in [–2/3 W, +2/3 W]. (If there are several weights in LRw , they may have both positive and negative errors and their sum, the actual error of the weights, can be quite “small”. In this case the interval [–2/3 W, +2/3 W] could be an upper estimate of the intervals where the actual error can be found). The standard deviation of the actual error of the weights is u = 2/3 W/√3 ≈ 0.4 W.
+u = 0.4 x (the sum W of the absolute values of the mpe’s (2.3.4 A) of the weights in LRw) Motivation All the verified weights are here supposed to be adjusted so that their errors are within the limits ± 2/3 x|mpe|. So the actual error of the weights in LRw can be estimated as being in the interval [–2/3 W, +2/3 W]. The error is uniformly distributed in [–2/3 W, +2/3 W]. (If there are several weights in LRw , they may have both positive and negative errors and their sum, the actual error of the weights, can be quite “small”. In this case the interval [–2/3 W, +2/3 W] could be an upper estimate of the intervals where the actual error can be found). The standard deviation of the actual error of the weights is u = 2/3 W/√3 ≈ 0.4 W.
 
 ### 4.4.2 Calibrated weights
 
@@ -287,11 +285,11 @@ The term z includes the following errors: ∆1, ∆2 and γ LR ∆t. ∆1 is bro
 
 A) Eccentricity test, ∆1 and standard deviation 0.4 ∆1 In order to estimate the effect of the weights applied more or less to eccentric positions on the load receptor during the weighing test, the results of the eccentricity test are used here. In this test the same “large” test load (see B below) is successively applied to the eccentric positions (given in OIML R 76-1, A.4.7) and to the middle position of the load receptor. The differences between any indication at the eccentric positions and that at the middle position are determined. The absolute value of the largest difference is ∆1.
 
-If ∆1 is smaller than  MTE (∆1 &lt;  MTE ) of the instrument for the load used in the eccentricity test, set (0.4 ∆1)2 = 0. Otherwise, ∆1 is used to calculate z2. 0.4 ∆1 is the standard deviation of the eccentric effect of the weights during the weighing test (see C and D below). B) Test load and corrections For instruments having not more than four (n ≤ 4) points of support (load cells) the test load is 1/3 x Max. If n &gt; 4, the test load is 1/(n – 1) x Max (OIML R 76-1, A.4.7).
+If ∆1 is smaller than | MTE| (∆1 &lt; | MTE| ) of the instrument for the load used in the eccentricity test, set (0.4 ∆1)2 = 0. Otherwise, ∆1 is used to calculate z2. 0.4 ∆1 is the standard deviation of the eccentric effect of the weights during the weighing test (see C and D below). B) Test load and corrections For instruments having not more than four (n ≤ 4) points of support (load cells) the test load is 1/3 x Max. If n &gt; 4, the test load is 1/(n – 1) x Max (OIML R 76-1, A.4.7).
 
 All the indications observed in the eccentricity test should be corrected for the error at zero. This should be determined every time just before the test load is applied to the different positions (WELMEC 2, Directive 90/384/EEC: Common Application, 4.5). This is necessary for instruments with Max / f &gt; 10 000. If the accuracy of the zero-setting is ≤ 0.25 f, the indication of instruments with Max / f ≤ 10 000 can be set to zero before the test load is applied. In addition, the rounding errors included in digital indications should be eliminated.
 
-C) How to obtain 0.4 ∆1 In order to obtain 0.4 ∆1 imagine n + 1 weighings. The first n weighings are performed with the load LR (4.2.2) at the middle position and the last weighing with the same load but applied to an eccentric position on the load receptor. Except for the position of the load for the last weighing, the weighings are performed as in the repeatability test. The joint variance of the results of the weighings is 1/n (n – 1)s2 + [n/(n + 1)] (x’ – m)2 where m is the arithmetic mean of the results of the first n weighings, s ≈ knR (4.2.1) their standard deviation and x’ is the result of the last weighing. The components of the joint variance are:
+C) How to obtain 0.4 ∆1 In order to obtain 0.4 ∆1 imagine n + 1 weighings. The first n weighings are performed with the load LR (4.2.2) at the middle position and the last weighing with the same load but applied to an eccentric position on the load receptor. Except for the position of the load for the last weighing, the weighings are performed as in the repeatability test. The joint variance of the results of the weighings is 1/n |(n – 1)s2 + [n/(n + 1)] (x’ – m)2| where m is the arithmetic mean of the results of the first n weighings, s ≈ knR (4.2.1) their standard deviation and x’ is the result of the last weighing. The components of the joint variance are:
 
 1) [(n – 1)/n] s2 ≈[(n – 1)/n] (kn R)2 due to the repeatability and
 
@@ -301,11 +299,11 @@ During the weighing test the weights are applied to the load receptor as in 2.2.
 
 If the load LR (≥ 0.5 x Max) in the last weighing above is placed halfway between the midpoint of the load receptor and the position where ∆1 is obtained in the eccentricity test, |x’ – m| (component 2) above) can approximately take on the value ∆1 (note that in the eccentricity test ∆1 is obtained with a load which is “much” smaller than LR). If |x’ – m|≈∆1 and n = 5, then according to 2) [1/(n + 1)] (x’ – m) 2 ≈[1/(n + 1)]∆1 2 ≈ (0.4 ∆1)2. If the load LR were placed anywhere else on the halfway point between the midpoint of the load receptor and the positions used in the eccentricity test, |x’ – m| could take on a value smaller than ∆1 or it could even be zero.
 
-D) Effect of (0.4 ∆1)2 If the result ∆1 of the eccentricity test assumes a “large” value (≥ MTE ) for the applied load, then (0.4 ∆1)2 could have a significant effect on U, i.e., the results of the weighing test are “highly” dependent on the positions of the weights on the load receptor. On the other hand, if ∆1 assumes a “small” value (&lt; MTE ), the results of the weighing test are almost independent of the positions of the weights and thus, one could say that the effect of (0.4 ∆1)2 on U is negligible.
+D) Effect of (0.4 ∆1)2 If the result ∆1 of the eccentricity test assumes a “large” value (≥| MTE| ) for the applied load, then (0.4 ∆1)2 could have a significant effect on U, i.e., the results of the weighing test are “highly” dependent on the positions of the weights on the load receptor. On the other hand, if ∆1 assumes a “small” value (&lt;| MTE| ), the results of the weighing test are almost independent of the positions of the weights and thus, one could say that the effect of (0.4 ∆1)2 on U is negligible.
 
 ### 4.5.2 Difference ∆2 between zero points
 
-A) ∆2 and standard deviation 0.2∆2 ∆2 is the absolute value of the difference between the zero indications at the start and at the end of the weighing test. If ∆2 is smaller than  MTE (∆2 &lt;  MTE ) for the zero point, set (0.2 ∆2)2 = 0. Otherwise ∆2 is used to calculate z2. The standard deviation of the variations in the zero point during the weighing test is approximated here with the aid of 0.2 ∆2. Motivation Assume that ∆2 consists of the hysteresis and the variations in the zero point. The width of the range of the “pure” variations (without the hysteresis and momentary variations in the zero point ) is guessed to be 0.7 ∆2 Assuming that the variations in the zero point are independent and uniformly distributed over 0.7∆2, the standard deviation of the variations is roughly 0.5 x 0.7 ∆2 /√3 ≈ 0.2∆2. The coefficient 1/ r2 of (0.2 ∆2)2 in z2 is to keep (0.2 ∆2)2 unchanged when operating with r. B) Determination of ∆2 when zero-tracking is in operation If the zero-tracking device is in operation, then with a “small” load which is out of the automatic range of the zero-tracking the indication is noted, and its error is defined to be the error at zero (OIML R 76-1, A.4.2.3.2). This is used to determine ∆2 in connection with the weighing test.
+A) ∆2 and standard deviation 0.2∆2 ∆2 is the absolute value of the difference between the zero indications at the start and at the end of the weighing test. If ∆2 is smaller than | MTE| (∆2 &lt; | MTE| ) for the zero point, set (0.2 ∆2)2 = 0. Otherwise ∆2 is used to calculate z2. The standard deviation of the variations in the zero point during the weighing test is approximated here with the aid of 0.2 ∆2. Motivation Assume that ∆2 consists of the hysteresis and the variations in the zero point. The width of the range of the “pure” variations (without the hysteresis and momentary variations in the zero point ) is guessed to be 0.7 ∆2 Assuming that the variations in the zero point are independent and uniformly distributed over 0.7∆2, the standard deviation of the variations is roughly 0.5 x 0.7 ∆2 /√3 ≈ 0.2∆2. The coefficient 1/ r2 of (0.2 ∆2)2 in z2 is to keep (0.2 ∆2)2 unchanged when operating with r. B) Determination of ∆2 when zero-tracking is in operation If the zero-tracking device is in operation, then with a “small” load which is out of the automatic range of the zero-tracking the indication is noted, and its error is defined to be the error at zero (OIML R 76-1, A.4.2.3.2). This is used to determine ∆2 in connection with the weighing test.
 
 ### 4.5.3 Temperature effect and error γ LR ∆t
 
@@ -331,7 +329,7 @@ Suppose that due to the variations/irregularities, the repeatability R of the in
 
 weighing curve for certain loads only A) Range ∆3 and standard deviation w = 0.3 ∆3 If the variations in the indication or the irregularities in the weighing curve are noted for some adjacent loads, one range ∆3 of the variations or of the irregularities is estimated for these loads. For example, if the variations are within ±2d, then ∆3 = 4d, or if the difference between the limits of the “oscillations” in the weighing curve is ∆3, then ∆3 is the range of the irregularities. In the case mentioned at the end of 4.6.1, one value of ∆3 should be estimated for the variations/irregularities for all the loads.
 
-w = 0.3 ∆3 is the standard deviation of the variations/ irregularities. If ∆3 &lt; 1/3 x  MTE , set w = 0. Otherwise, if ∆3 ≥ 1/3 x  MTE , the uncertainty U (w = 0) should be corrected for w ≠ 0 for the loads at which w exists. This results in the uncertainty U1 (Formula B). The evaluation of U1 is elucidated in more detail in Figure 2 and Table 2.
+w = 0.3 ∆3 is the standard deviation of the variations/ irregularities. If ∆3 &lt; 1/3 x | MTE| , set w = 0. Otherwise, if ∆3 ≥ 1/3 x | MTE| , the uncertainty U (w = 0) should be corrected for w ≠ 0 for the loads at which w exists. This results in the uncertainty U1 (Formula B). The evaluation of U1 is elucidated in more detail in Figure 2 and Table 2.
 
 Motivation Suppose that the variations or the irregularities are uniformly distributed over ∆3. Thus, their standard deviation is w = 0.5 x ∆3 /√3 ≈0.3 ∆3.
 
@@ -345,7 +343,7 @@ The user of the instrument should pay attention to the existence of the variatio
 
 The same value of U is associated with the two calibration results obtained for a certain load L. One is obtained when the load L is reached by the increasing and the other by the decreasing loads. This is also adapted for use of U1, if applicable (see Table 2). In order to judge the calibration results, U is used such as is explained in Section 3.
 
-Figure 2 The weighing range 0 – Max is divided into the parts A to B, B to C and C to D. For them the values of the MTE’s 0.5 f, 1 f and 1.5 f and the uncertainties U’’’, U’’ and U’ (w = 0) are given respectively. However, w ≠ 0 is w1 for loads from E to F and w2 from G to H. For these loads the values of the uncertainties U’’ and U’ should be corrected for w1 and w2 respectively, i.e., the values of U1 (Formula B) are determined. For loads from E to C, U1 = [U’’ 2 + 4w1 2] 1/2 and from C to F, U1 = [U’ 2 + 4w1 2] 1/2.
+Figure 2 The weighing range 0 – Max is divided into the parts A to B, B to C and C to D. For them the values of the |MTE|’s 0.5 f, 1 f and 1.5 f and the uncertainties U’’’, U’’ and U’ (w = 0) are given respectively. However, w ≠ 0 is w1 for loads from E to F and w2 from G to H. For these loads the values of the uncertainties U’’ and U’ should be corrected for w1 and w2 respectively, i.e., the values of U1 (Formula B) are determined. For loads from E to C, U1 = [U’’ 2 + 4w1 2] 1/2 and from C to F, U1 = [U’ 2 + 4w1 2] 1/2.
 
 For loads from G to H, U1 = [U’ 2 + 4 w2 2] 1/2.
 
@@ -355,7 +353,7 @@ For loads from G to H, U1 = [U’ 2 + 4 w2 2] 1/2.
 
 ### 5.2.1 Example 1
 
-In this example the calibration of a vehicle instrument with digital indication is dealt with. The instrument has four load cells, its Max is 20 000 kg and d = 10 kg. The MTE’s for the instrument are f = 10 kg for loads from 0 to ≤ 5 000 kg and 2 f = 20 kg for loads over 5 000 kg to Max.
+In this example the calibration of a vehicle instrument with digital indication is dealt with. The instrument has four load cells, its Max is 20 000 kg and d = 10 kg. The |MTE|’s for the instrument are f = 10 kg for loads from 0 to ≤ 5 000 kg and 2 f = 20 kg for loads over 5 000 kg to Max.
 
 For the calibration nine verified weights of 2 000 kg, one of 1 000 kg and two of 500 kg are used. They bear the marking n = 3 000, i.e., their maximum permissible errors (mpe’s) are ±340 g, ±170 g and ±85 g respectively. A) Tests (Contrary to recommendations in 2.3.2 and Section 4 all the following tests are performed without eliminating the digital rounding errors) Weighing test (2.2):
 
@@ -375,13 +373,13 @@ The eccentricity test is performed with a load 6 500 kg (≈1/3 x Max). ∆1 = 1
 
 B) Evaluation of U (w = 0) Denote z2 = 0. For loads from 0 to ≤ 5 000 kg the uncertainty U is (Table 1, point 2, r = 0.4):
 
-U = 2r [(kn R)2 + 1/r2 (0.3 d)2 + u2]1/2 = 2 x 0.4 x [42 + 1/0.42 (0.3 x 10)2 + 1.32]1/2 ≈ 7 kg For the loads &gt; 5 000 kg U is (Table 1, point 2, r=1): U = 2r [(kn R)2 + 1/r2 (0.3 d)2 + u2 ]1/2 = 2 x [42 + (0.3 x 10)2 + 1.32]1/2 ≈ 10 kg C) Conclusions Loads from 0 to ≤ 5 000 kg, MTE = 10 kg and U = 7 kg The observed errors E are E = 0 but actually they are in the range of –5 kg to +5 kg. The effect of this range is taken into account by using the term (0.3 d)2 in U.
+U = 2r [(kn R)2 + 1/r2 (0.3 d)2 + u2]1/2 = 2 x 0.4 x [42 + 1/0.42 (0.3 x 10)2 + 1.32]1/2 ≈ 7 kg For the loads &gt; 5 000 kg U is (Table 1, point 2, r=1): U = 2r [(kn R)2 + 1/r2 (0.3 d)2 + u2 ]1/2 = 2 x [42 + (0.3 x 10)2 + 1.32]1/2 ≈ 10 kg C) Conclusions Loads from 0 to ≤ 5 000 kg, |MTE| = 10 kg and U = 7 kg The observed errors E are E = 0 but actually they are in the range of –5 kg to +5 kg. The effect of this range is taken into account by using the term (0.3 d)2 in U.
 
-E ± U = (0 ± 7 kg) and is within the MTEs for the loads in question. So the values of the “true” E satisfy the condition  “true” E ≤ MTE. The probability P (3.3.1) is 100 %.
+E ± U = (0 ± 7 kg) and is within the MTEs for the loads in question. So the values of the “true” E satisfy the condition | “true” E| ≤ |MTE|. The probability P (3.3.1) is 100 %.
 
-Loads &gt; 5 000 kg, MTE = 20 kg and U = 10 kg The observed errors E are E= +10 kg but actually they are in the range of +5 kg to +15 kg. This is taken into account by using the term (0.3 d)2 in U.
+Loads &gt; 5 000 kg, |MTE| = 20 kg and U = 10 kg The observed errors E are E= +10 kg but actually they are in the range of +5 kg to +15 kg. This is taken into account by using the term (0.3 d)2 in U.
 
-E ± U = (10 ± 10 kg) and is within the MTEs for the loads in question. So the values of the “true” E satisfy the condition  “true” E ≤ MTE. The probability P is 100 %.
+E ± U = (10 ± 10 kg) and is within the MTEs for the loads in question. So the values of the “true” E satisfy the condition | “true” E| ≤ |MTE|. The probability P is 100 %.
 
 Table 2 Summary of values of uncertainties in Figure 2 Assume that w1 exists both for increasing (E to F) and for decreasing loads (F to E), but for loads from G to H w2 exists for decreasing loads (H to G) only.
 
@@ -391,7 +389,7 @@ Table 2 Summary of values of uncertainties in Figure 2 Assume that w1 exists bot
 
 In this example the calibration of a laboratory scale (high accuracy instrument) with digital indication is dealt with. The instrument has one load cell, its Max is 12 000 g and d = 1 g.
 
-The MTE for the instrument is f = 2 g for all the loads from 0 to Max.
+The |MTE| for the instrument is f = 2 g for all the loads from 0 to Max.
 
 Verified weights 0.5 kg, 1 kg, 2 kg, 5 kg and 10 kg are used. Their OIML accuracy class is M1.
 

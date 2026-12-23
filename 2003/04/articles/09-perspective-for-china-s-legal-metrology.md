@@ -119,8 +119,6 @@ source_pdf: oiml_bulletin_oct_2003.pdf
 series_continuation: false
 ---
 
-# Perspective for China's legal metrology
-
 **Li Dai**
 
 33 seminar 2020
@@ -155,7 +153,7 @@ According to the recent provisions of China’s metrological laws and regulation
 
 ![](../figures/fig-p033-01.png)
 
-34 seminar 2020 ring the value of a quantity is verification rather than metrological calibration. Trial calibration work has been carried out in some areas of the country, but no well-defined national management system of calibration has been established yet. There have neither been specified subjects and objects of calibration management, nor norms and marketing thereof.
+seminar 2020 ring the value of a quantity is verification rather than metrological calibration. Trial calibration work has been carried out in some areas of the country, but no well-defined national management system of calibration has been established yet. There have neither been specified subjects and objects of calibration management, nor norms and marketing thereof.
 
 ### 2.3 Measurement of the quantity of commodities
 
@@ -193,7 +191,7 @@ J Environmental protection and pollution control:
 
 This is a field requiring management by law and substantially involves legal metrology. For example, physics, chemistry, or biology measurements are always applied to a variety of situations such as supervision measurement for nuclear power sta-
 
-35 seminar 2020 tation of metrology systems is one of the bases of bilateral conformity assessment. Worldwide confidence must call for a global metrology system.
+seminar 2020 tation of metrology systems is one of the bases of bilateral conformity assessment. Worldwide confidence must call for a global metrology system.
 
 ### 3.3 Challenge to administration reform
 
@@ -225,7 +223,7 @@ J Technical regulations; and J Conformity assessment.
 
 Conformity assessment is currently developing very rapidly in China; the main cause is a drive for the promotion of commercial intercourse. Conformity assessment is a process whereby a product, process, service or system is evaluated against a standard. If a government issues regulations such as the pattern evaluation of newly-produced measuring instruments, to require products or services to conform to certain technical specifications or standards, it can be regarded as a case of conformity assessment. In order to reduce repetitive assessments, lower the cost and enhance the authority, it is necessary to build up worldwide confidence through bilateral accreditation, that is, the bilateral accreditation of each other’s systems. The development of conformity assessment is a motivation for developing legal metrology because conformity assessment (particularly laboratory accreditation and product quality certification) is based on metrology, and bilateral accredi-
 
-36 seminar 2020 making the measurement. With the use of automatic measurements, especially digital ones, measurement results are always accurate and consistent. Since no professional is needed in the process, the concept of uncertainty is difficult to detect. Therefore, it is even more necessary now to develop and popularize the awareness of metrology among the public.
+seminar 2020 making the measurement. With the use of automatic measurements, especially digital ones, measurement results are always accurate and consistent. Since no professional is needed in the process, the concept of uncertainty is difficult to detect. Therefore, it is even more necessary now to develop and popularize the awareness of metrology among the public.
 
 J As more new fields of legal metrology emerge, it becomes difficult for the regular governmental legal metrology agencies to effect an all-encompassing administration in this field. Consequently, the management of legal metrology becomes the concern of many instead of just one department. This is actually the case everywhere in the world. This trend is quite disadvantageous for attaining the goal of a concerted management by the metrological departments and thus is often mentioned by the OIML as being a common problem. Presently, it seems feasible that the metrological departments, in cooperation with other departments concerned, implement the management of such new fields in legal metrology as medical care, environmental protection, resource monitoring and traffic safety.
 
@@ -255,7 +253,7 @@ Therefore, over the next twenty years, a revised national metrology system is ne
 
 J The future metrology system should be a communicative, competitive and harmonious system. China should take part in international and regional
 
-37 seminar 2020 reproducibility of reference materials, and set up national primary standards and a traceability system which has a unique standard of conformity assessment. The establishment of such a global metrology system is currently the main focus of the development of international metrology, and a challenge to be faced over the next ten years leading to improved international cooperation (including training and technical assistance). The OIML plays a role in ensuring that adequate cooperation exists between the various regions, and maintains close links with other international organizations such as the Meter Convention, IMEKO, ILAC, IAF, ISO, IEC, WTO, etc.
+seminar 2020 reproducibility of reference materials, and set up national primary standards and a traceability system which has a unique standard of conformity assessment. The establishment of such a global metrology system is currently the main focus of the development of international metrology, and a challenge to be faced over the next ten years leading to improved international cooperation (including training and technical assistance). The OIML plays a role in ensuring that adequate cooperation exists between the various regions, and maintains close links with other international organizations such as the Meter Convention, IMEKO, ILAC, IAF, ISO, IEC, WTO, etc.
 
 Although legal metrology leads to regulations being drawn up, the stipulation of metrology law and direct regulation is the responsibility of each country. The adoption of OIML International Recommendations is a moral obligation of each nation, but not a legal responsibility. And the WTO/TBT Agreement aims at reducing or eliminating technical barriers to trade - though in certain cases, technical barriers can be set up intentionally to protect lives, the environment and national security, though legal metrology is there to safeguard these fields.
 
@@ -563,7 +561,7 @@ Delegates underlined the importance of the problems discussed at the Conference 
 
 OIML Makes Award to Dr. Mencke During the 37th Meeting of the International Committee of Legal Metrology (CIML) in October 2002 in Saint-Jean-de-Luz, France, the Committee decided to make awards to three distinguished experts who had greatly contributed to the work of the OIML.
 
-The award consists of a special bronze Medal struck by the Mint of Paris, and a Certificate. The front of the medal bears the OIML globe logo and the Organization’s full title in French and in English. The back has the French text “Avec la Reconnaissance de l’OIML” (with the recognition of the OIML), and the name of the expert concerned. The Certificate includes the text “The OIML expresses its gratitude to Mr. .... for his outstanding contribution to the development of international legal metrology”, and is signed by the CIML President, Mr. Gerard Faber. The photo above shows the presentation of the Medal and the Certificate to Dr. Detlev Mencke by Prof. Manfred Kochsiek, CIML VicePresident, at the PTB in Braunschweig, Germany. Although Dr. Mencke has been retired since the end of 1999, he still continues his work for the OIML as Chairman of TC 8/SC 3 “Dynamic volume measurement of liquids other than water”. It is with deep regret that we inform readers of the OIML Bulletin of the recent passing away of Dr. Walter Mühe, who died in July 2003 at the age of 82.
+The award consists of a special bronze Medal struck by the Mint of Paris, and a Certificate. The front of the medal bears the OIML globe logo and the Organization’s full title in French and in English. The back has the French text “Avec la Reconnaissance de l’OIML” (with the recognition of the OIML), and the name of the expert concerned. The Certificate includes the text “The OIML expresses its gratitude to Mr — for his outstanding contribution to the development of international legal metrology”, and is signed by the CIML President, Mr. Gerard Faber. The photo above shows the presentation of the Medal and the Certificate to Dr. Detlev Mencke by Prof. Manfred Kochsiek, CIML VicePresident, at the PTB in Braunschweig, Germany. Although Dr. Mencke has been retired since the end of 1999, he still continues his work for the OIML as Chairman of TC 8/SC 3 “Dynamic volume measurement of liquids other than water”. It is with deep regret that we inform readers of the OIML Bulletin of the recent passing away of Dr. Walter Mühe, who died in July 2003 at the age of 82.
 
 As a young scientist at the PTB, Germany, Walter Mühe witnessed the foundation of the OIML in person and over the years, greatly influenced the Organization’s history as CIML Member for Germany by actively contribing to the elaboration of many OIML Recommendations.
 

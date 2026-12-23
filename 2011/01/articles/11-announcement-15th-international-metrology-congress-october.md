@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2011.pdf
 series_continuation: false
 ---
 
-# Announcement: 15th International Metrology Congress, October 2011
-
 Measurement and Metrology – In union there is strength! Mesurexpovision and the 15th International Metrology Congress will be held jointly on 3–6 October 2011 in Paris (Porte de Versailles) MESUREXPOVISION is the reference forum for measurement and testing professionals and is simply the place to be to find solutions for the future in France. The Congrès International de Métrologie, which is unique in Europe, is a forum for technical exchanges between all the actors in the field of measurement including experts, authorities, and industrial manufacturers and users. The aim of this Congress is to show that measurement is a tool that can be used to improve processes. And it is by way of round tables involving industrialists, all of which will have a practical slant and which will be centered around day to day issues, that the exchanges will take place. The round table discussion topics have now been set:
 
 Better measurements lead to reduced costs Medical biology and accreditation: the keys to success Who are tomorrow’s metrologists?

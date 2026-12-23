@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-# OIML Training Event (OTE): Prepackaged goods according to OIML R 79 and OIML R 87
-
 The OIML was asked to organise an in-person training event on prepackaged goods in parallel with the Second Gulf Metrology Forum - Metrology for Sustainability held the same week.
 
 There was demand from the Gulf region for training on prepackaged goods following the success of the OIML OTE held in Bad Reichenhall, Germany, in July

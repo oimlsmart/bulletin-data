@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-# ILAC ARC Meeting (Tel Aviv, Israel) Régine Gaucher
-
 ILAC MRA and ILAC ARC In order to facilitate the acceptance of tests and measurements performed by accredited laboratories, in 2002 the International Laboratory Accreditation Cooperation (ILAC) draw up a Mutual Recognition Arrangement (MRA), the aim of which is to have test and/or calibration certificates issued by an accredited laboratory accepted internationally.
 
 The ILAC Arrangement Committee (ARC) meets twice a year and is responsible for managing and maintaining this MRA. In particular, it is in charge of harmonizing the accreditation process and is responsible for the application of ISO/IEC 17011 among ILAC MRA signatories.

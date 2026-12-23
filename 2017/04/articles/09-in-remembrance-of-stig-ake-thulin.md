@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_october_2017.pdf
 series_continuation: false
 ---
 
-# In Remembrance of Stig - Åke Thulin
-
 38 Stig Åke Thulin naquit en 1927 en Suède, où il fit ses études qu’il compléta ultérieurement par un doctorat obtenu en France.
 
 Son activité professionnelle se déroula tout d’abord dans diverses sociétés industrielles ainsi qu’au Bureau International des Poids et Mesures ou il développa en particulier une méthode de mesure de l’accélération de la pesanteur (g) à l’aide d’une règle chutant dans le vide et dont la position était enregistrée toutes les microsecondes par une caméra (1958).

@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---
 
-# OIML Certificate System: Certificates registered by the BIML, 2005.05 - 2005.07
-
 E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
@@ -51,7 +49,7 @@ Hottinger Baldwin Messtechnik GmbH, Im Tiefen See 45, D-64293 Darmstadt, Germany
 
 R060/2000-CN1-2004.03 Load Cell - Types B-XA-6, B-XA-10, B-XA-15, B-XA-20, B-XA-30, B-XA-35, B-XA-50 Jinan Jinzhong Electronic Scale Co. Ltd., No. 147 Yingxiongshan Road, Jinan, Shandong, China R060/2000-CN1-2004.04 Load Cell - Types: BM-LS-10A, BM-LS-20, BM-LS-25, BM-LS-30, BM-LS-50 Jinan Jinzhong Electronic Scale Co. Ltd., No. 147 Yingxiongshan Road, Jinan, Shandong, China R060/2000-CN1-2005.01 Load Cell - Type: PA6140 (China) Yuyao Pacific Weighing Engineering Co. Ltd (China), 50 Tianjialing East Road, Yuyao, Zhejiang Province, China R060/2000-CN1-2005.02 Load Cell - Type: PA61110 (China) Yuyao Pacific Weighing Engineering Co. Ltd (China), 50 Tianjialing East Road, Yuyao, Zhejiang Province, China E Issuing Authority / Autorité de délivrance National Measurement Institute (NMI), Australia R076/1992-AU1-2005.01 Ishida Model AC-4000D Non-Automatic Weighing Instrument Ishida Co. Ltd., 44 Sanno-cho, Shogoin, Sakyo-ku, 606-8392 Kyoto-city, Japan E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R076/1992-NL1-2003.38 Rev 1 Type: IPC, IPC-WP, JC or JC-WP Ishida Co. Ltd., 44 Sanno-cho, Shogoin, Sakyo-ku, 606-8392 Kyoto-city, Japan R076/1992-NL1-2005.08 Type: DS-866 Shanghai Teraoka Electronic Co. Ltd., Tinglin Industry Developmental Zone, Jinshan District, Shanghai 201505, China R076/1992-NL1-2005.09 Type: AJ(H), AJ for Carat (CT), SJ or SJP Shinko Denshi Co. Ltd., 3-9-11 Yushima, Bunkyo-ku, 113-0034 Tokyo, Japan R076/1992-NL1-2005.10 Type: PA-series (IND205) Mettler-Toledo Inc., 1150 Dearborn Drive, 43085-6712 Ohio, Worthington, Ohio, United States R076/1992-NL1-2005.11 Type: SM-100..
 
-Shanghai Teraoka Electronic Co. Ltd., Tinglin Industry Developmental Zone, Jinshan District, Shanghai 201505, China R076/1992-NL1-2005.12 Type: RWA 8.1. E/.....
+Shanghai Teraoka Electronic Co. Ltd., Tinglin Industry Developmental Zone, Jinshan District, Shanghai 201505, China R076/1992-NL1-2005.12 Type: RWA 8.1. E/
 
 HKM-Messtechnik GmbH, Ziegelhofstrasse 228, D-79110 Freiburg, Germany R076/1992-NL1-2005.13 Type: CCLT CPS Products Inc., 1010 E 31 Street, 33013 Hialeah, Florida, United States R076/1992-NL1-2005.14 Type: IQ+355...
 

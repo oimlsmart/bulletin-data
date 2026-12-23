@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-# Meeting of OIML TC 8/SC 7, Gas metering, Paris, 20–24 March 2000
-
 Meeting of OIML TC 8/SC 7 Gas metering Paris, 20–24 March 2000 Participation: Australia, Belgium, Brazil, Canada, China, Denmark, France, Germany, Japan, Netherlands, Slovakia, United Kingdom, United States Liaison Organizations: ENGVA and IANGV Co-Secretariat: Belgium and France Two meetings were held from 20 to 24 March 2000 at Gaz de France, Levallois-Perret, near Paris. Ph. Degavre (Belgium) chaired the meeting from 20 to 23 with R. Eggermont (Belgium) as Secretary; Mr. Eggermont also chaired the meeting on the 24th. First Meeting The first two days were devoted to examining the first Committee Draft (1 CD) entitled Compressed gaseous fuel measuring systems for vehicles, which had been drawn up by the secretariat in line with the decisions taken by OIML Subcommittee TC 8/SC 7 at its meeting held from 8 to 11 February 1999 in Brussels. The secretariat had received a number of written comments from Australia, Germany, Japan and the USA; the aim of this meeting was therefore to examine these, or at least the following main points:
 
 - Indications of mass/volume/energy (the last two being for information purposes);

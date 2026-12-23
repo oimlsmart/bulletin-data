@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-# Status Report: TC 3/SC 4 Application of statistical methods for measuring instruments
-
 Status Report: TC 3/SC 4 Application of statistical methods for measuring instruments
 
 ## 1 Preliminary remarks

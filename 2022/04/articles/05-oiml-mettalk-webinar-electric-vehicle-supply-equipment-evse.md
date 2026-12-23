@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_october_2022.pdf
 series_continuation: false
 ---
 
-# OIML MetTalk webinar: Electric Vehicle Supply Equipment EVSE)
-
 **Ian Dunmill**
 
 35 Following the publication on 15 September 2022 of a new OIML Guide, G 22:2022 Electric vehicle supply equipment, it was decided to run the second in the series of OIML MetTalks webinars on this subject. Around 400 people registered for the webinar, and the event itself generated an extremely interesting and interactive discussion on many technical and regulatory aspects of the new Guide.
@@ -105,7 +103,7 @@ Electric Vehicle Supply Equipment (EVSE)
 
 ![](../figures/fig-p037-01.png)
 
-37 The metrological requirements were detailed, and the speakers explained that G 22 includes three MPE classes: A (2 %), B (1 %), C (0.5 %). The Guide also includes requirements for influence quantities, disturbances, durability, and markings, as well as many other technical details.
+The metrological requirements were detailed, and the speakers explained that G 22 includes three MPE classes: A (2 %), B (1 %), C (0.5 %). The Guide also includes requirements for influence quantities, disturbances, durability, and markings, as well as many other technical details.
 
 Part 2: Metrological control and performance tests in OIML G 22 The test programme for type approval is based on the same transactional process as is used in normal operation, and enables the use of real or phantom loads, covers AC and DC measurements, and allows for the use or a car simulator. Several details of the test procedures were explained, such as the reference conditions, determination of the intrinsic error, the relationship between the applicable MPE for different classes and the EVSE starting current, and the use of statistical verification. Standardisation and future developments The webinar then gave an overview of related developments in standardisation by other bodies such as the IEC and CENELEC. The speakers also gave some details of the German Application Rule, and mentioned the MET4EVCS research programme.
 

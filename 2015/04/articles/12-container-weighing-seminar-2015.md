@@ -189,8 +189,6 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---
 
-# Container Weighing Seminar 2015
-
 38
 
 ## 1 Introduction

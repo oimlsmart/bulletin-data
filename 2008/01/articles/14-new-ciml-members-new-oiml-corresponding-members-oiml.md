@@ -142,8 +142,6 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-# New CIML Members, New OIML Corresponding Members, OIML Meetings, Committee Drafts received by the BIML
-
 OIML Meetings
 
 ## 20 February 2008 - Pfäffikon SZ, Switzerland

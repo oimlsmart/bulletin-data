@@ -111,8 +111,6 @@ source_pdf: oiml_bulletin_april_2015.pdf
 series_continuation: false
 ---
 
-# Seventh OIML Award for Excellent Contributions from Developing Countries to Legal Metrology New Member, Committee Draft received
-
 **the BIML**
 
 39 ANNOUNCING THE Seventh OIML Award for Excellent contributions from Developing Countries to legal metrology Background Many developing countries suffer from a lack of resources for the operation of a sound legal metrology system. Although these resources cannot be provided by the OIML, the Organization supports initiatives for the development of legal metrology. To highlight the importance of metrology activities in developing countries, and to provide an incentive for their improvement, in 2009 the OIML established an Award for “Excellent contributions from developing countries to legal metrology”.
@@ -148,8 +146,6 @@ Further information For more details, please contact:
 Ian Dunmill BIML Assistant Director ian.dunmill@oiml.org Past Awards 2014 - Serbian National Metrology Institute (DMGM) 2013 - Weights and Measures Agency (Tanzania) 2012 - Loukoumanou Osséni (Benin) 2011 - José Antonio Dajes (Peru) and Juan Carlos Castillo (Bolivia) 2010 - Thai Legal Metrology Service 2009 - Mr. Osama Melhem (Jordan)
 
 ![](../figures/fig-p040-01.png)
-
-40
 
 - OIML meetings June 2015 TC 17/SC 7/p 3 Evidential breath analyzers (R 126)
 

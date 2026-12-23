@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-# New CIML Members, OIML Meetings, Committee Drafts received by the BIML
-
 OIML Meetings 8–11 April 2008 - Douai, France (Ecole des Mines) Training Seminar (first session) for OIML TC/SC Secretariats 27–30 May 2008 - BIPM, Sèvres, France TC 3/SC 5 Conformity assessment The OIML is pleased to welcome the following new CIML Members Switzerland:
 
 Dr. Philippe Richard France:

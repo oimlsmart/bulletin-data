@@ -77,8 +77,6 @@ source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-# OIML meetings, new Members, Committee Drafts received by the BIML
-
 34 An international seminar on the OIML Certification System (OIML-CS), jointly organized by AQSIQ and the OIML, was held on 15 June 2017 in Shanghai, P.R. China. It was attended by over 400 participants, with attendees coming from more than 20 economies.
 
 The seminar was organized as an OIML Pilot Training Center under the theme of “Promoting Global Harmonization for Measuring Instruments”, and was primarily aimed at providing information on the OIMLCS to interested stakeholders including potential OIML Issuing Authorities, Utilizers, Associates and manufacturers. More than half of the participants at the seminar were representatives from manufacturers of measuring instruments. In addition, high level representatives from AQSIQ, including Pu Changcheng and Wu Qinghai, and the Shanghai People’s Government were in attendance.
@@ -113,9 +111,9 @@ Wu Qinghai Roman Schwartz Paul Dixon Luis Mussio Details Speaker Registration - 
 
 Roman Schwartz (prMC Chair) Wu Qinghai (AQSIQ, P.R. China) Session 1: Introduction to the OIML x Role of the OIML x OIML Recommendations and their role in OIML Certificate Systems x IAF and it's cooperation with the OIML Roman Schwartz (prMC Chair) Luis Mussio (BIML) Xiao Jianhua (IAF President) Session 2: Introduction and general information on the OIML-CS x General information about the new OIML-CS x Introduction to the new OIML-CS x Expected benefits of the new OIML-CS Roman Schwartz (prMC Chair) Paul Dixon (BIML) Peter Ulbig (PTB, Germany) Session 3: Stakeholder perspectives and experience sharing x Industry x Issuing Authorities and Utilizers x Implementation of the OIML-CS in China Roland Nater (CECIP) Cock Oosterman (NMi, NL) Darrell Flocken (NCWM, US) Bill Loizidies (NMI Australia) Fang Xiang (NIM, P. R. China) Session 4: Preparing for the new OIML-CS x What needs to be done to implement the OIML-CS?
 
- Timeline for implementation  Activities of the prMC  Information on the OIML-CS website x What do people have to do to participate?
+• Timeline for implementation • Activities of the prMC • Information on the OIML-CS website x What do people have to do to participate?
 
- Steps to take to become an Issuing Authority, Utilizer or Associate (case studies) Paul Dixon (BIML) Roman Schwartz (prMC Chair) Paul Dixon (BIML) Harry Stolz (PTB, Germany) Stefan Kral (SLM, Slovakia) Session 5: What will happen after implementation?
+• Steps to take to become an Issuing Authority, Utilizer or Associate (case studies) Paul Dixon (BIML) Roman Schwartz (prMC Chair) Paul Dixon (BIML) Harry Stolz (PTB, Germany) Stefan Kral (SLM, Slovakia) Session 5: What will happen after implementation?
 
 x Validity of old certificates x Next MC meeting x How to become a member of the MC x How to become a legal metrology expert and/or a lead assessor for ISO/IEC 17025 and ISO/IEC 17065 x Test Laboratories Forum Luis Mussio (BIML) Roman Schwartz (prMC Chair) Paul Dixon (BIML) Peter Ulbig (PTB, Germany) Harry Stolz (PTB, Germany) Session 6: Panel Discussion Close Seminar on the OIML-CS Promoting Global Harmonization for Measuring Instruments Agenda
 

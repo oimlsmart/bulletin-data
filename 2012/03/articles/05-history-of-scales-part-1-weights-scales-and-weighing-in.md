@@ -142,8 +142,6 @@ source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: true
 ---
 
-# History of scales - Part 1: Weights, scales and weighing in the course of time and Part 2: Weights, scales and weighing through the ages
-
 **Wolfgang Euler and Heinz Weisser**
 
 18 This series of short articles under the theme “History of scales” is intended to offer readers – and especially young people who might still be in training and who will undertake responsi bilities in the future – a chance to broaden their knowledge of the scales which are used in enterprise and in trade transactions.

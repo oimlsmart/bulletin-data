@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-# OIML Certificate System: Certificates registered by the BIML, 2007.08 - 2007.10
-
 This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.

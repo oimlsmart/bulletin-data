@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-# Validation of the METAS reference speed meter using a GPS-based speed sensor
-
 **Daniel Sprecher, Eric Chatagny**
 
 ## Abstract
@@ -80,7 +78,7 @@ TRAFFIC Validation of the METAS reference speed meter using a GPS-based speed se
 
 ![](../figures/fig-p013-01.png)
 
-13 The GPS-based speed sensor has a specified speed accuracy of 0.1 km/h (when averaged over sufficient samples to reduce the digitization error below this level) and a specified latency of 8.5 ms ± 1 ms. As for any GPSbased measurement, the performance is dependent on the GPS signal quality. The location of the METAS reference speed meter is suited for GPS-based measurements, as no large object blocks the direct path to the sky. The signals from at least seven GPS satellites were received during the measurements.
+The GPS-based speed sensor has a specified speed accuracy of 0.1 km/h (when averaged over sufficient samples to reduce the digitization error below this level) and a specified latency of 8.5 ms ± 1 ms. As for any GPSbased measurement, the performance is dependent on the GPS signal quality. The location of the METAS reference speed meter is suited for GPS-based measurements, as no large object blocks the direct path to the sky. The signals from at least seven GPS satellites were received during the measurements.
 
 An average speed calibration procedure of the GPSbased speed sensor was applied during each of the eight measurement runs. The details of the calibration procedure will be described in detail in [4], currently in preparation. In short, a reference section of length 528.674 m ± 0.042 m (k = 2) was set up. The start and end points of the reference sections were chosen such that the piezo sensors are located approximately in the centre of the reference section. During each measurement run the time of travel from the start to the end point of the reference section was measured using the camera and the data acquisition unit of the measuring vehicle (see Fig. 2). The reference average speed between the start and end point of the reference section is calculated by dividing the known length of the reference section by the measured time of travel. The calibration consists of comparing the average speed measured by the GPS-based speed sensor to this reference average speed. The calibration resulted in an expanded measurement uncertainty of the GPS-based speed sensor of 0.036 km/h (k = 2).
 
@@ -94,7 +92,7 @@ Fig. 2 Schematic diagram of the measuring vehicle used for validation (not to sc
 
 ![](../figures/fig-p014-01.png)
 
-14 The result of the validation is summarized in Fig. 4. The mean of the relative deviations (vGPS − vref ) / vref is 0.008 % ± 0.030 % (k = 2) and the standard deviation is 0.018 %.
+The result of the validation is summarized in Fig. 4. The mean of the relative deviations (vGPS − vref ) / vref is 0.008 % ± 0.030 % (k = 2) and the standard deviation is 0.018 %.
 
 ## 4 Conclusions and discussion
 
@@ -117,8 +115,6 @@ Fig. 3 Graphical representation of the speed during the seventh run measured by 
 ![](../figures/fig-p015-01.png)
 
 ![](../figures/fig-p015-02.png)
-
-15
 
 ## References
 

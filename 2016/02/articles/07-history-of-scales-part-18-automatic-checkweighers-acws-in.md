@@ -57,8 +57,6 @@ source_pdf: oiml_bulletin_april_2016.pdf
 series_continuation: true
 ---
 
-# History of scales: Part 18: Automatic checkweighers (ACWs) in accordance with OIML R 51
-
 **Wolfgang Euler and Bernd Zinke**
 
 Background Readers will recall that Part 17 of this series (published in the January 2016 OIML Bulletin) described in detail how an ACW is used to feed the item to be measured (such as packages or parts) to the load measuring device for weight control without the interaction of an operator, and to determine the deviation of the mass (m) (the package or part) from the target weight. For most applications, a downstream sorting device controlled by the ACW then rejects packages/ parts which exceed the set minus and/or plus limits or sorts the parts into classes.

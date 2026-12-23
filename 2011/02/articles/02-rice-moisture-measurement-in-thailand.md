@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_apr_2011.pdf
 series_continuation: false
 ---
 
-# Rice moisture measurement in Thailand
-
 **Surachai Sungzikaw and Warachai Triarun**
 
 ## 1 Introduction

@@ -18,8 +18,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: false
 ---
 
-# Portable test equipment for residential utility meters.
-
 ## 1 General
 
 Electricity meters are used to measure the amount of electrical energy consumed by an electrical power system where electricity is transmitted and distributed from power stations to demand areas. The accuracy of electricity meters is crucial for the electrical power system which must generate just enough power to match supply with demand.

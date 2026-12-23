@@ -210,8 +210,6 @@ source_pdf: oiml-bulletin-october-2014.pdf
 series_continuation: false
 ---
 
-# Technology for totalizing weighing instruments used for receiving and shipping loose bulk products
-
 **Wolfgang Euler and Werner Braun**
 
 In Part 11, we explained what bulk products are. Since cereals and rice have been the most important staple for thousands of years, we will deal in more detail with these bulk products – as well as with their treatment and processing. This field is covered by OIML R 107 Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers).

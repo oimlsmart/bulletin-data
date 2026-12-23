@@ -52,7 +52,7 @@ C. — LOIS ET REGLEMENTS SUR LA METROLOGIE.
 
 4. Précision légale des mesures faites par un appareil contrôlé. ESPAGNE.
 
-5. Apposition des marques de vérification sur les mesures et les instruments de mesurage . . . . .
+5. Apposition des marques de vérification sur les mesures et les instruments de mesurage
 
 6. Contrôle par échantillonnage ... ESPAGNE + ROYA UME UNI.
 
@@ -106,7 +106,7 @@ TCHÉCOSLOVAQUIE. AUTRICHE.
 
 Fg. --- MESURES DES VOLUMES GAZEUX.
 
-1. Compteurs de gaz à parois déformables. . . . . 
+1. Compteurs de gaz à parois déformables
 
 PAYS-BAS.
 
@@ -126,7 +126,7 @@ RÉP. FÉD. d'ALLEMAGNE.
 
 + FRANCE.
 
-9. Peseuses empaqueteuses ou ensacheuses . . . . .
+9. Peseuses empaqueteuses ou ensacheuses
 
 ## Gv. — MESURES DES MASSES VOLUMIQUES.
 
@@ -194,7 +194,7 @@ X. — MESURES DES POLLUTIONS ET DES MELANGES.
 
 Y. — MESURES DES CARACTERISTIQUES DES CORPS.
 
-1. Détermination du degré d'humidité des grains . . . . .
+1. Détermination du degré d'humidité des grains
 
 ## Z. — REGLEMENTATION DES PRODUITS CONDITIONNES.
 

@@ -55,8 +55,6 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-# Proposal for improving Metrological Control in health - Rafael F. Farias
-
 ## 1 Introduction
 
 The main activity of the OIML is the development of Recommendations and Documents used in legal metrology. In this context, the OIML is the main standard-developing organization that contributes to the global harmonization of conformity assessment procedures [1].
@@ -83,8 +81,6 @@ The graph shows that the failure rate over the past three years is approximately
 
 HEALTH Proposal for improving metrological control in health RAFAEL F. FARIAS, CÉLIO H. M. FRAGA, ANA G. S. SANTOS Legal Metrology Directorate, National Institute of Metrology, Quality and Technology (INMETRO), Brazil 27
 
-28
-
 ### 3.1 How to control
 
 First, it should be taken into account that Health 4.0 aims to decentralize healthcare, enabling the patient to be monitored and assisted wherever they may be. This means that there will be more measuring instruments in use and distributed, which makes the verification task more time-consuming and costly. To get around this, metrological control must have tools that allow for a more intelligent planning of the execution of activities. In Brazil, the digitalization of metrological control began in 2011 through the Integrated Management System (IMS). This technical and administrative control tool gathers all the relevant information on services provided and instruments under metrological control. The platform is accessed by metrological agents from the states and by administrators. Although it was designed to standardize the processes of the Brazilian Another example concerns verification. Figure 2 shows the failure rate of the four most commercialized sphygmomanometer brands in Brazil. If the verifications were not carried out, these faulty instruments (1 in 14 instruments sold) would have a great impact on society, as many are used by numerous patients in clinics and hospitals.
@@ -99,7 +95,7 @@ Figure 1 - Type approval in sphygmomanometers carried out by INMETRO Figure 2 - 
 
 ![](../figures/fig-p029-01.png)
 
-29 The growing demand for initial verification and the reduction in human resources meant that INMETRO had to find alternatives to ensure that all sphygmomanometers were tested before entering the market. Companies were then authorized to declare conformity of their instruments in replacement of the initial verifications. Data from 2016 to 2020 show the quantity of declarations issued by authorized companies (Figure 4).
+The growing demand for initial verification and the reduction in human resources meant that INMETRO had to find alternatives to ensure that all sphygmomanometers were tested before entering the market. Companies were then authorized to declare conformity of their instruments in replacement of the initial verifications. Data from 2016 to 2020 show the quantity of declarations issued by authorized companies (Figure 4).
 
 The number of declarations in 2020 reflects INMETRO’s action in provisionally authorizing companies (data in yellow) since RBMLQ-I had to stop a number of activities due to the COVID-19 pandemic. As a result, the year 2020 had a reduction of only 2−3 % in tests of the total verifications and declarations of conformity compared to the previous year, showing a solid system against external fluctuations.
 
@@ -127,7 +123,7 @@ In addition, the protocols applied in Primary Health Care (PHC) were revised to 
 
 ![](../figures/fig-p031-01.png)
 
-31 up to 0.8 ºC can occur if wrongly applied to the arm or leg [14].
+up to 0.8 ºC can occur if wrongly applied to the arm or leg [14].
 
 Despite their practicality in use, the dissemination of guidelines for the correct operation of these instruments has been necessary, due to the dissemination of erroneous information on social media and the fact that many models are marketed without an instruction manual or with a manual containing non-conformities in relation to clinical validation, laboratory accuracy, and environmental conditions [15]. In addition, a project prepared by INMETRO in partnership with the Oswaldo Cruz Foundation (Fiocruz) intends to establish a correlation between the results of clinical investigation and laboratory calibration in order to obtain standards that make the validation of CIRTs more repeatable and faster.
 
@@ -143,7 +139,7 @@ Clinical infrared thermometers (CIRT) capture the energy radiated by an individu
 
 ![](../figures/fig-p032-01.png)
 
-32 However, these instruments have presented problems related to natural wear or misuse of the cable and sensor, in addition to a deterioration in their accuracy in the face of motion artifacts [16,26]. In addition, the various test devices and simulators available on the market for measuring oximeters do not assess the complex interactions that occur between the oximeter sensor optics and the skin surface and, therefore, can only be used to verify the functionality of the monitors and electrical integrity of sensors.
+However, these instruments have presented problems related to natural wear or misuse of the cable and sensor, in addition to a deterioration in their accuracy in the face of motion artifacts [16,26]. In addition, the various test devices and simulators available on the market for measuring oximeters do not assess the complex interactions that occur between the oximeter sensor optics and the skin surface and, therefore, can only be used to verify the functionality of the monitors and electrical integrity of sensors.
 
 Accuracy can be assessed by comparison with invasive measurement, in humans, or by comparison with another oximeter that has metrological traceability [27]. In addition to these four types of instruments, heart rate is a physiological parameter that is usually measured in conjunction with oximeters and blood pressure monitors. In the case of oximeters, calibrations can be performed with electrical signal generators applied directly to instrument inputs that use cables to connect the sensors [26]. Thus, the set formed by monitor, cable, sensor, and patient are not evaluated. With regard to wearables, studies indicate that there is no good accuracy of heart rate measurement [28].
 
@@ -169,45 +165,17 @@ The pulse oximeter is a small, lightweight monitor that has two light emitters, 
 
 33 2021-who-launches-list-of-priority-medicaldevices-for-management-of-cardiovasculardiseases-and-diabetes. Accessed August 2021.
 
-[13] BRASIL, MINISTÉRIO DA SAÚDE. Protocolo de manejo clínico do Coronavírus (COVID-19) na Atenção Primária à Saúde, versão 7. Brasília-DF.
-
-Published online April 2020.
-
-[14] INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA, Guia de boas práticas para uso de termômetros de infravermelho para realizar medições de temperatura humana. Published online May 2020.
-
 Available in:
 
 https://www4.inmetro.gov.br/sites/default/files/med ia/file/Guia%20Inmetro_termometro.pdf. Accessed August 2021.
-
-[15] IEC 80601-2-56: Medical electrical equipment - Part 2-56: Particular requirements for basic safety and essential performance of clinical thermometers for body temperature measurement, 2017.
-
-[16] REVISTA BRASILEIRA DE FÍSICA MÉDICA.
 
 SOUZA R. P; JANKE B; CARDOSO G. C;
 
 Decomposição de pulsos fotopletismográficos para redução da incerteza do Tempo de Trânsito, 2020.
 
-[17] ISO/DIS 81060-3.2 - Non-invasive sphygmomanometers - Part 3: Clinical investigation of continuous automated measurement type. Available in:
-
-https://www.iso.org/standard/71161.html. Accessed August 2021.
-
-[18] LIGA INTERDISCIPLINAR DE DIABETES.
-
 Available in: https://www.ufrgs.br/lidiadiabetes/2020/10/27/automonitoramento-daglicemia-com-glicosimetro/. Accessed August 2021.
 
-[19] SOCIEDADE BRASILEIRA DE DIABETES.
-
-Diretrizes Sociedade Brasileira de Diabetes 2019-
-
 2020. Available in: http://www.saude.ba.gov.br/wpcontent/uploads/2020/02/Diretrizes-SociedadeBrasileira-de-Diabetes-2019-2020.pdf. Accessed August 2021.
-
-[20] MEDICINA MITOS E VERDADES. Available in:
-
-https://www.medicinamitoseverdades.com.br/blog/ erros-e-acertos-ao-usar-o-medidor-de-glicose.
-
-Accessed August 2021.
-
-[21] HINZMANN, R; MILITZ, D; ZIMA, T; SPACEK, M;
 
 STORM, H; CHAPANDUKA, Z; HAUSS, O; Realworld data from Europe and Africa suggest that accuracy of systems for self-monitoring of blood glucose is frequently impaired by low hematocrit.
 
@@ -215,78 +183,68 @@ Published online: May 11, 2021.
 
 doi:https://doi.org/10.1016/j.diabres.2021.108860.
 
-[22] AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA. Instrução Normativa Nº 24, de 18 de
-
 ## 5 References
 
 [1] WORLD TRADE ORGANIZATION. Agreement on Technical Barriers to Trade. 1994
 
 [2] INTERNATIONAL ORGANIZATION OF LEGAL METROLOGY. B 6-1. Directives for OIML technical work - Part 1: Structures and procedures for the development of OIML Publication. 2019.
 
-[3] EUROPEAN COMMISSION. Digital Transformation Monitor - Germany: Industrie 4.0.
-
-2017.
+[3] EUROPEAN COMMISSION. Digital Transformation Monitor - Germany: Industrie 4.0. 2017.
 
 [4] MONTEIRO, A. C. B; FRANÇA, R. P; ESTRELA, V.
 
-V; IANO Y. Health 4.0: Applications, Management, Technologies and Review. Medical Technologies Journal, vol.2, edition 4, p. 262-276, 2018.
-
-[5] WORLD ECONOMIC FORUM. Health and Healthcare in the Fourth Industrial Revolution:
-
-Global Future Council on the Future of Health and Healthcare 2016-2018. Suíça, 2019.
+[5] WORLD ECONOMIC FORUM. Health and Healthcare in the Fourth Industrial Revolution: Global Future Council on the Future of Health and Healthcare 2016-2018. Suíça, 2019.
 
 [6] TORTORELLA, G. L; SAURIN, T. A; FOLGIATTO, F. S; ROSA, V. M, TONETTO, L. M; MAGRABI, F.
 
-Impacts of Healthcare 4.0 digital technologies on the resilience of hospitals. Technological Forecasting and Social Change Journal, Volume 166, 2021.
+[7] Available in: https://www.forbes.com/sites/forbestechcouncil/202 1/01/15/welcome-to-the-human-dataeconomy/?sh=388343df76eb. Accessed August 2021.
 
-[7] Available in:
+[8] Available in: https://www.cnbc.com/2020/11/20/samsungwearable-device-sales-are-up-more-than30percent-this-year.html.. Accessed August 2021.
 
-https://www.forbes.com/sites/forbestechcouncil/202 1/01/15/welcome-to-the-human-dataeconomy/?sh=388343df76eb. Accessed August 2021.
-
-[8] Available in:
-
-https://www.cnbc.com/2020/11/20/samsungwearable-device-sales-are-up-more-than30percent-this-year.html.. Accessed August 2021.
-
-[9] Available in:
-
-https://valoragregado.com/2021/07/29/mercado-dewearables-cresce-no-1o-trimestre-mas-idc-brasilalerta-para-o-avanco-do-grey-market/. Accessed August 2021.
+[9] Available in: https://valoragregado.com/2021/07/29/mercado-dewearables-cresce-no-1o-trimestre-mas-idc-brasilalerta-para-o-avanco-do-grey-market/. Accessed August 2021.
 
 [10] SORATTO, A.; RODRIGUES, B. A. F.; NUNES, L.
 
-L.; Information technology in legal metrology activities in Brazil. Information Management.
+[11] WORLD HEALTH ORGANIZATION. Available in: https://www.who.int/news/item/30-06-2021-wholaunches-list-of-priority-medical-devices-formanagement-of-cardiovascular-diseases-anddiabetes. Accessed August 2021.
 
-2018.
+[12] WORLD HEALTH ORGANIZATION. List of priority medical devices for management of cardiovascular diseases and diabetes, 2021. Available in: https://www.who.int/news/item/30-06-
 
-[11] WORLD HEALTH ORGANIZATION. Available in:
+[13] BRASIL, MINISTÉRIO DA SAÚDE. Protocolo de manejo clínico do Coronavírus (COVID-19) na Atenção Primária à Saúde, versão 7. Brasília-DF. Published online April 2020.
 
-https://www.who.int/news/item/30-06-2021-wholaunches-list-of-priority-medical-devices-formanagement-of-cardiovascular-diseases-anddiabetes. Accessed August 2021.
+[14] INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA, Guia de boas práticas para uso de termômetros de infravermelho para realizar medições de temperatura humana. Published online May 2020.
 
-[12] WORLD HEALTH ORGANIZATION. List of priority medical devices for management of cardiovascular diseases and diabetes, 2021.
+[15] IEC 80601-2-56: Medical electrical equipment - Part 2-56: Particular requirements for basic safety and essential performance of clinical thermometers for body temperature measurement, 2017.
 
-Available in: https://www.who.int/news/item/30-06-
+[16] REVISTA BRASILEIRA DE FÍSICA MÉDICA.
 
-34
+[17] ISO/DIS 81060-3.2 - Non-invasive sphygmomanometers - Part 3: Clinical investigation of continuous automated measurement type. Available in: https://www.iso.org/standard/71161.html. Accessed August 2021.
+
+[18] LIGA INTERDISCIPLINAR DE DIABETES.
+
+[19] SOCIEDADE BRASILEIRA DE DIABETES. Diretrizes Sociedade Brasileira de Diabetes 2019-
+
+[20] MEDICINA MITOS E VERDADES. Available in: https://www.medicinamitoseverdades.com.br/blog/erros-e-acertos-ao-usar-o-medidor-de-glicose. Accessed August 2021.
+
+[21] HINZMANN, R; MILITZ, D; ZIMA, T; SPACEK, M;
+
+[22] AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA. Instrução Normativa Nº 24, de 18 de
+
+[23] AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA. Resolução-RE Nº 3161, de 16 de novembro de 2018. Available in: https://www.in.gov.br/web/guest/materia/-/asset_publisher/Kujrw0TZC2Mb/content/id/50727 633/do1a-2018-11-19-resolucao-re-n-3-161-de-16- de-novembro-de-2018-50727413. Accessed August 2021.
+
+[24] DIMAVE EQUIPAMENTOS MÉDICOS. Available in: https://blog.dimave.com.br/oximetro-de-pulsospo2/. Accessed August 2021. The Authors Rafael Feldmann Farias INMETRO Researcher rffarias@inmetro.gov.br Célio Henrique de Mattos Fraga INMETRO Researcher chfraga@inmetro.gov.br Ana Gleice da Silva dos Santos INMETRO Researcher agsantos@inmetro.gov.br
 
 [25] JORNAL BRASILEIRO DE PNEUMOLOGIA.
-
-MELO, S. M.; MACEDO, M. F. O; PEREIRA, J. S.
-
-S; Concordância entre quatro oxímetros de pulso portáteis sem fio e avaliação da saturação periférica de oxigênio em consultório, 2021.
-
-doi.org/10.36416/1806-3756/e20200251.
 
 [26] BRASIL, MINISTÉRIO DA SAÚDE. Equipamentos Médico-Hospitalares e o Gerenciamento da Manutenção - Capacitação a distância. BrasíliaDF, 2002.
 
 [27] INTERNATIONAL ORGANIZATION FOR STANDARDIZATION. ISO 80601-2-61: Particular requirements for basic safety and essential performance of pulse oximeter equipment, 2017.
 
-[28] Available in:
+[28] Available in: https://www.tecmundo.com.br/ciencia/110672-estudo-diz-pulseiras-erram-feio-rude-lerfrequencia-cardiaca.htm. Accessed August 2021. junho de 2018. Available in: https://www.in.gov.br/materia/-/asset_publisher/Kujrw0TZC2Mb/content/id/26572 365/do1-2018-06-20-instrucao-normativa-n-24-de18-de-junho-de-2018-26572282. Accessed August 2021.
 
-https://www.tecmundo.com.br/ciencia/110672- estudo-diz-pulseiras-erram-feio-rude-lerfrequencia-cardiaca.htm. Accessed August 2021. junho de 2018. Available in:
-
-https://www.in.gov.br/materia/- /asset_publisher/Kujrw0TZC2Mb/content/id/26572 365/do1-2018-06-20-instrucao-normativa-n-24-de18-de-junho-de-2018-26572282. Accessed August 2021.
-
-[23] AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA. Resolução-RE Nº 3161, de 16 de novembro de 2018. Available in:
-
-https://www.in.gov.br/web/guest/materia/- /asset_publisher/Kujrw0TZC2Mb/content/id/50727 633/do1a-2018-11-19-resolucao-re-n-3-161-de-16- de-novembro-de-2018-50727413. Accessed August 2021.
-
-[24] DIMAVE EQUIPAMENTOS MÉDICOS. Available in: https://blog.dimave.com.br/oximetro-de-pulsospo2/. Accessed August 2021. The Authors Rafael Feldmann Farias INMETRO Researcher rffarias@inmetro.gov.br Célio Henrique de Mattos Fraga INMETRO Researcher chfraga@inmetro.gov.br Ana Gleice da Silva dos Santos INMETRO Researcher agsantos@inmetro.gov.br
+V; IANO Y. Health 4.0: Applications, Management, Technologies and Review. Medical Technologies Journal, vol.2, edition 4, p. 262-276, 2018.
+Impacts of Healthcare 4.0 digital technologies on the resilience of hospitals. Technological Forecasting and Social Change Journal, Volume 166, 2021.
+L.; Information technology in legal metrology activities in Brazil. Information Management.
+2018.
+MELO, S. M.; MACEDO, M. F. O; PEREIRA, J. S.
+S; Concordância entre quatro oxímetros de pulso portáteis sem fio e avaliação da saturação periférica de oxigênio em consultório, 2021.
+doi.org/10.36416/1806-3756/e20200251.

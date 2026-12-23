@@ -38,11 +38,7 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-# Second SAARC Workshop on Best Practice in Metrology Law Development
-
 **Manfred Kochsiek**
-
-24
 
 ## 1 Introduction
 
@@ -123,8 +119,6 @@ Manfred Kochsiek:
 Presentation and discussion of results of the second benchmarking exercise on metrology laws of SAARC countries;
 
 Presentation of the new OIML Certification System (OIML-CS, 2018) followed by a discussion on the practical relevance of the System for integration of SAARC countries;
-
-26
 
 ## 6 Conclusion and outlook
 

@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-# Editorial
-
 **BIML**
 
 The end of the Nineties will be marked by the rekindling of OIML activities in the field of development thanks to the efforts of Manfred Kochsiek (who chaired the Development Council in 1997 and 1998) and Mrs. Ghaïet-ElMouna Annabi (who was elected Chairperson in October 1998). The role of the OIML is not to provide the financial and human resources that are required to solve developing countries’ legal metrology problems; it is rather to act as a permanent catalyst by providing expertise and a network of contacts. The OIML also identifies these countries’ needs, suggests the best way forward and highlights the means required to satisfy these needs, both to agencies specialized in granting development aid and to industrialized countries wishing to contribute to such aid.

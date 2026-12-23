@@ -219,7 +219,8 @@ articles:
   slug: oiml-tc-9-sc-2-p-10-meeting-revision-of-oiml-r-51-2006
   title: 'OIML TC 9/SC 2/p 10 meeting: Revision of OIML R 51:2006 Automatic catchweighing
     instruments'
-  authors: []
+  authors:
+  - Morayo Awosola
   lang: en
   section: update
   kind: news

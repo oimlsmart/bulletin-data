@@ -141,8 +141,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-# New Corresponding Members, Calendar of OIML meetings,
-
 48
 
 - OIML Meetings TC 17/SC 7 (Breath testers)

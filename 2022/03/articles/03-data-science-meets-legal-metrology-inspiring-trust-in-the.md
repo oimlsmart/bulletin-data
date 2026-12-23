@@ -21,8 +21,6 @@ source_pdf: oiml_bulletin_july_2022.pdf
 series_continuation: false
 ---
 
-# Data science meets legal metrology: inspiring trust in the processing and dissemination of measurement data
-
 **Federica Gugole**
 
 ## Abstract
@@ -41,7 +39,7 @@ Data science plays a key role in Industry 4.0. Since the advent of computers in 
 
 Federica Gugole (fgugole@vsl.nl)
 
-18 advantages and shortcomings of the different data science techniques when applied to the problem at hand. This will ultimately lead to the development of guidelines and regulations covering the new challenges brought about by the energy transition. The fact that the OIML recently established a Digitalisation Task Group
+advantages and shortcomings of the different data science techniques when applied to the problem at hand. This will ultimately lead to the development of guidelines and regulations covering the new challenges brought about by the energy transition. The fact that the OIML recently established a Digitalisation Task Group
 
 [7] is a sign that the OIML, also, is aware of the impact that Industry 4.0 may have on legal metrology.
 
@@ -57,7 +55,7 @@ With the rapid increase of renewable sources of electricity such as solar panels
 
 However, it is foreseeable that additional problems in the grid will arise in the near future, that more measurements will be needed, and that more regulatory recommendations will be necessary. This may involve both the smart meters performing the measurements, and the post-processing of their data used, for instance, to determine the stability of the electricity distribution network [6]. Therefore, it is necessary to establish groups of experts with domain knowledge both in metrology and in data science who can research the
 
-19 measurement uncertainty is described in the Guide to the expression of uncertainty in measurement suite of documents (OIML G 1-1xx GUM) [1][18][19][20]. The use of statistical methods is most prominently visible in type A evaluations of measurement uncertainty, and OIML G 1-100 [1] describes the calculation of the mean, variance (standard deviation), and covariance from series of observations.
+measurement uncertainty is described in the Guide to the expression of uncertainty in measurement suite of documents (OIML G 1-1xx GUM) [1][18][19][20]. The use of statistical methods is most prominently visible in type A evaluations of measurement uncertainty, and OIML G 1-100 [1] describes the calculation of the mean, variance (standard deviation), and covariance from series of observations.
 
 In principle, the GUM allows for a much wider application of statistical methods in the evaluation of measurement uncertainty. The first reflection that a much wider family of models can be contemplated to describe measurement data is in OIML G-1-GUM 6 [20], which describes the development and use of measurement models [21]. The models described intend to give an impression of the possibilities, rather than very specific guidance on what to use. The use of frequentist and Bayesian statistical methods in metrology for evaluating the uncertainty of input quantities is well covered in the literature [22][23][24] [25][26]. Bayesian methods, for instance, are particularly helpful in cases where there is substantive prior knowledge (i.e. knowledge about parameters before the measurement) to be combined with measurement data.
 
@@ -73,53 +71,11 @@ The OIML has published a number of Recommendations related to measuring pollutan
 
 Data science and measurement uncertainty The evaluation of measurement uncertainty is an essential part of legal metrology work. Measurement results are often used to assess compliance with regulatory limits, and the decision rules applied often take the measured value and the associated expanded uncertainty as inputs [17]. The evaluation of
 
-20
-
-[9] OIML R 140:2007, Measuring systems for gaseous fuels.
-
-[10] ISO 15112:2018, Natural gas — Energy determination.
-
-[11] OIML R 137:2012, Gas meters.
-
-[12] OIML R 143:2009, Instruments for the continuous measurement of SO2 in stationary source emissions.
-
-[13] OIML R 144:2013, Instruments for the continuous measurement of CO and NOx in stationary source emissions.
-
-[14] OIML R 82:2006, Gas chromatographic systems for measuring the pollution from pesticides and other toxic substances.
-
-[15] OIML R 83:2006, Gas chromatograph/mass spectrometer systems for the analysis of organic pollutants in water.
-
-[16] CEN/TS 17660-1:2021, Air quality - Performance evaluation of air quality sensor systems - Part 1:
-
 Gaseous pollutants in ambient air.
-
-[17] OIML G 1-106-en (2012), Evaluation of measurement data - The role of measurement uncertainty in conformity assessment.
-
-[18] OIML G 1-101-en (2008), Evaluation of measurement data - Supplement 1 to the “Guide to the expression of uncertainty in measurement” - Propagation of distributions using a Monte Carlo method.
-
-[19] OIML G 1-102-en (2011), Evaluation of measurement data - Supplement 2 to the “Guide to the expression of uncertainty in measurement” - Extension to any number of output quantities.
-
-[20] OIML G 1-GUM 6-en (2020), Guide to the expression of uncertainty in measurement — Part 6:
 
 Developing and using measurement models.
 
-[21] Van der Veen A.M.H., Cox M.G. and Possolo A.
-
 (submitted), GUM guidance on developing and using measurement models, Accreditation and Quality Assurance.
-
-[22] Possolo A. (2014), Statistical models and computation to evaluate measurement uncertainty, Metrologia 51, pp. S228–S236.
-
-[23] Possolo A. and Elster C. (2014), Evaluating the uncertainty of input quantities in measurement models, Metrologia 51, pp. 339–353.
-
-[24] Klauenberg K., Wübbeler G., Mickan B., Harris P. and Elster C. (2015), A tutorial on Bayesian normal linear regression, Metrologia 52, pp. 878–892.
-
-[25] Van der Veen A.M.H. (2018), Bayesian methods for type A evaluation of standard uncertainty, Metrologia 55, pp. 670-684.
-
-[26] Klauenberg K., Martens S., Bosnjakovic A., Cox M.G., van der Veen A.M.H. and Elster C. (2022), The GUM perspective on straight-line errors-invariables regression, Measurement 187, pp. 110340.
-
-[27] EMPIR 17IN12 Met4FOF (2018 – 2021), Metrology for the Factory of the Future.
-
-proved to become more and more pronounced.
 
 Consequently, VSL established a new group dedicated to the research, development and application of data science techniques, as well as to creating best practices for the processing and dissemination of measurement data. Considering the legal and societal consequences that measurement data have in areas such as electricity grids, supply chains and air pollution monitoring, improved or supplementary regulations profiting from the application of these more advanced techniques are needed.
 
@@ -144,3 +100,41 @@ The authors acknowledge the support of the project 21GRD05 Met4H2, which has bee
 [7] BIML Report on the inaugural meeting of the OIML Digitalisation Task Group (OIML DTG),
 
 [8] ISO 6976:2016, Natural gas — Calculation of calorific values, density, relative density and Wobbe indices from composition.
+
+[9] OIML R 140:2007, Measuring systems for gaseous fuels.
+
+[10] ISO 15112:2018, Natural gas — Energy determination.
+
+[11] OIML R 137:2012, Gas meters.
+
+[12] OIML R 143:2009, Instruments for the continuous measurement of SO2 in stationary source emissions.
+
+[13] OIML R 144:2013, Instruments for the continuous measurement of CO and NOx in stationary source emissions.
+
+[14] OIML R 82:2006, Gas chromatographic systems for measuring the pollution from pesticides and other toxic substances.
+
+[15] OIML R 83:2006, Gas chromatograph/mass spectrometer systems for the analysis of organic pollutants in water.
+
+[16] CEN/TS 17660-1:2021, Air quality - Performance evaluation of air quality sensor systems - Part 1:
+
+[17] OIML G 1-106-en (2012), Evaluation of measurement data - The role of measurement uncertainty in conformity assessment.
+
+[18] OIML G 1-101-en (2008), Evaluation of measurement data - Supplement 1 to the “Guide to the expression of uncertainty in measurement” - Propagation of distributions using a Monte Carlo method.
+
+[19] OIML G 1-102-en (2011), Evaluation of measurement data - Supplement 2 to the “Guide to the expression of uncertainty in measurement” - Extension to any number of output quantities.
+
+[20] OIML G 1-GUM 6-en (2020), Guide to the expression of uncertainty in measurement — Part 6:
+
+[21] Van der Veen A.M.H., Cox M.G. and Possolo A.
+
+[22] Possolo A. (2014), Statistical models and computation to evaluate measurement uncertainty, Metrologia 51, pp. S228–S236.
+
+[23] Possolo A. and Elster C. (2014), Evaluating the uncertainty of input quantities in measurement models, Metrologia 51, pp. 339–353.
+
+[24] Klauenberg K., Wübbeler G., Mickan B., Harris P. and Elster C. (2015), A tutorial on Bayesian normal linear regression, Metrologia 52, pp. 878–892.
+
+[25] Van der Veen A.M.H. (2018), Bayesian methods for type A evaluation of standard uncertainty, Metrologia 55, pp. 670-684.
+
+[26] Klauenberg K., Martens S., Bosnjakovic A., Cox M.G., van der Veen A.M.H. and Elster C. (2022), The GUM perspective on straight-line errors-invariables regression, Measurement 187, pp. 110340.
+
+[27] EMPIR 17IN12 Met4FOF (2018 – 2021), Metrology for the Factory of the Future. proved to become more and more pronounced.

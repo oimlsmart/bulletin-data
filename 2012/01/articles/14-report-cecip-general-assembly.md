@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-# Report: CECIP General Assembly
-
 **Valentina Mauri**
 
 46 CECIP is the European Association for National Trade Organisations representing the European Manufacturers of Weighing Instruments. It is presently composed of 15 associations from the following countries: Austria, Czech Republic, France, Germany, Hungary, Ireland, Italy, the Netherlands, Poland, Romania, Russian Federation, Slovak Republic, Spain, Switzerland, and the United Kingdom.

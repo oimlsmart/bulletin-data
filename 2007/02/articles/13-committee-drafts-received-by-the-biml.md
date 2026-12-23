@@ -100,8 +100,6 @@ source_pdf: oiml_bulletin_apr_2007.pdf
 series_continuation: false
 ---
 
-# Committee Drafts received by the BIML
-
 OIML Meeting 23–26 October 2007 - Shanghai, P.R. China 42nd CIML Meeting and Associated Events The OIML is pleased to welcome the following new CIML Members Ethiopia:
 
 Mr. Wondwosen Fisseha Cameroon:

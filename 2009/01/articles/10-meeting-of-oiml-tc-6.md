@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-# Meeting of OIML TC 6
-
 **Report - Willem Kool**
 
 At the invitation of the Czech Metrology Institute (CMI) in Brno, Czech Republic, OIML Technical Committee 6 Prepackaged products met to discuss issues related to the proposed system for the certification of packers’ quantity control systems (provisionally named the IQ-Mark Scheme, where “IQMark” stands for International Quantity Mark) and some other issues, such as the revision of OIML Recommendation R 79 Labeling requirements for prepackaged products and certain amendments to the requirements for measuring container bottles (MCBs) that would allow them to be used in a quantity control system complying with the requirements of OIML Recommendation R 87 Quantity of product in prepackages. The following is a summary of the discussions.

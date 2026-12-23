@@ -21,8 +21,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part1.pdf
 series_continuation: false
 ---
 
-# Fostering confidence in legal metrology
-
 **Veronica Scotti, Massimo Mai**
 
 ## Abstract

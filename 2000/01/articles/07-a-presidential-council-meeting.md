@@ -156,8 +156,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# A Presidential Council Meeting
-
 A Presidential Council Meeting 34 Abou Nawas Hotel, Tunis The speeches and meeting accounts have been translated into French and are published after the corresponding English text.
 
 ![](../figures/fig-p012-01.png)

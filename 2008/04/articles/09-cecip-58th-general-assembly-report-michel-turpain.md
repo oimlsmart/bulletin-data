@@ -64,8 +64,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# CECIP 58th General Assembly - Report - Michel Turpain
-
 CECIP, the European Committee of Weighing Instruments Manufacturers, held its 58th General Assembly in Fayence near Nice, at the invitation of COFIP, the French Committee of Weighing Industrialists.
 
 The General Assembly took place in a typical Provencal village at the Domaine de Fayence, and brought together the various CECIP Federations.

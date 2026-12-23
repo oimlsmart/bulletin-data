@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_jan_2003.pdf
 series_continuation: false
 ---
 
-# Issues and trends in legal metrology from a U.S. perspective
-
 **Charles Ehrlich and Henry Oppermann**
 
 9 seminar 2020 The developments and trends in legal metrology can be summarized as follows:

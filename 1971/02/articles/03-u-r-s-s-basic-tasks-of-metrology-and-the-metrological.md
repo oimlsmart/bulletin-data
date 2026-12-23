@@ -14,8 +14,6 @@ source_pdf: 1971-bulletin-43.pdf
 series_continuation: false
 ---
 
-# BASIC TASKS of METROLOGY and the METROLOGICAL SERVICE and the STRUCTURE of the METROLOGICAL SERVICE in the U.S.S.R. (*)
-
 by Dr Vitale OGREESOV
 
 Member of Committee of Standards, Measures and Measuring Instruments, USSR.

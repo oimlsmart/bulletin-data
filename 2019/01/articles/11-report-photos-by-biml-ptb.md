@@ -381,8 +381,6 @@ source_pdf: oiml_bulletin_jan_2019.pdf
 series_continuation: false
 ---
 
-# Report/photos by BIML/PTB
-
 10 h a m b u r g 2 0 1 8 Hamburg 2018 The Guest Speakers were Dr. Ole Janssen, Deputy Director General, Directorate “Innovation and Technology Policies”, Federal Ministry for Economic Affairs and Energy (BMWI) and Dr. Torsten Sevecke, State Counsel of the Hamburg Ministry of Economy, Transport and Innovation.
 
 Their Welcome Speeches are reproduced in full.
@@ -527,7 +525,7 @@ Again, the past year has been very busy and I have a lot to report.
 
 Membership Concerning the changes in membership of our Committee, I am pleased to welcome the following new CIML Members:
 
-Ms. Diane Allan .....................................Canada Mr. QIN Yizhi ........................................China Mr. Jairo Enrique Malaver Barbosa.....Colombia Eng. Abdallah Moantasser....................Egypt Dott. Giuseppe Capuano.......................Italy Mrs. Merita Mustafai ............................Macedonia Dr. Bobjoseph Mathew..........................Switzerland Dr. Ludovic Manege ..............................Tanzania Mr. Boonyarit Kalayanamit ..................Thailand Mr. Richard Sanders .............................United Kingdom I am also pleased to welcome the Republic of Kiribati as a new Corresponding Member.
+Ms. Diane Allan — Canada Mr. QIN Yizhi — China Mr. Jairo Enrique Malaver Barbosa — Colombia Eng. Abdallah Moantasser — Egypt Dott. Giuseppe Capuano — Italy Mrs. Merita Mustafai — Macedonia Dr. Bobjoseph Mathew — Switzerland Dr. Ludovic Manege — Tanzania Mr. Boonyarit Kalayanamit — Thailand Mr. Richard Sanders — United Kingdom I am also pleased to welcome the Republic of Kiribati as a new Corresponding Member.
 
 As President Mason stated in Colombia last year, we can again confirm that interest in the work of the OIML across the globe has never been greater and we can all be proud of this fact. We will certainly not rest on our laurels, but take this as an incentive and motivation to work hard in order to keep this high level of interest and remain relevant in a rapidly changing world.
 

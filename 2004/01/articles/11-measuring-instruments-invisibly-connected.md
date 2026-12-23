@@ -209,11 +209,9 @@ source_pdf: oiml_bulletin_jan_2004.pdf
 series_continuation: false
 ---
 
-# Measuring instruments invisibly connected
-
 **Wim Volmer**
 
-35 seminar 2020 Based on concrete examples, this presentation outlines some of the possible future problems metrological authorities may face, and opens up discussions.
+seminar 2020 Based on concrete examples, this presentation outlines some of the possible future problems metrological authorities may face, and opens up discussions.
 
 A conventional measurement system is outlined which may be found in large refineries and chemical plants. For example, a multitude of sensors are mounted in pipelines, and flow computers or indicating devices are connected to these sensors for volume measurement (the primary measurement). Temperature, pressure, density, etc. sensors also calculate the volume under base conditions or the mass. All the flow computers are connected to printers which produce tickets to document the transactions. Generally, all these plants have automated data-collection systems and at the present time, legal metrology is not involved in this area. Typical characteristics of such conventional systems are that they comprise dedicated components: volume sensors, flow computers, printers, etc. which perform specific tasks in a certain order, and which are well known. Because of that it is possible to make a clear distinction between the legal metrology and non legal metrology parts. Also, such installations have mechanical seals for inspection officers who are required to be on site to perform their inspection, and measurement operations require human intervention. Proof of the transaction is usually in the form of a printed ticket. All dedicated components are connected to one another using cabling (which is often as expensive as the instrument itself). Let us now look at some of the characteristics which may form the bases of measurement systems in the future.
 
@@ -239,7 +237,7 @@ Measuring instruments invisibly connected WIM VOLMER NMi Certin B.V., The Nether
 
 ![](../figures/fig-p036-01.png)
 
-36 seminar 2020 in the measurement itself and in the recording of the transaction.
+seminar 2020 in the measurement itself and in the recording of the transaction.
 
 But we do have some technological features which will help us. The instruments can be identified using electronic addresses so one knows which kind of device one is looking for.
 

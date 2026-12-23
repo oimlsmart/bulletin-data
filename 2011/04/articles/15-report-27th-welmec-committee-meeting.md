@@ -28,10 +28,6 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
-# Report: 27th WELMEC Committee Meeting
-
-43
-
 ## Introduction
 
 The 27th WELMEC Committee Meeting was opened by Ms. Nataša Mejak-Vukovicˇ (WELMEC Chairperson), who thanked Malta for its invitation to hold the meeting in Valletta.
@@ -76,7 +72,7 @@ WELMEC Guide 6.10 “Information on Controls on Prepacked Products” was adopte
 
 RLMO NEWS 27th WELMEC Committee Meeting 12–13 May 2011 Valletta, Malta GREGA KOVAčIč, WELMEC Secretary
 
-44 The Committee approved the principles of “Harmonized EU Approach on Self-Service Devices for Fuel Dispensers” and supported its development into a WELMEC Guide.
+The Committee approved the principles of “Harmonized EU Approach on Self-Service Devices for Fuel Dispensers” and supported its development into a WELMEC Guide.
 
 Working Group 11 (Utility Meters) The report and working program were presented by Mr. Rainer Kramer. WG11 should appoint a co-Convenor who will work with Mr. Rainer Kramer.
 

@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# REPORT 34th ISO DEVCO meeting, Milan, Italy, 27 September 2000
-
 **IAN DUNMILL**
 
 Summary of the most significant points on the agenda:

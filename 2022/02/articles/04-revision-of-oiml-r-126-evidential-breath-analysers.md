@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-# Revision of OIML R 126 Evidential Breath Analysers − Achievements and application
-
 **Regina Kluess and Laetitia Delette**
 
 ## Abstract
@@ -92,7 +90,7 @@ To learn more about the different needs and demands in the various countries, tw
 
 The first survey in 2013 asked basic questions such as legal limits, units used in jurisdiction and in metrology, MPE, re-verification periods, long-term stability, and test gas prerequisites. 14 countries participated in this survey and this enabled the Project Group to identify a number of issues which needed be OIML R 126 Revision of OIML R 126 Evidential Breath Analysers - Achievements and application REGINA KLUESS, Physikalisch-Technische Bundesanstalt (PTB), Braunschweig and Berlin, Germany LAETITIA DELETTE, Laboratoire National de Métrologie et d’Essais (LNE), France 19
 
-20 the evolution of flowrates and alcohol concentration during the exhalation process as well.
+the evolution of flowrates and alcohol concentration during the exhalation process as well.
 
 The next step was to define the test gas characteristics and to provide guidelines on how to generate these test gases. The nominal values and associated allowed deviation are specified for all characteristics of the test gases, including alcohol and flow rate profiles as well as for the ambient test gas conditions.
 
@@ -126,8 +124,6 @@ The clauses on test gas generators also needed to be revised and extended. In th
 
 ![](../figures/fig-p021-02.png)
 
-21
-
 ### 3.3 New test of water vapour
 
 In the former versions of R 126, there was no specific test to test the effect of water vapour condensation from breath samples inside the sampling system of the EBA. Portable and transportable EBAs shall be able to function correctly even at ambient temperatures below 0 °C. Since a human breath sample will always be warm with a temperature of ~34 °C, a rather high temperature differential might occur, and condensation might form within the mouthpiece and the sampling system.
@@ -160,7 +156,7 @@ Figure 3: LNE test bench ethylometer (type 2 generator) Figure 4: PTB bubble tra
 
 ![](../figures/fig-p022-02.png)
 
-22 ratio between the amount of interfering substance and the amount of ethanol also present in the sample, it was decided to switch to the concept of sensitivity instead. Sensitivity is defined as the “quotient of the change in an indication of a measuring system and the corresponding change in a value of a quantity being measured. Sensitivity of a measuring system can depend on the value of the quantity being measured. The change considered in a value of a quantity being measured must be large compared with the resolution.” [2] This means that for the tests, the anticipated change should be large compared to the resolution. This is the reason why relatively high concentrations of interfering substances are prescribed for the tests.
+ratio between the amount of interfering substance and the amount of ethanol also present in the sample, it was decided to switch to the concept of sensitivity instead. Sensitivity is defined as the “quotient of the change in an indication of a measuring system and the corresponding change in a value of a quantity being measured. Sensitivity of a measuring system can depend on the value of the quantity being measured. The change considered in a value of a quantity being measured must be large compared with the resolution.” [2] This means that for the tests, the anticipated change should be large compared to the resolution. This is the reason why relatively high concentrations of interfering substances are prescribed for the tests.
 
 This does not mean that these prescribed concentrations are physiologically relevant. This may be correct for some of the listed substances, but for others clearly not.
 
@@ -250,7 +246,7 @@ E.g. for the delivered volume, the nominal value is 2.0 L, with a variation of 0
 
 This means that a test is acceptable when it is performed with a volume between 1.7 L and 2.3 L.
 
-24 mandatory for their country. However, it is not the intention of this Annex to prevent any new innovative solutions from being used for the detection of alcohol in the upper respiratory tracts.
+mandatory for their country. However, it is not the intention of this Annex to prevent any new innovative solutions from being used for the detection of alcohol in the upper respiratory tracts.
 
 Meanwhile, the test descriptions for the existing solutions have been revised and now some more information and the same layout as in the main document can be found.
 
@@ -287,8 +283,6 @@ information The Annexes in R 126 were also part of the revision process. Althoug
 As requested by the Project Group members, the schematic sketches of test gas generators have been reintroduced, accompanied by an explanation of the physics behind them. Additionally, the generation of breath profiles for flow and concentration has been explained with more references to natural human breath profiles.
 
 It might be puzzling that Part 2, Annex B “Examples of detection of alcohol in upper respiratory tracts” is classified as an “informative” Annex since it is mandatory that the EBA is equipped with such a function (see R 126-1:2021, 7.1.8). But for this function various technical solutions are possible, and as a fundamental rule, OIML Recommendations never prescribe a certain technique. So, Annex B just describes the most common methods, from which national authorities may choose one or more to render it
-
-25
 
 ## 6 Tables of issues to be decided
 

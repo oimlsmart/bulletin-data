@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_july_2018.pdf
 series_continuation: false
 ---
 
-# OIML Certificates: www.oiml.org/en/oiml-cs
-
 ## Certificates registered 2018.03–2018.05
 
 ### The OIML Certification System (OIML-CS)
@@ -214,7 +212,7 @@ Botek Systems AB, Box 35, Ronnasgatan 5A, SE-523 21 Ulricehamm, Sweden
 NMi Certin B.V., The Netherlands
 
 **R061/2004-B-NL1-2018.01**
-*Automatic gravimetric filling instrument - Type: ITx000E- . . . . AGFI, ITx000ET- . . . . . AGFI, ITx000M- . . . . . AGFI,*
+*Automatic gravimetric filling instrument - Type: ITx000E- . . . . AGFI, ITx000ET- — AGFI, ITx000M- — AGFI,*
 Premier Tech, 1 avenue Premier, Rivière-du-Loup, CA-G5R 6C1 Quebec, Canada
 
 ## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*

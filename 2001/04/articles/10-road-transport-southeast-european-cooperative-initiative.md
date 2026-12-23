@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-# ROAD TRANSPORT, Southeast European Cooperative Initiative (SECI) Regional Road Transport Committee, Istanbul (Turkey), 11–12 June 2001
-
 **IAN DUNMILL**
 
 Background The SECI Regional Road Transport Committee (RRTC) was created to implement the Memorandum of Understanding (MoU) on the Facilitation of International Road Transport of Goods in the SECI region, which was signed in Athens in 1999. The RRTC is composed of representatives of competent authorities of eleven SECI participating States. The Federal Republic of Yugoslavia, which has recently succeeded to most UNECE Transport Agreements and Conventions, has transmitted to the UNECE Secretariat a formal request to become a Party to the MoU.

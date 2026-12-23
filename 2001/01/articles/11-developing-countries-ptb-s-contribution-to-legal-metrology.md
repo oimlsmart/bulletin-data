@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-# DEVELOPING COUNTRIES, PTB’s contribution to legal metrology in developing countries - DR. EBERHARD SEILER
-
 ## 1 Introductory remarks
 
 Since 1956, the Government of the Federal Republic of Germany has supported the economic development of many countries. Part of the fight against hunger and poverty is the establishment of an efficient economic system and its integration into the world economy. This will, however, only be successful if the technical infrastructure for a metrology, standardization, testing and quality assurance (MSTQ) system as well as an accreditation and certification system are built up at the same time. Metrology (and legal metrology in particular) are vital for economic and social development. The responsible Federal Ministry for Economic Cooperation and Development (BMZ) therefore entrusts the PTB with the implementation of development projects in the field of MSTQ.

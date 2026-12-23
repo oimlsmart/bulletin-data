@@ -110,8 +110,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-# MOISTURE MEASUREMENT Near infrared transmittance for measuring the moisture content of grains
-
 **KILIAN CONRADI**
 
 ## Introduction

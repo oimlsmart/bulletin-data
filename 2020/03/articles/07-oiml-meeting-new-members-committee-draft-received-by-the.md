@@ -100,10 +100,6 @@ source_pdf: oiml_bulletin_july_2020.pdf
 series_continuation: false
 ---
 
-# OIML meeting, New Members, Committee Draft received by the BIML
-
-32
-
 - OIML meeting October 2020 Online 55th CIML Meeting 20–22 October 2020
 
 - Brazil:

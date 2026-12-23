@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---
 
-# Main factors influencing the uncertainty of cereal moisture measurement - George Victor Ionescu and Ion. M. Popescu
-
 ## Introduction
 
 Ensuring the accuracy of moisture measurements of solid materials, especially that of cereals, is an important matter for Romanian legal and applied metrology since Romania is a producer and importer of cereals. Within this framework, this paper presents the secondary standard and method of measurement used in the National Institute of Metrology (INM), Romania. The main factors influencing the measurement uncertainty are also discussed.

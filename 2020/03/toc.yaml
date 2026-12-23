@@ -16,8 +16,10 @@ articles:
   pubid: OIML Bulletin 2020-03-01
   slug: evaluation-of-measurement-uncertainty-in-accuracy-tests
   title: Evaluation of measurement uncertainty in accuracy tests for fuel dispensers
-    Kunihiko Toda, Yoshiya Terao and Wataru Kaminaga
-  authors: []
+  authors:
+  - Kunihiko Toda
+  - Yoshiya Terao
+  - Wataru Kaminaga
   lang: en
   section: technique
   kind: article

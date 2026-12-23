@@ -39,8 +39,6 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
-# Proposed change to the definition of the kilogram: Consequences for legal metrology
-
 **Richard Davis**
 
 The General Conference on Weights and Measures [CGPM] invites the CIPM [International Committee for Weights and Measures], the Consultative Committees, the BIPM and National Metrology Institutes [NMIs] significantly to increase their efforts to initiate awareness campaigns aimed at alerting user communities and the general public to the intention to redefine various units of the SI and to encourage consideration of the practical, technical, and legislative implications of such redefinitions, so that comments and contributions can be solicited from the wider scientific and user communities.
@@ -71,7 +69,7 @@ SI UNITS Proposed change to the definition of the kilogram:
 
 Consequences for legal metrology RICHARD DAVIS Consultant, International Bureau of Weights and Measures (BIPM) 5
 
-6 observed mass changes after the reference weight has been calibrated several times. If previous calibration values are not available, the estimation of uncertainty has to be based on experience [2].
+observed mass changes after the reference weight has been calibrated several times. If previous calibration values are not available, the estimation of uncertainty has to be based on experience [2].
 
 This, of course, is excellent advice but it is impossible to apply it to the IPK, whose mass must always be exactly 1 kg by definition!
 
@@ -101,7 +99,7 @@ Regarding the last bullet point above, it has been observed that the masses of t
 
 The uncertainty due to instability of the reference weight … can be estimated from
 
-7 important because reference weights remain artefacts and will thus need periodic recalibration.
+important because reference weights remain artefacts and will thus need periodic recalibration.
 
 The relative uncertainty component, ur (a) measured just before redefinition of the kilogram, will transfer to all macroscopic masses just after the redefinition. This is a crucial consideration for mass metrology and will be discussed in more detail in Section 4, below. Here it should be added that, if m(IPK) has changed over time with respect to fundamental constants of mass, then measured values of the fundamental constants of mass may appear to have changed over time with respect to m(IPK). It is important to note that no such evidence has been found. Nevertheless, experimental accuracies are continuously being improved.
 
@@ -128,8 +126,6 @@ The mass of the IPK in kg, which by convention had zero uncertainty, acquires a 
 The recommendations in OIML R 111 for estimating an uncertainty component for the mass instability of a reference weight will be valid for the IPK as they are for all other reference weights. (Note however, the uncertainties of mass values which were traceable to the IPK acquire a new uncertainty component. In a sense, this component was always there but it could not be estimated accurately and, by convention, the present SI conveniently defines this uncertainty component to be zero).
 
 The experiment which resulted in the measurement of a can, in principle, be reproduced, and perhaps improved, wherever and whenever needed. This is
-
-8
 
 ### 3.2 Traceability of h to m(IPK) using a watt
 
@@ -175,7 +171,7 @@ One might think that the choice of whether to redefine the kilogram through an a
 
 ![](../figures/fig-p010-01.png)
 
-10 balance experiment do not agree as well as could be hoped. The CODATA Task Group on Fundamental Constants, which traditionally recommends values and uncertainties for the fundamental constants of physics, has examined the highly precise NIST and Avogadro determinations along with other relevant measurements. To summarize the present situation, the available data led the Task Group to recommend a value of h with relative standard uncertainty of 44 ¥ 10–9 (k = 1)[9]. This uncertainty takes account of the as-yet unexplained difference between h derived from the Avogadro measurement of m(28Si) and h derived from the NIST watt balance. Not surprisingly (see footnote (1) at the bottom of page 8), the same relative standard uncertainty, 44 ¥ 10–9, applies to the recommended values of NA and m(12C). This means that these expanded relative uncertainties (k = 2) correspond to 88 µg/kg, which is already less than 1/5 the mpe for 1 kg class E1 weights [2], and further experimental improvements can be expected relatively soon.
+balance experiment do not agree as well as could be hoped. The CODATA Task Group on Fundamental Constants, which traditionally recommends values and uncertainties for the fundamental constants of physics, has examined the highly precise NIST and Avogadro determinations along with other relevant measurements. To summarize the present situation, the available data led the Task Group to recommend a value of h with relative standard uncertainty of 44 ¥ 10–9 (k = 1)[9]. This uncertainty takes account of the as-yet unexplained difference between h derived from the Avogadro measurement of m(28Si) and h derived from the NIST watt balance. Not surprisingly (see footnote (1) at the bottom of page 8), the same relative standard uncertainty, 44 ¥ 10–9, applies to the recommended values of NA and m(12C). This means that these expanded relative uncertainties (k = 2) correspond to 88 µg/kg, which is already less than 1/5 the mpe for 1 kg class E1 weights [2], and further experimental improvements can be expected relatively soon.
 
 ### 4.2 Practical realization of the “new” kilogram
 
@@ -205,7 +201,7 @@ In large part, this decision was motivated by: (i) the central role of h in mode
 
 in SI units The present values of h which have been determined from the Avogadro experiment and the NIST watt
 
-11 kilogram to the smallest practical uncertainty. The CCM working group on changes to the SI kilogram, CCM WGSI kg, is preparing the first draft of this document but it is premature to give further details. The terms of reference of the WG-SI kg are publicly available [13]. These include “To solicit and collate comments from a wider scientific community on the wording of the future definition and on the mise en pratique”(2) .
+kilogram to the smallest practical uncertainty. The CCM working group on changes to the SI kilogram, CCM WGSI kg, is preparing the first draft of this document but it is premature to give further details. The terms of reference of the WG-SI kg are publicly available [13]. These include “To solicit and collate comments from a wider scientific community on the wording of the future definition and on the mise en pratique”(2) .
 
 ### 4.2.3 What will be the uncertainty with which the new
 
@@ -238,8 +234,6 @@ kilogram? Who is responsible for the document?
 Remember that the mise en pratique will be a set of instructions which lead to a realization of the new
 
 (2) Of interest to the readership of the OIML Bulletin is the fact that the Chair of WG-SI kg is currently a member of the CIML Presidential Council, and a member of the WG-SI kg is currently the contact person for the Secretariat of OIML TC 9/SC 3. This Secretariat has technical responsibility for both R 111-1 and D 28.
-
-12
 
 ## References
 

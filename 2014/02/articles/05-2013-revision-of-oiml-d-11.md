@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-# 2013 revision of OIML D 11
-
 **George Teunisse**
 
 30

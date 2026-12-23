@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-# OIML TC 9/SC 2 Meeting, Automatic instruments for weighing road vehicles in motion
-
 **Part B, Teddington, 7–9 November 2001 - PAUL DIXON, NWML**
 
 Attendance: 21 delegates representing:

@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-# Towards an electronic vocabulary for legal metrology
-
 **Jerzy Borzyminski, Willem Kool**
 
 35

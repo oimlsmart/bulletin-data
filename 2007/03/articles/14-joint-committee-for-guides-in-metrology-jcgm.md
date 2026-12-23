@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_jul_2007.pdf
 series_continuation: false
 ---
 
-# Joint Committee for Guides in Metrology (JCGM)
-
 ## 1 Introduction
 
 The Joint Committee for Guides in Metrology (JCGM) was established in 1997 by seven international organizations that had previously participated in the work of ISO/TAG4, publishing the “Guide to the Expression of Uncertainty in Measurement” (GUM) and the “International Vocabulary of Basic and General terms in Metrology” (VIM). The JCGM took over the responsibility for these documents. The current version of the GUM is the 1995 edition
@@ -137,9 +135,17 @@ In this Vocabulary, it is taken for granted that there is no fundamental differe
 
 Usually, only an upper limit of the absolute value of the total error is estimated, sometimes loosely named “uncertainty”. […] The objective of measurement in the Uncertainty Approach is not to determine a true value as closely as possible. Rather, it is assumed that the information from measurement only permits assignment of an interval of reasonable values to the measurand, based on the assumption that no mistakes have been made in performing the measurement. Additional relevant information may reduce the range of the interval of values that can reasonably be attributed to the
 
-[2] “Guide to the Expression of Uncertainty in Measurement” (GUM), 1st edition, International Organization for Standardization (ISO), 1993;
+## 6 Impact on OIML work
 
-corrected and reprinted, 1995.
+The new edition of the VIM will require a review and revision of the VIML (International Vocabulary of Terms in Legal Metrology) [11]. This work will be undertaken by OIML TC 1 (Terminology), for which Poland holds the Secretariat, and will start within the next few months.
+
+The document on the role of measurement uncertainty in deciding conformance to specified requirements, now being prepared by JCGM-WG1, is of major importance to most of the OIML TCs and SCs and has considerable impact on the specification of metrological requirements and test procedures for measuring instruments. OIML Secretariats will be asked to comment on draft version of the document and may contribute to its development by providing WG1 with examples of practical problems in the application of the GUM uncertainty framework to measurements performed in the context of type evaluation and verification of measuring instruments. A first draft for comment may be distributed in 2008.
+
+## 7 References
+
+[1] OIML Bulletin – Volume XLVIII, number 2, April 2007, pp. 41-44.
+
+[2] “Guide to the Expression of Uncertainty in Measurement” (GUM), 1st edition, International Organization for Standardization (ISO), 1993; corrected and reprinted, 1995.
 
 [3] “International Vocabulary of Basic and General Terms in Metrology” (VIM), 2nd edition, International Organization for Standardization (ISO), 1993.
 
@@ -158,13 +164,3 @@ corrected and reprinted, 1995.
 [10] OIML Bulletin – Volume XLVIII, number 2, April 2007, pp. 23-35.
 
 [11] “International Vocabulary of Terms in Legal Metrology”, OIML, edition 2000.
-
-## 6 Impact on OIML work
-
-The new edition of the VIM will require a review and revision of the VIML (International Vocabulary of Terms in Legal Metrology) [11]. This work will be undertaken by OIML TC 1 (Terminology), for which Poland holds the Secretariat, and will start within the next few months.
-
-The document on the role of measurement uncertainty in deciding conformance to specified requirements, now being prepared by JCGM-WG1, is of major importance to most of the OIML TCs and SCs and has considerable impact on the specification of metrological requirements and test procedures for measuring instruments. OIML Secretariats will be asked to comment on draft version of the document and may contribute to its development by providing WG1 with examples of practical problems in the application of the GUM uncertainty framework to measurements performed in the context of type evaluation and verification of measuring instruments. A first draft for comment may be distributed in 2008.
-
-## 7 References
-
-[1] OIML Bulletin – Volume XLVIII, number 2, April 2007, pp. 41-44.

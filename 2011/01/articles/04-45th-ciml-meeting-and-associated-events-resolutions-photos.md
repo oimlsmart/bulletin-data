@@ -301,8 +301,6 @@ source_pdf: oiml_bulletin_jan_2011.pdf
 series_continuation: false
 ---
 
-# 45th CIML Meeting and Associated Events: Resolutions, Photos, Speeches, Awards Feature on legal metrology in Thailand
-
 The 45th Meeting of the International Committee of Legal Metrology took place at the DoubleTree Hotel, Orlando (Florida), United States, from Tuesday 21 through Friday 24 September 2010, and a Regional Legal Metrology Organization meeting took place on Monday 20 September.
 
 On Thursday 23 September a tour was organized to the Kennedy Space Center (photos).

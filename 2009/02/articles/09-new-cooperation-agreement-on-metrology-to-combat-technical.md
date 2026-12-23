@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-# New cooperation agreement on metrology to combat technical barriers to trade and spur economic growth
-
 **Ian Dunmill**
 
 On 3 December 2008, the OIML, the International Bureau of Weights and Measure (BIPM), and the United Nations Industrial Development Organization (UNIDO) agreed to establish a strategic partnership on metrology by signing a Memorandum of Understanding (MoU).

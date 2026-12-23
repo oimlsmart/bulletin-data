@@ -115,8 +115,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-# Liaison activities: Expert Group Meetings on Global Quality Tools
-
 Context Between 14–17 November 2023, the United Nations Industrial Development Organization (UNIDO) organised a series of Expert Group Meetings (EGMs) to discuss and validate its global tools on quality infrastructure for sustainable development (particularly the QI4SD Index) and digital maturity for national standardisation. Prior to the EGMs discussing the specifics of the two subjects, UNIDO gathered a group of technical experts to discuss the more general contribution of Quality Infrastructure to Sustainable Development. The discussion centred on the following questions:
 
 The future of industry and trade must be sustainable. How can quality and standards contribute to foster sustainable and responsible business practices, incorporating human rights and environmental considerations in companies’ operations?

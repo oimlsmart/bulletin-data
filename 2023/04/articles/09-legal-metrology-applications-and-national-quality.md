@@ -21,8 +21,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-# Legal metrology applications and National Quality Infrastructure, and its crucial role in Saudi Vision 2030
-
 **Khaled M. Abdelfattah Ahmed**
 
 ## 1 Introduction
@@ -207,41 +205,7 @@ e v o l u ti o n s Figure 4: Organization Structure of the National Measurement 
 
 MAPAN-Journal of Metrology Society of India (March 2022) 37(1):97–106.
 
-[10] SASO Annual Report 2022.
-
-[11] R.D. Huntoon, Concept of a National Measurement System, Science 158, 67-71, October 1967.
-
-[12] K. Blind and S. Gaugh, Research and standardization in nanotechnology: evidence from Germany, J. Technol. Transf., 34 (2008) 320-342.
-
-[13] The law, economics and politics of International Standardisation, Edited by Panagiotis Delimatsis, Cambridge University Press, (2015).
-
-[14] H. Etzkowitz and L. Leydesdorff, The dynamics of innovation: from national systems and ‘mode 2’ to a triple helix of universityindustry- government relations, Res Policy, 29 (2000) 109-123.
-
-[15] E.G. Carayannis and D.F. Campbell, ‘‘Mode 3’ and ‘Quadruple Helix’: toward a 21st century fractal innovation ecosystem’, Int. J. Technol. Manag., 46
-
-(2009) 201-234.
-
-[16] Quality infrastructure - building trust for trade, The United Nations Industrial Development Organization, 2016, Retrieved from https://www.unido.org/sites/default/files/2016- 05/UNIDO_Quality_system_0.pdf.
-
-[17] Yu, L.-C. On National Quality Infrastructure Development Policies and Their Legal System Construction. Stand. Sci. 2020, 9, 6–11.
-
-[18] Shen, J.; Zhang, Y.; Zheng, S. A Methodological Framework of Assessing National Quality Infrastructure Efficacy for Quality Management.
-
 In Proceedings of the 2019 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM), Macao, China, 15–18 December 2019; pp. 1573–1577.
-
-[19] Shi, J.; Zhang, Y.; Zheng, X.-Y. The Importance of Metrology Research. Metrol. Test. Technol. 2019, 46, 104–106.
-
-[20] Guo, T.-Q. Talking about the Importance of Standards. Sci. Chin. 2015, 15, 125.
-
-[21] Kuang, B. Study on the Standardization Strategy Theory and Practice. Ph.D. Thesis, Wuhan University, Wuhan, China, 2011.
-
-[22] National Quality Forum. Strengthening the National Quality Infrastructure; NQF: Washington, DC, USA, 2010.
-
-[23] Xu, J.-H. The Foundation of National Quality Is an Important Support for a Strong Manufacturing Country. Stand. Life 2014, 9, 34–37.
-
-[24] Xu, C.-H. Practice and Thinking on the Construction of National Quality Infrastructure Technology System. China Mark. Superv. Res.
-
-2020, 1, 23–26.
 
 should also be established, and efforts should be made to improve the coordination of the three QI pillars: metrology, standards, and accreditation. Moreover, the development of robust cooperation between the four helices (government, academia, S&T institutions, civil society & media, and enterprises) fortifies the legal framework and encourages the widespread adoption of legal metrology.
 
@@ -251,15 +215,7 @@ It is necessary to construct more research centers and to implement a strong cul
 
 [1] OIML (Organization of Legal Metrology). 2020.
 
-“National metrology systems – Developing the institutional and legislative framework”
-
-International document OIML D 1, Edition 2020 (E), OIML, Paris.
-
-https://www.oiml.org/en/files/pdf_d/d001-e20.pdf.
-
-[2] ISO and IEC (International Organization for Standardization and International Electrotechnical Commission). 2012. “ISO/IEC 17020: Conformity Assessment—Requirements for the Operation of Various Types of Bodies Performing Inspection.” 2nd ed. Ref. no.
-
-ISO/IEC17020:2012(E), ISO, Geneva.
+[2] ISO and IEC (International Organization for Standardization and International Electrotechnical Commission). 2012. “ISO/IEC 17020: Conformity Assessment—Requirements for the Operation of Various Types of Bodies Performing Inspection.” 2nd ed. Ref. no. ISO/IEC17020:2012(E), ISO, Geneva.
 
 [3] “ISO/IEC 17025: General Requirements for the Competence of Testing and Calibration Laboratories.” 3rd ed. Ref. no. ISO/IEC 17025:2017(E), ISO, Geneva.
 
@@ -274,3 +230,37 @@ ISO/IEC17020:2012(E), ISO, Geneva.
 [8] D.K. Aswal, Quality infrastructure of India and its importance for inclusive national growth, MAPANJ. Metrol. Soc India, 35 (2020) 139-150.
 
 [9] V. Kumar et al., Quality Infrastructure of Saudi Arabia and Its Importance for Vision 2030, e v o l u ti o n s
+
+[10] SASO Annual Report 2022.
+
+[11] R.D. Huntoon, Concept of a National Measurement System, Science 158, 67-71, October 1967.
+
+[12] K. Blind and S. Gaugh, Research and standardization in nanotechnology: evidence from Germany, J. Technol. Transf., 34 (2008) 320-342.
+
+[13] The law, economics and politics of International Standardisation, Edited by Panagiotis Delimatsis, Cambridge University Press, (2015).
+
+[14] H. Etzkowitz and L. Leydesdorff, The dynamics of innovation: from national systems and ‘mode 2’ to a triple helix of universityindustry- government relations, Res Policy, 29 (2000) 109-123.
+
+[15] E.G. Carayannis and D.F. Campbell, ‘‘Mode 3’ and ‘Quadruple Helix’: toward a 21st century fractal innovation ecosystem’, Int. J. Technol. Manag., 46 (2009) 201-234.
+
+[16] Quality infrastructure - building trust for trade, The United Nations Industrial Development Organization, 2016, Retrieved from https://www.unido.org/sites/default/files/2016-05/UNIDO_Quality_system_0.pdf.
+
+[17] Yu, L.-C. On National Quality Infrastructure Development Policies and Their Legal System Construction. Stand. Sci. 2020, 9, 6–11.
+
+[18] Shen, J.; Zhang, Y.; Zheng, S. A Methodological Framework of Assessing National Quality Infrastructure Efficacy for Quality Management.
+
+[19] Shi, J.; Zhang, Y.; Zheng, X.-Y. The Importance of Metrology Research. Metrol. Test. Technol. 2019, 46, 104–106.
+
+[20] Guo, T.-Q. Talking about the Importance of Standards. Sci. Chin. 2015, 15, 125.
+
+[21] Kuang, B. Study on the Standardization Strategy Theory and Practice. Ph.D. Thesis, Wuhan University, Wuhan, China, 2011.
+
+[22] National Quality Forum. Strengthening the National Quality Infrastructure; NQF: Washington, DC, USA, 2010.
+
+[23] Xu, J.-H. The Foundation of National Quality Is an Important Support for a Strong Manufacturing Country. Stand. Life 2014, 9, 34–37.
+
+[24] Xu, C.-H. Practice and Thinking on the Construction of National Quality Infrastructure Technology System. China Mark. Superv. Res. 2020, 1, 23–26.
+
+“National metrology systems – Developing the institutional and legislative framework”
+International document OIML D 1, Edition 2020 (E), OIML, Paris.
+https://www.oiml.org/en/files/pdf_d/d001-e20.pdf.

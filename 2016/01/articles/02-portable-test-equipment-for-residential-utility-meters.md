@@ -142,8 +142,6 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-# Portable test equipment for residential utility meters - Part 1: Portable test equipment using thermo-electric modules (TEM) for residential heat meters
-
 **Young-Mun Kweon and Sung-Wook Kim**
 
 ## 1 Introduction

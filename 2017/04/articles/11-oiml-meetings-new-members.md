@@ -109,10 +109,6 @@ source_pdf: oiml_bulletin_october_2017.pdf
 series_continuation: false
 ---
 
-# OIML meetings, New Members
-
-40
-
 - OIML meetings February 2018 OIML TC 17/ SC 7/p 3 PG meeting to discuss the revision of OIML R 126:2012 Evidential breath analyzers 14-16 February 2018 GUM, Warsaw, Poland OIML TC 8/SC 1 Progress review by the SC on all ongoing projects (Revisions of R 71, R 85 and R 125).
 
 The Netherlands Dates and venue not yet announced March 2018 OIML TC 9/SC 2/p 9 PG meeting to discuss New Recommendation: Continuous totalizing automatic weighing instruments of the arched chute type 13-14 March 2018 (Tentative dates) Teddington, UK October 2018 53rd CIML Meeting and Associated Events 8–12 October 2017 Hamburg, Germany The OIML is pleased to welcome the following new

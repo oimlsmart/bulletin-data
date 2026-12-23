@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_oct_2012.pdf
 series_continuation: false
 ---
 
-# Report: Colombian study mission to the international metrology and quality institutions
-
 **Germán Sanz**
 
 Amission took place from 21 to 24 August 2012 to study the role the various international metrology organizations play and their relations with Colombia. The delegation consisted of representatives of the leading Colombian National Quality Subsystem institutions.

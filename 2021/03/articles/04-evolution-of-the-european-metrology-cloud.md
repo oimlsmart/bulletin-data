@@ -48,8 +48,6 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-# Evolution of the European Metrology Cloud
-
 **Jan Nordholz, Maximilian Dohlus, Jasper Gräflich, Alexander Kammeyer, Martin Nischwitz, Jan Wetzlich, Artem Yurchenko**
 
 OIML-PTB WEBINAR DIGITAL TRANSFORMATION IN LEGAL METROLOGY
@@ -66,7 +64,7 @@ The purpose of legal metrology is to ensure correctness of measurements “in th
 
 Until now, data has been exchanged using a plethora of channels, even in the course of a single process, such as sending paper forms and USB thumb drives by mail, emailing attachments, and uploading data to file hosting services. Yet, even in cases where data is exchanged in digital form, the transport is often insecure and missing machine-readable metadata that would be needed for more automated process handling. While there are instances of more modern systems, e.g. the DEMOL system of the German market surveillance agencies used to apply for reverification of measuring devices, those services are in no way unified. While each of these solutions provides a step up from solely paper-based applications, their heterogeneity implies that each stakeholder would have to implement a large number of interfaces in order to be able to interact with all these services. The growing number of such localized digitization efforts makes it infeasible for stakeholders to incorporate and maintain all these services within their own ecosystems. In order to resolve these issues, a unified data platform is needed that can encompass all related data and allow for seamless data transfers and process execution while still maintaining compliance with regulatory demands on the one hand as well as data security and privacy of the participants on the other. The European Metrology Cloud (EMC) is the vision of the PTB to create a common digital platform where all stakeholders can seamlessly interact, share data and engage in legal metrology processes. Its initial conception [1] and important technical decisions [2] have been described in previous issues of the OIML Bulletin. At its core, the EMC is designed as a distributed cloud where each participating stakeholder owns and runs one server installed with a common software stack, an “EMC node”. Each of these nodes acts as a gateway for its respective stakeholder to start new or react to existing legal metrology processes and to exchange data with other stakeholders. The development of this software stack and the realization of exemplary legal metrology processes on top of this infrastructure has been the main focus of the EMC project. Obviously, the data shared among stakeholders for certain types of processes – such as the type examination for a new device series – is highly confidential, so maintaining high security and privacy standards is a vital aspect of the overall design. DIGITAL TRANSFORMATION Evolution of the European Metrology Cloud JAN NORDHOLZ, MAXIMILIAN DOHLUS, JASPER GRÄFLICH, ALEXANDER KAMMEYER, MARTIN NISCHWITZ, JAN WETZLICH, ARTEM YURCHENKO, FLORIAN THIEL Physikalisch Technische Bundesanstalt (PTB), Germany 27
 
-28 not be further from the truth. The EMC was explicitly designed as a fully decentralized network, comprising a set of equal nodes, each located at a participating stakeholder (see Figure 1). Each node is integrated into its stakeholder’s institutional network, so data can be easily transferred between the stakeholder’s existing databases and their local EMC node. Communication among EMC nodes is performed over encrypted connections built on top of the modern, low-overhead WireGuard VPN technology.
+not be further from the truth. The EMC was explicitly designed as a fully decentralized network, comprising a set of equal nodes, each located at a participating stakeholder (see Figure 1). Each node is integrated into its stakeholder’s institutional network, so data can be easily transferred between the stakeholder’s existing databases and their local EMC node. Communication among EMC nodes is performed over encrypted connections built on top of the modern, low-overhead WireGuard VPN technology.
 
 ## 1 The combined EMC nodes
 
@@ -96,7 +94,7 @@ I. Network Today, the term “cloud” often evokes the mental image of large ce
 
 outward-facing server systems and as such is commonly placed in a “Demilitarized Zone” (DMZ).
 
-29 event. Instead, the action of joining a new node into the EMC network must be confirmed by a consensus among all existing participants. This consensus is then recorded in the distributed ledger, which is also used to store the cryptographic identity of the new node, thus adding the node to the set of participants. For the synchronization of the ledger among all nodes, the EMC uses the “Raft” algorithm [3]. Once a node has learned from the ledger that the consensus for joining the new node is complete, it will establish VPN connectivity with the new node and include it in further network queries, ledger updates and process notifications.
+event. Instead, the action of joining a new node into the EMC network must be confirmed by a consensus among all existing participants. This consensus is then recorded in the distributed ledger, which is also used to store the cryptographic identity of the new node, thus adding the node to the set of participants. For the synchronization of the ledger among all nodes, the EMC uses the “Raft” algorithm [3]. Once a node has learned from the ledger that the consensus for joining the new node is complete, it will establish VPN connectivity with the new node and include it in further network queries, ledger updates and process notifications.
 
 As already elaborated in the previous section, attacks on these encrypted node-to-node network connections are very unlikely to succeed. The only connections that a node responds to are from authenticated users, registered measuring instruments and integrated service components (see Section IV) – all of these are strongly authenticated and protected by a transport encryption layer. In addition, stakeholders whose EMC activity is entirely performed on site could limit the valid origins for these connections to their internal network, thus completely eliminating network-based attack vectors towards their node.
 
@@ -108,7 +106,7 @@ In contrast to other ledger-based networks such as Ethereum and the global crypt
 
 ![](../figures/fig-p030-01.png)
 
-30 threshold of stakeholders specified during the key generation algorithm collaborate, they can sign and encrypt data as a group. With threshold signatures, it is no longer possible to trace the individual identities of the signers, yet it is ensured that enough stakeholders have agreed to the execution of the smart contract and thus to the advancement of a particular process to its next stage.
+threshold of stakeholders specified during the key generation algorithm collaborate, they can sign and encrypt data as a group. With threshold signatures, it is no longer possible to trace the individual identities of the signers, yet it is ensured that enough stakeholders have agreed to the execution of the smart contract and thus to the advancement of a particular process to its next stage.
 
 Authentication Many scientific studies [9,10,11] show that even a secure network can be compromised by employee inattention.
 
@@ -126,7 +124,7 @@ The actual data files that a stakeholder supplies to a running process (such as 
 
 To this end, ledger blocks which contain process metadata are encrypted using a “threshold encryption” scheme [4]. Each time a smart contract is initiated, all participating stakeholders perform a distributed key generation algorithm resulting in a shared public key and unique secret key shares for each stakeholder. If the
 
-31 signature and submission to the network. Although such attacks are very difficult, they are not impossible. A possible solution could be to display the operation on the dongle before authorization, similar to how smartphone banking apps ask the user to check the details of a wire transfer as part of the confirmation process.
+signature and submission to the network. Although such attacks are very difficult, they are not impossible. A possible solution could be to display the operation on the dongle before authorization, similar to how smartphone banking apps ask the user to check the details of a wire transfer as part of the confirmation process.
 
 But even with all these authentication factors in place and with the cryptographic keys stored in a dedicated dongle, the threat remains that an attacker could infiltrate the user’s workstation. A determined attacker could maliciously modify the browser so that it displays the intended EMC operation to the user, but submits a different operation to the dongle for the Figure 2: Sample EMC request involving the proposed key dongle. After a user requests a certain resource from the EMC network (1), the node that owns the requested resource replies with the level of user authentication (i.e. the set of factors) required to access this resource (2). The browser on the user’s device forwards the set of factors to the dongle (3), which asks the user to confirm the request and provide the necessary factors. After the user has confirmed the request, the dongle uses its stored cryptographic key to sign the request (4). The request is now complete and can be resent to the remote node, which will check the signature against the user’s key stored in the EMC PKI and respond with the desired resource. Often, use-cases for secure authentication of processes may vary greatly in the scope of their required level of security. Additionally, users of such a system might be less willing to accept complex or timeconsuming authentication processes especially for tasks performed many times a day. As such, there is no simple, all-encompassing answer to the question of how much security is actually necessary for performing actions in the EMC network. The answer will depend on the kind of action, but it will also most likely be different for different stakeholders. To mitigate this issue, the EMC will offer a dynamic security level, that allows (within certain guidelines) to assign different levels of authentication security to different actions within the EMC. Mostly, this is done by varying the number or type of requested authentication-factors. Another aspect is that in most shared data-systems, each participant has to trust in the effectiveness of all other participant internal identity management and authentication policies. One key feature of the EMC is that the required level of security for access to their data must be specified by each organization individually but will affect every user trying to access their data instead of being limited to the internal identity management. Under this assumption we see our task in providing the possibility to demand the highest level of security, but also support other levels which might increase the overall usability.
 
@@ -134,7 +132,7 @@ We believe that a dongle with support for various, individually requestable auth
 
 ![](../figures/fig-p032-01.png)
 
-32 original example, it may be that the mentioned value of 9.81 is stored redundantly at multiple locations. That means, if one instance of that value is changed, say to 9.82, these datapoints are now in an inconsistent state as they still refer to the same object. To avoid the negative effect a loss in data integrity might have on how processes can be performed on that data (e.g. a measurement might have to be repeated using a different parameter), the EMC provides an automated way to detect and repair data errors of this type.
+original example, it may be that the mentioned value of 9.81 is stored redundantly at multiple locations. That means, if one instance of that value is changed, say to 9.82, these datapoints are now in an inconsistent state as they still refer to the same object. To avoid the negative effect a loss in data integrity might have on how processes can be performed on that data (e.g. a measurement might have to be repeated using a different parameter), the EMC provides an automated way to detect and repair data errors of this type.
 
 IV. Interconnectivity The EMC was designed with accessibility and interoperability in mind. Different methods exist for users, measuring devices and services to connect to and interact with the EMC. We will now visit each of these categories step by step.
 
@@ -160,7 +158,7 @@ Within that unified schema, a unique name is provided to all data attributes as 
 
 Another aspect of shared data-systems such as the EMC is to ensure data integrity. Going back to the 2 https://wiki.metrologycloud.eu/doku.php?id=start; see also the main page of the EMC: https://metrologycloud.eu
 
-33 is complete, we will add support for the integration of DCoC elements in the digital representation as well. Finally, the architecture of the EMC has several striking similarities to GAIA-X, the European initiative to develop a generic European cloud service and data infrastructure. Like GAIA-X, the EMC was designed with security, federation and data sovereignty in mind. While GAIA-X is currently under development and in an early design phase, the EMC will eventually be extended to cooperate with services in the GAIA-X ecosystem. The exact form of interaction will not only depend on the details of the technical realization of the GAIA-X specifications, but also on the desire of the stakeholders in legal metrology to exchange data between the “walled garden” EMC and the more open, unrestricted GAIA-X environment.
+is complete, we will add support for the integration of DCoC elements in the digital representation as well. Finally, the architecture of the EMC has several striking similarities to GAIA-X, the European initiative to develop a generic European cloud service and data infrastructure. Like GAIA-X, the EMC was designed with security, federation and data sovereignty in mind. While GAIA-X is currently under development and in an early design phase, the EMC will eventually be extended to cooperate with services in the GAIA-X ecosystem. The exact form of interaction will not only depend on the details of the technical realization of the GAIA-X specifications, but also on the desire of the stakeholders in legal metrology to exchange data between the “walled garden” EMC and the more open, unrestricted GAIA-X environment.
 
 V. Conclusion The European Metrology Cloud has now reached a stage where the basic feature set is complete. The focus will in the future no longer lie in the development of the architecture, but in the creation of digital representations (“smart contracts”) for more processes in legal metrology and in the integration of more stakeholders with their databases, infrastructures and existing digital services. The PTB has created the technological foundation, but the further steps cannot be performed by the PTB alone; in order to bring the EMC into productive use, input from stakeholders across the legal infrastructures as an automated processing step. One notable example of this is the “DEMOL” web service of the German market surveillance organizations, which enables device owners to digitally request a reverification. This obviates the need for market surveillance agents to manually transform the incoming EMC process for a device reverification into their own workflow. Instead, the EMC directly performs the callout to DEMOL through a corresponding tailor-made “service connector” component.
 
@@ -170,25 +168,7 @@ Likewise, the Digital Certificate of Conformity (DCoC) is a planned specificatio
 
 ![](../figures/fig-p034-01.png)
 
-34
-
-[4] L. T. Brandão, M. Davidson, A. Vassilev, “NIST Roadmap Toward Criteria for Threshold Schemes for Cryptographic Primitives”, NIST Internal or Interagency Report (NISTIR) 8214A, National Institute of Standards and Technology, 2020
-
-[5] C. Harrell, “Getting a biometric security key right”, Yubico Company Blog, November 2020, https://www.yubico.com/blog/getting-a-biometricsecurity-key-right/
-
-[6] The FIDO Alliance, “FIDO2: Moving the World Beyond Passwords”, https://fidoalliance.org/fido2/
-
-[7] D. Hutzschenreuter, F. Härtig, W. Heeren, T.
-
 Wiedenhöfer, A. Forbes, C. Brown et al., “SmartCom Digital System of Units (D-SI)”, DOI 10.5281/zenodo.3816686
-
-[8] OPC Foundation, “OPC Unified Architecture”, h t t p s : / / o p c f o u n d a t i o n . o r g / a b o u t / o p c - technologies/opc-ua/
-
-[9] K. Hughes-Lartey, M. Li, F. E. Botchey, Z. Qin, “Human factor, a critical weak point in the information security of an organization’s Internet of things”, Heliyon Journal, Volume 7 Issue 3, 2021
-
-[10] S. L. Pfleeger, M. A. Sasse, A. Furnham, “From Weakest Link to Security Hero: Transforming Staff Security Behavior”, Journal of Homeland Security Emergency Management, Volume 11 Issue 4, 2014, pp. 489-510
-
-[11] N. Sebescen, J. Vitak, “Securing the human:
 
 Employee security vulnerability risk in organizational settings”, Journal of the Association of Information Science and Technology, Volume
 
@@ -200,10 +180,24 @@ The architecture of the EMC node has been developed as a group of modular micros
 
 ## Bibliography
 
-[1] F. Thiel, “Digital transformation of legal metrology - the European Metrology Cloud”, OIML Bulletin, vol.
-
-LIX, January 2018, pp. 10-21
+[1] F. Thiel, “Digital transformation of legal metrology - the European Metrology Cloud”, OIML Bulletin, vol. LIX, January 2018, pp. 10-21
 
 [2] M. Dohlus, M. Nischwitz, A. Yurchenko, R. Meyer, J. Wetzlich, F. Thiel, “Designing the European Metrology Cloud”, OIML Bulletin, vol. LXI, April 2020, pp. 8-17
 
-[3] D. Ongaro, J. Ousterhout, “In search of an understandable consensus algorithm”, 2014 USENIX Annual Technical Conference To contact the Authors Jan Nordholz Physikalisch Technische Bundesanstalt (PTB) Abbestr. 2-12, 10587 Berlin, Germany Email: jan.nordholz@ptb.de Maximilian Dohlus ............maximilian.dohlus@ptb.de Jasper Gräflich...................jasper.graeflich@ptb.de Alexander Kammeyer .......alexander.kammeyer@ptb.de Martin Nischwitz ...............martin.nischwitz@ptb.de Jan Wetzlich........................jan.wetzlich@ptb.de Artem Yurchenko...............artem.yurchenko@ptb.de Florian Thiel.......................florian.thiel@ptb.de Physikalisch Technische Bundesanstalt
+[3] D. Ongaro, J. Ousterhout, “In search of an understandable consensus algorithm”, 2014 USENIX Annual Technical Conference To contact the Authors Jan Nordholz Physikalisch Technische Bundesanstalt (PTB) Abbestr. 2-12, 10587 Berlin, Germany Email: jan.nordholz@ptb.de Maximilian Dohlus — maximilian.dohlus@ptb.de Jasper Gräflich — jasper.graeflich@ptb.de Alexander Kammeyer — alexander.kammeyer@ptb.de Martin Nischwitz — martin.nischwitz@ptb.de Jan Wetzlich — jan.wetzlich@ptb.de Artem Yurchenko — artem.yurchenko@ptb.de Florian Thiel — florian.thiel@ptb.de Physikalisch Technische Bundesanstalt
+
+[4] L. T. Brandão, M. Davidson, A. Vassilev, “NIST Roadmap Toward Criteria for Threshold Schemes for Cryptographic Primitives”, NIST Internal or Interagency Report (NISTIR) 8214A, National Institute of Standards and Technology, 2020
+
+[5] C. Harrell, “Getting a biometric security key right”, Yubico Company Blog, November 2020, https://www.yubico.com/blog/getting-a-biometricsecurity-key-right/
+
+[6] The FIDO Alliance, “FIDO2: Moving the World Beyond Passwords”, https://fidoalliance.org/fido2/
+
+[7] D. Hutzschenreuter, F. Härtig, W. Heeren, T.
+
+[8] OPC Foundation, “OPC Unified Architecture”, h t t p s : / / o p c f o u n d a t i o n . o r g / a b o u t / o p c - technologies/opc-ua/
+
+[9] K. Hughes-Lartey, M. Li, F. E. Botchey, Z. Qin, “Human factor, a critical weak point in the information security of an organization’s Internet of things”, Heliyon Journal, Volume 7 Issue 3, 2021
+
+[10] S. L. Pfleeger, M. A. Sasse, A. Furnham, “From Weakest Link to Security Hero: Transforming Staff Security Behavior”, Journal of Homeland Security Emergency Management, Volume 11 Issue 4, 2014, pp. 489-510
+
+[11] N. Sebescen, J. Vitak, “Securing the human:

@@ -77,8 +77,6 @@ source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-# OIML Systems: Basic and MAA Certificates registered by the BIML, 2017.04–2017.05 31
-
 ## 23 OIML Systems: Basic and MAA Certificates registered by the BIML, 2017.04–2017.05
 
 ## 31 OIML Training Workshops for PG Conveners and TC/SC Secretariats

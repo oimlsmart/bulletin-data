@@ -23,8 +23,8 @@ figures:
   - 372.0
   - 872.0
   - 714.0
-  width_px: 660
-  height_px: 285
+  width_px: 1704
+  height_px: 1040
 - file: figures/fig-p032-02.png
   page: 32
   bbox:
@@ -32,8 +32,8 @@ figures:
   - 728.0
   - 193.0
   - 764.0
-  width_px: 90
-  height_px: 30
+  width_px: 425
+  height_px: 283
 - file: figures/fig-p032-03.png
   page: 32
   bbox:
@@ -41,8 +41,8 @@ figures:
   - 807.0
   - 193.0
   - 853.0
-  width_px: 91
-  height_px: 39
+  width_px: 267
+  height_px: 189
 source_pdf: oiml_bulletin_jan_2023.pdf
 series_continuation: false
 ---

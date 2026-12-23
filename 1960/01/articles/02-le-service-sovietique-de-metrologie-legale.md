@@ -16,8 +16,6 @@ source_pdf: 1960-bulletin-1.pdf
 series_continuation: false
 ---
 
-# LE SERVICE D'ÉTAT DES MESURES ET INSTRUMENTS DE MESURE EN U. R. S. S.
-
 Par M. le Professeur Docteur G.-D. BOURDOUN,
 
 Vice-Président du Comité des Normes, Mesures et Instruments de Mesure
@@ -40,8 +38,6 @@ Le Service d'État des Mesures et Instruments de Mesure de l'U. R. S. S. étend 
 
 Le Comité des Normes, des Mesures et Instruments de Mesure publie une revue mensuelle « Technique de Mesure », consacrée aux questions de la métrologie théorique et appliquée, de l'organisation de la technique des vérifications, de l'exploitation des mesures et instruments de mesure ainsi que de la construction des appareils.
 
-14
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 L'Institut Scientifique de Métrologie D.-I. Mendéléev de l'U. R. S. (l'IM) à Léningrad fut organisé sur la base de la Chambre Centrale des Poids et Mesures, fondée en 1893 par le grand savant russe D.-I. Mendéléev.
@@ -56,8 +52,6 @@ L'Institut Scientifique de l'U. R. S. S. du Comité des Normes, des Mesures et I
 
 LE SERVICE SOVIÉTIQUE DE MÉTROLOGIE LÉGALE
 
-15
-
 partant des résultats de ces épreuves, les entreprises obtiennent l'autorisation de fabriquer en série et de mettre sur le marché les instruments de mesure.
 
 Les Instituts d'État des Mesures et Instruments de Mesure à Kharkov, Sverdlovsk et Novosibirsk conservent les étalons de travail et font les vérifications des mesures et instruments étalons pour les laboratoires du Comité et de l'industrie, ainsi que le travail scientifique dans plusieurs branches de la technique de mesure et réalisent les opérations concernant la vérification et le contrôle des instruments de mesure.
@@ -71,8 +65,6 @@ La vérification des mesures et instruments de mesure en exploitation s'effectue
 a) aux laboratoires de contrôle d'État de technique de mesure ou à leurs succursales permanentes ;
 
 b) aux entreprises, institutions et organisations qui emploient les mesures et instruments de mesure en y envoyant à leur demande des vérificateurs d'État ;
-
-16
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 

@@ -30,11 +30,9 @@ source_pdf: oiml_bulletin_jan_2004.pdf
 series_continuation: false
 ---
 
-# The pattern approval process: The past, present and future as seen by US instrument manufacturers
-
 **Darrell Flocken and Daryl Tonini**
 
-32 seminar 2020 What will the pattern approval process look like next year or in the year 2020?
+seminar 2020 What will the pattern approval process look like next year or in the year 2020?
 
 Will it be different than it is today?
 
@@ -52,7 +50,7 @@ The pattern approval process: The past, present and future as seen by US instrum
 
 ![](../figures/fig-p033-01.png)
 
-33 seminar 2020 Looking back, one can certainly feel a sense of accomplishment; a goal realized. Can we stop here? No! We need to look into the future. We need to set new goals and realize new accomplishments. Everyone has heard the statements “the world is getting smaller” and “the marketplace is more global”. That is true: obstacles such as time and distance are a fraction of the inconvenience they were in the past. The obstacles of today are consumption of natural resources, global standards, time to market for new technology, and limited market potential. Products that were once designed and manufactured for a single national market are being replaced with ones that meet the requirements of a global market. As members of the metrology community, we need to think along these same lines.
+seminar 2020 Looking back, one can certainly feel a sense of accomplishment; a goal realized. Can we stop here? No! We need to look into the future. We need to set new goals and realize new accomplishments. Everyone has heard the statements “the world is getting smaller” and “the marketplace is more global”. That is true: obstacles such as time and distance are a fraction of the inconvenience they were in the past. The obstacles of today are consumption of natural resources, global standards, time to market for new technology, and limited market potential. Products that were once designed and manufactured for a single national market are being replaced with ones that meet the requirements of a global market. As members of the metrology community, we need to think along these same lines.
 
 Some of this is already occurring. The example above of the Canadian and US agreement is an indication of global thinking without compromise to national requirements. Other efforts in this area are the agreement between Australia and New Zealand to accept each other’s test data, and the current effort of the OIML on the Mutual Acceptance Arrangement (MAA) designed to permit acceptance of test data on a global level and open to anyone willing to participate.
 
@@ -80,7 +78,7 @@ Eliminate repeated testing of the same product to reduce cost, time to market, a
 
 Allow national laboratories to apply knowledge to the initial verification procedures and market sur-
 
-34 seminar 2020 provides benefit to the consumer and not to individual businesses. The benefits of a well-developed conformity assurance program are:
+seminar 2020 provides benefit to the consumer and not to individual businesses. The benefits of a well-developed conformity assurance program are:
 
 J Increase confidence that manufacturers move away from the “golden unit” used for evaluation;
 

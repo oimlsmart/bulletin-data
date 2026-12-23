@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-# MOSCOW 2001 Development Council, 24 September 2001
-
 **REPORT BY CHRIS PULHAM**
 
 18 Moscow 2001 Agenda Participation Opening Roll call Approval of the agenda

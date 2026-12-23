@@ -101,8 +101,6 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-# Developing consistent definitions
-
 **Carolina Popp**
 
 The original version of this article was written for use within ISO TC 85 Radiation protection (document ISO TC 85 N948).

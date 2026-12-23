@@ -92,8 +92,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: true
 ---
 
-# History of scales: Part 19: Consumer protection and fair competition
-
 **rules for prepackages - Sigurd Reinhard**
 
 ## 1 Prepackages and bulk products

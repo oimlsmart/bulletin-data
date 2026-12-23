@@ -205,8 +205,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-# VERIFICATION Vehicle for the verification of truck scales
-
 **WOLFHARD GÖGGE and DETLEF SCHEIDT,**
 
 Rhineland-Palatinate, one of the 16 States of the Federal Republic of Germany (surface area about 20 000 km2 - population four million) has about 1 200 truck scales. This means that a large number of initial verifications and (at 3-yearly intervals) subsequent verifications have to be carried out. According to the corresponding European Union recommendations, the initial verification may be carried out by the manufacturer if a recognized quality management system is used, provided that the process is supervised by the Verification Authority.

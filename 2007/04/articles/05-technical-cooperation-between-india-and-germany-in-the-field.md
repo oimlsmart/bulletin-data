@@ -299,8 +299,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-# Technical cooperation between India and Germany in the field of legal metrology
-
 **Manfred Kochsiek**
 
 ## 1 Background

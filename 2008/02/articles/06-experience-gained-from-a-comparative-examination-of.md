@@ -74,8 +74,6 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-# Experience gained from a comparative examination of measuring instrument software
-
 **Tanasko Tasic, Dieter Richter, Ulrich Grottker**
 
 ## Abstract
@@ -258,12 +256,6 @@ the guide (part “L”) to electricity meters was reconsidered. The conclusion 
 
 discrepancies in the validation outcomes for requirements P3 (Influence via user interface), P4 (Influence via communication interface) and P7 (Parameter protection). It turned out that different results were caused by a different understanding of the legal relevance of the particular parameters. As the result, it was concluded that a classification of the parameters with respect to their legal relevance should be part of the type documentation. However, this is beyond the scope of WELMEC Guide 7.2.
 
-[4] Dieter Richter, Ulrich Grottker, Daryosh Talebi, Roman Schwartz: The new European software guide for legal metrology: Basic principles, Computer, Standards & Interfaces, 28,3, 270-276, 2006.
-
-[5] Jan Jacobson, Bengt Johansen: Methods for validation and testing of software, Report of the EU funded project “MID-Software”, download from http://www.welmecwg7.ptb.de/Guides/MID-SW-ReportValidation_Testing.pdf, 2004
-
-[6] ISO/IEC GUIDE 43-1,2: Proficiency testing by interlaboratory comparisons, 1997.
-
 Author details Tanasko Tasic´, METREL d.d.3, Slovenia:
 
 Head of the Testing Laboratory for Measuring and Regulation Equipment (tanasko.tasic@metrel.si) Dieter Richter, PTB, Germany:
@@ -298,16 +290,16 @@ The comparative examination of software has one significant advantage compared t
 
 [3] WELMEC Guide 7.2: Software Guide (Measuring Instruments Directive 2004/22/EC), available for download at www.welmec.org.
 
+[4] Dieter Richter, Ulrich Grottker, Daryosh Talebi, Roman Schwartz: The new European software guide for legal metrology: Basic principles, Computer, Standards & Interfaces, 28,3, 270-276, 2006.
+
+[5] Jan Jacobson, Bengt Johansen: Methods for validation and testing of software, Report of the EU funded project “MID-Software”, download from http://www.welmecwg7.ptb.de/Guides/MID-SW-ReportValidation_Testing.pdf, 2004
+
+[6] ISO/IEC GUIDE 43-1,2: Proficiency testing by interlaboratory comparisons, 1997.
+
 ## 3 The work described in this article was performed during the
-
 author’s employment in the Metrology Institute of the Republic of Slovenia (MIRS)
-
 ![](../figures/fig-p028-01.png)
-
 ![](../figures/fig-p028-02.png)
-
 ![](../figures/fig-p028-03.png)
-
 ![](../figures/fig-p028-04.png)
-
 ![](../figures/fig-p028-05.png)

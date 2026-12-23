@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-# OIML Certificate System: Certificates registered by the BIML, 2005.11 - 2006.01
-
 This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
@@ -77,7 +75,7 @@ OCS Checkweighers GmbH, Max-Planck-Str. 7, D-74523 Schwäbisch Hall, Germany R05
 
 Pesa Waagen AG Elektronische Wäge- und Sensortechnik, Witzbergstrasse 25, CH-8330 Pfäffikon/ZH, Switzerland R051/1996-DE1-2004.01 Rev. 1 Automatic catchweighing Instrument - Type BW B...
 
-Caljan ApS, Ved Milepaelen 6-8, DK-8361 Hasselager-Aarhus, Denmark R051/1996-DE1-2005.05 Automatic catchweighing instrument - Type CW55 Weber-Waagenbau u. Wägeelektronik GmbH, Boschstraße 7, D-68753 Waghäusel 1, Germany E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R060/2000-NL1-2005.16 Type 1042, 1042 HF, 1042 Symmetric and 1042 Symmetric HF Vishay-Transducers, 5 Hazoran Street, New Industrial, IL-42506 Netanya, Israel R060/2000-NL1-2005.17 Rev. 1 Type ZSF-A-..... and ZSFY-A-.....
+Caljan ApS, Ved Milepaelen 6-8, DK-8361 Hasselager-Aarhus, Denmark R051/1996-DE1-2005.05 Automatic catchweighing instrument - Type CW55 Weber-Waagenbau u. Wägeelektronik GmbH, Boschstraße 7, D-68753 Waghäusel 1, Germany E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R060/2000-NL1-2005.16 Type 1042, 1042 HF, 1042 Symmetric and 1042 Symmetric HF Vishay-Transducers, 5 Hazoran Street, New Industrial, IL-42506 Netanya, Israel R060/2000-NL1-2005.17 Rev. 1 Type ZSF-A- — and ZSFY-A-
 
 Keli Electric Manufacturing (Ningbo) Co., Ltd., 199 Changxing Road, Jiangbei District, Ningbo City, China INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic catchweighing instruments Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique R 51 (1996) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters intended for the metering of cold potable water Compteurs d'eau destinés au mesurage de l'eau potable froide R 49 (2003)
 

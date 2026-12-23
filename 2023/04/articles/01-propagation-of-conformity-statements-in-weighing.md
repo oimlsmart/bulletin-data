@@ -38,8 +38,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part1.pdf
 series_continuation: false
 ---
 
-# Propagation of conformity statements in weighing procedures for law enforcement
-
 **Gisa Foyer, Katy Klauenberg, John Greenwood**
 
 ## 1 Abstract
@@ -70,13 +68,7 @@ i) classifying the scenario based on the amount and quality of the knowledge on 
 
 Knowledge on input statements of conformity can vary greatly. This might range from the complete measurement results including probability distributions on all inputs to just conformity to specification statements. In [4] four main cases are distinguished, resulting in different approaches. A brief overview of the four cases and general guidance on risk calculation is summarised in Table 1.
 
-CONFORMITY Propagation of conformity statements in weighing procedures for law enforcement GISA FOYER1, KATY KLAUENBERG2, JOHN GREENWOOD3 1 Physikalisch-Technische Bundesanstalt, Bundesallee 100, 38116 Braunschweig, Germany 2 Physikalisch-Technische Bundesanstalt, Abbestr. 2-12, 10587 Berlin, Germany 3 United Kingdom Accreditation Service (UKAS),
-
-## 2 Pine Trees, Chertsey Lane, Staines-uponThames, TW18 3HR, United Kingdom
-
-5
-
-6 instructions for different weighing procedures exist worldwide, for example in Germany [9], Australia [10], and the United Kingdom [11]. In the German document, the specification that the truck weight is said to conform to is the sum of the specifications for each input measurement e.g. the maximum permissible error (MPE) in service. The other two documents do not give any specifications that the sum of the input measurements must conform to. The risk of non-conformance is not quantified in any of the documents even though [2] requires risk-based statements.
+instructions for different weighing procedures exist worldwide, for example in Germany [9], Australia [10], and the United Kingdom [11]. In the German document, the specification that the truck weight is said to conform to is the sum of the specifications for each input measurement e.g. the maximum permissible error (MPE) in service. The other two documents do not give any specifications that the sum of the input measurements must conform to. The risk of non-conformance is not quantified in any of the documents even though [2] requires risk-based statements.
 
 In the following, the risk of the calculated truck weight not conforming to the sum of the in-service specifications for each input measurement is calculated for different weighing procedures, which are shown in Figure 1. It should be noted that this paper focuses solely on the impact of the propagation of conformity statements and not on any metrological effects the described procedures might be involved with, e.g.
 
@@ -88,7 +80,7 @@ purposes The propagation of statements of conformity may in general be avoided b
 
 ![](../figures/fig-p007-01.png)
 
-7 The results in Table 1 show large differences in the risks of non-conformance between the four scenarios. Case M1 stands out in particular because the input risks accumulate. The resulting risk thus increases with the number of input quantities, which is not expected for the other cases. However, case M1 is the only one applicable for correlated input quantities whose correlation is unknown. The assumption of independence needed for the scenarios in case S is thus a vital one and should be valid.
+The results in Table 1 show large differences in the risks of non-conformance between the four scenarios. Case M1 stands out in particular because the input risks accumulate. The resulting risk thus increases with the number of input quantities, which is not expected for the other cases. However, case M1 is the only one applicable for correlated input quantities whose correlation is unknown. The assumption of independence needed for the scenarios in case S is thus a vital one and should be valid.
 
 ## 5 Application of results in developing
 
@@ -101,48 +93,6 @@ Within case S, several scenarios permit a particularly simple evaluation of the 
 Table 1 summarises the appropriate cases and assumptions for all the procedures shown in Figure 1 to give the resulting risk of non-conformance for in-service MPEs. For comparison, the results of a single weighing on a suitable weighbridge are given as well using case S0. For this case, the assumptions of case S apply, and an online app [8] was used to calculate the risk of nonconformance based on distributional assumptions taking into account MPE and measurement uncertainty information (see Theorem 1 in [4]).
 
 Table 2: Resulting risk of non-conformance for the linear combination in different weighing procedures
-
-8
-
-[2] ISO/CASCO Committe on Conformity Assessment, “ISO/IEC 17025:2017 General requirements for the competence of testing and calibration laboratories,” 2017.
-
-[3] Joint Committee for Guides in Metrology, “JCGM 106 - Evaluation of Measurement Data:
-
-The Role of Measurement Uncertainty in Conformity Assessment.” 2012.
-
-[4] K. Klauenberg, J. Greenwood, and G. Foyer, “Propagation of conformity statements in compliance with the GUM and ISO 17025,”
-
-Metrologia, 2023, doi: 10.1088/1681-7575/acf3eb.
-
-[5] OIML, “OIML Guide G 19 Edition 2017 ‘The role of measurement uncertainty in conformity assessment decision in legal metrology,’” 2017.
-
-[Online]. Available:
-
-https://www.oiml.org/en/files/pdf_g/g019-e17.pdf.
-
-[6] Joint Committee for Guides in Metrology, “JCGM 100 - Evaluation of measurement data — Guide to the expression of uncertainty in measurement,”
-
-2008.
-
-[7] Joint Committee for Guides in Metrology, “JCGM 101 Supplement 1 – Propagation of distributions using a Monte Carlo method,” vol. 1. p. 90, 2008.
-
-[8] K. Klauenberg, “Propagation of conformity statements in compliance with the GUM and ISO 17025 - Decision rule S0,” R Shiny App version 1.0, 2023.
-
-https://klauenberg.shinyapps.io/PropagatingConfor mity.
-
-[9] BTE-Wäge-Team, “Rund um das Wägen von Kraftfahrzeugen nicht nur im Rahmen der Verkehrsüberwachung,” BTE Wäge-Broschüre vol 2022, 2022.
-
-www.bte.dbb.de/fileadmin/user_upload/www_bte_ dbb_de/pdf/magazin/220901_waegebroschuere202 2-1.pdf.
-
-[10] National Measurement Institute, “Weighbridge Operators Manual: A Guide for Operators who Conduct Public Weighings,” 5 th ed, 2013.
-
-www.industry.gov.au/sites/default/files/2019- 03/weighbridgeoperatorsmanual.pdf.
-
-[11] Driver and Vehicle Standards Agency and Legal Metrology Expert Panel, “Guidance - Consolidated code of practice: enforcement weighing of vehicles,” 2014.
-
-www.gov.uk/government/publications/weighingvehicles-for-enforcement-consolidated-code-ofpractice.
-
-[12] OIML, “OIML Recommendation R 76-1 Edition 2006 ‘Non automatic weighing instruments - Part 1: Metrological and technical requirements - Tests,’” 2006.
 
 A technical rule might restrict the number of input values for procedure a) to limit the increase in the risk of non-conformance.
 
@@ -169,3 +119,25 @@ Even though this summary, as well as the original paper [4], focusses on example
 ## 7 References
 
 [1] OIML, “OIML Document D 1 - National metrology systems-Developing the institutional and legislative framework,” OIML.org. 2020.
+
+[2] ISO/CASCO Committe on Conformity Assessment, “ISO/IEC 17025:2017 General requirements for the competence of testing and calibration laboratories,” 2017.
+
+[3] Joint Committee for Guides in Metrology, “JCGM 106 - Evaluation of Measurement Data: The Role of Measurement Uncertainty in Conformity Assessment.” 2012.
+
+[4] K. Klauenberg, J. Greenwood, and G. Foyer, “Propagation of conformity statements in compliance with the GUM and ISO 17025,” Metrologia, 2023, doi: 10.1088/1681-7575/acf3eb.
+
+[5] OIML, “OIML Guide G 19 Edition 2017 ‘The role of measurement uncertainty in conformity assessment decision in legal metrology,’” 2017. [Online]. Available: https://www.oiml.org/en/files/pdf_g/g019-e17.pdf.
+
+[6] Joint Committee for Guides in Metrology, “JCGM 100 - Evaluation of measurement data — Guide to the expression of uncertainty in measurement,” 2008.
+
+[7] Joint Committee for Guides in Metrology, “JCGM 101 Supplement 1 – Propagation of distributions using a Monte Carlo method,” vol. 1. p. 90, 2008.
+
+[8] K. Klauenberg, “Propagation of conformity statements in compliance with the GUM and ISO 17025 - Decision rule S0,” R Shiny App version 1.0, 2023. https://klauenberg.shinyapps.io/PropagatingConfor mity.
+
+[9] BTE-Wäge-Team, “Rund um das Wägen von Kraftfahrzeugen nicht nur im Rahmen der Verkehrsüberwachung,” BTE Wäge-Broschüre vol 2022, 2022. www.bte.dbb.de/fileadmin/user_upload/www_bte_dbb_de/pdf/magazin/220901_waegebroschuere202 2-1.pdf.
+
+[10] National Measurement Institute, “Weighbridge Operators Manual: A Guide for Operators who Conduct Public Weighings,” 5 th ed, 2013. www.industry.gov.au/sites/default/files/2019-03/weighbridgeoperatorsmanual.pdf.
+
+[11] Driver and Vehicle Standards Agency and Legal Metrology Expert Panel, “Guidance - Consolidated code of practice: enforcement weighing of vehicles,” 2014. www.gov.uk/government/publications/weighingvehicles-for-enforcement-consolidated-code-ofpractice.
+
+[12] OIML, “OIML Recommendation R 76-1 Edition 2006 ‘Non automatic weighing instruments - Part 1: Metrological and technical requirements - Tests,’” 2006.

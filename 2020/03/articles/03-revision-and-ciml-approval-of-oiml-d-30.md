@@ -37,8 +37,6 @@ source_pdf: oiml_bulletin_july_2020.pdf
 series_continuation: false
 ---
 
-# Revision and CIML approval of OIML D 30
-
 Background OIML D 30 Guide for the application of ISO/IEC 17025 to the assessment of Testing Laboratories involved in legal metrology was first published in 2008. It was developed by OIML Technical Subcommittee TC 3/SC 5 Conformity assessment with the aim of supporting accreditation assessments of testing laboratories, most notably those that were intending to participate in, or were already participating in the OIML Mutual Acceptance Arrangement (MAA). A project (TC 3/SC 5/p 12) had been established to revise D 30, with the aim of modifying the guidance in parallel with the revision of the requirements of OIML B 3 OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments and OIML B 10 Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations. However, the project was suspended as the International Organization for Standardization (ISO) started a project to revise ISO/IEC 17025 General requirements for the competence of testing and calibration laboratories and work had commenced on developing the OIML Certification System (OIML-CS) to replace the MAA and Basic Certificate System.
 
 Convenership of the project With the new edition of ISO/IEC 17025 published in November 2017 and the OIML-CS launched on 1 January 2018, the revision project was restarted with the aim of revising D 30 to align with the new edition of ISO/IEC 17025 and the requirements of the OIML-CS.
@@ -55,7 +53,7 @@ D 30 – ISO/IEC 17025 Revision and CIML approval of OIML D 30 PAUL DIXON, BIML 
 
 ![](../figures/fig-p025-01.png)
 
-25 The Working Group successfully progressed through the first Working Draft (1WD) and Committee Draft (1CD and 2CD) stages in accordance with the project roadmap. Following approval of the 2CD by the Working Group, a Draft revision of D 30 was submitted to the CIML for Preliminary Online Ballot (POB) in December
+The Working Group successfully progressed through the first Working Draft (1WD) and Committee Draft (1CD and 2CD) stages in accordance with the project roadmap. Following approval of the 2CD by the Working Group, a Draft revision of D 30 was submitted to the CIML for Preliminary Online Ballot (POB) in December
 
 2019. The Draft revision of D 30 passed the POB at the end of March 2020, and a Final Draft revision of D 30 was produced to address the minor comments received. Direct CIML online approval Due to the COVID-19 pandemic, at the time that the Final Draft revision of D 30 was developed there was uncertainty as to whether the 55th CIML Meeting would go ahead. A decision was therefore taken to proceed with CIML approval of the Final Draft revision of D 30 by “direct CIML online approval” rather than approval at the 55th CIML Meeting.
 

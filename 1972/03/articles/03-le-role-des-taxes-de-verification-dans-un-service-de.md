@@ -12,4 +12,4 @@ source_pdf: 1972-bulletin-48.pdf
 series_continuation: false
 ---
 
-# Le RÔLE des TAXES de VÉRIFICATION dans un SERVICE de MÉTROLOGIE
+

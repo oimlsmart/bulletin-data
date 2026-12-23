@@ -387,6 +387,12 @@ However, as societal and economic contexts evolve, the legal metrology landscape
 
 The continuous efforts of all WELMEC members to support and harmonise legal metrology practices are crucial for maintaining trust in measurement results, protecting consumers and end-users, and ensuring fair competition. By proactively addressing these challenges, Europe can continue to foster a robust and adaptable legal metrology framework that meets the evolving needs of society and the economy.
 
+[https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/measuring-instruments-mid_en](https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/measuring-instruments-mid_en)
+
+[https://single-market-economy.ec.europa.eu/single-market/goods/building-blocks/legal-metrology/measuring-instruments_en](https://single-market-economy.ec.europa.eu/single-market/goods/building-blocks/legal-metrology/measuring-instruments_en)
+
+## References
+
 [1] Council Directive of 26 July 1971 on the approximation of the laws of the Member States relating to common provisions for both measuring instruments and methods of metrological control (71/316/EEC).
 
 [2] Council Directive 71/354/EEC of 18 October 1971 on the approximation of the laws of the Member States relating to units of measurement.
@@ -397,24 +403,16 @@ The continuous efforts of all WELMEC members to support and harmonise legal metr
 
 [5] Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring instruments.
 
-[6] Directive 2009/23/EC of the European Parliament and of the Council of 23 April 2009 on non-automatic weighing instruments.
-
-[7] [https://www.welmec.org/](https://www.welmec.org/)
+[6] Directive 2009/23/EC of the European Parliament and of the Council of 23 April 2009 on non-automatic weighing instruments. [7] [https://www.welmec.org/](https://www.welmec.org/)
 
 [8] Directive 2014/32/EU of the European Parliament and of the council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of measuring instruments (recast).
 
 [9] Directive 2014/31/EU of the European Parliament and of the council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of non-automatic weighing instruments (recast).
 
-[10] A list of harmonised standards for the MID can be found on the European Commission’s website:   
-[https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/measuring-instruments-mid_en](https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/measuring-instruments-mid_en)
+[10] A list of harmonised standards for the MID can be found on the European Commission’s website: [12] [https://www.welmec.org/guides-and-publications/guides](https://www.welmec.org/guides-and-publications/guides)
 
-[11] A link to the OIML Recommendations formally recognised as normative documents with presumption of conformity to the MID, and the associated corresponding table, can be found on the European Commission’s website:   
-[https://single-market-economy.ec.europa.eu/single-market/goods/building-blocks/legal-metrology/measuring-instruments_en](https://single-market-economy.ec.europa.eu/single-market/goods/building-blocks/legal-metrology/measuring-instruments_en)
-
-[12] [https://www.welmec.org/guides-and-publications/guides](https://www.welmec.org/guides-and-publications/guides)
-
-[13] [https://webgate.ec.europa.eu/single-market-compliance-space/#/notified-bodies](https://webgate.ec.europa.eu/single-market-compliance-space/#/notified-bodies)
-
-[14][https://www.nobomet.org/](https://www.nobomet.org/)
+[11] A link to the OIML Recommendations formally recognised as normative documents with presumption of conformity to the MID, and the associated corresponding table, can be found on the European Commission’s website:
 
 [15] The sole harmonised standard referenced for the NAWID is EN 45501:2015 “*Metrological aspects of non-automatic weighing instruments*”. This standard has been adapted from the OIML Recommendation R 76-1, Edition 2006.
+
+[13] [https://webgate.ec.europa.eu/single-market-compliance-space/#/notified-bodies](https://webgate.ec.europa.eu/single-market-compliance-space/#/notified-bodies)[14][https://www.nobomet.org/](https://www.nobomet.org/)

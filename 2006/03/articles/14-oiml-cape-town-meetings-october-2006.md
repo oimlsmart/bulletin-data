@@ -73,8 +73,6 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
-# OIML Cape Town Meetings, October 2006
-
 41st CIML Meeting, Cape Town, 2006:
 
 Draft Agenda (Version 1) Opening address Roll-call - Quorum Approval of the agenda

@@ -100,10 +100,6 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-# OIML meetings, New Members, Committee Draft received by the BIML
-
-55
-
 - OIML meeting 18-22 October 2021 16th International Conference on Legal Metrology and 56th CIML Meeting
 
 - Finland:

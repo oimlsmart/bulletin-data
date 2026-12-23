@@ -189,8 +189,6 @@ source_pdf: oiml_bulletin_jan_2014.pdf
 series_continuation: false
 ---
 
-# Conformity assessment using Monte Carlo methods - Jos G.M. van der Grinten and Alex M. van der Spek
-
 CONFORMITY ASSESSMENT Conformity assessment using Monte Carlo methods JOS G.M. VAN DER GRINTEN, NMi EuroLoop and ALEX M. VAN DER SPEK, ZDOOR B.V., The Netherlands
 
 ## Abstract
@@ -325,25 +323,13 @@ Figure 8: CDF and PDF as a function of the output estimate. The left vertical ax
 
 12
 
-[8] MID (2004): Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring instruments, Official Journal, No L 135, pp. 1-80. http://eur-lex.europa.eu/LexUriServ/ LexUriServ.do?uri=OJ:L:2004:135:0001:0080:EN:P DF
-
-[9] MID amendment (2009): Directive 2009/137/EC of
-
 ## 10 November 2009 amending Directive 2004/22/EC
 
 of the European Parliament and of the Council on measuring instruments in respect of exploitation of the maximum permissible errors, as regards the instrument-specific annexes MI-001 to MI-005, Official Journal, No L 294, pp. 7-9. http://eurlex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L :2009:294:0007:0009:EN:PDF
 
-[10] AGA 8 (1992): Compressibility factors of natural gas and other related hydrocarbon fluids, by K.E.
-
 Starling and J.L. Savidge, AGA Transmission Measurement Committee Report No. 8, American Petroleum Institute MPMS Chapter 14.2, 2nd edition 1992, 2nd printing 1994, Catalog No.
 
 XQ9212
-
-[11] J.G.M. van der Grinten (2008): Validation of the Monte Carlo Simulation tool, NMi internal report, November 2008
-
-[12] J.G.M. van der Grinten (1994): A comparison of the methods for uncertainty analysis based on ISO 5168 and the guide prepared by ISO/TAG4/WG3, in: proceedings of the Flomeko ‘94, Flow Measurement in the mid 90’s, June 1994, NEL, East Kilbride, Scotland
-
-[13] Peter Harris (2008): Oral communications, NPL, Teddington, September 2008
 
 ## References
 
@@ -361,6 +347,17 @@ XQ9212
 
 [7] OIML TC 3/SC 5 (2009): The role of measurement uncertainty in conformity assessment decisions in legal metrology, Committee Draft CD1 The Authors JOS G.M. VAN DER GRINTEN,ALEX M. VAN DER SPEK, NMi EuroLoop, The Netherlands ZDOOR B.V., The Netherlands
 
-![](../figures/fig-p013-01.png)
+[8] MID (2004): Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring instruments, Official Journal, No L 135, pp. 1-80. http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2004:135:0001:0080:EN:P DF
 
+[9] MID amendment (2009): Directive 2009/137/EC of
+
+[10] AGA 8 (1992): Compressibility factors of natural gas and other related hydrocarbon fluids, by K.E.
+
+[11] J.G.M. van der Grinten (2008): Validation of the Monte Carlo Simulation tool, NMi internal report, November 2008
+
+[12] J.G.M. van der Grinten (1994): A comparison of the methods for uncertainty analysis based on ISO 5168 and the guide prepared by ISO/TAG4/WG3, in: proceedings of the Flomeko ‘94, Flow Measurement in the mid 90’s, June 1994, NEL, East Kilbride, Scotland
+
+[13] Peter Harris (2008): Oral communications, NPL, Teddington, September 2008
+
+![](../figures/fig-p013-01.png)
 ![](../figures/fig-p013-02.png)

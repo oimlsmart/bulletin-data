@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-# R 60 and R 76 Declarations of Mutual Confidence (DoMC): Third R 60/R 76 CPR Meeting Régine Gaucher
-
 The R 60/R 76 Committee on Participation Review (CPR) held its third meeting on 6-7 June 2007 in Tsukuba, Japan.
 
 Nineteen CPR Members attended, including the provisional representatives from new potential participating countries. The main purpose of the meeting was to examine the new candidacies received for participating in the first two DoMCs and in particular:

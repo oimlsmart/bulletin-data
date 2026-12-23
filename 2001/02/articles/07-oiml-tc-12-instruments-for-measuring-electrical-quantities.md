@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# OIML TC 12 - INSTRUMENTS FOR MEASURING ELECTRICAL QUANTITIES, Revision of OIML R 46, PTB, 2000.10.26
-
 **HANS BACHMAIR**
 
 OIML TC 12 - INSTRUMENTS FOR MEASURING ELECTRICAL QUANTITIES Revision of OIML R 46 PTB, 2000.10.26 HANS BACHMAIR, PTB (TC 12 Secretariat) The OIML TC 12 Working Group on the revision of R 46 Active electrical energy meters for direct connection of class 2 held its first meeting at the PTB in Braunschweig, Germany on 26 October 2000.

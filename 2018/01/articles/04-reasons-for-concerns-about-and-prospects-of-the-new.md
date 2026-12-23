@@ -57,8 +57,6 @@ source_pdf: oiml_bulletin_jan_2018.pdf
 series_continuation: false
 ---
 
-# Reasons for, concerns about and prospects of the new International System of Units (SI)
-
 **Ysabel Reyes-Ponce and Alejandra Regla Hernández-Leonard**
 
 ## Introduction

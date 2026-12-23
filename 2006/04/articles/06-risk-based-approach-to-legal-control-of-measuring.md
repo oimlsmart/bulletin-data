@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-# Risk-based approach to legal control of measuring instruments - UK professional enforcement practice
-
 **Martin Birdseye and Richard Frewin**
 
 ## Introduction

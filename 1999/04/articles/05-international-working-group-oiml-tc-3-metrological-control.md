@@ -78,8 +78,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-# International Working Group: OIML TC 3 Metrological Control (Paris, 1–3 June 1999)
-
 Secretariat: United States of America Chairman: Sam Chappell Participation: Forty delegates representing nineteen OIML Member States, one Corresponding Member, the OIML Development Council, one liaison organization and the BIML, as detailed below P-members: Australia, Belgium, Bulgaria, P.R. of China, Czech Republic, Denmark, France, Germany, Japan, Netherlands, Norway, Poland, Russia, Sweden, United Kingdom, USA O-members: Finland, Slovakia, Switzerland OIML Corresponding Member: Albania Liaison institution: CECIP OIML Development Council: Tunisia Discussion topics reported on:
 
 ## 1 TC 3/SC 5 Conformity Assessment

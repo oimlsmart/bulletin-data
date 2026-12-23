@@ -140,8 +140,6 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-# Committee Drafts received, Obituary
-
 - Committee Drafts Received by the BIML, 2012.01 – 2012.03 Amendment (201x) to OIML B 10:2011: E 2 CD TC 3/SC 5 US Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations (OIML MAA) Instruments for continuous measurement of E 2 CD TC 16/SC 1 NL CO, NOx in stationary source emissions Revision of D 11: General requirements for E 2 CD TC 5/SC 1 NL measuring instruments - Environmental conditions It is with deep regret that we inform our readers of the recent passing away of Dr. André Perlstain, CIML Honorary Member, who died in March 2012 at the age of 93.
 
 Dr. Perlstain joined the Federal Office of Metrology (METAS), Switzerland, in 1947 as a physicist and worked there throughout his career. He first specialized in metrology for aircraft, then worked on electrical measuring techniques in the fields of mechanical quantities, acoustics and thermometry.

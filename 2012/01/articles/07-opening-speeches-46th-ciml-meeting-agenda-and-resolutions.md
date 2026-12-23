@@ -173,8 +173,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-# Opening Speeches - 46th CIML Meeting Agenda and Resolutions
-
 **Medals and Awards**
 
 14 Pr a g u e 2 0 1 1 The following meetings took place at the Clarion Congress Hotel, Prague (Czech Republic) from Monday 10 through Friday 14 October 2011:

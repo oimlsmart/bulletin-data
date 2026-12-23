@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jul_2007.pdf
 series_continuation: false
 ---
 
-# Mathematical control of the randomness of gambling devices II
-
 **ErnoGati**
 
 ## Abstract

@@ -28,9 +28,7 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-# World Metrology Day 2022
-
-52 The theme for World Metrology Day 2022 is Metrology in the Digital Era This theme was chosen because digital technology is revolutionising our community, and is one of the most exciting trends in society today.
+The theme for World Metrology Day 2022 is Metrology in the Digital Era This theme was chosen because digital technology is revolutionising our community, and is one of the most exciting trends in society today.
 
 Indeed more widely metrology, the science of measurement, plays a central role in scientific discovery and innovation, industrial manufacturing and international trade, in improving the quality of life and in protecting the global environment.
 

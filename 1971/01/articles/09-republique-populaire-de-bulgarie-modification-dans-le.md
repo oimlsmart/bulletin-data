@@ -13,8 +13,6 @@ source_pdf: 1971-bulletin-42.pdf
 series_continuation: false
 ---
 
-# RÉPUBLIQUE POPULAIRE de BULGARIE
-
 Le Service d'État qui désormais assure la direction de la Métrologie en République Populaire de BULGARIE vient de nous faire connaître que des modifications ont été apportées dans sa forme et dans sa composition et nous prie d'informer nos Membres qu'il a pris le nom de :
 
 COMITÉ de la QUALITÉ, de la STANDARDISATION et de la MÉTROLOGIE auprès du CONSEIL des MINISTRES de la République Populaire de BULGARIE.

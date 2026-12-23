@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-# INSTRUMENT CATEGORY Fuel dispensers for motor vehicles, R 117 (1995) [+ R 118 (1995)]
-
 E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R117/1995-NL1-01.05 Models BS and EM8 Max=45 L/min (Class 0.5) Bennett + Sauser Ltd., Refuelling systems, Bielstrasse 80 / PF 40, CH-4503 Solothurn, Switzerland R117/1995-NL1-01.06 Models BS and EM8 Max=85 L/min (Class 0.5) Bennett + Sauser Ltd., Refuelling systems, Bielstrasse 80 / PF 40, CH-4503 Solothurn, Switzerland R117/1995-NL1-01.07 Models BS and EM8 Max=120 L/min (Class 0.5) Bennett + Sauser Ltd., Refuelling systems, Bielstrasse 80 / PF 40, CH-4503 Solothurn, Switzerland R117/1995-NL1-01.09 Model Quantium, Harmony (with PAS-V3 gas elimination device) (Class 0.5) Tokheim Europe & Africa, Koppens Automatic Fabrieken B.V., Industrieweg 5, 5531 AD Bladel, The Netherlands R117/1995-NL1-01.10 Model Quantium, Harmony (with EPZ gas elimination device) (Class 0.5) Tokheim Europe & Africa, Koppens Automatic Fabrieken B.V., Industrieweg 5, 5531 AD Bladel, The Netherlands J www.oiml.org Keep in touch with the OIML Visit our web site regularly to obtain updated information on:
 
 E Forthcoming Events E Meeting Calendar E BIML Contacts E Technical Committees E Development Council E Membership E Publications E Bulletin E Registered Certificates E Liaisons INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Fuel dispensers for motor vehicles Distributeurs de carburant pour véhicules à moteur R 117 (1995) [+ R 118 (1995)]

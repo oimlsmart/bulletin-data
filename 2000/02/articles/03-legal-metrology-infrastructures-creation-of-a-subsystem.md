@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-# LEGAL METROLOGY INFRASTRUCTURES Creation of a subsystem for the execution of tests on measuring instruments in the Republic of Cuba
-
 **YSABEL REYES PONCE and LUIS REVUELTA FORMOSO**
 
 ## 1 Summary

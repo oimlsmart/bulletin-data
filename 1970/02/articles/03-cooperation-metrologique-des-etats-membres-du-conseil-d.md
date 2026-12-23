@@ -17,6 +17,4 @@ source_pdf: 1970-bulletin-40.pdf
 series_continuation: false
 ---
 
-# Coopération métrologique des Etats-membres du Conseil d’Assistance Economique Mutuelle (COMECOM ou SEV)
-
 *(Consult the scanned PDF `1970-bulletin-40.pdf` for this entry.)*

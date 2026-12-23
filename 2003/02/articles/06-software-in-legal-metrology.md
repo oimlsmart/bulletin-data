@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_apr_2003.pdf
 series_continuation: false
 ---
 
-# Software in legal metrology
-
 **Ulrich Grottker &amp; Roman Schwartz**
 
 ## 1 Special features of software in

@@ -37,9 +37,7 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
-# New MoU between the OIML and the IEC
-
-38 The OIML and the IEC (International Electrotechnical Commission) have concluded an agreement, in the form of a “Memorandum of Understanding” (MoU), covering the relationship between the two organizations in matters of technical cooperation, conformity assessment and the development and application of standards.
+The OIML and the IEC (International Electrotechnical Commission) have concluded an agreement, in the form of a “Memorandum of Understanding” (MoU), covering the relationship between the two organizations in matters of technical cooperation, conformity assessment and the development and application of standards.
 
 The MoU was signed during a special ceremony that took place in Prague on 13 October 2011, as part of the 46th CIML Meeting. Signing the MoU were Mr. Pierre de Ruvo on behalf of the Secretary General and CEO of the IEC, Mr. Aharon Amit, who could not be present and Peter Mason, CIML President. Mr. De Ruvo is the Executive Secretary of the IECEE, the IEC’s conformity assessment system for electrotechnical equipment.
 

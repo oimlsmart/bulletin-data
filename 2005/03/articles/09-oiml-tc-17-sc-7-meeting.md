@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-# OIML TC 17/SC 7 Meeting
-
 OIML TC 17/SC 7, which is responsible for the revision of OIML R 126 Evidential breath analyzers, held a one and a half day meeting on 9 and 10 May 2005 in Paris, France.
 
 Seventeen delegates from six countries, all P-Members, attended the meeting which was hosted by the LNE (Laboratoire National de Métrologie et d’Essais). Participants were legal metrology institutes, manufacturers, users and testing laboratories.

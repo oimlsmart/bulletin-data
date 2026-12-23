@@ -141,8 +141,6 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
-# New CIML Members, Calendar of OIML meetings, Committee Drafts received
-
 OIML Meetings TC 3/SC 5 Conformity assessment 4–5 October 2010 (Paris, France) TC 6 Prepackaged products 11–15 April 2011 (Tokyo, Japan) The OIML is pleased to welcome the following new CIML Members Israel:
 
 Mr. Y itzhak (Itzik) Kimchi Slovenia:

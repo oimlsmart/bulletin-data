@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-# The Memorandum of Understanding between ISO and the OIML
-
 **Samuel Just**
 
 The Memorandum of Understanding between ISO and the OIML SAMUEL JUST, Project Leader, BIML

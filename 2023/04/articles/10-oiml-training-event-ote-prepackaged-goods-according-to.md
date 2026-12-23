@@ -20,8 +20,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-# OIML Training Event (OTE): Prepackaged goods according to OIML R 79 and OIML R 87
-
 After the lifting of travel restrictions, the OIML was able to organise its first in-person training event since the COVID-19 pandemic at the Deutsche Akademie für Metrologie (DAM) in Germany.
 
 The topic of prepacked goods was chosen due to the demand from different regions for training in this widely-regulated field, which is not only important from a metrological point of view, but also critical for consumer protection. Putting into place legal metrology controls on prepackaged products enables not only domestic products to be checked in local factories, but imported prepackaged products to be checked at their importers. This four-day event covered theoretical and practical aspects of two OIML Recommendations:

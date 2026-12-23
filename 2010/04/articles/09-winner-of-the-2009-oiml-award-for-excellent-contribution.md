@@ -174,8 +174,6 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
-# Winner of the 2009 OIML Award for Excellent Contribution to Legal Metrology in Developing Countries
-
 At the 44th CIML Meeting, I had the honor of being nominated as winner of the 2009 OIML Award for Excellent Contribution to Legal Metrology in Developing Countries. As part of this Award, the OIML agreed to fund my assignment to share Jordan’s metrological experience with Palestine, following an official request from the Palestinian Standards Institution (PSI) to the Jordan Institution for Standards and Metrology (JISM). The OIML covered all of my travel and accommodation expenses, and the PSI covered all local transportation within the Palestinian Territory. From 3–13 May 2010, ten days of training and consultation were provided to PSI staff and testing and calibration laboratories, and more than 100 individuals benefited directly from this assignment.
 
 ## 2 Main achievements

@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-# Labelling of prepackaged products
-
 **Howard Burnett**
 
 ## Introduction
@@ -217,7 +215,7 @@ Annex A: Consultation on Consumer Labels (Results in Blue) The purpose of this c
 
 - the minimum quantity they want to receive.
 
-1 In order to give an indication of the relevance of the information to you, please rank the information below from 1 being generally the most important or useful to 14 being generally the least important or useful Information........................................................................................................................................Ranking Trade name (e.g. Snickers)........................................................................................................................999 Product description (Chocolate with nougat and nuts)..........................................................................712 Quantity or size........................................................................................................................................1088 Ingredients list ...........................................................................................................................................995 Best before date ........................................................................................................................................845 Price of the product...................................................................................................................................948 Unit price (price per 100 g or 1 kg)........................................................................................................1572 Country or area of origin of the product ...............................................................................................1566 Quality marks (e.g. organic, farm assured tractor)...............................................................................2487 Compliance with law marks (e, CE, etc. marks) ...................................................................................1844 Nutrition – traffic lights (red, orange, green indications).....................................................................1577 Nutrition – data (figures) ........................................................................................................................1573 Company contact details .........................................................................................................................2038 Other (state) .....................................................................................................................................................
+1 In order to give an indication of the relevance of the information to you, please rank the information below from 1 being generally the most important or useful to 14 being generally the least important or useful Information — Ranking Trade name (e.g. Snickers) — 999 Product description (Chocolate with nougat and nuts) — 712 Quantity or size — 1088 Ingredients list — 995 Best before date — 845 Price of the product — 948 Unit price (price per 100 g or 1 kg) — 1572 Country or area of origin of the product — 1566 Quality marks (e.g. organic, farm assured tractor) — 2487 Compliance with law marks (e, CE, etc. marks) — 1844 Nutrition – traffic lights (red, orange, green indications) — 1577 Nutrition – data (figures) — 1573 Company contact details — 2038 Other (state)
 
 ## 2 Rank the importance to you for the information to be:
 
@@ -257,22 +255,22 @@ Av. 992 ml 1000 ml 980 ml 960 ml 940 ml
 
 - how you would like information presented YES: 1 What really annoys you about product labelling and packaging?
 
-- unclear information ....................................... 91
+- unclear information — 91
 
-- small print & difficult to read ....................... 80
+- small print & difficult to read — 80
 
-- excessive packaging........................................ 66
+- excessive packaging — 66
 
-- deceptive packaging ....................................... 22
+- deceptive packaging — 22
 
-- difficult to open .............................................. 17
+- difficult to open — 17
 
-- different units of measurement..................... 12
+- different units of measurement — 12
 
-- false information ............................................ 9
+- false information — 9
 
-- no origin.......................................................... 8 Thank you for your assistance, if you would like to participate in further consultations on consumer matters please provide your contact details:
+- no origin — 8 Thank you for your assistance, if you would like to participate in further consultations on consumer matters please provide your contact details:
 
-Name ..................................................................................................................................................................... Address .................................................................................................................................................................. E-mail address ...................................................................................................................................................... Phone number....................................................................................................................................................... In order to ensure we obtain views from a range of consumers it would help if would you please circle the data that applies to you:
+Name — Address — E-mail address — Phone number — In order to ensure we obtain views from a range of consumers it would help if would you please circle the data that applies to you:
 
 Gender Male 73 Female 109 Age up to 14 (0) 15-19 (8) 20-29 (37) 30-39 (24) 40 –49 (28) 50-59 (36) 60-69 (42) 70 & over (30) Ethnicity White British (190) White Other (3) Chinese Other Asian (1) Caribbean African (1) Other ethnic group (1) Income range up to £100 per week (£5,000/yr) (22) £100 - £200/wk (£5 to £10,000) (21) £200 - £300/wk (£10-15,000) (34) £300 - £400/wk (£15-20,000) (33) £400 - £500/wk (£20-25,000) (19) over £500 a week (over £25,000/yr) (34) This document is also available on request in Braille, large print, tape and disc and can be translated into different languages. Please contact the Equalities Team for information on 01823 355460 or equalities@somerset.gov.uk

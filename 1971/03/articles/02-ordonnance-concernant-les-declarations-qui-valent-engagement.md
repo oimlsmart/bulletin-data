@@ -16,8 +16,6 @@ source_pdf: 1971-bulletin-44.pdf
 series_continuation: false
 ---
 
-# concernant les déclarations qui valent engagement dans le commerce des biens en quantités mesurables
-
 (Du 15 juillet 1970)
 
 LE CONSEIL FEDERAL SUISSE,
@@ -66,7 +64,7 @@ $ 1 5^{\circ} \mathrm{C} $ pour les combustibles et carburants
 
 Masse volumique de référence des
 
-poids-étalons . . . . .
+poids-étalons
 
 8 kg/dm $ ^{3} $
 

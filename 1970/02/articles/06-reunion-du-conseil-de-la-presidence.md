@@ -46,7 +46,7 @@ Lorsque ces projets ont été techniquement acceptés par les divers Membres de 
 
 Les États-membres prennent l'engagement moral de mettre ces décisions en application sur leurs territoires dans toute la mesure du possible (Convention, art. VIII).
 
-La liste des études actuellement entreprises est donnée ci-après . . . . . . . . . . . . .
+La liste des études actuellement entreprises est donnée ci-après
 
 ## SUJETS
 

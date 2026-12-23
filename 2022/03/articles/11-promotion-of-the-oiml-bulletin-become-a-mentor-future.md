@@ -55,9 +55,7 @@ source_pdf: oiml_bulletin_july_2022.pdf
 series_continuation: false
 ---
 
-# Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions
-
-50 The OIML Bulletin is one, if not the only, international publication dedicated to legal metrology topics.
+The OIML Bulletin is one, if not the only, international publication dedicated to legal metrology topics.
 
 In accordance with CIML Resolutions 2019/30 and 2020/21, there is a clear desire for the Bulletin to be an attractive publication for legal metrology worldwide, and for it to be an excellent advertisement for our Organisation.
 
@@ -82,5 +80,3 @@ Become a Mentor OIML BULLETIN VOLUME LXIII • NUMBER 3 JULY 2022 Quarterly Jour
 ![](../figures/fig-p051-03.png)
 
 ![](../figures/fig-p051-04.png)
-
-51

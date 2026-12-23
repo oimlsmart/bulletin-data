@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: false
 ---
 
-# The computer infrastructure grid: prospects for applications in metrology
-
 **Pavel Neyezhmakov**
 
 ## Abstract
@@ -279,6 +277,24 @@ The choice of an approach is up to measuring instrument developers.
 
 10
 
+The available grid concept realization - the gLite middleware - together with the Instrument Element provide a complete set of tools to create applications for solving the above-mentioned problems in this area [20, 21]. Taking into account the conceptuality and integrity of the computing resources management system and the information security system, as well as the genericity of the instrument model (see above) in the IE, the development of grid-independent applications duplicating the solutions for these problems seems inexpedient to the authors, both with regard to time, financial, and manpower costs and to the quality of solving the problems.
+
+## 6 Summary
+
+A number of crucial metrological problems need to be adequately addressed by modern computer technologies. The authors are convinced that the grid is one such technology that meets today’s global challenges. The creation of the Instrument Element as a grid component makes this system an optimal environment for effective monitoring, management and servicing of measuring resources which has the highest level of measurement data transfer, storage and processing security and which reveals new opportunities to track measurement procedures and assure a high level of confidence to these measurements.
+
+In addition to the communities already using the grid [18,19]:
+
+earthquake community, environment community, experimental science community, metrologists can obtain an extremely powerful tool to realize their goals in the metrology community. -
+
+## References
+
+[1] P.I. Neyezhmakov, 20 years of COOMET: We measure together for a better tomorrow, OIML Bulletin, Volume LII, Number 3, January 2011, p.32.
+
+[2] P.I. Neyezhmakov, S.I. Zub, N. Zisky, J. Neumann, Application of technologies of safe data transfer in metrology, Mathematics, Statistics and Computation to Support Measurement Quality International Seminar, 30 June–2 July 2009, St. Petersburg.
+
+[3] N. Zisky, Security system for trusted computing in metrology, PTB-BIPM workshop “Impact IT in Metrology”, 2007.
+
 [4] A. Sand, G. Parkin, M. Stevens, A generic approach to distributed instrumentation, PTB-BIPM workshop “Impact IT in Metrology”, 2007.
 
 [5] H. Matsumoto, H. Yoshida, Recent status of remotecalibration (e-trace) system, PTB-BIPM workshop “Impact IT in Metrology”, 2007.
@@ -314,21 +330,3 @@ The choice of an approach is up to measuring instrument developers.
 [20] G. Maron, Instruments and Sensors on the Grid, 2007, Website of the GRIDCC project, http://www.gridcc.org
 
 [21] L. Dickens , The GRIDCC project, 2007, Website of the GRIDCC project, http://www.gridcc.org c) Remote on-site measurement of power quality and efficiency; and d) Modelling, simulation and network analysis of the system state of smart grids”.
-
-The available grid concept realization - the gLite middleware - together with the Instrument Element provide a complete set of tools to create applications for solving the above-mentioned problems in this area [20, 21]. Taking into account the conceptuality and integrity of the computing resources management system and the information security system, as well as the genericity of the instrument model (see above) in the IE, the development of grid-independent applications duplicating the solutions for these problems seems inexpedient to the authors, both with regard to time, financial, and manpower costs and to the quality of solving the problems.
-
-## 6 Summary
-
-A number of crucial metrological problems need to be adequately addressed by modern computer technologies. The authors are convinced that the grid is one such technology that meets today’s global challenges. The creation of the Instrument Element as a grid component makes this system an optimal environment for effective monitoring, management and servicing of measuring resources which has the highest level of measurement data transfer, storage and processing security and which reveals new opportunities to track measurement procedures and assure a high level of confidence to these measurements.
-
-In addition to the communities already using the grid [18,19]:
-
-earthquake community, environment community, experimental science community, metrologists can obtain an extremely powerful tool to realize their goals in the metrology community. -
-
-## References
-
-[1] P.I. Neyezhmakov, 20 years of COOMET: We measure together for a better tomorrow, OIML Bulletin, Volume LII, Number 3, January 2011, p.32.
-
-[2] P.I. Neyezhmakov, S.I. Zub, N. Zisky, J. Neumann, Application of technologies of safe data transfer in metrology, Mathematics, Statistics and Computation to Support Measurement Quality International Seminar, 30 June–2 July 2009, St. Petersburg.
-
-[3] N. Zisky, Security system for trusted computing in metrology, PTB-BIPM workshop “Impact IT in Metrology”, 2007.

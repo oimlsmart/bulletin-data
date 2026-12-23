@@ -56,11 +56,9 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-# World Metrology Day 2019 in P.R. China
-
 **GUO Su**
 
-10 The theme for this year’s World Metrology Day is The International System of Units - Fundamentally better. According to Resolution 1 passed by the 26th International Metrology Conference (CGPM), the definitions of four SI basic units (the kilogram, ampere, kelvin and mole) have been redefined and are now based on constants of nature. The new definitions became effective on 20 May 2019. The date of 20 May was chosen as it is World Metrology Day, which commemorates the anniversary of the signing of the Metre Convention in 1875.
+The theme for this year’s World Metrology Day is The International System of Units - Fundamentally better. According to Resolution 1 passed by the 26th International Metrology Conference (CGPM), the definitions of four SI basic units (the kilogram, ampere, kelvin and mole) have been redefined and are now based on constants of nature. The new definitions became effective on 20 May 2019. The date of 20 May was chosen as it is World Metrology Day, which commemorates the anniversary of the signing of the Metre Convention in 1875.
 
 Three key events were held in China to celebrate World Metrology Day 2019. They were attended by the BIML Director Mr Anthony Donnellan; accounts of these events are given below.
 

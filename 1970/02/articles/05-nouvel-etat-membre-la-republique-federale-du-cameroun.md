@@ -16,6 +16,4 @@ source_pdf: 1970-bulletin-40.pdf
 series_continuation: false
 ---
 
-# Nouvel Etat-Membre : la République Fédérale du CAMEROUN
-
 *(Consult the scanned PDF `1970-bulletin-40.pdf` for this entry.)*

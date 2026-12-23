@@ -28,9 +28,7 @@ source_pdf: oiml_bulletin_jan_2021.pdf
 series_continuation: false
 ---
 
-# Prof. Dr. Manfred Kochsiek celebrates his 80th birthday!
-
-23 On 5 February 2021 Professor Dr. Manfred Kochsiek, CIML Past Acting President and Honorary Member, will celebrate his 80th birthday. In the name of the OIML and of his many longstanding metrology colleagues worldwide, I congratulate him on this occasion and wish him all the best for many more years to come!
+On 5 February 2021 Professor Dr. Manfred Kochsiek, CIML Past Acting President and Honorary Member, will celebrate his 80th birthday. In the name of the OIML and of his many longstanding metrology colleagues worldwide, I congratulate him on this occasion and wish him all the best for many more years to come!
 
 This date also marks a very special anniversary that only a few can celebrate: almost 50 years of commitment and faithful service to (legal) metrology and to the OIML! These two anniversaries are reason enough to prompt me to shine the spotlight on his outstanding career and to share his achievements with the metrology community in this edition of the OIML Bulletin.
 
@@ -48,7 +46,7 @@ DR ROMAN SCHWARTZ, CIML President
 
 ![](../figures/fig-p024-01.png)
 
-24 surface of mass standards, which ultimately contributed to the redefinition of the kilogram in 2018.
+surface of mass standards, which ultimately contributed to the redefinition of the kilogram in 2018.
 
 In the field of weighing technology, Manfred was significantly involved in the revision of OIML Recommendations Nos. 3 and 28 in the 1970s, important forerunners of today’s OIML R 76, which harmonizes the technical and metrological requirements for nonautomatic weighing instruments almost worldwide. In 1988 he became CIML Member for West Germany and from 1990 CIML Member for the reunited Germany.
 

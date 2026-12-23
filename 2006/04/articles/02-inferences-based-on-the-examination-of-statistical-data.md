@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-# Inferences based on the examination of statistical data
-
 **Teuvo Lammi**
 
 ## Summary

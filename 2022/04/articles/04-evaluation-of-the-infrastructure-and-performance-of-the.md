@@ -102,8 +102,6 @@ source_pdf: oiml_bulletin_october_2022.pdf
 series_continuation: false
 ---
 
-# Evaluation of the infrastructure and performance of the local government Legal Metrology Unit in Indonesia
-
 **Rifan Ardianto and Bonita Oktriana**
 
 ## Abstract
@@ -123,10 +121,6 @@ The outcome of this paper can be used for both central government and local gove
 It is expected that any legal metrological infrastructure needs to be fully geared towards not only protecting society from measurement fraud but also enforcing trust in measurements. Much of the existing published research [2], [9], [33] has determined that legal metrological infrastructures benefit society and the economy when legal metrology can increase confidence in measuring instruments. The role of the legal metrological infrastructure in measurement control systems is irreplaceable [20], [26], [37]. Furthermore, the legal metrological infrastructure must be developed, maintained, and operated to provide better metrological services to consumers at the community, national, and international levels [4]. Therefore, assessing the capability and performance of the legal metrological infrastructure at national level is crucial in ensuring fair trade and protecting the consumer.
 
 In Indonesia, the legal metrology system is adapted to the new autonomy law of 2014 – The Law of Local Government No. 23 of 2014. The changing administration function in performing public service duties in legal metrology has impacted the legal metrological structure across the Regions in Indonesia [3]. After 2002 and again in 2014, legal metrological services such as verification and inspection are performed by City/ Regency Government. Currently, 432 local verification offices perform verification and inspection activities at the city/regency level. The increasing number of regional verification offices across the various Regions in Indonesia provides positive energy for legal metrology activities such as providing direct access for business to legal metrological service providers, since they are faced with a geographical condition, i.e. that Indonesia is an archipelago country, reducing costs (e.g., transportation) for business and other entities. The establishment of local verification offices across Indonesia has a new challenge in maintaining and monitoring the capability and performance in a certain period. Many seminal [1], [6], [10], [15], [22], [27], [28],
-
-[36] had studied the assessment and evaluation of an organization by using various tools. One specific evaluation tool used to assess the quality infrastructure, particularly for legal metrology performance, is the Quality Infrastructure (QI) diagnostic and reform toolkit, developed by The World Bank Group and the Physikalisch-Technische Bundesanstalt (PTB), the National Metrology Institute of Germany. Kellermann
-
-[25] states that the comprehensive diagnostics tools developed by the World Bank and the PTB can be used to map and evaluate the maturity of Quality Infrastructure in certain countries, such that it can help the government to identify the strengths and weaknesses and to assess the progress of the development of the related infrastructures.
 
 INFRASTRUCTURE Evaluation of the infrastructure and performance of the local government Legal Metrology Unit in Indonesia RIFAN ARDIANTO and BONITA OKTRIANA Ministry of Trade, Indonesia 22
 
@@ -148,7 +142,7 @@ The mechanism for implementing national development in Indonesia has been regula
 
 2) Law No. 23 of 2014 concerning Regional Government. This study shows that the implementation of legal metrology activities in Indonesia has been in place since 1923 based on the Ijk-ordonnantie 1923. Over time, the implementation of legal metrology activities continued to develop, and changes in legislation occurred dynamically by way of the Ijk-ordonnantie 1923, the Ijkordonnantie 1928, and the Ijk-ordonnantie 1949 in the colonial era. Law No. 2 of 1981 concerning legal metrology is now applicable, which has been promulgated since April 1, 1981. In general, the purpose of regulation related to measurement, dosing, and weighing within the legal metrology framework is to protect the public and create responsible business actors both in producing, carrying out import activities, packaging, trading, distributing, and using measuring instruments. Accurate weighing is in the public interest. Law No. 2 of 1981 concerning legal metrology provides legal certainty in Indonesia regarding the correctness of measurements.
 
-24 the fourth pillar is external relations and recognition. This pillar consists of liaison with regional and international organizations, coordination within the Quality Infrastructure stakeholders, designated organization, and consultative forum. Finding a formula to solve major problems and ensure that the government meets the goal.
+the fourth pillar is external relations and recognition. This pillar consists of liaison with regional and international organizations, coordination within the Quality Infrastructure stakeholders, designated organization, and consultative forum. Finding a formula to solve major problems and ensure that the government meets the goal.
 
 Other tools to assess the performance and infrastructure of the organization, in general, have been developed, such as ISO 9001 based-assessment [1], [6], [1], [36], ISO17025 based-assessment [15], [22], business organization [13], [27], [28], [34], and others. The benefits of evaluating an organization related to both performance and infrastructure are also felt by the government itself, and by the stakeholders in improving the services to be delivered. For example, various studies have identified the benefit of organization evaluation such as reduced bureaucracy [7], [21], [35], [39], improved service execution [14], [30], [32], created more innovation [5], [8], increased speed to stakeholder needs [8], [32], saved cost [11], [19], [29], [38], created a better relationship with stakeholders [8], [38], improved quality of systems [14], [30], [32], [38], and made greater stakeholders’ satisfaction [8], [32].
 
@@ -174,7 +168,7 @@ the third pillar of service delivery and technical competency covers five elemen
 
 Benefits Studies Reduced bureaucracy [7], [21], [35], [39] Improved service execution [14], [30], [32] Creation of more innovation [5], [8] Increased reaction speed to stakeholder needs [8], [32] Cost-saving [11], [19], [29], [38] Creation of better relationships with stakeholders [8], [38] Improved quality of systems [14], [30], [32], [38] Greater stakeholder satisfaction [8], [32] Table 1 Some benefits of evaluating an organization
 
-25 the Technical component consists of Service Delivery (P4), Technical Competency (P5), and Standard Operational Procedure (P6).
+the Technical component consists of Service Delivery (P4), Technical Competency (P5), and Standard Operational Procedure (P6).
 
 Therefore, the LMI Index is made up of six pillars.
 
@@ -208,9 +202,9 @@ The GWR has the advantage that it captures variations at the local level due to 
 
 In general, the GWR can be formulated as follows:
 
-where 𝑦(𝑠) is LMI Index at location 𝑠, 𝑥i (𝑠) represents the value of the ith parameter at location 𝑠. The parameters of 𝛽i , can thus be mapped to obtain a map of spatial variations in the relationship between the dependent
+$$y(s) = \beta_0(s) + \sum_{i=1}^{k} \beta_i(s) x_i(s) + \varepsilon(s) \tag{1}$$
 
-௞ (ݏ)௜ݔ(ݏ)௜ߚ σ +) ݏ)଴ߚ =(ݏ)ݕ (1)...(ݏ)ߝ + ୀଵ௜
+where $y(s)$ is LMI Index at location $s$, $x_i(s)$ represents the value of the $i$th parameter at location $s$. The parameters of $\beta_i$, can thus be mapped to obtain a map of spatial variations in the relationship between the dependent
 
 Characteristics Basic Developing Defined Managed Legal and institutional framework Responsibility line directly from the head of technical unit/laboratory Responsibility line directly from the head of technical unit/laboratory Strong responsibility line directly from the head of the department Strong responsibility line directly from the head of the department Internal monitoring and evaluation Have regular audit but not frequent Regular audit activities Regular audit activities Demand survey Regular audit activities Demand survey Human resources management Minimum number of human resources The number of human resources meets the requirement
 
@@ -240,8 +234,6 @@ Characteristics Basic Developing Defined Managed Legal and institutional framewo
 
 Table 2 The maturity level of Local Verification Offices
 
-27
-
 Pillar/Component Variable Score Min Max Mean Standard deviation Legal and institutional framework P1 2.700 6.000 3.800 2.270 Organization C1 1.800 3.600 2.224 1.360 Hierarchy of management C2 0.900 1.200 0.808 0.481 Responsibility line C3 0.000 1.200 0.767 0.525 Internal monitoring and evaluation P2 0.110 2.500 1.324 0.901 Document record and control C4 0.050 0.500 0.270 0.186 Internal audit C5 0.000 0.500 0.257 0.225 Partnership and cooperation C6 0.000 0.500 0.238 0.170 Annual evaluation scheme C7 0.000 0.500 0.277 0.202 Feedback response C8 0.000 0.500 0.280 0.190 Human resources management P3 0.110 1.300 0.437 0.336 Working weight analysis C9 0.000 0.150 0.093 0.072 Verification officer needs C10 0.110 0.230 0.129 0.091 Competency of verifications officer C11 0.000 0.230 0.066 0.089 Inspector needs C12 0.000 0.190 0.049 0.056 Competency of inspector C13 0.000 0.190 0.015 0.037 Law enforcement officer needs C14 0.000 0.150 0.022 0.052 Service delivery P4 1.190 3.510 2.057 1.263 Control of human resource and environment at prior, during, and post delivering service C15 0.000 1.580 0.883 0.589 Service delivering C16 0.090 1.230 0.728 0.453 Reporting test result C17 0.350 0.700 0.446 0.269 Technical competency P5 1.040 3.400 1.893 1.169 Working standard availability C18 0.520 1.400 0.869 0.539 Traceability of standard C19 0.000 1.050 0.533 0.369 Verification seal management C20 0.000 0.950 0.491 0.339 Standard operational procedure P6 0.320 3.000 1.329 0.954 Availability of standard operational procedure C21 0.080 0.750 0.332 0.239 LMI Index 2.780 6.650 3.786 2.262
 
 Table 3 LMI Index and average scoring of each element of the LMI Index in the Java region in 2020 Figure 1 Radar chart of the six pillars of the legal metrological infrastructures of the 91 local verification offices across the Java Island region in 2020 largest mean score is the service delivery pillar of 2.057, followed by technical competency (1.893).
@@ -266,7 +258,7 @@ Figure 3 Map of the LMI index across the study area Figure 4 The standard residu
 
 ![](../figures/fig-p030-01.png)
 
-30 the LMI Index, while in the West Region, the management capability is likely to have a weaker influence on the LMI Index.
+the LMI Index, while in the West Region, the management capability is likely to have a weaker influence on the LMI Index.
 
 Figure 6 shows the influence of technical aspects in the local verification offices in conducting legal metrological services. The magnitude of the influence of the technical aspect is positive to the LMI Index of the local verification offices across Java Island. The influence moves from east to west, where the technical aspect in the local verification offices is likely to have a strong positive influence on increasing the LMI Index. While in the East Region, the influence is weaker than in the West Region, which is in contrast to management capability. The technical capability of the local verification offices in the West Region can increase their LMI Index and vice versa. From Figure 5 and Figure 6, it can be seen that there are two different strategies to increase the performance of the local verification offices across Java Island. Local verification offices in the West Region can focus on management capability, and on technical capability in the East Region.
 
@@ -294,8 +286,6 @@ Figure 7 The score of management capability of the local verification officers a
 
 ![](../figures/fig-p032-02.png)
 
-32
-
 ## 6 Conclusion
 
 This paper has explored a tool that can be used to monitor the capability and performance of local verification offices in Indonesia through the Legal Metrological Infrastructure (LMI) Index. There are several key findings from the study.
@@ -318,41 +308,11 @@ Figure 9 The LMI index of the local verification officers across the Java Region
 
 33 (2020). Leveraging knowledge sharing and innovation culture into SMEs sustainable competitive advantage. International Journal of Productivity Performance Management.
 
-[6] Astrini, N. (2021). ISO 9001 and performance: a method review. Total Quality Management Business Excellence, 32(1-2), 5-32.
-
-[7] Balla, S. J., & Gormley Jr, W. T. (2017). Bureaucracy and democracy: Accountability and performance:
-
-CQ Press.
-
-[8] Bertassini, A. C., Zanon, L. G., Azarias, J. G., Gerolamo, M. C., & Ometto, A. R. (2021). Circular Business Ecosystem Innovation: A guide for mapping stakeholders, capturing values, and finding new opportunities. Sustainable Production Consumption, 27, 436-448.
-
-[9] Birch, J. (2003). Benefit of legal metrology for the economy and society.
-
-[10] Bravi, L., Murmura, F., & Santos, G. (2019). The ISO 9001: 2015 quality management system standard: Companies’ drivers, benefits and barriers to its implementation. Quality Innovation Prosperity, 23(2), 64-82.
-
-[11] Bruning, S. D., DeMiglio, P. A., & Embry, K. (2006). Mutual benefit as outcome indicator: Factors influencing perceptions of benefit in organization–public relationships. Public Relations Review, 32(1), 33-40.
-
-[12] Brunsdon, C., Fotheringham, S., & Charlton, M.
-
-(1998). Geographically weighted regression.
-
-Journal of the Royal Statistical Society: Series D (The Statistician), 47(3), 431-443.
-
-[13] Chen, L. H., Hung, P., & Ma, H. w. (2020).
-
 Integrating circular business models and development tools in the circular economy transition process: A firm level framework.
 
 Business Strategy the Environment, 29(5), 1887- 1898.
 
-[14] Chih, Y.-Y., & Zwikael, O. (2015). Project benefit management: A conceptual framework of target benefit formulation. International Journal of Project Management, 33(2), 352-362.
-
-[15] da Silva, F. R., Grochau, I. H., & Veit, H. M. (2021). System proposal for implementation of risk management in the context of ISO/IEC 17025.
-
 Accreditation Quality Assurance, 1-8.
-
-[16] Fotheringham, A. S., Brunsdon, C., & Charlton, M. (2003). Geographically weighted regression: John Wiley & Sons, Limited.
-
-[17] Fotheringham, A. S., Charlton, M. E., & Brunsdon, C. (1998). Geographically weighted regression: a natural evolution of the expansion method for spatial data analysis. Environment and planning A, 30(11), 1905-1927.
 
 ## 7 Recommendation
 
@@ -372,7 +332,55 @@ A further benefit of the results of this study is that the different levels of i
 
 [5] Arsawan, I. W. E., Koval, V., Rajiani, I., Rustiarini, N. W., Supartha, W. G., & Suryantini, N. P. S.
 
-34
+[6] Astrini, N. (2021). ISO 9001 and performance: a method review. Total Quality Management Business Excellence, 32(1-2), 5-32.
+
+[7] Balla, S. J., & Gormley Jr, W. T. (2017). Bureaucracy and democracy: Accountability and performance: CQ Press.
+
+[8] Bertassini, A. C., Zanon, L. G., Azarias, J. G., Gerolamo, M. C., & Ometto, A. R. (2021). Circular Business Ecosystem Innovation: A guide for mapping stakeholders, capturing values, and finding new opportunities. Sustainable Production Consumption, 27, 436-448.
+
+[9] Birch, J. (2003). Benefit of legal metrology for the economy and society.
+
+[10] Bravi, L., Murmura, F., & Santos, G. (2019). The ISO 9001: 2015 quality management system standard: Companies’ drivers, benefits and barriers to its implementation. Quality Innovation Prosperity, 23(2), 64-82.
+
+[11] Bruning, S. D., DeMiglio, P. A., & Embry, K. (2006). Mutual benefit as outcome indicator: Factors influencing perceptions of benefit in organization–public relationships. Public Relations Review, 32(1), 33-40.
+
+[12] Brunsdon, C., Fotheringham, S., & Charlton, M. (1998). Geographically weighted regression. Journal of the Royal Statistical Society: Series D (The Statistician), 47(3), 431-443.
+
+[13] Chen, L. H., Hung, P., & Ma, H. w. (2020).
+
+[14] Chih, Y.-Y., & Zwikael, O. (2015). Project benefit management: A conceptual framework of target benefit formulation. International Journal of Project Management, 33(2), 352-362.
+
+[15] da Silva, F. R., Grochau, I. H., & Veit, H. M. (2021). System proposal for implementation of risk management in the context of ISO/IEC 17025.
+
+[16] Fotheringham, A. S., Brunsdon, C., & Charlton, M. (2003). Geographically weighted regression: John Wiley & Sons, Limited.
+
+[17] Fotheringham, A. S., Charlton, M. E., & Brunsdon, C. (1998). Geographically weighted regression: a natural evolution of the expansion method for spatial data analysis. Environment and planning A, 30(11), 1905-1927.
+
+[18] Fotheringham, A. S., Crespo, R., & Yao, J. (2015). Geographical and temporal weighted regression (GTWR). Geographical Analysis, 47(4), 431-452.
+
+[19] Gavious, A., Mizrahi, S., Shani, Y., & Minchuk, Y. (2009). The costs of industrial accidents for the organization: developing methods and tools for evaluation and cost–benefit analysis of investment in safety. Journal of Loss Prevention in the Process Industries, 22(4), 434-438.
+
+[20] Gläser, M., & Kochsiek, M. (2010). Handbook of metrology. Handbook of Metrology by Michael Gläser and Manfred Kochsiek. Wiley, 2010. ISBN:
+
+[21] Gotzamani, K. D. (2005). The implications of the new ISO 9000: 2000 standards for certified organizations: A review of anticipated benefits and implementation pitfalls. International Journal of Productivity Performance Management.
+
+[22] Harzli, I. (2021). Application to Risk Management as Part of the Transition of the Quality Management System from ISO 17025 v2005 to ISO 17025 v2017: Case of MULTILAB Laboratory in Tunisia. Journal of Business, 9(3), 130-144.
+
+[23] Indonesia, S. (2020). Statistical Yearbook of Indonesia 2020.
+
+[24] Indonesia, S. (2021). Trend of Selected Socio Economic Indikator of Indonesia February 2021.
+
+[25] Kellermann, M. (2019). Comprehensive Diagnostic Tool.
+
+[26] Kochsiek, M., & Odin, A. (2001). Towards a global measurement system: Contributions of international organizations. OIML Bulletin, 42(2), 14-19.
+
+[27] Maruster, L., & van Beest, N. R. (2009).
+
+[28] Mio, C., Costantini, A., & Panfilo, S. (2021).
+
+[29] Murphy, K. E., & Simon, S. J. (2002). Using cost benefit analysis for enterprise resource planning project evaluation: a case for including intangibles. In Enterprise resource planning: global opportunities and challenges (pp. 245-266): IGI Global.
+
+[30] Mwita, J. I. (2000). Performance management model: A systems based approach to public service quality. International Journal of Public Sector Management.
 
 [31] OIML. (2020). D 1 - National metrology systems – Developing the institutional and legislative framework.
 
@@ -393,43 +401,10 @@ A further benefit of the results of this study is that the different levels of i
 [39] Yang, K. (2009). Examining perceived honest performance reporting by public organizations:
 
 Bureaucratic politics and organizational practice.
-
 Journal of Public Administration Research Theory, 19(1), 81-105.
-
 To contact the Authors:
-
 rifan.ardianto@kemendag.go.id / bonita.oktriana@kemendag.go.id
-
-[18] Fotheringham, A. S., Crespo, R., & Yao, J. (2015). Geographical and temporal weighted regression (GTWR). Geographical Analysis, 47(4), 431-452.
-
-[19] Gavious, A., Mizrahi, S., Shani, Y., & Minchuk, Y. (2009). The costs of industrial accidents for the organization: developing methods and tools for evaluation and cost–benefit analysis of investment in safety. Journal of Loss Prevention in the Process Industries, 22(4), 434-438.
-
-[20] Gläser, M., & Kochsiek, M. (2010). Handbook of metrology. Handbook of Metrology by Michael Gläser and Manfred Kochsiek. Wiley, 2010. ISBN:
-
 978-3-527-40666-1.
-
-[21] Gotzamani, K. D. (2005). The implications of the new ISO 9000: 2000 standards for certified organizations: A review of anticipated benefits and implementation pitfalls. International Journal of Productivity Performance Management.
-
-[22] Harzli, I. (2021). Application to Risk Management as Part of the Transition of the Quality Management System from ISO 17025 v2005 to ISO 17025 v2017: Case of MULTILAB Laboratory in Tunisia. Journal of Business, 9(3), 130-144.
-
-[23] Indonesia, S. (2020). Statistical Yearbook of Indonesia 2020.
-
-[24] Indonesia, S. (2021). Trend of Selected Socio Economic Indikator of Indonesia February 2021.
-
-[25] Kellermann, M. (2019). Comprehensive Diagnostic Tool.
-
-[26] Kochsiek, M., & Odin, A. (2001). Towards a global measurement system: Contributions of international organizations. OIML Bulletin, 42(2), 14-19.
-
-[27] Maruster, L., & van Beest, N. R. (2009).
-
 Redesigning business processes: a methodology based on simulation and process mining techniques. Knowledge and Information Systems, 21(3), 267-297. doi:
-
 http://dx.doi.org/10.1007/s10115-009-0224-0
-
-[28] Mio, C., Costantini, A., & Panfilo, S. (2021).
-
 Performance measurement tools for sustainable business: A systematic literature review on the sustainability balanced scorecard use. Corporate Social Responsibility Environmental Management.
-
-[29] Murphy, K. E., & Simon, S. J. (2002). Using cost benefit analysis for enterprise resource planning project evaluation: a case for including intangibles. In Enterprise resource planning: global opportunities and challenges (pp. 245-266): IGI Global.
-
-[30] Mwita, J. I. (2000). Performance management model: A systems based approach to public service quality. International Journal of Public Sector Management.

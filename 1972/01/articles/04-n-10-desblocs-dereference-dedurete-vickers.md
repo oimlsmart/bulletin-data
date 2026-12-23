@@ -12,6 +12,4 @@ source_pdf: 1972-bulletin-46.pdf
 series_continuation: false
 ---
 
-# N° 10— desblocs deRéference deDureté« VICKERS »
-
 *(Consult the scanned PDF `1972-bulletin-46.pdf` for this entry.)*

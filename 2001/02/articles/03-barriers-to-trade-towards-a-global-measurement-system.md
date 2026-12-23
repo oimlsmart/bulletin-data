@@ -78,8 +78,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# BARRIERS TO TRADE Towards a global measurement system: Contributions of international organizations
-
 **MANFRED KOCHSIEK AND ANDREAS ODIN**
 
 ## 1 Introduction

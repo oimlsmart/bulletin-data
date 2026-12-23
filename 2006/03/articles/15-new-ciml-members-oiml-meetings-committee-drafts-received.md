@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
-# New CIML Members; OIML Meetings; Committee Drafts received by the BIML
-
 OIML Meetings 11–20 October 2006 - Sheraton Hotel, Cape Town, South Africa
 
 - 41st CIML Meeting

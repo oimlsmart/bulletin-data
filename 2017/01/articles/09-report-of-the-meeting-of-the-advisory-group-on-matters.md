@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-# Report of the meeting of the Advisory Group on matters concerning CEEMS
-
 **Paul Dixon**
 
 28

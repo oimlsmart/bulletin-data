@@ -47,10 +47,6 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-# A sound basis for MID acceptance sampling: executive summary - Cord A. Müller and Katy Klauenberg
-
-24
-
 ## Abstract
 
 The European Measuring Instruments Directive 2014/32/EU (MID) allows for statistical product verification. The conditions formulated in the conformity assessment modules F and F1 require a mathematical interpretation before sampling plans can be computed and used in practice. We find conceptual and practical shortcomings for the prevalent interpretation in WELMEC Guide 8.10 and propose a revision featuring sound and efficient sampling plans. Furthermore, we recommend a clarifying reformulation of the MID.
@@ -103,7 +99,7 @@ Figure 2: Optimal sampling plans (dots) and proposal for a simplified sampling s
 
 ![](../figures/fig-p026-01.png)
 
-26 regulate the levels of risk or quality more flexibly to account for safety or economic aspects of measurement tasks.
+regulate the levels of risk or quality more flexibly to account for safety or economic aspects of measurement tasks.
 
 Further details can be found in [1], including an interactive spreadsheet and a web app, which comprise the strictly minimal sample sizes shown in Figure 2. Reference
 

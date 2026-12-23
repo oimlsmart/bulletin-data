@@ -16,8 +16,6 @@ source_pdf: 1971-bulletin-44.pdf
 series_continuation: false
 ---
 
-# EXAMINATION of DOMESTIC GAS METERS in the UNITED KINGDOM by a SAMPLING SYSTEM
-
 by G.R. BOREHAM,
 
 Deputy Controller of Gas Standards, Gas Standards Branch United Kingdom Department of Trade and Industry.

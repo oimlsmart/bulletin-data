@@ -19,8 +19,6 @@ series_continuation: false
 
 MEMBRES DU COMITÉ INTERNATIONAL DE MÉTROLOGIE LÉGALE
 
-51
-
 ### SUÈDE.
 
 Monsieur le Docteur T. SWENSSON,
@@ -80,6 +78,6 @@ Le Directeur du Bureau de Métrologie légale.
 
 9, Avenue Franco-Russe, PARIS VII — FRANCE — (INV. 12-08 et 69-91).
 
-Directeur. . . . . . . M. D. V. M. COSTAMAGNA.
+Directeur — M. D. V. M. COSTAMAGNA.
 Adjoint au Directeur M. J. JASNORZEWSKI.
-Secrétaire. . . . . . Mme M.-L. HOUDOUIN.
+Secrétaire — Mme M.-L. HOUDOUIN.

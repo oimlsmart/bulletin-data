@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
-# Averaging results of single substitution weighing
-
 **Arend Helms**
 
 ## Abstract

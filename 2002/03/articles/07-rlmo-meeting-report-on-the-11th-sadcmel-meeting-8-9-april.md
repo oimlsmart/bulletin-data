@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_july_2002.pdf
 series_continuation: false
 ---
 
-# RLMO MEETING Report on the 11th SADCMEL Meeting 8–9 April 2002 Mahé, Seychelles
-
 **BRIAN BEARD, SABS**
 
 The 11th SADCMEL and Technical Committee meetings formed part of the annual series of meetings of SADC organizations dealing with Standardisation, Quality Assurance, Accreditation and Metrology (SQAM).

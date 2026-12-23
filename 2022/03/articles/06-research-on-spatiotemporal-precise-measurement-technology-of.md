@@ -48,8 +48,6 @@ source_pdf: oiml_bulletin_july_2022.pdf
 series_continuation: false
 ---
 
-# Research on spatiotemporal precise measurement technology of greenhouse gas emissions
-
 **Liang Zhang - Hong Lin, Ge Ren**
 
 ## Abstract
@@ -74,7 +72,7 @@ The traditional carbon emission inventory calculation method is based on statist
 
 Hong Lin (linhong@nim.ac.cn)
 
-31 trading market use the direct measurement method. At the beginning of the EU carbon trading market, only the traditional fuel-based calculation method was used, but with the continuous recognition of the advantages of the direct measurement method, since 2013 industrial plants are required to choose the method independently according to the actual situation, but whichever method is used must meet the requirements of data uncertainty.
+trading market use the direct measurement method. At the beginning of the EU carbon trading market, only the traditional fuel-based calculation method was used, but with the continuous recognition of the advantages of the direct measurement method, since 2013 industrial plants are required to choose the method independently according to the actual situation, but whichever method is used must meet the requirements of data uncertainty.
 
 ## 2 Demand for metrology
 
@@ -100,7 +98,7 @@ As China’s carbon trading market is in its infancy, the monitoring and account
 
 From experience in international carbon trading markets, developed countries have generally adopted both the fuel-based calculation method and the direct measurement method. The United States considers that the data accuracy of direct measurement is better than the fuel-based calculation method, therefore most large and medium-sized emission sources in the US carbon
 
-32 For industrial plant fugitive emissions, due to the lack of effective monitoring methods the management requirements of the environmental protection department for fugitive emissions are limited to whether the measures are in place, such as the requirement to adopt closed coal bunkers. However, although industrial plants have adopted corresponding fugitive emission restriction measures, industrial plants still have fugitive emissions of different sizes.
+For industrial plant fugitive emissions, due to the lack of effective monitoring methods the management requirements of the environmental protection department for fugitive emissions are limited to whether the measures are in place, such as the requirement to adopt closed coal bunkers. However, although industrial plants have adopted corresponding fugitive emission restriction measures, industrial plants still have fugitive emissions of different sizes.
 
 For the evaluation of air pollutants and fugitive emissions in industrial plants, the Chinese national standard [7,8] specifies the criteria for compliance. The fugitive emission of an industrial plant is usually measured at the downwind side of the plant wall or near leakage places such as doors and windows, and it is determined whether the fugitive emissions exceed the standard according to the concentration limit. Since this method cannot measure the location and amount of fugitive emissions and the concentration limit is usually high, the supervision effect on industrial plants’ fugitive emissions is not ideal. If the direct measurement method is used to calculate or verify the carbon emissions of industrial plants, the traditional standards for fugitive emissions of pollutants are no longer applicable. It is necessary to accurately measure the amount of fugitive emissions of industrial plants, not just to establish whether the measures are in place and whether the concentration reaches the standard.
 
@@ -114,7 +112,7 @@ In the US, NIST has conducted pilot work in several cities using inversion techn
 
 For the CEMS stack pollutants monitoring, system according to the requirements of HJ75-2017 “Specifications for continuous emissions monitoring of SO2, NOX, and particulate matter in the flue gas emitted from stationary sources” and other specifications [3–6], industrial plants need to independently or entrust thirdparty testing agencies to regularly calibrate and compare their CEMS to ensure the accuracy of the data. However, due to the technical limitations of the calibration and comparison methods in HJ75 and other specifications, the quality of CEMS data after calibration is poor. When using different comparison methods according to the technical specifications, the standard emission data obtained by different comparison methods are significantly different, which seriously affects the judgment of law enforcement officers. Likewise, if CEMS similar to the HJ75 standard calibration is used for carbon emission monitoring, the CEMS monitoring data cannot meet the accuracy requirements of carbon trading check or verification. According to HJ75, in order to ensure the quality of pollutants CEMS data, it is necessary to use standard gas to calibrate the concentration measurement of CEMS every week, and to use comparison methods to compare the concentration and flowrate of CEMS every 3–6 months. For CEMS concentration measurement, although a standard gas or portable flue gas analyzer is regularly used for calibration and comparison, because the influence of water vapor on the measurement results is not considered in the calibration process of CEMS and portable flue gas analyzer, it will cause a CEMS concentration measurement error. This error makes a big difference for instruments with different measurement principles. For CEMS flow measurement, although the S-type pitot tube is regularly used for comparison, because the S-type pitot tube cannot identify the flow direction, the measured value of flow velocity cannot truly reflect the axial flow velocity in the stack when there is a strong transverse flow. Therefore, it will cause a large velocity and flowrate measurement error. Moreover, since many Chinese industrial plants install CEMS on a horizontal duct, the upstream and downstream straight pipe length is short and the transverse flow is large, for example, the pitch angle or yaw angle of the flow is more than 45 degrees. The strong transverse flow will cause a significant flow velocity measurement error, and the error can be as high as 50 % or more. Therefore, the measurement technology of stack emissions is urgently needed to support the quality of CEMS data.
 
-33 used as the initial value to support atmospheric inversion. The latter refers to the monitoring of gas concentration and meteorological parameters in the atmospheric environment. The initial inventory is taken as the initial value, and the meteorological and concentration inversion model is continuously optimized to obtain a high-precision dynamic emission inventory and an accurate emission temporal and spatial distribution, so as to identify unknown emission sources and sinks. The location and amount of the main emission sources can be judged by using the emission spatiotemporal distribution data, and the main emission sources can be controlled. The spatial resolution of city scale inversion technology is narrowed down to 1 km × 1 km. Small area inversion technology and lidar measurement technology can be used to make fine measurements in key emission areas and determine the specific emission location. The spatial resolution of small area inversion technology is 50 m and that of lidar is 7 m.
+used as the initial value to support atmospheric inversion. The latter refers to the monitoring of gas concentration and meteorological parameters in the atmospheric environment. The initial inventory is taken as the initial value, and the meteorological and concentration inversion model is continuously optimized to obtain a high-precision dynamic emission inventory and an accurate emission temporal and spatial distribution, so as to identify unknown emission sources and sinks. The location and amount of the main emission sources can be judged by using the emission spatiotemporal distribution data, and the main emission sources can be controlled. The spatial resolution of city scale inversion technology is narrowed down to 1 km × 1 km. Small area inversion technology and lidar measurement technology can be used to make fine measurements in key emission areas and determine the specific emission location. The spatial resolution of small area inversion technology is 50 m and that of lidar is 7 m.
 
 ### 4.1 Emission inventory measurement
 
@@ -138,7 +136,7 @@ Through small area inversion and differential absorption lidar technology, the m
 
 demonstration of NIM Determination of emission sources is a necessary prerequisite for precise carbon emission reduction. Only by accurately identifying the location of main emission sources and measuring the amount of emissions can we achieve fine governance. The spatiotemporal accurate emission measurement technology is divided into two steps: “bottom-up” initial inventory measurement and “top-down” atmospheric inversion. The former means that the emissions of known emission sources are measured or calculated accurately, a grid emission inventory with 1 km × 1 km is obtained, and this data is
 
-34 standard. The facility can automatically control the movement and measurement of the three-dimensional pitot tube, obtain the measurement data, and calculate the average velocity of the stack or duct cross-section according to the model. Combined with the crosssectional area measurement module based on laser scanning, the standard flowrate of the stack or the duct is obtained. The measuring diameter range of the on-site facility is 0.5–15 m, the maximum flowrate exceeds 10 million m3/h, and the uncertainty of flowrate measurement is 4.8 %. For fugitive emissions of industrial plants, NIM measures the concentration of greenhouse gases and pollutants in the atmosphere at 4 or 5 points in the industrial plant area, combined with the measurement of meteorological parameters, and uses the small area inversion algorithm to obtain the emission location and amount of fugitive emissions within the industrial plant. NIM can also use the differential absorption LiDAR mobile monitoring system to measure the fugitive emissions of industrial plants flexibly.
+standard. The facility can automatically control the movement and measurement of the three-dimensional pitot tube, obtain the measurement data, and calculate the average velocity of the stack or duct cross-section according to the model. Combined with the crosssectional area measurement module based on laser scanning, the standard flowrate of the stack or the duct is obtained. The measuring diameter range of the on-site facility is 0.5–15 m, the maximum flowrate exceeds 10 million m3/h, and the uncertainty of flowrate measurement is 4.8 %. For fugitive emissions of industrial plants, NIM measures the concentration of greenhouse gases and pollutants in the atmosphere at 4 or 5 points in the industrial plant area, combined with the measurement of meteorological parameters, and uses the small area inversion algorithm to obtain the emission location and amount of fugitive emissions within the industrial plant. NIM can also use the differential absorption LiDAR mobile monitoring system to measure the fugitive emissions of industrial plants flexibly.
 
 ### 4.1.2 Traffic emission inventory measurement
 
@@ -152,7 +150,7 @@ The primary stack flowrate calibration facility developed by NIM is shown in Fig
 
 ![](../figures/fig-p035-02.png)
 
-35 monitoring sites, and near-ground monitoring vehicles, forming a height gradient, which provides basic data for city-scale inversion and small area inversion.
+monitoring sites, and near-ground monitoring vehicles, forming a height gradient, which provides basic data for city-scale inversion and small area inversion.
 
 ### 4.3 Atmospheric inversion
 
@@ -188,37 +186,13 @@ The relationship between emission and concentration is established by using the 
 
 Through initial inventory measurement, site construction, and atmospheric inversion, the emission distribution data with a spatial resolution of
 
-37
-
-[5] HJ/T 397 Technical specifications for emission monitoring of stationary source.
-
-[6] GB/T 16157 The determination of particulates and sampling methods of gaseous pollutants emitted from exhaust gas of stationary source.
-
-[7] GB16297-1996 Comprehensive emission standard of air pollutants.
-
-[8] GB27822-2019 Standard for fugitive emission of volatile organic compounds.
-
-[9] Lopez-Coto I, Ghosh S, Prasad K, et al. Towerbased greenhouse gas measurement network design – the national institute of standards and technology north east corridor testbed [J].
-
-Advances in atmospheric sciences, 2017, 34(9):
-
 1095-1105.
-
-[10] Kort E A, Angevine W M, Duren R, et al. Surface observations for monitoring urban fossil fuel CO2 emissions: Minimum site location requirements for the Los Angeles megacity [J]. Journal of Geophysical Research: Atmospheres, 2013, 118(3):
 
 1577-1584.
 
-[11] Mueller K, Yadav V, Lopez Coto I, et al. Siting background towers to characterize incoming air for urban greenhouse gas estimation: A case study in the Washington, DC/Baltimore area [J]. Journal of Geophysical Research: Atmospheres, 2018, 123(5):
-
 2910-2926.
 
-[12] Karion A, Lopez-Coto I, Gourdji S M, et al.
-
 Background conditions for an urban greenhouse gas network in the Washington, DC, and Baltimore metropolitan region [J]. Atmospheric Chemistry and Physics, 2021, 21(8): 6257-6273.
-
-[13] Papanastasiou D K, Melas D, Lissaridis I. Study of wind field under sea breeze conditions: an application of WRF model [J]. Atmos Res, 2010, 98(1):102-117.
-
-[14] Lin J C, Gerbig C, Wofsy S C, et al. A near-field tool for simulating the upstream influence of atmospheric observations: The Stochastic TimInverted Lagrangian Transport (STILT) model. J Geophys Res-Atmos, 2003, 108(D16): 4493-4505.
 
 [1 ] Tarantola, A. Inverse Problem Theory and Methods for Model Parameter Estimation, 2004, Society for Industrial and Applied Mathematics, Philadelphia, Pa.
 
@@ -228,10 +202,28 @@ The spatiotemporal accurate monitoring and measurement technology of emissions i
 
 ## References
 
-[1] Revised 1996 IPCC Guidelines for National Greenhouse Gas Inventories.
-
-[2] 2019 Refinement to the 2006 IPCC Guidelines for National Greenhouse Gas Inventories.
+[1] Revised 1996 IPCC Guidelines for National Greenhouse Gas Inventories. [2] 2019 Refinement to the 2006 IPCC Guidelines for National Greenhouse Gas Inventories.
 
 [3] HJ 75 Specifications for continuous emissions monitoring of SO2, NOX, and particulate matter in the flue gas emitted from stationary sources.
 
 [4] HJ 76 Specifications and test procedures for continuous emission monitoring system for SO2, NOX and particulate matter in flue gas emitted from stationary sources.
+
+[5] HJ/T 397 Technical specifications for emission monitoring of stationary source.
+
+[6] GB/T 16157 The determination of particulates and sampling methods of gaseous pollutants emitted from exhaust gas of stationary source.
+
+[7] GB16297-1996 Comprehensive emission standard of air pollutants.
+
+[8] GB27822-2019 Standard for fugitive emission of volatile organic compounds.
+
+[9] Lopez-Coto I, Ghosh S, Prasad K, et al. Towerbased greenhouse gas measurement network design – the national institute of standards and technology north east corridor testbed [J]. Advances in atmospheric sciences, 2017, 34(9):
+
+[10] Kort E A, Angevine W M, Duren R, et al. Surface observations for monitoring urban fossil fuel CO2 emissions: Minimum site location requirements for the Los Angeles megacity [J]. Journal of Geophysical Research: Atmospheres, 2013, 118(3):
+
+[11] Mueller K, Yadav V, Lopez Coto I, et al. Siting background towers to characterize incoming air for urban greenhouse gas estimation: A case study in the Washington, DC/Baltimore area [J]. Journal of Geophysical Research: Atmospheres, 2018, 123(5):
+
+[12] Karion A, Lopez-Coto I, Gourdji S M, et al.
+
+[13] Papanastasiou D K, Melas D, Lissaridis I. Study of wind field under sea breeze conditions: an application of WRF model [J]. Atmos Res, 2010, 98(1):102-117.
+
+[14] Lin J C, Gerbig C, Wofsy S C, et al. A near-field tool for simulating the upstream influence of atmospheric observations: The Stochastic TimInverted Lagrangian Transport (STILT) model. J Geophys Res-Atmos, 2003, 108(D16): 4493-4505.

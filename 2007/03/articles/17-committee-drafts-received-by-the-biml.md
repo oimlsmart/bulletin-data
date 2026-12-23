@@ -100,8 +100,6 @@ source_pdf: oiml_bulletin_jul_2007.pdf
 series_continuation: false
 ---
 
-# Committee Drafts received by the BIML
-
 OIML Meetings 17-19 September 2007 - NIST, Gaithersburg (USA) TC 6 Prepackaged products 20-21 September 2007 - NIST, Gaithersburg (USA) TC 17/SC 8 Instruments for quality analysis of agricultural products 24-25 September 2007 - NIST, Gaithersburg (USA) TC 17/SC 1 Humidity 15-16 November 2007 - Hamburg, Germany (To be confirmed) TC 8/SC 1 Static volume and mass measurement 22–26 October 2007 - Shanghai, P.R. China 42nd CIML Meeting and Associated Events The OIML is pleased to welcome the following new CIML Members Islamic Republic of Iran:
 
 Mr Seyed Mohammad Mehdi Taghaddoss New Zealand:

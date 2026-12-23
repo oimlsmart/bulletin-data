@@ -55,7 +55,6 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-53
 The OIML Bulletin is one, if not the only, international
 publication dedicated to legal metrology topics.
 In accordance with CIML Resolutions 2019/30 and 2020/21, there
@@ -133,7 +132,6 @@ Digital transformation in legal metrology
 
 ![](../figures/fig-p054-04.png)
 
-54
 E
 ditio
 n

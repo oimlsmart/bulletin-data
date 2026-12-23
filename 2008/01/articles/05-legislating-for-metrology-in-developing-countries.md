@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-# Legislating for metrology in developing countries
-
 **John Birch**
 
 ## 1 Introduction

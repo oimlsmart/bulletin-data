@@ -17,8 +17,6 @@ source_pdf: 1972-bulletin-48.pdf
 series_continuation: false
 ---
 
-# COMPARISON of INTERNATIONAL ROCKWELL C and VICKERS HV30 HARDNESS SCALES DURING 1970 and 1971
-
 NPL Report : MC8, May 1972
 
 by R.S. MARRINER and Jill G. WOOD

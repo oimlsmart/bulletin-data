@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-# An overview of legal metrology activities in Brazil - Rodrigues Filho B.A. and Soratto A.N
-
 ## Abstract
 
 Several developments, such as information technology tools, new processes and fast technological evolution, have changed the activities conducted under the legal metrology umbrella in order to bring symmetry and fair competition to the market as well as incorporating sustainable and renewable practices.

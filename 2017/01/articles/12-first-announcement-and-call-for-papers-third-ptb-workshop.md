@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-# First announcement and call for papers: Third PTB Workshop 2017: Software and ICT related Challenges in Legal Metrology
-
 35 Stakeholder needs The Workshop will be oriented directly towards stakeholders’ needs since its form and topics are directly derived from the result of a survey among WELMEC members. Many experts have already confirmed they will contribute actively, such as industry representatives (e.g. CECIP and CECOD), Notified Bodies, the European Commission, EURAMET, etc. All these contributions, together with contributions from the PTB, will form the skeleton of the Workshop.
 
 Call for Speakers Time slots are available for additional contributions that shall primarily address current practice, experience and challenges. Interested parties should submit proposals by sending a short abstract to MIT@ptb.de by 28 February, 2017.

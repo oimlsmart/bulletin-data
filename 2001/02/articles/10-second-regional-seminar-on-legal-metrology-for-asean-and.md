@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# Second Regional Seminar on Legal Metrology for ASEAN and APLMF economies, 5–6 October 2000, Grand Hotel Taipei, Chinese Taipei
-
 **MRS. LOON KHOO**
 
 J Develop a project on economic analysis of legal metrology with the aim of setting priorities based on economic and social impacts.

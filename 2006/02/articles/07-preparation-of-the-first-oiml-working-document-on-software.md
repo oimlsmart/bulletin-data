@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-# Preparation of the first OIML Working Document on Software in measuring instruments
-
 **Tanasko Tasic**
 
 ## Abstract

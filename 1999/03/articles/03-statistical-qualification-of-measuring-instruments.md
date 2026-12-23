@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-# Statistical qualification of measuring instruments
-
 ## Abstract
 
 Qualifying a measuring instrument involves both a comparison and a decision:
@@ -67,7 +65,7 @@ UNCERTAINTY Qualifying measuring instruments based on the quadratic approach of 
 
 s(Z) is known this way, at least in principle. Attributing probability distribution functions to Y and Z, the probability distribution function of D can be derived and the probability of the event of:
 
-P £ d &gt; k · s(Y)¤ = p (3) can be calculated for any value of d. If the value db is found to be out of the limits of the mpe with a low probability of p(db) then one might reject even an acceptable instrument. This is the so-called α-type error (concluding a hypothesis H1 when H0 is true). And as the absolute values of a few measured deviations can easily be less (or not more) than the critical value for d one can obtain acceptable values for d even in the case of measuring instruments having greater errors or standard deviation than the allowed value. Accepting an “unacceptable” instrument, i.e. accepting the H0 hypothesis when another value of H1 is true is called the β-type error.
+P £ |d| &gt; k · s(Y)¤ = p (3) can be calculated for any value of d. If the value db is found to be out of the limits of the mpe with a low probability of p(db) then one might reject even an acceptable instrument. This is the so-called α-type error (concluding a hypothesis H1 when H0 is true). And as the absolute values of a few measured deviations can easily be less (or not more) than the critical value for d one can obtain acceptable values for d even in the case of measuring instruments having greater errors or standard deviation than the allowed value. Accepting an “unacceptable” instrument, i.e. accepting the H0 hypothesis when another value of H1 is true is called the β-type error.
 
 For an acceptable instrument, a measured deviation can fall outside the tolerance limits because of a large (but rare) random error or because of the unknown (and therefore not considered) error of the measurement standard, or both. Similarly a measured deviation can fall within the acceptable range even for an unacceptable instrument because of the random nature of the errors or because of the influence of the unknown error of the measurement standard, or both. To consider or to reduce the chances of incorrect decisions being made, at least three different principles or rules of qualification are applied and one additional principle is suggested below.
 
@@ -95,9 +93,9 @@ Having proved hypotheses for the probabilities of the D deviations, the probabil
 
 - ε is a small positive number.
 
-Let dl  = du ≅ k ⋅ s(D) = ε where k can be the wellknown and widely used coverage factor. In this case: (7) The uncertainty of the zi reference values contributes generally to the chance of the incorrect decision being made, but this contribution can often be neglected after reducing it to below one tenth of the dl  = du values.
+Let |dl | = du ≅ k ⋅ s(D) = ε where k can be the wellknown and widely used coverage factor. In this case: (7) The uncertainty of the zi reference values contributes generally to the chance of the incorrect decision being made, but this contribution can often be neglected after reducing it to below one tenth of the |dl | = du values.
 
-P(α) ∼– 1 – ∫ϕ(D) ⋅ d(D) du dl P £ D – M(D)&gt; ε ¤ = varD ε2 P £ D ≥ k ⋅ s(D)¤ ≤ 1 k2
+P(α) ∼– 1 – ∫ϕ(D) ⋅ d(D) du dl P £ |D – M(D)|&gt; ε ¤ = varD ε2 P £ |D| ≥ k ⋅ s(D)¤ ≤ 1 k2
 
 ## 2 Qualification for maximum confidence
 
@@ -145,7 +143,7 @@ Reducing the probability of unacceptable instruments being accepted by tightenin
 
 Perhaps the accuracy or the uncertainty of the measuring instrument can be characterized either with the s(Y) standard deviation or with a multiple thereof. For this the experimental standard deviation of the results of the calibration shall first be calculated according to the so-called A type evaluation of the results:
 
-P(α) = 1 – ∫ ϕ(D) · d(D) du – Uz dl + Uz P £ d &gt; k ⋅ s(d) – Uz ¤ ≤ s2(D) (k ⋅ s(D) – Uz) 2
+P(α) = 1 – ∫ ϕ(D) · d(D) du – Uz dl + Uz P £ |d| &gt; k ⋅ s(d) – Uz ¤ ≤ s2(D) (k ⋅ s(D) – Uz) 2
 
 (12) Substituting in eq. (2) the value of s(D) as calculated in eq. 12, one can compute a standard deviation which characterizes the measuring instrument with an experimentally determined expanded uncertainty that conforms to the Guide: (13) This can be used directly for uncertainty calculations, is not sensitive to any large individual deviation which can itself decide the qualification of the instrument, and is not affected by the limited accuracy of the measurement standard used for the calibration.
 

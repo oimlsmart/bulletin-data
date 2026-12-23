@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-# The future of metrology – digitalization of metrology in METAS - Dr.-Ing. Federico Grasso Toro
-
 ## Abstract
 
 Since the redefinition of the SI in May 2019, the metrology community has started defining how metrology will evolve during the current century.

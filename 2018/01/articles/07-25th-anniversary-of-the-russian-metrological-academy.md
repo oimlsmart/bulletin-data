@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_jan_2018.pdf
 series_continuation: false
 ---
 
-# 25th Anniversary of the Russian Metrological Academy
-
 **Lev Isaev**
 
 45 I n May 1992 the Russian Metrological Academy was set up in Saint-Petersburg at the D.I. Mendeleyev Institute of Metrology. Now the Academy comprises almost 400 Full Members, almost 500 Corresponding Members and more than 50 Foreign Honorary Members including some famous individuals from the OIML community:

@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-# SAARC Workshop on Best Practice in Metrology Law Development
-
 **Manfred Kochsiek and Hans-Dieter Velfe**
 
 26 Introduction to SAARC The South Asian Association for regional Cooperation (SAARC) is a regional intergovernmental organization and geopolitical union in South Asia. Its member states include Afghanistan, Bangladesh, Bhutan, India, Nepal, the Maldives, Pakistan and Sri Lanka. SAARC comprises 3 % of the world’s area, 21 % of the world’s population (1.6 billion inhabitants) and 9.12 % of the global economy, as of 2015.
@@ -50,7 +48,7 @@ South Asian Free Trade Area (SAFTA) SAFTA was envisaged primarily as the first s
 
 SAARC Workshop The two-day SAARC workshop was organized by the NBSM (Nepal Bureau of Standards & Metrology) in Kathmandu from 30 to 31 March 2016. It was facilitated by Prof. Manfred Kochsiek, former CIML Acting President and Vice-president of the PTB, Dr. V.T. Chitnis, India, and Dr. G.M.S. De Silva, Sri Lanka, PTB Experts. SAARC SOUTH ASIAN ASSOCIATION FOR REGIONAL COOPERATION Workshop on Best Practice in Metrology Law Development 30–31 March 2016 Kathmandu, Nepal MANFRED KOCHSIEK Former CIML Acting President / PTB Consultant HANS-DIETER VELFE PTB Consultant Fig. 1 SAARC members
 
-27 The main objective was to develop a better understanding of best practice for developing legislation for metrology. Topics discussed at the workshop were, among others:
+The main objective was to develop a better understanding of best practice for developing legislation for metrology. Topics discussed at the workshop were, among others:
 
 What needs to be regulated?
 

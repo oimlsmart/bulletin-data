@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---
 
-# Modernization of legal metrology in Germany
-
 **Wilfried Schulz**
 
 19 12th Metrology Congress

@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
-# RLMO MEETING 18th WELMEC Committee Meeting Vienna, 13–14 June 2002
-
 **GABRIELE WESSELY**
 
 The 18th meeting of the WELMEC Committee was held in Vienna, Austria on 13–14 June 2002, hosted by the Federal Office of Metrology and Surveying (BEV).

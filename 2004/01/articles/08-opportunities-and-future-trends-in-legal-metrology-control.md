@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2004.pdf
 series_continuation: false
 ---
 
-# Opportunities and future trends in legal metrology control of measuring instruments
-
 **Sam Chappell**
 
 25 seminar 2020
@@ -69,7 +67,7 @@ The output from the various OIML Technical Committees on specific Recommendation
 
 ![](../figures/fig-p026-01.png)
 
-26 seminar 2020 ities related to unifying and harmonizing the metrological control of measuring instruments globally. The basis of these mutual arrangements and oversight functions will be the principles of determining competence that have been developed in international standardization bodies such as ISO and the IEC and member organizations. Such principles are contained in ISO/IEC Standard 17025 for calibration and testing laboratories and in ISO/IEC Guide 65 for certifying bodies. Competence of such bodies can be carried out by assessments, by accreditation bodies, or by peer assessment. That is:
+seminar 2020 ities related to unifying and harmonizing the metrological control of measuring instruments globally. The basis of these mutual arrangements and oversight functions will be the principles of determining competence that have been developed in international standardization bodies such as ISO and the IEC and member organizations. Such principles are contained in ISO/IEC Standard 17025 for calibration and testing laboratories and in ISO/IEC Guide 65 for certifying bodies. Competence of such bodies can be carried out by assessments, by accreditation bodies, or by peer assessment. That is:
 
 K Bodies involved:
 
@@ -115,7 +113,7 @@ K Accuracy class K Maximum permissible errors
 
 - electromagnetic K Repeatability and reproducibility K Discrimination and sensitivity K Reliability over time K Mutual recognition and acceptance arrangements b) Technical requirements K Indication of the results K Software K Markings K Operating instructions K Suitability for use c) Test program and procedures d) Format of the test report e) Certification or declaration of conformity Mutual recognition and acceptance arrangements Another significant development in the past decade has been the mutual acceptance arrangement being carried out under the Treaty of the Metre which focuses on physical standards and calibrations. The successful implementation of this MRA that addresses the ‘equivalence’ of national physical standards could provide the necessary confidence in the ‘traceability’ of calibrations and measurement results. It would support OIML activ1 BIML Note: Most OIML Recommendations pertain also to verification, since initial and/or subsequent verifications belong to legal metrology activity and are thus subject to national or regional regulations.
 
-27 seminar 2020 Future trends The principles of a ‘Framework for mutual acceptance arrangement on OIML type evaluation’ (MAA) are in the process of being finalized. Much has yet to be learned after the approval and implementation of the MAA. Based on the experience gained in its implementation, the MAA will require continued development and maintenance.
+seminar 2020 Future trends The principles of a ‘Framework for mutual acceptance arrangement on OIML type evaluation’ (MAA) are in the process of being finalized. Much has yet to be learned after the approval and implementation of the MAA. Based on the experience gained in its implementation, the MAA will require continued development and maintenance.
 
 In the harmonization of metrological requirements in mutual arrangements for type evaluation, agreement will need to be established on metrological and technical performance requirements, examination and testing procedures, and the format of the test report. For metrological requirements, agreement should be reached on accuracy classes, maximum permissible errors under rated operating conditions at reference conditions and under applicable influence quantities. For technical requirements, agreement should be on features necessary for the instrument to perform correctly and display accurately and should also include labeling, except for some specialized national and regional requirements.
 
@@ -155,4 +153,4 @@ Future developments in legal metrology control of measuring instruments will dep
 
 International vocabulary of terms in legal metrology (VIML) - OIML, 2000 International vocabulary of basic and general terms in metrology (VIM) BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML, 1993 ISO/IEC Guide 2, 1996 Standardization and related activities – General vocabulary ISO/IEC Guide 17025, 1999 General requirements for the competence of testing and calibration laboratories ISO/IEC Guide 65, 1996 General requirements for bodies operating product certification systems ISO/IEC CD 17040, 2001 General requirements for peer assessment of conformity assessment bodies
 
-28 seminar 2020 OIML D 27, 2001 Initial verification of measuring instruments utilizing the manufacturer’s quality system OIML P 1, 2003 OIML Certificate System for Measuring Instruments OIML Draft Document Framework for a mutual acceptance arrangement for OIML type evaluation (MAA) OIML Draft Document Checklists used by issuing authorities and testing laboratories involved in type evaluation ILAC-G10, 1996 Harmonized procedures for surveillance and reassessment of accredited laboratories ISO 9000 Series Quality management systems OIML D 19, 1988 Pattern evaluation and pattern approval OIML D 20, 1988 Initial and subsequent verification of measuring instruments and processes
+seminar 2020 OIML D 27, 2001 Initial verification of measuring instruments utilizing the manufacturer’s quality system OIML P 1, 2003 OIML Certificate System for Measuring Instruments OIML Draft Document Framework for a mutual acceptance arrangement for OIML type evaluation (MAA) OIML Draft Document Checklists used by issuing authorities and testing laboratories involved in type evaluation ILAC-G10, 1996 Harmonized procedures for surveillance and reassessment of accredited laboratories ISO 9000 Series Quality management systems OIML D 19, 1988 Pattern evaluation and pattern approval OIML D 20, 1988 Initial and subsequent verification of measuring instruments and processes

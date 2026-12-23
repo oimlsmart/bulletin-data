@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_april_2018_part1.pdf
 series_continuation: false
 ---
 
-# COOMET International Competition “The Best Young Metrologist”
-
 **Pavel Neyezhmakov and Yuliya Bunyayeva**
 
 ## Abstract
@@ -90,8 +88,6 @@ laboratories The accuracy class of the standard weights used by the participatin
 
 According to [2], the measurement results obtained in the inter-laboratory experiment were inspected for aberrant values by application of outlier detection techniques. First, the Cochran test was applied. As the Table 1 Maximum Permissible Errors for verification of NAWI Table 3 Results obtained by participants for the weighing test (* Stragglers * * Outliers) Table 2 Standard weights used for the verification of NAWI
 
-7
-
 ## 4 Calculation of the performance criteria
 
 The performance of the participating laboratories was calculated according to the statistical methods used in the quantitative proficiency testing and was based on the “z” score which was calculated for every test (accuracy, repeatability, eccentricity and tare) and for each load provided in the PT protocol using the following formula:
@@ -109,8 +105,6 @@ Table 3 presents the results obtained by each participating laboratory for the w
 Tables 4a and 4b present the results obtained by each laboratory for the weighing tests for net loads using a tare of 2 kg and 4 kg respectively. Table 5 shows the results obtained by each participant for the eccentricity test and Table 6 shows the results for the repeatability test.
 
 Table 4 Results obtained by each laboratory during the weighing tests for net loads Table 4a Tare at 2 kg Table 4b Tare at 4 kg Table 5 Results obtained by the participants for the eccentricity test Table 6 Results obtained by the participants for the repeatability test
-
-8
 
 ## 5 Performance evaluation of participating
 
@@ -150,7 +144,7 @@ Table 7 “z” score obtained by the participants for the accuracy test
 
 9 Table 8a “z” score obtained by the participants for the tare test, T = 2 kg Table 8b “z” score obtained by the participants for the tare test, T=4 kg Table 9 “z” score obtained by the participants for the eccentricity test Table 10 “z” score obtained by the participants for the repeatability test
 
-10 The performance of the participating laboratories was calculated according to the statistical methods used in quantitative proficiency testing and was based on the “z” score.
+The performance of the participating laboratories was calculated according to the statistical methods used in quantitative proficiency testing and was based on the “z” score.
 
 From the analysis of the results obtained in the evaluation, the following resulted:
 
@@ -238,7 +232,7 @@ To overcome this difficulty, this study presents the implementation of a mobile 
 
 Instituto Nacional de Metrologia, Qualidade e Tecnologia – Inmetro 12
 
-13 Furthermore, the logistics for calibration of the mass standards used for verification in weighing instruments, for the scope of this study, involve high costs as the transportation processes for standards of 200 kg and 500 kg are not simple, demanding heavy machinery and special trucks.
+Furthermore, the logistics for calibration of the mass standards used for verification in weighing instruments, for the scope of this study, involve high costs as the transportation processes for standards of 200 kg and 500 kg are not simple, demanding heavy machinery and special trucks.
 
 In order to resolve the main difficulties encountered in calibrating the standards of the verification trucks, in 2007 Inmetro implemented a mobile calibration laboratory (ML) to cater for the demand for in situ calibrations, decreasing logistics costs due to transportation and out-of-service time. The laboratory consists of an infrastructure to calibrate mass standards of 500 kg, 200 kg and 20 kg, comprising all the necessary environmental, technical, methodological and traceable components required to maintain the unbroken traceability chain when compared to the national standards. An overview of the mobile laboratory is shown in Figure 2.
 
@@ -254,7 +248,7 @@ Regardless of its continental area, Brazil concentrates most of its industry in 
 
 Figure 1 Verification trucks and mass standards used in the verification tests Figure 2 Mobile laboratory overview and calibration process
 
-14 The mobile laboratory uses 200 kg and 500 kg transfer measurement standards and a mass comparator for the calibration process. Traceability is established through the primary standards maintained at Inmetro facilities. Figure 3 shows the calibration standards used to establish traceability.
+The mobile laboratory uses 200 kg and 500 kg transfer measurement standards and a mass comparator for the calibration process. Traceability is established through the primary standards maintained at Inmetro facilities. Figure 3 shows the calibration standards used to establish traceability.
 
 Figure 4 shows the routes the verification trucks take to the accredited laboratories in order to have their mass standards calibrated. The distances are from the verification truck to the closest capital where an accredited laboratory is located. The long distances between verification trucks and accredited laboratories were the main problem for traceability in the sector.
 
@@ -267,8 +261,6 @@ To compute the economic advantage of the ML over private laboratories, the costs
 Figure 3 Transfer and primary standards Figure 4 Distance and location of accredited laboratories in order to calibrate the mass standards of the verification trucks Logistics of the verification trucks to the closest accredited laboratory:
 
 Route to the closest accredited laboratory Road distance between capitals (km) Verification trucks Accredited laboratory ML route Verification trucks Each node represents a stop Figure 5 Mobile laboratory logistics in 2017 and 2018 Calibration of the standards used in the verification trucks for weighing instruments tests:
-
-15
 
 ## 4 Conclusion
 
@@ -396,8 +388,6 @@ Both of these standards may be combined in one device. One or both of these stan
 
 Before calibration, the transportable level measuring standard should be installed on the reference flange [7] above the dip-point. The transportable density measuring standard should be installed on any other flange. During the calibration it is necessary to pour liquid into or out of the tank. This process is stopped, for
 
-18
-
 ## 5 Writing and deciding the equations
 
 Equations (3) and (4) which connect the measured values with the geometrical and other defined parameters, can be expressed as:
@@ -462,7 +452,7 @@ Unknowns CHL and CHP characterize the changing of the reference height of the au
 
 Equations (3) and (4) are not fulfilled due to errors that the measurements have and due to the unknown parameters of the System. Equations (3) and (4) are interdependent. The distance measured by the automatic level gauge to the liquid surface, the reference distance of the automatic level gauge and its multiplicative bias are common for the two equations. Thus we have difficulties in aligning the measurement results using the LSM.
 
-19 The constant terms of the parametric equations of the corrections are obtained after substitution of the measured values in equations (3) and (4) and the approximate values of the System parameters:
+The constant terms of the parametric equations of the corrections are obtained after substitution of the measured values in equations (3) and (4) and the approximate values of the System parameters:
 
 (10) where H0 L and H0 P are the approximate values of the defined geometrical parameters. Four other approximate values in (10) are equal to zero. The covariance matrix of the pair of the in-between corrections ui1 and ui2 is calculated by:
 
@@ -494,7 +484,7 @@ is the inversed weight of the measured pressure by the System pressure transmitt
 
 is the inversed weight of the measured distance by the automatic level gauge of the System from its reference point to the surface of the liquid;
 
-20 This standard deviation comprises the errors of the measurement standard, the errors of the measuring System, the nonlinearity of the tank deformation due to the liquid pressure, other nonlinear characteristics, etc. The uncertainty evaluations of the System parameters are calculated by the equations:
+This standard deviation comprises the errors of the measurement standard, the errors of the measuring System, the nonlinearity of the tank deformation due to the liquid pressure, other nonlinear characteristics, etc. The uncertainty evaluations of the System parameters are calculated by the equations:
 
 (18) where Qjj are the diagonal terms of the matrix inverted to the matrix of the normal equations from (13).
 

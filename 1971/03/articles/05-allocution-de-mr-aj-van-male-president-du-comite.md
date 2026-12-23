@@ -14,6 +14,4 @@ source_pdf: 1971-bulletin-44.pdf
 series_continuation: false
 ---
 
-# Allocution de Mr AJ. van MALE, Président du Comité International de Métrologie Légale.
-
 *(Consult the scanned PDF `1971-bulletin-44.pdf` for this entry.)*

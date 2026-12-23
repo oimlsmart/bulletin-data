@@ -16,8 +16,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-# Report of the Asia-Pacific Legal Metrology Forum (APLMF)
-
 The Fourth Forum meeting, meetings of Working Groups together with workshops and seminars were held in Tsukuba, Japan from 22 September to 3 October 1997, hosted by the National Research Laboratory of Metrology (NRLM). The Forum was attended by a total of seventeen economies and more than fifty delegates and observers from the following countries:
 
 Australia

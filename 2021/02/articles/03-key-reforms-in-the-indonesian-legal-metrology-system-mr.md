@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_april_2021.pdf
 series_continuation: false
 ---
 
-# Key reforms in the Indonesian Legal Metrology System - Mr. Herosobroto
-
 ## Abstract
 
 This article introduces the Legal Metrology System in Indonesia, which received the OIML CEEMS Award in

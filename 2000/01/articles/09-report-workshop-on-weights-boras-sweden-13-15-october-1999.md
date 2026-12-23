@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# REPORT, Workshop on Weights, Borås, Sweden (13–15 October 1999)
-
 **Debbie Ripley**
 
 The Swedish National Laboratory for Mass, under the Swedish National Testing and Research Institute (SP) and in cooperation with the NIST Secretariat of OIML TC 9/SC 3*, the TC 9 Nordic Task Group and the BIML, held a workshop to disseminate information on the 1st Committee Draft of R 111 Weights of classes E1, E2, F1, F2, M1, M2 and M3 to specialists from national standards laboratories. The objective was to ascertain the effectiveness, value and proper functioning of the Test procedures and test report format in this 1st CD of R 111, which involves the accuracy classification of weights.

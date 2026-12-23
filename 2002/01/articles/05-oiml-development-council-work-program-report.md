@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-# OIML Development Council,Work Program Report
-
 22 Moscow 2001
 
 ## 2 Web site

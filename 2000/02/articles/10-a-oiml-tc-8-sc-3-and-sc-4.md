@@ -76,8 +76,6 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-# A OIML TC 8/SC 3 and SC 4
-
 A OIML TC 8/SC 3 and SC 4 A OIML TC 6 Afin d’en faciliter la lecture, le texte anglais est publié en premier, suivi immédiatement par la version française (dans les cases grises) For ease of reference the English text is published first, immediately followed by the French version (in grey boxes)
 
 ![](../figures/fig-p041-01.png)

@@ -22,8 +22,8 @@ figures:
   - 161.0
   - 583.0
   - 244.0
-  width_px: 99
-  height_px: 69
+  width_px: 142
+  height_px: 142
 - file: figures/fig-p038-01.png
   page: 38
   bbox:
@@ -31,8 +31,8 @@ figures:
   - 244.0
   - 535.0
   - 327.0
-  width_px: 98
-  height_px: 70
+  width_px: 142
+  height_px: 142
 - file: figures/fig-p039-01.png
   page: 39
   bbox:
@@ -40,8 +40,8 @@ figures:
   - 244.0
   - 583.0
   - 327.0
-  width_px: 99
-  height_px: 70
+  width_px: 142
+  height_px: 142
 - file: figures/fig-p040-01.png
   page: 40
   bbox:
@@ -49,13 +49,11 @@ figures:
   - 244.0
   - 535.0
   - 327.0
-  width_px: 98
-  height_px: 70
+  width_px: 142
+  height_px: 142
 source_pdf: oiml_bulletin_jan_2023.pdf
 series_continuation: false
 ---
-
-# OIML Certification System (OIML-CS)
 
 ![](../figures/fig-p037-01.png)
 

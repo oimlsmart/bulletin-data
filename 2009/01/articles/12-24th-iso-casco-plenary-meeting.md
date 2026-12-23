@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-# 24th ISO/CASCO Plenary Meeting
-
 **Report - Régine Gaucher**
 
 The OIML has “Liaison A” status with ISO, and was represented by the BIML at the 24th CASCO Plenary Meeting to give updates on OIML activities in the field of conformity assessment. On this occasion, the two following OIML Documents were highlighted:

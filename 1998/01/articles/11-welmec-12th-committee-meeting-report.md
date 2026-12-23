@@ -32,8 +32,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-# WELMEC - 12th Committee Meeting
-
 WELMEC, the European organization for cooperation in legal metrology held its 12th Committee meeting on 11 and 12 September 1997 in Reykjavik, following an invitation from the Icelandic Bureau of Legal Metrology (Loggildingarstofa).
 
 The WELMEC Chairman, Dr. S. Bennett, welcomed the 25 participants representing 16 European countries, the European Commission, EUROMET and the OIML.

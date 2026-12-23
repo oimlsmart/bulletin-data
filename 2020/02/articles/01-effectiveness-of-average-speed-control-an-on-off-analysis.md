@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_april_2020_part1.pdf
 series_continuation: false
 ---
 
-# Effectiveness of average speed control: An on-off analysis
-
 J. KUPPER AND R. WYNANDS
 
 Physikalisch-Technische Bundesanstalt (PTB), Braunschweig, Germany

@@ -14,6 +14,4 @@ source_pdf: 1972-bulletin-48.pdf
 series_continuation: false
 ---
 
-# Travaux de M, F. PETIK, Orszagos Mérésügyi Hivatal, Hongrie et M. R.S. MARRINER, National Physical Laboratory, Grande-Bretagne
-
 *(Consult the scanned PDF `1972-bulletin-48.pdf` for this entry.)*

@@ -21,8 +21,6 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-# China’s Good Practices in Legal Metrology in Conformity with International Regulations
-
 **WANG Can1, ZHENG Huaxin, GAO Wei**
 
 ## Abstract

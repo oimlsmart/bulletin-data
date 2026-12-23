@@ -73,9 +73,7 @@ source_pdf: oiml_bulletin_jan_2015.pdf
 series_continuation: false
 ---
 
-# New Memorandum of Understanding (MoU) with ILAC/IAF
-
-45 The OIML maintains liaisons with a large number of organizations. These organizations are very diverse. They may be intergovernmental bodies and development organizations, regional (legal) metrology organizations, international standards setting organizations, international accreditation organizations, international federations representing stakeholders, or other international or regional organizations with an interest in metrology.
+The OIML maintains liaisons with a large number of organizations. These organizations are very diverse. They may be intergovernmental bodies and development organizations, regional (legal) metrology organizations, international standards setting organizations, international accreditation organizations, international federations representing stakeholders, or other international or regional organizations with an interest in metrology.
 
 In most cases, these liaisons are at the level of technical committees and subcommittees and are a mechanism to exchange information about each other’s work programs and, if appropriate, to contribute to each other’s technical work.
 
@@ -94,12 +92,6 @@ Signing the MoU: left to right: Mr. Randy Dougherty, IAF Chair, Mr. Peter Mason,
 ![](../figures/fig-p046-01.png)
 
 ![](../figures/fig-p046-02.png)
-
-46
-
-47
-
-48
 
 ![](../figures/fig-p049-01.png)
 

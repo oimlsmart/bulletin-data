@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-# Considerations on the evolution of metrological concepts
-
 **Dumitru Dinu**
 
 Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y Summary: This paper presents the main developments over recent years in measurement concepts and aspects regarding the way of transposing some of these concepts into Romanian. One of the significant developments refers to the ‘measurement result’. This is analyzed together with other concepts that are related to it: ‘metrological traceability’, ‘measurement uncertainty’ and ‘calibration’. The development of activities related to ‘nominal property’ has sometimes led to the situation that the meanings of specific concepts have evolved faster than the practices related to their use. The analysis of these developments is completed with issues arising from the Romanian transposition of the concepts in the latest edition of the International Vocabulary of Metrology (VIM3), such as ‘devices for measurement’, ‘uncertainty’ and ‘calibration’ and some related concepts.

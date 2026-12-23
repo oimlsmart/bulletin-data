@@ -15,6 +15,4 @@ source_pdf: 1972-bulletin-48.pdf
 series_continuation: false
 ---
 
-# Metering apparatus and Tariffs for Electricity Supply étude des rapports sur la Deuxième Conférence — 1972
-
 *(Consult the scanned PDF `1972-bulletin-48.pdf` for this entry.)*

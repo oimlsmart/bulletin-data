@@ -82,8 +82,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: false
 ---
 
-# Measuring facilities for testing breath analyzers in Poland
-
 **Robert Kordulasmski, Jolanta Wasilewska, Piotr Kolasinski, ElZbieta Lenard**
 
 ## Abstract
@@ -136,7 +134,7 @@ standards preparation Dry gas standards – ethanol and nitrogen mixtures of dif
 
 ![](../figures/fig-p014-01.png)
 
-14 determined by the NPL was equal to (0.398 ± 0.004) mg/L.
+determined by the NPL was equal to (0.398 ± 0.004) mg/L.
 
 OIML R 126:2012 [1] requires testing for the influence of at least four interfering substances.
 

@@ -100,10 +100,6 @@ source_pdf: oiml_bulletin_jan_2021.pdf
 series_continuation: false
 ---
 
-# OIML meeting, New Members, Committee Draft received by the BIML
-
-31
-
 - OIML meeting October 2021 16th International Conference and 56th CIML Meeting
 
 - France:

@@ -76,8 +76,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-# Development of metrology in developing economies - G.M.S de Silva
-
 ## Abstract
 
 The experience of the author as a metrologist and UNIDO consultant in a number of developing countries is summarized in this paper, and guidelines for the design of laboratory buildings, identification of equipment, training of personnel and setting up of a quality system are given.

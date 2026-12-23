@@ -21,8 +21,6 @@ source_pdf: oiml_bulletin_april_2018_part1.pdf
 series_continuation: false
 ---
 
-# Investigation into the performance of laboratories that carry out verifications in legal mass metrology
-
 **Adriana Vâlcu, Fănel Iacobescu**
 
 ## Abstract
@@ -91,8 +89,6 @@ laboratories The accuracy class of the standard weights used by the participatin
 
 According to [2], the measurement results obtained in the inter-laboratory experiment were inspected for aberrant values by application of outlier detection techniques. First, the Cochran test was applied. As the Table 1 Maximum Permissible Errors for verification of NAWI Table 3 Results obtained by participants for the weighing test (* Stragglers * * Outliers) Table 2 Standard weights used for the verification of NAWI
 
-7
-
 ## 4 Calculation of the performance criteria
 
 The performance of the participating laboratories was calculated according to the statistical methods used in the quantitative proficiency testing and was based on the “z” score which was calculated for every test (accuracy, repeatability, eccentricity and tare) and for each load provided in the PT protocol using the following formula:
@@ -110,8 +106,6 @@ Table 3 presents the results obtained by each participating laboratory for the w
 Tables 4a and 4b present the results obtained by each laboratory for the weighing tests for net loads using a tare of 2 kg and 4 kg respectively. Table 5 shows the results obtained by each participant for the eccentricity test and Table 6 shows the results for the repeatability test.
 
 Table 4 Results obtained by each laboratory during the weighing tests for net loads Table 4a Tare at 2 kg Table 4b Tare at 4 kg Table 5 Results obtained by the participants for the eccentricity test Table 6 Results obtained by the participants for the repeatability test
-
-8
 
 ## 5 Performance evaluation of participating
 
@@ -151,7 +145,7 @@ Table 7 “z” score obtained by the participants for the accuracy test
 
 9 Table 8a “z” score obtained by the participants for the tare test, T = 2 kg Table 8b “z” score obtained by the participants for the tare test, T=4 kg Table 9 “z” score obtained by the participants for the eccentricity test Table 10 “z” score obtained by the participants for the repeatability test
 
-10 The performance of the participating laboratories was calculated according to the statistical methods used in quantitative proficiency testing and was based on the “z” score.
+The performance of the participating laboratories was calculated according to the statistical methods used in quantitative proficiency testing and was based on the “z” score.
 
 From the analysis of the results obtained in the evaluation, the following resulted:
 

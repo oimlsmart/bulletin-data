@@ -74,8 +74,6 @@ source_pdf: oiml_bulletin_oct_2004.pdf
 series_continuation: false
 ---
 
-# Modernization of legal metrology in Germany
-
 **Manfred Kochsiek**
 
 ## 1 The importance of legal metrology

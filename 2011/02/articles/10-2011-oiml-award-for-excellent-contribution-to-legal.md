@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_apr_2011.pdf
 series_continuation: false
 ---
 
-# 2011 OIML Award for Excellent contribution to legal metrology in a developing country Key points discussed during the March 2011 Presidential Council meeting 2011 World Metrology Day (20 May)
-
 Background Many developing countries suffer from a lack of resources for the operation of a sound Legal Metrology System. Although these resources cannot be provided by the OIML, the Organization is willing to support initiatives for the development of legal metrology.
 
 To highlight the importance of metrology activities in developing countries, and to provide an incentive for their improvement, the OIML established an Award for “Excellent contributions from developing countries to legal metrology”.

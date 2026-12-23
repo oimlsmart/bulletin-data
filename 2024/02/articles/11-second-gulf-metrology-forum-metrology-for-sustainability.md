@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-# Second Gulf Metrology Forum - Metrology for Sustainability
-
 The Second Gulf Metrology Forum was held in Dubai on 22-23 April 2024. The event took place under the patronage of the Ministry of Industry and Advance Technology (MOIAT), United Arab Emirates, and was organised by MOIAT and the GULF Association for Metrology (GULFMET). The OIML supported the event, and played an important role in the Scientific Committee which was tasked with developing the technical programme for the event.
 
 The Second Gulf Metrology Forum was organised in response to the latest international developments in metrology, with the aim of aligning Gulf policies, practices, and trends in metrology with global developments in measurement techniques and their industrial applications under the theme Metrology for Sustainability. The event was intended to contribute to the development of metrology activities in the Gulf region with the expectation that it would to lead to significant improvements in this field in the coming years.

@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-# OIML Certificate System: Certificates registered by the BIML, 2008.08-2008.10
-
 This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
@@ -129,7 +127,7 @@ Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie
 
 Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R060/2000-GB1-2005.03 Rev. 1 Single ended shear beam (bending) strain gauge load cell Vishay PM Onboard Ltd., Airedale House, Canal Road, Bradford BD2 1AG, United Kingdom R060/2000-GB1-2008.06 Aluminium (2024T4) bending single point load cell CAS Corporation, # 19 Kanap-ri, Gwangjuk-Myoun, Yangju-Si, 482-841 Gyeonggi-Do, Korea (R.) R060/2000-GB1-2008.07 Allow steel bending beam strain gauge load cell Transdutec S.A., CL. Joan Miró 11, E-08930 Sant Adrià de Besós - Barcelona, Spain R060/2000-GB1-2008.08 Steel compression load cell Puls Electronik Sistemleri, MAK. SAN. IC VE DIS TIC. LTD. STI., Adnan Kahveci Cad. Kos Koop, Sanayi Sitesi 2, yol N° 9, Hadimköy - Omerli - Istanbul, Turkey Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R060/2000-NL1-2005.20 Rev. 1 Type: GDN... or 0782A Mettler-Toledo (Changzhou) Precision Instruments Ltd., 5 Middel HuaShan Road, ChangZhou, Jiangsu, P.R. China R060/2000-NL1-2008.02 A shear beam load cell - Type: SB-S...
 
-Keli Electric Manufacturing (Ningbo) Co. Ltd., 199 Changxing Road, Jiangbei District, Ningbo City, P.R. China R060/2000-NL1-2008.03 Rev. 1 A shear beam load cell - Type: FTK Laumas Elettronica S.r.l., Via Primo Maggio n.6, I-43030 Basiicanova Parma, Italy R060/2000-NL1-2008.07 A compression load cell - Type: CBL Laumas Elettronica S.r.l., Via Primo Maggio n.6, I-43030 Basiicanova Parma, Italy R060/2000-NL1-2008.08 A shear beam load cell - Type: SBK.....
+Keli Electric Manufacturing (Ningbo) Co. Ltd., 199 Changxing Road, Jiangbei District, Ningbo City, P.R. China R060/2000-NL1-2008.03 Rev. 1 A shear beam load cell - Type: FTK Laumas Elettronica S.r.l., Via Primo Maggio n.6, I-43030 Basiicanova Parma, Italy R060/2000-NL1-2008.07 A compression load cell - Type: CBL Laumas Elettronica S.r.l., Via Primo Maggio n.6, I-43030 Basiicanova Parma, Italy R060/2000-NL1-2008.08 A shear beam load cell - Type: SBK
 
 Dini Argeo Srl, Via Della Fisica, 20, I-41042 Spezzano di Fiorano (MO), Italy R060/2000-NL1-2008.09 A bending beam load cell. - Type: PA29...
 

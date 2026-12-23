@@ -35,9 +35,7 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-# Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions
-
-65 The OIML Bulletin is one, if not the only, international publication dedicated to legal metrology topics.
+The OIML Bulletin is one, if not the only, international publication dedicated to legal metrology topics.
 
 In accordance with CIML Resolutions 2019/30 and 2020/21, there is a clear desire amongst OIML Members for the Bulletin to continue to be an attractive publication for legal metrology worldwide, and for it to be an excellent advertisement for our Organisation.
 
@@ -57,4 +55,4 @@ International engagement RLMO ROUND TABLE 57TH CIML MEETING SIM WEEK OIML UNECE 
 
 ![](../figures/fig-p066-01.png)
 
-6 6 u p d a t e O I M L B U L L E T I N V O L U M E L X I V • N U M B E R 4 • O C T O B E R 2 0 2 3 2023-11-28 Edition General key topic Mentor Proposed article submissions January 2024 58th CIML Meeting, OIML Seminar The future of the OIML in the digital era, and the NEXT initiative BIML  Meetings reports, speeches, key points, future direction April 2024 International and Regional Legal Metrology Systems To be identified  Update on the targeted amendment of the European MID  European, American and Asia-Pacific approaches to metrology systems  OIML D 1 and its relevance to national legal metrology legislation; OIML-BIPM joint D 1 project July 2024 Sustainability Dr Bobjoseph Mathew, CIML President  Legal metrology and sustainability, World Metrology Day 2024 October 2024 Volumetric measurement Mr Wim Volmer, Authority for Digital Infrastructure (RDI), Netherlands January 2025 59th CIML Meeting and OIML Seminar BIML  Meetings reports, speeches, key points, future direction Weighing To be identified  NAWIs, belt weighers, weighbridges, automatic weighing instruments, etc.  Revisions of Recommendations, e.g. R 51, R 76, etc. Contributions from CECIP / Specific problems encountered by CEEMS Intellectual property  Role of patents in legal metrology
+6 6 u p d a t e O I M L B U L L E T I N V O L U M E L X I V • N U M B E R 4 • O C T O B E R 2 0 2 3 2023-11-28 Edition General key topic Mentor Proposed article submissions January 2024 58th CIML Meeting, OIML Seminar The future of the OIML in the digital era, and the NEXT initiative BIML • Meetings reports, speeches, key points, future direction April 2024 International and Regional Legal Metrology Systems To be identified • Update on the targeted amendment of the European MID • European, American and Asia-Pacific approaches to metrology systems • OIML D 1 and its relevance to national legal metrology legislation; OIML-BIPM joint D 1 project July 2024 Sustainability Dr Bobjoseph Mathew, CIML President • Legal metrology and sustainability, World Metrology Day 2024 October 2024 Volumetric measurement Mr Wim Volmer, Authority for Digital Infrastructure (RDI), Netherlands January 2025 59th CIML Meeting and OIML Seminar BIML • Meetings reports, speeches, key points, future direction Weighing To be identified • NAWIs, belt weighers, weighbridges, automatic weighing instruments, etc. • Revisions of Recommendations, e.g. R 51, R 76, etc. Contributions from CECIP / Specific problems encountered by CEEMS Intellectual property • Role of patents in legal metrology

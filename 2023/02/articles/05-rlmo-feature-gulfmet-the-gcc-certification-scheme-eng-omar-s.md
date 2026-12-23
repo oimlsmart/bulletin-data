@@ -23,8 +23,8 @@ figures:
   - 101.0
   - 870.0
   - 735.0
-  width_px: 657
-  height_px: 528
+  width_px: 1955
+  height_px: 2224
 source_pdf: oiml_bulletin_april_2023.pdf
 series_continuation: false
 ---

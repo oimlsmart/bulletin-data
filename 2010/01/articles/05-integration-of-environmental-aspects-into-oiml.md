@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2010.pdf
 series_continuation: false
 ---
 
-# Integration of environmental aspects into OIML Recommendations
-
 **Morayo Awosola**
 
 A main driver for developing OIML International Recommendations is their uniform applicability in promoting the global harmonization of legal metrology procedures, and the development of a worldwide technical structure that provides metrological guidelines for the elaboration of national and regional requirements concerning the manufacture and use of measuring instruments for legal metrology applications, such as:

@@ -29,11 +29,9 @@ source_pdf: oiml_bulletin_apr_2004.pdf
 series_continuation: false
 ---
 
-# Metrology in a global market
-
 **Pieter van Breugel**
 
-19 seminar 2020 When talking about what metrology structures might resemble in the year 2020, we must first imagine how long twenty years actually is to gain a perspective of the timescale involved.
+seminar 2020 When talking about what metrology structures might resemble in the year 2020, we must first imagine how long twenty years actually is to gain a perspective of the timescale involved.
 
 I have studied the Dutch situation in the 1920’s; this may also be the general European situation, though I do not believe it is a worldwide situation because each country has its own individual (and often completely different) background. At that time, society was socalled “class-based” in the sense that individuals lived in small villages where everything was available locally. There were other villages nearby but people did not visit them, preferring their own local facilities.
 
@@ -55,7 +53,7 @@ So what are the rules of the game? Some and even most of these tasks will be par
 
 ![](../figures/fig-p019-01.png)
 
-20 seminar 2020 we have to shift the responsibility more over to the test laboratories themselves. We have to invest in global knowledge so there must be a way to be made aware of how complex all the requirements are. Then we have to work on approval competence and here accreditation would appear to be the most logical way - though there may be others. We should work on the harmonization of regulations and the universal approach on self-verification is fairly important - it is strange that we do not talk about this subject that much. We have to harmonize the use of quality manuals and systems for delegating responsibilities to manufacturers and we have to focus on market surveillance (though that is the job of governments or other bodies).
+seminar 2020 we have to shift the responsibility more over to the test laboratories themselves. We have to invest in global knowledge so there must be a way to be made aware of how complex all the requirements are. Then we have to work on approval competence and here accreditation would appear to be the most logical way - though there may be others. We should work on the harmonization of regulations and the universal approach on self-verification is fairly important - it is strange that we do not talk about this subject that much. We have to harmonize the use of quality manuals and systems for delegating responsibilities to manufacturers and we have to focus on market surveillance (though that is the job of governments or other bodies).
 
 So my conclusion is that if we make the right decisions now, then we are in a position to choose where we want to be in 2020. Do we want to hold a government regulator function, an inspection body for market surveillance or other kinds of enforcement, or do we want to be a part of the network as a certification body. With a view to setting up this network in the near future, any ideas or comments are welcome. K tem. Distribution to the manufacturer’s sales agents (including those on other continents) takes place and when the product is sold to the target market, the approval network has already performed its work so the approvals already exist, contrary to what happens now where most approvals still happen between the local manufacturer’s agents and local governments.
 

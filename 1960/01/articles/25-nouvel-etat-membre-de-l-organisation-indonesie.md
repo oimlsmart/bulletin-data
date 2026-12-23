@@ -16,8 +16,6 @@ source_pdf: 1960-bulletin-2.pdf
 series_continuation: false
 ---
 
-# ÉTATS MEMBRES DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
-
 (1960)
 
 ALLEMAGNE.

@@ -36,8 +36,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: false
 ---
 
-# 46th Metrology Forum, Slovakia: Awards
-
 32 Stephen Patoray, Director of the BIML, recently visited Slovakia to participate in the 46th Metrology Forum, during which he was awarded two prizes.
 
 Every year, the Jan Andrej Segner Prize for metrology is awarded as part of the Metrology Forum. Its aim is to acknowledge individuals who have significantly contributed to the development of metrology or who have helped to spread information about metrology to the general public.

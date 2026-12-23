@@ -23,8 +23,8 @@ figures:
   - 173.0
   - 250.0
   - 344.0
-  width_px: 140
-  height_px: 143
+  width_px: 243
+  height_px: 329
 - file: figures/fig-p064-02.png
   page: 64
   bbox:
@@ -32,8 +32,8 @@ figures:
   - 173.0
   - 949.0
   - 344.0
-  width_px: 141
-  height_px: 143
+  width_px: 243
+  height_px: 329
 - file: figures/fig-p064-03.png
   page: 64
   bbox:
@@ -41,8 +41,8 @@ figures:
   - 731.0
   - 250.0
   - 900.0
-  width_px: 140
-  height_px: 141
+  width_px: 243
+  height_px: 329
 - file: figures/fig-p064-04.png
   page: 64
   bbox:
@@ -50,13 +50,11 @@ figures:
   - 731.0
   - 949.0
   - 900.0
-  width_px: 141
-  height_px: 141
+  width_px: 243
+  height_px: 329
 source_pdf: oiml_bulletin_april_2023.pdf
 series_continuation: false
 ---
-
-# Promotion of the OIML Bulletin: Become a Mentor
 
 **The OIML Bulletin is one, if not the only, international publication dedicated to legal metrology topics.**
 

@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-# 23rd WELMEC Committee Meeting
-
 **Gabriele Wessely**
 
 The 23rd WELMEC Committee Meeting, which took place in Sinai, Romania, was opened by the Adviser to the Romanian Minister of Economy and Finances, Mr. Aurelian Boqheanu. The host, Professor Iacobescu, gave a presentation about legal metrology in Romania.

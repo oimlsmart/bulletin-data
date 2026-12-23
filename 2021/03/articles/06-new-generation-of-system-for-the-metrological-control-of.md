@@ -155,8 +155,6 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-# New generation of system for the metrological control of fuel dispensers - Jaromír Markovič, Jozef Živčák, Milan Sága, Tomáš Kliment, Štefan Král
-
 ## Abstract
 
 This article presents the new generation of the system for the metrological control of fuel dispensers. The new system is the result of research and development and subsequent practical implementation in the Slovak Legal Metrology Institute. The new generation of the system uses a high degree of automation, intelligent image processing, elements of artificial intelligence, and the application of innovative construction materials. The system enables metrological control of a wide range of measuring systems with a focus on the credibility and reliability of measurement results, measurement accuracy, and reducing the dispensers’ shutdown time during their metrological control. The added value is the ease use of the system and the short training time needed for metrological staff to use it.
@@ -177,7 +175,7 @@ The aim of the research project was to create a measuring system that is capable
 
 The design of the MCoFD system takes into consideration the weight of the total system, as well as whether it is sufficiently strong and rigid. The weight of the total system was designed to not exceed 3.5 T including the weight of the driver and the vehicle, as the maximum load capacity of a commercial vehicle. In addition, it FUEL DISPENSERS New generation of system for the metrological control of fuel dispensers JAROMÍR MARKOVIč1, JOZEF ŽIVčÁK2, MILAN SÁGA3, TOMÁŠ KLIMENT1, ŠTEFAN KRÁL1 1 Slovak Legal Metrology, Hviezdoslavova, 31, 97401, Banská Bystrica, Slovakia 2 Faculty of Mechanical Engineering, Technical University of Košice, Letná 9/B, 042 00 Košice, Slovakia 3 Faculty of Mechanical Engineering, University of Žilina, Univerzitná 8215/1, 010 26 Žilina, Slovakia 38
 
-39 the static loading - for full collection tanks during the verification process;
+the static loading - for full collection tanks during the verification process;
 
 the quasi-dynamic load in the direction of the vehicle’s motion (at the force equal to 0.8 g) - behavior of the system during vehicle braking;
 
@@ -201,7 +199,7 @@ Fig. 1 MCoFD system as a part of the vehicle for verification Fig. 2 Simulation 
 
 ![](../figures/fig-p040-03.png)
 
-40 operated valves and the collection of data from all the sensors (except the cameras) can be performed and provides a high degree of automation. The PLC also checks the control parameters and includes regulatory algorithms.
+operated valves and the collection of data from all the sensors (except the cameras) can be performed and provides a high degree of automation. The PLC also checks the control parameters and includes regulatory algorithms.
 
 The MCoFD system uses intelligent image processing to read the dispenser indicated data and the liquid volume in standard vessels.
 
@@ -223,7 +221,7 @@ The MCoFD system is operated by the technician using software that runs on a PC 
 
 ![](../figures/fig-p041-01.png)
 
-41 the measurement of the titling of the standard vessels in two axes;
+the measurement of the titling of the standard vessels in two axes;
 
 the measurement of the temperature of the liquid (temperature compensated volume);
 
@@ -293,7 +291,7 @@ Intelligent image processing is also used for reading the indicated value from t
 
 ![](../figures/fig-p043-02.png)
 
-43 standard hydrocarbon fuels (with temperature compensation);
+standard hydrocarbon fuels (with temperature compensation);
 
 liquefied petroleum gas (LPG);
 
@@ -357,8 +355,6 @@ The expanded uncertainty of the determination of the error on indication of the 
 
 ![](../figures/fig-p045-03.png)
 
-45
-
 ## 7 Conclusion
 
 Fuel dispensers are one of the most frequently used measuring instruments in business relations worldwide. Therefore, they require special attention. This was the main motivation for the development of a new generation of systems for the metrological control of dispensers used at fuel stations. The aim of the project was to develop and produce the MCoFD system for the verification of a wide range of dispensers in order to increase the credibility and efficiency of verification. The new MCoFD system enables the shutdown duration of dispensers during their metrological control to be shortened, thereby reducing financial losses for the seller.
@@ -374,8 +370,6 @@ Table 1 Characteristics of standard vessels and collection tanks Fig. 14 Sorting
 ![](../figures/fig-p046-01.png)
 
 ![](../figures/fig-p046-02.png)
-
-46
 
 ## References
 

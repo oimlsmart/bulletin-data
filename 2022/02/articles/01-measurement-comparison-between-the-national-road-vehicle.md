@@ -49,8 +49,6 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-# Measurement comparison between the national road vehicle speed standards of Germany, Austria and Switzerland
-
 **T. Beckmann, W. Siemann, F. Märtens, R. Wynands, E. Chatagny, S. Farron, D. Sprecher, F. Assi**
 
 ## Abstract
@@ -75,7 +73,7 @@ On the rural road and on the A39, the system consists of two sets of four piezoe
 
 * ORCID numbers of certain authors (https://orcid.org): Robert Wynands: 0000-0002-4518-9703 Daniel Sprecher: 0000-0003-2739-6431
 
-6 the comparison with BEV, a sensor pair with a 5 m separation was chosen, so that here the PTB uncertainty on the A2 motorway site is correspondingly larger than on the rural site or on the A39 motorway site.
+the comparison with BEV, a sensor pair with a 5 m separation was chosen, so that here the PTB uncertainty on the A2 motorway site is correspondingly larger than on the rural site or on the A39 motorway site.
 
 The uncertainty of the PTB fixed installations has been formally evaluated according to the GUM rules [10, 11]. It is inversely proportional to the distance between the two sensors and roughly proportional to speed. For the section length of 6 m an uncertainty of 0.056 m/s (0.20 km/h) has been determined for a speed of 30 m/s (108 km/h) (coverage factor k = 2). For a section length of 5 m, the uncertainty increases to 0.068 m/s (0.24 km/h). The systems have been validated against a high-performance GNSS/inertial-sensor combination installed in a PTB test vehicle that was repeatedly driven across the sensor fields with speeds of up to 280 km/h [11].
 
@@ -89,7 +87,7 @@ On the new A2 motorway site the system is similar, but contains more than 20 sen
 
 ![](../figures/fig-p007-01.png)
 
-7 differential-illumination sensors and a laser distance measuring unit. As in the “ESO 4” device used by METAS, three of the five optical sensors are aligned in parallel and are used for the speed determination while the other two determine the distance between the vehicle and the sensor unit, i.e. they facilitate a discrimination between the lanes. The laser supports the triggering of the measurement, the distance determination, and the cancellation of measurements in unclear situations.
+differential-illumination sensors and a laser distance measuring unit. As in the “ESO 4” device used by METAS, three of the five optical sensors are aligned in parallel and are used for the speed determination while the other two determine the distance between the vehicle and the sensor unit, i.e. they facilitate a discrimination between the lanes. The laser supports the triggering of the measurement, the distance determination, and the cancellation of measurements in unclear situations.
 
 The mobile reference device was calibrated at BEV’s fixed reference installation, based on piezoelectric sensors buried in the road surface, by placing it in the emergency stopping lane next to the central piezo sensor in lane 1 (Fig. 2). For each lane, two velocity measurement values are obtained: from the first and second sensors, and from the second and third sensors. Calibration is obtained by comparing the velocity of passing vehicles as measured by both devices.
 
@@ -107,7 +105,7 @@ The BEV mobile reference system is a commercial ES 8.0 device manufactured by es
 
 ![](../figures/fig-p008-01.png)
 
-8 vehicles separately when they pass the sensor at the same time, unlike the PTB fixed sensors.
+vehicles separately when they pass the sensor at the same time, unlike the PTB fixed sensors.
 
 Data processing was carried out offline and separately for each of the mobile devices in combination with the PTB stationary device. In a first step, an automated routine matched the data records of the PTB device with that of the respective METAS or BEV device, based on the time stamps that each device stored together with the velocity data. In dense traffic, and particularly in multi-lane traffic, it can happen that the automated routine cannot decide which of two successive vehicles should be matched to the time stamp of the other device. The matching routine indicates such a possible mismatch by flagging the respective measurement. These cases are then examined manually by checking the video recording of the traffic scene. Only the correctly matched pair is retained.
 
@@ -149,18 +147,6 @@ The test statistics according to Grubbs [14, 15] were used. The value G(Dv) is c
 
 Its absolute value must not exceed the critical value, as determined from a t distribution. Otherwise, a statistical outlier is identified. In the 8520 measurements, no such statistical outlier was found.
 
-10
-
-[3] M. Koonstra, D. Lynam, G. Nilsson, P. Noordzij, H.-E. Petterson, F. Wegman, and P. Wouters, SUNflower: A comparative study of the development of road safety in Sweden, the United Kingdom, and the Netherlands (Technical Report, SWOV Institute for Road Safety Research, The Netherlands, TRL Transport Research Laboratory, United Kingdom, VTI National Road Transport Research Institute, Sweden, 2002).
-
-[4] W. G. Rozendal, Traffic supervision in the Netherlands (15. EVU-Jahrestagung, Dresden, Bureau Verkeershandhaving Openbaar Ministerie, Soesterberg (NL), 2006).
-
-[5] R. Elvik, A. Høye, T. Vaa, and M. Sørensen, The Handbook of road safety measures (Second Edition, Emerald Group Publishing Limited, 2009).
-
-[6] Organization for Economic Co-Operation and Development (OECD), Speed Management (OECD Publishing, 2006).
-
-[7] Bericht der Bundesregierung über Maßnahmen auf dem Gebiet der Unfallverhütung im Straßenverkehr 2018 und 2019 (Unfallverhütungsbericht Straßenverkehr 2018/2019) (Unterrichtung durch die Bundesregierung, Drucksache 19/26135, 2021).
-
 ## 3 Conclusion
 
 At all measurement sites and for all devices a very good agreement of the measured vehicle speeds was found.
@@ -177,19 +163,15 @@ The PTB authors wish to express their thanks to A. Borchers for experimental ass
 
 [2] OECD International Transport Forum, Road Safety Annual Report 2020 (OECD/ITF 2020).
 
-Figure 3: Box plot of the eight data runs, in the same order as the columns of Table 1. The lower and upper edges of the box correspond to the lower and upper quartiles, the horizontal bar in the box is the median, and the small and large circles are the close (&lt; 3 times the inter-quartile range) and far outliers.
+[3] M. Koonstra, D. Lynam, G. Nilsson, P. Noordzij, H.-E. Petterson, F. Wegman, and P. Wouters, SUNflower: A comparative study of the development of road safety in Sweden, the United Kingdom, and the Netherlands (Technical Report, SWOV Institute for Road Safety Research, The Netherlands, TRL Transport Research Laboratory, United Kingdom, VTI National Road Transport Research Institute, Sweden, 2002).
 
-−2 −1 0 1 2 Data run V elo city differe n c e s / (k m/h)
+[4] W. G. Rozendal, Traffic supervision in the Netherlands (15. EVU-Jahrestagung, Dresden, Bureau Verkeershandhaving Openbaar Ministerie, Soesterberg (NL), 2006).
 
-![](../figures/fig-p011-01.png)
+[5] R. Elvik, A. Høye, T. Vaa, and M. Sørensen, The Handbook of road safety measures (Second Edition, Emerald Group Publishing Limited, 2009).
 
-11
+[6] Organization for Economic Co-Operation and Development (OECD), Speed Management (OECD Publishing, 2006).
 
-[13] Verordnung des Bundesamtes für Eich- und Vermessungswesen über Eichvorschriften für Verkehrsgeschwindigkeitsmessgeräte, Amtsblatt für das Eichwesen 2014/4, 2-12, BEV - Bundesamt für Eich- und Vermessungswesen, https://www.metrologie.at/wpcontent/uploads/downloads/amtsblatt/amtsblattfuerdaseichwesen_2014_4.pdf.
-
-[14] Frank E. Grubbs (1969) Procedures for Detecting Outlying Observations in Samples, Technometrics 11:1, 1-21.
-
-[15] ISO 5725-2:2019, Accuracy (trueness and precision) of measurement methods and results — Part 2: Basic method for the determination of repeatability and reproducibility of a standard measurement method.
+[7] Bericht der Bundesregierung über Maßnahmen auf dem Gebiet der Unfallverhütung im Straßenverkehr 2018 und 2019 (Unfallverhütungsbericht Straßenverkehr 2018/2019) (Unterrichtung durch die Bundesregierung, Drucksache 19/26135, 2021).
 
 [8] International Organization of Legal Metrology (OIML), OIML R 91:1990 Radar equipment for the measurement of the speed of vehicles.
 
@@ -197,6 +179,16 @@ Figure 3: Box plot of the eight data runs, in the same order as the columns of T
 
 [10] Joint Committee on Guides in Metrology (JCGM), Evaluation of measurement data — Guide to the expression of uncertainty in measurement (JCGM 100:2008) (JCGM, 2008).
 
-[11] R. Wynands, J. Kupper, A. Borchers, W. Siemann, T. Beckmann, and F. Märtens, Metrologia 57, 025012 (2020), https://doi.org/10.1088/1681- 7575/ab73b2.
+[11] R. Wynands, J. Kupper, A. Borchers, W. Siemann, T. Beckmann, and F. Märtens, Metrologia 57, 025012 (2020), https://doi.org/10.1088/1681-7575/ab73b2.
 
 [12] D. Sprecher, E. Chatagny, S. Farron, and F. Assi, “Validation of the METAS reference speed meter using a GPS-based speed sensor”.
+
+[13] Verordnung des Bundesamtes für Eich- und Vermessungswesen über Eichvorschriften für Verkehrsgeschwindigkeitsmessgeräte, Amtsblatt für das Eichwesen 2014/4, 2-12, BEV - Bundesamt für Eich- und Vermessungswesen, https://www.metrologie.at/wpcontent/uploads/downloads/amtsblatt/amtsblattfuerdaseichwesen_2014_4.pdf.
+
+[14] Frank E. Grubbs (1969) Procedures for Detecting Outlying Observations in Samples, Technometrics 11:1, 1-21.
+
+[15] ISO 5725-2:2019, Accuracy (trueness and precision) of measurement methods and results — Part 2: Basic method for the determination of repeatability and reproducibility of a standard measurement method.
+
+Figure 3: Box plot of the eight data runs, in the same order as the columns of Table 1. The lower and upper edges of the box correspond to the lower and upper quartiles, the horizontal bar in the box is the median, and the small and large circles are the close (&lt; 3 times the inter-quartile range) and far outliers.
+−2 −1 0 1 2 Data run V elo city differe n c e s / (k m/h)
+![](../figures/fig-p011-01.png)

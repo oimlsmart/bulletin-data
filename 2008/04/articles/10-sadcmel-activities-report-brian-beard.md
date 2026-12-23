@@ -127,8 +127,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# SADCMEL activities - Report - Brian Beard
-
 Current membership and office bearers Full membership of the Southern African Development Community Cooperation in Legal Metrology (SADCMEL) is restricted to the present 14 member countries making up the Southern African Development Community (SADC). Within the next few months it is expected that the Republic of Seychelles will become a member of SADC and then automatically become a member of SADCMEL. Provision is also made for institutions responsible for legal metrology in non SADC countries to participate in activities as associate members. At present SADCMEL has four associate member institutions.
 
 The Democratic Republic of Congo (DRC) presently chairs SADCMEL and South Africa provides the Regional Coordinator and Secretariat. Four technical committees have been established to deal with packaging and sale of goods, instruments, rules of procedure and training.

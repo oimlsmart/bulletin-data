@@ -92,8 +92,6 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-# 2007 NCSL International Workshop &amp; Symposium
-
 The International Metrology Congress is organized every two years by the French College for Metrology.
 
 The aim of the Congress is to:

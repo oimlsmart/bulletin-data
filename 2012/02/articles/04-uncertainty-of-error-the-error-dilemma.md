@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-# Uncertainty of error: The error dilemma
-
 **Charles Ehrlich and René Dybkaer**
 
 Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y

@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_jul_2007.pdf
 series_continuation: false
 ---
 
-# Metrology helps in improving road safety
-
 **Jean-François Magaña**
 
 INTERVIEW by Valérie Dobigny, “Contrôles-Essais-Mesures” Journal, 04/2007:

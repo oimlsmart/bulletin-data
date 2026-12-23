@@ -101,11 +101,7 @@ source_pdf: oiml_bulletin_jan_2015.pdf
 series_continuation: false
 ---
 
-# New Members, Committee Drafts received
-
 **the BIML**
-
-56
 
 - OIML meetings February 2015 TC 17/SC 7 Software validation working group (R 126)
 

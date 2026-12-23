@@ -164,8 +164,6 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-# Vehicle for dynamic calibration of a multiple sensor weigh-in-motion system
-
 **Boudewijn Hoogvelt, Nol van Asseldonk, Ronald Henny**
 
 This article is an abstract of two papers presented in March 2004 at the 8th International Symposium on Heavy Vehicle Weights and Dimensions, Johannesburg South Africa. It deals with the building and use of a special calibration vehicle by Kalibra International B.V.

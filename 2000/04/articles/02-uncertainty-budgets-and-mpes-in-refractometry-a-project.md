@@ -83,8 +83,6 @@ source_pdf: oiml_bulletin_october_2000.pdf
 series_continuation: false
 ---
 
-# Uncertainty budgets and mpes in refractometry: A project study
-
 **Daniela Vaz, Isabel Castanheira**
 
 ## Introduction
@@ -403,7 +401,7 @@ and for the state For some years, owing to the implementation of the Directive f
 
 ![](../figures/fig-p020-01.png)
 
-21 Secretariat:....... United States of America + BIML Chairman: ......... Sam Chappell Participation: ... Thirty-six delegates representing fifteen OIML Member States, one Corresponding Member, the OIML Development Council, one liaison organization and the BIML (see below) P-members: ...... Austria, Belgium, Brazil, P.R. of China, Finland, France, Germany, Japan, Netherlands, Poland, Russia, Sweden, Switzerland, United Kingdom, USA O-members:..................................... Yugoslavia OIML Corresponding Member: ... Albania Liaison institution:......................... CECIP OIML Development Council:........ Tunisia Discussion topics reported on:
+21 Secretariat: — United States of America + BIML Chairman: — Sam Chappell Participation: ... Thirty-six delegates representing fifteen OIML Member States, one Corresponding Member, the OIML Development Council, one liaison organization and the BIML (see below) P-members: — Austria, Belgium, Brazil, P.R. of China, Finland, France, Germany, Japan, Netherlands, Poland, Russia, Sweden, Switzerland, United Kingdom, USA O-members: — Yugoslavia OIML Corresponding Member: ... Albania Liaison institution: — CECIP OIML Development Council: — Tunisia Discussion topics reported on:
 
 ## 1 Means for establishing mutual confidence
 
@@ -431,7 +429,7 @@ Participants were polled to determine the extent to which accreditation is used 
 
 It appeared from the comments received in writing and from the discussions at this (and previous) meetings that most collaborators in the work preferred OIML TC 3/SC 5 MEETING Conformity assessment Paris 27–29 June 2000 SAM CHAPPELL
 
-22 accreditation to peer review as a means of establishing mutual confidence. Two member states disagreed and both suggested that “self declaration” followed by peer review, if necessary, should be sufficient.
+accreditation to peer review as a means of establishing mutual confidence. Two member states disagreed and both suggested that “self declaration” followed by peer review, if necessary, should be sufficient.
 
 It was also pointed out that self declaration was a means adopted in the MRA for the Meter Convention.
 
@@ -454,8 +452,6 @@ Finally, brief reports were provided about other projects being developed within
 - S. Chappell reported on the status of the task group, having representatives of France, Germany and the USA, on the Expression of measurement uncertainty as applied to legal metrology activities. A draft OIML document on this subject is planned for distribution to collaborating members for review and comment by September 2000. A meeting of the task group was to be held at the BIML on June 30.
 
 - A. Szilvássy (BIML) provided a report on the status of the comments received from collaborators on the draft revision of the publication on the OIML Certificate System for Measuring Instruments which had been distributed with a deadline for response of June 30.
-
-23
 
 - A. Szilvássy also gave a preliminary report on the responses to a questionnaire distributed to over 170 manufacturers that have applied for and received OIML certificates for the instruments currently covered by the OIML Certificate System. The responses were, on the whole, positive and encouraging with regard to the System achieving its anticipated goals in operation and effectiveness.
 
@@ -527,8 +523,6 @@ Reports from WELMEC Working Groups were given. A revised WELMEC 2 Guide (Common 
 
 * European Metrological Type Approvals Service WELMEC celebrates ten years at its 16th Committee Meeting Moss (Norway) 8–9 June 2000 LIZ PITT, WELMEC Secretariat
 
-25
-
 ## 1 INSTRUCTS the Secretariat to circulate a questionnaire on legal metrology experts;
 
 ## 2 INSTRUCTS the Secretariat to circulate a budget on WELMEC costs for 2001;
@@ -561,7 +555,7 @@ Seton Bennett and Wilfried Schulz (PTB, Germany) were re-elected as Chairman and
 
 The 17th WELMEC Committee meeting will be held in the Republic of Ireland in April or May 2001.
 
-26 The 10th COOMET Committee meeting was held on 25–26 May in Almaty (Republic of Kazakhstan) under the chairmanship of COOMET President Dr. V. Belotserkovsky.
+The 10th COOMET Committee meeting was held on 25–26 May in Almaty (Republic of Kazakhstan) under the chairmanship of COOMET President Dr. V. Belotserkovsky.
 
 Representatives of Belarus, Cuba, Germany, Kazakhstan, Kyrghyz Republic, Moldova, Poland, Russia, Slovakia and Ukraine attended the meeting and representatives of Uzbekistan and Yugoslavia participated as observers. Main topics
 
@@ -600,8 +594,6 @@ Representatives of Belarus, Cuba, Germany, Kazakhstan, Kyrghyz Republic, Moldova
 Now their role of harmonizing the activities of contact persons and coordinators in COOMET projects is increasing in line with the problems encountered in realizing the MRA on national measurement standards. Unfortunately there are two subject fields (“Acoustics and vibration” and “Flow measurement”) which do not have Rapporteurs. In order to promote cooperation in these fields, it is necessary to nominate the organizers;
 
 COOMET 10th Committee Meeting Almaty (Kazakhstan) 25–26 May 2000 BIML
-
-27
 
 - an important condition to render COOMET activities effective is the use of modern information technology and communication facilities such as the Internet. It is necessary not only to introduce the COOMET analytical information system on the Internet but also to create and use databases on measurement standards, measuring capabilities, pattern approval of measuring instruments, and various other documents;
 
@@ -659,7 +651,7 @@ The importance of securing political commitment to support the contribution that
 
 International standardisation International standardisation was recognised as an area in which developing country participation is still WTO TBT WORKSHOP Technical assistance and special and differential treatment in the context of the TBT Agreement Geneva (Switzerland) 19–20 July 2000 JOHN ADANK, CHAIRMAN (NEW ZEALAND)
 
-29 limited and constrained as a result of technical capacity, the location of Secretariats and meetings as well as other constraints in the areas of financial and human resources which impeded participation in meetings. This was an area for ongoing attention within international and regional bodies. Regional cooperation was recognised as a useful way to influence the international standardisation process. The useful role that Internet and video-conferencing could play in facilitating the negotiations and discussions within international standardising bodies was underlined by a number of speakers, as well as the importance of working to secure greater participation among developing country participants to act as Chairs or secretariats in various technical committees. Prioritising key areas of interest in participating in international standardising bodies was seen as essential. Securing effective translation arrangements for international standards was also seen as an area in which progress needs to be made.
+limited and constrained as a result of technical capacity, the location of Secretariats and meetings as well as other constraints in the areas of financial and human resources which impeded participation in meetings. This was an area for ongoing attention within international and regional bodies. Regional cooperation was recognised as a useful way to influence the international standardisation process. The useful role that Internet and video-conferencing could play in facilitating the negotiations and discussions within international standardising bodies was underlined by a number of speakers, as well as the importance of working to secure greater participation among developing country participants to act as Chairs or secretariats in various technical committees. Prioritising key areas of interest in participating in international standardising bodies was seen as essential. Securing effective translation arrangements for international standards was also seen as an area in which progress needs to be made.
 
 Conformity assessment The discussions on conformity assessment highlighted the importance of effective capacity building and technical assistance through enhanced regional and international cooperation, as well as the use of relevant international Guides and Recommendations. A coordinated strategy at the national level to identify relevant infrastructural requirements and needs was important, given the limited human and financial resources, as well as training opportunities in developing countries. It was recognised that technical assistance in this area was an evolving process, given the need to nurture skills and institutional development over a long time-frame.
 
@@ -763,8 +755,6 @@ of WELMEC (European Cooperation in Legal Metrology) documents, especially harmon
 
 50th General Assembly Lindau (Germany) 1–2 June 2000 MICHEL TURPAIN, Permanent Secretary
 
-32
-
 - the election of a new Bureau:
 
 Dr. Klaus Wurster President (Germany) Mrs. Caroline Obrecht Vice-President (Switzerland) Mr. Tim Cooper Vice-President (UK) Mr. Fabio Martignoni Vice-President (Italy) Mr. Michel Turpain Permanent Secretary (France)
@@ -773,7 +763,7 @@ Dr. Klaus Wurster President (Germany) Mrs. Caroline Obrecht Vice-President (Swit
 
 CECIP’s German friends made a perfect job of organizing this General Assembly in the marvelous surroundings of Lindau, which culminated in the 140 participants taking a river cruise on Lake Constance on board a superb paddle boat, the Hohentwiel. Delegates on board were rewarded with fine views of Friedrichshafen and its Zeppelin Museum, Meersburg and its castle and the flowers on Mainau Island; for the whole trip the surrounding mountains and hillside vineyards were bathed in sunshine and this fabulous cruise, which will go down in CECIP’s history, concluded with a gala dinner on board. - Allemagne 1 350 M. DEM 690 + 0.4 % 729 M. DEM 367 M. DEM Germany + 8.6 % + 1.7 % Belgique Belgium Espagne 21 919 M. ESP 132 + 9.1 % 4 730 M. ESP 6 039 M. ESP Spain + 14.7 % + 10.2 % Finlande 145 M. FIM 24 + 3.5 % 23.4 M. FIM 59.8 M. FIM Finland – 23.5 % – 25.4 % France 1 215 M. FRF 185 + 2.5 % 469 M. FRF 760 M. FRF France + 2.8 % + 5.1 % Hongrie Hungary Italie 164 583 M. ITL 85 + 2.6 % 37 624 M. ITL 37 423 M. ITL Italy + 3.7 % + 0.4 % Pays Bas Netherlands Pologne Poland Rép. Slovaque Slovak Republic Rép. Tchèque 343 M. CZK 9.5 – 0.8 % 29 M. CZK 152 M. CZK Czech Republic + 11.5 % + 53.2 % Royaume-Uni 128 M. GBP 206 + 6.6 % 94.33 M. GBP 77.72 M. GBP United Kingdom + 5.3 % – 6.9 % Suisse 218.8 M. CHF 65.5 M. CHF Switzerland + 11.2 % + 7.2 % Statistiques, Industrie du Pesage (1999) Weighing Industry Statistics (1999) Pays Country Production HT Monnaie locale Ex VAT local currency HT Euro Ex VAT Euro Variation /1998 Export Variation/1998 Import Variation/1998
 
-33 The first joint ISO International Standard/OIML International Recommendation will soon be published as ISO 3930/OIML R99, to replace the former and separate publications of both Organizations.
+The first joint ISO International Standard/OIML International Recommendation will soon be published as ISO 3930/OIML R99, to replace the former and separate publications of both Organizations.
 
 This is not the first time that ISO and the OIML have produced common publications: in fact the VIM (International Vocabulary of Basic and General Terms in Metrology) and the GUM (Guide to the Expression of Uncertainty in Measurement) were published some years ago by ISO on behalf of seven International Organizations cooperating within the former ISO/TAG 4. But these two joint publications did not reach the status of International Standard/Recommendation.
 

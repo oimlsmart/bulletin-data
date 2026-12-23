@@ -208,8 +208,6 @@ source_pdf: oiml_bulletin_apr_2005.pdf
 series_continuation: false
 ---
 
-# OIML TC 8/SC 5 Meeting
-
 ISSN 0473-2812 OIML BULLETIN VOLUME XLVI • NUMBER 2 APRIL 2005 Quarterly Journal Twelfth International Conference and 39th CIML Meeting (Berlin 2004) Full Meeting Accounts Organisation Internationale de Métrologie Légale 2005 1955
 
 ![](../figures/fig-p000-01.png)

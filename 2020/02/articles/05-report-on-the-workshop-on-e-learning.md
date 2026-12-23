@@ -253,10 +253,6 @@ source_pdf: oiml_bulletin_april_2020_part1.pdf
 series_continuation: false
 ---
 
-# Workshop on e-Learning
-
-# 21 October 2019 Bratislava, Slovak Republic
-
 An OIML e-Learning Workshop was held during the week of the 54th CIML Meeting. Its aims were:
 
 to examine various online training systems which had already been made available by different organisations;

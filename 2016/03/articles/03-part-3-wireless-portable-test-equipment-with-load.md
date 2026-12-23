@@ -74,8 +74,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: true
 ---
 
-# Part 3: Wireless portable test equipment with load generator for electricity meters
-
 **Young-Kag Ban**
 
 electricity meters,
@@ -106,7 +104,7 @@ Light weight and portability have been the top priorities for the designers of t
 
 The electricity meter field testing device includes operating software designed to be user-friendly by making it easy to manage and handle data from the portable error tester.
 
-6 The measuring unit includes a calculator and a sensor (pulse detector, PT, and CT). Users can check incoming data in the display transmitted from the measuring unit via Bluetooth.
+The measuring unit includes a calculator and a sensor (pulse detector, PT, and CT). Users can check incoming data in the display transmitted from the measuring unit via Bluetooth.
 
 The load generator of the testing equipment allows electricity meters to be removed from their installed areas and provides a power source and a load, thus making it possible to test and verify meters.
 

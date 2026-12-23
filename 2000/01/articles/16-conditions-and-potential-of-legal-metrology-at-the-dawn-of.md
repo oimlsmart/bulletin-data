@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# Conditions and Potential of Legal Metrology at the Dawn of the 21st Century, Summary of the presentation given by G. Faber and M. Kochsiek
-
 Potential of Legal Metrology at the Dawn of the 21st Century, consisting of three parts:
 
 - an overview of metrology in general, its development and its challenges;

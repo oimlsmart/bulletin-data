@@ -12,8 +12,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-# OIML Certificate System:
-
 OIML TECHNICAL ACTIVITIES 2001 2002 TC 2 Units of measurement
 
 - Amendment* D 2: Legal units of measurement WD 1 CD *(harmonized with resolution of 22nd CGPM (Paris, 1999) TC 3 Metrological control

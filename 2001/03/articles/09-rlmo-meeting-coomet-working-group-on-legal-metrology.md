@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-# RLMO MEETING COOMET Working Group on Legal Metrology: Second Meeting, Minsk, 28–30 March 2001
-
 **HARTMUT APEL**
 
 COOMET is the Regional Organization for the European-Asian Cooperation of National Metrological Institutions and comprises twelve member countries.

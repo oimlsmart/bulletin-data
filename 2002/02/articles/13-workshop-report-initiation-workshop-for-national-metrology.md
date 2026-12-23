@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-# WORKSHOP REPORT Initiation Workshop for National Metrology Institutes, 13–14 December 2001, Rotterdam (The Netherlands)
-
 **ATTILA SZILVÁSSY**
 
 Solving practical problems when implementing a Quality System based on ISO/IEC 17025 I The EUROMET Quality System Forum (QS-Forum) and Initiation Project The CIPM Mutual Recognition Arrangement (MRA) implies for national metrology institutes (NMIs) the participation in key comparisons and an operational quality system (QS). In Europe NMIs have adopted ISO/IEC 17025 as a standard for their quality system. As a result of the project Implementation of CIPM’s MRA for EUROMET Member Countries a Quality System Forum was proposed and established providing for discussion and review of QS-implementation in NMIs.

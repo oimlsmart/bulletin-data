@@ -37,8 +37,6 @@ source_pdf: oiml_bulletin_july_2004.pdf
 series_continuation: false
 ---
 
-# History and worldwide use of the term “Weights &amp; Measures”
-
 History From the very beginning of trade with agricultural goods and the surveying of fields about 5000 years ago in Babylon and Egypt, authorities around the world had (and indeed still have) a great interest in supervising the accuracy of the Weights and Measures used. One of the origins of this term is mentioned in the Bible in Deuteronomy (the 5th Book of Moses, written about 3400 years ago), chapter 25, verses 13 to 15 (in the Authorized Version dated 1611):
 
 “Thou shalt not have in thy bag divers weights, a great and a small. Thou shalt not have in thine house divers measures, a great and a small. But thou shalt have a perfect and just weight, a perfect and just measure shalt thou have: that thy days may be lengthened in the land which the Lord thy God giveth thee.”
@@ -95,157 +93,157 @@ Column 1 Sequence number Column 2 English name of the language or dialect Column
 
 The result The tables on the following pages show the term “weights and measures” in many languages and dialects. The table columns have the following meanings:
 
-## 01 High German ..............Berlin
+## 01 High German — Berlin
 
-## 02 Low German ...............Hamburg
+## 02 Low German — Hamburg
 
-## 03 Frisian .........................Emden
+## 03 Frisian — Emden
 
-## 04 Drents..........................Assen
+## 04 Drents — Assen
 
-## 05 Dutch-Flemish ............Amsterdam
+## 05 Dutch-Flemish — Amsterdam
 
-## 06 Luxemburgian ............Luxemburg
+## 06 Luxemburgian — Luxemburg
 
-## 07 English ........................London
+## 07 English — London
 
-## 08 Scottish Gaelic............Edinburgh
+## 08 Scottish Gaelic — Edinburgh
 
-## 09 Manx ...........................Isle of Man
+## 09 Manx — Isle of Man
 
-## 10 Irish Gaelic .................Dublin
+## 10 Irish Gaelic — Dublin
 
-## 11 Welsh...........................Cardiff
+## 11 Welsh — Cardiff
 
-## 12 Cornish........................Plymouth
+## 12 Cornish — Plymouth
 
-## 13 Breton..........................Rennes
+## 13 Breton — Rennes
 
-## 14 French .........................Paris
+## 14 French — Paris
 
-## 15 Gascon.........................Bordeaux
+## 15 Gascon — Bordeaux
 
-## 16 Basque.........................San Sebastian
+## 16 Basque — San Sebastian
 
-## 17 Galician.......................La Coruna
+## 17 Galician — La Coruna
 
-## 18 Portuguese ..................Lissabon
+## 18 Portuguese — Lissabon
 
-## 19 Spanish........................Madrid
+## 19 Spanish — Madrid
 
-## 20 Catalan ........................Barcelona
+## 20 Catalan — Barcelona
 
-## 21 Occitan ........................Languedoc
+## 21 Occitan — Languedoc
 
-## 22 Provençal.....................Toulon
+## 22 Provençal — Toulon
 
-## 23 Swiss German.............Luzern
+## 23 Swiss German — Luzern
 
-## 24 Romansh.....................Chur
+## 24 Romansh — Chur
 
-## 25 Tessin...........................Lugano
+## 25 Tessin — Lugano
 
-## 26 Austrian German ........Wien
+## 26 Austrian German — Wien
 
-## 27 Friulian........................Udine
+## 27 Friulian — Udine
 
-## 28 Italian ..........................Firenze
+## 28 Italian — Firenze
 
-## 29 Latin ............................Roma
+## 29 Latin — Roma
 
-## 30 Corsican ......................Corsica
+## 30 Corsican — Corsica
 
-## 31 Sardinian.....................Sardinia
+## 31 Sardinian — Sardinia
 
-## 32 Sicilian ........................Sicilia
+## 32 Sicilian — Sicilia
 
-## 33 Maltese ........................Valetta
+## 33 Maltese — Valetta
 
-## 34 Greek ...........................Athen
+## 34 Greek — Athen
 
-## 35 Turkish ........................Ankara
+## 35 Turkish — Ankara
 
-## 36 Gagauz ........................Chisinau
+## 36 Gagauz — Chisinau
 
-## 37 Romanian....................Bukarest
+## 37 Romanian — Bukarest
 
-## 38 Bulgarian ....................Sofia
+## 38 Bulgarian — Sofia
 
-## 39 Macedonian ................Skopje
+## 39 Macedonian — Skopje
 
-## 40 Albanian......................Tirana
+## 40 Albanian — Tirana
 
-## 41 Serbian........................Belgrad
+## 41 Serbian — Belgrad
 
-## 42 Romany.......................Sarajewo
+## 42 Romany — Sarajewo
 
-## 43 Croatian ......................Zagreb
+## 43 Croatian — Zagreb
 
-## 44 Slovene........................Ljubljana
+## 44 Slovene — Ljubljana
 
-## 45 Hungarian...................Budapest
+## 45 Hungarian — Budapest
 
-## 46 Slovak..........................Bratislava
+## 46 Slovak — Bratislava
 
-## 47 Czech...........................Praha
+## 47 Czech — Praha
 
-## 48 Sorbian........................Lübben (SE of Berlin)
+## 48 Sorbian — Lübben (SE of Berlin)
 
-## 49 Kashubian...................Gdansk
+## 49 Kashubian — Gdansk
 
-## 50 Polish...........................Warshawa
+## 50 Polish — Warshawa
 
-## 51 Yiddish ........................Lvov
+## 51 Yiddish — Lvov
 
-## 52 Ukrainian ....................Kiev
+## 52 Ukrainian — Kiev
 
-## 53 Belorussian .................Minsk
+## 53 Belorussian — Minsk
 
-## 54 Russian........................Moscau
+## 54 Russian — Moscau
 
-## 55 Mordvin.......................Saransk
+## 55 Mordvin — Saransk
 
-## 56 Chuvash.......................Tscheboksary
+## 56 Chuvash — Tscheboksary
 
-## 57 Cheremis .....................Joschka-Ola
+## 57 Cheremis — Joschka-Ola
 
-## 58 Tatar ............................Kazan
+## 58 Tatar — Kazan
 
-## 59 Kazakh ........................Uralsk
+## 59 Kazakh — Uralsk
 
-## 60 Kirgiz...........................–
+## 60 Kirgiz — –
 
-## 61 Bashkir........................Ufa
+## 61 Bashkir — Ufa
 
-## 62 Udmurt........................Ustinov
+## 62 Udmurt — Ustinov
 
-## 63 Zyryan .........................Syktyvkar
+## 63 Zyryan — Syktyvkar
 
-## 64 Yurak ...........................Archangelsk
+## 64 Yurak — Archangelsk
 
-## 65 Karelian.......................Petrozavodsk
+## 65 Karelian — Petrozavodsk
 
-## 66 Finnish ........................Helsinki
+## 66 Finnish — Helsinki
 
-## 67 Estonian......................Tallinn
+## 67 Estonian — Tallinn
 
-## 68 Latvian ........................Riga
+## 68 Latvian — Riga
 
-## 69 Lithuanian ..................Kaunas
+## 69 Lithuanian — Kaunas
 
-## 70 Danish .........................Copenhagen
+## 70 Danish — Copenhagen
 
-## 71 Norwegian...................Oslo
+## 71 Norwegian — Oslo
 
-## 72 Swedish.......................Stockholm
+## 72 Swedish — Stockholm
 
-## 73 Lappish/Saamic ..........Hammerfest
+## 73 Lappish/Saamic — Hammerfest
 
-## 74 Faroese........................Färör
+## 74 Faroese — Färör
 
-## 75 Icelandic......................Reykjavik
+## 75 Icelandic — Reykjavik
 
-## 76 Eskimo/Innuit.............–
+## 76 Eskimo/Innuit — –
 
 Code numbers for languages
 

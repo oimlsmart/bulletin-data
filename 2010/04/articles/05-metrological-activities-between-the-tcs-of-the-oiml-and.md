@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
-# Metrological activities between the TCs of the OIML and other International Organizations. Oleh Velychko and Tetyana Gordiyenko
-
 ## Abstract
 
 The main scope of the activities of both international metrological and standardization organizations is described in this paper. The extent of the implementation in Ukraine of OIML Publications and ISO/IEC Standards relating to metrology is analyzed.

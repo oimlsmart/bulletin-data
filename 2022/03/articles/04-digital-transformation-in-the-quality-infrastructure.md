@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_july_2022.pdf
 series_continuation: false
 ---
 
-# Digital Transformation in the Quality Infrastructure
-
 **Challenges and Opportunities - Sascha Eichstädt**
 
 ## Introduction
@@ -63,7 +61,7 @@ With the increasing integration of digital technologies into industry and societ
 
 ![](../figures/fig-p022-01.png)
 
-22 same time, though, the use of digital technologies must be embraced by legal metrology service providers and bodies to meet the expectations of customers and regulators.
+same time, though, the use of digital technologies must be embraced by legal metrology service providers and bodies to meet the expectations of customers and regulators.
 
 These challenges cannot be solved by the bodies of the scientific and quality infrastructure individually. Furthermore, several of the opportunities of digital technologies can only become beneficial when several institutes and bodies interact and work together.
 
@@ -81,7 +79,7 @@ For metrology to be integrated into digital technologies, novel digital services
 
 ![](../figures/fig-p023-01.png)
 
-23 information system. For instance, the certificate of conformity can be provided, and its relevant information can be read by a software and integrated into other IT platforms, e.g. a computer system managed by the user. The standards which were used for the conformity assessment can also be referenced not only by name, but with a machine-readable reference to the corresponding part of the standard. A piece of software can thus assess the adherence of the product to standards and regulation automatically. All this could be combined using a QI cloud infrastructure which in turn would enable streamlining existing processes in the QI [4]. The challenge of digital transformation in the QI The JSI is the expression and mutual agreement of the international bodies of the scientific and quality infrastructure to collaborate, and it is thus the first important step. However, the realization of a digitally interconnected QI also requires:
+information system. For instance, the certificate of conformity can be provided, and its relevant information can be read by a software and integrated into other IT platforms, e.g. a computer system managed by the user. The standards which were used for the conformity assessment can also be referenced not only by name, but with a machine-readable reference to the corresponding part of the standard. A piece of software can thus assess the adherence of the product to standards and regulation automatically. All this could be combined using a QI cloud infrastructure which in turn would enable streamlining existing processes in the QI [4]. The challenge of digital transformation in the QI The JSI is the expression and mutual agreement of the international bodies of the scientific and quality infrastructure to collaborate, and it is thus the first important step. However, the realization of a digitally interconnected QI also requires:
 
 definition of common (meta-)data standards and commonly accepted and machine-readable terminologies (e.g. expressed as ontologies and with so-called “linked data”);
 
@@ -98,8 +96,6 @@ The requirements for the quality infrastructure in the digital era can be unders
 Machine-readable, smart standards and certificates can be directly integrated into such a digital product Figure 3: Product lifecycle – from development to recycling. In each part of its lifecycle, the product’s digital information must be updated and amended
 
 ![](../figures/fig-p024-01.png)
-
-24
 
 ## References
 

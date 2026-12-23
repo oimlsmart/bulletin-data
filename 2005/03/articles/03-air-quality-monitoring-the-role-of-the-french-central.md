@@ -78,8 +78,6 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-# Air quality monitoring: The role of the French Central Laboratory
-
 **Gilles Hervouët**
 
 ## 1 Abstract

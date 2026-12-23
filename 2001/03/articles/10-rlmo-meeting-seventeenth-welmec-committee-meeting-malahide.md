@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-# RLMO MEETING, Seventeenth WELMEC Committee Meeting, Malahide, 24–25 May 2001, LINDSAY CRAWFORD
-
 **WELMEC Secretary**
 
 The 17th meeting of the WELMEC Committee was held in Malahide, near Dublin, Ireland, on 24–25 May 2001. The meeting was hosted by the Legal Metrology Service, Ireland.

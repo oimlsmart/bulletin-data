@@ -301,8 +301,6 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
-# Summary, Opening addresses, 41st CIML Agenda, Photos, Decisions, Pre-packaging Seminar report, WG on Conformity to Type report
-
 The South African Bureau of Standards (SABS) hosted the following Meetings in the Arabella Sheraton Grand Hotel, Cape Town, from 11 through 20 October 2006: 41st CIML Meeting, OIML TC 6 “Prepackaged products”, Seminar on Prepackaging, OIML Working Group on Conformity to Type, Permanent Working Group on Developing Countries (PWGDC), and SADCMEL.
 
 CAPE TOWN 41st CIML Meeting and Associated Events Cape Town, South Africa 11–20 OCTOBER 2006 25 cape town 2006

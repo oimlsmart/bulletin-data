@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-# The challenges of medical metrology
-
 **Dana Maria Rosu**
 
 ## Introduction

@@ -22,8 +22,8 @@ figures:
   - 655.0
   - 625.0
   - 882.0
-  width_px: 478
-  height_px: 189
+  width_px: 2071
+  height_px: 1155
 - file: figures/fig-p028-01.png
   page: 28
   bbox:
@@ -31,8 +31,8 @@ figures:
   - 575.0
   - 462.0
   - 801.0
-  width_px: 318
-  height_px: 188
+  width_px: 878
+  height_px: 735
 - file: figures/fig-p028-02.png
   page: 28
   bbox:
@@ -40,8 +40,8 @@ figures:
   - 575.0
   - 872.0
   - 801.0
-  width_px: 320
-  height_px: 188
+  width_px: 1098
+  height_px: 920
 source_pdf: oiml_bulletin_april_2019.pdf
 series_continuation: false
 ---

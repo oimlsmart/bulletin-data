@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_oct_2003.pdf
 series_continuation: false
 ---
 
-# Measurement support services, Alfréd Menyhârd
-
 ## Introduction
 
 The growing participation of developing countries in international trade has put an even stronger emphasis on the safe operation of their quality systems throughout the whole economy (industry, agriculture, scientific research, public health services, higher education, etc.) The operation of these systems requires increasingly sophisticated and expensive instruments, which also represent a sizeable part of national wealth.
@@ -190,6 +188,20 @@ The modules can be implemented individually or in the same or any other combinat
 
 In Malawi and Nigeria the Repair and Maintenance and the Instrument registry with the Consultancy activities were selected as the most important services. In case of the repair and maintenance of old measuring instruments it is essential to have information on the conditions of all customers’ measuring instruments, which requires establishing the Instruments registry. In order to achieve an efficient implementation of the local ISSC unit the analysis of the needs for instrumentation services and preparation of the priority order of the requirements is needed using the Instrument registry, to be able to focus efforts.
 
+### 6.3 Decreasing support from the outside
+
+The sustainability of such services enables the long-term operation of the local ISSC with less and less support from the outside. However, without outside support (financial and technical) the establishment of the local capabilities for providing the necessary services is not possible.
+
+### 6.4 Regional aspects
+
+Those local ISSCs which operate in a sustainable way should work as the basis of the region in the implementation of the local units in the neighboring countries. K
+
+## References
+
+[1] Feasibility Study, American Association for the Advancement of Science, Washington, USA, July 1988
+
+[2] Stokum, Gy.: Efficient Use of National Instrumentation Resources, Budapest, 1987 The Author welcomes comments and reactions to his article: A. Menyhard Project Manager MTA-MMSZ Ltd.
+
 [3] Kiss, J.: The Advantages of a Complex Instrumentation Center in Elaborating National or Regional Instrumentation Policy, Beijing, 1989
 
 [4] Kiss, J. & Menyhard, A.: Measurement Services for Quality, Measurement 26 (1999) pp. 191–197, Elsevier Science Ltd., London
@@ -206,20 +218,5 @@ In Malawi and Nigeria the Repair and Maintenance and the Instrument registry wit
 
 [10] Menyhard, A.: Development of Instrumentation Support Services in Malawi, Interim Report prepared for UNIDO in Vienna, Austria, December 2002
 
-### 6.3 Decreasing support from the outside
-
-The sustainability of such services enables the long-term operation of the local ISSC with less and less support from the outside. However, without outside support (financial and technical) the establishment of the local capabilities for providing the necessary services is not possible.
-
-### 6.4 Regional aspects
-
-Those local ISSCs which operate in a sustainable way should work as the basis of the region in the implementation of the local units in the neighboring countries. K
-
-## References
-
-[1] Feasibility Study, American Association for the Advancement of Science, Washington, USA, July 1988
-
-[2] Stokum, Gy.: Efficient Use of National Instrumentation Resources, Budapest, 1987 The Author welcomes comments and reactions to his article: A. Menyhard Project Manager MTA-MMSZ Ltd.
-
 Etele u 59/61 1119 Budapest, Hungary Phone and fax: +36 1 481 1320 E-mail: A.Menyhard@axelero.hu
-
 ![](../figures/fig-p028-01.png)

@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---
 
-# The place of Legal Metrology in a National Quality Infrastructure
-
 **Peter Mason**
 
 This article is based on a presentation given by the Author to the Conference “Shaping Business Environments for Global Growth and Prosperity” at Lancaster House, London, 11 to 13 October 2016.

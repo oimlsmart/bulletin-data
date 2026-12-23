@@ -101,11 +101,7 @@ source_pdf: oiml-bulletin-october-2014.pdf
 series_continuation: false
 ---
 
-# New Members, Committee Drafts received
-
 **the BIML**
-
-48
 
 - OIML meetings November 2014 49th CIML Meeting and Associated Events 3-6 November - Auckland, New Zealand December 2014 TC 8/SC 1/p 6: Revision of R 80 Date to be confirmed - Braunschweig, Germany The OIML is pleased to welcome the following new
 

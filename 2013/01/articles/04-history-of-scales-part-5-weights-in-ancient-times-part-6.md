@@ -174,8 +174,6 @@ source_pdf: oiml_bulletin_jan_2013.pdf
 series_continuation: true
 ---
 
-# History of scales - Part 5: Weights in ancient times Part 6: Weights in the Modern Age
-
 **Wolfgang Euler and Heinz Weisser**
 
 was carried out by the pensores (weighers) and the aediles (Roman police officers) by order of the praefectus urbis (urban prefect). Note: libra (Latin) stands for scales/balance, pound: originally libra = stated mass.
@@ -210,7 +208,7 @@ The kilogram is the base unit of mass in the International System of Units (SI).
 
 It is made of a platinum-iridium alloy and is compared with the international prototype of the kilogram kept in Sèvres, near Paris, approximately every 10 years. Photo: PTB Braunschweig.
 
-HISTORY OF SCALES Part 6: Weights in the Modern Age ING. WOLFGANG EULER, Hennef/Sieg and HEINZ WEISSER, Balingen Standard .......................................International System of Units Name of unit ................................kilogram Symbol of unit .............................kg Measurand described...................Mass Symbol of measurand..................m Dimension symbol .......................M In SI units.....................................SI base unit In CGS units.................................1 kg = 103 g Named after .................................Greek “Chilioi” = thousand and “Gramma” = letter Table 1: The SI unit “kilogram”
+HISTORY OF SCALES Part 6: Weights in the Modern Age ING. WOLFGANG EULER, Hennef/Sieg and HEINZ WEISSER, Balingen Standard — International System of Units Name of unit — kilogram Symbol of unit — kg Measurand described — Mass Symbol of measurand — m Dimension symbol — M In SI units — SI base unit In CGS units — 1 kg = 103 g Named after — Greek “Chilioi” = thousand and “Gramma” = letter Table 1: The SI unit “kilogram”
 
 ![](../figures/fig-p019-01.png)
 

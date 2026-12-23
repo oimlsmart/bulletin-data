@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# Key meetings held in Tunisia,
-
 Tunis 99 The OIML met at the Abou Nawas Hotel, Tunis, from Tuesday 5 through Friday 8 October 1999 for a series of meetings that followed a Round Table on EuroMediterranean Cooperation chaired by Mr. Jean-François Magana (CIML Member for France) and Mrs. Ghaïet-El-Mouna Annabi (CIML Member for Tunisia). There was also a brief meeting of representatives of Regional Legal Metrology Organizations.
 
 On Tuesday 5th October the OIML Development Council held a full day of discussions - with a record number of delegates attending - and from the Wednesday for three days the 34th CIML Meeting was held under the Presidency of Mr. Gerard Faber including, at the end of the week, a meeting of the Presidential Council.

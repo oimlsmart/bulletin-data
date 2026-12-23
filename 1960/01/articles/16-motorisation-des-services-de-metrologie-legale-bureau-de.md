@@ -38,8 +38,6 @@ Dans la remorque, dont l'unique accès a lieu par une porte à deux battants qui
 
 MOTORISATION DES SERVICES DE MÉTROLOGIE LÉGALE
 
-31
-
 Planche 3
 
 Vue partielle de la remorque, partie arrière extérieure droite; poste de jaugeage pour tonneaux et compteur continu en ordre de marche. Alimentation en eau du compteur continu en haut, à gauche, sous le châssis, un cric.
@@ -57,8 +55,6 @@ En plus des objets décrits à la planche 5 :
 Au centre de la vue, à droite : bloc et plaque de poinçonnage et, à l'arrière, les poids de 20 kg pour la vérification des appareils présentés.
 
 Au centre de la vue, à gauche : tableau de commande des installations électriques, A la partie inférieure des tables de droite, le conduit d'air chaud (fente de débit de l'air chaud).
-
-32
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -82,8 +78,6 @@ La table de travail adjacente, de longueur totale 2 750 mm, sert à l'installati
 
 MOTORISATION DES SERVICES DE MÉTROLOGIE LÉGALE
 
-33
-
 Les bascules décimales à vérifier sont placées à même le plancher, près de la porte.
 
 La quatrième et dernière table de travail, à gauche, sert à l'installation d'appareils de vérification et comporte, par ailleurs, une caisse à monnaie.
@@ -103,8 +97,6 @@ Pour procéder au poinçonnage des tonneaux en bois (insculpation par marques à
 Le côté droit, c'est-à-dire celui donnant accès à la porte, au jaugeur pour tonneaux et au compteur continu, peut être protégé du soleil et de la pluie par un toit qui se déroule. Ce toit de protection permet également d'effectuer des travaux à l'extérieur de la voiture par temps de pluie. En principe, les difficultés d'exécution du travail dues au mauvais temps peuvent être réduites notablement par le choix du lieu d'implantation du véhicule, en ne retenant en principe que les endroits appropriés, tels que des cours couvertes, entrées d'hôtelleries, grands hangars ou remises...
 
 La pratique des essais a montré d'une façon surprenante la facilité avec laquelle on peut trouver rapidement de tels endroits. Il est, de même, recommandé d'installer l'ensemble du véhicule de façon à ce qu'il soit protégé des fortes radiations solaires, surtout lorsqu'il s'agit d'opérer au même endroit pendant un certain temps.
-
-34
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 

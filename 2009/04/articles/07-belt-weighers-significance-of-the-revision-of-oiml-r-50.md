@@ -371,8 +371,6 @@ source_pdf: oiml_bulletin_oct_2009.pdf
 series_continuation: false
 ---
 
-# Belt weighers: Significance of the revision of OIML R 50
-
 **Karsten Schulz**
 
 Until now belt weighers (continuous totalizing automatic weighing instruments) have been used only for a restricted number of applications due to their limited accuracy.
@@ -527,7 +525,7 @@ PRESS INFORMATION: Sandrine Gazal – General Secretary – Collège Français d
 
 750 participants inscrits, avec accès complet à toute la manifestation, sont venus, soit 15 % de plus que la manifestation précédente. A ce chiffre s’ajoutent 200 visiteurs extérieurs qui ont fait le tour de l’exposition uniquement.
 
-48 pays différents étaient représentés au Congrès, et 30 % des participants sont issus de pays étrangers, européens principalement mais aussi Amérique du Nord et Amérique du Sud, Afrique, Moyen-Orient, Asie.
+pays différents étaient représentés au Congrès, et 30 % des participants sont issus de pays étrangers, européens principalement mais aussi Amérique du Nord et Amérique du Sud, Afrique, Moyen-Orient, Asie.
 
 Le Congrès confirme qu’il rassemble tous les acteurs de ce milieu :
 

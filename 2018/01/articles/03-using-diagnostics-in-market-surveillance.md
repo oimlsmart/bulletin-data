@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_jan_2018.pdf
 series_continuation: false
 ---
 
-# Using diagnostics in market surveillance
-
 **Wim Volmer**
 
 ## Abstract

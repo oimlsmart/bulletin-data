@@ -29,6 +29,4 @@ source_pdf: oiml_bulletin_april_2020_part1.pdf
 series_continuation: false
 ---
 
-# World Metrology Day 2020
-
 ![](../figures/fig-p039-01.png)

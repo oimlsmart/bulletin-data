@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-# OIML
-
 **OVERVIEW**
 
 addressed in the October 1998 issue of the OIML Bulletin by Dr. Subasinghe, who proposed a way to improve the calculation of uncertainties in such cases. The author of this paper would like to put forward a different approach which eliminates the obstacles encountered since the outset by using the least normal squares, a method which naturally allows the inversion of the independent and dependent variables, thus making it possible to calculate uncertainties using the known equations without having to make any simplifying assumptions. Although the equations derived here are known, the author has devised a simple way of his own to obtain them, which he believes makes the statistical properties associated with such a fit more evident. A practical application using the same GUM data as presented in the October 1998 Bulletin is also presented and discussed.
@@ -36,6 +34,8 @@ The suffix xy denotes that the variable x is considered to have been measured wi
 UNCERTAINTY Uncertainty of measurements made by calibrated equipment JOSÉ BRENES ANDRÉ, Escuela de Fı´sica, University of Costa Rica
 
 measurements made by calibrated equipment, OIML Bulletin No. 39 (1998) 18–23
+
+## References
 
 [2] Anderson, T.W. (1976) Estimation of linear functional relationships: Approximate distributions and connections with simultaneous equations in Econometrics, J. R. Stats. Soc 38, 1–36.
 

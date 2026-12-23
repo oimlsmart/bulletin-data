@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jul_2011.pdf
 series_continuation: false
 ---
 
-# Software in weighing instruments - Impacts of the European Directive on measuring instruments (MID)
-
 **Karsten Schulz**
 
 Foreword For millennia, weighing was a matter of mass comparison by means of mechanical instruments such as equal arm beam scales. While these instruments gradually grew more and more sophisticated (steelyard balance, decimal balance, Roberval balance, etc.) they were still mechanical instruments without any electronics. Electronics were introduced when, for example, double beam inclination balances were no longer equipped with optical scales having weight figures which were optically enlarged and projected onto a frosted glass pane. Instead, the instruments had digitally encoded optical scales which used a simple electronic logic to show the weight by means of Nixie tubes.

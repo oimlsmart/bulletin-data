@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_oct_2004.pdf
 series_continuation: false
 ---
 
-# Metrology and traceability
-
 **Jeffrey Williams**
 
 Metrology is the science of measurement, embracing both experimental and theoretical determinations at any level of uncertainty in any field of science and technology.

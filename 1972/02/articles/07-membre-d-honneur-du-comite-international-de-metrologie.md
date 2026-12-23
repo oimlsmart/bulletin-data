@@ -14,6 +14,4 @@ source_pdf: 1972-bulletin-47.pdf
 series_continuation: false
 ---
 
-# Membre d’Honneur du Comité International de Métrologie Légalesubmits report Communication par Mr V.B. MAINKAR
-
 *(Consult the scanned PDF `1972-bulletin-47.pdf` for this entry.)*

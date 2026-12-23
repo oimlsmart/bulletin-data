@@ -74,8 +74,6 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
-# The role of metrology in medical devices
-
 **Maria do Ceu Ferreira**
 
 ## Abstract
@@ -272,8 +270,6 @@ The author expresses her thanks to Engº Cartaxo Reis (Director of the Legal Met
 
 ![](../figures/fig-p028-01.png)
 
-28
-
 - Issuing Authority Office Fédéral de Métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
 
 For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
@@ -384,7 +380,7 @@ The maximum permissible errors (mpe) in Table 2 were specified slightly differen
 
 Some of the limits of error shift for disturbances were given as 1/10 base maximum permissible error. The USA commented that this is difficult to assess in practice particularly for class C and D meters where this MEETING REPORT OIML TC 12 Instruments for measuring electrical quantities 22–24 June 2011 London, United Kingdom DR. PHILLIP MITCHELL, NMI Australia
 
-34 The software requirements are largely based on OIML D 31, but the section on software updates had not been included. It was suggested by France that these requirements should be added. France produced draft text based on OIML D 31 and it was agreed that the text would be included.
+The software requirements are largely based on OIML D 31, but the section on software updates had not been included. It was suggested by France that these requirements should be added. France produced draft text based on OIML D 31 and it was agreed that the text would be included.
 
 ## 8 Testability
 
@@ -411,8 +407,6 @@ There are several references to authorised personnel, so following a Canadian pr
 Participants attending the OIML TC 12 meeting
 
 ![](../figures/fig-p035-01.png)
-
-35
 
 ## 12 Impulse voltage test
 
@@ -450,7 +444,7 @@ The views of the participants in the TC 5/SC 1 meeting were quite diverse concer
 
 MEETING REPORT OIML TC 5/SC 1 Environmental conditions 27–28 June 2011 Centraal Museum, Utrecht, The Netherlands GEORGE TEUNISSE, OIML TC 5/SC 1 Secretariat
 
-37 It is the intention of the Secretariat to produce the
+It is the intention of the Secretariat to produce the
 
 ## 2 CD of the revision of OIML D 11:2004 and to circulate
 

@@ -128,8 +128,6 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
-# Measuring systems for the determination of the mass of liquids in storage tanks - W. Kolaczia
-
 ## Abstract
 
 OIML R 125 specifies the metrological and technical requirements for the pattern approval and verification of instruments used to determine the mass of liquid contained in a tank using methods which measure the mass-related properties of the liquid while it is in a static state. But it does not include instruments which determine the mass of the liquid by methods such as weighing, or measuring the volume and the density and converting this into mass. This paper presents a method based on the hydrostatic pressure of the liquid determining the mass of the liquid directly in accordance with OIML R 125.

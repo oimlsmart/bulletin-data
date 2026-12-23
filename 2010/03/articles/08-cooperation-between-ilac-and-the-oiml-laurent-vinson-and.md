@@ -183,8 +183,6 @@ source_pdf: oiml_bulletin_jul_2010.pdf
 series_continuation: false
 ---
 
-# Cooperation between ILAC and the OIML - Laurent Vinson and Régine Gaucher Press release: UNIDO celebrates World Metrology Day 2010 ISO CASCO WG 29 4th meeting
-
 **Régine Gaucher SADCMEL 24th Annual Meeting - Katima Temba**
 
 ## Introduction

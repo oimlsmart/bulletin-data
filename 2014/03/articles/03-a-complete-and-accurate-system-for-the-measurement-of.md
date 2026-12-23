@@ -223,8 +223,6 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-# A complete and accurate system for the measurement of speed and acceleration based on piezoelectric wires and applied to road traffic
-
 **Agustín Falcón López**
 
 ## Introduction

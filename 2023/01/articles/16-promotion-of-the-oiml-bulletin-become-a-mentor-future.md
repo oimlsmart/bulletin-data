@@ -22,8 +22,8 @@ figures:
   - 175.0
   - 221.0
   - 343.0
-  width_px: 142
-  height_px: 140
+  width_px: 243
+  height_px: 329
 - file: figures/fig-p045-02.png
   page: 45
   bbox:
@@ -31,8 +31,8 @@ figures:
   - 175.0
   - 921.0
   - 343.0
-  width_px: 140
-  height_px: 140
+  width_px: 243
+  height_px: 329
 - file: figures/fig-p045-03.png
   page: 45
   bbox:
@@ -40,8 +40,8 @@ figures:
   - 731.0
   - 221.0
   - 899.0
-  width_px: 142
-  height_px: 140
+  width_px: 243
+  height_px: 329
 - file: figures/fig-p045-04.png
   page: 45
   bbox:
@@ -49,13 +49,11 @@ figures:
   - 731.0
   - 921.0
   - 899.0
-  width_px: 140
-  height_px: 140
+  width_px: 243
+  height_px: 329
 source_pdf: oiml_bulletin_jan_2023.pdf
 series_continuation: false
 ---
-
-# Promotion of the OIML Bulletin: Become a Mentor
 
 ![](../figures/fig-p045-01.png)
 

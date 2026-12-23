@@ -23,13 +23,11 @@ figures:
   - 656.0
   - 920.0
   - 866.0
-  width_px: 660
-  height_px: 175
+  width_px: 1965
+  height_px: 737
 source_pdf: oiml_bulletin_april_2023.pdf
 series_continuation: false
 ---
-
-# OIML DTG / IMEKO TC6 Webinar on “Blockchain technologies in metrology”
 
 **OIML DTG**
 

@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-# Press Release: World Metrology Day 2012
-
 41 Press release WORLD METROLOGY DAY 2012 Metrology for Safety www.worldmetrologyday.org World Metrology Day has now become an established annual event during which more than 80 countries celebrate the impact of measurement on our daily lives, no part of which is untouched by this essential (but largely hidden) aspect of modern society.
 
 This day was chosen in recognition of the signing of the Metre Convention in 1875, the beginning of formal international collaboration in metrology. Each year World Metrology Day is organized and celebrated jointly by the International Bureau of Weights and Measures (BIPM) and the International Organization of Legal Metrology (OIML).

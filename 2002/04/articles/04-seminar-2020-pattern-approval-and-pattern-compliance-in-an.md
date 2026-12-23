@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
-# SEMINAR 2020 Pattern approval and pattern compliance in an age of globalisation – The Australian approach
-
 **JUDITH BENNETT and ADRIAN CASTER**
 
 24 seminar 2020

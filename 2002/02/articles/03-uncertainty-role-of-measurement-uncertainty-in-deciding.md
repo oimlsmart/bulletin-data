@@ -126,8 +126,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-# UNCERTAINTY Role of measurement uncertainty in deciding conformance in legal metrology(*)
-
 **KLAUS-DIETER SOMMER and MANFRED KOCHSIEK**
 
 ## Abstract

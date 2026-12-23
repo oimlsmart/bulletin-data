@@ -14,8 +14,6 @@ source_pdf: 1972-bulletin-47.pdf
 series_continuation: false
 ---
 
-# National metrological laboratory to be set up weights and measures (law revision) committee submits report
-
 NEW DELHI, May 21.1972 Vaisakha 31, 1894
 
 The Weights and Measures (Law Revision) Committee, commonly known as the Maitra Committee, has recommended legislation to provide for strict punishment for the infringement of laws relating to weights and measures. For this purpose, the Committee has drafted a Model Bill to be adopted by the States.

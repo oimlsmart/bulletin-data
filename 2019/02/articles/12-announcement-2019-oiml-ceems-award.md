@@ -22,13 +22,11 @@ figures:
   - 656.0
   - 310.0
   - 766.0
-  width_px: 152
-  height_px: 91
+  width_px: 454
+  height_px: 386
 source_pdf: oiml_bulletin_april_2019.pdf
 series_continuation: false
 ---
-
-# Countries and Economies with Emerging Metrology Systems (CEEMS)
 
 ## 2019 OIML CEEMS AWARD
 

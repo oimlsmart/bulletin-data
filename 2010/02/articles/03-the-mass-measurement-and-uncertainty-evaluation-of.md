@@ -182,8 +182,6 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-# The mass measurement and uncertainty evaluation of standard weights
-
 **Adriana Valcu**
 
 An interlaboratory comparison between INM and sixteen regional laboratories

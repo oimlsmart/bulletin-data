@@ -55,10 +55,6 @@ source_pdf: oiml_bulletin_october_2000.pdf
 series_continuation: false
 ---
 
-# Announcement: Métrologie 2001, France
-
-38
-
 - Presentation The International Metrology Congress is organized every two years by the Collège Métrologie of the Mouvement Français pour la Qualité. The aims of the Congress are:
 
 - to highlight new techniques of measurement and calibration that have been or are being developed; and
@@ -148,8 +144,6 @@ ORGANIZING COMMITTEE President Patrick LEBLOIS - MECASEM Métrologie - Besançon
 ![](../figures/fig-p038-02.png)
 
 ![](../figures/fig-p038-03.png)
-
-39
 
 - Présentation Le Congrès International de Métrologie est organisé, tous les deux ans, par le Collège Métrologie du Mouvement Français pour la Qualité. Ses objectifs sont:
 

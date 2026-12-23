@@ -14,6 +14,4 @@ source_pdf: 1972-bulletin-48.pdf
 series_continuation: false
 ---
 
-# Compte rendu de Sa réunion du Groupe de travail du Secrétariat-rapporteur OIML P,2 « Pyromètres optiques »
-
 *(Consult the scanned PDF `1972-bulletin-48.pdf` for this entry.)*

@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_apr_2013.pdf
 series_continuation: false
 ---
 
-# MERCOSUR: Mercado Común del Sur QF Katherine McConnell
-
 Dirección de Metrología Legal
 
 ## 1 Introduction

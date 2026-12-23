@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-# SANCTIONS Penalties for offences committed under legal metrology regulations in Germany
-
 **FRIEDRICH HOLLINGER**
 
 The regulations governing legal metrology in the Federal Republic of Germany concern both regulatory law (to which trade and industry are subject), and protective rights of the consumer. The former regulates the correctness of measurements in commercial transactions, the latter the movement of goods between enterprises and the sale of goods to consumers. Of prime importance is the fairness of legal transactions, and thus of competition; the objective is to ensure that neither of the parties involved in commercial transactions (buyer and seller) suffers financial prejudice or other losses due to inaccurate measuring instruments or as a result of inadequate or excessive filling of prepackages.

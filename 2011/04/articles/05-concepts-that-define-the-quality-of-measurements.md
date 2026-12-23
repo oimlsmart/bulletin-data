@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
-# Concepts that define the quality of measurements
-
 **Elvira Buzac**
 
 concepts that define the quality of measurements The quality of the measuring process involves:
@@ -74,7 +72,7 @@ UNCERTAINTY Metrological traceability and uncertainty of measurement:
 
 Concepts that define the quality of measurements ELVIRA BUZAC Romanian Bureau of Legal Metrology 17
 
-18 The uncertainty of measurement comprises, in general, many components. Some of these components may be evaluated from the statistical distribution of the results of a series of measurements and can be characterized by experimental standard deviations. The other components, which can also be characterized by standard deviations, are evaluated from assumed probability distributions based on experience or other information.
+The uncertainty of measurement comprises, in general, many components. Some of these components may be evaluated from the statistical distribution of the results of a series of measurements and can be characterized by experimental standard deviations. The other components, which can also be characterized by standard deviations, are evaluated from assumed probability distributions based on experience or other information.
 
 The components of the measurement uncertainty may be grouped into two categories:
 
@@ -162,7 +160,19 @@ The Author Elvira Buzac Romanian Bureau of Legal Metrology National Institute of
 
 ![](../figures/fig-p021-01.png)
 
-21
+## References
+
+[1] Buzac, E., Ionescu, F., Electricity measurement, trends reflected in the Technical Committee TC 164 of the Romanian Standards Association activities, the 10th Edition of WEC Regional Energy Forum - FOREN 2010, Neptun, Romania.
+
+[2] E. Buzac, F. Ionescu, Metrology and standardization: Infrastructure components of a modern society, OIML Bulletin vol. LI, no. 4, 2010, p. 8–12.
+
+[3] E. Buzac, C. Cepisca, The importance of accurate measurement of electrical energy, and the performance of modern electricity meters, OIML Bulletin vol. XLIX, no. 1, 2008, p. 5–9.
+
+[4] J. Zaharovitz, E. Buzac, Consideration concerning the trend of metrology after integration of Romania in the European Union, 9th edition FOREN 2008, Neptun, Romania.
+
+[5] Evaluation of measurement data - Guide to the expression of uncertainty in measurement, Joint Committee for Guides in Metrology (JCGM), 2008. Published by the OIML as OIML G 1-100:2010.
+
+[6] International vocabulary of metrology - Basic and general concepts and associated terms (VIM), 3rd edition. Joint Committee for Guides in Metrology (JCGM). Published by the OIML as OIML V 2-200:2010.
 
 [7] ISO/IEC Guide 99:2007, International vocabulary of metrology - Basic and general concepts and associated terms (VIM).
 
@@ -181,19 +191,3 @@ The Author Elvira Buzac Romanian Bureau of Legal Metrology National Institute of
 [14] C. Cepisca, Metrologie legala, Ed. ICPE, 2004, Bucharest.
 
 [15] A. Millea, Trasabilitate: cerin e implica ii, efecte, Revista Metrologie, vol.XLIV (serie nou ), nr.1/1997.
-
-## References
-
-[1] Buzac, E., Ionescu, F., Electricity measurement, trends reflected in the Technical Committee TC 164 of the Romanian Standards Association activities, the 10th Edition of WEC Regional Energy Forum - FOREN 2010, Neptun, Romania.
-
-[2] E. Buzac, F. Ionescu, Metrology and standardization: Infrastructure components of a modern society, OIML Bulletin vol. LI, no. 4, 2010, p. 8–12.
-
-[3] E. Buzac, C. Cepisca, The importance of accurate measurement of electrical energy, and the performance of modern electricity meters, OIML Bulletin vol. XLIX, no. 1, 2008, p. 5–9.
-
-[4] J. Zaharovitz, E. Buzac, Consideration concerning the trend of metrology after integration of Romania in the European Union, 9th edition FOREN 2008, Neptun, Romania.
-
-[5] Evaluation of measurement data - Guide to the expression of uncertainty in measurement, Joint Committee for Guides in Metrology (JCGM), 2008.
-
-Published by the OIML as OIML G 1-100:2010.
-
-[6] International vocabulary of metrology - Basic and general concepts and associated terms (VIM), 3rd edition. Joint Committee for Guides in Metrology (JCGM). Published by the OIML as OIML V 2-200:2010.

@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-# Forum: Metrology
-
 **Trade facilitator**
 
 J To stimulate discussion and exchange of information; and J To facilitate the contact between donors and metrology organizations looking for support. More than 150 people attended the Forum, at which a number of prominent speakers from international organizations as well as developing and industrialized countries gave presentations related to technical assistance in metrology, accreditation and standardization. A simultaneous poster session was organized, at which around 40 “needs”, and 20 “offers” posters were presented. The preliminary outcomes of the Forum are as follows:

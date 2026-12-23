@@ -174,8 +174,6 @@ source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---
 
-# An indirect gravimetric calibration technique for the verification of fuel dispenser narrow neck test measures
-
 **Giuseppe Ardimento, Rosario Gaudiosi, Silvana Iovieno, Liliana Smeraldo, Marco Dell’Isola**
 
 ## Introduction

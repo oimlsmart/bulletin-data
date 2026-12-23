@@ -19,8 +19,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-# Liaison activities: 2023 Renewal of the OIML-IEC MoU
-
 On 14 November 2023 at the International Electrotechnical Commission (IEC) Secretariat in Geneva, Switzerland, a renewed MoU between the IEC and the OIML was signed by Mr Philippe Metzger (General Secretary and CEO of the IEC) and Dr Bobjoseph Mathew (CIML President).
 
 The renewed MoU supersedes the MoU signed in October 2018 and it is intended to build on and enhance the long-standing relationships and excellent cooperation between the IEC and the OIML by aligning the MoU with the latest standards development and conformity assessment activities of both organisations.

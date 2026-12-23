@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
-# Conformity assessment and metrology - Ysabel Reyes Ponce and Alejandra R. Hernández Leonard
-
 ## 1 Introduction
 
 Conformity assessment is defined as the demonstration that the specified requirements for a product, process, system, person or body are fulfilled [1], and its field includes such activities as testing, inspection, certification, and accreditation of conformity assessment bodies. Also defined are the terms requirement as a stated need or expectation, generally implicit or obligatory, and specified requirement, which is declared, for example, in a document, and could be a product standard and specifications or society-stated legal regulations of another kind [2].

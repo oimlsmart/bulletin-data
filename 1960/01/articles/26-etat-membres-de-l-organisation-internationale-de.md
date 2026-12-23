@@ -18,8 +18,6 @@ source_pdf: 1960-bulletin-2.pdf
 series_continuation: false
 ---
 
-# ÉTATS MEMBRES DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
-
 (1960)
 
 ALLEMAGNE.
@@ -182,8 +180,6 @@ Rauhank 4 - HELSINKI.
 
 MEMBRES DU COMITÉ INTERNATIONAL DE MÉTROLOGIE LÉGALE
 
-55
-
 ### FRANCE.
 
 Monsieur l'Ingénieur général F. VIAUD,
@@ -259,8 +255,6 @@ Directeur des Vérifications Métrologiques,
 Office d'État de Métrologie, Étalons et Inventions,
 Str. Stirbei Vodà nr 186 - Raion Gh. Gheorghiu Dej. - BUCAREST.
 
-56
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 ### SUÈDE.
@@ -321,6 +315,6 @@ Le Directeur du Bureau de Métrologie légale.
 
 9, Avenue Franco-Russe, PARIS VII — FRANCE — (INV. 12-08 et 69-91).
 
-Directeur. .... M. D. V. M. COSTAMAGNA.
+Directeur — M. D. V. M. COSTAMAGNA.
 Adjoint au Directeur M. J. JASNORZEWSKI.
-Secrétaire. .... M$ ^{me} $ M.-L. HOUDOUIN.
+Secrétaire — M$ ^{me} $ M.-L. HOUDOUIN.

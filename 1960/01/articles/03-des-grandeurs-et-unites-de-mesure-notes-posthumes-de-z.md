@@ -17,8 +17,6 @@ source_pdf: 1960-bulletin-1.pdf
 series_continuation: false
 ---
 
-# DES GRANDEURS ET UNITÉS DE MESURE
-
 Notes posthumes de M. Z. RAUSZER
 
 Directeur du Bureau National des Mesures de Pologne
@@ -46,8 +44,6 @@ On peut considérer des pommes dans un panier comme un ensemble de « choses »,
 § 2. — Par une grandeur (d'une classe donnée, d'un genre donné), on comprend l'ensemble des éléments qu'on appelle les « états de grandeurs »; les états de cette même grandeur sont indépendants des nombres et ne peuvent différer entre eux que d'une manière : l'un étant plus grand ou plus petit que l'autre, à condition que l'on puisse discerner cette différence.
 
 Entre deux états, une de ces deux relations doit toujours apparaître. Il faut oublier la liaison que l'on a l'habitude de faire entre la grandeur et le nombre. Il faut se rendre
-
-18
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -78,8 +74,6 @@ En prenant 10 minéraux de différentes duretés, en partant du talc jusqu'au di
 Il est évident qu'on peut aller plus loin encore en incluant dans la chaîne : 1, 2, 3,... 10 les demi-unités en formant ainsi une nouvelle chaîne : 1, 1,5, 2, 2,5,... 9,5, 10. L'insuffisance de nos connaissances empêche de préciser davantage les plus petites différences de la dureté. On dit donc de ce fait (indépendamment de la réalité) que la dureté des minéraux
 
 DES GRANDEURS ET UNITÉS DE MESURE
-
-19
 
 est une grandeur discrète, c'est-à-dire qu'elle est discontinue. Cette subordination est un excellent instrument d'étude de la minéralogie.
 
@@ -120,8 +114,6 @@ Le choix du point zéro est une affaire de convention comme le niveau de la mer,
 § 12. — L'unité de mesure est l'état de la grandeur auquel on affecte le nombre « 1 » en le subordonnant aux dispositions du § 4.
 
 Le choix de l'unité est, en principe, libre.
-
-20
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -174,8 +166,6 @@ $$
 
 DES GRANDEURS ET UNITÉS DE MESURE
 
-21
-
 mée par l'unité u, est égale au rapport de cette grandeur à l'état de cette même grandeur exprimée par l'unité u).
 
 f) Les unités de mesure les plus généralement adoptées sont indiquées par des symboles écrits en caractères gras : cm, kg, sec, kp, GI, C, etc...
@@ -227,8 +217,6 @@ H.  $ A_{n}/A_{n}=1; $
 I.  $ \frac{A_{n}}{p A_{m}} = \frac{1}{p} \frac{A_{n}}{A_{m}}; $
 
 J.  $ \frac{1}{A_{m}/A_{n}} = \frac{A_{n}}{A_{m}}; $
-
-22
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -287,8 +275,6 @@ $$
 $$
 
 DES GRANDEURS ET UNITÉS DE MESURE
-
-23
 
 — La vitesse v d'un mouvement uniforme est exprimée par :
 
@@ -370,8 +356,6 @@ Le DEGRÉ KELVIN est le degré de l'échelle thermodynamique des températures a
 
 PROJET RELATIF AUX UNITÉS DE MESURE ET AU CONTROLE DES INSTRUMENTS DE MESURE
 
-25
-
 Le DEGRÉ CELSIUS est égal au DEGRÉ KELVIN, mais le zéro de l'échelle CELSIUS correspond à 273,15 degrés de l'échelle thermodynamique KELVIN ci-dessus définie.
 
 La CANDELA est l'intensité lumineuse, dans une direction déterminée, d'une ouverture perpendiculaire à cette direction, ayant une aire de 1/60 de centimètre carré et rayonnant comme un radiateur intégral (corps noir) à la température de solidification du platine.
@@ -427,8 +411,6 @@ Fréquence.
 L'unité de fréquence est le HERTZ.
 
 Le hertz est la fréquence d'un phénomène périodique dont la période est 1 seconde.
-
-26
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -492,8 +474,6 @@ L'unité de force électromotrice et de différence de potentiel est le VOLT.
 
 PROJET RELATIF AUX UNITÉS DE MESURE ET AU CONTROLE DES INSTRUMENTS DE MESURE
 
-27
-
 Le volt est la différence de potentiel électrique qui existe entre deux points d'un fil conducteur parcouru par un courant constant de 1 ampère, lorsque la puissance dissipée entre ces deux points est égale à 1 watt.
 
 Résistance.
@@ -539,8 +519,6 @@ Flux lumineux.
 L'unité de flux lumineux est le LUMEN.
 
 Le lumen est le flux lumineux émis dans un stéradian par une source ponctuelle uniforme située au sommet de l'angle solide et ayant une intensité de 1 candela.
-
-28
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -606,8 +584,6 @@ Le JOUR vaut 24 heures.
 
 PROJET RELATIF AUX UNITÉS DE MESURE ET AU CONTROLE DES INSTRUMENTS DE MESURE
 
-29
-
 UNITÉS MÉCANIQUES.
 
 Vitesse.
@@ -654,8 +630,6 @@ L'unité de quantité de rayonnements X ou φ est le RENTGEN.
 
 Le rontgen est la quantité de rayonnements X ou φ telle que l'émission corpusculaire, qui lui est associée dans 0,001 293 gramme d'air, produise dans l'air des ions transportant une quantité d'électricité, de l'un ou l'autre signe, égale à 1/3 × 10⁹ coulomb.
 
-30
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 ### ARTICLE 5
@@ -692,8 +666,6 @@ Pour les grandeurs mentionnées au tableau annexé au présent décret, les unit
 
 PROJET RELATIF AUX UNITÉS DE MESURE ET AU CONTROLE DES INSTRUMENTS DE MESURE
 
-31
-
 Toutefois, l'étude de systèmes de mesures étrangers est autorisée, à titre accessoire seulement, dans les établissements d'enseignement technique.
 
 Les dispositions des articles 1er § 4, 8 § 5 et 9 § 1 ne s'appliquent pas aux études historiques.
@@ -725,8 +697,6 @@ Il est défendu aux juges et arbitres de rendre aucun jugement ou décision en f
 #### ARTICLE 14
 
 Un service d'État, dénommé Service national de Métrologie légale, est chargé du contrôle des instruments de mesure.
-
-32
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 

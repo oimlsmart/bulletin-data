@@ -124,8 +124,6 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-# Reports: Milestones in Metrology
-
 The world of legal metrology homed in on Groningen, The Netherlands from 14–17 May 2006 to attend the second edition of the international congress Milestones in Metrology.
 
 Twice as many participants attended the 2006 event compared to 2003, representing 28 different countries. Thirty-one speakers from 12 different countries gave talks and presentations on a vast range of topics, the focus of which was on Global Market Access, the Measuring Instruments Directive (MID) and the future of Legal Metrology. The event was highly appreciated by all concerned and contained a wealth of practical information of great interest to participants.

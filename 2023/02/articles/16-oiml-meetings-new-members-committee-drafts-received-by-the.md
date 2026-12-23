@@ -23,8 +23,8 @@ figures:
   - 734.0
   - 565.0
   - 797.0
-  width_px: 84
-  height_px: 52
+  width_px: 250
+  height_px: 221
 - file: figures/fig-p067-01.png
   page: 67
   bbox:
@@ -32,8 +32,8 @@ figures:
   - 33.0
   - 296.0
   - 280.0
-  width_px: 208
-  height_px: 206
+  width_px: 617
+  height_px: 866
 - file: figures/fig-p067-02.png
   page: 67
   bbox:
@@ -41,8 +41,8 @@ figures:
   - 262.0
   - 511.0
   - 509.0
-  width_px: 208
-  height_px: 206
+  width_px: 617
+  height_px: 867
 - file: figures/fig-p067-03.png
   page: 67
   bbox:
@@ -50,8 +50,8 @@ figures:
   - 490.0
   - 733.0
   - 737.0
-  width_px: 208
-  height_px: 206
+  width_px: 618
+  height_px: 866
 - file: figures/fig-p067-04.png
   page: 67
   bbox:
@@ -59,13 +59,11 @@ figures:
   - 720.0
   - 953.0
   - 967.0
-  width_px: 207
-  height_px: 206
+  width_px: 618
+  height_px: 866
 source_pdf: oiml_bulletin_april_2023.pdf
 series_continuation: false
 ---
-
-# info
 
 The OIML is pleased to welcome the following new
 

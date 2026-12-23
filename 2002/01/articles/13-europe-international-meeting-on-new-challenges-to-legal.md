@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-# EUROPE International meeting on “New challenges to legal metrology in Europe”, Berlin, 7–8 November 2001
-
 **HARTMUT APEL, PTB, Brauschweig**
 
 On November 7 and 8, 2001, an international meeting on metrology was held at the Congress Centre of the Federal Ministry of Economics and Technology. The topic was New challenges to legal metrology in Europe, and the event was jointly organized by the PhysikalischTechnische Bundesanstalt (PTB) and the Federal Ministry of Economics and Technology (BMWi).

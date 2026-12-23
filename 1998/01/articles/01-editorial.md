@@ -32,8 +32,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-# Editorial
-
 Towards an auspicious 1998?
 
 During the final months of 1997, a number of omens would seem to be indicating that positive events are in store for the OIML.

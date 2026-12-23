@@ -124,8 +124,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# A CIML Meeting
-
 A CIML Meeting
 
 CIML meeting, that is this year being held in Tunis. I would like to take this opportunity to express my gratitude to the OIML for having chosen Tunisia to host its meeting.

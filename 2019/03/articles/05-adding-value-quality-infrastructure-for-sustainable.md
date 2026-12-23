@@ -74,11 +74,9 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-# Adding Value: Quality Infrastructure for Sustainable Development
-
 **Ian Dunmill**
 
-16 The Aid for Trade Global Review 2019 took place from 3–5 July at the WTO under the theme “Supporting economic diversification and empowerment for inclusive, sustainable development through Aid for Trade”.
+The Aid for Trade Global Review 2019 took place from 3–5 July at the WTO under the theme “Supporting economic diversification and empowerment for inclusive, sustainable development through Aid for Trade”.
 
 By addressing the supply-side capacity and traderelated infrastructure constraints of developing, and in particular least developed countries, Aid for Trade helps to advance the 2030 Agenda for Sustainable Development. It also aims to make trade more inclusive, and ensure that its benefits are spread further and wider. The focus in 2019 is on how trade can further contribute to economic diversification and empowerment.
 
@@ -105,8 +103,6 @@ She said that SECO and UNIDO have therefore developed a unique and systemic appr
 IAN DUNMILL, BIML
 
 ![](../figures/fig-p017-01.png)
-
-17
 
 1) enhancing the capacity quality infrastructure institutors;
 
@@ -164,7 +160,7 @@ when police make speed or breath alcohol checks.
 
 Everyone relies on the existence of regulations in these areas, and the effective enforcement of those regulations in our societies. These regulations set the levels of accuracy for measuring instruments, which enable an appropriate level of confidence in their measurements, and specify technical requirements to help eliminate fraud. They typically also set maximum levels of harmful substances in food, specify what materials products may or may not be made of to ensure consumer safety – such as water pipes and toys, and specify test requirements for motor vehicles to ensure roadworthiness.
 
-19 existence of the informal sector of the economy, which means there are many roadside traders, often involving the young. The cost to society of accidents resulting from this dangerous mix can therefore be very high – one study in Vietnam suggested that road accidents cost their society around 5 % of GDP! A comparatively small investment in a legal metrology system which could check and control vehicle weights, check on the roadworthiness and environmental of vehicles, and check speeding and alcohol consumption would go a very long way to improving consumer safety at the same time as significantly reducing costs to society, and therefore improving economic conditions, and again helping to reduce poverty.
+existence of the informal sector of the economy, which means there are many roadside traders, often involving the young. The cost to society of accidents resulting from this dangerous mix can therefore be very high – one study in Vietnam suggested that road accidents cost their society around 5 % of GDP! A comparatively small investment in a legal metrology system which could check and control vehicle weights, check on the roadworthiness and environmental of vehicles, and check speeding and alcohol consumption would go a very long way to improving consumer safety at the same time as significantly reducing costs to society, and therefore improving economic conditions, and again helping to reduce poverty.
 
 These examples show how everyone is affected by a legal metrology system, and everyone in society can benefit from its development.
 
@@ -244,7 +240,7 @@ Therefore, strengthening the capacity of conformity assessment services accordin
 
 The ISO CASCO Committee is ready to work with international partners to build internationallyrecognized conformity assessment system for developing countries, to support private sector development, export diversification and economic prosperity, to advance their economic transformation through competitive trade.
 
-21 the Future of Quality Infrastructure, which emphasizes the fundamental enabling function of an appropriate quality infrastructure for the 2030 Agenda for Sustainable Development and its support for each SDG. The new publication outlines future needs, especially in the context of the new industrial revolution and digital economy and builds on previous UNIDO publications including The Role of Standards in the Context of the 2030 Sustainable Development Goals, The Role of Accreditation in the Context of the 2030 Sustainable Development Goals, and The Role of Metrology in the Context of the 2030 Sustainable Development Goals. - The brochure can be obtained from the UNIDO website: https://www.unido.org/sites/default/files/files/2019-07/SDG-QI_BROCHURE_FINAL_0.PDF Brochures on the role of Metrology, Accreditation and Standards in the context of the 2030 Sustainable Development Goals are also available from UNIDO. 1 QUALITY INFRASTRUCTURE FOR SUSTAINABLE DEVELOPMENT
+the Future of Quality Infrastructure, which emphasizes the fundamental enabling function of an appropriate quality infrastructure for the 2030 Agenda for Sustainable Development and its support for each SDG. The new publication outlines future needs, especially in the context of the new industrial revolution and digital economy and builds on previous UNIDO publications including The Role of Standards in the Context of the 2030 Sustainable Development Goals, The Role of Accreditation in the Context of the 2030 Sustainable Development Goals, and The Role of Metrology in the Context of the 2030 Sustainable Development Goals. - The brochure can be obtained from the UNIDO website: https://www.unido.org/sites/default/files/files/2019-07/SDG-QI_BROCHURE_FINAL_0.PDF Brochures on the role of Metrology, Accreditation and Standards in the context of the 2030 Sustainable Development Goals are also available from UNIDO. 1 QUALITY INFRASTRUCTURE FOR SUSTAINABLE DEVELOPMENT
 
 ![](../figures/fig-p022-01.png)
 

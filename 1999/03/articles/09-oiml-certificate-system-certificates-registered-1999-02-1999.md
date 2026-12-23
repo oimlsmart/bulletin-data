@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-# OIML Certificate System: Certificates registered 1999.02–1999.04
-
 E Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R51/1996 - DE - 98.03 Type GS ... (Classes X(1) and Y(a)) Bizerba GmbH & Co. KG, Wilhelm-Kraut-Straße 65, D-72336 Balingen, Germany This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.

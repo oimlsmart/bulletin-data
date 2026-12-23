@@ -91,8 +91,6 @@ source_pdf: oiml_bulletin_apr_2005.pdf
 series_continuation: false
 ---
 
-# New Members; OIML Meetings; Committee Drafts received by the BIML
-
 K OIML Meetings 21–22 April 2005 - Vienna TC 8/SC 1 Static volume measurement Revisions of R 71, R 80 and R 85 9–10 May 2005 - Paris TC 17/SC 7 Breath testers Revision of R 126 2–3 June 2005 - Delft, The Netherlands TC 8/SC 8 Gas meters Combined revision of R 6, R 31 and R 32 18–20 June 2005 - Lyon 40th CIML Meeting June 2005 - Berlin (Date & venue to be confirmed) TC 17/SC 8 Instruments for quality analysis of agricultural products Draft of “Measuring instruments used for protein determination in grains”
 
 ## 4 October 2005 (Date & venue to be confirmed)

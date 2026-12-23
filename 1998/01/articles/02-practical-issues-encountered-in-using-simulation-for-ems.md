@@ -113,8 +113,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-# Practical issues encountered in using simulation for EMS testing of fuel dispensers
-
 K. BROWN, National Standards Commission, Australia
 
 ## Abstract

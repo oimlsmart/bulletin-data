@@ -48,8 +48,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: false
 ---
 
-# International exhibition of measuring instruments, testing equipment and metrological provision “MetrolExpo-2016”
-
 **Andrey Gridasov**
 
 30 Introduction and opening On 17 May 2016 Mr. Gleb Nikitin, First Deputy Minister of Industry and Trade of the Russian Federation and Alexey Abramov, Head of the Federal Agency on Technical Regulating and Metrology (Rosstandart), officially opened the International exhibition of measuring instruments, testing equipment and metrological provision “MetrolExpo-2016” in the VDNH pavilion (Moscow).

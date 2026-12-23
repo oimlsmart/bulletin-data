@@ -12,4 +12,4 @@ source_pdf: 1970-bulletin-41.pdf
 series_continuation: false
 ---
 
-# BIBLIOGRAPHIE
+

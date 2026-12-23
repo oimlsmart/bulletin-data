@@ -31,8 +31,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-# Current thoughts from the National Conference on Weights and Measures (NCWM) and the National Type Evaluation Program (NTEP)
-
 STEPHEN PATORAY
 
 NTEP Director

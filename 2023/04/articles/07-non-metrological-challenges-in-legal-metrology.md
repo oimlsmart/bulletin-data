@@ -53,8 +53,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part1.pdf
 series_continuation: false
 ---
 
-# Non-metrological challenges in legal metrology
-
 **Robert Wynands, Frank Märtens**
 
 ## Abstract

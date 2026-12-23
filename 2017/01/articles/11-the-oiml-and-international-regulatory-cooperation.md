@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-# The OIML and international regulatory cooperation
-
 **Marc Loesewitz**
 
 32

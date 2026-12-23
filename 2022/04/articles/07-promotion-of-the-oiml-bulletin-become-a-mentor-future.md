@@ -55,9 +55,7 @@ source_pdf: oiml_bulletin_october_2022.pdf
 series_continuation: false
 ---
 
-# Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions
-
-42 The OIML Bulletin is one, if not the only, international publication dedicated to legal metrology topics.
+The OIML Bulletin is one, if not the only, international publication dedicated to legal metrology topics.
 
 In accordance with CIML Resolutions 2019/30 and 2020/21, there is a clear desire for the Bulletin to be an attractive publication for legal metrology worldwide, and for it to be an excellent advertisement for our Organisation.
 
@@ -83,6 +81,6 @@ Become a Mentor OIML BULLETIN VOLUME LXIII • NUMBER 4 OCTOBER 2022 Quarterly J
 
 ![](../figures/fig-p043-04.png)
 
-4 3 u p d a t e O I M L B U L L E T I N V O L U M E L X I I I • N U M B E R 4 • O C T O B E R 2 0 2 2 2022-10-27 Edition General key topic Mentor Proposed article submissions October 2022 Training / CEEMS Mr Peter Mason CEEMS AG Chair  Summary of CEEMS AG achievements and outlook  Revision of OIML D 14 Training and qualification of legal metrology personnel  UNIDO QI4SD Index  Performance of the local government Legal Metrology Unit in Indonesia  EVSE Webinar account / Publication of OIML G 22 January 2023 Feature on the 57th CIML Meeting BIML  Summary Report  Reports by the CIML President and the BIML Director  Approved Resolutions  Awards including Awards, Medals, Letters of Appreciation, etc. April 2023 Feature on Regional Legal Metrology Organisations (RLMOs) + Prepackages / Statistical control Dr Charles Ehrlich RLMO RT Chair  TC 6 Prepackage control template  Highlights of the status of legal metrology systems in the various Regions  Information on prepackaging in the various Regions  Type approval in the various Regions  Prepackaging in the various Regions July 2023 Renewable energy/energy efficiency Mr Yizhi Qin CIML Member P.R. China  E.g. hydrogen measurement, smart meters, electric vehicle supply equipment (EVSE), etc.
+4 3 u p d a t e O I M L B U L L E T I N V O L U M E L X I I I • N U M B E R 4 • O C T O B E R 2 0 2 2 2022-10-27 Edition General key topic Mentor Proposed article submissions October 2022 Training / CEEMS Mr Peter Mason CEEMS AG Chair • Summary of CEEMS AG achievements and outlook • Revision of OIML D 14 Training and qualification of legal metrology personnel • UNIDO QI4SD Index • Performance of the local government Legal Metrology Unit in Indonesia • EVSE Webinar account / Publication of OIML G 22 January 2023 Feature on the 57th CIML Meeting BIML • Summary Report • Reports by the CIML President and the BIML Director • Approved Resolutions • Awards including Awards, Medals, Letters of Appreciation, etc. April 2023 Feature on Regional Legal Metrology Organisations (RLMOs) + Prepackages / Statistical control Dr Charles Ehrlich RLMO RT Chair • TC 6 Prepackage control template • Highlights of the status of legal metrology systems in the various Regions • Information on prepackaging in the various Regions • Type approval in the various Regions • Prepackaging in the various Regions July 2023 Renewable energy/energy efficiency Mr Yizhi Qin CIML Member P.R. China • E.g. hydrogen measurement, smart meters, electric vehicle supply equipment (EVSE), etc.
 
-Future editions National / Regional Metrology Systems  Report on OTE (July 2023) in Bad Reichenhall (DE) Intellectual property  Role of patents in legal metrology
+Future editions National / Regional Metrology Systems • Report on OTE (July 2023) in Bad Reichenhall (DE) Intellectual property • Role of patents in legal metrology

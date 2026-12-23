@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-# Meeting of OIML TC 17/SC 7 - Report - Estelle Moëns
-
 The third Committee Draft (3 CD) of the revision of OIML R 126 Evidential breath analyzers was circulated in October 2007 for comments among TC 17/SC 7 Members; the deadline for commenting was set at 3 March 2008. When reviewing the comments received and preparing the Secretariat’s replies, several critical comments were identified. Consequently, it was decided to hold a meeting to facilitate discussions on these issues and to improve the general efficiency of the work.
 
 A two-day meeting was held on 17 and 18 June 2008 at the Laboratoire National de Métrologie et d’Essais (LNE) in Paris, France.

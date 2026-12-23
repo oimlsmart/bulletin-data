@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-# Adoption of the International System of Units (SI) in a Small Island Developing State
-
 **Anselm Gittens**
 
 Background Saint Lucia is a Small Island Developing State located in the Caribbean region of the Americas. The island has an area of 616 km2, a population of about 167 000 and gained its independence from England in 1979. Saint Lucia changed hands fourteen times over two centuries as France and Britain fought over her and the island is called the Helen of the West Indies (after Helen of Troy). English is the official language and many St. Lucians also speak a French-based Creole language. It has a democratic parliamentary system of government and is a member of the Commonwealth and the Caribbean Community (CARICOM) which is a regional economic organization.

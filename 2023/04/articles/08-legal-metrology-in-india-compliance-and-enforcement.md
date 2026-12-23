@@ -116,8 +116,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-# Legal metrology in India: Compliance and enforcement
-
 **Mukesh Kumar**
 
 Legal metrology may have originated from the very first civilizations, but the oldest references are from Egypt relating to building requirements and the periodic calibration of the cubit – but of course legal metrology now has a much wider scope, especially over recent decades. The main objective of a modern legal metrology regime is to protect citizens from the negative consequences of incorrect measurements. All over the world, governments lay down requirements in legislation for measuring instruments, measurement and testing methods, and prepackaged products insofar as they are necessary to achieve these objectives.

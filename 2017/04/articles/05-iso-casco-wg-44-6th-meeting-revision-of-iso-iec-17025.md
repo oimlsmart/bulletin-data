@@ -47,11 +47,7 @@ source_pdf: oiml_bulletin_october_2017.pdf
 series_continuation: false
 ---
 
-# ISO CASCO WG 44 6th Meeting: Revision of ISO/IEC 17025
-
 **Kai Stoll-Malke and Paul Dixon**
-
-30
 
 ## Introduction
 

@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_apr_2013.pdf
 series_continuation: false
 ---
 
-# Quality assurance of breath alcohol measurements - Mirela-Adelaida Anghel and Prof. Fanel Iacobescu
-
 ## Abstract
 
 The Romanian National Institute of Metrology (INM) has started to develop efficient measures to detect drivers under the influence of alcohol. The aim of the project is to ensure accurate results and to assure traceability of the mass concentration of alcohol in exhaled breath.
@@ -138,7 +136,7 @@ Note that equation (1) is also referred to as Dubowski’s formula [7]. In the c
 
 gair =0.38866 ⋅ geth (2) Table 2 Negative effects at the levels of mass concentration Table 3 CRM prepared and used by the LNE 2nd step Applying the concept of traceability to breath alcohol measurements is not easy, but traceability has to provide qualitative results using analytical techniques used in
 
-8 erature being measured at a heated part of a capillary tube. Due to this principle the mass flow rate is independent of the air temperature and pressure. To prevent the inflow behavior of the mass flow controller from affecting the volume delivered, the flow rate upstream of the gas exposure process is regulated by a throttle valve set to the same dynamic pressure. Air leaving the mass flow controller passes first through the outer then through the inner of two incident vessels containing ethanol-in-water solutions and there is enriched with water and ethanol vapor according to the current fluid temperature and the associated vapor pressure. To improve the quality of measurement, a calibrated mass flow controller F-201AV-ABD-33-V was used, manufactured by Bronkhorst, according to the calibration certificate from 09.08.2011.
+erature being measured at a heated part of a capillary tube. Due to this principle the mass flow rate is independent of the air temperature and pressure. To prevent the inflow behavior of the mass flow controller from affecting the volume delivered, the flow rate upstream of the gas exposure process is regulated by a throttle valve set to the same dynamic pressure. Air leaving the mass flow controller passes first through the outer then through the inner of two incident vessels containing ethanol-in-water solutions and there is enriched with water and ethanol vapor according to the current fluid temperature and the associated vapor pressure. To improve the quality of measurement, a calibrated mass flow controller F-201AV-ABD-33-V was used, manufactured by Bronkhorst, according to the calibration certificate from 09.08.2011.
 
 C: Breath alcohol analyzer, Alcotest 9510: The mass concentration of ethanol gas delivered by the simulator system was measured against the calibrated breath alcohol analyzer, Alcotest 9510, manufactured by Dräger Safety AG & Co KGaA, Germany, according to the test report issued by the LNE on 19.01.2012 (see Figure 1). Seven standard solutions were prepared by the INM using the preparation system described above. These mass concentrations of alcohol are presented in Table 5. 4th step The uncertainty budget was calculated for a number of 20 measurements against the Alcotest 9510 breath alcohol analyzer using the ALCOCAL system simulator and a standard solution of ethanol in distilled water having a mass concentration of (1.025 ± 0.162) g/L equivalent to a mass concentration of alcohol in simulated breath of 0.398 4 mg/L.
 
@@ -158,7 +156,7 @@ Table 6 LNE data using the LNE standard solutions Figure 2 The calibration curve
 
 ![](../figures/fig-p010-02.png)
 
-10 The simulated mass concentrations of alcohol from breath exhaled were delivered by the simulator system presented above and, for every mass concentration, 10 measurements were made by the breath alcohol analyzer Alcotest 9510.
+The simulated mass concentrations of alcohol from breath exhaled were delivered by the simulator system presented above and, for every mass concentration, 10 measurements were made by the breath alcohol analyzer Alcotest 9510.
 
 The recoveries of the standard solutions were calculated using formula (3) and the data are presented in Table 9.
 
@@ -180,7 +178,7 @@ Figure 3 Calibration curve using LNE standard solutions and INM simulator system
 
 ![](../figures/fig-p011-02.png)
 
-11 The recoveries of the mass concentrations of alcohol were calculated but these values were not taken into account in the following stages.
+The recoveries of the mass concentrations of alcohol were calculated but these values were not taken into account in the following stages.
 
 Taking into consideration all the data presented in Tables 6–9 it is obvious that the mass concentrations of alcohol prepared by the LNE have a better stability than those prepared by the INM.
 
@@ -193,8 +191,6 @@ The zeta score and the trueness test - En numbers (expanded uncertainties of the
 (4) (5)
 
 12 Table 12 An example of the uncertainty budget for mass concentration of alcohol from breath exhaled
-
-13
 
 ## References
 

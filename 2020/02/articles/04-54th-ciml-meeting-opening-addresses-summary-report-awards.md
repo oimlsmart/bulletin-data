@@ -173,8 +173,6 @@ source_pdf: oiml_bulletin_april_2020_part1.pdf
 series_continuation: false
 ---
 
-# Bratislava 2019
-
 The 54th CIML Meeting and associated events were held at the Hotel Doubletree by Hilton in Bratislava, Slovak Republic, during the week of 21-25 October 2019.
 
 The Guest Speaker was Dr Vojtech Ferencz First State Secretary of the Ministry of Economy of the Slovak Republic. His welcome speech is reproduced in full.

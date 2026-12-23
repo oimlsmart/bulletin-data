@@ -14,8 +14,6 @@ source_pdf: 1970-bulletin-41.pdf
 series_continuation: false
 ---
 
-# ACTIVITIES OF THE EGYPTIAN ORGANIZATION FOR STANDARDIZATION IN THE FIELD OF METROLOGY
-
 (paper presented originally at a Seminar organised in Cairo by UNESCO and in which OIML participated).
 
 ## Dr A. GENEIDY

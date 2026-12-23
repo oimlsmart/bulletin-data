@@ -21,8 +21,6 @@ source_pdf: oiml_bulletin_july_2004.pdf
 series_continuation: false
 ---
 
-# Dissemination of the mass unit from 1 kg reference standards to weights of Class Ej between (1...10) kg
-
 **Adriana Valcu and Constantin Militaru**
 
 ## Abstract
@@ -229,6 +227,18 @@ uc(βj) = mg (4.16)
 
 The expanded uncertainty U (with k=2) of the conventional mass of the weights βj is as follows [8]: U = k uc(βj) = 2 ⋅ = mg (4.17)
 
+(Currently being revised)
+
+## References
+
+[1] OIML: International Recommendation R 111 “Weights of classes E1, E2, F1, F2, M1, M2, and M3”
+
+[2] Formule pour la détermination de la masse volumique de l’air humide (1991)
+
+[3] Schwartz R: Realization of the PTB’s mass scale from 1 mg to 10 kg, PTB – MA-21e /1991
+
+[4] Schwartz R: Guide to mass determination with high accuracy. PTB – MA-40 /1991 Uncertainty (Standard) uncertainty contributions component (mg) 10 kg 5 kg 2 kg 2*kg 1 kg ref 1 kg umr ⋅ hj in mg 0.279 0.139 0.056 0.056 0.0279 0.0279 Vr ⋅ hj in cm3 1277.398 638.699 255.480 255.480 127.7398 127.7398 uVr ⋅ hj in cm3 0.006 0.003 0.0012 0.0012 0.0006 0.0006 Vj in cm3 1249.36 623.96 249.54 249.55 - 124.86 uVj in cm3 0.2 0.1 0.04 0.04 - 0.02 ρa mg/cm3 1.1713 1.1701 1.195 1.195 - 1.195 Uρa mg/cm3 0.0001 (Vj – Vr hj )uρa in mg 7.86 ⋅ 10-6 2.17 ⋅ 10-6 3.53 ⋅ 10-7 3.52 ⋅ 10-7 - 8.29 ⋅ 10-8 (ρa – ρo)(u2 Vj + u2 Vr)1/2mg 3.3 ⋅ 10-5 9.01 ⋅ 10-6 1.60 ⋅ 10-7 1.60 ⋅ 10-7 - 0 ub in mg 0.006 0.003 0.0007 0.0007 - 0.0003 urez in mg 0.004 uA in mg 0.029 0.014 0.0091 0.0091 - 0.0091 ucg in mg 0.006 0.002 0.002 0.002 - - us in mg 6 ⋅ 10-6 1.7 ⋅ 10-5 1.6 ⋅ 10-5 1.6 ⋅ 10-5 - 1.5 ⋅ 10-5 uc in mg 0.280 0.140 0.057 0.057 - 0.031 k 2 U in mg 0.56 0.28 0.11 0.11 0.028 0.06
+
 [5] Romanowski M: Basic theory of the calibration of mass standards
 
 [6] Mihailov; Romanowski: Calibrations of multiples of a unit. Metrologia 27/1990
@@ -238,15 +248,3 @@ The expanded uncertainty U (with k=2) of the conventional mass of the weights β
 [8] Guide to the expression of uncertainty in measurement (ISO, Geneva, 1995)
 
 [9] BNM: Volume No. 117/ 1999-3
-
-[1] OIML: International Recommendation R 111 “Weights of classes E1, E2, F1, F2, M1, M2, and M3”
-
-(Currently being revised)
-
-[2] Formule pour la détermination de la masse volumique de l’air humide (1991)
-
-[3] Schwartz R: Realization of the PTB’s mass scale from 1 mg to 10 kg, PTB – MA-21e /1991
-
-[4] Schwartz R: Guide to mass determination with high accuracy. PTB – MA-40 /1991 Uncertainty (Standard) uncertainty contributions component (mg) 10 kg 5 kg 2 kg 2*kg 1 kg ref 1 kg umr ⋅ hj in mg 0.279 0.139 0.056 0.056 0.0279 0.0279 Vr ⋅ hj in cm3 1277.398 638.699 255.480 255.480 127.7398 127.7398 uVr ⋅ hj in cm3 0.006 0.003 0.0012 0.0012 0.0006 0.0006 Vj in cm3 1249.36 623.96 249.54 249.55 - 124.86 uVj in cm3 0.2 0.1 0.04 0.04 - 0.02 ρa mg/cm3 1.1713 1.1701 1.195 1.195 - 1.195 Uρa mg/cm3 0.0001 (Vj – Vr hj )uρa in mg 7.86 ⋅ 10-6 2.17 ⋅ 10-6 3.53 ⋅ 10-7 3.52 ⋅ 10-7 - 8.29 ⋅ 10-8 (ρa – ρo)(u2 Vj + u2 Vr)1/2mg 3.3 ⋅ 10-5 9.01 ⋅ 10-6 1.60 ⋅ 10-7 1.60 ⋅ 10-7 - 0 ub in mg 0.006 0.003 0.0007 0.0007 - 0.0003 urez in mg 0.004 uA in mg 0.029 0.014 0.0091 0.0091 - 0.0091 ucg in mg 0.006 0.002 0.002 0.002 - - us in mg 6 ⋅ 10-6 1.7 ⋅ 10-5 1.6 ⋅ 10-5 1.6 ⋅ 10-5 - 1.5 ⋅ 10-5 uc in mg 0.280 0.140 0.057 0.057 - 0.031 k 2 U in mg 0.56 0.28 0.11 0.11 0.028 0.06
-
-## References

@@ -12,10 +12,6 @@ source_pdf: 1971-bulletin-42.pdf
 series_continuation: false
 ---
 
-# RECOMMANDATION INTERNATIONALE N° 5
-
-# COMPTEURS DE LIQUIDES
-
 (autres que l'eau)
 
 à chambres mesureuses

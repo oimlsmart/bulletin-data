@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-# New Member State, OIML meetings, Committee Drafts received by the BIML
-
 44
 
 - OIML meetings February 2017 OIML TC 17/SC 7/p 3 Revision of R 126 8–9 February 2017 LNE, Paris OIML-CS Provisional Management Committee (prMC) meeting 14–16 February 2017 PTB, Berlin, Germany February–March 2017 OIML TC 8/SC 7/p 7 Revision of R 139

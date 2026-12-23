@@ -44,8 +44,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-# Uncertainty in type approval and verification - H. Morinaka
-
 26 12th Metrology Congress
 
 - Storage of data, transmission via communication systems,

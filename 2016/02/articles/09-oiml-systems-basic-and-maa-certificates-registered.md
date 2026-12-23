@@ -64,11 +64,7 @@ source_pdf: oiml_bulletin_april_2016.pdf
 series_continuation: false
 ---
 
-# OIML Systems: Basic and MAA Certificates registered
-
 **the BIML, 2015.12-2016.02, New CIML Members, OIML meetings**
-
-39
 
 - Issuing Authority Institut fédéral de métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
 
@@ -115,8 +111,6 @@ Spire Metering Technology, 15 Craig Road, MA 01720 Acton, Massachusetts, United 
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R060/2000-NL1-2015.15 Rev. 1 (MAA) Bending beam load cell, with strain gauges - Type: CZL601 Guangdong South China Sea Electronic Measuring Technology Co. Ltd., Dasheng Industrial Park, Machong, 523136 Guangdong Province, Dongguan, P.R. China R060/2000-NL1-2015.17 Rev. 2 (MAA) Compression load cell, with strain gauges - Type: CZL425 Guangdong South China Sea Electronic Measuring Technology Co. Ltd., Dasheng Industrial Park, Machong, 523136 Guangdong Province, Dongguan, P.R. China R060/2000-NL1-2015.19 (MAA) Tension load cell, with strain gauges - Type: STC Vishay Transducers Celtron/Technologies Inc., Binguan Nan Dao Youyi Road, Hexi District, CN-300061 Tianjin, P.R. China R060/2000-NL1-2015.20 (MAA) Single point load cell, with strain gauges, equipped with electronics - Type: FIT7 Hottinger Baldwin Messtechnik GmbH, Im Tiefen See 45, DE-64293 Darmstadt, Germany R060/2000-NL1-2015.25 (MAA) Shear beam load cell, with strain gauges - Type: ILGBC-ASS Zaklad Elektroniki Cyfrowej LABTRONIK Tomasz Zajas, ul. Romanowicza 2, 30-702 Krakow, Poland R060/2000-NL1-2016.02 (MAA) Compression load cell, with strain gauges - Type: MSB Medeni Baskul San.Tic.Ltd.Sti, Gokceler Mah. T. Cemal Beriker Bulv. No:719/A, Mersin Karayolu 19. km Cukobirlik civari, Seyhan, Adana, Turkey R060/2000-NL1-2016.03 (MAA) Compression load cell, with strain gauges - Type: UZE-L 01 Uzay Baskul Endustriyel Tartim Sistemleri San.Tic.A.S., Ornek Sanayi Sitesi 1356 Sokak No:6, Bandirma, Balikesir, 10200 Turkey -  -
 
 ![](../figures/fig-p042-01.png)
-
-42
 
 - Issuing Authority / Autorité de délivrance NMRO Certification Services (NMRO), United Kingdom R060/2000-GB1-2016.01 (MAA) QL-1x family Hanzhong Quanyuan Electronic Co., Ltd, No 1032, Xinghan Road, Hantai District, Hanzhong, Shaanxi, P.R. China INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Nonautomatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (1992), R 76-2 (1993)
 

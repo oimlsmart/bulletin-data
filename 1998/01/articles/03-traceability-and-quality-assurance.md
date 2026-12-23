@@ -33,8 +33,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-# Traceability and quality assurance
-
 DR. D. KISETS, National Physical Laboratory, Jerusalem, Israel
 
 Abstract

@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_jul_2007.pdf
 series_continuation: false
 ---
 
-# Outcome of the 2004 Berlin Forum on Developing Countries
-
 ## 1 Introduction
 
 From time to time equipment is replaced, even though it still functions correctly; indeed, this happened with measurement standards used by certain German Verification Authorities. During the Forum entitled Metrology - Trade Facilitator held in Berlin in conjunction with the 2004 OIML Conference and CIML Meeting, such used equipment was offered during the poster exhibition What is offered, what is needed.

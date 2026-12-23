@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-# ROAD SAFETY Breath analyzers: Implementation of traceability in Portugal
-
 **DANIELA VAZ &amp; ISABEL CASTANHEIRA**
 
 ## Summary

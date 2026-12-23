@@ -28,7 +28,6 @@ source_pdf: oiml_bulletin_july_2018.pdf
 series_continuation: false
 ---
 
-# World Metrology Day 2018:
 ## *Another resounding success!*
 
 ![](../figures/fig-p042-01.png)

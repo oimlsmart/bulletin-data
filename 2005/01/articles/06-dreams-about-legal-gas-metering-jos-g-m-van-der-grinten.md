@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-# Dreams about legal gas metering - Jos G.M. van der Grinten
-
 ## Abstract
 
 The future of gas metering is determined by past, present and future developments in the areas of metrology, the economy and metering technology. For each of these areas, this paper will show current developments and also those that are likely to occur, or which users would like to see in the future. This overview will cover metrological, economical and technological aspects.

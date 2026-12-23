@@ -56,8 +56,6 @@ source_pdf: 2023-03_oiml_bulletin_july_2023_part1.pdf
 series_continuation: false
 ---
 
-# Metrology boosts the quality of China's photovoltaic products Haifeng Meng, Junchao Zhang, Wende Liu, Nan Xu, Limin Xiong, Haiyong Gan
-
 ## Abstract
 
 Photovoltaic (PV) power generation is one of the most promising renewable energy technologies. Accurate and reliable measurement of PV products’ photo-electric performance is critical for their scientific research and industrial development. This article introduces the establishment of a traceability and dissemination system for PV devices in China, which is based on NIM (National Institute of Metrology, China). From the highest standard cryogenic radiometer in this system to PV products, the complete traceability chain for PV products in China is presented.
@@ -81,8 +79,6 @@ PHOTOVOLTAICS Metrology boosts the quality of China’s photovoltaic products HA
 ![](../figures/fig-p030-01.png)
 
 ![](../figures/fig-p030-02.png)
-
-28
 
 ### 3.1 Spectral responsivity traceable to the optical
 
@@ -108,7 +104,7 @@ Fig. 5 shows the measurement standard for the primary calibration of reference s
 
 ![](../figures/fig-p032-01.png)
 
-30 As the pilot laboratory, we have held two comparisons of the measurement of PV modules’ photo-electric parameters. More than 50 organizations have participated, including PV manufacturers, native quality inspection centers and overseas certification authority branches located in China. The transmission and comparison of reference PV modules have improved the consistency of their values between different testing institutes, thereby helping to solve trade frictions caused by inaccurate measurement of the PV module’s rated power generation over the years.
+As the pilot laboratory, we have held two comparisons of the measurement of PV modules’ photo-electric parameters. More than 50 organizations have participated, including PV manufacturers, native quality inspection centers and overseas certification authority branches located in China. The transmission and comparison of reference PV modules have improved the consistency of their values between different testing institutes, thereby helping to solve trade frictions caused by inaccurate measurement of the PV module’s rated power generation over the years.
 
 ### 3.4 Support for outdoor PV power plants
 
@@ -124,13 +120,13 @@ For PV modules’ photo-electric performance calibration, pulsed solar simulator
 
 ![](../figures/fig-p033-01.png)
 
-31 tandem solar cells, a recommended complete procedure is shown in Fig. 11. Besides I-V curve scanning, 300 second steady-state scanning is mandatory for new-type research solar cells now. More than 800 groups of tests have been conducted by NIM’s PV metrology lab for non-silicon new-type solar cell research and development. The related services have been extended to countries and regions such as the United States, the Republic of Korea, Saudi Arabia, and Hong Kong, China. Fig. 12 shows the highest efficiency values of various kinds of new-type solar cells measured in our laboratory from January 2014 to May 2023. The In addition, an outdoor PV measurement system has been established to measure the performance of solar cells and PV modules in an actual natural environments (Fig. 10).
+tandem solar cells, a recommended complete procedure is shown in Fig. 11. Besides I-V curve scanning, 300 second steady-state scanning is mandatory for new-type research solar cells now. More than 800 groups of tests have been conducted by NIM’s PV metrology lab for non-silicon new-type solar cell research and development. The related services have been extended to countries and regions such as the United States, the Republic of Korea, Saudi Arabia, and Hong Kong, China. Fig. 12 shows the highest efficiency values of various kinds of new-type solar cells measured in our laboratory from January 2014 to May 2023. The In addition, an outdoor PV measurement system has been established to measure the performance of solar cells and PV modules in an actual natural environments (Fig. 10).
 
 ### 3.5 Support for scientific research of new-type
 
 solar cell For scientific research of non-silicon new-type solar cells such as organic, perovskite, QDs, DSSC and various Fig. 9: Schematic map of a PV system energy efficiency measurement device Fig. 8: Calibration of the absolute radiometer (left), outdoor transmission of solar irradiance meter (center), performance evaluation of the solar irradiance meter (right)
 
-32 measurement results have been applied as the independent third-party testing and verification by national scientific and technological projects, and have been quoted by international academic journals (e.g. Science, Nature Photonics), providing solid metrological support for the R&D of efficient PV devices based on new materials.
+measurement results have been applied as the independent third-party testing and verification by national scientific and technological projects, and have been quoted by international academic journals (e.g. Science, Nature Photonics), providing solid metrological support for the R&D of efficient PV devices based on new materials.
 
 ### 3.6 Calibration of solar simulators
 
@@ -141,8 +137,6 @@ According to IEC 60904-9, this includes spectral mismatch, non-uniformity of irr
 Our PV metrology laboratory has provided on-site performance calibration and classification evaluation of various kinds of solar simulators since 2009, not limited to mainland China, which covered most of the Chinese total PV production, but also including Germany, Switzerland, Australia, TW, China, and HK, China, etc. The key PV instrument calibration service provided by NIM has reached an annual average of 1 000 units since 2016.
 
 Fig. 10: PV outdoor measurement system Fig. 11: Schematic diagram for non-silicon new-type solar cells measurement procedure
-
-33
 
 ## 4 Conclusion
 

@@ -190,8 +190,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-# Jordanian Metrology System: Reality and aspirations. Osama Melhem
-
 ## 1 Abstract
 
 This article discusses the organizational structure of the Jordanian Metrology System (JMS), as an example of a developing country facing many challenges; limited resources, a small number of industries, limited metrology knowledge and limited testing, calibration and verification equipment. JMS is a self-sustaining system that generates the necessary financial resources from the services it provides to society. The money generated from the mandatory and voluntary services is used to run and to develop the metrology system. The key issue behind the success of the JMS was the sincere exerted efforts by all parties working in the field of metrology, taking into account the future needs of society and international commitments. The JMS legislative structure, and the tasks and responsibilities of each component are also discussed.

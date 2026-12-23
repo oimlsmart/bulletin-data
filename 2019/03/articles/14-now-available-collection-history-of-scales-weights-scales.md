@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-# Now available: Collection “History of scales: weights, scales and weighing in the course of time”
-
 38 Foreword to the collection by Prof. Dr. Manfred Kochsiek Now available The complete collection of the series of articles “History of scales: weights, scales and weighing in the course of time” which was published in cooperation with Wolfgang Euler in “Mühle + Mischfutter”
 
 and in the OIML Bulletin.

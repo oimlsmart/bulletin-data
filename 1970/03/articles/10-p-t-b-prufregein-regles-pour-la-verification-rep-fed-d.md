@@ -12,6 +12,4 @@ source_pdf: 1970-bulletin-41.pdf
 series_continuation: false
 ---
 
-# P.T.B. Prüfregein — Règles pour la vérification (Rép, Féd. d’Allemagne)
-
 *(Consult the scanned PDF `1970-bulletin-41.pdf` for this entry.)*

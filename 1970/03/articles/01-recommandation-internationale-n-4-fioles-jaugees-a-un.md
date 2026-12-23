@@ -14,10 +14,6 @@ source_pdf: 1970-bulletin-41.pdf
 series_continuation: false
 ---
 
-# RECOMMANDATION INTERNATIONALE N° 4
-
-# FIOLES JAUGÉES (à un trait)
-
 en verre
 
 CONFORME, en ce qui concerne les questions techniques,

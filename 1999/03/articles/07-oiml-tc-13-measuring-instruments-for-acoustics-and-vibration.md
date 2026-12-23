@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-# OIML TC 13: Measuring instruments for acoustics and vibration (Frankfurt, 5 March 1999)
-
 Secretariat: Vacant (see text) Chairman: Dr. K. Brinkmann Participation: 19 delegates representing 12 OIML Member States (Austria, Canada, P.R. China, Czech Republic, Denmark, France, Germany, Japan, Poland, Switzerland, United Kingdom and the United States); two international institutions (IEC and ISO); BIML Venue: VDE/DKE, the German Standardization Committee (member of IEC) A Main points B A number of technical questions were addressed and resolved by the participants:
 
 Secrétariat: Vacant (voir texte) Président: Dr. K. Brinkmann Participation: 19 personnes représentant 12 État Membres de l’OIML (Allemagne, Autriche, Canada, R.P. de Chine, Danemark, États Unis, France, Japon, Pologne, Royaume Uni, Suisse et la République Tchèque);

@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-# Announcing the OIML Award for Excellent contributions from Developing Countries to legal metrology
-
 **Eberhard Seiler and Ian Dunmill**
 
 Background The operation of a Legal Metrology System contributes significantly to economic and social development through the facilitation of fair trade and the protection of citizens from harmful effects of wrong measurements. The efficient operation of a Legal Metrology System is also proof of good government which is visible to the public.

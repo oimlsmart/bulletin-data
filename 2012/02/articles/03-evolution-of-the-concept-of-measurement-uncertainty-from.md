@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-# Evolution of the concept of measurement uncertainty - From errors to probability density functions
-
 **Walter Bich and Willem Kool**
 
 Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y Measurement, properties and quantities The latest edition of the International Vocabulary of Metrology (VIM) [1] defines ‘measurement’ as the “process of experimentally obtaining one or more quantity values that can reasonably be attributed to a quantity” and ‘measurand’ as the “quantity intended to be measured”. The definition of ‘quantity’ is: “property of a phenomenon, body or substance, where the property has a magnitude that can be expressed as a number and a reference”. The concepts ‘property’ and ‘reference’ have not been defined, although ‘reference’ is discussed in a note to the definition of ‘quantity’. This note reads: “A reference can be a measurement unit, a measurement procedure, a reference material, or a combination of such”.
@@ -158,32 +156,22 @@ entropy is an axiom. It states that, subject to precisely stated prior data, whi
 
 5 See: http://en.wikipedia.org/wiki/Bayes_rule.
 
-[3] BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML, Guide to the expression of uncertainty in measurement (GUM), JCGM 100:2008. Published by the OIML as OIML G 1-100:2008 (Available for download at: http://www.oiml.org/publications/).
-
-[4] BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML, Evaluation of measurement data – Supplement 1 to the “Guide to the expression of uncertainty in measurement” – Propagation of distributions using a Monte Carlo method, JCGM 101:2008. Published by the OIML as OIML G 1-101:2008 (Available for download at:
-
-http://www.oiml.org/publications/).
-
-[5] BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML, Evaluation of measurement data – Supplement 2 to the “Guide to the expression of uncertainty in measurement” – Extension to any number of output quantities, JCGM 102:2011.
-
-Published by the OIML as OIML G 1-102:2011 (Available for download at:
-
-http://www.oiml.org/publications/).
-
 a member (WK) of the Joint Committee for Guides in Metrology (JCGM) Working Group 1 (GUM). The opinions expressed in this paper do not necessarily represent the views of this Working Group.
 
 The authors gratefully acknowledge the colleagues of JCGM/WG 1 for fruitful general discussion, which contributed to form their views on the subject.
 
 ## References
 
-[1] BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML, International vocabulary of metrology – Basic and general concepts and associated terms (VIM), 3rd edition, JCGM 200:2012. Published by the OIML as OIML V 2-200:2012 (Available for download at:
-
-http://www.oiml.org/publications/).
+[1] BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML, International vocabulary of metrology – Basic and general concepts and associated terms (VIM), 3rd edition, JCGM 200:2012. Published by the OIML as OIML V 2-200:2012 (Available for download at: http://www.oiml.org/publications/).
 
 [2] S.S. Stevens, “On the theory of scales and measurements”, Science 103, no. 2684, pp. 677-680, June 1946.
 
+[3] BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML, Guide to the expression of uncertainty in measurement (GUM), JCGM 100:2008. Published by the OIML as OIML G 1-100:2008 (Available for download at: http://www.oiml.org/publications/).
+
+[4] BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML, Evaluation of measurement data – Supplement 1 to the “Guide to the expression of uncertainty in measurement” – Propagation of distributions using a Monte Carlo method, JCGM 101:2008. Published by the OIML as OIML G 1-101:2008 (Available for download at: http://www.oiml.org/publications/).
+
+[5] BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML, Evaluation of measurement data – Supplement 2 to the “Guide to the expression of uncertainty in measurement” – Extension to any number of output quantities, JCGM 102:2011. Published by the OIML as OIML G 1-102:2011 (Available for download at: http://www.oiml.org/publications/).
+
 Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y The Authors Walter Bich Willem Kool
-
 ![](../figures/fig-p012-01.png)
-
 ![](../figures/fig-p012-02.png)

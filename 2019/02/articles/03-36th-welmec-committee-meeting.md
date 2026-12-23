@@ -22,8 +22,8 @@ figures:
   - 643.0
   - 647.0
   - 899.0
-  width_px: 496
-  height_px: 213
+  width_px: 1474
+  height_px: 894
 source_pdf: oiml_bulletin_april_2019.pdf
 series_continuation: false
 ---

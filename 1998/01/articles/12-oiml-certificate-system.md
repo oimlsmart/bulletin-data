@@ -16,8 +16,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-# REGISTERED OIML CERTIFICATES - CERTIFICATS OIML ENREGISTRÉS
-
 1997.09 - 1997.11
 
 This list is classified by issuing authority; updated information on these authorities may be obtained from BIML.

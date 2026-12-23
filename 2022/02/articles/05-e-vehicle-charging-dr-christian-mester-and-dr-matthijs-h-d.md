@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-# E-vehicle charging - Dr Christian Mester and Dr Matthijs H.D. van der Wiel
-
 ## Abstract
 
 Demand for electric cars has risen sharply in recent years. From a metrological point of view, a number of questions remain unanswered, such as how electricity meters in charging stations should be conformity assessed and with reference to which requirements. Various organisations, including OIML TC 12 Instruments for measuring electrical quantities, are active in this rapidly evolving domain of legal metrology.
@@ -44,7 +42,7 @@ TRAFFIC E-vehicle charging DR CHRISTIAN MESTER Federal Institute of Metrology ME
 
 ![](../figures/fig-p030-01.png)
 
-30 because the vehicle’s AC/DC converter is required to operate at unity power factor. The cable between the EVSE and the vehicle is very short compared to the electricity grid, so remote lightning strikes are not possible. Direct lightning strikes on the cable are unlikely, but if they happen, they are unlikely to affect only the measurement and not the control electronics. When such an event renders the EVSE completely dysfunctional, the consumer may be unhappy, but a correct metering function will have become irrelevant. Therefore, the requirements and tests may be adapted without adversely affecting the confidence the trading parties have in the measurement.
+because the vehicle’s AC/DC converter is required to operate at unity power factor. The cable between the EVSE and the vehicle is very short compared to the electricity grid, so remote lightning strikes are not possible. Direct lightning strikes on the cable are unlikely, but if they happen, they are unlikely to affect only the measurement and not the control electronics. When such an event renders the EVSE completely dysfunctional, the consumer may be unhappy, but a correct metering function will have become irrelevant. Therefore, the requirements and tests may be adapted without adversely affecting the confidence the trading parties have in the measurement.
 
 This, then, is the prime advantage of having a standalone, self-consistent document with ‘blueprint’ requirements and test procedures aimed at EVSE. It allows TC 12/p 3 to define requirements and associated test procedures that support the trustworthiness of the measurement of energy transferred through an EVSE;
 
@@ -120,7 +118,7 @@ harmonisation and mutual recognition. Harmonisation is achieved through common r
 
 In the EU, metrology law is the responsibility of the individual Member States. However, the provisions for
 
-33 adopted as much as possible. For the electricity measurement discipline, only Canadian standards are currently being used. Canada is developing standards for EVSE. Elements of the US Handbook 44 and the OIML Draft Guide are being used to develop the Canadian requirements. It is expected that Canada will adopt OIML Recommendations for EVSE when they are completed.
+adopted as much as possible. For the electricity measurement discipline, only Canadian standards are currently being used. Canada is developing standards for EVSE. Elements of the US Handbook 44 and the OIML Draft Guide are being used to develop the Canadian requirements. It is expected that Canada will adopt OIML Recommendations for EVSE when they are completed.
 
 ## 5 Conclusion
 
@@ -151,8 +149,6 @@ In the United States, to promote the development of uniform laws, regulations an
 ### 4.3 Canada
 
 In Canada, all trade measurements are governed by federal legislation under the Weights and Measures Act and Regulations, and the Electricity and Gas Inspection Act and Regulations. National requirements are developed where internationally recognised standards are either not available or not appropriate for the Canadian marketplace. OIML Recommendations are
-
-34
 
 [12] Regulation (EU) 2019/515 of the European Parliament and of the Council of 19 March 2019 on the mutual recognition of goods lawfully marketed in another Member State and repealing Regulation (EC) No 764/2008, OJ L 91, 29.3.2019, p. 1–18
 

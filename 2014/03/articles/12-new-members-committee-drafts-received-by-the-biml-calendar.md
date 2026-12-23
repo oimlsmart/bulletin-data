@@ -157,8 +157,6 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-# New Members, Committee Drafts received by the BIML, Calendar of OIML meetings
-
 56
 
 - OIML meetings September 2014 TC 6/p 2: Revision of R 79 TC 6/ p 3: Revision of R 87 TC 6/p 5: New publication: Guidance for defining the system requirements for a certification system for prepackages 15-19 September - Seoul, Rep. Korea TC 17/SC 7/p 3: Revision of R 126 24-25 September - Paris, France November 2014 49th CIML Meeting and Associated Events 3-6 November - Auckland, New Zealand December 2014 TC 8/SC 1/p 6: Revision of R 80 Date to be confirmed - Braunschweig, Germany The OIML is pleased to welcome the following new

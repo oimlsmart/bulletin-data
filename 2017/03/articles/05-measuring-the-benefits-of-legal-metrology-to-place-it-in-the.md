@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-# Measuring the benefits of legal metrology to place it in the National Quality Infrastructure
-
 **Bruno Amado Rodrigues Filho**
 
 19 Measuring the benefits of legal metrology to place it in the National Quality Infrastructure Bruno Amado Rodrigues Filho

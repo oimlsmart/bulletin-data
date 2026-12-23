@@ -13,8 +13,6 @@ source_pdf: 1972-bulletin-47.pdf
 series_continuation: false
 ---
 
-# entre certaines dimensions géométriques et une non moins curieuse unité de mesure
-
 par Maurice JACOB, Docteur es-Sciences physiques et mathématiques Membre d'Honneur et Ancien Président du Comité international de Métrologie légale
 
 Sommaire : Une question de mesurage de la finesse de mouture de grains d'une matière en poudre a conduit l'auteur à établir diverses relations, assez inattendues, entre dimensions géométriques de contenant et de contenu.

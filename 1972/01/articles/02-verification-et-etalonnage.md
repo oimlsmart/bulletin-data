@@ -15,11 +15,11 @@ figures:
   - 115.0
   - 790.0
   - 888.0
-  width_px: 1012
-  height_px: 1365
+  width_px: 2063
+  height_px: 3603
   extraction_method: scan_native_render
-  pixel_width: 1012
-  pixel_height: 1365
+  pixel_width: 2063
+  pixel_height: 3603
   effective_dpi: 423.7
   source_pixel_width: 1012
   source_pixel_height: 1365
@@ -31,11 +31,11 @@ figures:
   - 138.0
   - 681.0
   - 822.0
-  width_px: 694
-  height_px: 1207
+  width_px: 1416
+  height_px: 3188
   extraction_method: scan_native_render
-  pixel_width: 694
-  pixel_height: 1207
+  pixel_width: 1416
+  pixel_height: 3188
   effective_dpi: 423.7
   source_pixel_width: 694
   source_pixel_height: 1208

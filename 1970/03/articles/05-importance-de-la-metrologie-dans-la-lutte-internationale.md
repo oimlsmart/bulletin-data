@@ -14,8 +14,6 @@ source_pdf: 1970-bulletin-41.pdf
 series_continuation: false
 ---
 
-# IMPORTANCE de la MÉTROLOGIE dans la LUTTE INTERNATIONALE CONTRE la POLLUTION de l'AIR
-
 « Ainsi l'homme abime et empoisonne les éléments qui lui sont indispensables : l'air, la terre et l'eau.
 
 M. I'Ingenieur F. BOSAN

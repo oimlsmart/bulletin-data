@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-# REDUCING TECHNICAL TRADE BARRIERS Second Triennial Review of the WTO Agreement on
-
 REDUCING TECHNICAL TRADE BARRIERS Second Triennial Review of the WTO Agreement on
 
 have adverse effects on competition in the relevant market such as, for instance, preventing technological development, and should not be given preference over characteristics or requirements of specific regions when the needs or interests exist in other regions as well. Japan is also of the opinion that international standards can no longer cope with technological development, thereby lacking universality, and consequently relevance, under the TBT Agreement. Canada and India highlighted the importance of a consensus-based decision-making process in international standardization bodies. The criteria required include: a balanced representation of interest categories, broad geographical representation, an appeals mechanism for the impartial handling of any substantial or procedural complaints, and notification of standardization activities in suitable media to afford interested persons or organizations an opportunity for meaningful contributions.

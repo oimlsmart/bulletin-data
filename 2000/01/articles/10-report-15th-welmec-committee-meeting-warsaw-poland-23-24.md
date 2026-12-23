@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-# REPORT 15th WELMEC Committee Meeting, Warsaw, Poland (23–24 September 1999)
-
 Dr. Bennett opened the 15th WELMEC Committee Meeting by welcoming the Committee as well as Dr.
 
 Skubic from the new WELMEC Associate Member country of Slovenia. Speaking on behalf of GUM, Dr.

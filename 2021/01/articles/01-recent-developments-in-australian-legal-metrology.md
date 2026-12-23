@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2021.pdf
 series_continuation: false
 ---
 
-# Recent developments in Australian legal metrology
-
 **Shane Coombe and Tian Liang**
 
 ## 1 Introduction

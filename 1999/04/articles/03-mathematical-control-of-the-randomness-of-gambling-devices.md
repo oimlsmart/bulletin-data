@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-# Mathematical control of the randomness of gambling devices
-
 **Ernő Gáti**
 
 ## Abstract

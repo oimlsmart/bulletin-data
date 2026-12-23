@@ -36,8 +36,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-# OIML Seminar on Smart Meters 14th International Congress of Metrology
-
 I n many economies over the past ten years or so, utility companies and the authorities have considered the introduction of socalled “smart meters”. In a number of cases trials have been set up and decisions have been made to roll-out smart meters in whole networks and sometimes even nationwide.
 
 Such decisions vary from stakeholder to stakeholder: the authorities are under the obligation to ensure that energy consumption is reduced, and utility companies are constantly looking for ways to improve efficiency, reduce costs and increase their competitiveness.

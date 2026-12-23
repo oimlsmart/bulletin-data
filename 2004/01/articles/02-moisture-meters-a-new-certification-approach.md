@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_jan_2004.pdf
 series_continuation: false
 ---
 
-# Moisture meters: A new certification approach
-
 **Régine Gaucher and Estelle Saccardi**
 
 ## Introduction

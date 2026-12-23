@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2004.pdf
 series_continuation: false
 ---
 
-# The expanding scope of legal metrology and the changing role of the state in a globalization world
-
 **John Birch**
 
 23 seminar 2020
@@ -56,7 +54,7 @@ Whilst the expanded scope of legal metrology is impressive its development has o
 
 ![](../figures/fig-p024-01.png)
 
-24 seminar 2020 of legal metrology, but acting as a legislative and administrative impediment to the development of appropriate legislation An important role of legislation is to define the commitment of government, and generally the commitment has not kept up with the development of metrology and its contribution to trade and commerce, industrial development, effective government regulation and its use in a wide range of community activities.
+seminar 2020 of legal metrology, but acting as a legislative and administrative impediment to the development of appropriate legislation An important role of legislation is to define the commitment of government, and generally the commitment has not kept up with the development of metrology and its contribution to trade and commerce, industrial development, effective government regulation and its use in a wide range of community activities.
 
 Unfortunately this lack of commitment is now being displayed in a decline in government funding for metrology.
 

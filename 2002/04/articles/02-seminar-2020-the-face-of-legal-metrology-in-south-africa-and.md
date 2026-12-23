@@ -110,8 +110,6 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
-# SEMINAR 2020 The face of legal metrology in South Africa and its possible influence in Africa supporting the New Program for African Development (NEPAD)
-
 **STUART CARSTENS**
 
 10 seminar 2020 SEMINAR 2020 The face of legal metrology in South Africa and its possible influence in Africa supporting the New Program for African Development (NEPAD) STUART CARSTENS - Director, Legal Metrology Department, SABS (South Africa)

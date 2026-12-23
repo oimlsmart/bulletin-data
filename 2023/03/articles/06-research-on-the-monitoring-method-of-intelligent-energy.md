@@ -39,8 +39,6 @@ source_pdf: 2023-03_oiml_bulletin_july_2023_part1.pdf
 series_continuation: false
 ---
 
-# Research on the monitoring method of intelligent energy meter operation status based on big data analysis technology Liu Jing, Yu Haibo, Chen Tianyang, Chen Hao, Gao Bo
-
 ## Abstract
 
 Energy meters are the most common and widely distributed operating equipment in the power system. As a legal measuring instrument for trade settlement, their accurate and reliable operation has attracted close attention from governments around the world. China adopts the method of “first time verification and expiration rotation” to ensure the accurate and reliable measurement of smart meters. Every year, over 70 million electricity meters need to be dismantled and replaced by new ones, requiring investment of tens of billions of yuan and nearly ten thousand manpower. To promote the green and high-quality development of the economy, this article proposes a method for evaluating the operational status of intelligent energy meters based on the principle of energy conservation in the substation area, which can effectively monitor the operational status of intelligent energy meters in real-time and remotely. The effectiveness of this method has been demonstrated through simulation environment verification and on-site verification.
@@ -52,8 +50,6 @@ Through pilot and comprehensive promotion and application, the transformation of
 The measurement accuracy of electricity meters is directly related to the interests of both parties in trade settlement, and governments around the world attach great importance to the management of electricity meters. Most international supervision methods for electricity meters use spot checks and supervision methods, which judge the operation status of the entire batch of energy meters based on the results of the sampling inspection. The OIML’s “Subsequent verification of civilian instruments in use using sampling method” suggests that “if the sampling inspection is qualified, the validity period can be extended by 50 %”. Among them, the United States adopts three sampling schemes, namely periodic fixed ratio, variable ratio, and statistical sampling of electricity meters. Germany stipulates that electricity meters should be sampled by 5 % starting from the 16th year after installation, and then sampled by another 5 % every year thereafter. If qualified, they should continue to be used. According to UK regulations, electricity meters are sampled starting from the 8th year after installation, and sampled once every 5 years. According to data from the Electrical Innovation Research Institute, as of the end of 2022, the coverage rate of smart electricity meters for residents in the United States has reached 75 %, and the coverage rate of smart electricity meters in 27+3 countries in the European Union has exceeded 56 %; According to the statistics of Natural Resources Canada, the coverage of smart meters for Canadian residents exceeds 82 %. The regulatory method for electricity meters in China is “first time verification, expiration rotation”, and currently the coverage rate of smart electricity meters in China exceeds 99.99 %. According to the regulations of JJG596-2012 “Electronic AC Energy Meters” [1], the verification period is “generally not more than 8 years”. Energy meters that have been in use for 8 years must be replaced regardless of their actual measurement performance. This regulatory approach ensures the accuracy and reliability of metrological verification, and ensures the fairness and impartiality of both trading parties.
 
 With the advancement of manufacturing technology and quality level of electric energy meters, the practice of periodic inspection and replacement not only increases a series of heavy tasks such as dismantling and processing old meters, and purchasing and installing new meters, but also wastes financial resources. This ENERGY METERS Research on the monitoring method of intelligent energy meter operation status based on big data analysis technology LIU JING, YU HAIBO, CHEN TIANYANG, CHEN HAO, GAO BO China Electric Power Research Institute, P.R. China 34
-
-35
 
 ## 2 Basic principles
 
@@ -91,7 +87,7 @@ At present, the high-frequency data collection capability of HPLC can achieve th
 
 ![](../figures/fig-p039-01.png)
 
-37 tion platform, the accuracy of model calculations under various operating conditions on site, such as different electricity load characteristics, different substation area line losses, different current fluctuations, different accuracy of total meters, different scale and type of substation areas, were fully simulated. The applicability of the model was verified in the simulation environment. This simulation verification includes a total of 303 substation areas, covering various typical electricity consumption environments. Based on the real highfrequency data of these substation areas, the simulation data of the substation areas are simulated and generated. By adjusting the metering value of the electricity meter by simulation and conducting blind testing verification of the adjusted electricity consumption at each metering point (blind testing:
+tion platform, the accuracy of model calculations under various operating conditions on site, such as different electricity load characteristics, different substation area line losses, different current fluctuations, different accuracy of total meters, different scale and type of substation areas, were fully simulated. The applicability of the model was verified in the simulation environment. This simulation verification includes a total of 303 substation areas, covering various typical electricity consumption environments. Based on the real highfrequency data of these substation areas, the simulation data of the substation areas are simulated and generated. By adjusting the metering value of the electricity meter by simulation and conducting blind testing verification of the adjusted electricity consumption at each metering point (blind testing:
 
 increasing or decreasing the electricity consumption at a certain metering point to simulate the out of tolerance), the error of the electricity meter is calculated.
 
@@ -120,8 +116,6 @@ This article verifies the effectiveness of the model through simulation verifica
 This article describes corresponding experiments through laboratory equipment, scientifically sets up various influencing factors involved in the model, configures different parameter files, and efficiently simulates the electricity consumption behavior of different users under different working conditions in the low-voltage substation area. By constructing a simulaFigure 2: Topological diagram of the tree structure in the low voltage substation area
 
 ![](../figures/fig-p040-01.png)
-
-38
 
 ### 3.2.1 Disassembly detection verification
 
@@ -155,7 +149,7 @@ According to the simulation experiment, a total of 12 415 meters from 303 substa
 
 The on-site verification adopts a combination of disassembly detection verification and blind sample inspection verification (i.e. installing a known out of tolerance meter in the actual substation area) to verify the applicability of the model in large-scale engineering applications in this article.
 
-39 verification results, and the model has a zero missing detection rate for evaluable energy meters.
+verification results, and the model has a zero missing detection rate for evaluable energy meters.
 
 ### 3.2.2 Blind sample hanging verification
 
@@ -191,15 +185,33 @@ Since 2019, the State Grid Corporation of China Limited has established an intel
 
 So far, this technology product has covered 28 provinces (autonomous regions, municipalities directly under the Central Government) in China, achieving daily monitoring of the status of 550 million smart energy meters, and greatly improving the original
 
-41
+A Novel Error Estimation Methodology for Power Meters Based on the Expectation-maximization Algorithm[J]. China Measurement &Test, 2023, 49(03): 47-52.
+
+## 5 References
+
+[1] Electrical Meters for Measuring Alternating-current Electrical Energy. JJG 596-2012: General Administration of Quality Supervision, Inspection and Quarantine of the People’s Republic of China, 2012.
+
+[2] YANG Chunbo, LING Song. Smart Grid Analysis and Visualization Based on Big Data Framework[J]. Chinese Journal of Electron Devices, 2020, 43(05): 1004-1009.
+
+[3] BAO Fu, HUANG Zuyuan. Intelligent Analysis Method for Energy Consumption of Large Customers Based on Stream Computing[J]. Power System Protection and Control, 2021, 49(11): 148-154.
+
+[4] JIN Yangxin. Electrical Power Meter Error Overproof Calculation Model Based on Fuzzy Neural Network[J]. Power System Technology,2019,43(06):1962-1968.
+
+[5] WU Wei. Market capacity forecast and prospect analysis of international smart meter industry [J]. Market Research, 2015 (01): 43-45.
+
+[6] GE Xiaoxu, ZHANG Yu. Development Prospect Analysis and Market Capacity Prediction of Internet Plus Smart Meters[J]. Heilongjiang Electric Power, 2020, 42(01): 56-60.
+
+[7] QIU Huadong, WANG Weifeng, CHEN Hao, LIU Jing, SHUAI Jinrong, LI Qinqin, QIAN Gensheng. Study on Remote Diagnosis Model of Anomaly About Measurement Point Based on AMI Data[J]. Power System Technology, 2018, 42:1-6.
+
+[8] KONG Xiangyu, MA Yuying, LI Ye, WANG Chengshan, ZHAO Xin. Remote Estimation Method for Measurement Error of Smart Meter Based on Limited Memory Recursive Least Squares Algorithm[J]. Proceedings of the CSEE, 2020, 40(07): 2143- 2151+2394.
+
+[9] CHEN Hao, QIAO Yanan, LIU Jing, LI Yang, YANG Ting. Analysis Method for Operation Error of Smart Meter Considering Ill-Conditioned Model[J]. Electric Power Construction, 2020, 41(02): 94-100.
 
 [10] ZHENG Xiaoping, HAN Xiaojun, XU Yong, ZENG Xianyou, ZHAO Yantao. Research on Error Selfmonitoring Technology Based on Operating Electricity Meter[J]. Electrical Measurement and Instrumentation, 2022, 59(08): 187-195.
 
 [11] LIU Fangxing, LIANG Chengbin, HE Qing. Remote Malfunctional Smart Meter Detection in Edge Computing Environment[J]. IEEE Access, 2020, 8:67436-67443.
 
 [12] CHEN Hao, DU Xingang, GE Dehui, YU Haibo.
-
-A Novel Error Estimation Methodology for Power Meters Based on the Expectation-maximization Algorithm[J]. China Measurement &Test, 2023, 49(03): 47-52.
 
 [13] Du Xingang, Zhao Bing, Ge Dehui, Li Yajie. Abnormal user identification in substation area based on restricted ridge regression model [S], World Scientific, 2023, 17(02):17-21.
 
@@ -212,29 +224,5 @@ A Novel Error Estimation Methodology for Power Meters Based on the Expectation-m
 [17] DIAO Yinglong, SHENG Wanxing, LIU Keyan, HE Kaiyuan, MENG Xiaoli. Research on Online Cleaning and Repair Methods of Large-Scale Distribution Network Load Data[J]. Power System Technology, 2015, 39(11): 3134-3140.
 
 [18] Technical administrative code of electric energy metering. DL/T448-2016: National Energy Administration, 2016.
-
-## 5 References
-
-[1] Electrical Meters for Measuring Alternating-current Electrical Energy. JJG 596-2012: General Administration of Quality Supervision, Inspection and Quarantine of the People’s Republic of China, 2012.
-
-[2] YANG Chunbo, LING Song. Smart Grid Analysis and Visualization Based on Big Data Framework[J]. Chinese Journal of Electron Devices, 2020, 43(05): 1004-1009.
-
-[3] BAO Fu, HUANG Zuyuan. Intelligent Analysis Method for Energy Consumption of Large Customers Based on Stream Computing[J]. Power System Protection and Control, 2021, 49(11): 148-154.
-
-[4] JIN Yangxin. Electrical Power Meter Error Overproof Calculation Model Based on Fuzzy Neural Network[J].
-
-Power System Technology,2019,43(06):1962-1968.
-
-[5] WU Wei. Market capacity forecast and prospect analysis of international smart meter industry [J]. Market Research, 2015 (01): 43-45.
-
-[6] GE Xiaoxu, ZHANG Yu. Development Prospect Analysis and Market Capacity Prediction of Internet Plus Smart Meters[J]. Heilongjiang Electric Power, 2020, 42(01): 56-60.
-
-[7] QIU Huadong, WANG Weifeng, CHEN Hao, LIU Jing, SHUAI Jinrong, LI Qinqin, QIAN Gensheng. Study on Remote Diagnosis Model of Anomaly About Measurement Point Based on AMI Data[J]. Power System Technology, 2018, 42:1-6.
-
-[8] KONG Xiangyu, MA Yuying, LI Ye, WANG Chengshan, ZHAO Xin. Remote Estimation Method for Measurement Error of Smart Meter Based on Limited Memory Recursive Least Squares Algorithm[J].
-
-Proceedings of the CSEE, 2020, 40(07): 2143- 2151+2394.
-
-[9] CHEN Hao, QIAO Yanan, LIU Jing, LI Yang, YANG Ting. Analysis Method for Operation Error of Smart Meter Considering Ill-Conditioned Model[J]. Electric Power Construction, 2020, 41(02): 94-100.
 
 Liu Jing Yu Haibo Chen Tianyang Chen Hao Gao Bo The Authors

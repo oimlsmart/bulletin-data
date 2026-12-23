@@ -19,7 +19,6 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-57
 The OIML Bulletin is one, if not the only, international
 publication dedicated to legal metrology topics.
 In accordance with CIML Resolutions 2019/30 and 2020/21, there
@@ -101,8 +100,6 @@ Organisation Internationale de Métrologie Légale
 Legal metrology compliance and enforcement
 ISSN 0473-2812
 Photo: Succo, Pixabay
-
-58
 
 | **Edition** | **General key topic** | **Mentor** | **Proposed article submissions** |
 | --- | --- | --- | --- |

@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-# Report: ISO/CASCO WG 32
-
 **First meeting - Régine Gaucher**
 
 ## Introduction

@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
-# SEMINAR Introduction to Metrology Abidjan, Ivory Coast 4–7 June 2002
-
 **DR. ULRICH DIEKMANN, PTB and IAN DUNMILL**
 
 ## Introduction
