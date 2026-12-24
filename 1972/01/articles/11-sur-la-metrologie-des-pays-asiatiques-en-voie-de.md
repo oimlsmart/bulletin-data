@@ -4,8 +4,7 @@ issue: 1972/01
 seq: 11
 title: sur la Métrologie des pays Asiatiques en voie de développement — 12-13 octobre
   1971 Tokyo
-authors:
-- Japan
+authors: []
 lang: fr
 section: informations
 kind: news
@@ -56,8 +55,6 @@ On trouvera ci-après l'Ordre du jour de la réunion, la liste des participants 
 13. Co-ordination and Co-operation at the Regional and International Level
 
 14. Discussion of the Report and Adoption of Recommendations.
-
-52
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTHOLOGIE LÉGALE
 
@@ -113,8 +110,6 @@ Herran St., Malate, Manila
 
 INFORMATIONS
 
-53
-
 | SINGAPORE | TAN, Poh LinMetallurgist in Singapore Institute of Standardization and Industrial ResearchSupreme Court Building, Singapore 6 |
 | --- | --- |
 | THAILAND | SAENGSAWANG, PhaniChief, Physics Section, Thai Industrial StandardsInstitute,Ministry of Industry, Rama VI Road, Bangkok-4 |
@@ -133,8 +128,6 @@ Observers
 | UNESCO | KOSTIKOV, I..Division of Technological Education and ResearchPlace de Fontenoy, Paris 7e, France |
 | --- | --- |
 | FEDERAL REPUBLICOF GERMANY | SCHWEIMER, K.P., Head of Section for International Cooperation,Physikalisch-Technische BundesanstaltBundesallee 100, 33 Braunschweig. |
-
-54
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTHOLOGIE LÉGALE
 
@@ -172,8 +165,6 @@ It is may be desirable to establish in addition facilities for evaluation, testi
 
 INFORMATIONS
 
-55
-
 (4) The Government of each such country is recommended to participate as far as possible in the activities of appropriate international organizations such as the General Conference of Weights and Measures (CGPM), the International Organization of Legal Metrology (OIML), the International Organization for Standardization (ISO) and the International Electrotechnical Commission (IEC), with a view to obtaining the maximum benefits therefrom. In this connection, attention is drawn to the recommendations adopted at the CASTASIA Conference held in Delhi in 1968.
 
 (5) It was unanimously agreed that the UN Agencies primarily concerned such as UNIDO and UNESCO be requested to assist in the following ways:
@@ -191,8 +182,6 @@ INFORMATIONS
 (7) It was also recommended that those countries in Asia which have not yet adopted the metric system of measurement (SI) do so as early as possible, noting that deferment of the change will increase the cost.
 
 Participants were reminded that direct technical assistance from UN agencies such as UNIDO and UNESCO can be requested by any developing country for the purposes outlined above.
-
-56
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 

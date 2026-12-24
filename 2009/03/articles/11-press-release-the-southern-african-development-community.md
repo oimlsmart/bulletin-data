@@ -4,8 +4,7 @@ issue: 2009/03
 seq: 11
 title: 'Press Release: The Southern African Development Community Accreditation Service
   (SADCAS) OIML Certificate System: Certificates registered'
-authors:
-- the BIML, 2009.03-2009.05 List of OIML Issuing Authorities
+authors: []
 lang: en
 section: update
 kind: news

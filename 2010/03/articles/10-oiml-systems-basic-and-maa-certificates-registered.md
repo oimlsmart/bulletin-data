@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2010-03-10
 issue: 2010/03
 seq: 10
 title: 'OIML Systems: Basic and MAA Certificates registered'
-authors:
-- the BIML, 2010.03-2010.04 New CIML Members, Calendar of OIML meetings
+authors: []
 lang: en
 section: update
 kind: news

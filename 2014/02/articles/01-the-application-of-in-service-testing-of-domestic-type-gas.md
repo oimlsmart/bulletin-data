@@ -70,7 +70,7 @@ Scope of IST With the testing methodology agreed upon, IST is a national samplin
 
 Sampling by attributes had been used for other similar national sampling schemes previously as the statistical method of determination, but sampling by variables captures more data during the testing process, thereby reducing the number of meters required for sampling. This results in a cost reduction to industry in removing meters and ultimately prevents those costs being passed onto the consumer and also reduces the possible inconvenience to consumers in having their 5
 
-6 For electricity meters, the limits of error for test purposes are shown in Table 3, where Imax is the maximum rated current of an electricity meter.
+For electricity meters, the limits of error for test purposes are shown in Table 3, where Imax is the maximum rated current of an electricity meter.
 
 Populations may be assessed individually or as part of an overall population. To assess an individual population the sample average error (x –) and the sample standard deviation (s) are calculated.
 
@@ -126,7 +126,7 @@ The decision of the IST4 group to use an AQL of 2.5 was governed by a number of 
 
 Asset management In detailing the IST assessment process the overall accuracy of the meters is the primary concern in the IST Table 4 Values of k corresponding to the sample size for an AQL of 2.5 k
 
-8 the UK Government mandated roll-out of smart meters to commence in 2015 and due to finish in 2020, many suppliers are reluctant to replace old meters with new “dumb” meters which may only have a few years of operating life. Extending IST to include legacy meters will enable suppliers to maximise asset life by avoiding unnecessary meter replacements, thereby reducing costs and any inconvenience to consumers.
+the UK Government mandated roll-out of smart meters to commence in 2015 and due to finish in 2020, many suppliers are reluctant to replace old meters with new “dumb” meters which may only have a few years of operating life. Extending IST to include legacy meters will enable suppliers to maximise asset life by avoiding unnecessary meter replacements, thereby reducing costs and any inconvenience to consumers.
 
 In the future it may be possible to extend the IST methodology to cover non-domestic meters (i.e. larger meters installed in industrial and commercial premises). However, the statistical process detailed in the IST handbook will need to be modified to account for the much smaller populations of these meters.
 

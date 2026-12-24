@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2015-01-14
 issue: 2015/01
 seq: 14
 title: New Members, Committee Drafts received
-authors:
-- the BIML
+authors: []
 lang: en
 section: update
 kind: news

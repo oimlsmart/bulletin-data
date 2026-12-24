@@ -33,8 +33,7 @@ articles:
   pubid: OIML Bulletin 1983-03-02
   slug: republique-federale-d-allemagne-electrical-clinical
   title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Electrical clinical thermometers
-  authors:
-  - H
+  authors: []
   lang: en
   section: null
   kind: article
@@ -52,7 +51,7 @@ articles:
   title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — Dynamische Eigenschaften von Medizinischen
     Quecksilberglasthermometern mit Maximumvorrichtung, par G.M. KESSLER
   authors:
-  - G.M. KESSLER
+  - G.M. Kessler
   lang: fr
   section: null
   kind: article
@@ -71,7 +70,7 @@ articles:
   slug: pays-bas-disposable-clinical-thermometers-par-g-j-c-nipper
   title: PAYS-BAS — Disposable clinical thermometers,par G.J.C. NIPPER
   authors:
-  - G.J.C. NIPPER
+  - G.J.C. Nipper
   lang: fr
   section: null
   kind: article
@@ -90,7 +89,7 @@ articles:
   title: ROUMANIE — A general classification of the methods of measurement, par A.
     MILLEA
   authors:
-  - A. MILLEA
+  - A. Millea
   lang: fr
   section: null
   kind: article
@@ -109,7 +108,7 @@ articles:
   slug: metrologie-historique-legal-metrology-in-denmark-1283-1683
   title: METROLOGIE HISTORIQUE — Legal metrology in Denmark 1283-1683, par A. HAEGSTAD
   authors:
-  - A. HAEGSTAD
+  - A. Haegstad
   lang: fr
   section: null
   kind: article

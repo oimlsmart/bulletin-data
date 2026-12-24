@@ -4,7 +4,7 @@ issue: 2019/03
 seq: 12
 title: III International Congress on legal metrology
 authors:
-- Bogota - Ian Dunmill
+- Ian Dunmill
 lang: en
 section: update
 kind: news

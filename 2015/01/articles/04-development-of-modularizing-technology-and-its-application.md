@@ -4,7 +4,9 @@ issue: 2015/01
 seq: 4
 title: Development of modularizing technology and its application
 authors:
-- Naoya Shinozaki, Kohei Okamoto, Masaru Ikeshima
+- Naoya Shinozaki
+- Kohei Okamoto
+- Masaru Ikeshima
 lang: en
 kind: article
 era: digital-pdf

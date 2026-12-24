@@ -16,8 +16,8 @@ articles:
   slug: editorial
   title: Editorial
   authors:
-  - Dr Mike Nelson
-  - Dr Charles D. Ehrlich
+  - Mike Nelson
+  - Charles D. Ehrlich
   lang: en
   section: null
   kind: editorial
@@ -78,7 +78,7 @@ articles:
   slug: the-costa-rican-legal-metrology-system
   title: The Costa Rican Legal Metrology System
   authors:
-  - M.Sc. Sandra Marcela Rodríguez Zúñiga
+  - Sandra Marcela Rodríguez Zúñiga
   lang: en
   section: null
   kind: article
@@ -154,7 +154,7 @@ articles:
   slug: the-importance-of-metrology-from-early-civilization-to-digitalisation-the-indian-perspective
   title: 'The importance of metrology:'
   authors:
-  - Dr Mukesh Kumar
+  - Mukesh Kumar
   lang: en
   section: null
   kind: article
@@ -184,8 +184,7 @@ articles:
   pubid: OIML Bulletin 2024-03-12
   slug: oiml-certification-system
   title: OIML Certification System (OIML-CS)
-  authors:
-  - BIML
+  authors: []
   lang: en
   section: null
   kind: article
@@ -199,8 +198,7 @@ articles:
   pubid: OIML Bulletin 2024-03-13
   slug: promotion-of-the-oiml-bulletin-become-a-mentor-1
   title: 'Promotion of the OIML Bulletin: Become a Mentor'
-  authors:
-  - BIML
+  authors: []
   lang: en
   section: null
   kind: article
@@ -214,8 +212,7 @@ articles:
   pubid: OIML Bulletin 2024-03-14
   slug: meetings-calendar-cds-announcements
   title: Meetings, Calendar, CDs, announcements
-  authors:
-  - BIML
+  authors: []
   lang: en
   section: null
   kind: news

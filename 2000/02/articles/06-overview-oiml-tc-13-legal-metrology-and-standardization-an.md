@@ -5,7 +5,8 @@ seq: 6
 title: 'OVERVIEW - OIML TC 13 Legal metrology and standardization: an effective cooperation
   in acoustics'
 authors:
-- KLAUS BRINKMANN and UTZ RICHTER
+- Klaus Brinkmann
+- Utz Richter
 lang: en
 kind: article
 era: digital-pdf

@@ -20,7 +20,9 @@ articles:
   title: RÉPUBLIQUE FÉDÉRALE ALLEMAGNE — « Setup of a laser inferferomeier for the
     measurement of fhe beam oscillations of balances »
   authors:
-  - M. KOCHSIEK, R,. KRÜGER. H. HUNZMANN, P.T.B.
+  - M. Kochsiek
+  - R. Krüger
+  - H. Hunzmann
   lang: en
   section: null
   kind: article
@@ -51,7 +53,9 @@ articles:
   title: 'Conceptions principales du Secrétariat-Pilote SP.21 : « Normalisation des
     caractéristiques rnétrologiques des moyens de mesure,ae »'
   authors:
-  - MA ZEMELMAN, E.V, MIKHAILOV, V.P. KOUZNETZOV
+  - M.A. Zemelman
+  - E.V. Mikhailov
+  - V.P. Kouznetzov
   lang: fr
   section: null
   kind: article
@@ -68,7 +72,7 @@ articles:
   slug: enquete-sur-adoption-des-unites-si-a-ray-et-becquerel
   title: 'Enquête sur ¡’adoption des Unités SI : « a ray et becquerel »'
   authors:
-  - Z. REFEROWSKI
+  - Z. Referowski
   lang: fr
   section: null
   kind: article

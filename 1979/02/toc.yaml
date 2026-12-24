@@ -20,7 +20,8 @@ articles:
     gauge load cells for suitability for use in electromechanical weighing machines,
     par B. MEISSNER et R. SUSS
   authors:
-  - B. MEISSNER et R. SUSS
+  - B. Meissner
+  - R. Suss
   lang: fr
   section: null
   kind: article
@@ -40,8 +41,7 @@ articles:
   slug: republique-democratique-allemande-neues-verfahren-bei-der
   title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — « Neues Verfahren bei der periodisehen
     Nacheichung von Messmitteln in der D.D.R. »
-  authors:
-  - H
+  authors: []
   lang: en
   section: null
   kind: article
@@ -58,7 +58,7 @@ articles:
   slug: autriche-attemp-of-a-graphical-representation-of-si-by-f
   title: AUTRICHE — « Attemp of a Graphical Representation of SI », by F. ROTTER
   authors:
-  - F. ROTTER
+  - F. Rotter
   lang: en
   section: null
   kind: article

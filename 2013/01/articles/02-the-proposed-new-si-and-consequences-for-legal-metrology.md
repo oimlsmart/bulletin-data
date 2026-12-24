@@ -4,7 +4,8 @@ issue: 2013/01
 seq: 2
 title: The proposed new SI and consequences for legal metrology
 authors:
-- Roman Schwartz, Philippe Richard
+- Roman Schwartz
+- Philippe Richard
 lang: en
 kind: article
 era: digital-pdf
@@ -311,7 +312,7 @@ The kelvin is currently defined in terms of an intrinsic property of water (temp
 
 ![](../figures/fig-p006-01.png)
 
-6 possible future revision of the International System of Units, the SI” [1] which outlines the intention to redefine not only the kilogram, but all seven SI base units, in terms of invariants of nature and to express all definitions uniformly. With this, the CGPM and the International Committee of Weights and Measures (CIPM) clearly intend to revise the SI with a view that it continues to meet the needs of science, technology, and commerce in the 21st century.
+possible future revision of the International System of Units, the SI” [1] which outlines the intention to redefine not only the kilogram, but all seven SI base units, in terms of invariants of nature and to express all definitions uniformly. With this, the CGPM and the International Committee of Weights and Measures (CIPM) clearly intend to revise the SI with a view that it continues to meet the needs of science, technology, and commerce in the 21st century.
 
 ## 3 The fundamentals of the new SI
 
@@ -369,7 +370,7 @@ Fig. 3 Proposed future realization of the kilogram with primary methods that wou
 
 ![](../figures/fig-p009-04.png)
 
-9 develop or improve facilities or experiments that allow the realization of the kilogram to be maintained with a relative standard uncertainty not larger than 2 · 10-8.
+develop or improve facilities or experiments that allow the realization of the kilogram to be maintained with a relative standard uncertainty not larger than 2 · 10-8.
 
 8. The uncertainty component arising from the practical realization of the unit should be suitably taken into account.
 
@@ -415,8 +416,6 @@ In addition, CCM Recommendation G1 (2010) states the following:
 
 7. The BIPM and a sufficient number of National Metrology Institutes should continue to operate,
 
-10
-
 ### 5.2 Impact on mass measurement
 
 Comments related to the redefinition of the kilogram and its possible impact on mass measurement were received from TC 2, TC 9, TC 9/SC 3 and some CIML Members. They concern:
@@ -431,7 +430,7 @@ Explanations: “NPL-07-h”, for instance, means: NPL’s result in 2007 for a 
 
 ![](../figures/fig-p011-01.png)
 
-11 would be the risk that accredited calibration laboratories would no longer be able to calibrate class E1 weights according to OIML R 111:2004.
+would be the risk that accredited calibration laboratories would no longer be able to calibrate class E1 weights according to OIML R 111:2004.
 
 As for the traceability of mass measurements it was pointed out that OIML Document D 2 [19], ISO 17025 [20] in general and OIML Recommendation R 111 [17] in particular require traceability of measurements under legal control to be traceable to SI units. R 111 defines E1 weights as weights intended to ensure traceability between national mass standards, with values derived from the IPK [17]. This language in R 111 would need to be revised under a new SI to indicate that E1 weights will be traceable to the new SI definition of the kilogram and not the IPK. It is considered important that under a new SI, weights according to OIML R 111 remain traceable to the SI, and that there is no confusion possible between any new definition of the unit of mass and the “conventional mass” (or “conventional value of mass”) as defined in OIML D 28 [21] for practical reasons.
 
@@ -442,8 +441,6 @@ A thorough examination of the realization, dissemination chain and uncertainty p
 if the above CCM recommendations are closely observed and met, no serious changes in the calibration chain of mass standards will occur, even if the CCM recommendations are met, the uncertainty values in the “calibration and measurement capabilities” (CMCs) of NMIs will increase by up to a factor of 2 (see Figure 7), and if the CCM recommendations were not met, mass standards of high accuracy with a relative uncertainty smaller than or equal to 5 · 10-8, as presently offered by NMIs, would no longer be available, and there Fig. 7 Calibration and Measurement Capabilities (CMCs) for mass standards in the range from 10 g to 100 kg of eight selected NMIs [18] compared with different uncertainty limits for the realization of a redefined kilogram (blue and red marked range) [14], relative standard uncertainties of primary density standards (see pointer “Density”), reference standards of class E1 calibration laboratories (see range indicated), and for class E1 weights themselves (see pointer “Class E1”). The blue marked range indicates the relative standard uncertainty required by the CCM for the best realization of the new kilogram (XRCD or watt balance method). The red marked range indicates the relative standard uncertainties that can best be reached after the redefinition of the kilogram, if the CCM conditions were met.
 
 ![](../figures/fig-p012-01.png)
-
-12
 
 ### 5.3 Impact on temperature measurement
 
@@ -472,8 +469,6 @@ Here it must be responded that the current definition of the kilogram has up to 
 Figure 8 shows the long-term mass changes of platinum-iridium kilogram prototypes since 1889. This is contrasted with the values for h resulting from the CODATA adjustments since 1998 [9,16]. The CODATA values jump within four years by up to 1 · 10-7 which is a factor two worse than the assumed (“hidden”) instability of the IPK during the past hundred years. These jumps are due to the very active experimental work on the determination of h which is ongoing across the globe. It is obvious that jumps of such an order must be avoided if at all possible for mass calibrations, because of the consequences for high-precision mass standards and E1 weights which would have to be corrected on the calibration certificates from mass calibration laboratories.
 
 In summary it is concluded that the redefinition of the kilogram is still considered critical by the legal metrology community in the field of mass, mainly due to a possible negative impact on high-accuracy mass measurements, if the kilogram is redefined without a close observation of the respective recommendations set up by the CCM.
-
-13
 
 ### 5.4 Impact on the measurement of other SI
 
@@ -516,8 +511,6 @@ The Authors Roman Schwartz, Philippe Richard, Charles Ehrlich, Yukinobu Miki, PT
 ![](../figures/fig-p015-03.png)
 
 ![](../figures/fig-p015-04.png)
-
-15
 
 ## 8 References
 

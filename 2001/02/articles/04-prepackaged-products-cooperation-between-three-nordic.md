@@ -5,7 +5,8 @@ seq: 4
 title: PREPACKAGED PRODUCTS Cooperation between three Nordic countries on market surveillance
   of e-marked prepackaged goods
 authors:
-- HILLEVI STEIN, KELD PALNER JACOBSEN
+- Hillevi Stein
+- Keld Palner Jacobsen
 lang: en
 kind: article
 era: digital-pdf

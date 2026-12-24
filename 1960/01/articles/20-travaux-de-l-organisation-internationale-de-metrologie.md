@@ -4,7 +4,7 @@ issue: 1960/01
 seq: 20
 title: 'Travaux de l''Organisation internationale de Métrologie légale :'
 authors:
-- M. JACOB (Belgique)
+- M. Jacob
 lang: fr
 section: documentation
 kind: news

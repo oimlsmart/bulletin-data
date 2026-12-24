@@ -5,7 +5,8 @@ seq: 4
 title: 'History of scales - Part 5: Weights in ancient times Part 6: Weights in the
   Modern Age'
 authors:
-- Wolfgang Euler and Heinz Weisser
+- Wolfgang Euler
+- Heinz Weisser
 lang: en
 kind: article
 era: digital-pdf

@@ -110,7 +110,7 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-32 As part of the renewal process of the DoMCs for OIML R 49 Water meters intended for the metering of cold potable water and hot water, R 60 Metrological regulation for load cells and R 76 Non-automatic weighing instruments, a joint meeting of the three CPRs was held in Braunschweig, Germany, on 21–23 September
+As part of the renewal process of the DoMCs for OIML R 49 Water meters intended for the metering of cold potable water and hot water, R 60 Metrological regulation for load cells and R 76 Non-automatic weighing instruments, a joint meeting of the three CPRs was held in Braunschweig, Germany, on 21–23 September
 
 2011. The location and facilities for the meeting were provided by the Physikalisch-Technische Bundesanstalt (PTB).
 
@@ -133,8 +133,6 @@ MEETING REPORT MAA:
 Meeting of the CPRs 22–23 September 2011 PTB, Braunschweig, Germany LUIS MUSSIO, BIML
 
 ![](../figures/fig-p033-01.png)
-
-33
 
 ## 4 Need for training of experts performing
 
@@ -168,7 +166,7 @@ CIML Meeting.
 
 ![](../figures/fig-p034-01.png)
 
-34 During the 46th CIML Meeting I mentioned some upcoming staff changes at the BIML. One of these is the retirement at the end of 2012 of Philippe Leclercq, BIML Administrator.
+During the 46th CIML Meeting I mentioned some upcoming staff changes at the BIML. One of these is the retirement at the end of 2012 of Philippe Leclercq, BIML Administrator.
 
 During his 47 years of service a great deal has changed at the BIML. Throughout his career, Philippe has provided a steady hand to guide the administrative work but we must now plan for this significant change and make the necessary preparations to continue the work after he retires.
 
@@ -205,8 +203,6 @@ J’ai le plaisir d’annoncer deux promotions internes : Florence Martinie a é
 Le travail de Florence portera essentiellement sur les affaires financières du BIML. Elle travaillera avec Philippe pendant toute l’année afin d’acquérir toutes les connaissances des divers détails relatifs aux opérations financières à l’OIML. Elle travaillera également avec le Commissaire aux comptes et moimême afin de s’assurer que toutes les exigences IPSAS soient réalisées exécutées et comprises clairement. En 2012, elle préparera également le Budget 2013–2016 qui sera présenté à l’approbation de la 14ème Conférence.
 
 COMPOSITION DU BIML Changement de Personnel au BIML STEPHEN PATORAY, DIRECTEUR DU BIML www.oiml.org/about/biml.html
-
-36
 
 - Issuing Authority Office Fédéral de Métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
 
@@ -251,8 +247,6 @@ INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters intended for the mete
 www.oiml.org
 
 ![](../figures/fig-p038-01.png)
-
-38
 
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R060/2000-NL1-2011.39 (MAA) Shear beam Load Cell - Type: SB-XX-SA Griffith Elder and Company Ltd., Oaklands Park, Bury St. Edmunds, Suffolk IP33 2RE, United Kingdom
 

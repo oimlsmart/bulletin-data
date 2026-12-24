@@ -6,7 +6,7 @@ title: Trilingual dictionary (English-French-German) of the technical terms and 
   used in the field of static and dynamic measurement of quantities of liquids and
   gases
 authors:
-- DETLEV MENCKE
+- Detlev Mencke
 lang: en
 kind: article
 era: digital-pdf

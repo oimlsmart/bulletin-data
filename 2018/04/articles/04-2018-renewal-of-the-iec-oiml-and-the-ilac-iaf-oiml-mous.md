@@ -4,7 +4,7 @@ issue: 2018/04
 seq: 4
 title: 2018 Renewal of the IEC/OIML and the ILAC/IAF/OIML MoUs
 authors:
-- DO INMETRO NOS ESTADOS
+- do Inmetro Nos Estados
 lang: en
 section: update
 kind: news

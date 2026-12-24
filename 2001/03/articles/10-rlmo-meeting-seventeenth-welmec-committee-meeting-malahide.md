@@ -4,8 +4,7 @@ issue: 2001/03
 seq: 10
 title: RLMO MEETING, Seventeenth WELMEC Committee Meeting, Malahide, 24–25 May 2001,
   LINDSAY CRAWFORD
-authors:
-- WELMEC Secretary
+authors: []
 lang: en
 kind: article
 era: digital-pdf

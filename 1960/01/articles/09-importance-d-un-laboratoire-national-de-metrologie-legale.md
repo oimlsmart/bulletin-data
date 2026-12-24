@@ -4,7 +4,7 @@ issue: 1960/01
 seq: 9
 title: Importance d'un Laboratoire national de Métrologie légale
 authors:
-- R. VIEWEG
+- R. Vieweg
 lang: fr
 section: documentation
 kind: news

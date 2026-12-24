@@ -5,7 +5,8 @@ seq: 3
 title: Accréditation et métrologie légale (English translation published in the April
   2011 Bulletin)
 authors:
-- Gérard Lagauterie and Gilles Pecchioli
+- Gérard Lagauterie
+- Gilles Pecchioli
 lang: fr
 section: evolutions
 kind: article

@@ -33,7 +33,7 @@ articles:
   slug: conformance-assessment-of-electrical-energy-meters
   title: Conformance assessment of electrical energy meters investigated
   authors:
-  - risk analysis - a case study - Helge Karlsson
+  - Helge Karlsson
   lang: en
   section: null
   kind: article
@@ -118,7 +118,8 @@ articles:
   title: 'History of scales: Part 18: Automatic checkweighers (ACWs) in accordance
     with OIML R 51'
   authors:
-  - Wolfgang Euler and Bernd Zinke
+  - Wolfgang Euler
+  - Bernd Zinke
   lang: en
   section: evolutions
   kind: article
@@ -149,8 +150,7 @@ articles:
   pubid: OIML Bulletin 2016-02-09
   slug: oiml-systems-basic-and-maa-certificates-registered
   title: 'OIML Systems: Basic and MAA Certificates registered'
-  authors:
-  - the BIML, 2015.12-2016.02, New CIML Members, OIML meetings
+  authors: []
   lang: en
   section: null
   kind: news

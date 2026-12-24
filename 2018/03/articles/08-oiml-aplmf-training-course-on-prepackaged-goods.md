@@ -4,7 +4,7 @@ issue: 2018/03
 seq: 8
 title: OIML/APLMF Training Course on prepackaged goods
 authors:
-- GUO Su
+- Guo Su
 lang: en
 section: update
 kind: news

@@ -4,7 +4,8 @@ issue: 2000/03
 seq: 1
 title: VERIFICATION Vehicle for the verification of truck scales
 authors:
-- WOLFHARD GÖGGE and DETLEF SCHEIDT,
+- Wolfhard Gögge
+- Detlef Scheidt
 lang: en
 kind: article
 era: digital-pdf

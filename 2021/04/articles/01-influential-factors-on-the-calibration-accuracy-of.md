@@ -4,7 +4,8 @@ issue: 2021/04
 seq: 1
 title: Influential factors on the calibration accuracy of ventilators
 authors:
-- Jie Sun, Xiang Ding
+- Jie Sun
+- Xiang Ding
 lang: en
 section: technique
 kind: article

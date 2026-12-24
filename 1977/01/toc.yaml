@@ -4,7 +4,7 @@ pubid: OIML Bulletin 1977-01
 dir: 1977/01
 era: image
 volume: XVIII
-issue_number: '66, 68-69'
+issue_number: 66, 68-69
 published: 1977-01
 languages:
 - en
@@ -37,7 +37,7 @@ articles:
   title: U.R.S.5, — « Traininc of Metrological Cadres through UNIDO IN-PLANT GROUP
     TRAINING PROGRAMME »
   authors:
-  - V. OGRYZKQV
+  - V. Ogryzkqv
   lang: en
   section: null
   kind: article
@@ -141,7 +141,7 @@ articles:
   title: Bref Rapport de la Première réunion du SP.25 « Pays en voie de Développement
     » 13/15 octobre 1976 — BIML
   authors:
-  - M. B. AFEICHE
+  - B. Afeiche
   lang: fr
   section: informations
   kind: news
@@ -160,10 +160,7 @@ articles:
   slug: compte-rendu-de-ia-reunion-du-sp-6-sr4-mesure-des
   title: 'Compte rendu de ia réunion du SP. 6 Sr4 : « .Mesure des hydrocarbures gazeux
     distribués'
-  authors:
-  - pipe-line — 26/29 octobre 1976
-  - Prague
-  - Tchécoslovaquie.
+  authors: []
   lang: fr
   section: informations
   kind: news

@@ -4,7 +4,7 @@ issue: 2023/01
 seq: 4
 title: 'International engagement: 27th CGPM Meeting'
 authors:
-- Report given by the BIML - Anthony Donnellan
+- Anthony Donnellan
 lang: en
 section: evolutions
 kind: article

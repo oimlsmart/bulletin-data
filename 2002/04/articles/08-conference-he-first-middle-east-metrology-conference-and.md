@@ -5,7 +5,7 @@ seq: 8
 title: CONFERENCE he First Middle East Metrology Conference and Exhibition Bahrain
   6–8 May 2002
 authors:
-- MAJEED AL GASSAB
+- Majeed al Gassab
 lang: en
 kind: article
 era: digital-pdf

@@ -4,7 +4,7 @@ issue: 1971/01
 seq: 5
 title: 10 000 Jahre Wägestücke als Vergleichskörper bei der .Massebestimmung
 authors:
-- Erna PADELT Analyse par M
+- Erna Padelt Analyse par M
 lang: en
 kind: article
 era: image

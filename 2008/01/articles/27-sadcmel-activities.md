@@ -4,7 +4,7 @@ issue: 2008/01
 seq: 27
 title: SADCMEL activities
 authors:
-- Report - Brian Beard
+- Brian Beard
 lang: en
 kind: article
 era: digital-pdf

@@ -4,7 +4,7 @@ issue: 2002/01
 seq: 1
 title: LINEAR REGRESSION A different means of obtaining a best fit line
 authors:
-- JOSÉ BRENES ANDRÉ
+- José Brenes André
 lang: en
 kind: article
 era: digital-pdf

@@ -33,7 +33,8 @@ articles:
   slug: moisture-meters-a-new-certification-approach
   title: 'Moisture meters: A new certification approach'
   authors:
-  - Régine Gaucher and Estelle Saccardi
+  - Régine Gaucher
+  - Estelle Saccardi
   lang: en
   section: technique
   kind: article
@@ -51,7 +52,8 @@ articles:
   title: Uncertainty of measurement calculations for the “Weighing Performance Test”
     under OIML R 76
   authors:
-  - Richard Sanders and Christine Munteanu
+  - Richard Sanders
+  - Christine Munteanu
   lang: en
   section: technique
   kind: article
@@ -82,7 +84,8 @@ articles:
   slug: the-relationship-between-calibration-verification-and
   title: The relationship between calibration, verification and metrological confirmation
   authors:
-  - Dai Runsheng and Han Jianping
+  - Dai Runsheng
+  - Han Jianping
   lang: en
   section: null
   kind: article
@@ -165,7 +168,8 @@ articles:
   title: 'The pattern approval process: The past, present and future as seen by US
     instrument manufacturers'
   authors:
-  - Darrell Flocken and Daryl Tonini
+  - Darrell Flocken
+  - Daryl Tonini
   lang: en
   section: evolutions
   kind: article

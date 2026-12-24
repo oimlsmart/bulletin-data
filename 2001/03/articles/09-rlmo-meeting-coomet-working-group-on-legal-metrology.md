@@ -5,7 +5,7 @@ seq: 9
 title: 'RLMO MEETING COOMET Working Group on Legal Metrology: Second Meeting, Minsk,
   28–30 March 2001'
 authors:
-- HARTMUT APEL
+- Hartmut Apel
 lang: en
 kind: article
 era: digital-pdf

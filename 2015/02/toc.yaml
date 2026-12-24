@@ -69,7 +69,8 @@ articles:
   title: Metrological confirmation of volume measuring systems installed at PETROBRAS'
     fuel road tanker loading terminals
   authors:
-  - Crhistian Raffaelo Baldo and Erico Vieira Porto
+  - Crhistian Raffaelo Baldo
+  - Erico Vieira Porto
   lang: en
   section: technique
   kind: article
@@ -151,8 +152,7 @@ articles:
   slug: seventh-oiml-award-for-excellent-contributions-from
   title: Seventh OIML Award for Excellent Contributions from Developing Countries
     to Legal Metrology New Member, Committee Draft received
-  authors:
-  - the BIML
+  authors: []
   lang: en
   section: update
   kind: news

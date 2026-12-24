@@ -5,7 +5,8 @@ seq: 7
 title: Uncertainty analysis of custody transfer operations with upright cylindrical
   tanks
 authors:
-- Luiz Gustavo do Val and Abdullah Saleh Al-Hijji
+- Luiz Gustavo do Val
+- Abdullah Saleh Al-Hijji
 lang: en
 kind: article
 era: digital-pdf
@@ -108,8 +109,6 @@ b) FW (in liters) is the adjustment for the presence of free water and tank bott
 
 c) CTSh is the correction factor for the effect of temperature on the shell of the tank. The tank steel temperature is approximated by using both the temperature of the liquid inside the tank and the outside ambient air temperature. The resulting tank steel temperature is compared to the tank steel reference temperature (from the strapping table) and
 
-26
-
 ### 3.2 Calculation procedures to determine the
 
 transferred volume (TV) The quantity to be determined is the transferred volume (TV) of the tank. This transferred volume (in liters) or the displacement volume can be calculated by eq. (12) or eq. (13):
@@ -160,7 +159,7 @@ The NSV (in liters) can be calculated by eq. (11):
 
 (11) The NSV represents the total volume of all liquid, excluding sediment and water and free water, corrected by the appropriate volume correction factor (CTL) for the observed temperature to a standard temperature of 15 °C. In this paper, CSW is assumed to be one based on the type of product analyzed. Therefore, NSV is equal to GSV.
 
-27 uncertainty (for an input estimate obtained by other means), in accordance with the GUM. If the uncertainty of the input quantity xi is given as an expand uncertainty, U(xi ), this expanded uncertainty may be converted to a standard uncertainty by dividing with the coverage factor, k, eq. (14):
+uncertainty (for an input estimate obtained by other means), in accordance with the GUM. If the uncertainty of the input quantity xi is given as an expand uncertainty, U(xi ), this expanded uncertainty may be converted to a standard uncertainty by dividing with the coverage factor, k, eq. (14):
 
 (14) For example, if U(xi ) is given at a 95.45 % confidence level, and a normal probability distribution is used, k = 2. If the confidence level is 100 %, and a rectangular probability distribution is used, k = 1.73.
 
@@ -250,7 +249,7 @@ The two base cases considered here for analysis in this paper are:
 
 Table 3: Input quantities *Just the uncertainty of the instrument is considered correlated.
 
-30 almost 1.5 times higher than case 2. For case 2, the principal factor for the reduction of the uncertainty is due to the reduction of the first term of eq. (16) as previously discussed.
+almost 1.5 times higher than case 2. For case 2, the principal factor for the reduction of the uncertainty is due to the reduction of the first term of eq. (16) as previously discussed.
 
 These results show us that if we decrease the uncertainty of the liquid temperature to the level of the uncertainty of the temperature probe, the uncertainty of the transferred volume will decrease and will be constant and not a function of the transferred volume. This sensitivity analysis is presented in the next section where the temperature uncertainty is reduced to ±0.5 °C. The uncertainty reduction can be achieved through the installation of more probes around the tank, and therefore decreasing its temperature gradient. So, special attention shall be given to the liquid temperature measurement, mainly in an attempt to reduce the influence of the temperature gradient in the liquid inside the tank.
 
@@ -277,8 +276,6 @@ This analysis will show the influence and relevance of each measurement variable
 Table 6 presents the results of the sensitivity analysis for case 1. Each line of Table 6 presents the quantity at which the uncertainty was halved with the others kept constant. As can be seen, the only quantity that impacted the final uncertainty of transferred volume was the liquid temperature. The other quantities did not impact the final result of the uncertainty of transferred volume.
 
 Table 7 presents the results of the sensitivity analysis for case 2. Each line of Table 7 presents the quantity at which the uncertainty was halved with the others kept constant. As can be seen again, the only quantity that impacted the final uncertainty of transferred volume was the liquid temperature. The others did not impact the final result of the uncertainty of transferred volume. Table 7: Sensitivity analysis of case 2
-
-32
 
 ## 7 References
 

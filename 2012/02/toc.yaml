@@ -53,7 +53,8 @@ articles:
   title: Evolution of the concept of measurement uncertainty - From errors to probability
     density functions
   authors:
-  - Walter Bich and Willem Kool
+  - Walter Bich
+  - Willem Kool
   lang: en
   section: null
   kind: article
@@ -72,7 +73,8 @@ articles:
   slug: uncertainty-of-error-the-error-dilemma
   title: 'Uncertainty of error: The error dilemma'
   authors:
-  - Charles Ehrlich and René Dybkaer
+  - Charles Ehrlich
+  - René Dybkaer
   lang: en
   section: null
   kind: article
@@ -127,7 +129,8 @@ articles:
   title: Uncertainty analysis of custody transfer operations with upright cylindrical
     tanks
   authors:
-  - Luiz Gustavo do Val and Abdullah Saleh Al-Hijji
+  - Luiz Gustavo do Val
+  - Abdullah Saleh Al-Hijji
   lang: en
   section: null
   kind: article

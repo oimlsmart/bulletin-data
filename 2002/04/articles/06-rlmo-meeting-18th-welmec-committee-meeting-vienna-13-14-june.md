@@ -4,7 +4,7 @@ issue: 2002/04
 seq: 6
 title: RLMO MEETING 18th WELMEC Committee Meeting Vienna, 13–14 June 2002
 authors:
-- GABRIELE WESSELY
+- Gabriele Wessely
 lang: en
 kind: article
 era: digital-pdf

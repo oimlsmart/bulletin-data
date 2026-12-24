@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2008-02-10
 issue: 2008/02
 seq: 10
 title: 'OIML Certificate System: Certificates registered'
-authors:
-- the BIML, 2007.11 - 2008.01 List of OIML Issuing Authorities
+authors: []
 lang: en
 section: update
 kind: news

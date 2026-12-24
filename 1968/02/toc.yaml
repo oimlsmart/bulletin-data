@@ -19,7 +19,7 @@ articles:
   title: Adresse aux États-membres de l’Organisation internationale de Métrologie
     légale, par A.J. van MALE — Pays-Bas
   authors:
-  - A.J. van MALE (Pays-Bas. 7)
+  - A.J. van Male
   lang: fr
   section: null
   kind: article
@@ -36,7 +36,7 @@ articles:
   slug: les-nombres-relatifs-et-leurs-proprietes-latentes-par-m
   title: Les nombres relatifs et leurs propriétés latentes, par M. JACOB—Belgique
   authors:
-  - M. JACOB (Belgique 9)
+  - M. Jacob
   lang: fr
   section: null
   kind: article
@@ -53,7 +53,7 @@ articles:
   title: On the method of group weighing leading to Increase In weighing precision,
     par S.V. GUPTA — Inde
   authors:
-  - S.V. GUPTA (Inde 20)
+  - S.V. Gupta
   lang: fr
   section: null
   kind: article
@@ -148,7 +148,7 @@ articles:
   slug: etats-membres-de-l-organisation-internationale-de-metrologie
   title: États-membres de l'Organisation Internationale de Métrologie Légale
   authors:
-  - A.J. van MALE (Pays-Bas. 7)
+  - A.J. van Male
   lang: fr
   section: documentation
   kind: news

@@ -100,7 +100,9 @@ articles:
   title: Experience gained from a comparative examination of measuring instrument
     software
   authors:
-  - Tanasko Tasic, Dieter Richter, Ulrich Grottker
+  - Tanasko Tasic
+  - Dieter Richter
+  - Ulrich Grottker
   lang: en
   section: evolutions
   kind: article
@@ -164,8 +166,7 @@ articles:
   pubid: OIML Bulletin 2008-02-10
   slug: oiml-certificate-system-certificates-registered
   title: 'OIML Certificate System: Certificates registered'
-  authors:
-  - the BIML, 2007.11 - 2008.01 List of OIML Issuing Authorities
+  authors: []
   lang: en
   section: update
   kind: news

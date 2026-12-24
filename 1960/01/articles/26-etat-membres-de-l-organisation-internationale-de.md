@@ -5,7 +5,7 @@ seq: 26
 title: État-Membres de l'Organisation internationale de Métrologie légale Membres
   du Comité international de Métrologie légale
 authors:
-- M. JACOB (Belgique)
+- M. Jacob
 lang: fr
 section: documentation
 kind: news

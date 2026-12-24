@@ -141,8 +141,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-48
-
 - OIML Meetings TC 17/SC 7 (Breath testers)
 
 ## 14 February (LNE, Paris, France)

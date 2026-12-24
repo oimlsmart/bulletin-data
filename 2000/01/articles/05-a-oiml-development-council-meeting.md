@@ -320,9 +320,9 @@ OIML Development Council Meeting The OIML Development Council:
 
 13 took note of information delivered by certain members and by its Chairperson concerning special activities connected with the Council’s aims and encouraged them to pursue these activities; 14 requested its Chairperson and the BIML to reflect on the possibility of establishing lists of experts whose competence will have been assessed in an appropriate manner; 15 requested its Chairperson and the BIML to urgently develop a comprehensive work program for the 2000–2001 period and to submit it to Council Members for approval by correspondence before the end of 1999;
 
-16 decided to hold its next meeting in October 2000 in connection with the Eleventh OIML Conference;
+decided to hold its next meeting in October 2000 in connection with the Eleventh OIML Conference;
 
-17 requested its Chairperson and the BIML to introduce an item relating to funding on the agenda of future Council meetings. K
+requested its Chairperson and the BIML to introduce an item relating to funding on the agenda of future Council meetings. K
 
 ### 8.1 Report on the Development Council meeting of October 5, 1999
 

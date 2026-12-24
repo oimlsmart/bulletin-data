@@ -4,7 +4,7 @@ issue: 2001/01
 seq: 15
 title: REPORT 34th ISO DEVCO meeting, Milan, Italy, 27 September 2000
 authors:
-- IAN DUNMILL
+- Ian Dunmill
 lang: en
 kind: article
 era: digital-pdf

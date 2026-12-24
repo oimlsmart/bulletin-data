@@ -237,7 +237,7 @@ The cryogenic liquid is kept at subcooled conditions to prevent two-phase flows.
 
 ![](../figures/fig-p022-04.png)
 
-22 calibration cover a range of 70~110 g (2s) which is merely caused by the parasitic tube forces and inherent hysteresis. The balance reproducibility is about 20 times smaller.
+calibration cover a range of 70~110 g (2s) which is merely caused by the parasitic tube forces and inherent hysteresis. The balance reproducibility is about 20 times smaller.
 
 ### 2.2.2 Displaced vapor correction
 
@@ -285,7 +285,7 @@ Figure 4 Balance calibration curves and uncertainty bars The main objective of t
 
 Although the calibrations were performed at various laboratories with different calibration procedures the following approach has typically been followed. The flow meter zero was set for the current testing conditions (ambient or cryogenic). This was achieved by closing the two valves upstream and downstream of the flow meter for a short time to avoid any liquid boiling. No further change was made to its value during subsequent tests. At cryogenic conditions, the zero value was monitored and recorded before and after each test in order to monitor its shift from the stored value. Note
 
-24 possible to use larger batches, however the test time would increase and inherently the line pack effect, in most cases, would become larger.
+possible to use larger batches, however the test time would increase and inherently the line pack effect, in most cases, would become larger.
 
 ### 3.3 Discussion of results with a liquid nitrogen and
 
@@ -309,7 +309,7 @@ In Figure 5 the single point uncertainties are plotted against flow rate. At hig
 
 ![](../figures/fig-p025-01.png)
 
-25 zero deviation line based on water. This could be an indication of a malfunctioning temperature compensation algorithm in the meter processor. The purple bars represent the uncertainty of one measurement point.
+zero deviation line based on water. This could be an indication of a malfunctioning temperature compensation algorithm in the meter processor. The purple bars represent the uncertainty of one measurement point.
 
 The red bars represent the average uncertainty of the data population around a nominal flow rate (root sum square of standard deviation of average and the single point uncertainty of the test facility).
 
@@ -321,7 +321,7 @@ In Figure 7 the calibration results with LNG are shown. Although the meter shows
 
 ![](../figures/fig-p026-02.png)
 
-26 The green dots in Figure 9 represent a test set at which the meter body was accidentally touching one of the cold-box inner walls. It was agreed to re-fix the meter to avoid this possible mechanical unbalance with respect to the desired ‘free vibration modes’ and to recalibrate it. From the different results, it cannot be concluded that the meter was influenced by this effect. Related to the accuracy claim, this meter also performs just on the edge of claimed accuracy. For custody transfer however, the use of this meter would not be acceptable assuming a required maximum permissible error (MPE) of 0.5 %. It appears that 95 % of all results are within ± 0.5 %, however given a CMC of 0.15 % the error limit is ± 0.38 % related to a 5 % accepted risk of false acceptance should be taken into account, see Figure 10.
+The green dots in Figure 9 represent a test set at which the meter body was accidentally touching one of the cold-box inner walls. It was agreed to re-fix the meter to avoid this possible mechanical unbalance with respect to the desired ‘free vibration modes’ and to recalibrate it. From the different results, it cannot be concluded that the meter was influenced by this effect. Related to the accuracy claim, this meter also performs just on the edge of claimed accuracy. For custody transfer however, the use of this meter would not be acceptable assuming a required maximum permissible error (MPE) of 0.5 %. It appears that 95 % of all results are within ± 0.5 %, however given a CMC of 0.15 % the error limit is ± 0.38 % related to a 5 % accepted risk of false acceptance should be taken into account, see Figure 10.
 
 Without further statistical proof one can determine this safety limit to be ± 0.38 % to ensure compliance with the hypothesis that the meter operates within 0.5 % MPE. The meter should therefore not show a deviation that exceeds ± 0.38 % at each single calibration point.
 
@@ -347,7 +347,7 @@ Figure 8 Results of LNG calibration of meter B
 
 ![](../figures/fig-p027-01.png)
 
-27 use of a smaller and more flexible LNG connection tube to the weighing tank in order to reduce parasitic forces;
+use of a smaller and more flexible LNG connection tube to the weighing tank in order to reduce parasitic forces;
 
 a fast coupling system to decouple the hose from the weighing tank to completely eliminate the parasitic forces;
 
@@ -369,8 +369,6 @@ Figure 9 Results of LNG calibration of meter C Figure 10 Pass criterion of meter
 
 ![](../figures/fig-p028-02.png)
 
-28
-
 ## 5 Conclusions
 
 This paper discussed the validation of the primary LNG mass flow standard. The claimed CMCs between 0.12 % and 0.15 % are supported by a bilateral comparison on LNG. This is a fundamental and first step on the roadmap towards sound metrological support for the new as well as the traditional LNG markets.
@@ -390,8 +388,6 @@ With the development and validation of the primary standard, the unit of LNG mas
 Figure 11 Results of LNG calibration of flow meter D
 
 ![](../figures/fig-p029-01.png)
-
-29
 
 ## 7 References
 

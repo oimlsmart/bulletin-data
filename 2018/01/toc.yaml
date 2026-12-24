@@ -36,7 +36,7 @@ articles:
   slug: digital-transformation-of-legal-metrology
   title: Digital transformation of legal metrology
   authors:
-  - The European Metrology Cloud - Florian Thiel
+  - Florian Thiel
   lang: en
   section: evolutions
   kind: article
@@ -71,7 +71,8 @@ articles:
   title: Reasons for, concerns about and prospects of the new International System
     of Units (SI)
   authors:
-  - Ysabel Reyes-Ponce and Alejandra Regla Hernández-Leonard
+  - Ysabel Reyes-Ponce
+  - Alejandra Regla Hernández-Leonard
   lang: en
   section: evolutions
   kind: article
@@ -105,7 +106,8 @@ articles:
   title: 'Announcement: XIV Moscow International Innovation Forum and Exhibition:
     Accurate measurements ‒ the basis of quality and safety'
   authors:
-  - S.S. Golubev, A. Yu. Kuzin
+  - S.S. Golubev
+  - A. Yu. Kuzin
   lang: en
   section: update
   kind: news

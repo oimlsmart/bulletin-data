@@ -5,7 +5,8 @@ seq: 3
 title: 'BARRIERS TO TRADE Towards a global measurement system: Contributions of international
   organizations'
 authors:
-- MANFRED KOCHSIEK AND ANDREAS ODIN
+- Manfred Kochsiek
+- Andreas Odin
 lang: en
 kind: article
 era: digital-pdf

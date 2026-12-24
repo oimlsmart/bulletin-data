@@ -4,7 +4,7 @@ issue: 2000/04
 seq: 1
 title: New standard measurement transmission device for standard track scales
 authors:
-- Chen-Senlin
+- Chen Senlin
 lang: en
 section: technique
 kind: article

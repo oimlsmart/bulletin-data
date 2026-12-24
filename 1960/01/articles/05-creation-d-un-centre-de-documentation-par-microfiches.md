@@ -4,7 +4,7 @@ issue: 1960/01
 seq: 5
 title: Création d’un Centre de Documentation par microfiches
 authors:
-- J. JASNORZEWSKI,
+- J. Jasnorzewski
 lang: fr
 kind: article
 era: image

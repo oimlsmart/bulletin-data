@@ -5,7 +5,8 @@ seq: 4
 title: Evaluation of the infrastructure and performance of the local government Legal
   Metrology Unit in Indonesia
 authors:
-- Rifan Ardianto and Bonita Oktriana
+- Rifan Ardianto
+- Bonita Oktriana
 lang: en
 section: evolutions
 kind: article

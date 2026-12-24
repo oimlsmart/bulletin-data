@@ -18,7 +18,8 @@ articles:
   slug: circular-economy-and-metrology
   title: Circular economy and metrology
   authors:
-  - Gisela Umbricht, Mirjam Utters
+  - Gisela Umbricht
+  - Mirjam Utters
   lang: en
   section: technique
   kind: article
@@ -37,8 +38,12 @@ articles:
   title: New periodic technical inspection of diesel engines based on particle number
     concentration measurements
   authors:
-  - Konstantina Vasilatou, Paul Kok, Sonja Pratzler, Andreas Nowak, Anza Waheed, Pascal
-    Buekenhoudt
+  - Konstantina Vasilatou
+  - Paul Kok
+  - Sonja Pratzler
+  - Andreas Nowak
+  - Anza Waheed
+  - Pascal Buekenhoudt
   lang: en
   section: technique
   kind: article
@@ -73,7 +78,7 @@ articles:
   slug: digital-transformation-in-the-quality-infrastructure
   title: Digital Transformation in the Quality Infrastructure
   authors:
-  - Challenges and Opportunities - Sascha Eichstädt
+  - Sascha Eichstädt
   lang: en
   section: technique
   kind: article
@@ -109,7 +114,9 @@ articles:
   title: Research on spatiotemporal precise measurement technology of greenhouse gas
     emissions
   authors:
-  - Liang Zhang - Hong Lin, Ge Ren
+  - Liang Zhang
+  - Hong Lin
+  - Ge Ren
   lang: en
   section: technique
   kind: article
@@ -142,8 +149,7 @@ articles:
   pubid: OIML Bulletin 2022-03-10
   slug: 72nd-cecip-general-assembly
   title: 72nd CECIP General Assembly
-  authors:
-  - BIML
+  authors: []
   lang: en
   section: update
   kind: news

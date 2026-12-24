@@ -4,7 +4,8 @@ issue: 2012/04
 seq: 5
 title: 'Part 4: The evolution of weights, scales and weighing'
 authors:
-- Wolfgang Euler and Heinz Weisser
+- Wolfgang Euler
+- Heinz Weisser
 lang: en
 kind: article
 era: digital-pdf

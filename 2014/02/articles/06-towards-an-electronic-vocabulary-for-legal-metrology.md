@@ -49,8 +49,6 @@ series_continuation: false
 
 **Jerzy Borzyminski, Willem Kool**
 
-35
-
 ## 1 The role of terminology in metrology
 
 Wherever human activities require cooperation and communication between different parties, terminology plays an important role. This is also the case in metrology, where worldwide cooperation has reached such a level that we can speak about a worldwide measurement system.
@@ -73,7 +71,7 @@ The wide range of application of metrological terminology – from simple measur
 
 All these circumstances render the elaboration of universal metrological terminology rather complicated. A systematic approach is needed which would ensure permanent monitoring of emerging concepts and new procedures, as well as providing an efficient procedure TERMINOLOGY Towards an electronic vocabulary for legal metrology JERZY BORZYMINSKI, GUM, Poland and WILLEM KOOL, BIML
 
-36 for drafting new definitions. In the case of legal metrology terminology, cooperation between the OIML technical committees is necessary in order to arrive at a common position.
+for drafting new definitions. In the case of legal metrology terminology, cooperation between the OIML technical committees is necessary in order to arrive at a common position.
 
 ## 3 International work on terminology
 
@@ -97,7 +95,7 @@ a) that new, and revisions of existing OIML Recommendations and Documents should
 
 The BIML was also instructed to monitor the correct implementation of this resolution at all stages of the preparation of OIML publications.
 
-37 At its 48th meeting in 2013, the CIML approved the revision of OIML V 1 International vocabulary of terms in legal metrology (VIML). Considering that the first edition of the VIML was published in 2000, the 2013 edition could be referred to as VIML 2. VIML 2 differs from VIML 1 in some important aspects. Its content is broader, and also new categories of terms were added which were not contained in the VIML 1. The entries are arranged in the following chapters:
+At its 48th meeting in 2013, the CIML approved the revision of OIML V 1 International vocabulary of terms in legal metrology (VIML). Considering that the first edition of the VIML was published in 2000, the 2013 edition could be referred to as VIML 2. VIML 2 differs from VIML 1 in some important aspects. Its content is broader, and also new categories of terms were added which were not contained in the VIML 1. The entries are arranged in the following chapters:
 
 0. Basic terms
 
@@ -146,8 +144,6 @@ revised terms and definitions for validation to the TVT. If, in the opinion of t
 ## 7 The criteria for validation of terms and definitions
 
 are a) compatibility with terminology in the VIM and the VIML, b) terminological consistency with other terms and definitions in the electronic vocabulary, c) no contradiction with common understanding of the language.
-
-38
 
 ## 8 The provisions of chapter 6 of OIML B 6 1:2013 (on
 

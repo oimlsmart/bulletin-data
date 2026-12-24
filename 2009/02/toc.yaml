@@ -167,7 +167,8 @@ articles:
   title: Announcing the OIML Award for Excellent contributions from Developing Countries
     to legal metrology
   authors:
-  - Eberhard Seiler and Ian Dunmill
+  - Eberhard Seiler
+  - Ian Dunmill
   lang: en
   section: evolutions
   kind: article
@@ -199,7 +200,7 @@ articles:
   slug: meeting-of-oiml-tc-9-sc-2
   title: Meeting of OIML TC 9/SC 2
   authors:
-  - Report - Ian Dunmill
+  - Ian Dunmill
   lang: en
   section: null
   kind: article

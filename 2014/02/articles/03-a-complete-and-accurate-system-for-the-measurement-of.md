@@ -249,7 +249,7 @@ SPEED MEASUREMENT A complete and accurate system for the measurement of speed an
 
 ![](../figures/fig-p015-01.png)
 
-15 possible to obtain an accurate measurement of the vehicle’s speed and to consider the situations of dismissal.
+possible to obtain an accurate measurement of the vehicle’s speed and to consider the situations of dismissal.
 
 In this way the system will show, for the lane through which the vehicle has traveled, the following information:
 
@@ -273,7 +273,7 @@ Beginning of section C. piezos End of section Video recorder / detection time Ti
 
 ![](../figures/fig-p016-03.png)
 
-16 Therefore, two components of time measurement uncertainty have been considered: one due to the differences in the waveform of the signals received and another due to the sampling instant of the signal. The environmental influences are not considered since they affect both wires equally; the offset and non-linearity parameters are not considered either since they do not affect the signal form, they only slightly affect the response amplitude and this does not influence the time calculation.
+Therefore, two components of time measurement uncertainty have been considered: one due to the differences in the waveform of the signals received and another due to the sampling instant of the signal. The environmental influences are not considered since they affect both wires equally; the offset and non-linearity parameters are not considered either since they do not affect the signal form, they only slightly affect the response amplitude and this does not influence the time calculation.
 
 c) Other uncertainties associated with the system resolution and calibration.
 
@@ -299,7 +299,7 @@ Fig. 4 Desktop application
 
 ![](../figures/fig-p017-01.png)
 
-17 used in traffic control, an application (CRONOS) has been developed with the aim of speeding up, automating and integrating the assessment controls between the different speedometers.
+used in traffic control, an application (CRONOS) has been developed with the aim of speeding up, automating and integrating the assessment controls between the different speedometers.
 
 The CRONOS application collects time and speed data in real time, which is captured by the speedometer to be assessed. It compares them directly with our piezos reference system, automatically showing the assessment errors and issuing the corresponding report. All the detections captured by the PISYS system are accompanied by a photographic record to analyze the road conditions at that time.
 
@@ -334,8 +334,6 @@ Fig. 6 Online recording Fig. 7 Panoramic view, DGT Burgos-Madrid highway rest ar
 ![](../figures/fig-p019-04.png)
 
 ![](../figures/fig-p019-05.png)
-
-19
 
 ## Summary
 

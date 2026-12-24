@@ -55,7 +55,7 @@ articles:
   title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Pattern approval principles for electronic
     measuring instruments, par E.SEILER
   authors:
-  - E. SEILER
+  - E. Seiler
   lang: fr
   section: null
   kind: article
@@ -73,8 +73,7 @@ articles:
   pubid: OIML Bulletin 1984-04-04
   slug: republique-democratique-allemande-a-standard-calibrator
   title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — A standard calibrator for air hygrometers
-  authors:
-  - G
+  authors: []
   lang: en
   section: null
   kind: article
@@ -92,7 +91,7 @@ articles:
   title: AUSTRALIE — Calibration of weighbridges used for weighing trains in motion
     par I. HOERLEIN
   authors:
-  - I. HOERLEIN
+  - I. Hoerlein
   lang: fr
   section: null
   kind: article

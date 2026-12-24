@@ -4,7 +4,7 @@ issue: 2001/01
 seq: 7
 title: 35TH CIML MEETING, Opening Address
 authors:
-- Dr. Seton Bennett, CHIEF EXECUTIVE
+- Seton Bennett
 lang: en
 kind: news
 era: digital-pdf

@@ -18,7 +18,7 @@ articles:
   slug: italie-investigations-on-the-uncertainty-of-hardness
   title: ITALIE — Investigations on the uncertainty of hardness measurement, par G.BARBATO
   authors:
-  - G. BARBATO
+  - G. Barbato
   lang: fr
   section: null
   kind: article
@@ -37,8 +37,7 @@ articles:
   slug: roumanie-quelques-problemes-theoriques-et-pratiques-dans
   title: ROUMANIE — Quelques problèmes théoriques et pratiques dans la construction
     et l’étalonnage des jauges étalons métalliques de volume
-  authors:
-  - A
+  authors: []
   lang: fr
   section: null
   kind: article
@@ -57,7 +56,7 @@ articles:
   slug: roumanie-some-fundamental-concepts-in-metrology-par-a-millea
   title: ROUMANIE — Some fundamental concepts in metrology, par A.MILLEA
   authors:
-  - A. MILLEA
+  - A. Millea
   lang: fr
   section: null
   kind: article
@@ -126,8 +125,7 @@ articles:
   slug: francais-membres-du-comite-index-kwic-des-normes
   title: 'FRANÇAIS : Membres du Comité - Index KWIC des normes internationales - Commission
     des Communautés Européennes'
-  authors:
-  - Etats-Unis d’Amérique - Roumanie - Venezuela
+  authors: []
   lang: fr
   section: informations
   kind: news
@@ -146,8 +144,7 @@ articles:
   slug: english-committee-members-kwic-index-of-international
   title: 'ENGLISH : Committee Members - KWIC Index of International Standards – Commission
     of the European Communities - U.S.A'
-  authors:
-  - Romania - Venezuela
+  authors: []
   lang: en
   section: informations
   kind: news

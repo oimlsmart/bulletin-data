@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2013-02-12
 issue: 2013/02
 seq: 12
 title: New Members, Committee Drafts received
-authors:
-- the BIML
+authors: []
 lang: en
 section: update
 kind: news

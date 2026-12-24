@@ -5,7 +5,8 @@ seq: 2
 title: The application of “In-Service Testing” of domestic type gas and electricity
   meters in the UK
 authors:
-- Leighton Burgess and David Moorhouse
+- Leighton Burgess
+- David Moorhouse
 lang: en
 kind: article
 era: digital-pdf

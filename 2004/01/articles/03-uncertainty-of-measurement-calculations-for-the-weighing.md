@@ -5,7 +5,8 @@ seq: 3
 title: Uncertainty of measurement calculations for the “Weighing Performance Test”
   under OIML R 76
 authors:
-- Richard Sanders and Christine Munteanu
+- Richard Sanders
+- Christine Munteanu
 lang: en
 section: technique
 kind: article

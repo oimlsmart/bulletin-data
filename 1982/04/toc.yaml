@@ -19,7 +19,7 @@ articles:
   title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Experience gained in the inspection of
     prepackages, par W. GÔGGE
   authors:
-  - W. GÖGGE
+  - W. Gögge
   lang: fr
   section: null
   kind: article
@@ -38,7 +38,7 @@ articles:
   slug: danemark-legal-metrology-in-denmark-1683-1982
   title: DANEMARK — Legal metrology in Denmark 1683-1982
   authors:
-  - H. BLICHFELDT
+  - H. Blichfeldt
   lang: en
   section: null
   kind: article
@@ -57,7 +57,8 @@ articles:
   title: ROUMANIE — Deadweight standard machines for static torque moment reproduction,
     par V. LAMBERT et N. FÎNTÎNARU
   authors:
-  - V. LAMBERT et N. FİNTİNARU
+  - V. Lambert
+  - N. Fi̇nti̇naru
   lang: fr
   section: null
   kind: article

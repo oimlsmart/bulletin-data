@@ -19,7 +19,8 @@ articles:
   title: BELGIQUE — Equipement du Service de la Métrologie belge destiné à la vérification
     des ponts à peser routiers, par E. BEFAHY et Ph. DEGAVRE
   authors:
-  - E. BEFAHY et Ph. DEGAVRE
+  - E. Befahy
+  - Ph. Degavre
   lang: fr
   section: null
   kind: article
@@ -39,7 +40,8 @@ articles:
   title: ROYAUME-UNI — The use of Chebyshev polynomials for the production of spirits
     tables, par P.E.M. CURTIS et J.G. HAYES
   authors:
-  - P.E.M. CURTIS et J.G. HAYES
+  - P.E.M. Curtis
+  - J.G. Hayes
   lang: fr
   section: null
   kind: article
@@ -141,8 +143,7 @@ articles:
   pubid: OIML Bulletin 1981-02-09
   slug: seminaires-internationaux-oiml
   title: 'Séminaires internationaux : OIML'
-  authors:
-  - Japan
+  authors: []
   lang: fr
   section: informations
   kind: news

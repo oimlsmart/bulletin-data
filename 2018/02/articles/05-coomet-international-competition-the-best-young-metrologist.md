@@ -4,7 +4,8 @@ issue: 2018/02
 seq: 5
 title: COOMET International Competition “The Best Young Metrologist”
 authors:
-- Pavel Neyezhmakov and Yuliya Bunyayeva
+- Pavel Neyezhmakov
+- Yuliya Bunyayeva
 lang: en
 section: update
 kind: news

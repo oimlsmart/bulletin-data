@@ -4,7 +4,8 @@ issue: 2007/02
 seq: 2
 title: Problems in calibrating standard capacity measures for liquids other than water
 authors:
-- M. Dell'Isola, A. Frattolillo
+- M. Dell'Isola
+- A. Frattolillo
 lang: en
 section: technique
 kind: article

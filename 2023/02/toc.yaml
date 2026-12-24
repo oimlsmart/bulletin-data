@@ -18,7 +18,8 @@ articles:
   slug: the-checkpoint-model-for-a-confident-choice-of-sample-size
   title: The checkpoint model for a confident choice of sample size
   authors:
-  - Manuel Bastuck and Yoshitada Tanaka
+  - Manuel Bastuck
+  - Yoshitada Tanaka
   lang: en
   section: technique
   kind: article
@@ -35,8 +36,7 @@ articles:
   slug: rlmo-feature-gulfmet-the-impact-of-legal-metrology-on-the
   title: 'RLMO Feature (GULFMET): The impact of legal metrology on the economy in
     the UAE - Eng. Amina Al Bastaki and Eng. Mekhled Al Zaben'
-  authors:
-  - SDreal
+  authors: []
   lang: en
   section: evolutions
   kind: article
@@ -71,8 +71,7 @@ articles:
   slug: rlmo-feature-gulfmet-oiml-workshop-on-oiml-d-1-2020-and
   title: 'RLMO Feature (GULFMET): OIML Workshop on OIML D 1:2020 and the OIML-CS -
     Eng. Omar S. Kanakrieh'
-  authors:
-  - SDreal
+  authors: []
   lang: en
   section: evolutions
   kind: article
@@ -88,8 +87,7 @@ articles:
   pubid: OIML Bulletin 2023-02-07
   slug: rlmo-feature-gulfmet-the-gcc-certification-scheme-eng-omar-s
   title: 'RLMO Feature (GULFMET): The GCC Certification Scheme - Eng. Omar S. Kanakrieh'
-  authors:
-  - SDreal
+  authors: []
   lang: en
   section: evolutions
   kind: article
@@ -141,7 +139,7 @@ articles:
   title: 'RLMO Feature (APLMF): Control on prepackaged goods within the Asia-Pacific
     Region and challenges faced'
   authors:
-  - the local authorities - Rifan Ardianto
+  - Rifan Ardianto
   lang: en
   section: evolutions
   kind: article
@@ -158,8 +156,7 @@ articles:
   slug: legal-aspects-of-measurement-traceability-and-some
   title: Legal aspects of measurement traceability and some national practices in
     the Russian Federation - L.K. Isaev and A.Yu. Kuzin
-  authors:
-  - SDreal
+  authors: []
   lang: en
   section: evolutions
   kind: article
@@ -193,8 +190,7 @@ articles:
   pubid: OIML Bulletin 2023-02-14
   slug: oiml-certification-system-oiml-cs
   title: OIML Certification System (OIML-CS)
-  authors:
-  - SDreal
+  authors: []
   lang: en
   section: update
   kind: news
@@ -262,8 +258,7 @@ articles:
   pubid: OIML Bulletin 2023-02-18
   slug: promotion-of-the-oiml-bulletin-become-a-mentor-future
   title: 'Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions'
-  authors:
-  - SDreal
+  authors: []
   lang: en
   section: update
   kind: news
@@ -279,8 +274,7 @@ articles:
   pubid: OIML Bulletin 2023-02-19
   slug: oiml-meetings-new-members-committee-drafts-received-by-the
   title: OIML meetings, New Members, Committee Drafts received by the BIML
-  authors:
-  - SDreal
+  authors: []
   lang: en
   section: update
   kind: news

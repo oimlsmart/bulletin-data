@@ -142,8 +142,6 @@ source_pdf: oiml_bulletin_jan_2014.pdf
 series_continuation: false
 ---
 
-28
-
 - Issuing Authority Office Fédéral de Métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
 
 For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
@@ -244,8 +242,6 @@ R085/2008-CZ1-2013.06 Magnetostrictive level gauge - TSP-LL2-XXX / TSP-LL2- XXX-
 
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R085/2008-NL1-2013.02 Automatic level gauge for measuring the level of liquid in stationary storage tanks. Type: Smartradar Flexline XP and Smartradar Flexline HP, with antennas F06, F08, W06, H04, S06, S10 and S12 Enraf B.V., Delftechpark 39, 2628 XJ Delft, The Netherlands
 
-33
-
 - Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R085/2008-GB1-2013.01 Digital microwave tank gauge Motherwell Tank Gauging, 1 St. Michaels Road, Lea Green Industrial Estate, St. Helens, Merseyside WA9 4WZ, United Kingdom INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Fuel dispensers for motor vehicles Distributeurs de carburant pour véhicules à moteur R 117 (1995) + R 118 (1995)
 
 - Issuing Authority / Autorité de délivrance International Metrology Cooperation Office, National Metrology Institute of Japan (NMIJ) National Institute of Advanced Industrial Science and Technology (AIST), Japan R117/1995-JP1-2009.01 Rev. 2 Fuel dispenser for motor vehicles, Tatsuno Sunny-G II series and Tatsuno Sunny-XE series.
@@ -288,7 +284,7 @@ Pour son 30° anniversaire, le Congrès International de Métrologie confirme sa
 
 ![](../figures/fig-p035-02.png)
 
-35 The Congress took place at the Porte de Versailles in Paris between 7 and 10 October in association with the Enova exhibition. With the maturity gained from the first thirty years, the organisers focused on three main priorities in preparing for the event:
+The Congress took place at the Porte de Versailles in Paris between 7 and 10 October in association with the Enova exhibition. With the maturity gained from the first thirty years, the organisers focused on three main priorities in preparing for the event:
 
 permanent openness to all areas of interest, all countries and all activity sectors, a concern for innovation and both technical and technological skill, an unfailing ambition to promote encounters between different worlds: the famous transfer… The 2013 Congress offered three and a half days of very wide choice: 180 technical presentations, six industrial round-table discussions, three company tours and an exhibition in the Mesurexpovision section of the Enova trade fair. But the goal was also to follow the evolutions in participants’ working lives and meet the needs of as many visitors as possible: the world is changing, and no-one is still working in the same way as five years ago. Several innovations were introduced during this year’s Congress:
 

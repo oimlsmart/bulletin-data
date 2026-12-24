@@ -4,7 +4,7 @@ pubid: OIML Bulletin 1962-01
 dir: 1962/01
 era: image
 volume: III
-issue_number: '7-8'
+issue_number: 7-8
 published: 1962-01
 languages:
 - en
@@ -19,7 +19,7 @@ articles:
   title: « Soyez les bienvenus en Autriche » — La deuxième Conférence Internationale
     de Métrologie Légale à Vienne
   authors:
-  - J. STULLA-GÔTZ
+  - J. Stulla-Gôtz
   lang: fr
   section: null
   kind: article
@@ -126,7 +126,7 @@ articles:
   slug: a-propos-du-prefixe-kilo
   title: A propos du préfixe « kilo »
   authors:
-  - M. JACOB
+  - M. Jacob
   lang: fr
   section: null
   kind: article
@@ -159,7 +159,7 @@ articles:
   slug: ancien-poids-assyrien-de-valeur-de-5-talents
   title: Ancien poids assyrien de valeur de 5 talents
   authors:
-  - le B.I.M.L
+  - le B.i.m.l
   lang: fr
   section: null
   kind: article

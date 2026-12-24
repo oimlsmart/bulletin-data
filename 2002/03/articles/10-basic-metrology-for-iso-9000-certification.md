@@ -4,7 +4,7 @@ issue: 2002/03
 seq: 10
 title: Basic Metrology for ISO 9000 Certification
 authors:
-- G.M.S. DE SILVA, Quantum IT LLC, New Jersey
+- G.M.S. de Silva
 lang: en
 kind: article
 era: digital-pdf

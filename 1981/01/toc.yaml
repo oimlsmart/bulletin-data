@@ -19,7 +19,7 @@ articles:
   slug: weights-and-measures-regulations-the-european-scene-in-the
   title: Weights and Measures Regulations — The European Scene in the Eighties
   authors:
-  - G.F. HODSMAN
+  - G.F. Hodsman
   lang: en
   section: null
   kind: article
@@ -37,7 +37,7 @@ articles:
   title: REPUBLIQUE POPULAIRE DEMOCRATIQUE DE COREE — Une méthode pour le calcul de
     la température par le thermomètre à résistance de platine, par PYEN KOUK EUN
   authors:
-  - PYEN KOUK EUN
+  - Pyen Kouk Eun
   lang: fr
   section: null
   kind: article
@@ -58,7 +58,8 @@ articles:
     maintained at the Istituto di Metroiogia « G. Colonnetti » (IMGC), Torino, and
     at the Orszâgos Mérésügyi Hivatal (OMH), Budapest, par G. BARBATO et F. PETIK
   authors:
-  - G. BARBATO et F. PETIK
+  - G. Barbato
+  - F. Petik
   lang: fr
   section: null
   kind: article

@@ -19,7 +19,7 @@ articles:
   title: NORVÈGE - Approval of an automatic weighing instrument for road vehicles,
     by Thor MYKLEBUST
   authors:
-  - Thor MYKLEBUST
+  - Thor Myklebust
   lang: en
   section: null
   kind: article
@@ -37,7 +37,8 @@ articles:
   title: ROYAUME-UNI - Gas standards and monitoring techniques for measurements of
     vehicles and industrial emissions, workplace exposure and air quality
   authors:
-  - P.T. WOODS, R.H. PARTRIDGE, M.J
+  - P.T. Woods
+  - R.H. Partridge
   lang: en
   section: null
   kind: article

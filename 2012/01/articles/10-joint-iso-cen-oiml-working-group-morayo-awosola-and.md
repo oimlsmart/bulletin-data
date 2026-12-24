@@ -93,7 +93,7 @@ and hot water.
 
 Part 1: Metrological and technical requirements Part 2: Test methods Part 3: Test Report Format Part 4: Non-metrological requirements not covered in Part 1 Part 5: Installation requirements
 
-29 e) Drafts to be edited to remove the potential for inconsistency between “type approval” and “initial verification”.
+e) Drafts to be edited to remove the potential for inconsistency between “type approval” and “initial verification”.
 
 f) TC 8/SC 5 Secretariat to review the drafts for consistency with the VIML and OIML D 11.
 
@@ -151,7 +151,7 @@ An additional item on the meeting agenda was to secure the opinions of TC 9 memb
 
 ![](../figures/fig-p031-01.png)
 
-31 that any testing to verify the performance of the load cell under these conditions would be best placed in those Recommendations that are applicable to complete weighing instruments.
+that any testing to verify the performance of the load cell under these conditions would be best placed in those Recommendations that are applicable to complete weighing instruments.
 
 If software associated with a load cell influences no more than the two processes of: (1) analog to digital conversion and (2) the linearization of the load cell output, then the software should be evaluated using R 60. If the function of the software results in an indication of mass, then that function should be evaluated under other Recommendations (e.g. R 76).
 

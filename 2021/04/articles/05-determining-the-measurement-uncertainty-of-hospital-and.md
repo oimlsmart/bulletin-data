@@ -5,7 +5,7 @@ seq: 5
 title: Determining the measurement uncertainty of hospital and healthcare centre weighing
   systems
 authors:
-- A study survey in Ruvuma - Henry Geoffrey Maeda
+- Henry Geoffrey Maeda
 lang: en
 section: technique
 kind: article

@@ -4,7 +4,8 @@ issue: 2004/02
 seq: 2
 title: Uncertainty evaluation of the Romanian reference standard for cereals moisture
 authors:
-- George-Victor Ionescu - Mirella Buzoianu
+- George-Victor Ionescu
+- Mirella Buzoianu
 lang: en
 section: technique
 kind: article

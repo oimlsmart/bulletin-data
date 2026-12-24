@@ -5,7 +5,7 @@ seq: 6
 title: 100 YEARS OF THE VNIIMS, Main Russian State Metrology Service, Scientific Center
   commemorates centenary
 authors:
-- ALEXANDR ASTASHENKOV, Director of VNIIMS (Gosstandart of Russia)
+- Alexandr Astashenkov
 lang: en
 kind: article
 era: digital-pdf

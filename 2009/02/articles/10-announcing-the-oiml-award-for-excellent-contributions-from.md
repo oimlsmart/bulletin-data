@@ -5,7 +5,8 @@ seq: 10
 title: Announcing the OIML Award for Excellent contributions from Developing Countries
   to legal metrology
 authors:
-- Eberhard Seiler and Ian Dunmill
+- Eberhard Seiler
+- Ian Dunmill
 lang: en
 section: evolutions
 kind: article

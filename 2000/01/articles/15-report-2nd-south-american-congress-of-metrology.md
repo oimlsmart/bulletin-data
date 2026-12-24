@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2000-01-15
 issue: 2000/01
 seq: 15
 title: REPORT 2nd South American Congress of Metrology
-authors:
-- METROSUL ‘99
+authors: []
 lang: en
 kind: article
 era: digital-pdf

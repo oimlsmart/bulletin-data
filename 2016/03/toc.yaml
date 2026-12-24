@@ -84,7 +84,10 @@ articles:
   slug: measuring-facilities-for-testing-breath-analyzers-in-poland
   title: Measuring facilities for testing breath analyzers in Poland
   authors:
-  - Robert Kordulasmski, Jolanta Wasilewska, Piotr Kolasinski, ElZbieta Lenard
+  - Robert Kordulasiński
+  - Jolanta Wasilewska
+  - Piotr Kolasinski
+  - Elżbieta Lenard
   lang: en
   section: null
   kind: article
@@ -115,7 +118,7 @@ articles:
   slug: history-of-scales-part-19-consumer-protection-and-fair
   title: 'History of scales: Part 19: Consumer protection and fair competition'
   authors:
-  - rules for prepackages - Sigurd Reinhard
+  - Sigurd Reinhard
   lang: en
   section: evolutions
   kind: article
@@ -244,8 +247,7 @@ articles:
   pubid: OIML Bulletin 2016-03-15
   slug: new-era-of-cooperation-for-the-global-weighing-industry
   title: New Era of Cooperation for the global Weighing Industry
-  authors:
-  - CECIP 66th General Assembly List of OIML Issuing Authorities
+  authors: []
   lang: en
   section: update
   kind: news
@@ -261,8 +263,7 @@ articles:
   pubid: OIML Bulletin 2016-03-16
   slug: oiml-systems-basic-and-maa-certificates-registered
   title: 'OIML Systems: Basic and MAA Certificates registered'
-  authors:
-  - the BIML, 2016.03-2016.05 New CIML Members, OIML meetings
+  authors: []
   lang: en
   section: update
   kind: news

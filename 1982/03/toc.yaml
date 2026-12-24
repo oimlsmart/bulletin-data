@@ -19,7 +19,7 @@ articles:
   title: FRANCE — Etalonnage des ensembles de mesurage routiers pour gaz de pétrole
     liquéfiés
   authors:
-  - L. SILVERT
+  - L. Silvert
   lang: fr
   section: null
   kind: article
@@ -38,7 +38,7 @@ articles:
   slug: par-jauge-a-piston
   title: par jauge à piston
   authors:
-  - L. SILVERT
+  - L. Silvert
   lang: fr
   section: null
   kind: article
@@ -71,7 +71,7 @@ articles:
   slug: royaume-uni-measurements-in-the-u-k-market-place
   title: ROYAUME-UNI — Measurements in the U.K. market place
   authors:
-  - F.L.N. SAMUELS
+  - F.L.N. Samuels
   lang: en
   section: null
   kind: article
@@ -104,7 +104,7 @@ articles:
   title: ROYAUME-UNI — Pattern examination and verification of electronic petrol dispensing
     equipment
   authors:
-  - F. A. RASEY
+  - F. A. Rasey
   lang: en
   section: null
   kind: article
@@ -202,8 +202,7 @@ articles:
   pubid: OIML Bulletin 1982-03-13
   slug: francais-membres-du-comite-finlande-et-israel
   title: 'FRANÇAIS : Membres du Comité : Finlande et Israël'
-  authors:
-  - IMEKO
+  authors: []
   lang: fr
   section: informations
   kind: news
@@ -220,8 +219,7 @@ articles:
   pubid: OIML Bulletin 1982-03-14
   slug: english-members-of-the-committee-finland-and-israel
   title: 'ENGLISH : Members of the Committee : Finland and Israel'
-  authors:
-  - IMEKO
+  authors: []
   lang: en
   section: informations
   kind: news

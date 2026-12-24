@@ -5,7 +5,8 @@ seq: 5
 title: First experiences with national metrology legislation – a benchmark test to
   OIML D 1:2012 Considerations for a Law on Metrology
 authors:
-- Manfred Kochsiek and Hans-Dieter Velfe
+- Manfred Kochsiek
+- Hans-Dieter Velfe
 lang: en
 section: evolutions
 kind: article

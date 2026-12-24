@@ -5,7 +5,7 @@ seq: 8
 title: 'Meeting Report: OIML TC 8/SC 5 - Morayo Awosola Meeting Report: OIML TC 6
   - Willem Kool Meeting Report: OIML TC 18/SC 1'
 authors:
-- 'Ian Dunmill Meeting Report: OIML TC 8/SC 3 - Ralph Richter'
+- Ian Dunmill
 lang: en
 kind: article
 era: digital-pdf
@@ -158,7 +158,7 @@ Many prepackages, such as packets of sugar in restaurants, or shampoo in hotels 
 
 TC/SC NEWS OIML TC 6 Prepackages 22–26 October 2012 Tokyo, Japan WILLEM KOOL, BIML
 
-32 statistical issues were the main subjects of discussion in the meeting.
+statistical issues were the main subjects of discussion in the meeting.
 
 After several working documents on which the members of TC 6 could comment, the secretariat circulated a preliminary version of a first committee draft (1CD) for discussion at the meeting. It included the outcome of the work of a small ad-hoc working group of statisticians who had been requested to propose suitable sampling plans.
 
@@ -218,8 +218,6 @@ TC/SC NEWS OIML TC 18/SC 1/p 1 and TC 18/SC 1/p 2 Blood pressure instruments 22�
 
 ![](../figures/fig-p035-01.png)
 
-35
-
 ## Introduction
 
 A meeting of OIML TC 8/SC 3 Dynamic volume and mass measurement for liquids other than water was held on 13–15 November 2012. The meeting was hosted by the European Committee of Manufacturers of Petroleum Measuring Systems (CECOD) and the Syndicat de la Mesure at their Paris headquarters. The productive subcommittee meeting was attended by 31 participants, including official representatives from 15 countries and the TC 8/SC 3 BIML Contact Person.
@@ -258,7 +256,7 @@ Members of the PG were consulted before the meeting to help ensure that the most
 
 TC/SC NEWS OIML TC 8/SC 3 Dynamic volume and mass measurement (liquids other than water) 13–15 November 2012 Paris, France RALPH RICHTER, TC 8/SC 3 Co-Secretariat
 
-36 Many of the discussions were lively and were followed by the reaching of general consensus by the meeting participants.
+Many of the discussions were lively and were followed by the reaching of general consensus by the meeting participants.
 
 Next steps Some of the participants at the Paris meeting accepted assignments to draft proposals for new/improved text in particular sections of the document and its annexes. Based on consensus decisions reached during the Paris meeting and responses to international comments received on the 1CD, the Project Group plans to send out the second committee draft of R 117-2 (2CD) for vote and comment in early 2013.
 

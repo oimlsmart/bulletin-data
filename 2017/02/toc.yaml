@@ -33,7 +33,8 @@ articles:
   slug: uncertainty-contribution-due-to-eccentricity
   title: Uncertainty contribution due to eccentricity
   authors:
-  - Pablo Canalejo Cabrera and Augusto Maury Toledo
+  - Pablo Canalejo Cabrera
+  - Augusto Maury Toledo
   lang: en
   section: null
   kind: article
@@ -67,7 +68,8 @@ articles:
   slug: metrological-support-of-gas-flowrate-measurement-in-the
   title: Metrological support of gas flowrate measurement in the Russian Federation
   authors:
-  - Viktor Fafurin and Ilya Isaev
+  - Viktor Fafurin
+  - Ilya Isaev
   lang: en
   section: null
   kind: article
@@ -87,7 +89,8 @@ articles:
   title: First experiences with national metrology legislation – a benchmark test
     to OIML D 1:2012 Considerations for a Law on Metrology
   authors:
-  - Manfred Kochsiek and Hans-Dieter Velfe
+  - Manfred Kochsiek
+  - Hans-Dieter Velfe
   lang: en
   section: evolutions
   kind: article
@@ -214,8 +217,7 @@ articles:
   pubid: OIML Bulletin 2017-02-12
   slug: oiml-systems-basic-and-maa-certificates-registered
   title: 'OIML Systems: Basic and MAA Certificates registered'
-  authors:
-  - the BIML, 2017.01–2017.03 40 OIML meetings
+  authors: []
   lang: en
   section: update
   kind: news

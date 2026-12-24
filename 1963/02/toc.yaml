@@ -18,7 +18,7 @@ articles:
   slug: instauration-du-systeme-metrique-decimal-au-japan
   title: Instauration du Système Métrique Décimal au Japan
   authors:
-  - M. TAMANO, Directeur du Laboratoire National de Recherches sur la Métrologie
+  - M. Tamano
   lang: fr
   section: null
   kind: article
@@ -130,7 +130,10 @@ articles:
   slug: mesure-et-facturation-de-l-energie-thermique-suite-et-fin
   title: Mesure et facturation de l’énergie thermique (suite et fin)
   authors:
-  - W. FRITZ, H. BLUSCHKE, E. EUJEN et U. SCHLEY
+  - W. Fritz
+  - H. Bluschke
+  - E. Eujen
+  - U. Schley
   lang: fr
   section: null
   kind: article
@@ -161,7 +164,7 @@ articles:
   slug: les-unites-des-grandeurs-physiques-parm-g-d-bourdoun-u-r-s-s
   title: « Les Unités des grandeurs physiques », parM. G.-D. BOURDOUN, U.R.S.S.
   authors:
-  - M. G. (D. BOURDOUN, U.R.S.S. 40)
+  - G.D. Bourdoun
   lang: fr
   section: informations
   kind: news

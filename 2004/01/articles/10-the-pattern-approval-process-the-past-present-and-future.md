@@ -5,7 +5,8 @@ seq: 10
 title: 'The pattern approval process: The past, present and future as seen by US instrument
   manufacturers'
 authors:
-- Darrell Flocken and Daryl Tonini
+- Darrell Flocken
+- Daryl Tonini
 lang: en
 section: evolutions
 kind: article

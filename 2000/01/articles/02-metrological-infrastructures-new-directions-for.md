@@ -4,7 +4,7 @@ issue: 2000/01
 seq: 2
 title: METROLOGICAL INFRASTRUCTURES New directions for measurement in New Zealand
 authors:
-- JOHN BARKER
+- John Barker
 lang: en
 kind: article
 era: digital-pdf

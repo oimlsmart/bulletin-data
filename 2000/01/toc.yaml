@@ -18,7 +18,7 @@ articles:
   slug: uncertainty-measurement-uncertainty-and-legal-limits-in
   title: UNCERTAINTY Measurement uncertainty and legal limits in analytical measurements
   authors:
-  - MIRELLA BUZOIANU
+  - Mirella Buzoianu
   lang: en
   section: null
   kind: article
@@ -37,7 +37,7 @@ articles:
   slug: metrological-infrastructures-new-directions-for
   title: METROLOGICAL INFRASTRUCTURES New directions for measurement in New Zealand
   authors:
-  - JOHN BARKER
+  - John Barker
   lang: en
   section: null
   kind: article
@@ -260,7 +260,7 @@ articles:
   title: REPORT PEFIM Preparatory Workshop at the PTB, Braunschweig, Germany (14–16
     September 1999)
   authors:
-  - Dr. Hans-Dieter Velfe, PTB
+  - Hans-Dieter Velfe
   lang: en
   section: null
   kind: article
@@ -278,8 +278,7 @@ articles:
   pubid: OIML Bulletin 2000-01-15
   slug: report-2nd-south-american-congress-of-metrology
   title: REPORT 2nd South American Congress of Metrology
-  authors:
-  - METROSUL ‘99
+  authors: []
   lang: en
   section: null
   kind: article

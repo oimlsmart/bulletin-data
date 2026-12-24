@@ -189,8 +189,6 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---
 
-38
-
 ## 1 Introduction
 
 New regulations from the International Maritime Organisation (IMO) requiring the verification of a freight container’s gross mass will become mandatory across the world from 1 July 2016. Many organisations and countries are not yet prepared for this significant change to global container operations.
@@ -221,8 +219,6 @@ IAN DUNMILL, BIML How can the mass of containers be measured in order to distrib
 
 ![](../figures/fig-p039-01.png)
 
-39
-
 ### 3.2 Methods for obtaining the verified gross mass
 
 of a packed container The SOLAS regulations prescribe two methods by which the shipper may obtain the verified gross mass of a packed container:
@@ -234,8 +230,6 @@ Method 2 Weighing all packages and cargo items, including the mass of pallets, d
 09:15 Moderator’s opening remarks Capt. Richard Brough OBE, Technical Advisor, ICHCA International 09:20 IMO: the legislative route and global expectations Loukas Kontogiannis, Technical Officer, Maritime Safety Division, International Maritime Organization (IMO) 09:40 Background and new operational reality Lars Kjaer, Senior Vice President, World Shipping Council 10:00 Enforcement in the UK and the MCA approach to Methods 1 & 2 Keith Bradley, Hazardous Cargoes Advisor, UK Maritime and Coastguard Agency 10:20 A first look at the UK’s Accredited Shipper approval scheme Chris Welsh M.B.E., Secretary General, Global Shippers’ Forum & Freight Transport Association 10:40 EDI and exchange of messages: Challenges and solutions Alan Long, Chief Executive, Maritime Cargo Processing 11:40 SESSION 2: panel DEBATE: FROM LEGISLATION TO IMPLEMENTATION: MAKING IT HAPPEN John Foord, President Designate, FONASBA Peregrine Storrs-Fox, Risk Management Director, TT Club Chris Welsh M.B.E., Secretary General, Global Shippers’ Forum & Freight Transport Association Robert Windsor, Policy & Compliance Manager, CLECAT 13:30 Moderator’s opening remarks Laurence Jones, Director Global Risk, TT Club 13:40 SESSION 3: LEGAL, CONTRACTUAL AND COMMERCIAL IMPLICATIONS Matthew Gore, Senior Associate, Holman Fenwick Willan 14:00 session 4: CONSIDERATIONS AND OPTIONS FOR WEIGHING CONTAINERS UNDER METHOD 1 14:00 Evaluating alternative weighing methods Bill Brassington, Owner, ETS Consulting 14:20 Weighing containers in ports - people, process and technology Beat Zwygart, Manager, LASSTEC Container Weighing Systems, Conductix-Wampfler 14:40 Container weights and loads from the perspective of the Rail Regulator Richard Thomas, HM Inspector of Railways, Track Team, Office of Rail and Road 15:00 Calibration and certification of weighing equipment from a global perspective Ian Dunmill, Assistant Director, BIML 15:50 SESSION 5: PANEL DEBATE: WEIGHING PRACTICALITIES AND ISSUES WITH METROLOGY Bill Brassington, Owner, ETS Consulting Ian Dunmill, Assistant Director, BIML Marc Lefebvre, Cargo / Terminals / Dry Ports Director, CMA CGM Nichola Lund, Metrology Partnership Manager, UK Trading Standards Beat Zwygart, Manager, LASSTEC Container Weighing Systems, Conductix-Wampfler 16:45 Conclusions and next steps Capt. Richard Brough O.B.E., Technical Advisor, ICHCA International 17:00 Closing remarks and acknowledgements Rachael White, CEO Secretariat, ICHCA International Was excess container mass a contributory factor in the breakup of this ship? Seminar Programme the container to the sum of the single masses. This method may not be suitable for all types of cargo. The procedure used for Method 2 is subject to certification and approval in the state in which the packing and sealing was completed.
 
 ![](../figures/fig-p040-01.png)
-
-40
 
 ## 4 The seminar
 

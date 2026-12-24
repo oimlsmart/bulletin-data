@@ -4,7 +4,9 @@ issue: 2019/02
 seq: 1
 title: Performance study in fuel dispensers in the field of volume measurements
 authors:
-- E. Batista, M. Condeço, A. Almeida
+- E. Batista
+- M. Condeço
+- A. Almeida
 lang: en
 section: technique
 kind: article

@@ -76,8 +76,6 @@ Seule la face d'essai doit être utilisée pour les empreintes.
 
 Les blocs de référence doivent être soigneusement conservés et protégés contre tous dommages ou détériorations aussi bien de leur face d'essai que de leur face d'appui.
 
-14
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 N° 46
@@ -165,8 +163,6 @@ Actuellement sont utilisés dans ces systèmes : le kilogramme-force ou son équ
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
 
-17
-
 2.3. La face d'appui doit être finie par rectification fine.
 
 2.4. La face d'essai ne doit être entachée d'aucune détérioration ni d'aucun défaut susceptible de perturber la mesure des empreintes.
@@ -191,8 +187,6 @@ Note : une des faces latérales devra comporter un espace libre pour l'appositio
 
 * en unités autorisées de force : actuellement : kilogramme-force ou kilopond.
 par exemple : HV 30/30 = force d'essai de 30 kgf appliquée pendant 30 secondes.
-
-18
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTHOLOGIE LÉGALE
 
@@ -254,8 +248,6 @@ Dans le cas contraire, cette stabilité est insuffisante.
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3 $ ^{e} $ C.I.M.L.
 
-19
-
 # CHAPITRE C
 
 # INSTRUCTIONS SUR L'ETALONNAGE
@@ -294,8 +286,6 @@ La surface doit être hautement polie et ne présenter aucun défaut ni félure.
 
 7.5.1. L'axe de la pyramide doit coïncider avec l'axe du porte-pénétrateur à 0,3° près.
 
-20
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 N° 46
@@ -307,8 +297,6 @@ N° 46
 8.2. Il est recommandé de faire mesurer chaque empreinte par deux observateurs au moins (dont on prend la moyenne des résultats).
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
-
-21
 
 # CHAPITRE D
 
@@ -355,8 +343,6 @@ Seule la face d'essai doit être utilisée pour les empreintes.
 ## 13. Conservation.
 
 Les blocs de référence doivent être soigneusement conservés et protégés contre tous dommages ou détériorations aussi bien de leur face d'essai que de leur face d'appui.
-
-22
 
 BULLETIN DE L'ORGANISATION INTERNATIONAL DE MÉTROLOGIE LÉGALE
 
@@ -434,8 +420,6 @@ Actuellement sont utilisés dans ces systèmes : le kilogramme-force ou son équ
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
 
-25
-
 2.3. La face d'appui doit être finie par rectification fine.
 
 2.4. La face d'essai ne doit être entachée d'aucune détérioration ni d'aucun défaut susceptible de perturber la mesure des empreintes.
@@ -453,8 +437,6 @@ RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
 3.1.4. Les inscriptions ci-dessus doivent être apposées de telle façon que la face d'essai soit tournée vers le haut lorsque les lettres sont verticales en position normale de lecture.
 
 Note : une des faces latérales devra comporter un espace libre pour l'apposition du poinçon de vérification.
-
-26
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -483,8 +465,6 @@ N° 46
 Dans le cas contraire, cette stabilité est insuffisante.
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3 $ ^{e} $ C.I.M.L.
-
-27
 
 # CHAPITRE C
 
@@ -517,8 +497,6 @@ sa sphéricité doit être telle qu'aucun de ses diamètres ne diffère de son d
 
 Elle doit être hautement polie et ne présenter aucune détérioration ni aucun défaut de surface.
 
-28
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 N° 46
@@ -534,8 +512,6 @@ appliquer la force d'essai, qui doit rester constante, pendant 30 à 35 secondes
 effectuer le plus rapidement possible la lecture finale 1 du dispositif de mesure des profondeurs (à ± 0,1 échelon).
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
-
-29
 
 # CHAPITRE D
 
@@ -582,8 +558,6 @@ Seule la face d'essai doit être utilisée pour les empreintes.
 ## 13. Conservation.
 
 Les blocs de référence doivent être soigneusement conservés et protégés contre tous dommages ou détériorations aussi bien de leur face d'essai que de leur face d'appui.
-
-30
 
 BULLETIN DE L'ORGANISATION INTERNATIONAL DE MÉTROLOGIE LÉGALE
 
@@ -664,8 +638,6 @@ Actuellement sont utilisés dans ces systèmes : le kilogramme-force ou son équ
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3 $ ^{e} $ C.I.M.L.
 
-33
-
 2.3. La face d'appui doit être finie par rectification fine.
 
 2.4. La face d'essai ne doit être entachée d'aucune détérioration ni d'aucun défaut susceptible de perturber la mesure des empreintes.
@@ -684,8 +656,6 @@ Devant le sigle HRC doit être réservé un espace libre pour un nombre de 4 chi
 3.1.4. Les inscriptions ci-dessus doivent être apposées de telle façon que la face d'essai soit tournée vers le haut lorsque les lettres sont verticales en position normale de lecture.
 
 Note : une des faces latérales devra comporter un espace libre pour l'apposition du poinçon de vérification.
-
-34
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -714,8 +684,6 @@ Nº 46
 Dans le cas contraire, cette stabilité est insuffisante.
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
-
-35
 
 # CHAPITRE C
 
@@ -751,8 +719,6 @@ La surface doit être hautement polie et ne présenter aucun défaut ni fêlure.
 
 * cette machine doit par ailleurs permettre, par des corrections appropriées, le raccordement de ses résultats à la Base internationale de référence pour la dureté Rockwell C dès que celle-ci sera fixée.
 
-36
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 N° 46
@@ -772,8 +738,6 @@ effectuer le plus rapidement possible la lecture finale 1 du dispositif de mesur
 * Lorsque la Base internationale de référence pour la dureté Rockwell C aura été fixée, des corrections, valables à l'instant de l'essai, seront apportées aux résultats obtenus pour les raccorder à cette Base.
 
 REGOMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
-
-37
 
 ## CHAPITRE D
 
@@ -820,8 +784,6 @@ Seule la face d'essai doit être utilisée pour les empreintes.
 ### 13. Conservation.
 
 Les blocs de référence doivent être soigneusement conservés et protégés contre tous dommages ou détériorations aussi bien de leur face d'essai que de leur face d'appui.
-
-38
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGHE LÉGALE
 
@@ -882,8 +844,6 @@ Echelle de masse
 
 BALANCE POLDS-PRIX — FRANCE
 
-41
-
 2.1 --- Les calculateurs analogiques sont ceux pour lesquels au moins une des données de calcul est continue ; l'opération se fait d'une manière continue et le résultat est obtenu sur une échelle continue mais peut être transformée en un résultat numérique.
 
 Ex. de calculateur analogique : les abaques tracés sur les cadrans en éventail des balances semi-automatiques.
@@ -928,8 +888,6 @@ Le contre de rotation se déplace sur la ligne PR
 
 BALANCE POIDS-PRIX --- FRANCE
 
-43
-
 Si nous voulons représenter les variations des trois quantités sur un plan, nous devons tracer des abaques faisant intervenir les variables que nous considérons ; ces abaques peuvent, suivant les besoins nécessités par l'étude, être tracés sur papier millimétré décimal ou logarithmique.
 
 Soit x y z, le nombre d'échelons considéré sur chaque échelle ; la valeur de chaque grandeur considérée est égale à :
@@ -962,8 +920,6 @@ les erreurs sur P en fonction des erreurs sur U et sur M sont données par :
 $$
 \frac {\mathrm{d} P _ {1}}{\mathrm{P}} = \frac {\mathrm{d} U}{\mathrm{U}} + \frac {\mathrm{d} M}{\mathrm{M}}
 $$
-
-44
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 

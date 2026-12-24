@@ -5,7 +5,8 @@ seq: 2
 title: RESOURCE MANAGEMENT A proposal for targeting weighing and measuring devices
   to optimize local metrology authorities’ resources
 authors:
-- GIUSEPPE ARDIMENTO, ROSARIO GIOVANNI AUDIOSI
+- Giuseppe Ardimento
+- Rosario Giovanni Audiosi
 lang: en
 kind: article
 era: digital-pdf

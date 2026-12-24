@@ -49,7 +49,11 @@ articles:
   slug: testing-of-weights-density-determination-and-the-checklist
   title: 'Testing of weights: Density determination and the checklist'
   authors:
-  - T. Myklebust, E. S. Koren, H. Kallgren - P. Lau, L. Nielsen
+  - T. Myklebust
+  - E.S. Koren
+  - H. Kallgren
+  - P. Lau
+  - L. Nielsen
   lang: en
   section: technique
   kind: article

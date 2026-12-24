@@ -4,7 +4,8 @@ issue: 2006/02
 seq: 8
 title: Proficiency testing of laboratories performing verification of measuring instruments
 authors:
-- Edi Kulderknup and Rein Laaneots
+- Edi Kulderknup
+- Rein Laaneots
 lang: en
 section: evolutions
 kind: article

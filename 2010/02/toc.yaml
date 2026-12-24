@@ -81,7 +81,8 @@ articles:
   slug: implementation-of-the-european-directive-on-measuring
   title: Implementation of the European Directive on Measuring Instruments in Ukraine
   authors:
-  - Oleh Velychko and Tetyana Gordiyenko
+  - Oleh Velychko
+  - Tetyana Gordiyenko
   lang: en
   section: evolutions
   kind: article
@@ -98,7 +99,8 @@ articles:
   slug: public-perception-of-metrology-in-the-republic-of-cuba
   title: Public perception of metrology in the Republic of Cuba
   authors:
-  - Ysabel Reyes Ponce and Alejandra Regla Hernández Leonard
+  - Ysabel Reyes Ponce
+  - Alejandra Regla Hernández Leonard
   lang: en
   section: evolutions
   kind: article
@@ -116,7 +118,8 @@ articles:
   slug: road-safety-and-metrology-what-s-the-binomial
   title: 'Road safety and metrology: What''s the binomial'
   authors:
-  - Maria do Céu Ferreira and António Cruz
+  - Maria do Céu Ferreira
+  - António Cruz
   lang: en
   section: evolutions
   kind: article
@@ -148,7 +151,7 @@ articles:
   slug: report-iso-casco-wg-32
   title: 'Report: ISO/CASCO WG 32'
   authors:
-  - First meeting - Régine Gaucher
+  - Régine Gaucher
   lang: en
   section: null
   kind: article
@@ -182,7 +185,7 @@ articles:
   slug: review-the-history-of-metrology
   title: 'Review: The history of metrology'
   authors:
-  - New book published - Hartmut Apel
+  - Hartmut Apel
   lang: en
   section: update
   kind: news

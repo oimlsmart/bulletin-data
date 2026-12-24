@@ -5,7 +5,8 @@ seq: 3
 title: Traceability of the mass concentration of exhaled breath alcohol measurements
   and associated uncertainty evaluation in Romania
 authors:
-- Mirela Adelaida Anghel and Mirella Buzoianu
+- Mirela Adelaida Anghel
+- Mirella Buzoianu
 lang: en
 section: technique
 kind: article

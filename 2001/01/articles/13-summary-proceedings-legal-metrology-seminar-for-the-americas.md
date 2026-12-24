@@ -4,7 +4,8 @@ issue: 2001/01
 seq: 13
 title: SUMMARY PROCEEDINGS Legal Metrology Seminar for the Americas, 16–20 July 2000
 authors:
-- S.E. CHAPPELL, C.D. EHRLICH
+- S.E. Chappell
+- C.D. Ehrlich
 lang: en
 kind: article
 era: digital-pdf

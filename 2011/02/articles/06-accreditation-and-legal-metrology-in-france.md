@@ -4,7 +4,8 @@ issue: 2011/02
 seq: 6
 title: Accreditation and legal metrology in France
 authors:
-- Gérard Lagauterie and Gilles Pecchioli
+- Gérard Lagauterie
+- Gilles Pecchioli
 lang: en
 section: evolutions
 kind: article

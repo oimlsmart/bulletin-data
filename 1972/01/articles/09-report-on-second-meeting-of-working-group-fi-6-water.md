@@ -60,8 +60,6 @@ Apologies were received from Hungary, India, Indonesia, Japan, Romania, Spain, U
 
 (*) edited version by BIML based on Document OIML-FL6 — SR N° 19, Part I — February 1972.
 
-48
-
 BULLETIN DE L'ORGANISATION INTERNATIONAL DE MÉTROLOGIE LÉGALE
 
 N° 46
@@ -104,8 +102,6 @@ The delegates were welcomed by the Director, BIML, Mr Costamagna, who then invit
 
 INFORMATIONS
 
-49
-
 Representatives from the International Organisation for Standardisation, ISO, the Council for Mutual Economic Assistance, SEV (Comecon), and the European Economic Community, EEC, had been invited to attend the meeting of the Working Group and all had expressed interest in the work. Mr Henry, AFNOR, was present on behalf of ISO, and stated that France held the Secretariat for the ISO Technical Committee ISO/TC30 which was responsible for the measurement of the flow of fluids in closed conduits. France had proposed the creation of a new ISO Technical Committee to deal with liquid meters.
 
 It was agreed that close liaison should be maintained between ISO and OIMI, in this field of water meters: it was anticipated that ISO would be concerned principally with the dimensions and specifications for the use of individual types of meters.
@@ -121,8 +117,6 @@ There was also much discussion on registration (Section 7, doc 14). Since the pr
 It was agreed that it was preferable to consider four separate classes of meters when dealing with the ranges of flowrates for which the prescribed limits of accuracy should be applied. In this way it would not be necessary to specify individual types and sizes of meters which would then be restrictive on the future development of metering and the application of the OIML Recommendation.
 
 In conclusion the Chairman said that considerable progress and clarification had been made possible by the discussions which had been held at the Bureau during the three-day meeting. The appendix to the report of the meeting would give details of the revisions which had been made and the points where comments and assistance from all member countries was sought. This assistance was particularly important for the future efforts of the Secretariat-Rapporteur to prepare a draft of the new document on the calibration and testing of water meters.
-
-50
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -153,5 +147,3 @@ It was agreed that it would be desirable that the next meeting should be held in
 Les Etats-membres ayant l'expérience pratique des essais des compteurs d'eau en laboratoire sont instamment priés d'évoquer au Secrétariat-rapporteur FL6 tous documents utiles relatifs à leurs installations, techniques d'opération et leurs commentaires sur les résultats obtenus jusqu'à présent.
 
 INFORMATIONS
-
-51

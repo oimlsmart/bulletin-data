@@ -5,7 +5,8 @@ seq: 16
 title: Some simple considerations about the Test-Uncertainty Ratio (TUR) in legal
   metrology
 authors:
-- Giuseppe Ardimento and Emilio Clemente
+- Giuseppe Ardimento
+- Emilio Clemente
 lang: en
 kind: article
 era: digital-pdf

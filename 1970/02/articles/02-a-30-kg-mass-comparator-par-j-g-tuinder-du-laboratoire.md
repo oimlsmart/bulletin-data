@@ -5,7 +5,7 @@ seq: 2
 title: « A 30 kg Mass comparator », par J.G. TUINDER du Laboratoire Central de Métrologie
   des Pays-Bas
 authors:
-- J.G. TUINDER du Laboratoire Central de Métrologie des Pays (Bas. ... 63)
+- J.G. Tuinder
 lang: fr
 kind: article
 era: image

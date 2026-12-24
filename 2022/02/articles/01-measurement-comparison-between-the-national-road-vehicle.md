@@ -5,8 +5,14 @@ seq: 1
 title: Measurement comparison between the national road vehicle speed standards of
   Germany, Austria and Switzerland
 authors:
-- T. Beckmann, W. Siemann, F. Märtens, R. Wynands, E. Chatagny, S. Farron, D. Sprecher,
-  F. Assi
+- T. Beckmann
+- W. Siemann
+- F. Märtens
+- R. Wynands
+- E. Chatagny
+- S. Farron
+- D. Sprecher
+- F. Assi
 lang: en
 section: technique
 kind: article

@@ -4,7 +4,8 @@ issue: 2012/02
 seq: 4
 title: 'Uncertainty of error: The error dilemma'
 authors:
-- Charles Ehrlich and René Dybkaer
+- Charles Ehrlich
+- René Dybkaer
 lang: en
 kind: article
 era: digital-pdf

@@ -4,7 +4,8 @@ issue: 2021/03
 seq: 9
 title: 31st COOMET Committee meeting and Webinar “30 years to COOMET”
 authors:
-- Valery Hurevich and Nadezhda Liakhova
+- Valery Hurevich
+- Nadezhda Liakhova
 lang: en
 section: update
 kind: news

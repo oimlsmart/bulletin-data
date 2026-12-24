@@ -51,7 +51,8 @@ articles:
   title: Evaluation of the uncertainties of the geometrical parameters and capacity
     of spherical tanks
   authors:
-  - Oleksandr Samoylenko and Volodymyr Zaets
+  - Oleksandr Samoylenko
+  - Volodymyr Zaets
   lang: en
   section: technique
   kind: article
@@ -165,7 +166,8 @@ articles:
   slug: saarc-workshop-on-best-practice-in-metrology-law-development
   title: SAARC Workshop on Best Practice in Metrology Law Development
   authors:
-  - Manfred Kochsiek and Hans-Dieter Velfe
+  - Manfred Kochsiek
+  - Hans-Dieter Velfe
   lang: en
   section: update
   kind: news
@@ -214,8 +216,7 @@ articles:
   pubid: OIML Bulletin 2016-04-13
   slug: oiml-systems-basic-and-maa-certificates-registered
   title: 'OIML Systems: Basic and MAA Certificates registered'
-  authors:
-  - the BIML, 2016.06–2016.08 40 New CIML Members, OIML meetings
+  authors: []
   lang: en
   section: update
   kind: news

@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2014-01-10
 issue: 2014/01
 seq: 10
 title: New Members, Committee Drafts received
-authors:
-- the BIML
+authors: []
 lang: en
 section: update
 kind: news
@@ -159,8 +158,6 @@ series_continuation: false
 ---
 
 **the BIML**
-
-40
 
 - OIML Meetings March 2014 TC 9 Project Group meeting to discuss p1 (Revision of R 60). 17-18 March, Gaithersburg, MD, USA Joint CPRs meeting - Intermediate DoMC reviews.
 

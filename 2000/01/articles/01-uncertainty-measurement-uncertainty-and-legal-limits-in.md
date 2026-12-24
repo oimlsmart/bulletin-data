@@ -4,7 +4,7 @@ issue: 2000/01
 seq: 1
 title: UNCERTAINTY Measurement uncertainty and legal limits in analytical measurements
 authors:
-- MIRELLA BUZOIANU
+- Mirella Buzoianu
 lang: en
 kind: article
 era: digital-pdf

@@ -55,7 +55,7 @@ articles:
   title: FRANCE — Problèmes généraux et expérience du mesurage des produits en vrac,
     par P. BRESSIN
   authors:
-  - P. BRESSIN
+  - P. Bressin
   lang: fr
   section: null
   kind: article
@@ -75,7 +75,7 @@ articles:
   title: REPUBLIQUE FEDERALE d’ALLEMAGNE — Verification of in-motion rail-weighbridges,
     par W. WÜNSCHE
   authors:
-  - W. WÜNSCHE
+  - W. Wünsche
   lang: fr
   section: null
   kind: article
@@ -94,7 +94,7 @@ articles:
   slug: autriche-possibilities-and-limits-of-heat-measurement-par
   title: AUTRICHE — Possibilities and limits of heat measurement, par F. ADUNKA
   authors:
-  - F. ADUNKA
+  - F. Adunka
   lang: fr
   section: null
   kind: article

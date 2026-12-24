@@ -5,7 +5,7 @@ seq: 8
 title: OIML TC 11 - INSTRUMENTS FOR MEASURING TEMPERATURE AND ASSOCIATED QUANTITIES,
   Revision of OIML R 75, PTB, 2001.01.16–17
 authors:
-- DIETER STUCK
+- Dieter Stuck
 lang: en
 kind: article
 era: digital-pdf

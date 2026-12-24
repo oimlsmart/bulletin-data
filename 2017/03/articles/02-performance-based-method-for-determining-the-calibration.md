@@ -5,7 +5,8 @@ seq: 2
 title: Performance based method for determining the calibration frequency of upright
   cylindrical tanks in custody/royalty service
 authors:
-- James Clyde Hassell and Luiz Gustavo do Val
+- James Clyde Hassell
+- Luiz Gustavo do Val
 lang: en
 kind: article
 era: digital-pdf

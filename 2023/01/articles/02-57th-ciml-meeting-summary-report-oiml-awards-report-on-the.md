@@ -4,7 +4,7 @@ issue: 2023/01
 seq: 2
 title: '57th CIML Meeting: Summary Report, OIML Awards, Report on the RLMO Round Table'
 authors:
-- BIML and Charles Ehrlich
+- Charles Ehrlich
 lang: en
 kind: news
 era: digital-pdf

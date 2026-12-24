@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2003-02-08
 issue: 2003/02
 seq: 8
 title: OIML Development Council
-authors:
-- Task Group - 37th CIML Meeting
+authors: []
 lang: en
 kind: article
 era: digital-pdf

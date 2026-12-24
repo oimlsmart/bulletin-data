@@ -16,8 +16,6 @@ series_continuation: false
 
 **Paul Dixon**
 
-28
-
 ## Introduction
 
 The CEEMS Advisory Group was established at the 48th CIML Meeting under CIML Resolution 2013/9. It was set up following a proposal from China to establish a leadership mechanism to provide guidance to the OIML on its activities associated with Countries and Economies with Emerging Metrology Systems (CEEMS).

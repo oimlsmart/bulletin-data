@@ -48,8 +48,6 @@ series_continuation: false
 
 **Paul Dixon**
 
-28
-
 ## Introduction
 
 The article in the January 2017 edition of the OIML Bulletin on the new OIML Certification System (OIML-CS) provided an overview of the development of the Framework for the OIML-CS, the principles and objectives of the OIML-CS and information on the OIML-CS scope and structure. This article describes recent developments relating to the implementation of the OIML-CS, including the outcomes of the first provisional Management Committee (prMC) meeting, as well as information on a proposed OIML-CS Seminar that will be held in Shanghai, P.R. China on 15 June 2017.
@@ -64,7 +62,7 @@ The primary aims of the first prMC meeting were to a) agree responses to the com
 
 ![](../figures/fig-p029-01.png)
 
-29 c) discuss proposals for an OIML-CS website and logo, d) develop proposals for promotion and awareness raising, e) consider the process for the identification and approval of experts to participate in peer assessments and accreditation assessments, and f) develop the transitional arrangements from the current OIML Basic Certificate System and OIML Mutual Acceptance Arrangement (MAA) to the new OIML-CS.
+c) discuss proposals for an OIML-CS website and logo, d) develop proposals for promotion and awareness raising, e) consider the process for the identification and approval of experts to participate in peer assessments and accreditation assessments, and f) develop the transitional arrangements from the current OIML Basic Certificate System and OIML Mutual Acceptance Arrangement (MAA) to the new OIML-CS.
 
 Key outcomes from the first prMC meeting At its meeting the prMC made a number of decisions and agreed on a set of actions to progress with the implementation of the OIML-CS. Some of the key outcomes from the meeting were to a) amend the OIML-CS structure to replace the Advisory Panel with a Review Committee which will be a sub-committee of the Management Committee (see below), b) finalize the Working Drafts of the Operational and Procedural Documents to reflect the agreed responses to the comments raised by prMC Members, c) finalize the necessary templates and forms to support the operation of the OIML-CS, d) develop a ‘temporary’ area on the OIML website to provide information on the implementation of the OIML-CS while the full OIML-CS website is being developed, e) develop detailed proposals for the transitional arrangements from the current Certificate Systems to the OIML-CS, including a proposal for a two-year transition period for existing OIML Issuing Participants under the MAA to demonstrate compliance with ISO/IEC 17065 through accreditation or peer assessment, and f) undertake various promotion and awareness-raising activities relating to the OIML-CS, including a Seminar (see below).
 

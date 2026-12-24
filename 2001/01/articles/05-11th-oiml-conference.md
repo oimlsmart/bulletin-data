@@ -4,7 +4,7 @@ issue: 2001/01
 seq: 5
 title: 11TH OIML CONFERENCE
 authors:
-- Report CHRIS PULHAM
+- Chris Pulham
 lang: en
 kind: article
 era: digital-pdf

@@ -5,7 +5,8 @@ seq: 5
 title: SOFTWARE WELMEC activities towards harmonized software requirements and software
   examination for measuring instruments under legal control
 authors:
-- ROMAN SCHWARTZ and ULRICH GROTTKER
+- Roman Schwartz
+- Ulrich Grottker
 lang: en
 kind: article
 era: digital-pdf

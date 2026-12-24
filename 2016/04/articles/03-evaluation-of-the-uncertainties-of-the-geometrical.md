@@ -5,7 +5,8 @@ seq: 3
 title: Evaluation of the uncertainties of the geometrical parameters and capacity
   of spherical tanks
 authors:
-- Oleksandr Samoylenko and Volodymyr Zaets
+- Oleksandr Samoylenko
+- Volodymyr Zaets
 lang: en
 section: technique
 kind: article

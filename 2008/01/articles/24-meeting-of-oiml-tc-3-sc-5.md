@@ -4,7 +4,7 @@ issue: 2008/01
 seq: 24
 title: Meeting of OIML TC 3/SC 5
 authors:
-- Report - Régine Gaucher
+- Régine Gaucher
 lang: en
 kind: article
 era: digital-pdf

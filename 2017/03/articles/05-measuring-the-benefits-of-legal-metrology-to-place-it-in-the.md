@@ -82,8 +82,6 @@ CYLINDRICAL TANKS Performance based method for determining the calibration frequ
 
 circumference
 
-7
-
 ### 2.2 Determination of the internal diameter
 
 ### 2.2.1 Internal circumference of the bottom
@@ -94,23 +92,15 @@ course under strapping conditions
 
 course under unstressed condition
 
-8
-
 ### 2.3 Tank bottom course inside diameter variation
 
 ### 2.2.3 Internal diameter of the bottom course
 
 under unstressed condition
 
-9
-
-10
-
 ### 2.4 Criteria for deciding the volume variation
 
 of a tank
-
-11
 
 ## 3 Results
 
@@ -140,7 +130,7 @@ Figure 1 Typical example of prepackages of the same nominal quantity (Qnom) OIML
 
 OIML R 87:2016 states that prepackages shall meet the following requirements (often also called the “three packer’s rules”) against an inspection lot to be tested: R 87 Controlling the quantity of prepackages using OIML R 87:2016 – Statistical outline of sampling plans HANS-PETER VATERLAUS, Federal Institute of Metrology METAS, Switzerland TSUYOSHI MATSUMOTO and HIDEYUKI TANAKA, National Metrology Institute of Japan, AIST 13
 
-14 has been selected in R 87 although it is originally an arbitral parameter often adopted also in other control schemes of product. In certain countries therefore, this parameter is set to 2 %, which makes the condition on the number of rejected prepackages more stringent.
+has been selected in R 87 although it is originally an arbitral parameter often adopted also in other control schemes of product. In certain countries therefore, this parameter is set to 2 %, which makes the condition on the number of rejected prepackages more stringent.
 
 ### 2.3 Individual requirement on large deviations
 
@@ -168,7 +158,7 @@ Table 1 Tolerable deficiencies T in OIML R 87 Another requirement referred to as
 
 (2) where N is the number of prepackages contained in the inspection lot, xi is the actual quantity in each product and I{ } is an indicator function which gives a value of 1 (otherwise 0) when the criteria in the parenthesis is satisfied. It has to be noted that a value of 0.025 (2.5 %)
 
-15 smaller than 5 % (PR). Another criterion specifies that the probability of correctly rejecting a bad inspection lot, where 9 % of prepackages has T1 or T2 errors, shall be at least 90 % (CR).
+smaller than 5 % (PR). Another criterion specifies that the probability of correctly rejecting a bad inspection lot, where 9 % of prepackages has T1 or T2 errors, shall be at least 90 % (CR).
 
 On the basis of the given metrological requirements above and the specified producer’s and consumer’s risks, the associated statistical tests can be generated. It has to be noted that both the average test and the individual test are independent of each other. This fact means that they will follow separate requirements as outlined below.
 
@@ -206,7 +196,7 @@ Due to such an uncertain nature of a sampling inspection, OIML R 87 specifies se
 
 Another set of probabilistic criteria arose from the individual requirement in 2.2. One criterion specifies that the probability of incorrectly rejecting a good lot, where 2.5 % of prepackages has T1 errors, shall be
 
-16 As a general rule in a sampling inspection, the inspection lot is accepted if ner is equal to or less than the criterion specified as an acceptable number (nac). By summing equation (7) in a range of ner from 0 to nac, the probability (Pac), where the inspection lot is accepted, is given by equation (8):
+As a general rule in a sampling inspection, the inspection lot is accepted if ner is equal to or less than the criterion specified as an acceptable number (nac). By summing equation (7) in a range of ner from 0 to nac, the probability (Pac), where the inspection lot is accepted, is given by equation (8):
 
 It should be recalled that OIML R 87 specifies two statistical criteria based on the T1 and T2 errors. The practical procedures for obtaining Table 2 therefore need two sets of integers; NT1 and NT2, which represent the number of prepackages having T1 and T2 errors in the inspection lot, respectively, and nT1 and nT2, which represent the number of prepackages having T1 and T2 errors in the sample, respectively. The necessary numbers contained in the inspection lot have been obtained from the lot size (N), using equations (9) to (11):
 
@@ -228,7 +218,7 @@ Table 2 Sampling plans providing number of prepackages allowed with T1 error (na
 
 (8)
 
-17 number of packages is allowed to have T1 errors (nac) as defined in the last column of Table 3. If the actual number of prepackages with T1 errors is below or equal to nac, the lot is accepted. If the actual number exceeds nac, however, more measurements have to be carried out until the full sample size (135 items in the present case) is reached.
+number of packages is allowed to have T1 errors (nac) as defined in the last column of Table 3. If the actual number of prepackages with T1 errors is below or equal to nac, the lot is accepted. If the actual number exceeds nac, however, more measurements have to be carried out until the full sample size (135 items in the present case) is reached.
 
 Table 3 Stepwise sampling plan for lot size N = 50 000 and allowed number (nac) of T1 errors Potentially, it is thus possible to accept the lot after only 40 measurements, which is considerably less than the 98 measurements as foreseen by a single step sampling plan (cf. Table 2). Obviously, this plan is very efficient in terms of saving time and reducing expenses for the inspectors.
 
@@ -256,7 +246,7 @@ The simulation was conducted for the most critical cases with an average quantit
 
 Taking an example of a packer producing a high quantity of prepackages per hour (N = 50 000), Table 3 shows the procedure using the stepwise sampling plan with 7 steps at maximum. At each step, a maximum
 
-18 The revised OIML R 87 presents a new stepwise sampling plan that ensures the same level of confidence in terms of both the consumer’s and the producer’s risks. More importantly, fewer packages have to be measured in most cases. This is particularly beneficial for inspectors in checking high volume production of prepacked goods.
+The revised OIML R 87 presents a new stepwise sampling plan that ensures the same level of confidence in terms of both the consumer’s and the producer’s risks. More importantly, fewer packages have to be measured in most cases. This is particularly beneficial for inspectors in checking high volume production of prepacked goods.
 
 ## References
 

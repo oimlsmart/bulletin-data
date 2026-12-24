@@ -50,7 +50,7 @@ series_continuation: false
 
 **Morayo Awosola, Michael Reader-Harris**
 
-39 The changing face of the global economy, international trade, health, safety, and environmental concerns have led to the requirement by national governments and manufacturers to have single, globally acceptable technical standards and conformance tests. Unharmonized national and regional standards increase the cost of doing business. In contrast, harmonized standards which cover the same product but which are approved by different standardizing bodies are increasingly becoming a means of promoting the free circulation of products, reducing repeated testing and ultimately eliminating regulatory barriers to trade.
+The changing face of the global economy, international trade, health, safety, and environmental concerns have led to the requirement by national governments and manufacturers to have single, globally acceptable technical standards and conformance tests. Unharmonized national and regional standards increase the cost of doing business. In contrast, harmonized standards which cover the same product but which are approved by different standardizing bodies are increasingly becoming a means of promoting the free circulation of products, reducing repeated testing and ultimately eliminating regulatory barriers to trade.
 
 A harmonized standardization infrastructure is also a basic condition for the success of legal metrology policy in developing countries, which is essential for improving productivity, international competitiveness, trade and consumer protection.
 

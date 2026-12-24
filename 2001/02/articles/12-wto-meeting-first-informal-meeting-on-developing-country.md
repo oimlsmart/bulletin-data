@@ -5,7 +5,7 @@ seq: 12
 title: WTO MEETING First informal meeting on developing country participation in standard-setting
   activities and their TBT-related technical assistance needs, WTO, Geneva, 2001.01.23
 authors:
-- IAN DUNMILL
+- Ian Dunmill
 lang: en
 kind: article
 era: digital-pdf

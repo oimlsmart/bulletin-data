@@ -4,7 +4,8 @@ issue: 2017/01
 seq: 10
 title: ISO CASCO WG 44 – 5th meeting (Revision of ISO/IEC 17025)
 authors:
-- Kai Stoll-Malke and Paul Dixon
+- Kai Stoll-Malke
+- Paul Dixon
 lang: en
 section: update
 kind: news
@@ -31,8 +32,6 @@ series_continuation: false
 ---
 
 **Kai Stoll-Malke and Paul Dixon**
-
-30
 
 ## Introduction
 
@@ -70,7 +69,7 @@ LIAISON ACTIVITIES ISO CASCO WG 44 5th meeting Revision of ISO/IEC 17025 20–23
 
 ![](../figures/fig-p031-01.png)
 
-31 Finally, the WG 44 decided to advance to the next step in the standardization process and to issue the Draft International Standard (DIS) ISO/IEC 17025. The ballot on the DIS is due to start at the beginning of January 2017 and in this phase the DIS will be accessible to the public and discussed in the national mirror committees.
+Finally, the WG 44 decided to advance to the next step in the standardization process and to issue the Draft International Standard (DIS) ISO/IEC 17025. The ballot on the DIS is due to start at the beginning of January 2017 and in this phase the DIS will be accessible to the public and discussed in the national mirror committees.
 
 Next steps Having addressed the outstanding comments on the CD2, the time schedule for ISO CASCO WG 44 is as follows:
 

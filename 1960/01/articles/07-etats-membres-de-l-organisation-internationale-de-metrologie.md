@@ -4,7 +4,7 @@ issue: 1960/01
 seq: 7
 title: États-Membres de l’Organisation Internationale de Métrologie Légale
 authors:
-- M. JACOB (Belgique)
+- M. Jacob
 lang: fr
 section: documentation
 kind: news

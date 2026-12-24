@@ -4,7 +4,7 @@ issue: 2018/04
 seq: 8
 title: OIML meetings, New Members, Committee Drafts received by the BIML
 authors:
-- DO INMETRO NOS ESTADOS
+- do Inmetro Nos Estados
 lang: en
 section: update
 kind: news

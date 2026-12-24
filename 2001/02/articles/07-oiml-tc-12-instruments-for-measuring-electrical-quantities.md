@@ -5,7 +5,7 @@ seq: 7
 title: OIML TC 12 - INSTRUMENTS FOR MEASURING ELECTRICAL QUANTITIES, Revision of OIML
   R 46, PTB, 2000.10.26
 authors:
-- HANS BACHMAIR
+- Hans Bachmair
 lang: en
 kind: article
 era: digital-pdf

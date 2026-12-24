@@ -18,8 +18,7 @@ articles:
   slug: document-sur-l-histoire-de-la-metrologie-loi-sur-les-poids
   title: Document sur l'histoire de la Métrologie, loi sur les Poids et Mesures du
     23 août 1777
-  authors:
-  - Autriche
+  authors: []
   lang: fr
   section: null
   kind: article
@@ -66,8 +65,7 @@ articles:
   slug: motorisation-des-services-de-metrologie-legale
   title: 'Motorisation des Services de Métrologie légale : camionnettes de contrôle
     des compteurs de carburant, E. PLUNIAN, Service des Instruments de mesure'
-  authors:
-  - France
+  authors: []
   lang: fr
   section: null
   kind: article
@@ -114,8 +112,7 @@ articles:
   pubid: OIML Bulletin 1961-01-08
   slug: cessation-de-fonctions-m-r-vieweg
   title: Cessation de fonctions, M. R. VIEWEG
-  authors:
-  - Allemagne
+  authors: []
   lang: en
   section: informations
   kind: news

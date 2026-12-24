@@ -18,7 +18,7 @@ articles:
   slug: the-relation-between-sensitivity-reciprocal-and-load-in-an
   title: The relation between sensitivity reciprocal and load in an equal arm balance
   authors:
-  - C.R.VV. van LIGTEN
+  - C.r.vv. van Ligten
   lang: en
   section: null
   kind: article
@@ -266,7 +266,7 @@ articles:
   slug: metrology-service-in-ethiopia-problems-and-prog-rams
   title: Metrology Service in Ethiopia, Problems and Prog rams
   authors:
-  - NEGUSSIE ABEBE, Metrologlst
+  - Negussie Abebe
   lang: en
   section: documentation
   kind: news
@@ -312,8 +312,7 @@ articles:
   pubid: OIML Bulletin 1974-03-23
   slug: conseil-de-la-presidence-1-3-octobre-1974
   title: Conseil de la Présidence, 1/3 octobre 1974
-  authors:
-  - BIML
+  authors: []
   lang: fr
   section: informations
   kind: news

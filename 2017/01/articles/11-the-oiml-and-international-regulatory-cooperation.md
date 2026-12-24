@@ -48,8 +48,6 @@ series_continuation: false
 
 **Marc Loesewitz**
 
-32
-
 ## Introduction
 
 Back in 2014 the OECD started a series of case studies on the work of international organizations in the field of international regulatory co-operation (IRC). The intention was to provide detailed overviews of the structure, governance, instruments and processes of such organizations, in particular as they related to international rule-making and standard-setting. Even though IRC is a key ingredient of regulatory quality and plays an important role creating common rules of globalization, the detailed operation of IRC remains largely unstudied. That is why the OECD chose to gather evidence from 50 international organizations on their IRC mechanisms. Within this process the OECD recently decided to analyze the IRC mechanisms of 5 international organizations closer through case studies. As a major standard-setting organization, the OIML was naturally interested in participating in order to improve the regulatory quality of its work. Having written the case study on the OIML, it is my intention in this article to introduce the key findings of my work. The complete version of the case study is available on the OECD website under the following link:

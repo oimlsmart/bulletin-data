@@ -4,8 +4,7 @@ issue: 2023/02
 seq: 2
 title: 'RLMO Feature (GULFMET): The impact of legal metrology on the economy in the
   UAE - Eng. Amina Al Bastaki and Eng. Mekhled Al Zaben'
-authors:
-- SDreal
+authors: []
 lang: en
 section: evolutions
 kind: article

@@ -18,7 +18,7 @@ articles:
   slug: new-standard-measurement-transmission-device-for-standard
   title: New standard measurement transmission device for standard track scales
   authors:
-  - Chen-Senlin
+  - Chen Senlin
   lang: en
   section: technique
   kind: article
@@ -35,7 +35,8 @@ articles:
   slug: uncertainty-budgets-and-mpes-in-refractometry-a-project
   title: 'Uncertainty budgets and mpes in refractometry: A project study'
   authors:
-  - Daniela Vaz, Isabel Castanheira
+  - Daniela Vaz
+  - Isabel Castanheira
   lang: en
   section: technique
   kind: article
@@ -52,7 +53,7 @@ articles:
   slug: european-directive-for-measuring-instruments
   title: European Directive for Measuring Instruments
   authors:
-  - A new challenge to industry and to the state - Hartmut Apel
+  - Hartmut Apel
   lang: en
   section: evolutions
   kind: article

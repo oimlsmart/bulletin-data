@@ -17,8 +17,6 @@ articles:
   title: Supporting Climate Action and Sustainability Foreword
   authors:
   - Legal Metrology Services
-  - NSAI
-  - Ireland
   lang: en
   section: null
   kind: editorial
@@ -32,8 +30,7 @@ articles:
   pubid: OIML Bulletin 2026-02-02
   slug: '20260201'
   title: Legal metrology for global sustainability The role of the OIML
-  authors:
-  - BIML
+  authors: []
   lang: en
   section: null
   kind: article
@@ -49,7 +46,6 @@ articles:
   title: Thoughts on measurement and metrology for global sustainablility
   authors:
   - Högskolan i Gävle
-  - and Centre for Global Sustainability
   - University of Oslo
   lang: en
   section: null
@@ -66,12 +62,10 @@ articles:
   title: Reliability of Essential Climate Variables Uncertainty in Sea Surface Temperature
     and Its Impact on Derived Climate Monitoring Products
   authors:
-  - Momoe Yoshida 1
-  - Blake L. Spady 2
-  - '3'
-  - '1'
-  - Andy Harris 4
-  - Scott F. Heron 1
+  - Momoe Yoshida
+  - Blake L. Spady
+  - Andy Harris
+  - Scott F. Heron
   lang: en
   section: null
   kind: article
@@ -85,8 +79,7 @@ articles:
   pubid: OIML Bulletin 2026-02-05
   slug: '20260204'
   title: OIML participation in COP29, COP30, and the UNFCCC
-  authors:
-  - BIML
+  authors: []
   lang: en
   section: null
   kind: article
@@ -101,12 +94,10 @@ articles:
   slug: '20260205'
   title: The importance of national legal metrological control in EU Emissions Trading
   authors:
-  - ETS Team
+  - Ets Team
   - Climate Programme
   - Office of Evidence
-  - Assessment
   - Environmental Protection Agency
-  - Ireland
   lang: en
   section: null
   kind: article

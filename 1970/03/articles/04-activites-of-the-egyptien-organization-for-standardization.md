@@ -5,7 +5,7 @@ seq: 4
 title: Activités of the Egyptien Organization for Standardization in the field of
   Metrology
 authors:
-- le Dr A. GENEIDY
+- A. Geneidy
 lang: en
 kind: article
 era: image

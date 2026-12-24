@@ -19,7 +19,7 @@ articles:
   title: DANEMARK — « A 20 m measuring machine for the calibration of steel tape measures
     constructed by the Danish National Bureau of Weights and Measures », par L. ROSENKILDE
   authors:
-  - L. ROSENKILDE
+  - L. Rosenkilde
   lang: fr
   section: null
   kind: article
@@ -39,7 +39,7 @@ articles:
   slug: finlande-development-of-metrological-service-in-finland
   title: FINLANDE — « Development of Metrological Service in Finland », par F. KIVALO
   authors:
-  - P. KIVALO
+  - P. Kivalo
   lang: fr
   section: null
   kind: article
@@ -59,7 +59,8 @@ articles:
   title: GRANDE-BRETAGNE — « An inter-laboratory comparison of volumetric standards
     in Holland, France and the United Kingdom », par P.L. LANGBORNE et R.S. BAILEY
   authors:
-  - P.L. LANGBORNE et R.S. BAILEY
+  - P.L. Langborne
+  - R.S. Bailey
   lang: fr
   section: null
   kind: article
@@ -96,7 +97,7 @@ articles:
   title: Ville Congrès IMEKO — « Some characteristic recent changes in the verification
     of measuring instruments », par F. PETIK
   authors:
-  - F. PETIK
+  - F. Petik
   lang: fr
   section: informations
   kind: news
@@ -116,7 +117,7 @@ articles:
   title: Summary Report on the First Caribbean Metrology Project Group Meeting, held
     in Port-of-Spain, Trinidad, 23-37 April 1979, par G. SOUGH
   authors:
-  - G. SOUCH
+  - G. Souch
   lang: fr
   section: informations
   kind: news

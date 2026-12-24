@@ -4,7 +4,8 @@ issue: 2022/02
 seq: 4
 title: Revision of OIML R 126 Evidential Breath Analysers − Achievements and application
 authors:
-- Regina Kluess and Laetitia Delette
+- Regina Kluess
+- Laetitia Delette
 lang: en
 section: technique
 kind: article

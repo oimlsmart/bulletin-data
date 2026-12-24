@@ -4,7 +4,7 @@ issue: 2001/02
 seq: 1
 title: VOLUME Mobile calibration rig for volumetric testing
 authors:
-- ROGER KLEPPAN
+- Roger Kleppan
 lang: en
 kind: article
 era: digital-pdf

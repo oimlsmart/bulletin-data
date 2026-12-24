@@ -49,8 +49,6 @@ d'autre part, l'examen des modalités de l'aide que peut apporter l'Organisation
 
 — enfin, la nomination du Deuxième Adjoint au Directeur du Bureau.
 
-46
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGHE LÉGALE
 
 N° 46
@@ -84,7 +82,5 @@ Après avoir examiné les diverses candidatures qui avaient été présentées, 
 Le Conseil, parmi ces questions diverses, a examiné les modalités matérielles d'organisation de la Quatrième Conférence Internationale de Métrologie Légale qui se tiendra à Londres, du 23 au 27 octobre 1972, grâce à la bienveillante invitation du Gouverne ment Britannique.
 
 INFORMATIONS
-
-47
 
 # REPORT (*)

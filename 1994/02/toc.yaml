@@ -49,7 +49,10 @@ articles:
   slug: gravity-correction-an-italian-preliminary-proposal
   title: 'Gravity correction: An Italian preliminary proposal'
   authors:
-  - G. Barbato, A. Bray, G. Cerutti, F. Franceschini
+  - G. Barbato
+  - A. Bray
+  - G. Cerutti
+  - F. Franceschini
   lang: en
   section: null
   kind: article

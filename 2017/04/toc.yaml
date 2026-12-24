@@ -36,7 +36,9 @@ articles:
   title: Investigation of domestic water meters with regard to their measuring stability
     during installation in communal water supply networks
   authors:
-  - Gudrun Wendt, Henning Schonlau, Thilo Oldörp
+  - Gudrun Wendt
+  - Henning Schonlau
+  - Thilo Oldörp
   lang: en
   section: technique
   kind: article
@@ -86,7 +88,8 @@ articles:
   slug: iso-casco-wg-44-6th-meeting-revision-of-iso-iec-17025
   title: 'ISO CASCO WG 44 6th Meeting: Revision of ISO/IEC 17025'
   authors:
-  - Kai Stoll-Malke and Paul Dixon
+  - Kai Stoll-Malke
+  - Paul Dixon
   lang: en
   section: update
   kind: news

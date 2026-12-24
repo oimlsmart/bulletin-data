@@ -4,7 +4,8 @@ issue: 2010/04
 seq: 4
 title: 'Metrology and standardization: Infrastructure components of a modern society'
 authors:
-- Elvira Buzac and Florica Ionescu
+- Elvira Buzac
+- Florica Ionescu
 lang: en
 section: evolutions
 kind: article

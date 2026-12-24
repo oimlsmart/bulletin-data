@@ -4,7 +4,7 @@ pubid: OIML Bulletin 1968-01
 dir: 1968/01
 era: image
 volume: IX
-issue_number: '31, 32-33'
+issue_number: 31, 32-33
 published: 1968-01
 languages:
 - en
@@ -20,7 +20,7 @@ articles:
   title: L'Organisation Internationale de Métrologie Légale et les Pa/s en voie de
     développement, par V.B. MAINKAR — Inde
   authors:
-  - V.B. MAINKAR (Inde ... 7)
+  - V.B. Mainkar
   lang: fr
   section: null
   kind: article
@@ -56,7 +56,7 @@ articles:
   slug: problemes-de-metrologie-aujourd-hui-et-demain
   title: « Problèmes de Métrologie », aujourd'hui et demain
   authors:
-  - le Professeur l.l. NOVIKOV — U
+  - I.I. Novikov
   lang: fr
   section: null
   kind: article
@@ -89,7 +89,7 @@ articles:
   slug: a-propos-de-i-etude-critique-du-systeme-metrique-par-m-jacob
   title: A propos de I'« Étude critique du Système Métrique »,par M. JACOB — Belgique
   authors:
-  - M. JACOB — Belgique
+  - M. Jacob
   lang: fr
   section: null
   kind: editorial

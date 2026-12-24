@@ -5,7 +5,8 @@ seq: 6
 title: Risk-based approach to legal control of measuring instruments - UK professional
   enforcement practice
 authors:
-- Martin Birdseye and Richard Frewin
+- Martin Birdseye
+- Richard Frewin
 lang: en
 kind: article
 era: digital-pdf

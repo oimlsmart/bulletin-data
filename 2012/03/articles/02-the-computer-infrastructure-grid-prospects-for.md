@@ -123,7 +123,7 @@ Despite the historical roots of the European DataGrid (EDG) project, and then th
 
 prospects for applications in metrology PAVEL NEYEZHMAKOV – PhD, First Deputy General Director of scientific work, National Scientific Center “Institute of Metrology” (Kharkov, Ukraine), Vice-President, COOMET Secretariat (Euro-Asian cooperation of national metrological institutions) SERGIY ZUB – Senior Scientist of the NSC “Institute of Metrology”, Kharkov, Ukraine STANISLAV ZUB – PhD, Doctoral candidate of Taras Shevchenko National University of Kiev, Kiev, Ukraine 5
 
-6 access based on the Lightweight Directory Access Protocol (LDAP); and remote data access via GASS (Globus Access to Secondary Storage) interface.
+access based on the Lightweight Directory Access Protocol (LDAP); and remote data access via GASS (Globus Access to Secondary Storage) interface.
 
 A resource center is composed of two types of resources [10,11]: computing resources controlled via the Computing Element (CE), and data storage resources accessible via the Storage Element (SE) which makes it possible to store and transport data between similar resources or between a resource and a grid user. Basic grid services ensure the operation of the entire grid system and are divided into the following parts: Workload Management System (WMS);
 
@@ -151,7 +151,7 @@ The gLite package is a complete solution for the grid including both the basic l
 
 ![](../figures/fig-p007-01.png)
 
-7 The Grid Enabled Remote Instrumentation with Distributed Control and Computation (GridCC) project
+The Grid Enabled Remote Instrumentation with Distributed Control and Computation (GridCC) project
 
 [18] was launched to meet these challenges. The project aims to use grid capabilities for secure, remote, joint team work when monitoring and managing instruments and data generated and stored on distributed scientific equipment using conventional grid resources.
 
@@ -194,8 +194,6 @@ Figure 2 Interaction between the Instrument Element (IE) and other grid componen
 ![](../figures/fig-p008-01.png)
 
 ![](../figures/fig-p008-02.png)
-
-8
 
 ### 5.1 Commercial transactions with consumers
 
@@ -274,8 +272,6 @@ Today, LHC is the most complex measuring instrument in the history of our civili
 The authors propose to use the ‘thin client’ concept as another approach to solve measuring tasks with complex software. In other words, instruments should have minimum software integrating them into the grid, and the complex processing of raw data should be performed in the grid environment.
 
 The choice of an approach is up to measuring instrument developers.
-
-10
 
 The available grid concept realization - the gLite middleware - together with the Instrument Element provide a complete set of tools to create applications for solving the above-mentioned problems in this area [20, 21]. Taking into account the conceptuality and integrity of the computing resources management system and the information security system, as well as the genericity of the instrument model (see above) in the IE, the development of grid-independent applications duplicating the solutions for these problems seems inexpedient to the authors, both with regard to time, financial, and manpower costs and to the quality of solving the problems.
 

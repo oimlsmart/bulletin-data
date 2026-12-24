@@ -5,7 +5,8 @@ seq: 9
 title: Harmonization of OIML R 49, ISO 4064 and CEN EN 14154 (Water meters) standards
   and its impacts
 authors:
-- Morayo Awosola and Michael Reader-Harris
+- Morayo Awosola
+- Michael Reader-Harris
 lang: en
 kind: article
 era: digital-pdf

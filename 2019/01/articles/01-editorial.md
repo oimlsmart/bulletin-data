@@ -4,7 +4,7 @@ issue: 2019/01
 seq: 1
 title: Editorial
 authors:
-- ANTHONY DONNELLAN BIML DIRECTOR
+- Anthony Donnellan Biml Director
 lang: en
 section: editorial
 kind: article

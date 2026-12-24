@@ -5,7 +5,8 @@ seq: 4
 title: Evaluation of the influence of the liquid used in the verification of fuel
   dispensers and their standard calibration
 authors:
-- Nelson Almeida, Elsa Batista
+- Nelson Almeida
+- Elsa Batista
 lang: en
 section: technique
 kind: article

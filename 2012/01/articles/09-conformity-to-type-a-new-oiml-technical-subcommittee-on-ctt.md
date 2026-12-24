@@ -4,7 +4,7 @@ issue: 2012/01
 seq: 9
 title: 'Conformity to Type: A new OIML Technical Subcommittee on CTT'
 authors:
-- 'Willem Kool Meeting Report: OIML TC 8/SC 5 and the'
+- Willem Kool
 lang: en
 section: update
 kind: news

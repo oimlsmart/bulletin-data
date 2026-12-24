@@ -4,7 +4,8 @@ issue: 2014/01
 seq: 4
 title: 'History of scales - Part 11: Weighing loose bulk products'
 authors:
-- Wolfgang Euler and Werner Braun
+- Wolfgang Euler
+- Werner Braun
 lang: en
 section: evolutions
 kind: article

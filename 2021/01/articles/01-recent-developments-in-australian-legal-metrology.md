@@ -4,7 +4,8 @@ issue: 2021/01
 seq: 1
 title: Recent developments in Australian legal metrology
 authors:
-- Shane Coombe and Tian Liang
+- Shane Coombe
+- Tian Liang
 lang: en
 section: evolutions
 kind: article

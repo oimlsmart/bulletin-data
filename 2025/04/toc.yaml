@@ -63,12 +63,11 @@ articles:
   title: Metrological validation of the procedure used for industrial filling of gas
     cylinders
   authors:
-  - Alessandro Ferrero 1
-  - Andrea Fieschi 2
-  - Carlo Nasso 2
-  - '3'
-  - Veronica Scotti 1
-  - Monica Soana 2
+  - Alessandro Ferrero
+  - Andrea Fieschi
+  - Carlo Nasso
+  - Veronica Scotti
+  - Monica Soana
   lang: en
   section: null
   kind: article
@@ -84,9 +83,9 @@ articles:
   title: Innovative Weighing for Global Sustainability International Conference of
     Weighing, 8-10 June 2026
   authors:
-  - Daniel Kneubühl 1
-  - Naoko Yoshikawa 2
-  - Samuel Schmidt 3
+  - Daniel Kneubühl
+  - Naoko Yoshikawa
+  - Samuel Schmidt
   lang: en
   section: null
   kind: article

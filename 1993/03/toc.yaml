@@ -4,7 +4,7 @@ pubid: OIML Bulletin 1993-03
 dir: 1993/03
 era: image
 volume: XXXIV
-issue_number: '132-133'
+issue_number: 132-133
 published: 1993-07
 languages:
 - en
@@ -33,7 +33,8 @@ articles:
   slug: non-invasive-sphygmomanometers-a-review-and-outlook
   title: 'Non-invasive sphygmomanometers: a review and outlook'
   authors:
-  - STEPHAN MIEKE AND ULRICH EICKELKAMP
+  - Stephan Mieke
+  - Ulrich Eickelkamp
   lang: en
   section: technique
   kind: article
@@ -50,7 +51,7 @@ articles:
   slug: swiss-reference-gases-for-checking-emission-measuring
   title: Swiss reference gases for checking emission measuring instruments
   authors:
-  - JEAN-FRANÇOIS PERROCHET
+  - Jean-François Perrochet
   lang: en
   section: technique
   kind: article
@@ -67,7 +68,8 @@ articles:
   slug: fabrication-of-knife-edges-for-a-high-precision-balance
   title: Fabrication of knife-edges for a high precision balance
   authors:
-  - MATI LAL DAS AND SATYA VIR GUPTA
+  - Mati Lal das
+  - Satya Vir Gupta
   lang: en
   section: technique
   kind: article
@@ -99,7 +101,8 @@ articles:
   title: The US National Conference on Weights and Measures Excellence in OIML Recommendations...
     A step forward
   authors:
-  - BERNARD ATHANÉ AND KRISTINE FRENCH
+  - Bernard Athané
+  - Kristine French
   lang: en
   section: evolutions
   kind: article
@@ -132,7 +135,7 @@ articles:
   slug: legal-metrology-in-china-today-and-tomorrow
   title: 'Legal metrology in China: today and tomorrow'
   authors:
-  - BERNARD ATHANÉ
+  - Bernard Athané
   lang: en
   section: evolutions
   kind: article
@@ -150,7 +153,7 @@ articles:
   slug: quality-assurance-for-medical-laboratories-in-germany
   title: Quality assurance for medical laboratories in Germany
   authors:
-  - WALTER LUDWIG
+  - Walter Ludwig
   lang: en
   section: evolutions
   kind: article
@@ -167,7 +170,7 @@ articles:
   slug: vehicle-exhaust-emission-measurement-based-on-oiml
   title: Vehicle exhaust emission measurement based on OIML Recommendation 99
   authors:
-  - MARIA ROHALY
+  - Maria Rohaly
   lang: en
   section: evolutions
   kind: article
@@ -184,7 +187,7 @@ articles:
   slug: evaluation-of-performance-characteristics-for-in-stack-or
   title: Evaluation of performance characteristics for in stack or ambient air analyzers
   authors:
-  - RÉMI PERRET
+  - Rémi Perret
   lang: en
   section: evolutions
   kind: article
@@ -251,7 +254,6 @@ articles:
     1993
   authors:
   - Training course in Munich
-  - 3-13 August 1993
   lang: en
   section: update
   kind: news

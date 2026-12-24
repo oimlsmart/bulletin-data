@@ -3,8 +3,7 @@ pubid: 2024-04
 issue: 2024/04
 seq: 10
 title: 'Promotion of the OIML Bulletin: Become a Mentor'
-authors:
-- BIML
+authors: []
 lang: en
 kind: article
 era: fully-digital

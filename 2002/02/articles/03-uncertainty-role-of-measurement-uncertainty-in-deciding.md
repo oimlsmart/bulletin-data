@@ -5,7 +5,8 @@ seq: 3
 title: UNCERTAINTY Role of measurement uncertainty in deciding conformance in legal
   metrology(*)
 authors:
-- KLAUS-DIETER SOMMER and MANFRED KOCHSIEK
+- Klaus-Dieter Sommer
+- Manfred Kochsiek
 lang: en
 kind: article
 era: digital-pdf

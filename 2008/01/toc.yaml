@@ -34,7 +34,8 @@ articles:
   title: The importance of accurate measurement of electrical energy, and the performance
     of modern electricity meters
   authors:
-  - Elvira Buzac and Costin Cepisca
+  - Elvira Buzac
+  - Costin Cepisca
   lang: en
   section: null
   kind: article
@@ -208,7 +209,8 @@ articles:
   slug: joint-iso-tc-22-sc-5-and-oiml-tc-16-sc-1-working-group
   title: Joint ISO TC 22/SC 5 and OIML TC 16/SC 1 Working Group Meeting report
   authors:
-  - Gep Engler and Régine Gaucher
+  - Gep Engler
+  - Régine Gaucher
   lang: en
   section: update
   kind: news
@@ -281,7 +283,8 @@ articles:
   title: Some simple considerations about the Test-Uncertainty Ratio (TUR) in legal
     metrology
   authors:
-  - Giuseppe Ardimento and Emilio Clemente
+  - Giuseppe Ardimento
+  - Emilio Clemente
   lang: en
   section: null
   kind: article
@@ -353,8 +356,7 @@ articles:
   pubid: OIML Bulletin 2008-01-21
   slug: oiml-certificate-system-certificates-registered
   title: 'OIML Certificate System: Certificates registered'
-  authors:
-  - the BIML, 2008.02-2008.07 List of OIML Issuing Authorities
+  authors: []
   lang: en
   section: null
   kind: news
@@ -385,7 +387,7 @@ articles:
   slug: oiml-tc-sc-secretariat-training-first-session
   title: OIML TC/SC Secretariat Training (First Session)
   authors:
-  - Report - Régine Gaucher
+  - Régine Gaucher
   lang: en
   section: null
   kind: article
@@ -400,7 +402,7 @@ articles:
   slug: meeting-of-oiml-tc-3-sc-5
   title: Meeting of OIML TC 3/SC 5
   authors:
-  - Report - Régine Gaucher
+  - Régine Gaucher
   lang: en
   section: null
   kind: article
@@ -415,7 +417,7 @@ articles:
   slug: meeting-of-oiml-tc-17-sc7
   title: Meeting of OIML TC 17/SC7
   authors:
-  - Report - Estelle Moëns
+  - Estelle Moëns
   lang: en
   section: null
   kind: article
@@ -430,7 +432,7 @@ articles:
   slug: cecip-58th-general-assembly
   title: CECIP 58th General Assembly
   authors:
-  - Report - Michel Turpain
+  - Michel Turpain
   lang: en
   section: null
   kind: article
@@ -445,7 +447,7 @@ articles:
   slug: sadcmel-activities
   title: SADCMEL activities
   authors:
-  - Report - Brian Beard
+  - Brian Beard
   lang: en
   section: null
   kind: article
@@ -460,7 +462,7 @@ articles:
   slug: 24th-welmec-committee-meeting
   title: 24th WELMEC Committee Meeting
   authors:
-  - Report - Gabriele Wessely
+  - Gabriele Wessely
   lang: en
   section: null
   kind: article
@@ -476,7 +478,7 @@ articles:
   slug: 93rd-ncwm-annual-meeting
   title: 93rd NCWM Annual Meeting
   authors:
-  - Report - Régine Gaucher
+  - Régine Gaucher
   lang: en
   section: null
   kind: article

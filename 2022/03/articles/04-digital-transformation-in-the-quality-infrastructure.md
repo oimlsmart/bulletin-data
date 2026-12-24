@@ -4,7 +4,7 @@ issue: 2022/03
 seq: 4
 title: Digital Transformation in the Quality Infrastructure
 authors:
-- Challenges and Opportunities - Sascha Eichstädt
+- Sascha Eichstädt
 lang: en
 section: technique
 kind: article

@@ -5,7 +5,7 @@ seq: 13
 title: EUROPE International meeting on “New challenges to legal metrology in Europe”,
   Berlin, 7–8 November 2001
 authors:
-- HARTMUT APEL, PTB, Brauschweig
+- Hartmut Apel
 lang: en
 kind: article
 era: digital-pdf

@@ -4,8 +4,9 @@ issue: 2021/02
 seq: 2
 title: Thermal energy measurements in liquids
 authors:
-- Heat and cooling meters in legal metrology - Sebastian Baack, Jürgen Rose, Martin
-  Straka
+- Sebastian Baack
+- Jürgen Rose
+- Martin Straka
 lang: en
 section: technique
 kind: article

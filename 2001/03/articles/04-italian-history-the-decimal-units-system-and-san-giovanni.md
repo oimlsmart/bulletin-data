@@ -5,7 +5,8 @@ seq: 4
 title: 'ITALIAN HISTORY The decimal units system and San Giovanni Bosco: A singular
   meeting between science and pedagogy'
 authors:
-- SILVANA IOVIENO and LILIANA SMERALDO
+- Silvana Iovieno
+- Liliana Smeraldo
 lang: en
 kind: article
 era: digital-pdf

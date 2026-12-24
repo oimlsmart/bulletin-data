@@ -3,8 +3,7 @@ pubid: 2024-04
 issue: 2024/04
 seq: 11
 title: Meetings, Calendar, CDs, announcements
-authors:
-- BIML
+authors: []
 lang: en
 kind: article
 era: fully-digital

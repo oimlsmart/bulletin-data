@@ -116,8 +116,7 @@ articles:
   pubid: OIML Bulletin 1997-01-07
   slug: developing-countries
   title: Developing countries
-  authors:
-  - Liaisons
+  authors: []
   lang: en
   section: technique
   kind: article
@@ -133,8 +132,7 @@ articles:
   pubid: OIML Bulletin 1997-01-08
   slug: rapprochement-with-the-bipm
   title: Rapprochement with the BIPM
-  authors:
-  - Long-term policy - Technical work
+  authors: []
   lang: en
   section: technique
   kind: article
@@ -167,8 +165,7 @@ articles:
   pubid: OIML Bulletin 1997-01-10
   slug: budget
   title: Budget
-  authors:
-  - Thanks and Awards - Future meetings
+  authors: []
   lang: en
   section: null
   kind: article
@@ -247,8 +244,7 @@ articles:
   slug: oiml-workshop-in-boras-sweden-practical-test-procedures
   title: 'OIML Workshop in Boras (Sweden) Practical test procedures for classes E}
     to M3 weights BIML: Report on activities November 1995'
-  authors:
-  - October 1996
+  authors: []
   lang: en
   section: update
   kind: news

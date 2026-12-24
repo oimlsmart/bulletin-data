@@ -4,7 +4,7 @@ issue: 2009/01
 seq: 11
 title: Joint ILAC/IAF General Assembly
 authors:
-- Report - Régine Gaucher
+- Régine Gaucher
 lang: en
 section: update
 kind: news

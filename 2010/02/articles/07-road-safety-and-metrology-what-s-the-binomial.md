@@ -4,7 +4,8 @@ issue: 2010/02
 seq: 7
 title: 'Road safety and metrology: What''s the binomial'
 authors:
-- Maria do Céu Ferreira and António Cruz
+- Maria do Céu Ferreira
+- António Cruz
 lang: en
 section: evolutions
 kind: article

@@ -17,8 +17,7 @@ articles:
   pubid: OIML Bulletin 1986-03-01
   slug: etats-unis-d-amerique-bulk-material-weighing-applications
   title: ETATS-UNIS d'AMERIQUE — Bulk material weighing applications and problem solving
-  authors:
-  - D
+  authors: []
   lang: fr
   section: null
   kind: article
@@ -38,7 +37,7 @@ articles:
   title: ETATS-UNIS d'AMERIQUE — Considerations in testing belt weigher systems by
     P.W. CHASE
   authors:
-  - P.W. CHASE
+  - P.W. Chase
   lang: fr
   section: null
   kind: article
@@ -58,7 +57,7 @@ articles:
   title: FRANCE — La nouvelle organisation de la métrologie légale en France, par
     Ph. BERTRAN
   authors:
-  - Ph. BERTRAN
+  - Ph. Bertran
   lang: fr
   section: null
   kind: article
@@ -78,7 +77,7 @@ articles:
   title: U.R.S,S. — Evolution and standardization of the meaning of some metrological
     terms, by B.l. IGNATYEV
   authors:
-  - B.I. IGNATYEV
+  - B.I. Ignatyev
   lang: en
   section: null
   kind: article

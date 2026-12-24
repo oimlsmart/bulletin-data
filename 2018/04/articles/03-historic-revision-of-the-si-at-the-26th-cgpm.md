@@ -4,7 +4,7 @@ issue: 2018/04
 seq: 3
 title: Historic Revision of the SI at the 26th CGPM
 authors:
-- DO INMETRO NOS ESTADOS
+- do Inmetro Nos Estados
 lang: en
 section: update
 kind: news

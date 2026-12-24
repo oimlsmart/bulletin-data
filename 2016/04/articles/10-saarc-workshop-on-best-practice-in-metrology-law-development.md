@@ -4,7 +4,8 @@ issue: 2016/04
 seq: 10
 title: SAARC Workshop on Best Practice in Metrology Law Development
 authors:
-- Manfred Kochsiek and Hans-Dieter Velfe
+- Manfred Kochsiek
+- Hans-Dieter Velfe
 lang: en
 section: update
 kind: news

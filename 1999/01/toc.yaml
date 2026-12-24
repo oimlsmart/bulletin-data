@@ -80,7 +80,9 @@ articles:
   slug: metrology-education-in-a-quality-engineering-undergraduate
   title: Metrology education in a Quality Engineering Undergraduate Study Program
   authors:
-  - J. Drnovsek, P.H. Osanna, J. McGhee
+  - J. Drnovsek
+  - P.H. Osanna
+  - J. McGhee
   lang: en
   section: evolutions
   kind: article
@@ -158,8 +160,7 @@ articles:
   pubid: OIML Bulletin 1999-01-10
   slug: iso-committee-on-developing-country-matters-devco
   title: ISO Committee on Developing Country Matters (DEVCO)
-  authors:
-  - 32nd meeting (Geneva) Symposium on Measurements and Measuring Equipment
+  authors: []
   lang: en
   section: null
   kind: article
@@ -201,8 +202,7 @@ articles:
   pubid: OIML Bulletin 1999-01-13
   slug: report-on-biml-activities-november-1997
   title: Report on BIML activities, November 1997
-  authors:
-  - 'October 1998 New OIML (and other) publications Announcement: Metrology ‘99'
+  authors: []
   lang: en
   section: null
   kind: article

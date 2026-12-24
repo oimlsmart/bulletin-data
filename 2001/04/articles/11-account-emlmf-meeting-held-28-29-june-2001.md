@@ -4,7 +4,7 @@ issue: 2001/04
 seq: 11
 title: ACCOUNT EMLMF, Meeting held 28–29 June 2001
 authors:
-- NICOLE RENARD
+- Nicole Renard
 lang: en
 kind: article
 era: digital-pdf

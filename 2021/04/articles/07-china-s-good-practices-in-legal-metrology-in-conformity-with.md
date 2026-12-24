@@ -5,7 +5,9 @@ seq: 7
 title: China’s Good Practices in Legal Metrology in Conformity with International
   Regulations
 authors:
-- WANG Can1, ZHENG Huaxin, GAO Wei
+- Wang Can
+- Zheng Huaxin
+- Gao Wei
 lang: en
 section: evolutions
 kind: article

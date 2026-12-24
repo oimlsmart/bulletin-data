@@ -4,7 +4,7 @@ issue: 2010/02
 seq: 9
 title: 'Report: ISO/CASCO WG 32'
 authors:
-- First meeting - Régine Gaucher
+- Régine Gaucher
 lang: en
 kind: article
 era: digital-pdf

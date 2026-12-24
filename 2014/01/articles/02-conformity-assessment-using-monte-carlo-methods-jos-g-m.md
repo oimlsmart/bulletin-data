@@ -239,7 +239,7 @@ The flow rate Q is computed from an integer number of pulses N collected during 
 
 ![](../figures/fig-p007-01.png)
 
-7 length of the interval [yq, yq+0.95M] around y
+length of the interval [yq, yq+0.95M] around y
 
 - is minimal, which may result in a non-symmetrical uncertainty interval.
 
@@ -295,7 +295,7 @@ Figure 6: Statistical test with additional criteria crit- and crit+. In the abov
 
 ![](../figures/fig-p009-02.png)
 
-9 criterion covers 69.36 % of the observed values. The lower right hand box gives the result of the test based on the stated confidence level. The calibration result meets the tolerances with at least 95 % confidence. The value of the confidence level can easily be changed without the necessity to re-run the simulation. For this case the tolerances are also met at a confidence level of 99.7 %. If a confidence level of less than 69.36 % is specified the result meets the criteria and consequently also the tolerances.
+criterion covers 69.36 % of the observed values. The lower right hand box gives the result of the test based on the stated confidence level. The calibration result meets the tolerances with at least 95 % confidence. The value of the confidence level can easily be changed without the necessity to re-run the simulation. For this case the tolerances are also met at a confidence level of 99.7 %. If a confidence level of less than 69.36 % is specified the result meets the criteria and consequently also the tolerances.
 
 The Cumulative Distribution Function (CDF) and the probability density function are graphically depicted in Figure 8. The 95 % coverage interval is [–0.46 %;
 
@@ -320,8 +320,6 @@ A test of the Monte Carlo method applied to a calibration of a high-pressure gas
 Figure 8: CDF and PDF as a function of the output estimate. The left vertical axis applies to the CDF, the right vertical axis to the PDF. The 95 % coverage interval is marked by two vertical lines.
 
 ![](../figures/fig-p012-01.png)
-
-12
 
 ## 10 November 2009 amending Directive 2004/22/EC
 

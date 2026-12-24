@@ -5,7 +5,8 @@ seq: 5
 title: 'International engagement: 27th CGPM Meeting - Digital transformation and the
   SI; SI prefixes'
 authors:
-- Bobjoseph Mathew and Luis Mussio
+- Bobjoseph Mathew
+- Luis Mussio
 lang: en
 section: evolutions
 kind: article

@@ -5,7 +5,8 @@ seq: 5
 title: 'Part 16: Basic technical setup and description of the functions of automatic
   gravimetric filling instruments according to OIML R 61'
 authors:
-- Wolfgang Euler and Reinhold Pottebaum
+- Wolfgang Euler
+- Reinhold Pottebaum
 lang: en
 kind: article
 era: digital-pdf

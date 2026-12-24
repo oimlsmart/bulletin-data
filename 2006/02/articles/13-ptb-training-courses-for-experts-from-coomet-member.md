@@ -4,7 +4,10 @@ issue: 2006/02
 seq: 13
 title: PTB Training courses for experts from COOMET Member Countries
 authors:
-- Apel, K. Herrmann, W. Sabuga and H-D. Velfe BIPM, OIML
+- H. Apel
+- K. Herrmann
+- W. Sabuga
+- H.-D. Velfe
 lang: en
 section: update
 kind: news

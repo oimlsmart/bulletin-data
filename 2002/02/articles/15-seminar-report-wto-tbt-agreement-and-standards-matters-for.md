@@ -5,7 +5,7 @@ seq: 15
 title: SEMINAR REPORT WTO/TBT Agreement and Standards Matters for Caribbean Countries,
   19–21 February 2002, Castries, Saint Lucia
 authors:
-- IAN DUNMILL
+- Ian Dunmill
 lang: en
 kind: article
 era: digital-pdf

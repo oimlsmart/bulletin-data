@@ -4,7 +4,7 @@ issue: 2002/04
 seq: 7
 title: CECIP 52nd General Assembly Ermelo, The Netherlands 10 May 2002
 authors:
-- MICHEL TURPAIN
+- Michel Turpain
 lang: en
 kind: article
 era: digital-pdf

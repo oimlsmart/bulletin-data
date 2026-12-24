@@ -19,7 +19,7 @@ articles:
   title: 1789 - 1889 - 1989 Turgot, Condorcet et la recherche d’une mesure universelle,
     par L. MARQUET
   authors:
-  - L. MARQUET
+  - L. Marquet
   lang: fr
   section: null
   kind: article
@@ -38,7 +38,7 @@ articles:
   slug: la-metrologie-legale-sous-la-revolution-francaise-par-b
   title: La métrologie légale sous la Révolution française, par B. ATHANÉ
   authors:
-  - B. ATHANÉ
+  - B. Athané
   lang: fr
   section: null
   kind: article
@@ -55,8 +55,7 @@ articles:
   pubid: OIML Bulletin 1989-02-03
   slug: legal-metrology-under-the-french-revolution
   title: Legal metrology under the French Revolution
-  authors:
-  - B
+  authors: []
   lang: en
   section: null
   kind: article
@@ -75,7 +74,7 @@ articles:
   title: Le Chevalier DELAMBRE 1889 - 1989 Centenary of National metric standards,
     by A. THU LIN
   authors:
-  - A. THULIN
+  - A. Thulin
   lang: en
   section: null
   kind: article
@@ -92,7 +91,7 @@ articles:
   slug: royaume-lini-the-yard-and-the-pound-a-short-history-by-s
   title: 'ROYAUME-LINI — The Yard and the Pound : a short history, by S. BENNETT'
   authors:
-  - S. BENNETT
+  - S. Bennett
   lang: en
   section: null
   kind: article
@@ -109,7 +108,7 @@ articles:
   slug: international-comparisons-of-standards-1820-1850-by-a-thulin
   title: International comparisons of standards 1820-1850, by A. THULIN
   authors:
-  - A. THULIN
+  - A. Thulin
   lang: en
   section: null
   kind: article

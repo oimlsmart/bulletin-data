@@ -5,7 +5,8 @@ seq: 3
 title: LEGAL METROLOGY INFRASTRUCTURES Creation of a subsystem for the execution of
   tests on measuring instruments in the Republic of Cuba
 authors:
-- YSABEL REYES PONCE and LUIS REVUELTA FORMOSO
+- Ysabel Reyes Ponce
+- Luis Revuelta Formoso
 lang: en
 kind: article
 era: digital-pdf

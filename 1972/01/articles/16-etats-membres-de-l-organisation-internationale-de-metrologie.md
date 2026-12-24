@@ -173,8 +173,6 @@ pratiquement pour les instruments considérés : 1 Torr = 1 mmHg = 1,33 mbar.
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
 
-9
-
 3.2. Manomètres à élément récepteur élastique.
 
 Les éléments récepteurs doivent être en une matière convenable pour cette utilisation particulière (par exemple : en alliage de cuivre ou en acier).
@@ -210,8 +208,6 @@ ils ne doivent cependant pas pouvoir se déplacer d'eux-mêmes pendant la mesure
 (*) par exemple par un fonctionnement d'endurance continu comportant, à la fréquence de 20 à 40 cycles par minute, 5 000 variations successives de pression 0 à la valeur maximale de l'échelle ; après cet essai, l'erreur d'indication et l'erreur de reversibilité ne doivent pas dépasser les erreurs maximales tolérées en service.
 
 Cette stabilité pourra être vérifiée lors de la vérification primitive des instruments neufs par une répétition de l'essai ci-dessus sur un échantillonnage des instruments présentés au contrôle.
-
-10
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -260,8 +256,6 @@ l'épaisseur de l'aiguille à son extrémité servant à la lecture ne doit pas 
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3 $ ^{e} $ G.I.M.L.
 
-11
-
 ### 6. Inscriptions.
 
 6.1. L'échelle, l'enveloppe ou le cadran doit porter les indications suivantes : l'unité de pression utilisée, exprimée en toutes lettres ou par son symbole, le nom du constructeur ou sa marque, le numéro de fabrication, la marque d'approbation de modèle,
@@ -299,8 +293,6 @@ a) Manomètres à mercure
 b) Manomètres à élément récepteur élastique
 ± 6 mbar pour les manomètres gradués en millibar,
 (± 4,5 mmHg pour les manomètres gradués en millimètre de mercure).
-
-12
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -341,8 +333,6 @@ l'accès au mécanisme de mesure en scellant efficacement son enveloppe.
 sur le réservoir des manomètres à mercure, sur la fenêtre transparente des manomètres à élément récepteur élastique ou sur tout autre emplacement convenablement aménagé à cet effet.
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
-
-13
 
 # ANNEXE
 
@@ -443,8 +433,6 @@ ou en kelvins dont le symbole est K.
 * Elle s'applique également
 aux « pyromètres oculaires à coin gris » pour autant que les conditions techniques le permettent.
 
-16
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 N° 49
@@ -485,8 +473,6 @@ et $ \tau_{\lambda} $ la transparence du dispositif absorbant pour une longueur 
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
 
-17
-
 ## 4. Caractéristiques métrologiques.
 
 4.1. Les pyromètres se répartissent en deux classes de précision : précision ordinaire et précision fine.
@@ -518,8 +504,6 @@ la température de l'air ambiant étant égale à (20 ± 5) °C.
 (*) l'erreur de base est la différence entre la valeur réelle de la température mesurée et la moyenne de 5 mesures de cette température.
 
 (**) l'étendue de dispersion des indications est la différence entre l'indication maximale et l'indication minimale de l'appareil dans une série de 5 mesures d'une même température d'un même corps.
-
-18
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -557,8 +541,6 @@ la température à laquelle ce corps, lorsqu'il est observé à travers un pyrom
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
 
-19
-
 5.2.2. les valeurs des termes $\Delta t$ sont données dans le tableau ci-après, elles sont les mêmes pour tous les pyromètres optiques dont la longueur d'onde effective est celle prévue par les présentes prescriptions.
 
 | Température t °C | Terme Δt °C | Température t °C | Terme Δt °C |
@@ -573,8 +555,6 @@ RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
 | 4600 | + 10 |  |  |
 
 5.3. Le calibrage doit comprendre de plus le contrôle de la stabilité dans le temps des lampes pyrométriques, pour assurer que les erreurs maximales tolérées ne seront pas dépassées pendant la durée d'utilisation du pyromètre entre deux vérifications.
-
-20
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -642,8 +622,6 @@ A series of comparisons was performed in the course of nearly three years with t
 
 In the comparisons between NPL and OMH a set of six blocks with approximate hardness values of HRC 22, 28, 36, 46, 61, and 65 were calibrated four times in both
 
-22
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 N° 49
@@ -672,8 +650,6 @@ Systematic differences between the hardness scales of NPL and OMH as established
 
 RAPPORT SUR DES COMPARAISONS INTERNATIONALES
 
-23
-
 at OMH. On the individual curves the order number of calibrations is also indicated. Although there are certain signs of a hardening of the blocks during the period of the experiment, this cannot be stated as significant.
 
 The conclusions to be drawn from this graph are
@@ -694,8 +670,6 @@ Difference between the hardness scales of NPL and OMH with 95 % confidence limit
 
 During these measurements the master indenters of the respective standard hardness testing machines which are normally used for block calibration work were employed. To establish machine differences or eventual machine-indenter interactions, two interchanges were performed by using the same indenter both at Teddington and Budapest. The results of these calibrations are drawn in Fig. 3, taking again the mean of the four
 
-24
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 N° 49
@@ -715,8 +689,6 @@ Fig. 4
 Systematic differences of hardness values given by the master and the second indenter at NPL
 
 RAPPORT SUR DES COMPARAISONS INTERNATIONALES
-
-25
 
 Similarly in Fig. 4 above the results of the two measurements by the second indenter at NPL, with respect to the average of the four NPL sets of calibrations with the master indenter are shown. The average of these two lines opposite sign represents the correction with respect to the NPL scale.
 
@@ -778,8 +750,6 @@ Commissions des finances — de l'Assistance aux pays en voie de développement 
 
 Monsieur le Président du Comité a présenté à l'Assemblée son rapport d'activité de l'Organisation pour la période 1968-1972, qui a été approuvé à l'unanimité.
 
-28
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 N° 49
@@ -839,8 +809,6 @@ Conseil d'assistance économique mutuelle
 
 INFORMATIONS
 
-29
-
 ## = ORDRE DU JOUR =
 
 Le Conseil de la Présidence du Comité International de Métrologie Légale et le Comité ont fixé l'ORDRE du JOUR de l'Assemblée ainsi qu'il suit :
@@ -898,8 +866,6 @@ travaux — administration et finances — relations extérieures — Pays en d�
 
 1 — spécialisation et exploitation
 
-30
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 N° 49
@@ -952,8 +918,6 @@ La Conférence se déclare satisfaite de cette situation et demande au Présiden
 
 INFORMATIONS
 
-31
-
 ## ASSISTANCE aux PAYS en VOIE de DÉVELOPPEMENT
 
 La Conférence examine les questions relatives à l'assistance pouvant être apportée par l'Organisation aux pays en développement.
@@ -977,8 +941,6 @@ de préparer des programmes de formation,
 — recommandant en outre la nomination au Bureau International de Métrologie Légale d'un fonctionnaire spécialisé dans ces questions.
 
 La Conférence approuve cette Résolution et exprime sa satisfaction devant le rapport du Directeur du Bureau annonçant le recrutement au Bureau, dans le courant de l'année 1973, d'un Agent spécialisé pour favoriser et suivre ces études.
-
-32
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -1007,8 +969,6 @@ La Délégation des États-Unis d'Amérique a, pour sa part, proposé que l'Orga
 La Conférence reconnait l'intérêt d'établir un système mondial pour une coopération dans la préparation et la distribution des Étalons matériels de référence mais, jugeant que le moment n'est pas encore opportun pour la création des Secrétariats, charge le Président du Comité international de Métrologie légale et le Directeur du Bureau de poursuivre l'étude de cette question en collaboration avec d'autres Institutions.
 
 INFORMATIONS
-
-33
 
 ## TRAVAUX des SECRÉTARIATS-RAPPORTEURS RECOMMANDATIONS INTERNATIONALES
 
@@ -1069,8 +1029,6 @@ DECISIONS DE LA CONFERENCE
 | Mensures de longueur à bouts plans de l'encontres et érectures à résistance de plafonné contre le miel | PR 40 | sanction | Australie |  |
 | Settignes médicales | PR 41 | renvoyés au Secrétariat, à rappeler |  | pour éventuelle soumission au Comité après mise au point |
 | (*) PR 28 - accord du Royaume-Uni, donné sous réserve que le texte soit soumis ou produirait ou réventuellement (réseau) des dispositions de la Recommandation OJHL n° 13 c. Symbole de correspondance n° seront ajoutées à cet addolat. | PR 42 | sanction |  |  |
-
-36
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -1136,8 +1094,6 @@ Secrétariat-rapporteur : France + Roumanie
 
 INFORMATIONS
 
-37
-
 Réglementation métrologique et technique des instruments de pesage poids-prix
 Secrétariat-rapporteur : Rép. Féd. d'Allemagne + France
 
@@ -1193,8 +1149,6 @@ Secrétariat-rapporteur : Autriche
 Poids de 50 grammes à 20 kilogrammes de la classe « 0 »
 Secrétariat-rapporteur : Royaume-Uni
 
-38
-
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
 N° 49
@@ -1235,8 +1189,6 @@ et diffusera à chaque État les résultats obtenus.
 
 INFORMATIONS
 
-39
-
 ## PROCHAINES RÉUNIONS
 
 Le Conseil de la Présidence du Comité international de Métrologie légale se réunira à Paris, les 15-16-17 mai 1973.
@@ -1264,8 +1216,6 @@ M. ATHANÉ assistera M. COSTAMAGNA dès le 1er janvier 1973.
 ## CLOTURE
 
 La Conférence a clos sa session le vendredi 27 octobre 1972 à 18 heures.
-
-40
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -1335,8 +1285,6 @@ fabrication de nouveaux étalons, appareillages étalons, instruments de mesure 
 
 BIBLIOGRAPHIET
 
-41
-
 sur l'entraide mutuelle entre Pays-membres :
 
 demandes et propositions d'attestations d'étalons et appareillages étalons et de contrôles d'instruments,
@@ -1392,8 +1340,6 @@ Chaque pays désignera un Service auquel seront expédiés en bloc les exemplair
 Des abonnements payants et des ventes au numéro pourront être acceptés (le prix en sera fixé par le Bureau et les revenus correspondants affectés aux recettes diverses de son budget).
 
 Il ne sera accepté aucune publicité commerciale ou industrielle.
-
-42
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE
 
@@ -1465,8 +1411,6 @@ Dès à présent nous indiquons ci-après les documents reçus par le Centre de 
 
 INFORMATIONS
 
-43
-
 18. NBS Handbook 98, « Examination of Farm Milk Tanks. »
 
 19. NBS Handbook 99, « Examination of liquified Petroleum Gas Liquid-Measuring Devices. »
@@ -1524,8 +1468,6 @@ Curs pentru pregatirea muncitorilor metrologi autorizati par N. RADULESCU et G. 
 Curs pentru pregatirea metrologilor autorizati tehnicieni par N. RADULESCU et G. SLAPCIU
 
 Repararea aparatelor electrice de masurat si de control par G. SLAPCIU, D. BOBOC, E. IANCU.
-
-44
 
 BULLETIN DE L'ORGANISATION INTERNATIONALE DE MÉTROLOGIE | ÉGALE
 

@@ -5,7 +5,7 @@ seq: 4
 title: LEGAL METROLOGY INFRASTRUCTURES Harmonization of the legislative acts and normative
   documents on metrology in Ukraine
 authors:
-- OLEG VELYCHKO
+- Oleg Velychko
 lang: en
 kind: article
 era: digital-pdf

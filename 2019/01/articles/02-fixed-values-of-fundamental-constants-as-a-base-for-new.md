@@ -5,7 +5,9 @@ seq: 2
 title: Fixed values of fundamental constants as a base for new definitions of the
   SI units
 authors:
-- K.A. Bronnikov, V.D. Ivashchuk, L.K. Isaev
+- K.A. Bronnikov
+- V.D. Ivashchuk
+- L.K. Isaev
 lang: en
 section: evolutions
 kind: article
@@ -16,8 +18,6 @@ series_continuation: false
 ---
 
 **K.A. Bronnikov, V.D. Ivashchuk, L.K. Isaev**
-
-7
 
 ## Abstract
 

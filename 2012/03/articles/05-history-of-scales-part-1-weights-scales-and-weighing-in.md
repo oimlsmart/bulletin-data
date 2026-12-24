@@ -5,7 +5,8 @@ seq: 5
 title: 'History of scales - Part 1: Weights, scales and weighing in the course of
   time and Part 2: Weights, scales and weighing through the ages'
 authors:
-- Wolfgang Euler and Heinz Weisser
+- Wolfgang Euler
+- Heinz Weisser
 lang: en
 kind: article
 era: digital-pdf
@@ -144,7 +145,7 @@ series_continuation: true
 
 **Wolfgang Euler and Heinz Weisser**
 
-18 This series of short articles under the theme “History of scales” is intended to offer readers – and especially young people who might still be in training and who will undertake responsi bilities in the future – a chance to broaden their knowledge of the scales which are used in enterprise and in trade transactions.
+This series of short articles under the theme “History of scales” is intended to offer readers – and especially young people who might still be in training and who will undertake responsi bilities in the future – a chance to broaden their knowledge of the scales which are used in enterprise and in trade transactions.
 
 Weights and measures are a matter of course for the manufacturer of scales as this subject is all that he is concerned with. But when was the scale invented? Why does such a measuring device exist at all? These are only a few of the many questions which will be answered in this multipart series of the History of scales.
 
@@ -226,7 +227,7 @@ Market, mass and weight in the Middle Ages Mass and weight have been linked to t
 
 ![](../figures/fig-p021-01.png)
 
-21 towns. The market privileges bestowed upon local rulers normally went hand in hand with the right to mint coins, the right to levy customs duties and the right to organize public markets. These privileges also included the standardization of mass units and weights for super - vising the market. Without this, a public market would not be possible.
+towns. The market privileges bestowed upon local rulers normally went hand in hand with the right to mint coins, the right to levy customs duties and the right to organize public markets. These privileges also included the standardization of mass units and weights for super - vising the market. Without this, a public market would not be possible.
 
 Remark: Weights and weighing still determine the flow of money and goods today to a great extent.
 

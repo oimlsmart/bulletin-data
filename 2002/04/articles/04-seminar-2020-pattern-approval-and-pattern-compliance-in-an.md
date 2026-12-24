@@ -5,7 +5,8 @@ seq: 4
 title: SEMINAR 2020 Pattern approval and pattern compliance in an age of globalisation
   – The Australian approach
 authors:
-- JUDITH BENNETT and ADRIAN CASTER
+- Judith Bennett
+- Adrian Caster
 lang: en
 kind: article
 era: digital-pdf
@@ -86,7 +87,7 @@ SEMINAR 2020 Pattern approval and pattern compliance in an age of globalisation 
 
 ![](../figures/fig-p020-01.png)
 
-25 seminar 2020 However, there will be some critical issues to be addressed, in particular:
+seminar 2020 However, there will be some critical issues to be addressed, in particular:
 
 - The rationalisation of pattern approval testing facilities could mean that many Member States may lose their technical capabilities; and
 
@@ -148,7 +149,7 @@ Early experiences with mutual recognition arrangements In the early stages of pr
 
 - There are some differences in methods of testing and the design of testing equipment between laboratories. In some cases these can lead to differences in test results and performance evaluations. This is an area which warrants further investigation.
 
-27 seminar 2020 However, some significant issues have already emerged.
+seminar 2020 However, some significant issues have already emerged.
 
 - Australia does not have many manufacturers of weighing instruments, so the majority of instruments are imported via local agents. In some cases the local agents have been cooperative, but in some cases we have had to wait for overseas manufacturers to supply a ‘suitable’ instrument, as stocks are not always held in Australia. This leaves the process open to selection of a ‘gold plated’ instrument, which defeats the purpose of the program.
 

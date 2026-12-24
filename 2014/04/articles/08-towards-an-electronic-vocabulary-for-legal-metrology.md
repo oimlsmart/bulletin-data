@@ -4,7 +4,8 @@ issue: 2014/04
 seq: 8
 title: Towards an electronic vocabulary for legal metrology
 authors:
-- Jerzy Borzyminski and Willem Kool
+- Jerzy Borzyminski
+- Willem Kool
 lang: en
 kind: article
 era: digital-pdf

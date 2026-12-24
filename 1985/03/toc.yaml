@@ -82,7 +82,9 @@ articles:
   slug: pays-bas-piston-prover-primary-standard-for-high-pressure
   title: PAYS-BAS — Piston prover primary standard for high-pressure gas metering
   authors:
-  - H. BELUNGA, C.P. HOEKS, A. KOOI
+  - H. Belunga
+  - C.P. Hoeks
+  - A. Kooi
   lang: en
   section: null
   kind: article

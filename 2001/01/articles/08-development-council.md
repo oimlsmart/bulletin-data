@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2001-01-08
 issue: 2001/01
 seq: 8
 title: DEVELOPMENT COUNCIL
-authors:
-- Report
+authors: []
 lang: en
 kind: article
 era: digital-pdf

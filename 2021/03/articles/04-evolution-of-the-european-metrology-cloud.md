@@ -4,8 +4,13 @@ issue: 2021/03
 seq: 4
 title: Evolution of the European Metrology Cloud
 authors:
-- Jan Nordholz, Maximilian Dohlus, Jasper Gräflich, Alexander Kammeyer, Martin Nischwitz,
-  Jan Wetzlich, Artem Yurchenko
+- Jan Nordholz
+- Maximilian Dohlus
+- Jasper Gräflich
+- Alexander Kammeyer
+- Martin Nischwitz
+- Jan Wetzlich
+- Artem Yurchenko
 lang: en
 section: technique
 kind: article

@@ -19,7 +19,7 @@ articles:
   title: REPUBLIQUE FEDERALE D'ALLEMAGNE — Pattern approval testing of liquid metering
     assemblies, by D. MENCKE
   authors:
-  - D. MENCKE
+  - D. Mencke
   lang: en
   section: null
   kind: article
@@ -37,7 +37,7 @@ articles:
   title: ETATS-UNIS D’AMERIQUE — Direct mass flow measurement - A metrological perspective
     by B. HOOVER
   authors:
-  - B. HOOVER
+  - B. Hoover
   lang: fr
   section: null
   kind: article
@@ -57,8 +57,8 @@ articles:
   title: REPUBLIQUE FEDERALE D'ALLEMAGNE — Direct mass flow metering, in particular
     by means of Coriolis methods by W. STEFFEN and W. STUMM
   authors:
-  - W. STEFFEN
-  - W. STUMM
+  - W. Steffen
+  - W. Stumm
   lang: en
   section: null
   kind: article
@@ -76,7 +76,7 @@ articles:
   title: ROYAUME-UNI — A proposed verification scheme in Great Britain for trade measuring
     equipment by P.B. CLAPHAM
   authors:
-  - P.B. CLAPHAM
+  - P.B. Clapham
   lang: en
   section: null
   kind: article

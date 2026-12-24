@@ -33,7 +33,7 @@ articles:
   slug: calibration-of-electronic-nonautomatic-weighing-instruments
   title: Calibration of electronic nonautomatic weighing instruments
   authors:
-  - Error analysis - Paschalis Tsimitras
+  - Paschalis Tsimitras
   lang: en
   section: null
   kind: article
@@ -91,7 +91,8 @@ articles:
   slug: software-in-legal-metrology
   title: Software in legal metrology
   authors:
-  - Ulrich Grottker &amp; Roman Schwartz
+  - Ulrich Grottker
+  - Roman Schwartz
   lang: en
   section: evolutions
   kind: article
@@ -121,8 +122,7 @@ articles:
   pubid: OIML Bulletin 2003-02-08
   slug: oiml-development-council
   title: OIML Development Council
-  authors:
-  - Task Group - 37th CIML Meeting
+  authors: []
   lang: en
   section: null
   kind: article

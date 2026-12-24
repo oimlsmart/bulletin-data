@@ -5,7 +5,7 @@ seq: 2
 title: 'WEIGHTS Test procedures for Class E1 weights at the Romanian National Institute
   of Metrology: Calibration of mass standards by subdivision of the kilogram'
 authors:
-- ADRIANA VÂLCU
+- Adriana Vâlcu
 lang: en
 kind: article
 era: digital-pdf

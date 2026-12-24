@@ -4,7 +4,8 @@ issue: 2012/01
 seq: 2
 title: Natural gas metrology in Bolivia and Peru
 authors:
-- José Dajes and Juan Carlos Castillo
+- José Dajes
+- Juan Carlos Castillo
 lang: en
 kind: article
 era: digital-pdf
@@ -235,7 +236,7 @@ Laboratory professionals received training in Peru, Germany and Mexico. Thanks t
 
 ![](../figures/fig-p006-02.png)
 
-6 tion in the domestic sector will be covered in addition to the industrial sector.
+tion in the domestic sector will be covered in addition to the industrial sector.
 
 A laboratory for natural gas composition measurement was also implemented in the Bolivian NMI, in order to determine the energy content based on traceable measurements. Professionals of this laboratory received training at the Brazilian NMI, INMETRO. Marketing of natural gas is based on the calorific value per unit of volume. This value can be determined by two methods: calorimetry or gas chromatography.
 
@@ -261,7 +262,7 @@ The use of Ordinary Least Square is also possible but the results are less accur
 
 ![](../figures/fig-p007-05.png)
 
-7 with a Certified Reference Material. Calculations are done using OLS and GLS, the use of GLS results in a small uncertainty and also the normalized error (En) is smaller.
+with a Certified Reference Material. Calculations are done using OLS and GLS, the use of GLS results in a small uncertainty and also the normalized error (En) is smaller.
 
 The testing laboratories in Bolivia, especially those of the transport companies, are obliged to comply with the metrological requirements laid down in contracts for export. To ensure compliance with these requirements they must go to calibration laboratories abroad, which entails many logistics difficulties and high costs. It is therefore very important that IBMETRO continues to improve its capabilities.
 

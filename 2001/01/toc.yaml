@@ -19,7 +19,8 @@ articles:
   title: 'Calibration and verification: Two procedures having comparable objectives
     and results'
   authors:
-  - KLAUS-DIETER SOMMER, SAMUEL E. CHAPPELL
+  - Klaus-Dieter Sommer
+  - Samuel E. Chappell
   lang: en
   section: null
   kind: article
@@ -39,7 +40,8 @@ articles:
   title: RESOURCE MANAGEMENT A proposal for targeting weighing and measuring devices
     to optimize local metrology authorities’ resources
   authors:
-  - GIUSEPPE ARDIMENTO, ROSARIO GIOVANNI AUDIOSI
+  - Giuseppe Ardimento
+  - Rosario Giovanni Audiosi
   lang: en
   section: null
   kind: article
@@ -78,7 +80,7 @@ articles:
   slug: 11th-oiml-conference-opening-address
   title: 11TH OIML CONFERENCE, Opening Address
   authors:
-  - Dr. Kim Howells (MP)
+  - Kim Howells
   lang: en
   section: null
   kind: article
@@ -97,7 +99,7 @@ articles:
   slug: 11th-oiml-conference
   title: 11TH OIML CONFERENCE
   authors:
-  - Report CHRIS PULHAM
+  - Chris Pulham
   lang: en
   section: null
   kind: article
@@ -117,7 +119,7 @@ articles:
   slug: 35th-ciml-meeting-opening-address
   title: 35TH CIML MEETING, Opening Address
   authors:
-  - Mr. Gerard Faber, PRESIDENT
+  - Gerard Faber
   lang: en
   section: null
   kind: news
@@ -136,7 +138,7 @@ articles:
   slug: 35th-ciml-meeting-opening-address
   title: 35TH CIML MEETING, Opening Address
   authors:
-  - Dr. Seton Bennett, CHIEF EXECUTIVE
+  - Seton Bennett
   lang: en
   section: null
   kind: news
@@ -154,8 +156,7 @@ articles:
   pubid: OIML Bulletin 2001-01-08
   slug: development-council
   title: DEVELOPMENT COUNCIL
-  authors:
-  - Report
+  authors: []
   lang: en
   section: null
   kind: article
@@ -175,7 +176,7 @@ articles:
   slug: round-table-mutual-recognition
   title: ROUND TABLE, Mutual recognition
   authors:
-  - ATTILA SZILVÁSSY
+  - Attila Szilvássy
   lang: en
   section: null
   kind: article
@@ -195,7 +196,7 @@ articles:
   slug: meeting-of-representatives-of-rlmos-14-october-2000
   title: Meeting of representatives, of RLMOs, 14 October 2000
   authors:
-  - SETON BENNETT, Chief Executive
+  - Seton Bennett
   lang: en
   section: null
   kind: article
@@ -234,7 +235,7 @@ articles:
   title: REPORT ILAC 2000 Technical, Conference and Fourth General Assembly, 30 October–4
     November 2000, Washington D.C
   authors:
-  - ATTILA SZILVÁSSY
+  - Attila Szilvássy
   lang: en
   section: null
   kind: article
@@ -254,7 +255,8 @@ articles:
   title: SUMMARY PROCEEDINGS Legal Metrology Seminar for the Americas, 16–20 July
     2000
   authors:
-  - S.E. CHAPPELL, C.D. EHRLICH
+  - S.E. Chappell
+  - C.D. Ehrlich
   lang: en
   section: null
   kind: article
@@ -273,7 +275,7 @@ articles:
   slug: report-iso-devco-casco-workshop-milan-italy-26-september
   title: REPORT ISO DEVCO/CASCO *, workshop Milan, Italy, 26 September 2000
   authors:
-  - IAN DUNMILL
+  - Ian Dunmill
   lang: en
   section: null
   kind: article
@@ -292,7 +294,7 @@ articles:
   slug: report-34th-iso-devco-meeting-milan-italy-27-september-2000
   title: REPORT 34th ISO DEVCO meeting, Milan, Italy, 27 September 2000
   authors:
-  - IAN DUNMILL
+  - Ian Dunmill
   lang: en
   section: null
   kind: article
@@ -311,7 +313,7 @@ articles:
   slug: oiml-meeting-report-tc-8-sc-5-paris-9-10-november-2000
   title: OIML MEETING REPORT TC 8/SC 5, Paris, 9–10 November 2000
   authors:
-  - JIM WILLIAMSON
+  - Jim Williamson
   lang: en
   section: null
   kind: article

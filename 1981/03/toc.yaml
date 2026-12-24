@@ -33,7 +33,7 @@ articles:
   slug: applied-physics-and-the-materials-research-laboratories-of
   title: Applied Physics and the Materials Research Laboratories of Australia
   authors:
-  - J.l. GOSLING
+  - J.L. Gosling
   lang: en
   section: null
   kind: article
@@ -76,8 +76,7 @@ articles:
   pubid: OIML Bulletin 1981-03-05
   slug: final-report
   title: Final report
-  authors:
-  - SP 25-Sr 2
+  authors: []
   lang: en
   section: null
   kind: article

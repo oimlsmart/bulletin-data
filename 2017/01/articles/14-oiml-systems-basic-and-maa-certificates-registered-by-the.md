@@ -72,8 +72,6 @@ Spire Metering Technology, 249 Cedar Hill Street, MA 01752 Marlborough, Massachu
 
 ![](../figures/fig-p039-01.png)
 
-39
-
 - Issuing Authority / Autorité de délivrance NMRO Certification Services (NMRO), United Kingdom R060/2000-GB1-2013.01 Rev. 1 (MAA) PC7 stainless steel load cell Flintec UK Ltd., W4/5 Capital Point, Capital Business Park, Wentloog Avenue, Cardiff CF3 2PW, United Kingdom R060/2000-GB1-2016.07 Type: T68 Thames Side Sensors Ltd., Unit 10 - io Trade Center, Deacon Way, Reading RG30 6AZ, United Kingdom R060/2000-GB1-2016.08 CS-D digital load cell Sensocar S.A., Carrer Géminis 77, ES-08228, Terrasa - Barcelona, Spain INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic gravimetric filling instruments Doseuses pondérales à fonctionnement automatique R 61 (2004)
 
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R061/2004-NL1-2016.04 Automatic gravimetric filling instrument - Type: ADW-A-01. . ., ADW-A-03. . .

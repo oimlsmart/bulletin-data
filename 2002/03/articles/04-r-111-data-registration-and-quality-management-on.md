@@ -5,7 +5,8 @@ seq: 4
 title: R 111 Data registration and quality management on examination of high accuracy
   class weights
 authors:
-- ROBERT MATZINGER and DETLEF SCHEIDT
+- Robert Matzinger
+- Detlef Scheidt
 lang: en
 kind: article
 era: digital-pdf

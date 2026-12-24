@@ -4,7 +4,8 @@ issue: 2019/03
 seq: 6
 title: OIML TC 8/SC 3/p 4 meeting on OIML R 117
 authors:
-- Ralph Richter and Luis Mussio
+- Ralph Richter
+- Luis Mussio
 lang: en
 section: update
 kind: news

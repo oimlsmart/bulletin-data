@@ -137,7 +137,7 @@ articles:
   title: ONUDI — UNIDO activities in the field of metrology in the developing countries,
     par A.G. EVSTAVIEV
   authors:
-  - A.G. EVSTAVIEV
+  - A.G. Evstaviev
   lang: fr
   section: null
   kind: article
@@ -157,7 +157,7 @@ articles:
   title: 'COMMONWEALTH SCIENCE COUNCIL •— Metrology for developing countries : A CSC
     approach, par M.N.G.A. KHAN'
   authors:
-  - M.N.G.A. KHAN
+  - M.N.G.A. Khan
   lang: fr
   section: null
   kind: article
@@ -177,7 +177,7 @@ articles:
   title: IMEKO — The contribution of IMEKO to the application of science and technology
     to development, par J. BOZICEVIC
   authors:
-  - J. BOZICEVIC
+  - J. Bozicevic
   lang: fr
   section: null
   kind: article
@@ -196,8 +196,7 @@ articles:
   slug: francais-vice-presidence-du-comite-membre-du-comite-nouveaux
   title: 'FRANÇAIS : Vice-Présidence du Comité, Membre du Comité, Nouveaux Membres
     Correspondants'
-  authors:
-  - République Fédérale d’Allemagne, France, Royaume-Uni
+  authors: []
   lang: fr
   section: informations
   kind: news

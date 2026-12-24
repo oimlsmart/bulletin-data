@@ -84,7 +84,8 @@ articles:
   title: REPUBLIQUE FEDERALE D'ALLEMAGNE — The Testing of Weighing Machines dependent
     on the Acceleration due to Gravity, par M. KOCHSIEK et W. WÜNSCHE
   authors:
-  - M. KOCHSIEK et W. WÜNSCHE
+  - M. Kochsiek
+  - W. Wünsche
   lang: fr
   section: null
   kind: article
@@ -120,7 +121,7 @@ articles:
   title: PAYS-BAS — Calculation of the maximum Number of Scale Divisions allowable
     for Non- Automatic Weighing Machines using Load Cells, par G.H. ENGLER
   authors:
-  - G.H. ENGLER
+  - G.H. Engler
   lang: fr
   section: null
   kind: article

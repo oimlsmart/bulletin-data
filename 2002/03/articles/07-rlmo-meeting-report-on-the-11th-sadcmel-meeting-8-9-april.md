@@ -4,7 +4,7 @@ issue: 2002/03
 seq: 7
 title: RLMO MEETING Report on the 11th SADCMEL Meeting 8–9 April 2002 Mahé, Seychelles
 authors:
-- BRIAN BEARD, SABS
+- Brian Beard
 lang: en
 kind: article
 era: digital-pdf

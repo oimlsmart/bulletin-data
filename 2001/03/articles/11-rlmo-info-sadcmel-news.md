@@ -4,7 +4,7 @@ issue: 2001/03
 seq: 11
 title: RLMO INFO SADCMEL News
 authors:
-- BRIAN BEARD
+- Brian Beard
 lang: en
 kind: article
 era: digital-pdf

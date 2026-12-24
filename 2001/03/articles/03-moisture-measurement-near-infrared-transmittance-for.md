@@ -5,7 +5,7 @@ seq: 3
 title: MOISTURE MEASUREMENT Near infrared transmittance for measuring the moisture
   content of grains
 authors:
-- KILIAN CONRADI
+- Kilian Conradi
 lang: en
 kind: article
 era: digital-pdf

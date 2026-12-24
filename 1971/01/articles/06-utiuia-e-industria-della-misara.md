@@ -3,8 +3,7 @@ pubid: OIML Bulletin 1971-01-06
 issue: 1971/01
 seq: 6
 title: Utiüía'e Industria della Misara
-authors:
-- E
+authors: []
 lang: en
 kind: article
 era: image

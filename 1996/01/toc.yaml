@@ -18,7 +18,9 @@ articles:
   slug: dynamic-test-rig-for-medical-foot-crank-ergometers
   title: Dynamic test rig for medical foot crank ergometers
   authors:
-  - R. Drahn, H. Pfeiffer, W. Riedel
+  - R. Drahn
+  - H. Pfeiffer
+  - W. Riedel
   lang: en
   section: technique
   kind: article

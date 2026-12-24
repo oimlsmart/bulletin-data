@@ -18,7 +18,7 @@ articles:
   slug: portugal-la-metrologie-aujourd-hui-au-portugal-par-a-cruz
   title: PORTUGAL — La métrologie aujourd’hui au Portugal, par A. CRUZ
   authors:
-  - A. CRUZ
+  - A. Cruz
   lang: fr
   section: null
   kind: article
@@ -37,7 +37,7 @@ articles:
   title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Planning and equipping laboratories for
     electrical metrology, by H. BACHMAIR
   authors:
-  - H. BACHMAIR
+  - H. Bachmair
   lang: en
   section: null
   kind: article
@@ -70,7 +70,7 @@ articles:
   slug: laboratories-for-force-metrology-by-f-petik
   title: Laboratories for force-metrology, by F. PETIK
   authors:
-  - F. PETIK
+  - F. Petik
   lang: en
   section: null
   kind: article
@@ -88,7 +88,7 @@ articles:
   title: ROYAUME-UNI — Manufacturing load ceils consistently to meet OIML R 60 requirements,
     by D. GREEN
   authors:
-  - D. GREEN
+  - D. Green
   lang: en
   section: null
   kind: article

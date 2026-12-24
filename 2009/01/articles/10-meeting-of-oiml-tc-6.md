@@ -4,7 +4,7 @@ issue: 2009/01
 seq: 10
 title: Meeting of OIML TC 6
 authors:
-- Report - Willem Kool
+- Willem Kool
 lang: en
 section: update
 kind: news

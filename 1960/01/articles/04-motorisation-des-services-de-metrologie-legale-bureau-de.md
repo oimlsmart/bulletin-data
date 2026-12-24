@@ -4,7 +4,7 @@ issue: 1960/01
 seq: 4
 title: Motorisation des Services de Métrologie légale. — Bureau de Vérification ambulant
 authors:
-- A. RUST
+- A. Rust
 lang: fr
 kind: article
 era: image

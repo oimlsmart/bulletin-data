@@ -4,7 +4,8 @@ issue: 2012/01
 seq: 5
 title: 'NoBoMet: A European platform for Notified Bodies working in Legal Metrology'
 authors:
-- Cock Oosterman and Paul Dixon
+- Cock Oosterman
+- Paul Dixon
 lang: en
 kind: article
 era: digital-pdf

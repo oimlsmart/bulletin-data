@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2002-01-07
 issue: 2002/01
 seq: 7
 title: 36TH CIML MEETING Opening address
-authors:
-- Mr. Voronin
+authors: []
 lang: en
 kind: news
 era: digital-pdf

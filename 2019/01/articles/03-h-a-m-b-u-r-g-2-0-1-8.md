@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2019.pdf
 series_continuation: false
 ---
 
-7
-
 ## Abstract
 
 The new definitions of four of the seven base units of the SI (kilogram, mole, ampere and kelvin) based on fixed values of the defining constants (DCs) were adopted at the 26th General Conference on Weights and Measures on 16 November 2018. These definitions and various alternative options for choosing the DCs for such a revision of the SI are considered in this paper. The peculiarities of the new definitions of the kilogram, mole, ampere and kelvin are analyzed.

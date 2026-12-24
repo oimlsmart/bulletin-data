@@ -4,7 +4,7 @@ issue: 2018/01
 seq: 2
 title: Digital transformation of legal metrology
 authors:
-- The European Metrology Cloud - Florian Thiel
+- Florian Thiel
 lang: en
 section: evolutions
 kind: article
