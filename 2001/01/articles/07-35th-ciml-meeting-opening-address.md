@@ -253,8 +253,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-**Dr. Seton Bennett, CHIEF EXECUTIVE**
-
 35TH CIML MEETING Opening Address - Mr. Gerard Faber PRESIDENT, CIML
 
 ![](../figures/fig-p029-01.png)

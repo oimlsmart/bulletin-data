@@ -210,8 +210,6 @@ source_pdf: oiml-bulletin-october-2014.pdf
 series_continuation: false
 ---
 
-**Gudrun Wendt**
-
 ## Abstract
 
 Using the advantages of optical, non-intrusive laser techniques, the influence of different flow conditions in front of and inside mechanical water meters on the meters’ metrological behavior is studied. The investigations are focused on the comparison of threedimensional velocity distributions measured by Laser Doppler Anemometers (LDA) with the corresponding water meter error curves at ideal and disturbed flow profiles and at different flowrates. The concrete technical solutions as well as the optimized LDA data processing and presentation are explained. Besides qualitative descriptions of flow patterns by means of various 2D and 3D diagrams, dimensionless parameters are defined to realize a quantitative characterization of the flows investigated with the aim of developing a model which allows the understanding of, and – if possible – the prediction of changes in the corresponding water meter readings.
@@ -230,6 +228,16 @@ The LDA technique as a contactless optical method measures the local velocity of
 
 The window chamber enables optical access to the pipe section under investigation. Its special design and modular structure (Figure 2) offer a high degree of variability to ensure an optimum adaptation to the respective measuring situation. The outer connecting flanges, the inner glass tube and its adapter can be flexibly configured so that they provide an exact fitting to the surrounding pipe work. That way, additional WATER METERS Investigation and characterization of water meter behavior under different flow conditions GUDRUN WENDT, Physikalisch-Technische Bundesanstalt (PTB), Braunschweig, Germany 5
 
+Figure 1 Experimental setup of a pipe configuration with window chamber and traversable LDA unit Figure 2 Construction details of the window chamber Figure 3 Measuring grid for a circular pipe cross section with a diameter of d = 15 mm
+
+![](../figures/fig-p007-01.png)
+
+![](../figures/fig-p007-02.png)
+
+![](../figures/fig-p007-03.png)
+
+## 3 Measuring programs and
+
 influences of the window chamber on the flow under test are minimized. The main body is water filled. The critical transit of the laser beams from air to glass and water takes place on the surface of a plane-parallel glass plate. This, altogether, essentially reduces possible refraction effects and guarantees the proper operation of the laser beam-backtracking system.
 
 The laser Doppler anemometry is a punctual method. It provides the local flow velocity only within the point of intersection of the laser beams and only for the velocity component perpendicular to the crossing plane of the beams. To obtain information on the complete three-dimensional velocity distribution over the whole pipe cross section, two separate work steps have to be carried out:
@@ -243,16 +251,6 @@ The measurement of all three components of each velocity vector requires three d
 After completing all the measurements, the data of each measuring point are merged and prepared for further interpretation and evaluation. The related software provides several options to present the measured values, for example, in the form of:
 
 spatial diagrams of the axial velocity distribution in m/s or normalized to the mean volumetric velocity wvol = QV/(π·r2) – see Figure 4 for an undisturbed turbulent flow after a long straight pipe, diagrams of the tangential velocity distribution, where the lengths of the arrows are normalized to the mean volumetric (axial) velocity; the colors represent the corresponding swirl angles – see Figure 5 for a swirl-afflicted flow behind a swirl generator, diagrams of the degree of turbulence in percent – see Figure 6 for an undisturbed flow, and single velocity profiles and degrees of turbulence along each diameter of the measuring grid – see Figure 7 for an asymmetric flow behind a swirl generator.
-
-Figure 1 Experimental setup of a pipe configuration with window chamber and traversable LDA unit Figure 2 Construction details of the window chamber Figure 3 Measuring grid for a circular pipe cross section with a diameter of d = 15 mm
-
-![](../figures/fig-p007-01.png)
-
-![](../figures/fig-p007-02.png)
-
-![](../figures/fig-p007-03.png)
-
-## 3 Measuring programs and
 
 experimental goals Using the LDA techniques described above, velocity distributions in liquid flows were determined for a wide field of conditions, for instance:
 
@@ -280,6 +278,24 @@ A detailed description of the definition and interpretation of the following par
 
 ![](../figures/fig-p008-03.png)
 
+The measuring grid was also changed: six circles of 72 measuring points each are arranged inside the ring gap (see Figure 11), the width of which amounts to 6 mm in the present case of water meters for nominal pipe diameters of 15 mm. So, altogether, each velocity distribution to be measured consists of 432 single measuring points.
+
+in %. (2) Figure 7 Normalized velocity profiles along the 10 diameters of the measuring grid (black line = their average) compared with the theoretical velocity profile of a fully developed turbulent flow (green line); pipe diameter d = 15 mm, distance between swirl generator and measuring section l = 5 d, flowrate Qv = 600 L/h
+
+![](../figures/fig-p009-01.png)
+
+### 4.1 Profile factor Kp
+
+(1) where wm is the velocity at the pipe centre r/R=0 w is the local velocity at r/R index s stands in relation to the ideal (“standard”) profile.
+
+The profile factor Kp compares the shape of the profile measured Kp,meas with the ideal profile Kp,s of a fully developed laminar or turbulent flow:
+
+The profile factor provides information on the flatness (Kp &lt; 1) or peakedness (Kp &gt; 1) of the profile. In the case of a fully developed flow, the profile factor takes the value 1. The ideal (“standard”) profiles were the HAGEN-POISEUILLE profile for laminar flows, and the GERSTEN & HERWIG profile [7,8] for turbulent flows.
+
+### 4.2 Asymmetry factor Ka
+
+The asymmetry factor Ka represents the displacement of the center of the area away from the rotation symmetry line:
+
 ### 4.3 Turbulence factor Ktu
 
 The turbulence factor Ktu characterizes the velocity fluctuations of the flow to be investigated. It is defined as the ratio of the maximum degree of turbulence Tumax within the core area of the flow between –0.2 ≤ r/R ≤ 0.2 and the degree of turbulence of the corresponding fully developed (ideal) flow Tus (according to [9]):
@@ -295,30 +311,6 @@ Beside the three flow-characterizing parameters based upon the axial velocity co
 ### 4.5 Acceptance criteria
 
 After defining these parameters and testing their suitability, corresponding automatic calculations were included in the data evaluation software of the LDA system. Analyzing and discussing the results of more than a hundred diverse flow measurements and considering the corresponding (situation-dependent) flow meter readings, concrete quantitative limits for the four flow parameters could be found. Thus, if flow parameters measured at the inlet section of a flow meter
-
-### 4.1 Profile factor Kp
-
-The profile factor Kp compares the shape of the profile measured Kp,meas with the ideal profile Kp,s of a fully developed laminar or turbulent flow:
-
-(1) where wm is the velocity at the pipe centre r/R=0 w is the local velocity at r/R index s stands in relation to the ideal (“standard”) profile.
-
-The profile factor provides information on the flatness (Kp &lt; 1) or peakedness (Kp &gt; 1) of the profile. In the case of a fully developed flow, the profile factor takes the value 1. The ideal (“standard”) profiles were the HAGEN-POISEUILLE profile for laminar flows, and the GERSTEN & HERWIG profile [7,8] for turbulent flows.
-
-### 4.2 Asymmetry factor Ka
-
-The asymmetry factor Ka represents the displacement of the center of the area away from the rotation symmetry line:
-
-in %. (2) Figure 7 Normalized velocity profiles along the 10 diameters of the measuring grid (black line = their average) compared with the theoretical velocity profile of a fully developed turbulent flow (green line); pipe diameter d = 15 mm, distance between swirl generator and measuring section l = 5 d, flowrate Qv = 600 L/h
-
-![](../figures/fig-p009-01.png)
-
-as the water meter, had to be adapted to the new measuring situation. The cartridge was completely replaced by special glass tubes exactly simulating the real water flow through the cartridge (see Figure 9).
-
-### 5.2 Adaptation of the LDA system
-
-In addition to the modifications of the water meter, the window chamber as well as the software of the LDA system had to be adapted. Now the upper cover of the window chamber has to hold a special flange which diverts the flow from the outer ring gap into the inner water meter outlet. Thus, the third measuring position that requires changes in the construction of the chamber is lacking. The new solution (see Figure 10) allows optical access to the measuring area merely by moving the LDA unit in the horizontal plane from window to window and by rotating it around its own axis.
-
-The measuring grid was also changed: six circles of 72 measuring points each are arranged inside the ring gap (see Figure 11), the width of which amounts to 6 mm in the present case of water meters for nominal pipe diameters of 15 mm. So, altogether, each velocity distribution to be measured consists of 432 single measuring points.
 
 meet the acceptance criteria listed in Table 1, it can be expected that the flow meter is not significantly affected by the incoming flow conditions.
 
@@ -336,6 +328,22 @@ Due to a current source of interest, it was decided to start such investigations
 
 ![](../figures/fig-p010-01.png)
 
+as the water meter, had to be adapted to the new measuring situation. The cartridge was completely replaced by special glass tubes exactly simulating the real water flow through the cartridge (see Figure 9).
+
+### 5.2 Adaptation of the LDA system
+
+In addition to the modifications of the water meter, the window chamber as well as the software of the LDA system had to be adapted. Now the upper cover of the window chamber has to hold a special flange which diverts the flow from the outer ring gap into the inner water meter outlet. Thus, the third measuring position that requires changes in the construction of the chamber is lacking. The new solution (see Figure 10) allows optical access to the measuring area merely by moving the LDA unit in the horizontal plane from window to window and by rotating it around its own axis.
+
+Figure 9 Modification of the multi-jet cartridge water meter to provide optical access to the area of interest inside the meter.
+
+Figure 10 New construction of the window chamber allowing optical access to the LDA measuring plane inside the water meter according to Figure 9 Figure 11 Measuring grid modified to measure velocity distributions inside the ring gap of a multi-jet cartridge water meter
+
+![](../figures/fig-p011-01.png)
+
+![](../figures/fig-p011-02.png)
+
+![](../figures/fig-p011-03.png)
+
 The data processing and evaluation were modified, as well. Figure 12 shows an example of a distribution of the axial velocity component inside the ring gap (top view). Here, the incoming flow is completely unaffected by any disturbance. It enters the meter housing horizontally from the left, splits and circulates through the lower ring channel, turns in the upright direction and then moves towards the observer.
 
 ### 5.3 Definition of a further dimensionless flowcharacterizing parameter
@@ -349,16 +357,6 @@ Figure 13 presents, in the first instance and in correspondence with the flow co
 When looking for a suitable definition of the homogeneity factor, the quantity of the flowing liquid will be of essential interest, but not its velocity. Therefore, an additional fact has to be taken into account: depending on the radial position of a measuring point, its velocity value will represent different portions of the total flow due to different sizes of the corresponding elemental areas. Consequently, each velocity value has to be multiplied by an
 
 1) It could be shown that in the present case the analysis of the axial velocity components is quite sufficient for a comprehensible evaluation of the relationship between incoming flow conditions and the following water meter reaction.
-
-Figure 9 Modification of the multi-jet cartridge water meter to provide optical access to the area of interest inside the meter.
-
-Figure 10 New construction of the window chamber allowing optical access to the LDA measuring plane inside the water meter according to Figure 9 Figure 11 Measuring grid modified to measure velocity distributions inside the ring gap of a multi-jet cartridge water meter
-
-![](../figures/fig-p011-01.png)
-
-![](../figures/fig-p011-02.png)
-
-![](../figures/fig-p011-03.png)
 
 appropriate weighing factor, increasing from inside to out. Moreover, a better impression of the active distribution of the flow across the ring gap will be reached looking at the mean values of the radial sectors around the gap. Figure 14 shows the final diagram of the weighted normalized sectoral mean zmean,j along each traverse j inside the ring gap depending on their angular position, starting at the water inlet on the left and moving anti-clockwise around the ring gap. In accordance with the given measuring grid (see Figure 11), the angular distance amounts to 5°.
 
@@ -384,6 +382,20 @@ Figure 12 Distribution of the axial velocity component of an undisturbed incomin
 
 ![](../figures/fig-p012-04.png)
 
+Figure 16 Axial velocity distribution and its numerical decomposition in accordance with figures 12 through 14; flowrate Qv = 600 L/h through a multi-jet cartridge water meter housing equipped with a sieve
+
+![](../figures/fig-p013-01.png)
+
+![](../figures/fig-p013-02.png)
+
+![](../figures/fig-p013-03.png)
+
+![](../figures/fig-p013-04.png)
+
+Figure 17 Axial velocity distributions in the ring gap of a multi-jet cartridge water meter after a sieve was put into the lower part of the meter housing to simulate a real cartridge inlet; flowrates between
+
+## 60 L/h and 1200 L/h
+
 The (in-)dependence of such a gap flow on the flowrate can be demonstrated by the presentations given in Figure 17. The flowrates vary between 30 L/h and 1200 L/h without changes in the measuring installation. The diagrams look quite similar.
 
 The respective homogeneity factors amount to 0.229 at 60 L/h, 0.206 at 300 L/h, 0.245 at 600 L/h, 0.247 at 1200 L/h.
@@ -403,20 +415,6 @@ It was possible to obtain valuable findings concerning the relationship between 
 0.1 … 0.3 for all configurations with a sieve and non-blocked meter inlet (but with disturbers and contaminated sieves), 0.3 … 0.5 for all configurations with a sieve and a 50 % blocked meter inlet, and 0.5 … 0.8 for all configurations without a sieve.
 
 The error curves of the completed cartridge meters had been significantly affected only in one situation – in the case of the absence of any sieves, i.e. when the homogeneity factor is greater than 0.5. Due to the fact that all cartridge water meters possess protecting means at their inlet section and that the dimensions of the “interface” between cartridge and housing are internationally standardized [10], it can be expected that correctly installed and maintained multi-jet cartridge water meters can be treated as water meters also in accordance with the MID [11].
-
-Figure 17 Axial velocity distributions in the ring gap of a multi-jet cartridge water meter after a sieve was put into the lower part of the meter housing to simulate a real cartridge inlet; flowrates between
-
-## 60 L/h and 1200 L/h
-
-Figure 16 Axial velocity distribution and its numerical decomposition in accordance with figures 12 through 14; flowrate Qv = 600 L/h through a multi-jet cartridge water meter housing equipped with a sieve
-
-![](../figures/fig-p013-01.png)
-
-![](../figures/fig-p013-02.png)
-
-![](../figures/fig-p013-03.png)
-
-![](../figures/fig-p013-04.png)
 
 13 Figure 19 Selected deviations of the water meter readings from the respective undisturbed case depending on the flowrate (220 L/h … 780 L/h) Figure 18 Inlet sieves of a multi-jet cartridge water meter. From left to right: Clean sieve without any dirt; sieves with blocked gaps (opening degrees of 75 % and 50 %) to simulate fouling during usage and a “normally” contaminated sieve after some years in a regular house installation Explanation of the error curves’ marking:
 

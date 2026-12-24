@@ -222,15 +222,25 @@ source_pdf: oiml_bulletin_jan_2011.pdf
 series_continuation: false
 ---
 
+As part of their joint work program, the OIML and ILAC will develop training material on ISO/IEC 170251 requirements for technical and metrological experts and on legal metrology aspects for lead assessors from accreditation bodies involved in assessments in the field of legal metrology.
+
+There is a potential for a very fruitful cooperation between the IAF and the OIML, similar to that between ILAC and the OIML, in areas such as the training and qualification of assessors and the development of application documents.
+
+New OIML/ILAC/IAF MoU signed Willem Kool and Alan Johnston attending a reception of Mr. Sun Dawai, Vice Minister of AQSIQ, China (far right).
+
 From 20 to 29 October 2010 the Chinese National Accreditation Service for Conformity Assessment (CNAS) hosted the ILAC/IAF joint annual meetings in Shanghai. The ILAC/IAF Joint General Assembly was held in conjunction with a series of committee and working group meetings of both organizations. The CIML President gave a presentation to the Joint General Assembly and a new Memorandum of Understanding (MoU) between ILAC, the IAF and the OIML was signed. The MoU is the basis for the cooperation between the three organizations and is of particular interest to the OIML in the development and maintenance of the OIML Systems, such as the MAA (Mutual Acceptance Arrangement for type approval test results).
 
 Cooperation with ILAC The cooperation with ILAC is in full operation in accreditation and in peer assessment in the framework of the OIML MAA. The OIML maintains a list of technical and metrological experts, validated by the OIML Committees on Participation Review in the MAA.
 
 Accreditation bodies shall use experts from this list to participate in the assessment teams whenever ‘legal metrology’ is in the scope of the activities to be accredited.
 
-As part of their joint work program, the OIML and ILAC will develop training material on ISO/IEC 170251 requirements for technical and metrological experts and on legal metrology aspects for lead assessors from accreditation bodies involved in assessments in the field of legal metrology.
-
 The OIML/ILAC/IAF MoU The new MoU (reproduced on the following pages) replaces the one from 2007 and has been slightly revised. A note was added to clarify what is meant by “... whenever legal metrology is included in the scope of accreditation”. The term ‘legal metrology’ should be used, but, even if it is not, legal metrology is considered to be included if the accredited activities include assessment of conformity to OIML Recommendations and, when they exist, national legal metrology regulations.
+
+## 1 ISO/IEC 17025:2005 General requirements for the competence
+
+of testing and calibration laboratories
+
+![](../figures/fig-p039-01.png)
 
 Cooperation with the IAF Following the signing of the MoU, and in view of the possible development within the OIML of systems on Conformity to Type and the IQ-mark for the quantity of product in prepackages, a meeting of representatives of the IAF and the BIML was held to discuss the development of a joint work program. The following activities were identified for the initial joint work program:
 
@@ -244,17 +254,7 @@ review by the IAF of the draft program for an OIML Seminar on Conformity to Type
 
 2011) and IAF representation in the seminar.
 
-There is a potential for a very fruitful cooperation between the IAF and the OIML, similar to that between ILAC and the OIML, in areas such as the training and qualification of assessors and the development of application documents.
-
 LIAISONS New OIML/ILAC/IAF MoU signed at the ILAC/IAF Joint General Assembly WILLEM KOOL, BIML Alan Johnston, CIML President, addressing the ILAC/IAF Joint General Assembly (Shanghai, 28 October 2010)
-
-## 1 ISO/IEC 17025:2005 General requirements for the competence
-
-of testing and calibration laboratories
-
-![](../figures/fig-p039-01.png)
-
-New OIML/ILAC/IAF MoU signed Willem Kool and Alan Johnston attending a reception of Mr. Sun Dawai, Vice Minister of AQSIQ, China (far right).
 
 Middle right is Mr. Xiao Janhua, CNAS Chief Executive and IAF Vice Chair.
 

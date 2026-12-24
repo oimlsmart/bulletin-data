@@ -30,9 +30,11 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-**Pieter van Breugel**
-
 ## Abstract
+
+The Netherlands
+
+FACILITATING TRADE Views from a notified body towards global acceptance PIETER VAN BREUGEL Director, NMi Certin B.V.
 
 Global acceptance is one of the most important topics in legal metrology to facilitate global trade. This paper presents the views of a leading Notified Body in Europe on global acceptance. What needs to be organized and by whom? Which problems arise today? Will the future be able to offer a system of one stop testing for manufacturers, resulting in approvals that are valid all around the world?
 
@@ -72,9 +74,11 @@ for a specific country;
 
 Except for the last reason, all these problems can be solved. If a country does not want to accept or, due to national legislation, can not accept, a complaint can be sent to the WTO.
 
-FACILITATING TRADE Views from a notified body towards global acceptance PIETER VAN BREUGEL Director, NMi Certin B.V.
+This means that we do not argue with states about their laws, even if the latter are not harmonized with OIML Recommendations; nor do we argue whatsoever about their test methods - we simply want to know their requirements, test methods and criteria. This implies that an approval Certificate is not part of the acceptance documents. The final decision, expressed by a Certificate, merely has a function in the country itself, and is based on the test data and relevant documentation. Conditions for acceptance If we agree on the objective, as mentioned above, than the following steps must be taken:
 
-The Netherlands
+Transparent testing The testing laboratory is the key player and organizes the acceptance. It is essential to demonstrate competence of the staff, traceable test facilities and transparent methods and procedures. Accreditation (by an organization recognized by ILAC) according to ISO 17025 is the first proof at NMi. In most cases this is sufficient. However, some countries do not trust accreditation alone. These countries normally send over experts to check procedures and methods, sometimes as a member of the official audit team. In addition, we agree on the format of the test report and all tests to be performed. As a standard we always present reports based on the relevant OIML Recommendations, but if anything else is necessary, we supply the format we agreed on. By acting this way, reasons 1 to 5 to reject the test report are solved. It is important to keep in touch with the authorities in case of questions or doubts. Acceptance protocol The next step is to supply the relevant documentation in addition to the test report. Our bilateral agreements include specific lists of documents that need to be presented together with the test report. This enables us to guarantee that the receiving country can always check whether the product presented by the manufacturer is exactly the same as that tested in the laboratory. Some
+
+Reference
 
 countries ask for a sample, which they can evaluate together with our test report and documentation. Some countries ask NMi to send the proven copies of the original documents, since they do not trust anything else. Now we have covered reasons 6 and 7 on the above list.
 
@@ -87,12 +91,6 @@ The 27 EU countries and the 3 EFTA countries form a single market and a single a
 The future In the short term, acceptance is expected to improve day by day. However, the next huge step is to harmonize the legal systems. This process will take decennia and therefore NMi is working on global acceptance of test reports. In a relatively short time, we have achieved a reasonable worldwide acceptance of test reports.
 
 The next step could be the development of the OIML MAA. In the first phase, we can try to harmonize all existing bilateral agreements on acceptance. In the Basic philosophy in acceptance To organize global acceptance of type approval tests, we first need to define what kind of documents have to be accepted. This would seem to be obvious, but in fact it is not. At NMi, we limit the acceptance documents to test data and relevant documentation of the test sample.
-
-This means that we do not argue with states about their laws, even if the latter are not harmonized with OIML Recommendations; nor do we argue whatsoever about their test methods - we simply want to know their requirements, test methods and criteria. This implies that an approval Certificate is not part of the acceptance documents. The final decision, expressed by a Certificate, merely has a function in the country itself, and is based on the test data and relevant documentation. Conditions for acceptance If we agree on the objective, as mentioned above, than the following steps must be taken:
-
-Transparent testing The testing laboratory is the key player and organizes the acceptance. It is essential to demonstrate competence of the staff, traceable test facilities and transparent methods and procedures. Accreditation (by an organization recognized by ILAC) according to ISO 17025 is the first proof at NMi. In most cases this is sufficient. However, some countries do not trust accreditation alone. These countries normally send over experts to check procedures and methods, sometimes as a member of the official audit team. In addition, we agree on the format of the test report and all tests to be performed. As a standard we always present reports based on the relevant OIML Recommendations, but if anything else is necessary, we supply the format we agreed on. By acting this way, reasons 1 to 5 to reject the test report are solved. It is important to keep in touch with the authorities in case of questions or doubts. Acceptance protocol The next step is to supply the relevant documentation in addition to the test report. Our bilateral agreements include specific lists of documents that need to be presented together with the test report. This enables us to guarantee that the receiving country can always check whether the product presented by the manufacturer is exactly the same as that tested in the laboratory. Some
-
-Reference
 
 [1] Voting the Future, congress Milestones in Metrology, Groningen 2006 second phase, it should increase value by attracting more and more countries, leading to one global system of acceptance of test reports.
 

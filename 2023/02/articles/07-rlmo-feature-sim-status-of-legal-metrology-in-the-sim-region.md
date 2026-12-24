@@ -67,14 +67,6 @@ series_continuation: false
 
 RLMO FEATURE: SIM
 
-# Status of legal metrology in the SIM Region
-
-PEDRO PÉREZ¹
-JUAN CAMILO DURÁN²
-LINA GARAVITO³
-
-## Introduction
-
 A number of authors on metrology-related subjects cited in the Bibliography agree that legal metrology is beneficial to those economies that implement it (Ardianto R., October 2022), (Rodrigues, July 2017), (Mason, April 2017). Although there are not many publications that collect information on the performance of countries in terms of legal metrology, it has nevertheless been possible to identify approaches to the performance of legal metrology in countries such as Brazil (Rodrigues B., January 2017), Indonesia (Ardianto R., October 2022), Slovenia (Vukovic, April 2009), Jordan (Melhem, April 2009) and Germany (Kochsiek M., October 2004). However, even when there are regions that have a number of standardized regulations (such as the WELMEC zone in Europe) it is not an easy task to find a bibliography that compares different economies in the same region and that establishes the gaps that separate these economies in terms of legal metrology.
 
 ![](../figures/fig-p033-01.png)
@@ -95,6 +87,8 @@ The Inter-American Metrology System (SIM) is made up of 33 economies with a wide
 The countries for which this analysis and comparison have been carried out are Brazil, Colombia, Ecuador, and Costa Rica and the information collection method consisted mainly of interviews with the leaders of the working groups of these countries.
 
 ---
+
+## Costa Rica
 
 ¹ SIM-Legal Metrology Working Group Chairperson, pperezv@unal.edu.co, Colombia
 ² Legal Metrology Expert, juanduran@duranmartinezdelrio.com, Colombia
@@ -134,20 +128,25 @@ In 2011, the Congress passed a bill on consumer protection, which is the law in 
 
 Moreover in 2015, the entire quality infrastructure in Colombia was robustly redefined and the necessary parameters were established to issue regulations for measuring instruments that included requirements for demonstrating conformity and metrological verification of instruments in service (Prieto, 2023). Particularly in terms of the verification of instruments in service, the figure of the Metrological Verification Bodies - MVB was created, these are private organizations that carry out mandatory metrological verifications, paid for by the owners of the measuring instruments that are regulated, which allows them to verify more than 50 000 instruments throughout the country, something unthinkable for the Colombian legal metrology team of 15 people.
 
+⁴ OK: Verified measuring instruments or prepackaged products comply with the regulation in the respective country.  
+EMPE: The verified measuring instruments or prepackaged products that exceed the maximum permissible errors or tolerances defined in the regulation.
+
+⁵ OK: Verified measuring instruments or prepackaged products comply with the regulation in the respective country.  
+EMPE: The verified measuring instruments or prepackaged products that exceed the maximum permissible errors or tolerances defined in the regulation.
+
+![](../figures/fig-p037-01.png)
+
+⁷ %EMPE: Percentage of verified measuring instruments or prepackaged products that exceed the maximum permissible errors or tolerances defined in the regulation.
+
 Today there are two MVBs that verify truck scales, NAWI, and liquid fuel dispensers, carrying out more than 20 000 annual verifications, on average, in the last five years.
 
 As a Member State of the OIML since 2012, Colombia (Congreso de la República de Colombia, 2012), recognizes the certifications issued within the framework of the OIML-CS; these documents are required of importers of measuring instruments in order to allow importation. Type approvals are not issued in the country (due to a lack of laboratory infrastructure); however, border surveillance is a useful tool to prevent the entry of low-quality instruments into the country. There are few manufacturers in the country, so measuring instruments are mainly imported. In any case, the metrology authority carries out constant controls in the market on regulated instruments, national or imported, not only verifying them but also demanding the relevant conformity assessment documents.
 
 The main needs of Colombia are related to the lack of laboratories capable of carrying out all the tests proposed by the OIML in its Recommendations, for type approvals or certification of measuring instruments. At the time of writing this paper, a Metrology Bill is being discussed and will be voted on in the Colombian Congress.
 
-## Costa Rica
-
 With 5 163 038 inhabitants in Costa Rica (INEC, 2022), the populations of Brazil and Colombia are respectively 39.2 and 9.3 times larger than that of Costa Rica, and therefore there is a considerably smaller number of measuring instruments to verify, however there is a significant challenge for the legal metrology team of the country, since it comprises only three people.
 
 ---
-
-⁴ OK: Verified measuring instruments or prepackaged products comply with the regulation in the respective country.  
-EMPE: The verified measuring instruments or prepackaged products that exceed the maximum permissible errors or tolerances defined in the regulation.
 
 Legal metrology activities in Costa Rica date back to 1993 with verifications of NAWI, fuel dispensers, and net content of prepackaged products. At that time, legal metrology was under the responsibility of the National Office of Standards and Measurement Units called ONNUM, which was not only in charge of metrology but also standardization, regulation and accreditation activities (Picado, 2009).
 
@@ -162,6 +161,8 @@ In any of the scenarios, it is not possible to sanction an offender because ther
 an attractive market, precisely because there is no sanctioning regime that obliges the owners of the instruments to carry out periodic verifications or that penalizes them for non-compliances. Figure 4 shows the metrological verifications in Costa Rica in the last five years.
 
 The absence of any regulation also prevents border controls from checking measuring instruments that are imported into the country. Although as a Corresponding Member of the OIML since 1986 (OIML Bulletin, 1986), Costa Rica recognizes certifications issued under the OIML-CS, these documents are not required for importers of measuring instruments. In addition to the above, it should be noted that type approvals are not issued in the country (due to lack of laboratory infrastructure), which generates concern in the legal metrology authority regarding the quality of the measuring
+
+As a Corresponding Member of the OIML, since 2017, Ecuador accepts certifications issued under the OIML-CS. For some instruments for which approvals are issued, they are documentary since the measuring instruments are not tested in the Ecuadorian territory. Surveillance activities take place in the market and there is no border control for instruments imported into the country.
 
 **Table 1:** Regulation in Costa Rica (Rodríguez, 2023). Source: Own elaboration
 
@@ -180,11 +181,6 @@ The absence of any regulation also prevents border controls from checking measur
 **Fig. 4:** Metrological verifications in Costa Rica in the last five years⁵. Source: Information from (Rodríguez, 2023), Own elaboration
 
 ---
-
-⁵ OK: Verified measuring instruments or prepackaged products comply with the regulation in the respective country.  
-EMPE: The verified measuring instruments or prepackaged products that exceed the maximum permissible errors or tolerances defined in the regulation.
-
-![](../figures/fig-p037-01.png)
 
 **Fig. 5:** Metrological verifications in Ecuador in the last five years⁶. Source: Information from (Calle & Calderón, 2022), Own elaboration
 
@@ -206,6 +202,9 @@ instruments that are currently marketed on the Costa Rican territory (Rodríguez
 
 At the moment, Costa Rica is working on the development of general legislation for legal metrology that allows the procedure to be defined and individuals to be appointed to be responsible for initiating sanctions against those who violate legal metrology regulations. Regulation is projected for grain moisture meters, public service meters and electric vehicle supply
 
+⁶ OK: Verified measuring instruments or prepackaged products comply with the regulation in the respective country.  
+EMPE: The verified measuring instruments or prepackaged products that exceed the maximum permissible errors or tolerances defined in the regulation.
+
 equipment (EVSE), among others. Work is also being done on a procedure for approvals for certifications. All this within the framework of a cooperation with the South Korean government.
 
 ## Ecuador
@@ -222,16 +221,9 @@ Unlike the previous countries presented above, Ecuador only started its metrolog
 
 INEN also plans to regulate moisture meters for grains and truck scales, within the framework of a project to strengthen the Ecuadorian quality infrastructure, with the support of the South Korean government (Calle & Calderón, 2022).
 
-As a Corresponding Member of the OIML, since 2017, Ecuador accepts certifications issued under the OIML-CS. For some instruments for which approvals are issued, they are documentary since the measuring instruments are not tested in the Ecuadorian territory. Surveillance activities take place in the market and there is no border control for instruments imported into the country.
-
 Regarding the sanctioning power, the fines for non-compliance with the metrological regulation can amount to up to 34 000 USD (Presidencia de la (República del Ecuador, 2001). Among the needs identified for an optimal development of legal metrology is the increase of competent and trained personnel, added to the implementation of a more robust quality infrastructure within the country.
 
 ---
-
-⁶ OK: Verified measuring instruments or prepackaged products comply with the regulation in the respective country.  
-EMPE: The verified measuring instruments or prepackaged products that exceed the maximum permissible errors or tolerances defined in the regulation.
-
-⁷ %EMPE: Percentage of verified measuring instruments or prepackaged products that exceed the maximum permissible errors or tolerances defined in the regulation.
 
 **Table 3:** Comparison between the countries studied, for the different variables under analysis. Source: Own elaboration
 
@@ -253,35 +245,42 @@ EMPE: The verified measuring instruments or prepackaged products that exceed the
 
 ## SIM
 
-Of the 33 countries that comprise the SIM region, only five are OIML Member States (Brazil, Canada, Colombia, Cuba, and the USA). Having only three Latin American countries as OIML Member States has worked against the SIM region; supporting this is the case of OIML R 126, which considers the operating conditions for EBA and which states that the atmospheric pressures for correct operation are between 860 hPa and 1060 hPa (OIML, 2021). The capital cities of three South American countries (Bogotá in Colombia, La Paz in Bolivia and Quito in Ecuador) and many other intermediate cities in the region are located at heights above sea level with atmospheric pressures below 860 hPa, which would classify them as allegedly “inappropriate” for the correct functioning of the EBA covered in OIML R 126.
-
-In most countries, with some exceptions such as Brazil and Mexico, certifications issued under the OIML-CS are accepted to demonstrate compliance. However, there is not a single OIML-CS OIML Issuing Authority in the region, which forces measuring instrument producers to look for OIML Issuing Authorities in Europe or Asia (OIML-CS, 2023).
-
-The type of instrument that most demonstrates compliance with OIML-CS certifications in the region is NAWI followed by fuel dispensers, since these two are mostly regulated in the region and the corresponding OIML Recommendations are equivalent in most of the countries.
-
 Countries including Guatemala, Guyana, Ecuador, and Costa Rica are carrying out work to update their regulations and train their personnel, with their own resources or those of third parties that promote the strengthening of the quality infrastructure in the region. The main needs associated with training and regulation are in relation to electric energy meters, which goes hand in hand with the widespread interest that is beginning to exist among countries with the regulation of EVSEs (Ehrlich, 2023).
 
 ## Conclusions
 
+Of the 33 countries that comprise the SIM region, only five are OIML Member States (Brazil, Canada, Colombia, Cuba, and the USA). Having only three Latin American countries as OIML Member States has worked against the SIM region; supporting this is the case of OIML R 126, which considers the operating conditions for EBA and which states that the atmospheric pressures for correct operation are between 860 hPa and 1060 hPa (OIML, 2021). The capital cities of three South American countries (Bogotá in Colombia, La Paz in Bolivia and Quito in Ecuador) and many other intermediate cities in the region are located at heights above sea level with atmospheric pressures below 860 hPa, which would classify them as allegedly “inappropriate” for the correct functioning of the EBA covered in OIML R 126.
+
 In Latin America, the culture of compliance is not as deeply rooted as it is in other regions of the world such as Europe. For this reason, it is not only important to regulate the legal metrology requirements in each country, but it is also crucial to establish a sanctioning regime. Border controls, with their respective technological tools, accompanied by robust regulations, are decisive in avoiding or reducing the entry of low quality measuring instruments into countries.
 
+In most countries, with some exceptions such as Brazil and Mexico, certifications issued under the OIML-CS are accepted to demonstrate compliance. However, there is not a single OIML-CS OIML Issuing Authority in the region, which forces measuring instrument producers to look for OIML Issuing Authorities in Europe or Asia (OIML-CS, 2023).
+
+It is a priority for the SIM region to have a greater number of full members (i.e. Member States as opposed
+
 The development of each country in terms of legal metrology and in general of the quality infrastructure are related to the initiation of activities and regulation in this sense. However, in the case of the SIM region, the size of each economy (closely related to the number of inhabitants) plays a fundamental role for investment.
+
+The type of instrument that most demonstrates compliance with OIML-CS certifications in the region is NAWI followed by fuel dispensers, since these two are mostly regulated in the region and the corresponding OIML Recommendations are equivalent in most of the countries.
 
 The work groups for the creation of transversal and unified regulations for several countries have proven to
 
 be successful in other latitudes, such as in the European Union. However, they are not common in the SIM region and in general they do not have good results since issuing the regulation, modifying it or updating it, results in a traumatic process that consumes large amounts of time and resources for each economy.
 
-Databases with information related to legal metrology, such as metrological verifications carried out and to be carried out, approved models, certifications, among others, are essential to make more effective controls. Countries that do not have these types of tools should prioritize their development, while countries that already have them should make an effort to analyze these databases in order to optimize their surveillance process.
-
-Developing the legislative and institutional framework in a country with an emerging economy is not an easy task. Defining the scope of the metrological control body and the way in which it will relate to the other actors in the quality infrastructure is essential. Poor planning can restrict the scope of surveillance, make it dependent on other bodies to have a regulated framework or prevent a timely update of the standards used in metrological control.
-
-It is a priority for the SIM region to have a greater number of full members (i.e. Member States as opposed
-
 to Corresponding Members) in the OIML, as well as to interact with the different OIML Technical Committees and Project Groups that are of interest to each country. This will help draft new Recommendations and ensure that updates to existing Recommendations fit the reality and the needs of the region.
 
 It has been seen that the countries in the SIM region have disparate economies, large technological development gaps between them, and also complex geographies. These characteristics have represented great challenges for the various legal metrology bodies; a solution path that has had good results with large coverage of territory and representative numbers of verifications, could be the figure of MVBs.
 
+Databases with information related to legal metrology, such as metrological verifications carried out and to be carried out, approved models, certifications, among others, are essential to make more effective controls. Countries that do not have these types of tools should prioritize their development, while countries that already have them should make an effort to analyze these databases in order to optimize their surveillance process.
+
 It is necessary to close the gaps that exist between countries, with support from the economies inside the region. An important obstacle to overcome is the bureaucracy of issuing legal metrology laws and the difficulty that some political sectors have in perceiving the importance of legal metrology in the economy of a country. Once the gaps between the various countries are overcome, it may be possible to think of unified databases, unified standards and everything else that could lead the SIM region into a digitized era, with interaction between countries, and their legal metrology bodies, within the framework of Industry 4.0. ■
+
+Developing the legislative and institutional framework in a country with an emerging economy is not an easy task. Defining the scope of the metrological control body and the way in which it will relate to the other actors in the quality infrastructure is essential. Poor planning can restrict the scope of surveillance, make it dependent on other bodies to have a regulated framework or prevent a timely update of the standards used in metrological control.
+
+# Status of legal metrology in the SIM Region
+
+JUAN CAMILO DURÁN²
+LINA GARAVITO³
+
+## Introduction
 
 ## Bibliography
 

@@ -13,6 +13,16 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
+Market Surveillance,
+
+the OIML Mutual Acceptance Arrangement,
+
+the North American NTEP Program,
+
+The Netherlands
+
+The Implementation of the MID,
+
 Following the success of the first Milestones in Metrology Congress in 2003, NMi (The Netherlands) has decided to organize a second event which will take place on 14-17 May 2006 at the Martiniplaza in Groningen:
 
 Leonard Springerlaan 2
@@ -20,8 +30,6 @@ Leonard Springerlaan 2
 PO Box 8010
 
 9702 KA Groningen
-
-The Netherlands
 
 www.martiniplaza.nl
 
@@ -33,15 +41,7 @@ Each day will have a different theme: "Global Market Access", "The Measuring Ins
 
 the need for a Global Certification System,
 
-the OIML Mutual Acceptance Arrangement,
-
-the North American NTEP Program,
-
 Worldwide Certification,
-
-The Implementation of the MID,
-
-Market Surveillance,
 
 Harmonized Standards and OIML Recommendations,
 

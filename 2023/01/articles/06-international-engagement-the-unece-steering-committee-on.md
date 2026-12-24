@@ -96,14 +96,9 @@ series_continuation: false
 
 INTERNATIONAL ENGAGEMENT
 
-# The United Nations Economic Commission for Europe (UNECE) Steering Committee on Trade Capacity and Standards
-
-## Thirty-second Annual Session of the Working Party on Regulatory Cooperation and Standardization Policies (WP.6)
-
 8 November 2022
 Geneva, Switzerland
 
-Anthony Donnellan
 BIML Director
 
 ![](../figures/fig-p021-01.png)
@@ -114,11 +109,17 @@ BIML Director
 
 The role of metrology, digital transformation and sustainability principles and practices were explored and discussed in detail at a Session Panel of the United Nations Economic Commission for Europe (UNECE) Steering Committee on Trade Capacity and Standards Working Party on Regulatory Cooperation and Standardization Policies (WP.6) in November 2022.
 
+# The United Nations Economic Commission for Europe (UNECE) Steering Committee on Trade Capacity and Standards
+
 The Session Panel explored a number of different aspects concerning the digital transformation and environmental sustainability of Quality Infrastructure and the work performed within the United Nations system and specialised international and regional organisations. The Session Panel also considered the opportunities and challenges associated with the harmonisation of international technical regulations, the international trading systems (including Technical Barriers to Trade) and the critical and increasingly prominent role of standardisation, digitalisation, environmental sustainability, and the Circular Economy.
 
 The BIML Director, Anthony Donnellan, accepted the invitation from the UNECE to join the Session Panel along with other presenters from CEN/CENELEC, Cotecna and other members of the UNECE Working Party on Regulatory Cooperation and Standardization Policies concerning matters such as Risk Management in Regulatory Systems and the Gender-Responsive Standards Initiative (GRSI). The Session Panel built upon a Pre-session Panel: *Back to basics - Quality Infrastructure* in Working Party 6 the previous day. The Pre-session Panel focused on some of the first principles associated with metrology and Quality Infrastructure.
 
 ### Synopsis
+
+## Thirty-second Annual Session of the Working Party on Regulatory Cooperation and Standardization Policies (WP.6)
+
+### Metrology and Quality Infrastructure
 
 The presentation given by the BIML Director explored how technology and digitalisation are transforming metrology and how metrology is influencing and advancing digital transformation. The presentation also explored how the international Quality Infrastructure is evolving in response to changing industry and consumer trends and expectations.
 
@@ -130,6 +131,8 @@ An overview of the metrology ecosystem and its digital evolution was also provid
 
 embedded and interoperable networks. Additionally, the presentation described the link between digitalisation, digital transformation and environmental sustainability. In doing so, it referenced how metrology advances the ‘three P’ priorities of People, Planet, and Prosperity of the United Nations Sustainable Development Goals.
 
+### Digital transformation and environmental sustainability
+
 What follows is an overview of the presentation delivered to the UNECE Session Panel. It summarises some of the key discussion topics and discusses how metrology could orientate itself when considering digitalisation, environmental sustainability and the Circular Economy. It approaches the topics and associated concepts from a technology-conscious and product-conscious perspective to explore the ways that metrology, digitalisation and environmental sustainability interact to complement and not to compete with each other.
 
 ### Introduction
@@ -138,13 +141,9 @@ The OIML directly contributes to the realisation of the United Nations 2030 Sust
 
 Quality Infrastructure (metrology, accreditation, standardisation and conformity assessment) facilitates trade for fairer market access and for the development of safer products and services in a sustainable society. The accelerating proliferation of digital technologies presents both opportunities and challenges. Similarly, Artificial Intelligence may help improve risk assessments and expedite conformity assessment processes, and Enterprise Resource Planning (ERP) tools can help the management of standardisation and accreditation processes. The embedding of technologies into products also has the potential to complicate the testing and analysis of a product’s conformity and safety. Furthermore, technologies not based on internationally recognised standards also have the potential to create TBTs.
 
-### Metrology and Quality Infrastructure
-
 Metrology, the science of measurement, both directly contributes to technological advancement and digital transformation, yet it is also influenced by digital transformation and technological advancement. One focus of international metrology is to advance internationally recognised global priority areas through science and effective and appropriate standard development. For example, these include environmental sustainability, food systems, health, inclusivity through digital transformation, and trade by focussing on the three P’s of the SDGs.
 
 Metrology’s place within the Quality Infrastructure is integral. It works closely with Conformity Assessment Bodies (CABs), test laboratories and puts all of this into practice through market surveillance and enforcement (Figure 1).
-
-### Technology and a product-conscious perspective
 
 Products and services are often the driving force behind market innovations. Digitalisation enhances these products and services and facilitates institutional,
 
@@ -155,6 +154,8 @@ Products and services are often the driving force behind market innovations. Dig
 product and service responses to the Circular Economy. Therefore, it is essential that metrology responds to technology and innovation challenges through digitalisation by embedding Circular Economy and sustainability principles. While each industry, and often individual organisations, will have their own digital transformation agendas, it is important not to overlook external innovations and advancements that directly influence and improve the way we operate.
 
 These challenges are depicted in Figure 2, which provides an overview of the current operating environment and context which impacts on metrology including a number of advancements and disruptions to the regulatory, industrial and scientific landscape.
+
+### Technology and a product-conscious perspective
 
 Overlaying this innovative, digitally realised, product-conscious perspective onto metrology and other aspects of the Quality Infrastructure, it can be seen (Figure 3) how the product life-cycle and the instrument often drive the way we need to consider, respond to and implement regulatory strategies to address these challenges and opportunities. If a product-conscious perspective is incorporated when developing documentary standards and technical regulations, it may enable organisations such as the OIML to be more aware, responsive and flexible to technological advancements, societal trends, consumer preferences, shifts in expectations within the operating environment and the Quality Infrastructure and how to appropriately respond to them. This relationship is depicted in Figure 3. Using a product-conscious perspective may assist in contextualising some aspects of digital transformation by focussing future efforts concerning documentary standards, technical regulations, conformity assessment, market surveillance and regulatory approaches at an international and at nation state level.
 
@@ -180,13 +181,11 @@ This perspective, and specifically how it applies to the legal metrology landsca
 
 ![](../figures/fig-p024-02.png)
 
+**Figure 5: Challenge for legal metrology: Digital transformation of the various processes during the life cycle of a product**
+
 **Figure 4: The FAIR (Findable, Accessible, Interoperable and Reusable) framework**
 
 ![](../figures/fig-p024-03.png)
-
-**Figure 5: Challenge for legal metrology: Digital transformation of the various processes during the life cycle of a product**
-
-### Digital transformation and environmental sustainability
 
 It is important to recognise the linkages between advances in digitalisation, metrology and their ability to positively contribute to sustainable development principles and practices. Similarly, it is important not to decouple these somewhat disparate topics as they both complement each other. The transition to elevated levels of digitalisation directly contributes to more efficient, effective, less resource intensive and less carbon intensive activities in the economy.
 

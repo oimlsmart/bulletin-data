@@ -159,9 +159,9 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-**GIUSEPPE ARDIMENTO, ROSARIO GIOVANNI AUDIOSI**
-
 ## Introduction
+
+RESOURCE MANAGEMENT A proposal for targeting weighing and measuring devices to optimize local metrology authorities’ resources GIUSEPPE ARDIMENTO ROSARIO GIOVANNI GAUDIOSI SILVANA IOVIENO Weights & Measures Officers, Camera di Commercio Industria ed Artigianato di Napoli, Ufficio Metrico, Naples, Italy
 
 This paper describes the attempt, on the basis of the imminent changes in the Italian provisions concerning the periodic inspection of weighing and measuring devices, to introduce a continuous monitoring system of devices located in the Legal Metrological Authorities’ (LMA) jurisdictions.
 
@@ -203,9 +203,9 @@ Excellent user:
 
 User with a good compliance history.
 
-Poor user:
-
 User with a poor compliance history.
+
+Poor user:
 
 Standard inspection frequency:
 
@@ -226,8 +226,6 @@ The device users are divided into two groups: the “excellent” and the “poo
 The inspection frequency is variable and is based on the different histories of compliance and other factors related to the instruments such as manufacturer, type, capacity, instructions for use, environmental conditions, etc.:
 
 J the “excellent” users’ devices are subjected to standard inspection frequency;
-
-RESOURCE MANAGEMENT A proposal for targeting weighing and measuring devices to optimize local metrology authorities’ resources GIUSEPPE ARDIMENTO ROSARIO GIOVANNI GAUDIOSI SILVANA IOVIENO Weights & Measures Officers, Camera di Commercio Industria ed Artigianato di Napoli, Ufficio Metrico, Naples, Italy
 
 J the “poor” users’ devices are (conversely) subjected to an increased inspection frequency. Normally, users are removed from this list only after successfully passing two consecutive inspections.
 
@@ -264,6 +262,8 @@ J educational competitions for which a prize is awarded to the best ideas in the
 J creation of web pages; and J instigation of toll-free phone numbers for consumer complaints.
 
 Office computerization To ensure efficient progress it is absolutely necessary to set up a database of users so that every element that could contribute to making the administrative action more effective can be easily identified. Examples of forms that could serve as database records are given in Annex 3.
+
+Annex 3
 
 The use of data processing media will help particularly in implementing targeted inspections: the reports will identify which users have to be inspected on the basis of the last inspection date and based on compliance history.
 
@@ -338,8 +338,6 @@ Weighing devices sampling plan For weighing device populations having more than 
 Fig. 1
 
 ![](../figures/fig-p013-01.png)
-
-Annex 3
 
 The mean variable value xm has to meet the acceptance criterion xm ≥ – 0.224 and the OC relating to this criterion is set out below:
 

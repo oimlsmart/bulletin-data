@@ -78,17 +78,17 @@ source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---
 
-**Pablo Canalejo Cabrera and Augusto Maury Toledo**
-
 ## Abstract
 
+CALIBRATION OF WEIGHTS Uncertainty contribution due to eccentricity PABLO CANALEJO CABRERA, Internacional de Bienes, Servicios e Ingeniería S.A. de C.V. (IBSEI) AUGUSTO MAURY TOLEDO, MESS Servicios Metrológicos, S. de R.L de C.V.
+
 This paper discusses the formula C.6.4.3 recommended by Annex C of OIML R 111 to estimate the contribution to uncertainty due to eccentricity loading when weights are manually placed on the load receptor and manually exchanged. The discussion is based on the assumption that the use of such a formula leads to an underestimation of the uncertainty. A calibration of an M1 20 kg rectangular weight is used as example. In order to improve the formula and avoid any underestimation, amendments are proposed.
+
+Annex C of OIML R 111-1 provides the formulae to calculate each relevant contribution to the uncertainty of a calibrated weight, which can be used depending on the accuracy class of the weight under test, type and number of weighing cycles, weights exchange, and other calibration situations.
 
 ## 1 Introduction
 
 Most accredited laboratories for the calibration of weights in Mexico define their uncertainty budgets in accordance with the national calibration guideline [1] which is based on OIML R 111-1 [2].
-
-Annex C of OIML R 111-1 provides the formulae to calculate each relevant contribution to the uncertainty of a calibrated weight, which can be used depending on the accuracy class of the weight under test, type and number of weighing cycles, weights exchange, and other calibration situations.
 
 This paper focuses on the uncertainty contribution due to eccentric loading (uE) when the calibration involves the manual exchange of weights. According to R 111, to calculate this contribution, formula C.6.4.3 should be used.
 
@@ -104,25 +104,15 @@ D is the difference between the maximum and minimum values from the eccentricity
 
 d1 is the estimated distance between the centers of the weights under comparison; and d2 is the distance from the center of the load receptor to one of the corners.
 
-In those cases where the eccentricity effect is not covered by the uncertainty of the weighing process, this contribution has to be calculated using formula (1) and has to be considered in the uncertainty budget.
-
 ### 2.1 Distance d1
 
 During calibration, the weight under test (T) and the reference weight (R) should be placed in the same position, usually by matching the geometric center of their respective bases with the geometrical center of the load receptor of the mass comparator.
 
 Scales with devices designed to achieve manual centering of the weights are available on the market (see Figure 1).
 
-CALIBRATION OF WEIGHTS Uncertainty contribution due to eccentricity PABLO CANALEJO CABRERA, Internacional de Bienes, Servicios e Ingeniería S.A. de C.V. (IBSEI) AUGUSTO MAURY TOLEDO, MESS Servicios Metrológicos, S. de R.L de C.V.
-
 5 Figure 1 Scales with centering devices
 
 ![](../figures/fig-p006-01.png)
-
-measure the distance between the right edge of R and the right edge of the load receptor along the longitudinal axis, (LA).
-
-The distance d1 can then be estimated by the following equation:
-
-(2) Table 1 shows the results obtained at IBSEI in one of the experiments carried out to determine the distance d1 for M1 20 kg weights, with three different operators. The values are expressed in mm and uncertainties are not included, as this is not relevant.
 
 Where such scales are not available, it is common to mark the load receptors in some convenient way that does not affect the measurement process.
 
@@ -140,6 +130,32 @@ measure the diameter of the cylindrical base of R, (f), measure the longer lengt
 
 ![](../figures/fig-p007-01.png)
 
+measure the distance between the right edge of R and the right edge of the load receptor along the longitudinal axis, (LA).
+
+The distance d1 can then be estimated by the following equation:
+
+(2) Table 1 shows the results obtained at IBSEI in one of the experiments carried out to determine the distance d1 for M1 20 kg weights, with three different operators. The values are expressed in mm and uncertainties are not included, as this is not relevant.
+
+### 2.2 Distance d2
+
+OIML R 111 defines d2 as the distance from the center to one of the corners of the load receptor.
+
+For scales with circular load receptors the authors consider that such a definition is not quite appropriate. In that case it would be more appropriate to define d2 as the radius of the load receptor, as there are no corners in circular load receptors.
+
+The eccentric loading effect is quantified by the value D and, as mentioned before, it is defined as the difference between maximum and minimum values obtained when the eccentricity test of the scales is performed according to OIML R 76-2.
+
+Where the D value is obtained from the measurement results at two adjacent points on the load receptor (i.e. zones 2 and 3 in Fig. 3), it could be reasonable to define d2 as the distance between those two adjacent points, represented by d’ 2 instead of d2.
+
+Figure 3 Weighing zones for the eccentricity test according to OIML R 76 Figure 4 Distances d2 and d’ 2 for a square load receptor
+
+![](../figures/fig-p008-01.png)
+
+![](../figures/fig-p008-02.png)
+
+The numbers in Figure 3 identify the center points of the load zones defined to the eccentric load test performed according to OIML R 76.
+
+Figure 4 shows the distances d2 and d’ 2 for a square load receptor, d2 being the current definition specified in OIML R 111 and d’ 2 the distance between two adjacent points where the load is placed when the eccentricity test is performed.
+
 From simple calculations for the square and rectangular load receptors d’ 2 can be estimated as √2 times lower than d2. For rectangular load receptors d’ 2 can be obtained as a half of the shorter side of the load receptor.
 
 For instance, in a circular load receptor having a diameter of 20 cm, d2 would be the radius = 10 cm and d’ 2 is 10/√2 ≈ 7 cm. Thus, d’ 2 / d2 ≈ 0.7 or d’ 2 ≈ d2 / √2.
@@ -152,37 +168,13 @@ An overestimation of d2 leads to an underestimation of uE.
 
 ### 2.3 Difference D
 
-As mentioned above, D is defined as the difference between the maximum and minimum values from the eccentricity test performed in accordance with OIML R 76-2.
-
-Since the eccentricity test in subclause 3.1 of OIML R 76-2 refers to corrected errors (Ec) compared with the maximum permissible errors specified in OIML R 76-1 [4], in the authors’ opinion the definition of D is limited and confusing.
-
-According to R 76, the maximum and minimum values are corrected errors calculated as follows:
-
-Ec = E – E0 (3) where:
-
 E = I + ½ e – DL – L, is the corrected error for the eccentricity test load, I the corresponding balance indication, e the verification scale, DL the additional load added to the load receptor in steps of 1/10 e to obtain a change from I to I + e, L the eccentricity test load, and E0 the corrected error calculated at zero or a load close to zero (e.g. 10 e).
 
 One of the limits for the definition of D given in OIML R 111 is that corrected errors can only be obtained in scales with d ≥ 1 mg. Many calibration
 
-### 2.2 Distance d2
+According to R 76, the maximum and minimum values are corrected errors calculated as follows:
 
-OIML R 111 defines d2 as the distance from the center to one of the corners of the load receptor.
-
-For scales with circular load receptors the authors consider that such a definition is not quite appropriate. In that case it would be more appropriate to define d2 as the radius of the load receptor, as there are no corners in circular load receptors.
-
-The eccentric loading effect is quantified by the value D and, as mentioned before, it is defined as the difference between maximum and minimum values obtained when the eccentricity test of the scales is performed according to OIML R 76-2.
-
-Where the D value is obtained from the measurement results at two adjacent points on the load receptor (i.e. zones 2 and 3 in Fig. 3), it could be reasonable to define d2 as the distance between those two adjacent points, represented by d’ 2 instead of d2.
-
-The numbers in Figure 3 identify the center points of the load zones defined to the eccentric load test performed according to OIML R 76.
-
-Figure 4 shows the distances d2 and d’ 2 for a square load receptor, d2 being the current definition specified in OIML R 111 and d’ 2 the distance between two adjacent points where the load is placed when the eccentricity test is performed.
-
-Figure 3 Weighing zones for the eccentricity test according to OIML R 76 Figure 4 Distances d2 and d’ 2 for a square load receptor
-
-![](../figures/fig-p008-01.png)
-
-![](../figures/fig-p008-02.png)
+Ec = E – E0 (3) where:
 
 eccentric loading effect was evaluated using a 10 kg test load.
 
@@ -192,6 +184,8 @@ As can be seen, it is very important for the mass comparator to have a D value a
 
 ## 4 Conclusions and future discussion
 
+In those cases where the eccentricity effect is not covered by the uncertainty of the weighing process, this contribution has to be calculated using formula (1) and has to be considered in the uncertainty budget.
+
 In those cases where the eccentricity effect is not covered by the uncertainty of the weighing process, in the authors’ opinion the current acceptable solution (OIML R 111, Annex C, formula C.6.4.3) to estimate the uncertainty due to eccentric loading when manual exchange is used, leads to an underestimation of the uncertainty of the conventional mass of the calibrated weight.
 
 The causes of such an underestimation are the inconsistent definitions of d2 and D and the omission of a convenient factor to take the load dependence of the eccentric load into account.
@@ -199,6 +193,10 @@ The causes of such an underestimation are the inconsistent definitions of d2 and
 To avoid this underestimation, the use of a new formula is proposed by the authors (Eq. 5).
 
 The authors are interested in exchanging and in continuing such discussions with a view to a possible future review of Annex C of OIML R 111 and encourage feedback to this paper and ideas from other legal metrology professionals. -
+
+As mentioned above, D is defined as the difference between the maximum and minimum values from the eccentricity test performed in accordance with OIML R 76-2.
+
+Since the eccentricity test in subclause 3.1 of OIML R 76-2 refers to corrected errors (Ec) compared with the maximum permissible errors specified in OIML R 76-1 [4], in the authors’ opinion the definition of D is limited and confusing.
 
 ## Bibliography
 

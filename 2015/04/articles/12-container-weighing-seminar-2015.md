@@ -189,9 +189,19 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---
 
+CONTAINER WEIGHING A technical seminar from ICHCA International
+
+## 11 September 2015, London
+
+IAN DUNMILL, BIML How can the mass of containers be measured in order to distribute the load evenly on the ship during loading?
+
+![](../figures/fig-p039-01.png)
+
 ## 1 Introduction
 
 New regulations from the International Maritime Organisation (IMO) requiring the verification of a freight container’s gross mass will become mandatory across the world from 1 July 2016. Many organisations and countries are not yet prepared for this significant change to global container operations.
+
+From 1 July 2016, all freight containers will be required to have a verified gross mass before they are loaded onto a ship. Since the supply chain is a complex and dynamic system consisting of a number of different companies that work together to produce, transport and deliver goods from the supplier to the customer, compliance with these provisions will mean that these participants need to work together to ensure that verified gross mass values are available prior to loading.
 
 This technical seminar was held just before the second meeting, in London, of the body which developed this legislation, the IMO’s Carriage of Cargoes and Containers (CCC) sub-committee. It was a practical one-day seminar which brought all the interested parties together to discuss how the new IMO regulations on container weighing can be implemented with minimum disruption to the container logistics chain. It was organised by the International Cargo Handling Coordination Association (ICHCA), an independent, not-for-profit organisation dedicated to improving the safety, security, sustainability, productivity and efficiency of cargo handling and goods movement by all modes and through all phases of national and international supply chains.
 
@@ -201,8 +211,6 @@ Until now, the gross mass of freight containers has simply been declared by the 
 
 Over about seven years, results of incidents, published reports and concerns expressed by carriers and others within the transport supply chain have indicated problems with the mis-declaration of the gross mass of packed freight containers. The IMO has therefore amended the Safety of Lives at Sea (SOLAS) Chapter VI Regulation 2 to address these concerns.
 
-From 1 July 2016, all freight containers will be required to have a verified gross mass before they are loaded onto a ship. Since the supply chain is a complex and dynamic system consisting of a number of different companies that work together to produce, transport and deliver goods from the supplier to the customer, compliance with these provisions will mean that these participants need to work together to ensure that verified gross mass values are available prior to loading.
-
 ## 3 Guidance on the new SOLAS requirements
 
 The IMO has issued a guidance document on the new SOLAS requirements (MSC.1/Circ.1475 Guidelines regarding the verified gross mass of a container carrying cargo dated 9 June 2014) which is intended to establish a common approach for implementation and enforcement of the SOLAS requirements. It asks its Member Governments to bring the Guidelines to the attention of all parties concerned.
@@ -210,14 +218,6 @@ The IMO has issued a guidance document on the new SOLAS requirements (MSC.1/Circ
 ### 3.1 Main principles
 
 It is the responsibility of the shipper to obtain and document the verified gross mass of a packed container. A packed container cannot be loaded onto a ship unless the master and terminal operator have received its verified gross mass in advance of loading.
-
-CONTAINER WEIGHING A technical seminar from ICHCA International
-
-## 11 September 2015, London
-
-IAN DUNMILL, BIML How can the mass of containers be measured in order to distribute the load evenly on the ship during loading?
-
-![](../figures/fig-p039-01.png)
 
 ### 3.2 Methods for obtaining the verified gross mass
 
@@ -261,18 +261,6 @@ Call for papers Technical articles on legal metrology related subjects Features 
 
 OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
 
-The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
-
-- a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
-
-- the paper originals of any relevant photos, illustrations, diagrams, etc.;
-
-- a photograph of the author(s) suitable for publication together with full contact details: name, position, institution, address, telephone, fax and e-mail.
-
-Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Technical articles selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to:
-
-The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org) OIML BULLETIN VOLUME LVI • NUMBER 4 OCTOBER 2015 Quarterly Journal Organisation Internationale de Métrologie Légale Can legal metrology help the container transport sector? ISSN 0473-2812 OIML BULLETIN VOLUME LVI • NUMBER 3 JULY 2015 Quarterly Journal Organisation Internationale de Métrologie Légale OIML Seminar “Metrology in Daily Life”
-
 Chengdu, P.R. China ISSN 0473-2812 OIML BULLETIN VOLUME LVI • NUMBER 2 APRIL 2015 Quarterly Journal Organisation Internationale de Métrologie Légale World Metrology Day 2015:
 
 Measurements and Light ISSN 0473-2812 OIML BULLETIN VOLUME LVI • NUMBER 1 JANUARY 2015 Quarterly Journal Organisation Internationale de Métrologie Légale The CIML meets in Auckland, New Zealand for its 49th meeting ISSN 0473-2812
@@ -292,3 +280,15 @@ Measurements and Light ISSN 0473-2812 OIML BULLETIN VOLUME LVI • NUMBER 1 JANU
 ![](../figures/fig-p042-07.png)
 
 ![](../figures/fig-p042-08.png)
+
+The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
+
+- a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
+
+- the paper originals of any relevant photos, illustrations, diagrams, etc.;
+
+- a photograph of the author(s) suitable for publication together with full contact details: name, position, institution, address, telephone, fax and e-mail.
+
+Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Technical articles selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to:
+
+The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org) OIML BULLETIN VOLUME LVI • NUMBER 4 OCTOBER 2015 Quarterly Journal Organisation Internationale de Métrologie Légale Can legal metrology help the container transport sector? ISSN 0473-2812 OIML BULLETIN VOLUME LVI • NUMBER 3 JULY 2015 Quarterly Journal Organisation Internationale de Métrologie Légale OIML Seminar “Metrology in Daily Life”

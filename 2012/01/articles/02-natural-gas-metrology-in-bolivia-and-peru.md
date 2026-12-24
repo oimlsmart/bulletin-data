@@ -206,8 +206,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-**José Dajes and Juan Carlos Castillo**
-
 I n Latin America, the use of natural gas as an energy resource is of growing importance in both domestic and industrial applications.
 
 Natural gas is an export product and a main source of income for Bolivia today and will be in the future, because of the large natural gas reserves. The graph in Figure 1 shows figures from 2010. The oil and gas sector is the most noteworthy economic activity with the largest contribution to the exports: almost 95 % of the 3 000 million USD comes from natural gas exports, which represents 6 % of the gross domestic product.

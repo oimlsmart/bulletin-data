@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-**Chris Pulham**
-
 to enable specific regional issues to be resolved. Full reports of all three meetings will of course be published in the January 2000 issue of the Bulletin.
 
 As we go to press, a number of key events are taking place at around the time of the CIML Meeting. The Software in Measuring Instruments Seminar will take place in Paris: the implications for legal metrology of changing technology are multiple, and we must keep abreast of new developments if we are to adequately adapt our activities to evolving measuring instruments. The APLMF and WELMEC Committee Meetings and the 13th IAF Plenary Meeting are scheduled for September, followed in October by the 21st Conférence Générale des Poids et Mesures, the ILAC ‘99 General Assembly and Métrologie ‘99. Three major events are already scheduled for the year 2000: Metrology 2000 in Cuba (March 2000), the International Conference on Metrology in Jerusalem in May and of course the 11th OIML International Conference of Legal Metrology, to be held in London in October 2000. Reports will be published on all these events in next year’s volume.

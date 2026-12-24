@@ -67,9 +67,6 @@ series_continuation: false
 
 ## RLMO FEATURE: SIM
 
-# Smart meters: The Brazilian point of view of legal metrology
-
-JUAN CARLOS MATEUS SÁNCHEZ  
 Technology Researcher,  
 National Institute of Metrology, Quality and Technology – INMETRO, Brazil  
 Direction of Legal Metrology / Sector of Electrical Quantities Measurements
@@ -132,11 +129,15 @@ That has probably happened because Aneel gave too much flexibility to utility co
 
 ### 2.1 Definition of “smart meter”
 
+# Smart meters: The Brazilian point of view of legal metrology
+
 To properly discuss the legal metrology aspects for smart meters, the term itself must first be defined.
 
 Because there is not a consensus on the definition of what a “smart meter” is, different developments can claim to be “smart”, which in the end turns the term into a commercial one. From the legal metrology point of view, the term “smart” meter confuses the scope of regulations and consequently affects the procedures for type approval, initial verification, and subsequent verification.
 
 In Brazil many discussions took place on whether the Brazilian AMM System can be considered a “smart meter” or just a “clever” one. Because of this, the author of this paper proposes a definition based on the degree of automation involved in the deployment called smart meter generations [24], [25]. In this definition, “smart” meters are classified into four generations:
+
+Many discussions took place in order to decide how the tests would be carried out and how to obtain the signal from meter's internal time base. It was also discussed whether verifying the internal time base frequency is enough to evaluate the time accuracy of the meter. Arguments against the real need for these tests were raised by manufacturers who claimed that smart meters can accurately compute the time via the internet or through a periodical connection to a high-accuracy clock, but the fact is that in Brazil not all areas of the country have a good connection to the internet. Besides that, even in large Brazilian cities internet connection still sometimes fails, so INMETRO concluded that the product has to comply with the timekeeping requirements even without synchronization with an external clock. In [27], additional discussion about time accuracy is presented for smart meters with a demand measurement feature (called “interval metering”); this shows the importance of timekeeping accuracy for stand-alone deployments.
 
 - The &lt;u&gt;first generation&lt;/u&gt; is also known as Automated Meter Reading (AMR) and corresponds to the first deployments of “smart” meters. The main characteristic of the instruments of this generation is that measurement &lt;u&gt;data flows in a unidirectional way&lt;/u&gt;, i.e. the consumption information goes from the meter to the utility company through communication technologies (such as Wi-Fi, Bluetooth, optical fibers, RF or PLC), dispensing, or in some cases just reducing, the need for meter reading staff.
 - The &lt;u&gt;second generation&lt;/u&gt; is called Automated Meter Management (AMM). In this generation, the instruments, besides enabling AMR, also receive commands from the billing center, allowing tasks such as the disconnection of in-debt customers and reconnection when the debt is paid. Therefore, the main feature of AMM systems is that &lt;u&gt;data transits in a bidirectional way&lt;/u&gt; using a communications network also known as Advanced Meter Infrastructure (AMI).
@@ -193,6 +194,8 @@ The statistical analysis showed that most defective AMM systems were poly-phase 
 
 This section is dedicated to discussing some of the lessons learned with the in-field verification of the AMM system and some regulatory aspects that the authorities in other countries might consider during a massive AMM systems deployment. From the author's point of view the aspects detailed below are the most important issues to be considered by an authority dealing with the deployment of a new AMM system.
 
+From the author's point of view such arguments are unacceptable because they ignore basic legal metrology principles of publication of the measurement results and also ignore the reality of remote and poor areas in Brazil. Therefore, after several discussions, INMETRO determined that the IRT should be installed on all the existing installed AMM systems, confirming the importance of the possibility to read individual terminals as being a relevant element of the AMM system.
+
 ### 3.1 In-depth analysis of the AMM system architecture
 
 Each particular AMM system deployment has its own architecture because it was designed as a solution to resolve regional utility problems. Therefore, the requirements for type approval should be defined by identifying the components that are legally relevant and by defining the aspects of the metrological control after the type approval (sealing plan, initial verifications, and subsequent verifications). The use of smart meter classification presented in 2.1 can be useful.
@@ -225,8 +228,6 @@ The first version of the Brazilian AMM system had a collective terminal to displ
 
 Some utilities argued that the IRT was useless because most users do not check it often and rarely read it, or do not even know where to read the measurement. They claimed that the IRT is just a means to view the measurement and that a damaged IRT does not involve loss of measurement data, and if the client wishes to verify their consumption they just have to call the billing center or even display the measurement results on their smartphone.
 
-From the author's point of view such arguments are unacceptable because they ignore basic legal metrology principles of publication of the measurement results and also ignore the reality of remote and poor areas in Brazil. Therefore, after several discussions, INMETRO determined that the IRT should be installed on all the existing installed AMM systems, confirming the importance of the possibility to read individual terminals as being a relevant element of the AMM system.
-
 INMETRO also carried out another rapid inspection, only in IRT terminals, to determine the reading availability. Results showed that 68 % of the IRT made the reading available while 32 % did not. The identified problems were due to communication failures (22 %) and IRT damage (10 %). Among the available readings INMETRO identified that 38 % of the inspected IRTs do not display the date and hour of the last reading and only 30 % comply with all the desired requirements. The utility company promptly resolved all of these non-conformities.
 
 Another discussion concerned the information that these devices should present to the user. In Brazil the following requirements are mandatory for IRTs:
@@ -252,8 +253,6 @@ The first version of multi-rate regulation had identified the following timekeep
 - Clock accuracy under electromagnetic disturbances: 0.5 s/24 h or ± 5.78 μs/s.
 
 In 2013, laboratories which performed tests according to IEC 62052-21 took more than 30 days to carry out the clock accuracy test, which made it too expensive. In such a scenario, the challenge was to develop the procedures to carry out the tests with a shorter test time and acceptable uncertainty.
-
-Many discussions took place in order to decide how the tests would be carried out and how to obtain the signal from meter's internal time base. It was also discussed whether verifying the internal time base frequency is enough to evaluate the time accuracy of the meter. Arguments against the real need for these tests were raised by manufacturers who claimed that smart meters can accurately compute the time via the internet or through a periodical connection to a high-accuracy clock, but the fact is that in Brazil not all areas of the country have a good connection to the internet. Besides that, even in large Brazilian cities internet connection still sometimes fails, so INMETRO concluded that the product has to comply with the timekeeping requirements even without synchronization with an external clock. In [27], additional discussion about time accuracy is presented for smart meters with a demand measurement feature (called “interval metering”); this shows the importance of timekeeping accuracy for stand-alone deployments.
 
 Actually, for electronic meters these tests are very difficult to perform, firstly because the time interval to obtain the meter's clock accuracy is at least 24 h. Secondly, static meters are integrating instruments, which means that no significant fault shall occur during disturbances. Therefore, evaluating the clock accuracy during an EMC test, which typically takes 20 to 30 minutes, is also very difficult. Thirdly, most commercial meters in Brazil at that time were not equipped for time accuracy testing (i.e. they did not have any output to synchronize them with an external reference clock).
 

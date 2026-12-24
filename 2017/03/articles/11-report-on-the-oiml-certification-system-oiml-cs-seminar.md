@@ -26,27 +26,9 @@ figures:
   source_pixel_width: 415
   source_pixel_height: 532
   source_dpi: 300.0
-- file: figures/fig-p032-02.png
-  page: 32
-  bbox:
-  - 1254.0
-  - 1402.0
-  - 1585.0
-  - 1826.0
-  width_px: 413
-  height_px: 530
-  extraction_method: scan_native_render
-  pixel_width: 413
-  pixel_height: 530
-  effective_dpi: 300.0
-  source_pixel_width: 414
-  source_pixel_height: 530
-  source_dpi: 300.0
 source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
-
-**Paul Dixon**
 
 R076/2006-NL1-2017.08 (MAA) Non-automatic weighing instrument - Type: AS. . ./R2. . .,AS. . ./X2. . .,PS. . ./R2. . .,PS. . ./X2. . . Radwag Wagi Elektroniczne Witold Lewandowski, ul. Bracka 28, PL-26-600 Radom, Poland R076/2006-NL1-2017.08 Rev. 1 (MAA) Non-automatic weighing instrument - Type: AS. . ./R2. . .,AS. . ./X2. . .,PS. . ./R2. . .,PS. . ./X2. . . Radwag Wagi Elektroniczne Witold Lewandowski, ul. Bracka 28, PL-26-600 Radom, Poland R076/2006-NL1-2017.09 (MAA) Non-automatic weighing instrument - Type: MYA. . .4Y. .,UYA. . .4Y. .,XA. . .4Y. .
 
@@ -79,5 +61,3 @@ INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic instruments for weighing
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R137/2012-NL1-2016.01 Rev. 1 Rotary piston gas meter - Type: RRM Raychem RPG Private Ltd., Gat No 426/2B, Chakan Takegaon Road, IN-410 501 Taluka Khed - Pune, India 30
 
 ![](../figures/fig-p032-01.png)
-
-![](../figures/fig-p032-02.png)

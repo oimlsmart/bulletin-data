@@ -301,17 +301,43 @@ source_pdf: oiml_bulletin_jan_2011.pdf
 series_continuation: false
 ---
 
-The 45th Meeting of the International Committee of Legal Metrology took place at the DoubleTree Hotel, Orlando (Florida), United States, from Tuesday 21 through Friday 24 September 2010, and a Regional Legal Metrology Organization meeting took place on Monday 20 September.
+Mr. Brian Beard, South Africa, participated in OIML work for many years and is well known, specifically in countries of the Southern African Development Community. He was very active in the formation of the regional legal metrology cooperation SADCMEL and conducted many training workshops and seminars. He also contributed substantially to the elaboration of regional regulations. 27 Orlando 2010 ORLANDO 2010 OIML Medals The OIML made three Awards in Orlando for outstanding contributions to legal metrology The OIML presented Medals to Mr. Brian Beard, Dr. Heinz Wallerus, and Dr. Nikolai Zhagora for their outstanding contributions to the development of international legal metrology. All have been very active in OIML work for a long time. The OIML extends its appreciation to the 2010 winners of the OIML Medal and wishes them every continued success in their legal metrology activities.
 
-On Thursday 23 September a tour was organized to the Kennedy Space Center (photos).
+![](../figures/fig-p028-01.png)
 
-ORLANDO 2010 45th CIML Meeting and Associated Events Orlando, Florida, USA 21–24 SEPTEMBER 2010 17 Orlando 2010
+![](../figures/fig-p028-02.png)
 
-![](../figures/fig-p018-01.png)
+![](../figures/fig-p028-03.png)
 
-![](../figures/fig-p018-02.png)
+Opening Address Mr. Alan E. Johnston CIML President
+
+![](../figures/fig-p019-01.png)
+
+Dr. Charles Ehrlich Thank you very much Jim. It is now my pleasure to introduce you to Mr. Tim Tyson, who will provide some opening remarks on behalf of the US National Conference on Weights and Measures or NCWM.
+
+ORLANDO 2010 45th CIML Meeting:
+
+Ladies and Gentlemen, Good morning and welcome to Orlando, Florida.
+
+I would like to take this opportunity to make some opening remarks. Firstly, it is my pleasure to welcome all of the CIML Members and guests to the Forty-Fifth CIML Meeting. My special thanks go to Dr. Charles Ehrlich and his colleagues at the NIST for their organization of this meeting – knowing how much time and effort is involved I very much appreciate their work. Over the past year there have been a number of changes in the composition of the Committee, so let me now welcome the following new CIML Members:
+
+It is my pleasure on behalf of NIST Director Dr.
+
+Mr. Hossein Azareshi, Iran, Mr. Bayram Tek, Turkey, Mr. Paolo Francisci, Italy, Mr. Michael Onyancha, Kenya, Mrs. Angjelina Kola, Albania, Mr. Mirko Stopar, Slovenia, Mr. Mourad Ben Hassine, Tunisia, Mr. Itzik Kimchi, Israel.
+
+The number of Member States is stable, and it is encouraging to note that a number of other countries are considering joining the OIML; although this process is quite long, we hope that it will succeed as soon as possible.
+
+Unfortunately, we had to delist three Corresponding Members due to their excessive arrears and their non payment of fees. The number of Corresponding Members has therefore decreased from 58 to 55, however I am pleased to see that a large number of Corresponding Members – 18 countries in fact – are in attendance at this CIML Meeting, which shows a growing interest in our Organization.
+
+Corresponding Members
+
+We again have a very busy meeting and there are a number of very important issues to discuss on the agenda. This CIML Meeting will have to make decisions that are crucial for the future of the OIML.
+
+18 Orlando 2010 ORLANDO 2010 45th CIML Meeting:
 
 You will be asked to make decisions about the CIML Presidency, the CIML Vice-Presidency, and the BIML Director. These decisions are indeed major decisions for our Organization.
+
+Vice-Presidency
 
 You have also received information about the rapprochement with the BIPM and about the bilateral meeting that was held in March with the Bureau of the CIPM.
 
@@ -335,25 +361,25 @@ May I also draw your attention to a request made by Guinea which we shall examin
 
 Thank you for your attention, and I look forward to some lively discussions during the meeting. I also hope you will have the time to enjoy some of the sights in Orlando and that you enjoy your stay in the United States.
 
+Thank you.
+
 I will now hand the floor over to Dr. Ehrlich, who will introduce our Guest Speaker.
 
-Ladies and Gentlemen, Good morning and welcome to Orlando, Florida.
+are already familiar with. On behalf of the NCWM I would like to include my welcome to you to the United States, and I hope that you have an enjoyable stay here in Florida, the “Sunshine State”!
 
-I would like to take this opportunity to make some opening remarks. Firstly, it is my pleasure to welcome all of the CIML Members and guests to the Forty-Fifth CIML Meeting. My special thanks go to Dr. Charles Ehrlich and his colleagues at the NIST for their organization of this meeting – knowing how much time and effort is involved I very much appreciate their work. Over the past year there have been a number of changes in the composition of the Committee, so let me now welcome the following new CIML Members:
+Opening Address Dr. Charles Ehrlich CIML Member, USA Good morning everyone, Thank you Alan. I would like to add my welcome to the United States and to thank you all for coming. It is my pleasure and honor to introduce our Guest Speaker this morning, Dr. James Olthoff, Deputy Director of the NIST Physical Measurements Laboratory. Dr. Olthoff joined NIST in 1987 as a Research Physicist developing measurement methods for the semiconductor industry.
 
-Mr. Hossein Azareshi, Iran, Mr. Bayram Tek, Turkey, Mr. Paolo Francisci, Italy, Mr. Michael Onyancha, Kenya, Mrs. Angjelina Kola, Albania, Mr. Mirko Stopar, Slovenia, Mr. Mourad Ben Hassine, Tunisia, Mr. Itzik Kimchi, Israel.
+Since then he served as Chief of the Electricity Division and as the Deputy Director of the Electronics and Electrical Engineering Laboratory. He has recently taken on the new position of Deputy Director for Measurement Services of the new Physical Measurements Laboratory at NIST, in which he has responsibility for essentially all of the calibration services provided by NIST.
 
-The number of Member States is stable, and it is encouraging to note that a number of other countries are considering joining the OIML; although this process is quite long, we hope that it will succeed as soon as possible.
+ORLANDO 2010 45th CIML Meeting:
 
-Unfortunately, we had to delist three Corresponding Members due to their excessive arrears and their non payment of fees. The number of Corresponding Members has therefore decreased from 58 to 55, however I am pleased to see that a large number of Corresponding Members – 18 countries in fact – are in attendance at this CIML Meeting, which shows a growing interest in our Organization.
+Opening Address Dr. James Olthoff Deputy Director, NIST Physical Measurements Laboratory Thank you Chuck. It is an honor to be here this morning and I want to welcome every one of you, and I extend a special individual welcome to President Johnston and Director Magana and of course a special welcome to all of you CIML Members and distinguished guests.
 
-We again have a very busy meeting and there are a number of very important issues to discuss on the agenda. This CIML Meeting will have to make decisions that are crucial for the future of the OIML.
+Patrick Gallagher to welcome you to the United States
 
-18 Orlando 2010 ORLANDO 2010 45th CIML Meeting:
+20 Orlando 2010 source of the most technically sound information that is available, which hopefully allows us to help those organizations to produce the best and fairest standards that could possibly be made.
 
-Opening Address Mr. Alan E. Johnston CIML President
-
-![](../figures/fig-p019-01.png)
+FORTY-FIFTH MEETING of the INTERNATIONAL COMMITTEE of LEGAL METROLOGY Orlando, 21–24 September 2010 RESOLUTIONS
 
 19 Orlando 2010 for the Forty-Fifth Meeting of the CIML. Dr. Gallagher sends his regrets; he is unhappy that he could not be here but he asked me to convey his best wishes for you to have a very successful meeting and he also wanted me to express his deep appreciation for the work that you and your organizations do in the area of legal metrology. This is an area of great importance to NIST and to the United States.
 
@@ -369,19 +395,15 @@ What you may be surprised or even shocked to hear is that in 1893 the Mendenhall
 
 As you spend time here in Orlando and as you go through the shops you will notice that many items now have metric units on their packaging – it is important to note that our automotive industry now exclusively utilizes metric units in the building of their vehicles and in fact many US manufacturers are now adopting the ORLANDO 2010 45th CIML Meeting:
 
-Opening Address Dr. Charles Ehrlich CIML Member, USA Good morning everyone, Thank you Alan. I would like to add my welcome to the United States and to thank you all for coming. It is my pleasure and honor to introduce our Guest Speaker this morning, Dr. James Olthoff, Deputy Director of the NIST Physical Measurements Laboratory. Dr. Olthoff joined NIST in 1987 as a Research Physicist developing measurement methods for the semiconductor industry.
+As most of you know, the US metrology system is vast and complex; it includes all the weights and measures offices of all fifty States and it works its way right down to many smaller entities such as cities and counties. It includes federal regulatory agencies such as the Food and Drug Administration, the US Department of Agriculture, manufacturers, and trade organizations, making it an extreme challenge to work in this very complex system. But the potential rewards are very great and in fact that becomes even more true as technology advances and as the US metrology system starts to deal with non weights and measures issues, for example as we attempt to implement the smart grid across the electric power system, or as we attempt to develop IT health care documentary standards to facilitate the exchange of medical information or even as we address worldwide issues such as global climate change, the issues of international metrology become greater and more important.
 
-Since then he served as Chief of the Electricity Division and as the Deputy Director of the Electronics and Electrical Engineering Laboratory. He has recently taken on the new position of Deputy Director for Measurement Services of the new Physical Measurements Laboratory at NIST, in which he has responsibility for essentially all of the calibration services provided by NIST.
+The US metrology system also includes my organization, the National Institute of Standards and Technology, or NIST as it is more often called. NIST plays a unique role in the metrology infrastructure and is part of the Department of Commerce, which has the broad mandate to advance the economic growth in the United States. As part of this mandate, NIST has the overall mission to advance measurement science, standards and technologies, to enhance the economy, and to improve the quality of life for US citizens. We are the only federal laboratory that has this type of mandate in the United States and so based upon our mission that so clearly advocates for measurement science standards and technologies we clearly recognize the important role that the OIML and all the other standards agencies play in international trade and commerce. Another important point to note about the National Institute of Standards and Technology is that we are non regulatory, meaning that we do not set laws. That puts us in the position of being unbiased and objective in terms of working with voluntary standards organizations to develop their standards.
 
-ORLANDO 2010 45th CIML Meeting:
+I also want to thank Mr. Magana for the opportunity we will have later this week for the US to present some highlights both of metrology in the United States and the legal metrology efforts that are underway; for that you will hear from three key US organizations: the National Conference on Weights and Measures, the Scale Manufacturers Association, and the NCSLI which is an organization that develops voluntary laboratory consensus standards.
 
-Opening Address Dr. James Olthoff Deputy Director, NIST Physical Measurements Laboratory Thank you Chuck. It is an honor to be here this morning and I want to welcome every one of you, and I extend a special individual welcome to President Johnston and Director Magana and of course a special welcome to all of you CIML Members and distinguished guests.
+And so we can be viewed as an unbiased
 
-It is my pleasure on behalf of NIST Director Dr.
-
-Patrick Gallagher to welcome you to the United States
-
-20 Orlando 2010 source of the most technically sound information that is available, which hopefully allows us to help those organizations to produce the best and fairest standards that could possibly be made.
+![](../figures/fig-p021-01.png)
 
 NIST has supported international and legal metrology since its inception as the National Bureau of Standards in 1901 – in fact at that time our agency incorporated the US Office of Standards and Weights and Measures which was actually created way back in
 
@@ -390,16 +412,6 @@ NIST has supported international and legal metrology since its inception as the 
 NIST is firmly committed to the mission of the OIML and we show this by our participation in virtually all of the OIML’s Technical Committees and Subcommittees, and we are honored to have been given the responsibility of serving as the Secretariat of over 20 % of those Committees – this is a responsibility and an honor that we take very seriously.
 
 At NIST, the Physical Measurement Laboratory that I help manage oversees the Weights and Measures Division – this Division promotes the uniformity of US weights and measures, laws, regulations, and standards, it provides training to metrologists, to weights and measures officials and to US industry; it also issues publications such as the NIST Handbook 44 which contains all of the standards for weights and measures. Carol Hockert is the Director of that Division and she also serves as the Executive Secretary of the National Conference on Weights and Measures. This Division also serves as our official representative to the OIML. The Weights and Measures Division contains a program on international legal metrology and this is headed by the Group Leader Charles Ehrlich who is known to all of you of course; he is the US CIML Member and also serves on the Presidential Council. The mission of his program is to facilitate US participation in OIML technical work including US manufacturers, users of metric system as their primary measurement scale and this is continuing in many areas.
-
-As most of you know, the US metrology system is vast and complex; it includes all the weights and measures offices of all fifty States and it works its way right down to many smaller entities such as cities and counties. It includes federal regulatory agencies such as the Food and Drug Administration, the US Department of Agriculture, manufacturers, and trade organizations, making it an extreme challenge to work in this very complex system. But the potential rewards are very great and in fact that becomes even more true as technology advances and as the US metrology system starts to deal with non weights and measures issues, for example as we attempt to implement the smart grid across the electric power system, or as we attempt to develop IT health care documentary standards to facilitate the exchange of medical information or even as we address worldwide issues such as global climate change, the issues of international metrology become greater and more important.
-
-I also want to thank Mr. Magana for the opportunity we will have later this week for the US to present some highlights both of metrology in the United States and the legal metrology efforts that are underway; for that you will hear from three key US organizations: the National Conference on Weights and Measures, the Scale Manufacturers Association, and the NCSLI which is an organization that develops voluntary laboratory consensus standards.
-
-The US metrology system also includes my organization, the National Institute of Standards and Technology, or NIST as it is more often called. NIST plays a unique role in the metrology infrastructure and is part of the Department of Commerce, which has the broad mandate to advance the economic growth in the United States. As part of this mandate, NIST has the overall mission to advance measurement science, standards and technologies, to enhance the economy, and to improve the quality of life for US citizens. We are the only federal laboratory that has this type of mandate in the United States and so based upon our mission that so clearly advocates for measurement science standards and technologies we clearly recognize the important role that the OIML and all the other standards agencies play in international trade and commerce. Another important point to note about the National Institute of Standards and Technology is that we are non regulatory, meaning that we do not set laws. That puts us in the position of being unbiased and objective in terms of working with voluntary standards organizations to develop their standards.
-
-And so we can be viewed as an unbiased
-
-![](../figures/fig-p021-01.png)
 
 21 Orlando 2010 weights and measures, legal metrology officials and anybody else in the United States who has a stake in legal metrology. By authority of the State Department, Dr. Ehrlich’s Group votes on OIML technical matters including everything up to the level of the CIML.
 
@@ -419,27 +431,19 @@ So again I want to welcome you to the United States, and to Orlando, but I know 
 
 Thank you very much.
 
-Dr. Charles Ehrlich Thank you very much Jim. It is now my pleasure to introduce you to Mr. Tim Tyson, who will provide some opening remarks on behalf of the US National Conference on Weights and Measures or NCWM.
-
-ORLANDO 2010 45th CIML Meeting:
-
 Opening Address Mr. Tim Tyson Director of Weights and Measures, Kansas Department of Agriculture, and Chairman, NCWM Mr. President, Mr. Director, CIML Members, Ladies and Gentlemen, Good morning. I am Director of Weights and Measures at the Kansas Department of Agriculture, and I am also this year’s Chairman of the NCWM, which a lot of you
-
-22 Orlando 2010 and how it relates to the OIML. The three of us look forward to meeting you later this week.
-
-You may have noticed that outside this meeting room in the foyer there is an NCWM display board - I invite you to stop by during the week to meet us and pick up some literature.
-
-So, Mr. President, thank you for this opportunity of being here and for allowing me to make these opening remarks. I look forward to a very interesting week.
-
-Thank you.
-
-are already familiar with. On behalf of the NCWM I would like to include my welcome to you to the United States, and I hope that you have an enjoyable stay here in Florida, the “Sunshine State”!
 
 I am accompanied this week by two other representatives from the NCWM: Mr. Don Onwiler, the NCWM Executive Director, and Mr. Jim Truex, Administrator of the National Type Evaluation Program, or NTEP. You will be hearing from Mr. Onwiler later this week in a special session on Thursday morning about the NCWM
 
 ![](../figures/fig-p023-01.png)
 
 ![](../figures/fig-p023-02.png)
+
+22 Orlando 2010 and how it relates to the OIML. The three of us look forward to meeting you later this week.
+
+You may have noticed that outside this meeting room in the foyer there is an NCWM display board - I invite you to stop by during the week to meet us and pick up some literature.
+
+So, Mr. President, thank you for this opportunity of being here and for allowing me to make these opening remarks. I look forward to a very interesting week.
 
 23 Orlando 2010 ORLANDO 2010 45th CIML Meeting Agenda Opening speeches Roll call Approval of the Agenda
 
@@ -463,8 +467,6 @@ I am accompanied this week by two other representatives from the NCWM: Mr. Don O
 
 ### 4.2 Presentation of the candidates to the CIML
 
-Vice-Presidency
-
 ## 5 Member States and Corresponding Members
 
 ### 5.1 New Member States and Corresponding Members
@@ -472,8 +474,6 @@ Vice-Presidency
 and perspectives
 
 ### 5.2 Outstanding arrears of Member States and
-
-Corresponding Members
 
 ## 6 Developing countries
 
@@ -529,35 +529,35 @@ Resolution 7: The Committee noted the report on the liaison with CODEX Alimentar
 
 continue to work towards ensuring consistency of OIML publications with those of CODEX;
 
+on page 32, the third paragraph from the bottom, second line, delete “the drafting of”.
+
 examine additional fields of cooperation with CODEX other than prepackages;
 
 consult CIML Members before submitting any proposals to CODEX.
-
-Resolution 8: The Committee noted the report on the liaison with the UNECE and instructed the Bureau to inform CIML Members about progress in identifying possible fields of cooperation.
-
-Resolution 9: The Committee thanked the representatives of the BIPM, ILAC/IAF, the IEC and CECIP for their presentations and instructed the Bureau to take due account of the expectations expressed by these organizations in the coordination of the work of the OIML Technical Committees and Subcommittees.
-
-Resolution 10: The Committee took note of the conclusions of the Regional Bodies Round Table and invited the Regional Bodies to post information on the various workgroups web sites that are at their disposal.
-
-Resolution 11: The Committee, Considering that Article XV of the Convention calls for the election of a President and a first and second VicePresident and that, in case the President is absent or incapable, the first Vice-President shall temporarily assume the duties of the President, and Considering that Article XV does not deal with the case that the first Vice-President resigns or his mandate otherwise ceases before that of the second Vice-President, Decides that after the election of the Vice-President during the current meeting, the CIML will decide which of the two Vice-Presidents will be first Vice-President; and Instructs the CIML President to prepare a proposal to be 24 Orlando 2010 Resolution 1: The Committee approved the Minutes of the 44th CIML Meeting with the following modifications: on page 30, 4th paragraph under 3.1, third line: insert “and Asian” between “European” and “Countries”;
-
-on page 32, the third paragraph from the bottom, second line, delete “the drafting of”.
 
 Resolution 2: The Committee took note of the oral report given by its President.
 
 Resolution 3: The Committee took note of the oral report on the rapprochement with the BIPM; it requested its President to implement Resolution No. 3 of the 44th CIML Meeting and to prepare an interim report, with the assistance of certain CIML Members, to be presented to the 46th CIML meeting with a view to taking final decisions at the 14th Conference in 2012.
 
+Resolution 8: The Committee noted the report on the liaison with the UNECE and instructed the Bureau to inform CIML Members about progress in identifying possible fields of cooperation.
+
+Resolution 9: The Committee thanked the representatives of the BIPM, ILAC/IAF, the IEC and CECIP for their presentations and instructed the Bureau to take due account of the expectations expressed by these organizations in the coordination of the work of the OIML Technical Committees and Subcommittees.
+
 Resolution 4: The Committee noted the report on the liaison with ILAC and the IAF and expressed its appreciation of this good cooperation.
 
 The Committee instructed the Bureau to pursue the joint work with ILAC and the IAF, also considering the future needs related to OIML acceptance and certification systems.
 
-Resolution 5: The Committee noted the report on the liaison with ISO and the IEC.
-
 The Committee instructed the Bureau to pursue cooperation with ISO, to set up similar working relations with the IEC, and to convey relevant information on these issues to CIML Members.
 
-Resolution 6: The Committee noted the report on the liaison with the Technical Barriers to Trade Committee (TBT) of the World Trade Organization (WTO) and instructed the Bureau to maintain appropriate contacts with this Organization and to convey relevant information on TBT issues to OIML Members.
+The Committee instructed the Bureau to:
 
-FORTY-FIFTH MEETING of the INTERNATIONAL COMMITTEE of LEGAL METROLOGY Orlando, 21–24 September 2010 RESOLUTIONS
+Resolution 10: The Committee took note of the conclusions of the Regional Bodies Round Table and invited the Regional Bodies to post information on the various workgroups web sites that are at their disposal.
+
+Resolution 5: The Committee noted the report on the liaison with ISO and the IEC.
+
+Resolution 11: The Committee, Considering that Article XV of the Convention calls for the election of a President and a first and second VicePresident and that, in case the President is absent or incapable, the first Vice-President shall temporarily assume the duties of the President, and Considering that Article XV does not deal with the case that the first Vice-President resigns or his mandate otherwise ceases before that of the second Vice-President, Decides that after the election of the Vice-President during the current meeting, the CIML will decide which of the two Vice-Presidents will be first Vice-President; and Instructs the CIML President to prepare a proposal to be 24 Orlando 2010 Resolution 1: The Committee approved the Minutes of the 44th CIML Meeting with the following modifications: on page 30, 4th paragraph under 3.1, third line: insert “and Asian” between “European” and “Countries”;
+
+Resolution 6: The Committee noted the report on the liaison with the Technical Barriers to Trade Committee (TBT) of the World Trade Organization (WTO) and instructed the Bureau to maintain appropriate contacts with this Organization and to convey relevant information on TBT issues to OIML Members.
 
 25 Orlando 2010 submitted to the 14th Conference in 2012 on the interpretation of Article XV in the event that the position of first Vice-President becomes vacant and the President is incapable of performing his duties.
 
@@ -605,8 +605,6 @@ Resolution 27: The Committee took note of the report on the pension system and o
 
 The Committee noted that the re-evaluated assets cover much more than the value of the rights acquired and that there will be no need to call for any additional Member State contributions to face this liability.
 
-The Committee instructed the Bureau to:
-
 implement the IPSAS standards for the 2010 accounts, by registering the full rights acquired in the OIML liabilities and the reevaluated value of the BIML buildings in the OIML assets;
 
 prepare a presentation of the 2008 and 2009 accounts along these lines with a view to presenting them at the 14th OIML Conference; and include in the revision of the OIML Financial Regulations this implementation of the IPSAS standards, and specify the rules and periodicity for the reevaluation of the OIML building in the OIML assets. Resolution 28: The Committee elected Mr. Peter Mason (UK) CIML President for a 6-year term.
@@ -633,23 +631,19 @@ Resolution 32: The Committee expressed its thanks to the Czech Republic delegati
 
 Resolution 33: The Committee expressed its thanks to Romania for its offer to host the 14th OIML Conference and 47th CIML Meeting in 2012.
 
+Legal metrology personnel 152 officials are involved in legal metrology activities; 53 work in the central Bureau and 99 in the regional centers and branch offices (normally seven in each center and three in each branch).
+
 Dr. Nikolai Zhagora is Director of the Department of Metrology, State Committee for Standardization of the Republic of Belarus and has also been actively involved in international legal metrology for a number of years. He is Vice-President of COOMET, and as such is responsible for cooperation with international and regional legal metrology organizations, analysis of the activities of the corresponding international and regional organizations (OIML, WELMEC, APLMF, etc.), and development of the legal metrology activities in COOMET. Dr. Heinz Wallerus is Director of the Deutsche Akademie für Metrologie, DAM, the institute for training and qualification of German verification officials. Under his leadership OIML Document D 14 Training and qualification of legal metrology personnel was elaborated. He has organized and managed numerous workshops and seminars for participants from developing countries as well as long-term training for scholarship holders.
 
-Mr. Brian Beard, South Africa, participated in OIML work for many years and is well known, specifically in countries of the Southern African Development Community. He was very active in the formation of the regional legal metrology cooperation SADCMEL and conducted many training workshops and seminars. He also contributed substantially to the elaboration of regional regulations. 27 Orlando 2010 ORLANDO 2010 OIML Medals The OIML made three Awards in Orlando for outstanding contributions to legal metrology The OIML presented Medals to Mr. Brian Beard, Dr. Heinz Wallerus, and Dr. Nikolai Zhagora for their outstanding contributions to the development of international legal metrology. All have been very active in OIML work for a long time. The OIML extends its appreciation to the 2010 winners of the OIML Medal and wishes them every continued success in their legal metrology activities.
-
-![](../figures/fig-p028-01.png)
-
-![](../figures/fig-p028-02.png)
-
-![](../figures/fig-p028-03.png)
+The description of the Thai system in this issue of the Bulletin provides a good overview of the scope of the work and the results achieved. Since Thailand was not represented at the meeting, the Award Certificate was sent by special courier service together with a letter from the CIML President (see opposite).
 
 28 Orlando 2010 During the 45th CIML Meeting the winner of the 2010 Award for Excellent Contributions in Developing Countries for Legal Metrology was announced by the CIML President: The Thai Legal Metrology Service.
 
 Eberhard Seiler, OIML Facilitator for Developing Country Matters, presented some key facts and highlighted the results achieved over many years by the Thai Legal Metrology Service; these outstanding achievements had led the OIML to decide to acknowledge and honor the work directed and supervised by the Department of Internal Trade, implemented predominantly through the Central Bureau of Weights and Measures in Bangkok.
 
-The description of the Thai system in this issue of the Bulletin provides a good overview of the scope of the work and the results achieved. Since Thailand was not represented at the meeting, the Award Certificate was sent by special courier service together with a letter from the CIML President (see opposite).
-
 This recognition of Thailand’s achievements will hopefully stimulate applications for the 2011 Award. Details about the selection criteria and the selection procedure were published in the April 2009 edition of the Bulletin and applications should be submitted before 1 July 2011.
+
+INFRASTRUCTURES Legal metrology in Thailand SAKCHAI HASAMIN Central Bureau of Weights and Measures, Thailand 30 Orlando 2010
 
 ORLANDO 2010 2010 OIML Award for Excellent Achievements in Legal Metrology EBERHARD SEILER OIML Facilitator for Devloping Country Matters Above: The Thai Legal Metrology Service carrying out checks on site. Opposite: The letter sent to the Thai Legal Metrology Service by CIML President Mr. Alan Johnston
 
@@ -669,6 +663,16 @@ This Award is intended to raise the awareness of, and create a more favourable e
 
 The continuous efforts of your Department, together with the successful work of the Central Bureau of Weights and Measures are very much appreciated among the international legal metrology community and I therefore have the pleasure of informing you that the OIML has honoured this success by selecting the Thai Legal Metrology Service for the 2010 Award for Excellent Achievements in Legal Metrology in Developing Countries. This decision was announced during the 45th Meeting of the International Committee of Legal Metrology, held in Orlando, USA. A presentation of your achievements, based on information provided by Mr. Sakchai of the CBWM was made to the CIML Meeting’s participants by the OIML’s Facilitator for Developing Country Matters, Mr. Eberhard Seiler.
 
+The 45th Meeting of the International Committee of Legal Metrology took place at the DoubleTree Hotel, Orlando (Florida), United States, from Tuesday 21 through Friday 24 September 2010, and a Regional Legal Metrology Organization meeting took place on Monday 20 September.
+
+On Thursday 23 September a tour was organized to the Kennedy Space Center (photos).
+
+ORLANDO 2010 45th CIML Meeting and Associated Events Orlando, Florida, USA 21–24 SEPTEMBER 2010 17 Orlando 2010
+
+![](../figures/fig-p018-01.png)
+
+![](../figures/fig-p018-02.png)
+
 This presentation has since been placed on the OIML website, CIML Meeting 2010. You will also find this award to the Thai Legal Metrology Service mentioned on the Award Winners under VIP Pages. Since unfortunately neither you nor another legal metrology representative was able to participate in this year’s CIML meeting, the Award Certificate is being sent by mail with this letter. I would like to take this opportunity to convey my congratulations, as well as those of the OIML. I am convinced that your achievements are, and will be of high significance to the country. In addition, your experience will also be of importance to the work of the OIML. I therefore hope that Thailand will be able to become a Member State of our Organization in due course and thus be able to contribute to and influence our work for the benefit of legal metrology at the international level. As part of the Award, one representative of the Thai Legal Metrology System, will be invited to participate in the next CIML Meeting in Prague, Czech Republic in October 2011. The flight ticket and accommodation will be paid by the OIML. I hope, you will accept this offer and I look forward to meeting you in Prague. Yours sincerely, Alan Johnston Organisation Internationale de Métrologie Légale International Organization of Legal Metrology
 
 ![](../figures/fig-p030-01.png)
@@ -685,6 +689,8 @@ Law on Metrology The Weights and Measures Act B.E. 2466 and the ministerial regu
 
 But OIML Recommendations were not adopted until 1995, when Thailand joined the OIML. A new Weights and Measures Act was enacted in 1999, entitled the “Weights and Measures Act B.E. 2542”. The first ministerial regulation under the new act was enacted in 2003, and the provisions of the regulation are in alignment with OIML Recommendations. After that, many subsequent ministerial regulations were issued in order to extend the scope of legal control to cover measuring instruments such as rice moisture meters, CNG dispensers, etc.
 
+rice moisture meters.
+
 Legal Metrology Authority The Central Bureau of Weights and Measures (CBWM) is responsible for legal metrology; its head office is located in the Nonthaburi Province, about 30 km from Bangkok.
 
 It carries out its activities under the supervision of the Department of Internal Trade (DIT), Ministry of Commerce. The functions of the CBWM are as follows:
@@ -692,6 +698,12 @@ It carries out its activities under the supervision of the Department of Interna
 supervision of the manufacturers, importers, repairers and sellers of measuring instruments;
 
 verification of measuring instruments used for the purpose of selling or purchasing commodities and calculating remuneration, taxes and fees;
+
+Measuring instruments under legal metrology control All measuring instruments used for the purpose of selling or purchasing commodities and calculating remuneration, taxes and fees must be verified. All the following measuring instruments are subjected to initial verification:
+
+non-automatic weighting instruments;
+
+belt-conveyor scale systems;
 
 inspection of such measuring instruments;
 
@@ -705,31 +717,7 @@ the first center, the Northern Center, is located in the Chiang Mai province and
 
 the second center, the North-Eastern Center, is located in the Khon Kaen province and was officially opened on November 22, 2000;
 
-INFRASTRUCTURES Legal metrology in Thailand SAKCHAI HASAMIN Central Bureau of Weights and Measures, Thailand 30 Orlando 2010
-
-31 Orlando 2010 Control of prepackaged products The Weights and Measures Act empowers the Minister of the Ministry of Commerce to issue Ministerial Notifications to prescribe:
-
-types of prepackaged products for which the net quantity must be declared;
-
-rules and procedures for the declaration;
-
-maximum permissible errors.
-
-In the past, many Ministerial Notifications have been issued - however, the provisions of the Notification were not aligned with the relevant OIML Recommendations.
-
-In 2004, the CBWM had the intention of adopting OIML Recommendations R 79 and R 87. At the same time, the ASEAN Working Group on Legal Metrology developed the ASEAN Common requirements of prepackaged products based on R 79 and R 87, so in the event the Central Bureau drafted the new Ministerial Notification based on the ASEAN Common Requirements. The new Ministerial Notification was issued on August 17, 2007 and became effective on February 13, 2008.
-
-The checking of prepackaged products is normally carried out on site using checking procedures which are in conformity with R 87 and the EU Directive. The number of prepackaged products which were sampled for checking the net quantity is shown in Table 2:
-
-Year No. of prepackaged products 2006 299 913 2007 484 814 2008 539 818 2009 434 775 the third center, the Eastern Center, is located in the Chonburi province and was officially opened on December 15, 2004;
-
 the fourth center, the Southern Center, is located in the Surat Thani province and will be officially opened at the end of 2010. At the time of writing this article (November 2010) the construction of the building is finished and the equipment is being installed.
-
-Measuring instruments under legal metrology control All measuring instruments used for the purpose of selling or purchasing commodities and calculating remuneration, taxes and fees must be verified. All the following measuring instruments are subjected to initial verification:
-
-non-automatic weighting instruments;
-
-belt-conveyor scale systems;
 
 automatic bulk weighing systems;
 
@@ -757,49 +745,33 @@ LPG dispensers;
 
 NGV dispensers;
 
-rice moisture meters.
-
 The regulation prescribes the term of validity of verification, which is two years, for some types of measuring instruments such as weighbridges, petrol dispensers, flow meters, mass flow meters and rice moisture meters. These measuring instruments must be re-verified every two years.
 
 Some types of measuring instruments are subjected to control under other authorities, for example taximeters are under the control of the Department of Land Transport, electricity meters are under the control of the Metropolitan Electricity Authority and the Provincial Electricity Authority.
 
 The number of measuring instruments verified each year is shown in Table 1:
 
+The number of measuring instruments verified by designated manufacturers is shown in Table 3.
+
 Year No. of verified items 2006 2 925 834 2007 3 382 338 2008 3 920 421 2009 2 323 866
 
 ![](../figures/fig-p032-01.png)
 
-32 Orlando 2010 Designated verification bodies Due to its increasing work load, The CBWM had to designate certain manufacturers of measuring instruments to carry out initial verification. These manufacturers must have the capabilities that conform to the rules and regulations. Up to the present time, there are:
+31 Orlando 2010 Control of prepackaged products The Weights and Measures Act empowers the Minister of the Ministry of Commerce to issue Ministerial Notifications to prescribe:
 
-6 designated manufacturers for water meters;
+types of prepackaged products for which the net quantity must be declared;
 
-1 designated manufacturers for petrol dispensers;
+rules and procedures for the declaration;
 
-2 designated manufacturers for measuring tapes;
+maximum permissible errors.
 
-1 designated manufacturer for spring scales.
+In the past, many Ministerial Notifications have been issued - however, the provisions of the Notification were not aligned with the relevant OIML Recommendations.
 
-The number of measuring instruments verified by designated manufacturers is shown in Table 3.
+In 2004, the CBWM had the intention of adopting OIML Recommendations R 79 and R 87. At the same time, the ASEAN Working Group on Legal Metrology developed the ASEAN Common requirements of prepackaged products based on R 79 and R 87, so in the event the Central Bureau drafted the new Ministerial Notification based on the ASEAN Common Requirements. The new Ministerial Notification was issued on August 17, 2007 and became effective on February 13, 2008.
 
-Cooperation with Regional Legal Metrology Organizations The CBWM, as the representative of Thailand, joined the Asia-Pacific Legal Metrology Forum (APLMF) in 1994 and has actively participated in its activities, especially helping the APLMF to organize a large number of training courses and workshops, e.g.:
+The checking of prepackaged products is normally carried out on site using checking procedures which are in conformity with R 87 and the EU Directive. The number of prepackaged products which were sampled for checking the net quantity is shown in Table 2:
 
-Training course on rice moisture meters - 2002 - Khon Kaen province;
-
-Training course on rice moisture meters - 2004 - Chiang Mai province;
-
-Training course on fuel dispensers and LPG dispensers - 2005 - Chonburi province;
-
-Workshop on measuring instruments for agricultural products and foods safety - 2007 - Chiang Mai province;
-
-Training course on mechanical weighing instruments
-
-- 2008 - Chonburi province;
-
-Workshop on software controlled measuring instruments - 2010 - Bangkok.
-
-The Central Bureau also cooperated with the Legal Metrology Authorities in ASEAN countries to establish the ASEAN Working Group on Legal Metrology under the ASEAN Consultative Committee for Standards and Conformance (ACCSQ). In the working group, Thailand is the lead country in the field of prepackaged products. The Central Bureau, as the representative of Thailand, encouraged member countries to harmonize the requirements for prepackaged products among ASEAN countries, and then the ASEAN Common Requirements of Prepackaged Products was finished and endorsed in 2004.
-
-Legal metrology personnel 152 officials are involved in legal metrology activities; 53 work in the central Bureau and 99 in the regional centers and branch offices (normally seven in each center and three in each branch).
+Year No. of prepackaged products 2006 299 913 2007 484 814 2008 539 818 2009 434 775 the third center, the Eastern Center, is located in the Chonburi province and was officially opened on December 15, 2004;
 
 Most weights and measures officials graduated in the field of physics or engineering. When they take up employment they must be trained (on the job) in the Central Bureau for six months, following which they undergo several courses conducted by the Central Bureau.
 
@@ -831,7 +803,41 @@ etc.
 
 33 Orlando 2010
 
+32 Orlando 2010 Designated verification bodies Due to its increasing work load, The CBWM had to designate certain manufacturers of measuring instruments to carry out initial verification. These manufacturers must have the capabilities that conform to the rules and regulations. Up to the present time, there are:
+
+6 designated manufacturers for water meters;
+
+1 designated manufacturers for petrol dispensers;
+
+1 designated manufacturer for spring scales.
+
+2 designated manufacturers for measuring tapes;
+
+Cooperation with Regional Legal Metrology Organizations The CBWM, as the representative of Thailand, joined the Asia-Pacific Legal Metrology Forum (APLMF) in 1994 and has actively participated in its activities, especially helping the APLMF to organize a large number of training courses and workshops, e.g.:
+
+Training course on fuel dispensers and LPG dispensers - 2005 - Chonburi province;
+
+Training course on rice moisture meters - 2002 - Khon Kaen province;
+
+Training course on rice moisture meters - 2004 - Chiang Mai province;
+
+Workshop on measuring instruments for agricultural products and foods safety - 2007 - Chiang Mai province;
+
+Training course on mechanical weighing instruments
+
+- 2008 - Chonburi province;
+
+Workshop on software controlled measuring instruments - 2010 - Bangkok.
+
+The Central Bureau also cooperated with the Legal Metrology Authorities in ASEAN countries to establish the ASEAN Working Group on Legal Metrology under the ASEAN Consultative Committee for Standards and Conformance (ACCSQ). In the working group, Thailand is the lead country in the field of prepackaged products. The Central Bureau, as the representative of Thailand, encouraged member countries to harmonize the requirements for prepackaged products among ASEAN countries, and then the ASEAN Common Requirements of Prepackaged Products was finished and endorsed in 2004.
+
+Year Water meters Tapes Spring scales Petrol dispensers 2006 586 754 - - - 2007 1 257 859 452 988 - - 2008 73 000 635 233 8 000 1 007 2009 854 545 - 7 400 2 593 Table 3: Number of measuring instruments verified by designated manufacturers
+
+![](../figures/fig-p034-01.png)
+
 3. The Central Bureau would like to set up a training coordinator team to take the responsibility of organizing various training courses for Weights and Measures Officials, staff of designated manufacturers, and staff of local administration authorities.
+
+1. The CBWM has made a proposal to revise the Weights and Measures Act. One objective of the revision is to develop a type approval system. The revised Act is now under the consideration of the Office of the Council of State; once it has been approved it will be submitted to the Cabinet and then to the Parliament. Meanwhile, the Central Bureau has to develop its capabilities to carry out type evaluation.
 
 4. The Central Bureau would like to apply to become an OIML Member State, and the CBWM will submit this proposal to the Cabinet next year.
 
@@ -839,14 +845,8 @@ The CBWM is proud to have been given the 2010 Award for Developing Country Activ
 
 Activities planned for the future
 
-1. The CBWM has made a proposal to revise the Weights and Measures Act. One objective of the revision is to develop a type approval system. The revised Act is now under the consideration of the Office of the Council of State; once it has been approved it will be submitted to the Cabinet and then to the Parliament. Meanwhile, the Central Bureau has to develop its capabilities to carry out type evaluation.
-
 2. The Central Bureau also plans to improve its capabilities to carry out:
 
 - conformity assessment and audit of designated manufacturers;
 
 - software examination/verification.
-
-Year Water meters Tapes Spring scales Petrol dispensers 2006 586 754 - - - 2007 1 257 859 452 988 - - 2008 73 000 635 233 8 000 1 007 2009 854 545 - 7 400 2 593 Table 3: Number of measuring instruments verified by designated manufacturers
-
-![](../figures/fig-p034-01.png)

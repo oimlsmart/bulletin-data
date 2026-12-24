@@ -28,7 +28,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-etablissement-des-tables-alcoometriques-internationales.md
   title_fr: Etablissement des Tables Alcoométriques internationales — Mesures et calculs
     par !e Dr H. WAGENBRETH (PTB — Braunschweig Rép. Féd. d’Allemagne) (1r* partie).
 - seq: 2
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-loi-sur-les-mesures-et-les-appareils-de-mesure.md
   title_fr: Loi sur les Mesures et les Appareils de Mesure
 - seq: 3
   pubid: OIML Bulletin 1973-02-03
@@ -59,7 +59,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-republique-populaire-de-bulgarie.md
   title_fr: République Populaire de Bulgarie
 - seq: 4
   pubid: OIML Bulletin 1973-02-05
@@ -75,7 +75,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-compte-rendu-de-la-reunion-du-groupe-de-travail-a5-lt-lt.md
   title_fr: Compte rendu de la réunion du Groupe de Travail A5 &lt;&lt; Equipment
     used in Legal Metrology Offices » (Londres, 18 et 19 octobre 1972)
 - seq: 5
@@ -91,7 +91,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-compte-rendu-de-la-reunion-alcoometrie-paris-10-13-avril.md
   title_fr: Compte rendu de la réunion « Alcoométrie » (Paris, 10/13 avril 1973)
 - seq: 6
   pubid: OIML Bulletin 1973-02-07
@@ -106,7 +106,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-biml-distinction-honorifique-mr-costamagna.md
 - seq: 7
   pubid: OIML Bulletin 1973-02-08
   slug: monaco-nouveau-membre-mr-vatrican
@@ -120,7 +120,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-monaco-nouveau-membre-mr-vatrican.md
   title_en: Monaco — nouveau Membre, Mr VATRICAN
 - seq: 8
   pubid: OIML Bulletin 1973-02-09
@@ -135,7 +135,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-australie-propagande-pour-le-systeme-metrique.md
   title_fr: Australie — Propagande pour le Système .Métrique
 - seq: 9
   pubid: OIML Bulletin 1973-02-10
@@ -153,7 +153,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-repertoire-des-revues-periodiques-recues-par-le-bureau.md
   title_fr: Répertoire des revues périodiques reçues par le Bureau International de
     Métrologie Légale
 - seq: 10
@@ -169,7 +169,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-centre-de-documentation-documents-recus-au-cours-du-2.md
   title_fr: Centre de Documentation — documents reçus au cours du 2* trimestre 1973
 - seq: 11
   pubid: OIML Bulletin 1973-02-12
@@ -184,7 +184,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-reunions-des-secretariats-rapporteurs-oiml-en-1973.md
   title_fr: Réunions des Secrétariats-rapporteurs OIML en 1973
 - seq: 12
   pubid: OIML Bulletin 1973-02-13
@@ -199,7 +199,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 13
   pubid: OIML Bulletin 1973-02-14
@@ -214,7 +214,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-imeko-parution-de-la-publication-imeko-bulletin.md
   title_fr: ÎMEKO — parution de la publication « IMEKO BULLETIN »
 - seq: 14
   pubid: OIML Bulletin 1973-02-16
@@ -229,7 +229,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-etudes-metroiogiques-entreprises.md
   title_fr: Etudes métroiogiques entreprises
 - seq: 15
   pubid: OIML Bulletin 1973-02-17
@@ -245,7 +245,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-etats-membres-de-organisation-internationale-de-metrologie.md
   title_fr: États-membres de ¡’Organisation Internationale de Métrologie Légale Membres
     actuels du Comité International de Métrologie Légale
 edge_cases:

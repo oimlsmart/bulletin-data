@@ -31,8 +31,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-**Eberhard Seiler and Ian Dunmill**
-
 Background The operation of a Legal Metrology System contributes significantly to economic and social development through the facilitation of fair trade and the protection of citizens from harmful effects of wrong measurements. The efficient operation of a Legal Metrology System is also proof of good government which is visible to the public.
 
 However, many Developing Countries suffer from a lack of resources for the operation of such a system. Although these resources cannot be provided by the OIML, the Organization is willing to support initiatives for the development of legal metrology.

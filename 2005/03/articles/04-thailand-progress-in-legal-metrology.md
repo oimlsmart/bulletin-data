@@ -62,11 +62,17 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-**Manfred Kochsiek**
+Progress in legal metrology MANFRED KOCHSIEK CIML Vice-President Physikalisch-Technische Bundesanstalt (PTB) Braunschweig, Germany Picture 1 Picture 2 Picture 3
 
-Thailand, an OIML Corresponding Member, is an emerging economy in South East Asia with 62 million inhabitants, and benefits from a large agricultural area measuring 2000 km North–South by 800 km East–West; its GNP in 2004 was approximately 2000 USD per capita. A further increase in GNP of about 40 % is expected within the next five years.
+![](../figures/fig-p020-01.png)
+
+![](../figures/fig-p020-02.png)
+
+![](../figures/fig-p020-03.png)
 
 CIML Vice-President Manfred Kochsiek was invited to the opening ceremony of the Eastern Verification Center (Chonburi), since Germany has been promoting the development of legal metrology in Thailand for ten years (129 months of expert training with consultation and installations).
+
+Thailand, an OIML Corresponding Member, is an emerging economy in South East Asia with 62 million inhabitants, and benefits from a large agricultural area measuring 2000 km North–South by 800 km East–West; its GNP in 2004 was approximately 2000 USD per capita. A further increase in GNP of about 40 % is expected within the next five years.
 
 In Thailand, responsibility for legal metrology falls under the Department of Internal Trade. There are five verification centers: Bangkok, Chiang Mai, Khon Kaen, Chonburi and Surat Thani. Of these five, four are fully equipped and can now successfully fulfill their tasks, e.g. verification of scales, gas pumps, LPG, medical measuring units, humidity meters, pre-package control, etc. In total there are 160 trained verification officers with technical or scientific qualifications who are supported by a further 160 assistants.
 
@@ -82,16 +88,6 @@ Manfred Kochsiek’s visit ended with visits within the country, including a sca
 
 FOCUS Thailand:
 
-Progress in legal metrology MANFRED KOCHSIEK CIML Vice-President Physikalisch-Technische Bundesanstalt (PTB) Braunschweig, Germany Picture 1 Picture 2 Picture 3
-
-![](../figures/fig-p020-01.png)
-
-![](../figures/fig-p020-02.png)
-
-![](../figures/fig-p020-03.png)
-
-Cambodia. Picture 2 shows the owner with leading verification officers in front of several hundred scales which are ready for verification. More than 400.000 mechanical scales are produced in Thailand each year. Picture 3 shows a public scale in a free market (max. 6 kg) and a 1 kg control weight (both were verified in April 2004) for market shoppers, who can check the goods bought by themselves with regard to their weight. Since in Thailand over one million mechanical scales are in use, it is suggested that the OIML should publish a verification guide as an aid for verification officers. Discussions with the General Director led to expect that in 2005 Thailand will apply to become an OIML Member State, and both the PTB and the BIML will continue to monitor legal metrology activities in this country and offer every assistance possible. K Concerning work with developing countries, two observations were made:
-
 - In OIML R 76, nowadays mainly only electronic nonautomatic weighing instruments are dealt with;
 
 and
@@ -99,3 +95,5 @@ and
 - Following the withdrawal of the old OIML R 3 and R 28 in 1988, verification officers from developing countries frequently ask questions about guidelines for mechanical scales.
 
 The scale manufacturer visited near Bangkok is a family enterprise with 50 employees, with a production of spring scales (max. 30 kg and 60 kg); there is only one type. Approx. 60.000 scales are manufactured per year which are verified in the factory (for Thailand). This type of scale is also exported to Malaysia, Laos and
+
+Cambodia. Picture 2 shows the owner with leading verification officers in front of several hundred scales which are ready for verification. More than 400.000 mechanical scales are produced in Thailand each year. Picture 3 shows a public scale in a free market (max. 6 kg) and a 1 kg control weight (both were verified in April 2004) for market shoppers, who can check the goods bought by themselves with regard to their weight. Since in Thailand over one million mechanical scales are in use, it is suggested that the OIML should publish a verification guide as an aid for verification officers. Discussions with the General Director led to expect that in 2005 Thailand will apply to become an OIML Member State, and both the PTB and the BIML will continue to monitor legal metrology activities in this country and offer every assistance possible. K Concerning work with developing countries, two observations were made:

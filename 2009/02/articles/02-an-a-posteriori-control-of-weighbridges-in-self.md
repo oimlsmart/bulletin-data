@@ -57,33 +57,33 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-**Giuseppe Ardimento**
-
 ## Abstract
 
 The cost of legal metrological surveillance of weighbridges is constantly increasing because of the need for large standard weights and other facilities such as trucks, and also the need for qualified personnel – all of which are not always available to Local Metrology Authorities.
 
 In order to deter fraudulent actions by users, manufacturers and certified laboratories, Legal Metrology Authorities must plan alternative surveillance schemes that are at the same time both metrologically effective and cost effective.
 
-In this paper the authors describe a surveillance procedure for weighbridge self-certification tested at the Local Metrology Authority of Naples (Ufficio Metrico della Camera di Commercio, Industria, Artigianato e Agricoltura, Napoli). In this scheme large standard weights and other facilities of the manufacturer are used under the control of the legal metrology officer.
-
 With the Round Robin (RR) approach described below several weighbridges (up to 4–5 in a day over a small geographical area) can be verified in just a few hours and at a relatively low cost.
 
 ## Introduction
+
+The Round Robin (RR) approach In order to enforce the surveillance on certified laboratories, a Round Robin approach has been conceived and tested by the Local Metrology Authority (LMA) of Naples [4] [5].
 
 In most European countries the tendency to allocate self-certification (or self-verification) activities to manufacturers of Non Automatic Weighing Instruments (NAWI) is increasing rapidly. In fact the New Approach on NAWI in the EC Directive 90/384 [1] allows manufacturers (with an adequate quality management system, also approved by a European Union Notified Body) to “self-certify” their own products as conforming to the essential requirements set out by the Directive itself.
 
 As a consequence, Legal Metrology Authorities tend to also allocate self certification activities to manufacturers for subsequent verifications. Thus, those manufacturers whose own production and testing quality management system is favorably evaluated by a Notified Body can also be expected to correctly perform subsequent verifications (at the expiration of the validity verification period or after a major repair).
 
-To accomplish this, manufacturers need to demonstrate that they are fully independent of businesses using this type of instrument (i.e.
-
 maintenance) and from their own production unit, and also that they maintain proper testing management systems in accordance with the main international standards so that they can verify and certify their own weighing instruments according to a subsequent verification scheme.
 
 Typically a quality management system in testing and calibration can be considered as fit for self certification purposes when it meets the requirements of ISO 17025 [2]; the ISO 9001 scheme application, in fact, is not strictly sufficient to accomplish this aim.
 
+To accomplish this, manufacturers need to demonstrate that they are fully independent of businesses using this type of instrument (i.e.
+
 In this scenario, the Legal Metrology Authorities need to adopt more efficient surveillance policies along with the constraint of keeping the costs of surveillance as low as possible. In fact the surveillance costs, especially on weighbridges, often rise because manufacturers allow their standards and facilities to be used by Legal Metrology Authorities. These costs are normally charged to the users and, practically, to the final customer, thus making the consumer protection action less effective.
 
 In the Round Robin approach tested by the Local Metrology Authority of Naples and described in this paper, traceability is granted through:
+
+In this paper the authors describe a surveillance procedure for weighbridge self-certification tested at the Local Metrology Authority of Naples (Ufficio Metrico della Camera di Commercio, Industria, Artigianato e Agricoltura, Napoli). In this scheme large standard weights and other facilities of the manufacturer are used under the control of the legal metrology officer.
 
 conformance to OIML R 111-1 [3];
 
@@ -93,7 +93,29 @@ metrological confirmation of working standard weights (up to 30 000 kg) by direc
 
 The Weights and Measures Officer verifying the weighbridge on initial verification performs a fully legal verification of the instrument. A weighbridge verified in WEIGHBRIDGES An “a posteriori” control of weighbridges in self-certification schemes:
 
+this way can then be assumed to be a reference instrument on which a mobile steady load (typically the truck loaded with the standard weight used for the verification) is weighed. Subsequently the previously weighed truck can itself be used as a transfer standard both for metrological confirmation (or for a “light” verification scheme) of neighboring weighbridges subject to the surveillance scheme and also for the surveillance conformity assessment of private laboratories certified for subsequent verification [4] or self-certified manufacturers.
+
 a “Round Robin” approach GIUSEPPE ARDIMENTO, Ufficio Metrico di Napoli, Italy EMILIO CLEMENTE, Ufficio Metrico di Genova, Italy GIORGIO FICCO, University of Cassino, Italy
+
+A NAWI that has been fully controlled for initial verification in the CE conformity acceptance scheme can be considered as a “reference instrument”. Then a transfer stable heavy mass (such as the truck itself loaded with 12–15 tons of standard weights) can be weighed on the reference instrument, thus obtaining a reference weight value which, considering the corrections due to the fuel consumption and also considering the uncertainty of the reference instrument, is compared with the indication of the other instruments verified by the certified laboratory under the surveillance assessment by the LMA.
+
+The complete initial verification process of the reference weighing instrument can be detailed as follows:
+
+calibration by means of standard weights up to about 12.5 % maximum load capacity [6];
+
+further calibration using a substitution load up to 25 % maximum load capacity [10];
+
+evaluation of the Best Straight Line Through Zero (BSL-Z) [8] with the Least Squares Method.
+
+Ref.
+
+NAWI NAWI #1 NAWI #2 Site Casoria Caivano Caivano Accuracy class III III III Minimum capacity (kg) 200 200 200 Maximum capacity (kg) 60 000 60 000 60 000 Verification scale interval, e (kg) 20 20 20 Actual scale interval, d (kg) 20 20 20 Number of divisions, n 3 000 3 000 3 000 Points of support 6 6 6 Range single single single Distance from the reference NAWI /km - 12 km 17 km Li (kg) mpe (kg) I (kg) Li (kg) Pi (kg) Ei (kg) Isub 5 1 2 L I eE sub sub =+ Lsub+L5 (kg) mpe (kg) Ii (kg) Li (kg) Pi (kg) Ei (kg) Table 1 Technical data of the NAWIs under test Table 2 Data Sheet Form for the reference NAWI
+
+NAWI NAWI #1 NAWI #2 Site Casoria Caivano Caivano Accuracy class III III III Minimum capacity (kg) 200 200 200 Maximum capacity (kg) 60 000 60 000 60 000 Verification scale interval, e (kg) 20 20 20 Actual scale interval, d (kg) 20 20 20 Number of divisions, n 3 000 3 000 3 000 Points of support 6 6 6 Range single single single Distance from the reference NAWI (km) - 12 km 17 km Li (kg) mpe (kg) Ii (kg) Li (kg) Pi (kg) Ei (kg) 2 000 20 2 000 16 1 994 –6 4 000 20 4 000 18 3 992 –8 5 000 20 5 000 12 4 998 –2 6 000 20 6 000 14 5 996 –4 8 000 20 8 000 16 7 994 –6 Isub = 7 640 kg 5 1 7660
+
+## 2 L I e E kg sub sub =+   =
+
+Lsub+L5 (kg) mpe (kg) Ii (kg) Li (kg) Pi (kg) Ei (kg) 15 656 20 15 660 2 15 652 –8 Table 1 Technical data of the NAWIs under test Worked out example Table 2 Relevant results of the reference NAWI Li (kg) Li 2 (kg2 ) Pi (kg) Pi  L/ (kg2 ) 2 000 4.00E+06 1 994 3.99E+06 4 000 1.60E+07 3 992 1.60E+07 5 000 2.50E+07 4 998 2.50E+07 6 000 3.60E+07 5 996 3.60E+07 8 000 6.40E+07 7 994 6.40E+07 15 660 2.45E+08 15 652 2.45E+08 2 8 = 3,902410 i L i 8 = 3,899810 i Pi Li 0,99936 2 =    = i i i a Pi Li L Table 3 Least squares method applied to the reference NAWI Straight Line Through Zero (BSL-Z) least squares fitted by means of a few experimental points achieved in a range from zero up to 25 % of Max.
 
 In this paper and in the annexed worked out example the authors present the results of the RR approach experimented in Casoria by the LMA of Naples with the initial verification of a NAWI using standard weights up to 2.5 %, 5 %, 7.5 %, 10 %, and 12.5 % of the maximum load capacity of the instrument.
 
@@ -110,36 +132,6 @@ After the application of the standard weights up to 12.5 % maximum load capacity
 (1) where E5 is the previously estimated error of the NAWI at the 12.5 % Max load.
 
 Table 2 shows the data sheet form used by the LMA of Naples for the initial verification performed on the reference NAWI.
-
-this way can then be assumed to be a reference instrument on which a mobile steady load (typically the truck loaded with the standard weight used for the verification) is weighed. Subsequently the previously weighed truck can itself be used as a transfer standard both for metrological confirmation (or for a “light” verification scheme) of neighboring weighbridges subject to the surveillance scheme and also for the surveillance conformity assessment of private laboratories certified for subsequent verification [4] or self-certified manufacturers.
-
-The Round Robin (RR) approach In order to enforce the surveillance on certified laboratories, a Round Robin approach has been conceived and tested by the Local Metrology Authority (LMA) of Naples [4] [5].
-
-A NAWI that has been fully controlled for initial verification in the CE conformity acceptance scheme can be considered as a “reference instrument”. Then a transfer stable heavy mass (such as the truck itself loaded with 12–15 tons of standard weights) can be weighed on the reference instrument, thus obtaining a reference weight value which, considering the corrections due to the fuel consumption and also considering the uncertainty of the reference instrument, is compared with the indication of the other instruments verified by the certified laboratory under the surveillance assessment by the LMA.
-
-The complete initial verification process of the reference weighing instrument can be detailed as follows:
-
-calibration by means of standard weights up to about 12.5 % maximum load capacity [6];
-
-further calibration using a substitution load up to 25 % maximum load capacity [10];
-
-evaluation of the Best Straight Line Through Zero (BSL-Z) [8] with the Least Squares Method.
-
-Ref.
-
-NAWI NAWI #1 NAWI #2 Site Casoria Caivano Caivano Accuracy class III III III Minimum capacity (kg) 200 200 200 Maximum capacity (kg) 60 000 60 000 60 000 Verification scale interval, e (kg) 20 20 20 Actual scale interval, d (kg) 20 20 20 Number of divisions, n 3 000 3 000 3 000 Points of support 6 6 6 Range single single single Distance from the reference NAWI /km - 12 km 17 km Li (kg) mpe (kg) I (kg) Li (kg) Pi (kg) Ei (kg) Isub 5 1 2 L I eE sub sub =+ Lsub+L5 (kg) mpe (kg) Ii (kg) Li (kg) Pi (kg) Ei (kg) Table 1 Technical data of the NAWIs under test Table 2 Data Sheet Form for the reference NAWI
-
-(7) Since a is usually a value very close to the unity, PTEST consequently tends to be equal to LTEST and the equation above can therefore be written as:
-
-(8) Thus, the standard uncertainty u2(PTEST) depends essentially on the formulas below, in which each contribution is calculated in relation to the experimental campaign performed by the LMA of Naples:
-
-## 1 The standard uncertainty due to the fitting of the
-
-experimental data to the least squares straight line through zero, uPL, can be evaluated as a type “A”
-
-uncertainty [11]:
-
-(9) Where [8]:
 
 (2) Then, one can assume a linear behavior of the instrument, even for a partial range of its capacity, say up to 30 ÷ 50 %. A simple model [9] can be used by which a linear relationship “through zero” [6] is assumed:
 
@@ -159,15 +151,17 @@ Li (kg) Li 2 (kg2 ) Pi (kg) PiLi (kg2 ) 2 i i L ii i PL 2 ii i ii a PL L = -12 -
 
 ![](../figures/fig-p008-01.png)
 
-(14) Thus, considering a coverage factor of k=2 corresponding to a statistical confidence level of about 95 %, the expanded uncertainty of the load, U(L), with which the mobile test load is known, is:
+(7) Since a is usually a value very close to the unity, PTEST consequently tends to be equal to LTEST and the equation above can therefore be written as:
 
-(15) The Round Robin (RR) test Once the weight of the mobile load (i.e. the truck) has been measured by using the reference weighbridge, suitably verified with a full initial verification scheme, the truck itself has to be weighed on the neighboring weighbridges to be tested.
+(8) Thus, the standard uncertainty u2(PTEST) depends essentially on the formulas below, in which each contribution is calculated in relation to the experimental campaign performed by the LMA of Naples:
 
-In order to take into account the accumulation of dirt and debris, as well as the fuel consumption, the distance covered to reach each point of measure from the reference weighing instrument is recorded according to the data sheet form in Table 5. The difference between the two readings on the reference NAWI, provided that they can be regarded as representative of the mean weighing results, can be assumed for the correction due to the accumulation of dirt and debris and fuel consumption, ΔLi , which is considered as being proportional to the distance:
+## 1 The standard uncertainty due to the fitting of the
 
-(16) where Di,y and D0,0 are respectively the distance from the reference weighbridge of the i-th instrument and the total distance covered to be back to the reference NAWI at the end of operations. This is due to the fact that when using this method, the relationship between the repeatability and the reference NAWI drift was not taken into consideration (even though we do realize that it should have been taken into consideration).
+experimental data to the least squares straight line through zero, uPL, can be evaluated as a type “A”
 
-Furthermore, in order to definitively cancel the error contribution of the fuel consumption, one can completely fill the tank of the truck before weighing the truck itself on each NAWI.
+uncertainty [11]:
+
+(9) Where [8]:
 
 where Plsm,i is the estimated weight value obtained from the least squares model, uPL
 
@@ -187,9 +181,19 @@ loading process, usub; assuming a maximum indication scatter equal to 1/3 of the
 
 (13) A further contribution to the overall estimation of the uncertainty of the mobile test load is represented by the instrument repeatability. For a normally operating instrument [9], one can assume that this contribution is approximately equal to:
 
+(14) Thus, considering a coverage factor of k=2 corresponding to a statistical confidence level of about 95 %, the expanded uncertainty of the load, U(L), with which the mobile test load is known, is:
+
+(15) The Round Robin (RR) test Once the weight of the mobile load (i.e. the truck) has been measured by using the reference weighbridge, suitably verified with a full initial verification scheme, the truck itself has to be weighed on the neighboring weighbridges to be tested.
+
+In order to take into account the accumulation of dirt and debris, as well as the fuel consumption, the distance covered to reach each point of measure from the reference weighing instrument is recorded according to the data sheet form in Table 5. The difference between the two readings on the reference NAWI, provided that they can be regarded as representative of the mean weighing results, can be assumed for the correction due to the accumulation of dirt and debris and fuel consumption, ΔLi , which is considered as being proportional to the distance:
+
 Instrument Site Li (kg) Distance ref. NAWI Casoria LTEST,1 --- NAWI #1 Caivano L1 D0,1 NAWI #2 Caivano L2 D0,2 ref. NAWI Casoria LTEST,2 D0,0 Table 5 Experimental data sheet form of the NAWIs under test
 
 ## Conclusions
+
+(16) where Di,y and D0,0 are respectively the distance from the reference weighbridge of the i-th instrument and the total distance covered to be back to the reference NAWI at the end of operations. This is due to the fact that when using this method, the relationship between the repeatability and the reference NAWI drift was not taken into consideration (even though we do realize that it should have been taken into consideration).
+
+Furthermore, in order to definitively cancel the error contribution of the fuel consumption, one can completely fill the tank of the truck before weighing the truck itself on each NAWI.
 
 In a legal metrology verification scheme, the acceptance criterion for the error of the i-th instrument is as follows:
 
@@ -210,12 +214,6 @@ At the reference site, the truck was weighed twice (at the beginning and at the 
 At a load level of about 25 000 kg for both the NAWIs under RR test the mpe for a subsequent verification is 2· e = 40 kg.
 
 Thus both the NAWIs can be accepted as passing the test (see worked out example at the end of this paper). Hence, a RR approach can be used to enforce the normal legal surveillance tasks for subsequent verifications of NAWIs. Obviously, the RR approach does not represent a scheme that is able to guarantee a full verification itself, but it can be a real opportunity for the LMA to carry out an assessment in the field of certified laboratories performing subsequent verifications on legal instruments. The RR approach, in fact, provides for a mathematical model which extrapolates each weight value corresponding to about the 50 % of Max from the Best start RR end RR ITEST,i LTEST,i PTEST,i ,, / L Pa TEST i TEST i = Pi (kg) LTEST,i (kg) Di,y (km) Li (kg) ENAWI,i (kg) Ref1 #1 #2 Ref2 Table 6 Data sheet form of the result of the RR test Ref.
-
-NAWI NAWI #1 NAWI #2 Site Casoria Caivano Caivano Accuracy class III III III Minimum capacity (kg) 200 200 200 Maximum capacity (kg) 60 000 60 000 60 000 Verification scale interval, e (kg) 20 20 20 Actual scale interval, d (kg) 20 20 20 Number of divisions, n 3 000 3 000 3 000 Points of support 6 6 6 Range single single single Distance from the reference NAWI (km) - 12 km 17 km Li (kg) mpe (kg) Ii (kg) Li (kg) Pi (kg) Ei (kg) 2 000 20 2 000 16 1 994 –6 4 000 20 4 000 18 3 992 –8 5 000 20 5 000 12 4 998 –2 6 000 20 6 000 14 5 996 –4 8 000 20 8 000 16 7 994 –6 Isub = 7 640 kg 5 1 7660
-
-## 2 L I e E kg sub sub =+   =
-
-Lsub+L5 (kg) mpe (kg) Ii (kg) Li (kg) Pi (kg) Ei (kg) 15 656 20 15 660 2 15 652 –8 Table 1 Technical data of the NAWIs under test Worked out example Table 2 Relevant results of the reference NAWI Li (kg) Li 2 (kg2 ) Pi (kg) Pi  L/ (kg2 ) 2 000 4.00E+06 1 994 3.99E+06 4 000 1.60E+07 3 992 1.60E+07 5 000 2.50E+07 4 998 2.50E+07 6 000 3.60E+07 5 996 3.60E+07 8 000 6.40E+07 7 994 6.40E+07 15 660 2.45E+08 15 652 2.45E+08 2 8 = 3,902410 i L i 8 = 3,899810 i Pi Li 0,99936 2 =    = i i i a Pi Li L Table 3 Least squares method applied to the reference NAWI Straight Line Through Zero (BSL-Z) least squares fitted by means of a few experimental points achieved in a range from zero up to 25 % of Max.
 
 In the event of negative outstanding results, it should be useful to carry out a full verification procedure scheme according to the relevant standard [10].
 

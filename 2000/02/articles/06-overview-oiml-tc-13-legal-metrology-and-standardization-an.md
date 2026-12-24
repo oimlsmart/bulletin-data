@@ -63,11 +63,7 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-**KLAUS BRINKMANN and UTZ RICHTER**
-
 ## 1 Acoustics and legal metrology
-
-Acoustic instruments to measure sound (sound level meters - see Fig. 1) and related equipment such as sound calibrators (see Fig. 2), as well as instruments to measure human hearing functions, (audiometers - see Fig. 3), are not usually subject to legal control. In Europe, only a few countries (for example Austria, Czech Republic, France, Germany, Poland and Switzerland) prescribe type approval based on pattern evaluation and/or regular verification of individual instruments. The situation is similar outside Europe, which is surprising considering that millions of people suffer from excessive noise, especially in industrialized countries. Manufacturers and communities spend large sums reducing noise, but for this to be effective any action must be based on precise noise measurements.
 
 These were good reasons to include sound measuring instruments used for official traffic noise measurements in the scope of legal metrology in Germany in
 
@@ -75,19 +71,21 @@ These were good reasons to include sound measuring instruments used for official
 
 Similarly, noise-induced hearing loss of workers in industry is still one of the most frequent occupational hazards and insurers frequently end up paying out compensation. Such compensation is based on the exact measurement, by means of pure-tone or speech audiometers, of the hearing impairment due to noise. OVERVIEW - OIML TC 13 Legal metrology and standardization:
 
+Acoustic instruments to measure sound (sound level meters - see Fig. 1) and related equipment such as sound calibrators (see Fig. 2), as well as instruments to measure human hearing functions, (audiometers - see Fig. 3), are not usually subject to legal control. In Europe, only a few countries (for example Austria, Czech Republic, France, Germany, Poland and Switzerland) prescribe type approval based on pattern evaluation and/or regular verification of individual instruments. The situation is similar outside Europe, which is surprising considering that millions of people suffer from excessive noise, especially in industrialized countries. Manufacturers and communities spend large sums reducing noise, but for this to be effective any action must be based on precise noise measurements.
+
 an effective cooperation in acoustics KLAUS BRINKMANN and UTZ RICHTER Physikalisch-Technische Bundesanstalt (PTB), Braunschweig, Germany B Fig. 1 Collection of sound level meters meeting the essential requirements of OIML R 88 (1998) and/or OIML R 58 (1998) Photo: PTB Ref. 3518
 
 ![](../figures/fig-p028-01.png)
-
-Audiometers were subject to legal metrology control in Germany from 1988 to 1998. The results of pattern evaluations carried out at the PTB again clearly underlined the need for tests by an independent laboratory [2]. This activity ended when the European Directive on medical devices came into force substituting any national regulations which were considered to hinder the free market within Europe. Unlike the preceding German regulations, the Directive does not provide for any third party conformity assessment of audiometers but essentially relies on manufacturers’ declarations instead. The main emphasis is therefore put on safety rather than on metrological aspects.
-
-The performance of sound level meters is not yet covered by any European Directive and the Measuring Instruments Directive (MID) will not specify sound level meters either. The reasons for such omissions are not that obvious, bearing in mind that noise limits and noise measurements are specified in a number of European directives [3, 4]. To a certain extent it might not be considered logical that noise limits are fixed in European legislation while the accuracy of measuring instruments used to verify such limits is not catered for. The same arguments hold for measuring instruments for mechanical vibrations. Anyhow, measuring instruments for acoustics and vibration have not yet been B Fig. 2 Collection of sound calibrators meeting the essential requirements of OIML R 102 (1992).
 
 “Pistonphone” type sound calibrators are equipped with a barometer for ambient pressure correction Fig. 3 A Combined pure-tone and speech audiometer equipped with earphones and bone vibrator, meeting the essential requirements of OIML R 104 (1993) and OIML R 122 (1996) Photo: PTB Ref. 3519 Photo: PTB Ref. R1123-3
 
 ![](../figures/fig-p029-01.png)
 
 ![](../figures/fig-p029-02.png)
+
+Audiometers were subject to legal metrology control in Germany from 1988 to 1998. The results of pattern evaluations carried out at the PTB again clearly underlined the need for tests by an independent laboratory [2]. This activity ended when the European Directive on medical devices came into force substituting any national regulations which were considered to hinder the free market within Europe. Unlike the preceding German regulations, the Directive does not provide for any third party conformity assessment of audiometers but essentially relies on manufacturers’ declarations instead. The main emphasis is therefore put on safety rather than on metrological aspects.
+
+The performance of sound level meters is not yet covered by any European Directive and the Measuring Instruments Directive (MID) will not specify sound level meters either. The reasons for such omissions are not that obvious, bearing in mind that noise limits and noise measurements are specified in a number of European directives [3, 4]. To a certain extent it might not be considered logical that noise limits are fixed in European legislation while the accuracy of measuring instruments used to verify such limits is not catered for. The same arguments hold for measuring instruments for mechanical vibrations. Anyhow, measuring instruments for acoustics and vibration have not yet been B Fig. 2 Collection of sound calibrators meeting the essential requirements of OIML R 102 (1992).
 
 allocated a high priority by the European Commission. Therefore, national regulations are still allowed for such devices which in Germany (and in some other countries) are considered as essential to improve the accuracy of sound and vibration measurement results.
 
@@ -149,6 +147,8 @@ So far, six International Recommendations have been issued, elaborated by TC 13 
 
 - R 103 Measuring instrumentation for human response to vibration, 1st edition 1992: Refers to ISO 8041, Human response to vibration - Measuring instrumen1 OIML TC 13 decided not to accept the 2nd edition of IEC 60942
 
+“OIML TC 13 Measuring Instruments for Acoustics and Vibration at its 5th meeting on March 5 1999 in Frankfurt am Main, Germany
+
 (1997) for its purposes, mainly due to the large number of tests required. This was one reason for IEC TC 29 to immediately begin a further revision of this Standard and is an indicator of the fruitful communication between the two committees.
 
 tation, 1st edition 1990, and ISO 5347-0, Methods for the calibration of vibration and shock pick-ups, Part 0: Basic concepts, 1st edition 1987, with Technical Corrigendum 1: 1990, and ISO/DIS 5347-3, Methods for the calibration of vibration and shock pick-ups, Part 3: Secondary vibration calibration, 1987;
@@ -184,8 +184,6 @@ OIML web site (http://www.oiml.org)
 ## 6 Recent developments
 
 After thorough discussions, at its meeting in Frankfurt on 5 March 1999 TC 13 decided to initiate a new and even more extensive phase of cooperation with IEC and ISO. Correspondingly, the following resolution was unanimously adopted:
-
-“OIML TC 13 Measuring Instruments for Acoustics and Vibration at its 5th meeting on March 5 1999 in Frankfurt am Main, Germany
 
 - considering that the development of OIML Recommendations on electroacoustics with reference to IEC TC 29 standards, although mostly satisfactory, nevertheless creates some duplication of efforts and does not allow for simultaneous issuing or revision of IEC standards and OIML Recommendations,
 

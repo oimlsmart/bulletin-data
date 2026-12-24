@@ -43,7 +43,6 @@ AWI
 
 # Traceable calibration of automatic weighing instruments operating in dynamic mode
 
-**Matej Grum**
 Metrology Institute of the Republic of Slovenia
 
 ## Abstract

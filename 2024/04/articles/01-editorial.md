@@ -14,8 +14,6 @@ source_url: https://www.oiml.org/en/publications/oiml-bulletin/online-bulletin-1
 
 ##### OIML BULLETIN - VOLUME LXV - NUMBER 4 - October 2024
 
-##### **Mr Wim Volmer**
-
 ##### RDI, Dutch Authority for Digital Infrastructure The Netherlands
 
 ***The relativity of volume***

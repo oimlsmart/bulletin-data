@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-republique-democratique-allemande-lehrgange-fur-die.md
   title_fr: RÉPUBLIQUE DEMOCRATIQUE ALLEMANDE — « Lehrgänge für die Prüfung von Industriellen
     Lüngenmessmitteln », par H. GERSDORF
 - seq: 2
@@ -50,7 +50,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-grande-bretagne-uncertainties-arising-from-air-buoyancy.md
   title_fr: GRANDE BRETAGNE — « Uncertainties arising from air buoyancy corrections
     in the gravimetric determination of water volume », par T.J. HAYWARD
 - seq: 3
@@ -68,7 +68,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-suisse-loi-federale-sur-la-metrologie-9-juin-1977.md
   title_fr: SUISSE — Loi fédérale sur la métrologie (9 juin 1977).
 - seq: 4
   pubid: OIML Bulletin 1978-03-04
@@ -85,7 +85,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-enseignement-de-la-metrologie-au-venezuela.md
   title_fr: Enseignement de la Métrologie — au Venezuela
 - seq: 5
   pubid: OIML Bulletin 1978-03-06
@@ -103,7 +103,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-seizieme-reunion-du-comite-international-de-metrologie.md
   title_fr: Seizième réunion du Comité International de Métrologie Légale, Paris,
     Unesco — 19/20/21 juin 1978 — Rapport résumé
 - seq: 6
@@ -121,7 +121,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-nouveau-membre-du-comite-international-de-metrologie.md
   title_fr: Nouveau Membre du Comité International de Métrologie Légale — USA
 - seq: 7
   pubid: OIML Bulletin 1978-03-08
@@ -139,7 +139,7 @@ articles:
   series_continuation: false
   bilingual_pair: 8
   source_url: null
-  file: null
+  file: articles/07-bref-compte-rendu-de-la-deuxieme-reunion-du-sp-oiml-25.md
   title_fr: 'Bref compte rendu de la Deuxième réunion du SP. OIML 25 : « Pays en voie
     de développement »'
 - seq: 8
@@ -157,7 +157,7 @@ articles:
   series_continuation: false
   bilingual_pair: 7
   source_url: null
-  file: null
+  file: articles/08-summary-report-of-the-meeting-of-the-sp-qiml-5-sr-16-water.md
 - seq: 9
   pubid: OIML Bulletin 1978-03-10
   slug: efforts-en-faveur-du-s-l-en-republique-socialiste-federative
@@ -173,7 +173,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-efforts-en-faveur-du-s-l-en-republique-socialiste-federative.md
   title_fr: Efforts en faveur du S.l. en République Socialiste Fédérative de Yougoslavie
 - seq: 10
   pubid: OIML Bulletin 1978-03-11
@@ -190,7 +190,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-tables-alcoometriques-pratiques.md
   title_fr: Tables alcoométriques pratiques
 - seq: 11
   pubid: OIML Bulletin 1978-03-12
@@ -207,7 +207,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-centre-de-documentation-documents-recus-au-cours-du-3.md
   title_fr: 'Centre de Documentation : documents reçus au cours du 3° trimestre 1978'
 - seq: 12
   pubid: OIML Bulletin 1978-03-13
@@ -224,7 +224,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-prochaines-reunions.md
   title_fr: Prochaines réunions
 - seq: 13
   pubid: OIML Bulletin 1978-03-15
@@ -241,7 +241,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations internationales : liste complète à jour États-membres
     de ¡’Organisation Internationale de Métrologie Légale Membres actuels du Comité
     International de Métrologie Légale'
@@ -259,7 +259,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-international-harmonization-in-the-field-of-dynamic.md
 - seq: 15
   pubid: OIML Bulletin 1978-03-17
   slug: republique-democratique-allemande-fixation-d-objectifs-et
@@ -275,7 +275,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-republique-democratique-allemande-fixation-d-objectifs-et.md
   title_fr: RÉPUBLIQUE DÉMOCRATIQUE ALLEMANDE — « Fixation d'objectifs et fonctionnement
     de la métrologie d’Etat en République Démocratique Allemande »
 - seq: 16
@@ -293,7 +293,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-iran-the-activities-of-the-metrology-centre-of-the-institute.md
 - seq: 17
   pubid: OIML Bulletin 1978-03-19
   slug: weighing-machines-gravimetric-filling-machines-london-27
@@ -307,7 +307,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-weighing-machines-gravimetric-filling-machines-london-27.md
 - seq: 18
   pubid: OIML Bulletin 1978-03-20
   slug: deuil-disparition-de-m-le-prof-e-djacgv-rep-populaire-de
@@ -321,7 +321,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-deuil-disparition-de-m-le-prof-e-djacgv-rep-populaire-de.md
   title_fr: Deuil — Disparition de M. le Prof, E. DJÂCGV, Rép. Populaire de Bulgarie
 - seq: 19
   pubid: OIML Bulletin 1978-03-21
@@ -336,7 +336,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-nouveau-membre-du-comite-international-de-metrologie-legale.md
   title_fr: Nouveau Membre du Comité International de Métrologie Légale ;
 - seq: 20
   pubid: OIML Bulletin 1978-03-22
@@ -351,7 +351,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-republique-democratique-populaire-de-coree.md
   title_fr: République Démocratique Populaire de COREE
 - seq: 21
   pubid: OIML Bulletin 1978-03-23
@@ -366,7 +366,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-prochaines-reunions.md
   title_fr: Prochaines réunions
 - seq: 22
   pubid: OIML Bulletin 1978-03-24
@@ -381,7 +381,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/22-centre-de-documentation-documents-recus-au-cours-du-4.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 4“ trimestre 1978'
 - seq: 23
   pubid: OIML Bulletin 1978-03-26
@@ -398,7 +398,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/23-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations internationales : liste complète à jour États-membres
     de Organisation Internationale de Métrologie Légale Membres actuels du Comité
     International de Métrologie Légale'

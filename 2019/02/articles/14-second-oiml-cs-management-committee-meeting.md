@@ -28,16 +28,16 @@ source_pdf: oiml_bulletin_april_2019.pdf
 series_continuation: false
 ---
 
-OIML-CS
-
-# Second OIML-CS Management Committee meeting
-
 NMi, Delft, The Netherlands
 19–21 March 2019
 
 ## Introduction
 
 The Second OIML Certification System (OIML-CS) Management Committee Meeting and associated events took place in March 2019 at the new premises of NMi in Delft, Netherlands.
+
+# Second OIML-CS Management Committee meeting
+
+## Management Committee
 
 ## Review Committee
 
@@ -56,8 +56,6 @@ The Maintenance Group (MG), which is responsible for the maintenance and develop
 
 The MG meeting was followed by a first meeting of the Working Group (WG) that is responsible for reviewing the application of ISO/IEC 17065 to the assessment of competence of OIML IAs. The WG identified ISO/IEC 17020 as a potential alternative and considered that a gap analysis between the two standards should be conducted. In addition, the WG proposed that it should try to identify other potential alternative approaches.
 
-## Management Committee
-
 The Second Management Committee Meeting was held on 20–21 March and was attended by 42 representatives from 18 countries (Australia, Belgium, Cambodia, Canada, Colombia, Czech Republic, France, Germany, India, Japan, Netherlands, P.R. China, Russian Federation, Slovakia, South Africa, Switzerland, United Kingdom and United States). In addition, five organisations in liaison (AQUA, CECIP, CECOD, IAF and ILAC) were represented, and a representative from the IEC also participated in a part of the meeting via video link.
 
 Over the course of the two days, there were discussions on a number of key items including the outcomes of the RC, MG and WG meetings held prior to the MC meeting. Some of the key items under consideration were:
@@ -75,7 +73,11 @@ During the meeting, the MC approved a number of applications from OIML Issuing A
 
 The MC agreed that a conformity (certification) mark should not be implemented as the OIML-CS does not include CTT. However, this will be reviewed should a CTT system be implemented in the OIML-CS in the future. The MC also agreed that it would participate in any new amended review/revision process for OIML Recommendations that are of relevance to the OIML-CS.
 
+OIML-CS
+
 Two new Working Groups were established by the MC; one to make proposals relating to the assessment requirements for OIML Issuing Authorities and Test Laboratories and the other to improve promotion and awareness raising.
+
+Delegates attending the OIML-CS Management Committee meeting
 
 ## Euroloop visit
 
@@ -92,5 +94,3 @@ https://www.oiml.org/en/oiml-cs/general-info
 For enquiries regarding the OIML-CS, please contact the OIML-CS Executive Secretary, Paul Dixon (executive.secretary@oiml.org).
 
 ![](../figures/fig-p036-01.png)
-
-Delegates attending the OIML-CS Management Committee meeting

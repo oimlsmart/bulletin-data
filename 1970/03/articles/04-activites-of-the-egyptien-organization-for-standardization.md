@@ -16,8 +16,6 @@ series_continuation: false
 
 (paper presented originally at a Seminar organised in Cairo by UNESCO and in which OIML participated).
 
-## Dr A. GENEIDY
-
 Membre du Comité International de Métrologie Légale Directeur Général, Egyptian Organization for Standardization Le Caire, République Arabe Unie
 
 ## HISTORICAL BACKGROUND

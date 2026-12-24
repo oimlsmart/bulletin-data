@@ -14,11 +14,13 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-**Tanasko Tasic**
-
 ## Abstract
 
+SOFTWARE Preparation of the first OIML Working Document on Software in measuring instruments TANASKO TASIC´, Metrology Institute of the Republic of Slovenia (MIRS) ULRICH GROTTKER, PTB (Germany) SAMUEL JUST, LNE (France) 12th Metrology Congress
+
 Software in measuring instruments had already been identified as a high priority issue by the legal metrology community at the end of 1999, when OIML TC 5/SC 2 was established with the task of preparing a guidance document on software [1] for OIML Technical Committees drawing up OIML Recommendations. The contents of the Document were based on a combination of the opinions of TC 5/SC 2 members, requirements already stated in existing OIML Recommendations, and recent experiences worldwide in the field of software in measuring instruments.
+
+At the end of 1999, immediately after the OIML Seminar on Software in Measuring Instruments held in Paris, it became obvious that the international legal community needed a horizontal (D-type) guidance document on software in measuring instruments, which would help OIML Technical Committees drawing up OIML Recommendations to adequately address this issue. Several days after the Seminar the annual CIML Meeting was held and OIML TC 5/SC 2 was established with the priority task of drawing up such a Document on software. The composition of TC 5/SC 2 was: Germany (PTB) and France (SDM) as leaders and responsible for the Co-Secretariat, Australia, Belgium, Belarus, Brazil, Canada, China, Cuba, Czech Republic, Denmark, Finland, Japan, The Netherlands, Norway, Romania, Russia, Slovenia, United Kingdom and United States as P-Members and Austria, Bulgaria, Egypt, Indonesia, Ireland, Poland, Slovakia, South Africa, Spain, Sweden, Switzerland and Yugoslavia as O-Members.
 
 The core of the Document centers around both the requirements and the validation guidance, and addresses recent developments in technology.
 
@@ -32,8 +34,4 @@ From a metrological point of view the new technology has further aspects. For el
 
 Some other fields (such as the pharmaceutical, banking, automotive, military and airplane sectors) already have guidance documents or standards concerning the quality of the software. For the time being, legal metrology (and the OIML) does not have such an International Document.
 
-At the end of 1999, immediately after the OIML Seminar on Software in Measuring Instruments held in Paris, it became obvious that the international legal community needed a horizontal (D-type) guidance document on software in measuring instruments, which would help OIML Technical Committees drawing up OIML Recommendations to adequately address this issue. Several days after the Seminar the annual CIML Meeting was held and OIML TC 5/SC 2 was established with the priority task of drawing up such a Document on software. The composition of TC 5/SC 2 was: Germany (PTB) and France (SDM) as leaders and responsible for the Co-Secretariat, Australia, Belgium, Belarus, Brazil, Canada, China, Cuba, Czech Republic, Denmark, Finland, Japan, The Netherlands, Norway, Romania, Russia, Slovenia, United Kingdom and United States as P-Members and Austria, Bulgaria, Egypt, Indonesia, Ireland, Poland, Slovakia, South Africa, Spain, Sweden, Switzerland and Yugoslavia as O-Members.
-
 Development of the Document The work was performed by a small working group composed of German (PTB), French (initially the SDM, then from November 2003 onwards the LNE) and Slovenian (MIRS, from October 2002) participants. The first task was to gather together and analyze the opinions of TC 5/SC 2 members concerning the necessary issues to be included in the Document, and their priorities. The result is presented in Table 1.
-
-SOFTWARE Preparation of the first OIML Working Document on Software in measuring instruments TANASKO TASIC´, Metrology Institute of the Republic of Slovenia (MIRS) ULRICH GROTTKER, PTB (Germany) SAMUEL JUST, LNE (France) 12th Metrology Congress

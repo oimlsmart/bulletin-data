@@ -29,47 +29,51 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
+www.oiml.org INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Nonautomatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (1992), R 76-2 (1993) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic gravimetric filling instruments Doseuses pondérales à fonctionnement automatique R 61 (1996)
 
-Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
-
-OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified type(s) Type(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
-
-Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
-
-For each instrument category, certificates are numbered in the order of their issue (renumbered annually).
-
-Pour chaque catégorie d’instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
-
-Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
+R076/1992-NL1-2005.31 Type SM-100..
 
 The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument type complies with the requirements of relevant OIML International Recommendations. Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument types certified. The rules and conditions for the application, issuing and use of OIML Certificates are included in the 2003 edition of OIML B 3 OIML Certificate System for Measuring Instruments.
 
 OIML Certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the type approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures. K Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
 
-Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un type d’instrument satisfait aux exigences des Recommandations OIML applicables.
+This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
-Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs types d’instruments.
+For each instrument category, certificates are numbered in the order of their issue (renumbered annually).
+
+E Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R031/1995-FR2-2005.01 Diaphragm gaz meter ACTARIS type GALLUS 2000 - G1,6 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.02 Diaphragm gas meter ACTARIS type GALLUS 2000 - G1,6 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.03 Diaphragm gas meter ACTARIS type GALLUS 2000 -G1,6 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.04 Diaphragm gas meter ACTARIS type GALLUS - G2,5 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.05 Diaphragm gas meter ACTARIS type GALLUS 2000 - G2,5 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.06 Diaphragm gas meter ACTARIS type GALLUS 2000 - G2,5 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.07 Diaphragm gas meter ACTARIS type GALLUS 2000 - G4 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.08 Diaphragm gas meter ACTARIS type GALLUS 2000 - G4 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.09 Diaphragm gas meter ACTARIS type GALLUS 2000 - G4 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.10 Diaphram gas meter ACTARIS type GALLUS 1000 - G1,6 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.11 Diaphragm gas meter ACTARIS type GALLUS 1000 - G1,6 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.12 Diaphragm gas meter ACTARIS type GALLUS 1000 - G1,6 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R031/1995-NL1-2005.01 Diaphragm gas meter, type G1,6 Daesung Measuring Co. Ltd., 656-216,
+
+E Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R049/2003-FR2-2005.01 Compteur d’eau froide CZ 2000 Classe 2 Contazara S.A., Carretera Castellon km 5.5, E-50720 Sarragosse, Spain E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R051/1996-NL1-2004.05 Rev. 1 Type AC9000plus Temperature range 0 °C / 40 °C Thermo Electron B.V., Hardwareweg 3, NL-3821 BL Amersfoort, The Netherlands E Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R051/1996-DE1-1998.01 Rev. 4 Automatic catchweighing instrument - Type EC ... and HC ...
+
+Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
+
+OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified type(s) Type(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
+
+Pour chaque catégorie d’instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
+
+Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
+
+Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
 
 Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication B 3 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de type pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:
 
 Certificats enregistrés 2005.11–2006.01 Informations à jour (y compris le B 3): www.oiml.org OIML Certificate System:
 
+Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un type d’instrument satisfait aux exigences des Recommandations OIML applicables.
+
+Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs types d’instruments.
+
 Certificates registered 2005.11–2006.01 Up to date information (including B 3): www.oiml.org E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA
 
 ![](../figures/fig-p039-01.png)
-
-E Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R031/1995-FR2-2005.01 Diaphragm gaz meter ACTARIS type GALLUS 2000 - G1,6 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.02 Diaphragm gas meter ACTARIS type GALLUS 2000 - G1,6 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.03 Diaphragm gas meter ACTARIS type GALLUS 2000 -G1,6 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.04 Diaphragm gas meter ACTARIS type GALLUS - G2,5 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.05 Diaphragm gas meter ACTARIS type GALLUS 2000 - G2,5 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.06 Diaphragm gas meter ACTARIS type GALLUS 2000 - G2,5 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.07 Diaphragm gas meter ACTARIS type GALLUS 2000 - G4 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.08 Diaphragm gas meter ACTARIS type GALLUS 2000 - G4 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.09 Diaphragm gas meter ACTARIS type GALLUS 2000 - G4 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.10 Diaphram gas meter ACTARIS type GALLUS 1000 - G1,6 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.11 Diaphragm gas meter ACTARIS type GALLUS 1000 - G1,6 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France R031/1995-FR2-2005.12 Diaphragm gas meter ACTARIS type GALLUS 1000 - G1,6 Actaris S.A.S., Rue Chrétien de Troyes, ZAC Val de Murigny, B.P. 327, F-51061 Reims, France E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R031/1995-NL1-2005.01 Diaphragm gas meter, type G1,6 Daesung Measuring Co. Ltd., 656-216,
-
-## 2 Dong 1Ga Sung-Su, SungDong-Gu, Seoul, Korea (R.)
 
 R031/1995-NL1-2005.02 Diaphragm gas meter, type G2,5 Daesung Measuring Co. Ltd., 656-216,
 
 ## 2 Dong 1Ga Sung-Su, SungDong-Gu, Seoul, Korea (R.)
 
-INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Diaphragm gas meters Compteurs de gaz à parois déformables R 31 (1995)
+## 2 Dong 1Ga Sung-Su, SungDong-Gu, Seoul, Korea (R.)
 
-E Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R049/2003-FR2-2005.01 Compteur d’eau froide CZ 2000 Classe 2 Contazara S.A., Carretera Castellon km 5.5, E-50720 Sarragosse, Spain E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R051/1996-NL1-2004.05 Rev. 1 Type AC9000plus Temperature range 0 °C / 40 °C Thermo Electron B.V., Hardwareweg 3, NL-3821 BL Amersfoort, The Netherlands E Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R051/1996-DE1-1998.01 Rev. 4 Automatic catchweighing instrument - Type EC ... and HC ...
+INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Diaphragm gas meters Compteurs de gaz à parois déformables R 31 (1995)
 
 OCS Checkweighers GmbH, Max-Planck-Str. 7, D-74523 Schwäbisch Hall, Germany R051/1996-DE1-2003.11 Rev. 1 Automatic Catchweighing Instrument - Type ES 5xyz, ES 6xyz and ES 7xyz Espera-Werke GmbH, Moltkestr. 17-33, D-47058 Duisburg, Germany R051/1996-DE1-2003.13 Rev. 1 Automatic catchweighing Instrument - Type BW B...
 
@@ -88,10 +92,6 @@ Dutton Ave, CA 95401 Santa Rosa, United States R060/2000-CN1-2005.05 Load cell G
 Tanita Corporation (Brand names: Tanita, Rhewa, Wunder), 14-2, 1-Chome, Maeno-cho, Itabashi-ku, 147-8630 Tokyo, Japan R076/1992-NL1-2005.27 Type IPC, IPC-WP, JC or JC-WP Ishida Co., Ltd., 959-1, Shimomagari, Kurita-Gun, Ritto-cho, 520-3026 Shiga, Japan R076/1992-NL1-2005.30 Type SM-300...
 
 Teraoka Weigh-System PTE Ltd., 4 Leng Kee Road, #06-01 SIS Building, 159088 Singapore, Singapore OIML Certificates, Issuing Authorities, Categories, Recipients:
-
-www.oiml.org INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Nonautomatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (1992), R 76-2 (1993) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic gravimetric filling instruments Doseuses pondérales à fonctionnement automatique R 61 (1996)
-
-R076/1992-NL1-2005.31 Type SM-100..
 
 Shanghai Teraoka Electronic Co., Ltd., Tinglin Industry Developmental Zone, Jinshan District, Shanghai 201505, China R076/1992-NL1-2005.32 Type PO-2900 Charder Electronic Co., Ltd., 103, Kuo Chung Road, Dah Li City, Taichung Hsien 412, Chinese Taipei R076/1992-NL1-2005.33 Type RM-40...
 

@@ -52,6 +52,10 @@ source_pdf: oiml_bulletin_jan_2019.pdf
 series_continuation: false
 ---
 
+ANTHONY DONNELLAN
+
+ROMAN SCHWARTZ
+
 Happy New Year!
 
 January is the traditional time to reflect on the accomplishments of the past 12 months and to consider our priorities for the New Year. 2018 was again a productive year for the OIML with many important events, decisions and actions which provide a sound basis for an optimistic approach to 2019.
@@ -65,6 +69,8 @@ The CEEMS Advisory Group is now established. Its Terms of Reference are clearly 
 Having mentioned that, I would like to congratulate the BIPM on its successful accomplishment of the substantial revision of the SI at the 26th General Conference on Weights and Measures (CGPM) in November 2018-a most exciting event for a metrologist. The "Revised SI", based on seven fundamental constants, will come into force on 20 May 2019, which is World Metrology Day. This will be a real cornerstone for metrology, even though the impact on practical measurements will be minimal or unnoticeable for nearly all users.
 
 We had a very successful QI Toolkit Workshop in Hamburg, including site visits and practical sessions. There is an article in this Bulletin on the conclusions to this unique event, as well as on other aspects of our Hamburg meetings.
+
+## Bonne et Heureuse Année !
 
 ## Bonne et Heureuse Année !
 
@@ -82,25 +88,27 @@ Ceci dit, j'aimerais féliciter le BIPM d'avoir procédé avec succès à la ré
 
 ![](../figures/fig-p004-01.png)
 
-ROMAN SCHWARTZ
-
-CIML PRESIDENT /
-
-PRÉSIDENT DU CIML
-
 The 2018 OIML CEEMS Award, formerly known as the OIML Award for Excellent Contributions from Developing Countries to Legal Metrology, was made to Prof. Carlos Augusto de Azevedo of the Ministerio Da Industria, Comercio Exterior e Serviços - MDIC, Instituto Nacional De Metrologia, Qualidade E Tecnologia - INMETRO, Brazil. Thanks to his initiative, legal metrology services can now be brought to the most remote populations along the Amazon River.
 
 Dr. Charles Ehrlich (USA) was elected CIML First Vice President, and the Committee appointed Mr. Anthony Donnellan BIML Director as the successor to Mr. Stephen Patoray. After two months as Director Designate, Mr. Donnellan took up his responsibilities with the BIML on 1 January.
+
+Dr. Charles Ehrlich (États-Unis) a été élu Premier VicePrésident du CIML et le Comité a nommé M. Anthony Donnellan Directeur du BIML, en tant que successeur à Stephen Patoray. Après avoir siégé en tant que Directeur Désigné pendant deux mois, M. Donnellan a pris ses responsabilités au BIML le 1er janvier.
+
+Dernier point mais non des moindres : Toutes les modifications du personnel ayant été réalisées avec succès, 2019 sera une bonne année pour réfléchir et définir un ensemble d'objectifs et de mesures concrets pour les 4-5 ans à venir, concernant l'amélioration de l'efficacité de notre travail technique, tout en gardant les Recommandations et Documents importants à jour, en nous concentrant sur les tâches essentielles, en identifiant les possibilités de soutien ultérieur aux coordinateurs de groupes de projets, en faisant connaître l'OIML-CS aux fabricants et aux Utilisateurs et Associés potentiels, et en travaillant plus étroitement avec le BIPM et les RLMO au sujet des activités des CEEMS. Un Groupe de Travail comprenant le Président, les Vice-Présidents, le nouveau Directeur du BIML, les Adjoints au Directeur et les membres du Conseil de la Présidence considèrera et élaborera des propositions respectives à soumettre au CIML en 2019 et à la prochaine Conférence de 2020.
+
+BIML DIRECTOR /
 
 Last but not least: With all the personnel and staff changes now successfully completed, 2019 will be a good year to reflect and define a set of concrete goals and steps for the next 4-5 years as regards improving the effectiveness of our technical work, keeping the relevant Recommendations and Documents up to date, concentrating on key tasks, identifying possibilities to further support project group conveners, promoting the OIML-CS to manufacturers and potential Utilizers and Associates, and working more closely together with the BIPM and the RLMOs as regards CEEMS activities. A Task Group, including the President, the Vice-Presidents, the new BIML Director, the Assistant Directors, and Presidential Council members, will consider and elaborate respective proposals to be put forward to the CIML in 2019 and the next Conference in 2020.
 
 In closing, I would like to thank all our Members and the staff at the BIML for their support and contributions as the OIML continues its efforts to promote the global harmonization of legal metrology and assist Members in meeting the challenges of delivering legal metrology programs in today's world economies. I look forward to the 54th CIML meeting in Bratislava and wish you a successful, happy and healthy year.
 
+CIML PRESIDENT /
+
+PRÉSIDENT DU CIML
+
 Le Prix CEEMS OIML 2018, anciennement connu sous le nom de Prix OIML pour les Excellentes Contributions des Pays en Voie de Développement à la Métrologie Légale, a été remis au Prof. Carlos Augusto de Azevedo du Ministerio Da Industria, Comercio Exterior e Serviços - MDIC, Instituto Nacional De Metrologia, Qualidade E Tecnologia - INMETRO, du Brésil. Grâce à son initiative, des services de métrologie légale peuvent maintenant être apportés à la plupart des populations reculées, le long du fleuve Amazone.
 
-Dr. Charles Ehrlich (États-Unis) a été élu Premier VicePrésident du CIML et le Comité a nommé M. Anthony Donnellan Directeur du BIML, en tant que successeur à Stephen Patoray. Après avoir siégé en tant que Directeur Désigné pendant deux mois, M. Donnellan a pris ses responsabilités au BIML le 1er janvier.
-
-Dernier point mais non des moindres : Toutes les modifications du personnel ayant été réalisées avec succès, 2019 sera une bonne année pour réfléchir et définir un ensemble d'objectifs et de mesures concrets pour les 4-5 ans à venir, concernant l'amélioration de l'efficacité de notre travail technique, tout en gardant les Recommandations et Documents importants à jour, en nous concentrant sur les tâches essentielles, en identifiant les possibilités de soutien ultérieur aux coordinateurs de groupes de projets, en faisant connaître l'OIML-CS aux fabricants et aux Utilisateurs et Associés potentiels, et en travaillant plus étroitement avec le BIPM et les RLMO au sujet des activités des CEEMS. Un Groupe de Travail comprenant le Président, les Vice-Présidents, le nouveau Directeur du BIML, les Adjoints au Directeur et les membres du Conseil de la Présidence considèrera et élaborera des propositions respectives à soumettre au CIML en 2019 et à la prochaine Conférence de 2020.
+DIRECTEUR DU BIML
 
 Pour terminer, j'aimerais remercier tous nos Membres et le personnel du BIML pour leur soutien et leurs contributions, étant donné que l'OIML poursuit ses efforts pour promouvoir l'harmonisation globale de la métrologie légale et pour aider les Membres à relever le défi visant à élaborer des programmes de métrologie légale dans les économies mondiales actuelles. D'avance, je me réjouis de la 54ème Réunion du CIML à Bratislava et vous souhaite une bonne année ainsi qu'une bonne santé.
 
@@ -112,8 +120,6 @@ To do this, we need to recognize the opportunities and challenges facing us on a
 
 There will also be some big announcements this year with the Redefinition of the SI coming into effect on World Metrology Day, 20 May 2019. The BIML is already working closely with the BIPM in the lead-up to the big day.
 
-## Bonne et Heureuse Année !
-
 A l'approche du 65ème anniversaire de l'OIML en 2020, il est important que nous ne réfléchissions et célébrions pas seulement toutes les réalisations de l'OIML jusqu'à ce jour, mais que nous développons également une vision et des objectifs stratégiques, afin d'embrasser le futur avec enthousiasme et prévoyance.
 
 À cet effet, nous devons reconnaître les opportunités et les défis qui nous attendent à une échelle globale, en particulier dans nos domaines d'expertise, et d'agir en conséquence. Le Groupe de Travail 2023 a été établi dans ce but et jouera un rôle prépondérant de leadership dans ce voyage. D'avance, je me réjouis de recevoir et de partager les idées générées par ce groupe de leadership et de recevoir les idées et pensées de tous les membres de la communauté de Métrologie Légale pour améliorer le système et le rendre le plus pertinent possible en ladaptant à l'usage, maintenant comme dans les années à venir.
@@ -124,19 +130,13 @@ Il y aura également quelques annonces importantes cette année, avec la Redéfi
 
 We will also be working with Member States on a needs analysis, feeding into broader work to improve the impact and penetration of the work that the OIML performs. As part of this process, a priority of mine is to develop a closer working relationship with you and your Ministries. Furthermore, we do much critical work with international standard-setting, rule-making, trade policy and development organizations (through International Organizations and RLMOs), with industry and with end-users of measurement technology and processes, as well as the consumer. All of these should not be forgotten as part of the OIML's varied and complex network of stakeholders to engage.
 
-ANTHONY DONNELLAN
-
-BIML DIRECTOR /
-
-DIRECTEUR DU BIML
+Another priority is the critical and sustained effort that needs to be applied to the development and enhancement of Quality Infrastructure in Member and prospective Member States. This is complemented by the continuing excellent work of the CEEMS and the role of OTC.
 
 The dedicated staff at the Bureau will continue to work hard to ensure that the OIML remains financially viable and represents the needs of Member States with timely and prioritized support of standards development and revision.
 
 The OIML is stronger together but only as strong as its Members.
 
 I look forward to working with you throughout 2019.
-
-Another priority is the critical and sustained effort that needs to be applied to the development and enhancement of Quality Infrastructure in Member and prospective Member States. This is complemented by the continuing excellent work of the CEEMS and the role of OTC.
 
 Nous travaillerons également avec les États Membres sur une analyse des besoins, en veillant à élargir notre coopération, afin d'améliorer l'impact et la pénétration du travail accompli par l'OIML. Dans le cadre de ce processus, l'une de mes priorités est de développer une relation de travail plus étroite avec vous et vos Ministères. De plus, nous accomplissons beaucoup de travaux décisifs avec les organisations internationales de normalisation, de réglementation, de politique commerciale et de développement (par l'intermédiaire des Organisations Internationales et des RLMO), ainsi qu'avec l'industrie, les utilisateurs finaux de la technologie et des procédés de mesurage, et le consommateur. On ne devra pas oublier d'engager ce réseau complexe et varié de parties intéressées de l'OIML.
 

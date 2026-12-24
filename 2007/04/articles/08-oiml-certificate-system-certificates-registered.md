@@ -30,41 +30,41 @@ series_continuation: false
 
 **the BIML, 2007.05 - 2007.07 List of OIML Issuing Authorities**
 
-This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
-
-Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
-
-OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified type(s) Type(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
-
-Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
-
-For each instrument category, certificates are numbered in the order of their issue (renumbered annually).
-
-Pour chaque catégorie d’instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
-
-Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
-
 The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument type complies with the requirements of relevant OIML International Recommendations. Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument types certified. The rules and conditions for the application, issuing and use of OIML Certificates are included in the 2003 edition of OIML B 3 OIML Certificate System for Measuring Instruments.
 
 OIML Certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the type approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures.
 
 Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
 
-Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un type d’instrument satisfait aux exigences des Recommandations OIML applicables.
+This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
-Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs types d’instruments.
+For each instrument category, certificates are numbered in the order of their issue (renumbered annually).
+
+Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
+
+OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified type(s) Type(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
+
+Pour chaque catégorie d’instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
+
+Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
+
+Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
 
 Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication B 3 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de type pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. Système de Certificats OIML:
 
 Certificats enregistrés 2007.05–2007.07 Informations à jour (y compris le B 3): www.oiml.org OIML Certificate System:
 
-Certificates registered 2007.05–2007.07 Up to date information (including B 3): www.oiml.org Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA
+Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un type d’instrument satisfait aux exigences des Recommandations OIML applicables.
 
-![](../figures/fig-p023-01.png)
+Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs types d’instruments.
 
 Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R031/1995-NL1-2006.01 Diaphragm gas meter Zhejiang Chint Instrument and Meter Co. Ltd., Wenzhou Bridge, Industrial Zone Yueqing, CN-325603 Wenzhou Zhejiang, P.R. China Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R049/2003-DE1-2007.02 Water meter intended for the metering of cold potable water (mechanical, complete). Type: Model 620 Sensus Metering Systems GmbH Ludwigshafen, Industriestr. 16, D-67063 Ludwigshafen am Rhein, Germany  Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R060/2000-GB1-2007.01 Stainless steel single ended shear beam (bending) strain gauge load cell Applied Weighing International Ltd., Unit 5, Southview Park, Marsack Street, Caversham, Reading RG4 5AF, Berkshire, United Kingdom INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000) Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R051/1996-GB1-2007.01 Loadrite Pro LR918 Legal for Trade System - Accuracy class: Y(b) Loadrite Ltd, 8 Walls Road, Penrose, Auckland, New Zealand Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R051/2006-DE1-2007.02 Automatic catchweigher. Type: ST-A, ST-EPW, ST-WSF Bizerba GmbH & Co. KG, Wilhelm-Kraut-Straße 65, D-72336 Balingen, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Diaphragm gas meters Compteurs de gaz à parois déformables R 31 (1995) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic catchweighing instruments Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique R 51 (1996) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters intended for the metering of cold potable water Compteurs d'eau destinés au mesurage de l'eau potable froide R 49 (2003)
 
 R060/2000-GB1-2007.02 Stainless steel single ended shear beam (bending) strain gauge load cell Vehicle Weighing Solutions Ltd., Hyde Road, Off Foxdenton Lane, Chadderton M24 1QG, Oldham, United Kingdom Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R060/2000-NL1-2007.06 A bending beam load cell - Type: 0765 Mettler-Toledo Inc., 1150 Dearborn Drive, 43085-6712 Ohio, Worthington, Ohio, United States R060/2000-NL1-2007.07 A bending beam load cell - Type: PWS / PWSM Hottinger Baldwin Messtechnik GmbH, Im Tiefen See 45, D-64293 Darmstadt, Germany R060/2000-NL1-2007.08 A single point load cell - Type: PW12...
+
+Certificates registered 2007.05–2007.07 Up to date information (including B 3): www.oiml.org Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA
+
+![](../figures/fig-p023-01.png)
 
 Hottinger Baldwin Messtechnik GmbH, Im Tiefen See 45, D-64293 Darmstadt, Germany R060/2000-NL1-2007.09 A shear beam load cell - Type ESX ADOS S.r.l., Via Lazlo, 25, I-20090 Buccinasco, Milan, Italy Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R061/1996-DE1-2004.05 Rev. 1 Automatic Gravimetric Filling Instrument - Type: SpeedAC NXT Premier Tech, 1 avenue Premier, G5R 6C1 Rivière-du-Loup, Canada INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Nonautomatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (1992), R 76-2 (1993) Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R076/1992-NL1-2007.04 Non-automatic weighing instrument - Type: PC-300 Acom Inc., #679-1, Yugyo-ri, Gunnae-Myun, Pocheon-Gun, 487-872 Kyunggi-Do, Korea (R.) R076/1992-NL1-2007.12 Rev. 1 Non-automatic weighing instrument - Family of type:
 

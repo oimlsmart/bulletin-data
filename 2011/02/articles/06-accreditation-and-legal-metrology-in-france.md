@@ -39,7 +39,7 @@ source_pdf: oiml_bulletin_apr_2011.pdf
 series_continuation: false
 ---
 
-**Gérard Lagauterie and Gilles Pecchioli**
+In order to improve the efficiency and the harmonization of the application of the European Directives and to guarantee the competence of the bodies in charge of the conformity assessment for products, the European Commission and the Member States of the European Union studied the drawing up and application of these Directives. This thinking led to the drawing up of various EU texts including Regulation EC No. 765/2008 of the European Parliament and Council of July 9, 2008 setting forth the requirements in terms of accreditation and surveillance of the market for the marketing of products and abrogating regulation EEC No. 339/93 of the Council (EU Official Journal of August 13, 2008), hereafter referred to in this article as “the EC Regulation concerning accreditation”.
 
 ## 1 Subject
 
@@ -71,15 +71,9 @@ The LNE is itself a primary metrology laboratory for several quantities. As of t
 
 The LNE is also involved in industrial metrology in many fields. In this role, it is accredited by Cofrac like all of the French laboratories working within the framework of calibration chains guaranteeing traceability to the national standards. Lastly, the State decided to assign to the LNE the legal metrology certification activities for all of the control operations relating to the design of measuring instruments, and also for the approval of quality assurance/management systems of manufacturers,
 
-The entities responsible for each of the fields have always had good relations and agents of legal metrology have long been involved in the work of the chains of calibration in the fields connected to legal metrology. Despite the separation of powers described above, all of this contributed to the coherency of the French metrological system, Furthermore, today, the Bureau de la métrologie is assigned to promote metrology in small and medium-sized enterprises and its director represents the Ministry of Industry on the metrology committee with the LNE, in charge of proposing orientations for scientific metrology activities, which can only reinforce the coherency of the metrological system.
+repairers or installers of measuring instruments. The LNE is accredited for each of these activities, based on the appropriate system of reference.
 
-## 3 Accreditation of metrology laboratories
-
-and connection to the standards In many countries, the accreditation of metrology laboratories is in the voluntary domain and is therefore not directly imposed by legal metrology. It therefore does not relate to the main subject of this article. Nevertheless, to avoid the risk that this article be considered incomplete, the subject will be presented briefly. The accreditation of calibration laboratories based on the reference system made up of the NF EN ISO/IEC 17025 standard: General requirements for the competence of testing and calibration laboratories, has become unavoidable for chains of calibrations, in France, since the beginning of the 2000’s. The first accreditation issued to a calibration laboratory (according to guide ISO/IEC 25) dates from 1973.
-
-Without challenging the good quality of the standards, for proper functioning they must be explained by guides developed horizontally by international or European organizations: the International Laboratory Accreditation Cooperation (ILAC) and European Cooperation for Accreditation (EA). Sometimes guides specific to a field are also necessary or can greatly facilitate the task of the bodies requesting an accreditation. These guides also contribute to the harmonized application of the reference systems in all countries and in all of the fields involved.
-
-Good legal metrology must require that verifications be done using standards connected to the national standards or foreign equivalents. This indirectly requires that there are accredited laboratories, without however requiring through regulations the existence of an accredited laboratory in the country. In fields in which the number of accredited laboratories is low, sometimes reduced to one in extreme cases, the suspension of the activity of a laboratory can create Cofrac, a non-profit association under the Law of 1901, is recognized by decree as the sole national accreditation body. Its role is to allow the bodies that it accredits to prove their competency and their impartiality, so that they can offer companies, consumers and public authorities a guarantee of technical confidence and reliability of results for services carried out under accreditation.
+Of course, the LNE has many other study and certification activities (voluntary or imposed by a regulation) in fields more or less closely related to metrology: certification of medical systems, development of test methods and the carrying out of tests of all kinds. It is accredited for many of these activities, which makes the LNE one of the world champions in terms of the number of accreditations received.
 
 With regard to the accredited calibration laboratories, a report on the results issued in the scope of accreditation guarantees the traceability of the associated standard or measuring equipment with the International System of Units (SI). Cofrac is thus an essential part of the machinery of industrial metrology.
 
@@ -101,9 +95,15 @@ the units of measurement are defined by scientific metrology, but are imposed by
 
 verifications in legal metrology are done with standards connected in the same way as for industrial metrology.
 
-repairers or installers of measuring instruments. The LNE is accredited for each of these activities, based on the appropriate system of reference.
+The entities responsible for each of the fields have always had good relations and agents of legal metrology have long been involved in the work of the chains of calibration in the fields connected to legal metrology. Despite the separation of powers described above, all of this contributed to the coherency of the French metrological system, Furthermore, today, the Bureau de la métrologie is assigned to promote metrology in small and medium-sized enterprises and its director represents the Ministry of Industry on the metrology committee with the LNE, in charge of proposing orientations for scientific metrology activities, which can only reinforce the coherency of the metrological system.
 
-Of course, the LNE has many other study and certification activities (voluntary or imposed by a regulation) in fields more or less closely related to metrology: certification of medical systems, development of test methods and the carrying out of tests of all kinds. It is accredited for many of these activities, which makes the LNE one of the world champions in terms of the number of accreditations received.
+## 3 Accreditation of metrology laboratories
+
+and connection to the standards In many countries, the accreditation of metrology laboratories is in the voluntary domain and is therefore not directly imposed by legal metrology. It therefore does not relate to the main subject of this article. Nevertheless, to avoid the risk that this article be considered incomplete, the subject will be presented briefly. The accreditation of calibration laboratories based on the reference system made up of the NF EN ISO/IEC 17025 standard: General requirements for the competence of testing and calibration laboratories, has become unavoidable for chains of calibrations, in France, since the beginning of the 2000’s. The first accreditation issued to a calibration laboratory (according to guide ISO/IEC 25) dates from 1973.
+
+Without challenging the good quality of the standards, for proper functioning they must be explained by guides developed horizontally by international or European organizations: the International Laboratory Accreditation Cooperation (ILAC) and European Cooperation for Accreditation (EA). Sometimes guides specific to a field are also necessary or can greatly facilitate the task of the bodies requesting an accreditation. These guides also contribute to the harmonized application of the reference systems in all countries and in all of the fields involved.
+
+Good legal metrology must require that verifications be done using standards connected to the national standards or foreign equivalents. This indirectly requires that there are accredited laboratories, without however requiring through regulations the existence of an accredited laboratory in the country. In fields in which the number of accredited laboratories is low, sometimes reduced to one in extreme cases, the suspension of the activity of a laboratory can create Cofrac, a non-profit association under the Law of 1901, is recognized by decree as the sole national accreditation body. Its role is to allow the bodies that it accredits to prove their competency and their impartiality, so that they can offer companies, consumers and public authorities a guarantee of technical confidence and reliability of results for services carried out under accreditation.
 
 difficulties for the system. Nowadays, fortunately, with the calibration recognition agreements, there is the possibility of a connection abroad. But industrialists often prefer nearby services and legal metrology must make sure that it is relatively easy to observe these requirements.
 
@@ -149,24 +149,6 @@ to intervene for application of a European Directive.
 
 framework of control operations similar to the
 
-verifications before accreditation and the additional cost generated by accreditation must be taken into account. In light of these considerations, we can, schematically for the time being and in France, consider that accreditation was made obligatory in half of the cases of controls of instruments in service. The service in charge of legal metrology (Bureau de la métrologie), however, planned to generalize the recourse to obligatory accreditation for verification bodies.
-
-### 4.1.3 The European approach
-
-The European directives, or at least those published up until 2008, do not mention “accreditation” for the conformity assessment bodies.
-
-They specify that the bodies that comply with the standards that are applicable to the management of their activity are assumed to meet the requirements that apply for their designation and notification by the State in which they are based.
-
-Accreditation was thus not obligatory and each State decided whether or not to impose it on its bodies. As mentioned above, France decided to impose it.
-
-In order to improve the efficiency and the harmonization of the application of the European Directives and to guarantee the competence of the bodies in charge of the conformity assessment for products, the European Commission and the Member States of the European Union studied the drawing up and application of these Directives. This thinking led to the drawing up of various EU texts including Regulation EC No. 765/2008 of the European Parliament and Council of July 9, 2008 setting forth the requirements in terms of accreditation and surveillance of the market for the marketing of products and abrogating regulation EEC No. 339/93 of the Council (EU Official Journal of August 13, 2008), hereafter referred to in this article as “the EC Regulation concerning accreditation”.
-
-Accreditation is presented in it as the main means for assessing the competence of the bodies in charge of conformity assessment for products. The EC Regulation concerning accreditation sets forth or provides for:
-
-1) The general principles concerning accreditation, in particular:
-
-Each State designates a sole national accreditation body, Or, failing that, and after having informed the European Commission and the other Member States, recognizes the assessments done by the national body of another Member State, The Commission keeps up-to-date the list of the national accreditation bodies and makes it public, operations provided for by the European Directives, but to be covered by national control: type approval, approval of the quality systems of manufacturers or repairers, initial verification, etc.
-
 This decision is all the more logical given that the same body may be involved in the application of a European Directive for one category of measuring instruments and for application of a national regulation for another one.
 
 ## 3 Case by case, up until now, for the other operations
@@ -187,11 +169,25 @@ c) Lastly, accreditation leads to additional costs, even if the administration a
 
 Before imposing accreditation on the bodies in charge of control, the administration must weigh the pros and cons and, in particular, consider what it offers in terms of competence, with regard to the capacity of the bodies to achieve this on the intellectual and financial levels. For the latter aspect, the number of verifications done per year by a body, the cost of the
 
-### 4.1.4 The point of view of WELMEC
+verifications before accreditation and the additional cost generated by accreditation must be taken into account. In light of these considerations, we can, schematically for the time being and in France, consider that accreditation was made obligatory in half of the cases of controls of instruments in service. The service in charge of legal metrology (Bureau de la métrologie), however, planned to generalize the recourse to obligatory accreditation for verification bodies.
 
-WELMEC, European Cooperation in Legal Metrology, issues guides intended to facilitate harmonization of the application of the “new approach” type Directives.
+### 4.1.3 The European approach
 
-WELMEC works in close collaboration with the European Commission which publishes the reference of the guides useful for the application of the Directives. The guides that have been released thus far were published before the publication of the EC Regulation regarding accreditation mentioned in 4.1.3. Nevertheless, in some of its guides WELMEC has already presented accreditation as the main means for a body to demonstrate its competence, while accepting that other rules demonstrating competence on the basis of equivalent criteria are acceptable for application of the guides.
+The European directives, or at least those published up until 2008, do not mention “accreditation” for the conformity assessment bodies.
+
+They specify that the bodies that comply with the standards that are applicable to the management of their activity are assumed to meet the requirements that apply for their designation and notification by the State in which they are based.
+
+Accreditation was thus not obligatory and each State decided whether or not to impose it on its bodies. As mentioned above, France decided to impose it.
+
+As mentioned above, the accrediting body must guarantee the appropriate selection, training and qualification of the assessors in charge of the assessments, following a strict process.
+
+The European Commission chose European Cooperation for Accreditation (EA) as the European accreditation infrastructure (see Insert 2).
+
+Accreditation is presented in it as the main means for assessing the competence of the bodies in charge of conformity assessment for products. The EC Regulation concerning accreditation sets forth or provides for:
+
+1) The general principles concerning accreditation, in particular:
+
+Each State designates a sole national accreditation body, Or, failing that, and after having informed the European Commission and the other Member States, recognizes the assessments done by the national body of another Member State, The Commission keeps up-to-date the list of the national accreditation bodies and makes it public, operations provided for by the European Directives, but to be covered by national control: type approval, approval of the quality systems of manufacturers or repairers, initial verification, etc.
 
 Accreditation is an “public activity that must be formally recognized by the public Authorities”.
 
@@ -211,7 +207,11 @@ Accreditation is an “public activity that must be formally recognized by the p
 
 When a Member State decides not to use accreditation, it gives the European Commission and the other Member States all of the documentary proof necessary for verification of the competence of the conformity assessment bodies. In this case, a conformity assessment body can nonetheless request accreditation from the national accreditation body of the Member State in which it is established or, for special cases, from the national accreditation body of another Member State. Without making the accreditation of conformity assessment bodies strictly obligatory, this regulation should eventually make accreditation difficult to avoid. This European Regulation came into effect on January 1, 2010.
 
-The European Commission chose European Cooperation for Accreditation (EA) as the European accreditation infrastructure (see Insert 2).
+### 4.1.4 The point of view of WELMEC
+
+WELMEC, European Cooperation in Legal Metrology, issues guides intended to facilitate harmonization of the application of the “new approach” type Directives.
+
+WELMEC works in close collaboration with the European Commission which publishes the reference of the guides useful for the application of the Directives. The guides that have been released thus far were published before the publication of the EC Regulation regarding accreditation mentioned in 4.1.3. Nevertheless, in some of its guides WELMEC has already presented accreditation as the main means for a body to demonstrate its competence, while accepting that other rules demonstrating competence on the basis of equivalent criteria are acceptable for application of the guides.
 
 Insert 2 - Accreditation and notification Accreditation and notification are two distinct activities that are carried out separately according to specific processes. An accreditation body cannot be a substitute for a notifying authority.
 
@@ -226,24 +226,6 @@ In order to ensure harmonization of the requirements applicable to notified Euro
 The evaluation of the conformity assessment bodies involved must therefore by carried out based on this guide in association with the relevant harmonized standards, the corresponding EA, ILAC and IAF documents, and the associated regulatory requirements (directives and national transposition texts). The harmonized application of the requirements of this guide is under the responsibility of the HHC (Horizontal Harmonization Committee) of the EA.
 
 Observance of the effective application by the national accreditation bodies of these requirements concerning the accreditation of the notified bodies is verified during the peer audits, in particular, with the supervision of EA/ILAC/IAF.
-
-operations carried out in legal metrology. A tripartite Memorandum of Understanding (MoU) was signed with ILAC for the tests carried out in legal metrology and with IAF (International Accreditation Forum) for the certifying bodies. A joint work program is defined every year within the framework of this MoU.
-
-As it was aware of the need to make explicit the standards for the applications of legal metrology, the OIML drew up two specific guides: Guide for the application of ISO 65 to the assessment of measuring instruments certification bodies in legal metrology (D 29) and Guide for the application of ISO/IEC 17025 to the assessment of testing laboratories in legal metrology (D 30).
-
-The first of these two guides was drawn up in the same spirit as the WELMEC 8.5 guide, with the exception that the WELMEC guide, although it was obviously drawn up taking into account the fundamental principles that govern the certification of the design of measuring instruments, is intended for the application of the MID, while the OIML guide was defined for the general application of the operations for certification of the design of measuring instruments, while specifying the specific modalities for application of the OIML Certificate System and the MAA in particular.
-
-### 4.2 Practical implementation
-
-This chapter mentions the approaches to be taken within the framework of the implementation of obligatory accreditation in legal metrology and the potential consequences of such a decision.
-
-### 4.2.1 Prerequisites
-
-Before imposing any accreditation, the State must start by defining the general framework in which the accreditations will be issued and choose a body that will be in charge of this: taking the legislative, regulatory or simply administrative texts needed to create the system, choosing the model of the legal structure for the entity in charge of the procedure, and choosing the body or creating it.
-
-In a context of globalization, it would not be impossible to impose accreditation for application of a regulation without having a national accreditation body, but this would significantly complicate the task of the service in charge of this regulation and of the certification bodies.
-
-In France, Cofrac was chosen from the outset as the sole accreditation body (see Insert 3 for further information).
 
 The three WELMEC guides that are most useful within the framework of the evaluation and accreditation of conformity assessment bodies are:
 
@@ -269,7 +251,23 @@ The Issuing Authorities must work in accordance with guide ISO Guide 65. Accredi
 
 The OIML maintains close relations with the international accreditation organizations for the purpose of defining specific accreditation programs for the
 
-For the bodies in charge of activities for the assessment of quality assurance systems of manufacturers or repairers of measuring instruments (only one body in France at present, the LNE), there is no specific reference system: EN 45012, replaced since then by ISO/IEC 17021, applies in a generic fashion. Defining a guide specific to the body’s assessment activity was not considered useful, but it goes without saying that Cofrac must make sure that the body takes into account everything that was defined by the regulatory authority to assess the quality systems of the manufacturers or repairers of measuring instruments. For the bodies in charge of initial or periodic verification activities, Cofrac has drawn up documents specific to these activities for application of ministerial decision No. 08.00.110.007.1 of July 4, 2008 establishing the specific requirements applicable to the quality assurance systems of the bodies designated or approved for the verification of the regulated measuring instruments. This decision, like the Cofrac documents that constitute the accreditation requirements (LAB ML Ref 02, LAB ML Ref 05), are drawn up based on ISO/IEC 17020. To return to the points mentioned above, although this standard applies to inspection bodies in a generic fashion, Cofrac decided that this accreditation would be the responsibility of the section handling laboratories and not the one handling inspection bodies in general, in light of the concern of the Bureau de la Métrologie that the calculations of uncertainties be handled with all due care and attention.
+operations carried out in legal metrology. A tripartite Memorandum of Understanding (MoU) was signed with ILAC for the tests carried out in legal metrology and with IAF (International Accreditation Forum) for the certifying bodies. A joint work program is defined every year within the framework of this MoU.
+
+As it was aware of the need to make explicit the standards for the applications of legal metrology, the OIML drew up two specific guides: Guide for the application of ISO 65 to the assessment of measuring instruments certification bodies in legal metrology (D 29) and Guide for the application of ISO/IEC 17025 to the assessment of testing laboratories in legal metrology (D 30).
+
+The first of these two guides was drawn up in the same spirit as the WELMEC 8.5 guide, with the exception that the WELMEC guide, although it was obviously drawn up taking into account the fundamental principles that govern the certification of the design of measuring instruments, is intended for the application of the MID, while the OIML guide was defined for the general application of the operations for certification of the design of measuring instruments, while specifying the specific modalities for application of the OIML Certificate System and the MAA in particular.
+
+### 4.2 Practical implementation
+
+This chapter mentions the approaches to be taken within the framework of the implementation of obligatory accreditation in legal metrology and the potential consequences of such a decision.
+
+### 4.2.1 Prerequisites
+
+Before imposing any accreditation, the State must start by defining the general framework in which the accreditations will be issued and choose a body that will be in charge of this: taking the legislative, regulatory or simply administrative texts needed to create the system, choosing the model of the legal structure for the entity in charge of the procedure, and choosing the body or creating it.
+
+In a context of globalization, it would not be impossible to impose accreditation for application of a regulation without having a national accreditation body, but this would significantly complicate the task of the service in charge of this regulation and of the certification bodies.
+
+In France, Cofrac was chosen from the outset as the sole accreditation body (see Insert 3 for further information).
 
 ### 4.2.2 Creation of the obligation
 
@@ -303,13 +301,15 @@ The establishment of a legal monopoly for Cofrac, through a national law, was ma
 
 That is why, up until then, the official recognition of Cofrac as a national accreditation body and not as the sole national accreditation body had only been covered by a convention between the President of Cofrac and certain ministers. This recognition confirms a de facto monopoly situation that has existed for about fifteen years.
 
-The choice of the technical assessors, who are in charge of examining the regulatory and technical aspects, merits some additional information however. A technical assessor is a person who has the competence and qualifications necessary to carry out the assessment of the technical competence of a body for specific fields of the requested field of accreditation with regard to the applicable benchmarks.
-
-A technical assessor thus has a very good knowledge of the regulations and of the control operation involved (initial verification, for example), with all of this applied to the category of measuring instrument involved (water meters, for example). It is also important that he has good notions of the instrumental techniques involved (functional principle of the instruments). He must at least have command of the knowledge and techniques required, inasmuch as this can have an influence on the result of the assessment of the competencies and procedures of the body.
+For the bodies in charge of activities for the assessment of quality assurance systems of manufacturers or repairers of measuring instruments (only one body in France at present, the LNE), there is no specific reference system: EN 45012, replaced since then by ISO/IEC 17021, applies in a generic fashion. Defining a guide specific to the body’s assessment activity was not considered useful, but it goes without saying that Cofrac must make sure that the body takes into account everything that was defined by the regulatory authority to assess the quality systems of the manufacturers or repairers of measuring instruments. For the bodies in charge of initial or periodic verification activities, Cofrac has drawn up documents specific to these activities for application of ministerial decision No. 08.00.110.007.1 of July 4, 2008 establishing the specific requirements applicable to the quality assurance systems of the bodies designated or approved for the verification of the regulated measuring instruments. This decision, like the Cofrac documents that constitute the accreditation requirements (LAB ML Ref 02, LAB ML Ref 05), are drawn up based on ISO/IEC 17020. To return to the points mentioned above, although this standard applies to inspection bodies in a generic fashion, Cofrac decided that this accreditation would be the responsibility of the section handling laboratories and not the one handling inspection bodies in general, in light of the concern of the Bureau de la Métrologie that the calculations of uncertainties be handled with all due care and attention.
 
 Cofrac of course also applies the horizontal guides established by EA and ILAC.
 
+The choice of the technical assessors, who are in charge of examining the regulatory and technical aspects, merits some additional information however. A technical assessor is a person who has the competence and qualifications necessary to carry out the assessment of the technical competence of a body for specific fields of the requested field of accreditation with regard to the applicable benchmarks.
+
 For the reasons mentioned in 4.1.2, the other partners involved must also be consulted, without forgetting their capacity to change and without forgetting the financial aspects.
+
+A technical assessor thus has a very good knowledge of the regulations and of the control operation involved (initial verification, for example), with all of this applied to the category of measuring instrument involved (water meters, for example). It is also important that he has good notions of the instrumental techniques involved (functional principle of the instruments). He must at least have command of the knowledge and techniques required, inasmuch as this can have an influence on the result of the assessment of the competencies and procedures of the body.
 
 ### 4.2.4 Choice and quality management and technical
 
@@ -327,20 +327,6 @@ The term “technical auditor”, used in the past, was thus replaced by the ter
 
 Training in the reference system and assessment techniques, given by the permanent structure of Cofrac. Qualification, declared at the end of the above steps, if the required conditions are met. Monitoring of performance and competence throughout the qualification period. Renewal of the qualification, based on examination of all of the elements for the monitoring of performance and competency, supplemented by the examination of a supervision report for the assessors.
 
-a decline in the level of the former technical competencies, while requiring the acquisition of new competencies, particularly in terms of the management and surveillance of the bodies. Lastly, the fact must be taken into account that the bodies to which we want to delegate the controls must make major efforts to achieve this: developing quality systems, verification procedures, uncertainty calculations, etc. They could theoretically be reticent about the fact that assessment teams would include people from potentially competing companies. However, accreditation is based on the principle of peer evaluations. Measures are thus taken so that a technical assessor from a verification body can work within a potentially competing body while guaranteeing the necessary impartiality and confidentiality that the bodies being assessed have the right to expect.
-
-For all of these reasons, the accrediting body, in concert with the administration involved, must manage its “pool” of assessors with great care - even strictness - and with diplomacy.
-
-In light of all of this, in general, during the development of a new field of accreditation by Cofrac for the control operations and categories of measuring instruments involved, the technical assessors were, initially, almost exclusively provided by the government. Then, the bodies had to be made to understand that they must work towards a system in which the technical assessors would also come from potentially competing bodies, as is common practice in other fields.
-
-As mentioned above, the accrediting body must guarantee the appropriate selection, training and qualification of the assessors in charge of the assessments, following a strict process.
-
-### 4.2.5 Responsibility of the State and follow-up
-
-a) Surveillance and renewal of decisions The EC Regulation concerning accreditation mentioned in 4.1.3 does not specify whether the national Authorities must leave everything exclusively to the conclusions of the national accreditation body or whether they can – or must – carry out actions independently of those of the national accreditation body to decide to designate a conformity assessment body. The usual logic would be that the national Authorities maintain their prerogatives. Practice will show us how the Member States of the European Union apply this aspect.
-
-In the meantime, and until now, as already mentioned, the French Authorities in charge of metrology considered that recourse to accreditation did not release them from their responsibility or from taking actions The MID includes such requirements regarding the competence that the assessment team must have in the case of assessment of the quality systems of manufacturers and this must also apply in the case of assessment of bodies in charge of a metrological control operation.
-
 The “world of legal metrology” is relatively limited and, in consequence, the number of competent technical assessors can sometimes be limited, particularly for competencies in initial verification and especially type approval for application to a given category of measuring instruments, especially as there is a limited volume of activity for some categories.
 
 Moreover, it is very desirable that a body be assessed by different technical assessors in the course of successive assessments. We can easily understand that a newly assessed quality system cannot claim to be perfect at the end of the first assessment and it is only after several assessments that it will be moving towards this perfection. The impossibility of detecting all of the imperfections of a quality assurance system at the first attempt is due to the impossibility of being exhaustive during an assessment and to the sensitivity or the favorite areas of interest of the assessors.
@@ -352,6 +338,28 @@ Furthermore, with rare exceptions, in the initial stages of the implementation o
 2) The will of the agents to contribute to the effort of delegation of the controls to bodies: while is it fortunately not true for everyone, some people feel frustration when they see their activity, which they liked, assigned to others. It is also necessary to be willing to acquire knowledge of quality assurance because the accrediting body cannot call on people who have no knowledge in this field, even to assess the regulatory and technical aspects.
 
 3) Maintaining the competencies of the agents initially in charge of the activities: while the State must take all of the measures necessary to guarantee the appropriate competence of its agents so that they can carry out efficient surveillance of the bodies, it is undeniable that the fact that it no longer carries out metrological control operations itself contributes to
+
+a decline in the level of the former technical competencies, while requiring the acquisition of new competencies, particularly in terms of the management and surveillance of the bodies. Lastly, the fact must be taken into account that the bodies to which we want to delegate the controls must make major efforts to achieve this: developing quality systems, verification procedures, uncertainty calculations, etc. They could theoretically be reticent about the fact that assessment teams would include people from potentially competing companies. However, accreditation is based on the principle of peer evaluations. Measures are thus taken so that a technical assessor from a verification body can work within a potentially competing body while guaranteeing the necessary impartiality and confidentiality that the bodies being assessed have the right to expect.
+
+For all of these reasons, the accrediting body, in concert with the administration involved, must manage its “pool” of assessors with great care - even strictness - and with diplomacy.
+
+In light of all of this, in general, during the development of a new field of accreditation by Cofrac for the control operations and categories of measuring instruments involved, the technical assessors were, initially, almost exclusively provided by the government. Then, the bodies had to be made to understand that they must work towards a system in which the technical assessors would also come from potentially competing bodies, as is common practice in other fields.
+
+### 4.2.5 Responsibility of the State and follow-up
+
+a) Surveillance and renewal of decisions The EC Regulation concerning accreditation mentioned in 4.1.3 does not specify whether the national Authorities must leave everything exclusively to the conclusions of the national accreditation body or whether they can – or must – carry out actions independently of those of the national accreditation body to decide to designate a conformity assessment body. The usual logic would be that the national Authorities maintain their prerogatives. Practice will show us how the Member States of the European Union apply this aspect.
+
+In the meantime, and until now, as already mentioned, the French Authorities in charge of metrology considered that recourse to accreditation did not release them from their responsibility or from taking actions The MID includes such requirements regarding the competence that the assessment team must have in the case of assessment of the quality systems of manufacturers and this must also apply in the case of assessment of bodies in charge of a metrological control operation.
+
+that they consider useful for assessing a body. They authorize the bodies to carry out activities under the responsibility of the State, and they consider that it is their duty, in parallel with the action taken by the accrediting body, to establish a personal conviction about the quality of the action of the bodies.
+
+So while decisions to renew authorizations are made based on assessments that are not as in-depth as traditional audits, the administration continues to carry out systematic periodic assessments (every year, in greater or lesser depth from one year to another), in the form of inspections referred to as “in-depth” (the term used for contrast with the unexpected inspections that are also done). Accreditation is assumed to have taken all of the aspects into account but, nevertheless, these indepth inspections lead to additional verifications on essential points relating to the application of the regulation. In addition, it is always useful to maintain contact with the bodies to better understand their particular problems or the potential generic problems. Whenever it is appropriate, the administration also organizes unexpected surveillance inspections intended to verify how the operators of the bodies work when the authorities are not present. This appears to be a complement that is very useful, or even necessary, with respect to the activity of the accrediting body, which conventionally works solely on the basis of assessments, and which therefore only meets the accredited body and its operators after it has notified the body of its visit. b) Follow-up Moreover, we should not believe that once accreditation is established, the administration no longer has anything to do.
+
+At the time of its implementation, the difficulties must be handled, in particular dealing with the needs for possible postponement of the date by which accreditation will be mandatory. The French experience is significant in this regard: while accreditation has always turned out to be possible when it was decided, until the recent past, this was not possible within the period that was initially set, it was necessary to extend the period that was initially set by the regulatory text imposing accreditation.
+
+At cruising speed, beyond the usual problems of application of the regulation, the administration can be called on to give its opinion on aspects caused by the accreditation, linked to the interpretation of a regulatory requirement. It is obviously necessary to know how to manage this without detracting from the prerogatives of the accreditation body and in cooperation with it.
+
+The administration may also have to deal with a dilemma when the authorization depends on accreditation, the metrological control operations are done by a body in a situation of monopoly or quasi-monopoly of
 
 the activity, and this body no longer meets the accreditation criteria. The administration must then be prepared to deal with this deficiency that could bring the application of the regulation into question.
 
@@ -367,21 +375,11 @@ While they may have similarities with assessments of products in various other f
 
 Moreover, while the metrological control operations lead to the same end, the quality of the measurements made in service, they imply different rules depending on whether we assess the design of a measuring instrument, or whether we consider the level of control of production or inspection of the instruments in service. The result is that accreditation from a universal standpoint makes no sense, but rather it is necessary to be accredited for a specific operation. Consequently, the accreditation benchmark, and especially the standard used to assess the bodies can be different from one control operation to another. Very often, the specificity of the fields linked to metrology and the specificity of each of the various control operations lead to supplementing the generic standards with specific guides to better specify the accreditation benchmarks. Up until now, relatively few national Authorities resorted to accreditation to assess the competence of bodies. The European Union has just realized that accreditation was practically unavoidable for doing this. The authors of this article are betting that in a few years, recourse to accreditation will be the general rule.
 
-that they consider useful for assessing a body. They authorize the bodies to carry out activities under the responsibility of the State, and they consider that it is their duty, in parallel with the action taken by the accrediting body, to establish a personal conviction about the quality of the action of the bodies.
-
-So while decisions to renew authorizations are made based on assessments that are not as in-depth as traditional audits, the administration continues to carry out systematic periodic assessments (every year, in greater or lesser depth from one year to another), in the form of inspections referred to as “in-depth” (the term used for contrast with the unexpected inspections that are also done). Accreditation is assumed to have taken all of the aspects into account but, nevertheless, these indepth inspections lead to additional verifications on essential points relating to the application of the regulation. In addition, it is always useful to maintain contact with the bodies to better understand their particular problems or the potential generic problems. Whenever it is appropriate, the administration also organizes unexpected surveillance inspections intended to verify how the operators of the bodies work when the authorities are not present. This appears to be a complement that is very useful, or even necessary, with respect to the activity of the accrediting body, which conventionally works solely on the basis of assessments, and which therefore only meets the accredited body and its operators after it has notified the body of its visit. b) Follow-up Moreover, we should not believe that once accreditation is established, the administration no longer has anything to do.
-
-At the time of its implementation, the difficulties must be handled, in particular dealing with the needs for possible postponement of the date by which accreditation will be mandatory. The French experience is significant in this regard: while accreditation has always turned out to be possible when it was decided, until the recent past, this was not possible within the period that was initially set, it was necessary to extend the period that was initially set by the regulatory text imposing accreditation.
-
-At cruising speed, beyond the usual problems of application of the regulation, the administration can be called on to give its opinion on aspects caused by the accreditation, linked to the interpretation of a regulatory requirement. It is obviously necessary to know how to manage this without detracting from the prerogatives of the accreditation body and in cooperation with it.
-
-The administration may also have to deal with a dilemma when the authorization depends on accreditation, the metrological control operations are done by a body in a situation of monopoly or quasi-monopoly of
+This will require some thought. The French experience demonstrated in particular that we must think about philosophical questions such as “Which came first, the chicken or the egg?” More concretely: must accreditation be a prerequisite to the authorization of the bodies or should it come at a certain lapse of time after a provisional authorization? Strictly speaking, the full competence of the bodies can only be confirmed when they actually carry out the tasks for which they were approved. In the case of a regulation however, the body cannot operate without having been authorized by the State. As we can see, if we make it such that authorization depends on prior accreditation, in theory, we are going round in circles. This led the French Authorities in charge of metrology and the accreditation body to conclude that a provisional authorization, prior to any accreditation, should be the rule. It seems that Europe considers today that accreditation must constitute a prerequisite to any intervention of the bodies. This merits some thinking on the way to achieve this.
 
 accreditation or not, the recourse to accreditation does not discharge the Authorities from their responsibilities and should therefore not lead them to rely exclusively on the assessments done by the accreditation bodies. The Authorities should maintain an ability to assess bodies, which is not contradictory with the taking into account of the conclusions of the assessments organized by the accreditation bodies. Let us remember that the Authorities in charge of a regulation have prerogatives that an accreditation body does not have, which can lead them to investigate aspects that are complementary to those which an accreditation body would consider.
 
 Consequently, and in conclusion, an authorization of a body in charge of metrological control operations should be subject to the obtaining of a specific accreditation to establish its competence and its impartiality. This accreditation must be considered as a necessary – but not sufficient – condition for obtaining the authorization. Recourse to accreditation does not discharge the Authority from its responsibilities and, in particular, from the need to implement the appropriate forms of surveillance of the bodies in charge of metrological control operations.
-
-This will require some thought. The French experience demonstrated in particular that we must think about philosophical questions such as “Which came first, the chicken or the egg?” More concretely: must accreditation be a prerequisite to the authorization of the bodies or should it come at a certain lapse of time after a provisional authorization? Strictly speaking, the full competence of the bodies can only be confirmed when they actually carry out the tasks for which they were approved. In the case of a regulation however, the body cannot operate without having been authorized by the State. As we can see, if we make it such that authorization depends on prior accreditation, in theory, we are going round in circles. This led the French Authorities in charge of metrology and the accreditation body to conclude that a provisional authorization, prior to any accreditation, should be the rule. It seems that Europe considers today that accreditation must constitute a prerequisite to any intervention of the bodies. This merits some thinking on the way to achieve this.
 
 Independently of the need for the Authorities to assess the competence of the bodies prior to any Editor’s note: This article was originally written in French and was translated into English. The French text will be published in a later edition of the OIML Bulletin.
 

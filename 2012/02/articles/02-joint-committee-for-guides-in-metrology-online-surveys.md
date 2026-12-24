@@ -30,11 +30,11 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-**Willem Kool**
+Visit www.metrologyinfo.org CONCEPTS IN METROLOGY Joint Committee for Guides in Metrology Online surveys seeking the views of VIM and GUM users WILLEM KOOL, BIML ASSISTANT DIRECTOR Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y Joint Committee for Guides in Metrology
+
+![](../figures/fig-p006-01.png)
 
 The tasks of the Joint Committee for Guides in Metrology (JCGM), of which the OIML is a member Organization, are to maintain and promote the use of two basic guidance documents in the field of metrology:
-
-the Guide to the Expression of Uncertainty in Measurement (known as the GUM), and the International Vocabulary of Metrology (known as the VIM).
 
 The current versions of these guidance documents have been published by the OIML as OIML G 1-100:2008 and OIML V 2-200:2012 respectively and may be downloaded free of charge from the OIML web site (www.oiml.org/publications).
 
@@ -48,12 +48,10 @@ At their annual meeting in December 2011 the eight Member Organizations of the J
 
 An enquiry in the form of a questionnaire addressed to the users of the VIM to obtain feedback from users of the VIM about their experience in applying the third edition in general and their views on some of the changes and new concepts compared to the previous edition. Users are also encouraged to propose “frequently asked questions”, which the JCGM will publish on the internet. The questionnaire has also been converted into an online survey that may be accessed via the joint BIPM/OIML web portal www.metrologyinfo.org.
 
-The closing date for both surveys is 15 June 2012.
-
 Participants may respond anonymously, but those that leave their e-mail address will receive a summary of the responses.
 
 Anyone who uses, or has used the GUM and/or the third edition of the VIM, or who wishes to express their views relevant to these basic guidance documents in metrology, is invited to take part in the surveys. Please note that because of limited resources, only submissions via the web site are taken into consideration; due to the expected large number of responses, it will not be possible to process them manually.
 
-Visit www.metrologyinfo.org CONCEPTS IN METROLOGY Joint Committee for Guides in Metrology Online surveys seeking the views of VIM and GUM users WILLEM KOOL, BIML ASSISTANT DIRECTOR Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y Joint Committee for Guides in Metrology
+the Guide to the Expression of Uncertainty in Measurement (known as the GUM), and the International Vocabulary of Metrology (known as the VIM).
 
-![](../figures/fig-p006-01.png)
+The closing date for both surveys is 15 June 2012.

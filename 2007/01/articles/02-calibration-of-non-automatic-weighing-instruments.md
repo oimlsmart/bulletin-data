@@ -45,11 +45,7 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
-**Adriana Vâlcu**
-
 ## Abstract
-
-This paper describes the metrological requirements and the measurement methods for calibrating nonautomatic weighing instruments. It also may be a useful guideline for operators working in calibration laboratories accredited in various fields and is also intended to enable metrology laboratories to prove a given expanded uncertainty using suitable procedures. Two examples of calibration methods are given: one for electronic weighing instruments and another for mechanical instruments (two pan balances and single pan balances). The methods described include information regarding the measurement standards used for calibration, environmental conditions, calibration procedures and the estimation of the measurement uncertainty.
 
 Keywords: electronic weighing instrument, mechanical weighing instrument, multiple ranges, multi-interval instrument.
 
@@ -68,6 +64,8 @@ A. Calibration of electronic balances Before calibration, an electronic weighing
 - ensuring that electrically powered instruments have been switched on for a period of a least one hour (preferably overnight) and have reached room temperature;
 
 - ensuring that the pan of the weighing instrument is clean and in good condition;
+
+- the weighing instrument was adjusted before measurement,
 
 - pre-loading the weighing instruments several times to near maximum capacity;
 
@@ -91,19 +89,11 @@ Estimating the expanded uncertainty is based on:
 
 1. Repeatability At least ten repeated measurements must be performed. This test should be done at or near the nominal maximum capacity of the weighing instrument or using the largest load generally weighed in applications. In the case of a zero deviation between the weighings, the instrument shall be reset to zero, without determining the error of the zero indication [1]. The uncertainty due to repeatability of the weighing process, uw, is given by the standard deviation s of several weighing results NAWI Calibration of non-automatic weighing instruments ADRIANA VÂLCU, National Institute of Metrology, Romania
 
-Figure 1 The load is first placed in position 1 and is subsequently placed in the other 4 positions in an arbitrary order. An acceptable solution for uncertainty due to eccentricity, uex is estimated as follows [2]: (6) Here, Δ is the largest difference between off-center and central loading indications.
+In the case of single pan, direct reading analytical balances, the following tests and calculations should be carried out: repeatability, calibration of the screen and calibration of built-in weights.
 
-The eccentric test is not carried out in the case of weighing instruments with a suspended load receptor.
+- the uncertainty due to the inequality of the two arm lengths:
 
-4. Effect of temperature variations The effect of temperature variations during the calibration, uT is calculated from:
-
-(7) where: TK is the effect of temperature on the mean gradient of the characteristic in ppm/K (estimated or taken from the data information sheet);
-
-Δt = tmax – tmin is the temperature variation during the calibration, for load L.
-
-5. Mass standards The weights used as measurement standards shall comply with the specifications in OIML R 111 [2]. The traceability of the standards to the SI unit shall be ensured. The standards shall be adequately acclimatized before the calibration (to minimize the effect of convection). A thermometer kept inside the box with standard weights may be helpful to check the temperature difference.
-
-- When the indication of the instrument is not corrected for the errors of the weights (the calibration weights are introduced as nominal values) the uncertainty of the reference weights, uref is estimated as follows:
+(37) (37’) where: u2 w is the variance of the repeatability;
 
 obtained for the same load under the same conditions. For multiple range instruments, this test shall be carried out for each range used, thus for n measurements:
 
@@ -121,41 +111,27 @@ obtained for the same load under the same conditions. For multiple range instrum
 
 di is the scale interval of the appropriate partial range.
 
+d is the scale interval.
+
 3. Eccentricity It is preferable to use large weights instead of several small weights. The load L shall be applied on the pan in the positions indicated in Fig. 1 in a sequence of center, front, left, back, right, or equivalent.
 
 After the first measurement, tare setting may be done when the instrument is loaded. For instruments having no more than four points (n ≤ 4) of support, the test load is 1/3 Max. [1].
 
 ![](../figures/fig-p007-01.png)
 
-over a part of its capacity, the calibration may be restricted to this part of the measuring range. In this case, the part of the range that has been calibrated has to be explicitly mentioned in the calibration certificate and also a label with this information should be affixed to the weighing instrument.
+Figure 1 The load is first placed in position 1 and is subsequently placed in the other 4 positions in an arbitrary order. An acceptable solution for uncertainty due to eccentricity, uex is estimated as follows [2]: (6) Here, Δ is the largest difference between off-center and central loading indications.
 
-Measurements are made at about five equal steps across the range of the balance (zero, 0.25 Max,
+The eccentric test is not carried out in the case of weighing instruments with a suspended load receptor.
 
-### 0.50 Max, 0.75 Max and Max). If the balance is typically
+4. Effect of temperature variations The effect of temperature variations during the calibration, uT is calculated from:
 
-used for a particular load, the accuracy of the scale around this load should be measured.
+(7) where: TK is the effect of temperature on the mean gradient of the characteristic in ppm/K (estimated or taken from the data information sheet);
 
-- When:
+Δt = tmax – tmin is the temperature variation during the calibration, for load L.
 
-- the weighing instrument was adjusted before measurement,
+5. Mass standards The weights used as measurement standards shall comply with the specifications in OIML R 111 [2]. The traceability of the standards to the SI unit shall be ensured. The standards shall be adequately acclimatized before the calibration (to minimize the effect of convection). A thermometer kept inside the box with standard weights may be helpful to check the temperature difference.
 
-- the density of weights is close to 8000 kg/m3, and
-
-- the air density is close to 1,2 kg/m3, the indication error, EI is obtained from the difference between the instrument reading I - upon application of a load L - and the value of this load (conventional mass value or nominal value).
-
-EI = I – L (11) The weights are applied in increasing and decreasing loads. The estimation of the uncertainty associated with the indication error takes into account the influences of repeatability (uw), resolution (ur ), reference weights (uref), temperature (uT) and hysteresis (uH).
-
-Hysteresis occurs when a balance displays a different reading for the same load, when the load is applied whilst increasing and decreasing the weight.
-
-If the difference is δx, the standard uncertainty due to hysteresis, is given by F.2.2 in [3]:
-
-(12) The expression of uncertainty associated with the determining the indication error is:
-
-(13) The uncertainty uEI should be calculated for each value of the load used.
-
-From (13), the relative standard uncertainty can be calculated as:
-
-(14) and the largest uncertainty u(EI) rel max is taken into account for further calculations. The indication error is not the same when the weighing instruments are calibrated using standard weights under different conditions. In this case, the error of indication is: (8) or, when two or more weights are used, (8’) where: δi is the maximum permissible error of the “i” applied weights.
+- When the indication of the instrument is not corrected for the errors of the weights (the calibration weights are introduced as nominal values) the uncertainty of the reference weights, uref is estimated as follows:
 
 - When the indications of the instruments are corrected for the errors of the weights (the calibration weights are introduced as conventional values) the standard uncertainty from the calibration certificate (ucert) should be combined with the uncertainty due to the instability of the mass of the reference weight (ustab) as follows [2]:
 
@@ -175,21 +151,37 @@ If previous calibration values are not available, the uncertainty from the calib
 
 Weighing instruments should be calibrated throughout their range. When a weighing instrument is used only
 
-The expression of uncertainty associated with the indication error (when the buoyancy correction is applied) is:
+over a part of its capacity, the calibration may be restricted to this part of the measuring range. In this case, the part of the range that has been calibrated has to be explicitly mentioned in the calibration certificate and also a label with this information should be affixed to the weighing instrument.
 
-(20) The uncertainty u(EI) should be calculated for each value of the load used.
+Measurements are made at about five equal steps across the range of the balance (zero, 0.25 Max,
+
+### 0.50 Max, 0.75 Max and Max). If the balance is typically
+
+used for a particular load, the accuracy of the scale around this load should be measured.
+
+- When:
+
+- the density of weights is close to 8000 kg/m3, and
+
+- the air density is close to 1,2 kg/m3, the indication error, EI is obtained from the difference between the instrument reading I - upon application of a load L - and the value of this load (conventional mass value or nominal value).
+
+EI = I – L (11) The weights are applied in increasing and decreasing loads. The estimation of the uncertainty associated with the indication error takes into account the influences of repeatability (uw), resolution (ur ), reference weights (uref), temperature (uT) and hysteresis (uH).
+
+Hysteresis occurs when a balance displays a different reading for the same load, when the load is applied whilst increasing and decreasing the weight.
+
+If the difference is δx, the standard uncertainty due to hysteresis, is given by F.2.2 in [3]:
+
+(12) The expression of uncertainty associated with the determining the indication error is:
+
+(13) The uncertainty uEI should be calculated for each value of the load used.
+
+From (13), the relative standard uncertainty can be calculated as:
 
 From (20), the relative standard uncertainty can be calculated as:
 
 (21) and the largest uncertainty u (EI) rel max is taken into account.
 
-### 6.2 Linearity
-
-Linearity is defined as “the deviation from the theoretically straight-lined linear slope of two interdependent values. For weighing instruments this means the positive or negative deviation of the readout from the actual load, when the zero point and the span have been correctly adjusted” [10].
-
-The linearity and accuracy measurements can be performed together or independently. Combining the accuracy and linearity tests is possible because linearity is often considered to be a component of the accuracy measurements. The linearity can be determined by weighing two stable objects separately, each of approximately one half the weighing capacity. The sum of the two readings should be equal to the reading obtained when both objects are weighed together.
-
-Uncertainty of measurement for the weighing instrument The influences of the repeatability and of the rounding error are assumed to be independent of the load applied, while all the other components are proportional to the weight values. The standard uncertainties corresponding to the components that are proportional to the weight values are expressed as relative uncertainties. The combined standard uncertainty uc is based on the parameters described above (which can be grouped to obtain a simplified expression that would better reflect the fact that some of the terms are independent from the applied load, while others are proportional to the weight value) [5]:
+(14) and the largest uncertainty u(EI) rel max is taken into account for further calculations. The indication error is not the same when the weighing instruments are calibrated using standard weights under different conditions. In this case, the error of indication is: (8) or, when two or more weights are used, (8’) where: δi is the maximum permissible error of the “i” applied weights.
 
 (22) (15) Where BC, the buoyancy correction, is equal to [8]:
 
@@ -216,6 +208,36 @@ Provided that:
 (17) (18) The uncertainty of the air density, u(ρa) is determined according to [2]. When the air density is not measured and the average air density for the site is used instead, the uncertainty associated with the air density is estimated (according to chapter C.6.3.4 in [2]) as:
 
 (19)
+
+The expression of uncertainty associated with the indication error (when the buoyancy correction is applied) is:
+
+(20) The uncertainty u(EI) should be calculated for each value of the load used.
+
+### 6.2 Linearity
+
+Linearity is defined as “the deviation from the theoretically straight-lined linear slope of two interdependent values. For weighing instruments this means the positive or negative deviation of the readout from the actual load, when the zero point and the span have been correctly adjusted” [10].
+
+The linearity and accuracy measurements can be performed together or independently. Combining the accuracy and linearity tests is possible because linearity is often considered to be a component of the accuracy measurements. The linearity can be determined by weighing two stable objects separately, each of approximately one half the weighing capacity. The sum of the two readings should be equal to the reading obtained when both objects are weighed together.
+
+Uncertainty of measurement for the weighing instrument The influences of the repeatability and of the rounding error are assumed to be independent of the load applied, while all the other components are proportional to the weight values. The standard uncertainties corresponding to the components that are proportional to the weight values are expressed as relative uncertainties. The combined standard uncertainty uc is based on the parameters described above (which can be grouped to obtain a simplified expression that would better reflect the fact that some of the terms are independent from the applied load, while others are proportional to the weight value) [5]:
+
+- When corrections are applied to the error of indication of the weighing instrument, the expression for the combined standard uncertainty uc is:
+
+(23) uTrel from (23) is calculated by replacing the temperature variation during calibration (from (7)) with the actual temperature variation recorded during the use of the balance.
+
+- When no corrections are applied to the error of indication of the weighing instrument, the largest relative indication error across the range that is measured EI rel (Max) should be added to uc, in addition to u(EI)rel(max), as follows:
+
+(24) The expanded uncertainty for k=2 is:
+
+U = k ⋅ uc (25) B. Calibration of mechanical balances B1. Two pan balances The balances with two pans and three knife edges are also known as equal-arm balances because the knife edges supporting the pans are nominally equidistant from the central knife edge. The three knife edges are parallel and lie in the same horizontal plane.
+
+Two-pan balances are generally undamped with a “rest point” being calculated from a series of “turning points”. Some balances incorporate a damping mechanism (usually mechanical or magnetic) to allow the direct reading of a “rest point”. In all cases, the reading in terms of scale units needs to be converted into a measured mass difference.
+
+An undamped two-pan balance is used less frequently mainly due to the amount of time needed to carry out a weighing compared with electronic balances. There are two methods to calculate the “rest point”
+
+(the equilibrium positions) “P” for balances (the accuracy of the second is better than that of the first one):
+
+P = (e1+ 2e2+ e3)/4 or (26) P = (e1+ 3e2+3e3+e4)/8 (27)
 
 where e1…e4 are consecutive readings at the extremity of the swing of the pointer, i.e. where it changes its direction of motion.
 
@@ -245,49 +267,17 @@ dmax = msw2 / |P8 – P7| (29)
 
 ## 3 Determining repeatability while the balance is not
 
-loaded and loaded with maximum capacity (by determining the experimental standard deviations):
-
-(30)
-
-- When corrections are applied to the error of indication of the weighing instrument, the expression for the combined standard uncertainty uc is:
-
-(23) uTrel from (23) is calculated by replacing the temperature variation during calibration (from (7)) with the actual temperature variation recorded during the use of the balance.
-
-- When no corrections are applied to the error of indication of the weighing instrument, the largest relative indication error across the range that is measured EI rel (Max) should be added to uc, in addition to u(EI)rel(max), as follows:
-
-(24) The expanded uncertainty for k=2 is:
-
-U = k ⋅ uc (25) B. Calibration of mechanical balances B1. Two pan balances The balances with two pans and three knife edges are also known as equal-arm balances because the knife edges supporting the pans are nominally equidistant from the central knife edge. The three knife edges are parallel and lie in the same horizontal plane.
-
-Two-pan balances are generally undamped with a “rest point” being calculated from a series of “turning points”. Some balances incorporate a damping mechanism (usually mechanical or magnetic) to allow the direct reading of a “rest point”. In all cases, the reading in terms of scale units needs to be converted into a measured mass difference.
-
-An undamped two-pan balance is used less frequently mainly due to the amount of time needed to carry out a weighing compared with electronic balances. There are two methods to calculate the “rest point”
-
-(the equilibrium positions) “P” for balances (the accuracy of the second is better than that of the first one):
-
-P = (e1+ 2e2+ e3)/4 or (26) P = (e1+ 3e2+3e3+e4)/8 (27)
-
-- the uncertainty due to the inequality of the two arm lengths:
-
-(37) (37’) where: u2 w is the variance of the repeatability;
-
-u2 r is the variance of limited resolution.
-
-The resolution is equal to 1/10 or 2/10 of the scale interval d, the standard uncertainty being calculated as: (38) Then, the combined standard uncertainty uc can be calculated as follows:
-
-(39) The expanded uncertainty is reporting by multiplying uc with the coverage factor k=2. (40) B2. Single pan balances Displays on these balances tend to be of the optical variety, the sensitivity of the balance being usually adjusted by a skilled person.
-
-In the case of single pan, direct reading analytical balances, the following tests and calculations should be carried out: repeatability, calibration of the screen and calibration of built-in weights.
-
-1. Repeatability: this test should be done at or near the nominal maximum capacity of the weighing instrument or using the largest load generally weighed in applications. Repeatability is determined in the same way as was described in section B1 (30).
-
-2. Calibration of the screen: one can determine the accuracy measurements for the entire screen by the application of standard weights at various points in the range of the screen (1/4, 1/2, 3/4 and 4/4) according to Table 2.
-
 where: P0i are the equilibrium positions while the balance is not loaded;
 
 P0i med are the mean of equilibrium positions while the balance is not loaded; Δi are the differences between equilibrium positions of the balance when it is not loaded and when it is loaded with maximum capacity;
 
 Δi med is the mean of the Δi differences.
+
+Poi med are the average equilibrium positions (rest points) while the balance is not loaded.
+
+loaded and loaded with maximum capacity (by determining the experimental standard deviations):
+
+(30)
 
 ## 4 Determining errors due to the fact that the two arms
 
@@ -299,8 +289,6 @@ of the balance are not equal in length (this test is not applicable to balances 
 
 (P4 – P3) or (P8 – P7) is the change in the indication of the balance (due to the sensitivity weights) with the uncertainties u(P4 – P3) or u(P8 – P7), respectively;
 
-d is the scale interval.
-
 From (33) and (34), the relative standard uncertainty can be calculated as:
 
 us rel = us (min, max) / L (35) and the largest uncertainty us rel max takes into account:
@@ -309,29 +297,19 @@ us rel = us (min, max) / L (35) and the largest uncertainty us rel max takes int
 
 u2 w = s2 = R2 (36)
 
-(42) where: VBW is the volume of the built in weight and K is a factor used to convert the reading in terms of scale units into a measured mass difference.
+u2 r is the variance of limited resolution.
 
-(43) Formula (42) can be reduced if the accuracy of the weighing allows, and if it is known that K is constant from the previous measurements:
+The resolution is equal to 1/10 or 2/10 of the scale interval d, the standard uncertainty being calculated as: (38) Then, the combined standard uncertainty uc can be calculated as follows:
 
-(44) The values for ms, Vs , Vsw, msw are given in the calibration certificate.
+(39) The expanded uncertainty is reporting by multiplying uc with the coverage factor k=2. (40) B2. Single pan balances Displays on these balances tend to be of the optical variety, the sensitivity of the balance being usually adjusted by a skilled person.
 
-Measurement uncertainty for the weighing instrument To estimate the measurement uncertainty for the weighing instrument, the following parameters need to be considered:
+1. Repeatability: this test should be done at or near the nominal maximum capacity of the weighing instrument or using the largest load generally weighed in applications. Repeatability is determined in the same way as was described in section B1 (30).
 
-1. Uncertainty due to the repeatability of the weighing instrument, uw, given by the standard deviation s of several weighing results obtained for the same load under the same conditions, calculated as in (36).
-
-2. Uncertainty associated with the indication error of the screen - calculated as follows:
-
-(45) The above expression includes the parameters described: uw (repeatability), ur (resolution), uρa (uncertainty of the air density), usw (uncertainty of the sensitivity weight), Vswi (volume of the sensitivity weight with uVsw uncertainty).
-
-3. Uncertainty of the built-in weights - calculated starting from (42) or (44):
-
-(46) (47) Since an experimental standard deviation cannot be calculated for a single measurement to estimate uA, data obtained from previous repeatability evaluations can be used, thus resulting in a pooled standard deviation. Table 2 Calibration of the screen where:
+2. Calibration of the screen: one can determine the accuracy measurements for the entire screen by the application of standard weights at various points in the range of the screen (1/4, 1/2, 3/4 and 4/4) according to Table 2.
 
 sw1... sw4 are sensitivity weights having nominal mass equal to 1/4...4/4 from the maximum capacity of the screen;
 
 mswi is the mass of the sensitivity weight applied;
-
-Poi med are the average equilibrium positions (rest points) while the balance is not loaded.
 
 The indication error of the screen will be calculated as follows:
 
@@ -351,9 +329,29 @@ The steps for calibration of built-in weights are [9]:
 
 To calculate the mass of the built-in weight, the following formula can be applied:
 
+(42) where: VBW is the volume of the built in weight and K is a factor used to convert the reading in terms of scale units into a measured mass difference.
+
+(43) Formula (42) can be reduced if the accuracy of the weighing allows, and if it is known that K is constant from the previous measurements:
+
+(44) The values for ms, Vs , Vsw, msw are given in the calibration certificate.
+
+Measurement uncertainty for the weighing instrument To estimate the measurement uncertainty for the weighing instrument, the following parameters need to be considered:
+
+1. Uncertainty due to the repeatability of the weighing instrument, uw, given by the standard deviation s of several weighing results obtained for the same load under the same conditions, calculated as in (36).
+
+2. Uncertainty associated with the indication error of the screen - calculated as follows:
+
+(45) The above expression includes the parameters described: uw (repeatability), ur (resolution), uρa (uncertainty of the air density), usw (uncertainty of the sensitivity weight), Vswi (volume of the sensitivity weight with uVsw uncertainty).
+
+3. Uncertainty of the built-in weights - calculated starting from (42) or (44):
+
+(46) (47) Since an experimental standard deviation cannot be calculated for a single measurement to estimate uA, data obtained from previous repeatability evaluations can be used, thus resulting in a pooled standard deviation. Table 2 Calibration of the screen where:
+
 Other contributions to the measurement uncertainty that have to be taken into account are the influence of the buoyancy correction, the influence of the properties of the product that is weighed (evaporation, hygroscopic behavior, electrostatic charging, etc.).
 
 - Mechanical balances have generally been replaced by electronic balances, which often offer better resolution and are easier to use. The recalibration period for both mechanical and electronic balances can be different for each type, being influenced by such factors as the usage of the load receptor, operator skill and the environment in which the balance is located. As a general guideline the balance should be recalibrated yearly, until the stability of operation is established.
+
+This paper describes the metrological requirements and the measurement methods for calibrating nonautomatic weighing instruments. It also may be a useful guideline for operators working in calibration laboratories accredited in various fields and is also intended to enable metrology laboratories to prove a given expanded uncertainty using suitable procedures. Two examples of calibration methods are given: one for electronic weighing instruments and another for mechanical instruments (two pan balances and single pan balances). The methods described include information regarding the measurement standards used for calibration, environmental conditions, calibration procedures and the estimation of the measurement uncertainty.
 
 ## References
 

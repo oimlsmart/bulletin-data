@@ -46,21 +46,27 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-**OLEG VELYCHKO**
+According to the positive results of the state calibration and checking tests conducted by the Derzhstandart, more than 1 000 types of measuring instrument were entered in the State Register in 1992–1998. At present over 230 domestic and joint ventures manufacture such instruments in Ukraine.
+
+- units of measurement;
+
+- general requirements for measuring instruments;
+
+The SI units, adopted by the CGPM, coordinated by ISO and recommended by the OIML, are used in Ukraine. One of the most important challenges is the unification of units of measurement; if the results of measurements are to be comparable worldwide they are to be based on the SI units, though some other units that are not covered by the SI (but widely used in practical metrology) may be permitted for implementation by decision of the unified national metrological body of Ukraine, the Derzhstandart.
 
 This article describes the modern metrological legislative and normative bases in Ukraine, as well as the primary tasks to be undertaken for their harmonization. Ukraine has been an OIML Corresponding Member since January 1997. Modern metrology is distinguished by close worldwide collaboration and cooperation, since no individual country can resolve the whole set of metrological issues alone. This is why cooperation is increasing between the various national metrological services both multilaterally and bilaterally, accompanied by key mutual exchanges of experience and information.
 
 Internationalization is an obligatory feature of measurement: world trade determines the global economy while scientific, technological and medical studies depend on international cooperation. Developing the coordination of legal metrology concepts, requirements and procedures is a long-term process, but accelerating this coordination is necessary especially taking into consideration the main goal of the WTO Agreement on Technical Barriers to Trade and reinforced by other related international agreements on the elimination of such barriers.
 
-International organizations such as the OIML, ISO, the IEC and others define and implement the main concepts of metrological harmonization policy; in particular the OIML is concerned with harmonizing normative legal metrology documents, which are made effective through or on behalf of national legal metrology departments. Requirements can be laid down both by normative documents (ND) and by national standards developed by the various national bodies. Taking into consideration the international acceptance and worldwide application of OIML publications, a priority task for the development of a national normative metrology base is the harmonization of national documents with OIML publications, which should be carried out taking into account the priorities given below.
-
-The State Metrology System of Ukraine [1, 2] is based on the provisions of the new Law of Ukraine Metrology and Metrological Activity No. 113/98 of 11.02.98 (hereafter called “the Law”). The main provisions of the Law are harmonized with norms and rules on metrology and with OIML publications (OIML D 1 in particular [3]) which are generally accepted throughout the world.
-
-The SI units, adopted by the CGPM, coordinated by ISO and recommended by the OIML, are used in Ukraine. One of the most important challenges is the unification of units of measurement; if the results of measurements are to be comparable worldwide they are to be based on the SI units, though some other units that are not covered by the SI (but widely used in practical metrology) may be permitted for implementation by decision of the unified national metrological body of Ukraine, the Derzhstandart.
-
 For the first time the Law regulates the acceptance procedures of the results of metrological work conducted abroad. In accordance with international agreements signed by Ukraine, test results, type approvals, verifications and calibration of measuring instruments conducted in foreign countries can be accepted. As of today the Derzhstandart has signed two bilateral agreements on recognition of type approval (with Lithuania and Bulgaria), as well as multilateral agreements with 11 CIS countries (Russia, Belarus, Moldova, Kazakhstan and others).
 
+International organizations such as the OIML, ISO, the IEC and others define and implement the main concepts of metrological harmonization policy; in particular the OIML is concerned with harmonizing normative legal metrology documents, which are made effective through or on behalf of national legal metrology departments. Requirements can be laid down both by normative documents (ND) and by national standards developed by the various national bodies. Taking into consideration the international acceptance and worldwide application of OIML publications, a priority task for the development of a national normative metrology base is the harmonization of national documents with OIML publications, which should be carried out taking into account the priorities given below.
+
 To implement the provisions of the Law and to ensure the efficient functioning of the State Metrology System, in 1998–1999 the Cabinet of Ministries of Ukraine adopted the following Decrees:
+
+Taking into consideration that in Ukraine intergovernmental ND’s are as effective as national ones, a problem exists in defining the metrological issues to be regulated at national and international levels, as well as questions of harmonizing both national and intergovernmental ND’s with international documents, standards and regulations. It is advantageous to develop and adopt fundamental ND’s at national level which regulate the metrology service’s organizational and methodical functioning, and at intergovernmental level to regulate those ND’s which promote the mutual recognition of the results of measurements, testing of measuring instruments, type approval and verification (methods and means of verification, MM, and others). In 1997 the Derzhstandart approved state standard DSTU 3651.0...2-97 which regulates both the specific units of the SI system and off-system units, based on ISO 31: 1992 Values and units and ISO 1000: 1992, which was used as the state standard in CIS countries for the first time. It comprises three interconnected parts: (1) regulation of the main units of the SI system,
+
+The State Metrology System of Ukraine [1, 2] is based on the provisions of the new Law of Ukraine Metrology and Metrological Activity No. 113/98 of 11.02.98 (hereafter called “the Law”). The main provisions of the Law are harmonized with norms and rules on metrology and with OIML publications (OIML D 1 in particular [3]) which are generally accepted throughout the world.
 
 - On approval of the Regulations on the State Service of Unified Time and Reference Frequencies (No. 1121 of 18.07.98);
 
@@ -71,28 +77,6 @@ To implement the provisions of the Law and to ensure the efficient functioning o
 ![](../figures/fig-p015-01.png)
 
 Mandatory type InterMeasuring instrument approval and verification verification interval Trade scales + 1 year Gas meters + 5 years Water meters + 2 years Heat meters + 2 years Electricity meters + 8-16 years Taximeters + 1 year Noise-meters + 1 year Gas analyzers + 1 year Glass medical thermometers + ∞ Tonometers + 1 year Fuel dispensers + 1 year Manometers + 1 year Dosimeters + 1 year Alcoholometers at exhalation + 1 year Instruments for checking velocity + 1 year Table 1 Obligatory conditions for type approval and verification in Ukraine and inter-verification intervals for the most widespread measuring instruments ND Name Total ND Basic ND Verification Methods of MM Other ND schemes verification State standard (DSTU) 43 11 30 2 - - Managing ND and Recommendations (MND, R) 11 5 - 5 - 1 Interstate standard (GOST) 347 18 114 192 23 - Interstate managing ND (RD) 269 8 - 126 11 124 Methods of the metrological institute (MR) 1 872 53 35 1 625 111 48 Total: 2 542 95 179 1 950 145 173 Table 2 Structure of the normative basis of metrology in Ukraine Table 3 Structure of the normative basis in fields of measurement Number of ND’s Area of measurement OIML Total ND DSTU, GOST, MR (R, D, P) in Ukraine MND, R RD
-
-1. Geometric value measurement 8 326 3 77 246
-
-2. Mechanical value measurement 26 228 4 43 181
-
-3. Measurement of parameters of flow, 27 181 5 34 142 consumption, level, volume of materials
-
-4. Pressure measurement, vacuum measurements 4 117 2 24 91
-
-5. Measurement of a physical and technical composition and 28 447 1 47 399 characteristics of materials
-
-6. Pharma-physical and temperature measurements 6 111 2 29 80
-
-7. Time and frequency measurements - 48 2 10 36
-
-8. Measurement of electrical and magnetic values, 4 408 12 100 296 radiotechnical measurements
-
-9. Acoustic measurement 5 38 - 8 30
-
-10. Optical and optometrist-physical measurements 2 149 6 27 116
-
-11. Measurement of ionizing radiating and nucleus constants - 77 3 33 41 Properties of Substances and Materials (No. 1117 of 18.07.98);
 
 - On approval of Regulations on the Procedures for Importing Measuring Instruments into the Territory of Ukraine (No. 1300 of 17.08.98);
 
@@ -116,6 +100,28 @@ According to article 15 of the Law measuring instruments, measurement methods an
 
 - geodesic and hydro-meteorological work;
 
+1. Geometric value measurement 8 326 3 77 246
+
+2. Mechanical value measurement 26 228 4 43 181
+
+3. Measurement of parameters of flow, 27 181 5 34 142 consumption, level, volume of materials
+
+4. Pressure measurement, vacuum measurements 4 117 2 24 91
+
+5. Measurement of a physical and technical composition and 28 447 1 47 399 characteristics of materials
+
+6. Pharma-physical and temperature measurements 6 111 2 29 80
+
+7. Time and frequency measurements - 48 2 10 36
+
+8. Measurement of electrical and magnetic values, 4 408 12 100 296 radiotechnical measurements
+
+9. Acoustic measurement 5 38 - 8 30
+
+10. Optical and optometrist-physical measurements 2 149 6 27 116
+
+11. Measurement of ionizing radiating and nucleus constants - 77 3 33 41 Properties of Substances and Materials (No. 1117 of 18.07.98);
+
 - trade-commercial operations and settlements between buyer (consumer) and seller (supplier, manufacturer, executor);
 
 - fiscal, banking and customs operations;
@@ -129,8 +135,6 @@ According to article 15 of the Law measuring instruments, measurement methods an
 - registration of national and international sporting records.
 
 In Fig. 1 the fields of applications of legal metrology are shown, and Fig. 2 depicts the scope of activities for which type approval and measuring instrument verification are necessary. Table 1 gives information on mandatory type approval and verification as well as interlaboratory verification intervals for commonly used measuring instruments.
-
-According to the positive results of the state calibration and checking tests conducted by the Derzhstandart, more than 1 000 types of measuring instrument were entered in the State Register in 1992–1998. At present over 230 domestic and joint ventures manufacture such instruments in Ukraine.
 
 Trade and commercial activity Military services Protection, safety and health Protection of the environment Means of communication and transportation Production and distribution of energy Geodesy and navigation Implementation of governmental rules and instructions Production and other types of industry Science LEGAL METROLOGY Fig. 1 Fields of application of legal metrology For geodesy and hydrometeorology work For fiscal, bank and customs operations For work on health protection For work executed on the instructions of the public prosecutor's office;
 
@@ -156,6 +160,8 @@ Below are the main metrological standardization activity categories:
 
 - methods of measuring instrument verification and for conducting measurements (MM);
 
+- measuring instrument verification and calibration;
+
 - nomenclature of normalized metrological characteristics of measuring instruments;
 
 - presentation of measurement results and rates of measurement accuracy;
@@ -165,8 +171,6 @@ Below are the main metrological standardization activity categories:
 - methods of evaluation of probability and forms of data presentation for the characteristics of properties and materials, and others.
 
 The Ukrainian Technical Committee for standardization TC-63 General norms and rules for state traceability was established on the basis of the Metrology Institute, which developed about 40 national ND (DSTU, MND, R) from 1992 to 1998. 107 intergovernmental ND’s (including 32 GOST, 14 RD and 57 MR) were canceled and revised during this period.
-
-Taking into consideration that in Ukraine intergovernmental ND’s are as effective as national ones, a problem exists in defining the metrological issues to be regulated at national and international levels, as well as questions of harmonizing both national and intergovernmental ND’s with international documents, standards and regulations. It is advantageous to develop and adopt fundamental ND’s at national level which regulate the metrology service’s organizational and methodical functioning, and at intergovernmental level to regulate those ND’s which promote the mutual recognition of the results of measurements, testing of measuring instruments, type approval and verification (methods and means of verification, MM, and others). In 1997 the Derzhstandart approved state standard DSTU 3651.0...2-97 which regulates both the specific units of the SI system and off-system units, based on ISO 31: 1992 Values and units and ISO 1000: 1992, which was used as the state standard in CIS countries for the first time. It comprises three interconnected parts: (1) regulation of the main units of the SI system,
 
 (2) derivatives of SI units and off-system units, and (3) physical constants and characteristic numbers that are regulated (also for the first time) in CIS countries. In accordance with Resolution 8 of the 20th CGPM
 
@@ -178,19 +182,13 @@ As shown in Table 4 the system of international standards, Documents and Recomme
 
 - traceability;
 
-- units of measurement;
-
 - measurement standards of units;
 
 - state and local verification schemes;
 
-- general requirements for measuring instruments;
-
 - measuring instrument metrological characteristics;
 
 - measuring instrument tests;
-
-- measuring instrument verification and calibration;
 
 - metrological inspection and supervision;
 
@@ -200,9 +198,9 @@ As shown in Table 4 the system of international standards, Documents and Recomme
 
 Object of International standard, National standard Ukraine, interstate standardization Recommendation, Document standard or other ND Terminology VIML (V 1: 1978) DSTU 2681-94. Metrology. Terms and VIM (V 2: 1993) definitions (draft DSTU 2681-99) Traceability OIML D 1: 1975 Law of Ukraine “On metrology OIML D 13: 1986 and metrological activity”, 1998 Units of measurement ISO 31/0-13: 1992 DSTU 3651-97. Metrology. Units of measurement (three parts) ISO 1000: 1992 OIML D 2: 1998 Draft DSTU 3651-3-99 (OIML D2:1998) Measurement standards OIML D 6: 1983 DSTU 3231-95. Metrology. Measurement standards. OIML D 8: 1984 Main positions, order of development, statement, registrations, keeping and using (draft additions DSTU 3231-95) GOST 8.381-80. SSM. Measurement standards.
 
-Ways of expressing inaccuracy Verification hierarchy schemes OIML D 5: 1982 Requires development of national ND. for measuring instruments OIML P 4: 1986 GOST 8.061-80. SSM. Verification schemes. Contents and building General requirements for OIML D 3: 1979 Requires development of national ND. measuring instruments OIML D 11: 1994 GOST 8.401-80. SSM. Accuracy classes of measuring instruments. OIML R 34: 1979 General requirements Metrological requirements for OIML D 15: 1986 Requires development of related national ND. measuring instruments OIML P 17: 1995 GOST 8.009-84. SSM. Standardized metrological characteristics of measuring instruments Testing of measuring OIML D 16: 1986 DSTU 3400-96. Metrology. State testing of measuring instruments. instruments and OIML D 19: 1988 Main positions, organization, order of undertaking and metrological control OIML P 1: 1991 consideration of results (draft DSTU 3400-99) Verification and calibration OIML D 10: 1984 DSTU 2708-94. Metrology. Verification of measuring instruments. of measuring instruments OIML D 12: 1986 Organization and order of undertaking OIML D 20: 1988 DSTU 3215-95. Metrology. Metrological qualification of measuring OIML D 23: 1993 instruments. Organization and order of undertaking OIML R 42: 1981 MND 50-032-94. Metrology. Fabrication rules, using and keeping OIML P 15: 1989 state verification stamp of Ukraine Certified reference materials OIML D 18: 1987 GOST 8.315-96. Certified reference materials. Basic principles Metrological supervision OIML D 9: 1984 NDU-96. State metrological supervision Metrological supervision for OIML R 79: 1989 MND 50-048-95. State metrological supervision. prepackaged products OIML R 87: 1989 Order of checking the amount of prepackaged products during packing and sale Accreditation of measurement OIML P 7: 1989 NDU-98. Accreditation of measuring laboratories and calibration laboratories ISO/IEC 25: 1990 EN 45001: 1989 Table 4 System of international standards, Recommendations, Documents and national ND figures and full details can be found on the OIML web site: www.oiml.org.
-
 The program of harmonization of national ND’s with the related OIML Recommendations is currently being undertaken. For instance, work on developing DSTU projects harmonized with OIML R 31 and R 32 are coming to an end. The analysis of the existing system of national measuring instrument standards, covered by OIML Certificate System, has been fulfilled. Table 5 presents information as at 01.01.99 on the number of measuring instruments that have been approved in Ukraine against national ND’s, similar to OIML Recommendations. The Recommendations shown in Table 5 are planned for urgent harmonization in Ukraine.
+
+Ways of expressing inaccuracy Verification hierarchy schemes OIML D 5: 1982 Requires development of national ND. for measuring instruments OIML P 4: 1986 GOST 8.061-80. SSM. Verification schemes. Contents and building General requirements for OIML D 3: 1979 Requires development of national ND. measuring instruments OIML D 11: 1994 GOST 8.401-80. SSM. Accuracy classes of measuring instruments. OIML R 34: 1979 General requirements Metrological requirements for OIML D 15: 1986 Requires development of related national ND. measuring instruments OIML P 17: 1995 GOST 8.009-84. SSM. Standardized metrological characteristics of measuring instruments Testing of measuring OIML D 16: 1986 DSTU 3400-96. Metrology. State testing of measuring instruments. instruments and OIML D 19: 1988 Main positions, organization, order of undertaking and metrological control OIML P 1: 1991 consideration of results (draft DSTU 3400-99) Verification and calibration OIML D 10: 1984 DSTU 2708-94. Metrology. Verification of measuring instruments. of measuring instruments OIML D 12: 1986 Organization and order of undertaking OIML D 20: 1988 DSTU 3215-95. Metrology. Metrological qualification of measuring OIML D 23: 1993 instruments. Organization and order of undertaking OIML R 42: 1981 MND 50-032-94. Metrology. Fabrication rules, using and keeping OIML P 15: 1989 state verification stamp of Ukraine Certified reference materials OIML D 18: 1987 GOST 8.315-96. Certified reference materials. Basic principles Metrological supervision OIML D 9: 1984 NDU-96. State metrological supervision Metrological supervision for OIML R 79: 1989 MND 50-048-95. State metrological supervision. prepackaged products OIML R 87: 1989 Order of checking the amount of prepackaged products during packing and sale Accreditation of measurement OIML P 7: 1989 NDU-98. Accreditation of measuring laboratories and calibration laboratories ISO/IEC 25: 1990 EN 45001: 1989 Table 4 System of international standards, Recommendations, Documents and national ND figures and full details can be found on the OIML web site: www.oiml.org.
 
 Therefore in Ukraine 12 national ND’s and 10 ND projects are harmonized to some extent with 27 OIML Vocabularies, Documents or Recommendations. The main method of harmonizing national ND’s is to directly introduce the OIML Documents or Recommendations (with translation into Ukrainian with some national revisions or additions, if required). It is planned to harmonize six other ND’s with OIML Recommendations in the near future.
 

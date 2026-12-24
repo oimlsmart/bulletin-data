@@ -23,8 +23,8 @@ figures:
   - 520.0
   - 779.0
   - 601.0
-  width_px: 115
-  height_px: 68
+  width_px: 342
+  height_px: 284
 - file: figures/fig-p043-01.png
   page: 43
   bbox:
@@ -32,8 +32,8 @@ figures:
   - 33.0
   - 295.0
   - 280.0
-  width_px: 440
-  height_px: 628
+  width_px: 615
+  height_px: 866
 - file: figures/fig-p043-02.png
   page: 43
   bbox:
@@ -41,8 +41,8 @@ figures:
   - 262.0
   - 511.0
   - 508.0
-  width_px: 440
-  height_px: 628
+  width_px: 617
+  height_px: 863
 - file: figures/fig-p043-03.png
   page: 43
   bbox:
@@ -50,8 +50,8 @@ figures:
   - 491.0
   - 732.0
   - 737.0
-  width_px: 440
-  height_px: 628
+  width_px: 616
+  height_px: 863
 - file: figures/fig-p043-04.png
   page: 43
   bbox:
@@ -59,8 +59,8 @@ figures:
   - 720.0
   - 952.0
   - 966.0
-  width_px: 440
-  height_px: 628
+  width_px: 615
+  height_px: 863
 source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---

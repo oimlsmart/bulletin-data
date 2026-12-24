@@ -173,7 +173,19 @@ source_pdf: oiml_bulletin_july_2015.pdf
 series_continuation: false
 ---
 
-**Branka Radanov**
+e v o l u ti o n s 2.2 “Procurement of equipment” phase The necessary equipment for testing prepackaged goods was purchased and is used for the control of batches at the premises of packers and importers. This equipment is mobile and adapted for field work. It consists of a precise non-automatic weighing instrument connected to a computer interface and software for data transfer. It also includes a process densitometer of a type suitable for field work, as well as other equipment for determining density. The software used for processing the results of measurements for the surveillance visit is in Microsoft Excel format and represents a satisfactory solution. However, with increasing number of surveillance visits as well as an increase in the number of tested products it is necessary to establish a suitable database to record the companies visited, together with the results of tests and other information such as consumer complaints. The plan of surveillance visits is based on a risk assessment (in accordance with WELMEC principles). The database requires an adequate search facility and should be able to print out reports during visits.
+
+e v o l u ti o n s Two practical training sessions were organized within the PTB project at the premises of packers in the Republic of Serbia and in the DMDM laboratory.
+
+e v o l u ti o n s Based on the survey of participants, a large number of companies were interested in the process of obtaining approval for applying the “e” conformity mark, from the responsible authority.
+
+e v o l u ti o n s The control of measuring instruments, including those used for producing prepackaged products (nonautomatic weighing instruments, density measuring instruments, automatic gravimetric filling instruments, check-weighing instruments) must be verified in accordance with the Law on Metrology.
+
+e v o l u ti o n s
+
+e v o l u ti o n s
+
+MRS. BRANKA RADANOV, M.SC., Directorate of Measures and Precious Metals, Serbia
 
 ## 1 Introduction
 
@@ -181,15 +193,15 @@ The project to develop the metrological control of prepackaged products in Serbi
 
 The project was successfully completed thanks to the regular and systematic monitoring of the relevant phases, available resources, the enthusiasm of the staff running it and the close support of the project manager. Major steps in its development were achieved in a short period of time because the vision and mission were clear, and an appropriate quality system was implemented.
 
+The project was implemented according to the stages listed below.
+
+2.1 “Legislative activities” phase The Regulation on prepackaged products (“Official Gazette of the RS” No. 43/13) is the most important bylaw in this area, based on the Law on Metrology (“Official Gazette of the RS” No. 30/10). EEC Directives 76/211/EC, 2007/45/EC and 75/107/EC were transposed into a regulation on prepacked products. The provisions of OIML R 87 and OIML R 79 were also taken into account during the development of the provisions of the Regulation.
+
 Surveillance of the packers and importers of prepackaged products is the responsibility of the DMDM (among other areas), and aims to provide security for domestic producers of prepackages. It also ensures accurate labeling of prepackaged products on the domestic market, as well as when exporting products to overseas markets, with regard to the quantity in prepackages. As a prepackage contains product that is packed without the presence of the customer, it must not be possible to change the quantity without opening the package. Such surveillance also aims to protect consumers from inaccurate quantities of imported nonconforming products. The DMDM uses internationally recognized and approved testing methods, competent and trained staff, appropriate resources and documented procedures.
 
 These factors, together with the well-recognized rules which are respected by the principles of an integrated quality management system, represent a good base for knowledge dissemination, thereby establishing methods and effective surveillance of the packers and importers of prepackages.
 
 ## 2 Realization of the project
-
-The project was implemented according to the stages listed below.
-
-2.1 “Legislative activities” phase The Regulation on prepackaged products (“Official Gazette of the RS” No. 43/13) is the most important bylaw in this area, based on the Law on Metrology (“Official Gazette of the RS” No. 30/10). EEC Directives 76/211/EC, 2007/45/EC and 75/107/EC were transposed into a regulation on prepacked products. The provisions of OIML R 87 and OIML R 79 were also taken into account during the development of the provisions of the Regulation.
 
 In accordance with Article 14, on the date of entry into force of the Regulation, the provisions of the 16 quality regulations for specific products (in the part related to tolerable deviations from the nominal quantity) will cease to exist.
 
@@ -200,10 +212,6 @@ Checking of products that have no “e” mark on the label includes checking in
 The transitional period for the new Regulation gives enough time for packers and importers of prepackaged products to adapt to new tolerances. The tolerable negative errors from Table 1 in Annex 1, Section 2.2 of this Regulation are harmonized with Directive 76/211/EC and OIML R 87.
 
 Inscriptions and markings are in accordance with OIML R 79, while the prescribed ranges of nominal quantities are in accordance with Directive 2007/45/EC. PREPACKAGES Realization of the project “Development of a system for prepackage control”
-
-MRS. BRANKA RADANOV, M.SC., Directorate of Measures and Precious Metals, Serbia
-
-e v o l u ti o n s 2.2 “Procurement of equipment” phase The necessary equipment for testing prepackaged goods was purchased and is used for the control of batches at the premises of packers and importers. This equipment is mobile and adapted for field work. It consists of a precise non-automatic weighing instrument connected to a computer interface and software for data transfer. It also includes a process densitometer of a type suitable for field work, as well as other equipment for determining density. The software used for processing the results of measurements for the surveillance visit is in Microsoft Excel format and represents a satisfactory solution. However, with increasing number of surveillance visits as well as an increase in the number of tested products it is necessary to establish a suitable database to record the companies visited, together with the results of tests and other information such as consumer complaints. The plan of surveillance visits is based on a risk assessment (in accordance with WELMEC principles). The database requires an adequate search facility and should be able to print out reports during visits.
 
 2.3 “Reference laboratory for prepackaged products” phase The laboratory was designed to be an excellent basis for the dissemination of knowledge and establishing methods. In cooperation with the national organization of consumers, tests on certain groups of products were carried out, based on consumer complaints. It was found that there were significant deviations of actual quantities from the specified nominal quantity, to the detriment of consumers. The laboratory is equipped for testing measuring container bottles at the request of manufacturers. Also, preparation of equipment procurement was carried out such as a laboratory densitometer with an oscillating U-tube, which will provide the most accurate measurements for different types of products whose density is difficult to determine because of inhomogeneities or the presence of a gas phase, including also the examination of aerosols.
 
@@ -217,7 +225,13 @@ Figure 1 Laboratory for prepacked products Figure 2 Equipment for the examinatio
 
 ![](../figures/fig-p024-03.png)
 
-e v o l u ti o n s Two practical training sessions were organized within the PTB project at the premises of packers in the Republic of Serbia and in the DMDM laboratory.
+Figure 4 Training at NMO, UK, with the support of the PTB project Figure 5 Staff training at the packer’s premises Figure 6 Staff training at the laboratory for prepackaged products
+
+![](../figures/fig-p025-01.png)
+
+![](../figures/fig-p025-02.png)
+
+![](../figures/fig-p025-03.png)
 
 Internal training was also organized in the laboratory for prepackaged products.
 
@@ -227,29 +241,7 @@ A Workshop on the topic “The implementation of WELMEC guidance”, within the 
 
 Seminar organized with the support of the Bureau for Cooperation with the EU and with the TAIEX department of the European Commission on “Requirements for prepackaged products, including rules on nominal quantities” held in Belgrade, in June 2010;
 
-“Seminar on the implementation of the Regulation on prepackaged products”, held in cooperation with the Chamber of Commerce in Belgrade, in September 2013;
-
-“Seminar on the implementation of the Regulation on prepackaged products”, held in cooperation with the Regional Chamber of Commerce Kruševac, in December 2013;
-
-“Seminar on the implementation of the Regulation on prepackaged products”, held in cooperation with the Regional Chamber of Commerce Valjevo, in April 2014;
-
-“Seminar on the implementation of the Regulation on prepackaged products”, held in cooperation with the Regional Chamber of Commerce Vojvodina, in November 2014;
-
-“Seminar on the implementation of the Regulation on prepackaged products”, held in cooperation with the Regional Chamber of Commerce Kraljevo, in April 2015;
-
-“Seminar on the implementation of the Regulation on prepackaged products”, held in cooperation with the Regional Chamber of Commerce Zrenjanin, in May 2015.
-
 During the seminars, packers were informed about the requirements of the Regulation, and received guidance on how to properly set up their control system of quantity, through practical examples. One of the objectives was the registration of packers.
-
-Figure 4 Training at NMO, UK, with the support of the PTB project Figure 5 Staff training at the packer’s premises Figure 6 Staff training at the laboratory for prepackaged products
-
-![](../figures/fig-p025-01.png)
-
-![](../figures/fig-p025-02.png)
-
-![](../figures/fig-p025-03.png)
-
-e v o l u ti o n s Based on the survey of participants, a large number of companies were interested in the process of obtaining approval for applying the “e” conformity mark, from the responsible authority.
 
 2.6 “Surveillance of prepackaged products” phase For the first time in the history of Serbian Metrology, at the end of 2013 the Sector for control and supervision implemented the new metrological supervision rules for packers and importers of prepackaged products. This supervision was performed according to established procedures and in accordance with the regular annual supervision plan. The surveillance visits were performed following monthly plans for the six offices of the Department of control and supervision: DCS Belgrade, DCS Kruševac, DCS Niš, DCS Novi Sad, DCS Zrenjanin and DCS Subotica.
 
@@ -269,7 +261,17 @@ Figure 7 and Figure 8 TAIEX Seminar “Requirements for prepackaged products, in
 
 ![](../figures/fig-p026-03.png)
 
-e v o l u ti o n s The control of measuring instruments, including those used for producing prepackaged products (nonautomatic weighing instruments, density measuring instruments, automatic gravimetric filling instruments, check-weighing instruments) must be verified in accordance with the Law on Metrology.
+“Seminar on the implementation of the Regulation on prepackaged products”, held in cooperation with the Chamber of Commerce in Belgrade, in September 2013;
+
+“Seminar on the implementation of the Regulation on prepackaged products”, held in cooperation with the Regional Chamber of Commerce Kruševac, in December 2013;
+
+“Seminar on the implementation of the Regulation on prepackaged products”, held in cooperation with the Regional Chamber of Commerce Valjevo, in April 2014;
+
+“Seminar on the implementation of the Regulation on prepackaged products”, held in cooperation with the Regional Chamber of Commerce Vojvodina, in November 2014;
+
+“Seminar on the implementation of the Regulation on prepackaged products”, held in cooperation with the Regional Chamber of Commerce Kraljevo, in April 2015;
+
+“Seminar on the implementation of the Regulation on prepackaged products”, held in cooperation with the Regional Chamber of Commerce Zrenjanin, in May 2015.
 
 Written records were made during the surveillance visits on prepackages as well as written records in relation to supervision of the measuring instruments in use. These can be used to institute legal proceedings if any violation of the Law on Metrology is found.
 
@@ -290,8 +292,6 @@ In particular, it is necessary to emphasize that the “Guide for packers and im
 ![](../figures/fig-p027-02.png)
 
 ![](../figures/fig-p027-03.png)
-
-e v o l u ti o n s
 
 ## 3 Ideas and further steps in the
 
@@ -322,8 +322,6 @@ The project provides significant support to the Serbian economy. It was successf
 ![](../figures/fig-p028-03.png)
 
 ![](../figures/fig-p028-04.png)
-
-e v o l u ti o n s
 
 ## References
 

@@ -128,7 +128,7 @@ source_pdf: oiml_bulletin_july_2003.pdf
 series_continuation: false
 ---
 
-**Bruno Vaucher**
+We have decided:
 
 seminar 2020 In Switzerland we have decided to totally renew our legal metrology system and I think that other decision makers, metrologists and experts should maybe consider the reflections and solutions that we are about to implement.
 
@@ -141,8 +141,6 @@ Legal metrology today suffers from outdated regulations in the field of trade co
 Since legal metrology has expanded or is in process of expanding into many new fields other than trade, it is of paramount importance that the various state authorities responsible for these areas coordinate their actions. This coordination is largely lacking today. Another failure in the present situation is the lack of data security. Rough data is increasingly being transmitted and evaluated through complex and extended networks. This is fine so long as nobody can tamper with it. But since this is the subject of another paper of the seminar, I will not expand on it.
 
 About the means, with one exception, today we still only have the procedure to ensure the continuing measurement reliability of measuring instruments: this procedure is pattern approval coupled with verification. Although quite adequate for measurements in trade, it is hopelessly inadequate for other areas in which the people performing the measurements and the procedures are much more important than the instrument itself. Take for example non-ionizing radiations emitted by antennae of mobile phone networks. The measured quantity is vectorial, depends on reflections, on mobile reflecting objects, number of channels used at the time of measurement, etc. The procedures and experience of the staff is much more relevant to correct measurements than the instruments themselves. From that starting point, the question is: what are the ways and the means to overcome these failures?
-
-We have decided:
 
 - to use all the existing competence of state authorities and private bodies as soon as their competence can be proved;
 
@@ -174,29 +172,11 @@ As of now the state authority will be responsible for this surveillance. Accordi
 
 A final remark: total approach does not mean total surveillance or over-regulation. It means appropriate, effective and efficient measures to protect people and the environment where, and as much, as is needed. And here I agree with a statement made yesterday: when it is not necessary to regulate something, then it is forbidden to do so. For that we need to monitor the outcome of our activity both with the public and in line with the feedback of this controlling system, with a view to increasing, maintaining or reducing our efforts. K
 
-E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
-
-Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
-
-OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified pattern(s) Modèle(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number if there is more than one in that Member State.
-
-Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance s’il en existe plus d’une dans cet État Membre. For each Member State, certificates are numbered in the order of their issue (renumbered annually).
-
-Pour chaque État Membre, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
-
-Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
-
 The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument pattern complies with the requirements of relevant OIML International Recommendations. Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument patterns certified. The rules and conditions for the application, issuing and use of OIML Certificates are included in the 2003 edition of OIML P 1 OIML Certificate System for Measuring Instruments.
 
 OIML Certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the pattern approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures. K Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
 
-Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un modèle d’instrument satisfait aux exigences des Recommandations OIML applicables. Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs modèles d’instruments.
-
-Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication P 1 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de modèle pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:
-
-Certificats enregistrés 2003.02–2003.04 Pour des informations à jour: www.oiml.org OIML Certificate System:
-
-Certificates registered 2003.02–2003.04 For up to date information: www.oiml.org
+E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
 E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R31/1995-NL1-03.01 Types NPL12 / NPA 12 Nuovo Pignone S.p.A, Via Roma 32, I-23018 Talamona (SO), Italy E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R50/1997-NL1-03.01 Type SFB 23e (accuracy class 1 and 2) Wöhwa Waagenbau Josef Wöhrl GmbH & Co., Öhringer Straße 6, D-74629 Pfedelbach, Germany E Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R51/1996-DE-03.02 Type KWD-2 (classes X(1) and Y(a)) Wolf Verpackungsmaschinen GmbH, Bettenhäuser Str. 3, D-35423 Lich-Birklar, Germany E Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R51/1996-GB1-01.01 Rev. 3 Type 8060 (Classes X(1) and Y(a)) Delford Sortaweigh Ltd, Main Road, Dovercourt, Harwich, Essex CO12 4LP, United Kingdom E Issuing Authority / Autorité de délivrance Centro Español de Metrologia, Spain R60/2000-ES-03.01 Type AW514/02000C (Class C) Applied Weighing International Ltd., Unit 5, Southview Park, Caversham, Reading, Berkshire, United Kingdom INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Continuous totalizing automatic weighing instruments (belt weighers) Instruments de pesage totalisateurs continus à fonctionnement automatique (peseuses sur bande) R 50 (1997) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Diaphragm gas meters Compteurs de gaz à parois déformables R 31 (1995) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic catchweighing instruments Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique R 51 (1996)
 
@@ -207,6 +187,28 @@ www.oiml.org
 E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R76/1992-NL1-02.38 Rev. 1 Type SM-300... (Class III) Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome, Ohta-ku, Tokyo 146-8580, Japan R76/1992-NL1-03.02 Type DB-IIF (Class III) CAS Corporation, CAS Factory # 19 Kanap-ri, Kwangjeok-myon, Yangju-kun Kyungki-do, Rep. of Korea R76/1992-NL1-03.06 Type DS-500 (Class III) Shanghai Teraoka Electronic Co., Ltd., Tinglin Industry Developmental Zone, Jinshan District, Shanghai 201505, China R76/1992-NL1-03.07 Type SM-500... (Class III) Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome, Ohta-ku, Tokyo 146-8580, Japan R76/1992-NL1-03.08 Type AD-1 (Classes III and IIII) A&D Instruments Ltd., 24 Blacklands Way, Abingdon Business Park, Abingdon, Oxfordshire OX14 1DY, United Kingdom R76/1992-NL1-03.10 Types PS Panda 7 (Class II) Mettler-Toledo A.G., Im Langacher, CH-8606 Greifensee, Switzerland The OIML Certificate System for Measuring Instruments Le Système de Certificats OIML pour les Instruments de Mesure OIML P 1 Edition 2003 (E) OIML P 1 Edition 2003 (E) ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE INTERNATIONAL ORGANIZATION OF LEGAL METROLOGY INTERNATIONAL PUBLICATION Download the completely redrafted 2003 Edition of OIML P 1 from our web site free of charge OIML Certificate System for Measuring Instruments Original Publication dated 1991
 
 ![](../figures/fig-p025-01.png)
+
+Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
+
+Pour chaque État Membre, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
+
+OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified pattern(s) Modèle(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number if there is more than one in that Member State.
+
+Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
+
+Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance s’il en existe plus d’une dans cet État Membre. For each Member State, certificates are numbered in the order of their issue (renumbered annually).
+
+Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication P 1 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de modèle pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:
+
+Certificats enregistrés 2003.02–2003.04 Pour des informations à jour: www.oiml.org OIML Certificate System:
+
+Certificates registered 2003.02–2003.04 For up to date information: www.oiml.org
+
+Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un modèle d’instrument satisfait aux exigences des Recommandations OIML applicables. Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs modèles d’instruments.
+
+Maastricht, The Netherlands 2003.03.31–2003.04.02 GERARD FABER, CIML President
+
+![](../figures/fig-p026-01.png)
 
 Dear Delegates, Six months ago, the OIML organized and hosted a Seminar entitled “What will Legal Metrology be in the Year 2020?”. The purpose of this event was to exchange ideas and views on the present trends of legal metrology in the different countries and Regions, on the probable evolutions in the future and on the needs to be addressed by International Organizations (such as the OIML), Regional Organizations and National Legal Metrology bodies. This Seminar clearly indicated that some very important changes lie ahead of us. The reorganization of European Legal Metrology, which started in 1990 with the NAWI Directive and which will become generalized with the Measuring Instruments Directive, is quite an interesting example of these changes.
 
@@ -222,9 +224,13 @@ The reduction in technical barriers to trade is a necessity for economic develop
 
 But harmonizing the requirements concerning measuring instruments is not sufficient to eliminate multiple testing and multiple control, and is not sufficient either to provide mutual confidence in measurement results, which are essential for the trade of comMILESTONES IN METROLOGY Speech: “Towards a Global Legal Metrology System”
 
-Maastricht, The Netherlands 2003.03.31–2003.04.02 GERARD FABER, CIML President
+Similarly, during the OIML 2020 Seminar held at the end of September 2002, most countries expressed the need for a Conformity Assessment System to be developed by the OIML, which would provide conformity assessment for all countries. This is probably the most important task for the OIML in the coming years and a very difficult one, but this has been a very consensual issue. An OIML Conformity Assessment System should provide harmonized technical and metrological requirements, type evaluations and individual conformity assessment for measuring instruments.
 
-![](../figures/fig-p026-01.png)
+It should also provide a certification system for measurement results. Legal Metrology does not only deal with requirements for measuring instruments, it also has to provide confidence in the results of measurements. Two fields of legal metrology are of utmost importance for international trade: the control of the content of prepackages and the measurement of bulk commodities in international trade. The OIML has to set up a certification system for the content of prepackages, and this is one of the important current projects. The OIML also has to consider setting up a system for the mutual recognition of the measurement of bulk commodities. OIML conformity assessment systems for measuring instruments or for prepackages must be developed in such a way that they can easily be recognized by all OIML Member States. The considerable difference between the European system and future OIML systems is that the EU treaty makes mutual recognition mandatory for Member States, while the OIML treaty makes all OIML decisions “morally binding”, which in practice means “highly recommended, but voluntarily applicable”. There is not such a political commitment in the OIML treaty as there is in the EU treaty. One advantage of this situation is that the OIML has no other alternative but to develop the best possible systems, taking into account the needs of all its Members.
+
+Why build an OIML Conformity Assessment System?
+
+Fundamentally because an individual State cannot have
 
 full control over all the technical aspects of the measuring instruments and the processes used to manufacture them. Design and production have been globalized at international level, and so must conformity assessment. A number of countries do not have all the necessary facilities to examine some aspects of the instruments, some countries already share facilities, most do not have the opportunity to review manufacturing installations, etc. In addition, to repeat testing and examinations in each country is a considerable waste of resources of the Legal Metrology bodies, and such wastage is no longer considered acceptable by Governments. The only reasonable and efficient way to respond to the globalization of design and manufacturing of instruments is to globalize the control of instruments manufactured. There will be several steps towards an OIML Conformity Assessment System for measuring instruments. The first step has been to harmonize requirements by drawing up OIML Recommendations. The next step has been to define test procedures and test report formats for the type evaluations of measuring instruments and to set up a voluntary OIML Certificate System.
 
@@ -234,23 +240,21 @@ What would such a Conformity Assessment System look like? In the same way as in 
 
 K all national technical requirements should be aligned with OIML Recommendations, K the OIML would issue criteria for the competence and impartiality of conformity assessment bodies and on the evaluation and follow-up of these bodies, K CIML Members would have the possibility to designate conformity assessment bodies, providing that they evaluate and follow up on these bodies according to the above criteria, modities and prepackages. The elimination of technical barriers to trade does not only require harmonization, it also requires mutual confidence and mutual recognition. This is what is being done in the European Union, in particular with the European Directives, and this is what the OIML should aim at internationally. The European Directives provide technical requirements which are identical for all EU Member States, but they also provide a common conformity assessment system which allows products to be placed on the market and put into use throughout the EU. All National Legal Metrology systems for initial conformity assessment are merged into this European system, and measuring instruments can really circulate without barriers inside the European Union.
 
-Similarly, during the OIML 2020 Seminar held at the end of September 2002, most countries expressed the need for a Conformity Assessment System to be developed by the OIML, which would provide conformity assessment for all countries. This is probably the most important task for the OIML in the coming years and a very difficult one, but this has been a very consensual issue. An OIML Conformity Assessment System should provide harmonized technical and metrological requirements, type evaluations and individual conformity assessment for measuring instruments.
-
-It should also provide a certification system for measurement results. Legal Metrology does not only deal with requirements for measuring instruments, it also has to provide confidence in the results of measurements. Two fields of legal metrology are of utmost importance for international trade: the control of the content of prepackages and the measurement of bulk commodities in international trade. The OIML has to set up a certification system for the content of prepackages, and this is one of the important current projects. The OIML also has to consider setting up a system for the mutual recognition of the measurement of bulk commodities. OIML conformity assessment systems for measuring instruments or for prepackages must be developed in such a way that they can easily be recognized by all OIML Member States. The considerable difference between the European system and future OIML systems is that the EU treaty makes mutual recognition mandatory for Member States, while the OIML treaty makes all OIML decisions “morally binding”, which in practice means “highly recommended, but voluntarily applicable”. There is not such a political commitment in the OIML treaty as there is in the EU treaty. One advantage of this situation is that the OIML has no other alternative but to develop the best possible systems, taking into account the needs of all its Members.
-
-Why build an OIML Conformity Assessment System?
-
-Fundamentally because an individual State cannot have
-
-them will work in close cooperation within the international network. This is already the case in the European Union, in fields covered by the new approach Directives. One of the difficulties will be that although a great part of the work will be shared internationally, the technical competence should not be lost in the different countries. The reduction in conformity assessment activity in a country should not be extended to a global reduction in all the legal metrology resources, and should not result in a loss of technical competence which is required for the other legal metrology activities.
-
-However, it must be remembered that legal metrology is not limited to conformity assessment and covers a wide range of missions of public interest. The reduction in technical barriers to trade essentially concerns the technical requirements for instruments and their conformity assessment procedures, which are quite an important part of the OIML issues. In complement, the OIML has the mission to support Member States in all aspects of legal metrology. This is why the OIML work must not be limited to the reduction of technical barriers to trade but must also aim at building a Global Measurement System which will include the Conformity Assessment System and all the other legal metrology issues which support legal metrology activities in Member States and therefore contribute to social and economic development. K K the national legal metrology legislations should accept that the OIML Conformity Assessment allows the placing on the market and putting into use of instruments in the country, K the control of the installation of complex instruments will have to be carefully studied, K market surveillance and alerts should be provided by linking the national legal metrology authorities within an OIML network, and K further control (after putting into use) will remain the sole responsibility of each national authority.
-
 This description looks like a sketch of the European system. Indeed, the above principles also exist in the implementation of the European Directives, and hopefully they could make such an OIML system acceptable to the European Union. However, many aspects of the European “Global Approach” are not included in this description, and the Conformity Assessment System could differ from it.
 
 These evolutions will have a very deep impact on the organization of legal metrology in the various countries. National type approval and initial verification bodies will progressively be integrated into the OIML network. Some of them may considerably be reduced, others will specialize in some categories of instruments, and all of
 
 ![](../figures/fig-p028-01.png)
+
+them will work in close cooperation within the international network. This is already the case in the European Union, in fields covered by the new approach Directives. One of the difficulties will be that although a great part of the work will be shared internationally, the technical competence should not be lost in the different countries. The reduction in conformity assessment activity in a country should not be extended to a global reduction in all the legal metrology resources, and should not result in a loss of technical competence which is required for the other legal metrology activities.
+
+However, it must be remembered that legal metrology is not limited to conformity assessment and covers a wide range of missions of public interest. The reduction in technical barriers to trade essentially concerns the technical requirements for instruments and their conformity assessment procedures, which are quite an important part of the OIML issues. In complement, the OIML has the mission to support Member States in all aspects of legal metrology. This is why the OIML work must not be limited to the reduction of technical barriers to trade but must also aim at building a Global Measurement System which will include the Conformity Assessment System and all the other legal metrology issues which support legal metrology activities in Member States and therefore contribute to social and economic development. K K the national legal metrology legislations should accept that the OIML Conformity Assessment allows the placing on the market and putting into use of instruments in the country, K the control of the installation of complex instruments will have to be carefully studied, K market surveillance and alerts should be provided by linking the national legal metrology authorities within an OIML network, and K further control (after putting into use) will remain the sole responsibility of each national authority.
+
+## 28 March 2003 at the International Conference Centre
+
+in Maastricht. The meeting was attended by 29 delegates representing 15 P-Members (out of 23), three O-Members of TC 12 and the BIML.
+
+This high attendance level is an indication of the importance that is attached to the revision of OIML R 46 by OIML Members. Below is the summary report submitted by the TC 12 Working Group.
 
 OIML Recommendation R 46 on active electrical energy meters has been withdrawn because developments in metering technology have rendered it outdated. Within OIML TC 12 a revision Working Group has been formed consisting of members from most parts of the world, to ensure that the revised Recommendation meets with wide acceptance.
 
@@ -267,12 +271,6 @@ These questions must be answered in future work.
 Responsibilities were defined for several Task Groups that will work to find answers to these questions; this work is organized via the web site to avoid the need for frequent face-to-face meetings.
 
 A new Working Group meeting is planned to be held in the Autumn of 2003 in Brazil, and it is hoped that most of the major unanswered questions will be solved at that time. K OIML TC WG MEETING OIML TC 12: Instruments for Measuring Electrical Quantities – Revision of OIML R 46 Maastricht, The Netherlands 2003.03.27–28 ANDERS BERGMAN (Convenor of TC 12 WG), SP Swedish National Testing and Research Institute, Sweden The Working Group of OIML TC 12 Instruments for Measuring Electrical Quantities held a meeting on 27 and
-
-## 28 March 2003 at the International Conference Centre
-
-in Maastricht. The meeting was attended by 29 delegates representing 15 P-Members (out of 23), three O-Members of TC 12 and the BIML.
-
-This high attendance level is an indication of the importance that is attached to the revision of OIML R 46 by OIML Members. Below is the summary report submitted by the TC 12 Working Group.
 
 At the initiative of the WTO Technical Barriers to Trade Committee, two Regional Seminars were organized in conjunction with the OIML and the IEC in order to address the issue of enhancing the participation of developing countries in the standard-setting activities of these two organizations. The first of these Seminars was held in Lima (Peru) from 8 to 10 April 2003 for Latin American countries, and the second in Maputo (Mozambique) from 6 to 8 May 2003 for Southern African countries.
 
@@ -298,15 +296,15 @@ The conclusions of these Seminars are now being compiled by the WTO/TBT Committe
 
 The 13th Committee Meeting of COOMET (Euro-Asian Cooperation of National Metrological Institutions) and meetings of its three Technical Committees:
 
-J TC 1 Joint Committee on Measurement Standards J TC 2 Legal Metrology (4th meeting) and J TC 1.1 General Metrology were held at the Republican Resort Center “Iy-Danyl” near Jalta, Ukraine from April 29 to 30, 2003.
+- TC 2: Legal Metrology (Hahnewald, DE)
 
 The Meeting was organized by the restructured State Committee of Ukraine for Technical Regulation and Consumer Policy. 37 delegates from 10 (out of 13) member states participated: Belarus, Bulgaria, Cuba, Germany, DPR of Korea, Lithuania, Moldova, Russian Federation, Slovakia, Ukraine.
 
 Main discussion topics J Progress of the COOMET Working Program for 2002–2003 J First report on the new organizational structure (see Fig. 1) J Results of the:
 
-- TC 1: Joint Committee on Measurement Standards (Korostin, RU)
+J TC 1 Joint Committee on Measurement Standards J TC 2 Legal Metrology (4th meeting) and J TC 1.1 General Metrology were held at the Republican Resort Center “Iy-Danyl” near Jalta, Ukraine from April 29 to 30, 2003.
 
-- TC 2: Legal Metrology (Hahnewald, DE)
+- TC 1: Joint Committee on Measurement Standards (Korostin, RU)
 
 - TC 3: Quality Forum (Bily, SK)
 
@@ -315,14 +313,6 @@ Main discussion topics J Progress of the COOMET Working Program for 2002–2003 
 RLMO REPORT 13th COOMET Meeting Jalta, Ukraine 29–30 April 2003 MANFRED KOCHSIEK Vice-President, PTB (Germany) Participants of the 13th COOMET Meeting, 29–30 of April, 2003, Jalta, Ukraine
 
 ![](../figures/fig-p031-01.png)
-
-Meeting of TC 2: Legal metrology J The participants reported on the situation of legal metrology in their countries. At present, the efforts of meeting the requirements of ISO/IEC 17025 for test procedures are of decisive importance.
-
-J Nomination of the heads of the four Subcommittees of TC 2.
-
-J Agreement of benchmarks for the function of the Technical Committee. These will be included in a corpus of technical regulations to be drawn up in accordance with the model provided by COOMET.
-
-J At present, five active projects are being handled. One project aimed at summarizing the information of the member states on the situation of legal metrology was concluded (project coordinator: Germany). For another project, coordinated by Russia, an interim report on the analysis of legal regulations for the preparation of proposals for their harmonization is available.
 
 Since the foundation of COOMET, 272 projects have been proposed. At present, there are 65 agreed projects, 30 proposed projects under approval and 11 new projects have been proposed. 3 projects were finished this year and 6 were excluded from the COOMET work program. 13 projects concern legal metrology. The Secretariat has started work on a publicity booklet about COOMET activities (deadline: end of 2003).
 
@@ -334,6 +324,18 @@ A more detailed COOMET Development Program for 2003–2004 was approved. A paper
 
 ![](../figures/fig-p032-01.png)
 
+Meeting of TC 2: Legal metrology J The participants reported on the situation of legal metrology in their countries. At present, the efforts of meeting the requirements of ISO/IEC 17025 for test procedures are of decisive importance.
+
+J Nomination of the heads of the four Subcommittees of TC 2.
+
+J Agreement of benchmarks for the function of the Technical Committee. These will be included in a corpus of technical regulations to be drawn up in accordance with the model provided by COOMET.
+
+J At present, five active projects are being handled. One project aimed at summarizing the information of the member states on the situation of legal metrology was concluded (project coordinator: Germany). For another project, coordinated by Russia, an interim report on the analysis of legal regulations for the preparation of proposals for their harmonization is available.
+
+The preparation of a conference organized by COOMET, the OIML, the Gosstandard (Russia) and the PTB (Germany) entitled “The role of metrology under the condition of market globalization” was concluded. Between May 12 and 14, 2003, scientists and experts of the PTB and the Gosstandard (Russia), as well as representatives of the OIML, COOMET, EUROMET, WELMEC and EA presented reports on the subjects of globalization, technical barriers to trade, and mutual recognition of certificates (calibration, testing). One focal point was the European Measuring Instruments Directive (MID) whose adoption is to be expected in the near future.
+
+The resolutions agreed upon at the 12th COOMET Committee Meeting concerning the structure of www.coomet.org
+
 COOMET, COOMET MoU, rules of procedure, preparation of CMC and key comparisons, and quality management systems of NMI have meanwhile led to concrete activities.
 
 The latest news of the international metrology organizations was presented by: J M. Kochsiek for the OIML J H.-D. Velfe for EUROMET J O. Staugaitis for WELMEC J R. Domnizky for STC Meter Prof. Kochsiek was awarded the title Honorable Metrologist of COOMET.
@@ -343,10 +345,6 @@ Under the experienced direction of President Zhagora, the 13th COOMET Meeting wa
 The 14th COOMET Meeting will be held in Bulgaria in June 2004. K J Contents and terms of reference of projects were discussed and will - after coordination with the heads of the Subcommittees - lead to project proposals.
 
 J The next meeting of TC 2 will probably be held in Bratislava (March/April of 2004).
-
-The preparation of a conference organized by COOMET, the OIML, the Gosstandard (Russia) and the PTB (Germany) entitled “The role of metrology under the condition of market globalization” was concluded. Between May 12 and 14, 2003, scientists and experts of the PTB and the Gosstandard (Russia), as well as representatives of the OIML, COOMET, EUROMET, WELMEC and EA presented reports on the subjects of globalization, technical barriers to trade, and mutual recognition of certificates (calibration, testing). One focal point was the European Measuring Instruments Directive (MID) whose adoption is to be expected in the near future.
-
-The resolutions agreed upon at the 12th COOMET Committee Meeting concerning the structure of www.coomet.org
 
 The annual SADC SQAM (Standards, Quality Assurance, Accreditation and Metrology) meetings took place in Livingstone, Zambia, from 7 to 11 April 2003. This series of annual meetings comprises meetings of the four sister organisations (SADCSTAN - Standards, SADCA - Accreditation, SADCMET - National Standards and SADCMEL - Legal Metrology) and the SQAM Expert Group (SQAMEG).
 
@@ -368,17 +366,17 @@ Consensus was reached on various amendments and it was agreed that the documents
 
 Highlights from country reports were invited and it was encouraging to note that the provision of a legal metrology infrastructure in developing member countries is gaining momentum. Ian Dunmill gave an overview on current OIML activities and specific matters reported on included: RLMO NEWS SADC SQAM Meetings Livingstone, Zambia 7–11 April 2003 BRIAN BEARD Technical Advisor: Legal Metrology South African Bureau of Standards
 
-for inclusion, was briefly discussed and once replies have been received the drafting process will begin. It is hoped to hold a workshop on the requirements of OIML R 87 in conjunction with the next SADCMEL meeting.
-
-During the agenda item on the activities of TC 2 it was agreed to adopt the SADCMEL documents on Mechanical Non-Self-Indicating Counter Scales and Beam Scales and Balances as final documents for implementation by members. The TC chairperson was asked to prepare a questionnaire requesting members to propose instrument types for which unique SADCMEL documents are required and indicate their priorities. Under the agenda item on Training the TC 4 chairperson confirmed that the final version of the SADCMEL document outlining suggested minimum training requirements had been distributed for implementation. South Africa was confirmed as the Regional Coordinator for the next three years. The next meeting of SADCMEL will take place in Malawi during November 2003.
-
-In summary, all the meetings were successful in that they achieved objectives and resulted in defined future activities to advance the harmonisation of legal metrology within the SADC Region. K J Development Council Task Group, J MAA Framework for accepting pattern evaluation test results, J Changes to the OIML Certificate System, and J Development of a policy on liaisons with Regional Legal Metrology Organisations.
-
 Dr Kai Stoll-Malke of the PTB gave an overview of PTB support activities within the region over the past year. He also announced that future funding for regional capacity building projects, which will include training, supply of equipment and awareness seminars, would be finalised at an upcoming meeting between the SADC and the German government.
 
 During the agenda item on the activities of TC 1 it was agreed to adopt the SADCMEL labelling and sale of goods document as a final document for implementation by members. The latest version of the amended OIML R 87 document was briefly discussed. As it will probably be adopted by the CIML at its next meeting, it was decided to start with a SADC equivalent that would also contain requirements not covered in the OIML Recommendation. A questionnaire in which members were requested to comment on additional requirements
 
 ![](../figures/fig-p035-01.png)
+
+for inclusion, was briefly discussed and once replies have been received the drafting process will begin. It is hoped to hold a workshop on the requirements of OIML R 87 in conjunction with the next SADCMEL meeting.
+
+During the agenda item on the activities of TC 2 it was agreed to adopt the SADCMEL documents on Mechanical Non-Self-Indicating Counter Scales and Beam Scales and Balances as final documents for implementation by members. The TC chairperson was asked to prepare a questionnaire requesting members to propose instrument types for which unique SADCMEL documents are required and indicate their priorities. Under the agenda item on Training the TC 4 chairperson confirmed that the final version of the SADCMEL document outlining suggested minimum training requirements had been distributed for implementation. South Africa was confirmed as the Regional Coordinator for the next three years. The next meeting of SADCMEL will take place in Malawi during November 2003.
+
+In summary, all the meetings were successful in that they achieved objectives and resulted in defined future activities to advance the harmonisation of legal metrology within the SADC Region. K J Development Council Task Group, J MAA Framework for accepting pattern evaluation test results, J Changes to the OIML Certificate System, and J Development of a policy on liaisons with Regional Legal Metrology Organisations.
 
 A total of 14 persons comprising the Presidents, Vice-Presidents, Steering Committee Secretaries, Council Members and Bureau Directors representing the Metre Convention, the International Laboratory Accreditation Cooperation (ILAC) and the International Organization of Legal Metrology met at the OIML headquarters in Paris on Wednesday 26 February 2003 in order to discuss matters of common interest and initiate joint actions whenever appropriate. A representative of UNIDO was also invited to attend this meeting to evoke Developing Country issues. Mr. Gerard Faber, President of the International Committee of Legal Metrology, welcomed the participants and stressed the importance of the joint work and coordination of the three Organizations. The meeting opened with brief descriptions being given of the major events that had taken place within each Organization since the previous meeting held on 27 February 2002.
 
@@ -404,11 +402,21 @@ Assessment of OIML Activities 2002 Contents
 
 ## 2 New and revised OIML Recommendations, Documents and other Publications issued
 
+Meetings and degree of participation of OIML Members TC 12 19–20 September 2002 Borås 14 P-members present out of 23 + 5 O-Members TC 13 (Informal meeting) 4 June 2002 Frankfurt 9 P-members present out of 16 TC 5/SC 1 21–22 October 2002 Delft 11 P-members present out of 21 + 2 O-Members
+
 3 OIML Technical Committees and Subcommittees: Meetings and degree of participation of OIML Members
 
 ## 4 Liaisons with other international and regional bodies
 
+## 4 Liaisons with other international and regional bodies
+
 ## 5 Degree of implementation of OIML Recommendations by OIML Members
+
+Categories of measuring instruments covered by the OIML Certificate System Thirty-six categories of measuring instruments are covered by the following OIML Recommendations: Total number of categories 1997 1998 1999 2000 2001 2002 21 25 28 31 34 39 + 19 % + 12 % + 11 % + 10 % + 15 % 6 1992 1996 2000/2001 1–4 5–9 10–14 15–19 20–24 25–29 30+ Number of Member States implementing OIML Recommendations 40 35 30 25 20 15 10 5 0 Number of OIML Recommendations implemented Histogram showing the degree of implementation of OIML Recommendations in force in 1992, 1996 and 2000/2001 The next inquiry on the implementation of OIML Recommendations will be carried out in 2004. R 16 R 31 R 50 R 51 R 58 R 60 R 61 R 65 R 76 R 85 R 88 R 93 R 97 R 98 R 102 R 104 R 105 R 106 R 107 R 110 R 112 R 113 R 114 R 115 R 116 R 117/118 R 122 R 123 R 126 R 127 R 128 R 129 R 130 R 131 R 132 R 133
+
+![](../figures/fig-p040-01.png)
+
+8 Cumulative number of registered OIML Certificates (as at the end of 2002) Category: Nonautomatic weighing instruments (R 76) — 469 ≈ 45.7 % Load cells (R 60/1991 Note: Certificates may no longer be issued) — 226 ≈ 22.0 % Load cells (R 60/2000) — 101 ≈ 9.8 % Automatic catchweighing instruments (R 51) — 82 ≈ 8.0 % Automatic gravimetric filling instruments (R 61) — 46 ≈ 4.5 % Fuel dispensers for motor vehicles (R’s 117/118) — 41 ≈ 4.0 % Gas meters (R 31) — 20 ≈ 1.9 % Automatic level gauges (R 85) — 16 ≈ 1.5 % Automatic weighing instruments (R 107) — 8 ≈ 0.8 % Continuous totalizing automatic weighing instruments (R 50) — 8 ≈ 0.8 % Direct mass flow measurement systems (R 106) — 7 ≈ 0.7 % Evidential breath analyzers (R 126) — 1 ≈ 0.1 % Clinical electrical thermometers (R 115) — 1 ≈ 0.1 % Multi-dimensional measuring instruments (R 129) — 1 ≈ 0.1 % Cumulative total, as at the end of 2002 — 1027 Degree of acceptance of OIML Certificates by OIML Members The most recent inquiry on the acceptance of OIML Certificates by OIML Members was carried out by the BIML in 2000. Forty-two countries sent responses and the results can be summarized as follows: J More than 190 Certificates were accepted and more than 260 were taken into consideration to facilitate the process of national type evaluation and approval;
 
 ## 6 Categories of measuring instruments covered by the OIML Certificate System
 
@@ -424,25 +432,19 @@ Assessment of OIML Activities 2002 Contents
 
 2 1 Assessment of OIML Activities 2002 OIML Member States and Corresponding Members Member States: 58 (0) Corresponding Members: 51 (–2) Total: 109 (– 2) New and revised OIML Recommendations and Documents issued New Recommendation issued: 1 R 133 Revised Recommendations issued: 2 R 16-1 & R 16-2, R 75-1 & R 75-2 Revised Document issued: 1 D 18 1999 2000 2001 2002 Total number of Recommendations: 108 111 114 115 Total number of Documents: 26 26 27 27 Total number of other Vocabularies: 3 3 3 3 Total number of other Publications: 17 17 17 17 OIML Technical Committees and Subcommittees:
 
-Meetings and degree of participation of OIML Members TC 12 19–20 September 2002 Borås 14 P-members present out of 23 + 5 O-Members TC 13 (Informal meeting) 4 June 2002 Frankfurt 9 P-members present out of 16 TC 5/SC 1 21–22 October 2002 Delft 11 P-members present out of 21 + 2 O-Members
-
-## 4 Liaisons with other international and regional bodies
-
 BIML representatives participated in the following meetings in 2002: World Bank January Paris (BIML) Consultation on Development issues WTO TBT Committee February St. Lucia Seminar for Carribbean countries CIPM - ILAC - CIML February Sèvres Joint Meeting WTO TBT Committee March Geneva Informal Meeting and Committee Meeting SADCMEL April Seychelles Committee Meeting JCGM May & October Sèvres WG2 Meetings UNIDO-OIML-PTB June Abidjan Common Metrology Development Project WELMEC June Vienna Committee Meeting UN/ECE October Geneva Working Party 6 Meeting APLMF November Ho Chi Minh City Committee Meeting ISO CASCO November Geneva Plenary Meeting In addition, the CIML President, Vice-Presidents, Development Council Chairperson and certain CIML Members represented the OIML at meetings of:
 
 APLMF - COOMET - EMLMF - EUROMET - ISO - SIM - WELMEC Concerning various technical activities of ISO, IEC, CEN, CENELEC and the European Commission, OIML experts participated in meetings and/or reports were given for the following fields:
 
 J Water meters J Draft European Directive on Measuring Instruments (MID) J Acoustic measurements J Electricity meters J Electromagnetic interference Degree of implementation of OIML Recommendations by OIML Members An inquiry on the implementation of OIML Recommendations was made in 2000. In comparison with the previous inquiries made in 1992 and in 1996, the significant increase in the number of countries implementing individual Recommendations and in the degree of implementation ensured is represented in the histogram on the following page. Based on the inquiry, on additional information and on corrections received from Member States in 2001, the highest performing OIML Recommendations in 2001 were as in the table below: R 76 Nonautomatic weighing instruments — Implemented in 39 countries R 35 Material measures of length for general use — Implemented in 33 countries R 111 Weights of classes E1,E2,F1,F2,M1,M2,M3 — Implemented in 33 countries R 50 Continuous totalizing automatic weighing instruments — Implemented in 29 countries R 31 Diaphragm gas meters — Implemented in 29 countries R 117 Measuring systems for liquids other than water — Implemented in 29 countries R 51 Automatic catchweighing instruments — Implemented in 28 countries
 
-Categories of measuring instruments covered by the OIML Certificate System Thirty-six categories of measuring instruments are covered by the following OIML Recommendations: Total number of categories 1997 1998 1999 2000 2001 2002 21 25 28 31 34 39 + 19 % + 12 % + 11 % + 10 % + 15 % 6 1992 1996 2000/2001 1–4 5–9 10–14 15–19 20–24 25–29 30+ Number of Member States implementing OIML Recommendations 40 35 30 25 20 15 10 5 0 Number of OIML Recommendations implemented Histogram showing the degree of implementation of OIML Recommendations in force in 1992, 1996 and 2000/2001 The next inquiry on the implementation of OIML Recommendations will be carried out in 2004. R 16 R 31 R 50 R 51 R 58 R 60 R 61 R 65 R 76 R 85 R 88 R 93 R 97 R 98 R 102 R 104 R 105 R 106 R 107 R 110 R 112 R 113 R 114 R 115 R 116 R 117/118 R 122 R 123 R 126 R 127 R 128 R 129 R 130 R 131 R 132 R 133
-
-![](../figures/fig-p040-01.png)
-
-8 Cumulative number of registered OIML Certificates (as at the end of 2002) Category: Nonautomatic weighing instruments (R 76) — 469 ≈ 45.7 % Load cells (R 60/1991 Note: Certificates may no longer be issued) — 226 ≈ 22.0 % Load cells (R 60/2000) — 101 ≈ 9.8 % Automatic catchweighing instruments (R 51) — 82 ≈ 8.0 % Automatic gravimetric filling instruments (R 61) — 46 ≈ 4.5 % Fuel dispensers for motor vehicles (R’s 117/118) — 41 ≈ 4.0 % Gas meters (R 31) — 20 ≈ 1.9 % Automatic level gauges (R 85) — 16 ≈ 1.5 % Automatic weighing instruments (R 107) — 8 ≈ 0.8 % Continuous totalizing automatic weighing instruments (R 50) — 8 ≈ 0.8 % Direct mass flow measurement systems (R 106) — 7 ≈ 0.7 % Evidential breath analyzers (R 126) — 1 ≈ 0.1 % Clinical electrical thermometers (R 115) — 1 ≈ 0.1 % Multi-dimensional measuring instruments (R 129) — 1 ≈ 0.1 % Cumulative total, as at the end of 2002 — 1027 Degree of acceptance of OIML Certificates by OIML Members The most recent inquiry on the acceptance of OIML Certificates by OIML Members was carried out by the BIML in 2000. Forty-two countries sent responses and the results can be summarized as follows: J More than 190 Certificates were accepted and more than 260 were taken into consideration to facilitate the process of national type evaluation and approval;
-
 J Certificates were accepted by 10 Member States and 3 Corresponding Members; J Certificates were taken into consideration by 18 Member States and 4 Corresponding Members. The next inquiry on the acceptance of OIML Certificates will be carried out in 2003. Cumulative number of registered OIML Certificates 1997 1998 1999 2000 2001 2002 318 452 582 736 879 1027 + 42 % + 29 % + 26 % + 19 % + 17 % 282 manufacturers and applicants of measuring instruments from 33 countries have been granted OIML Certificates
 
 11 Distribution of the OIML Bulletin and revenue from the sale of OIML Publications Connections to and development of the OIML web site (www.oiml.org) J 1998: 500 connections / 1999: 1 000 connections / 2000-2001: 2 500 connections per month J 2002: average 6 500 visits / 34 500 pages viewed / 110 000 hits per month Weekly site update; Members Area including downloadable circulars, deadlines for replies and an interactive database; information on OIML events, meetings, etc.; reduction in the number of paper documents mailed out; new dedicated host server. Activities in support of development Main activities:
+
+- 4.3 % – 1.9 % + 5.2 % Sales of Publications (EUR) 28 549* 32 626* 38 021* 41 500 + 14.2 % + 16.5 % + 9.2 %
+
+* Figures for previous years have been converted into Euros for ease of comparison
 
 J OIML Development Council Meeting (1 October 2002, Saint-Jean-de-Luz) with 86 participants; J Establishment of, and preparation for the first meeting of the OIML Development Council Task Group (30 September 2002, Saint-Jean-de-Luz);
 
@@ -453,7 +455,3 @@ J Contacts with the national legal metrology institutes of a number of developin
 J Participation in a PTB/UNIDO/OIML project in West Africa concerning the development of metrology in the region (Ivory Coast, June 2002);
 
 J Participation in a seminar organized by the WTO on TBT-related technical assistance for the Caribbean region (St. Lucia, February 2002). 9 10 BIML, June 2003 1999 2000 2001 2002 Average number of Bulletins distributed quarterly 1044 1100 1050 1038 + 5.4 % – 4.5 % – 1.1 % ... of which Bulletin subscribers 163 156 153 161
-
-- 4.3 % – 1.9 % + 5.2 % Sales of Publications (EUR) 28 549* 32 626* 38 021* 41 500 + 14.2 % + 16.5 % + 9.2 %
-
-* Figures for previous years have been converted into Euros for ease of comparison

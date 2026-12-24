@@ -78,10 +78,6 @@ series_continuation: false
 
 **Report**
 
-Development Council Meeting Round Table on “Mutual Recognition”
-
-Meeting of Representatives of RLMOs The Eleventh International Conference of Legal Metrology, Thirty-fifth Meeting of the International Committee of Legal Metrology, Development Council Meeting and Round Table on “Mutual Recognition” took place at the Queen Elizabeth II Conference Centre, Westminster, London from 9–13 October 2000, at the invitation of the United Kingdom National Weights and Measures Laboratory (NWML).
-
 The events were co-organized by the NWML, the BIML and London-based Concorde Services, and the week of meetings ended with a technical visit to NWML and NPL facilities in Teddington.
 
 The official Minutes of all these meetings, together with the Decisions and Resolutions, are being drawn up by the BIML. In the meantime, a summary account of proceedings is given in English and in French on the following pages. K Queen Elizabeth II Conference Centre, Westminster, London
@@ -93,3 +89,7 @@ The official Minutes of all these meetings, together with the Decisions and Reso
 ![](../figures/fig-p016-03.png)
 
 ![](../figures/fig-p016-04.png)
+
+Meeting of Representatives of RLMOs The Eleventh International Conference of Legal Metrology, Thirty-fifth Meeting of the International Committee of Legal Metrology, Development Council Meeting and Round Table on “Mutual Recognition” took place at the Queen Elizabeth II Conference Centre, Westminster, London from 9–13 October 2000, at the invitation of the United Kingdom National Weights and Measures Laboratory (NWML).
+
+Development Council Meeting Round Table on “Mutual Recognition”

@@ -31,12 +31,6 @@ series_continuation: false
 
 **INTERNATIONAL ENGAGEMENT**
 
-# GULFMET TC Legal Metrology Meeting
-
-**22 November 2022**
-**Online**
-
-PAUL DIXON
 BIML Assistant Director
 
 ### Introduction
@@ -44,6 +38,8 @@ BIML Assistant Director
 GULFMET is a Regional Metrology Organisation (RMO) established under the auspices of the GCC\* Standardization Organization (GSO), bringing together the National Metrology Institutes of the United Arab Emirates, the Kingdom of Bahrain, the Kingdom of Saudi Arabia, the Sultanate of Oman, the State of Qatar and the State of Kuwait.
 
 GULFMET assumes a coordinating role for legal metrology in order to facilitate intra-regional and international trade, to ensure consumer protection, to safeguard health and the environment, and to maintain contacts with the OIML.
+
+# GULFMET TC Legal Metrology Meeting
 
 ### GULFMET TC Legal Metrology
 
@@ -53,12 +49,15 @@ As part of its organisational structure GULFMET has a number of Technical Commit
 
 TC Legal Metrology was established in 2020 and the OIML is represented by Mr Paul Dixon, BIML Assistant Director. Mr Dixon participated in the Seventh TC Legal Metrology Meeting which was held online on 22 November 2022, and he provided an update on OIML activities including feedback from the 57th CIML Meeting.
 
+The OIML is grateful to GULFMET for being given the opportunity to participate in GULFMET TC Legal Metrology meetings which provide an excellent opportunity to support GULFMET with their legal metrology requirements and to provide GULFMET with regular updates on OIML activities.
+
+![](../figures/fig-p033-01.png)
+
+**22 November 2022**
+**Online**
+
 At the meeting there was an update on the latest developments regarding the revision and updating of the metrological guidelines, a discussion on the development of a GCC Certification Scheme for the type approval of measuring instruments, and a discussion on the training needs for the region.
 
 ### Future activities
 
 Following the discussion on training needs, an outcome from the Seventh TC Legal Metrology meeting was the agreement for the OIML to run a Workshop on the OIML Certification System and OIML D 1 *National metrology systems – Developing the institutional and legislative framework* for GULFMET in February 2023.
-
-The OIML is grateful to GULFMET for being given the opportunity to participate in GULFMET TC Legal Metrology meetings which provide an excellent opportunity to support GULFMET with their legal metrology requirements and to provide GULFMET with regular updates on OIML activities.
-
-![](../figures/fig-p033-01.png)

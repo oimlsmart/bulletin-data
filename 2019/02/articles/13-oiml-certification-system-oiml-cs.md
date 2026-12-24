@@ -36,19 +36,25 @@ The OIML-CS is a system for issuing, registering and using OIML Certificates and
 
 The OIML-CS comprises two Schemes: Scheme A and Scheme B. Competence of the OIML Issuing Authorities and their Test Laboratories is demonstrated through self-declaration under Scheme B and accreditation or peer assessment under Scheme A.
 
+The OIML-CS was launched on 1 January 2018 and has replaced the former OIML Basic Certificate System and the OIML Mutual Acceptance Arrangement (MAA).
+
+### OIML certificates
+
 The aim of the OIML-CS is to facilitate, accelerate and harmonize the work of national and regional bodies that are responsible for type evaluation and approval of measuring instruments subject to legal metrological control. In the same way, instrument manufacturers, who are required to obtain type approval in some countries in which they wish to sell their products, should benefit from the OIML-CS as it will provide evidence that their instrument type complies with the requirements of the relevant OIML Recommendation(s).
 
 It is a voluntary system and OIML Member States and Corresponding Members are free to participate. Participating in the OIML-CS commits, in principle, the signatories to abide by the rules of the OIML-CS that are established in OIML B 18:2018 *Framework for the OIML Certification System (OIML-CS)*. Signatories voluntarily accept and utilize OIML type evaluation and test reports, when associated with an OIML Certificate issued by an OIML Issuing Authority, for type approval or recognition in their national or regional metrological controls.
 
-The OIML-CS was launched on 1 January 2018 and has replaced the former OIML Basic Certificate System and the OIML Mutual Acceptance Arrangement (MAA).
+# OIML Certification System (OIML-CS)
+
+# OIML Certification System (OIML-CS)
+
+# OIML Certification System (OIML-CS)
 
 Further information can be found at:
 
 www.oiml.org/en/oiml-cs
 
 For enquiries regarding the OIML-CS, please contact the OIML-CS Executive Secretary Paul Dixon (executive.secretary@oiml.org).
-
-### OIML certificates
 
 OIML certificates issued under Scheme A and Scheme B can be downloaded from the database on the OIML website at:
 
@@ -73,10 +79,6 @@ OIML-CS Seminar in association with the III International Congress on Legal Metr
 OIML-APLMF Seminar on the OIML-CS, 15-17 July, Hangzhou, P.R. China  
 https://www.oiml.org/en/structure/ceems/oiml-training-centers/otc-seminar-on-the-oiml-cs-china
 
-# OIML Certification System (OIML-CS)
-
-## List of OIML Issuing Authorities and their scopes
-
 *The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/oiml-issuing-authorities*
 
 Updated: 2019-03-25
@@ -96,9 +98,11 @@ Updated: 2019-03-25
 | **SE1** | Research Institutes of Sweden (RISE) | | | | | | ■ | | | ■ | | | | ■ | ■ | | | | ■ | ■ | | | | | | |
 | **SK1** | Slovak Legal Metrology (SLM) | | | | | | | | | | | | | ■ | | | | | | | | | | | | |
 
-# OIML Certification System (OIML-CS)
+## List of OIML Issuing Authorities and their scopes
 
 ## List of Utilizers, Associates and their scopes
+
+## List of Utilizers, Associates and their scopes (Cont’d)
 
 *The list of Utilizer and Associate scopes is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/utilizers-and-associates*
 
@@ -139,10 +143,6 @@ Updated: 2019-04-17
 | **US** | National Conference on Weights and Measures (NCWM) | | | | | | | | | | | 2 | | | | | | | | | | |
 | **ZA** | NRCS: Legal Metrology | | | | | 3 | 3 | | 3 | | | 1 | | | | | 1 | 1 | | 3 | | |
 | **ZM** | Zambia Metrology Agency | | 3 | | 3 | 3 | 3 | 3 | 3 | | | 1 | | 3 | | 3 | 1 | 1 | | 3 | | |
-
-# OIML Certification System (OIML-CS)
-
-## List of Utilizers, Associates and their scopes (Cont’d)
 
 *The list of Utilizer and Associate scopes is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/utilizers-and-associates*
 

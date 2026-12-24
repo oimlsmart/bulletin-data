@@ -37,19 +37,19 @@ source_pdf: oiml_bulletin_jan_2021.pdf
 series_continuation: false
 ---
 
+- Mr Ralph Richter
+
+- Dr Michael Rinker
+
+- The Directorate of Metrology under the Ministry of Trade of the Republic of Indonesia, represented by:
+
 16 OIML Awards presented at the Online 55th CIML Meeting At its Online 55th Meeting, the Committee made the following awards:
 
 An OIML Medal, for his contribution to the work of the OIML, to:
 
 - Dr Tsuyoshi Matsumoto OIML Letters of Appreciation, for their contribution to the work of the OIML, to:
 
-- Mr Ralph Richter
-
-- Dr Michael Rinker
-
 - Dr Peter Ulbig The 2020 OIML CEEMS Award to:
-
-- The Directorate of Metrology under the Ministry of Trade of the Republic of Indonesia, represented by:
 
 - Mr Agus Suparmanto Minister of Trade of the Republic of Indonesia
 

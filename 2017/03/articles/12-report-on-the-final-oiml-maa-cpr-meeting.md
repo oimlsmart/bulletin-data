@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-**Luis Mussio**
-
 31 Aseries of OIML training workshops has been launched to assist OIML Project Group (PG) conveners and Technical Committee/Subcommittee (TC/SC) secretariats. A first training workshop had been conducted by Mr. Ian Dunmill, BIML Assistant Director, in 2016 in Germany.
 
 At its 51st annual meeting in Strasbourg, the CIML directed the BIML to intensify such training activities in order to assist countries assuming convenership/ secretariat responsibilities for OIML PGs or TCs/SCs. The need for such training has increased over the last few years, as several new persons have been appointed as PG conveners. In addition, the OIML website has been significantly modified. For example, online voting tools have been improved and PG workspaces have been created to allow PGs, TCs and SCs to conduct work and share information in their own dedicated work area (PG Workspace) on the OIML website. Furthermore, OIML B 6 (which establishes the rules for conducting technical work) was revised in December 2013 and further revisions are expected to be approved by the CIML in October 2017. These rules clarify how PG conveners and members, as well as TC/SC secretariats and members, are expected to conduct OIML technical work.

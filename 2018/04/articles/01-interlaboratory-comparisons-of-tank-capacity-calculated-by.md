@@ -53,8 +53,6 @@ TANK CAPACITY
 
 # Interlaboratory comparisons of tank capacity calculated by laboratories’ own software – key stage of their proficiency testing
 
-**Oleksandr Samoylenko and Volodymyr Zaets**, Ukrmetrteststandard, Ukraine
-
 ## 1 Introduction
 
 The problem of increasing the accuracy in the determination of the geometric parameters and interval capacity of vertical and horizontal cylindrical and spherical tanks and barge tanks during their verification or calibration while also increasing labor productivity, can be solved by applying modern laser scanning devices, as well as by improving methods and algorithms used for processing the measurement results.

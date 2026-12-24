@@ -33,6 +33,8 @@ This policy is laid down in the “Economic and Social Guidelines of the Party a
 
 This article focusses on the role of metrology in the development of Cuba’s private sector and, more specifically, on the outcomes related to metrology of a survey on the knowledge about the quality, standardization and metrology issues of the self employed economic actors in Cuba. The survey was part of the project “Tools to facilitate quality management in self-employment in Cuba”.
 
+METROLOGY IN CUBA Metrology and the various forms of non-state employment AUTHOR: DR. C. YSABEL REYES PONCE1 CO-AUTHORS: MSS. RITA CATALINA SOSA VERA2, MSC. HILDA MARÍA SUÁREZ PALOU2 CONTRIBUTORS: MSC. KEIKO UYEMA SHUKO2, MSC. YARELYS MACÍAS QUEROL2, LIC. WALFRIDO LÓPEZ RODRÍGUEZ2 1 Instituto Nacional de Investigaciones en Metrología (INIMET), Consulado No. 206 e/ Animas y Trocadero, Centro Habana, La Habana, Cuba, CP 10200. Tel.: 864 3360 - ysabel@inimet.cu 2 Centro de Gestión y Desarrollo de la Calidad (CGDC), Reina No. 412 e/ Gervasio y Escobar, Centro Habana, La Habana, Cuba, CP 10200
+
 Development In October 2012, Havana hosted a workshop on the importance of standardization and metrology for the quality of products and services, to ensure consumer protection and customer satisfaction and to be competitive in domestic and foreign markets. The workshop was sponsored by the Pan American Standards Commission (COPANT) and Cuba’s National Bureau of Standards (NC) and was attended by representatives from 17 countries.
 
 Some of the presentations concerned national experiences in the field of metrology. Bolivia’s SNMAC (Standardization, Metrology, Accreditation and Certification System) reported on its involvement in measurement quality assurance through a chemical and food laboratory, as well as measuring and verification equipment, to provide the SMEs with quality control related technical assistance.
@@ -47,11 +49,35 @@ As can be seen, each country’s involvement is different. In the case of metrol
 
 This is very important in Cuba, given the legalization of the private sector, which uses a different language from the state sector regarding metrological assurance and control. Cuba’s private sector is an emerging sector with little previous training or knowledge of standardization, metrology and quality work. For practical purposes, priority must be given to compliance, though still with a flexible approach to our performance, in such a way that we prove our competence and capability to contribute to the quality of the final outcome.
 
-METROLOGY IN CUBA Metrology and the various forms of non-state employment AUTHOR: DR. C. YSABEL REYES PONCE1 CO-AUTHORS: MSS. RITA CATALINA SOSA VERA2, MSC. HILDA MARÍA SUÁREZ PALOU2 CONTRIBUTORS: MSC. KEIKO UYEMA SHUKO2, MSC. YARELYS MACÍAS QUEROL2, LIC. WALFRIDO LÓPEZ RODRÍGUEZ2 1 Instituto Nacional de Investigaciones en Metrología (INIMET), Consulado No. 206 e/ Animas y Trocadero, Centro Habana, La Habana, Cuba, CP 10200. Tel.: 864 3360 - ysabel@inimet.cu 2 Centro de Gestión y Desarrollo de la Calidad (CGDC), Reina No. 412 e/ Gervasio y Escobar, Centro Habana, La Habana, Cuba, CP 10200
+The state sector is still faced with difficulties to correctly manage the quality of measurements of its products and services, so it is hardly surprising that even more problems arise in this field regarding awareness and comprehension of the role of metrology and particularly measurements, in their everyday work.
+
+With a view to supporting this important goal, the CGDC (Quality Management and Development Center) spearheads the project “Tools to facilitate quality management in self-employment in Cuba” together with other institutions such as INIMET (Metrology Research Center) – in charge of metrology and measurements – ONN (National Bureau of Standards) –the provider of standards officers and inspectors linked to this new scenario – and MINCIN (Ministry of Domestic Trade) – with experts from its Consumer Protection Division – and the local government with its Labor and Social Security and Hygiene departments. All of these are key actors who strengthen research in a municipality with one of the country’s highest rates of self-employment. The aim of this project is to develop useful and sustainable tools that can be used as a function of a culture of nonstate employment and integrate into the usual practice of stakeholders such as the relevant regulatory and public administration entities. Most importantly, the aim is to create a general culture of quality, standardization and metrology in this field in order to make a positive impact on the local population’s economic growth and quality of life.
+
+In the early stages of this project a survey was conducted into the level of knowledge of quality, standardization and metrology topics among self employed economic actors. The municipality of Centro Habana was chosen for this study because it is among those with the highest number of licenses granted (357,663 self-employed workers at the end of 2011).
+
+of license;
+
+Materials and methods The conceptual and statistical design of this study included:
 
 ## 1 Sample size (n), in general and according to the
 
-type of license The following types of license were selected:
+## 1 Sample size (n), in general and according to the type
+
+## 2 Selection of individual values (xi
+
+## 2 Selection of individual values (xi
+
+);
+
+## 4 Establishment of the best route to follow;
+
+## 4 Establishment of the best route to follow
+
+## 5 Design and application of the data collection guide;
+
+6 Processing and analysis of the gathered data.
+
+## 6 Processing and analysis of the data gathered
 
 - Retail home or street vendor of foods and nonalcoholic beverages;
 
@@ -69,39 +95,33 @@ A probabilistic study was chosen, since all elements of the population are equal
 
 The assumptions are for a 0.95 probability and a typical error (Se) of 0.01; 0.03; 0.04 and 0.05, and a 0.90 probability and a typical error (Se) of 0.05. Given that a 0.95 probability and a margin of error of 0.05 produces acceptable results, our sample size was 90, itemized by type of license (see Table 1). Each member interviewed 15 self-employed workers.
 
-## 2 Selection of individual values (xi
-
 ) Once the sample size was established, we selected selfemployment license holders from the database for the interviews (full name, ID number and address), made through random sampling without replacement.
 
-The state sector is still faced with difficulties to correctly manage the quality of measurements of its products and services, so it is hardly surprising that even more problems arise in this field regarding awareness and comprehension of the role of metrology and particularly measurements, in their everyday work.
-
-With a view to supporting this important goal, the CGDC (Quality Management and Development Center) spearheads the project “Tools to facilitate quality management in self-employment in Cuba” together with other institutions such as INIMET (Metrology Research Center) – in charge of metrology and measurements – ONN (National Bureau of Standards) –the provider of standards officers and inspectors linked to this new scenario – and MINCIN (Ministry of Domestic Trade) – with experts from its Consumer Protection Division – and the local government with its Labor and Social Security and Hygiene departments. All of these are key actors who strengthen research in a municipality with one of the country’s highest rates of self-employment. The aim of this project is to develop useful and sustainable tools that can be used as a function of a culture of nonstate employment and integrate into the usual practice of stakeholders such as the relevant regulatory and public administration entities. Most importantly, the aim is to create a general culture of quality, standardization and metrology in this field in order to make a positive impact on the local population’s economic growth and quality of life.
-
-In the early stages of this project a survey was conducted into the level of knowledge of quality, standardization and metrology topics among self employed economic actors. The municipality of Centro Habana was chosen for this study because it is among those with the highest number of licenses granted (357,663 self-employed workers at the end of 2011).
-
-Materials and methods The conceptual and statistical design of this study included:
-
-## 1 Sample size (n), in general and according to the type
-
-of license;
-
-## 2 Selection of individual values (xi
-
-);
+Table 1 Sample selected for the interviews of selected license holders
 
 ## 3 Organization of groups and subgroups to carry out
 
 interviews;
 
-## 4 Establishment of the best route to follow;
+## 3 Organization of groups and subgroups to be
 
-## 5 Design and application of the data collection guide;
+interviewed and
 
-6 Processing and analysis of the gathered data.
+To do this we took into account the fact that the selfemployed workers to be interviewed were relatively close to one another within the municipality in order to make the most of our time frame and route plan. We chose the following groups and zones:
 
-Table 1 Sample selected for the interviews of selected license holders
+Group 1 Streets: from Zanja to Laguna and from Industria to Zulueta, Group 2 Area around the Museum of the Revolution, Group 3 Area around Hermanos Ameijeiras Hospital up to Galiano St., Group 4 Area around the CGDC, Group 5 Area around the Market Square, Group 6 Area around Hermanos Ameijeiras Hospital up to Infanta St.
 
-## 6 Processing and analysis of the data gathered
+This distribution stems from the technique known as an Affinity diagram. A total of 83 self-employed workers (92 %) were interviewed (one hairdresser, one private restaurant owner and five coffee-shop owners were not available). See results in Table 2.
+
+Table 2 Location-based distribution of the interviewed selfemployed workers Table 3 Metrology-related questions for the interviews Table 4 Number of positive answers per type of license
+
+Recommendations
+
+- Define metrology-related requirements to be gradually met by the non-state sector engaged in the activities covered by this study.
+
+## 5 Data collection
+
+A questionnaire covering standardization, metrology and quality activities was designed for the interviews. See the metrology-related questions in Table 3.
 
 Once the scheduled interviews are conducted and the information collected, the data gathered are processed in terms of the number of positive answers per type of license (in numbers and percentage).
 
@@ -117,29 +137,9 @@ Their views are valid scientific evidence of their lack of information and knowl
 
 Table 5 shows general information about the prevailing trend of the answers per type of license and question.
 
+type of license The following types of license were selected:
+
 An important finding was the identification of training needs in standardization, metrology and quality topics, and especially metrology, since the previous tables show that, generally speaking, the license holders that we interviewed had no knowledge about the existence of metrological assurance and its relationship with the services that they provide, nor did they know the relevant legislation, all of which makes it impossible for them to assess the impact of their activities or meet their obligations. Add to this the infrastructure’s failure to have access to certain measuring instruments or to the calibration and verification services established for them.
-
-## 3 Organization of groups and subgroups to be
-
-interviewed and
-
-## 4 Establishment of the best route to follow
-
-To do this we took into account the fact that the selfemployed workers to be interviewed were relatively close to one another within the municipality in order to make the most of our time frame and route plan. We chose the following groups and zones:
-
-Group 1 Streets: from Zanja to Laguna and from Industria to Zulueta, Group 2 Area around the Museum of the Revolution, Group 3 Area around Hermanos Ameijeiras Hospital up to Galiano St., Group 4 Area around the CGDC, Group 5 Area around the Market Square, Group 6 Area around Hermanos Ameijeiras Hospital up to Infanta St.
-
-This distribution stems from the technique known as an Affinity diagram. A total of 83 self-employed workers (92 %) were interviewed (one hairdresser, one private restaurant owner and five coffee-shop owners were not available). See results in Table 2.
-
-## 5 Data collection
-
-A questionnaire covering standardization, metrology and quality activities was designed for the interviews. See the metrology-related questions in Table 3.
-
-Table 2 Location-based distribution of the interviewed selfemployed workers Table 3 Metrology-related questions for the interviews Table 4 Number of positive answers per type of license
-
-Recommendations
-
-- Define metrology-related requirements to be gradually met by the non-state sector engaged in the activities covered by this study.
 
 - Develop a communication strategy to make the said sector aware of the existing ways to check the measuring instruments that they use in their jobs.
 

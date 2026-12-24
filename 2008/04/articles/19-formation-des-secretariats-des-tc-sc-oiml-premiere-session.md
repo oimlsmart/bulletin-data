@@ -221,7 +221,17 @@ Training Session Program
 
 ![](../figures/fig-p036-02.png)
 
-Feedback from participants At the end of the Training Seminar, each participant was requested to fill in a Seminar Satisfaction Inquiry which focused on various aspects:
+Participants in the First Training Session
+
+![](../figures/fig-p037-02.png)
+
+Consequently, the Draft has been uploaded to the interactive TC/SC pages on the OIML web site (http://tcsc.oiml.org) under the heading “General Templates” (accessible to TC/SC Secretariats only).
+
+The Draft Format comprises two documents:
+
+Part 1: Metrological and technical requirements combined with Part 2: Metrological controls and performance tests; and Part 3: Report format for type evaluation.
+
+TC/SC Secretariats which start to develop new OIML Recommendations are invited to use these documents and to send any appropriate comments to the BIML in order to improve the Format. Whilst this Format does not yet have official status, considering the feedback received from the participants during the Training Session the BIML, with the support of a number of CIML Members, envisages proposing to set up an ad-hoc working group (in conjunction with the WG in charge of revising the Directives for the OIML Technical Work) to be responsible for developing an OIML Guide related to an OIML Recommendation Format. The work could start on the basis of the existing Draft Format together with the comments which will shortly be received from the Secretariats.
 
 General organization;
 
@@ -243,17 +253,13 @@ The Draft Recommendation Format is very helpful, in particular to guide Secretar
 
 Practical exercises and working in small groups are efficient methods and should be maintained in future sessions; and useful and instructive; they suggested that more time could be devoted to the exercises (see the summary of the Seminar Satisfaction Inquiry, below). The Draft Recommendation Format was considered as being very appropriate, and participants recommended making it available to all the TC/SC Secretariats.
 
-Consequently, the Draft has been uploaded to the interactive TC/SC pages on the OIML web site (http://tcsc.oiml.org) under the heading “General Templates” (accessible to TC/SC Secretariats only).
+Further developments Taking the above feedback from participants into consideration, it has been decided to maintain these Delegates were priviledged to be given a guided tour of the Bellfroy and Town Hall. Quentin Leriche, a bell-ringing scholar, gave us an enthusiastic and highly professional demonstration of the Douai “Carillon”.
 
-The Draft Format comprises two documents:
+![](../figures/fig-p038-02.png)
 
-Part 1: Metrological and technical requirements combined with Part 2: Metrological controls and performance tests; and Part 3: Report format for type evaluation.
+Feedback from participants At the end of the Training Seminar, each participant was requested to fill in a Seminar Satisfaction Inquiry which focused on various aspects:
 
-TC/SC Secretariats which start to develop new OIML Recommendations are invited to use these documents and to send any appropriate comments to the BIML in order to improve the Format. Whilst this Format does not yet have official status, considering the feedback received from the participants during the Training Session the BIML, with the support of a number of CIML Members, envisages proposing to set up an ad-hoc working group (in conjunction with the WG in charge of revising the Directives for the OIML Technical Work) to be responsible for developing an OIML Guide related to an OIML Recommendation Format. The work could start on the basis of the existing Draft Format together with the comments which will shortly be received from the Secretariats.
-
-Participants in the First Training Session
-
-![](../figures/fig-p037-02.png)
+Proposals for associated actions:
 
 training sessions. Suggestions for improvement and proposals for associated actions could also be taken into account. Suggestions for improvement are:
 
@@ -263,21 +269,7 @@ Clarifying in advance the scope of the practical exercises or deciding to includ
 
 Having all the small groups working on the same issues during the practical exercises to compare the Such a seminar is an ideal opportunity for TC/SC Secretariats to meet each other and to exchange information. Consequently, two goals may be combined: teaching and sharing experience.
 
-Further developments Taking the above feedback from participants into consideration, it has been decided to maintain these Delegates were priviledged to be given a guided tour of the Bellfroy and Town Hall. Quentin Leriche, a bell-ringing scholar, gave us an enthusiastic and highly professional demonstration of the Douai “Carillon”.
-
-![](../figures/fig-p038-02.png)
-
-We would like to take the opportunity of this article to thank the speakers, the Ecole des Mines for its kind cooperation and the BIPM, IEC, ISO, ILAC and WELMEC for attending and giving presentations on their work.
-
-All in all the Training Seminar was a resounding success and we look forward to holding the next session in 2009.
-
-various approaches. Critical issues might be selected instead of whole sections;
-
-Conformity to type issues to be presented in the seminar;
-
 Adding in the Draft Recommendation Format guidance on the situations where the requirement is relevant; and Splitting the seminar into several modular sessions which could be planned one after the other.
-
-Proposals for associated actions:
 
 Development of an OIML Guide for TC/SC Secretariats (similar to the existing Guide for CIML Members);
 
@@ -294,6 +286,14 @@ Concluding remarks We can conclude that this Training Seminar has fulfilled part
 ![](../figures/fig-p039-04.png)
 
 Secretariats?
+
+We would like to take the opportunity of this article to thank the speakers, the Ecole des Mines for its kind cooperation and the BIPM, IEC, ISO, ILAC and WELMEC for attending and giving presentations on their work.
+
+All in all the Training Seminar was a resounding success and we look forward to holding the next session in 2009.
+
+various approaches. Critical issues might be selected instead of whole sections;
+
+Conformity to type issues to be presented in the seminar;
 
 Do you think that some sections should be extended?
 

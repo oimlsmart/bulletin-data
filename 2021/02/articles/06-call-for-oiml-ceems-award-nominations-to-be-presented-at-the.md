@@ -28,21 +28,11 @@ source_pdf: oiml_bulletin_april_2021.pdf
 series_continuation: false
 ---
 
-55 Countries and Economies with Emerging Metrology Systems (CEEMS) 2 0 2 1 O I M L C E E M S AWA R D Background Many countries and economies with emerging metrology systems suffer from a lack of resources for the operation of a sound legal metrology system. Although these resources cannot be provided by the OIML, the Organisation supports initiatives for the development of legal metrology. To highlight the importance of metrology activities in CEEMS, and to provide an incentive for their improvement, in 2009 the OIML established an Award for “Excellent achievements in legal metrology in Developing Countries”. Following the establishment of the Advisory Group on matters of Countries and Economies with Emerging Metrology Systems (CEEMS), and an increased focus on OIML activities in this area, it was decided to rename the Award the “OIML CEEMS Award” from 2018. The OIML CEEMS Award is intended to raise the awareness of, and create a more favourable environment for legal metrology and to promote the work of the OIML. The Award intends: “to acknowledge and honour new and outstanding activities achieved by individuals, national services or regional legal metrology organisations contributing significantly to legal metrology objectives on national or regional levels.”
-
-Selection criteria and procedure The criteria which will be used to assess the candidates’ contribution or achievement will include:
-
-its significance and importance;
-
-its novelty;
-
-its attractiveness and adaptability for other legal metrology services.
-
 The BIML will prepare a list of candidates highlighting the importance of the achievements. The Award winner will be selected by the CIML President and announced at the 56th CIML Meeting in October 2021.
 
-The Award The Award will consist of:
-
 a Certificate of Appreciation signed by the CIML President; a token of appreciation, such as an invitation to make a presentation of the Award-winning achievement at the next CIML Meeting or OIML Conference at the OIML’s expense;
+
+55 Countries and Economies with Emerging Metrology Systems (CEEMS) 2 0 2 1 O I M L C E E M S AWA R D Background Many countries and economies with emerging metrology systems suffer from a lack of resources for the operation of a sound legal metrology system. Although these resources cannot be provided by the OIML, the Organisation supports initiatives for the development of legal metrology. To highlight the importance of metrology activities in CEEMS, and to provide an incentive for their improvement, in 2009 the OIML established an Award for “Excellent achievements in legal metrology in Developing Countries”. Following the establishment of the Advisory Group on matters of Countries and Economies with Emerging Metrology Systems (CEEMS), and an increased focus on OIML activities in this area, it was decided to rename the Award the “OIML CEEMS Award” from 2018. The OIML CEEMS Award is intended to raise the awareness of, and create a more favourable environment for legal metrology and to promote the work of the OIML. The Award intends: “to acknowledge and honour new and outstanding activities achieved by individuals, national services or regional legal metrology organisations contributing significantly to legal metrology objectives on national or regional levels.”
 
 an engraved Award trophy.
 
@@ -52,11 +42,21 @@ Nominations may be made by any individuals or organisations concerned with legal
 
 Nominations should be sent to Ian Dunmill at the BIML and must contain facts, documents and arguments explaining why the candidate deserves the Award. The closing date is 31 August 2021.
 
+The Award The Award will consist of:
+
+Selection criteria and procedure The criteria which will be used to assess the candidates’ contribution or achievement will include:
+
 Past Awards 2020 - Agus Suparmanto, Minister of Trade of the Republic of Indonesia
+
+its significance and importance;
 
 - Veri Anggriono Sutiarto, S.E., M.Si., Director General of Consumer Protection and Trade Compliance, Ministry of Trade, Republic of Indonesia
 
 - Dr. Rusmin Amin, S.Si, MT, Director of Metrology, Republic of Indonesia 2019 - No Award was made in 2019 2018 - Prof. Carlos Augusto de Azevedo, Ministerio Da Industria, Comercio Exterior e Serviços, Instituto Nacional De Metrologia, Qualidade E Tecnologia – INMETRO, Brazil 2017 - Superintendencia de Industria y Comercio, Colombia
+
+its novelty;
+
+its attractiveness and adaptability for other legal metrology services.
 
 - Dr. Osman Bin Zakaria, Senior Director, National Metrology Institute of Malaysia (NMIM)
 

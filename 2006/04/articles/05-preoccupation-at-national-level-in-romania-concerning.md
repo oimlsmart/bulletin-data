@@ -80,19 +80,17 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-**Fanel Iacobescu, Elvira Buzac**
-
 ## Abstract
 
-This paper depicts the ongoing activities both at European level and worldwide regarding standardization in the field of electrical energy measurement. It also considers the metrological aspects of electrical energy at the national level, since these aspects are considered to be part of the public domain activities and, therefore, subject to mandatory state metrological control. The contribution of the Romanian Standardization Association and of ASRO TC 164 concerning the harmonization of the specific Romanian standards with the appropriate international and European standards and norms is also reviewed.
+electrical energy
 
 ## 1 Introduction
 
+For example, the European standard EN 50160:1999, describing the commodity “electrical energy” for voltages up to 35 kV and the parameters defining the quality of the electrical energy (the values of the voltage and of the frequency, flicker, power breaks, over-voltages, etc.) needs to be revised and is in fact now under revision by CENELEC.
+
+This paper depicts the ongoing activities both at European level and worldwide regarding standardization in the field of electrical energy measurement. It also considers the metrological aspects of electrical energy at the national level, since these aspects are considered to be part of the public domain activities and, therefore, subject to mandatory state metrological control. The contribution of the Romanian Standardization Association and of ASRO TC 164 concerning the harmonization of the specific Romanian standards with the appropriate international and European standards and norms is also reviewed.
+
 The importance of the accurate measurement of electrical energy used by small energy consumers (households and small businesses) has increased in recent years as a result of new legislation aiming at providing consumer protection in this field.
-
-Measuring electrical energy represents one of the activities involved in commercial transactions, the accuracy and correctness of the measurement being therefore of interest to all the parties involved:
-
-producers, importers, transporters, distributors and consumers.
 
 The measuring instruments and installations used to measure electrical energy in the public domain fall under the regulated area and, in order to avoid incorrect measurements and to protect the consumer, they are subject to mandatory state metrological control.
 
@@ -100,7 +98,9 @@ The manufacturers of measuring instruments in Romania (such as AEM and Luxten Li
 
 ## 2 Standardization in measuring
 
-electrical energy
+Measuring electrical energy represents one of the activities involved in commercial transactions, the accuracy and correctness of the measurement being therefore of interest to all the parties involved:
+
+producers, importers, transporters, distributors and consumers.
 
 ### 2.1 Standardization in measuring electrical energy
 
@@ -113,6 +113,22 @@ The current increase and diversification of the producers of electrical energy a
 The liberalization and globalization of the international electrical energy market calls for a unification of geographically scattered electrical energy systems, to facilitate an optimum management of the production, transport and distribution thereof, based on a realistic estimation and prediction of consumption.
 
 At the same time, there is increasing consumer awareness regarding the importance of maintaining the appropriate level of quality of the power sold to them. As a result, the quality of the electrical energy has become STANDARDIZATION Preoccupation at national level, in Romania, concerning standardization in the field of electrical energy FANEL IACOBESCU Romanian Bureau of Legal Metrology ELVIRA BUZAC Romanian Bureau of Legal Metrology FLORICA IONESCU Romanian Standards Association CEPISCA COSTIN Politechnica University Bucharest
+
+an issue requiring mutual understanding and widely accepted solutions.
+
+The increasing number of consumers calls for new ways to measure the amount of electrical energy transferred, such as remote metering.
+
+Under these circumstances standardization has to permanently maintain the focus on all these developments and trends in order to facilitate the harmonization of the way these problems are perceived, understood and solved with the needs of the market for this commodity. Hence, the need for coordinated international and national standardization in this field. This is why, for instance, for the European Committee for Electrotechnical Standardization (CENELEC) and especially for its specialized Technical Committees, standardization in this field is a permanent issue on their agenda.
+
+This evolution of the market calls for a different approach in standardization for the measurement of electrical energy, with a special emphasis on the measurement of the parameters defining the quality of the energy.
+
+One effect of the globalization of this market is the tendency for the producers and transporters of electrical energy to refer to standards issued by international standardization bodies rather than to those issued by the national standardization bodies.
+
+### 2.2 Standardization in measuring electrical energy
+
+at the national level In Romania, the national standardization body is ASRO (the Association for Standardization of Romania).
+
+Confronted with the same challenges as other national standardization bodies and having, in addition, the task of underpinning the relaunching of the national economy and the integration of Romania into the European Union, ASRO is fully committed to adopting the appropriate international and European standards and in harmonizing the Romanian standards with them in order to provide specific support for various branches of the national economy. Within the same framework, ASRO has established and developed close ties with all the major international standardization bodies. Thus ASRO is now:
 
 a full member of CEN, an affiliate member of CENELEC, a member of ISO (it also represents ISO in Romania), a member of the IEC (it also represents IEC in Romania), an observer with ETSI - the European Telecommunications Standards Institute. There is also close collaboration with those relevant national bodies and institutes which provide a strong informational, scientific and technical input to the standardization activity.
 
@@ -127,24 +143,6 @@ Thus, in the field of metrology, ASRO collaborates closely with the Romanian Bur
 An example of this collaboration is the joint project “Adopting European Standards as Romanian standards in various subject fields in the electrotechnical domain”, carried out by INM and ASRO within the framework of the national program CALIST 2003 (Quality and Standardization).
 
 Another example is ASRO TC 164, dealing with “Measuring equipment for electrical energy and load control” which is hosted and chaired by INM and which is also actively involved in adopting specific European standards and norms as Romanian standards. Thus some 35 standards have been adopted so far within the framework of various programs financed by the Ministry of Economy and Trade, the Ministry of Education, Research and Youth or as part of contracts such as that with the Academy for Economical Studies. Practical examples of the fruitful collaboration within TC 164 may be represented by the 9 standards adopted within the framework of the national programme CALIST 3, namely:
-
-an issue requiring mutual understanding and widely accepted solutions.
-
-The increasing number of consumers calls for new ways to measure the amount of electrical energy transferred, such as remote metering.
-
-Under these circumstances standardization has to permanently maintain the focus on all these developments and trends in order to facilitate the harmonization of the way these problems are perceived, understood and solved with the needs of the market for this commodity. Hence, the need for coordinated international and national standardization in this field. This is why, for instance, for the European Committee for Electrotechnical Standardization (CENELEC) and especially for its specialized Technical Committees, standardization in this field is a permanent issue on their agenda.
-
-This evolution of the market calls for a different approach in standardization for the measurement of electrical energy, with a special emphasis on the measurement of the parameters defining the quality of the energy.
-
-For example, the European standard EN 50160:1999, describing the commodity “electrical energy” for voltages up to 35 kV and the parameters defining the quality of the electrical energy (the values of the voltage and of the frequency, flicker, power breaks, over-voltages, etc.) needs to be revised and is in fact now under revision by CENELEC.
-
-One effect of the globalization of this market is the tendency for the producers and transporters of electrical energy to refer to standards issued by international standardization bodies rather than to those issued by the national standardization bodies.
-
-### 2.2 Standardization in measuring electrical energy
-
-at the national level In Romania, the national standardization body is ASRO (the Association for Standardization of Romania).
-
-Confronted with the same challenges as other national standardization bodies and having, in addition, the task of underpinning the relaunching of the national economy and the integration of Romania into the European Union, ASRO is fully committed to adopting the appropriate international and European standards and in harmonizing the Romanian standards with them in order to provide specific support for various branches of the national economy. Within the same framework, ASRO has established and developed close ties with all the major international standardization bodies. Thus ASRO is now:
 
 with international and European ones are part of the concerted actions currently ongoing in Romania aiming at improving the quality of Romanian products and at increasing the competitivity of Romanian industry on the European and global markets.
 

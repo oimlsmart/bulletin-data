@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-MARTIN BIRDSEYE AND MORAYO AWASOLA NWML, United Kingdom
-
 ## Abstract
 
 Measurement is a part of our everyday economic life. The ordering of society must therefore involve metrology. Some sectors, particularly trade, need to be regulated by legislation, so we have "legal metrology" which involves the disciplines of metrology, law and practical organization.
@@ -123,6 +121,8 @@ In principle, all these areas need to be examined and prioritized but in general
 
 Most legal metrology is done by control of measuring instruments. While it is true that ultimately it is not instruments but people who are responsible, nevertheless it is in the instruments (in their hardware and software) that the capability and to some extent the intention of the measurements are defined. So the measuring instruments are like hard evidence. They can be checked by a trader every morning, e.g. by putting a weight on a scale in a shop, and an enforcement official could come anytime with his own more accurate weightpiece. With several weights he could test more of the capabilities and performance of the scale. He could see if it has design features such as seals to inhibit fraudulent measurements.
 
+Legal metrology is vital for economic and social development. Part of the fight against hunger and poverty is the establishment of an efficient economic system and its integration into the world economy. This will, however, only be successful by implementation of a basic technical infrastructure for metrology, standard-
+
 However, even weighing scales can be fairly complex industrial products and most measuring instrument types are far more complex, so the more efficient two-stage system has been evolved, whereby certification and approval of the measuring instrument design is followed by verification of all the individual instruments. This is achieved through assessment relative to specified metrological and technical requirements as defined, for example, by international standards and OIML Recommendations. More recently the development of quality management systems has enabled manufacturers to take more of the responsibility for the conformity of the measuring instruments, eliminating the need for independent verification and in some cases the need for type approval testing. This gives rise to a range of control procedures which may be applied as appropriate to the measuring instrument type and application. However, these systems depend on certification and audit of organizations by accredited certification bodies. It is also generally still necessary to ensure ongoing compliance by inspection or periodic reverification.
 
 ## 3.2 Instrument control procedures
@@ -166,6 +166,8 @@ Most developing economies will have some form of national legal metrology struct
 ## 4.1 Legislation
 
 Setting up and operating a legal metrology service has to be based on legislation. However there is clearly a need for knowledge of metrology principles and procedure in drafting the legislation. Chapter V of OIML D1 is configured in the form of draft primary legislation which would enable regulations to be made for measurements, pre-packages and measuring instruments. The relevant parameters to be controlled are
+
+A legal metrology service will primarily be funded through Government support and initiatives. The provision of metrological services (e.g. type approval, verification, calibration, etc.) may generate some fees to offset costs. In principle this implies that some aspects can be undertaken in the private sector while statutory roles must remain within government. However, any subcontracting or outsourcing must be subject to the requirement that the integrity, authority and expertise of the whole system must be maintained.
 
 listed with specifications for the responsible authorities and the means of enforcement (by defining offences liabilities, conformity assessment organizations and responsibilities and powers) and financial provisions.
 
@@ -264,8 +266,6 @@ At an international level activities are geared to achieve harmonization of requ
 
 ## 5.5 Funding the national legal metrology service
 
-A legal metrology service will primarily be funded through Government support and initiatives. The provision of metrological services (e.g. type approval, verification, calibration, etc.) may generate some fees to offset costs. In principle this implies that some aspects can be undertaken in the private sector while statutory roles must remain within government. However, any subcontracting or outsourcing must be subject to the requirement that the integrity, authority and expertise of the whole system must be maintained.
-
 Setting up and development of metrological services may be achieved through cooperation with other national and international metrology organizations. Developing economies may thus benefit from provision of technical training, materials and equipment. The OIML has an increasing role in facilitating this process, in addition to providing information through its Recommendations and Documents. As part of the fundamental infrastructure for a stable and economically independent economy, metrological services merit support from the multilateral development organizations, preferably as part of integrated programs for broad based development.
 
 ## 5.6 Government administration
@@ -273,8 +273,6 @@ Setting up and development of metrological services may be achieved through coop
 Regardless of how they are resourced and organized, metrology services are basic infrastructures and therefore they are the responsibility of government. The responsible senior officials of an administration cannot be expected to have a detailed knowledge of metrology, but unless they understand the basic principles and the dependence of the whole economy on metrology services, it is unlikely that these services will be adequately or consistently financed. This simple fact should be recognized by all concerned. The solution is fairly easy. A one or two-day training course or strategic briefing can provide all the necessary high level information and perspective of the role of metrology in the economy.
 
 ## 6 Conclusions
-
-Legal metrology is vital for economic and social development. Part of the fight against hunger and poverty is the establishment of an efficient economic system and its integration into the world economy. This will, however, only be successful by implementation of a basic technical infrastructure for metrology, standard-
 
 ization, testing, quality assurance and accreditation. In focusing on local and national requirements for legal metrology, this paper has attempted to provide guidance on where to start and what level of service to consider.
 

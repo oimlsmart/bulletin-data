@@ -207,11 +207,13 @@ source_pdf: oiml_bulletin_jan_2014.pdf
 series_continuation: true
 ---
 
-**Wolfgang Euler and Werner Braun**
+HISTORY OF WEIGHING Part 11: Weighing loose bulk products WOLFGANG EULER AND WERNER BRAUN, Hennef/Sieg
+
+![](../figures/fig-p014-01.png)
+
+![](../figures/fig-p014-02.png)
 
 ## 1 OIML R 107 Discontinuous totalizing
-
-automatic weighing instruments (totalizing hopper weighers) for receiving and shipping loose bulk products
 
 ### 1.1 Bulk and loose bulk products – introduction
 
@@ -243,24 +245,6 @@ instrument (approved and verified), the cereals are conveyed to the cleaning sta
 
 parts of the silos, they are loaded onto ships, trucks or trains via a verified weighing instrument in order to bring them to the mills, malthouses or breweries (see Figure 6).
 
-HISTORY OF WEIGHING Part 11: Weighing loose bulk products WOLFGANG EULER AND WERNER BRAUN, Hennef/Sieg
-
-![](../figures/fig-p014-01.png)
-
-![](../figures/fig-p014-02.png)
-
-are, at the beginning of the extraction process, weighed using a weighing instrument (the “First Break Weigher”).
-
-## 7 Once the flour has been produced it is loaded into
-
-tanker trucks as bulk via a verified weighing instrument. As an alternative, it can also be bagged (e.g. in “big bags” or in open or valve sacks of 10 kg, 25 kg or 50 kg, but also in smaller containers of 250 g or 500 g). The weight is checked by checkweighers.
-
-Smaller containers are subject to the ordinance on prepackages.
-
-## 8 Now as in the past, the flour is taken to the bakeries
-
-where of course the bread is baked.
-
 ## 4 Here, too, the cereals are weighed upon arrival by
 
 means of a verified weighing instrument.
@@ -284,6 +268,18 @@ system determines how much flour of type A, B or C was produced as well as the b
 ![](../figures/fig-p015-05.png)
 
 ![](../figures/fig-p015-06.png)
+
+are, at the beginning of the extraction process, weighed using a weighing instrument (the “First Break Weigher”).
+
+## 7 Once the flour has been produced it is loaded into
+
+tanker trucks as bulk via a verified weighing instrument. As an alternative, it can also be bagged (e.g. in “big bags” or in open or valve sacks of 10 kg, 25 kg or 50 kg, but also in smaller containers of 250 g or 500 g). The weight is checked by checkweighers.
+
+Smaller containers are subject to the ordinance on prepackages.
+
+## 8 Now as in the past, the flour is taken to the bakeries
+
+where of course the bread is baked.
 
 Function scheme of a flat-floor storehouse in Münster-Coerde. Diagram based on a figure from the Farwick-Mühlenbau company
 
@@ -331,12 +327,6 @@ Function scheme of a flat-floor storehouse in Münster-Coerde. Diagram based on 
 
 ![](../figures/fig-p016-01.png)
 
-weighing process relied on the gravitational force (gravimetric principle) exerted by the bulk product. As Wolfgang Euler’s grandson, Patrick, recently said while visiting Becker’s “Demeter” organic farm: “Grandpa, that means that the grain is the electricity for the scales”. Today, electronic balances are usually used as receiving scales – or as shipping weighers, if necessary – in this place (no. 8 in the diagram). No. 9 in the diagram shows the diverter which can be set to “bagging”. This “bagging” configuration is no longer used in this way today.
-
-## 3 Receiving/shipping bulk logistics today
-
-The diagram of the receiving/shipping bulk logistics first shows, on the left, the mechanical part of the totalizing automatic weighing instrument in accordance with OIML R 107, consisting of a storage hopper, the weigher and a discharge hopper. The weight is then determined analogically via load cells which are located in or on the bulk weigher. In certain load cells (for more details on load cells, please refer to “Mühle + Mischfutter”, Issues No. 17 and 18 (Parts 7 and 8) and to the OIML Bulletin In a later article the detailed costs will be discussed of the very long and intensive process of producing bread (sowing, harvesting, grinding, baking). The results obtained will then be compared with the costs involved in producing and processing 100 L of petroleum to obtain fuel.
-
 Another report on the further processing of cereals into flour, the loading of flour as bulk and the bagging into bags and smaller containers will be published in due course.
 
 ## 2 Cereal storage technology and cereal
@@ -347,9 +337,25 @@ The general sequences in the grain silos (or similar) are clearly depicted in th
 
 ![](../figures/fig-p017-01.png)
 
+weighing process relied on the gravitational force (gravimetric principle) exerted by the bulk product. As Wolfgang Euler’s grandson, Patrick, recently said while visiting Becker’s “Demeter” organic farm: “Grandpa, that means that the grain is the electricity for the scales”. Today, electronic balances are usually used as receiving scales – or as shipping weighers, if necessary – in this place (no. 8 in the diagram). No. 9 in the diagram shows the diverter which can be set to “bagging”. This “bagging” configuration is no longer used in this way today.
+
+## 3 Receiving/shipping bulk logistics today
+
+The diagram of the receiving/shipping bulk logistics first shows, on the left, the mechanical part of the totalizing automatic weighing instrument in accordance with OIML R 107, consisting of a storage hopper, the weigher and a discharge hopper. The weight is then determined analogically via load cells which are located in or on the bulk weigher. In certain load cells (for more details on load cells, please refer to “Mühle + Mischfutter”, Issues No. 17 and 18 (Parts 7 and 8) and to the OIML Bulletin In a later article the detailed costs will be discussed of the very long and intensive process of producing bread (sowing, harvesting, grinding, baking). The results obtained will then be compared with the costs involved in producing and processing 100 L of petroleum to obtain fuel.
+
 1883-2000: G balance. Here: G100 with residue weigher 1962-1971: Automatic bench scales with (ZBF) double-pendulum mechanism 1972-1981: Receiving/shipping scales with automatic bench scales (spring mechanism) 1st design with decimal checkweigher and shockmount frame for mobile receiving lift at the pier Hopper scales for receiving and loading bulk goods receiving/shipping scales 101/501 Small cereal silo in Canada with G100 Silo facility of the J. Müller company in Brake-Unterweser Receiving/shipping scales up to 10 000 kg Hopper scales for receiving and loading bulk goods Since 1981 receiving/shipping scales in full load-cell design. Output: up to 1 550 t/h heavy cereals 1981: 5 receiving/shipping scales 10 000 kg in Rio Grande Right: 3 of 4 mobile lifts in Rio Grande OIML R 107 Discontinuous totalizing automatic weighing instruments (totalizing hopper-weighers). Receiving and shipping through the ages.
 
 ![](../figures/fig-p018-01.png)
+
+automatic weighing instruments (totalizing hopper weighers) for receiving and shipping loose bulk products
+
+Chronos G 100 at the Demeter Biohof in Hennef-Dambroich (100 kg damping weight). Note that when closed (center picture) it can be locked by key to protect against unauthorized intervention.
+
+![](../figures/fig-p019-01.png)
+
+The accuracy classes presently valid and also the maximum permissible errors on initial verification in accordance with OML R 107 are listed in the figure on the previous page.
+
+On the right, the receiving/shipping bulk logistics diagram shows the necessary options for connecting the bulk controller to the so-called “peripheral devices”. Via the direct serial connection or as a participant of the customer’s Ethernet or profibus network, it is possible to transmit, on the one hand, the parameters required for the controlling process from the customer’s IT system to the electronic weighing unit. On the other hand, these connections also allow all the weighing results to be transmitted to the customer’s computer in order to issue shipping orders and invoices and to save the data to the databases. As a general rule, the shipping order for the customer is issued directly via the printer that is connected to the weighing terminal.
 
 This article will be continued under the title “Fundamental technological setup and function of totalizing automatic weighing instruments, including function description, requirements with regard to type approval and verification in accordance with OIML R 107, and description of the dynamic verification test in automatic operation”.
 
@@ -366,11 +372,3 @@ Sources
 5) Wikipedia, the free encyclopedia
 
 6) Becker’s “Demeter” organic farm in D-53773 Hennef, Germany Parts 7 and 8 (OIML Bulletin, April 2013, pp. 17–23), the analogue signal of the measured value is directly converted into a digital value. In our example (as is most frequently the case), however, the analogue measured value is transmitted to an electronic weighing unit whcih contains the A/D (analogue-to-digital) converter. The control elements located on the automatic bulk weigher – such as the sensors for the gats / flap inlet or the outlet monitoring (door open/closed), the pressure monitoring unit, the solenoid valves, the silo detector, etc. – are connected in a terminal box and, from there, conducted to the electronic weighing unit. The bulk controller needs this to control the complete flow.
-
-The accuracy classes presently valid and also the maximum permissible errors on initial verification in accordance with OML R 107 are listed in the figure on the previous page.
-
-On the right, the receiving/shipping bulk logistics diagram shows the necessary options for connecting the bulk controller to the so-called “peripheral devices”. Via the direct serial connection or as a participant of the customer’s Ethernet or profibus network, it is possible to transmit, on the one hand, the parameters required for the controlling process from the customer’s IT system to the electronic weighing unit. On the other hand, these connections also allow all the weighing results to be transmitted to the customer’s computer in order to issue shipping orders and invoices and to save the data to the databases. As a general rule, the shipping order for the customer is issued directly via the printer that is connected to the weighing terminal.
-
-Chronos G 100 at the Demeter Biohof in Hennef-Dambroich (100 kg damping weight). Note that when closed (center picture) it can be locked by key to protect against unauthorized intervention.
-
-![](../figures/fig-p019-01.png)

@@ -156,8 +156,4 @@ Members may influence the OIML's policy, and provide input to the OIML Strategy,
 
 ![](../figures/fig-p021-05.png)
 
-&lt;div align="center"&gt;
-
 # OIML Certification System (OIML-CS)
-
-&lt;/div&gt;

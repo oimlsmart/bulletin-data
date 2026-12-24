@@ -79,21 +79,21 @@ series_continuation: false
 
 ## 23 OIML Systems: Basic and MAA Certificates registered by the BIML, 2017.04–2017.05
 
+Luis Mussio
+
 ## 31 OIML Training Workshops for PG Conveners and TC/SC Secretariats
 
 Gilles Vinet
 
-## 32 Update on the OIML Certification System (OIML-CS)
+Paul Dixon
 
 Paul Dixon
+
+## 32 Update on the OIML Certification System (OIML-CS)
 
 ## 34 Report on the OIML Certification System (OIML-CS) Seminar
 
-Paul Dixon
-
 ## 37 Report on the final OIML MAA CPR meeting
-
-Luis Mussio
 
 ## 38 Announcement: International Metrology Congress (CIM 2017)
 
@@ -149,11 +149,11 @@ course under strapping conditions
 
 course under unstressed condition
 
-### 2.3 Tank bottom course inside diameter variation
+under unstressed condition
 
 ### 2.2.3 Internal diameter of the bottom course
 
-under unstressed condition
+### 2.3 Tank bottom course inside diameter variation
 
 ### 2.4 Criteria for deciding the volume variation
 

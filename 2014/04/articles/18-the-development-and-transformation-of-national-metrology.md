@@ -29,7 +29,11 @@ source_pdf: oiml-bulletin-october-2014.pdf
 series_continuation: false
 ---
 
-**Oleh Velychko**
+e v o l u ti o n s SE “Ukrmetrteststandard” is designated as a leading center of the NNS of Ukraine. It performs the following functions:
+
+e v o l u ti o n s gas analyzers: — 1 year medical glass thermometers: — ¥ tonometers: — 1 year fuel dispensers: — 1 year manometers: — 1 year dosimeters: — 1 year alcoholometers at exhalation: — 1 year instruments for checking velocity:...1 year
+
+e v o l u ti o n s III dated 2001-05-17) in accordance with the requirements of ISO/IEC 17025 (article 10) [16].
 
 ## 1 Introduction
 
@@ -53,21 +57,25 @@ Derzhstandard was transformed into the State Committee of Ukraine for Technical 
 
 structures The State (National) Metrology Service (NMS) of Ukraine comprises INFRASTRUCTURES The development and transformation of national metrology legislation in Ukraine OLEH VELYCHKO, Director of the Institute of State Enterprise “Ukrmetrteststandard”, Kyiv, Ukraine
 
-e v o l u ti o n s SE “Ukrmetrteststandard” is designated as a leading center of the NNS of Ukraine. It performs the following functions:
+The main objectives of the DTR focus on implementing common scientific and technical policy in the field of metrology, including organizing and carrying out fundamental research in the field of metrology, organizing and developing national measurement standards, determining procedures for the development, approval, registration and maintenance of measurement standards, as well as their comparisons with national and international measurement standards, determining the general metrological requirements for measuring instruments, equipment and measurement procedures, type approval of measuring instruments, determining general requirements for the verification, calibration and metrological evaluation of measuring instruments, and participating in cooperative projects with international organizations. The main SSMC in Ukraine are the National Scientific Centre “Institute of Metrology” (NSC “IM”, Kharkiv) and the State Enterprise “All-Ukrainian State Scientific and Research Centre of Standardization, Metrology, Certification and Consumer Protection” (SE “Ukrmetrteststandard”, Kyiv).
+
+state testing of measuring instruments in designated fields of measurements;
 
 development, maintenance and improvement of measurement standards;
 
 maintenance of the national (state) register of approved types of measuring instruments;
 
-state testing of measuring instruments in designated fields of measurements;
-
-verification and metrological certification of measuring instruments in designated fields of measurements;
-
 realization of state metrological supervision (SMS) in designated regions;
 
 development of normative documents in the field of legal metrology (testing for type approval and verification of measuring instruments, etc.).
 
+The NSC “IM” is a leading center for assuring the uniformity of measurements in Ukraine. Its role is to carry out fundamental and applied research in the field of metrology, organize the development, maintenance and improvement of national and secondary measurement standards used in traceability schemes, carry out state testing of measuring instruments in designated fields of measurements, carry out verification and metrological certification of measuring instruments in designated fields of measurements, and develop normative documents in the field of metrology.
+
 The main objective of the metrological centers and the regional bodies are initial verification, reverification and metrological certification of measuring instruments, and the realization of state metrological supervision in designated regions.
+
+verification and metrological certification of measuring instruments in designated fields of measurements;
+
+metrological certification of measuring instruments; verification and re-verification of measuring instruments;
 
 ## 4 The scope of the activities of the National
 
@@ -77,11 +85,17 @@ The domains of responsibility of the SMCS concerning both business and the publi
 
 The State Metrological Supervision (SMS) covers measurement results used for diagnosis and curing of human illnesses, quality inspection of drugs, quality and safety inspection of foods, environmental inspection, job safety inspection, geodesic and hydro meteorological work, trade and commercial operations and settlements between a purchaser (consumer) and a seller (supplier, manufacturer, executor) including the fields the DTR of MEDT, State Scientific Metrological Centers (SSMC), the Service of Uniform Time and Etalon Frequencies (SUTEF), the Service of Reference Materials for the Composition and Properties of Substances and Materials (SRMCP), the Service of Standard Reference Data on Physical Constants and Properties of Substances and Materials (SSRD), metrological centers, and regional bodies [10, 11].
 
-The main objectives of the DTR focus on implementing common scientific and technical policy in the field of metrology, including organizing and carrying out fundamental research in the field of metrology, organizing and developing national measurement standards, determining procedures for the development, approval, registration and maintenance of measurement standards, as well as their comparisons with national and international measurement standards, determining the general metrological requirements for measuring instruments, equipment and measurement procedures, type approval of measuring instruments, determining general requirements for the verification, calibration and metrological evaluation of measuring instruments, and participating in cooperative projects with international organizations. The main SSMC in Ukraine are the National Scientific Centre “Institute of Metrology” (NSC “IM”, Kharkiv) and the State Enterprise “All-Ukrainian State Scientific and Research Centre of Standardization, Metrology, Certification and Consumer Protection” (SE “Ukrmetrteststandard”, Kyiv).
+accreditation for the right to carry out state tests, verification of measuring instruments, perform measurements and carry out certification of measurement procedures, etc.
 
-The NSC “IM” is a leading center for assuring the uniformity of measurements in Ukraine. Its role is to carry out fundamental and applied research in the field of metrology, organize the development, maintenance and improvement of national and secondary measurement standards used in traceability schemes, carry out state testing of measuring instruments in designated fields of measurements, carry out verification and metrological certification of measuring instruments in designated fields of measurements, and develop normative documents in the field of metrology.
+Measuring instruments produced in series or imported into Ukraine in batches are subject to state acceptance and inspection tests for conformity with the approved type. Approved types of measuring instruments are entered by the DTR into the state register of measuring instruments authorized for use in Ukraine. Measuring instruments which are not subject to state tests, and which fall within the scope of the SMS, are subject to metrological certification.
 
-e v o l u ti o n s gas analyzers: — 1 year medical glass thermometers: — ¥ tonometers: — 1 year fuel dispensers: — 1 year manometers: — 1 year dosimeters: — 1 year alcoholometers at exhalation: — 1 year instruments for checking velocity:...1 year
+state tests and type approval of measuring instruments;
+
+Measuring instruments which fall within the scope of the SMS, and which are in operation, have finished production, have been repaired and released for sale, have been hired out, or have been imported into Ukraine are subject to verification.
+
+In Ukraine, the mandatory condition for type approval and the verification and re-verification intervals for the most widespread measuring instruments are as follows [10, 11]:
+
+trade scales: — 1 year gas meters: — 5 years water meters: — 2 years heat meters: — 2 years electricity meters: — 8–16 years taximeters: — 1 year noise meters: — 1 year
 
 ## 5 The main ways of transforming national
 
@@ -91,25 +105,9 @@ The approach of national metrological legislation to international standards and
 
 The conception of the new draft of the Ukrainian law on metrology should take into account the need for gradual, step by step implementation of the changes to the metrology regulations in order to avoid any unpredictable negative after-effects. As a result of the implementation of this law, the concepts of calibration, traceability of measurement and metrological conformity should be implemented into metrological practice in compliance with the definitions in the relevant international Recommendations, vocabularies and standards [13, 14].
 
-The requirements of the European Directive 2014/32/EU on measuring instruments (MID) [16] have been declared as being the basis for the transformation in Ukraine of the regulations on legal metrological control of measuring instruments. The concepts of calibration, traceability of measurement and metrological conformity are implemented into metrological practice in compliance with the relevant definitions in the VIM and in ISO/IEC 17025 [13, 16].
-
 On 5 June 2014 the Parliament of Ukraine adopted a key new legal act: the Law on Metrology and Metrological Activities (no. 1314-VII dated 2014-06-05). The adoption of this law signifies a major breakthrough in the of personal and public services, telecommunications and postal services, fiscal, banking and customs operations, records of energy and material resources (electrical and heat power, gas, water, oil products, etc.) except internal records made by enterprises, organizations and citizens as business entities, work carried out on the instructions of the courts, public prosecutor’s office, arbitration court and other public bodies, mandatory product certification, and registration of national and international certificates. The following types of state metrological control (SMC) are established:
 
-state tests and type approval of measuring instruments;
-
-metrological certification of measuring instruments; verification and re-verification of measuring instruments;
-
-accreditation for the right to carry out state tests, verification of measuring instruments, perform measurements and carry out certification of measurement procedures, etc.
-
-Measuring instruments produced in series or imported into Ukraine in batches are subject to state acceptance and inspection tests for conformity with the approved type. Approved types of measuring instruments are entered by the DTR into the state register of measuring instruments authorized for use in Ukraine. Measuring instruments which are not subject to state tests, and which fall within the scope of the SMS, are subject to metrological certification.
-
-Measuring instruments which fall within the scope of the SMS, and which are in operation, have finished production, have been repaired and released for sale, have been hired out, or have been imported into Ukraine are subject to verification.
-
-In Ukraine, the mandatory condition for type approval and the verification and re-verification intervals for the most widespread measuring instruments are as follows [10, 11]:
-
-trade scales: — 1 year gas meters: — 5 years water meters: — 2 years heat meters: — 2 years electricity meters: — 8–16 years taximeters: — 1 year noise meters: — 1 year
-
-e v o l u ti o n s III dated 2001-05-17) in accordance with the requirements of ISO/IEC 17025 (article 10) [16].
+The requirements of the European Directive 2014/32/EU on measuring instruments (MID) [16] have been declared as being the basis for the transformation in Ukraine of the regulations on legal metrological control of measuring instruments. The concepts of calibration, traceability of measurement and metrological conformity are implemented into metrological practice in compliance with the relevant definitions in the VIM and in ISO/IEC 17025 [13, 16].
 
 ## 6 Summary
 

@@ -20,6 +20,8 @@ source_pdf: oiml_bulletin_jan_2010.pdf
 series_continuation: false
 ---
 
+INFRASTRUCTURES Strategy used in implementing the new Federal Law on the assurance of measurement uniformity DR. SC. S.A. KONONOGOV Director, VNIIMS, Russian Federation
+
 Background The new Law on the Assurance of measurement uniformity was adopted on 26 June 2008. A large amount of preparatory work first had to be carried out before it could be implemented, focusing on three strategic directions:
 
 1- First direction: Preparation of proposals concerning the introduction of changes in the legal and normative legal acts of the Government of the Russian Federation. Based on the provisions of the Law, a series of draft Government regulations are to be elaborated.
@@ -46,22 +48,6 @@ Third direction: Making changes In the third direction, a new system of accredit
 
 “Article 11. Forms of state regulation in the field of assurance of measurement uniformity State regulation in the field of assurance of measurement uniformity is executed in the following forms:
 
-INFRASTRUCTURES Strategy used in implementing the new Federal Law on the assurance of measurement uniformity DR. SC. S.A. KONONOGOV Director, VNIIMS, Russian Federation
-
-The observance of the metrological rules and regulations, and any deviation of the quantity of products during commercial operations, are now excluded from the list of items subject to supervision. Instead of that in the Law, supervision over prepackaged products is formulated differently: State metrological supervision shall include observance over “obligatory requirements for deviation of the quantity of prepackaged products from the declared value on the package.” And these obligatory requirements for deviation shall be established in technical regulations (article 15, item 4).
-
-The Law introduces a new aspect of transferring the function of State metrological supervision, previously assigned to only one Federal executive power body, that is, Rostechregulirovaniye (former name – Gosstandart), to many other Federal executive power bodies whose staff are approved either by the President or the Government of the Russian Federation (article 16).
-
-All these new aspects require the elaboration of a new concept of carrying out State metrological supervision and also a new mechanism. And then, of course, a set of new normative and legal documents is required to facilitate putting it into action.
-
-Organizational bases When analyzing the Law and its implementation, it is also worth highlighting Chapter 7 - Organizational bases for the assurance of measurement uniformity.
-
-A distinctive feature of the new Law is the division of the functions and responsibilities among those who are involved in assurance of measurement uniformity. In accordance with the previous Law of 1993 (article 4), the control activities concerning the assurance of measurement uniformity were performed on behalf of government authorities by only one organization – the Gosstandart of Russia – and now according to this Law these functions of State regulation are shared by a number of Federal executive power bodies.
-
-State policy The main tasks of the Federal executive power bodies are determined in article 21, item 2. Let us consider two of them more closely - the development and implementation of State policies on assurance of measurement uniformity.
-
-One can ask what form State policy on assurance of measurement uniformity should take.
-
 - Type approval testing of reference materials or type of measuring instruments;
 
 - Verification of measuring instruments;
@@ -84,6 +70,28 @@ State metrological supervision One of the most challenging problems that has to 
 
 Under the new Law, some new items of supervision are included but others, which were subject to supervision under the Law of 1993, are left out. Thus, metrological supervision is introduced for quantity units, reference materials, and measuring instruments when they are either imported or sold.
 
+The observance of the metrological rules and regulations, and any deviation of the quantity of products during commercial operations, are now excluded from the list of items subject to supervision. Instead of that in the Law, supervision over prepackaged products is formulated differently: State metrological supervision shall include observance over “obligatory requirements for deviation of the quantity of prepackaged products from the declared value on the package.” And these obligatory requirements for deviation shall be established in technical regulations (article 15, item 4).
+
+The Law introduces a new aspect of transferring the function of State metrological supervision, previously assigned to only one Federal executive power body, that is, Rostechregulirovaniye (former name – Gosstandart), to many other Federal executive power bodies whose staff are approved either by the President or the Government of the Russian Federation (article 16).
+
+All these new aspects require the elaboration of a new concept of carrying out State metrological supervision and also a new mechanism. And then, of course, a set of new normative and legal documents is required to facilitate putting it into action.
+
+Organizational bases When analyzing the Law and its implementation, it is also worth highlighting Chapter 7 - Organizational bases for the assurance of measurement uniformity.
+
+A distinctive feature of the new Law is the division of the functions and responsibilities among those who are involved in assurance of measurement uniformity. In accordance with the previous Law of 1993 (article 4), the control activities concerning the assurance of measurement uniformity were performed on behalf of government authorities by only one organization – the Gosstandart of Russia – and now according to this Law these functions of State regulation are shared by a number of Federal executive power bodies.
+
+State policy The main tasks of the Federal executive power bodies are determined in article 21, item 2. Let us consider two of them more closely - the development and implementation of State policies on assurance of measurement uniformity.
+
+One can ask what form State policy on assurance of measurement uniformity should take.
+
+Having considerable experience in providing scientific and methodological support in the organization of metrological services to ministries, corporations, concerns, large associations, and down to small businesses, the Institute has set itself the task of creating The first purpose is to establish the legal bases for the assurance of measurement uniformity in the Russian Federation. The first major step – passing of the Law itself – has been done. And then, those Federal executive power bodies that carry out functions of development of State policy and normative and legal regulations (article 21, item 1, para. 1), are obliged, within the statutory period (2 years), to develop and approve all the legal acts controlling the performance of the State regulation functions concerning assurance of measurement uniformity. Only in this case is the condition for work in the legal field provided for all the parties involved in the process of assurance of measurement uniformity. The State shall fully fund execution of this work, in a timely manner.
+
+The second purpose is the protection of the rights and legitimate interests of citizens, the public, and the state from the negative consequences of invalid or inaccurate measurement results. In other words, with the help of the forms stipulated by the Law (article 11) the State policy aims to create such an organizational/technical system which will allow the probability (or risk) of invalid results to be minimized. The fulfillment of this purpose is the most difficult task. First of all, because the organizational bases stipulated by the Law come into contradiction with the organizational logic of any activity. With scores of governing bodies sharing the same responsibility, a system could hardly be expected to be managed effectively. The situation is further aggravated by the fact that the feedback in the system of control (state metrological supervision) shall be executed, according to the Law, also by many executive power bodies.
+
+So the answer to the above question can be found right in the first article, item 1, in the Law, where the purposes of the State policy are stated.
+
+The third purpose is to satisfy the needs of citizens, the public and the state in obtaining objective, credible and consistent measurement results when they are used in order to ensure protection of citizens’ life and health, preservation of the environment, or maintenance of defense and safety of the State, including economic safety. Let us carefully read the definition of this purpose. “Satisfaction of the needs…” In order to be able to satisfy the needs, they have at least to be identified. Does this mean that the State should do the monitoring of “the needs of citizens, the public and state in obtaining (objective, credible and consistent) results of measurements…”. I wonder what kind of problem it is and how it can be solved. The answer is quite evident. There is no need for fair words when defining the purposes. It would be more useful just to have a clear idea of the scope and the exact forms of state regulation that are really necessary.
+
 The fourth purpose is assistance in the economic development of the Russian Federation and in scientific and technological progress. This is clear enough. The system of assurance of measurement uniformity is in itself an infrastructure of the economy and, by definition, it is intended to facilitate its development. So, in this sense the second and third purposes correlate with this one. Measurement uniformity is needed for only one purpose: to provide credible measurement results, that is, results that can be trusted when making decisions (in the broad sense of the word). If we consider this conclusion as a correct one, then the direction and gist of the state policy concerning assurance of measurement uniformity become quite understandable.
 
 Regarding the organizational bases of assurance of measurement uniformity, the Law defines in rather vague terms the involvement of the metrological services, including legal entities and self-employed entrepreneurs, accredited in accordance with the established procedure, in carrying out activities on assurance of measurement uniformity (article 21, item 1, para. 4) but it does not specify the tasks they shall perform. Article 22 says that the Federal executive power bodies shall also create metrological services in the prescribed manner and their managers shall approve the policies where the tasks for these metrological services will probably be specified.
@@ -93,14 +101,6 @@ Such restrained regulating, or rather noninterference of legislature with metrol
 Experience of VNIIMS And it is here that the experience of VNIIMS (AllRussian Research Institute for Metrological Service), which for many years has been working to promote this main branch of metrological infrastructure of the economy, could be just in time and very useful.
 
 In fact, all the activities of the state metrological organizations are directed at providing conditions for the effective functioning of the metrological services in businesses with the purpose of obtaining the necessary and credible results of measurements.
-
-Having considerable experience in providing scientific and methodological support in the organization of metrological services to ministries, corporations, concerns, large associations, and down to small businesses, the Institute has set itself the task of creating The first purpose is to establish the legal bases for the assurance of measurement uniformity in the Russian Federation. The first major step – passing of the Law itself – has been done. And then, those Federal executive power bodies that carry out functions of development of State policy and normative and legal regulations (article 21, item 1, para. 1), are obliged, within the statutory period (2 years), to develop and approve all the legal acts controlling the performance of the State regulation functions concerning assurance of measurement uniformity. Only in this case is the condition for work in the legal field provided for all the parties involved in the process of assurance of measurement uniformity. The State shall fully fund execution of this work, in a timely manner.
-
-The second purpose is the protection of the rights and legitimate interests of citizens, the public, and the state from the negative consequences of invalid or inaccurate measurement results. In other words, with the help of the forms stipulated by the Law (article 11) the State policy aims to create such an organizational/technical system which will allow the probability (or risk) of invalid results to be minimized. The fulfillment of this purpose is the most difficult task. First of all, because the organizational bases stipulated by the Law come into contradiction with the organizational logic of any activity. With scores of governing bodies sharing the same responsibility, a system could hardly be expected to be managed effectively. The situation is further aggravated by the fact that the feedback in the system of control (state metrological supervision) shall be executed, according to the Law, also by many executive power bodies.
-
-So the answer to the above question can be found right in the first article, item 1, in the Law, where the purposes of the State policy are stated.
-
-The third purpose is to satisfy the needs of citizens, the public and the state in obtaining objective, credible and consistent measurement results when they are used in order to ensure protection of citizens’ life and health, preservation of the environment, or maintenance of defense and safety of the State, including economic safety. Let us carefully read the definition of this purpose. “Satisfaction of the needs…” In order to be able to satisfy the needs, they have at least to be identified. Does this mean that the State should do the monitoring of “the needs of citizens, the public and state in obtaining (objective, credible and consistent) results of measurements…”. I wonder what kind of problem it is and how it can be solved. The answer is quite evident. There is no need for fair words when defining the purposes. It would be more useful just to have a clear idea of the scope and the exact forms of state regulation that are really necessary.
 
 Concluding remarks A total renewal of the normative and legal bases for the assurance of measurement uniformity is expected to be made, which will certainly create an increase in demand for documents and other information relevant to the implementation of the provisions of the Law and the use of normative legal and procedural documents.
 

@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-**Marie-Ange Cotteret**
-
 ## Introduction
 
 I was introduced to metrology by Dr. Pierre Giacomo who was Director of the International Bureau of Weights and Measures (BIPM) from 1978 to 1988, and by my colleagues in a number of scientific, legal and industrial metrology laboratories. I defended my doctoral thesis “Metrology and education” in 20031.
@@ -49,6 +47,8 @@ I was originally a professional trainer and project leader in education and soci
 The birth of universal metrology The equitable sharing of measurement concepts and values remains central to all civilized societies. Over long periods, documented historical evidence shows a recurring fact: excess generates measurement and curiously enough, this returns to the front of the stage when it comes to social unity and the redistribution of resources.
 
 Measurements are part of our daily activities and have become so familiar that we forget to think about them, even though they structure decision-making in our societies. For thousands of years, metrology has earned its stripes of operational language with a universal vocation for science, technology and many elementary acts performed in our societies.
+
+e v o l u ti o n s 4 http://www.bipm.org/fr/measurement-units/ 5 Vedelago S. Isotopes, Mesure et démesure, no. 13, December 1995, p.38
 
 The word “metrology” was first coined in 1780. It is the science of measurement and its applications. The term now encompasses scientific, industrial and legal metrologies in their entirety, and has gradually replaced “Weights, Measures and Currencies”, inherited from our Ancestors.
 
@@ -62,16 +62,6 @@ The Sanskrit root of the word measure is said to be ma–a – hence maya, illus
 
 Metrological pact, trust pact, recognition pact The longevity of the Pharaonic civilization in Egypt has been based from the outset in the concept of “maât”, which expresses at the same time measure, trust, order MEASURING Measurement(s) in question MARIE-ANGE COTTERET Chair, Métrodiff Association 1 http://mac.quartier-rural.org/these/these2.html (2003) 2 http://www.metrodiff.org/ 3 http://www.metrodiff.org/cmsms/index.php/histoire/ 18_germinal_an_3.html
 
-We seek more and more to measure and assign a value to perception and feelings such as human development, territorial welfare or personal happiness, and even quantify our carbon footprint6. We increasingly use measuring instruments to continuously monitor our physical and energetic state, to establish our performance using indicators (the daily number of steps we take, our heartbeat, blood pressure, etc.) and when appropriate, decide to change our behavior.
-
-“Personal Metrology”, of which I depicted the initial outline7, is a simple method: it is a vital function of human beings who learn to recognize and acknowledge themselves and their environment to survive, live and evolve.
-
-“Collective metrology” allows one to organize one’s co-responsibility in the world and to go beyond the power-based relations that overwhelm the social fabric with their excesses and their egotism. The actionresearch work in which I participate shows that the exercise of co-construction of participatory evaluation systems has positive effects on the individual and collective well-being. These support measures, where all the stakeholders co-produce solutions, improve the moral and physical health of the participants and reflect back a positive image to the actors in the field.
-
-The experience of social action campaigns in areas with fragile (or not) populations clearly shows that the co-construction of a common space where measurement tools (indicators) are rigorously and benevolently developed and transmitted also has the effect of articulating a political policy based on mutual and reciprocal trust around common practices.
-
-This change in perspective reflects a cultural change: social action and personal care services become a recognition of others through the sharing of common values of solidarity and citizenship and the ability to equip themselves to co-act. This is a way of reconnecting with a type of metrology that not only serves the technical, scientific or economic powers, but feeds into the social space of relations of trust and goodwill. Among numerous studies, impact measures, data quality and assessment schemes, the co-construction of indicators and new social values of governance are put into question. Agreeing on common values requires harmonization of methods and measuring processes in areas as diverse as social and solidarity-based economy (SSE), services, territorial social action, the metrological quality of performance indicators, etc.
-
 and fairness. To make “maât” intelligible and effective for everyone, the concept was deified and grew into a powerful symbolic organization that lasted for more than three millennia. The Great Goddess Maât, a pretty young lady depicted wearing an ostrich feather, energizes and personifies measure, fairness, order, solidarity, benevolence and overall prosperity. Each and all referred to her. During psychostasia or the weighing of the soul ceremony, Maât officiated with Thoth, the Grand Surveyor. Weighing one’s actions during life and being held accountable for these actions during the transition from life to death seems to be a universal funeral ritual.
 
 Balance is the symbol of divine justice and of human justice The metrological pact is based on agreement of a mutual trust contract. A pacified cultural context across the globe would recognize that all civilizations of the world for millennia have contributed, are contributing (and will continue to contribute) and helping to build this universal common language in order to agree on values and the ways to protect them.
@@ -82,7 +72,15 @@ Evolution of the need for measurement The English physicist Lord Kelvin (1824–
 
 5 For thousands of years humans have been measuring the world around them with what is most readily available, their body. The foot, the hand, the palm, the capacity of one’s arms, the day’s work and the time it takes to walk are very useful references in everyday life. Today, the evolution of metrology unites with the senses, the singular.
 
-e v o l u ti o n s 4 http://www.bipm.org/fr/measurement-units/ 5 Vedelago S. Isotopes, Mesure et démesure, no. 13, December 1995, p.38
+We seek more and more to measure and assign a value to perception and feelings such as human development, territorial welfare or personal happiness, and even quantify our carbon footprint6. We increasingly use measuring instruments to continuously monitor our physical and energetic state, to establish our performance using indicators (the daily number of steps we take, our heartbeat, blood pressure, etc.) and when appropriate, decide to change our behavior.
+
+“Personal Metrology”, of which I depicted the initial outline7, is a simple method: it is a vital function of human beings who learn to recognize and acknowledge themselves and their environment to survive, live and evolve.
+
+“Collective metrology” allows one to organize one’s co-responsibility in the world and to go beyond the power-based relations that overwhelm the social fabric with their excesses and their egotism. The actionresearch work in which I participate shows that the exercise of co-construction of participatory evaluation systems has positive effects on the individual and collective well-being. These support measures, where all the stakeholders co-produce solutions, improve the moral and physical health of the participants and reflect back a positive image to the actors in the field.
+
+The experience of social action campaigns in areas with fragile (or not) populations clearly shows that the co-construction of a common space where measurement tools (indicators) are rigorously and benevolently developed and transmitted also has the effect of articulating a political policy based on mutual and reciprocal trust around common practices.
+
+This change in perspective reflects a cultural change: social action and personal care services become a recognition of others through the sharing of common values of solidarity and citizenship and the ability to equip themselves to co-act. This is a way of reconnecting with a type of metrology that not only serves the technical, scientific or economic powers, but feeds into the social space of relations of trust and goodwill. Among numerous studies, impact measures, data quality and assessment schemes, the co-construction of indicators and new social values of governance are put into question. Agreeing on common values requires harmonization of methods and measuring processes in areas as diverse as social and solidarity-based economy (SSE), services, territorial social action, the metrological quality of performance indicators, etc.
 
 ## 6 See the book Terre 2100 and the article by D. Bretelle
 

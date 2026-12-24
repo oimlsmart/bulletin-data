@@ -14,15 +14,6 @@ pdf_pages:
   from: 2
   to: 80
 figures:
-- file: figures/fig-p002-01.png
-  page: 2
-  bbox:
-  - 136.0
-  - 169.0
-  - 219.0
-  - 257.0
-  width_px: 69
-  height_px: 73
 - file: figures/fig-p002-02.png
   page: 2
   bbox:
@@ -32,15 +23,6 @@ figures:
   - 2661.0
   width_px: 253
   height_px: 142
-- file: figures/fig-p003-01.png
-  page: 3
-  bbox:
-  - 136.0
-  - 168.0
-  - 219.0
-  - 257.0
-  width_px: 69
-  height_px: 74
 - file: figures/fig-p004-01.png
   page: 4
   bbox:
@@ -296,9 +278,6 @@ Accounts in French K update
 ## 80 New CIML Members; OIML Meetings; Committee Drafts received by the BIML
 
 THE PRESIDENTIAL COUNCIL MET AT THE BIML ON 24–25 FEBRUARY 2003 OIML BULLETIN VOLUME XLIV • NUMBER 2 APRIL 2003 K Contents
-
-![](../figures/fig-p002-01.png)
-
 ![](../figures/fig-p002-02.png)
 
 K technique 5 Étalonnage des instruments de pesage électroniques non automatiques - Analyse des erreurs Paschalis Tsimitras K séminaire 2020
@@ -330,9 +309,6 @@ Comptes rendus en français K informations
 ## 80 Nouveaux Membres du CIML; Réunions OIML; Projets de Comité reçus par le BIML
 
 K Sommaire BULLETIN OIML VOLUME XLIV • NUMÉRO 2 AVRIL 2003
-
-![](../figures/fig-p003-01.png)
-
 K Editorial Making Progress - Reaching Objectives The year 2003 has started off for the BIML in the same energetic way that 2002 ended - a busy work schedule and tight deadlines for both the production and technical sides of our work. Completing the remainder of 2002’s work included producing the Minutes of the 37th CIML and Development Council Meetings in English and French, and producing OIML Recommendations R 133 and R 16-2, and Document D 18. The presentations given during the Seminar What Will Legal Metrology Be In The Year 2020 are also currently being compiled into a single publication which will be distributed on CD-ROM to all Members, Institutions in Liaison and those who attended the event.
 
 Preparations are also already well underway for the 2003 meetings, which will be held in Kyoto in OctoberNovember. A tremendous amount of organizational and coordination work has already been accomplished by our Japanese Hosts, a web site has been produced and a color brochure is also in production. The BIML is in regular contact with the Organizing Committee in order to ensure the event is a real success.

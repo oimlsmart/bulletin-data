@@ -23,8 +23,8 @@ figures:
   - 628.0
   - 871.0
   - 899.0
-  width_px: 1430
-  height_px: 690
+  width_px: 1962
+  height_px: 951
 - file: figures/fig-p039-01.png
   page: 39
   bbox:
@@ -32,35 +32,35 @@ figures:
   - 563.0
   - 820.0
   - 760.0
-  width_px: 231
-  height_px: 164
+  width_px: 708
+  height_px: 708
 source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---
 
 ## Certificates registered 2018.06–2018.09
 
+### The OIML Basic Certificate System
+
 ### The OIML Certification System (OIML-CS)
 
+The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements.
+
 The OIML-CS is a system for issuing, registering and using OIML Certificates and their associated OIML type evaluation reports for types of measuring instruments (including families of measuring instruments, modules, or families of modules), based on the requirements of OIML Recommendations.
+
+The OIML-CS was launched on 1 January 2018 and replaces the OIML Basic Certificate System and the OIML Mutual Acceptance Arrangement (MAA).
 
 It is a single Certification System comprising two Schemes: Scheme A and Scheme B (see the OIML website).
 
 The aim of the OIML-CS is to facilitate, accelerate and harmonize the work of national and regional bodies that are responsible for type evaluation and approval of measuring instruments subject to legal metrological control. In the same way, instrument manufacturers, who are required to obtain type approval in some countries in which they wish to sell their products, should benefit from the OIML-CS as it will provide evidence that their instrument type complies with the requirements of the relevant OIML Recommendation(s).
 
-It is a voluntary system and OIML Member States and Corresponding Members are free to participate. Participating in the OIML-CS commits, in principle, the signatories to abide by the rules of the OIML-CS. OIML B 18:2017 *Framework for the OIML Certification System (OIML-CS)* establishes these rules whereby signatories voluntarily accept and utilize OIML type evaluation and test reports, when associated with an OIML Certificate issued by an OIML Issuing Authority, for type approval or recognition in their national or regional metrological controls.
-
-The OIML-CS was launched on 1 January 2018 and replaces the OIML Basic Certificate System and the OIML Mutual Acceptance Arrangement (MAA).
-
-### The OIML Basic Certificate System
-
-The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements.
-
 The System provided the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report, indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation. The Basic System was described in OIML B 3 *OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments*, which was withdrawn when the OIML Certification System was introduced in January 2018.
+
+In addition to the Basic System, the OIML developed a Mutual Acceptance Arrangement (MAA) which was related to OIML Type Evaluations. This Arrangement - and its framework - were defined in OIML B 10 *Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations*, which was also withdrawn when the OIML Certification System was introduced in January 2018.
 
 ### The OIML MAA
 
-In addition to the Basic System, the OIML developed a Mutual Acceptance Arrangement (MAA) which was related to OIML Type Evaluations. This Arrangement - and its framework - were defined in OIML B 10 *Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations*, which was also withdrawn when the OIML Certification System was introduced in January 2018.
+It is a voluntary system and OIML Member States and Corresponding Members are free to participate. Participating in the OIML-CS commits, in principle, the signatories to abide by the rules of the OIML-CS. OIML B 18:2017 *Framework for the OIML Certification System (OIML-CS)* establishes these rules whereby signatories voluntarily accept and utilize OIML type evaluation and test reports, when associated with an OIML Certificate issued by an OIML Issuing Authority, for type approval or recognition in their national or regional metrological controls.
 
 **The Basic and MAA certificates shown on the following pages were issued before the launch of the OIML-CS. All existing Basic and MAA certificates remain valid, although no new (or revisions to) Basic and MAA certificates can be issued from 1 January 2018.**
 
@@ -81,6 +81,24 @@ In addition to the Basic System, the OIML developed a Mutual Acceptance Arrangem
 - **Applicant:** Dibal S.A., Astintze Kalea 24, Pol. Ind. Neinver, ES-48160 Derio - Vizcaya, Spain
 
 ### INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
+
+### INSTRUMENT CATEGORY
+
+*CATÉGORIE D'INSTRUMENT*
+
+### INSTRUMENT CATEGORY
+
+*CATÉGORIE D'INSTRUMENT*
+
+### INSTRUMENT CATEGORY
+
+*CATÉGORIE D'INSTRUMENT*
+
+### INSTRUMENT CATEGORY
+
+*CATÉGORIE D'INSTRUMENT*
+
+**R 76-1 (2006), R 76-2 (2007)**
 
 **Taximeters**
 *Taximètres*
@@ -135,6 +153,51 @@ NMi Certin B.V., The Netherlands
 *Automatic catchweighing instrument - Type: SQ-2000 and SQ-3000*
 Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome, Ohta-ku, JP-146-858 Tokyo, Japan
 
+▶ Issuing Authority / *Autorité de délivrance*
+NMi Certin B.V., The Netherlands
+
+▶ Issuing Authority / *Autorité de délivrance*
+NMi Certin B.V., The Netherlands
+
+▶ Issuing Authority / *Autorité de délivrance*
+NMi Certin B.V., The Netherlands
+
+**R117/2007-B-NL1-2018.01**
+*Measurement transducer (ultrasonic flow meter) - Type: Sentinel LCT8*
+GE Infrastructure Sensing, LLC, 1100 Technology Park Drive, Billerca, MA-01821 Massachussets, United States
+
+▸ Issuing Authority / *Autorité de délivrance*
+NMi Certin B.V.,
+The Netherlands
+
+**R129/2000-B-NL1-2018.01**
+*Multi-Dimensional Measuring Instrument - Type: SQ-2000 and SQ-3000*
+Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome,
+Ohta-ku, JP-146-858 Tokyo, Japan
+
+**R129/2000-B-NL1-2018.02**
+*Multi-Dimensional Measuring Instrument - Type: FS-5000*
+Freightsnap LLC, 7907 Bond Street, Lenexa,
+KS-66214 Kansas, United States
+
+▸ Issuing Authority / *Autorité de délivrance*
+NMi Certin B.V.,
+The Netherlands
+
+**R137/2012-B-NL1-2018.01**
+*Thermal Gas Meter - Type: x485xxx*
+MeteRsit, Viale dell'Industria 31, IT-35129 Padova, Italy
+
+▸ Issuing Authority / *Autorité de délivrance*
+NMi Certin B.V.,
+The Netherlands
+
+**R139/2014-B-NL1-2018.01**
+*CNG Dispenser as either a single stage system or as a multi-stage system - Type: E30 CNG “x” “xx”*
+Cetil Dispensing Technology, S.L., C/Pelaya 37,
+Poligono Industrial Rio de Janeiro,
+ES-28110 Algete (Madrid), Spain
+
 **R051/2006-B-NL1-2018.02**
 *Automatic catchweighing instrument - Type: WP . . .*
 Bizerba GmbH & Co. KG, Wilhelm-Kraut-Strasse 65, DE-72336 Balingen, Germany
@@ -145,6 +208,13 @@ Hyster-Yale Nederland B.V., Nijverheidsweg 29, NL-6541CL Nijmegen, Netherlands
 
 ▶ Issuing Authority / *Autorité de délivrance*
 NMRO Certification Services (NMRO), United Kingdom
+
+▶ Issuing Authority / *Autorité de délivrance*
+NMRO Certification Services (NMRO), United Kingdom
+
+▸ Issuing Authority / *Autorité de délivrance*
+NMRO Certification Services (NMRO),
+United Kingdom
 
 **R051/2006-B-GB1-2018.02**
 *Type: GALAXI-LT*
@@ -168,12 +238,33 @@ Marel Ltd., Wyncolls Road, Severalls Industrial Park, Colchester CO4 9HW, United
 ▶ Issuing Authority / *Autorité de délivrance*
 National Institute of Metrology, P.R. China
 
+▶ Issuing Authority / *Autorité de délivrance*
+National Institute of Metrology, P.R. China
+
+▸ Issuing Authority / *Autorité de délivrance*
+National Institute of Metrology, P.R. China
+
+**R137/2012-B-CN2-2018.01**
+*Diaphragm Gas Meter - Type: G6(AL)*
+Qianwei Kromschroder Meters (Chongqing) Co., Ltd.,
+Middle section No. 69, Huangshan Avenue,
+CN-401121 Chongqing, P.R. China
+
+**R137/2012-B-CN2-2018.02**
+*Diaphragm Gas Meter - Type: G6*
+Qianwei Kromschroder Meters (Chongqing) Co., Ltd.,
+Middle section No. 69, Huangshan Avenue,
+CN-401121 Chongqing, P.R. China
+
 **R060/2000-A-CN2-2018.01**
 *Load Cell SLS520*
 Mettler-Toledo (Changzhou) Precision Instrument Ltd., No. 22 Zhengqiang Rd., Xinbei District, Jiangsu, P.R. China
 
-▶ Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V., The Netherlands
+**R060/2000-A-GB1-2018.05**
+*Type: T35*
+Thames Side Sensors, Ltd., Unit 10 - io Trade Center, Deacon Way, Reading RG30 6AZ, Berkshire, United Kingdom
+
+### INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
 
 **R060/2000-A-NL1-2018.01 Rev. 1**
 *Double ended shear beam load cell, with strain gauges - Type: CDSB-. . .*
@@ -220,20 +311,6 @@ Transcell Technology Inc., 975 Deerfield Park Way, IL-60089 Buffalo Grove, Illin
 Hottinger Baldwin Messtechnik GmbH, Im Tiefen See 45, DE-64293 Darmstadt, Germany
 
 ▶ Issuing Authority / *Autorité de délivrance*
-NMRO Certification Services (NMRO), United Kingdom
-
-**R060/2000-A-GB1-2018.05**
-*Type: T35*
-Thames Side Sensors, Ltd., Unit 10 - io Trade Center, Deacon Way, Reading RG30 6AZ, Berkshire, United Kingdom
-
-### INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-**Non-automatic weighing instruments**
-*Instruments de pesage à fonctionnement non automatique*
-
-**R 76-1 (2006), R 76-2 (2007)**
-
-▶ Issuing Authority / *Autorité de délivrance*
 Institut fédéral de métrologie METAS, Switzerland
 
 **R076/2006-A-CH1-2018.02**
@@ -260,6 +337,10 @@ Mettler-Toledo AG, Im Langacher 44, CH-8606 Greifensee, Switzerland
 *Non-automatic analytical/precision weighing instrument - Type: XPR ...*
 Mettler-Toledo AG, Im Langacher 44, CH-8606 Greifensee, Switzerland
 
+**R076/2006-A-CN2-2018.01**
+*Terminal for Non-Automatic Weighing Instrument - Type: IND 780 Series*
+Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road, XinBei District, CN-213125 Jiangsu, P.R. China
+
 ▶ Issuing Authority / *Autorité de délivrance*
 FORCE Certification A/S, Denmark
 
@@ -274,16 +355,6 @@ BAYKON Endustriel Kontrol Sistemleri San ve Tic A.S., Tuzla Kimya Sanayicileri O
 **R076/2006-A-DK2-2018.05**
 *Non-automatic electronic weighing indicator - Type: FT-111 panel / FT-112 panel*
 Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany
-
-▶ Issuing Authority / *Autorité de délivrance*
-National Institute of Metrology, P.R. China
-
-**R076/2006-A-CN2-2018.01**
-*Terminal for Non-Automatic Weighing Instrument - Type: IND 780 Series*
-Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road, XinBei District, CN-213125 Jiangsu, P.R. China
-
-▶ Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V., The Netherlands
 
 **R076/2006-A-NL1-2018.18**
 *Non-automatic weighing instrument - Type: Rider 5000 RX51. . .*
@@ -335,10 +406,16 @@ Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road
 
 ### INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
 
+**Non-automatic weighing instruments**
+*Instruments de pesage à fonctionnement non automatique*
+
 **Fuel dispensers for motor vehicles**
 *Distributeurs de carburant pour véhicules à moteur*
 
 **R 117 (1995) + R 118 (1995)**
+
+▶ Issuing Authority / *Autorité de délivrance*
+Russian Research Institute for Metrological Service (VNIIMS)
 
 ▶ Issuing Authority / *Autorité de délivrance*
 Russian Research Institute for Metrological Service (VNIIMS)
@@ -349,24 +426,14 @@ Midco Ltd., Metro Estate, Vidyanagari Marg, Kalina, IN-400098 Mumbai, India
 
 ### INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
 
-**Dynamic measuring systems for liquids other than water**
-*Ensembles de mesurage dynamique de liquides autres que l'eau*
-
-**R 117 (2007) + R 118 (1995)**
-
-▶ Issuing Authority / *Autorité de délivrance*
-Russian Research Institute for Metrological Service (VNIIMS)
-
 **R117/2007-RU1-2017.05 Annex. 01**
 *MIDCO Fuel Dispensing Units SureFill/AccueFill Series, Suction type and Remote (Pressurized) Type*
 Midco Ltd., Metro Estate, Vidyanagari Marg, Kalina, IN-400098 Mumbai, India
 
-▶ Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V., The Netherlands
+**Dynamic measuring systems for liquids other than water**
+*Ensembles de mesurage dynamique de liquides autres que l'eau*
 
-**R117/2007-B-NL1-2018.01**
-*Measurement transducer (ultrasonic flow meter) - Type: Sentinel LCT8*
-GE Infrastructure Sensing, LLC, 1100 Technology Park Drive, Billerca, MA-01821 Massachussets, United States
+**R 117 (2007) + R 118 (1995)**
 
 **R117/2007-B-NL1-2018.02 Rev. 0**
 *Measurement sensor - Type: DM; M(S)xxx;BMxxx*
@@ -378,75 +445,25 @@ IL-60044 Lake Bluff, Illinois, United States
 Endress + Hauser Flowtec AG, Kagenstrasse 7,
 CH-4153 Reinach BL 1, Switzerland
 
-### INSTRUMENT CATEGORY
-*CATÉGORIE D'INSTRUMENT*
-
 **Multi-dimensional measuring instruments**
 ***Instruments de mesure multidimensionnels***
 
 **R 129 (2000)**
-
-▸ Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V.,
-The Netherlands
-
-**R129/2000-B-NL1-2018.01**
-*Multi-Dimensional Measuring Instrument - Type: SQ-2000 and SQ-3000*
-Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome,
-Ohta-ku, JP-146-858 Tokyo, Japan
-
-**R129/2000-B-NL1-2018.02**
-*Multi-Dimensional Measuring Instrument - Type: FS-5000*
-Freightsnap LLC, 7907 Bond Street, Lenexa,
-KS-66214 Kansas, United States
-
-### INSTRUMENT CATEGORY
-*CATÉGORIE D'INSTRUMENT*
 
 **Automatic instruments for weighing road vehicles in motion and measuring axle loads**
 ***Instruments à fonctionnement automatique pour le pesage des véhicules routiers en mouvement et le mesurage des charges à l'essieu***
 
 **R 134 (2006)**
 
-▸ Issuing Authority / *Autorité de délivrance*
-NMRO Certification Services (NMRO),
-United Kingdom
-
 **R134/2006-B-GB1-2018.01**
 *Type: LS-WIM*
 Intercomp, 3839 County Road 116,
 MN-5534 Minneapolis, Minnesota, United States
 
-### INSTRUMENT CATEGORY
-*CATÉGORIE D'INSTRUMENT*
-
 **Gas meters**
 ***Compteurs de gaz***
 
 **R 137 (2012)**
-
-▸ Issuing Authority / *Autorité de délivrance*
-National Institute of Metrology, P.R. China
-
-**R137/2012-B-CN2-2018.01**
-*Diaphragm Gas Meter - Type: G6(AL)*
-Qianwei Kromschroder Meters (Chongqing) Co., Ltd.,
-Middle section No. 69, Huangshan Avenue,
-CN-401121 Chongqing, P.R. China
-
-**R137/2012-B-CN2-2018.02**
-*Diaphragm Gas Meter - Type: G6*
-Qianwei Kromschroder Meters (Chongqing) Co., Ltd.,
-Middle section No. 69, Huangshan Avenue,
-CN-401121 Chongqing, P.R. China
-
-▸ Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V.,
-The Netherlands
-
-**R137/2012-B-NL1-2018.01**
-*Thermal Gas Meter - Type: x485xxx*
-MeteRsit, Viale dell'Industria 31, IT-35129 Padova, Italy
 
 **R137/2012-B-NL1-2018.04**
 *Rotary piston gas meter - Type: FMR and FMR-Dual*
@@ -463,12 +480,12 @@ NL-7007 CD Doechtinchem, Netherlands
 Suntront Tech Co. Ltd., No. 252, Hongsong Road, High
 & New Tech Industrial Development Zone, P.R. China
 
-**R137/2012-B-NL1-2018.09**
+**R137/2012-B-NL1-2018.09 Rev. 1**
 *Ultrasonic gas meter - Type: 3414 / 3415 / 3416 / 3417 GUSM or Senior Sonic*
 Daniel Measurement and Control, Inc, 11100 Brittmore
 Park Drive, TX-77041 Houston, Texas, United States
 
-**R137/2012-B-NL1-2018.09 Rev. 1**
+**R137/2012-B-NL1-2018.09**
 *Ultrasonic gas meter - Type: 3414 / 3415 / 3416 / 3417 GUSM or Senior Sonic*
 Daniel Measurement and Control, Inc, 11100 Brittmore
 Park Drive, TX-77041 Houston, Texas, United States
@@ -483,23 +500,10 @@ Filiorum Petri (CHIETI), Italy
 Hangzhou Beta Gas Meter Co., Ltd., No. 181 Wuchang
 Avenue, Hangzhou, P.R. China
 
-### INSTRUMENT CATEGORY
-*CATÉGORIE D'INSTRUMENT*
-
 **Gas measuring systems**
 ***Ensembles de mesurage de gaz***
 
 **R 139 (2014)**
-
-▸ Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V.,
-The Netherlands
-
-**R139/2014-B-NL1-2018.01**
-*CNG Dispenser as either a single stage system or as a multi-stage system - Type: E30 CNG “x” “xx”*
-Cetil Dispensing Technology, S.L., C/Pelaya 37,
-Poligono Industrial Rio de Janeiro,
-ES-28110 Algete (Madrid), Spain
 
 **R139/2014-B-NL1-2018.02**
 *Measuring System for compressed gaseous fuel - Type: SK700-2/CNG (c-frame version of H-frame)*

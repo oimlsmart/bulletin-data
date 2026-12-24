@@ -38,7 +38,9 @@ source_pdf: oiml_bulletin_apr_2011.pdf
 series_continuation: false
 ---
 
-**Ian Dunmill Meeting Report: SADCMEL - Brian Beard**
+RLMO NEWS The 2011 AFRIMETS Metrology School 7–16 February 2011 Nairobi, Kenya SARA PRINS, NMISA IAN DUNMILL, BIML
+
+![](../figures/fig-p038-01.png)
 
 The first of its kind, the 2011 AFRIMETS Metrology School aimed to give young metrologists from Africa an introduction to the components that make up a sound measurement system for a country, and to give them hands-on experience in a number of technical fields. It was designed to introduce standards, quality, accreditation and metrology in a balanced way over ten days. The School was therefore an opportunity to equip a younger generation of metrologists with the knowledge necessary to build the African metrology infrastructure to an internationally accepted level. The School was officially opened with welcome messages from the Norwegian Ambassador to Kenya – Per Ludvig Magnus, UNIDO’s Director of the Capacity Building Branch – Lalith Goonatilake, UNIDO’s representative in Nairobi – Ola Alterå, Managing Director of the Kenyan Bureau of Standards – Joseph Koskey and AFRIMETS Chairperson – Wynand Louw. A keynote speech by the Kenyan Assistant Minister of Industrialisation – Ndiritu Mureithi, completed the opening ceremony.
 
@@ -58,9 +60,9 @@ In addition to the lectures and laboratory exercises, participants also visited 
 
 During the visits, the participants were given the task of assessing the implementation of quality, standards and metrology, and their effect on the success of these industries. Over the course of the week following the visits, participants then worked hard in groups to produce reports on their experiences. On the final day of the School, the groups presented their findings to all the participants, presenters and invited industry representatives and replied to questions. The school brought together around 80 metrologists from 34 African countries, and there were 7 participants from Asian and American countries, which enabled some networking and inter-regional knowledge exchange. Some of the participants came from countries where no metrology infrastructure currently exists, and the aim of the School in these cases was to raise awareness. The 2011 Metrology School was part of a project for the institutional strengthening of the Intra-Africa Metrology System (AFRIMETS) and was funded by the Norwegian Agency for Development Cooperation (NORAD) and the United Nations Industrial Development Organization (UNIDO). A more detailed article on the School will follow in a future OIML Bulletin.
 
-RLMO NEWS The 2011 AFRIMETS Metrology School 7–16 February 2011 Nairobi, Kenya SARA PRINS, NMISA IAN DUNMILL, BIML
+BRIAN BEARD, SADCMEL Secretariat
 
-![](../figures/fig-p038-01.png)
+![](../figures/fig-p041-01.png)
 
 ## 1 General
 
@@ -98,26 +100,6 @@ Certain members requested harmonized requirements for tyre pressure gauges for m
 
 RLMO NEWS Report on the 25th SADCMEL meeting BRIAN BEARD, SADCMEL Secretariat
 
-and encouraged other SADCMEL members to become at least Corresponding Members. He outlined the benefits of participation in OIML activities and used the example of the need for requirements for motor vehicle tyre pressure gauges to illustrate how the region could participate on the relevant TC to ensure our needs are heard.
-
-Information was given on an enquiry, which would be circulated by the Facilitator for Developing Country Matters, concerning the need for additional documents in areas such as the benefits of legal metrology, operation of a legal metrology service and qualifications of legal metrology personnel.
-
-OIML participation in the AFRIMETS Metrology School in Nairobi, Kenya was highlighted.
-
-As a result of several questions regarding type testing of instruments, the OIML MAA for type approval test results, including the many benefits, was discussed in detail. OIML Member States and Corresponding Members were encouraged to participate in the scheme. A resolution of thanks to Mr. Dunmill and the OIML was passed.
-
-### 4.5 Reports by TC Chairpersons
-
-The Chairpersons of TC 1 and TC 2 reported on activities over the past 12 months. The resolutions concerning the amendment of the harmonized requirements for prepackages and the stopping of the development of requirements for tyre pressure gauges, that were made at the TC meetings, were accepted by SADCMEL and resolutions were made.
-
-### 4.6 Report on capacity building
-
-The meeting was briefed on the final activities in the SADC/EU Funding Project that took place between April and November 2010. These included:
-
-a) Training on requirements and verification of instruments covered by the following OIML Recommendations took place: OIML R 107 – Totalizing hopper weighers, OIML R 50 – Belt weighers, OIML R 61 – Automatic gravimetric filling machines, OIML R 21 – Taximeters.
-
-b) Completion of a model law on metrology to guide member countries when modernizing their legislation. Representatives from member countries discussed the document at a workshop in Gaborone on 3 and 4 August 2010.
-
 ### 4.1 SADCMEL Annual Report
 
 The Annual Report summarized the activities undertaken during the previous twelve months which included representation at the meeting of Regional Legal Metrology Organizations (RLMOs) at the time of the CIML Meeting in Orlando and at ARFIMETS. The report concluded that all activities were undertaken as planned.
@@ -140,13 +122,25 @@ b) Development of rules of procedure for the organization. c) Development of a q
 
 Mr. Ian Dunmill, Assistant Director at the BIML, reported on recent activities and staff changes within the OIML and the BIML. Mr. Dunmill warmly welcomed Zimbabwe as the latest OIML Corresponding Member
 
-### 4.8 World Metrology Day
+and encouraged other SADCMEL members to become at least Corresponding Members. He outlined the benefits of participation in OIML activities and used the example of the need for requirements for motor vehicle tyre pressure gauges to illustrate how the region could participate on the relevant TC to ensure our needs are heard.
 
-In a joint venture between the OIML, BIPM and PTB a poster has been developed for World Metrology Day to be held on 20 May 2011. The theme for this year is “Metrology in Chemistry” with the slogan “Chemistry - our life, our future”. The poster was displayed and it was explained that it was kept simple so that it can be understood by the average citizen. The poster and other information can be found on www.worldmetrologyday.org The intention was to make copies of the poster available to members for use at, or to promote, World Metrology Day activities. Members were invited to place information on planned activities on the web page or send it to the OIML for placing on the page.
+Information was given on an enquiry, which would be circulated by the Facilitator for Developing Country Matters, concerning the need for additional documents in areas such as the benefits of legal metrology, operation of a legal metrology service and qualifications of legal metrology personnel.
 
-## 5 Conclusion
+OIML participation in the AFRIMETS Metrology School in Nairobi, Kenya was highlighted.
 
-Input by delegates to the meetings and the excellent arrangements ensured that they were a resounding success. From discussions during the meetings the conclusion can be drawn that, although at a slower than expected pace, the SADCMEL aims of harmonizing legal metrology legislation and assisting less developed countries by building capacity in the region, are being attained.
+As a result of several questions regarding type testing of instruments, the OIML MAA for type approval test results, including the many benefits, was discussed in detail. OIML Member States and Corresponding Members were encouraged to participate in the scheme. A resolution of thanks to Mr. Dunmill and the OIML was passed.
+
+### 4.5 Reports by TC Chairpersons
+
+The Chairpersons of TC 1 and TC 2 reported on activities over the past 12 months. The resolutions concerning the amendment of the harmonized requirements for prepackages and the stopping of the development of requirements for tyre pressure gauges, that were made at the TC meetings, were accepted by SADCMEL and resolutions were made.
+
+### 4.6 Report on capacity building
+
+The meeting was briefed on the final activities in the SADC/EU Funding Project that took place between April and November 2010. These included:
+
+a) Training on requirements and verification of instruments covered by the following OIML Recommendations took place: OIML R 107 – Totalizing hopper weighers, OIML R 50 – Belt weighers, OIML R 61 – Automatic gravimetric filling machines, OIML R 21 – Taximeters.
+
+b) Completion of a model law on metrology to guide member countries when modernizing their legislation. Representatives from member countries discussed the document at a workshop in Gaborone on 3 and 4 August 2010.
 
 c) Visits were undertaken to seven member states to create awareness within Governments (Legislators) of the importance of a sound legal metrology structure and evaluate the successes and benefits gained from the funding project.
 
@@ -160,6 +154,10 @@ Members were updated on the development of a new user friendly SADCMEL website. 
 
 A new SADCMEL logo has also been developed for use with the website.
 
-BRIAN BEARD, SADCMEL Secretariat
+### 4.8 World Metrology Day
 
-![](../figures/fig-p041-01.png)
+In a joint venture between the OIML, BIPM and PTB a poster has been developed for World Metrology Day to be held on 20 May 2011. The theme for this year is “Metrology in Chemistry” with the slogan “Chemistry - our life, our future”. The poster was displayed and it was explained that it was kept simple so that it can be understood by the average citizen. The poster and other information can be found on www.worldmetrologyday.org The intention was to make copies of the poster available to members for use at, or to promote, World Metrology Day activities. Members were invited to place information on planned activities on the web page or send it to the OIML for placing on the page.
+
+## 5 Conclusion
+
+Input by delegates to the meetings and the excellent arrangements ensured that they were a resounding success. From discussions during the meetings the conclusion can be drawn that, although at a slower than expected pace, the SADCMEL aims of harmonizing legal metrology legislation and assisting less developed countries by building capacity in the region, are being attained.

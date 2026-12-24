@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-**Paul Dixon**
-
 ## Introduction
 
 InterWeighing is an international weighing industry exhibition organized by the China Weighing Instrument Association (CWIA). It was first held in 1995, with exhibitions held every two years until 2001 after which it has been held annually. This year, the exhibition was held in Shanghai, P.R. China, on 10-12 July and the OIML was invited by the CWIA to be represented at the exhibition.

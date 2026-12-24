@@ -65,8 +65,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: false
 ---
 
-**Vincent van der Wel**
-
 ## Summary
 
 Innovative techniques employed in automatic weighing that provide an accuracy of weighing results comparable to that specified in OIML R 50 may require an amendment to this Recommendation or that a new similar Recommendation be produced that is specific to this type of instrument, because such techniques are unintentionally excluded from its scope.
@@ -74,6 +72,10 @@ Innovative techniques employed in automatic weighing that provide an accuracy of
 ## Introduction
 
 Quite recently (in the last decennia) a new type of continuous totalizing weighing instrument which does not use belt conveyors as part of its weighing module became available on the market.
+
+WEIGHING Continuous totalizing weighing instruments of the arched chute type VINCENT VAN DER WEL, Vice President, CECIP 9 Figure 1: Arched chute type continuous totalizing weighing instrument 1 2 3 4
+
+![](../figures/fig-p010-01.png)
 
 The high accuracy subset of this type fulfils the requirements concerning maximum permissible errors as stipulated in OIML R 50, 2.2, Tables 1 and 2.
 
@@ -101,9 +103,9 @@ material to be subject to a centripetal force
 
 ## 4 Product exit
 
-WEIGHING Continuous totalizing weighing instruments of the arched chute type VINCENT VAN DER WEL, Vice President, CECIP 9 Figure 1: Arched chute type continuous totalizing weighing instrument 1 2 3 4
+The weighing principle of this chute type weighing instrument is based on the measurement of the force that changes the momentum of the bulk material.
 
-![](../figures/fig-p010-01.png)
+The principle facilitates an accurate, bulk density independent, friction compensated process. An accuracy of up to 0.1 % can be achieved even with completely different properties of the bulk goods.
 
 operating on the mass flow and in the same direction as the resulting friction force. The point where the guiding means are supported is therefore determined depending on the friction force. The friction force can then be compensated so that the force measurement of the centripetal force is unaffected by the friction force and the mass flow can then be determined.
 
@@ -114,10 +116,6 @@ The resulting friction force represents the entirety of the friction forces gene
 If the support point is located on the line of the effective force and if the direction in which the force sensor is able to measure forces is perpendicular to the resulting friction force, then the resulting friction force has no effect on the measurement by the force sensor. The resulting friction force is therefore irrelevant for this measurement.
 
 The mass quantity of different kinds of bulk materials with different densities can be totalized without reducing the measurement accuracy.
-
-The weighing principle of this chute type weighing instrument is based on the measurement of the force that changes the momentum of the bulk material.
-
-The principle facilitates an accurate, bulk density independent, friction compensated process. An accuracy of up to 0.1 % can be achieved even with completely different properties of the bulk goods.
 
 Bulk goods fed through a special intake with optimum feed point are diverted over a circular arc shaped force sensing surface. This mass flow across this guiding means is subject to a centripetal force caused by this circular movement keeping the bulk product on its circular path which is proportional to the moving mass and causes a counteracting force in the opposite direction. (See Figure 2) In the case of the optimum arrangement of the force sensing part, the counteracting force corresponds to the centripetal force and has a linear relationship with the throughput. The force is measured by means of a special friction compensated force sensor (FCT). In particular, effects caused by friction between the mass particles and the guiding means are compensated. This objective is attained by the development of a system in which the guiding means are pivotally supported via the force sensor, and that the support occurs on a straight line which extends through an endpoint of a radius vector of a resulting friction force 10 Figure 2: Counteracting force being transferred to the loadcell Figure 3: Bulk material flowing along the chute Figure 4: Applying an ACT while loading a truck Figure 5: Inner and outher view of a arced chute type weighing instrument
 

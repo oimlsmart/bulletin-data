@@ -62,9 +62,13 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-**Cock Oosterman and Paul Dixon**
-
 ## Introduction
+
+and Secretary NoBoMet, The Netherlands Paul Dixon Director, Certification Services at NMO, United Kingdom The Authors
+
+![](../figures/fig-p014-01.png)
+
+![](../figures/fig-p014-02.png)
 
 National Authorities, National Accreditation Bodies, the OIML and WELMEC form a well established European legal metrology infrastructure.
 
@@ -82,18 +86,6 @@ The first main difference with the introduction of the NAWI Directive is the num
 
 Another impact is that the number of designated bodies for both Directives has increased with time. Not only governmental institutions are designated for the conformity assessment task, but more and more private and/or commercial bodies applied for notification, while at the time of the introduction of the NAWI Directive the majority of the designated bodies were primarily governmental bodies. At present the semi-government and private bodies outnumber governmental bodies.
 
-NOTIFIED BODIES NoBoMet: A European platform for Notified Bodies working in Legal Metrology COCK OOSTERMAN Head Certification Body at NMi Certin B.V. and Secretary NoBoMet, The Netherlands PAUL DIXON Director, Certification Services at NMO, United Kingdom
-
-![](../figures/fig-p012-01.png)
-
-initiative to establish a European platform for Notified Bodies working in legal metrology.
-
-In April 2010 the Notified Bodies CMI (Czech Republic), LNE (France), NMO (UK), METAS (Switzerland) and NMi (The Netherlands) resolved to contact all Notified Bodies to establish a European platform on this issue. Initially the consortium started to invite the bodies designated for type approval and quality management system approval. On 18 February 2011, 44 participants representing 29 Notified Bodies from 18 EU/EFTA countries participated in the meeting. It was apparent from the participants that there was a need to exchange information and experience between Notified Bodies working in this field. Except for one abstention, all participants voted in favor of establishing this cooperation platform, called NoBoMet.
-
-NoBoMet platform NoBoMet is a European platform for Notified Bodies working in Legal Metrology and designated for conformity assessment activities on measuring instruments. On 6 October 2011 the participants agreed on the final amendments to the Memorandum of Understanding (MoU) so that formal membership can be obtained for bodies performing type evaluation, quality management system approval and verification. The purpose of the platform is to optimize the circumstances and conditions under which the Notified Bodies operate and to make this transparent for the manufacturers of measuring instruments for which conformity assessment is regulated. The platform encourages a uniform way of working for the Notified Bodies where this is necessary. The aim of the platform is to be recognized as the official representative of the Notified Bodies in Europe to strengthen a consistent legal metrology infrastructure. As such the platform strives to participate as a valuable interlocutor in internationally recognized committees such as the EU, WELMEC and the OIML. Notified Bodies apply OIML Recommendations as normative documents in the type examination of measuring instruments, e.g. R 49 for water meters or R 117 for fuel dispensers.
-
-It is obvious for the members that NoBoMet does not intend to establish requirements or regulations. The members respect the work done by the EU, WELMEC and the OIML working groups. The amount of regulations, standards and guidelines encourages the members of NoBoMet to exchange experiences for the applications of these requirements in practice. In addition the Notified Bodies come across solutions of manufacturers that are not covered by the requirements, where Notified Bodies can exchange their experiences. European legal metrology coordination In the same period as the NAWI Directive was established, the European organization for cooperation in legal metrology was founded, known as WELMEC.
-
 What initially started as a western European cooperation, representing those countries, grew fast with the enlargement of the European Union. These new countries joined WELMEC and adopted the Directives in their national legislation.
 
 The principal aim of WELMEC is to establish a harmonized and consistent approach to European legal metrology. And although WELMEC is a cooperation of national legal metrology authorities, it was common that Notified Bodies participated in the WELMEC working groups as expert representatives of the governments of those countries.
@@ -106,11 +98,17 @@ This organization of experience exchange is arranged by the EU working group Mea
 
 European platform for Notified Bodies With the increasing number of notified bodies in the EU and in line with the EC decision to establish coordination between the Notified Bodies, NMi took the
 
-discussion forum such as the development of new harmonized standards or additional requirements due to new demands.
+initiative to establish a European platform for Notified Bodies working in legal metrology.
 
-Next steps NoBoMet will represent the participating bodies in the EU working group on measuring instruments. Contacts have been established with WELMEC to establish cooperation between both platforms. And because the Notified Bodies provide manufacturers with certifications, NoBoMet considers cooperation with other branch organizations such as CECIP and CECOD.
+In April 2010 the Notified Bodies CMI (Czech Republic), LNE (France), NMO (UK), METAS (Switzerland) and NMi (The Netherlands) resolved to contact all Notified Bodies to establish a European platform on this issue. Initially the consortium started to invite the bodies designated for type approval and quality management system approval. On 18 February 2011, 44 participants representing 29 Notified Bodies from 18 EU/EFTA countries participated in the meeting. It was apparent from the participants that there was a need to exchange information and experience between Notified Bodies working in this field. Except for one abstention, all participants voted in favor of establishing this cooperation platform, called NoBoMet.
 
-Also, steps will be taken to establish cooperation with the OIML. Although NoBoMet is a new platform in legal metrology, a number of bodies have extended experience in OIML Technical Committees and the Committee on Participation Review (CPR) for the OIML Mutual Acceptance Arrangement (MAA). With this experience in the network of legal metrology, NoBoMet strives to be recognized as a respected interlocutor with established organizations such as the OIML to interexchange knowledge and experiences. - And if required, NoBoMet can indicate subjects for discussion to the EU, WELMEC or to the OIML.
+NoBoMet platform NoBoMet is a European platform for Notified Bodies working in Legal Metrology and designated for conformity assessment activities on measuring instruments. On 6 October 2011 the participants agreed on the final amendments to the Memorandum of Understanding (MoU) so that formal membership can be obtained for bodies performing type evaluation, quality management system approval and verification. The purpose of the platform is to optimize the circumstances and conditions under which the Notified Bodies operate and to make this transparent for the manufacturers of measuring instruments for which conformity assessment is regulated. The platform encourages a uniform way of working for the Notified Bodies where this is necessary. The aim of the platform is to be recognized as the official representative of the Notified Bodies in Europe to strengthen a consistent legal metrology infrastructure. As such the platform strives to participate as a valuable interlocutor in internationally recognized committees such as the EU, WELMEC and the OIML. Notified Bodies apply OIML Recommendations as normative documents in the type examination of measuring instruments, e.g. R 49 for water meters or R 117 for fuel dispensers.
+
+NOTIFIED BODIES NoBoMet: A European platform for Notified Bodies working in Legal Metrology COCK OOSTERMAN Head Certification Body at NMi Certin B.V. and Secretary NoBoMet, The Netherlands PAUL DIXON Director, Certification Services at NMO, United Kingdom
+
+![](../figures/fig-p012-01.png)
+
+It is obvious for the members that NoBoMet does not intend to establish requirements or regulations. The members respect the work done by the EU, WELMEC and the OIML working groups. The amount of regulations, standards and guidelines encourages the members of NoBoMet to exchange experiences for the applications of these requirements in practice. In addition the Notified Bodies come across solutions of manufacturers that are not covered by the requirements, where Notified Bodies can exchange their experiences. European legal metrology coordination In the same period as the NAWI Directive was established, the European organization for cooperation in legal metrology was founded, known as WELMEC.
 
 According to the decision of the EU Parliament and Council the Member States shall ensure that the designated bodies, or representatives, participate in the work of that group. Having a few hundred bodies exchanging their experiences is a challenging task.
 
@@ -118,8 +116,8 @@ Participating in the existing meetings would be inappropriate and will lead to a
 
 Communication Having full agendas due to numerous meetings in Europe and abroad, the Bodies agreed to also use other communication channels to ensure transparent and adequate communication. The web site www.nobomet.org includes a public area and a restricted area for members. The public area provides information that might be of interest for public authorities and manufacturers. Members discuss topical issues in the Cock Oosterman Head Certification Body at NMi Certin B.V.
 
-and Secretary NoBoMet, The Netherlands Paul Dixon Director, Certification Services at NMO, United Kingdom The Authors
+discussion forum such as the development of new harmonized standards or additional requirements due to new demands.
 
-![](../figures/fig-p014-01.png)
+Next steps NoBoMet will represent the participating bodies in the EU working group on measuring instruments. Contacts have been established with WELMEC to establish cooperation between both platforms. And because the Notified Bodies provide manufacturers with certifications, NoBoMet considers cooperation with other branch organizations such as CECIP and CECOD.
 
-![](../figures/fig-p014-02.png)
+Also, steps will be taken to establish cooperation with the OIML. Although NoBoMet is a new platform in legal metrology, a number of bodies have extended experience in OIML Technical Committees and the Committee on Participation Review (CPR) for the OIML Mutual Acceptance Arrangement (MAA). With this experience in the network of legal metrology, NoBoMet strives to be recognized as a respected interlocutor with established organizations such as the OIML to interexchange knowledge and experiences. - And if required, NoBoMet can indicate subjects for discussion to the EU, WELMEC or to the OIML.

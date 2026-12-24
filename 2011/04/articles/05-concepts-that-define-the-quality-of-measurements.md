@@ -46,9 +46,19 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
-**Elvira Buzac**
+UNCERTAINTY Metrological traceability and uncertainty of measurement:
+
+The quality of products and services depends increasingly on the accuracy of the measurements made. One of the mandatory requirements for obtaining accurate measurement results is that they must be metrologically traceable. Metrological traceability represents the “property of a measurement result whereby the result can be related to a reference through a documented unbroken chain of calibrations, each contributing to the measurement uncertainty” (VIM 3, [6]). The metrological traceability chain represents the sequence of measurement standards and calibrations that is used to relate a measurement result to a reference, and is defined through a calibration hierarchy which represents a sequence of calibrations from a reference to the final measuring system, where the outcome of each calibration depends on the outcome of the previous calibration.
+
+The concept of “traceability” was adopted relatively recently in the Romanian metrological vocabulary. In 1996 the International vocabulary of basic and general terms in metrology (VIM) was adopted as a Romanian standard.
+
+Traceability and uncertainty of measurement represent the basic concepts for the quality of measurement, as stipulated in ISO/IEC 17025:2005. In order to have a coherent metrological system it is important to use the same reference documents to express the uncertainty of measurement, for example the GUM.
+
+The uncertainty of measurement comprises, in general, many components. Some of these components may be evaluated from the statistical distribution of the results of a series of measurements and can be characterized by experimental standard deviations. The other components, which can also be characterized by standard deviations, are evaluated from assumed probability distributions based on experience or other information.
 
 concepts that define the quality of measurements The quality of the measuring process involves:
+
+Concepts that define the quality of measurements ELVIRA BUZAC Romanian Bureau of Legal Metrology 17
 
 providing metrological traceability by using a standard with traceable results, in accordance with the International System of Units (SI);
 
@@ -63,36 +73,6 @@ using the correct procedure for calculating the measured value and also the unce
 choosing the correct standard for performing the calibration/verification;
 
 making intermediary checks to increase confidence in the measurements made. These checks are needed to maintain the confidence in the standard (reference, transfer or working standard).
-
-The quality of products and services depends increasingly on the accuracy of the measurements made. One of the mandatory requirements for obtaining accurate measurement results is that they must be metrologically traceable. Metrological traceability represents the “property of a measurement result whereby the result can be related to a reference through a documented unbroken chain of calibrations, each contributing to the measurement uncertainty” (VIM 3, [6]). The metrological traceability chain represents the sequence of measurement standards and calibrations that is used to relate a measurement result to a reference, and is defined through a calibration hierarchy which represents a sequence of calibrations from a reference to the final measuring system, where the outcome of each calibration depends on the outcome of the previous calibration.
-
-The concept of “traceability” was adopted relatively recently in the Romanian metrological vocabulary. In 1996 the International vocabulary of basic and general terms in metrology (VIM) was adopted as a Romanian standard.
-
-UNCERTAINTY Metrological traceability and uncertainty of measurement:
-
-Concepts that define the quality of measurements ELVIRA BUZAC Romanian Bureau of Legal Metrology 17
-
-The uncertainty of measurement comprises, in general, many components. Some of these components may be evaluated from the statistical distribution of the results of a series of measurements and can be characterized by experimental standard deviations. The other components, which can also be characterized by standard deviations, are evaluated from assumed probability distributions based on experience or other information.
-
-The components of the measurement uncertainty may be grouped into two categories:
-
-the components in category A which are evaluated by statistical methods; and the components in category B which are evaluated by other means.
-
-The word “uncertainty” means doubt, and thus in its broadest sense “uncertainty of measurement” means doubt about the validity of the result of a measurement. Therefore the result of the measurement is the best estimate of the value of the measurand, and all the uncertainty components, including those arising from systematic effects such as components associated with corrections and reference standards, contribute to the dispersion.
-
-In recent decades there has been a constant worldwide concerns to clarify some basic concepts on the theory of measurement uncertainty, in particular to unify their estimation and expression.
-
-The result of these concerns has been the standard EN 13434:1993, replaced in 1999 by the ENV 13005:1999 The expression of uncertainty in measurement and, currently, the Guide to the expression of uncertainty in measurement (GUM) [5].
-
-These documents were adopted as Romanian standards SR ENV 13005 and SR ISO/IEC GUIDE 98-3 respectively in 2003 and 2010.
-
-Metrological conformity involves an analysis of the measurement results (respectively the measured value and the uncertainty of measurement) compared with the maximum permissible error (limit of error) provided by the manufacturer in the technical specification of the measuring instrument.
-
-Figure 2 shows the curves of the measurement errors, expressed as a percentage, and the percentage error limits for single-phase active energy meters, class index C. These meters were tested under reference conditions.
-
-The behavior of the four meters was analyzed and the accuracy of the test results obtained after the measurement was interpreted. The expanded measurement uncertainty evaluated is U = 0.2 for a coverage factor of k = 2 and a coverage probability of 95 %.
-
-Instrument no. 1, Test 1, conforms to the technical specification of the manufacturer. The result of the It was revised and replaced in 2010 by the 3rd edition of the VIM [6].
 
 In accordance with EN ISO/IEC 17025:2005 a calibration/test laboratory establishes the traceability of its own standards and measuring instruments to the SI by an unbroken chain of calibrations or comparisons which links them to the relevant realization of the units. The link to the SI may be achieved by reference to national measurement standards.
 
@@ -124,6 +104,26 @@ Without such an indication, measurement results cannot be compared, either among
 
 19 to our everyday lives. As our economy develops and scientific and technical progress is made, the use of instruments that ensure high quality measurements becomes inevitable because metrology is a part of this invisible infrastructure.
 
+The components of the measurement uncertainty may be grouped into two categories:
+
+the components in category A which are evaluated by statistical methods; and the components in category B which are evaluated by other means.
+
+The word “uncertainty” means doubt, and thus in its broadest sense “uncertainty of measurement” means doubt about the validity of the result of a measurement. Therefore the result of the measurement is the best estimate of the value of the measurand, and all the uncertainty components, including those arising from systematic effects such as components associated with corrections and reference standards, contribute to the dispersion.
+
+In recent decades there has been a constant worldwide concerns to clarify some basic concepts on the theory of measurement uncertainty, in particular to unify their estimation and expression.
+
+The result of these concerns has been the standard EN 13434:1993, replaced in 1999 by the ENV 13005:1999 The expression of uncertainty in measurement and, currently, the Guide to the expression of uncertainty in measurement (GUM) [5].
+
+These documents were adopted as Romanian standards SR ENV 13005 and SR ISO/IEC GUIDE 98-3 respectively in 2003 and 2010.
+
+Metrological conformity involves an analysis of the measurement results (respectively the measured value and the uncertainty of measurement) compared with the maximum permissible error (limit of error) provided by the manufacturer in the technical specification of the measuring instrument.
+
+Figure 2 shows the curves of the measurement errors, expressed as a percentage, and the percentage error limits for single-phase active energy meters, class index C. These meters were tested under reference conditions.
+
+The behavior of the four meters was analyzed and the accuracy of the test results obtained after the measurement was interpreted. The expanded measurement uncertainty evaluated is U = 0.2 for a coverage factor of k = 2 and a coverage probability of 95 %.
+
+Instrument no. 1, Test 1, conforms to the technical specification of the manufacturer. The result of the It was revised and replaced in 2010 by the 3rd edition of the VIM [6].
+
 measurement, which includes the uncertainty of measurement, is within the technical specification percentage error limits at reference conditions which are represented in the graphic.
 
 Instrument no. 2, Test 2, does not conform to the technical specification. The result of the measurement, which includes the uncertainty of measurement, is outside the technical specification.
@@ -142,19 +142,17 @@ In general, society relies on a vast infrastructure, often invisible, of service
 
 20 Given the definition of traceability, we can conclude that we cannot talk about traceability unless we also refer to the uncertainty of measurement.
 
+Although it is well known that obtaining accurate measurements is expensive, incorrect measurements may also have implications such as higher costs because the results of various measurements have a direct impact on the lives of every citizen. Developed countries spend significant amounts of money on measurementrelated activities. Is very important to treat the measurement results obtained at metrological verification for an active electrical energy meter carefully, and to make a correct interpretation of these results so that there is no danger of accidentally rejecting an instrument because the measurement result erroneously indicates that it is not in accordance with a set of technical specifications that relate to its accuracy.
+
 The traceability chain involves a series of comparisons that use the standards with growing accuracy. In each comparison the uncertainty associated with the conventional true value of the reference should be noticeably lower than that of the measuring instrument.
 
 The relation between these two uncertainties, called the “accuracy reserve”, is an essential feature of the calibration process. Traceability is not possible if this parameter is not known for each step of the chain of traceability. This parameter is important to demonstrate that the chain of traceability is reliable.
 
-Traceability and uncertainty of measurement represent the basic concepts for the quality of measurement, as stipulated in ISO/IEC 17025:2005. In order to have a coherent metrological system it is important to use the same reference documents to express the uncertainty of measurement, for example the GUM.
+A misinterpretation of the measurements results may therefore cause significant material losses, which can affect either the consumer or the electricity distributor with regard to the actual cost of the product “electricity”. Making measurements and interpreting the results of these measurements after verification of electricity meters must be done with objectivity and professionalism by the staff with technical competence in the field, given that legal metrology is facing numerous complaints regarding the accuracy of records and implicitly the cost of electrical energy.
 
 Implementation of this requirement in metrology in Romania began with the adoption of international standard ISO/IEC 17025:2005, the GUM [5] and the VIM [6].
 
 The concept of quality, even if it relates to the quality of life, the environment, the quality of a product or a service, becomes a necessity, without which it is not possible for a country to be competitive in global international markets. - In a modern society, metrology is a very important domain, and has the mission to create the basis of scientific and technical measurements in order to ensure uniformity and correctness of measurements in all segments of economic and social activity.
-
-Although it is well known that obtaining accurate measurements is expensive, incorrect measurements may also have implications such as higher costs because the results of various measurements have a direct impact on the lives of every citizen. Developed countries spend significant amounts of money on measurementrelated activities. Is very important to treat the measurement results obtained at metrological verification for an active electrical energy meter carefully, and to make a correct interpretation of these results so that there is no danger of accidentally rejecting an instrument because the measurement result erroneously indicates that it is not in accordance with a set of technical specifications that relate to its accuracy.
-
-A misinterpretation of the measurements results may therefore cause significant material losses, which can affect either the consumer or the electricity distributor with regard to the actual cost of the product “electricity”. Making measurements and interpreting the results of these measurements after verification of electricity meters must be done with objectivity and professionalism by the staff with technical competence in the field, given that legal metrology is facing numerous complaints regarding the accuracy of records and implicitly the cost of electrical energy.
 
 The Author Elvira Buzac Romanian Bureau of Legal Metrology National Institute of Metrology Vitan Barzesti street, no. 11, Sector 4, 042122 Bucharest, Romania e-mail: elvira.buzac@inm.ro Phone: (4021) 334 50 60 Fax: (4021) 332 53 45
 

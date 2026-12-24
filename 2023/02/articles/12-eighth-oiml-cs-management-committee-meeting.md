@@ -40,9 +40,6 @@ series_continuation: false
 
 OIML-CS
 
-# Eighth meeting of the OIML-CS Management Committee
-
-**Paul Dixon**
 OIML-CS Executive Secretary
 BIML Assistant Director
 
@@ -50,11 +47,13 @@ BIML Assistant Director
 
 The Eighth OIML-CS Management Committee Meeting was held at METAS, Bern-Wabern, Switzerland on 16–17 March 2023. This was the first time that the Management Committee had met in-person since March 2019, and it provided an excellent opportunity for Management Committee members to reacquaint themselves and to also meet new members in-person for the first time.
 
+# Eighth meeting of the OIML-CS Management Committee
+
+## Management Committee meeting
+
 ## Review Committee and Maintenance Group meetings
 
 As in recent years, online meetings of the Review Committee and Maintenance Group were held on 3 February and 15 February respectively. However, in association with the Management Committee meeting, ‘informal’ meetings of the Review Committee and Maintenance Group were held at METAS on 15 March. In addition, meetings of the Assessment Requirements Working Group and the Promotion and Awareness Raising Working Group were also held on 15 March. Having in-person meetings of these groups led to very productive discussions and complemented the online Review Committee and Maintenance Group meetings held the previous month. These ‘informal’ meetings enabled all interested participants to attend as the meetings were not limited to the nominated participants in the Working Groups.
-
-## Management Committee meeting
 
 The Management Committee meeting was chaired by the Management Committee Chairperson, Mr Mannie Panesar, with 19 of the 22 Management Committee members from OIML Member States either present or represented. In addition, there were representatives from the following liaison organisations: GULFMET, CECIP, and ILAC/IAF.
 
@@ -79,16 +78,16 @@ As part of the Management Committee meeting a Workshop was held where the partic
 *Participants in the Eighth OIML-CS Management Committee Meeting, pictured at METAS, Bern-Wabern, Switzerland*
 *Photo courtesy of METAS*
 
+*Photo courtesy of Mannie Panesar*
+
 ## Recommendations to the 58th CIML Meeting
 
 The Management Committee will be recommending that the CIML re-appoint Mr Mannie Panesar as Management Committee Chairperson for a second three-year term with effect from 1 January 2024. On completion of the selection process mentioned above, the Management Committee will also be recommending that the CIML appoint the successful candidate for the position of Management Committee Deputy Chairperson for a three-year period with effect from 1 January 2024.
-
-In addition, the Management Committee will recommend that OIML R 111:2004 *Weights of classes E₁, E₂, F₁, F₂, M₁, M₁₋₂, M₂, M₂₋₃ and M₃* should be included in the OIML-CS, initially in Scheme B with a transition to Scheme A after two years.
-
-## Looking forward
 
 Although online meetings have proved to be a useful and effective tool in supporting the work of the Management Committee during the pandemic, significant benefits were achieved through meeting in-person. Due to this, and because of the number and importance of the items that are expected to be on the agenda at the next Management Committee meeting, the Management Committee has agreed that the Ninth Management Committee Meeting will be held as an in-person meeting in New Delhi, India in 2024. However, this decision does not preclude the possibility of the Management Committee holding online meetings in the future. ■
 
 ![](../figures/fig-p061-02.png)
 
-*Photo courtesy of Mannie Panesar*
+In addition, the Management Committee will recommend that OIML R 111:2004 *Weights of classes E₁, E₂, F₁, F₂, M₁, M₁₋₂, M₂, M₂₋₃ and M₃* should be included in the OIML-CS, initially in Scheme B with a transition to Scheme A after two years.
+
+## Looking forward

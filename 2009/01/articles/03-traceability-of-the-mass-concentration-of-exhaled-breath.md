@@ -121,11 +121,15 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-**Mirela Adelaida Anghel and Mirella Buzoianu**
-
 ## Abstract
 
 Accurate, reliable and traceable alcohol measurement results in exhaled breath are widely required in forensic investigations. Within this framework, this paper depicts a number of aspects regarding the assurance of the traceability of these measurements performed in Romania. Starting from the experience of the National Institute of Metrology (INM), it describes the method applied to prepare the standard solutions used for calibration and/or testing the performance of evidential breath analyzers, to assign the mass concentration values, and to calibrate such instruments. Examples of measurement uncertainty evaluation are given both for the mass concentration associated with the standard solution and with the reported measurement result. The measurements were performed using different breath alcohol analyzers, simulators and sets of standard solutions.
+
+Within this framework, this paper describes the specific way in which evidential breath alcohol measurements are made in Romania as well as some aspects of uncertainty evaluation performed within the INM.
+
+Starting from the calibration certificate of the densimeter used to check the value of the density corresponding to the ethanol reagent, an uncertainty of 5 × 10-5 g/cm3 was considered.
+
+associated with the mass concentration of ethanol in exhaled breath For the system developed in the INM, the uncertainty associated with the prepared solutions of ethanol in water and the expanded uncertainty of ethanol gas delivered measurements will be considered.
 
 Key words: Traceability, reference materials, breath alcohol concentration, uncertainty evaluation, metrology
 
@@ -135,37 +139,27 @@ The abuse of alcohol is attracting more and more attention in view of recent rep
 
 Starting in 1995, more than 1500 breath testers, based on electrochemical sensors, were put on the Romanian market purely for traffic control. National metrology standards were issued to test their performance. Since the qualitative information provided by these devices could not be used for legal purposes, they were gradually replaced by evidential breath analyzers. Most evidential models are based on the infrared absorption and/or electrochemical principles, and for quantitative analysis the Lambert-Beer law is applied. In order to carry out specific reliable and reproducible calibrations and other metrological operations for these instruments, since 2000 in cooperation with Dräger Safety Romania SRL, the INM Gas Concentration Group has developed a reference measurement standard consisting of a wet simulator based on the principle reported by Dubovski.
 
-Within this framework, this paper describes the specific way in which evidential breath alcohol measurements are made in Romania as well as some aspects of uncertainty evaluation performed within the INM.
-
 ## 2 Legal basics of evidential breath alcohol
 
 measurement in Romania In Romania, certain limits are set for the mass concentration of alcohol in exhaled air. A maximum 0.40 mg/dm3 of ethanol per litre of exhaled air is considered acceptable for drivers, and a level exceeding 0.80 mg/dm3 is considered a crime. Although only blood test results are admissible in court, there is obviously an increased tendency to expand the use of alcohol tests performed in human breath for legal purposes.
 
 Evidential breath analyzers, hereafter referred to as EBAs, are intended to automatically measure the mass concentration of alcohol (ethanol) in exhaled human breath within certain specified limits. In practice, the term “breath tester” is also used for EBAs. The value of mass concentration of a sample of deep lung air, usable for evidential purposes, is expressed in milligrams of ethanol per cubic decimeter of exhaled breath, mg/dm3. It should be noted that other units of measurement such as mg/L, mg/cm3, μg/100 mL, g/210 L, etc. are also used BREATH ALCOHOL CONTENT Traceability of the mass concentration of exhaled breath alcohol measurements and associated uncertainty evaluation in Romania MIRELA ADELAIDA ANGHEL and MIRELLA BUZOIANU National Institute of Metrology, Romania
 
-reaches equilibrium with air, there will be a fixed ratio between the concentration of the substance in the air and its concentration in the solution”. In accordance with OIML R 126 [2], only ethanol will be considered as alcohol further on in this paper.
+certain specified limits of accuracy, over the three-hour period of time. For the purpose of this study a difference of 5 % between the initial and final mass concentrations measured was taken into account. Table 2 gives the number of measurements performed, the values of the mass concentration measured, together with the maximum difference taken into account.
 
-It is well known that water and ethanol can be mixed in any ratio, resulting in homogeneous mixtures. Both liquids have a tendency to evaporate in the form of gas, but ethanol has a greater tendency to do this. If an ethanol-water mixture of this type is kept in a partly filled and sealed system, the concentration of gaseous ethanol in the air above the liquid will therefore increase until a certain concentration is reached. At this stage, there is a defined ratio between the ethanol concentration in the liquid and that in the air. A value of this ratio in the range between 2000:1 to 2300:1 is accepted worldwide. The concentration of ethanol present in the vapor phase above the liquid-water mixture depends on just two factors: the temperature of the mixture and the alcohol concentration in the liquid.
+Thus it was concluded that a maximum of 30 measurements within 3 hours can be performed without refreshing the standard solution.
 
-(1) where:
+In practice, the mass concentration of ethanol in exhaled breath is directly measured against a working instrument breath tester. The working instrument is calibrated using at least three gas mixture standards delivered from a two-flask bubble train. Each flask contains ethanol standards, volumetrically prepared starting from ethanol of 99.8 % purity. The mass concentration of gas mixture standards is assigned against a reference measurement standard consisting of a calibrated breath tester. Some aspects regarding the traceability in this field are also presented in [8]. Figure 1 Traceability chain for mass concentration of alcohol in exhaled breath measurement results Figure 2 The calibration system used within the INM
 
-γair is the mass concentration of ethanol in the vapor phase above the liquid-water mixture, in mg/dm3;
+![](../figures/fig-p016-01.png)
 
-γeth is the mass concentration of ethanol in the solution, in g/dm3.
-
-The following experimental coefficients A and B were established over several studies on the air/ethanol solution coefficient:
-
-A = 0.041 45 [mg/dm3];
-
-B = 0.065 83 [1 / °C];
-
-Note that equation (1) is also referred to as Dubowski’s formula [7].
-
-In the case where t is equal to 34.0 °C, the equation becomes:
+![](../figures/fig-p016-02.png)
 
 (2) Henry’s law applies to the exchange processes in the human body, especially in the lungs. The balance between the ethanol in the blood and in the breath is created in the lungs in the same way as described for alcohol in the aqueous solution and air in the semiclosed system. In accordance with this law, diffusion processes, also causing oxygen to be taken up in the lungs, achieve a balance between the alcohol concentration present in the blood and the alcohol concentration in the air from in practice by scientists involved in the research of alcohol pharmacokinetics in the human body or in medico-legal alcohol determination for forensic purposes. Since these instruments are widely used in Romania for various forensic investigations, starting in 1992 EBAs have been subject to legal metrological control by type approval, initial verification (of new EBAs put on the market), and periodic re-verification, respectively. At present, all specific tests are performed in accordance with certain written procedures aimed at conformity assessment against minimum technical specifications stated in the Legal Metrology Norm NML012/05 [1], based on OIML Recommendation R 126 [2]. Within the INM a specific internal procedure used for testing EBAs was elaborated in 2007. In accordance with this internal procedure, gas mixture standards under reference conditions are required.
 
 Different gas mixture standards to be used for calibration and/or testing are described in the literature: dry gases mixed in a pressure vessel [3], wet gases delivered by a simulator [4, 5] or gases with CO2. Both gravimetric and volumetric methods to prepare the measurement standards are acceptable. For the purpose of the internal procedure, a wet gas delivered by a simulator system was developed within the INM. Note that this system may equally be used for calibrations and verifications of EBAs. Therefore, the associated measurement uncertainty becomes extremely important to evaluate the strength of the traceability chain and the accuracy reserve, i.e. the ratio between the evaluated uncertainty of the measurement standard and the maximum permissible limit of error. As a consequence, the task of ensuring the proper implementation of metrological concepts such as traceability and measurement uncertainty in this field is quite challenging for the INM within the new developed framework.
+
+For the purpose of the work described in this paper a set of nine mass concentration standards: 0.095 2; 0.190 5; 0.285 7; 0.381 0; 0.476 2; 0.714 3; 0.952 4; 1.190 5; 1.428 6 mg/dm3 were prepared by measuring different volumes of C2H5-OH.
 
 ## 3 Some aspects regarding the traceability
 
@@ -177,6 +171,36 @@ Mass concentration measurements of alcohol in exhaled breath are based on Henry�
 
 ## 4 Calibration system used by the INM
 
+reaches equilibrium with air, there will be a fixed ratio between the concentration of the substance in the air and its concentration in the solution”. In accordance with OIML R 126 [2], only ethanol will be considered as alcohol further on in this paper.
+
+It is well known that water and ethanol can be mixed in any ratio, resulting in homogeneous mixtures. Both liquids have a tendency to evaporate in the form of gas, but ethanol has a greater tendency to do this. If an ethanol-water mixture of this type is kept in a partly filled and sealed system, the concentration of gaseous ethanol in the air above the liquid will therefore increase until a certain concentration is reached. At this stage, there is a defined ratio between the ethanol concentration in the liquid and that in the air. A value of this ratio in the range between 2000:1 to 2300:1 is accepted worldwide. The concentration of ethanol present in the vapor phase above the liquid-water mixture depends on just two factors: the temperature of the mixture and the alcohol concentration in the liquid.
+
+(1) where:
+
+γair is the mass concentration of ethanol in the vapor phase above the liquid-water mixture, in mg/dm3;
+
+γeth is the mass concentration of ethanol in the solution, in g/dm3.
+
+The mass concentration of ethanol in the solution, γeth, was determined using the equation:
+
+(3) the close agreement between the mass concentration of the ethanol solution existing in the flasks, prepared starting from a Merck reagent of 99.8 % purity for analysis, and the mass concentration of the ethanol gas delivered by the second flask, measured against the calibrated breath tester;
+
+The following experimental coefficients A and B were established over several studies on the air/ethanol solution coefficient:
+
+A = 0.041 45 [mg/dm3];
+
+B = 0.065 83 [1 / °C];
+
+Note that equation (1) is also referred to as Dubowski’s formula [7].
+
+In the case where t is equal to 34.0 °C, the equation becomes:
+
+the lungs. Thus, the alcohol measurement in exhaled breath involves directly determining this concentration. For the alcohol measurements in human fluids, specific measuring units are used, some of which are not SI units. Thus, to determine the mass concentration of alcohol in the blood (BAC) the following measurement units are also used: per mille, ‰ and per cent, %. The measurement units used to determine the mass concentration of alcohol in breathing air (BrAC) are milligram per cubic decimetre, mg/dm3, and the microgram per 100 cubic centimetres, μg/100 cm3.
+
+A certain community calls a mass concentration of 4.76 mg/dm3 ethanol in breathing air: “one percent of ethanol in blood”. When using multiples and submultiples of the gram and cubic decimetre, the numeric value changes accordingly.
+
+A traceability chain used within the INM for ethanol measurements in exhaled breath is presented in Figure 1.
+
 for EBA calibration and verification Taking national needs into consideration, the system used at present within the INM both for calibration and testing purposes is presented in Figure 2.
 
 The system based on the principle of the “bubble train” consists of two thermo regulated flasks, Mark II A Type, produced by Dräger Safety AG&Co, KGaA, Germany and a breath tester ALCOTEST 7110 MKIII type, serial number ARNC-0145, also produced by Dräger Safety Germany. The Alcotest 7110 MK III breath tester was type approved in Germany by the PTB against the requirements of DIN VDE 0405 [9] and OIML R 126. In accordance with Romanian Law, the Alcotest 7110 MK III was given the type approval mark in Romania as well.
@@ -185,17 +209,11 @@ Each flask contains the same standard solution of ethanol in water, the concentr
 
 To evaluate the accuracy of the developed system, the following aspects were considered:
 
-the lungs. Thus, the alcohol measurement in exhaled breath involves directly determining this concentration. For the alcohol measurements in human fluids, specific measuring units are used, some of which are not SI units. Thus, to determine the mass concentration of alcohol in the blood (BAC) the following measurement units are also used: per mille, ‰ and per cent, %. The measurement units used to determine the mass concentration of alcohol in breathing air (BrAC) are milligram per cubic decimetre, mg/dm3, and the microgram per 100 cubic centimetres, μg/100 cm3.
+monitoring the ongoing process of dilution associated with the prepared ethanol standard solution, due to the gas purging;
 
-A certain community calls a mass concentration of 4.76 mg/dm3 ethanol in breathing air: “one percent of ethanol in blood”. When using multiples and submultiples of the gram and cubic decimetre, the numeric value changes accordingly.
+the influence of temperature on the value of the mass concentration of the ethanol gas delivered; and the accuracy of the mass concentration of the ethanol gas delivered.
 
-A traceability chain used within the INM for ethanol measurements in exhaled breath is presented in Figure 1.
-
-In practice, the mass concentration of ethanol in exhaled breath is directly measured against a working instrument breath tester. The working instrument is calibrated using at least three gas mixture standards delivered from a two-flask bubble train. Each flask contains ethanol standards, volumetrically prepared starting from ethanol of 99.8 % purity. The mass concentration of gas mixture standards is assigned against a reference measurement standard consisting of a calibrated breath tester. Some aspects regarding the traceability in this field are also presented in [8]. Figure 1 Traceability chain for mass concentration of alcohol in exhaled breath measurement results Figure 2 The calibration system used within the INM
-
-![](../figures/fig-p016-01.png)
-
-![](../figures/fig-p016-02.png)
+concentration of the ethanol gas delivered According to Dubowski’s formula, the concentration of ethanol in the vapor phase above the liquid-water mixture depends on two factors: the temperature of the mixture and the ethanol concentration in the liquid. So, ethanol in air standards can be prepared, varying the mixture’s temperature while the ethanol concentration in the liquid is maintained constant, at a value of 0.977 g/dm3. To evaluate this influence a system also consisting of a bubble train was used. This simulator is the result of a scientific project conducted by the Romanian Research and Development Institute for Analytical Instrumentation (ICIA), Cluj Napoca, in 2005. The simulator was based on the same principle as above, with the additional possibility to set different temperature values. The solution of mass concentration of 0.381 0 mg/dm3 was measured at five different temperatures under reference conditions. Four series of 10 repeated where:
 
 ### 4.1 Aspects regarding the preparation of standard
 
@@ -203,27 +221,11 @@ solutions of ethanol in water Prior to each calibration, a set of measurement st
 
 On a regular basis, an ethanol reagent of 99.8 % purity, Merck, Darmstadt, Germany, code K22707783608, batch 2005786 and distilled water of electrolytic conductivity 0.5 µS⋅cm-1 were used. No additional tests regarding the purity of the reagent used were performed. The samples used to prepare the standard solutions were taken immediately after the bottle was opened. For volume measurements an automatic pipette of nominal volume (5.0 ± 0.1) cm3 and a volumetric flask of nominal value 1 000 cm3 were used. Before the volume measurements, the pipette was calibrated in the INM Volume Group using an XS205 Mettler Toledo type balance. The volumetric flask was calibrated in 2004, also within the INM Volume Group.
 
-For the purpose of the work described in this paper a set of nine mass concentration standards: 0.095 2; 0.190 5; 0.285 7; 0.381 0; 0.476 2; 0.714 3; 0.952 4; 1.190 5; 1.428 6 mg/dm3 were prepared by measuring different volumes of C2H5-OH.
-
-The mass concentration of ethanol in the solution, γeth, was determined using the equation:
-
-(3) the close agreement between the mass concentration of the ethanol solution existing in the flasks, prepared starting from a Merck reagent of 99.8 % purity for analysis, and the mass concentration of the ethanol gas delivered by the second flask, measured against the calibrated breath tester;
-
-monitoring the ongoing process of dilution associated with the prepared ethanol standard solution, due to the gas purging;
-
-the influence of temperature on the value of the mass concentration of the ethanol gas delivered; and the accuracy of the mass concentration of the ethanol gas delivered.
-
 Selection of number of standards and measurement range Volume measurement of alcohol samples Volume measurement of water Alcohol and water samples mixture Calculation of mass concentration value to each prepared mixture Verification of mass concentration values against a calibrated ethylometer Assigning the final value of mass concentration Figure 3 The method used to prepare the calibration standards required to calibrate / verify EBAs Figure 4 Correlation between the measured and prepared mass concentration of ethanol in simulated exhaled breath
 
 ![](../figures/fig-p017-01.png)
 
 ![](../figures/fig-p017-02.png)
-
-certified reference material was measured twenty times under reference conditions. The curve describing the correlation between the measured and the certified mass concentration values is given in Figure 5. Note that a correlation factor of 0.999 99 and a slope of 0.999 56 were obtained in this experiment.
-
-### 4.2 Influence of the temperature on the mass
-
-concentration of the ethanol gas delivered According to Dubowski’s formula, the concentration of ethanol in the vapor phase above the liquid-water mixture depends on two factors: the temperature of the mixture and the ethanol concentration in the liquid. So, ethanol in air standards can be prepared, varying the mixture’s temperature while the ethanol concentration in the liquid is maintained constant, at a value of 0.977 g/dm3. To evaluate this influence a system also consisting of a bubble train was used. This simulator is the result of a scientific project conducted by the Romanian Research and Development Institute for Analytical Instrumentation (ICIA), Cluj Napoca, in 2005. The simulator was based on the same principle as above, with the additional possibility to set different temperature values. The solution of mass concentration of 0.381 0 mg/dm3 was measured at five different temperatures under reference conditions. Four series of 10 repeated where:
 
 Veth is the volume of sample used, in cm3;
 
@@ -241,19 +243,29 @@ For the above described system, some 4 reference materials - a solution of ethan
 
 ![](../figures/fig-p018-01.png)
 
+certified reference material was measured twenty times under reference conditions. The curve describing the correlation between the measured and the certified mass concentration values is given in Figure 5. Note that a correlation factor of 0.999 99 and a slope of 0.999 56 were obtained in this experiment.
+
+### 4.2 Influence of the temperature on the mass
+
+applicable for the prepared standard solution - Stability testing of measurement standards Due to the fact that during the tests the standard mixtures used lose their accuracy and metrological characteristics, there must be a procedure for constant Temperature of the solution (mixture of alcohol in the liquid), t, °C 32.0 33.0 34.0 35.0 36.0 Number of measurements, n Theoretical mass concentration according Dubowski’s formula, air 0, mg/dm3 0.333 0.355 0.382 0.405 0.433 Average value of the measured mass concentration, air m, mg/dm3 0.332 0.355 0.382 0.405 0.434 20 Experimental standard deviation, s, mg/dm3 0.001 0.001 0.001 0.002 0.003 Relative standard deviation srel , % 0.17 0.18 0.22 0.38 0.73 Average value of the measured mass concentration, air m, mg/dm3 0.332 0.354 0.381 0.403 0.431 30 Experimental standard deviation, s, mg/dm3 0.001 0.001 0.002 0.003 0.006 Relative standard deviation srel , % 0.26 0.28 0.51 0.69 1.31 Average value of the measured mass concentration, air m, mg/dm3 0.332 0.354 0.379 0.402 0.428 40 Experimental standard deviation, s, mg/dm3 0.001 0.002 0.003 0.004 0.008 Relative standard deviation srel , % 0.38 0.47 0.76 1.02 1.78 Table 1 Variation of the mass concentration of alcohol with temperature
+
 preparation and certification of new mixtures according to the most recent standards. The verification of the preparation procedure for the mixtures is performed with high accuracy analyzers having well known capabilities and demonstrated traceability. All parameters influencing the uncertainty of standard mixtures, such as temperature, volume (of the water and the ethanol), etc., are taken into account and quantified accordingly.
 
-In order to evaluate how many measurements can be performed using the solutions prepared in the laboratory in such a way as to not affect the measurement accuracy, two different air ethanol concentrations were used: 0.184 mg/dm3 and 0.382 mg/dm3. All data obtained from the reproducibility experiment under reproducibility conditions (different time, various instruments, same sample) were evaluated according to ISO 8258:1991 [10]. The following parameters were calculated for each series of 30 measurements performed with ethanol concentrations.
-
-The two solutions were tested for three hours after preparation. Within this period, over 30 measurements were performed under repeatability conditions, taking into account the ongoing evaporation process. Thus, the prepared solution was measured against the breath tester and it was checked how the measured values met measurements were performed at 32 °C, 33 °C, 34 °C, 35 °C and 36 °C, respectively. The average values for 20, 30 and 40 repeated measurements are presented in Table 1, together with the theoretical mass concentration of alcohol calculated in accordance with Dubowski’s equation. The experimental standard deviation and relative standard deviation are also presented in this Table.
-
 Note that the difference between the average measured value and the theoretical value increases with the temperature. Also, the maximum relative standard deviation of 1.78 % was obtained at the temperature of 36 °C.
+
+In order to evaluate how many measurements can be performed using the solutions prepared in the laboratory in such a way as to not affect the measurement accuracy, two different air ethanol concentrations were used: 0.184 mg/dm3 and 0.382 mg/dm3. All data obtained from the reproducibility experiment under reproducibility conditions (different time, various instruments, same sample) were evaluated according to ISO 8258:1991 [10]. The following parameters were calculated for each series of 30 measurements performed with ethanol concentrations.
 
 As expected, the relative standard deviation increases with the number of measurements due to the evaporation process.
 
 ### 4.3 Evaluation of the number of measurements
 
-applicable for the prepared standard solution - Stability testing of measurement standards Due to the fact that during the tests the standard mixtures used lose their accuracy and metrological characteristics, there must be a procedure for constant Temperature of the solution (mixture of alcohol in the liquid), t, °C 32.0 33.0 34.0 35.0 36.0 Number of measurements, n Theoretical mass concentration according Dubowski’s formula, air 0, mg/dm3 0.333 0.355 0.382 0.405 0.433 Average value of the measured mass concentration, air m, mg/dm3 0.332 0.355 0.382 0.405 0.434 20 Experimental standard deviation, s, mg/dm3 0.001 0.001 0.001 0.002 0.003 Relative standard deviation srel , % 0.17 0.18 0.22 0.38 0.73 Average value of the measured mass concentration, air m, mg/dm3 0.332 0.354 0.381 0.403 0.431 30 Experimental standard deviation, s, mg/dm3 0.001 0.001 0.002 0.003 0.006 Relative standard deviation srel , % 0.26 0.28 0.51 0.69 1.31 Average value of the measured mass concentration, air m, mg/dm3 0.332 0.354 0.379 0.402 0.428 40 Experimental standard deviation, s, mg/dm3 0.001 0.002 0.003 0.004 0.008 Relative standard deviation srel , % 0.38 0.47 0.76 1.02 1.78 Table 1 Variation of the mass concentration of alcohol with temperature
+The two solutions were tested for three hours after preparation. Within this period, over 30 measurements were performed under repeatability conditions, taking into account the ongoing evaporation process. Thus, the prepared solution was measured against the breath tester and it was checked how the measured values met measurements were performed at 32 °C, 33 °C, 34 °C, 35 °C and 36 °C, respectively. The average values for 20, 30 and 40 repeated measurements are presented in Table 1, together with the theoretical mass concentration of alcohol calculated in accordance with Dubowski’s equation. The experimental standard deviation and relative standard deviation are also presented in this Table.
+
+Theoretical alcohol concentration according to Dubowski’s formula, air 0, (mg/dm3 ) 0.184 0.382 Number of measurements, n 30 30 Measurement mass concentration range (mg/dm3 ) 0.181 … 0.185 0.376 … 0.383 Arithmetic means of measured mass concentration, (mg/dm3 ) 0.184 0.381 Maximum difference considered, t, (mg/dm3 ) +/– 0.009 +/– 0.019 Table 2 Stability test results over three hours Figure 6 Cause-effect diagram for the mass concentration of the standard solution
+
+![](../figures/fig-p020-01.png)
+
+## 5 Quantifying the measurement uncertainty
 
 ### 5.1 Measurement uncertainty associated with
 
@@ -261,23 +273,9 @@ the assigned values of mass concentration In order to estimate the associated me
 
 Uncertainty of the volume used in the measurement For volume measurement there are three major influences: calibration, repeatability and temperature effects were considered. Taking into consideration the calibration of the pipette performed within the INM and a difference of ± 1 °C between the laboratory temperature and the calibration temperature, a combined standard uncertainty of 0.02 cm3 was associated with the volume of 4.68 cm3 measurement using an automatic pipette. Taking into consideration the calibration certificate no. 06.01-363/2004 and a difference of ± 1 °C between the laboratory temperature and the calibration temperature of the volumetric flask (20 °C), a combined standard uncertainty of 0.59 cm3 was associated with the volume of 1 000.00 cm3 measured using the flask. Uncertainty due to the purity of ethanol The purity of the ethanol used to prepare the different standards was 0.998. Considering a rectangular distribution gives an associated standard uncertainty of 0.001 155.
 
-Starting from the calibration certificate of the densimeter used to check the value of the density corresponding to the ethanol reagent, an uncertainty of 5 × 10-5 g/cm3 was considered.
-
-certain specified limits of accuracy, over the three-hour period of time. For the purpose of this study a difference of 5 % between the initial and final mass concentrations measured was taken into account. Table 2 gives the number of measurements performed, the values of the mass concentration measured, together with the maximum difference taken into account.
-
-Thus it was concluded that a maximum of 30 measurements within 3 hours can be performed without refreshing the standard solution.
-
-## 5 Quantifying the measurement uncertainty
-
-associated with the mass concentration of ethanol in exhaled breath For the system developed in the INM, the uncertainty associated with the prepared solutions of ethanol in water and the expanded uncertainty of ethanol gas delivered measurements will be considered.
-
-Theoretical alcohol concentration according to Dubowski’s formula, air 0, (mg/dm3 ) 0.184 0.382 Number of measurements, n 30 30 Measurement mass concentration range (mg/dm3 ) 0.181 … 0.185 0.376 … 0.383 Arithmetic means of measured mass concentration, (mg/dm3 ) 0.184 0.381 Maximum difference considered, t, (mg/dm3 ) +/– 0.009 +/– 0.019 Table 2 Stability test results over three hours Figure 6 Cause-effect diagram for the mass concentration of the standard solution
-
-![](../figures/fig-p020-01.png)
+Quantity Value Standard uncertainty Probability distribution Relative standard uncertainty Volume of ethanol reagent, cm3 4.68 0.02 normal 0.004 27 Volume of flask, cm3 1 000.00 0.59 normal 0.000 58 Purity 0.998 0.002 / 3 = 0.001 155 rectangular 0.001 16 Density ethanol reagent, g/dm3 0.789 0.05 normal 0.000 06 Mass concentration of standard solution, g/dm3 3.685 0.016 normal 0.004 46 Table 3 Measurement uncertainty budget for γeth Quantity Value Standard uncertainty Probability distribution Relative standard uncertainty Mass concentration of standard solution, g/dm3 3.685 0.016 normal 0.004 46 Temperature, °C 34.0 0.1/ 3 = 0.057 7 rectangular 0.000 02 Mass concentration of alcohol in exhaled breath, mg/cm3 1.432 2 0.008 26 normal 0.005 77 Table 4 Measurement uncertainty budget for γair
 
 The combined standard uncertainty was evaluated starting with the following equation:
-
-(4) For a temperature of 34.0 °C, replacing the coefficients described in equation (4) gives: (5) The uncertainty budget for the mass concentration of alcohol in exhaled breath is summarized in Table 4. Note that the relative standard uncertainty for the mass concentration of alcohol in exhaled breath calculated as the ratio between the standard uncertainty (0.008 26) and the mass concentration value (1.432 20) has the final value of 0.005 77, the main contribution being given by the mass concentration of the standard soluThe uncertainty budget for a mass concentration of 4.6 g/dm3 is summarized in Table 3.
 
 The combined uncertainty associated with the volume of the ethanol reagent and the standard uncertainty associated with the purity of the reagent have the largest contributions. However, note that the influence of evaporation of the ethanol, the loss due to the solution’s transfer, etc. were not considered at this stage.
 
@@ -285,9 +283,9 @@ The combined uncertainty associated with the volume of the ethanol reagent and t
 
 measured mass concentration of ethanol gas delivered To estimate the uncertainty of the mass concentration of the ethanol measured using the breath tester, equation
 
-(1) was considered. Accordingly, the influence of the temperature and the mass concentration of the ethanol in the solution was considered.
+(4) For a temperature of 34.0 °C, replacing the coefficients described in equation (4) gives: (5) The uncertainty budget for the mass concentration of alcohol in exhaled breath is summarized in Table 4. Note that the relative standard uncertainty for the mass concentration of alcohol in exhaled breath calculated as the ratio between the standard uncertainty (0.008 26) and the mass concentration value (1.432 20) has the final value of 0.005 77, the main contribution being given by the mass concentration of the standard soluThe uncertainty budget for a mass concentration of 4.6 g/dm3 is summarized in Table 3.
 
-Quantity Value Standard uncertainty Probability distribution Relative standard uncertainty Volume of ethanol reagent, cm3 4.68 0.02 normal 0.004 27 Volume of flask, cm3 1 000.00 0.59 normal 0.000 58 Purity 0.998 0.002 / 3 = 0.001 155 rectangular 0.001 16 Density ethanol reagent, g/dm3 0.789 0.05 normal 0.000 06 Mass concentration of standard solution, g/dm3 3.685 0.016 normal 0.004 46 Table 3 Measurement uncertainty budget for γeth Quantity Value Standard uncertainty Probability distribution Relative standard uncertainty Mass concentration of standard solution, g/dm3 3.685 0.016 normal 0.004 46 Temperature, °C 34.0 0.1/ 3 = 0.057 7 rectangular 0.000 02 Mass concentration of alcohol in exhaled breath, mg/cm3 1.432 2 0.008 26 normal 0.005 77 Table 4 Measurement uncertainty budget for γair
+(1) was considered. Accordingly, the influence of the temperature and the mass concentration of the ethanol in the solution was considered.
 
 The Gas Concentration Laboratory of the National Institute of Metrology has developed procedures to prepare standard solutions of ethanol in water and a system to calibrate EBAs. Based on subsequent measurements performed on four CRMs produced by the Bundesanstalt für Materialforschung und Prüfung (BAM), Germany, it was concluded that the results obtained up to now showed that the measurement standards prepared according to European and International Standards, using the existing expertise and equipment in the Romanian laboratory, meet the necessary required accuracy. Therefore, these standards can be used for the proper dissemination of the unit of mass concentration of alcohol in exhaled breath.
 

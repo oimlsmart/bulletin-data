@@ -64,22 +64,15 @@ source_pdf: oiml_bulletin_jan_2023.pdf
 series_continuation: false
 ---
 
-**57TH CIML MEETING**
-
-# Online 57th CIML meeting
-
-**18–20 October 2022**
-
-BIML
-
-## Summary report
-
 ### Fifty-seventh meeting of the International Committee of Legal Metrology
+
 **18–20 October 2022 (Online)**
 
 The Fifty-seventh meeting of the International Committee of Legal Metrology (CIML) was held on 18–20 October 2022, again as an online meeting due to the COVID-19 pandemic. There were over 160 participants from OIML Member States, OIML Corresponding Members, and organisations in liaison.
 
 The CIML President, Dr Roman Schwartz, reported on the key activities that had taken place during the year, including the signing by eight international organisations of a Joint Statement of Intent (JSI) “On the digital transformation in the international scientific and quality infrastructure”, and the establishment of a new and very successful OIML Digitalisation Task Group (DTG). He also announced that an internal financial audit of salaries and other operational expenses had been carried out, and a suite of internal documents had been established which clearly define the roles and responsibilities for various internal financial processes and procedures.
+
+The CIML President spoke about communication with OIML stakeholders. He notably mentioned the OIML Bulletin and the ongoing need for contributions from Members in the form of articles. The concept of “Mentors” to manage specific topics or themes, launched in 2020, has been very successful again in 2022 with two feature editions: ‘Measurement related to traffic’ (April 2022) and ‘Metrology for a sustainable environment’ (July 2022). The theme for the October 2022 edition, currently being prepared, will be centred around e-Learning and training.
 
 The BIML Director, Mr Anthony Donnellan, reported on the various activities and achievements of the BIML and its staff. He particularly noted the continued efforts to improve the effectiveness of OIML technical work and activities in favour of Countries and Economies with Emerging Metrology Systems (CEEMS), the OIML Certification System (OIML-CS), World Metrology Day in close cooperation with the BIPM (including ongoing direct liaison with UNESCO and the relevant UNESCO Member States and permanent missions to advance the OIML and BIPM joint bid for a UNESCO World Day of Metrology), and work with other liaison organisations. Mr Donnellan emphasised the continued initiatives by the BIML to minimise the impact of the pandemic and to ensure business continuity, and also presented the efforts that are ongoing to encourage new economies to join the Organisation, which currently has 126 Members. As a result of the significant efforts and resources deployed to manage Member debt, no OIML Member States nor Corresponding Members were delisted this year.
 
@@ -87,11 +80,17 @@ Mr Donnellan also reported on the very successful modernisation and partial reco
 
 The accounts for 2021 were presented and were approved by the CIML. Mr Donnellan reported that the Organisation continues to be in a strong financial position, although late payments still present an underlying risk to the OIML and rising inflation continues to be a challenge. He stated that expenses remain generally within expectations, and the OIML Operating Reserve was not accessed during this period. Information was also given concerning the external auditor.
 
+The following new projects were approved by the CIML:
+
+The following publications were approved by the CIML:
+
 A summary of the detailed discussions held during the Regional Legal Metrology Organisations (RLMO) Round Table held on 27 September 2022 was presented by its Chairperson, Dr Charles Ehrlich. Organisations in liaison (BIPM, CECIP, EURAMET, IAF, ICUMSA, IEC, ILAC, ISWIM, and MARCOGAZ) submitted written reports on their activities.
 
 The BIML gave a report on the progress of the technical work of the Organisation, and lists of high-priority projects and publications were approved by the CIML.
 
-The following publications were approved by the CIML:
+## 27 September 2022
+
+# Report on the RLMO Round Table Meeting
 
 - Revision of B 8:2012 *OIML Financial Regulations*;
 - Revision of B 12:2004 *Policy paper on liaisons between the OIML and other bodies*;
@@ -106,18 +105,14 @@ The following publication was reconfirmed by the CIML:
 
 - R 139:2018 *Compressed gaseous fuel measuring systems for vehicles.*
 
-The following new projects were approved by the CIML:
+The OIML-CS Management Committee Chairperson, Mr Mannie Panesar, reported on the activities of the OIML-CS, including the online MC meeting held in March 2022. He reported that despite the impact of the pandemic, the OIML-CS continues to function well with OIML Issuing Authorities and Test Laboratories continuing to extend their scopes to include additional instrument categories and new editions of OIML Recommendations. As referenced above, the CIML approved the revision of B 18:2018 *Framework for the OIML Certification System (OIML-CS)* which implements the CIML decision to allow OIML Issuing Authorities to use ISO/IEC 17020 (with additional requirements) as an alternative to ISO/IEC 17065 to demonstrate competence.
 
 - Revision of B 6:2019 *Directives for OIML technical work. Part 1: Structures and procedures for the development of OIML publications and Part 2: Guide to the drafting and presentation of OIML publications;*
 - Revision of D 11:2013 *General requirements for measuring instruments - Environmental conditions;*
 - Revision of R 75:2002 *Heat meters;*
 - Revision of R 137:2012 *Gas meters.*
 
-The CIML President spoke about communication with OIML stakeholders. He notably mentioned the OIML Bulletin and the ongoing need for contributions from Members in the form of articles. The concept of “Mentors” to manage specific topics or themes, launched in 2020, has been very successful again in 2022 with two feature editions: ‘Measurement related to traffic’ (April 2022) and ‘Metrology for a sustainable environment’ (July 2022). The theme for the October 2022 edition, currently being prepared, will be centred around e-Learning and training.
-
 Dr Roman Schwartz confirmed that he will step down as CIML President at the beginning of the 58th CIML Meeting. In a secret ballot, the CIML elected Dr Bobjoseph Mathew, CIML Second Vice-President and CIML Member for Switzerland, as CIML President for a six-year term starting at the beginning of the 58th CIML Meeting.
-
-The OIML-CS Management Committee Chairperson, Mr Mannie Panesar, reported on the activities of the OIML-CS, including the online MC meeting held in March 2022. He reported that despite the impact of the pandemic, the OIML-CS continues to function well with OIML Issuing Authorities and Test Laboratories continuing to extend their scopes to include additional instrument categories and new editions of OIML Recommendations. As referenced above, the CIML approved the revision of B 18:2018 *Framework for the OIML Certification System (OIML-CS)* which implements the CIML decision to allow OIML Issuing Authorities to use ISO/IEC 17020 (with additional requirements) as an alternative to ISO/IEC 17065 to demonstrate competence.
 
 Mr Peter Mason, CEEMS Advisory Group (CEEMS AG) Chairperson, gave an update on the activities of the CEEMS AG. He described changes in AG membership, requesting that Members consider joining the AG.
 
@@ -142,17 +137,36 @@ The 2022 OIML CEEMS Award was awarded to the Guyana National Bureau of Standards
 
 It is planned to hold the 58th CIML Meeting in Chiang Mai, Kingdom of Thailand, in October 2023.
 
+- The 2022 OIML **CEEMS Award** to:
+  - The Guyana Bureau of Standards (GNBS)
+
+![](../figures/fig-p011-03.png)
+
 The 57th CIML Meeting Resolutions, documents, and presentations can be found on the OIML website at https://www.oiml.org/en/structure/ciml/sites.
 
 # Rapport succinct
 
-## Cinquante-septième Réunion du Comité International de Métrologie Légale
+**57TH CIML MEETING**
+
+# Online 57th CIML meeting
+
+**18–20 October 2022**
+
+BIML
+
+## Summary report
 
 ### 18–20 octobre 2022 (en ligne)
 
 La cinquante-septième Réunion du Comité International de Métrologie Légale (CIML) s’est tenue du 18 au 20 octobre 2022, toujours sous forme de réunion en ligne en raison de la pandémie de COVID-19. Il y avait plus de 160 participants des États Membres de l’OIML, des Membres Correspondants de l’OIML et des organisations en liaison.
 
+## Cinquante-septième Réunion du Comité International de Métrologie Légale
+
 Le Président du CIML, le Dr. Roman Schwartz, a rendu compte des principales activités qui ont eu lieu au cours de l’année, notamment la signature par huit organisations internationales d’une déclaration commune d’intention (JSI) « sur la transformation numérique de l’infrastructure internationale scientifique et de qualité », et la création d’un nouveau Groupe de Travail OIML sur la Numérisation (OIML DTG), qui connaît un grand succès. Il a également annoncé qu’un audit financier interne des salaires et autres dépenses opérationnelles avait été réalisé, et qu’une série de documents internes avait été établie, définissant clairement les rôles et responsabilités pour divers processus et procédures financiers internes.
+
+Le Président du CIML a parlé de la communication avec les parties prenantes de l’OIML. Il a notamment évoqué le Bulletin de l’OIML et le besoin permanent de contributions des Membres sous forme d’articles. Le concept de « Mentors » pour gérer des sujets ou des thèmes spécifiques, lancé en 2020, a connu un grand succès à nouveau en 2022 avec deux éditions de fond : « Les mesures liées au trafic » (avril 2022) et « La métrologie pour un environnement durable » (juillet 2022). Le thème de l’édition d’octobre 2022, actuellement en préparation, sera centré sur l’apprentissage en ligne et la formation.
+
+Dr. Roman Schwartz a confirmé qu’il quittera son poste de Président du CIML au début de la 58ème Réunion du CIML. Lors d’un vote à bulletin secret, le CIML a élu le Dr. Bobjoseph Mathew, Second Vice-Président du CIML et Membre du CIML pour la Suisse, comme Président du CIML pour un mandat de six ans à compter du début de la 58ème Réunion du CIML.
 
 Le Directeur du BIML, M. Anthony Donnellan, a présenté un rapport sur les diverses activités et réalisations du BIML et de son personnel. Il a particulièrement noté les efforts continus pour améliorer l’efficacité du travail technique de l’OIML et les activités en faveur des Pays et les Economies dotés de Systèmes de Métrologie Emergents (CEEMS), le Système de Certification de l’OIML (OIML-CS), la Journée Mondiale de la Métrologie en étroite collaboration avec le BIPM (y compris la liaison directe en cours avec l’UNESCO et les Etats Membres et missions permanentes de l’UNESCO concernés pour faire avancer la candidature commune de l’OIML et du BIPM pour une Journée Mondiale de la Métrologie de l’UNESCO), et le travail avec d’autres organisations de liaison. M. Donnellan a souligné les initiatives continues du BIML pour minimiser l’impact de la pandémie et assurer la continuité des activités, et a également présenté les efforts en cours pour encourager de nouvelles économies à rejoindre l’Organisation, qui compte actuellement 126 Membres. Grâce aux efforts et aux ressources considérables déployés pour gérer la dette des Membres, aucun État Membre de l’OIML ni aucun Membre Correspondant n’a été radié cette année.
 
@@ -185,10 +199,6 @@ Les nouveaux projets suivants ont été approuvés par le CIML :
 - Révision du D 11:2013 *Exigences générales pour les instruments de mesure - Conditions environnementales ;*
 - Révision de la R 75:2002 *Compteurs d’énergie thermique ;*
 - Révision de la R 137:2012 *Compteurs de gaz.*
-
-Le Président du CIML a parlé de la communication avec les parties prenantes de l’OIML. Il a notamment évoqué le Bulletin de l’OIML et le besoin permanent de contributions des Membres sous forme d’articles. Le concept de « Mentors » pour gérer des sujets ou des thèmes spécifiques, lancé en 2020, a connu un grand succès à nouveau en 2022 avec deux éditions de fond : « Les mesures liées au trafic » (avril 2022) et « La métrologie pour un environnement durable » (juillet 2022). Le thème de l’édition d’octobre 2022, actuellement en préparation, sera centré sur l’apprentissage en ligne et la formation.
-
-Dr. Roman Schwartz a confirmé qu’il quittera son poste de Président du CIML au début de la 58ème Réunion du CIML. Lors d’un vote à bulletin secret, le CIML a élu le Dr. Bobjoseph Mathew, Second Vice-Président du CIML et Membre du CIML pour la Suisse, comme Président du CIML pour un mandat de six ans à compter du début de la 58ème Réunion du CIML.
 
 Le Président du Comité de Management de l’OIML-CS, M. Mannie Panesar, a rendu compte des activités de l’OIML-CS, notamment de la réunion en ligne du Comité de Management qui s’est tenue en mars 2022. Il a indiqué que, malgré l’impact de la pandémie, l’OIML-CS continue de bien fonctionner, les Autorités de Délivrance OIML et les laboratoires d’essai continuant à étendre leurs champs d’application pour inclure des catégories d’instruments supplémentaires et de nouvelles éditions des Recommandations OIML. Comme mentionné ci-dessus, le CIML a approuvé la révision du B 18:2018 *Cadre pour le Système de Certification OIML (OIML-CS)* qui met en œuvre la décision du CIML de permettre aux Autorités de Délivrance de l’OIML d’utiliser la ISO/CEI 17020 (avec des exigences supplémentaires) comme alternative à la ISO/CEI 17065 pour démontrer la compétence.
 
@@ -247,18 +257,11 @@ Frank Lienesch (Head of Division “Legal and International Metrology”), Paul 
 
 Presentation of the OIML Letter of Appreciation to Dr Harry Stolz by the CIML President, Dr Roman Schwartz (screenshot)
 
-- The 2022 OIML **CEEMS Award** to:
-  - The Guyana Bureau of Standards (GNBS)
-
-![](../figures/fig-p011-03.png)
-
 RLMO RT
 
-# Report on the RLMO Round Table Meeting
-
-## 27 September 2022
-
 Dr Charles Ehrlich, RLMO Chairperson and BIML
+
+Dr Charles Ehrlich - RLMO Round Table Chairperson
 
 **This report for the January 2023 OIML Bulletin is a transcript of the presentation given by Dr Charles Ehrlich under item 21.1 of the 57th CIML Meeting:**
 
@@ -268,15 +271,13 @@ Dr Ehrlich was pleased to report that the RLMO Round Table continued to be very 
 
 ![](../figures/fig-p012-01.png)
 
-Dr Charles Ehrlich - RLMO Round Table Chairperson
+Dr Ehrlich’s next slide showed delegates how to access the presentations and other public documents from the annual Round Table meetings for the last three years, by clicking on “Structure” on the menu bar of the OIML website. He reminded delegates that the RLMO Round Table had been meeting annually since 2007, although the meetings had been held online for the last three years due to the COVID pandemic.
+
+Dr Ehrlich’s next slide indicated the first six items of the latest Round Table meeting, and he thanked all the RLMO presenters, who were displayed under agenda item 4 on his slide. There had been three new presenters at this latest meeting from SIM, GULFMET, and COOMET. Dr Ehrlich said he would discuss the highlights from each of the six RLMOs presentations later, adding that these had also been posted on the Round Table website, and he encouraged all delegates to take a look at them, as they contained reports of the many interesting activities and events happening in the regions, and he would not have time to elaborate on these during this current presentation.
 
 Dr Ehrlich reported that the annual Round Table meeting had been held on 27 September 2022, three weeks prior to the 57th CIML Meeting, and he said that at this meeting, each of the RLMOs had reported on the activities and developments in their Regions over the past year. The plans for the following year’s Round Table meeting and activities had also been discussed, and Dr Ehrlich said he would elaborate on this later in his presentation.
 
 At this point, Dr Ehrlich reminded delegates about the RLMO Round Table web page on the OIML website, and he thanked Mr Pulham for maintaining this up to date. He explained that the logos of each of the six RLMOs on this page provided a link to the home page of that RLMO. A new workspace for the RLMO Round Table had also been set up on the OIML website, and he thanked Mr Mussio and the BIML team for keeping this up to date, and for having produced an easier to use version during the current year. Dr Ehrlich also thanked Mr Richter for his assistance during the year.
-
-Dr Ehrlich’s next slide showed delegates how to access the presentations and other public documents from the annual Round Table meetings for the last three years, by clicking on “Structure” on the menu bar of the OIML website. He reminded delegates that the RLMO Round Table had been meeting annually since 2007, although the meetings had been held online for the last three years due to the COVID pandemic.
-
-Dr Ehrlich’s next slide indicated the first six items of the latest Round Table meeting, and he thanked all the RLMO presenters, who were displayed under agenda item 4 on his slide. There had been three new presenters at this latest meeting from SIM, GULFMET, and COOMET. Dr Ehrlich said he would discuss the highlights from each of the six RLMOs presentations later, adding that these had also been posted on the Round Table website, and he encouraged all delegates to take a look at them, as they contained reports of the many interesting activities and events happening in the regions, and he would not have time to elaborate on these during this current presentation.
 
 Dr Ehrlich reported that the open forum discussion topics in 2022 had been on “digitalisation” and “smart meter” activities in the regions, as indicated under agenda item 5. He said that these topics would be continued in the coming year because there were still many ongoing activities in these areas.
 

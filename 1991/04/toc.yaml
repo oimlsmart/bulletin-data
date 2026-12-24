@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-vingt-sixieme-reunion-du-ciml.md
   title_fr: Vingt-sixième réunion du CIML
 - seq: 2
   pubid: OIML Bulletin 1991-04-02
@@ -41,7 +41,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-relations-entre-l-oiml-et-l-industrie-de-fabrication-d.md
   title_fr: Relations entre l'OIML et l'industrie de fabrication d'instruments de
     mesure
 - seq: 3
@@ -57,7 +57,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-twenty-sixth-meeting-of-ciml.md
 - seq: 4
   pubid: OIML Bulletin 1991-04-04
   slug: relations-between-oiml-and-industries-manufacturing
@@ -71,7 +71,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-relations-between-oiml-and-industries-manufacturing.md
 - seq: 5
   pubid: OIML Bulletin 1991-04-05
   slug: allemagne-metrological-control-of-medical-measuring
@@ -86,7 +86,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-allemagne-metrological-control-of-medical-measuring.md
 - seq: 6
   pubid: OIML Bulletin 1991-04-06
   slug: allemagne-non-invasive-blood-pressure-measurement-by-s-mieke
@@ -100,7 +100,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-allemagne-non-invasive-blood-pressure-measurement-by-s-mieke.md
 - seq: 7
   pubid: OIML Bulletin 1991-04-07
   slug: autriche-theory-and-simulation-of-oscillometric-blood
@@ -115,7 +115,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-autriche-theory-and-simulation-of-oscillometric-blood.md
   title_fr: AUTRICHE - Theory and simulation of oscillometric blood pressure measurements,
     by H. TÔMBÔL
 - seq: 8
@@ -132,7 +132,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-australie-pattern-approval-and-verification-of-a-vapour.md
 - seq: 9
   pubid: OIML Bulletin 1991-04-10
   slug: membres-du-ciml
@@ -146,7 +146,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-membres-du-ciml.md
   title_fr: Membres du CIML
 - seq: 10
   pubid: OIML Bulletin 1991-04-11
@@ -161,7 +161,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-systeme-de-certificats-oiml.md
   title_fr: Système de Certificats OIML
 - seq: 11
   pubid: OIML Bulletin 1991-04-12
@@ -176,7 +176,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-reglementation-dans-les-pays-de-la-cee-et-aele.md
   title_fr: Réglementation dans les pays de la CEE et AELE
 - seq: 12
   pubid: OIML Bulletin 1991-04-13
@@ -191,7 +191,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-regulations-in-the-countries-of-eec-and-efta.md
 - seq: 13
   pubid: OIML Bulletin 1991-04-14
   slug: oiml-seminar-clean-air-measurement
@@ -205,7 +205,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-oiml-seminar-clean-air-measurement.md
 - seq: 14
   pubid: OIML Bulletin 1991-04-15
   slug: workshop-on-medical-measuring-instruments
@@ -219,7 +219,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-workshop-on-medical-measuring-instruments.md
 - seq: 15
   pubid: OIML Bulletin 1991-04-16
   slug: reunions-oiml-meetings
@@ -233,7 +233,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-reunions-oiml-meetings.md
   title_fr: Réunions OIML Meetings
 - seq: 16
   pubid: OIML Bulletin 1991-04-18
@@ -248,7 +248,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-publications.md
 - seq: 17
   pubid: OIML Bulletin 1991-04-19
   slug: etats-membres-de-l-organisation-internationale-de-metrologie
@@ -262,7 +262,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États membres de l'Organisation Internationale de Métrologie Légale
 - seq: 18
   pubid: OIML Bulletin 1991-04-20
@@ -277,7 +277,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 19
   pubid: OIML Bulletin 1991-04-21
@@ -292,7 +292,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-adresses-des-services-des-membres-correspondants.md
   title_fr: Adresses des Services des Membres Correspondants
 edge_cases:
   multi_article_pages: []

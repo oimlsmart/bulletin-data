@@ -41,12 +41,6 @@ series_continuation: false
 
 **INTERNATIONAL ENGAGEMENT**
 
-# 9th Annual Meeting of the OECD Partnership of international organisations for effective international rulemaking (IO Partnership)
-
-**5–6 December 2022**
-**Paris, France**
-
-ANTHONY DONNELLAN
 BIML Director
 
 ## OECD IO Partnership:
@@ -57,7 +51,12 @@ BIML Director
 
 *“Countries create and become members of international organisations to serve their global policy needs. The climate crisis, disruptions in food safety, vulnerable energy markets and the persisting Covid-19 pandemic are creating a plethora of policy challenges where IOs are especially crucial, as global experts as well as enablers of collective action.”*
 
+# 9th Annual Meeting of the OECD Partnership of international organisations for effective international rulemaking (IO Partnership)
+
 The BIML Director, Anthony Donnellan represented to OIML, among 50 other International Organisations at the 9th Annual Meeting of the OECD Partnership of international organisations for effective international rulemaking on 5–6 December 2022.
+
+**5–6 December 2022**
+**Paris, France**
 
 The OIML was one of the initial members of the IO Partnership and the case study published on the OIML was one of the earliest (of which there are now many) case studies released by the OECD as part of the IO Partnership. The IO Partnership now consists of approximately 50 international organisations located throughout the world to advance understanding, develop better techniques, and share best practice among participants.
 
@@ -79,11 +78,11 @@ The three successive high-level panels will bring together government and IO rep
 
 Global governance has increasingly evolved towards a diverse set of actors. International organisations are created with many different legal natures and governance structures, as visible in the IO Partnership. But many other actors are also playing an increasingly important role on the global scene, be they philanthropic, non-governmental, or business organisations.
 
-This session will include presentations from actors leading coordination initiatives that emerged to address specific policy issues and share the perspective of actors with key roles in global governance, beyond IOs.
-
 ### Session 3: The multilateral rules-based system in the face of uncertainty
 
 International organisations provide platforms to discuss science and technology, share best practices and common approaches among members, and develop international instruments. They are usually consensus-based and provide an opportunity to collect evidence and gather expertise on issues of common interest, and influence international rulemaking. While IOs’ international nature helps bring countries with different views together, it also makes them vulnerable to global disruptions in geopolitics, economics and innovation, tainting international rulemaking with a certain level of uncertainty.
+
+This session will include presentations from actors leading coordination initiatives that emerged to address specific policy issues and share the perspective of actors with key roles in global governance, beyond IOs.
 
 This session will seek to explore the remedies that can help secure the continuity of a multilateral rules-based system, and help regain trust in international organisations. It will identify scenarios where more coordination and well-thought governance frameworks will need to be in place to ensure countries – with the support of existing IOs and in close engagement with public and private international actors – will be well-placed to maintain a rules-based international order protecting citizens and preserving a peaceful, healthy and safe environment for all.
 

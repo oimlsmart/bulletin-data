@@ -31,8 +31,6 @@ source_pdf: oiml_bulletin_jan_2004.pdf
 series_continuation: false
 ---
 
-**Darrell Flocken and Daryl Tonini**
-
 seminar 2020 What will the pattern approval process look like next year or in the year 2020?
 
 Will it be different than it is today?

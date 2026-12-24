@@ -22,9 +22,15 @@ series_continuation: false
 
 ## Abstract
 
+## 5 Conclusion
+
+measurement of PIR sensor detection range in the sensLAB at METAS SUMITA POMMEROL*, FLORIAN STUKER Federal Institute of Metrology METAS, Bern, Switzerland 12
+
 Nowadays, saving electricity and energy is more important than ever. The analysis of electricity consumption in Switzerland in 2021 showed that 11 % of total electricity was used for lighting [1]. With the use of sensor technology, it is possible to ensure that lights only switch on and off at the right time and only in the places where light is required. This way, even more energy can be saved in the future.
 
 Currently, Passive Infrared Sensors (PIR) are the most commonly used motion detectors. In order to reliably characterize these sensors, the major sensor manufacturers joined forces and developed a standard for a sensor measurement procedure which was summarized in the sensNORM [2]. The sensNORM was provided as input to the IEC community, which published a standard in 2020 under the number IEC 63180:2020 [3].
+
+* Figure 1: Off the shelf PIR sensors for ceiling and wall mounting Contact: sumita.pommerol@metas.ch
 
 To implement this standard, METAS decided to launch the sensLAB project in 2020. sensLAB is the world’s first manufacturer-independent measurement laboratory that can characterize motion and presence sensors fully automatically in accordance with IEC 63180:2020. This article presents the principle of the test setup of the METAS sensLAB and how the measurements are carried out according to this standard.
 
@@ -44,9 +50,15 @@ Therefore, a standardized measurement procedure is needed to characterize these 
 
 PIR SENSORS Catch the motion:
 
-measurement of PIR sensor detection range in the sensLAB at METAS SUMITA POMMEROL*, FLORIAN STUKER Federal Institute of Metrology METAS, Bern, Switzerland 12
+2 sensLAB sensLAB, the first manufacturer-independent laboratory capable of testing according to sensNORM and IEC 63180, was built and inaugurated at the Swiss Federal Institute of Metrology METAS in 2020 (Figure 2). Dummies mounted on linear drives are used to determine the tangential and radial ranges. These dummies simulate a human body and are equipped with heating elements that keep the head, body and legs at a constant temperature (Figure 3). According to the standard, the head temperature shall be 14±1 °C and body and leg temperature 7±1 °C above the ambient room temperature. The temperature of the test laboratory is kept at 21.2±0.2 °C and the dummy temperatures are set to:
 
-* Figure 1: Off the shelf PIR sensors for ceiling and wall mounting Contact: sumita.pommerol@metas.ch
+head: 35 ± 1 °C body and legs: 28 ± 1 °C A heated and automated test arm simulates the forearm movement of a person. The temperature of the test arm is also set to 35±1 °C.
+
+The motion sensor is mounted on a rod with the required mounting height, and is attached to a rotation stage at the ceiling drive, which is aligned parallel to the radial axis.
+
+Some characteristics of the sensLAB are summarized in Table1.
+
+Table 1: sensLAB characteristics Figure 2: sensLAB at METAS
 
 As the ceiling height of the laboratory is less than 5 m, scaled dummies are used to simulate greater heights and distances. Dummies of size 1:1, 1:2 and 1:5 are available to simulate mounting heights &gt; 3.75 m and ranges &gt; 13 m (Figure 4).
 
@@ -58,19 +70,9 @@ Tangential motion The dummy moves a transversal distance perpendicular to the de
 
 Minor motion (also called presence) A vertical test arm movement (Figure 5, no. 3) is carried out where the arm is moving perpendicular to the detector (Figure 6). The detector is positioned in such a way that a pattern of a 1 m x 1 m grid is covered. If the sensor is triggered it is marked on the grid in green (Figure 9).
 
-2 sensLAB sensLAB, the first manufacturer-independent laboratory capable of testing according to sensNORM and IEC 63180, was built and inaugurated at the Swiss Federal Institute of Metrology METAS in 2020 (Figure 2). Dummies mounted on linear drives are used to determine the tangential and radial ranges. These dummies simulate a human body and are equipped with heating elements that keep the head, body and legs at a constant temperature (Figure 3). According to the standard, the head temperature shall be 14±1 °C and body and leg temperature 7±1 °C above the ambient room temperature. The temperature of the test laboratory is kept at 21.2±0.2 °C and the dummy temperatures are set to:
-
-head: 35 ± 1 °C body and legs: 28 ± 1 °C A heated and automated test arm simulates the forearm movement of a person. The temperature of the test arm is also set to 35±1 °C.
-
-The motion sensor is mounted on a rod with the required mounting height, and is attached to a rotation stage at the ceiling drive, which is aligned parallel to the radial axis.
-
-Some characteristics of the sensLAB are summarized in Table1.
-
-Table 1: sensLAB characteristics Figure 2: sensLAB at METAS
+Figure 3: Temperature distribution of a human compared to a 1:1 dummy, recorded with an infrared camera Figure 4: 20 %, 50 % and 100 % Dummy (from left to right) Table 2: Small differences in the two measurement procedures
 
 14 False trigger test The sensor is placed in an enclosure and shielded from external triggering influences. The sensing activity is monitored 24 h at the maximum and minimum operating temperature. According to the Standard a maximum of two false triggers is allowed during the monitoring period.
-
-Figure 3: Temperature distribution of a human compared to a 1:1 dummy, recorded with an infrared camera Figure 4: 20 %, 50 % and 100 % Dummy (from left to right) Table 2: Small differences in the two measurement procedures
 
 ## 3 Comparison of sensNORM to the
 
@@ -78,19 +80,17 @@ IEC 63180 standard Although the IEC community took the sensNORM as a baseline to
 
 The sensLAB at METAS offers both options to characterize the sensors according to sensNORM or according to IEC 63180 and provides the corresponding measurement certificates.
 
-probability of no trigger is less than 15 %. Figure 8 shows the measurement and the fit of a tangential measurement. The circular fit radius is 15.5 m. Figure 9 shows the minor motion measurement on a grid. The green points indicate a detection. Here the circular fit radius is 6.0 m.
-
-The sensor manufacturer will use these parameters for the specification sheets, or provide them to the lighting planner who will use these fitted shapes in the design software to efficiently choose and arrange the detectors.
-
 ## 4 Measurement example and data processing
+
+probability of no trigger is less than 15 %. Figure 8 shows the measurement and the fit of a tangential measurement. The circular fit radius is 15.5 m. Figure 9 shows the minor motion measurement on a grid. The green points indicate a detection. Here the circular fit radius is 6.0 m.
 
 The measurement data are approximated with an idealized geometric shape, for example a circle or a square. The parameters for the shape (radius, length) are determined in such a way that a maximum of 15 % of the measurement may have no detection. Figure 7 shows some data of a radial measurement in green. The circular fit in blue indicates a radius of 4.2 m. This means that at a distance of 4.2 m from the sensor the Figure 5: Top view of test configuration for radial (1), tangential (2) and minor motion (3) detection. Source:[4] Figure 6: Test arm movement 1 to 3 according to sensNORM. Source:[3]
 
-large discrepancies between the data provided in the user manual and the actual measurement results. This demonstrates the need for a standardized and independent characterization method so that the lighting designer can compare the different sensors correctly and choose the most efficient solution for each specific
-
-## 5 Conclusion
+The sensor manufacturer will use these parameters for the specification sheets, or provide them to the lighting planner who will use these fitted shapes in the design software to efficiently choose and arrange the detectors.
 
 In the meantime, METAS has characterized a multitude of motion sensors from different manufacturers and the measurement results show that sometimes there are Figure 7: Radial measurement data with circular fit Figure 8: Tangential measurement data with circular fit Figure 9: Minor motion measurement data with circular fit
+
+large discrepancies between the data provided in the user manual and the actual measurement results. This demonstrates the need for a standardized and independent characterization method so that the lighting designer can compare the different sensors correctly and choose the most efficient solution for each specific
 
 ## 7 References
 

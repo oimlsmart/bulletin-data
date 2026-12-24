@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-etablissement-des-tables-alcoometriques-internationales.md
   title_fr: Établissement des Tables alcoométriques internationales — Mesures et calculs
     par le Dr H, WAGENBRETH (P.T.B, — Braunschweig — R.F, d’Allemagne)
 - seq: 2
@@ -43,7 +43,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-2e-et-derniere-partie-suivie-d-une-bibliographie.md
   title_fr: 2e et dernière partie — suivie d’une bibliographie
 - seq: 3
   pubid: OIML Bulletin 1973-03-03
@@ -59,7 +59,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-reglement-concernant-l-organisation-et-la-verification-des.md
   title_fr: Règlement concernant l’organisation et la vérification des mesures et
     des appareils de mesure République Populaire de Bulgarie
 - seq: 4
@@ -75,7 +75,7 @@ articles:
   series_continuation: false
   bilingual_pair: 5
   source_url: null
-  file: null
+  file: articles/04-compte-rendu-du-conseil-de-la-presidence-biml-paris-15-16-17.md
   title_fr: Compte rendu du Conseil de la Présidence BIML — Paris, 15-16-17 mai 1973
 - seq: 5
   pubid: OIML Bulletin 1973-03-06
@@ -91,7 +91,7 @@ articles:
   series_continuation: false
   bilingual_pair: 4
   source_url: null
-  file: null
+  file: articles/05-report-on-the-meeting-of-the-working-group-fl-6-water-meters.md
 - seq: 6
   pubid: OIML Bulletin 1973-03-07
   slug: nouvel-etat-membre-pakistan
@@ -105,7 +105,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-nouvel-etat-membre-pakistan.md
   title_fr: 'Nouvel État-membre : Pakistan'
 - seq: 7
   pubid: OIML Bulletin 1973-03-08
@@ -120,7 +120,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-nouveau-membre-correspondant-albanie.md
 - seq: 8
   pubid: OIML Bulletin 1973-03-09
   slug: centre-de-documentation-documents-recus-au-cours-du-3
@@ -136,7 +136,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-centre-de-documentation-documents-recus-au-cours-du-3.md
   title_fr: 'Centre de Documentation : documents reçus au cours du 3" trimestre 1973'
 - seq: 9
   pubid: OIML Bulletin 1973-03-10
@@ -151,7 +151,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-prochaines-reunions-comite-secretariats-rapporteurs-etc.md
   title_fr: 'Prochaines réunions : Comité, Secrétariats-rapporteurs, etc'
 - seq: 10
   pubid: OIML Bulletin 1973-03-12
@@ -166,7 +166,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 11
   pubid: OIML Bulletin 1973-03-13
@@ -182,7 +182,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l’Organisation Internationale de Métrologie Légale Membres
     actuels du Comité International de Métrologie Légale
 edge_cases:

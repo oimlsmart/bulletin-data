@@ -95,7 +95,13 @@ series_continuation: false
 
 ## Introduction
 
+of Bucharest, Romania
+
+ν = m1 – m2 (1) m2 Table 1 Weighing time Necessary time for:
+
 Ensuring the accuracy of moisture measurements of solid materials, especially that of cereals, is an important matter for Romanian legal and applied metrology since Romania is a producer and importer of cereals. Within this framework, this paper presents the secondary standard and method of measurement used in the National Institute of Metrology (INM), Romania. The main factors influencing the measurement uncertainty are also discussed.
+
+measurement uncertainty
 
 Solving this matter implies the existence of a reliable national base for certifying the cereal moisture measuring instruments, traceable to the national institute standards.
 
@@ -115,14 +121,6 @@ Sample Operation Means or auxiliary measuring device Weighing Analytical balance
 
 - Analytical balance with a maximum indication of 200 g or 100 g and scale division of d = 0.1 mg or d = 0.2 mg that enables weighing in a very short time; CEREAL MOISTURE Main factors influencing the uncertainty of cereal moisture measurement GEORGE VICTOR IONESCU, National Institute of Metrology (INM), Romania ION. M. POPESCU, Physics Department, University “Politehnica”
 
-of Bucharest, Romania
-
-ν = m1 – m2 (1) m2 Table 1 Weighing time Necessary time for:
-
-Time (s) No grinding With grinding Sample prelevation 10…12 10…12 Grinding - 25…30 Mill stop and sample removal - 32…40 Sample weighing 40…80 40…80 Total 50…92 107…162 Table 2 Influence of weighing time variation of the seeds sample over moisture for sunflower and soybeans Weighing time % water + evaporating materials (s) Sunflower Soybeans 80 17.62 - 160 17.56 7.82 240 17.51 7.80 400 17.54 7.80 The graphs of the variation of these results with the weighing time for sunflower are presented in Figure 1. Fig. 1 Influence of weighing time variation of the seeds sample over moisture for sunflower Reviewing the experimental data results for sunflower, for a 5 times longer weighing time the difference is 0.08 % compared to 0.2 % admitted in [6], for two parallel samples.
-
-In the case of soybean seeds the difference is insignificant. The influence factors mentioned above have significant effects on seeds having maximum moisture.
-
 - Electric mill (grinder) that can be easily cleaned and which enables proper grinding without significantly heating the sample and without considerably modifying the water and evaporating material content;
 
 - Electric oven that can maintain, in the drying area of the weighing boxes, the temperature within the range of (130…133) °C with ± 2 °C stability and which ensures a natural air circulation and a satisfactory thermic capacity;
@@ -133,13 +131,13 @@ In the case of soybean seeds the difference is insignificant. The influence fact
 
 Neither OIML R 59 [1] nor certain other standards [4, 5, 6] cover a series of factors which occur during the work operations and which can influence the result of the determination by introducing systematic errors.
 
+OIML R 59 (1984) [1] provides that for whole grain seeds, the initial weight of the sample has to be (5...10) g, and for milled seeds the initial weight of the sample has to be (5.0 ± 0.5) g.
+
 Thus, in these standards the following are not taken into consideration:
 
 - the time needed for the weighing;
 
 - weight of the initial sample depending on the water content;
-
-- granulation of the sample after grinding;
 
 - the influence of the mill type (electric with high rotation or mechanical/manual with slow rotation);
 
@@ -147,11 +145,7 @@ Thus, in these standards the following are not taken into consideration:
 
 - air circulation in the oven from entrance to evacuation, depending on the weighing boxes position;
 
-- water and evaporating materials loss during grinding, depending on the seed type and the content of these components.
-
 ## 2 Factors influencing the cereal moisture
-
-measurement uncertainty
 
 ### 2.1 The influence of the weighing time variation
 
@@ -161,31 +155,29 @@ The measurement results are obtained from equation (1) [3] and are presented in 
 
 ![](../figures/fig-p015-01.png)
 
-The deviation from the medium mass results is around 1/3 of the maximum admissible difference between two parallel samples (reproducibility).
-
-### 2.3 The influence of granulation of the
-
-milled samples According to the standard method [6], drying is carried out until the mass becomes constant for seeds with dimensions up to 7 mm and on milled samples for seeds over 7 mm.
-
-The granulation conditions are of maximum 2 mm otherwise the seeds pass at minimum 50 % through a sieve of 3.15 mm.
-
-The results obtained were calculated with equation
-
 (1) [3] and are presented in Table 4.
-
-Table 4 Influence of grinding granulation of the seeds sample over moisture for soybeans and castor-oil plant Granulation % water + evaporating materials Pass through sieve of 2 mm, % Soybeans Castor-oil plant 98 11.24 92 11.18 82 11.11 54 11.06 41 11.07 Pass through sieve of 3.15 mm, % 76 6.17 64 6.14 52 6.14 45 6.13 32 6.02 The graphs of the variation of these results with granulation of the milled samples for soybeans are shown in Figure 4.
-
-The deviation of the sample results with large granulation against normal granulation can be significant: 0.17 % water and evaporating materials for soybeans and 0.15 % water and evaporating materials for castoroil plant, when the tests were performed in order to achieve large granulations so the effect of the particle dimensions would be obvious.
-
-### 2.2 The influence of weight variation of the sample
-
-OIML R 59 (1984) [1] provides that for whole grain seeds, the initial weight of the sample has to be (5...10) g, and for milled seeds the initial weight of the sample has to be (5.0 ± 0.5) g.
-
-The results obtained were calculated with equation
 
 (1) [3] and are presented in Table 3.
 
+(1) [3] and are presented in Table 8.
+
+Time (s) No grinding With grinding Sample prelevation 10…12 10…12 Grinding - 25…30 Mill stop and sample removal - 32…40 Sample weighing 40…80 40…80 Total 50…92 107…162 Table 2 Influence of weighing time variation of the seeds sample over moisture for sunflower and soybeans Weighing time % water + evaporating materials (s) Sunflower Soybeans 80 17.62 - 160 17.56 7.82 240 17.51 7.80 400 17.54 7.80 The graphs of the variation of these results with the weighing time for sunflower are presented in Figure 1. Fig. 1 Influence of weighing time variation of the seeds sample over moisture for sunflower Reviewing the experimental data results for sunflower, for a 5 times longer weighing time the difference is 0.08 % compared to 0.2 % admitted in [6], for two parallel samples.
+
+In the case of soybean seeds the difference is insignificant. The influence factors mentioned above have significant effects on seeds having maximum moisture.
+
+### 2.2 The influence of weight variation of the sample
+
+The results obtained were calculated with equation
+
+The results obtained were calculated with equation
+
+The results obtained were calculated with equation
+
+The results obtained were calculated with equation
+
 Table 3 Influence of weight variation of the seeds sample over moisture for sunflower and soybeans Sample weight % water + evaporating materials (g) Sunflower Soybeans 4.5 - 10.32 5.0 16.22 10.37 5.5 - 10.41 7.5 16.35 - 10.0 16.32 - Deviation from medium mass 0.07; 0.03 0.05, 0.04 The graphs of the variation of these results with the weight variation of the seeds sample for sunflower and soybeans are presented in Figures 2 and 3.
+
+- 0.05 0.03 – 0.02 Soybeans 0.06 – 0.01 0.05
 
 Fig. 2 Influence of weight variation of the seeds sample over moisture for sunflower Fig. 3 Influence of weight variation of the seeds sample over moisture for soybeans 4.5 5.0 5.5 6.0 6.5 7.0 7.5 8.0 8.5 9.0 9.5 10.0 Sample weight (g) 16.40 16.35 16.30 16.25 16.20 Moisture (%) 4.0 4.5 5.0 5.5 6.0 Sample weight (g) 10.50 10.45 10.40 10.35 10.30 Moisture (%)
 
@@ -193,15 +185,25 @@ Fig. 2 Influence of weight variation of the seeds sample over moisture for sunfl
 
 ![](../figures/fig-p016-02.png)
 
-Table 5 Influence of drying temperature variation of the sample over moisture (% water + evaporating materials) Set temperature, °C 102 103 104 Measured temperature, °C (minimum-maximum) 101…103 102…104 103…105 Seed species 7.21 7.24 7.25 Sunflower 9.86 9.89 9.90 17.29 17.32 17.33 Rapeseed 5.72 5.74 5.86 6.76 6.77 6.85 7.86 7.81 7.84 Soybeans 10.62 10.68 10.67 11.64 11.62 11.68 Castor-oil plant 5.10 5.12 5.12 The deviations of the moisture values depending on the temperature variations are presented in Table 6. Table 6 Moisture value deviations depending on the temperature variation (% water + evaporating materials) Temperature U103 °C – U104 °C – U104 °C – variation, °C U102 °C U103 °C U102 °C Seed species 0.03 0.01 0.04 Sunflower 0.03 0.01 0.04 0.03 0.01 0.04 0.02 0.12 0.14 Rapeseed 0.01 0.08 0.09
+The deviation from the medium mass results is around 1/3 of the maximum admissible difference between two parallel samples (reproducibility).
 
-- 0.05 0.03 – 0.02 Soybeans 0.06 – 0.01 0.05
+### 2.3 The influence of granulation of the
 
-- 0.02 0.06 0.04 Castor-oil plant 0.02 0.00 0.02 The graph of the variation of these results with drying temperature of the samples for sunflower is presented in Figure 5.
+- granulation of the sample after grinding;
 
-Reviewing the results, the following resulted: the percentage growth, percentage water plus evaporating materials for 1 °C is within the range of 0.01 % and 0.04 % for sunflower, 0.01 % and 0.14 % for rapeseed,
+milled samples According to the standard method [6], drying is carried out until the mass becomes constant for seeds with dimensions up to 7 mm and on milled samples for seeds over 7 mm.
 
-- 0.05 % and 0.06 % for soybeans and 0.02 % for castoroil plant. Fig. 4 Influence of grinding granulation of the sample over moisture for soybeans It is appreciated that the granulation can influence the results of the tests with maximum 0.1 % water and evaporating materials if the particle dimensions exceed the admissible upper limits by 10 %.
+The granulation conditions are of maximum 2 mm otherwise the seeds pass at minimum 50 % through a sieve of 3.15 mm.
+
+Table 4 Influence of grinding granulation of the seeds sample over moisture for soybeans and castor-oil plant Granulation % water + evaporating materials Pass through sieve of 2 mm, % Soybeans Castor-oil plant 98 11.24 92 11.18 82 11.11 54 11.06 41 11.07 Pass through sieve of 3.15 mm, % 76 6.17 64 6.14 52 6.14 45 6.13 32 6.02 The graphs of the variation of these results with granulation of the milled samples for soybeans are shown in Figure 4.
+
+The deviation of the sample results with large granulation against normal granulation can be significant: 0.17 % water and evaporating materials for soybeans and 0.15 % water and evaporating materials for castoroil plant, when the tests were performed in order to achieve large granulations so the effect of the particle dimensions would be obvious.
+
+- water and evaporating materials loss during grinding, depending on the seed type and the content of these components.
+
+40 45 50 55 60 65 70 75 80 85 90 95 100 Granulation (%) 11.30 11.25 11.20 11.15 11.10 11.05 11.00 Moisture (%)
+
+![](../figures/fig-p017-01.png)
 
 ### 2.4 The influence of the drying temperature
 
@@ -221,51 +223,49 @@ In order to establish the influence of the drying temperature variation within t
 
 - parallel tests were performed on sunflower, soybeans and castor-oil plant at the above mentioned temperatures, and all samples were subjected to the same phase of the thermic cycle of drying.
 
-The results obtained were calculated with equation
-
 (1) [3] and were compared between each other and with those obtained at 103 °C; they are presented in Tables 5 and 6.
 
-40 45 50 55 60 65 70 75 80 85 90 95 100 Granulation (%) 11.30 11.25 11.20 11.15 11.10 11.05 11.00 Moisture (%)
+Table 5 Influence of drying temperature variation of the sample over moisture (% water + evaporating materials) Set temperature, °C 102 103 104 Measured temperature, °C (minimum-maximum) 101…103 102…104 103…105 Seed species 7.21 7.24 7.25 Sunflower 9.86 9.89 9.90 17.29 17.32 17.33 Rapeseed 5.72 5.74 5.86 6.76 6.77 6.85 7.86 7.81 7.84 Soybeans 10.62 10.68 10.67 11.64 11.62 11.68 Castor-oil plant 5.10 5.12 5.12 The deviations of the moisture values depending on the temperature variations are presented in Table 6. Table 6 Moisture value deviations depending on the temperature variation (% water + evaporating materials) Temperature U103 °C – U104 °C – U104 °C – variation, °C U102 °C U103 °C U102 °C Seed species 0.03 0.01 0.04 Sunflower 0.03 0.01 0.04 0.03 0.01 0.04 0.02 0.12 0.14 Rapeseed 0.01 0.08 0.09
 
-![](../figures/fig-p017-01.png)
+- 0.02 0.06 0.04 Castor-oil plant 0.02 0.00 0.02 The graph of the variation of these results with drying temperature of the samples for sunflower is presented in Figure 5.
+
+Reviewing the results, the following resulted: the percentage growth, percentage water plus evaporating materials for 1 °C is within the range of 0.01 % and 0.04 % for sunflower, 0.01 % and 0.14 % for rapeseed,
+
+- 0.05 % and 0.06 % for soybeans and 0.02 % for castoroil plant. Fig. 4 Influence of grinding granulation of the sample over moisture for soybeans It is appreciated that the granulation can influence the results of the tests with maximum 0.1 % water and evaporating materials if the particle dimensions exceed the admissible upper limits by 10 %.
 
 In order to establish the drying time length variation over the process of reaching a constant mass of the dried samples the following steps were taken:
 
 - the oven was heated to (103 ± 1) °C;
 
-- the weighing boxes with the samples were dried for 3 h;
-
 - the samples were cooled in the exicator;
 
+101 102 103 104 105 Set temperature (°C) 18.50 17.00 15.50 14.00 12.50 11.00 9.50 8.00 6.50 Moisture (%) Drying time, h Seed species 3 3 + 1 4 + 1 5 + 1 6 + 1 7 + 1 8 + 1 9 + 1 7.231 7.244 7.245 7.246 7.248 7.244 7.249 7.240 Sun-flower 9.925 9.941 9.943 9.940 9.936 9.946 9.941 9.943 17.125 17.229 17.226 17.231 17.239 17.240 17.232 17.243 Soy-beans 7.893 7.956 7.983 7.996 7.992 7.989 7.991 7.990 10.612 10.625 10.639 10.642 10.648 10.644 10.641 10.643 Table 8 Influence of drying time variation of the sample over moisture (% water + evaporating materials)
+
+![](../figures/fig-p018-01.png)
+
 - the weighing boxes with the samples were weighed;
+
+- the weighing boxes with the samples were dried for 3 h;
 
 - the weighing boxes with the samples were dried again for 1 h;
 
 - the cooling, weighing and additional drying operations were repeated until the difference between two successive weighings was less than 0.005 g for the sample of 5.000 g, as prescribed in [6]. These operations were repeated 5-6 times. The results obtained were calculated with equation
 
-(1) [3] and are presented in Table 8.
-
-Reviewing the values obtained during the tests, the following was observed:
-
-- the drying time until constant mass was almost reached is specific to each type of seed and is dependent on its dimensions. Thus, it can be noticed that for sunflower the minimum drying time is 4 h, and for soybeans it is 5 h;
-
-- after the above mentioned drying time the mass variation of the sample falls within the limits of maximum 0.01 % compared to the admissible difference of ± 0.02 % for two parallel samples. During the process of measuring the cereals moisture, the following five correction factors were identified, assessed and taken into account in order to be used for the expression of the measurement uncertainty, associated with the final result of the measurement:
-
-- f 1 correction factor due to weighing time of the cereals samples;
-
 Fig. 5 Influence of drying temperature variation of the seeds sample over moisture for sunflower The influence of the air flow circulating inside the oven during the drying process was also followed.
 
 Verification of this parameter was carried out by opening apertures of a known size for the air to enter into the oven.
 
-The results obtained were calculated with equation
+Reviewing the values obtained during the tests, the following was observed:
 
 (1) [3] and are presented in Table 7.
 
+- the drying time until constant mass was almost reached is specific to each type of seed and is dependent on its dimensions. Thus, it can be noticed that for sunflower the minimum drying time is 4 h, and for soybeans it is 5 h;
+
 Table 7 Influence of air flow variation over moisture (% water + evaporating materials) Seed species Orifice opening 1/4 1/2 3/4 1/1 7.02 7.28 7.29 7.12 Sunflower 9.67 9.94 9.90 9.71 16.62 16.87 16.93 16.65 The result of reviewing the experimental data was that when the aperture is closed around 3/4 or is wide open, the water and evaporating materials content is less with around 0.3 % compared to the values obtained in the other two positions.
 
-101 102 103 104 105 Set temperature (°C) 18.50 17.00 15.50 14.00 12.50 11.00 9.50 8.00 6.50 Moisture (%) Drying time, h Seed species 3 3 + 1 4 + 1 5 + 1 6 + 1 7 + 1 8 + 1 9 + 1 7.231 7.244 7.245 7.246 7.248 7.244 7.249 7.240 Sun-flower 9.925 9.941 9.943 9.940 9.936 9.946 9.941 9.943 17.125 17.229 17.226 17.231 17.239 17.240 17.232 17.243 Soy-beans 7.893 7.956 7.983 7.996 7.992 7.989 7.991 7.990 10.612 10.625 10.639 10.642 10.648 10.644 10.641 10.643 Table 8 Influence of drying time variation of the sample over moisture (% water + evaporating materials)
+- after the above mentioned drying time the mass variation of the sample falls within the limits of maximum 0.01 % compared to the admissible difference of ± 0.02 % for two parallel samples. During the process of measuring the cereals moisture, the following five correction factors were identified, assessed and taken into account in order to be used for the expression of the measurement uncertainty, associated with the final result of the measurement:
 
-![](../figures/fig-p018-01.png)
+- f 1 correction factor due to weighing time of the cereals samples;
 
 By modernizing certain components of the secondary moisture standard installation developed by the INM (e.g. analytical balance, mill, oven, etc.) using components with better technical and metrological features (similar to those of the standard installations of other national metrology institutes with an established track record in the field of moisture metrology such as the BNM (France), the PTB (Germany) or NIST (USA)), maintenance of the variations of the influence factors of the measurement uncertainty of cereals moisture will be assured within the lowest limits possible, these values being evaluated in Romania for the first time.
 

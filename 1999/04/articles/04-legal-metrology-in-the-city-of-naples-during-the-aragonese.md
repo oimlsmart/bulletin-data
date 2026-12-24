@@ -126,8 +126,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-**Silvana Iovieno**
-
 The Aragonese were faced with a complex situation in the field of weights and measures in so far as the ancient traditional measures used in trade were very disparate due to the presence of a number of “independent” measurement standards, to the lack of any effective control on the part of the authorities and even, in some cases, to outright abuse by these authorities in implementing checking procedures.
 
 To remedy this situation and hence ensure uniformity of measurements, King Ferdinand I of Aragon issued a legislative act in April 1480. He even had a monument carved to ensure not only that word got round about this act but also that it was actually put into practice, and additionally sent details of the act to the appointed head magistracy. Even though the monument became damaged over time, it was nevertheless preserved up until the last century in the Castelcapuano courtyard in Naples, which was the office of the Royal Court of the Weights and Measures Mint. The marble stump bore Aragonese insignia and the Latin inscription: FERDINANDUS.REX.INUTILITAT EM.REI.P.HAS.MENSURAS.PER.MAGIST ROS.RATIONALES.FIERI.MANDAVIT The monument was engraved with the linear and capacity measures in force at that time. Some samples were also conserved by the church, in line with an ancient law of Giustiniano that was, by then, becoming a tradition since in a Christian society the church was considered as being the best place to confer absolute and indisputable values to measures that were derived from the human body, such as the palm of a hand or the foot.

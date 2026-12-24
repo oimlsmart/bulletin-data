@@ -23,11 +23,17 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-**WANG Can1, ZHENG Huaxin, GAO Wei**
-
 ## Abstract
 
 Metrology plays an increasingly important role in the medical and healthcare sector, especially in the fight against the COVID-19 pandemic. In this sense, legal metrology for healthcare should attract continuous attention and investment.
+
+Technology, Shanghai 201203, P.R. China
+
+## 2 State Administration for Market Regulation of
+
+P.R.C, Beijing 100088, P.R. China;
+
+3 National Institute of Metrology, Beijing 100029, P.R. China
 
 China has been an active player in drafting and revising various OIML International Recommendations and other International Standards, and in promoting the OIML Certification System (OIML-CS), so as to implement mutual recognition and facilitate the global trade of measuring instruments under legal metrological control in conformity with international regulations. Key words: legal metrology, sphygmomanometer, International Recommendation, OIML-CS Measurement for Health is the theme of World Metrology Day in 2021. Metrology plays an increasingly crucial role in the medical and healthcare sector. It has contributed greatly to the well-being of each of us, especially in the fight against the COVID-19 pandemic, which in turn has led to a growing awareness of its significance. Metrology is fundamental in ensuring reliable and accurate measurement results by measuring equipment, such as for setting up the testing system of personal protection masks, applying human body temperature medical thermometers, designing and testing new ventilator systems needed in hospitals, identifying and counting virus molecules in test samples, measuring the efficacy of vaccine doses, and monitoring the vital signs of critically ill patients.
 
@@ -45,22 +51,6 @@ HEALTH China’s good practices in legal metrology in conformity with internatio
 
 ## 1 Shanghai Institute of Measurement and Testing
 
-Technology, Shanghai 201203, P.R. China
-
-## 2 State Administration for Market Regulation of
-
-P.R.C, Beijing 100088, P.R. China;
-
-3 National Institute of Metrology, Beijing 100029, P.R. China
-
-countries, especially emerging economies, to afford qualified sphygmomanometers at lower prices.
-
-China carries out good practices in legal metrology that are compatible with international regulations. In China, the measuring instruments for trade, safety protection, medical care and public health and environmental monitoring are subject to legal metrological control. The State Administration for Market Regulation of P.R. China (SAMR) has mobilized resources to formulate the catalogues of measuring instruments for mandatory control, in which the listed measuring instruments shall be subject to type evaluation and/or mandatory verification in accordance with China’s national technical specifications.
-
-At present, an increasing number of OIML Recommendations have been transferred into China’s technical specifications, such as those for nonautomated weighing instruments, electrical energy meters, water meters, etc. The Chinese government metrological authority encourages national metrology institutes to actively contribute to the drafting and revision of OIML Recommendations.
-
-Additionally, China has been promoting the implementation of the OIML-CS, which is designed to realize “one test, one certificate for global mutual recognition” of measuring instruments, thus enabling China to be more compatible with international practices. China will continue to work with the rest of the world to further promote the OIML-CS by building up the technical capacities of laboratories, training more experts for OIML-CS review, so as to reduce trade barriers, enhance mutual trust, and facilitate international trade of measuring instruments. At present, countries all over the world pay more and more attention to the legal metrological control of measuring instruments in the medical and healthcare field, and continue to carry out research on relevant measuring technologies and test methods. It is suggested that international organizations step up coordination of national standards of various countries in the medical and healthcare field, allocate a degree of importance to the development trend of new measuring instruments, and jointly explore key issues such as the scope and management methods for measuring instruments under legal metrological control.
-
 Under such circumstances, internationally harmonized standards are essential for the global sphygmomanometer industry. At present, the international standards on sphygmomanometers include IEC 80601-2-30-2018 Medical electrical equipment - Part 2-30: Particular requirements for the basic safety and essential performance of automated non-invasive sphygmomanometers, ISO 81060-1:2007 Non-invasive sphygmomanometers - Part 1: Requirements and test methods for non-automated measurement type, and ISO 81060-2:2018 Non-invasive sphygmomanometers - Part 2: Clinical investigation of intermittent automated measurement type.
 
 In February 2021, the OIML published two International Recommendations on non-invasive sphygmomanometer R 148 (to replace R 16-1) and R 149 (to replace R 16-2), consisting of the metrological and technical requirements and test procedures for these instruments. The revision of these two Recommendations was led by China as the Project Group Convener with contributions from PG members.
@@ -70,3 +60,11 @@ OIML International Recommendations are intended as model regulations for a numbe
 OIML R 148 and R 149 were revised to integrate the technical requirements of existing international standards, and improve the specifications of sphygmomanometers based on real-world practices. The upcoming situation of mercury sphygmomanometer replacement has also been carefully studied, where the requirements for control of mercury usage and its test method for mercury sphygmomanometers are included, and the technical requirements for mercury-free digital auscultation sphygmomanometers refined.
 
 All of these changes will have a long-term impact on the industrial development of sphygmomanometers and the market share of different types of products, especially on the implementation of the Minamata Convention on mercury for human health and environmental protection. It can also accelerate the application of mercury-free sphygmomanometers and enable more e v o l u ti o n s
+
+countries, especially emerging economies, to afford qualified sphygmomanometers at lower prices.
+
+China carries out good practices in legal metrology that are compatible with international regulations. In China, the measuring instruments for trade, safety protection, medical care and public health and environmental monitoring are subject to legal metrological control. The State Administration for Market Regulation of P.R. China (SAMR) has mobilized resources to formulate the catalogues of measuring instruments for mandatory control, in which the listed measuring instruments shall be subject to type evaluation and/or mandatory verification in accordance with China’s national technical specifications.
+
+At present, an increasing number of OIML Recommendations have been transferred into China’s technical specifications, such as those for nonautomated weighing instruments, electrical energy meters, water meters, etc. The Chinese government metrological authority encourages national metrology institutes to actively contribute to the drafting and revision of OIML Recommendations.
+
+Additionally, China has been promoting the implementation of the OIML-CS, which is designed to realize “one test, one certificate for global mutual recognition” of measuring instruments, thus enabling China to be more compatible with international practices. China will continue to work with the rest of the world to further promote the OIML-CS by building up the technical capacities of laboratories, training more experts for OIML-CS review, so as to reduce trade barriers, enhance mutual trust, and facilitate international trade of measuring instruments. At present, countries all over the world pay more and more attention to the legal metrological control of measuring instruments in the medical and healthcare field, and continue to carry out research on relevant measuring technologies and test methods. It is suggested that international organizations step up coordination of national standards of various countries in the medical and healthcare field, allocate a degree of importance to the development trend of new measuring instruments, and jointly explore key issues such as the scope and management methods for measuring instruments under legal metrological control.

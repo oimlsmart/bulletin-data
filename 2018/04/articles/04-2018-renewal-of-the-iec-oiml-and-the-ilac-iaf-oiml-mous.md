@@ -23,8 +23,8 @@ figures:
   - 521.0
   - 832.0
   - 825.0
-  width_px: 515
-  height_px: 254
+  width_px: 2790
+  height_px: 1931
 - file: figures/fig-p027-01.png
   page: 27
   bbox:
@@ -32,8 +32,8 @@ figures:
   - 521.0
   - 784.0
   - 825.0
-  width_px: 515
-  height_px: 254
+  width_px: 4728
+  height_px: 3270
 source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---
@@ -41,6 +41,8 @@ series_continuation: false
 ## 2018 Renewal of the IEC/OIML MoU
 
 **On 10 October 2018 at the 53rd CIML Meeting, held in Hamburg, Germany, a renewed MoU was signed by Mr. Frans Vreeswijk (General Secretary and CEO of the IEC) and Dr. Roman Schwartz (CIML President).**
+
+**On 10 October 2018 at the 53rd CIML Meeting, held in Hamburg, Germany, a renewed MoU was signed by Ms. Merih Malmqvist Nilsson (ILAC Chair), Mr. Xiao Jianhua (IAF Chair) and Dr. Roman Schwartz (CIML President).**
 
 The renewed MoU contains a number of editorial updates to align it with the latest standards development and conformity assessment activities of both organizations, most notably to include the IECRE conformity assessment system and the OIML Certification System (OIML-CS). In addition, some Articles have been deleted and there has been some minor regrouping and reordering of the Articles.
 
@@ -55,14 +57,16 @@ The renewed MoU may be downloaded as a PDF file from the “About/Memoranda of U
 
 ![](../figures/fig-p026-01.png)
 
+The renewed MoU may be downloaded as a PDF file from the “About/Memoranda of Understanding” section of the OIML website.
+
+![](../figures/fig-p027-01.png)
+
 Signing of the renewed IEC/OIML MoU in Hamburg, 10 October 2018.
 Left: Dr. Roman Schwartz (CIML President)
 Right: Mr. Frans Vreeswijk (General Secretary and CEO of the IEC)
 *Photo: PTB*
 
 ## 2018 Renewal of the ILAC/IAF/OIML MoU
-
-**On 10 October 2018 at the 53rd CIML Meeting, held in Hamburg, Germany, a renewed MoU was signed by Ms. Merih Malmqvist Nilsson (ILAC Chair), Mr. Xiao Jianhua (IAF Chair) and Dr. Roman Schwartz (CIML President).**
 
 The updates in the renewed MoU are mainly editorial in nature, most notably to address the OIML Certification System (OIML-CS) and to consolidate some parts of the existing text. In addition, there is an update to bring the MoU into line with ISO/IEC 17011:2017, with new text also included to confirm that the MoU does not confer any legal relationship between the three organizations.
 
@@ -73,10 +77,6 @@ For the OIML Issuing Authority, when accreditation is chosen the accreditation b
 For the Test Laboratory, when accreditation is chosen the accreditation body that carries out the assessment shall be a signatory to the ILAC Mutual Recognition Arrangement (MRA) or to a regional arrangement recognized by ILAC for the scope of “testing ISO/IEC 17025”.
 
 When peer assessment is chosen, the assessment team shall comprise Management System Experts (team leaders) and Legal Metrology Experts from the ILAC-IAF-OIML list of experts.
-
-The renewed MoU may be downloaded as a PDF file from the “About/Memoranda of Understanding” section of the OIML website.
-
-![](../figures/fig-p027-01.png)
 
 Signing of the renewed ILAC/IAF/OIML MoU in Hamburg, 10 October 2018.
 Left to right: Dr. Roman Schwartz (CIML President), Mr. Xiao Jianhua (IAF Chair), Ms. Merih Malmqvist Nilsson (ILAC Chair)

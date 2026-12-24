@@ -62,7 +62,11 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-**MRS. LOON KHOO**
+J To increase participation in activities of the regional and international organizations; and Second Regional Seminar on Legal Metrology for ASEAN and APLMF economies 5–6 October 2000 Grand Hotel Taipei, Chinese Taipei MRS. LOON KHOO, APLMF Secretariat Opening address by Mr. Ruey-Long Chen, Vice Minister of Economic Affairs, Chinese Taipei
+
+![](../figures/fig-p046-01.png)
+
+J To establish an ASEAN Consultative Committee on Legal Metrology (ACCLM).
 
 J Develop a project on economic analysis of legal metrology with the aim of setting priorities based on economic and social impacts.
 
@@ -83,12 +87,6 @@ The objectives of the Seminar were:
 J To identify possibilities of cooperation in legal metrology among ASEAN countries;
 
 J To stimulate metrological activities and regional cooperation;
-
-J To increase participation in activities of the regional and international organizations; and Second Regional Seminar on Legal Metrology for ASEAN and APLMF economies 5–6 October 2000 Grand Hotel Taipei, Chinese Taipei MRS. LOON KHOO, APLMF Secretariat Opening address by Mr. Ruey-Long Chen, Vice Minister of Economic Affairs, Chinese Taipei
-
-![](../figures/fig-p046-01.png)
-
-J To establish an ASEAN Consultative Committee on Legal Metrology (ACCLM).
 
 The Seminar was chaired by Mr. John Birch AM, APLMF President, and opened by Mr. Neng Jong-Lin, Director General of the Bureau of Standards, Metrology and Inspection, BSMI, Chinese Taipei. Mr. Skol Harnsuthivarin, Deputy Director General, Department of Commercial Registration, Ministry of Commerce and Dr. Eberhard Seiler, PTB, introduced the aims and objectives of the seminar which arose out of the first regional seminar held in Chiang Mai, Thailand on 8–9 November 1999.
 
@@ -116,25 +114,19 @@ Training effectiveness in the region will also be facilitated by the establishme
 
 Most of the ASEAN legal metrology authorities are currently modernizing their legislation and there is the need to ensure that this does not result in introducing new legislative or administrative technical barriers to trade.
 
+(iii) It was noted that as eight of the ASEAN legal metrology authorities are also members of the
+
 The Seminar recommended that an ASEAN Seminar on modernization of legislation and administrative systems be organized - this could include discussions on the role of government in legal metrology and a coordination mechanism for measurements used for regulatory purposes.
 
 ## 4 Mutual recognition
-
-The Seminar noted the current activities within the OIML and the APLMF on developing the Mutual Acceptance Arrangement (MAA) on test reports and agreed to support this initiative and develop a profile of national measurement and testing capability on legal metrology in the region to facilitate access to the specialized facilities and to support the development of an ASEAN MAA for legal metrology.
 
 ## 5 Priority setting
 
 (i) The Seminar recognized the challenges facing legal metrology in the region arising from new technology, globalization, the changing role of government and the expanding scope of legal metrology and recommended that an analysis of the economic and social benefits of legal metrology be undertaken to assist in prioritizing resource allocation. (ii) The Seminar recognized that the next step in regional cooperation in legal metrology would be the establishment of the ASCLM and the development of the work program based on the above priorities.
 
-(iii) It was noted that as eight of the ASEAN legal metrology authorities are also members of the
-
 APLMF, the work of the ASCLM would be complementary to that of the APLMF and could draw on resources developed by the APLMF.
 
 (iv) Thailand agreed to continue to act as Coordinator of this regional cooperation initiative and prepare the draft Terms of Reference for the ASCLM.
-
-(v) Members were also requested to explore possible sources of funding to assist in establishing the ASCLM and in this regard the Seminar noted the expression of support given by the PTB and the BSMI.
-
-Delegates participating in the Seminar. Left to right: Dr. Chen Jay-San, Chinese Taipei; Mr. M. Ong, Singapore; Mr. John Barker, New Zealand; Mr. Chen SF, Malaysia; Mr. Abdul Rahman b Ghazali, Malaysia Second Regional Seminar on Legal Metrology for ASEAN and APLMF Economies. Left to right: Dr. Pham The Vinh, ASEAN Secretariat; Mr. John Birch AM, APLMF President and Chairman of the Seminar; Mr. Neng Jong-Lin, Chinese Taipei; Mr. Skol Harnsuthivarin, Thailand; Dr. E. Seiler, PTB Germany (vi) It was recommended that ASCLM members discuss the outcomes of the Seminar with their respective members of the ACCSQ.
 
 ## 6 Conclusion
 
@@ -143,3 +135,9 @@ The Seminar expressed its appreciation for the support provided by the PTB, the 
 ![](../figures/fig-p048-01.png)
 
 ![](../figures/fig-p048-02.png)
+
+(v) Members were also requested to explore possible sources of funding to assist in establishing the ASCLM and in this regard the Seminar noted the expression of support given by the PTB and the BSMI.
+
+The Seminar noted the current activities within the OIML and the APLMF on developing the Mutual Acceptance Arrangement (MAA) on test reports and agreed to support this initiative and develop a profile of national measurement and testing capability on legal metrology in the region to facilitate access to the specialized facilities and to support the development of an ASEAN MAA for legal metrology.
+
+Delegates participating in the Seminar. Left to right: Dr. Chen Jay-San, Chinese Taipei; Mr. M. Ong, Singapore; Mr. John Barker, New Zealand; Mr. Chen SF, Malaysia; Mr. Abdul Rahman b Ghazali, Malaysia Second Regional Seminar on Legal Metrology for ASEAN and APLMF Economies. Left to right: Dr. Pham The Vinh, ASEAN Secretariat; Mr. John Birch AM, APLMF President and Chairman of the Seminar; Mr. Neng Jong-Lin, Chinese Taipei; Mr. Skol Harnsuthivarin, Thailand; Dr. E. Seiler, PTB Germany (vi) It was recommended that ASCLM members discuss the outcomes of the Seminar with their respective members of the ACCSQ.

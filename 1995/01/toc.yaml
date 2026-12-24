@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-technique.md
   title_en: ■ technique
 - seq: 2
   pubid: OIML Bulletin 1995-01-02
@@ -43,7 +43,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-the-oiml-bulletin-presents-a-special-series-of-articles-on.md
   title_fr: The OIML Bulletin presents a special series of articles on the subject
     “Metrology and road safety”, a timely subject for OIML given its present elaboration
     of a new International Recommendation on evidential breath analyzers (TC17/SC
@@ -64,7 +64,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-campaign-against-drinking-and-driving-in-france-foreword.md
 - seq: 4
   pubid: OIML Bulletin 1995-01-04
   slug: campaign-against-drinking-and-driving-in-france-evaluation
@@ -81,7 +81,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-campaign-against-drinking-and-driving-in-france-evaluation.md
 - seq: 5
   pubid: OIML Bulletin 1995-01-05
   slug: checking-of-evidential-breath-analyzers-foreword-a-bryden
@@ -97,7 +97,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-checking-of-evidential-breath-analyzers-foreword-a-bryden.md
 - seq: 6
   pubid: OIML Bulletin 1995-01-06
   slug: evidential-breath-analyzers-the-influence-of-temperature-and
@@ -114,7 +114,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-evidential-breath-analyzers-the-influence-of-temperature-and.md
 - seq: 7
   pubid: OIML Bulletin 1995-01-07
   slug: the-influence-of-ambient-conditions-on-nox-emissions-from
@@ -131,7 +131,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-the-influence-of-ambient-conditions-on-nox-emissions-from.md
 - seq: 8
   pubid: OIML Bulletin 1995-01-08
   slug: evolutions
@@ -145,7 +145,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-evolutions.md
 - seq: 9
   pubid: OIML Bulletin 1995-01-09
   slug: a-new-president-will-lead-ciml-up-to-the-turn-of-the-century
@@ -161,7 +161,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-a-new-president-will-lead-ciml-up-to-the-turn-of-the-century.md
 - seq: 10
   pubid: OIML Bulletin 1995-01-10
   slug: retiring-president-birkeland-leaves-a-testimony-for-the
@@ -178,7 +178,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-retiring-president-birkeland-leaves-a-testimony-for-the.md
 - seq: 11
   pubid: OIML Bulletin 1995-01-11
   slug: the-north-american-metrology-cooperation-p-l-m-heydemann
@@ -194,7 +194,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-the-north-american-metrology-cooperation-p-l-m-heydemann.md
   title_en: The North American metrology cooperation - P. L. M. Heydemann
 - seq: 12
   pubid: OIML Bulletin 1995-01-12
@@ -211,7 +211,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-welmec-takes-steps-to-facilitate-trade-with-a-new-type.md
 - seq: 13
   pubid: OIML Bulletin 1995-01-13
   slug: the-launch-of-eal-european-accreditation-of-laboratories
@@ -227,7 +227,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-the-launch-of-eal-european-accreditation-of-laboratories.md
 - seq: 14
   pubid: OIML Bulletin 1995-01-14
   slug: iso-9000-series-in-china-c-li
@@ -243,7 +243,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-iso-9000-series-in-china-c-li.md
 - seq: 15
   pubid: OIML Bulletin 1995-01-15
   slug: update
@@ -257,7 +257,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-update.md
   title_en: ■ update
 - seq: 16
   pubid: OIML Bulletin 1995-01-16
@@ -274,7 +274,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-oiml-activities.md
 - seq: 17
   pubid: OIML Bulletin 1995-01-17
   slug: oiml-certificate-system
@@ -290,7 +290,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-oiml-certificate-system.md
 - seq: 18
   pubid: OIML Bulletin 1995-01-18
   slug: report-on-recent-meetings-of-iso-iec-imeko-and-ilac
@@ -306,7 +306,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-report-on-recent-meetings-of-iso-iec-imeko-and-ilac.md
 edge_cases:
   multi_article_pages:
   - page: 5

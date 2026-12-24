@@ -16,8 +16,6 @@ source_pdf: 1960-bulletin-1.pdf
 series_continuation: false
 ---
 
-Par M. le Professeur Docteur G.-D. BOURDOUN,
-
 Vice-Président du Comité des Normes, Mesures et Instruments de Mesure
 
 près le Conseil des Ministres de l'U. R. S. S.

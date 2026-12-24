@@ -29,6 +29,12 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
+In cooperation with the PTB’s project partner in Thailand, a regional seminar on “The Importance of Legal Metrology and Opportunities of Regional Cooperation” was held in Chiang Mai, Thailand, on November 8–9, 1999. The seminar was attended by 46 participants from Cambodia, Lao PDR, Malaysia, Philippines, Thailand and Vietnam. Speakers from the BIML, the Asia Pacific Legal Metrology Forum (APLMF) and the PTB gave key information on:
+
+- the necessity for a verification system and its benefit to society, commerce and industry; and
+
+DEVELOPING COUNTRIES PTB’s contribution to legal metrology in developing countries DR.EBERHARD SEILER, Head of the Technical Cooperation Department, PTB, Germany
+
 ## 1 Introductory remarks
 
 Since 1956, the Government of the Federal Republic of Germany has supported the economic development of many countries. Part of the fight against hunger and poverty is the establishment of an efficient economic system and its integration into the world economy. This will, however, only be successful if the technical infrastructure for a metrology, standardization, testing and quality assurance (MSTQ) system as well as an accreditation and certification system are built up at the same time. Metrology (and legal metrology in particular) are vital for economic and social development. The responsible Federal Ministry for Economic Cooperation and Development (BMZ) therefore entrusts the PTB with the implementation of development projects in the field of MSTQ.
@@ -63,8 +69,6 @@ Supply of materials and equipment Part of the project funds are used to equip th
 
 Accreditation and certification Project measures support the establishment of accreditation and certification systems in partner countries and thus facilitate access to international markets. By the accreditation of laboratories of the partner institutes in accordance with international guidelines, the competence of the partners is documented and the acceptance of their services and certificates also furthered at international level.
 
-DEVELOPING COUNTRIES PTB’s contribution to legal metrology in developing countries DR.EBERHARD SEILER, Head of the Technical Cooperation Department, PTB, Germany
-
 Since projects are implemented in a spirit of partnership, the recipient countries must make contributions. The partner country makes available the funds for the necessary buildings, the personnel and the operating costs and provides the legal and administrative framework conditions for the project to be successfully implemented. In addition to sufficient political stability and appropriate legal framework conditions, the partner countries’ commitment to making their own contributions as required is therefore also a prerequisite for the implementation of projects.
 
 ## 3 PTB’s contributions
@@ -73,11 +77,7 @@ Bilateral projects exclusively intended to support relevant legal metrology are 
 
 Besides such bilateral projects, further activities are carried out for training (summarized in Table 2) and for other activities (Table 3). Since regional cooperation and the formation of regional markets is gaining in importance, the PTB has also started Technical Cooperation with regions. A cooperation with SADCMEL, the regional organization for legal metrology of the ten Southern African Development Community countries, has been established. Besides consultancy on regulations for prepacked goods, the newly established SADC Resource Center for Metrology Education has been supported by training trainers in the fields of mass, temperature and prepacked goods.
 
-In cooperation with the PTB’s project partner in Thailand, a regional seminar on “The Importance of Legal Metrology and Opportunities of Regional Cooperation” was held in Chiang Mai, Thailand, on November 8–9, 1999. The seminar was attended by 46 participants from Cambodia, Lao PDR, Malaysia, Philippines, Thailand and Vietnam. Speakers from the BIML, the Asia Pacific Legal Metrology Forum (APLMF) and the PTB gave key information on:
-
 - the global challenges to legal metrology;
-
-- the necessity for a verification system and its benefit to society, commerce and industry; and
 
 - actions that could be recommended for the development of a metrological infrastructure for consumer protection based on national and international requirements.
 

@@ -31,9 +31,9 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
-**Elvira Buzac and Florica Ionescu**
-
 ## Introduction
+
+Infrastructure components of a modern society ELVIRA BUZAC Romanian Bureau of Legal Metrology - National Institute of Metrology (BRML-INM), Romania FLORICA IONESCU Romanian Standards Association (ASRO) Romania
 
 Standardization is a component of the infrastructure of modern society which enables producers of goods and services to enter new segments of European and international markets, because the standards reflect a significant part of the requirements of these markets. Using electrical power in Romania as an example, this article underlines the importance of collaboration between standardization and metrology specialists and manufacturers of measuring instruments in developing standards, taking into account the strong competition that exists both in the European and world markets.
 
@@ -53,10 +53,6 @@ A close interdependence between science and technical developments prompted the 
 
 The perfection of measurement techniques became increasingly necessary as a consequence of the development of society, and in view of these changes standardization is also a component of the infrastructure which makes it possible for industry to conquer new segments of the market since the standards cover an important portion of market demands. At present, standards are no longer of a mandatory nature, and the introduction of the concept of voluntary application (such as by governmental bodies or by commercial companies) represents a major step in the approach to this issue in different fields of activity.
 
-Participation in the technical committees of standardization bodies allows those involved in this activity to keep up to date with news from the standardized field and with the tendencies in the respective fields.
-
-Key objectives of the Romanian Standards Association (ASRO) for 2008–2010 include:
-
 1. Promoting national consistency with the European standards;
 
 2. Ensuring a commercial approach to national, European and international standards, together with an efficient marketing strategy;
@@ -65,9 +61,29 @@ Key objectives of the Romanian Standards Association (ASRO) for 2008–2010 incl
 
 4. Developing relationships between research, development, innovation and standardization;
 
+Developing relationships between research, development, innovation and standardization aims to ensure a higher degree of participation in national technical committees having standardization activities (especially European), and leads to increased collaboration with the ASRO units and research teams from Romania through:
+
 5. Efficient development of relations with public authorities to promote and strengthen the role played ROMANIA Metrology and standardization:
 
-Infrastructure components of a modern society ELVIRA BUZAC Romanian Bureau of Legal Metrology - National Institute of Metrology (BRML-INM), Romania FLORICA IONESCU Romanian Standards Association (ASRO) Romania
+6. ASRO participation in European, national and international standardization activities to facilitate the process of consensus standard-setting and to ensure effective implementation of policies under the standardization system;
+
+7. Improved communication in links to national and international standardization activities, and improvement of the supply of relevant information to interested parties.
+
+8. Developing training and certification;
+
+9. Developing relations between education and the standardization bodies.
+
+the involvement of Romanian research in the development stages of European standards; conducting studies on the possibilities of implementing European standards in terms of technological development in the Romanian economy;
+
+generating proposals for European standards and original Romanian standards as a result of various fields of research topics.
+
+Thus, in the field of metrology, ASRO collaborates closely with the Romanian Bureau of Legal Metrology (BRML) and with the National Institute of Metrology (INM), either on a joint basis or within the framework of various programs, in revising and updating Romanian standards, as well as in adopting specific international and European standards. INM is also committed to supporting specialized ASRO Technical Committees, in some cases as TC chair.
+
+An example of this collaboration is the joint project “Adopting European Standards as Romanian standards in various electrotechnical fields”, carried out by the BRML-INM and ASRO within the framework of the national CALIST program (Quality and Standardization). Another example is ASRO TC 164, which deals with “Measuring equipment for electrical energy and load control” which is hosted and chaired by the INM and which is also actively involved in adopting specific European standards and norms as Romanian standards.
+
+35 standards have so far been adopted within the framework of various programs financed by the Romanian Government.
+
+Romanian companies are very eager to produce quality goods and services in accordance with European
 
 standards and international requirements to ensure they remain competitive; to achieve this, it is vital to develop an efficient system of measurement and verification. Having competent staff is a determining factor in this process.
 
@@ -93,8 +109,6 @@ The national legislation and the regulation activity are simplified and accelera
 
 Electrical power arrives on the market as a product from a manufacturer to the carrier and from the distributor to the consumer. It must be measured, both from a qualitative and a quantitative point of view.
 
-The quality of the electrical power may be appreciated according to:
-
 the level of the voltage deviations with respect to the nominal voltage;
 
 the level of the frequency deviations with respect to the nominal frequency;
@@ -103,53 +117,11 @@ the symmetry degree of the tri-phase system of voltages and currents;
 
 the purity of the voltage and current curves, which are intended to be of a sinusoidal form.
 
-The quantity of electrical power may be determined through systems which have the following functions:
-
 measurement of the analogical (voltages, currents) and digital (state of the commutation and protection apparatus) data concerning problem zones of the electrical energy system where deforming conditions occur;
 
 digital processing of data, counting with a view to determining the energy parameters, the performance indexes concerning the quality of the electrical power; stocking, administrating and displaying the various by standardization as a tool for supporting European policies and to simplify national legislation;
 
-6. ASRO participation in European, national and international standardization activities to facilitate the process of consensus standard-setting and to ensure effective implementation of policies under the standardization system;
-
-7. Improved communication in links to national and international standardization activities, and improvement of the supply of relevant information to interested parties.
-
-8. Developing training and certification;
-
-9. Developing relations between education and the standardization bodies.
-
-Developing relationships between research, development, innovation and standardization aims to ensure a higher degree of participation in national technical committees having standardization activities (especially European), and leads to increased collaboration with the ASRO units and research teams from Romania through:
-
-the involvement of Romanian research in the development stages of European standards; conducting studies on the possibilities of implementing European standards in terms of technological development in the Romanian economy;
-
-generating proposals for European standards and original Romanian standards as a result of various fields of research topics.
-
-Thus, in the field of metrology, ASRO collaborates closely with the Romanian Bureau of Legal Metrology (BRML) and with the National Institute of Metrology (INM), either on a joint basis or within the framework of various programs, in revising and updating Romanian standards, as well as in adopting specific international and European standards. INM is also committed to supporting specialized ASRO Technical Committees, in some cases as TC chair.
-
-An example of this collaboration is the joint project “Adopting European Standards as Romanian standards in various electrotechnical fields”, carried out by the BRML-INM and ASRO within the framework of the national CALIST program (Quality and Standardization). Another example is ASRO TC 164, which deals with “Measuring equipment for electrical energy and load control” which is hosted and chaired by the INM and which is also actively involved in adopting specific European standards and norms as Romanian standards.
-
-35 standards have so far been adopted within the framework of various programs financed by the Romanian Government.
-
-Romanian companies are very eager to produce quality goods and services in accordance with European
-
-(a.c.) – Part 2 – Particular requirements – Electromechanical meters for active energy (class indexes A and B);
-
-EN 50470-3:2006 – Electricity metering equipment (a.c.) – Part 3 – Particular requirements – Static meters for active energy (class indexes A, B and C), which completes specialized publications on electricity.
-
-These European Standards were prepared under a mandate given to CENELEC by the European Commission and the European Free Trade Association and the scope of the standard covers:
-
-the essential requirements as given in Article 4(a) of the EC Directive 89/336/EEC; and all the relevant essential requirements as given in Annex I and Annex MI-003 of the EC Directive 2004/22/EC.
-
-Directive 2004/22/EC on Measuring Instruments (MID) was adopted by the European Parliament and Council on 31 March 2004, for application by EU Member States from 30 October 2006. It takes precedence over national regulations in each Member State, and covers ten categories of measuring instruments. It is designed to harmonize the requirements for new measuring instruments placed on the market or put into use in Europe by eliminating the regulatory differences at national level which hinder trade.
-
-This new-approach Directive allows manufacturers to choose between various conformity assessment procedures for their instruments. It reinforces European standards and OIML Recommendations, and introduces the notion of presumption of conformity to essential requirements.
-
-Certificates of conformity to the MID Directive are valid throughout Europe, making it easier for manufacturers to market their controlled measuring instruments. How to develop a European standard and the role of national standardization is shown in Figure 1.
-
-## 3 Objectives of the technical committees of
-
-standardization in the electricity field ASRO as a national standardization body has reorganized its activity by alignment to the European and international standardization bodies CEN, CENELEC, ETSI, IEC and ISO.
-
-Both nationally and at European level, standardization activity is carried out within technical committees since from the outset it was felt that the national interest would be in accordance with European and internaperiods of consumption and events that create deviations in quality of the electrical power used;
+The quality of the electrical power may be appreciated according to:
 
 permanent monitoring of the energy parameters;
 
@@ -177,13 +149,31 @@ In this area there are a total of 31 Romanian standards in force at this time, w
 
 The most recent Romanian standards adopted in the field of electrical energy measurement and load control are European standards:
 
-EN 50470-1:2006 – Electricity metering equipment (a.c.) – Part 1 – General requirements, tests and test conditions – Metering equipment (class indexes A, B and C);
+EN 50470-3:2006 – Electricity metering equipment (a.c.) – Part 3 – Particular requirements – Static meters for active energy (class indexes A, B and C), which completes specialized publications on electricity.
 
-EN 50470-2:2006 – Electricity metering equipment
+These European Standards were prepared under a mandate given to CENELEC by the European Commission and the European Free Trade Association and the scope of the standard covers:
+
+the essential requirements as given in Article 4(a) of the EC Directive 89/336/EEC; and all the relevant essential requirements as given in Annex I and Annex MI-003 of the EC Directive 2004/22/EC.
+
+Directive 2004/22/EC on Measuring Instruments (MID) was adopted by the European Parliament and Council on 31 March 2004, for application by EU Member States from 30 October 2006. It takes precedence over national regulations in each Member State, and covers ten categories of measuring instruments. It is designed to harmonize the requirements for new measuring instruments placed on the market or put into use in Europe by eliminating the regulatory differences at national level which hinder trade.
+
+This new-approach Directive allows manufacturers to choose between various conformity assessment procedures for their instruments. It reinforces European standards and OIML Recommendations, and introduces the notion of presumption of conformity to essential requirements.
+
+Certificates of conformity to the MID Directive are valid throughout Europe, making it easier for manufacturers to market their controlled measuring instruments. How to develop a European standard and the role of national standardization is shown in Figure 1.
+
+## 3 Objectives of the technical committees of
+
+standardization in the electricity field ASRO as a national standardization body has reorganized its activity by alignment to the European and international standardization bodies CEN, CENELEC, ETSI, IEC and ISO.
+
+Both nationally and at European level, standardization activity is carried out within technical committees since from the outset it was felt that the national interest would be in accordance with European and internaperiods of consumption and events that create deviations in quality of the electrical power used;
 
 Figure 1 Development of a European standard and the role of the National standards body Federations NGOs Industry National Standards Bodies European and International Bodies European Commission and EFTA Secretariat Developing a European standard and the role of the National standards body Proposal for new theme Technical committee (Committee members and observers) review proposals ACCEPTED Working Group (Appointed experts) Draft standard (prEN) Affiliates Councillors (EC & EFTA) Members (NSB & Asociates) Public wide Public inquiry The National Technical Committee Voting weight (National Standards bodies) ACCEPTED STANDARD (EN) National Standards Bodies Adoption, publication and distribution to national level Users 3 years
 
 ![](../figures/fig-p012-01.png)
+
+Participation in the technical committees of standardization bodies allows those involved in this activity to keep up to date with news from the standardized field and with the tendencies in the respective fields.
+
+Key objectives of the Romanian Standards Association (ASRO) for 2008–2010 include:
 
 ## 4 Conclusions
 
@@ -194,6 +184,14 @@ Romanian manufacturers are increasingly involved in the activities of the techni
 By ensuring correct, permanent and timely information, producers of goods and services may consolidate their position on the market, acquire exclusivity for their products, increase their power of negotiation, and thus raise the level of profitability of their investments because they are in posession of the means to evaluate their results.
 
 Becoming members of ASRO CT 164, interested parties may also become involved in the standardization activity of IEC/CENELEC TC 13.
+
+EN 50470-2:2006 – Electricity metering equipment
+
+EN 50470-1:2006 – Electricity metering equipment (a.c.) – Part 1 – General requirements, tests and test conditions – Metering equipment (class indexes A, B and C);
+
+(a.c.) – Part 2 – Particular requirements – Electromechanical meters for active energy (class indexes A and B);
+
+The quantity of electrical power may be determined through systems which have the following functions:
 
 ## Bibliography
 

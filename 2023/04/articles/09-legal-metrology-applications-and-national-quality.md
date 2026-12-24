@@ -21,7 +21,11 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-**Khaled M. Abdelfattah Ahmed**
+e v o l u ti o n s Table 1: Building blocks and pillars of the legal metrology regime (Source: Section 11. Legal Metrology, World Bank Report)
+
+e v o l u ti o n s Figure 1: Elements of National Quality Infrastructure (Source: Rui Sun et al., National Quality Infrastructure System and Its Application Progress in Photovoltaic Industry, Electronics 2022, 11(3), 426; https://doi.org/10.3390/electronics11030426)
+
+e v o l u ti o n s Figure 4: Organization Structure of the National Measurement and Calibration Center (NMCC)
 
 ## 1 Introduction
 
@@ -49,6 +53,14 @@ Table 1 enumerates the fundamental components of the legal metrology regime that
 
 When commodities and services are bought and sold and their value is established by means of a measurement, this is referred to as a trade measurement. QI IN SAUDI ARABIA Legal metrology applications and National Quality Infrastructure, and its crucial role in Saudi Vision 2030 ASS. PROF. KHALED M. AHMED SASO, Saudi Arabia ENG. FAHAD ALMUHLAKI SASO-NMCC, Saudi Arabia
 
+According to studies conducted in Australia, the United States, and Canada, measurement-related commercial transactions (such as prepackaged goods and utility metering) account for at least 50 % of the gross national income. About 25 % of this total comes from retail transactions, with business-to-business transactions making up the other three-quarters. These figures indicate that around USD 970 billion worth of trade transactions include measuring in Australia annually. Open and equitable competition is supported by measurements that are consistent and definite. By guaranteeing that all market participants, regardless of their size or financial strength, adhere to the same rules and have an equal opportunity to compete, it creates a level playing field for business. Accurate depictions of measures facilitate well-informed decision-making for organizations and customers alike. In a broader sense, they facilitate the market’s smooth functioning.
+
+The expected role of the Saudi Arabian National Metrology Institute (NMI) is to enforce the National Measurement Act and related regulations and thus to guarantee the following for trade purposes:
+
+appropriateness of measuring instruments;
+
+accuracy of measurements; and suitability of measures for trade purposes.
+
 For example in Australia, the NMIA’s trade measurement inspectors assist firms in adhering to legal requirements by:
 
 testing measuring devices;
@@ -61,21 +73,23 @@ When focusing on compliance efforts and choosing the proper and proportionate re
 
 Risk is quantified by considering both the potential for harm and the chance of breaking regulations (noncompliance) based on the risk-based approach taken by NMIs. Several variables are taken into consideration when assessing harm, such as the following:
 
-the effect on consumer or industry confidence in the measuring system;
-
 the degree of financial injury to customers or the industry;
+
+the effect on consumer or industry confidence in the measuring system;
 
 the effect on preserving fair competition among businesses; and the capacity of consumers to make well-informed judgments about what to buy.
 
-According to studies conducted in Australia, the United States, and Canada, measurement-related commercial transactions (such as prepackaged goods and utility metering) account for at least 50 % of the gross national income. About 25 % of this total comes from retail transactions, with business-to-business transactions making up the other three-quarters. These figures indicate that around USD 970 billion worth of trade transactions include measuring in Australia annually. Open and equitable competition is supported by measurements that are consistent and definite. By guaranteeing that all market participants, regardless of their size or financial strength, adhere to the same rules and have an equal opportunity to compete, it creates a level playing field for business. Accurate depictions of measures facilitate well-informed decision-making for organizations and customers alike. In a broader sense, they facilitate the market’s smooth functioning.
+Measurement errors are uncommon and are often rather small when they do occur.
 
-The expected role of the Saudi Arabian National Metrology Institute (NMI) is to enforce the National Measurement Act and related regulations and thus to guarantee the following for trade purposes:
+An inspector will give a non-compliance notice and, if necessary, offer guidance when non-compliance is judged to be causing little harm and to have little chance of continuing. A follow-up appointment will verify that any problems found have been fixed. When taken as a whole, though, even small measurement inaccuracies might negatively affect consumers and the level of competition.
 
-appropriateness of measuring instruments;
+Moreover, manufacturers of instruments can take advantage of the legal metrology system, which offers information on conformity with the applicable OIML Recommendations in the state in question, even in the absence of explicit national regulations. The system supports the production, promotion, and use of measuring equipment that are not yet governed by law. Manufacturers can, for instance, demonstrate to their clients the traceability of the measuring tools used in product packaging, therefore advancing their marketing.
 
-accuracy of measurements; and suitability of measures for trade purposes.
+## 3 Examples of enforcement actions
 
-e v o l u ti o n s Table 1: Building blocks and pillars of the legal metrology regime (Source: Section 11. Legal Metrology, World Bank Report)
+Serious enforcement action is carried out in the following cases:
+
+persistent non-compliance discovered after a previous notice has been given;
 
 a particularly serious breach found after an initial audit; and violations that have a significant impact on the public. The following are examples of possible enforcement actions:
 
@@ -91,19 +105,15 @@ in Saudi Arabia Any country’s total progress is dependent on its National Qual
 
 It is a rudimentary system of empowerment that offers certification, testing, calibration, and inspection. A variety of behaviors can be considered as noncompliance, such as short measuring prepackaged products, using unapproved or inaccurate measuring instruments, and improper measurement practices (such as not adjusting shop scales to account for the weight of packaging in over-the-counter transactions). Not every incidence of non-compliance has an impact on the integrity of measurement-based transactions.
 
-Measurement errors are uncommon and are often rather small when they do occur.
+The overall measurable capacities of international equivalency available with apex QI institutions and the mechanism for disseminating the availability of QI facilities to all stakeholders across the nation are the main factors determining the effectiveness of the national QI system. Figure 2 summarizes the QI organizations in the Kingdom of Saudi Arabia (KSA) and around the world. By properly establishing each of the QI’s constituent parts in the KSA, an internationally acclaimed QI has been created.
 
-An inspector will give a non-compliance notice and, if necessary, offer guidance when non-compliance is judged to be causing little harm and to have little chance of continuing. A follow-up appointment will verify that any problems found have been fixed. When taken as a whole, though, even small measurement inaccuracies might negatively affect consumers and the level of competition.
+of Saudi Arabia NQS is the overarching framework that is in line with the Kingdom’s Vision 2030 and encompasses a broad e v o l u ti o n s Figure 2: Building blocks and pillars of the legal metrology regime (Source: V. Kumar et al., MAPAN-Journal of Metrology Society of India (March 2022) 37(1):97–106)
 
-Moreover, manufacturers of instruments can take advantage of the legal metrology system, which offers information on conformity with the applicable OIML Recommendations in the state in question, even in the absence of explicit national regulations. The system supports the production, promotion, and use of measuring equipment that are not yet governed by law. Manufacturers can, for instance, demonstrate to their clients the traceability of the measuring tools used in product packaging, therefore advancing their marketing.
+Quality infrastructure, with its four components:
 
-## 3 Examples of enforcement actions
+standards, conformity assessment, accreditation, and metrology (measurement and calibration), plays a vital role in enabling countries to achieve sustainability strategies in industrial and agricultural growth and human resources development, in addition to its effective contribution to increasing exports, protecting the environment, supporting health and safety, and ensuring consumer rights and monitoring sources of climate pollution.
 
-Serious enforcement action is carried out in the following cases:
-
-persistent non-compliance discovered after a previous notice has been given;
-
-e v o l u ti o n s Figure 1: Elements of National Quality Infrastructure (Source: Rui Sun et al., National Quality Infrastructure System and Its Application Progress in Photovoltaic Industry, Electronics 2022, 11(3), 426; https://doi.org/10.3390/electronics11030426)
+### 4.1 National Quality Strategy (NQS)
 
 understanding of quality and institutional excellence across a number of sectors in the KSA. Raising the standard of national goods and services will increase their competitiveness in the global market, grow all business sectors precisely and rationally with higher added value, and have a favorable effect on GDP and GNP. The NQS was created to support the government’s goal of increasing service provision to all KSA residents, highlighting their vital role in the country, and making it easier for them to access the services they need. The relationship between the three elements of NQI is summarized in Figure 3.
 
@@ -119,22 +129,6 @@ Furthermore, of note are the 30 389 standard items that SASO has authorized and 
 
 A standard is a document drawn up by general agreement between all stakeholders, and approved by an official body, that includes general rules, guidelines, or characteristics related to activities of general and Universities, R&D labs, science and technology organizations, civil societies, businesses, and government are all connected by the QI. Any country’s ability to thrive economically and maintain a high standard of living depends on these units.
 
-The overall measurable capacities of international equivalency available with apex QI institutions and the mechanism for disseminating the availability of QI facilities to all stakeholders across the nation are the main factors determining the effectiveness of the national QI system. Figure 2 summarizes the QI organizations in the Kingdom of Saudi Arabia (KSA) and around the world. By properly establishing each of the QI’s constituent parts in the KSA, an internationally acclaimed QI has been created.
-
-Quality infrastructure, with its four components:
-
-standards, conformity assessment, accreditation, and metrology (measurement and calibration), plays a vital role in enabling countries to achieve sustainability strategies in industrial and agricultural growth and human resources development, in addition to its effective contribution to increasing exports, protecting the environment, supporting health and safety, and ensuring consumer rights and monitoring sources of climate pollution.
-
-### 4.1 National Quality Strategy (NQS)
-
-of Saudi Arabia NQS is the overarching framework that is in line with the Kingdom’s Vision 2030 and encompasses a broad e v o l u ti o n s Figure 2: Building blocks and pillars of the legal metrology regime (Source: V. Kumar et al., MAPAN-Journal of Metrology Society of India (March 2022) 37(1):97–106)
-
-tion bodies, and testing and calibration laboratories in all disciplines (such as electrical, chemical, construction and building materials, measurement and calibration, etc.). The goal of the SAC is to improve consumer protection while contributing to the growth of the national economy by increasing the technical proficiency of national CABs. Saudi Arabia signed an international accreditation agreement in 2011 that allowed for the recognition of Saudi standards in numerous fields. The national center’s laboratories’ quality system is built upon the requirements of international standards (ISO/IEC 17025, ISO 17034, and ISO 17043). The quality system was assessed (peer reviewed) in 11 fields between December 2019 and January 2020 under the direction of GULFMET, and the system was certified and accredited in accordance with ISO/IEC 17025, among other standards.
-
-The importance of accreditation Accreditation activity is considered essential to facilitate the flow of goods to and from global markets as it contributes to raising the level of quality and creating a culture of discipline in the local market and protecting the consumer through the certificates and reports issued by accredited bodies.
-
-It ensures technical and administrative validity and reliability at the level of the various components of the economic system, especially those related to bodies that evaluate the conformity of products and services. It supports government agencies in reducing cases of confusion and ambiguity when making decisions related to health, public health, and the environment based on reports and certificates related to the quality of products and services.
-
 recurring use or their results, with the aim of achieving the optimal degree of order and arrangement within a specific context. Technical regulations specify the detailed characteristics of products or processes and methods. Production for which compliance is mandatory – whenever the consumer’s health, safety or quality of life is concerned.
 
 The importance of standards The standards and standardization system is the space that enables all stakeholders to participate in enhancing the competitiveness of the national economy through: determining the standards, specifications and technical requirements for goods, products and services for the purpose of achieving acceptable levels of quality to preserve the health, safety, environment and general security of the consumer;
@@ -149,21 +143,11 @@ facilitating intra-trade exchange with partner countries by removing technical o
 
 The national body in charge of offering accreditation services to conformity assessment bodies in the KSA is the Saudi Accreditation Center (SAC). It consists of inspection bodies, certification bodies, Halal certificae v o l u ti o n s Figure 3: The relationship between the three elements of NQI (Source: Rui Sun et al., National Quality Infrastructure System and its Application Progress in the Photovoltaic Industry, Electronics 2022, 11(3), 426; https://doi.org/10.3390/electronics11030426)
 
-requirements of the World Trade Organization, and helps protect the national economy from random supply or non-conformity with national regulations and specifications;
+tion bodies, and testing and calibration laboratories in all disciplines (such as electrical, chemical, construction and building materials, measurement and calibration, etc.). The goal of the SAC is to improve consumer protection while contributing to the growth of the national economy by increasing the technical proficiency of national CABs. Saudi Arabia signed an international accreditation agreement in 2011 that allowed for the recognition of Saudi standards in numerous fields. The national center’s laboratories’ quality system is built upon the requirements of international standards (ISO/IEC 17025, ISO 17034, and ISO 17043). The quality system was assessed (peer reviewed) in 11 fields between December 2019 and January 2020 under the direction of GULFMET, and the system was certified and accredited in accordance with ISO/IEC 17025, among other standards.
 
-ensures the provision of a high level of protection to the consumer from various types of risks that may result from the use of products or commercial fraud, including verification of weights and measures;
+The importance of accreditation Accreditation activity is considered essential to facilitate the flow of goods to and from global markets as it contributes to raising the level of quality and creating a culture of discipline in the local market and protecting the consumer through the certificates and reports issued by accredited bodies.
 
-contributes to boosting exports by enacting rules and mechanisms that ensure the liberalization of intratrade with the rest of the world in accordance with technical requirements and standards for the quality of products and services; and strengthens environmental, health and public security oversight systems by implementing mechanisms for monitoring environmental pollution indicators.
-
-Conformity assessment bodies in the Kingdom are divided into governmental and private bodies active in the fields of testing, calibration, certification and inspection, approximately 400 of which are accredited either by the SAC or by international accreditation bodies.
-
-### 4.5 National Measurement and Calibration Center
-
-(NMI of Saudi Arabia) The National Measurement and Calibration Center (NMCC) was established in the KSA in 1406 AH (1986 AD). Its primary duties include developing and maintaining national measurement standards, calibrating measuring devices and standards, conducting metrology research, and taking part in significant regional and global interlaboratory comparisons. It offers services to support industrial, legal, and scientific metrology in both the public and private spheres. Additionally, it guarantees metrological traceability of measurement results to the SI units.
-
-The NMCC, which is divided into five departments, houses twenty-two specialized national laboratories that provide industrial, legal, and scientific metrology services to both the public and commercial sectors.
-
-NMCC also includes a Quality and Technical Assistance department for maintaining the quality system and technical assistance to customers among other tasks for customer satisfaction and technical support to NMCC laboratories. It also comprises a Proficiency Testing Unit (PT Unit) that takes responsibility for organizing PT programs and schemes to support different sectors in the Saudi society. Figure 4 depicts the NMCC organization chart. Since 2011, the Kingdom is a signatory to the Metre Convention and the Mutual Recognition Arrangement It contributes to reducing production defects and the possibility of non-conformity of products, which leads to enhancing levels of consumer satisfaction and raising the levels of general confidence of consumers in the goods and services available in the market.
+It ensures technical and administrative validity and reliability at the level of the various components of the economic system, especially those related to bodies that evaluate the conformity of products and services. It supports government agencies in reducing cases of confusion and ambiguity when making decisions related to health, public health, and the environment based on reports and certificates related to the quality of products and services.
 
 It enhances confidence in the quality of services and products by facilitating the circulation of goods and services that meet the relevant quality and safety specifications.
 
@@ -187,11 +171,21 @@ verifies the conformity of products and services in accordance with national and
 
 support of civil society;
 
-technological education;
+requirements of the World Trade Organization, and helps protect the national economy from random supply or non-conformity with national regulations and specifications;
 
-reduction in the number of deaths and injuries from accidents;
+ensures the provision of a high level of protection to the consumer from various types of risks that may result from the use of products or commercial fraud, including verification of weights and measures;
 
-improvement in the natural environment; and improved health from standardization of measurement and testing, among others. The quality infrastructure is required for the effective operation of domestic markets, and its international recognition is important to enable access to foreign markets. It is a critical element in promoting and sustaining economic development, as well as environmental and social wellbeing. The Quality Infrastructure is “The system comprising the organizations (public and private) together with the policies, relevant legal and regulatory framework, and practices needed to support and enhance the quality, safety and environmental soundness of goods, services and processes”. It relies on metrology, standardization, accreditation, conformity assessment, and market surveillance. In the KSA, it is necessary to take into account a number of recommendations for the future, such as expanding SASO’s apex capabilities and introducing new system standards, in order to boost the KSA’s quality assurance. It is also necessary to expand SASO’s measurement and calibration capabilities into the fields of energy, biomedical, environmental monitoring, and quantum standards. New primary/national standards (CIPM MRA, Mutual recognition of national measurement standards and of calibration and measurement certificates issued by national metrology institutes) The National Measurement and Calibration Center achieved outstanding results during its participation in more than 30 international comparisons organized under the auspices of the BIPM and regional metrology organizations such as EURAMET, GULFMET, APMP and COOMET, published on the BIPM KCDB website.
+contributes to boosting exports by enacting rules and mechanisms that ensure the liberalization of intratrade with the rest of the world in accordance with technical requirements and standards for the quality of products and services; and strengthens environmental, health and public security oversight systems by implementing mechanisms for monitoring environmental pollution indicators.
+
+Conformity assessment bodies in the Kingdom are divided into governmental and private bodies active in the fields of testing, calibration, certification and inspection, approximately 400 of which are accredited either by the SAC or by international accreditation bodies.
+
+### 4.5 National Measurement and Calibration Center
+
+(NMI of Saudi Arabia) The National Measurement and Calibration Center (NMCC) was established in the KSA in 1406 AH (1986 AD). Its primary duties include developing and maintaining national measurement standards, calibrating measuring devices and standards, conducting metrology research, and taking part in significant regional and global interlaboratory comparisons. It offers services to support industrial, legal, and scientific metrology in both the public and private spheres. Additionally, it guarantees metrological traceability of measurement results to the SI units.
+
+The NMCC, which is divided into five departments, houses twenty-two specialized national laboratories that provide industrial, legal, and scientific metrology services to both the public and commercial sectors.
+
+NMCC also includes a Quality and Technical Assistance department for maintaining the quality system and technical assistance to customers among other tasks for customer satisfaction and technical support to NMCC laboratories. It also comprises a Proficiency Testing Unit (PT Unit) that takes responsibility for organizing PT programs and schemes to support different sectors in the Saudi society. Figure 4 depicts the NMCC organization chart. Since 2011, the Kingdom is a signatory to the Metre Convention and the Mutual Recognition Arrangement It contributes to reducing production defects and the possibility of non-conformity of products, which leads to enhancing levels of consumer satisfaction and raising the levels of general confidence of consumers in the goods and services available in the market.
 
 The NMCC’S laboratories passed the peer evaluation conducted by the RMOs and submitted to the JCRB through the Asian Regional Metrology Organization (APMP).
 
@@ -201,15 +195,19 @@ CMCs: Many entries/Calibration and measurement Capabilities (CMCs) have been pub
 
 Legal metrology offers many advantages to society, such as:
 
-e v o l u ti o n s Figure 4: Organization Structure of the National Measurement and Calibration Center (NMCC)
+technological education;
 
-MAPAN-Journal of Metrology Society of India (March 2022) 37(1):97–106.
+reduction in the number of deaths and injuries from accidents;
 
-In Proceedings of the 2019 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM), Macao, China, 15–18 December 2019; pp. 1573–1577.
+improvement in the natural environment; and improved health from standardization of measurement and testing, among others. The quality infrastructure is required for the effective operation of domestic markets, and its international recognition is important to enable access to foreign markets. It is a critical element in promoting and sustaining economic development, as well as environmental and social wellbeing. The Quality Infrastructure is “The system comprising the organizations (public and private) together with the policies, relevant legal and regulatory framework, and practices needed to support and enhance the quality, safety and environmental soundness of goods, services and processes”. It relies on metrology, standardization, accreditation, conformity assessment, and market surveillance. In the KSA, it is necessary to take into account a number of recommendations for the future, such as expanding SASO’s apex capabilities and introducing new system standards, in order to boost the KSA’s quality assurance. It is also necessary to expand SASO’s measurement and calibration capabilities into the fields of energy, biomedical, environmental monitoring, and quantum standards. New primary/national standards (CIPM MRA, Mutual recognition of national measurement standards and of calibration and measurement certificates issued by national metrology institutes) The National Measurement and Calibration Center achieved outstanding results during its participation in more than 30 international comparisons organized under the auspices of the BIPM and regional metrology organizations such as EURAMET, GULFMET, APMP and COOMET, published on the BIPM KCDB website.
 
 should also be established, and efforts should be made to improve the coordination of the three QI pillars: metrology, standards, and accreditation. Moreover, the development of robust cooperation between the four helices (government, academia, S&T institutions, civil society & media, and enterprises) fortifies the legal framework and encourages the widespread adoption of legal metrology.
 
 It is necessary to construct more research centers and to implement a strong culture of research and development. Enhancing competitiveness across priority industries, strengthening the industrial standard enforcement mechanism, and encouraging the private sector to engage in public infrastructure projects are also critical. It is important to raise awareness of the quality improvement.
+
+MAPAN-Journal of Metrology Society of India (March 2022) 37(1):97–106.
+
+In Proceedings of the 2019 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM), Macao, China, 15–18 December 2019; pp. 1573–1577.
 
 ## 6 References
 

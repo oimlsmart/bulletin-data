@@ -30,7 +30,7 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-**ATTILA SZILVÁSSY**
+REPORT ILAC 2000 Technical Conference and Fourth General Assembly 30 October–4 November 2000, Washington D.C.
 
 The four-day ILAC 2000 Technical Conference for Testing and Laboratory Professionals was held in conjunction with the Fourth ILAC General Assembly.
 
@@ -54,6 +54,8 @@ Session 6: Developing New Accreditation Systems This session provided examples a
 
 In her report to the General Assembly, Mrs. Belinda Collins (Chair) gave a summary of activities since the last GA and focused on key issues such as the incorporation of ILAC (likely in The Netherlands), the creation of a permanent secretariat, further strengthening of the cooperation with IAF, the ILAC MRA and admission of new Full and Associate Members.
 
+The General Assembly appointed Mr. Mike Pete (SANAS) as Chair and Mr. Daniel Pierre (COFRAC and EA) as Vice Chair of ILAC for 2000–2002.
+
 The event of major importance on the agenda was the ceremonial signing of the ILAC Multilateral Recognition Arrangement by the representatives of 35 calibration and/or testing laboratory accreditation bodies from 28 countries.
 
 ### 2.1 Reports from ILAC Committees
@@ -61,10 +63,6 @@ The event of major importance on the agenda was the ceremonial signing of the IL
 The Accreditation Policy Committee (among others) has finalized the supporting documents to the MRA and has drafted a document on the ILAC logo and accreditation mark to promote MRA membership.
 
 The Technical Accreditation Issues Committee has finalized an application document Guidance for accreditation to ISO/IEC 17025 and advanced well with two policy documents on traceability of measurement results and on introduction of the concept of measurement uncertainty in testing. This Committee has also undertaken the revision of OIML D 10 and a second draft will be circulated soon.
-
-REPORT ILAC 2000 Technical Conference and Fourth General Assembly 30 October–4 November 2000, Washington D.C.
-
-ATTILA SZILVÁSSY
 
 The Laboratory Liaison Committee reported advances in most items of the 1998–2000 Work Program. High priority has been given to the production of a guide for laboratory management converting from ISO Guide 25 to ISO/IEC 17025, to aspects of traceability and measurement uncertainty and to the use of logos.
 
@@ -81,8 +79,6 @@ The OIML representative gave information on recent OIML events and activities of
 The General Assembly agreed that representatives of ILAC would participate at the annual tripartite meeting of the Convention du Mètre, of ILAC and of the OIML to be held at the BIML in February 2001.
 
 Representatives of regional bodies - APLAC, EA, IAAC and SADCA - also reported on their respective activities, recent developments and future plans.
-
-The General Assembly appointed Mr. Mike Pete (SANAS) as Chair and Mr. Daniel Pierre (COFRAC and EA) as Vice Chair of ILAC for 2000–2002.
 
 The next ILAC General Assembly will be held in Kyoto from 29 October to 2 November 2001. K
 

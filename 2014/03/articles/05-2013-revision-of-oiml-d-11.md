@@ -30,19 +30,17 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-**George Teunisse**
-
 ## Summary
 
 In 2013 a revision of OIML D 11 General requirements for measuring instruments - Environmental conditions was published. The main changes in this revision, which actually started in 2010, were the extension of the scope from only electronic to all measuring instruments, the adaptation of D 11 to the revisions of many (28 out of 42) of the standards and documents referred to, the synchronization of the terminology with the VIML:2013 [1] and the VIM:2012 [2] and the provision of some additional instructions.
-
-A cross reference table between the old and new versions is included in this article.
 
 ## 1 Introduction
 
 OIML D 11 was first published in 1988. Its aim is to harmonize the prescribed requirements and tests concerning the environmental conditions that must be taken into account by OIML TCs, SCs and PGs when drafting Recommendations.
 
 It provides support firstly by giving information about applicable test standards and requirements for testing the sensitivity (susceptibility) of instruments to permanent, variable and incidental environmental conditions, and secondly by defining acceptable responses.
+
+A cross reference table between the old and new versions is included in this article.
 
 It contains advice on how to integrate these tests into OIML Recommendations and explains how each test is intended to observe the measure of immunity of measuring instruments to the applicable environmental phenomenon. It also provides information on the reliability of the measurement results under various environmental circumstances.
 

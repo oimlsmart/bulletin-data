@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-nouveau-siege-de-l-organisation-internationale-de-metrologie.md
   title_fr: Nouveau Siège de l’Organisation Internationale de Métrologie Légale»,
     par le Bureau International de Métrologie Légale
 - seq: 2
@@ -45,7 +45,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-nomagramrnes-pour-les-corrections-de-temperature-et-de.md
   title_fr: Nomagramrnes pour les corrections de température et de poussée de l'air
     dans la vérification des mesures linéaires et voluméfriaues, par Md, A. GREGORY
     et A, W. PANARIO,
@@ -64,7 +64,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-standard-weights-and-measures-department-board-of-trade.md
   title_fr: Standard Weights and Measures Department — Board of Trade, London. 11
     Prescriptions de vérification des instruments de mesure du « plein ralentissement
     » des véhicules (décélération). « Commentaires » par M. le Dr F. ROÏTER» Service
@@ -82,7 +82,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-autriche.md
   title_en: Autriche,
 - seq: 5
   pubid: OIML Bulletin 1963-04-05
@@ -99,7 +99,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-mesurages-internationaux-de-comparaison-de-durete-et.md
   title_fr: Mesurages internationaux de comparaison de dureté et proposition pour
     la fixation d’une base de référence pour le procédé de mesurage de dureté Rockwell
 - seq: 6
@@ -115,7 +115,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-nouveaux-prefixes-pour-les-unites.md
   title_fr: Nouveaux préfixes pour les unités,
 - seq: 7
   pubid: OIML Bulletin 1963-04-08
@@ -130,7 +130,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-bureau-international-des-poids-et-mesures.md
   title_fr: Bureau International des Poids et Mesures, .
 - seq: 8
   pubid: OIML Bulletin 1963-04-09
@@ -145,7 +145,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-code-du-bon-usage-en-matiere-de-publications-scientifiques.md
   title_fr: « Code du bon usage » en matière de publications scientifiques,
 - seq: 9
   pubid: OIML Bulletin 1963-04-10
@@ -160,7 +160,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-extrait-d-un-document-edite-par-unesco.md
   title_fr: Extrait d’un document édité par [‘UNESCO
 - seq: 10
   pubid: OIML Bulletin 1963-04-11
@@ -175,7 +175,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-nomination-promotion.md
   title_en: Nomination — Promotion
 - seq: 11
   pubid: OIML Bulletin 1963-04-12
@@ -190,7 +190,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-m-le-dr-j-stulla-go1t-autriche.md
   title_fr: M. le Dr. J. STULLA-GÔ1T,.Autriche
 - seq: 12
   pubid: OIML Bulletin 1963-04-13
@@ -205,7 +205,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-president-du-comite-international-de-metrologie-legale.md
   title_fr: Président du Comité International de Métrologie Légale
 - seq: 13
   pubid: OIML Bulletin 1963-04-14
@@ -220,7 +220,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-nomination-de-membres-d-honneur.md
 - seq: 14
   pubid: OIML Bulletin 1963-04-15
   slug: lettre-de-m-le-professeur-dr-ing-r-vieweg
@@ -234,7 +234,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-lettre-de-m-le-professeur-dr-ing-r-vieweg.md
   title_fr: Lettre de M. le Professeur Dr îng. R, VIEWEG
 - seq: 15
   pubid: OIML Bulletin 1963-04-16
@@ -249,7 +249,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-reunion-du-comite-international-de-metrologie-legale-de.md
   title_fr: Réunion du Comité International de Métrologie légale de novembre 1963
 - seq: 16
   pubid: OIML Bulletin 1963-04-17
@@ -264,7 +264,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-compte-rendu-sommaire.md
 - seq: 17
   pubid: OIML Bulletin 1963-04-19
   slug: etudes-metroiogiques-entreprises
@@ -278,7 +278,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-etudes-metroiogiques-entreprises.md
   title_fr: Etudes métroiogiques entreprises
 - seq: 18
   pubid: OIML Bulletin 1963-04-20
@@ -293,7 +293,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
 - seq: 19
   pubid: OIML Bulletin 1963-04-21
@@ -308,7 +308,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-etats-signataires-de-sa-convention-internationale-de.md
   title_fr: États signataires de Sa Convention internationale de Métrologie Légale
 - seq: 20
   pubid: OIML Bulletin 1963-04-22
@@ -323,7 +323,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-depot-des-instruments-de-ratification-ou-d-adhesion.md
   title_fr: Dépôt des Instruments de Ratification ou d'Adhésion
 - seq: 21
   pubid: OIML Bulletin 1963-04-23
@@ -338,7 +338,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages: []

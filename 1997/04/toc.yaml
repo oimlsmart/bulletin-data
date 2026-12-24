@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-technique.md
   title_en: ■ technique
 - seq: 2
   pubid: OIML Bulletin 1997-04-02
@@ -47,7 +47,7 @@ articles:
   series_continuation: true
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-testing-of-weights-part-3.md
 - seq: 3
   pubid: OIML Bulletin 1997-04-03
   slug: improvement-of-traceable-measurements-d-kisets
@@ -63,7 +63,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-improvement-of-traceable-measurements-d-kisets.md
 - seq: 4
   pubid: OIML Bulletin 1997-04-04
   slug: connections-between-various-interpretations-of-measurement
@@ -80,7 +80,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-connections-between-various-interpretations-of-measurement.md
   title_fr: Connections between various interpretations of measurement uncertainty
     - D. Bolôni
 - seq: 5
@@ -96,7 +96,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-evolutions.md
 - seq: 6
   pubid: OIML Bulletin 1997-04-06
   slug: resource-control
@@ -113,7 +113,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-resource-control.md
 - seq: 7
   pubid: OIML Bulletin 1997-04-07
   slug: new-standard-in-the-russian-federation
@@ -130,7 +130,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-new-standard-in-the-russian-federation.md
 - seq: 8
   pubid: OIML Bulletin 1997-04-08
   slug: update
@@ -144,7 +144,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-update.md
   title_en: ■ update
 - seq: 9
   pubid: OIML Bulletin 1997-04-09
@@ -161,7 +161,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-oiml-meetings-tc-9-and-tc-9-sc-2.md
 - seq: 10
   pubid: OIML Bulletin 1997-04-10
   slug: new-oiml-publications-and-committee-drafts
@@ -177,7 +177,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-new-oiml-publications-and-committee-drafts.md
 - seq: 11
   pubid: OIML Bulletin 1997-04-11
   slug: oiml-certificate-system
@@ -193,7 +193,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-oiml-certificate-system.md
 - seq: 12
   pubid: OIML Bulletin 1997-04-12
   slug: inauguration-of-the-new-justervesenet-offices-and
@@ -210,7 +210,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-inauguration-of-the-new-justervesenet-offices-and.md
 edge_cases:
   multi_article_pages: []
   bilingual_pairs: []

@@ -148,9 +148,9 @@ source_pdf: oiml_bulletin_oct_2013.pdf
 series_continuation: false
 ---
 
-**E. Batista, A. Almeida, N. Almeida**
-
 ## Abstract
+
+FUEL DISPENSERS Comparison on the verification of fuel dispensers E. BATISTA, A. ALMEIDA, N. ALMEIDA, C. REIS AND E. FILIPE Instituto Português da Qualidade (IPQ) Caparica, Portugal 19
 
 In order to check the concordance of results and procedures in the verification of fuel dispensers by the verification bodies designated by the Portuguese Institute for Quality (IPQ, the National Body for Legal Metrology) a national comparison between these entities was performed for the first time.
 
@@ -186,11 +186,23 @@ The fuel dispenser (see Figure 1) used in the comparison was supplied by a natio
 
 The experimental procedure was included in the protocol sent to the participants. The main parts are briefly described below.
 
-FUEL DISPENSERS Comparison on the verification of fuel dispensers E. BATISTA, A. ALMEIDA, N. ALMEIDA, C. REIS AND E. FILIPE Instituto Português da Qualidade (IPQ) Caparica, Portugal 19
+*Table 1 Fuel dispenser characteristics*
 
-For the sake of confidentiality, the names of the participant entities are not presented and are replaced by codes, for example PE1.
+| Parameter | Specification |
+| --- | --- |
+| Brand | PETROTEC |
+| Model | P5000 |
+| Class | 0.5 according to National Regulation no. 19/2007, 5 January |
+| Resolution | 0.01 L |
+| Engraving | MID CE M11 0866 |
+| Diesel hose | 3 |
+| Petrol hose | 5 |
 
-The characteristics of the volume standards used by each participant are presented in Figures 3 and 4 and in Table 2.
+![](../figures/fig-p021-01.png)
+
+*Figure 1 Fuel dispenser used in the comparison*
+
+![](../figures/fig-p021-02.png)
 
 Each participant had to verify the delivered volume of the fuel at maximum flow using a 20 L volume standard and the delivered volume of the fuel at minimum flow using a 5 L volume standard. The verification liquids used were petrol and diesel, in that order due to residual volume increase. Five measurements were performed for each volume standard using the two different fuels.
 
@@ -202,15 +214,46 @@ The volume standards were calibrated by recognized entities and the delivery tim
 
 Each participant was asked to employ the normal work routine, including the operator, the procedure and the equipment (see Figure 2).
 
-Figure 1 Fuel dispenser used in the comparison Figure 2 Measurements performed on-site by IPQ Table 1 Fuel dispenser characteristics Brand PETROTEC Model P5000 Class 0.5 according to National Regulation no. 19/2007, 5 January Resolution 0.01 L Engraving MID CE M11 0866 Diesel hose 3 Petrol hose 5 Figure 3 Stainless steel volume standard Figure 4 Carbon fiber volume standard
-
-![](../figures/fig-p021-01.png)
-
-![](../figures/fig-p021-02.png)
+*Figure 2 Measurements performed on-site by IPQ*
 
 ![](../figures/fig-p021-03.png)
 
+*Figure 3 Stainless steel volume standard*
+
 ![](../figures/fig-p021-04.png)
+
+*Figure 4 Carbon fiber volume standard*
+
+For the sake of confidentiality, the names of the participant entities are not presented and are replaced by codes, for example PE1.
+
+The characteristics of the volume standards used by each participant are presented in Figures 3 and 4 and in Table 2.
+
+*Table 2 Characteristics of the volume standards used by the different participants*
+
+| Participants | Type | Resolution |
+| --- | --- | --- |
+| IPQ | Carbon fiber | 0.01 % for the 20 L standard; 0.02 % for the 5 L standard |
+| PE1 | Carbon fiber | 0.01 % for the 20 L standard; 0.02 % for the 5 L standard |
+| PE2 | Stainless steel | 0.05 % |
+| PE3 | Stainless steel | 0.10 % |
+| PE4 | Stainless steel | 0.5 % |
+| PE5 | Stainless steel | 0.10 % |
+| PE6 | Stainless steel | 0.10 % for the 5 L standard; 0.05 % for the 20 L standard |
+
+## 3 Statistical analysis
+
+### 3.1 Results analysis
+
+The results analysis was performed according to the $E_{\text{n}}$ number [4, 5]:
+
+$$E_{\text{n}} = \frac{V_{\text{PE}} - V_{\text{Ref}}}{\sqrt{U_{\text{PE}}^2 + U_{\text{Ref}}^2}} \tag{1}$$
+
+where:
+
+- $V_{\text{PE}}$ and $U_{\text{PE}}$ are the volume and the corresponding expanded uncertainty obtained by participant entity,
+- $V_{\text{Ref}}$ and $U_{\text{Ref}}$ are the volume and the corresponding expanded uncertainty obtained by the reference laboratory (IPQ).
+
+According to normative documents, absolute values of $E_{\text{n}}$ smaller than or equal to 1 represent a satisfactory performance of the participant entity.
 
 ### 3.2 Reference value determination
 
@@ -218,9 +261,11 @@ The reference value used was the mean value of the two measurements performed by
 
 ## 4 Measurement results
 
-In order to obtain comparable measurement results, they were corrected to a reference temperature of 20 ºC using the standard model [6]:
+In order to obtain comparable measurement results, they were corrected to a reference temperature of 20 °C using the standard model [6]:
 
-V20 = Vt [1 + g(20 – t)] (2) where g is the cubic thermal expansion coefficient of the volume standard material and t the liquid temperature.
+$$V_{20} = V_t [1 + \gamma(20 - t)] \tag{2}$$
+
+where $\gamma$ is the cubic thermal expansion coefficient of the volume standard material and $t$ the liquid temperature.
 
 ### 4.1 Volume determination of the fuel dispenser
 
@@ -231,44 +276,6 @@ The majority of the results are very similar and the variation between participa
 ### 4.2 Normalized error
 
 The normalized errors, En numbers as defined previously, obtained for the measurement results of each participant entity, are displayed in Figures 9 to 12. Inconsistent results are only found for petrol and mainly for 5 L, but very close to 1. A possible explanation is that the participants did not respect the order of the liquids described in the protocol, first petrol and then diesel. This behavior leads to a higher volume than the reference value due to the extra residual volume.
-
-## 3 Statistical analysis
-
-### 3.1 Results analysis
-
-The results analysis was performed according to the En number [4, 5]:
-
-(1) where:
-
-VPE and UPE are the volume and the corresponding expanded uncertainty obtained by participant entity, VRef and URef are the volume and the corresponding expanded uncertainty obtained by the reference laboratory (IPQ).
-
-According to normative documents, absolute values of En smaller than or equal to 1 represent a satisfactory performance of the participant entity.
-
-Participants Type Resolution IPQ Carbon fiber 0.01 % for the
-
-## 20 L standard;
-
-0.02 % for the
-
-## 5 L standard
-
-PE1 Carbon fiber 0.01 % for the
-
-## 20 L standard;
-
-0.02 % for the
-
-## 5 L standard
-
-PE2 Stainless steel 0.05 % PE3 Stainless steel 0.10 % PE4 Stainless steel 0.5 % PE5 Stainless steel 0.10 % PE6 Stainless steel 0.10 % for the
-
-## 5 L standard;
-
-0.05 % for the
-
-## 20 L standard
-
-Table 2 Characteristics of the volume standards used by the different participants
 
 22 Figure 5 Delivered volume for petrol at minimum flow Figure 6 Delivered volume for petrol at maximum flow Figure 7 Delivered volume for diesel at minimum flow Figure 8 Delivered volume for diesel at maximum flow Figure 9 Normalized error for petrol at minimum flow Figure 10 Normalized error for petrol at maximum flow Figure 11 Normalized error for diesel at minimum flow Figure 12 Normalized error for diesel at maximum flow
 
@@ -288,20 +295,6 @@ Table 2 Characteristics of the volume standards used by the different participan
 
 ![](../figures/fig-p023-08.png)
 
-For 20 L, it is not possible to make the same conclusion regarding the largest uncertainty component contribution. The value of the combined uncertainty is different between the participants. The reference laboratory and one of the participants used a volume standard with a better scale resolution and consequently better uncertainty – it was a carbon fiber volume standard.
-
-## 6 Comparison of results at different
-
-temperatures The volume results from all the participants were corrected for a reference temperature of 20 ºC but this correction was not applied in the field measurements. Indeed, the usual procedure is to verify the fuel pumps at working liquid temperature without corrections.
-
-During the entire comparison, the liquid temperature changed from 22 ºC up to 26 ºC. So, in order to check the possible volume differences, the volume measurement results of the participants with and without temperature corrections were compared.
-
-The variation results (%) are presented in Table 3.
-
-The maximum observed variation is 0.04 % which is much less than the MPE.
-
-There is no variation in the carbon fiber volume standards used by IPQ and PE1 as the expansion coefficient of the material is much smaller than the stainless steel one.
-
 ## 5 Uncertainty analysis
 
 When starting the comparison, a spreadsheet was supplied for presenting the results and the uncertainty budget according to the GUM [8].
@@ -312,11 +305,41 @@ the repeatability of the measurements (urep), the calibration of the volume stan
 
 Almost all the participants evidenced uncertainty budgets according to the pilot laboratory’s suggestions. The results for 5 L and 20 L using petrol are displayed in Figures 13 and 14. As the results for diesel are very similar, they are not presented.
 
-For 5 L, the largest source of uncertainty is the resolution of the fuel dispenser. The expanded uncertainties are very similar for all the participants. Table 3 Relative volume variation with temperature Figure 13 Uncertainty for petrol at minimum flow Figure 14 Uncertainty for petrol at maximum flow
+For 5 L, the largest source of uncertainty is the resolution of the fuel dispenser. The expanded uncertainties are very similar for all the participants.
 
 ![](../figures/fig-p024-01.png)
 
+*Figure 13 Uncertainty for petrol at minimum flow*
+
 ![](../figures/fig-p024-02.png)
+
+*Figure 14 Uncertainty for petrol at maximum flow*
+
+For 20 L, it is not possible to make the same conclusion regarding the largest uncertainty component contribution. The value of the combined uncertainty is different between the participants. The reference laboratory and one of the participants used a volume standard with a better scale resolution and consequently better uncertainty – it was a carbon fiber volume standard.
+
+## 6 Comparison of results at different temperatures
+
+The volume results from all the participants were corrected for a reference temperature of 20 °C but this correction was not applied in the field measurements. Indeed, the usual procedure is to verify the fuel pumps at working liquid temperature without corrections.
+
+During the entire comparison, the liquid temperature changed from 22 °C up to 26 °C. So, in order to check the possible volume differences, the volume measurement results of the participants with and without temperature corrections were compared.
+
+The variation results (%) are presented in Table 3.
+
+The maximum observed variation is 0.04 % which is much less than the MPE.
+
+There is no variation in the carbon fiber volume standards used by IPQ and PE1 as the expansion coefficient of the material is much smaller than the stainless steel one.
+
+*Table 3 Relative volume variation with temperature (Relative volume variation for 4 °C, %)*
+
+| Participants | Petrol 5 L | Petrol 20 L | Diesel 5 L | Diesel 20 L |
+| --- | --- | --- | --- | --- |
+| IPQ | 0.00 | 0.00 | 0.00 | 0.00 |
+| PE1 | 0.00 | 0.00 | 0.00 | 0.00 |
+| PE2 | 0.02 | 0.03 | 0.04 | 0.02 |
+| PE3 | 0.04 | 0.03 | 0.02 | 0.02 |
+| PE4 | 0.03 | 0.02 | 0.01 | 0.02 |
+| PE5 | 0.02 | 0.02 | 0.02 | 0.02 |
+| PE6 | 0.02 | 0.02 | 0.02 | 0.01 |
 
 ## 8 References
 

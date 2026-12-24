@@ -166,8 +166,6 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-**Boudewijn Hoogvelt, Nol van Asseldonk, Ronald Henny**
-
 This article is an abstract of two papers presented in March 2004 at the 8th International Symposium on Heavy Vehicle Weights and Dimensions, Johannesburg South Africa. It deals with the building and use of a special calibration vehicle by Kalibra International B.V.
 
 ## 1 Background
@@ -188,14 +186,6 @@ As a part of the WIM-Hand project a multi-sensor WIM test site has been built at
 
 The measurement part of a WIM-system consists of the combination of the WIM-sensors and the surrounding pavement. As a result, a WIM-system can only be calibrated when the sensors are installed in the road pavement. The basic idea of a multiple sensor WIMsystem is that by taking sufficient samples of the WEIGHING IN MOTION Vehicle for dynamic calibration of a multiple sensor weigh-in-motion system BOUDEWIJN HOOGVELT, TNO Automotive NOL VAN ASSELDONK, Kalibra International RONALD HENNY, Road and Hydraulic Eng. Institute HANS VAN LOO, Road and Hydraulic Eng. Institute GERBEN VISSER, Kalibra International
 
-[Hutala, 1998]. However these vehicles are either based on outdated computer technology or not available for long periods of time in The Netherlands. That is why the possibilities were investigated to build a WIMcalibration vehicle in The Netherlands. The dynamic calibration of a WIM-system can be done in several ways: at low speed with standard trucks or at high speed with an instrumented vehicle. In the case of low speed calibration it is assumed that the dynamic part of the axle loads is negligible. Then the WIM-system can be calibrated to the axle loads that are measured when the vehicle is stationary. However, when the operational range of the WIM-system is tested at considerably higher speeds with such a standard truck, then the system is in effect not calibrated for this operational range. Since the speeds at the test site vary by around 80 km/h, high speed calibration is preferred.
-
-### 2.1 Vehicle specifications
-
-The key functional specifications for the instrumented vehicle for the WIM-Hand system include:
-
-J The vehicle has to measure and store the dynamic forces that are exercised by the measurement axle on the WIM-system;
-
 dynamic axle loads of the passing trucks the static axle loads can be calculated. The accuracy of most calculation algorithms is sensitive to the measurement error in the sampled axle load, except the neural network technique [Gonzalez, 2003]. That is why it is important that each sensor measures the exact value of the dynamic axle load at the moment the axle passes over that sensor. This can be achieved if each individual sensor is dynamically calibrated. Dynamic calibration means that the sensor will be calibrated to the dynamic force measured by the measurement axle of the instrumented vehicle the moment it passes the sensor. As part of the WIM-Hand project an instrumented vehicle has been built to perform the dynamic calibration of the sensors of the WIM-Hand test site.
 
 ## 2 Design of the vehicle
@@ -204,25 +194,13 @@ During the last decades several instrumented vehicles have been built and used f
 
 ![](../figures/fig-p013-01.png)
 
-subcontractor for the development of the measurement system was TNO Automotive in Delft, the Netherlands. The subcontractor for the building of the custom-built trailer was Nooteboom Trailers BV in Wychen, the Netherlands. Furthermore, there were a number of other subcontractors for specific parts of the project, e.g. the axles and the tyres.
+[Hutala, 1998]. However these vehicles are either based on outdated computer technology or not available for long periods of time in The Netherlands. That is why the possibilities were investigated to build a WIMcalibration vehicle in The Netherlands. The dynamic calibration of a WIM-system can be done in several ways: at low speed with standard trucks or at high speed with an instrumented vehicle. In the case of low speed calibration it is assumed that the dynamic part of the axle loads is negligible. Then the WIM-system can be calibrated to the axle loads that are measured when the vehicle is stationary. However, when the operational range of the WIM-system is tested at considerably higher speeds with such a standard truck, then the system is in effect not calibrated for this operational range. Since the speeds at the test site vary by around 80 km/h, high speed calibration is preferred.
 
-In order to minimize costs for both Kalibra and DWW and to allocate the costs fairly, the contract negotiations were conducted in an open atmosphere.
+### 2.1 Vehicle specifications
 
-Both parties were fully open about which costs were expected to be carried by Kalibra and which would be fair to be accepted by the DWW. Despite the risks involved in building a prototype the contract between DWW and Kalibra was a fixed price contract.
+The key functional specifications for the instrumented vehicle for the WIM-Hand system include:
 
-## 4 Use of the vehicle
-
-### 4.1 Measurement principle
-
-To be able to compare the measured signal from the WIM-system with the data measured by the vehicle, both systems must be synchronized. This is done using the exact time of the GPS-signal as a time reference for both systems. At first a DCF-77 receiver was considered. However, the time signal was not accurate enough (± 25 ms) to be used for synchronization. With the GPSreceiver the maximum difference in the time synchronization is less than 10 µs. At the maximum speed of 100 km/h with a length of the tyre/road contact surface of 30 cm, the contact time of the wheel on the sensor (width of 5 cm) is 12.6 ms. The sample frequency of the vehicle is 8 kHz and of the WIM-test system 8192 Hz (0.12 ms). This amounts to approximately 100 samples per axle load measurement.
-
-The output from a WIM-sensor is similar to the signal (red line) shown in Figure 4. The axle load is determined by calculating the area (A) under the signal between the start time (Ts ) and the end time (Te). The start time is the moment the signal is higher than a certain trigger value (Vt ) and the end time is when the signal drops under that value again. The axle load measured by the WIM-sensor (Fs ) is calculated by way of the following formula:
-
-Fs = (V / Ls ) × A × C (1) Where:
-
-V is the velocity of the vehicle;
-
-Ls is the sensor width; and C is the calibration factor.
+J The vehicle has to measure and store the dynamic forces that are exercised by the measurement axle on the WIM-system;
 
 J The vehicle has to synchronize its measurements (in time) with the individual measurements of the WIMsystem; J The sample frequency of the measurement systems should be more than 8 kHz to be able to synchronize with the WIM-Hand system;
 
@@ -244,27 +222,37 @@ The project was divided into two parts - the building of the vehicle and the exe
 
 ![](../figures/fig-p014-01.png)
 
-### 4.2 Standard operational procedure
+subcontractor for the development of the measurement system was TNO Automotive in Delft, the Netherlands. The subcontractor for the building of the custom-built trailer was Nooteboom Trailers BV in Wychen, the Netherlands. Furthermore, there were a number of other subcontractors for specific parts of the project, e.g. the axles and the tyres.
 
-The load on the trailer is 44 tonnes, consisting of 44 mass pieces of 1000 kg each and a fork-lift truck for the on and off loading of the mass pieces. This way every axle load between 3 tonnes and 15 tonnes may be realized on the measurement axle. All mass pieces are certified and traceable to international standards. The lifting of the measurement axle is also used to compensate eventual off-set of the force sensors. This ‘zero-setting’ of the axle is done at the beginning of each measurement day. The lifting of one or more axles causes a change in the ‘driving height’ of the trailer. This change is detected and displayed, so the driver can adjust it electronically. The vehicle has a set of special permits to be allowed to drive with 70 tonnes at 100 km/h with axle loads of up to 15 tonnes. Nevertheless, the In the currently used post-processing standard, the start time (Ts ) is considered to be the measurement time of the axle load measured by the WIM-sensor [Helg, 2000].
+In order to minimize costs for both Kalibra and DWW and to allocate the costs fairly, the contract negotiations were conducted in an open atmosphere.
 
-The output from the measurement axle is similar to that of the blue line in Figure 2. The axle load is calculated by taking the weighed (Wi ) average of the measured samples from start to end time:
+Both parties were fully open about which costs were expected to be carried by Kalibra and which would be fair to be accepted by the DWW. Despite the risks involved in building a prototype the contract between DWW and Kalibra was a fixed price contract.
 
-Fv = (2) The weighing factor Wi may be used to adjust for the variation of the load exerted on the WIM-sensor when the wheel rolls over the sensor. Depending on the magnitude of this variation the weighing factor can be 1 (no variation) or for example ‘Bell-shaped’ similar to the signal measured by the WIM-sensor.
+## 4 Use of the vehicle
+
+### 4.1 Measurement principle
+
+To be able to compare the measured signal from the WIM-system with the data measured by the vehicle, both systems must be synchronized. This is done using the exact time of the GPS-signal as a time reference for both systems. At first a DCF-77 receiver was considered. However, the time signal was not accurate enough (± 25 ms) to be used for synchronization. With the GPSreceiver the maximum difference in the time synchronization is less than 10 µs. At the maximum speed of 100 km/h with a length of the tyre/road contact surface of 30 cm, the contact time of the wheel on the sensor (width of 5 cm) is 12.6 ms. The sample frequency of the vehicle is 8 kHz and of the WIM-test system 8192 Hz (0.12 ms). This amounts to approximately 100 samples per axle load measurement.
+
+The output from a WIM-sensor is similar to the signal (red line) shown in Figure 4. The axle load is determined by calculating the area (A) under the signal between the start time (Ts ) and the end time (Te). The start time is the moment the signal is higher than a certain trigger value (Vt ) and the end time is when the signal drops under that value again. The axle load measured by the WIM-sensor (Fs ) is calculated by way of the following formula:
+
+Fs = (V / Ls ) × A × C (1) Where:
+
+V is the velocity of the vehicle;
+
+Ls is the sensor width; and C is the calibration factor.
 
 Figure 3 The instrumented vehicle in action
 
 ![](../figures/fig-p015-01.png)
 
-J Under varying weather conditions, i.e. different temperatures, rainy spells, over dry or wet surfaces, etc.
+The output from the measurement axle is similar to that of the blue line in Figure 2. The axle load is calculated by taking the weighed (Wi ) average of the measured samples from start to end time:
 
-Which tests are deemed necessary for the type approval test is determined in cooperation with the NMi. The time interval between two calibrations will be determined based on the results of the type approval test. An example of the measurement results from the instrumented vehicle is shown in Figure 4. The difference in the amplitude of the axle-hop frequency between the right and left wheel was caused by a difference in the pressure in the tyres. The blue lines only indicate the relative position of the sensors within in the WIM-Hand test-site. The absolute position of the sensors of the test site can not be given since the test site is not operational yet.
+Fv = (2) The weighing factor Wi may be used to adjust for the variation of the load exerted on the WIM-sensor when the wheel rolls over the sensor. Depending on the magnitude of this variation the weighing factor can be 1 (no variation) or for example ‘Bell-shaped’ similar to the signal measured by the WIM-sensor.
 
-## 5 The vehicle itself
+### 4.2 Standard operational procedure
 
-### 5.1 The measurement system
-
-The calibrating vehicle is a tractor semi-trailer combination with a maximum total vehicle weight of 78 tonnes. The tractor is a DAF 95XF530 (6x4) and the fiveaxle semi-trailer is manufactured by Nooteboom. The first axle of the semi-trailer is fixed and the others are steered hydraulically. All axles except the third axle are liftable. The first axle is the ‘instrumented’ axle for measuring the dynamic wheel loads. The total vehicle weight is derived from the unloaded vehicle mass and from 44 stainless steel blocs of 1000 kg each. In combination with the liftable axles any static load on the first axle from 30 to 150 kN can be arranged within an accuracy of 50 daN. Lifting of the first axle is used to zero the load sensors. The dynamic axle load is measured by strain gauges. The SAF axle is hollow with an outside diameter of 127 mm and an inside diameter of 77 mm. The part of the axle between of the ground plate of the braking system and the fixation points for the hydraulic suspension system at each end of the axle is used to measure the wheel loads. This part is small, vehicle is detected as being overweight by the WIM-NL systems, the systems used by the enforcement agencies (see Figure 5).
+The load on the trailer is 44 tonnes, consisting of 44 mass pieces of 1000 kg each and a fork-lift truck for the on and off loading of the mass pieces. This way every axle load between 3 tonnes and 15 tonnes may be realized on the measurement axle. All mass pieces are certified and traceable to international standards. The lifting of the measurement axle is also used to compensate eventual off-set of the force sensors. This ‘zero-setting’ of the axle is done at the beginning of each measurement day. The lifting of one or more axles causes a change in the ‘driving height’ of the trailer. This change is detected and displayed, so the driver can adjust it electronically. The vehicle has a set of special permits to be allowed to drive with 70 tonnes at 100 km/h with axle loads of up to 15 tonnes. Nevertheless, the In the currently used post-processing standard, the start time (Ts ) is considered to be the measurement time of the axle load measured by the WIM-sensor [Helg, 2000].
 
 The type approval test of the WIM-Hand test site will consist of a large number of different runs by the instrumented vehicle. The runs differ in the following aspects:
 
@@ -284,6 +272,24 @@ Figure 5 DAF 95XF530 (6x4) tractor and five axle semi-trailer. Left to right: ir
 
 ![](../figures/fig-p016-03.png)
 
+J Under varying weather conditions, i.e. different temperatures, rainy spells, over dry or wet surfaces, etc.
+
+Which tests are deemed necessary for the type approval test is determined in cooperation with the NMi. The time interval between two calibrations will be determined based on the results of the type approval test. An example of the measurement results from the instrumented vehicle is shown in Figure 4. The difference in the amplitude of the axle-hop frequency between the right and left wheel was caused by a difference in the pressure in the tyres. The blue lines only indicate the relative position of the sensors within in the WIM-Hand test-site. The absolute position of the sensors of the test site can not be given since the test site is not operational yet.
+
+## 5 The vehicle itself
+
+### 5.1 The measurement system
+
+The calibrating vehicle is a tractor semi-trailer combination with a maximum total vehicle weight of 78 tonnes. The tractor is a DAF 95XF530 (6x4) and the fiveaxle semi-trailer is manufactured by Nooteboom. The first axle of the semi-trailer is fixed and the others are steered hydraulically. All axles except the third axle are liftable. The first axle is the ‘instrumented’ axle for measuring the dynamic wheel loads. The total vehicle weight is derived from the unloaded vehicle mass and from 44 stainless steel blocs of 1000 kg each. In combination with the liftable axles any static load on the first axle from 30 to 150 kN can be arranged within an accuracy of 50 daN. Lifting of the first axle is used to zero the load sensors. The dynamic axle load is measured by strain gauges. The SAF axle is hollow with an outside diameter of 127 mm and an inside diameter of 77 mm. The part of the axle between of the ground plate of the braking system and the fixation points for the hydraulic suspension system at each end of the axle is used to measure the wheel loads. This part is small, vehicle is detected as being overweight by the WIM-NL systems, the systems used by the enforcement agencies (see Figure 5).
+
+TNO developed a mechanic strain amplifier. It is a ‘bar’ with a thin section in the middle. The stiffness of this part is an order smaller than the rest to concentrate all the stress in the middle part (see Figure 6). In this Figure 7 Set of mechanical strain amplifiers in a full bridge set-up Figure 9 Location of the set on the axle Figure 8 Mounting points for the set on the axle
+
+![](../figures/fig-p017-01.png)
+
+![](../figures/fig-p017-02.png)
+
+![](../figures/fig-p017-03.png)
+
 section the strain gauges are fixed. Two of these elements are configured to form a full strain gauge bridge in a 90° cross (see Figure 7). The cross is placed as one element on the axle between the hub and the connection point to the suspension system (see Figure 9). The center of the cross is placed exactly on the neutral line of the axle. Special fixation elements are used to make it possible to (de)mount the set when needed (see Figures 8 and 9). The sensor set is covered with a stainless steel box for protection against water, dirt, etc.
 
 ### 5.2 Correction for inertia
@@ -294,25 +300,9 @@ L + m ⋅ zc – V = 0 Where:
 
 L = wheel load m = wheel mass, including bearing and hub zc = vertical acceleration V = measured shear force in the strain gauge bridge but wide enough to mount the sensor. The bending stress at the upper and lower part of the axle can not be used to quantify the vertical wheel load, because the bending moment is not only related to the wheel load itself, but also to the lateral position of the wheel load. Because of e.g. uneven roads it may vary by up to 25 %. Also lateral wheel forces will contribute to the bending moment. The shear stress in the neutral line of the axle is not related to the lateral position of the wheel load and lateral wheel forces and is therefore an accurate representation of the vertical wheel load on each side of the axle. But the problem is that this strain signal is very weak.
 
-TNO developed a mechanic strain amplifier. It is a ‘bar’ with a thin section in the middle. The stiffness of this part is an order smaller than the rest to concentrate all the stress in the middle part (see Figure 6). In this Figure 7 Set of mechanical strain amplifiers in a full bridge set-up Figure 9 Location of the set on the axle Figure 8 Mounting points for the set on the axle
-
-![](../figures/fig-p017-01.png)
-
-![](../figures/fig-p017-02.png)
-
-![](../figures/fig-p017-03.png)
-
-In both data acquisition systems the data is sampled with 8196 Hz. The contact time between the individual WIM-sensor and the passing tyre is a function of the length of the wheel-print (approx 20 cm) and the vehicle speed. With a vehicle speed of 105 km/h (≈ 30 m/s) this equals to a time frame of 7 ms during which about 56 wheel load samples will be recorded.
-
-We considered using the PTB DCF77 (Braunschweig) atom clock pulse for synchronization, being very accurate for long time periods with 10-13 per week. But the time stamp in each measuring system may vary from 5 to 25 ms because of the fact that the time signal is transported using a radio signal of 77.5 kHz. This variation of 20 ms makes this PTB DCF77 time signal inaccurate and unacceptable.
-
-A more accurate time signal is generated by the GPS world clock (GPS-UTC). The accuracy of this signal is 250 ns - about 15 times better than required - when the
-
 ## 6 Data acquisition system
 
 ### 6.1 Data processing
-
-The data-acquisition system is based on the National Instruments PXI-1010 hardware and LABVIEW software. The signals of the two strain-gauge full bridge sets and the two accelerometers are recorded using the same sample frequency as used by the MSWIM system itself (8196 Hz). The time signal is derived from the GPS time generator.
 
 Before the actual calibration experiments the first axle is lifted from the ground and data is recorded, defining the zero. The measured data from the straingauge sensors during the calibration run is corrected in real-time for zero and for wheel inertia using the data from the accelerometers. The calibration measurement is controlled by a laptop computer in the cabin via a wireless link. After each run the calculated dynamic wheel load data is transferred to the MSWIM system, and the MSWIM data of each WIM sensor (time and load) is compared with the time history of the wheel load from the vehicle.
 
@@ -326,7 +316,21 @@ Figure 10 Left axle side Figure 11 Hydraulic cylinders underneath the first axle
 
 ![](../figures/fig-p018-03.png)
 
+In both data acquisition systems the data is sampled with 8196 Hz. The contact time between the individual WIM-sensor and the passing tyre is a function of the length of the wheel-print (approx 20 cm) and the vehicle speed. With a vehicle speed of 105 km/h (≈ 30 m/s) this equals to a time frame of 7 ms during which about 56 wheel load samples will be recorded.
+
+We considered using the PTB DCF77 (Braunschweig) atom clock pulse for synchronization, being very accurate for long time periods with 10-13 per week. But the time stamp in each measuring system may vary from 5 to 25 ms because of the fact that the time signal is transported using a radio signal of 77.5 kHz. This variation of 20 ms makes this PTB DCF77 time signal inaccurate and unacceptable.
+
+A more accurate time signal is generated by the GPS world clock (GPS-UTC). The accuracy of this signal is 250 ns - about 15 times better than required - when the
+
+same Time and Frequency Generator Datum ET6000 is used based on contact with six satellites [20]. It was decided that both WIM and vehicle data acquisition systems will use the same Datum ET6000 system.
+
+## 7 Calibration
+
+### 7.1 Static calibration of the wheel load
+
 The static wheel load from 15 to 75 kN is introduced by the steel blocs and/or by lifting the axles ‘2’, ‘4’ and ‘5’. For these wheel loads the measured load from the calibrated load cell is used to obtain the gain factor and offset for the data acquisition system in the semi-trailer. The gain was very constant over the wheel loads from 15 to 75 kN (see Figure 14 and Table 1).
+
+The data-acquisition system is based on the National Instruments PXI-1010 hardware and LABVIEW software. The signals of the two strain-gauge full bridge sets and the two accelerometers are recorded using the same sample frequency as used by the MSWIM system itself (8196 Hz). The time signal is derived from the GPS time generator.
 
 Several static experiments were carried out to check the stability of the system, with good results.
 
@@ -336,17 +340,19 @@ Table 1 Static calibration factors of the strain gauges Location Gain [10-12 V/N
 
 measuring system The dynamic calibration of the wheel load measuring system was carried out on the same test bench as that used for the static calibration. With three nominal static wheel loads of 38, 50 and 60 kN a vertical sinusoidal sweep excitation is introduced by the hydraulic cylinders with an amplitude of 1.5 mm, and a frequency of 1.0 up to 13.5 Hz in 240 seconds. The left and right wheels were excited both in phase and anti phase. Of course the complete system, including the contribution from the accelerometers on the axle to correct for the inertia of the wheels, is taken into account during this dynamic calibration.
 
-same Time and Frequency Generator Datum ET6000 is used based on contact with six satellites [20]. It was decided that both WIM and vehicle data acquisition systems will use the same Datum ET6000 system.
-
-## 7 Calibration
-
-### 7.1 Static calibration of the wheel load
-
 measuring system The vehicle is placed in a leveled position with the wheels of the first axle (measuring axle) on two hydraulic cylinders (see Figures 11 and 12). A calibrated load cell between the wheels and the hydraulic cylinder is used to measure the actual wheel loads. Both wheels (left & right) of the first axle are located on a steel plateau. A ball-joint connection between the plateau and the load cell is used to exclude other loads then the wheel load ‘in-line’ with the load cell (see Figure 13). Figure 13 Hydraulic actuator, load cell and steel plate underneath the wheel set Figure 14 Gainfactor from strain gauge signal [V] to wheel load [N] W = Wheel T = Teflon S = Steel plate K = Load cell V = Displacement sensor P = Hydraulic cylinder A = Accelerometer on steel plate B = Ball-joint interface W A V K P T S B W
 
 ![](../figures/fig-p019-01.png)
 
 ![](../figures/fig-p019-02.png)
+
+Figure 15 Right wheel, sinusoidal sinus sweep at 38 kN left and right wheel in phase Parameter Standard uncertainty [N] Sensitivity Uncertainty participation [N] Fi 3 / √12 1 0.87 Fd 3 / √12 1 0.87 δFd,dev,(right) 0.8 ⋅ 10-2 ⋅ F / √12 1 0.23 ⋅ 10-2 ⋅ F δFd,dev,(left) 0.9 ⋅ 10-2 ⋅ F / √12 1 0.26 ⋅ 10-2 ⋅ F δFd,unc 0.25 ⋅ 10-2 ⋅ F / 2 1 0.125 ⋅ 10-2 ⋅ F δFd,repro R ⋅ 10-2 ⋅ F / 2 1 0.5 ⋅ R ⋅ 10-2 ⋅ F δFd,drift (62.5 – (– 62.5)) / √12 1 36.1 δFd,temp NIHIL 1 0 Table 2 Uncertainty contribution of the elements at 38 kN
+
+![](../figures/fig-p020-01.png)
+
+Accelerometers were mounted on the steel plateau to correct the measured load from the load cells for the inertia of the steel plate.
+
+An example of the corrected data of the load measuring system underneath the wheels and the corrected data from the axle sensors is shown in Figure 15. The data is analyzed for uncertainty factors through the bandwidth of 1.0 to 13.5 Hz.
 
 Accuracy of the system according to EA-4/02 The total accuracy of the measuring system was derived from the contribution of each and every element used in the calibration, according to EA-4/02.
 
@@ -354,21 +360,13 @@ The deviation in the measured load and the ‘real’ load is:
 
 ∆F = Fi – Fd + δFd,dev + δFd,unc + δFd,repro + δFd,drift + δFd,temp Where:
 
-∆F deviation in reading value at the measuring system (indicator) Fi load, measured with the measuring system (indicator) Fd load, measured with the calibrated load cell δFd,dev deviation of the load cell mentioned in the certificate δFd,unc deviation in the uncertainty of the load cell according to the certificate δFd,repro deviation from the reproducibility δFd,drift deviation from the drift of the system δFd,temp deviation from the temperature drift of the system The standard uncertainty ‘u’ of the deviation in ∆F is derived from the uncertainty in each element. Table 2 shows the uncertainty contribution of the elements.
-
-According to the certificates the deviation of the left load cell ‘δFd,dev,(left)’ differs from the deviation of right load cell ‘δFd,dev,(right)’.
-
 Deviation from the reproducibility ‘δFd,repro’ was derived from the dynamic measurements on the test bench.
 
 Deviation from the drift of the system ‘δFd,drift’ was derived from a 24-hour static load to the system.
 
-Accelerometers were mounted on the steel plateau to correct the measured load from the load cells for the inertia of the steel plate.
+∆F deviation in reading value at the measuring system (indicator) Fi load, measured with the measuring system (indicator) Fd load, measured with the calibrated load cell δFd,dev deviation of the load cell mentioned in the certificate δFd,unc deviation in the uncertainty of the load cell according to the certificate δFd,repro deviation from the reproducibility δFd,drift deviation from the drift of the system δFd,temp deviation from the temperature drift of the system The standard uncertainty ‘u’ of the deviation in ∆F is derived from the uncertainty in each element. Table 2 shows the uncertainty contribution of the elements.
 
-An example of the corrected data of the load measuring system underneath the wheels and the corrected data from the axle sensors is shown in Figure 15. The data is analyzed for uncertainty factors through the bandwidth of 1.0 to 13.5 Hz.
-
-Figure 15 Right wheel, sinusoidal sinus sweep at 38 kN left and right wheel in phase Parameter Standard uncertainty [N] Sensitivity Uncertainty participation [N] Fi 3 / √12 1 0.87 Fd 3 / √12 1 0.87 δFd,dev,(right) 0.8 ⋅ 10-2 ⋅ F / √12 1 0.23 ⋅ 10-2 ⋅ F δFd,dev,(left) 0.9 ⋅ 10-2 ⋅ F / √12 1 0.26 ⋅ 10-2 ⋅ F δFd,unc 0.25 ⋅ 10-2 ⋅ F / 2 1 0.125 ⋅ 10-2 ⋅ F δFd,repro R ⋅ 10-2 ⋅ F / 2 1 0.5 ⋅ R ⋅ 10-2 ⋅ F δFd,drift (62.5 – (– 62.5)) / √12 1 36.1 δFd,temp NIHIL 1 0 Table 2 Uncertainty contribution of the elements at 38 kN
-
-![](../figures/fig-p020-01.png)
+According to the certificates the deviation of the left load cell ‘δFd,dev,(left)’ differs from the deviation of right load cell ‘δFd,dev,(right)’.
 
 ## 8 References
 

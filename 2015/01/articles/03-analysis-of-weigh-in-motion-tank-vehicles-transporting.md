@@ -287,6 +287,14 @@ In order to avoid accidents and limit damage to the road surface it is important
 
 Laboratory experiments were developed to study the behavior of vehicles with six axles both with baffles (internal partitions) and without baffles. Dynamic models and digital simulations were developed to study the influence of a senoidal force applied to the tank to generate a sloshing effect.
 
+INMETRO - National Institute of Metrology, Quality and Technology, Brazil ANTT - National Land Transport Agency, CCR, Nova Dutra The Authors Luciano Bruno Faruolo Division of mass and length, Board of Legal Metrology, INMETRO Fernando Augusto de Noronha Castro Pinto Mechanical Engineer Department, Federal University of Rio de Janeiro
+
+![](../figures/fig-p019-01.png)
+
+![](../figures/fig-p019-02.png)
+
+1163–1186
+
 ## 1 Introduction
 
 Recently, there has been growing concern in Brazil over the need to reduce damage to highway road surfaces.
@@ -304,14 +312,6 @@ A field study using weigh-in-motion with trucks carrying liquid is being develop
 ## 2 Methods and results
 
 Field measurements of GVW and weight per axle weighing of moving vehicles up to 6 km/h were performed on two highways. In order to reduce the influence of the characteristics of the installation of WEIGHING IN MOTION Analysis of weigh-in-motion tank vehicles transporting liquid cargo on highways LUCIANO BRUNO FARUOLO FERNANDO AUGUSTO DE NORONHA CASTRO PINTO 8 Luciano Bruno Faruolo Division of mass and length, Board of Legal Metrology INMETRO - National Institute of Metrology, Quality and Technology, Av Nossa Senhora das Graças, 50, prédio 11, Bloco A sala 6, Xerém, Duque de Caxias, RJ, Brazil, Cep 25520-020 Tel (+5521) 2679-9135/9138 - lbfaruolo@inmetro.gov.br Fernando Augusto de Noronha Castro Pinto Mechanical Engineer Department, UFRJ - Federal University of Rio de Janeiro, Brazil Av Horácio de Macedo, 2030, Centro de tecnologia, Bl G, sala 204, Cidade Universitária, Cep 21941-914 Tel (+55 21) 2562 8400/8367 - Fax (+55 21) 562 8383 - fcpinto@ufrj.br
-
-9 A fixing problem in the chassis of the vehicle with five axles and tank container was identified.
-
-Subsequently, a specific operational structure was developed on the Presidente Dutra highway in Queluz city in São Paulo, Brazil, to measure vehicle weight. The vehicles passed by a sequence of weighing in motion devices, first a fixed WIM shown in Figure 7 and then onto a portable dynamic scale shown in Figure 8, installed in the same path occupying two points as indicated in Figure 9. This layout allowed the direct comparison between the two weighing instruments.
-
-A comparison of the results obtained at this stage between the fixed WIM and the portable WIM is shown in Tables 2 and 3, considering 10 measurements at each speed 2 km/h, 4 km/h and 6 km/h for relative max axle error, max GVW error and standard deviation in the GVW of the mean values.
-
-The seven-axle vehicle with alcohol showed a maximum mean error of –1.8 % on the fixed WIM and 1.4 % on the portable WIM. On the other hand, the maximum error per axle load was –4.73 % for the vehicle with biodiesel on the fixed WIM and the maximum error weighing instruments in the field, a reduced scale experiment was prepared in a similar installation in a laboratory. Similar load sensors to those used in weighing instruments were used to evaluate the applied force per axle. The vehicle weight was also registered in a static balance for reference purposes. A multi-body system based on the mass-spring-damper model was used to represent the sloshing effect and to estimate the axle forces and GVW.
 
 ### 2.1 Field measurements
 
@@ -332,6 +332,14 @@ These two vehicles do not use baffles. It was possible to compare the two types 
 ![](../figures/fig-p010-01.png)
 
 ![](../figures/fig-p010-02.png)
+
+9 A fixing problem in the chassis of the vehicle with five axles and tank container was identified.
+
+Subsequently, a specific operational structure was developed on the Presidente Dutra highway in Queluz city in São Paulo, Brazil, to measure vehicle weight. The vehicles passed by a sequence of weighing in motion devices, first a fixed WIM shown in Figure 7 and then onto a portable dynamic scale shown in Figure 8, installed in the same path occupying two points as indicated in Figure 9. This layout allowed the direct comparison between the two weighing instruments.
+
+A comparison of the results obtained at this stage between the fixed WIM and the portable WIM is shown in Tables 2 and 3, considering 10 measurements at each speed 2 km/h, 4 km/h and 6 km/h for relative max axle error, max GVW error and standard deviation in the GVW of the mean values.
+
+The seven-axle vehicle with alcohol showed a maximum mean error of –1.8 % on the fixed WIM and 1.4 % on the portable WIM. On the other hand, the maximum error per axle load was –4.73 % for the vehicle with biodiesel on the fixed WIM and the maximum error weighing instruments in the field, a reduced scale experiment was prepared in a similar installation in a laboratory. Similar load sensors to those used in weighing instruments were used to evaluate the applied force per axle. The vehicle weight was also registered in a static balance for reference purposes. A multi-body system based on the mass-spring-damper model was used to represent the sloshing effect and to estimate the axle forces and GVW.
 
 10 Table 1 Comparative values of weight measurement in motion Uncertainty factors considered per total weight was –3.06 % for the seven-axle vehicle with alcohol. On the portable WIM the maximum error per axle was 7.79 % and the maximum error per GVW was 4.72 % for the seven-axle vehicle with alcohol. The largest errors during the measurements were related primarily to the effects of vibration due to vehicle maintenance. The vibration in the case of the portable instrument was larger because it was not fixed to the base installation.
 
@@ -363,7 +371,7 @@ To observe the movement of the liquid, two acrylic cargo tanks were built, one w
 
 The prototypes with the two types of tanks were compared to the reference values obtained from a static balance. The results for the total weight are shown in Figure 14 for the tank without baffles and in Figure 15 for the tank with baffles. The dynamically measured values are higher than the static mass. The vehicle is accelerated from its rest position, passing over the sensors before the fluid has time to settle down, so the fluid is still being accelerated.
 
-The laboratory measurements show the dynamic effect of the liquid load during the measurement of force in the WIM system. The difference between the reference values of the GVW and the dynamically measured values corresponds to the effect of impacts legislation. The two tanks were built with the same dimensions, but the tank with baffles has a lower transport capacity due to the space taken up by the internal partitions. The tanks were installed on a prototype similar to the six-axle vehicle, as shown in Figure 13, for axle weight measurements under different conditions.
+F = Fm*sin(2*Pi*t/Tp) (6) (7) The results considering the same Fm = 4N but Tp = 4s are presented in Tables 7 and 8. The results considering F = 4N constant are presented in Table 9 for the tank with baffles and in Table 10 for the tank without baffles. and transients on the load sensors. Regarding the laboratory measurements, Figure 16 shows the dynamic effect for the tank without baffles and Figure 17 shows the effect for the tank with baffles. The dynamic factor varies between 1.1 and 1.3, considering the dynamic effect of the vehicle load D, the static effect of the vehicle load S according to equation 2, the dynamic factor IM and the maximum dynamic and static value Rd(x) Rs (x) according to equations 2 and 3 [16].
 
 A Labview interface was developed for signal acquisition. The electrical signals of four load cells were processed and added to allow the resultant forces applied by the prototype axles to be evaluated. Measurements were performed at three different speeds, where (s1) represents the low speed 0.1 m/s, (s2) the intermediate speed 0.2 m/s and (s3) the high speed 0.3 m/s. Figure 11 Tank with baffles Figure 12 Tank without baffles Figure 13 Prototype truck with tank without baffles
 
@@ -375,9 +383,7 @@ A Labview interface was developed for signal acquisition. The electrical signals
 
 14 Damping and spring effects are used for the modelling of the liquid displacement, using constants obtained in the laboratory experiments. Sequences of measurements for each loading condition and type of tank, using the constant of elasticity and the natural frequency were performed. The ratio of mass values (m) and natural frequency (f), according to equation 5, was measured by counting the variations in the load position after a short lateral excitation in the tank, provided that the spring constant (K) and the time to establish the load was used to estimate the damping coefficient (C). (K) and (C) are presented in Table 4.
 
-(5) The axle forces were obtained considering the effects of the mass-spring-damper, and F according to equation 6. For the GVW the relative error Er% was estimated according to equation 7. The model for the tank with baffles is represented in Figure 18 and the result is presented in Figure 19 and Table 5. For the tank without baffles the model is presented in Figure 20 and the result is presented in Figure 21 and Table 6. A harmonic force F was applied in time, considering the amplitude Fm and the period Tp. The time to pass each axle over the weighing station was estimated for Fm = 4N and Tp = 2s. Measurements were performed at the same three different speeds as during the laboratory experiment, where (s1) represents the low speed 0.1 m/s, (s2) the intermediate speed 0.2 m/s and (s3) the high speed 0.3 m/s.
-
-F = Fm*sin(2*Pi*t/Tp) (6) (7) The results considering the same Fm = 4N but Tp = 4s are presented in Tables 7 and 8. The results considering F = 4N constant are presented in Table 9 for the tank with baffles and in Table 10 for the tank without baffles. and transients on the load sensors. Regarding the laboratory measurements, Figure 16 shows the dynamic effect for the tank without baffles and Figure 17 shows the effect for the tank with baffles. The dynamic factor varies between 1.1 and 1.3, considering the dynamic effect of the vehicle load D, the static effect of the vehicle load S according to equation 2, the dynamic factor IM and the maximum dynamic and static value Rd(x) Rs (x) according to equations 2 and 3 [16].
+The laboratory measurements show the dynamic effect of the liquid load during the measurement of force in the WIM system. The difference between the reference values of the GVW and the dynamically measured values corresponds to the effect of impacts legislation. The two tanks were built with the same dimensions, but the tank with baffles has a lower transport capacity due to the space taken up by the internal partitions. The tanks were installed on a prototype similar to the six-axle vehicle, as shown in Figure 13, for axle weight measurements under different conditions.
 
 (2) (3) The variation of the dynamic factor in the tank with baffles is more a function of the speed than of the load. However, the variation of the dynamic factor in the tank without baffles is more a function of the load than of the speed.
 
@@ -393,21 +399,7 @@ The displacement force F depends on the mass matrix M – , the matrix damping C
 
 ![](../figures/fig-p015-02.png)
 
-15 Figure 18 Dynamic model for the six vehicle axles for the tank with baffles Figure 16 Dynamic effect of measurements in the laboratory – Tank without baffles Table 4 Spring constant and damping coefficient values Figure 17 Dynamic effect of measurements in the laboratory – Tank with baffles Dynamic factor Dynamic factor Table 5 Gross vehicle weight for the six vehicle axles for the tank with baffles F harmonic Table 6 Gross vehicle weight for the six vehicle axles for the tank without baffles F harmonic Table 7 Gross vehicle weight for the six vehicle axles for the tank with baffles Tp = 4s Table 8 Gross vehicle weight for the six vehicle axles for the tank without baffles Tp = 4s Table 9 Gross vehicle weight for the six vehicle axles for the tank with baffles F constant Table 10 Gross vehicle weight for the six vehicle axles for the tank without baffles F constant
-
-![](../figures/fig-p016-01.png)
-
-![](../figures/fig-p016-02.png)
-
-![](../figures/fig-p016-03.png)
-
-## 3 Discussion
-
-Studies [28,29,30] show the importance of the use of different types of vehicles to analyze the accuracy of WIM systems in application for monitoring the truck weight. The results presented for field measurements were obtained with loads of different products, and many types of vehicles and tanks. The axle force distribution in different kinds of vehicle was demonstrated. The maximum errors in the field study are similar to [28]. Vehicle weights can be influenced by vibration related to the suspension of the vehicle and the road surface.
-
-In [28] the dynamic effect is considered of the relation between the standard deviation of the dynamic measurements and the static tyre pressure to qualify the dynamic load. In [16] the relation D was considered. In this study the laboratory experiments show the dynamic effect that varies between 1.1 to 1.3 for the GVW. The same vehicle with six axles was used to compare the use of the tank both with and without baffles. The difficulty for the software to obtain the weight of the vehicle from the dynamic value could be demonstrated. According to [22,23,24] it is important to consider the slosh effect when the movement is laminar or turbulent. The effect of sloshing is more significant when it is turbulent. The dynamic computer model showed the influence of the harmonic force applied at the vehicle and velocity. The axle influence of the force was presented on tanks both with and without baffles. For the metrological approach it is important to emphasize the analysis of acceleration during measurements. The variation of the 16 Figure 19 Axle forces for the six vehicle axles for the tank with baffles F harmonic Figure 20 Dynamic model for the six vehicle axles for the tank without baffles Figure 21 Axle forces for the six vehicle axles for the tank without baffles F harmonic The influence of the harmonic force could be verified. With constant F the accuracy is better than when F is harmonic.
-
-The influence of acceleration is presented considering the example of 3 liters varying Tp at F = 27N. The results are presented in Table 11 and in Figure 22 considering axle1 = E1, axle2 = E2, axle3 = E3, axle4 = E4, axle5 = E5 and axle6 = E6. For constant velocity 16 m/s the results are presented in Table 12 and Figure 23 for the tank without baffles, and in Table 13 and Figure 24 for the tank with baffles.
+(5) The axle forces were obtained considering the effects of the mass-spring-damper, and F according to equation 6. For the GVW the relative error Er% was estimated according to equation 7. The model for the tank with baffles is represented in Figure 18 and the result is presented in Figure 19 and Table 5. For the tank without baffles the model is presented in Figure 20 and the result is presented in Figure 21 and Table 6. A harmonic force F was applied in time, considering the amplitude Fm and the period Tp. The time to pass each axle over the weighing station was estimated for Fm = 4N and Tp = 2s. Measurements were performed at the same three different speeds as during the laboratory experiment, where (s1) represents the low speed 0.1 m/s, (s2) the intermediate speed 0.2 m/s and (s3) the high speed 0.3 m/s.
 
 Force (N) Force (N) Table 11 Gross vehicle weight for the six vehicle axles for the tank with baffles - Tp varying Table 12 Gross vehicle weight for the six vehicle axles for the tank without baffles - F varying Table 13 Gross vehicle weight for the six vehicle axles for the tank with baffles - F varying
 
@@ -416,6 +408,22 @@ Force (N) Force (N) Table 11 Gross vehicle weight for the six vehicle axles for 
 ![](../figures/fig-p017-02.png)
 
 ![](../figures/fig-p017-03.png)
+
+15 Figure 18 Dynamic model for the six vehicle axles for the tank with baffles Figure 16 Dynamic effect of measurements in the laboratory – Tank without baffles Table 4 Spring constant and damping coefficient values Figure 17 Dynamic effect of measurements in the laboratory – Tank with baffles Dynamic factor Dynamic factor Table 5 Gross vehicle weight for the six vehicle axles for the tank with baffles F harmonic Table 6 Gross vehicle weight for the six vehicle axles for the tank without baffles F harmonic Table 7 Gross vehicle weight for the six vehicle axles for the tank with baffles Tp = 4s Table 8 Gross vehicle weight for the six vehicle axles for the tank without baffles Tp = 4s Table 9 Gross vehicle weight for the six vehicle axles for the tank with baffles F constant Table 10 Gross vehicle weight for the six vehicle axles for the tank without baffles F constant
+
+![](../figures/fig-p016-01.png)
+
+![](../figures/fig-p016-02.png)
+
+![](../figures/fig-p016-03.png)
+
+The influence of acceleration is presented considering the example of 3 liters varying Tp at F = 27N. The results are presented in Table 11 and in Figure 22 considering axle1 = E1, axle2 = E2, axle3 = E3, axle4 = E4, axle5 = E5 and axle6 = E6. For constant velocity 16 m/s the results are presented in Table 12 and Figure 23 for the tank without baffles, and in Table 13 and Figure 24 for the tank with baffles.
+
+## 3 Discussion
+
+Studies [28,29,30] show the importance of the use of different types of vehicles to analyze the accuracy of WIM systems in application for monitoring the truck weight. The results presented for field measurements were obtained with loads of different products, and many types of vehicles and tanks. The axle force distribution in different kinds of vehicle was demonstrated. The maximum errors in the field study are similar to [28]. Vehicle weights can be influenced by vibration related to the suspension of the vehicle and the road surface.
+
+In [28] the dynamic effect is considered of the relation between the standard deviation of the dynamic measurements and the static tyre pressure to qualify the dynamic load. In [16] the relation D was considered. In this study the laboratory experiments show the dynamic effect that varies between 1.1 to 1.3 for the GVW. The same vehicle with six axles was used to compare the use of the tank both with and without baffles. The difficulty for the software to obtain the weight of the vehicle from the dynamic value could be demonstrated. According to [22,23,24] it is important to consider the slosh effect when the movement is laminar or turbulent. The effect of sloshing is more significant when it is turbulent. The dynamic computer model showed the influence of the harmonic force applied at the vehicle and velocity. The axle influence of the force was presented on tanks both with and without baffles. For the metrological approach it is important to emphasize the analysis of acceleration during measurements. The variation of the 16 Figure 19 Axle forces for the six vehicle axles for the tank with baffles F harmonic Figure 20 Dynamic model for the six vehicle axles for the tank without baffles Figure 21 Axle forces for the six vehicle axles for the tank without baffles F harmonic The influence of the harmonic force could be verified. With constant F the accuracy is better than when F is harmonic.
 
 17 Figure 22 Tank with baffles at Fm = 27 N Tp = 2s and Tp = 8s and velocity=16 m/s Figure 23 Tank without baffles at Fm = 27 N Tp = 2s and Tp = 8s and velocity = 16 m/s Figure 24 Tank with baffles at F = 27 N F = 0 N and velocity = 16 m/s
 
@@ -431,6 +439,14 @@ Force (N) Force (N) Table 11 Gross vehicle weight for the six vehicle axles for 
 
 ![](../figures/fig-p018-06.png)
 
+There is a limit of 0.6 m/s2 considered in [20]. The speed of the data processing is fundamental for real application.
+
+Vehicles carrying liquid loads or other products that that may be subjected to fluctuations in their center of gravity when the vehicle moves, shall be used as reference vehicles only if the WIM instrument is applied subsequently for determining the mass, or the loads of single-axles and/or axle-groups of such vehicles. If the WIM instrument is not intended for this use, it shall bear the marking “not to be used to weigh vehicles carrying liquids or other products that may be subjected to fluctuations in their center of gravity by vehicle movement” [19]. OIML R 134 [19] classifies the maximum error and 100 % of values as a determining factor in the classification for considering the tolerance limit.
+
+Moreover, ASTM-1318 [20] and COST [21] highlight the average of the measurements as being a determining factor in the classification of instruments and 95 % of reliability. But in this case the standard deviation of the mean is important for the influence of the dynamic effect. No tyre load measurement shall be taken until the oscillations induced by inertial forces (for example, via a load of undulating liquid) of the vehicle have subsided to a point that the indicated tyre load changes less than three scale divisions in 3 s. If more than 6 s are required to reach this stable condition when making any tyre load measurement after the brakes on the vehicle being weighed are fully released, the vehicle shall be eliminated from the test unit for type approval test loading [20].
+
+Acknowledgements:
+
 ## 4 Conclusion
 
 The field accuracy in the fixed instrument is better than in the portable scales. For the fixed WIM the maximum GVW errors were –3.06 %, 2.41 % and for the axle –4.73 %, 1.88 %. For the portable WIM the max GVW error was 4.72 % and for the axle it was 7.79 %. The uncertainties obtained were 0.08 % up to 0.51 %.
@@ -440,22 +456,6 @@ For national application the difference between the maximum error and the limit 
 In the laboratory the difficulty could be demonstrated in estimating the dynamic effect of tank vehicles both with and without baffles. It is important to consider the varying load, the speed of the vehicle and the data processing aspect. In the tank with baffles the dynamic effect is more a function of speed than the load; in the tank without baffles it is more a function of load than the speed.
 
 The computer model using multi-degrees of freedom and a mass spring damper would demonstrate the effect of a laminar movement considering F constant, considering an F harmonic and velocity 16 m/s. This effect could explain the axle force variation measurement in the tank transporting the liquid. When the speed of the vehicle passing over the WIM system is faster than the movement of liquid the effect of the movement of the liquid does not have too much influence. In this case the speed of data processing is fundamental for measuring the instantaneous force. - acceleration can be recorded to be related to the force measured on the sensors in order to reduce measurement uncertainties. The acceleration control during weighing is indicated to improve the WIM accuracy.
-
-There is a limit of 0.6 m/s2 considered in [20]. The speed of the data processing is fundamental for real application.
-
-Vehicles carrying liquid loads or other products that that may be subjected to fluctuations in their center of gravity when the vehicle moves, shall be used as reference vehicles only if the WIM instrument is applied subsequently for determining the mass, or the loads of single-axles and/or axle-groups of such vehicles. If the WIM instrument is not intended for this use, it shall bear the marking “not to be used to weigh vehicles carrying liquids or other products that may be subjected to fluctuations in their center of gravity by vehicle movement” [19]. OIML R 134 [19] classifies the maximum error and 100 % of values as a determining factor in the classification for considering the tolerance limit.
-
-Moreover, ASTM-1318 [20] and COST [21] highlight the average of the measurements as being a determining factor in the classification of instruments and 95 % of reliability. But in this case the standard deviation of the mean is important for the influence of the dynamic effect. No tyre load measurement shall be taken until the oscillations induced by inertial forces (for example, via a load of undulating liquid) of the vehicle have subsided to a point that the indicated tyre load changes less than three scale divisions in 3 s. If more than 6 s are required to reach this stable condition when making any tyre load measurement after the brakes on the vehicle being weighed are fully released, the vehicle shall be eliminated from the test unit for type approval test loading [20].
-
-Acknowledgements:
-
-INMETRO - National Institute of Metrology, Quality and Technology, Brazil ANTT - National Land Transport Agency, CCR, Nova Dutra The Authors Luciano Bruno Faruolo Division of mass and length, Board of Legal Metrology, INMETRO Fernando Augusto de Noronha Castro Pinto Mechanical Engineer Department, Federal University of Rio de Janeiro
-
-![](../figures/fig-p019-01.png)
-
-![](../figures/fig-p019-02.png)
-
-1163–1186
 
 ## References
 

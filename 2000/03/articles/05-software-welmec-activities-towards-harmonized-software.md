@@ -111,8 +111,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-**ROMAN SCHWARTZ and ULRICH GROTTKER**
-
 ## 1 WELMEC - A short introduction
 
 In 1990 fifteen EU countries and three countries in the European Free Trade Association (EFTA) signed a Memorandum of Understanding (MoU) which formally established WELMEC as the (Western) European Legal Metrology Cooperation. The MoU is of an exclusively recommendatory nature, i.e. WELMEC is a free cooperation which seeks to reach agreement on a range of issues of mutual interest and wide importance [1]. Since 1995, five countries from central Europe have joined WELMEC as Associate Members.

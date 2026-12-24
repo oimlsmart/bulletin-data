@@ -95,17 +95,17 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-**Elvira Buzac and Costin Cepisca**
-
 ## Abstract
 
 The main mission of the Romanian Bureau of Legal Metrology (BRML, a specialized body of the state central public administration) is to ensure the scientific background for the consistency and accuracy of measurements in Romania. In 1956, Romania became a founding member of the International Organization of Legal Metrology, and has participated in the production of a number of OIML Recommendations and Documents by voting as a member of the CIML. This paper describes the efforts made to ensure the accuracy of electrical energy measurements, an activity which falls under the scope of legal metrology. The measuring instruments and installations used in the public domain to measure electrical energy fall under the regulated area and the objective is, of course, to prevent incorrect measurements and to protect the consumer. Electrical energy meters are instruments that are subject to mandatory state legal metrological control in order to ensure consumer protection.
 
 ## 1 Introduction
 
-Measuring electrical energy represents one of the activities involved in commercial transactions, the accuracy and correctitude of the measurement therefore being of interest to all the parties involved: producers, importers, transporters, distributors and consumers of electrical energy.
+ELECTRICAL ENERGY The importance of accurate measurement of electrical energy, and the performance of modern electricity meters ELVIRA BUZAC Expert engineer, PhD student, Electrical Measurements Laboratory National Institute of Metrology Bucharest, Romania COSTIN CEPISCA Prof. Dr., Metrology Department Faculty of Electrical Engineering Polytechnica University Bucharest, Romania
 
 The importance of accurately measuring electrical energy used by households and small companies has increased over recent years as a result of a new legislation which aims to provide consumer protection in this field.
+
+Measuring electrical energy represents one of the activities involved in commercial transactions, the accuracy and correctitude of the measurement therefore being of interest to all the parties involved: producers, importers, transporters, distributors and consumers of electrical energy.
 
 The Ordinance of the Government (OG) No. 20/1992 regarding metrology, approved and amended by Law No. 11/1994, with other subsequent amendments, stipulates in Chapter 1, Art. 3:
 
@@ -116,6 +116,8 @@ In order to protect natural and legal persons against the harmful effects of inc
 for measurements falling under the public domain Romania is very much interested in producing high quality goods and services that comply with both international and European standards.
 
 Concerns regarding how to guarantee the quality of measurements have had a positive effect concerning consumer and environmental protection, and also concerning safety.
+
+Romania is very much interested in producing high quality goods and services that comply both with international and with European standards. Providing consumer protection in all fields falling under the public domain, besides being a constant topic for mass media, has proved to be a beneficial activity not only for consumers, but also for producers of goods and services. The BRML is constantly concerned with organizing metrology in Romania in line with modern principles, as well as with the maintenance and development of the national system of measurement standards, as a basis for uniform and correct measurements, with the approval of investment projects, aiming at purchasing highly accurate measuring equipment, and with promoting programs for the implementation in all its subordinate laboratories of quality systems in compliance with the ISO/IEC 17025:2005 international standard “General requirements for the competence of testing and calibration laboratories”, the previous version of which was adopted in 2000 without any change as a European standard, translated into Romanian in 2001 and adopted as a Romanian standard, then brought up to date in 2005.
 
 OIML Recommendations and Documents also form the basis for regulatory metrological documents issued in Romania.
 
@@ -132,22 +134,6 @@ c) national initial metrological verifications;
 d) European initial verifications;
 
 e) metrological notice.
-
-ELECTRICAL ENERGY The importance of accurate measurement of electrical energy, and the performance of modern electricity meters ELVIRA BUZAC Expert engineer, PhD student, Electrical Measurements Laboratory National Institute of Metrology Bucharest, Romania COSTIN CEPISCA Prof. Dr., Metrology Department Faculty of Electrical Engineering Polytechnica University Bucharest, Romania
-
-A variety of instruments may be used to measure electrical energy. Beside the classical watt-hour meters for active electrical energy, whose operation is based on the electromagnetic induction principle, a wide variety of electronic meters has been developed in recent years at a rapidly increasing rate, along with the development of microelectronics, based on the following measurement principles: the double amplitude and duration modulation principle;
-
-the Hall multiplier principle; and the thermoelectric multiplier principle.
-
-The rapid modernization of electrical energy meters is also a result of manufacturers’ efforts to meet current consumer requirements regarding the technical, structural and metrological characteristics of those measuring instruments that are used in the public domain.
-
-Based on its role, competence and accumulated experience, at the National Institute of Metrology (within the AC Measurements Workgroup of its Electrical Measurements Laboratory) a large number of electrical energy meters for small consumers such as households were assessed, within their type testing for the type approval certificates granted by the BRML Type Approval Department (SAM), as well as within their initial verification, their subsequent periodic verification and their verification after repair. Active electrical energy meters for household and industrial consumers are tested in metrology laboratories where all the tests required by specific standards in force are carried out in order to assess the meters. A new issue that currently has to be dealt with is the quality of the electrical energy. Tests such as impulse voltage tests for circuits and between the circuits, tests for electromagnetic compatibility (EMC), for immunity to electrostatic discharges, immunity to electromagnetic HF fields, fast transient burst test and radio interference measurement, stipulated in certain European standards, are now also stipulated in the respective Romanian standards; they are intended to lead to a correct assessment of the behavior of the electrical energy measuring instruments.
-
-Recently, it has become more important to be able to accurately measure electrical energy used by small consumers and now it is also possible to remotely read individual consumers’ meters; this data is then directly stored in the memory of a central computer.
-
-The development of static energy meters should also be mentioned, as these enable the consumer to pay for the electrical energy using a card.
-
-The maximum admissible error for electrical energy meters is defined depending on the current running through the meter and on the power factor, always indicated as a relative error.
 
 State metrological control for measuring instruments in use in the public domain is exerted through: a) periodic metrological verifications;
 
@@ -171,19 +157,21 @@ At the same time, there is increasing consumer awareness regarding the importanc
 
 Also, the increasing number of consumers calls for new ways to measure the amount of electrical energy which is transferred, for example by remote metering.
 
-active energy meters, in different models.
+A variety of instruments may be used to measure electrical energy. Beside the classical watt-hour meters for active electrical energy, whose operation is based on the electromagnetic induction principle, a wide variety of electronic meters has been developed in recent years at a rapidly increasing rate, along with the development of microelectronics, based on the following measurement principles: the double amplitude and duration modulation principle;
 
-Static meters, which tend to replace classic induction meters, may include an optical communication port that can be used both to read the information stored in the meter’s memory and to program the meter.
+the Hall multiplier principle; and the thermoelectric multiplier principle.
 
-These meters may also include a built-in clock and calendar, used to change the tariffs. The electrical energy consumption may be recorded using several tariffs and switching from one tariff to another may be programmed depending on various parameters such as the season, whether it is a weekday or weekend, or the time of day.
+The rapid modernization of electrical energy meters is also a result of manufacturers’ efforts to meet current consumer requirements regarding the technical, structural and metrological characteristics of those measuring instruments that are used in the public domain.
 
-Static meters may store in their memory data regarding the index of each tariff or the overall index covering a longer period when the circuits are not powered up. The measurement accuracy, the low own energy consumption, the possibility to program hourly tariffs, the possibility to be connected to a computer via a built-in interface and to store information, the reduced size and weight, as well as other advantages provided by electronic meters, make it possible to successfully and accurately use these instruments to measure electrical energy.
+Based on its role, competence and accumulated experience, at the National Institute of Metrology (within the AC Measurements Workgroup of its Electrical Measurements Laboratory) a large number of electrical energy meters for small consumers such as households were assessed, within their type testing for the type approval certificates granted by the BRML Type Approval Department (SAM), as well as within their initial verification, their subsequent periodic verification and their verification after repair. Active electrical energy meters for household and industrial consumers are tested in metrology laboratories where all the tests required by specific standards in force are carried out in order to assess the meters. A new issue that currently has to be dealt with is the quality of the electrical energy. Tests such as impulse voltage tests for circuits and between the circuits, tests for electromagnetic compatibility (EMC), for immunity to electrostatic discharges, immunity to electromagnetic HF fields, fast transient burst test and radio interference measurement, stipulated in certain European standards, are now also stipulated in the respective Romanian standards; they are intended to lead to a correct assessment of the behavior of the electrical energy measuring instruments.
 
-## 4 Conclusions
+These findings are the result of the initial metrological verifications, performed within the AC Measurements Workgroup, for 10 000 static single phase
 
-Romania is very much interested in producing high quality goods and services that comply both with international and with European standards. Providing consumer protection in all fields falling under the public domain, besides being a constant topic for mass media, has proved to be a beneficial activity not only for consumers, but also for producers of goods and services. The BRML is constantly concerned with organizing metrology in Romania in line with modern principles, as well as with the maintenance and development of the national system of measurement standards, as a basis for uniform and correct measurements, with the approval of investment projects, aiming at purchasing highly accurate measuring equipment, and with promoting programs for the implementation in all its subordinate laboratories of quality systems in compliance with the ISO/IEC 17025:2005 international standard “General requirements for the competence of testing and calibration laboratories”, the previous version of which was adopted in 2000 without any change as a European standard, translated into Romanian in 2001 and adopted as a Romanian standard, then brought up to date in 2005.
+Recently, it has become more important to be able to accurately measure electrical energy used by small consumers and now it is also possible to remotely read individual consumers’ meters; this data is then directly stored in the memory of a central computer.
 
-The accurate measurement of electrical energy in Romania has become more and more important For example, in the case of directly connected static energy meters of accuracy class 1, the relative permissible error is:
+The development of static energy meters should also be mentioned, as these enable the consumer to pay for the electrical energy using a card.
+
+The maximum admissible error for electrical energy meters is defined depending on the current running through the meter and on the power factor, always indicated as a relative error.
 
 ± 1.0 % for current values within the range 0.1 × Ib ≤ I ≤ Imax and for cos ϕ = 1, as well as within the range
 
@@ -205,9 +193,19 @@ For example, an active energy meter with the following characteristics: Ib = 10 
 
 In order to illustrate the metrological behavior of static single phase active energy meters, Figures 1, 2 and 3 show the curves corresponding to the relative measurement errors for various types of meters together with the curves of the corresponding permissible errors allowing their comparison.
 
+active energy meters, in different models.
+
 As one may deduce from these graphic representations, static single phase active energy meters, with accuracy class 1, exhibit low measurement errors compared with the values of the permissible errors.
 
-These findings are the result of the initial metrological verifications, performed within the AC Measurements Workgroup, for 10 000 static single phase
+Static meters, which tend to replace classic induction meters, may include an optical communication port that can be used both to read the information stored in the meter’s memory and to program the meter.
+
+These meters may also include a built-in clock and calendar, used to change the tariffs. The electrical energy consumption may be recorded using several tariffs and switching from one tariff to another may be programmed depending on various parameters such as the season, whether it is a weekday or weekend, or the time of day.
+
+Static meters may store in their memory data regarding the index of each tariff or the overall index covering a longer period when the circuits are not powered up. The measurement accuracy, the low own energy consumption, the possibility to program hourly tariffs, the possibility to be connected to a computer via a built-in interface and to store information, the reduced size and weight, as well as other advantages provided by electronic meters, make it possible to successfully and accurately use these instruments to measure electrical energy.
+
+## 4 Conclusions
+
+The accurate measurement of electrical energy in Romania has become more and more important For example, in the case of directly connected static energy meters of accuracy class 1, the relative permissible error is:
 
 Fig. 1 Relative errors for various types of static single phase active energy meters cos ϕ = 1, accuracy class 1 Fig. 2 Relative errors for various types of static single phase active energy meters cos ϕ = 0.8 lead, accuracy class 1 Fig. 3 Relative errors for various types of static single phase active energy meters cos ϕ = 0.5 lag, accuracy class 1
 

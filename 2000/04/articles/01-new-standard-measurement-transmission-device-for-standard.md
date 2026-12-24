@@ -92,23 +92,29 @@ source_pdf: oiml_bulletin_october_2000.pdf
 series_continuation: false
 ---
 
-**Chen-Senlin**
-
 ## Abstract
 
+of the standard track scale The standard instrument used to inspect the standard track scale is designed to maximum limits of analogue detection of the test weight wagon.
+
+![](../figures/fig-p007-01.png)
+
+![](../figures/fig-p007-02.png)
+
+![](../figures/fig-p007-03.png)
+
+In order to conform to the above, the standard track scale general design and construction, components and materials, installation and adjustment, etc. were all given full consideration.
+
+## 2 Methods of installation and adjustment
+
 This paper first gives a brief introduction to the manufacture of a standard track scale that complies with the Class II accuracy requirements of OIML R 76 (1992) Nonautomatic weighing instruments. It then outlines the main specifications and structural characteristics of the 11 m standard track scale.
+
+structural characteristics of the 11 m standard track scale Accuracy class: OIML R 76 Class II Maximum capacity (Max.): 100 t Minimum capacity (Min.): 18 t Verification scale interval (e): 2 kg No. of verification scale intervals (n): 50 000 Length of weighing surface: 11 m Gauge: 1 435 mm Actual scale interval (d): 0.1 kg Number of actual scale intervals: 1 000 000 Actual measurement value:
 
 ## 1 Introduction
 
 OIML R 76 stipulates in subclause 3.5.1 that the mpe of a Class III scale for trade use should be as in Table 1, where e is the verification scale interval, which in China is equal to 20 kg or 50 kg for Class III nonautomatic track scales and 2 kg for Class II instruments.
 
 Static track scales for business usage (which fall under the category of nonautomatic weighing instruments and which are widely used in China for railway transportation trade measurements) should also meet the above requirements. However, the measurement mpe of railway track scale test weight wagons should be less than 1/3 of the Class III mpe in Table 1. The standard track scale (which is the standard equipment used for measurement inspection of the test weight wagon) should be less than 1/3 of the mpe of the test weight wagon. Therefore, the mpe of the standard track scale should be less than 1/9 of the mpe of Class III in Table 1. Since the mpe of Class II scales stipulated in R 76 is 1/10 that of Class III scales, the standard track scale should meet Class II requirements.
-
-In order to conform to the above, the standard track scale general design and construction, components and materials, installation and adjustment, etc. were all given full consideration.
-
-## 2 Methods of installation and adjustment
-
-of the standard track scale The standard instrument used to inspect the standard track scale is designed to maximum limits of analogue detection of the test weight wagon.
 
 Maximum permissible errors on initial verification Class Class Class Class For loads m expressed in verification scale intervals e ± 0.5 e 0  m  50 000 0  m  5 000 0  m  500 0  m  50 ± 1 e 50 000  m  200 000 5 000  m  20 000 500  m  2 000 50  m  200 ± 1.5 e 200 000  m 20 000  m  100 000 2 000  m  10 000 200  m  1 000 Table 1 Maximum permissible errors for increasing or decreasing loads BIML note: Table reproduced as in OIML R 76 AN APPLICATION OF R 76 New standard measurement transmission device for standard track scales CHEN-SENLIN, National Track Scale Measurement Center, Standards & Metrology Research Institute (Ministry of Railways), Zhang-Xuewei, China
 
@@ -142,14 +148,4 @@ The imitated test weight wagon consisting of standard masses of the small wagon 
 
 ## 3 Main current specifications and
 
-structural characteristics of the 11 m standard track scale Accuracy class: OIML R 76 Class II Maximum capacity (Max.): 100 t Minimum capacity (Min.): 18 t Verification scale interval (e): 2 kg No. of verification scale intervals (n): 50 000 Length of weighing surface: 11 m Gauge: 1 435 mm Actual scale interval (d): 0.1 kg Number of actual scale intervals: 1 000 000 Actual measurement value:
-
 (the same loaded wagon to and fro 5 times, weighing 10 times) at 20 t: random error, σ = 0.053 kg; max. error = 0.4 kg at 40 t: random error, σ = 0.042 kg; max. error = 1.5 kg at 60 t: random error, σ = 0.157 kg; max. error = 1.2 kg at 82 t: random error, σ = 0.166 kg; max. error = 1.0 kg The 11 m standard track scale satisfies the mpe requirements for Class II and its random error is only σ = 0.166 kg, which means that it has a latent capacity to improve its accuracy.
-
-CHEN-SENLIN
-
-![](../figures/fig-p007-01.png)
-
-![](../figures/fig-p007-02.png)
-
-![](../figures/fig-p007-03.png)

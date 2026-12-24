@@ -211,19 +211,9 @@ source_pdf: oiml-bulletin-october-2014.pdf
 series_continuation: false
 ---
 
-**Wolfgang Euler and Werner Braun**
-
 In Part 11, we explained what bulk products are. Since cereals and rice have been the most important staple for thousands of years, we will deal in more detail with these bulk products – as well as with their treatment and processing. This field is covered by OIML R 107 Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers).
 
 1 and 2 Grain and agribulk terminals Figure 1 shows the receiving (unloading) process in front of the silo facility of the J. Müller Corporation – AGRI Gruppe – Brake, Unterweser (Germany). Here, Canadian cereals are just being unloaded from a large overseas cargo ship. The cereals are transported to the storage silos which can be seen in the picture, and are stored there temporarily. The cereals are unloaded by means of the lifter, with the help of suction units or mechanical units and via a discontinuous totalizing automatic weighing instrument (in the following abbreviated to “TAWI”)1 which is located in the tower which can be seen in the picture, and then via drag chain conveyers and elevators. In nearly all silo facilities all over the world, the functional processes are quite similar to those described here, no matter whether the storage facilities are large or small, or whether they are used for silos in which cereals are stored at harvest time, or whether they are used for cereal and agricultural terminals all over the globe. Figure 2 (bottom left) shows the unloading of a bulk product; the bottom right picture shows the upper part of an elevator.
-
-## 3 Technological process and the handling of
-
-loose bulk products in a mill (using cereals and flour as examples) The handling process for loose bulk products is described in Figure 3 on the following page.
-
-## 4 Constructional principle of totalizing
-
-automatic weighing instruments according to OIML R 107 The constructional principle is illustrated in Figure 4. Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers) are used to weigh the mass of a bulk product. The mass depends on the flow of the product and varies from one weighing operation to the next. Such bulk weighers are used, HISTORY OF WEIGHING Part 12: Technology for totalizing weighing instruments used for receiving (unloading) and shipping (loading) loose bulk products WOLFGANG EULER, HENNEF/SIEG – COLOGNE/BONN and WERNER BRAUN, BALINGEN/ZOLLERNALBKREIS Figure 1 J. Müller Corporation - AGRI Gruppe - Brake, Unterweser (Germany)
 
 ## 1 The totalizing automatic weighing instruments (TAWIs) used
 
@@ -234,6 +224,30 @@ here are presented and described in the magazine Mühle + Mischfutter, No. 18, S
 ![](../figures/fig-p016-02.png)
 
 e v o l u ti o n s
+
+e v o l u ti o n s Figure 4 Constructional principle of totalizing automatic weighing instruments according to OIML R 107
+
+e v o l u ti o n s Inlet area 2.
+
+Outlet area Compressed air cylinder coarse/fine Weigher feed hopper Discharge hopper Cloth sock (flexible) Cloth sock (flexible) Material flow-out Filter cloth sock at the outlet Filter cloth sock at the inlet Air recirculation during discharging Air recirculation during filling Additional ventilation with filter, located in the sheathing Outlet gages with emptying cylinder and “closed” sensor Figure 5.1 Sheathed system Figure 6 Air compensation/recirculation Sheathing Figure 7 Weighing load container
+
+e v o l u ti o n s Inlet area Air suction Air suction Material flow-out Air suction Air recirculation during discharging Air recirculation during filling In the case of “open weighing systems” of conical design, too, an air-recirculation channel is needed during the loading/unloading operation. The “air suction” which originates from the bulk product flowing out causes a differential air influence, since the size of the inlet area is much broader than the size of the outlet area. Thereby, the air suction can be more or less strong. Figure 8 Weighing hopper
+
+![](../figures/fig-p021-01.png)
+
+e v o l u ti o n s
+
+![](../figures/fig-p025-01.png)
+
+![](../figures/fig-p025-02.png)
+
+Coming in 2015 The next two articles in this series will be on OIML R 61 Automatic gravimetric filling instruments - AGFI - Bagging / Big bag, and R 51 Automatic catchweighing instruments - checkweighers and price labellers for discount groups. - IT – tara-Atare – value in automatic operation of the instrument after subtractive tare of the filled receptor IB – gross-Agross – gross weight value in discharged mass in discharged mode PT – test stop Tara = Stare tare value in non-automatic (static) mode PB – test stop Gross = Sgross gross load in non-automatic (static) mode E = Error of measurement, E = Anet – Snet = (– 240 kg – 239.98 kg = – 000.02 kg) e v o l u ti o n s TAWI – Weighing instrument with discharge weighing kg IT test stop Tara = Print or displayed value of the i th single load Atare./ autom. operation IT 000.0 PT test stop Tara = Displayed value of the i th single load Stare / in non-automatic operation PT + 000.00 IB test stop Gross = after hopper discharge in Agross / automatic operation IB – 240.0 PB test stop Gross = after hopper discharge Sgross / in non-automatic operation Weight addition PB
+
+- 239.98 +000.02
+
+## 3 Technological process and the handling of
+
+loose bulk products in a mill (using cereals and flour as examples) The handling process for loose bulk products is described in Figure 3 on the following page.
 
 (1) Weighing instrument for unloading cereals from 750 kg to 10 000 kg. This receiving weighing instrument is a so-called “open weighing system”.
 
@@ -264,8 +278,6 @@ Bagging of different types of flour:
 ![](../figures/fig-p017-03.png)
 
 ![](../figures/fig-p017-04.png)
-
-e v o l u ti o n s Figure 4 Constructional principle of totalizing automatic weighing instruments according to OIML R 107
 
 ## 1 Weigher feed hopper
 
@@ -309,7 +321,13 @@ pneumatic pressure switch
 
 ## 11 Air-circulating channel
 
+## 4 Constructional principle of totalizing
+
+automatic weighing instruments according to OIML R 107 The constructional principle is illustrated in Figure 4. Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers) are used to weigh the mass of a bulk product. The mass depends on the flow of the product and varies from one weighing operation to the next. Such bulk weighers are used, HISTORY OF WEIGHING Part 12: Technology for totalizing weighing instruments used for receiving (unloading) and shipping (loading) loose bulk products WOLFGANG EULER, HENNEF/SIEG – COLOGNE/BONN and WERNER BRAUN, BALINGEN/ZOLLERNALBKREIS Figure 1 J. Müller Corporation - AGRI Gruppe - Brake, Unterweser (Germany)
+
 for example, as weighing instruments for the loading and unloading of lorries and ships transporting products which are sold in loose or bulk form such as cereals, rice, flour, concentrated feed (raw materials), etc. If bulk is to be unloaded, the infeed gates (2) open after the automatic hopper weigher has been started. If, on the other hand, a ship or a vehicle is to be loaded with bulk directly from one of the shipping silos (cylinders), then the level indicator (1.1) must show – before the infeed gates open – that there is a sufficient quantity of the product in store (this must be sufficient for two to three weighings).
+
+Weighing instruments for loading and unloading ships and vehicles are provided with a pneumatic pressure controller and with a reserve tank for compressed air (7). If creep or an abrupt drop in the compressed air occurs, this is detected by the pressure controller. Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers) have been designed in such a way that when the compressed air fails, the weighing instrument completes the current weighing cycle and then stops in the base position “Stop!
 
 If a ship or a vehicle is to be loaded with bulk directly from the silo, a quantity indicator for the silo is not required. The different quantities of bulk still pouring down form the various shipping silos to the “bulk weighing system – weigh hopper” after the loading process has finished are set up in the parameters of the electronic, totalizing weighing system Bulk controller (4). Using this method, exact loading masses are achieved, as the different slide gates of the silo close as soon as the respective quantity of bulk has been reached. In this way, the transport paths between the shipping silos and the bulk weigher run until they are empty. If the next product is the same, there is no empty transport.
 
@@ -319,6 +337,16 @@ During the filling process, the bulk product is separated into the three differe
 
 ![](../figures/fig-p018-01.png)
 
+When the declared target mass has been reached, the infeed gates close. The information that the infeed gates are closed is given by a sensor (electronic limit switch 2.1). During the time the weighing instrument is stabilizing, a setting-down time begins, after which the automatic stability detector is queried (stability over 1, 2 or 3 totalization scale intervals (dt ) during two to three measuring cycles). When the bulk weigh hopper is fully stabilized, the value of the full weighing instrument is either recorded (in the case of back-weighing) or (in the case of discharge weighing) tared (by subtraction).
+
+What is determined is therefore the actual mass of the bulk product that has been applied to the load receptor (i.e. to the weighing hopper) of the weighing instrument. The actual mass is determined by continuous addition (totalizing) of the results of as many single weighings as desired.
+
+After the mass value has been totalized, the discharge low-level indicator (6.1) in the discharge hopper (6) is queried. This discharge low-level indicator is positioned in such a way that it is ensured that the discharge hopper can accommodate at least one full weighing at the maximum capacity of the weighing instrument. If the silo indicator displays “OK for emptying”, the discharge gates (5) open. The closing of the discharge gates is initiated depending on the mass. This means that the discharge gates (5) close when an adjustable mass value in the lower weighing range has not been reached, plus an additional safety time. The information that the gates are closed is given by a sensor (electronic limit switch 5.1). The product is removed by, for example, a take-away conveyor (8), a drag-chain conveyor or an elevator.
+
+- Empty” with the weighing container discharged. Any further weighing process is stopped. Only when sufficient compressed air (4 to 6 bar) is available again, is the bulk weigher released automatically by the pressure controller (7) to continue the loading or unloading process. The entire pneumatic system is located in position 7.
+
+Since during the operation of discontinuous totalizing automatic weighing instruments (totalizing hopper weighers) no operating staff is present, it must be ensured by the mode of operation of the automatic e v o l u ti o n s
+
 weighing instrument that faults in the weighing process are either eliminated by constructive measures or that they are detected and notified by automatic monitoring devices.
 
 Possible faults in the weighing process are, for example exceeding the maximum capacity, or irregularity in the discharge hopper (discharge of the bulk product).
@@ -326,6 +354,8 @@ Possible faults in the weighing process are, for example exceeding the maximum c
 The following operating modes of a discontinuous totalizing automatic weighing instrument (totalizing hopper weigher) are possible:
 
 discharge weighing: weighing where the bulk product flows out of the previously tared, full weighing container and the mass of the removed product is directly indicated (subtractive weighing);
+
+After the weighing system has come to a rest (after shakers, belts elevators and the dust-extracting system have been switched off and air pressure equalization has been effected), the analogue value of the mass is determined as the result of the weighing instrument for testing (“Stop! – Empty”) and recorded. After that, the automatic totalizing hopper weigher/TAWI is released for automatic operation.
 
 back-weighing: weighing of the bulk product which remains in or on the load receptor after the weighing container has been discharged. The result of this weighing is subtracted from the weighing result that has previously been obtained for the filled weighing container. The mass of the full weighing instrument is stored, and the mass after discharge of the weighing instrument is subtracted from the previously stored value. The mass determined in this way is the current mass for the delivered bulk product quantity.
 
@@ -351,31 +381,15 @@ The sheathed system is shown in Figure 5, for which the key is as follows:
 
 the configuration), in order to achieve as exact a loading mass as possible.
 
-When the declared target mass has been reached, the infeed gates close. The information that the infeed gates are closed is given by a sensor (electronic limit switch 2.1). During the time the weighing instrument is stabilizing, a setting-down time begins, after which the automatic stability detector is queried (stability over 1, 2 or 3 totalization scale intervals (dt ) during two to three measuring cycles). When the bulk weigh hopper is fully stabilized, the value of the full weighing instrument is either recorded (in the case of back-weighing) or (in the case of discharge weighing) tared (by subtraction).
+## 6 Circulating air compensation/air
 
-What is determined is therefore the actual mass of the bulk product that has been applied to the load receptor (i.e. to the weighing hopper) of the weighing instrument. The actual mass is determined by continuous addition (totalizing) of the results of as many single weighings as desired.
-
-After the mass value has been totalized, the discharge low-level indicator (6.1) in the discharge hopper (6) is queried. This discharge low-level indicator is positioned in such a way that it is ensured that the discharge hopper can accommodate at least one full weighing at the maximum capacity of the weighing instrument. If the silo indicator displays “OK for emptying”, the discharge gates (5) open. The closing of the discharge gates is initiated depending on the mass. This means that the discharge gates (5) close when an adjustable mass value in the lower weighing range has not been reached, plus an additional safety time. The information that the gates are closed is given by a sensor (electronic limit switch 5.1). The product is removed by, for example, a take-away conveyor (8), a drag-chain conveyor or an elevator.
-
-Weighing instruments for loading and unloading ships and vehicles are provided with a pneumatic pressure controller and with a reserve tank for compressed air (7). If creep or an abrupt drop in the compressed air occurs, this is detected by the pressure controller. Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers) have been designed in such a way that when the compressed air fails, the weighing instrument completes the current weighing cycle and then stops in the base position “Stop!
-
-- Empty” with the weighing container discharged. Any further weighing process is stopped. Only when sufficient compressed air (4 to 6 bar) is available again, is the bulk weigher released automatically by the pressure controller (7) to continue the loading or unloading process. The entire pneumatic system is located in position 7.
-
-Since during the operation of discontinuous totalizing automatic weighing instruments (totalizing hopper weighers) no operating staff is present, it must be ensured by the mode of operation of the automatic e v o l u ti o n s
+recirculation during filling and discharging (sheathed, closed system) In the case of sheathed, closed weighing systems, the air circulation compensation or the air recirculation do not, as a rule, represent any particular difficulty. When the bulk product flows or is let into the load receptor, the air present in the weighing container escapes into the lower part of the weighing system. When the product is discharged, the opposite process takes place, i.e. the product flowing out of the load receptor presses the air up, back into the weighing container.
 
 ## 7 Open system
 
 The weighing load container is visible; the size of the inlet area and of the outlet area is the same - refer to Figure 7.
 
 In the case of the “open weighing system”, the air recirculation during the filling or discharge processes is of great importance, and also of course for the weighing accuracy. It is therefore important that the size of the inlet and outlet areas is the same, so that no weighing difference occurs due to the air recirculation, especially not due to a strong “air suction” caused by the product flowing out.
-
-## 6 Circulating air compensation/air
-
-recirculation during filling and discharging (sheathed, closed system) In the case of sheathed, closed weighing systems, the air circulation compensation or the air recirculation do not, as a rule, represent any particular difficulty. When the bulk product flows or is let into the load receptor, the air present in the weighing container escapes into the lower part of the weighing system. When the product is discharged, the opposite process takes place, i.e. the product flowing out of the load receptor presses the air up, back into the weighing container.
-
-e v o l u ti o n s Inlet area 2.
-
-Outlet area Compressed air cylinder coarse/fine Weigher feed hopper Discharge hopper Cloth sock (flexible) Cloth sock (flexible) Material flow-out Filter cloth sock at the outlet Filter cloth sock at the inlet Air recirculation during discharging Air recirculation during filling Additional ventilation with filter, located in the sheathing Outlet gages with emptying cylinder and “closed” sensor Figure 5.1 Sheathed system Figure 6 Air compensation/recirculation Sheathing Figure 7 Weighing load container
 
 ### 7.1 External air-recirculation channel
 
@@ -392,6 +406,10 @@ weights during verification or inspection 7.1 7.3 7.2 7.2 7.3
 ![](../figures/fig-p020-02.png)
 
 ![](../figures/fig-p020-03.png)
+
+## 8 Open system of conical design
+
+The inlet and outlet areas are not the same size. The weighing container is visible - refer to Figure 8.
 
 Due to the difference between the size of the outlet area and the – larger – size of the inlet area, weighing differences may occur. To prevent such weighing differences, suitable technical measures must be taken, especially when the air circulation is strong due to large amounts of loaded/unloaded bulk product which cause strong air suction when flowing out of the system.
 
@@ -411,14 +429,6 @@ The technology systems for the construction – as well as for the pneumatics, s
 
 Since the introduction of strain gauge load cells in the 1950s, mass has, among other things, been determined by force measurements and electronic components such as, for example, analogue-to-digital converters and the associated obligatory functional software. Today, many people – and even experts – are, for the above reasons, unfortunately no longer familiar with “mass” determination in practical applications. In the following, we will deal in detail with the bulk controller, its functional software and the verification/ technological tests and requirements according to OIML R 107. For this purpose, the “original data” of a totalizing receiving or shipping weigher in operation are used (see Figure 9 and Figure 10).
 
-## 8 Open system of conical design
-
-The inlet and outlet areas are not the same size. The weighing container is visible - refer to Figure 8.
-
-e v o l u ti o n s Inlet area Air suction Air suction Material flow-out Air suction Air recirculation during discharging Air recirculation during filling In the case of “open weighing systems” of conical design, too, an air-recirculation channel is needed during the loading/unloading operation. The “air suction” which originates from the bulk product flowing out causes a differential air influence, since the size of the inlet area is much broader than the size of the outlet area. Thereby, the air suction can be more or less strong. Figure 8 Weighing hopper
-
-![](../figures/fig-p021-01.png)
-
 When “Stop” is activated, the weigher will carry out the complete weighing cycle until the end. After discharge has taken place and after the discharge gates have closed, the weigher will interrupt the further e v o l u ti o n s Figure 9 The most important, but simple and easy-to-understand control levels of a bulk controller: basic mask with display of the total mass showing the weighing instrument after the discharge (discharge weighing). Before, 240.0 kg of a product was on the receptor. The “Total” in the bottom row of the display indicates the new totalized mass. Symbol Meaning The weigher has been emptied.
 
 The weigher has been verified. If it has not been verified, this symbol will flash.
@@ -435,13 +445,21 @@ Value at rest (stabilization time) of the weigher: The value at rest is just bei
 
 ![](../figures/fig-p022-05.png)
 
-opening of the infeed gates. The receiving/shipping mode can be terminated with the “Abbruch” (“break-off”) key.
-
 In the “stopped” state, the receiving/shipping mode can be continued with the “Weiter” – F1 key (“Continue”). This means that the next operating cycle begins with the e v o l u ti o n s The printout from the printer which is connected to the bulk controller is often used as a delivery note. Apart from the date and the time of day, it contains the data of the customer or of the supplier as well as the product designation, etc. and, of course, the total mass of the weigher. By activating the “Ende” key, the bulk controller takes on its basic state and can then be restarted for the next receiving/shipping cycle.
 
 ### 9.2 Checking of totalizing automatic weighing
 
 instruments (TAWIs) according to OIML R 107 Static test with weights. Maximum permissible errors.
+
+Load m, expressed in totalization scale intervals (dt ) Maximum permissible error 0 &lt; m &lt; 500 + 0.5 dt 500 &lt; m &lt; 2 000 + 1.0 dt 2000 &lt; m &lt; 10 000 + 1.5 dt Note: The table above is identical to OIML R 76 Nonautomatic weighing instruments (NAWIs) – Class III – Medium accuracy.
+
+The totalization scale interval dt must not be smaller than 0.01 % and not greater than 0.2 % of the maximum capacity Max of the TAWI.
+
+![](../figures/fig-p023-01.png)
+
+![](../figures/fig-p023-02.png)
+
+opening of the infeed gates. The receiving/shipping mode can be terminated with the “Abbruch” (“break-off”) key.
 
 ### 9.3 Metrological requirements
 
@@ -463,15 +481,15 @@ Example:
 
 Accuracy class “0.5”:
 
+The type plate is applied to the weighing instrument itself. Via the fabrication numbers on the verification A realistic example, related to the conversion/modernization described below:
+
+Accuracy class “0.2”:
+
 dt = 0.2 kg ∑min ≥ 400 dt = 400 × 0.2 kg = 80 kg and Permissible error = 80 kg × 0.25 % (at initial verification) = 0.2 kg, dt At 80 kg, the permissible error on verification is thus equal to the totalization scale interval dt .
 
-Load m, expressed in totalization scale intervals (dt ) Maximum permissible error 0 &lt; m &lt; 500 + 0.5 dt 500 &lt; m &lt; 2 000 + 1.0 dt 2000 &lt; m &lt; 10 000 + 1.5 dt Note: The table above is identical to OIML R 76 Nonautomatic weighing instruments (NAWIs) – Class III – Medium accuracy.
+dt = 0.2 kg ∑min ≥ 1000 dt = 1000 × 0.2 kg = 200 kg Permissible error = 200 kg × 0.1 % (at initial verification) = 0.2 kg, dt Verification plates: The verification plate shown at the top of the next page as an example was used at “Nordwohlder Mühle” in Norwohlde (near Bassum/ Bremen) – however not for the actual verification but for e v o l u ti o n s Figure 10 Test diagram with weights prior to the static verification test
 
-The totalization scale interval dt must not be smaller than 0.01 % and not greater than 0.2 % of the maximum capacity Max of the TAWI.
-
-![](../figures/fig-p023-01.png)
-
-![](../figures/fig-p023-02.png)
+![](../figures/fig-p024-01.png)
 
 the conversion of a mechanical Chronos weighing instrument into an electronic bulk weighing system (force measurement with load cell) Bizerba ST, 2010/2011.
 
@@ -481,22 +499,6 @@ In the case of table housings, the verification plate is applied to the rear of 
 
 The data plate of the weighing instrument is applied in a clearly visible way close to the electronic mass display.
 
-The type plate is applied to the weighing instrument itself. Via the fabrication numbers on the verification A realistic example, related to the conversion/modernization described below:
-
-Accuracy class “0.2”:
-
-dt = 0.2 kg ∑min ≥ 1000 dt = 1000 × 0.2 kg = 200 kg Permissible error = 200 kg × 0.1 % (at initial verification) = 0.2 kg, dt Verification plates: The verification plate shown at the top of the next page as an example was used at “Nordwohlder Mühle” in Norwohlde (near Bassum/ Bremen) – however not for the actual verification but for e v o l u ti o n s Figure 10 Test diagram with weights prior to the static verification test
-
-![](../figures/fig-p024-01.png)
-
-Test procedure when the weighing unit of the automatic totalizing hopper weigher or of the TAWI is used as a weighing instrument for testing If single loads are to be weighed in non-automatic operation, it must be possible to interrupt the automatic operation two times during each weighing cycle. If the automatic totalizing hopper weigher/TAWI is used as a weighing instrument for testing, the analogue display for the single test loads must be determined by the addition of standard weights, or a 10-fold higher resolution must be available for control purposes.
-
-Interruption before discharging, after taring of the filled weighing instrument to 000.0 kg – IT (Atare): Push (Prüfstop − “Test stop”, see page 21) The automatic determination of the mass after subtractive taring must be interrupted in automatic operation.
-
-After the weighing system has come to a rest (after shakers, belts elevators and the dust-extracting system have been switched off and air pressure equalization has been effected), the analogue value of the mass is determined as the result of the weighing instrument for testing (“Stop! – Empty”) and recorded. After that, the automatic totalizing hopper weigher/TAWI is released for automatic operation.
-
-Interruption after discharging and determination of the discharged product quantity – PB (Sgross – Static): Push (Prüfstop − “Test stop”, see page 21) After the discharged product quantity has been determined, automatic determination of the mass is again interrupted in automatic operation (after shakers, belts, elevators and the dust-extracting system have been switched off and air pressure equalization has been effected). The analogue value of the discharged product quantity of the mass is determined as the result of the weighing instrument for testing (“Stop! – Full”) and recorded. After that, the automatic totalizing hopper/TAWI is released for automatic operation.
-
 plate of the ST bulk controller and the type plate on the weighing instrument, it is documented and ensured that these belong together.
 
 ### 9.4 Dynamic verification test in static weighing
@@ -505,14 +507,10 @@ operation with a product Tests with a bulk product Bulk receiving or bulk shippi
 
 Test quantity The tests with a bulk product must be carried out at loads close to Min and when the automatic totalizing hopper weigher is loaded with a test quantity which corresponds at least to the smallest quantity conveyed, ∑min. In the functional test, at least 5 weighing cycles must be carried out.
 
-e v o l u ti o n s
+Test procedure when the weighing unit of the automatic totalizing hopper weigher or of the TAWI is used as a weighing instrument for testing If single loads are to be weighed in non-automatic operation, it must be possible to interrupt the automatic operation two times during each weighing cycle. If the automatic totalizing hopper weigher/TAWI is used as a weighing instrument for testing, the analogue display for the single test loads must be determined by the addition of standard weights, or a 10-fold higher resolution must be available for control purposes.
 
-![](../figures/fig-p025-01.png)
+Interruption before discharging, after taring of the filled weighing instrument to 000.0 kg – IT (Atare): Push (Prüfstop − “Test stop”, see page 21) The automatic determination of the mass after subtractive taring must be interrupted in automatic operation.
 
-![](../figures/fig-p025-02.png)
-
-Coming in 2015 The next two articles in this series will be on OIML R 61 Automatic gravimetric filling instruments - AGFI - Bagging / Big bag, and R 51 Automatic catchweighing instruments - checkweighers and price labellers for discount groups. - IT – tara-Atare – value in automatic operation of the instrument after subtractive tare of the filled receptor IB – gross-Agross – gross weight value in discharged mass in discharged mode PT – test stop Tara = Stare tare value in non-automatic (static) mode PB – test stop Gross = Sgross gross load in non-automatic (static) mode E = Error of measurement, E = Anet – Snet = (– 240 kg – 239.98 kg = – 000.02 kg) e v o l u ti o n s TAWI – Weighing instrument with discharge weighing kg IT test stop Tara = Print or displayed value of the i th single load Atare./ autom. operation IT 000.0 PT test stop Tara = Displayed value of the i th single load Stare / in non-automatic operation PT + 000.00 IB test stop Gross = after hopper discharge in Agross / automatic operation IB – 240.0 PB test stop Gross = after hopper discharge Sgross / in non-automatic operation Weight addition PB
-
-- 239.98 +000.02
+Interruption after discharging and determination of the discharged product quantity – PB (Sgross – Static): Push (Prüfstop − “Test stop”, see page 21) After the discharged product quantity has been determined, automatic determination of the mass is again interrupted in automatic operation (after shakers, belts, elevators and the dust-extracting system have been switched off and air pressure equalization has been effected). The analogue value of the discharged product quantity of the mass is determined as the result of the weighing instrument for testing (“Stop! – Full”) and recorded. After that, the automatic totalizing hopper/TAWI is released for automatic operation.
 
 - 240.00 Maximum permissible error on initial verification: 240.0 kg × 0.1 % = ± 0.240 kg. Test OK and passed. E = Error E – 000.02

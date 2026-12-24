@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-technique.md
   title_en: ■ technique
 - seq: 2
   pubid: OIML Bulletin 1993-03-02
@@ -45,7 +45,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-non-invasive-sphygmomanometers-a-review-and-outlook.md
 - seq: 3
   pubid: OIML Bulletin 1993-03-03
   slug: swiss-reference-gases-for-checking-emission-measuring
@@ -62,7 +62,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-swiss-reference-gases-for-checking-emission-measuring.md
 - seq: 4
   pubid: OIML Bulletin 1993-03-04
   slug: fabrication-of-knife-edges-for-a-high-precision-balance
@@ -80,7 +80,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-fabrication-of-knife-edges-for-a-high-precision-balance.md
 - seq: 5
   pubid: OIML Bulletin 1993-03-05
   slug: evolutions
@@ -94,7 +94,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-evolutions.md
 - seq: 6
   pubid: OIML Bulletin 1993-03-06
   slug: the-us-national-conference-on-weights-and-measures
@@ -113,7 +113,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-the-us-national-conference-on-weights-and-measures.md
 - seq: 7
   pubid: OIML Bulletin 1993-03-07
   slug: legal-metrology-in-the-united-states-of-america-samuel-e
@@ -129,7 +129,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-legal-metrology-in-the-united-states-of-america-samuel-e.md
 - seq: 8
   pubid: OIML Bulletin 1993-03-08
   slug: legal-metrology-in-china-today-and-tomorrow
@@ -146,7 +146,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-legal-metrology-in-china-today-and-tomorrow.md
   title_en: 'Legal metrology in China: today and tomorrow'
 - seq: 9
   pubid: OIML Bulletin 1993-03-09
@@ -164,7 +164,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-quality-assurance-for-medical-laboratories-in-germany.md
 - seq: 10
   pubid: OIML Bulletin 1993-03-10
   slug: vehicle-exhaust-emission-measurement-based-on-oiml
@@ -181,7 +181,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-vehicle-exhaust-emission-measurement-based-on-oiml.md
 - seq: 11
   pubid: OIML Bulletin 1993-03-11
   slug: evaluation-of-performance-characteristics-for-in-stack-or
@@ -198,7 +198,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-evaluation-of-performance-characteristics-for-in-stack-or.md
 - seq: 12
   pubid: OIML Bulletin 1993-03-12
   slug: oiml-recommendations-the-elimination-of-technical-barriers
@@ -215,7 +215,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-oiml-recommendations-the-elimination-of-technical-barriers.md
 - seq: 13
   pubid: OIML Bulletin 1993-03-13
   slug: update
@@ -229,7 +229,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-update.md
   title_en: ■ update
 - seq: 14
   pubid: OIML Bulletin 1993-03-14
@@ -246,7 +246,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-oiml-activities.md
 - seq: 15
   pubid: OIML Bulletin 1993-03-15
   slug: verification-of-weighing-instruments-training-course-in
@@ -264,7 +264,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-verification-of-weighing-instruments-training-course-in.md
 - seq: 16
   pubid: OIML Bulletin 1993-03-16
   slug: oiml-certificate-system-correspondence
@@ -280,7 +280,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-oiml-certificate-system-correspondence.md
 edge_cases:
   multi_article_pages: []
   bilingual_pairs: []

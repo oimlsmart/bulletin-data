@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-**ADRIANA VÂLCU**
-
 ## Abstract
 
 The provision of the mass scale below one kilogram is achieved by subdivision. This paper describes one of the methods used by INM including details of the weighing techniques, weighing schemes, equipment used and the uncertainty of measurement of all the standards involved.

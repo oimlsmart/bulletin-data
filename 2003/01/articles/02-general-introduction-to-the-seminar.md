@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2003.pdf
 series_continuation: false
 ---
 
-**Gerard Faber**
-
 K Editorial Looking towards 2003 As we enter the New Year, we can stand back and better assess not only the progress we have achieved in 2002 but also the challenging issues that the OIML will be facing in the coming years.
 
 Our Organization is in good shape: Member States consistently show a high degree of interest in our work, overall Membership continues to increase and our financial situation is healthy.

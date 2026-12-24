@@ -120,11 +120,7 @@ The German delegation, the supporting PTB team, and BIML representatives during 
 
 The meetings were hosted from the PTB, Braunschweig. Left to right: Dr Roman Schwartz, Mr Ian Dunmill and Mr Anthony Donnellan
 
-&lt;div align="center"&gt;
-
 # OIML Awards presented at the Online 56th CIML Meeting
-
-&lt;/div&gt;
 
 At its Online 56th Meeting, the Committee made the following awards:
 
@@ -154,11 +150,7 @@ The 2021 OIML CEEMS Award to:
 
 Presentation of the OIML Letter of Appreciation to Ms Regina Kluß by the CIML President, Dr Roman Schwartz
 
-&lt;div align="center"&gt;
-
 # Report on the RLMO Round Table Meeting 30 September 2021
-
-&lt;/div&gt;
 
 DR CHARLES EHRLICH AND BIML
 

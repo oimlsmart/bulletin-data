@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-technique.md
   title_en: ■ technique
 - seq: 2
   pubid: OIML Bulletin 1997-01-02
@@ -43,7 +43,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-examples-of-uncertainty-calculations-dr-g-m-s-de-silva.md
 - seq: 3
   pubid: OIML Bulletin 1997-01-03
   slug: statistical-process-measurement-assurance-used-to-ensure
@@ -60,7 +60,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-statistical-process-measurement-assurance-used-to-ensure.md
 - seq: 4
   pubid: OIML Bulletin 1997-01-04
   slug: test-procedures-for-class-e-weights-at-the-state
@@ -77,7 +77,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-test-procedures-for-class-e-weights-at-the-state.md
   title_fr: 'Test procedures for class E, weights at the State Verification Office,
     Brandenburg, Germany - G. Missuweit, conference: special feature'
 - seq: 5
@@ -95,7 +95,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-introduction-and-opening-speech.md
 - seq: 6
   pubid: OIML Bulletin 1997-01-06
   slug: speech-by-the-ciml-president-g-j-faber
@@ -111,7 +111,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-speech-by-the-ciml-president-g-j-faber.md
 - seq: 7
   pubid: OIML Bulletin 1997-01-07
   slug: developing-countries
@@ -127,7 +127,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-developing-countries.md
 - seq: 8
   pubid: OIML Bulletin 1997-01-08
   slug: rapprochement-with-the-bipm
@@ -143,7 +143,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-rapprochement-with-the-bipm.md
   title_en: Rapprochement with the BIPM
 - seq: 9
   pubid: OIML Bulletin 1997-01-09
@@ -160,7 +160,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-oiml-certificate-system.md
 - seq: 10
   pubid: OIML Bulletin 1997-01-10
   slug: budget
@@ -174,7 +174,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-budget.md
   title_en: Budget
 - seq: 11
   pubid: OIML Bulletin 1997-01-11
@@ -191,7 +191,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-agenda.md
   title_en: Agenda
 - seq: 12
   pubid: OIML Bulletin 1997-01-12
@@ -208,7 +208,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-account-of-the-conference-in-the-french-language-oiml.md
   title_en: Account of the Conference in the French language OIML round table on accreditation
 - seq: 13
   pubid: OIML Bulletin 1997-01-13
@@ -223,7 +223,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-update.md
   title_en: ■ update
 - seq: 14
   pubid: OIML Bulletin 1997-01-14
@@ -238,7 +238,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-oiml-activities.md
 - seq: 15
   pubid: OIML Bulletin 1997-01-15
   slug: oiml-workshop-in-boras-sweden-practical-test-procedures
@@ -255,7 +255,7 @@ articles:
   series_continuation: false
   bilingual_pair: 16
   source_url: null
-  file: null
+  file: articles/15-oiml-workshop-in-boras-sweden-practical-test-procedures.md
 - seq: 16
   pubid: OIML Bulletin 1997-01-16
   slug: note-on-the-2nd-meeting-of-the-joint-working-group-of-the
@@ -270,7 +270,7 @@ articles:
   series_continuation: false
   bilingual_pair: 15
   source_url: null
-  file: null
+  file: articles/16-note-on-the-2nd-meeting-of-the-joint-working-group-of-the.md
   title_fr: Note on the 2nd meeting of the joint working group of the Convention du
     Mètre and the OIML
 - seq: 17
@@ -288,7 +288,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-oiml-certificate-system.md
 - seq: 18
   pubid: OIML Bulletin 1997-01-18
   slug: oiml-in-china
@@ -303,7 +303,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-oiml-in-china.md
   title_en: OIML in China
 edge_cases:
   multi_article_pages:

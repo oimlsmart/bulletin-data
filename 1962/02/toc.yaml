@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-le-probleme-international-de-la-pollution-de-l-air.md
   title_fr: Le problème international de la pollution de l'air
 - seq: 2
   pubid: OIML Bulletin 1962-02-02
@@ -42,7 +42,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-la-metrologie-dans-la-republique-arabe-unie.md
   title_fr: La métrologie dans la République Arabe Unie,
 - seq: 3
   pubid: OIML Bulletin 1962-02-03
@@ -57,7 +57,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-ministere-de-l-industrie-republique-arabe-unie.md
   title_fr: Ministère de l'Industrie, République Arabe Unie
 - seq: 4
   pubid: OIML Bulletin 1962-02-04
@@ -73,7 +73,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-circulaire-du-29-decembre-1961-relative-a-l-application-du.md
   title_fr: Circulaire du 29 décembre 1961 relative à l'application du décret n° 61-501
     du 3 mai 1961 sur les Unités de mesure et le contrôle des instruments de mesure,
 - seq: 5
@@ -89,7 +89,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-service-des-instruments-de-mesure-france.md
   title_fr: Service des Instruments de Mesure, France.
 - seq: 6
   pubid: OIML Bulletin 1962-02-06
@@ -106,7 +106,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-equipement-de-l-administration-berlinoise-des-poids-et.md
   title_fr: Équipement de l’Administration Berlinoise des Poids et Mesures en vue
     de la vérification des bascules pour véhicules routiers
 - seq: 7
@@ -123,7 +123,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-platine-et-systeme-metrique.md
   title_fr: Platine et Système Métrique
 - seq: 8
   pubid: OIML Bulletin 1962-02-09
@@ -138,7 +138,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-promotions-elections-retraites.md
   title_fr: Promotions — Élections — Retraites,
 - seq: 9
   pubid: OIML Bulletin 1962-02-10
@@ -153,7 +153,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-hommage-a-notre-ancien-president.md
   title_fr: Hommage à notre ancien Président,
 - seq: 10
   pubid: OIML Bulletin 1962-02-11
@@ -168,7 +168,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-m-l-inspecteur-general-m-jacob.md
   title_fr: M. l’Inspecteur général M. JACOB
 - seq: 11
   pubid: OIML Bulletin 1962-02-12
@@ -183,7 +183,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-u-r-s-s-m-le-professeur-dr-g-d-bourdoun.md
 - seq: 12
   pubid: OIML Bulletin 1962-02-13
   slug: roumanie-m-l-ingenieur-e-georgescu
@@ -197,7 +197,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-roumanie-m-l-ingenieur-e-georgescu.md
   title_fr: Roumanie — M. l'Ingénieur E. GEORGESCU
 - seq: 13
   pubid: OIML Bulletin 1962-02-14
@@ -212,7 +212,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-deuxieme-conference-internationale-de-metrologie-legale.md
   title_fr: Deuxième Conférence internationale de Métrologie légale,
 - seq: 14
   pubid: OIML Bulletin 1962-02-15
@@ -227,7 +227,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-vienne-autriche-12-au-17-juin-1962.md
 - seq: 15
   pubid: OIML Bulletin 1962-02-16
   slug: voix-de-la-presse-autrichienne
@@ -241,7 +241,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-voix-de-la-presse-autrichienne.md
   title_fr: Voix de la Presse Autrichienne
 - seq: 16
   pubid: OIML Bulletin 1962-02-18
@@ -256,7 +256,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-liste-des-etudes-metrologiques-entreprises-mise-a-jour.md
   title_fr: Liste des études métrologiques entreprises (mise à jour).
 - seq: 17
   pubid: OIML Bulletin 1962-02-19
@@ -272,7 +272,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-constitution-et-methode-de-travail-des-secretariats.md
   title_fr: Constitution et méthode de travail des Secrétariats-rapporteurs O.I.M.L.
     (nouvelle étude),
 - seq: 18
@@ -288,7 +288,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-etats-membres.md
   title_fr: États-Membres
 - seq: 19
   pubid: OIML Bulletin 1962-02-21
@@ -303,7 +303,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-nouveau-comite-internationa-de-metrologie-legale.md
   title_fr: Nouveau Comité Internationa! de Métrologie Légale,
 - seq: 20
   pubid: OIML Bulletin 1962-02-22
@@ -318,7 +318,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-m-le-president-j-stulla-gotz.md
   title_fr: M. le Président J. STULLA-GÔTZ
 - seq: 21
   pubid: OIML Bulletin 1962-02-23
@@ -333,7 +333,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-vice-presidences-conseil-de-la-presidence.md
   title_fr: Vice-Présidences — Conseil de la Présidence
 - seq: 22
   pubid: OIML Bulletin 1962-02-24
@@ -348,7 +348,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/22-nouveaux-membres-du-comite.md
   title_fr: 'Nouveaux Membres du Comité :'
 - seq: 23
   pubid: OIML Bulletin 1962-02-25
@@ -363,7 +363,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/23-pays-bas-cuba-u-r-s-s-royaume-uni.md
 - seq: 24
   pubid: OIML Bulletin 1962-02-26
   slug: liste-des-membres-du-comite-internationa-de-metrologie
@@ -377,7 +377,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/24-liste-des-membres-du-comite-internationa-de-metrologie.md
   title_fr: Liste des Membres du Comité Internationa! de Métrologie Légale
 edge_cases:
   multi_article_pages: []

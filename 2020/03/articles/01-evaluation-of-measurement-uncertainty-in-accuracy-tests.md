@@ -103,11 +103,11 @@ source_pdf: oiml_bulletin_july_2020.pdf
 series_continuation: false
 ---
 
+The OIML Certification System (OIML-CS) is an international system for the mutual acceptance and utilization of test results among countries. It follows globally uniform rules for standardizing measuring instruments, which are subject to legal metrological control used in commercial transactions. To participate in the OIML-CS, the National Metrology Institute of Japan evaluated the uncertainty in the accuracy test for fuel dispensers. The uncertainty sources were systematically analyzed and the major sources were quantified experimentally during severe conditions in summer and winter. The results show that the major sources of uncertainty are the temperature difference between the liquid at the outlet of the dispenser nozzle and the liquid inside the standard tanks, the error of the standard tanks, and repeatability. It is confirmed that the expanded uncertainty in the accuracy test (Calibration and Measurement Capability) is less than 0.1 %, which meets the requirement of the relevant International Recommendation.
+
 *National Metrology Institute of Japan (NMIJ), AIST*
 
 ## Abstract
-
-The OIML Certification System (OIML-CS) is an international system for the mutual acceptance and utilization of test results among countries. It follows globally uniform rules for standardizing measuring instruments, which are subject to legal metrological control used in commercial transactions. To participate in the OIML-CS, the National Metrology Institute of Japan evaluated the uncertainty in the accuracy test for fuel dispensers. The uncertainty sources were systematically analyzed and the major sources were quantified experimentally during severe conditions in summer and winter. The results show that the major sources of uncertainty are the temperature difference between the liquid at the outlet of the dispenser nozzle and the liquid inside the standard tanks, the error of the standard tanks, and repeatability. It is confirmed that the expanded uncertainty in the accuracy test (Calibration and Measurement Capability) is less than 0.1 %, which meets the requirement of the relevant International Recommendation.
 
 ## 1 Introduction
 
@@ -134,6 +134,10 @@ This report describes the sources of measurement uncertainty in the accuracy tes
 The evaluation of the conformity of fuel dispensers is performed in accordance with the test requirements specified in OIML R 117. The relative error of indication, which is the common evaluation parameter, is expressed as the ratio of the deviation of the indicated value from the true value to the true value of the fuel dispenser under standard conditions. The calculation of the relative error is referred to as the accuracy test. At NMIJ, this test is performed using a comparison method with a standard tank. The fuel oil discharged from a nozzle of the fuel dispenser under test is poured into a standard tank and the indicated value of the fuel dispenser is compared with the value of the standard tank. The liquid temperature in the standard tank is measured and the thermal expansion of the standard tank is corrected for.
 
 For the accuracy test in R 117, it is specified that the relative errors of the fuel dispenser must be determined at a minimum of six flowrates distributed over the measurement range at regular intervals between the maximum and minimum flowrates. At each flowrate, the relative errors must be independently determined at least three times.
+
+Minimum flowrate:
+
+$$u_{\text{rep}} = \frac{s}{\sqrt{3}} = \frac{0.003\ 5}{\sqrt{3}} = 0.002\ 0\text{ L} \tag{34}$$
 
 ## 3 Measurement uncertainty
 
@@ -230,17 +234,17 @@ Substituting equations (11) to (16) and equation (20) into equation (9) yields:
 
 $$u^2(V_{\text{ref}}) \simeq [V_{\text{ref}} \cdot \alpha_{\text{L}}]^2 \cdot u^2(\Delta T) + [(T_{\text{tank}} - T_{\text{base}}) V_{\text{ref}}]^2 \cdot u^2(\beta) + [\beta \cdot V_{\text{ref}}]^2 [u^2(T_{\text{tank}}) + u^2(C_{\text{T}}) + u^2(T_{\text{dis}})] + u^2(V_{\text{n}}) + u^2(C_{V_{\text{n}}}) \tag{21}$$
 
+The uncertainty of the relative error is caused by the systematic effect and does not decrease with additional measurements. The standard uncertainty $u_{\text{rep}}$ due to the repeatability of $V_{\text{i}}$ included in equation (5) is experimentally evaluated in Section 3.4.9.
+
 Finally, equation (22) is derived as the uncertainty of the relative error $u(E_{V_{\text{i}}})$ by substituting equations (7), (8), and (21) into equation (6). This equation is based on sources excluding the uncertainty due to the repeatability of the relative error ($E_{V_{\text{i}}}$).
 
 $$u^2(E_{V_{\text{i}}}) = \left(\frac{1}{V_{\text{ref}}}\right)^2 u^2(V_{\text{i}}) + \alpha_{\text{L}}^2 \cdot u^2(\Delta T) + (T_{\text{tank}} - T_{\text{base}})^2 \cdot u^2(\beta) + \beta^2 \left[u^2(T_{\text{tank}}) + u^2(C_{\text{T}}) + u^2(T_{\text{dis}}) + \left[\left(\frac{1}{V_{\text{ref}}}\right)^2 u^2(V_{\text{n}})\right] + \left[\left(\frac{1}{V_{\text{ref}}}\right)^2 u^2(C_{V_{\text{n}}})\right]\right] \tag{22}$$
 
-The uncertainty of the relative error is caused by the systematic effect and does not decrease with additional measurements. The standard uncertainty $u_{\text{rep}}$ due to the repeatability of $V_{\text{i}}$ included in equation (5) is experimentally evaluated in Section 3.4.9.
-
 The effect of the observer on the readings of the standard tank liquid level is not included in the uncertainty sources because the analysis of variance of the summer experiment (see Section 3.4.9) indicated that this effect was insignificant compared with the repeatability of the measurements.
 
-### 3.4 Calculation of uncertainty
+*¹ In principle, the uncertainty from the resolution of the indicated value of the EUT need not be taken into account because it should be included in the repeatability of the measurement. However, in this paper, the resolution is considered to be an uncertainty source in accordance with the requirement of OIML R 117.*
 
-In this section, the standard uncertainties and the sensitivity coefficients in each term of equation (22) are evaluated.
+### 3.4 Calculation of uncertainty
 
 #### 3.4.1 Uncertainty caused by the resolution (scale interval) of indicated value of EUT¹
 
@@ -248,9 +252,15 @@ There are two resolution values for the EUT, namely 0.01 L and 0.001 L. Here, $V
 
 $$u(V_{\text{i}}) = \frac{V_{\text{i,si}}}{2\sqrt{3}} = 0.000\ 29\text{ L} \tag{23}$$
 
+Here, $\Delta T_{\max}$ is the maximum value of $\Delta T$. From the results of the experiment, the maximum difference in the liquid temperature in winter, namely 0.7 K, is adopted as $\Delta T_{\max}$. The distribution of $\Delta T$ is assumed to be a rectangular distribution with a range of $\pm 0.7\text{ K}$. The standard uncertainty is obtained using equation (24).
+
+$$u(\Delta T) = \frac{\Delta T_{\max}}{2\sqrt{3}} = \frac{0.7}{2\sqrt{3}} = 0.202\text{ K} \tag{24}$$
+
 In addition, because the standard value $V_{\text{ref}}$ of the volume corresponds to the nominal capacity of the standard tank, the sensitivity coefficient is the inverse of the nominal capacity of the standard tank.
 
-*¹ In principle, the uncertainty from the resolution of the indicated value of the EUT need not be taken into account because it should be included in the repeatability of the measurement. However, in this paper, the resolution is considered to be an uncertainty source in accordance with the requirement of OIML R 117.*
+The sensitivity coefficient is $\beta = 0.000\ 048\text{ K}^{-1}$. This value is used in Sections 3.4.5 to 3.4.7.
+
+The sensitivity coefficient is the inverse of the nominal capacity of the standard tank, as shown in 3.4.1.
 
 #### 3.4.2 Uncertainty caused by a temperature difference between the outlet of the EUT nozzle and the test liquid in the standard tank
 
@@ -258,9 +268,11 @@ In the actual test, only the liquid temperature inside the standard tank is meas
 
 As shown in Figure 1, the liquid temperature at the outlet of the EUT nozzle and in the standard tank was measured in both summer and winter and its contribution to the uncertainty was estimated. The experiment was performed using a 200 L standard tank at a maximum flowrate of 45 L/min, which is generally used in fuel dispensers. The measurement results are shown in Figure 2. The equipment used for the experiments in this section and Sections 3.4.6 and 3.4.9 is specified in Section 3.5.
 
-Here, $\Delta T_{\max}$ is the maximum value of $\Delta T$. From the results of the experiment, the maximum difference in the liquid temperature in winter, namely 0.7 K, is adopted as $\Delta T_{\max}$. The distribution of $\Delta T$ is assumed to be a rectangular distribution with a range of $\pm 0.7\text{ K}$. The standard uncertainty is obtained using equation (24).
+Maximum flowrate:
 
-$$u(\Delta T) = \frac{\Delta T_{\max}}{2\sqrt{3}} = \frac{0.7}{2\sqrt{3}} = 0.202\text{ K} \tag{24}$$
+$$u_{\text{rep}} = \frac{s}{\sqrt{3}} = \frac{0.037\ 2}{\sqrt{3}} = 0.021\ 5\text{ L} \tag{32}$$
+
+In this section, the standard uncertainties and the sensitivity coefficients in each term of equation (22) are evaluated.
 
 The thermal expansion coefficient of the test liquid, which is the sensitivity coefficient, is taken as $\alpha_{\text{L}} = 0.001\ 1\text{ K}^{-1}$, i.e., the value for gasoline.
 
@@ -285,8 +297,6 @@ The sensitivity coefficient, which is the difference between the base temperatur
 Because the thermometer used to measure the temperature of the test liquid in the standard tank is used after correcting for relative errors, the uncertainty of the reading is determined by the resolution of the thermometer. Because the resolution was 0.1 K, the error distribution is considered to be rectangular with a range of $\pm 1/2$ of the resolution. The standard uncertainty is calculated using equation (26).
 
 $$u(T_{\text{tank}}) = \frac{T_{\text{tank,si}}}{2\sqrt{3}} = \frac{0.1}{2\sqrt{3}} = 0.029\text{ K} \tag{26}$$
-
-The sensitivity coefficient is $\beta = 0.000\ 048\text{ K}^{-1}$. This value is used in Sections 3.4.5 to 3.4.7.
 
 #### 3.4.5 Uncertainty of error of thermometer for standard tank
 
@@ -330,8 +340,6 @@ The scale interval of the gauge glass in the standard tanks is 0.01 L. In the re
 
 $$u(V_{\text{n}}) = \frac{V_{\text{n,si}}}{2\sqrt{3}} = \frac{0.001}{2\sqrt{3}} = 0.000\ 29\text{ L} \tag{29}$$
 
-The sensitivity coefficient is the inverse of the nominal capacity of the standard tank, as shown in 3.4.1.
-
 #### 3.4.8 Uncertainty of the error of standard tanks
 
 The standard tanks are calibrated using the weighing method at NMIJ. Table 2 shows the calibration and measurement capability for the standard tanks.
@@ -343,6 +351,12 @@ The standard tanks are calibrated using the weighing method at NMIJ. Table 2 sho
 | 10 L | 129 ppm |
 | 50 - 100 L | 57 ppm |
 | 100 - 200 L | 51 ppm |
+
+| Nominal capacity of standard tank | Standard uncertainty |
+| --- | --- |
+| 200 L | 0.021 5 L |
+| 100, 50 L | 0.004 3 L |
+| 20, 10, 5 L | 0.002 0 L |
 
 The uncertainty of the error of the standard tanks is obtained by combining the above-mentioned calibration and measurement capability of the standard tank, repeatability during calibration, and long-term stability within the calibration cycle. However, the latter two are negligibly small compared to the calibration and measurement capability. Here, the maximum value of 129 ppm in Table 2 is used as the representative value. Because the 5 L tank uses the same calibration equipment as the 10 L tank, the value for the latter is adopted for the former. Equation (30), which includes the sensitivity coefficient, is obtained.
 
@@ -357,6 +371,10 @@ $$s = \sqrt{\frac{\sum_{j=1}^{n} (E_{V_{\text{i}},j} - \bar{E})^2}{n - 1}} \tag{
 Here, $n$ is the number of repetitions ($n = 10$ in winter and $n = 12$ in summer), $E_{V_{\text{i}},j}$ is the $j$-th measured value (instrument error), and $\bar{E}$ is the arithmetic mean. The accuracy test (relative error measurement) was performed at the maximum flowrate (45 L/min, 200 L standard tank), middle flowrate (18 L/min, 50 L standard tank), and minimum flowrate (3 L/min, 5 L standard tank) for two days each in winter and summer. Figures 6 and 7 show the results for winter and summer, respectively, in terms of % of relative error measurements. Tables 3 and 4 show the results of detailed relative error measurements in terms of % and L in winter and summer, respectively. Table 5 shows the results of the experimental standard deviation of the relative error obtained from the repeated measurements.
 
 ![](../figures/fig-p014-01.png)
+
+Middle flowrate:
+
+$$u_{\text{rep}} = \frac{s}{\sqrt{3}} = \frac{0.007\ 5}{\sqrt{3}} = 0.004\ 3\text{ L} \tag{33}$$
 
 *Figure 6 Relative error and experimental standard deviation of repeated measurements for winter. Note: The data in Table 3 are outliers and were excluded*
 
@@ -387,10 +405,6 @@ Here, $n$ is the number of repetitions ($n = 10$ in winter and $n = 12$ in summe
 | | +0.18 | +0.14 | +0.009 | +0.007 |
 | **Experimental standard deviation** | **0.063 0** | **0.179 7** | **0.003 1** | **0.009 0** |
 
-*Note to Table 3: From a statistical point of view, the standard deviation on the first and second days of winter for a flowrate of 3 L/min is inconsistent with the range of variation. Therefore, the measurement results on the second day in the highlighted columns were regarded as outliers and were not adopted.*
-
-*Table 4 Results of relative error measurement in summer*
-
 | Flowrate (L/min) | Relative error of indication (%) — Aug. 2, 2018 | Relative error of indication (%) — Aug. 3, 2018 | Error of indication (L) — Aug. 2, 2018 | Error of indication (L) — Aug. 3, 2018 |
 | --- | --- | --- | --- | --- |
 | Maximum flowrate (45) | 0.00 | 0.00 | +0.010 | −0.003 |
@@ -415,6 +429,10 @@ Here, $n$ is the number of repetitions ($n = 10$ in winter and $n = 12$ in summe
 | | −0.06 | −0.14 | −0.003 | −0.007 |
 | **Experimental standard deviation** | **0.070 3** | | **0.003 5** | |
 
+*Note to Table 3: From a statistical point of view, the standard deviation on the first and second days of winter for a flowrate of 3 L/min is inconsistent with the range of variation. Therefore, the measurement results on the second day in the highlighted columns were regarded as outliers and were not adopted.*
+
+*Table 4 Results of relative error measurement in summer*
+
 *Table 5 Summary of experimental standard deviation (bold values were used for uncertainty evaluation)*
 
 | Flowrate (L/min) | Winter | Summer |
@@ -425,27 +443,9 @@ Here, $n$ is the number of repetitions ($n = 10$ in winter and $n = 12$ in summe
 
 As shown in Tables 3 and 4, the experimental standard deviation was larger in winter for all flowrates. A possible cause is the change in temperature of the liquid during measurement being larger in winter than in summer. In particular, for the minimum flowrate, the variation in repeatability on the second day of winter (February 14, 2018) was extremely large compared to that on the first day of winter. The experimental standard deviation on the second day was three times larger than that on the first day. The relative error on the second day was excluded from the evaluation because the measurement environment was possibly not sufficiently stable due to a sudden change in liquid temperature in the test of the minimum flowrate at that time. The standard uncertainty due to repeatability was evaluated using the larger value (highlighted in Table 5) of the experimental standard deviation at each flowrate in winter and summer obtained from the evaluation results. The standard uncertainty is obtained using equations (32), (33), and (34) for the maximum, middle, and minimum flowrates, respectively, because the regular test is performed using three repeated measurements. Moreover, the sensitivity coefficient is the inverse of the nominal capacity of the standard tank, as shown in Section 3.4.1.
 
-Maximum flowrate:
-
-$$u_{\text{rep}} = \frac{s}{\sqrt{3}} = \frac{0.037\ 2}{\sqrt{3}} = 0.021\ 5\text{ L} \tag{32}$$
-
-Middle flowrate:
-
-$$u_{\text{rep}} = \frac{s}{\sqrt{3}} = \frac{0.007\ 5}{\sqrt{3}} = 0.004\ 3\text{ L} \tag{33}$$
-
-Minimum flowrate:
-
-$$u_{\text{rep}} = \frac{s}{\sqrt{3}} = \frac{0.003\ 5}{\sqrt{3}} = 0.002\ 0\text{ L} \tag{34}$$
-
 The standard uncertainty of the relative error due to repeatability was estimated to be constant values, as shown in Table 6, which depend on the nominal capacity of the standard tank used.
 
 *Table 6 Standard uncertainty of error of indication due to repeatability*
-
-| Nominal capacity of standard tank | Standard uncertainty |
-| --- | --- |
-| 200 L | 0.021 5 L |
-| 100, 50 L | 0.004 3 L |
-| 20, 10, 5 L | 0.002 0 L |
 
 ### 3.5 Equipment used for experiment
 
@@ -479,11 +479,9 @@ Table 7 shows the specifications of the standard tanks used in the experiment. T
 
 *Figure 9 The experiment being conducted. The test liquid delivered from the fuel dispenser under test is being poured into the standard tank.*
 
-## 4 Summary of uncertainty estimation and discussion
-
-Tables 9 to 11 show the uncertainty budgets, which contain the standard uncertainties and sensitivity coefficients of each uncertainty source obtained in the previous sections.
-
 *Table 9 Uncertainty budget (maximum flowrate, 200 L standard tank)*
+
+*Table 10 Uncertainty budget (middle flowrate, 50 L standard tank)*
 
 | Uncertainty source | Type | Standard uncertainty $u$ | Sensitivity coefficient $c$ | $c \times u$ |
 | --- | --- | --- | --- | --- |
@@ -500,8 +498,6 @@ Tables 9 to 11 show the uncertainty budgets, which contain the standard uncertai
 | **Coverage factor $k$ (95 %)** | | | | **2** |
 | **Expanded uncertainty** | | | | **0.058 %** |
 
-*Table 10 Uncertainty budget (middle flowrate, 50 L standard tank)*
-
 | Uncertainty source | Type | Standard uncertainty $u$ | Sensitivity coefficient $c$ | $c \times u$ |
 | --- | --- | --- | --- | --- |
 | Resolution of EUT | B | 0.000 29 L | $1/V_{\text{ref}} = 0.02\text{ L}^{-1}$ | 0.000 6 % |
@@ -517,8 +513,6 @@ Tables 9 to 11 show the uncertainty budgets, which contain the standard uncertai
 | **Coverage factor $k$ (95 %)** | | | | **2** |
 | **Expanded uncertainty** | | | | **0.057 %** |
 
-*Table 11 Uncertainty budget (minimum flowrate, 5 L standard tank)*
-
 | Uncertainty source | Type | Standard uncertainty $u$ | Sensitivity coefficient $c$ | $c \times u$ |
 | --- | --- | --- | --- | --- |
 | Resolution of EUT | B | 0.000 29 L | $1/V_{\text{ref}} = 0.2\text{ L}^{-1}$ | 0.005 8 % |
@@ -533,6 +527,12 @@ Tables 9 to 11 show the uncertainty budgets, which contain the standard uncertai
 | **Combined standard uncertainty** | | | | **0.049 6 %** |
 | **Coverage factor $k$ (95 %)** | | | | **2** |
 | **Expanded uncertainty** | | | | **0.099 %** |
+
+*Table 11 Uncertainty budget (minimum flowrate, 5 L standard tank)*
+
+## 4 Summary of uncertainty estimation and discussion
+
+Tables 9 to 11 show the uncertainty budgets, which contain the standard uncertainties and sensitivity coefficients of each uncertainty source obtained in the previous sections.
 
 Based on the results of the experiments at the maximum, middle, and minimum flowrates, which are commonly used in fuel dispensers, the relative expanded uncertainty is 0.057 % to 0.099 %. This confirms that the accuracy test of fuel dispensers at NMIJ can be performed with an expanded uncertainty of less than 0.10 % (coverage factor $k = 2$) over the entire flowrate range.
 

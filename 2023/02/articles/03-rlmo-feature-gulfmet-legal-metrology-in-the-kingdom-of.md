@@ -85,9 +85,6 @@ series_continuation: false
 
 **RLMO FEATURE: GULFMET**
 
-# Legal Metrology in the Kingdom of Bahrain
-
-ABDULLA ALSAAD  
 National Metrology Lab, Kingdom of Bahrain
 
 ## Introduction
@@ -98,8 +95,6 @@ Linking east and west, Bahrain – which means “Two Seas” in Arabic – is l
 
 The Kingdom of Bahrain is a member of *The Cooperation Council for the Arab States of the Gulf*, which is located in the heart of the Arabian Gulf. The Kingdom of Bahrain consists of a group of 33 islands, and is one of the largest countries in the world in terms of population density.
 
-The Testing and Metrology Directorate (BTMD) within the Ministry of Industry and Commerce is the national standardization body of Bahrain; it was established in 1988 under the provision of the Legislative Decree No. 16 of 1985, as amended by Law No. 9 of 2016. The law stipulates that the Department of Standards and Metrology shall be the sole and approved reference for the measurement, development and approval of national standards and technical regulations in the Kingdom of Bahrain.
-
 The Department works to carry out its activities specified by law in accordance with international rules, practices and agreements concluded related to the various activities of the Department that support the requirements for safety, performance and quality in products and services in addition to environmental protection.
 
 The BTMD is a member of the Arab Industrial Development and Mining Organization (AIDMO), the Arab Center for Standardization and Metrology, and is a founder member of the Gulf Standardization Organization (GSO).
@@ -108,6 +103,8 @@ The Bahrain National Metrology Lab (NML), working in parallel with the Bahrain E
 
 OIML International Recommendations are an important tool of this supporting infrastructure and are mutually compatible and internationally recognized in the legal metrology field.
 
+# Legal Metrology in the Kingdom of Bahrain
+
 ## Legal metrology in Bahrain
 
 Bahrain is a key partner in accelerating the development revaluation in the region by working simultaneously with the Gulf Association for Metrology (GulfMet), which is a Regional Metrology Organization (RMO) established under the auspices of the GCC Standardization Organization (GSO), bringing together National Metrology Institutes (NMIs) of the United Arab Emirates, the Kingdom of Bahrain, the Kingdom of Saudi Arabia, the Sultanate of Oman, the State of Qatar, the State of Kuwait, and the Republic of Yemen.
@@ -115,6 +112,10 @@ Bahrain is a key partner in accelerating the development revaluation in the regi
 The Bahrain National Metrology Laboratory, within the testing and Metrology Department at the Ministry of Industry and Commerce, obtained international ISO/IEC 17025:2017 *General requirements for the competence of testing and calibration laboratories* accreditation for laboratory competencies from the Gulf Accreditation Center (GAC) that is recognized by the International Laboratory Accreditation Cooperation (ILAC), where the laboratory is specialized in verifica-
 
 ![](../figures/fig-p016-01.png)
+
+## Bahrain National Metrology Laboratory development
+
+The Testing and Metrology Directorate (BTMD) within the Ministry of Industry and Commerce is the national standardization body of Bahrain; it was established in 1988 under the provision of the Legislative Decree No. 16 of 1985, as amended by Law No. 9 of 2016. The law stipulates that the Department of Standards and Metrology shall be the sole and approved reference for the measurement, development and approval of national standards and technical regulations in the Kingdom of Bahrain.
 
 Kingdom of Bahrain: Location
 
@@ -127,8 +128,6 @@ tion and calibration services for several parameters in the metrology field.
 That accreditation enhances our verification procedures which basically depend on OIML Recommendations. Metrological control is a competitive service that applies information technology tools, new technological techniques, and smart verification procedures.
 
 In the field of legal metrology, the BTMD verifies a number of instruments, mainly in mass (weights and NAWI), and length, and is in the process of activating other instruments such as sphygmomanometers and thermometers. The BTMD works by undertaking regular inspections by sending inspectors to the entities to verify the weighing instruments and length measures. Our NML faced some challenges such as a shortage of technical staff, limitation of reference instruments, and transportation difficulties. These challenges have pushed us into a new era of development.
-
-## Bahrain National Metrology Laboratory development
 
 Bahrain is the smallest country in the GULFMET region, but Bahrain’s geographical area is motivating to innovate and control businesses. In 2017, the metrology team innovated a procedure based in a special section at the National Metrology laboratory to verify legal
 
@@ -147,6 +146,8 @@ The results that emerged from this experience are the first motivation factor to
 NML progress plan, 2022
 
 work procedure. Business productivity has been increased to its peak by monitoring large numbers of measuring instruments, of which there are an estimated 250 % compared to the verification procedures carried out in previous years.
+
+Mass laboratory
 
 In 2018, the main NML laboratory was the Mass laboratory, which is the national reference laboratory for the country. That was the time to redevelop the facility with the latest instruments and technologies to keep up with international laboratories. The capabilities of the mass parameter were raised from Class F&lt;sub&gt;1&lt;/sub&gt; to Class E&lt;sub&gt;2&lt;/sub&gt;.
 
@@ -169,8 +170,6 @@ During the pandemic, NML innovated a new procedure for online verification. This
 Bahrain weighing instruments statistics
 
 ![](../figures/fig-p018-03.png)
-
-Mass laboratory
 
 was completed, the market representative affixed the verification sticker on the scale.
 

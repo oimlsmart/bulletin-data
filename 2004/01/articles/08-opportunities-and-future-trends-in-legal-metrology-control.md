@@ -29,13 +29,13 @@ source_pdf: oiml_bulletin_jan_2004.pdf
 series_continuation: false
 ---
 
-**Sam Chappell**
-
 25 seminar 2020
 
 ## Introduction
 
 Currently, legal metrology control generally includes type evaluation and approval, and initial and subsequent verification. In the future, one can envision legal metrology control to also include:
+
+- manufacturer’s declaration K Subsequent verification:
 
 K quality management systems for the production of instruments and the manufacturer’s declaration of conformance of the individual instruments to the requirements of initial verification, K subsequent verification of measuring instruments carried out in a manner to provide ‘market surveillance’, and K exchange of field test information among nations that have established mutual acceptance arrangements with regard to ‘type evaluation’. This future will require oversight by ‘national responsible officials’ - legal metrology services - to ensure the competence of instrument manufacturers as well as that of participants and partners in the mutual acceptance arrangements. For maximum effectiveness, these processes should be implemented on a global basis. Thus, the OIML is expected to lead and play an important, essential role.
 
@@ -47,9 +47,9 @@ K Type evaluation and approval:
 
 - certification bodies (issuing authorities) K Initial verification:
 
-- field officials
+- Issuing authorities
 
-- manufacturer’s declaration K Subsequent verification:
+- field officials
 
 - field officials
 
@@ -67,11 +67,19 @@ The output from the various OIML Technical Committees on specific Recommendation
 
 ![](../figures/fig-p026-01.png)
 
+- rated operating conditions, reference conditions
+
+- rated operating conditions, with influence factors K Influence factors
+
+- climatic (temperature, humidity, etc.)
+
+- mechanical
+
+- electromagnetic K Repeatability and reproducibility K Discrimination and sensitivity K Reliability over time K Mutual recognition and acceptance arrangements b) Technical requirements K Indication of the results K Software K Markings K Operating instructions K Suitability for use c) Test program and procedures d) Format of the test report e) Certification or declaration of conformity Mutual recognition and acceptance arrangements Another significant development in the past decade has been the mutual acceptance arrangement being carried out under the Treaty of the Metre which focuses on physical standards and calibrations. The successful implementation of this MRA that addresses the ‘equivalence’ of national physical standards could provide the necessary confidence in the ‘traceability’ of calibrations and measurement results. It would support OIML activ1 BIML Note: Most OIML Recommendations pertain also to verification, since initial and/or subsequent verifications belong to legal metrology activity and are thus subject to national or regional regulations.
+
 seminar 2020 ities related to unifying and harmonizing the metrological control of measuring instruments globally. The basis of these mutual arrangements and oversight functions will be the principles of determining competence that have been developed in international standardization bodies such as ISO and the IEC and member organizations. Such principles are contained in ISO/IEC Standard 17025 for calibration and testing laboratories and in ISO/IEC Guide 65 for certifying bodies. Competence of such bodies can be carried out by assessments, by accreditation bodies, or by peer assessment. That is:
 
 K Bodies involved:
-
-- Issuing authorities
 
 - Testing laboratories K Methods of assessment:
 
@@ -102,16 +110,6 @@ expected to provide a firm basis for global implementation and harmonization of 
 a) Metrological requirements:
 
 K Accuracy class K Maximum permissible errors
-
-- rated operating conditions, reference conditions
-
-- rated operating conditions, with influence factors K Influence factors
-
-- climatic (temperature, humidity, etc.)
-
-- mechanical
-
-- electromagnetic K Repeatability and reproducibility K Discrimination and sensitivity K Reliability over time K Mutual recognition and acceptance arrangements b) Technical requirements K Indication of the results K Software K Markings K Operating instructions K Suitability for use c) Test program and procedures d) Format of the test report e) Certification or declaration of conformity Mutual recognition and acceptance arrangements Another significant development in the past decade has been the mutual acceptance arrangement being carried out under the Treaty of the Metre which focuses on physical standards and calibrations. The successful implementation of this MRA that addresses the ‘equivalence’ of national physical standards could provide the necessary confidence in the ‘traceability’ of calibrations and measurement results. It would support OIML activ1 BIML Note: Most OIML Recommendations pertain also to verification, since initial and/or subsequent verifications belong to legal metrology activity and are thus subject to national or regional regulations.
 
 seminar 2020 Future trends The principles of a ‘Framework for mutual acceptance arrangement on OIML type evaluation’ (MAA) are in the process of being finalized. Much has yet to be learned after the approval and implementation of the MAA. Based on the experience gained in its implementation, the MAA will require continued development and maintenance.
 

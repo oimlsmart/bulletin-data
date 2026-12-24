@@ -85,6 +85,24 @@ The required functions are provided by, but also limited by, the facilities of t
 
 This paper seeks to offer a principal way of showing how operating systems with growing complexity SOFTWARE The challenge for legal metrology of operating systems embedded in measuring instruments F. THIEL, Member of the Department for Metrological Information Technology (florian.thiel@ptb.de) U. GROTTKER, Head of the Working Group for IT in Legal Metrology (ulrich.grottker@ptb.de) D. RICHTER, Head of the Department for Metrological Information Technology (dieter.richter@ptb.de) Physikalisch-Technische Bundesanstalt (PTB), Germany
 
+embedded into a measuring instrument subject to legal metrological control can be handled in order to ensure conformity with the above-mentioned requirements.
+
+After a brief introduction, the two major operating systems are briefly introduced followed by an illustrative example showing the evolution of the complexity of the Linux kernel with the increasing number of releases. Subsequently, the contradictions between the general advantages of embedded solutions and the legal metrology regulations are discussed, which results in the analysis of the challenges which are established by the application of operating systems. Starting with an introduction to the Common Criteria approach for security of IT components, protection means for a measuring instruments with embedded operating systems are derived which finally leads to our proposed automatic examination of the system’s configuration.
+
+The Linux kernel handles process control, networking, and peripheral and file system access.
+
+security of IT components In the last decade, an international standard for IT security, the so-called Common Criteria for Information Technology Security Evaluation (CC) [7] has been developed. It provides guidance for security evaluation by laying down generic requirements for major security functionalities of IT products and assurance measures to be applied to these functionalities. The means to adapt the generic requirements to particular application areas are the so-called Protection Profiles, which are predesigned in the CC standard. While the protection profile is a means to express the security requirements in a comparable way, another instrument of the CC standard, the so-called Security Target, is a means to express the security function implemented in a particular product. By matching security targets with protection profiles, the evaluation of compliance with requirements is supported.
+
+## 2 Existing software guidance documents
+
+For the general task of software validation, appropriate support is already offered by OIML D 31:2008 General requirements for software controlled measuring instruments [8], and WELMEC Guide 7.2, available in its current issue 4 [10]. This Guide represents an interpretation of the corresponding parts of the Measuring Instruments Directive (MID) [9].
+
+The objective of these documents is to provide guidance for development engineers of manufacturers as well as for type examination engineers. By doing so, they remove any “uncertainty” as to the interpretation of the more or less generally composed software requirements laid down in regulatory documents such as, for example, in the MID, and establish mutual confidence in the results of software examination.
+
+OIML D 31 may specify details concerning the validation procedure subdivided into general and specific requirements. The general requirements specify the basic requirements which have to be fulfilled by every system. This includes the identification of the legally relevant part of the software, the correctness of the algorithms and functions, the protection against misuse and fraud, i.e. the legally relevant software shall be secured against unauthorized modification, loading, or changes by swapping the memory device.
+
+Furthermore it deals with the support of hardware features by software including fault detection and durability protection. The specific requirements of D 31 cover all deviations from the general requirements, i.e. the validation of the specification and separation of metrologically critical parts and the specification of the interfaces between the parts, the indications of measurement values and other legally relevant informa-
+
 tion, the storage of data, the transmission via the communication system, the compatibility of the operating system and the hardware, and how to handle maintenance and reconfigurations.
 
 The validation of software with respect to the developed requirements basically remains a demanding task due to the absence of straightforwardly defined procedures, i.e. of dedicated technical standards for metrological software. Despite the fact that when following the guiding documents, a considerable number of evaluations are necessary for the particular implementations they are, nevertheless, useful for a systematic, step by step analysis of the system under test.
@@ -99,31 +117,9 @@ Throughout the entire period of the Windows 9x systems through to the introducti
 
 Each of the three families of Windows operating systems: Windows 9x (legacy), Windows NT, and Windows Embedded has its own code base and design.
 
-embedded into a measuring instrument subject to legal metrological control can be handled in order to ensure conformity with the above-mentioned requirements.
+Fig. 1: A Linux kernel and its communication via different services with the user applications, indicated by the arrows. Different distributions rely on the same kernel.
 
-After a brief introduction, the two major operating systems are briefly introduced followed by an illustrative example showing the evolution of the complexity of the Linux kernel with the increasing number of releases. Subsequently, the contradictions between the general advantages of embedded solutions and the legal metrology regulations are discussed, which results in the analysis of the challenges which are established by the application of operating systems. Starting with an introduction to the Common Criteria approach for security of IT components, protection means for a measuring instruments with embedded operating systems are derived which finally leads to our proposed automatic examination of the system’s configuration.
-
-## 2 Existing software guidance documents
-
-For the general task of software validation, appropriate support is already offered by OIML D 31:2008 General requirements for software controlled measuring instruments [8], and WELMEC Guide 7.2, available in its current issue 4 [10]. This Guide represents an interpretation of the corresponding parts of the Measuring Instruments Directive (MID) [9].
-
-The objective of these documents is to provide guidance for development engineers of manufacturers as well as for type examination engineers. By doing so, they remove any “uncertainty” as to the interpretation of the more or less generally composed software requirements laid down in regulatory documents such as, for example, in the MID, and establish mutual confidence in the results of software examination.
-
-OIML D 31 may specify details concerning the validation procedure subdivided into general and specific requirements. The general requirements specify the basic requirements which have to be fulfilled by every system. This includes the identification of the legally relevant part of the software, the correctness of the algorithms and functions, the protection against misuse and fraud, i.e. the legally relevant software shall be secured against unauthorized modification, loading, or changes by swapping the memory device.
-
-Furthermore it deals with the support of hardware features by software including fault detection and durability protection. The specific requirements of D 31 cover all deviations from the general requirements, i.e. the validation of the specification and separation of metrologically critical parts and the specification of the interfaces between the parts, the indications of measurement values and other legally relevant informa-
-
-## 4 Complexity of operating systems and
-
-their evolution The configuration options are the most essential part of the Linux kernel configuration. The granularity, meaningfulness and complexity of the configuration options and their dependencies within an operating system are fundamental for the end user to successfully configure the kernel in a Linux system [11], [12].
-
-Studies of software complexity have shown that complexity can be measured by so-called software metrics [20]. Consequently, this approach was also applied by R. Lotufo in 2009 [12] to measure the complexity of 29 stable versions of the Linux kernel configuration options in order to study their evolution in terms of complexity [12].
-
-We will not go into the details of complexity analysis, but want to mention certain illustrative parameters (metrics) such as the size and the depth of the kernel. Size is a simple but nonetheless an appropriate metric for software complexity, as shown in [13]. It was found that the larger the size of the scripts, the more configuration options and dependencies between them exist. Another metric is depth as a complexity measure. This can also be understood as the average length of every different path from a configuration option node to its leaves, i.e. configuration options without dependencies. With the increasing depth of a given configuration option, the chain of dependencies lengthens and the more complex it is to comprehend all of its dependencies, and therefore the more complex it is to make changes to them.
-
-The first noticeable thing Lotufo figured out was the steady increase in size, such as in the number of Source Lines Of Code (SLOC), the number of configuration The focus of the following comparisons is mainly on the NT family. Linux is a generic term referring to Unix-like computer OS that use the Linux kernel. The primary difference between Linux and many other popular contemporary OS is that the Linux kernel and other components are free and open source software. Linux is not the only such operating system, although it is by far the most widely used. Although there are several independent distributions, they are all based on the same Linux-kernel, see Figure 1.
-
-The Linux kernel handles process control, networking, and peripheral and file system access.
+![](../figures/fig-p010-01.png)
 
 Device drivers are either integrated directly with the kernel or added as modules loaded while the system is running. Separate projects that interface with the kernel provide much of the system’s higher-level functionality. Linux is available for many types of architectures:
 
@@ -135,29 +131,53 @@ Microsoft has based many embedded platforms on the core Windows CE operating sys
 
 In the following we will assume a Linux-based system, since this operating system and its derivatives are commonly used to facilitate the development of PCbased measurement systems subject to legal metrology, primarily due to its open source philosophy and other special advantages.
 
-Fig. 1: A Linux kernel and its communication via different services with the user applications, indicated by the arrows. Different distributions rely on the same kernel.
+In the following an approach is discussed that indirectly takes advantages of a CC-based security evaluation for a Linux distribution Red Hat RHEL 5.
 
-![](../figures/fig-p010-01.png)
+## 4 Complexity of operating systems and
 
-## 5 General advantages of embedded solutions
+their evolution The configuration options are the most essential part of the Linux kernel configuration. The granularity, meaningfulness and complexity of the configuration options and their dependencies within an operating system are fundamental for the end user to successfully configure the kernel in a Linux system [11], [12].
 
-vs. legal metrology regulations The outstanding advantages of measuring systems exploiting an OS are first and foremost the facilitated access to rather complex processes such as, for example, different data transmission techniques. A second point is the immense processor and graphic power which, together with the large memory available, allows the design of very comfortable and convenient graphical user-interfaces. The multi-user access to one particular system and the interconnection of distributed sensors or different measurement units is also a very important advantage.
+Studies of software complexity have shown that complexity can be measured by so-called software metrics [20]. Consequently, this approach was also applied by R. Lotufo in 2009 [12] to measure the complexity of 29 stable versions of the Linux kernel configuration options in order to study their evolution in terms of complexity [12].
 
-And not to be forgotten, marketing has to be considered, since highly flexible systems will be sold much more easily.
+We will not go into the details of complexity analysis, but want to mention certain illustrative parameters (metrics) such as the size and the depth of the kernel. Size is a simple but nonetheless an appropriate metric for software complexity, as shown in [13]. It was found that the larger the size of the scripts, the more configuration options and dependencies between them exist. Another metric is depth as a complexity measure. This can also be understood as the average length of every different path from a configuration option node to its leaves, i.e. configuration options without dependencies. With the increasing depth of a given configuration option, the chain of dependencies lengthens and the more complex it is to comprehend all of its dependencies, and therefore the more complex it is to make changes to them.
 
-The aforementioned advantages underline that PCs are designed for flexibility, so that - with the support of the manufacturer or programmer - the user can determine and modify software- controlled functions without too much effort.
-
-options or the number of dependencies (depth) with an increasing number of distribution. The correlation of the evolution of SLOC and the configuration options was ~ 0.99, which is very high, as can be seen in Figure 2.
-
-The results for all the metrics extracted from the Linux kernel configuration scripts from release 2.6.0 to release 2.6.28 indicated that the complexity of the code for the configuration options has increased consistently. This implies that the Linux kernel development team should have difficulties in maintaining these configuration options, especially when dealing with configuration options with several dependencies, or with a long chain of dependencies.
-
-With these findings, it was considered that there may be severe inconsistencies with the configuration options that just have not been found yet, because not many developers or users have fine-tuned all of the more than 9000 configuration options in the Linux kernel. The Linux kernel configuration has reached a size and depth and therefore a level of complexity that is no longer feasible to handle and maintain without effective tools. Fig. 2: Upper graph: Evolution of size, depth and configurations of Linux kernel configuration scripts from release 2.6.0 to 2.6.28.
+The first noticeable thing Lotufo figured out was the steady increase in size, such as in the number of Source Lines Of Code (SLOC), the number of configuration The focus of the following comparisons is mainly on the NT family. Linux is a generic term referring to Unix-like computer OS that use the Linux kernel. The primary difference between Linux and many other popular contemporary OS is that the Linux kernel and other components are free and open source software. Linux is not the only such operating system, although it is by far the most widely used. Although there are several independent distributions, they are all based on the same Linux-kernel, see Figure 1.
 
 Lower graph: Plot of the number of SLOC vs. the number of configuration options with ~ 0.99 correlation. Adapted from [12].
 
 ![](../figures/fig-p011-01.png)
 
 ![](../figures/fig-p011-02.png)
+
+## 5 General advantages of embedded solutions
+
+options or the number of dependencies (depth) with an increasing number of distribution. The correlation of the evolution of SLOC and the configuration options was ~ 0.99, which is very high, as can be seen in Figure 2.
+
+vs. legal metrology regulations The outstanding advantages of measuring systems exploiting an OS are first and foremost the facilitated access to rather complex processes such as, for example, different data transmission techniques. A second point is the immense processor and graphic power which, together with the large memory available, allows the design of very comfortable and convenient graphical user-interfaces. The multi-user access to one particular system and the interconnection of distributed sensors or different measurement units is also a very important advantage.
+
+The results for all the metrics extracted from the Linux kernel configuration scripts from release 2.6.0 to release 2.6.28 indicated that the complexity of the code for the configuration options has increased consistently. This implies that the Linux kernel development team should have difficulties in maintaining these configuration options, especially when dealing with configuration options with several dependencies, or with a long chain of dependencies.
+
+With these findings, it was considered that there may be severe inconsistencies with the configuration options that just have not been found yet, because not many developers or users have fine-tuned all of the more than 9000 configuration options in the Linux kernel. The Linux kernel configuration has reached a size and depth and therefore a level of complexity that is no longer feasible to handle and maintain without effective tools. Fig. 2: Upper graph: Evolution of size, depth and configurations of Linux kernel configuration scripts from release 2.6.0 to 2.6.28.
+
+And not to be forgotten, marketing has to be considered, since highly flexible systems will be sold much more easily.
+
+The aforementioned advantages underline that PCs are designed for flexibility, so that - with the support of the manufacturer or programmer - the user can determine and modify software- controlled functions without too much effort.
+
+In contrast to this flexibility, however, definitely stands the concept of type approval where certain characteristics and/or components are fixed so that they cannot be modified without the official consent of the approving body, because all processes or techniques which impact on the acquisition, processing, transmission and visualization of the measurement value have to be - in principle - under legal control.
+
+Strict attempts were initially made to apply these principles to PCs as well, with the result that the newly gained flexibility of PC-based measuring systems was almost completely lost for applications in legal metrology. It is obvious that an area of eternal conflicts will develop if the antagonism described above cannot be resolved. A sealed PC would be a regression, even an anachronism. It is obvious that new solutions and correspondingly extended guidance are necessary.
+
+To answer such pressing questions requires a sound knowledge of the software, software engineering techniques, and the OS, which is seldom the case even for the OS developers as we have seen above. Exemplary challenges type approval authorities will face are [23]: (i) How to prevent the activation of non-authorized parts or functions of the software.
+
+(ii) What possibilities exist to access “protected” data or commands through the operating system?
+
+(iii) Is it possible to capture data from peripherals and sensors without using the software of the instrument? (iv) Is it possible to install different, alternative software on the same hard disk, i.e. software that could use the same user interface and which could easily be confused with the approved original software?
+
+## 6 Challenges of operating systems
+
+The use of operating systems is often challenging for metrologists and even for system developers. Both operating systems’ philosophies mentioned above comprise highly elaborate code which requires profound knowledge to be comprehensible and applicable. Hence an in-depth code validation might fail and might not be applicable, even if the code is open source as is the case for Linux-based systems. Even welleducated and experienced developers or type approval engineers might be confused by the interconnectivity these systems provide. Therefore an observation of the operating system must be carried out from an elevated level. The level of higher functions is proposed here to check for conformity with valid requirements.
+
+As mentioned in [12], not many developers or users
 
 have fine-tuned every one of the more than 9000 configuration options in the Linux kernel, or even know all the interdependencies.
 
@@ -175,21 +195,17 @@ The prevention of the misuse of the OS can be basically obtained by the physical
 
 All of these exemplary scenarios have to be addressed to keep the system sound in the metrologist’s view, i.e. to prevent accidental or unintentional changes and intentional changes. To provide help to secure an ITsystem in legal metrology, requires the same basic approaches as to harden conventional IT-systems against manipulations. For the latter guidance is offered by several national institutions, e.g. the Federal Office for Information Security [24] (BSI), Germany or the National Security Agency [25] (NSA), USA.
 
-In contrast to this flexibility, however, definitely stands the concept of type approval where certain characteristics and/or components are fixed so that they cannot be modified without the official consent of the approving body, because all processes or techniques which impact on the acquisition, processing, transmission and visualization of the measurement value have to be - in principle - under legal control.
+## 7 The Common Criteria approach for
 
-Strict attempts were initially made to apply these principles to PCs as well, with the result that the newly gained flexibility of PC-based measuring systems was almost completely lost for applications in legal metrology. It is obvious that an area of eternal conflicts will develop if the antagonism described above cannot be resolved. A sealed PC would be a regression, even an anachronism. It is obvious that new solutions and correspondingly extended guidance are necessary.
+The big advantage of the CC approach is the comparability of evaluation results independently achieved by security evaluation bodies, besides the reference to the latest state-of-the-art of IT security. An aspect of special importance is that CC enforces the definition and clear description of assumptions and environmental conditions, under which a protection profile and a security target have been set up.
 
-To answer such pressing questions requires a sound knowledge of the software, software engineering techniques, and the OS, which is seldom the case even for the OS developers as we have seen above. Exemplary challenges type approval authorities will face are [23]: (i) How to prevent the activation of non-authorized parts or functions of the software.
+Comparability is obviously only given under the same assumptions and conditions.
 
-(ii) What possibilities exist to access “protected” data or commands through the operating system?
+The approach is applicable to products that may be implemented in hardware, firmware, application software or any combination of them. The evaluation process establishes a level of confidence that the security functionalities of IT products under evaluation meet the requirements. The CC is therefore useful as a guide for the development and evaluation of IT products, even for their procurement. The CC is intentionally flexible, enabling a range of evaluation methods to be applied to a broad variety of IT products.
 
-(iii) Is it possible to capture data from peripherals and sensors without using the software of the instrument? (iv) Is it possible to install different, alternative software on the same hard disk, i.e. software that could use the same user interface and which could easily be confused with the approved original software?
+Though the approach of CC is very valuable and the only systematic and comprehensive one available, it is not a scheme that can simply be applied by the developer of a system quasi as an add-on to the normal specification. The levels of definition of the security functions and the protection profiles differ considerably from those a programmer needs. Especially for already existing complex systems like an operating system, it is necessary to interpret the security means implemented with regard to the security functions required by the protection profile.
 
-## 6 Challenges of operating systems
-
-The use of operating systems is often challenging for metrologists and even for system developers. Both operating systems’ philosophies mentioned above comprise highly elaborate code which requires profound knowledge to be comprehensible and applicable. Hence an in-depth code validation might fail and might not be applicable, even if the code is open source as is the case for Linux-based systems. Even welleducated and experienced developers or type approval engineers might be confused by the interconnectivity these systems provide. Therefore an observation of the operating system must be carried out from an elevated level. The level of higher functions is proposed here to check for conformity with valid requirements.
-
-As mentioned in [12], not many developers or users
+Several evaluations of operating systems have been performed (Windows 2000 to Windows Vista, SuSE Linux, Red Hat Linux [26]) by the National Information
 
 Assurance Partnership (NIAP) [27]. Because of the complexity of the evaluation object, this was only possible by means of a cooperation of the evaluator with the manufacturer of the operating system.
 
@@ -211,19 +227,19 @@ In countries where metrology is legally controlled, the roles and threats to be 
 
 instrument with an embedded operating system As discussed above, due to miniaturization, future measuring instruments will more and more often be equipped with embedded processors and additional components forming a circuit equivalent to that of a PC.
 
-## 7 The Common Criteria approach for
+On such circuits it is possible to implement an operating system designed for personal computers.
 
-security of IT components In the last decade, an international standard for IT security, the so-called Common Criteria for Information Technology Security Evaluation (CC) [7] has been developed. It provides guidance for security evaluation by laying down generic requirements for major security functionalities of IT products and assurance measures to be applied to these functionalities. The means to adapt the generic requirements to particular application areas are the so-called Protection Profiles, which are predesigned in the CC standard. While the protection profile is a means to express the security requirements in a comparable way, another instrument of the CC standard, the so-called Security Target, is a means to express the security function implemented in a particular product. By matching security targets with protection profiles, the evaluation of compliance with requirements is supported.
+This distribution has received a Common Criteria Certificate EAL 4+ by the US authority NIAP [27], [28]. This certificate is only valid if the operating system is configured correctly according to strict rules. These configuration rules have been edited by another agency, NSA [25], [29].
 
-The big advantage of the CC approach is the comparability of evaluation results independently achieved by security evaluation bodies, besides the reference to the latest state-of-the-art of IT security. An aspect of special importance is that CC enforces the definition and clear description of assumptions and environmental conditions, under which a protection profile and a security target have been set up.
+The configuration rules are written for a desktop computer or a server. In the following chapter, modifications of the configuration rules [29] are discussed, that take into consideration the software requirements for legal metrology defined in OIML D 31
 
-Comparability is obviously only given under the same assumptions and conditions.
+[8] and adapt the configuration rules to these requirements. OIML D 31 [8] gives examples of configurations with PCs by focusing on the variant with a computer fully embedded into the measuring instrument. For this case a description will be given of how the protection measures offered by the operating system are used to repel the threats and possible attacks introduced above. Up-to-date multi-tasking and multi-user operating systems support the protecting of programs and data domains as well as the functions of the operating system against inadmissible impacts by users or attackers.
 
-The approach is applicable to products that may be implemented in hardware, firmware, application software or any combination of them. The evaluation process establishes a level of confidence that the security functionalities of IT products under evaluation meet the requirements. The CC is therefore useful as a guide for the development and evaluation of IT products, even for their procurement. The CC is intentionally flexible, enabling a range of evaluation methods to be applied to a broad variety of IT products.
+However, the integrated mechanisms only work if the operating system is configured correctly. Because of its complexity - as discussed above - this is not or not easily possible in each case.
 
-Though the approach of CC is very valuable and the only systematic and comprehensive one available, it is not a scheme that can simply be applied by the developer of a system quasi as an add-on to the normal specification. The levels of definition of the security functions and the protection profiles differ considerably from those a programmer needs. Especially for already existing complex systems like an operating system, it is necessary to interpret the security means implemented with regard to the security functions required by the protection profile.
+The secure configuration of a computer as part of a measuring instrument differs from that of a part of a desktop in some aspects. Due to the requirements of legal metrology, measurement data, parameters, and measuring functions of a measuring instrument in use shall not be changeable, at least not without leaving a trace.
 
-Several evaluations of operating systems have been performed (Windows 2000 to Windows Vista, SuSE Linux, Red Hat Linux [26]) by the National Information
+The idea of the security of operating systems is based upon the role of a system administrator who must be regarded as trustworthy. He is able to access all security parameters making him responsible for the security of the whole system. For a measuring instrument in use such a role is not planned in the regulations: the legally relevant functions of a measuring instrument are not allowed to be changed after the instrument has been put into use either by the manufacturer, by the users, the owners, the vendor of the measured goods or by the client. In countries that implement a market or user surveillance, it is possible that the surveillance persons - to a certain degree - take over the role of an administrator. One cannot expect, however, that surveillance staff carry out technical adjustments. It will be shown below that it is possible - without deep knowledge of the operating system - to perform a comparison of security
 
 parameters with a corresponding reference using some simple aids.
 
@@ -241,21 +257,19 @@ In the following the procedures at type examination, when putting on the market 
 
 It is impossible to analyze the kernel in the framework of a type examination of a measuring instrument. The following procedure is assumed to be an appropriate compromise between security and expenditure: The manufacturer is asked to use the kernel of a freely available Linux distribution but omitting all unnecessary modules and parts. Concerning freely available distributions, it is assumed that they do not contain inadmissible components that affect security. The comparison of the kernel software implemented in the measuring instrument with that of the reference distribution is relatively simple. Often the manufacturer has to enhance the minimum system to meet the needs of the customer. These additional parts have to be documented for the examination.
 
-On such circuits it is possible to implement an operating system designed for personal computers.
+### 8.2 Protection of legally relevant programs
 
-In the following an approach is discussed that indirectly takes advantages of a CC-based security evaluation for a Linux distribution Red Hat RHEL 5.
+Linux as a multi-user operating system protects the programs and data of the various users against those of the others. Every user has his own “User Space” that only the owner can access. If legally relevant programs are running under a user’s own account in a user space, they are protected effectively against threats (A) and (B) originating from other user spaces, i.e. against attacks by other users. No additional protection means are necessary. The legally relevant programs reside on the mass storage device of the system. The integrity of these programs is guaranteed by the means described in section 8.4.
 
-This distribution has received a Common Criteria Certificate EAL 4+ by the US authority NIAP [27], [28]. This certificate is only valid if the operating system is configured correctly according to strict rules. These configuration rules have been edited by another agency, NSA [25], [29].
+For times when the system is switched off, the exchange of the mass storage device and booting from other storages should be inhibited by conventional means (see section 8.1).
 
-The configuration rules are written for a desktop computer or a server. In the following chapter, modifications of the configuration rules [29] are discussed, that take into consideration the software requirements for legal metrology defined in OIML D 31
+### 8.3 Protection of accounts
 
-[8] and adapt the configuration rules to these requirements. OIML D 31 [8] gives examples of configurations with PCs by focusing on the variant with a computer fully embedded into the measuring instrument. For this case a description will be given of how the protection measures offered by the operating system are used to repel the threats and possible attacks introduced above. Up-to-date multi-tasking and multi-user operating systems support the protecting of programs and data domains as well as the functions of the operating system against inadmissible impacts by users or attackers.
+To be able to work on a protected Linux operating system, it is necessary to be known to the system, i.e. the user needs to “have an account”, and has to identify himself with a password. The user is granted access to his own directory and possibly also selectively to other domains. The wrong configuration could, however, enable a user to access forbidden user spaces, too. If a user could pretend to be an administrator, he could exchange or modify any program and could gain – on a permanent basis – more rights in the system than he is allowed to.
 
-However, the integrated mechanisms only work if the operating system is configured correctly. Because of its complexity - as discussed above - this is not or not easily possible in each case.
+To avoid this, the file containing information on the passwords is examined intensively for irregularities. In addition, the configuration files for user groups, the system account, the administrator account and accounts of user groups who are allowed to execute certain programs with the permission level of the administrator are examined. Of course, it is assumed that every user chooses a password that cannot be guessed and that it is kept secret.
 
-The secure configuration of a computer as part of a measuring instrument differs from that of a part of a desktop in some aspects. Due to the requirements of legal metrology, measurement data, parameters, and measuring functions of a measuring instrument in use shall not be changeable, at least not without leaving a trace.
-
-The idea of the security of operating systems is based upon the role of a system administrator who must be regarded as trustworthy. He is able to access all security parameters making him responsible for the security of the whole system. For a measuring instrument in use such a role is not planned in the regulations: the legally relevant functions of a measuring instrument are not allowed to be changed after the instrument has been put into use either by the manufacturer, by the users, the owners, the vendor of the measured goods or by the client. In countries that implement a market or user surveillance, it is possible that the surveillance persons - to a certain degree - take over the role of an administrator. One cannot expect, however, that surveillance staff carry out technical adjustments. It will be shown below that it is possible - without deep knowledge of the operating system - to perform a comparison of security
+The settings described here lead to the protection of the legally relevant software against all threats (A), (B), and (C) because access to the legally relevant user space is inhibited by these means. It has to be ensured that nobody discovers the password of the administrator or the account of the legally relevant software. In practice, this can be achieved by assigning the person who is supervising with the task of choosing a password, writing it down, protecting it from being discovered, e.g. by an opaque envelope or by putting it into a compartment within the measuring instrument and sealing it. If the system is repaired, the service personnel can break
 
 the seal and use the password. Afterwards the security steps can be carried out anew.
 
@@ -275,41 +289,27 @@ When examining the kernel, these parameters are checked and the initiating proce
 
 For the user of the system, one very comfortable property of the operating system is the plug & play
 
-### 8.2 Protection of legally relevant programs
-
-Linux as a multi-user operating system protects the programs and data of the various users against those of the others. Every user has his own “User Space” that only the owner can access. If legally relevant programs are running under a user’s own account in a user space, they are protected effectively against threats (A) and (B) originating from other user spaces, i.e. against attacks by other users. No additional protection means are necessary. The legally relevant programs reside on the mass storage device of the system. The integrity of these programs is guaranteed by the means described in section 8.4.
-
-For times when the system is switched off, the exchange of the mass storage device and booting from other storages should be inhibited by conventional means (see section 8.1).
-
-### 8.3 Protection of accounts
-
-To be able to work on a protected Linux operating system, it is necessary to be known to the system, i.e. the user needs to “have an account”, and has to identify himself with a password. The user is granted access to his own directory and possibly also selectively to other domains. The wrong configuration could, however, enable a user to access forbidden user spaces, too. If a user could pretend to be an administrator, he could exchange or modify any program and could gain – on a permanent basis – more rights in the system than he is allowed to.
-
-To avoid this, the file containing information on the passwords is examined intensively for irregularities. In addition, the configuration files for user groups, the system account, the administrator account and accounts of user groups who are allowed to execute certain programs with the permission level of the administrator are examined. Of course, it is assumed that every user chooses a password that cannot be guessed and that it is kept secret.
-
-The settings described here lead to the protection of the legally relevant software against all threats (A), (B), and (C) because access to the legally relevant user space is inhibited by these means. It has to be ensured that nobody discovers the password of the administrator or the account of the legally relevant software. In practice, this can be achieved by assigning the person who is supervising with the task of choosing a password, writing it down, protecting it from being discovered, e.g. by an opaque envelope or by putting it into a compartment within the measuring instrument and sealing it. If the system is repaired, the service personnel can break
-
 For the supervision and checking of an instrument in use, the tool can be applied again. The output has to be compared with the reference or its checksum, respectively. Even without profound knowledge of operating systems, an efficient examination of the security of measuring instruments in the field is possible.
 
 ## 10 Conclusion
 
+mechanism. Concerning security, these interfaces are problematic as even booting from external devices and the circumvention of important protection means is possible if the configuration is too weak. In any case, the option of external booting has to be blocked for measuring instruments. Basically, Universal Serial Bus (USB) interfaces should not be accessible. Single USB plug & play functions could be accepted, but their intensive and usually difficult examination is necessary. When examining a USB interface, it is checked whether the boot option is inhibited, automatic loading of drivers is de-activated and only those drivers are loaded by a script or program that are necessary.
+
 To circumvent the pitfalls introduced by the complexity of operating systems embedded in measuring instruments subject to legal verification, we proposed an initial test paradigm. An application was exemplarily designed for measuring instruments with an embedded Linux-based operating system. The paradigm was derived from an existing protection profile which received a formal certification according to the Common Criteria Standard.
 
+## 9 Automatic examination of the
+
 Based on this approach and on a basic threat scenario of measuring instruments subject to legal verification, protection means are proposed for the described configuration of measuring instruments. To this end, the compliance of a particular security solution implemented for an operating system with the security requirements established can be achieved. It is expected that the procedure described in this paper can be adapted to other variants of operating systems.
+
+configuration The measures for repelling the threats described above comprises many settings. To set them manually is errorprone and time consuming. This procedure has, therefore, been automated. This concept is well established, such hardening programs “lock down” an operating system by proactively configuring the system for increased security and decreasing its susceptibility to compromise. They can also assess a system’s current state of hardening, granularly reporting on each of the security settings with which it works. A sophisticated tool in this category is “Bastille” [30]. However, this kind of tool is constructed for application on desktops and servers. They are not appropriate for use in a measuring instrument.
 
 First applications have shown the feasibility of the paradigm. However, these first application tests also have shown the need for further developments and investigations in other fields of applications in order to reach the level of an internationally accepted standard procedure.
 
 ## Acknowledgements
 
-The authors are grateful to Norbert Greif, Heike Schrepf and Samuel Eickelberg for their helpful discussion and critical remarks in the preparation of this paper.
-
-mechanism. Concerning security, these interfaces are problematic as even booting from external devices and the circumvention of important protection means is possible if the configuration is too weak. In any case, the option of external booting has to be blocked for measuring instruments. Basically, Universal Serial Bus (USB) interfaces should not be accessible. Single USB plug & play functions could be accepted, but their intensive and usually difficult examination is necessary. When examining a USB interface, it is checked whether the boot option is inhibited, automatic loading of drivers is de-activated and only those drivers are loaded by a script or program that are necessary.
-
-## 9 Automatic examination of the
-
-configuration The measures for repelling the threats described above comprises many settings. To set them manually is errorprone and time consuming. This procedure has, therefore, been automated. This concept is well established, such hardening programs “lock down” an operating system by proactively configuring the system for increased security and decreasing its susceptibility to compromise. They can also assess a system’s current state of hardening, granularly reporting on each of the security settings with which it works. A sophisticated tool in this category is “Bastille” [30]. However, this kind of tool is constructed for application on desktops and servers. They are not appropriate for use in a measuring instrument.
-
 The tool developed by the PTB generates information about the security-relevant settings of the measuring instrument as described in sections 8.1 to 8.4. This information has to be checked and evaluated by the examiner.
+
+The authors are grateful to Norbert Greif, Heike Schrepf and Samuel Eickelberg for their helpful discussion and critical remarks in the preparation of this paper.
 
 Two applications are possible: Before type examination the tool is given to the manufacturer. The tool supports him in applying the right security settings. During type examination, the tool is executed again and the result is evaluated. If the security settings are satisfactory they are archived and a checksum is generated.
 

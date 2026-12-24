@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-technique.md
   title_en: ■ technique
 - seq: 2
   pubid: OIML Bulletin 1994-04-02
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-experimental-research-on-the-material-of-weights-in-china.md
 - seq: 3
   pubid: OIML Bulletin 1994-04-03
   slug: uncertainty-of-mass-conventional-mass-and-force-e-debler
@@ -60,7 +60,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-uncertainty-of-mass-conventional-mass-and-force-e-debler.md
 - seq: 4
   pubid: OIML Bulletin 1994-04-04
   slug: development-of-sensors-for-measuring-concentrations-of-gases
@@ -76,7 +76,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-development-of-sensors-for-measuring-concentrations-of-gases.md
 - seq: 5
   pubid: OIML Bulletin 1994-04-05
   slug: a-transfer-standard-pyrometer-developed-in-the-republic-of
@@ -93,7 +93,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-a-transfer-standard-pyrometer-developed-in-the-republic-of.md
 - seq: 6
   pubid: OIML Bulletin 1994-04-06
   slug: evolutions
@@ -107,7 +107,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-evolutions.md
 - seq: 7
   pubid: OIML Bulletin 1994-04-07
   slug: focus-far-fast
@@ -121,7 +121,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-focus-far-fast.md
 - seq: 8
   pubid: OIML Bulletin 1994-04-08
   slug: a-special-section-featuring-the-metrological-structures
@@ -140,7 +140,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-a-special-section-featuring-the-metrological-structures.md
   title_fr: A special section featuring the metrological structures and activities
     in the OIML Member States of Japan, Rep. of Korea, D.RR. of Korea, and China through
     a series of articles covering recent developments and future prospects for metrology
@@ -161,7 +161,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-the-new-measurement-law-and-prospects-for-japan-s.md
 - seq: 10
   pubid: OIML Bulletin 1994-04-10
   slug: the-national-calibration-system-in-the-republic-of-korea-j-c
@@ -177,7 +177,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-the-national-calibration-system-in-the-republic-of-korea-j-c.md
 - seq: 11
   pubid: OIML Bulletin 1994-04-11
   slug: the-status-and-prospects-of-the-national-institute-of
@@ -194,7 +194,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-the-status-and-prospects-of-the-national-institute-of.md
 - seq: 12
   pubid: OIML Bulletin 1994-04-12
   slug: iso-9000-in-europe-keeping-standards-to-a-common-standard
@@ -210,7 +210,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-iso-9000-in-europe-keeping-standards-to-a-common-standard.md
 - seq: 13
   pubid: OIML Bulletin 1994-04-13
   slug: foundation-stone-laid-for-new-norwegian-metrology
@@ -226,7 +226,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-foundation-stone-laid-for-new-norwegian-metrology.md
 - seq: 14
   pubid: OIML Bulletin 1994-04-14
   slug: information-technology-at-biml-e-weber
@@ -242,7 +242,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-information-technology-at-biml-e-weber.md
   title_en: Information technology at BIML - E. Weber
 - seq: 15
   pubid: OIML Bulletin 1994-04-15
@@ -257,7 +257,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-update.md
   title_en: ■ update
 - seq: 16
   pubid: OIML Bulletin 1994-04-16
@@ -275,7 +275,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-oiml-certificate-system-national-metrology-centre-in-vietnam.md
 - seq: 17
   pubid: OIML Bulletin 1994-04-17
   slug: reader-s-correspondence
@@ -291,7 +291,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-reader-s-correspondence.md
 edge_cases:
   multi_article_pages: []
   bilingual_pairs: []

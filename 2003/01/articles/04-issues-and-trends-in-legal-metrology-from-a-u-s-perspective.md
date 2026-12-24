@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_jan_2003.pdf
 series_continuation: false
 ---
 
-**Charles Ehrlich and Henry Oppermann**
-
 9 seminar 2020 The developments and trends in legal metrology can be summarized as follows:
 
 - Removal of barriers to trade by the adaptation of national regulations and standards to regional or even International Recommendations (of the OIML) and Standards (of ISO and the IEC);

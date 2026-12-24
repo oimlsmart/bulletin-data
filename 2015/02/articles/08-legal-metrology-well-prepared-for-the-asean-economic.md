@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_april_2015.pdf
 series_continuation: false
 ---
 
-**Manfred Kochsiek**
-
 The ASEAN Consultative Committee on Standards and Quality – Working Group on Legal Metrology (ACCSQ-WG3) is a grouping of legal metrology authorities in ASEAN. The objectives of this Working Group focus on aligning legal metrology in ASEAN to support the objectives of the ASEAN Free Trade Area (AFTA) and on ensuring that the modernization of legislation in legal metrology by ASEAN Member Countries will not result in the introduction of new technical barriers to trade. The ACCSQ-WG3 has organized numerous activities for the ASEAN Member Countries in preparation for the formation of the ASEAN Economic Community.
 
 In a PTB sponsored workshop conducted on June 2, 2014 in Siem Reap, Cambodia, ASEAN Member States concentrated on best practices in the development of metrology laws in an effort towards a harmonized legal metrology legislation and administration in the region (see OIML Bulletin Vol. LV, October 2014 [1]). A followup workshop was held in Jakarta, Indonesia, on Nov 18, 2014 also supported by the PTB with contributions by Dr. M. Kochsiek and Mr. R. Hahnewald and moderated by Andrea Ulbrich, PTB Project Coordinator.

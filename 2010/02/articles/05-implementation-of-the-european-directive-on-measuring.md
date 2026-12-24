@@ -39,13 +39,13 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-**Oleh Velychko and Tetyana Gordiyenko**
-
 ## Abstract
 
 This article describes the modern metrological normative bases used for the implementation of the European Directive on Measuring Instruments (MID) in Ukraine.
 
 ## Introduction
+
+Measuring instruments MID International Ukrainian National Comment in the MID Annex Documents, Standards Recommendations, Standards Water meters MI-001 OIML R 49-1...2 DSTU OIML R 49-1... 2 Draft EN 14154-1…3 DSTU EN 14154-1…3 Draft Gas meters and volume MI-002 EN 1359 DSTU EN 1359 conversion devices EN 12261 DSTU EN 12261 EN 12405-1 DSTU EN 12405 EN 12480 DSTU EN 12480 EN 14236 – Active electrical energy meters MI-003 EN 50470-1...3 DSTU EN 50470-1...3 Draft Heat meters MI-004 OIML R 75-1...2 – EN 1434-1...2 DSTU EN 1434-1...2 EN 1434-4...5 DSTU EN 1434-4...5 Measuring systems for continuous MI-005 OIML R 117 DSTU OIML R 117-1 Draft and dynamic measurement of OIML D 11 DSTU OIML D 11 Draft quantities of liquids other than water (fuel dispensers for motor vehicles, etc.) Automatic weighing instruments MI-006 OIML R 50-1 – – (automatic catch weighers, automatic OIML R 51-1 DSTU OIML R 51-1 Draft batch weighing machines, automatic OIML R 61-1 DSTU OIML R 61-1 rail weighbridges, automatic OIML R 106-1 DSTU OIML R 106-1 gravimetric filling instruments, OIML R 107-1 DSTU OIML R 107-1 Draft continuous automatic weighing machines (belt weighers), discontinuous and continuous totalizers, etc.) Taximeters MI-007 – – Material measures (capacity serving MI-008 OIML R 29 – measures, etc.) Dimensional measuring instruments MI-009 OIML R 66 DSTU OIML R 66 (length measuring instruments, area OIML R 129-1 – measuring instruments, multi OIML R 136-1 DSTU OIML R 136-1 Draft dimensional measuring instruments, etc.) Exhaust gas analyzers MI-010 OIML R 99/ISO 3930 DSTU ISO 3930 Draft Table 1 Harmonized Ukrainian national standards, European standards and International Documents or Recommendations referred to in the MID
 
 Mutual exchange of experience and information in legal metrology is very important, and indeed the OIML was created in order to promote the global harmonization of legal metrology procedures. The OIML has developed a worldwide technical structure that provides its Members with metrological guidelines for the elaboration of national and regional requirements concerning the manufacture and use of measuring instruments for legal metrology applications [1].
 
@@ -61,15 +61,7 @@ The Law determines the legal and organizational fundamentals for ensuring unifor
 
 The Derzhspozyvstandard of Ukraine (DSSU) exercises the state management of the activities on assurance of the uniformity of measurements in Ukraine. The resolutions of the DSSU on metrology which are adopted within its competence are obligatory for ministries, departments, local authorities, enterprises, organizations, business entities and foreign manufacturers importing measuring instruments into Ukraine. If an international agreement with Ukraine MID Implementation of the European Directive on Measuring Instruments in Ukraine OLEH VELYCHKO, Director of Institute of State Enterprise “Ukrmetrteststandard”, Kyiv, Ukraine TETYANA GORDIYENKO, Head of Department of State Enterprise “UkrSREC”, Kyiv, Ukraine
 
-to barriers to the free movement of measuring instruments. Where legal metrological control is prescribed for specified measuring instruments, only those complying with common performance requirements should be used. Legal metrological control means the control of the measurement tasks intended for the field of application of a measuring instrument, for reasons of public interest, public health, public safety, public order, protection of the environment, levying of taxes and duties, protection of consumers and fair trading.
-
-A number of measuring instruments in the field of legal metrological control are covered by a specific Directive 2004/22/EC on measuring instruments (MID) [8], adopted in March 2004. The provisions concerning measuring instruments should be the same in all the EU Member States and proof of conformity accepted through out the EU. Conformity assessment should provide a high level of confidence in those measuring instruments and their sub-assemblies, which should therefore respect the provisions of the MID. If subassemblies are traded separately and independently of an instrument, the exercise of conformity assessment should be undertaken independently of the instrument concerned. In 2009 the MID was accepted in Ukraine as the dominant technical regulation on metrology.
-
-In order to ease the task of establishing conformity with the essential requirements and to enable conformity to be assessed, it is desirable to have harmonized standards. Such harmonized standards are drawn up by private bodies and should retain their status as non-mandatory texts. To this end, the European Committee for Standardization (CEN), and the European Committee for Electrotechnical Standardization (CENELEC) are recognized as the competent bodies for the adoption of harmonized standards in accordance with the general guidelines on cooperation between the European Commission and the European Standardization bodies.
-
-For the purposes of the MID the following terms are used: “harmonized standard” means a technical specification (EN) adopted by CEN, CENELEC or jointly by both these organizations; “normative document” means a document containing technical specifications (D or R) published by the OIML.
-
-The technical and performance specifications of internationally agreed normative documents may also comply, in part or in full, with the essential requirements laid down by the MID. In those cases the use of these internationally agreed normative documents can be an alternative to the use of harmonized European standards and, under specific conditions, give rise to a presumption of conformity. Conformity with the essential requirements laid down by the MID can also be provided by specifications that are not supplied by a European technical standard or an internationally stipulates rules which differ from those in Ukraine’s legislation on metrology and metrological activity, then the country’s international agreement is executed in accordance with existing laws.
+In Ukraine the following specific conformity assessment modules are used:
 
 Measurement results may be used provided that the corresponding characteristics of measurement errors or uncertainty are known. Measuring instruments must comply with the specified operating conditions as well as with the specified accuracy requirements. Only those measuring instruments that have been successfully verified, calibrated or metrologically certified are authorized for production, repair, sale or hire in Ukraine.
 
@@ -93,6 +85,26 @@ DSTU 3215 – organization of and procedures for conducting metrological certifi
 
 the MID Legal metrological control requires conformity with specified performance requirements and should not lead
 
+to barriers to the free movement of measuring instruments. Where legal metrological control is prescribed for specified measuring instruments, only those complying with common performance requirements should be used. Legal metrological control means the control of the measurement tasks intended for the field of application of a measuring instrument, for reasons of public interest, public health, public safety, public order, protection of the environment, levying of taxes and duties, protection of consumers and fair trading.
+
+A number of measuring instruments in the field of legal metrological control are covered by a specific Directive 2004/22/EC on measuring instruments (MID) [8], adopted in March 2004. The provisions concerning measuring instruments should be the same in all the EU Member States and proof of conformity accepted through out the EU. Conformity assessment should provide a high level of confidence in those measuring instruments and their sub-assemblies, which should therefore respect the provisions of the MID. If subassemblies are traded separately and independently of an instrument, the exercise of conformity assessment should be undertaken independently of the instrument concerned. In 2009 the MID was accepted in Ukraine as the dominant technical regulation on metrology.
+
+In order to ease the task of establishing conformity with the essential requirements and to enable conformity to be assessed, it is desirable to have harmonized standards. Such harmonized standards are drawn up by private bodies and should retain their status as non-mandatory texts. To this end, the European Committee for Standardization (CEN), and the European Committee for Electrotechnical Standardization (CENELEC) are recognized as the competent bodies for the adoption of harmonized standards in accordance with the general guidelines on cooperation between the European Commission and the European Standardization bodies.
+
+For the purposes of the MID the following terms are used: “harmonized standard” means a technical specification (EN) adopted by CEN, CENELEC or jointly by both these organizations; “normative document” means a document containing technical specifications (D or R) published by the OIML.
+
+The technical and performance specifications of internationally agreed normative documents may also comply, in part or in full, with the essential requirements laid down by the MID. In those cases the use of these internationally agreed normative documents can be an alternative to the use of harmonized European standards and, under specific conditions, give rise to a presumption of conformity. Conformity with the essential requirements laid down by the MID can also be provided by specifications that are not supplied by a European technical standard or an internationally stipulates rules which differ from those in Ukraine’s legislation on metrology and metrological activity, then the country’s international agreement is executed in accordance with existing laws.
+
+A measuring instrument shall provide a high level of metrological protection in order that any party affected can have confidence in the result of measurement, and shall be designed and manufactured to a high level of quality in respect of the measurement technology and security of the measurement data. The requirements that shall be met by measuring instruments are set out below and are supplemented, where appropriate, by specific instrument requirements in Annexes MI-001 to MI-010 of the MID that provide more detail on certain aspects of the general requirements.
+
+The National Services of Legal Metrology of the EU Member States presume conformity with the essential requirements referred to in Annex I of the MID and in the relevant instrument-specific Annexes MI-001–MI 010 of the MID in respect of a measuring instrument that complies with the elements of the national standards or normative documents on metrology implementing the European harmonized standard (EN) and International Documents (D) or Recommendations (R) of the OIML for that measuring instrument that correspond to those elements of this Standard, Document or Recommendation, the references in respect of which are published in the Official Journal of the European Union (C series).
+
+Where a measuring instrument complies only in part with the elements of the national standards or normative documents on metrology referred to in the MID, the NSLM presume conformity with the essential requirements corresponding to the elements of the national standards with which the instrument complies. The NSLM shall publish the references to the national standards and normative documents on metrology referred to in the MID.
+
+In 2006–2008 the titles and references of the harmonized standards and normative documents under the MID were published in the EU Commission Communications in the framework of the implementation of the MID [9–12] in the Official Journal of the European Union. Harmonized Ukrainian national standards, European harmonized standards and International harmonized Documents or Recommendations referred to in the MID [13–43] are shown in Table 1.
+
+## 3 Modules of conformity assessment of
+
 each category of measuring instruments and, where appropriate, sub-assemblies, there must be an appropriate procedure or a choice between different procedures of equivalent stringency.
 
 The procedures adopted are as required by Council Decision 93/465/EEC concerning the modules for the various phases of the conformity assessment procedures and the rules for the affixing and use of the “CE”
@@ -104,6 +116,8 @@ However, derogations were made in the MID for these modules in order to reflect 
 The conformity assessment of a measuring instrument with the relevant essential requirements is carried out by the application, at the choice of the manufacturer, of one of the conformity assessment procedures listed in the instrument-specific Annexes of the MID. The manufacturer shall provide, where appropriate, technical documentation for specific instruments or groups of instruments as set out in the MID. The conformity assessment modules making up the procedures are described in Annexes A to H1 of the MID, and shown in Table 2 for the MID and the Ukrainian terms of reference for the measuring instruments.
 
 For the purposes of the MID, the following conformity assessment modules are used (see Table 2): B – type examination (state testing and type approval of measuring instruments by application of national standard DSTU 3400 in Ukraine);
+
+measuring instruments for the MID The state of the art in measurement technology is subject to constant evolution which may lead to changes in the needs for conformity assessments. Therefore, for
 
 C – declaration of conformity to type based on internal production control (not used in Annexes MI 001–MI 010).
 
@@ -119,29 +133,7 @@ E1 – declaration of conformity based on quality assurance of final product ins
 
 F – declaration of conformity to type based on product verification (initial verification for production, as necessary, periodic verification of measuring instruagreed normative document. The use of European technical standards or internationally agreed normative documents should therefore be optional.
 
-A measuring instrument shall provide a high level of metrological protection in order that any party affected can have confidence in the result of measurement, and shall be designed and manufactured to a high level of quality in respect of the measurement technology and security of the measurement data. The requirements that shall be met by measuring instruments are set out below and are supplemented, where appropriate, by specific instrument requirements in Annexes MI-001 to MI-010 of the MID that provide more detail on certain aspects of the general requirements.
-
-The National Services of Legal Metrology of the EU Member States presume conformity with the essential requirements referred to in Annex I of the MID and in the relevant instrument-specific Annexes MI-001–MI 010 of the MID in respect of a measuring instrument that complies with the elements of the national standards or normative documents on metrology implementing the European harmonized standard (EN) and International Documents (D) or Recommendations (R) of the OIML for that measuring instrument that correspond to those elements of this Standard, Document or Recommendation, the references in respect of which are published in the Official Journal of the European Union (C series).
-
-Where a measuring instrument complies only in part with the elements of the national standards or normative documents on metrology referred to in the MID, the NSLM presume conformity with the essential requirements corresponding to the elements of the national standards with which the instrument complies. The NSLM shall publish the references to the national standards and normative documents on metrology referred to in the MID.
-
-In 2006–2008 the titles and references of the harmonized standards and normative documents under the MID were published in the EU Commission Communications in the framework of the implementation of the MID [9–12] in the Official Journal of the European Union. Harmonized Ukrainian national standards, European harmonized standards and International harmonized Documents or Recommendations referred to in the MID [13–43] are shown in Table 1.
-
-## 3 Modules of conformity assessment of
-
-measuring instruments for the MID The state of the art in measurement technology is subject to constant evolution which may lead to changes in the needs for conformity assessments. Therefore, for
-
-Measuring instruments MID International Ukrainian National Comment in the MID Annex Documents, Standards Recommendations, Standards Water meters MI-001 OIML R 49-1...2 DSTU OIML R 49-1... 2 Draft EN 14154-1…3 DSTU EN 14154-1…3 Draft Gas meters and volume MI-002 EN 1359 DSTU EN 1359 conversion devices EN 12261 DSTU EN 12261 EN 12405-1 DSTU EN 12405 EN 12480 DSTU EN 12480 EN 14236 – Active electrical energy meters MI-003 EN 50470-1...3 DSTU EN 50470-1...3 Draft Heat meters MI-004 OIML R 75-1...2 – EN 1434-1...2 DSTU EN 1434-1...2 EN 1434-4...5 DSTU EN 1434-4...5 Measuring systems for continuous MI-005 OIML R 117 DSTU OIML R 117-1 Draft and dynamic measurement of OIML D 11 DSTU OIML D 11 Draft quantities of liquids other than water (fuel dispensers for motor vehicles, etc.) Automatic weighing instruments MI-006 OIML R 50-1 – – (automatic catch weighers, automatic OIML R 51-1 DSTU OIML R 51-1 Draft batch weighing machines, automatic OIML R 61-1 DSTU OIML R 61-1 rail weighbridges, automatic OIML R 106-1 DSTU OIML R 106-1 gravimetric filling instruments, OIML R 107-1 DSTU OIML R 107-1 Draft continuous automatic weighing machines (belt weighers), discontinuous and continuous totalizers, etc.) Taximeters MI-007 – – Material measures (capacity serving MI-008 OIML R 29 – measures, etc.) Dimensional measuring instruments MI-009 OIML R 66 DSTU OIML R 66 (length measuring instruments, area OIML R 129-1 – measuring instruments, multi OIML R 136-1 DSTU OIML R 136-1 Draft dimensional measuring instruments, etc.) Exhaust gas analyzers MI-010 OIML R 99/ISO 3930 DSTU ISO 3930 Draft Table 1 Harmonized Ukrainian national standards, European standards and International Documents or Recommendations referred to in the MID
-
-Table 2 Conformity assessment modules for measuring instruments for Annexes of the MID and the Ukrainian terms of reference on measuring instruments Measuring instruments MID Conformity assessment modules for the in the MID Annexes Annex MID (in the Ukrainian terms of reference on measuring instruments) Water meters MI-001 B+F/B+D/H1 (B+F/G+F/G) Gas meters and volume conversion devices MI-002 Active electrical energy meters MI-003 Heat meters MI-004 Taximeters MI-007 Exhaust gas analyzers MI-010 Measuring systems for continuous and dynamic MI-005 measurement of quantities of liquids other than water (with additional module G) Automatic weighing instruments: MI-006
-
-- mechanical systems B+D/B+E/D1/F1/G/H1 (B+F/G+F/G)
-
-- electromechanical systems B+D/B+E/B+F/G/H1 (B+F/G+F/G)
-
 - electronic systems or systems with software B+D/B+F/G/H1 (B+F/G+F/G) Material measures: MI-008
-
-- linear measures F1/D1/B+D/H/G (B+F/G+F/G)
 
 - capacity serving measures A1/F1/D1/E1/B+E/B+D/H (B+F/G+F/G) Dimensional measuring instruments: MI-009
 
@@ -151,15 +143,19 @@ Table 2 Conformity assessment modules for measuring instruments for Annexes of t
 
 F1 – declaration of conformity based on product verification (without module B);
 
+- linear measures F1/D1/B+D/H/G (B+F/G+F/G)
+
+Table 2 Conformity assessment modules for measuring instruments for Annexes of the MID and the Ukrainian terms of reference on measuring instruments Measuring instruments MID Conformity assessment modules for the in the MID Annexes Annex MID (in the Ukrainian terms of reference on measuring instruments) Water meters MI-001 B+F/B+D/H1 (B+F/G+F/G) Gas meters and volume conversion devices MI-002 Active electrical energy meters MI-003 Heat meters MI-004 Taximeters MI-007 Exhaust gas analyzers MI-010 Measuring systems for continuous and dynamic MI-005 measurement of quantities of liquids other than water (with additional module G) Automatic weighing instruments: MI-006
+
+- mechanical systems B+D/B+E/D1/F1/G/H1 (B+F/G+F/G)
+
+- electromechanical systems B+D/B+E/B+F/G/H1 (B+F/G+F/G)
+
 G – declaration of conformity based on unit verification (state metrological certification of measuring instruments in application of national standard DSTU 3215 in Ukraine);
 
 H – declaration of conformity based on full quality assurance;
 
 H1 – declaration of conformity based on full quality assurance plus design examination.
-
-In Ukraine the following specific conformity assessment modules are used:
-
-B – for the realization of international agreements between Ukraine and other countries, and after recognition of the results of state testing of measuring instruments and applicable type approval of measuring instruments with inclusion in the State Register of Measuring Instruments of Ukraine in application of national standard DSTU 3400 [5];
 
 F – for the realization of initial verification for production and, as necessary, periodic verification of measuring instruments in application of national standard DSTU 2708 [6];
 
@@ -167,9 +163,7 @@ G – for the realization of state metrological certification of measuring instr
 
 Conformity assessment procedure B+F is used for the realization of state testing and type approval of measuring instruments in application of DSTU 3400, initial verification for production (and, as necessary, periodic verification) of measuring instruments in application of DSTU 2708. For this conformity
 
-- OIML Bulletin, Vol. XLI, Number 2, April 2000, pp. 19–24
-
-Metrological and technical requirements
+B – for the realization of international agreements between Ukraine and other countries, and after recognition of the results of state testing of measuring instruments and applicable type approval of measuring instruments with inclusion in the State Register of Measuring Instruments of Ukraine in application of national standard DSTU 3400 [5];
 
 Conformity assessment procedure G+F is used for the realization of state metrological certification of measuring instruments in application of national standard DSTU 3215, and for periodic verification in application of national standard DSTU 2708. For this conformity assessment procedure each measuring instrument must pass state metrological certification and hence obtain a verification certificate in application of national standard DSTU 2708.
 
@@ -180,6 +174,10 @@ Below are the conclusions obtained from this investigation:
 1) As a basis for conformity assessment of measuring instruments according to the MID at national level, national standards harmonized with corresponding European standards, and OIML Documents and Recommendations should be used. In Ukraine there is currently a question of harmonization of national standards for some categories of measuring instruments, certain of which are in the Annexes of the MID.
 
 2) Modules for conformity assessment of measuring instruments according to the MID at national level should be used. In Ukraine some specific modules are used for conformity assessment of measuring instruments according to the MID on the basis of national standards on metrology.
+
+- OIML Bulletin, Vol. XLI, Number 2, April 2000, pp. 19–24
+
+Metrological and technical requirements
 
 ## References
 

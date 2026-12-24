@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-**GHAÏET-EL-MOUNA ANNABI, Ministry of Commerce**
-
 AWorkshop entitled Checking the net content in prepackages was held in Tunis from 29 October to 2 November 2001, jointly organized by the Tunisian Ministry of Commerce - Sous-Direction de la Métrologie Légale - and the PTB. The main objectives of this Workshop were:
 
 - To allow certain African French-speaking countries to benefit from similar workshops organized by the German Academy of Metrology (DAM - Munich) and dealing with legal metrology activities;

@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_oct_2003.pdf
 series_continuation: false
 ---
 
-**Alexander Astashenkov**
-
 seminar 2020 The beginning of a new stage in the development of legal metrology in the Russian Federation may be considered as dating back to 1993 when the Federal Law on Assurance of measurement uniformity was adopted. For the first time and at the highest level, this Law has established the basic norms and rules for the administration of metrological activities in our country. When developing this Law we took into account as much national and international experience as possible, with the objective of protecting society and the State from non-trustworthy measurement results.
 
 Of course, we relied on OIML D 1 Law on metrology, which at the moment is under review by a special Joint Working Group. We are preparing to comply with the new version of this Document, because the time is right to change our Federal Law of 1993.

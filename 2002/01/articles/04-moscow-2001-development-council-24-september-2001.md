@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-**REPORT BY CHRIS PULHAM**
-
 18 Moscow 2001 Agenda Participation Opening Roll call Approval of the agenda
 
 ## 1 Report and discussion on activities since the 2000

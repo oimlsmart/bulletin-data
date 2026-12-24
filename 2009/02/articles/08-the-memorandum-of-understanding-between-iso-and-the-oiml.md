@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-**Samuel Just**
-
 The Memorandum of Understanding between ISO and the OIML SAMUEL JUST, Project Leader, BIML
 
 this transfer of responsibility it will be possible for ISO to publish (and sell) these “ex-OIML” Publications as ISO Standards, under ISO rules. The foreword of such an ISO Standard includes an indication of the OIML Publication as the source, with its equivalent OIML designation.

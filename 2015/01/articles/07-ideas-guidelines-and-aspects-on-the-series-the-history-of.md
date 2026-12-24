@@ -29,13 +29,15 @@ source_pdf: oiml_bulletin_jan_2015.pdf
 series_continuation: false
 ---
 
-**Wolfgang Euler**
+e v o l u ti o n s A modest man was once asked: “What looks more beautiful – a field of corn swaying in the summer wind or nourishing and healthy bread?” His answer was: “Both are equally very impressive – corn is a great wonder of nature and bread shows the ingenuity of man.”
 
-The series of articles “The History of Weights and Scales” published in the OIML Bulletin is characterized by two specific aspects.
+![](../figures/fig-p034-01.png)
 
 Firstly, for thousands of years, time and length measurements and quantity determination have been integral elements of human coexistence; they have even been essential for survival. Measuring has been, so to speak, the most important companion of the human race since it gave up nomadic life and became sedentary. During the entire development of weighing technology, from the beam balance to state-of-the art weighing systems, rulers (and later governments) have issued laws and regulations to protect weaker trading partners from unfair mass determinations and fraud. Thus, the OIML set itself the goal of harmonizing this discipline.
 
 The editorial team wanted to support this task by contributing the series of articles on the history of scales and work towards the goal that, in the future, every single country will be a member of the OIML.
+
+The series of articles “The History of Weights and Scales” published in the OIML Bulletin is characterized by two specific aspects.
 
 The team is convinced that as a result the world might become a more balanced, fairer, and more peaceful place. For instance, there is an Association of Friends and Sponsors of the Chronos Scales of 1883 in Hennef/Sieg, in the Cologne/Bonn area. At its next meeting at the beginning of 2015, it will be discussed, among other topics, how and where the Association can support the OIML in a material way beyond the series of articles. It would also be possible to train specialists of future new OIML Member States directly on site or to invite interested parties to Germany for one or two-week training courses, for example to the PTB in Braunschweig or to the automatic scales center in Hennef, where an exhibition shows and explains the history of former measuring instruments. This ensures a good early historical representation of metrology that can be transferred to the current age.
 
@@ -52,8 +54,6 @@ The first joint team report on the series “History of Scales” appeared in th
 2012. With this, our articles embarked on a journey through many countries across the world. The first ten essays were produced and put into circulation in a German-English special edition – without any copyright
 
 - on 31 October 2013 in Hennef/Sieg (City of Wolfgang CORN AND BREAD AND THE FAIR DISTRIBUTION OF THE PRODUCE OF THIS EARTH Ideas, guidelines, and aspects on the series “The History of Weights and Scales”
-
-WOLFGANG EULER, Hennef/Sieg – Cologne/Bonn
 
 The weighing sequence is continually initiated automatically; thus, it still does not have anything to do with electronics, computer technology or pneumatics. Thirdly, in 1955, the triumphant advance of electronic scales and digital weighing systems began, whereby force measurement through weighing cells was used instead of mass determination. My own physical knowledge may be good, yet not exceedingly proounced. However, I have been working for a long time to ensure that metrology is realistic. There is no doubt that we of course also need research. However, in my opinion, statutory measurement guidelines that are plausible, simple and honest, and not increasingly complicated, are more necessary. Transparency is a basic condition for a “balanced” world in the true sense of the word, in which the treasures of our earth are fairly distributed among its inhabitants. This committed goal will also drive me and all other authors of this series of articles in the future.
 
@@ -74,7 +74,3 @@ Additionally, customers are often distracted by pop-up advertising in large char
 Secondly, the automatic age started in 1883 in Hennef with the Chronos Scales. An interesting point in this regard is that the many thousand year old equalarm beam scales also form the core of the Chronos Scales. For automatic weighing, no additional and/or own energy is necessary. Such “self-operated”
 
 and/or “automatic scales” execute the weighing process without the intervention of operating staff.
-
-e v o l u ti o n s A modest man was once asked: “What looks more beautiful – a field of corn swaying in the summer wind or nourishing and healthy bread?” His answer was: “Both are equally very impressive – corn is a great wonder of nature and bread shows the ingenuity of man.”
-
-![](../figures/fig-p034-01.png)

@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---
 
-**Giuseppe Ardimento**
-
 ## Introduction
 
 In the Review of LPG Flow Measurement Technologies and Measurement Issues (NEL – Flow Programme – November 2006 [1]) the following can be read:

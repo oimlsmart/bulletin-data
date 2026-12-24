@@ -53,27 +53,17 @@ With the advancement of manufacturing technology and quality level of electric e
 
 ## 2 Basic principles
 
-### 2.1 Basic model
-
-For low-voltage substation areas, a substation area is an area powered by a transformer, usually corresponding to a substation area master meter and multiple user meters. The metering point at M0 in the substation area master meter provides energy input for the metering points at M1,M2,…Mn for the next level of user meters. Currently, most research on measurement point anomalies is based on this topology [7-9], as shown in Figure 1.
-
-Based on the subordinate relationship of household transformers in the substation area and the law of energy conservation [10-11], the total and partial electricity consumption relationship can be obtained, which is “the total meter power supply in the substation area = the sum of actual electricity consumption in each sub meter + line loss + fixed loss in the substation area”. The mathematical relationship is expressed as follows: (1) Where y(i) represents the total meter power supply measurement value for the measurement period i; Φj (i) represents the electricity consumption measurement value of sub meter j for the measurement period i; ej represents the estimated measurement error of measurement point j; p represents the total number of sub meters in the substation area; LL(i) represents the line loss within the metering period i of the substation area; e0 represents the fixed loss in the substation area. can also cause a large amount of waste of accurately measured energy meters, which is not conducive to resource conservation. In addition, failure to detect damage to the operating energy meter in a timely manner also affects fair trading.
+Figure 1: Schematic diagram of the total and part relationship in the substation area
 
 In October 2020, the China State Administration for Market Regulation printed and distributed the “Announcement of the State Administration of Market Supervision on Adjusting the Catalogue of Measuring Instruments Subject to Compulsory Management”, which proposed to change the regulation on the verification cycle of electric energy meters from “all periodic verification” to “domestic electric energy meters, first time mandatory calibration, limited use, expiration rotation or extension based on meter status”. The research direction of this article complies with Chinese laws and regulations and with the requirements for electricity meter quality supervision, and is an important reference for the transformation of China’s intelligent electricity meter supervision mode.
 
 At present, China has built the world’s largest electricity consumption information collection system [2-3], making it possible to remotely evaluate and diagnose the status of smart electricity meters. This article proposes a method for evaluating and replacing the operating status of smart energy meters based on real-time collected user electricity consumption data, which is based on big data analysis technology. The method monitors the operating status of smart energy meters in real time, promotes “on-line monitoring, accurate analysis and judgment, status evaluation, and inaccurate replacement” of smart energy meters, establishes a mechanism of “enterprise self-control, user supervision, and government supervision”, and provides a new legal monitoring mode for measuring instruments. Not only has it saved energy meter replacement costs for China, but it has also effectively reduced electronic waste pollution [4-6].
 
-Figure 1: Schematic diagram of the total and part relationship in the substation area
+### 2.1 Basic model
 
-36 to Kirchhoff’s law in the figure, and it is assumed that all users in the substation area are resistive loads.
+For low-voltage substation areas, a substation area is an area powered by a transformer, usually corresponding to a substation area master meter and multiple user meters. The metering point at M0 in the substation area master meter provides energy input for the metering points at M1,M2,…Mn for the next level of user meters. Currently, most research on measurement point anomalies is based on this topology [7-9], as shown in Figure 1.
 
-Next, we will derive the line loss of the substation area as shown in Figure 2. Assuming the time period t is very short, the line loss LL generated in the schematic substation area of Figure 2 during this period is:
-
-(3) Due to the large fluctuations in current and the small fluctuations in voltage and power factor, the current is written as follows:
-
-(4) Substitute formula (4) into formula (3) to obtain:
-
-(5) Wherein, αjk represents the equivalent resistance of each branch in the substation area and is an undetermined constant. Due to the fact that (1–ej )(1–ek)αjk is a constant, so its entirety is denoted as βjko. In summary, for a substation area with P user meters, the line loss within time period t should be: (6) When this period t is the frequency of HPLC highfrequency collection for 15 minutes, the line loss LL(i) on the day i of the substation area is equal to the sum of the line losses generated by 96 15-minute periods on the day i. Applying the above expression (6) to each 15-minute period, the line loss expression for a general substation area can be obtained as follows:
+Based on the subordinate relationship of household transformers in the substation area and the law of energy conservation [10-11], the total and partial electricity consumption relationship can be obtained, which is “the total meter power supply in the substation area = the sum of actual electricity consumption in each sub meter + line loss + fixed loss in the substation area”. The mathematical relationship is expressed as follows: (1) Where y(i) represents the total meter power supply measurement value for the measurement period i; Φj (i) represents the electricity consumption measurement value of sub meter j for the measurement period i; ej represents the estimated measurement error of measurement point j; p represents the total number of sub meters in the substation area; LL(i) represents the line loss within the metering period i of the substation area; e0 represents the fixed loss in the substation area. can also cause a large amount of waste of accurately measured energy meters, which is not conducive to resource conservation. In addition, failure to detect damage to the operating energy meter in a timely manner also affects fair trading.
 
 (7) The measurement value of the total meter power supply y(i) and sub meter electricity consumption Φj (i) are known quantities, and the measurement error ej and fixed loss e0 are undetermined constants. The expression of line loss LL(i) is the most crucial part of this equation and is also the focus of various studies [7-8,12]. In reference [7], the line loss LL(i) is expressed as the product of the power supply y(i) and the line loss rate ey, where the line loss rate ey is an undetermined constant, expressed in mathematical equation as:
 
@@ -87,17 +77,15 @@ At present, the high-frequency data collection capability of HPLC can achieve th
 
 ![](../figures/fig-p039-01.png)
 
-tion platform, the accuracy of model calculations under various operating conditions on site, such as different electricity load characteristics, different substation area line losses, different current fluctuations, different accuracy of total meters, different scale and type of substation areas, were fully simulated. The applicability of the model was verified in the simulation environment. This simulation verification includes a total of 303 substation areas, covering various typical electricity consumption environments. Based on the real highfrequency data of these substation areas, the simulation data of the substation areas are simulated and generated. By adjusting the metering value of the electricity meter by simulation and conducting blind testing verification of the adjusted electricity consumption at each metering point (blind testing:
+36 to Kirchhoff’s law in the figure, and it is assumed that all users in the substation area are resistive loads.
 
-increasing or decreasing the electricity consumption at a certain metering point to simulate the out of tolerance), the error of the electricity meter is calculated.
+Next, we will derive the line loss of the substation area as shown in Figure 2. Assuming the time period t is very short, the line loss LL generated in the schematic substation area of Figure 2 during this period is:
 
-### 3.1.1 Simulation data design
+(3) Due to the large fluctuations in current and the small fluctuations in voltage and power factor, the current is written as follows:
 
-Based on the topology and real high-frequency data of the 303 substation areas mentioned above, simulate the simulation data of the pilot substation areas in the simulation laboratory. The specific simulation process is as follows:
+(4) Substitute formula (4) into formula (3) to obtain:
 
-(1) Set the substation area topology and line parameters (which can be substituted for on-site verification of topology structure, phase, and line parameters, or specified from a typical topology library);
-
-(2) Recalculate the operating data of the substation area by assuming conditions (such as zero measurement error, completely consistent collection clock, and constant user load in the collection area). Based on the simulated physical topology of the substation area and user electricity consumption, recalculate and generate the highfrequency electricity data of the substation area total meter:
+(5) Wherein, αjk represents the equivalent resistance of each branch in the substation area and is an undetermined constant. Due to the fact that (1–ej )(1–ek)αjk is a constant, so its entirety is denoted as βjko. In summary, for a substation area with P user meters, the line loss within time period t should be: (6) When this period t is the frequency of HPLC highfrequency collection for 15 minutes, the line loss LL(i) on the day i of the substation area is equal to the sum of the line losses generated by 96 15-minute periods on the day i. Applying the above expression (6) to each 15-minute period, the line loss expression for a general substation area can be obtained as follows:
 
 Once the power supply topology of the substation area is determined, the resistance of each branch in the substation area has been determined, so it is reasonable to establish a system of equations for solving with this βjk as an undetermined constant.
 
@@ -117,6 +105,34 @@ This article describes corresponding experiments through laboratory equipment, s
 
 ![](../figures/fig-p040-01.png)
 
+tion platform, the accuracy of model calculations under various operating conditions on site, such as different electricity load characteristics, different substation area line losses, different current fluctuations, different accuracy of total meters, different scale and type of substation areas, were fully simulated. The applicability of the model was verified in the simulation environment. This simulation verification includes a total of 303 substation areas, covering various typical electricity consumption environments. Based on the real highfrequency data of these substation areas, the simulation data of the substation areas are simulated and generated. By adjusting the metering value of the electricity meter by simulation and conducting blind testing verification of the adjusted electricity consumption at each metering point (blind testing:
+
+increasing or decreasing the electricity consumption at a certain metering point to simulate the out of tolerance), the error of the electricity meter is calculated.
+
+### 3.1.1 Simulation data design
+
+Based on the topology and real high-frequency data of the 303 substation areas mentioned above, simulate the simulation data of the pilot substation areas in the simulation laboratory. The specific simulation process is as follows:
+
+(1) Set the substation area topology and line parameters (which can be substituted for on-site verification of topology structure, phase, and line parameters, or specified from a typical topology library);
+
+(2) Recalculate the operating data of the substation area by assuming conditions (such as zero measurement error, completely consistent collection clock, and constant user load in the collection area). Based on the simulated physical topology of the substation area and user electricity consumption, recalculate and generate the highfrequency electricity data of the substation area total meter:
+
+(2.2) Replace the simulated current of the user with the average value obtained from the calculation of active and reactive power under the aforementioned assumed conditions;
+
+(2.3) In the set substation area topology, calculate the comprehensive current of each phase line to obtain the line loss value of each branch and the voltage value of each sub meter;
+
+(2.4) Obtain the high-frequency electricity consumption simulation data of the total meter from the line losses of each branch and the electricity consumption of each sub meter.
+
+### 3.1.2 Simulation data validation
+
+According to the simulation experiment, a total of 12 415 meters from 303 substation areas were simulated, and the electrical load was not less than 0.1 Ib (according to the regulations of DL/T448-2016 “Technical Management Regulations for Electric Energy Measurement Devices” [18], Ib is the rated current value, and most residential users can reach a load of 0.1 Ib). Among them, the user meter in the low-voltage substation area is usually a level 2 meter (with an error of ± 2 %). Set small amplitude out of tolerance of ± 3 % and ± 5 % for blind testing to verify the effectiveness of the model. The statistical results are detailed in Table 1. The validation results indicate that for electricity meters with a power load greater than 0.1 Ib, the model can achieve full detection when the out of tolerance is ±5 %; For meters with a power load greater than 0.3 Ib, the model can achieve full detection when the out of tolerance is ± 3 %, indicating the effectiveness of the model.
+
+### 0.1 Ib, they can be included in the evaluation range of
+
+### 3.2 Field measurement and verification
+
+The on-site verification adopts a combination of disassembly detection verification and blind sample inspection verification (i.e. installing a known out of tolerance meter in the actual substation area) to verify the applicability of the model in large-scale engineering applications in this article.
+
 ### 3.2.1 Disassembly detection verification
 
 (1) Verify the selection of electricity meters This article comprehensively considers factors such as installation time, operating environment, and meter type, and conducts verification work on disassembled meters. Among them the installation time covers all installation years, and the operating environment covers typical extreme environments such as high cold, high damp heat, high altitude, and high salt mist. The meter type covers multiple aspects such as single three-phase, different communication methods, different accuracy levels, and manufacturers.
@@ -129,45 +145,19 @@ This article describes corresponding experiments through laboratory equipment, s
 
 Missing detection rate = number of electricity meters mistakenly judged as qualified due to non-conformity/ number of evaluable electricity meters participating in validation * 100 %. Based on the current verification regulations, measuring points with a long-term average daily load less than 0.1 Ib will not be evaluated temporarily. Once there is a stable load greater than
 
-### 0.1 Ib, they can be included in the evaluation range of
-
 operating error after running for a certain period of time.
 
 (4) Disassembly verification results A total of 20 053 electricity meters were dismantled and verified, including electricity meters from all installation years from 2010 to 2019. Among them, a total of 5 126 (2.1) Copy the high-frequency active and reactive power data of all sub meter users in the substation area, and copy the high-frequency voltage data of the total meter in the substation area;
 
-(2.2) Replace the simulated current of the user with the average value obtained from the calculation of active and reactive power under the aforementioned assumed conditions;
+By comparing the verification results of the dismantled energy meter with the model calculation output results, the model output is consistent with the Table 1: Summary of simulation model validation results Table 2: Comparison of output between electric energy meter calibration out-of-tolerance meter and model Table 3: Statistics of blind sample hanging detection results
 
-(2.3) In the set substation area topology, calculate the comprehensive current of each phase line to obtain the line loss value of each branch and the voltage value of each sub meter;
-
-(2.4) Obtain the high-frequency electricity consumption simulation data of the total meter from the line losses of each branch and the electricity consumption of each sub meter.
-
-### 3.1.2 Simulation data validation
-
-According to the simulation experiment, a total of 12 415 meters from 303 substation areas were simulated, and the electrical load was not less than 0.1 Ib (according to the regulations of DL/T448-2016 “Technical Management Regulations for Electric Energy Measurement Devices” [18], Ib is the rated current value, and most residential users can reach a load of 0.1 Ib). Among them, the user meter in the low-voltage substation area is usually a level 2 meter (with an error of ± 2 %). Set small amplitude out of tolerance of ± 3 % and ± 5 % for blind testing to verify the effectiveness of the model. The statistical results are detailed in Table 1. The validation results indicate that for electricity meters with a power load greater than 0.1 Ib, the model can achieve full detection when the out of tolerance is ±5 %; For meters with a power load greater than 0.3 Ib, the model can achieve full detection when the out of tolerance is ± 3 %, indicating the effectiveness of the model.
-
-### 3.2 Field measurement and verification
-
-The on-site verification adopts a combination of disassembly detection verification and blind sample inspection verification (i.e. installing a known out of tolerance meter in the actual substation area) to verify the applicability of the model in large-scale engineering applications in this article.
+40 “expiration verification” mode of smart energy meters. It can quickly calculate the operation error of smart energy meters without power outage, achieve on-line monitoring and accurate judgment of smart energy meters, and change “periodic verification” to “state replacement”.
 
 verification results, and the model has a zero missing detection rate for evaluable energy meters.
 
 ### 3.2.2 Blind sample hanging verification
 
 Blind sample hanging verification is the process of installing an energy meter with known out of tolerance into the substation area participating in verification as a “blind sample”. By identifying the blind sample energy meter, the applicable conditions for the engineering application of the model are verified. 68 substation areas were selected for this blind sample hanging validation, with one blind sample meter installed in each substation area. The error limits of the blind sample meter were ± electricity meters were installed before 2012, accounting for 25.56 % of the total, covering the top ten manufacturers in terms of market share and various typical extreme operating environments. There are 12 629 electricity meters that can be evaluated by the model, accounting for 62.98 % of all verified electricity meters. Among them, the calculation results of the error on-line monitoring model are 12 407 normal meters and 222 abnormal meters. The laboratory calibration error of two single-phase electricity meters is unqualified. By monitoring model calculation and evaluation, all model outputs are out of tolerance meters. Refer to Table 2 for details.
-
-By comparing the verification results of the dismantled energy meter with the model calculation output results, the model output is consistent with the Table 1: Summary of simulation model validation results Table 2: Comparison of output between electric energy meter calibration out-of-tolerance meter and model Table 3: Statistics of blind sample hanging detection results
-
-40 “expiration verification” mode of smart energy meters. It can quickly calculate the operation error of smart energy meters without power outage, achieve on-line monitoring and accurate judgment of smart energy meters, and change “periodic verification” to “state replacement”.
-
-By the end of 2022, 25 provincial-level market supervision and management departments in China have issued local regulations related to the evaluation of the status of smart energy meters. A total of 91.4938 million smart energy meters have been delayed in use.
-
-Calculated based on the unit price of smart energy meters of about 300 yuan (purchase cost of 200 yuan, disassembly cost of 100 yuan), the cumulative savings in replacement funds are about 27.4 billion yuan. According to the calculation of approximately 200 g of electronic waste generated when each electric energy meter is scrapped, a cumulative reduction of 18 300 tons of electronic waste has been achieved, promoting resource intensive utilization, avoiding transaction disputes, effectively ensuring fair and just measurement, improving the quality of power supply services, and enhancing customer satisfaction.
-
-### 4.2 Future outlook
-
-In recent years, the technological progress and rapid development of the power industry and smart grid have driven the prosperity of the electricity metering market, and the smart energy meter market has shown a rapid growth trend. The intelligent energy meter operation quality monitoring technology proposed in this article, as an effective technology for on-line supervision of power supply networks, can technically achieve realtime monitoring and evaluation of the performance of intelligent energy meters throughout their entire life cycle, thereby providing data support and guidance for the production, installation, operation, maintenance and other aspects of intelligent energy meters.
-
-According to PR Newswire data, the global smart energy meter market will be about $11.4 billion in 2022, and is expected to reach $15.2 billion by 2026, with a compound annual growth rate of 6.7 %. The global smart energy meter coverage will further increase, which will increase the possibility of global promotion of smart energy meter operation status monitoring methods based on big data analysis, and have positive significance and value for the construction of the global smart grid. This can be used as a reference for the OIML to improve the quality supervision system of electricity meters, and provide an effective means of support for the global low-carbon economy and green energy.
 
 5 % and ± 3 %, and the installation conditions were that the daily average load was ≥ 0.1 Ib. The statistical analysis of the blind sample results is shown in Table 3. From Table 3 it can be seen that the model can detect all ±3 % of the blind sample meters when the daily average electricity consumption is above 0.3 Ib; and is capable of detecting all ± 5 % of the blind sample meters at an average daily electricity level of 0.1 Ib or above. The verification results of the blind sample meter installation are consistent with the simulation results.
 
@@ -184,6 +174,16 @@ With the advancement of energy meter component technology and manufacturing proc
 Since 2019, the State Grid Corporation of China Limited has established an intelligent energy meter status evaluation system. Based on the technology of intelligent energy meter status evaluation and replacement, a closed-loop management process and vertical maintenance system for abnormal alarm, analysis, dispatch, handling, and evaluation have been constructed, ensuring the timeliness of abnormal disposal.
 
 So far, this technology product has covered 28 provinces (autonomous regions, municipalities directly under the Central Government) in China, achieving daily monitoring of the status of 550 million smart energy meters, and greatly improving the original
+
+By the end of 2022, 25 provincial-level market supervision and management departments in China have issued local regulations related to the evaluation of the status of smart energy meters. A total of 91.4938 million smart energy meters have been delayed in use.
+
+Calculated based on the unit price of smart energy meters of about 300 yuan (purchase cost of 200 yuan, disassembly cost of 100 yuan), the cumulative savings in replacement funds are about 27.4 billion yuan. According to the calculation of approximately 200 g of electronic waste generated when each electric energy meter is scrapped, a cumulative reduction of 18 300 tons of electronic waste has been achieved, promoting resource intensive utilization, avoiding transaction disputes, effectively ensuring fair and just measurement, improving the quality of power supply services, and enhancing customer satisfaction.
+
+### 4.2 Future outlook
+
+In recent years, the technological progress and rapid development of the power industry and smart grid have driven the prosperity of the electricity metering market, and the smart energy meter market has shown a rapid growth trend. The intelligent energy meter operation quality monitoring technology proposed in this article, as an effective technology for on-line supervision of power supply networks, can technically achieve realtime monitoring and evaluation of the performance of intelligent energy meters throughout their entire life cycle, thereby providing data support and guidance for the production, installation, operation, maintenance and other aspects of intelligent energy meters.
+
+According to PR Newswire data, the global smart energy meter market will be about $11.4 billion in 2022, and is expected to reach $15.2 billion by 2026, with a compound annual growth rate of 6.7 %. The global smart energy meter coverage will further increase, which will increase the possibility of global promotion of smart energy meter operation status monitoring methods based on big data analysis, and have positive significance and value for the construction of the global smart grid. This can be used as a reference for the OIML to improve the quality supervision system of electricity meters, and provide an effective means of support for the global low-carbon economy and green energy.
 
 A Novel Error Estimation Methodology for Power Meters Based on the Expectation-maximization Algorithm[J]. China Measurement &Test, 2023, 49(03): 47-52.
 

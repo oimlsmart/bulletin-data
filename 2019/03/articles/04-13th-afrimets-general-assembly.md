@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-**Jaco Marneweck**
-
 The 13th annual AFRIMETS General Assembly and associated meetings took place in Giza, Egypt from 8 to 12 July 2019 at the Helnan Dreamland Hotel.
 
 The meetings were hosted by Egypt and supported by the National Institute of Standards (NIS). The meetings were well attended and the following dignitaries were noted: His Excellency Prof. Dr. Yasser Abdel Fattah, Deputy Minister of Higher Education and Scientific Research, Dr. Wynand Louw, President of the CIPM, Mr. Anthony Donnellan, BIML Director, Mr. Ian Dunmill, BIML Assistant Director, and Dr. Sten Bergstrand, BIPM.

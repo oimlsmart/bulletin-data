@@ -57,8 +57,6 @@ source_pdf: oiml_bulletin_april_2015.pdf
 series_continuation: false
 ---
 
-**Giuseppe Ardimento**
-
 ## Introduction
 
 In Italy, both subsequent verification after repair and periodic verification may be performed by accredited verifiers who obtain a licence from the Local Metrology Authority (Camera di Commercio) [1,2] which has jurisdiction over the location at which the verifier has its own premises.
@@ -82,38 +80,6 @@ to be controlled The standard capacity measures to be controlled are of the cyli
 ![](../figures/fig-p014-02.png)
 
 14 (6) Thus, the real reading of the meniscus of the working standard sight glass Vl ’ will give the real error:
-
-(7) If the test involves a working standard which is N times greater than the reference standard, we have:
-
-(6’) And the error E will be:
-
-(7’)
-
-## 3 Uncertainty budget of the method
-
-The main components of uncertainty in the comparison error are due to:
-
-1. the uncertainty of the reference standard;
-
-2. the reading of the reference standard meniscus at the time of comparison;
-
-3. the reading of the working standard meniscus at the time of comparison;
-
-4. the real temperature difference during the transfer of water from the reference standard to the working standard (it is assumed that it never exceeds 1 °C);
-
-5. the repeatability over two consecutive test runs. Let us calculate the sensitivity coefficients of the standard uncertainty indicated above in the case of a comparison involving a reference standard and a working standard having the same nominal capacity of 20 L.
-
-Sensitivity coefficient for the reading error on the working standard:
-
-Sensitivity coefficient for the reference standard:
-
-for ordinary temperature values.
-
-Sensitivity coefficient for the temperature:
-
-Assuming that the uncertainty component due to the meniscus reading may be calculated as a “type B”
-
-standard uncertainty with a triangular probability In the course of a verification session under the control of an inspector (state officer or the quality manager of the accredited laboratory), it is necessary to verify that the working standards have not suffered from any rough handling that could affect their accuracy. The inspector’s standards may be compared with the reference standard to check their error compliance. For the comparison, which takes place in the field, the following assumptions are made:
 
 1. the temperature of the water used in the comparison must remain uniform during the water transfer within 1 °C from the reference standard to the working standard;
 
@@ -139,15 +105,37 @@ Applying equation (2) to the reference standard and to the working standard, we 
 
 ## Conclusions
 
-In order to have a working standard which complies with the TUR (Test Uncertainty Ratio) rule, i.e.:
+(7) If the test involves a working standard which is N times greater than the reference standard, we have:
 
-the following compliance relations must hold:
+(6’) And the error E will be:
 
-Where mpe is the maximum permissible error of the dispensing device, E
+(7’)
 
-- is the average error found for the working standard, and U is the expanded uncertainty calculated as in the paragraph above.
+## 3 Uncertainty budget of the method
 
-A worked out example is provided on page 16.
+The main components of uncertainty in the comparison error are due to:
+
+1. the uncertainty of the reference standard;
+
+2. the reading of the reference standard meniscus at the time of comparison;
+
+3. the reading of the working standard meniscus at the time of comparison;
+
+4. the real temperature difference during the transfer of water from the reference standard to the working standard (it is assumed that it never exceeds 1 °C);
+
+5. the repeatability over two consecutive test runs. Let us calculate the sensitivity coefficients of the standard uncertainty indicated above in the case of a comparison involving a reference standard and a working standard having the same nominal capacity of 20 L.
+
+Sensitivity coefficient for the reading error on the working standard:
+
+Sensitivity coefficient for the temperature:
+
+Sensitivity coefficient for the reference standard:
+
+for ordinary temperature values.
+
+Assuming that the uncertainty component due to the meniscus reading may be calculated as a “type B”
+
+standard uncertainty with a triangular probability In the course of a verification session under the control of an inspector (state officer or the quality manager of the accredited laboratory), it is necessary to verify that the working standards have not suffered from any rough handling that could affect their accuracy. The inspector’s standards may be compared with the reference standard to check their error compliance. For the comparison, which takes place in the field, the following assumptions are made:
 
 density function centred on the graduation line with the zero value at the midpoint between two consecutive graduations, we have, indicating by d the graduation interval:
 
@@ -164,6 +152,16 @@ Choosing a coverage factor k= 2, the expanded uncertainty is U = 2uc.
 Table: Uncertainty components
 
 ![](../figures/fig-p016-01.png)
+
+In order to have a working standard which complies with the TUR (Test Uncertainty Ratio) rule, i.e.:
+
+the following compliance relations must hold:
+
+Where mpe is the maximum permissible error of the dispensing device, E
+
+- is the average error found for the working standard, and U is the expanded uncertainty calculated as in the paragraph above.
+
+A worked out example is provided on page 16.
 
 ## References
 

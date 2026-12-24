@@ -153,16 +153,6 @@ Mr Ian Dunmill, Assistant Director at the BIML reported on recent activities wit
 
 In summary the reports indicated that most countries are developing their legal metrology infrastructures. SADCMEL Report on SADCMEL activities BRIAN BEARD SADCMEL Secretariat
 
-equipment and other needs had been assessed in most member countries and motivation for the first phase of funding was being finalized.
-
-## 6 Elections
-
-The following countries were elected to chair SADCMEL and the Technical Committees for the next two years: SADCMEL Democratic Republic of Congo TC 1 - Packaging and sale of goods South Africa TC 2 - Instruments Zambia TC 3 - Rules of procedure Zambia TC 4 - Training Tanzania Capacity building Under an agreement between SADC and the EU, the EU will be providing funding for capacity building in the area of Standardization, Quality Assurance, Accreditation and Metrology (SQAM). To date, project managers have been appointed and a needs analysis conducted.
-
-Most member countries have been visited by technical experts to give advice and determine how to meet identified needs most efficiently. Once funding is allocated at least twenty different courses, mostly concerning the interpretation of OIML Recommendations and the verification of an assortment of instruments, will be held throughout the region. It is intended to recruit trainers internationally where expertise is not available locally. Deserving countries will receive various types of equipment as long as sustainable use can be proven.
-
-Participation in AFRIMETS The Intra-Africa Metrology System (AFRIMETS) was formed to harmonize metrology activities within Africa. It covers the fields of legal, scientific and industrial metrology. At present full membership of AFRIMETS consists of 5 sub-regions. There are also three ordinary members (individual national metrology institutions that do not belong to a sub-regional body), two associate members and one observer member. SADC is one of the full members and SADCMEL is represented on the Executive Committee as the Vice Chair – Legal Metrology. SADCMEL also heads the AFRIMETS Secretariat. At present technical committees are being established to deal with technical issues and SADCMEL will no doubt play a significant role in these committees.
-
 Issues highlighted were a lack of adequate funding and staffing and the need for training and test equipment. Developing countries are also in various stages of modernizing legislation and French and Portuguese speaking countries are finding difficulty in translating SADCMEL and other documents.
 
 ## 3 Report from TC 1 (Packaging and sale of goods)
@@ -177,7 +167,17 @@ It was reported that the SADCMEL requirements for liquid measuring devices were 
 
 It was reported that the German government, through the PTB, had previously supplied various member countries with inspection equipment for prepackages. In March 2008 a workshop, also funded via the PTB, was held at the SABS to train inspectors on the use of the donated electronic balances. It was attended by two delegates each from DRC, Madagascar, Malawi, Mozambique, Zambia and Zimbabwe. Training on the input of data and use of the balances was given by representatives of the supplier of the balances and the SABS provided background to the SADCMEL requirements for prepackages and input to the practical sessions. It was agreed to thank the German Government in the form of a resolution. A report was also presented by the project managers overseeing an EU/SADC funding project. Training,
 
-The 24th WELMEC Committee meeting was held in Dubrovnik, Croatia, on 8–9 May 2008 and was opened by the Director of the State Office for Metrology, Mr. Mirko Vukovic´.
+It was agreed to hold an e-mail voting for the Draft Guide on Voluntary System of Modular Evaluation after it was discussed with the EC. There was no opinion against this Guide so the further procedure will be set out after the meeting of the European Commission.
+
+equipment and other needs had been assessed in most member countries and motivation for the first phase of funding was being finalized.
+
+## 6 Elections
+
+The following countries were elected to chair SADCMEL and the Technical Committees for the next two years: SADCMEL Democratic Republic of Congo TC 1 - Packaging and sale of goods South Africa TC 2 - Instruments Zambia TC 3 - Rules of procedure Zambia TC 4 - Training Tanzania Capacity building Under an agreement between SADC and the EU, the EU will be providing funding for capacity building in the area of Standardization, Quality Assurance, Accreditation and Metrology (SQAM). To date, project managers have been appointed and a needs analysis conducted.
+
+Most member countries have been visited by technical experts to give advice and determine how to meet identified needs most efficiently. Once funding is allocated at least twenty different courses, mostly concerning the interpretation of OIML Recommendations and the verification of an assortment of instruments, will be held throughout the region. It is intended to recruit trainers internationally where expertise is not available locally. Deserving countries will receive various types of equipment as long as sustainable use can be proven.
+
+Participation in AFRIMETS The Intra-Africa Metrology System (AFRIMETS) was formed to harmonize metrology activities within Africa. It covers the fields of legal, scientific and industrial metrology. At present full membership of AFRIMETS consists of 5 sub-regions. There are also three ordinary members (individual national metrology institutions that do not belong to a sub-regional body), two associate members and one observer member. SADC is one of the full members and SADCMEL is represented on the Executive Committee as the Vice Chair – Legal Metrology. SADCMEL also heads the AFRIMETS Secretariat. At present technical committees are being established to deal with technical issues and SADCMEL will no doubt play a significant role in these committees.
 
 One of the most important items on the agenda was the election of a new Chairperson. The sole candidate, Ms. Natasˇa Mejak Vukovicˇ, gave a short presentation and then answered questions about how she sees the future of WELMEC (cooperation with the EA - signing of an MoU with the EA as was done between the OIML and ILAC at international level; closer cooperation with consumer associations, etc.). She was then elected new Chairperson.
 
@@ -188,6 +188,8 @@ It was established that Montenegro does not yet fulfill the basic requirements. 
 Mr. Klenovsky´ gave an update on the developments in EURAMET and passed on the request for close cooperation with WELMEC.
 
 It was decided to hold the meeting with the European Commission and the BIML in June in Brussels in order to solve differences in the tables of correspondance between the presentation of the MID essential requirements and the relevant OIML Recommendations and ZA annexes of EN Harmonized Standards.
+
+* Serbia was accepted as an Associate Member at the end of June by e-mail voting.
 
 Next on the agenda were a number of Directives. The Directive 2007/45/EC on Nominal quantities for prepacked products, repealing Council Directives 75/106/EEC and 80/232/EEC and amending Council Directive 76/211/EEC, has to be implemented by Member States by 11 October 2008 and is to be applied from 11 April 2009.
 
@@ -205,23 +207,21 @@ Working Group 4 Mr. Lindlov, Convenor of WG 4, reported. Work on the Guide on Un
 
 WELMEC 24th WELMEC Committee Meeting Dubrovnik, Croatia 8–9 May 2008 GABRIELLE WESSELY WELMEC Secretary
 
-* Serbia was accepted as an Associate Member at the end of June by e-mail voting.
-
 ** In the meantime due to the compromise reached in June 2008, the Council adopted a common position in July 2008. The second reading in the European Parlament is expected in September 2008.
 
 Delegates attending the 24th WELMEC Committee Meeting in Dubrovnik, Croatia (8–9 May 2008) As no WG is dealing with Units of Measurements Directive - Transposition in the Member States - it was suggested to allocate this to WG 5. Mr. Turner agreed to add a questionnaire covering units of measurement information exchange to the WP of WG 5. The topic will be discussed again during the next Committee meeting. Working Group 6 The report of WG 6 was presented by Mr. Burnett. It was agreed to continue the work on Guide 6.12 Catch Weights but not to start anything new.
+
+The 24th WELMEC Committee meeting was held in Dubrovnik, Croatia, on 8–9 May 2008 and was opened by the Director of the State Office for Metrology, Mr. Mirko Vukovic´.
 
 Working Group 7 The Convenor Mr. Richter gave the report for WG 7.
 
 It was noted that the TOR are too detailed so it was agreed to prepare new TOR and transfer some points or the tabled proposal to the Working Program and confirm the new TORs via e-mail.
 
+Working Group 10 Ms. van Spronssen gave the report. WELMEC Guide 10.6 was approved. The Draft Guide on the Design of Road Tankers was not accepted, and the OIML was requested to take into account the additional requirements. Working Group 11 Mr. Kramer presented this WG report. It was agreed to prepare new TOR and to transfer some points or the tabled proposal to the Working Program and confirm the new TORs via e-mail.
+
 As for the update of WELMEC Guide 7.2, the amendments were accepted.
 
 Working Group 8 Ms. Lagauterie was confirmed as convenor. She gave the report of WG 8. It was agreed to publish the MID implementation table as an informative document of WELMEC.
-
-It was agreed to hold an e-mail voting for the Draft Guide on Voluntary System of Modular Evaluation after it was discussed with the EC. There was no opinion against this Guide so the further procedure will be set out after the meeting of the European Commission.
-
-Working Group 10 Ms. van Spronssen gave the report. WELMEC Guide 10.6 was approved. The Draft Guide on the Design of Road Tankers was not accepted, and the OIML was requested to take into account the additional requirements. Working Group 11 Mr. Kramer presented this WG report. It was agreed to prepare new TOR and to transfer some points or the tabled proposal to the Working Program and confirm the new TORs via e-mail.
 
 The amended WELMEC Guide 11.1 was adopted.
 
@@ -236,6 +236,8 @@ Accepted the Chairman’s Report for 2007 Approved the report concerning the bud
 (2008) including the proposals to amend the Member Policy Document, the Procedure for WELMEC Activities and the Working Group Instructions Elected Ms. Natasˇa Mejak Vukovicˇ as Chairperson of WELMEC Approved to examine the Type Approval Agreement taking into consideration the coming EU regulation concerning free acceptance of goods in the non-harmonized area Welcomed FYROM as a new Associate Member of WELMEC Took note about the creation of the European Forum for Conformity Assessment (EFCA) Recommends to the Committee Members to contact the responsible person for the Services Directive to discuss the implication on legal metrology in their country Took note about the possible influences of the Energy Efficiency Directive on MID (and discuss this with the European Commission in WG 11) Took note about the ongoing work on:
 
 MID developments Simplification process (8 Directives to be included in the MID in an appropriate way) Prepackages EU New Approach Revision (Framework - Decision) Proposal - Regulation on Accreditation and Market Surveillance Proposal - draft regulation (Free Movement of Goods) Units of Measurement NAWI and EMC (Mandate to amend EN 45501) Approved all Working Group Reports Approved all Working Group Programs Added the exchange of information concerning the metrological supervision of Units of Measurement to the WP of WG 5 and asked WG 5 to report about the results at the next Committee Meeting Approved the revision of the criteria for national databases for MID Certificates Approved that all Member States with Notified Bodies issuing MID Type Examination Certificates, Design Examination Certificates or Quality System Approval Certificates should support the information exchange system by fulfilling the proposed criteria for national databases or if the number of certificates is not too high by a list of certificates Approved that all Member States with Notified Bodies issuing MID Type Examination Certificates, Design Examination Certificates or Quality System Approval Certificates should appoint a national contact person for inquiries about access to the certificates and give the name to the convenor of the ad hoc WG on Information Exchange (to be published on the WELMEC web-page “MID Certificates”) Main decisions of the 24th WELMEC Committee meeting
+
+Concerning hydrogen refueling measuring systems, a National Working Group has been established and met twice in 2008. It is preparing a third Draft Standard for NCWM 93rd NCWM Annual Meeting 13–17 July 2008 Burlington (Vermont), United States RÉGINE GAUCHER MAA Project Leader, BIML
 
 Context The NCWM Annual Meeting brings together government officials and representatives of business, industry, and trade organizations for the purpose of discussing subjects that relate to the field of weights and measures technology and administration.
 
@@ -267,23 +269,9 @@ there is not that much difference (over a year) between measurements with and wi
 
 The Laws & Regulation Committee and the Specifications & Tolerances Committee were advised to work together on this issue.
 
-Concerning hydrogen refueling measuring systems, a National Working Group has been established and met twice in 2008. It is preparing a third Draft Standard for NCWM 93rd NCWM Annual Meeting 13–17 July 2008 Burlington (Vermont), United States RÉGINE GAUCHER MAA Project Leader, BIML
-
-the way to deal with national requirements that are not aligned on those of the relevant OIML Recommendation(s). Two years ago, the NCWM started to consider its participation in the R 76 DoMC. Internal discussions are still ongoing and additional information should be available after the NCWM Interim Meeting to be held in January 2009.
-
-Participation of the USA in OIML technical work The USA is responsible for several Secretariats of OIML Technical Committees and Subcommittees. The NCWM Meeting gave the opportunity to those responsible for these Secretariats to give updates on the work progress. The OIML TC 8/SC 3 Co-Secretariat mentioned that the revision of OIML R 117 Dynamic measuring systems for liquids other than water will be pursued with the revision of the testing procedures for fuel dispensers (revision of OIML R 118) and the development of testing procedures for other types of measuring systems (such as measuring systems on trucks) and for modules of measuring systems (flowcomputers, conversion devices, self-service devices, etc.). A first Working Document should be available by the end of 2008.
-
-The OIML TC 8/SC 6 Secretariat indicated that a first Working Document or a first Committee Draft should be circulated among TC 8/SC 6 Members by the end of 2008 for the revision of OIML R 81 Dynamic measuring devices and systems for cryogenic liquids.
-
-The OIML TC 9 Secretariat indicated that a project proposal for revising OIML R 60 Metrological regulation for load cells should be submitted for approval by the CIML at its 43rd Meeting.
-
 the commercial measurement of hydrogen for vehicles and other refuelling applications, including:
 
 technical and metrological requirements;
-
-testing procedures;
-
-fuel quality requirements.
 
 OIML R 81 Dynamic measuring devices and systems for cryogenic liquids and OIML R 139 Compressed gaseous fuel measuring systems for vehicles were taken into account when the Draft Standard was being drawn up, and it is expected that it will shortly be included in Handbook 44.
 
@@ -318,3 +306,15 @@ the maintenance of competence in other laboratories if all the tests should be c
 ![](../figures/fig-p062-21.png)
 
 ![](../figures/fig-p062-22.png)
+
+the way to deal with national requirements that are not aligned on those of the relevant OIML Recommendation(s). Two years ago, the NCWM started to consider its participation in the R 76 DoMC. Internal discussions are still ongoing and additional information should be available after the NCWM Interim Meeting to be held in January 2009.
+
+Participation of the USA in OIML technical work The USA is responsible for several Secretariats of OIML Technical Committees and Subcommittees. The NCWM Meeting gave the opportunity to those responsible for these Secretariats to give updates on the work progress. The OIML TC 8/SC 3 Co-Secretariat mentioned that the revision of OIML R 117 Dynamic measuring systems for liquids other than water will be pursued with the revision of the testing procedures for fuel dispensers (revision of OIML R 118) and the development of testing procedures for other types of measuring systems (such as measuring systems on trucks) and for modules of measuring systems (flowcomputers, conversion devices, self-service devices, etc.). A first Working Document should be available by the end of 2008.
+
+testing procedures;
+
+fuel quality requirements.
+
+The OIML TC 8/SC 6 Secretariat indicated that a first Working Document or a first Committee Draft should be circulated among TC 8/SC 6 Members by the end of 2008 for the revision of OIML R 81 Dynamic measuring devices and systems for cryogenic liquids.
+
+The OIML TC 9 Secretariat indicated that a project proposal for revising OIML R 60 Metrological regulation for load cells should be submitted for approval by the CIML at its 43rd Meeting.

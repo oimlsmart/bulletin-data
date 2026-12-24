@@ -95,15 +95,15 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
-**Willem Kool**
-
-The TC 8/SC 7 meeting was held on 1 and 2 July, preceded on 29 and 30 June by a WG meeting, effectively resulting in two 2-day sessions.
+GEORGE TEUNISSE OIML TC 8/SC 7 Secretariat RÉGINE GAUCHER BIML Contact for TC 8/SC 7
 
 The first session consisted of a meeting of the Working Group (set up within OIML TC 8/SC 7) for the revision of OIML R 139 Compressed gaseous fuel measuring systems for vehicles.
 
+Revision of OIML R 139 A first Working Draft (1 WD) was circulated among WG members in December 2008 for comments, with a deadline of 1 April 2009.
+
 The second session was the TC 8/SC 7 meeting, mainly dealing with discussion of the critical comments received on the first Committee Draft (1 CD) drawn up for OIML R 137-1 & -2 which includes some modifications to OIML R 137-1:2006 Gas meters. Part 1: Requirements.
 
-Revision of OIML R 139 A first Working Draft (1 WD) was circulated among WG members in December 2008 for comments, with a deadline of 1 April 2009.
+The TC 8/SC 7 meeting was held on 1 and 2 July, preceded on 29 and 30 June by a WG meeting, effectively resulting in two 2-day sessions.
 
 In addition to this 1 WD, the TC 8/SC 7 Secretariat circulated a questionnaire to request members’ points of view on specific topics, in particular:
 
@@ -137,12 +137,6 @@ TC/SC MEETING OIML TC 8/SC 7 Gas metering Sub committee and WG meetings Verispec
 
 ## 29 June – 2 July 2010
 
-GEORGE TEUNISSE OIML TC 8/SC 7 Secretariat RÉGINE GAUCHER BIML Contact for TC 8/SC 7
-
-the end of August 2010, at which time it will be circulated for a three-month consultation of TC 8/SC 7 members for comments and votes by P-members.
-
-If the 2 CD is accepted by TC 8/SC 7 P-members, the Draft Recommendation could be drawn up and submitted to the CIML for approval at its 46th Meeting in 2011.
-
 References to energy will be removed. The measured quantities will be the volume at operating conditions (actual volume), the volume at base conditions, and the mass.
 
 Built-in conversion devices are only covered by OIML R 137, external conversion devices being under the scope of OIML R 140 Measuring systems for gaseous fuel.
@@ -152,6 +146,12 @@ The Secretariat expects the 2 CD to be completed by TC 8/SC 7 Working Group meet
 ![](../figures/fig-p021-01.png)
 
 ![](../figures/fig-p021-02.png)
+
+the end of August 2010, at which time it will be circulated for a three-month consultation of TC 8/SC 7 members for comments and votes by P-members.
+
+If the 2 CD is accepted by TC 8/SC 7 P-members, the Draft Recommendation could be drawn up and submitted to the CIML for approval at its 46th Meeting in 2011.
+
+JCGM Joint Committee for Guides in Metrology (JCGM) WILLEM KOOL BIML
 
 ## 1 Introduction
 
@@ -173,6 +173,18 @@ publications The GUM was first published by ISO in 1993.
 
 A corrected version was published in 1995. The first edition of the GUM published under the terms of the JCGM Charter is from 2008, and is the 1995 edition with minor corrections. The 2008 edition (JCGM 100:2008) is published by the OIML as OIML G 1-100 and is available for download from the OIML web site4.
 
+## 1 Information on the BIPM web site at:
+
+http://www.bipm.org/en/committees/jc/jcgm/ 2 http://www.bipm.org/utils/en/pdf/JCGM_charter.pdf 3 http://www.oiml.org/bulletin/2007/07/oiml_bulletin_jul_2007.pdf Photo 1: The ‘Pavillion de Breteuil’ in Sèvres, near Paris, France. This is where the BIPM is located and where most of the JCGM meetings take place.
+
+4 http://www.oiml.org/publications/ 5 http://www.iso.org/sites/JCGM/GUM-JCGM100.htm
+
+![](../figures/fig-p022-01.png)
+
+http://www.bipm.org/en/committees/jc/jcgm/ JCGM guidance documents are prepared in LaTeX or Word from which PDF versions can be readily produced. Maintaining the LaTeX or Word files is the responsibility of the JCGM working group that drafted the document. The final version, approved by the JCGM Member Organizations, is the ‘official version’ and is distributed to the MOs in PDF format. The publication by a Member Organization will be an exact reproduction of the ‘official version’ with the name and logo of the MO added on the cover page, or with a separate cover page. Optionally, the following may be added:
+
+MO-specific information, copyright page and foreword;
+
 An html version of the GUM is available on a dedicated JCGM portal on the internet hosted by ISO5. Two other documents related to the GUM and prepared by WG 1 have meanwhile been adopted by the JCGM:
 
 JCGM 101:2008 Evaluation of measurement data - Supplement 1 to the “Guide to the expression of uncertainty in measurement” - Propagation of distributions using a Monte Carlo method published by the OIML as OIML G 1-101:2008, and JCGM 104:2009 Evaluation of measurement data - An introduction to the “Guide to the expression of uncertainty in measurement” and related documents, published by the OIML as OIML G 1-104:2009.
@@ -182,38 +194,6 @@ The following documents, in preparation by WG 1, are nearing completion and shou
 JCGM 102 Evaluation of measurement data - Supplement 2 to the “Guide to the expression of uncertainty in measurement”- Extension to any number of output quantities, JCGM 105 Evaluation of measurement data – Concepts and basic principles, JCGM 106 Evaluation of measurement data – The role of measurement uncertainty in conformity assessment. JCGM 106 is of particular importance to the OIML.
 
 OIML TC 3/SC 5 has a high priority project to develop a new OIML Document: The role of measurement uncertainty in conformity assessment decisions in legal metrology.
-
-JCGM Joint Committee for Guides in Metrology (JCGM) WILLEM KOOL BIML
-
-## 1 Information on the BIPM web site at:
-
-http://www.bipm.org/en/committees/jc/jcgm/ 2 http://www.bipm.org/utils/en/pdf/JCGM_charter.pdf 3 http://www.oiml.org/bulletin/2007/07/oiml_bulletin_jul_2007.pdf Photo 1: The ‘Pavillion de Breteuil’ in Sèvres, near Paris, France. This is where the BIPM is located and where most of the JCGM meetings take place.
-
-4 http://www.oiml.org/publications/ 5 http://www.iso.org/sites/JCGM/GUM-JCGM100.htm
-
-![](../figures/fig-p022-01.png)
-
-Mr. Willem Kool [OIML] from the ‘Bureau International de Métrologie Légale’ in Paris, France; Dr. Lars Nielsen [BIPM] from the ‘Danish Fundamental Metrology Ltd (DFM)’ in Lyngby, Denmark; Prof. Leslie Pendrill [ILAC] from the ‘Technical Research Institute of Sweden (SP)’ in Borås, Sweden; Prof. Lorenzo Peretto [IEC] from the ‘Department of Electrical Engineering, University of Bologna’ in Bologna, Italy;
-
-Dr. Antonio Possolo [IEC] from the ‘National Institute of Standards and Technology (NIST), Statistical Engineering Division’ in Gaithersburg (MD), USA;
-
-Mr. Steve Sidney [ILAC] from the ‘National Laboratory Association (NLA)’ in Pretoria, South Africa;
-
-Dr. Adriaan van der Veen [ISO] from the ‘Van Swinden Laboratory (VSL)’ in Delft, the Netherlands;
-
-Prof. Graham H. White [IFCC] from the ‘Department of Medical Biochemistry, Flinders Medical Centre’ in Bedford Park, Australia;
-
-Dr. Wolfgang Wöger [IUPAP] (retired).
-
-## 3 WG 2: The VIM
-
-In 2007, WG 2 completed the draft for the third edition of the VIM, now entitled International Vocabulary of Metrology – Basic and General Concepts and Associated Terms (VIM). Under the terms of the JCGM Charter at that time, each Member Organization (MO) of the JCGM could use the draft to produce an MO-specific publication. ISO, the BIPM and the OIML then each published their own version of the VIM. Due to the usual necessity to make corrections during the editing process, the resulting three versions were, unfortunately, not identical. This, and some feedback that has been received from users of the VIM, prompted WG 2 to produce so-called corrigenda sheets for the three published versions of the third edition of the VIM.
-
-The work on the corrigenda sheets was completed early this year. The OIML subsequently published a corrected version of the VIM (OIML V 2-200:2010) and the OIML-specific corrigenda sheet (OIML V 2-200- erratum:2010), so that users can see the changes that have been made.
-
-The next step will be to produce one single version of the third edition of the VIM, which is to be used as the basis for the next edition.
-
-The VIM is also available in html format on the JCGM portal hosted by ISO6.
 
 Another document that is currently being prepared by WG 1 is JCGM 103 Evaluation of measurement data
 
@@ -235,6 +215,8 @@ Prof. Maurice Cox [BIPM], from the ‘National Physical Laboratory (NPL)’ in T
 
 Dr. René Dybkær [IUPAC], from the ‘Region H Frederiksberg Hospital, Department of Standardization in Laboratory Medicine’ in Frederiksberg, Denmark;
 
+Dr. René Dybkær [IUPAC], from the ‘Region H Frederiksberg Hospital, Department of Standardization in Laboratory Medicine’ in Frederiksberg, Denmark;
+
 Dr. Charles D. Ehrlich [OIML] from the ‘National Institute of Standards and Technology (NIST), Weights and Measures Division’ in Gaithersburg (MD), USA;
 
 Dr. Clemens Elster [IUPAP] from the ‘PhysikalischTechnische Bundesantalt (PTB)’ in Braunschweig, Germany;
@@ -245,25 +227,33 @@ Prof. Brynn Hibbert [IUPAC], from the ‘School of Chemistry, University of New 
 
 Dr. Hidetaka Imai [ILAC] from the ‘National Institute of Technology and Evaluation (NITE)’ in Tokyo, Japan; 6 http://www.iso.org/sites/JCGM/VIM-JCGM200.htm
 
+Dr. Hidetaka Imai [ILAC] from the ‘National Institute of Technology and Evaluation (NITE)’ in Tokyo, Japan;
+
+Mr. Willem Kool [OIML] from the ‘Bureau International de Métrologie Légale’ in Paris, France; Dr. Lars Nielsen [BIPM] from the ‘Danish Fundamental Metrology Ltd (DFM)’ in Lyngby, Denmark; Prof. Leslie Pendrill [ILAC] from the ‘Technical Research Institute of Sweden (SP)’ in Borås, Sweden; Prof. Lorenzo Peretto [IEC] from the ‘Department of Electrical Engineering, University of Bologna’ in Bologna, Italy;
+
 Mr. Willem Kool [OIML] from the ‘Bureau International de Métrologie Légale’ in Paris, France; Prof. Luca Mari [IEC] from the ‘Università Cattaneo’ in Castellanza (VA), Italy;
 
-Dr. Françoise Pontet [IFCC] from the ‘Service de Biochimie, Hôpital Lariboisière’ in Paris, France;
+Dr. Antonio Possolo [IEC] from the ‘National Institute of Standards and Technology (NIST), Statistical Engineering Division’ in Gaithersburg (MD), USA;
 
-Mr. Marc Priel [ISO] from the ‘Laboratoire national de métrologie et d’essais (LNE)’ in Paris, France;
+Mr. Steve Sidney [ILAC] from the ‘National Laboratory Association (NLA)’ in Pretoria, South Africa;
 
-Mr. Jean Schwob [ISO] (retired);
+Dr. Adriaan van der Veen [ISO] from the ‘Van Swinden Laboratory (VSL)’ in Delft, the Netherlands;
 
-Dr. Anders Thor [IEC] from the ‘Swedish Standards Institute (SIS)’ in Stockholm, Sweden;
-
-Dr. Stefanie Trapmann [ISO], from the ‘Institute for Reference Materials and Measurements (IRMM)’ in Geel, Belgium;
+Prof. Graham H. White [IFCC] from the ‘Department of Medical Biochemistry, Flinders Medical Centre’ in Bedford Park, Australia;
 
 Dr. Wolfgang Wöger [IUPAP] (retired).
 
-## 4 The JCGM publication procedure
+Dr. Wolfgang Wöger [IUPAP] (retired).
 
-The JCGM reviewed its procedure for the publication of JCGM documents by its Member Organizations.
+## 3 WG 2: The VIM
 
-The principle is that the eight Member Organizations collectively own the JCGM documents and, consequently, the copyright is shared by the MOs. The JCGM, however, does not publish any documents: JCGM documents are published by the MOs under their own banner and the copyright of these publications rests with the respective MOs.
+In 2007, WG 2 completed the draft for the third edition of the VIM, now entitled International Vocabulary of Metrology – Basic and General Concepts and Associated Terms (VIM). Under the terms of the JCGM Charter at that time, each Member Organization (MO) of the JCGM could use the draft to produce an MO-specific publication. ISO, the BIPM and the OIML then each published their own version of the VIM. Due to the usual necessity to make corrections during the editing process, the resulting three versions were, unfortunately, not identical. This, and some feedback that has been received from users of the VIM, prompted WG 2 to produce so-called corrigenda sheets for the three published versions of the third edition of the VIM.
+
+The work on the corrigenda sheets was completed early this year. The OIML subsequently published a corrected version of the VIM (OIML V 2-200:2010) and the OIML-specific corrigenda sheet (OIML V 2-200- erratum:2010), so that users can see the changes that have been made.
+
+The next step will be to produce one single version of the third edition of the VIM, which is to be used as the basis for the next edition.
+
+The VIM is also available in html format on the JCGM portal hosted by ISO6.
 
 Revision of the VIM Even before finalizing the work on the third edition of the VIM, WG 2 has started to think about the fourth edition. It is anticipated that the revision process will take considerable time (ten years has been suggested). Comments on the third edition that have been and are being received from its users are collected in an electronic repository, accessible for members of WG 2 only. This repository serves as the basis for the revision of the VIM. WG 2 is also experimenting with web based tools, such as an electronic forum to exchange views, and is considering the use of Object Oriented Analysis in the process of structuring terminology.
 
@@ -279,13 +269,25 @@ Dr. Jerzy Borzyminski [OIML] from the ‘Central Office of Measures (GUM)’ in 
 
 Prof. Paul De Bièvre [IUPAC], (retired);
 
-Dr. René Dybkær [IUPAC], from the ‘Region H Frederiksberg Hospital, Department of Standardization in Laboratory Medicine’ in Frederiksberg, Denmark;
-
-Dr. Hidetaka Imai [ILAC] from the ‘National Institute of Technology and Evaluation (NITE)’ in Tokyo, Japan;
-
 Dr. Savely Karshenboim [IUPAP] from the ‘D.I.
 
 Mendeleyev Institute for Metrology (VNIIM)’ in St. Petersburg, Russia;
+
+Dr. Françoise Pontet [IFCC] from the ‘Service de Biochimie, Hôpital Lariboisière’ in Paris, France;
+
+Mr. Marc Priel [ISO] from the ‘Laboratoire national de métrologie et d’essais (LNE)’ in Paris, France;
+
+Mr. Jean Schwob [ISO] (retired);
+
+Dr. Anders Thor [IEC] from the ‘Swedish Standards Institute (SIS)’ in Stockholm, Sweden;
+
+Dr. Stefanie Trapmann [ISO], from the ‘Institute for Reference Materials and Measurements (IRMM)’ in Geel, Belgium;
+
+## 4 The JCGM publication procedure
+
+The JCGM reviewed its procedure for the publication of JCGM documents by its Member Organizations.
+
+The principle is that the eight Member Organizations collectively own the JCGM documents and, consequently, the copyright is shared by the MOs. The JCGM, however, does not publish any documents: JCGM documents are published by the MOs under their own banner and the copyright of these publications rests with the respective MOs.
 
 Photo 2: Participants in the JCGM/WG 1 meeting (Paris, 25–28 May 2010): Clemens Elster, René Dybkær, Maurice Cox, Wolfgang Wöger, Adriaan van der Veen, Hidetaka Imai, Lars Nielsen, Willem Kool, Walter Bich, Tyler Estler, Antonio Possolo, Steve Sidney, Chuck Ehrlich, Graham White, Carine Michotte and Brynn Hibbert.
 
@@ -300,10 +302,6 @@ JCGM/WG 1: 23–26 November 2010 and 24–27 May 2011;
 JCGM/WG 2: 29–30 November 2010 and 18–20 May 2011.
 
 For more information about the JCGM and its working groups, visit:
-
-http://www.bipm.org/en/committees/jc/jcgm/ JCGM guidance documents are prepared in LaTeX or Word from which PDF versions can be readily produced. Maintaining the LaTeX or Word files is the responsibility of the JCGM working group that drafted the document. The final version, approved by the JCGM Member Organizations, is the ‘official version’ and is distributed to the MOs in PDF format. The publication by a Member Organization will be an exact reproduction of the ‘official version’ with the name and logo of the MO added on the cover page, or with a separate cover page. Optionally, the following may be added:
-
-MO-specific information, copyright page and foreword;
 
 a table of correspondence between the bibliographic references in the official version and the publications of the MO.
 

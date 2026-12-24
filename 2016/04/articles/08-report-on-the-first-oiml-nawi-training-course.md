@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-**Su Guo**
-
 The OIML Pilot Training Center (OPTC), located on the Changping Campus of the National Institute of Metrology, China, was officially opened on 18 July
 
 2016. This is the first ever such OIML Training Center in the world.

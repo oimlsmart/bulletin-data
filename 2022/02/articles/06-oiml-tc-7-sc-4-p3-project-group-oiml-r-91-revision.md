@@ -29,11 +29,17 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-**Roman Flegar**
-
 Introduction:
 
 Why is speed enforcement necessary?
+
+## 1 Metrology Institute of the Republic of Slovenia -
+
+Tkalska ulica 15, 3000 Celje, Slovenia
+
+## 2 Federal Institute of Metrology METAS -
+
+Lindenweg 50, 3003 Bern-Wabern, Switzerland
 
 Speed enforcement and speed meters are very relevant in the field of legal metrology. Sometimes, citizens refer to them as “cash machines” used by the government to generate revenue, but their role is much more important than that. They save lives, and they aim to counter one of the main causes of road accidents – driving over the speed limit. On the other hand, when speed enforcement is applied, it has an impact on our lives in the form of expensive and often unpleasant fines and penalty points. The loss of a driving license can change an offending driver’s life or even their relatives’ lives in the most dramatic ways.
 
@@ -51,13 +57,17 @@ Thanks to the introduction of a second Project Group convener these drawbacks ha
 
 TRAFFIC OIML TC 7/SC 4/p3 Project Group – OIML R 91 Revision ROMAN FLEGAR1, FABIANO ASSI 2, DANIEL SPRECHER2
 
-## 1 Metrology Institute of the Republic of Slovenia -
+For example, it was (and still is) a challenge how to formulate requirements and testing procedures for moving speed meters, which are used under more challenging conditions than stationary speed meters. Another example is how to perform a field test with a large number of target vehicles when the patrol vehicle is moving.
 
-Tkalska ulica 15, 3000 Celje, Slovenia
+The difficulty here is how to prevent the revised OIML R 91 from prescribing requirements which cannot be fulfilled in real life.
 
-## 2 Federal Institute of Metrology METAS -
+The revision project has focused on checking all the derived requirements for all the newest possible technologies. For this, the PG conveners established contacts with a number of manufactures, who provided information about the latest technologies used in the field of speed enforcement.
 
-Lindenweg 50, 3003 Bern-Wabern, Switzerland
+An important principle to bear in mind is that when a new or revised OIML Recommendation is being drafted it is necessary to test it in the context of recent technology.
+
+Parts 1 and 2 of OIML R 91 have been directly tested against such types of speed meters: 77 GHz Dopplerbased RADAR technology, average speed meters with an option to be portable and which have self-alignment capability, speed meters to enforce checks from moving patrol cars, and new scanning LIDAR concepts. Certain e v o l u ti o n s Photo: Pixabay
+
+![](../figures/fig-p037-01.png)
 
 OIML R 91 requirements have been updated, some have been completely revised, and some had to be abandoned due to lack of experience in the field.
 
@@ -72,15 +82,3 @@ symmetrical and asymmetrical handling of maximum permissible errors for stationa
 proportion and error limits of simulation tests; and different views regarding speed measurements from moving patrol vehicles and their testing.
 
 The Project Group has decided to resolve these key issues by means of two surveys, which will enable requirements and solutions to be found which are most likely to be accepted by the majority of P-members of the Project Group. By May 2022, the Project Group plans to have the Fourth Working Draft (4 WD) ready, and then move to the first Committee Draft (1 CD) stage. - Requirements in touch with the real world A big challenge is how to generalise the requirements in OIML R 91, which reflect the knowledge and experience from the past while taking into account a good basis for the future development of speed meter requirements.
-
-For example, it was (and still is) a challenge how to formulate requirements and testing procedures for moving speed meters, which are used under more challenging conditions than stationary speed meters. Another example is how to perform a field test with a large number of target vehicles when the patrol vehicle is moving.
-
-The difficulty here is how to prevent the revised OIML R 91 from prescribing requirements which cannot be fulfilled in real life.
-
-The revision project has focused on checking all the derived requirements for all the newest possible technologies. For this, the PG conveners established contacts with a number of manufactures, who provided information about the latest technologies used in the field of speed enforcement.
-
-An important principle to bear in mind is that when a new or revised OIML Recommendation is being drafted it is necessary to test it in the context of recent technology.
-
-Parts 1 and 2 of OIML R 91 have been directly tested against such types of speed meters: 77 GHz Dopplerbased RADAR technology, average speed meters with an option to be portable and which have self-alignment capability, speed meters to enforce checks from moving patrol cars, and new scanning LIDAR concepts. Certain e v o l u ti o n s Photo: Pixabay
-
-![](../figures/fig-p037-01.png)

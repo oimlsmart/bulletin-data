@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-le-service-finlandais-des-poids-et-mesures-par-m-i-sajaniemi.md
   title_fr: Le Service Finlandais des Poids et Mesures, par M, i. SAJANIEMI — Finlande
 - seq: 2
   pubid: OIML Bulletin 1965-03-02
@@ -43,7 +43,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-loi-sur-les-unites-de-mesure-et-la-verification-des.md
   title_fr: Loi sur les Unités de mesure et la vérification des instruments de mesure,
     Finlande
 - seq: 3
@@ -59,7 +59,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-essais-de-lisibilite-des-echelles-graduees-par-m-f-boiter.md
   title_fr: Essais de lisibilité des échelles graduées, par M. F. BOITER — .Autriche,
 - seq: 4
   pubid: OIML Bulletin 1965-03-04
@@ -75,7 +75,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-instructions-sur-la-verification-des-manometres-des.md
   title_fr: Instructions sur la vérification des manomètres des instruments de mesure
     de la tension artérielle
 - seq: 5
@@ -91,7 +91,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-recommandation-internationale-provisoire-n-e-autriche.md
   title_fr: (Recommandation internationale provisoire n° é) — Autriche
 - seq: 6
   pubid: OIML Bulletin 1965-03-06
@@ -106,7 +106,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-signalisation-des-vehicules-catadioptres-france.md
   title_fr: Signalisation des véhicules (catadioptres) — France
 - seq: 7
   pubid: OIML Bulletin 1965-03-07
@@ -121,7 +121,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-laboratoire-et-bureau-de-verification-ambulant-inde.md
   title_fr: Laboratoire et Bureau de vérification ambulant -— inde
 - seq: 8
   pubid: OIML Bulletin 1965-03-08
@@ -136,7 +136,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-un-coup-d-il-sur-l-organisation-internationale-de-metroloqie.md
   title_fr: Un coup d'œil sur l’Organisation Internationale de Métroloqie Légale
 - seq: 9
   pubid: OIML Bulletin 1965-03-10
@@ -151,7 +151,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-conseil-de-la-presidence-du-comite-international-de.md
   title_fr: Conseil de la Présidence du Comité International de Métrologie Légale
     .
 - seq: 10
@@ -167,7 +167,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-nouveau-membre-du-comite-international-de-metrologie-legale.md
   title_fr: Nouveau Membre du Comité International de Métrologie Légale.
 - seq: 11
   pubid: OIML Bulletin 1965-03-12
@@ -182,7 +182,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-recommandations-internationales-n-1-et-2-modifications.md
   title_fr: Recommandations internationales n° 1 et 2 — modifications proposées
 - seq: 12
   pubid: OIML Bulletin 1965-03-13
@@ -198,7 +198,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-mise-en-application-des-recommandations-internationales-de-s.md
   title_fr: Mise en application des Recommandations internationales de S’OIML, en
     France et en Norvège.
 - seq: 13
@@ -214,7 +214,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-developpement-des-mesures-de-longueur-et-de-superficie.md
   title_fr: Développement des mesures de longueur et de superficie dans le sud de
     l’Inde
 - seq: 14
@@ -230,7 +230,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-etablissement-d-un-service-des-poids-et-mesures-afrique-de-l.md
   title_fr: Etablissement d’un Service des Poids et Mesures — Afrique de l’Ouest,
     Nigeria
 - seq: 15
@@ -246,7 +246,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-le-systeme-metrique-dans-l-est-africain-r.md
   title_fr: Le Système Métrique dans l’Est africain. r.
 - seq: 16
   pubid: OIML Bulletin 1965-03-17
@@ -261,7 +261,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 17
   pubid: OIML Bulletin 1965-03-18
@@ -277,7 +277,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-kuiturgeschichtliches-uber-masse-und-messen-par-m-r-vie.md
   title_fr: « Kuiturgeschîchtliches über Masse und Messen », par M. R. VIE WEG — Rép,
     Fédérale d’Allemagne,
 - seq: 18
@@ -293,7 +293,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-compte-rendu-par-m-m-jacob-belgique.md
   title_fr: compte-rendu par M. M, JACOB — Belgique.
 - seq: 19
   pubid: OIML Bulletin 1965-03-21
@@ -308,7 +308,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-etudes-meirologiques-entreprises.md
   title_fr: Études méirologiques entreprises
 - seq: 20
   pubid: OIML Bulletin 1965-03-22
@@ -323,7 +323,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
 - seq: 21
   pubid: OIML Bulletin 1965-03-23
@@ -338,7 +338,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages: []

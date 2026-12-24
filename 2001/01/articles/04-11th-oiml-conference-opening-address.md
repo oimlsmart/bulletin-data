@@ -93,8 +93,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-**Dr. Kim Howells (MP)**
-
 Dr. Kim Howells MP, welcoming Delegates in his opening speech London 2000 Dr. Faber, Ladies and Gentlemen, I am delighted to welcome you to London - to the Queen Elizabeth II Conference Centre - and to the 11th International Conference of Legal Metrology.
 
 Since taking up my current ministerial responsibilities, I have become increasingly aware how important measurement is in nearly all aspects of our lives. The Olympic Games, which finished last week in Sydney, highlighted over and over again how important, and how precious, a few thousandths of a second or a fraction of a centimetre can be. The measurements with which OIML, and therefore this Conference, are concerned are of far greater significance, because they affect all our lives in so many ways. Fair trade, personal health and safety, and the protection of the environment all depend on our ability to measure accurately and on our confidence in the results.

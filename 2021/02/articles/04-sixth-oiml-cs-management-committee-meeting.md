@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_april_2021.pdf
 series_continuation: false
 ---
 
-**Paul Dixon**
-
 ## Introduction
 
 Due to the ongoing situation with the COVID-19 pandemic, the Sixth OIML-CS Management Committee (MC) Meeting was held as an online meeting on 24–25 March 2021. This built on the experience gained when holding the successful online MC meetings in May, June and July 2020.

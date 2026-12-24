@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-weights-and-measures-regulations-the-european-scene-in-the.md
 - seq: 2
   pubid: OIML Bulletin 1981-01-02
   slug: republique-populaire-democratique-de-coree-une-methode
@@ -48,7 +48,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-republique-populaire-democratique-de-coree-une-methode.md
   title_fr: REPUBLIQUE POPULAIRE DEMOCRATIQUE DE COREE — Une méthode pour le calcul
     de la température par le thermomètre à résistance de platine, par PYEN KOUK EUN
 - seq: 3
@@ -70,7 +70,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-hongrie-italie-comparison-between-the-hrc-hrb-and-hv-30.md
   title_fr: HONGRIE - ITALIE — Comparison between the HRC, HRB and HV 30 Hardness
     scales maintained at the Istituto di Metroiogia « G. Colonnetti » (IMGC), Torino,
     and at the Orszâgos Mérésügyi Hivatal (OMH), Budapest, par G. BARBATO et F. PETIK
@@ -89,7 +89,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-b-i-m-l-travaux-des-secretariats-oiml-en-1980.md
   title_fr: B.I.M.L. — Travaux des Secrétariats OIML en 1980
 - seq: 5
   pubid: OIML Bulletin 1981-01-05
@@ -106,7 +106,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-b-i-m-l-work-of-the-oiml-secretariats-in-1980.md
 - seq: 6
   pubid: OIML Bulletin 1981-01-07
   slug: notice-necrologique-monsieur-le-professeur-g-d-bourdoun
@@ -122,7 +122,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-notice-necrologique-monsieur-le-professeur-g-d-bourdoun.md
   title_fr: 'Notice nécrologique : Monsieur le Professeur G.D. BOURDOUN'
 - seq: 7
   pubid: OIML Bulletin 1981-01-08
@@ -139,7 +139,7 @@ articles:
   series_continuation: false
   bilingual_pair: 8
   source_url: null
-  file: null
+  file: articles/07-distinction-honorifique-monsieur-a-j-van-male.md
 - seq: 8
   pubid: OIML Bulletin 1981-01-09
   slug: nouveau-membre-correspondant-la-republique-de-trinite-et
@@ -155,7 +155,7 @@ articles:
   series_continuation: false
   bilingual_pair: 7
   source_url: null
-  file: null
+  file: articles/08-nouveau-membre-correspondant-la-republique-de-trinite-et.md
   title_fr: 'Nouveau Membre Correspondant : La République de Trinité et Tobago'
 - seq: 9
   pubid: OIML Bulletin 1981-01-10
@@ -172,7 +172,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-france.md
   title_en: France
 - seq: 10
   pubid: OIML Bulletin 1981-01-11
@@ -189,7 +189,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-reunions.md
   title_fr: Réunions
 - seq: 11
   pubid: OIML Bulletin 1981-01-13
@@ -206,7 +206,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-centre-de-documentation-documents-recus-au-cours-du-1er.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 1er trimestre 1981'
 - seq: 12
   pubid: OIML Bulletin 1981-01-14
@@ -223,7 +223,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-recommandations-internationales-liste-complete-a-jour-40.md
   title_fr: 'Recommandations Internationales : Liste complète à jour 40'
 - seq: 13
   pubid: OIML Bulletin 1981-01-15
@@ -240,7 +240,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 14
   pubid: OIML Bulletin 1981-01-16
@@ -257,7 +257,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-membres-actuelsdu-comite-international-de-metrologie-legale.md
   title_fr: Membres actuelsdu Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages:

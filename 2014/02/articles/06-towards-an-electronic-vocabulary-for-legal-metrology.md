@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-**Jerzy Borzyminski, Willem Kool**
-
 ## 1 The role of terminology in metrology
 
 Wherever human activities require cooperation and communication between different parties, terminology plays an important role. This is also the case in metrology, where worldwide cooperation has reached such a level that we can speak about a worldwide measurement system.

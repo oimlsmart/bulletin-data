@@ -76,8 +76,6 @@ series_continuation: false
 
 **RLMO FEATURE: GULFMET**
 
-# The impact of legal metrology on the economy in the United Arab Emirates
-
 ENG. AMINA AL BASTAKI AND ENG. MEKHLED ALZABEN  
 Ministry of Industry and Advanced Technology (MOIAT), United Arab Emirates
 
@@ -136,13 +134,11 @@ Metrological control is implemented in the UAE through the authorized authoritie
 
 The metrological control conducted by authorized bodies includes the verification of scales used to sell gold and valuable metals and stone, fuel meters, and taxi meters. The Ministry worked on conducting a study to measure the impact of applying for these programs on the national economy in the United Arab Emirates due to their importance and direct effect on the country’s economy.
 
+# The impact of legal metrology on the economy in the United Arab Emirates
+
 The UAE is a global center for gold trade, which exceeds approximately 250 billion dirhams annually (about 68 billion USD), including internal trade and re-export, and the country occupies the 11th place globally in the gold trade. Gold trade accounts for more than 29 % of the total non-oil national exports; it is one of the principal axes of the country’s foreign trade activities.
 
 The past years have witnessed a rise in gold prices, which has contributed to an increase in the value of wastage resulting from measurement errors, hence the key role of legal metrology in controlling the scales of jewellery and precious stones and conducting periodic verification on an annual basis. The regulations issued by the Ministry of Industry and Advanced Technology have the aim of controlling measurements and ensuring that non-conforming scales are not used, the results of which directly affect the national economy.
-
-The study also included measuring the effect of controlling fuel meters and their impact on the economy and customers’ rights, as fuel meters are considered to be one of the most important legal measurement tools
-
-![](../figures/fig-p014-02.png)
 
 Verification of an infrared clinical thermometer
 
@@ -151,6 +147,10 @@ Verification of an infrared clinical thermometer
 Rate of oil consumption since 2005
 
 used in the UAE. According to the data of the transportation and communication authorities, the volume of vehicles consuming oil was estimated at approximately 13 billion litres annually. It was noted that the value of waste resulting from measurement errors of fuel meters increases in the event of a rise in international oil prices, which is what happened during the years 2021 and 2022. Therefore, in cooperation with the authorities, the Ministry of Industry and Advanced Technology verifies the meters annually. The chart below shows the rate of oil consumption since 2005.
+
+The study also included measuring the effect of controlling fuel meters and their impact on the economy and customers’ rights, as fuel meters are considered to be one of the most important legal measurement tools
+
+![](../figures/fig-p014-02.png)
 
 The study also included estimating the impact on the national economy of measurement errors in taxi meters, due to their direct impact on dealers and transport companies, given that the country is a tourist destination whose visitors use taxis extensively. There are over 23 000 taxis in the country, and their meters are verified according to international standards issued by the OIML once a year.
 

@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-technique.md
   title_en: ■ technique
 - seq: 2
   pubid: OIML Bulletin 1998-04-02
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-creep-and-creep-recovery-response-of-load-cells-tested.md
 - seq: 3
   pubid: OIML Bulletin 1998-04-03
   slug: expression-of-uncertainty-in-measurements-made-by-calibrated
@@ -61,7 +61,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-expression-of-uncertainty-in-measurements-made-by-calibrated.md
 - seq: 4
   pubid: OIML Bulletin 1998-04-04
   slug: evolutions
@@ -75,7 +75,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-evolutions.md
 - seq: 5
   pubid: OIML Bulletin 1998-04-05
   slug: establishing-appropriate-metrological-infrastructures-in-a
@@ -92,7 +92,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-establishing-appropriate-metrological-infrastructures-in-a.md
 - seq: 6
   pubid: OIML Bulletin 1998-04-06
   slug: legal-metrology-in-the-republic-of-korea
@@ -109,7 +109,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-legal-metrology-in-the-republic-of-korea.md
   title_en: Legal metrology in the Republic of Korea
 - seq: 7
   pubid: OIML Bulletin 1998-04-07
@@ -124,7 +124,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-update.md
   title_en: ■ update
 - seq: 8
   pubid: OIML Bulletin 1998-04-08
@@ -141,7 +141,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-cecip-account-of-the-48th-general-assembly.md
 - seq: 9
   pubid: OIML Bulletin 1998-04-09
   slug: coordination-of-metrological-activities-in
@@ -157,7 +157,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-coordination-of-metrological-activities-in.md
 - seq: 10
   pubid: OIML Bulletin 1998-04-10
   slug: cis-commonwealth-of-independent-states-countries
@@ -173,7 +173,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-cis-commonwealth-of-independent-states-countries.md
 - seq: 11
   pubid: OIML Bulletin 1998-04-11
   slug: coomet-account-of-the-8th-committee-meeting
@@ -189,7 +189,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-coomet-account-of-the-8th-committee-meeting.md
   title_en: 'COOMET: Account of the 8th Committee meeting'
 - seq: 12
   pubid: OIML Bulletin 1998-04-12
@@ -206,7 +206,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-oiml-certificate-system.md
 - seq: 13
   pubid: OIML Bulletin 1998-04-13
   slug: seminar-account-the-role-of-metrology-in-economic-and-social
@@ -223,7 +223,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-seminar-account-the-role-of-metrology-in-economic-and-social.md
 - seq: 14
   pubid: OIML Bulletin 1998-04-14
   slug: biml-in-perspective-role-of-the-biml-and-its-staff
@@ -239,7 +239,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-biml-in-perspective-role-of-the-biml-and-its-staff.md
 - seq: 15
   pubid: OIML Bulletin 1998-04-15
   slug: new-oiml-and-other-publications
@@ -255,7 +255,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-new-oiml-and-other-publications.md
 - seq: 16
   pubid: OIML Bulletin 1998-04-16
   slug: announcement-metrologie-99
@@ -271,7 +271,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-announcement-metrologie-99.md
   title_fr: 'Announcement: Métrologie 99'
 - seq: 17
   pubid: OIML Bulletin 1998-04-17
@@ -286,7 +286,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-technique.md
   title_en: ■ technique
 - seq: 18
   pubid: OIML Bulletin 1998-04-18
@@ -302,7 +302,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-practical-issues-encountered-in-using-simulation-for-ems.md
 - seq: 19
   pubid: OIML Bulletin 1998-04-19
   slug: traceability-and-quality-assurance-d-kisets
@@ -316,7 +316,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-traceability-and-quality-assurance-d-kisets.md
 - seq: 20
   pubid: OIML Bulletin 1998-04-20
   slug: evolutions
@@ -330,7 +330,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-evolutions.md
 - seq: 21
   pubid: OIML Bulletin 1998-04-21
   slug: 32nd-meeting-of-the-international-committee-of-legal
@@ -345,7 +345,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-32nd-meeting-of-the-international-committee-of-legal.md
   title_en: 32nd meeting of the International Committee of Legal Metrology
 - seq: 22
   pubid: OIML Bulletin 1998-04-22
@@ -361,7 +361,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/22-workshop-metrology-development-in-the-world.md
 - seq: 23
   pubid: OIML Bulletin 1998-04-23
   slug: metrology-in-egypt-a-b-el-sebai
@@ -375,7 +375,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/23-metrology-in-egypt-a-b-el-sebai.md
 - seq: 24
   pubid: OIML Bulletin 1998-04-24
   slug: update
@@ -389,7 +389,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/24-update.md
   title_en: ■ update
 - seq: 25
   pubid: OIML Bulletin 1998-04-25
@@ -404,7 +404,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/25-oiml-development-council-meeting-oiml-tc-13-meeting-31st-iso.md
 - seq: 26
   pubid: OIML Bulletin 1998-04-26
   slug: report-of-the-asia-pacific-legal-metrology-forum-aplmf
@@ -418,7 +418,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/26-report-of-the-asia-pacific-legal-metrology-forum-aplmf.md
 - seq: 27
   pubid: OIML Bulletin 1998-04-27
   slug: welmec-12th-committee-meeting-report-oiml-certificate-system
@@ -434,7 +434,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/27-welmec-12th-committee-meeting-report-oiml-certificate-system.md
 - seq: 28
   pubid: OIML Bulletin 1998-04-28
   slug: new-oiml-publications-committee-drafts-received-by-the-biml
@@ -448,7 +448,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/28-new-oiml-publications-committee-drafts-received-by-the-biml.md
 - seq: 29
   pubid: OIML Bulletin 1998-04-29
   slug: announcement-of-the-2nd-european-conference-on-weigh-in
@@ -462,7 +462,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/29-announcement-of-the-2nd-european-conference-on-weigh-in.md
 - seq: 30
   pubid: OIML Bulletin 1998-04-30
   slug: announcement-of-an-international-seminar-on-the-role-of
@@ -477,7 +477,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/30-announcement-of-an-international-seminar-on-the-role-of.md
 - seq: 31
   pubid: OIML Bulletin 1998-04-31
   slug: other-information
@@ -491,7 +491,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/31-other-information.md
   title_en: Other information
 - seq: 32
   pubid: OIML Bulletin 1998-04-32
@@ -506,7 +506,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/32-inmetro-laboratory-complex-at-xerem-brazil.md
   title_en: INMETRO LABORATORY COMPLEX at Xerem, Brazil
 - seq: 33
   pubid: OIML Bulletin 1998-04-33
@@ -521,7 +521,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/33-technique.md
   title_en: ■ technique
 - seq: 34
   pubid: OIML Bulletin 1998-04-34
@@ -539,7 +539,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/34-creep-and-creep-recovery-response-of-load-cells-tested.md
 - seq: 35
   pubid: OIML Bulletin 1998-04-35
   slug: expression-of-uncertainty-in-measurements-made-by-calibrated
@@ -556,7 +556,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/35-expression-of-uncertainty-in-measurements-made-by-calibrated.md
 - seq: 36
   pubid: OIML Bulletin 1998-04-36
   slug: evolutions
@@ -570,7 +570,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/36-evolutions.md
 - seq: 37
   pubid: OIML Bulletin 1998-04-37
   slug: establishing-appropriate-metrological-infrastructures-in-a
@@ -587,7 +587,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/37-establishing-appropriate-metrological-infrastructures-in-a.md
 - seq: 38
   pubid: OIML Bulletin 1998-04-38
   slug: legal-metrology-in-the-republic-of-korea
@@ -604,7 +604,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/38-legal-metrology-in-the-republic-of-korea.md
   title_en: Legal metrology in the Republic of Korea
 - seq: 39
   pubid: OIML Bulletin 1998-04-39
@@ -619,7 +619,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/39-update.md
   title_en: ■ update
 - seq: 40
   pubid: OIML Bulletin 1998-04-40
@@ -634,7 +634,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/40-cecip-account-of-the-48th-general-assembly.md
 - seq: 41
   pubid: OIML Bulletin 1998-04-41
   slug: coordination-of-metrological-activities-in
@@ -650,7 +650,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/41-coordination-of-metrological-activities-in.md
 - seq: 42
   pubid: OIML Bulletin 1998-04-42
   slug: cis-commonwealth-of-independent-states-countries
@@ -666,7 +666,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/42-cis-commonwealth-of-independent-states-countries.md
 - seq: 43
   pubid: OIML Bulletin 1998-04-43
   slug: coomet-account-of-the-8th-committee-meeting
@@ -680,7 +680,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/43-coomet-account-of-the-8th-committee-meeting.md
   title_en: 'COOMET: Account of the 8th Committee meeting'
 - seq: 44
   pubid: OIML Bulletin 1998-04-44
@@ -697,7 +697,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/44-oiml-certificate-system.md
 - seq: 45
   pubid: OIML Bulletin 1998-04-45
   slug: seminar-account-the-role-of-metrology-in-economic-and-social
@@ -714,7 +714,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/45-seminar-account-the-role-of-metrology-in-economic-and-social.md
 - seq: 46
   pubid: OIML Bulletin 1998-04-46
   slug: biml-in-perspective-role-of-the-biml-and-its-staff
@@ -730,7 +730,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/46-biml-in-perspective-role-of-the-biml-and-its-staff.md
 - seq: 47
   pubid: OIML Bulletin 1998-04-47
   slug: new-oiml-and-other-publications
@@ -746,7 +746,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/47-new-oiml-and-other-publications.md
 - seq: 48
   pubid: OIML Bulletin 1998-04-48
   slug: announcement-metrologie-99
@@ -762,7 +762,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/48-announcement-metrologie-99.md
   title_fr: 'Announcement: Métrologie 99'
 - seq: 49
   pubid: OIML Bulletin 1998-04-49
@@ -779,7 +779,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/49-calendar-miscellaneous-information.md
 edge_cases:
   multi_article_pages:
   - page: 5

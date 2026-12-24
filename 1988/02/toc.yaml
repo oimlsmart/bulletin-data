@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-conseil-de-developpement-de-l-oiml-seminaire-et-reunions.md
   title_fr: Conseil de Développement de l’OIML, Séminaire et Réunions du SP 31
 - seq: 2
   pubid: OIML Bulletin 1988-02-02
@@ -41,7 +41,7 @@ articles:
   series_continuation: false
   bilingual_pair: 3
   source_url: null
-  file: null
+  file: articles/02-la-havane-11-15-avril-1988.md
 - seq: 3
   pubid: OIML Bulletin 1988-02-03
   slug: rapport-sur-les-activites-de-l-oiml-pour-les-pays-en
@@ -56,7 +56,7 @@ articles:
   series_continuation: false
   bilingual_pair: 2
   source_url: null
-  file: null
+  file: articles/03-rapport-sur-les-activites-de-l-oiml-pour-les-pays-en.md
   title_fr: Rapport sur les activités de l’OIML pour les pays en développement avril
     1986 - mars 1988
 - seq: 4
@@ -73,7 +73,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-oiml-development-council-seminar-and-sp-31-meetings-havana.md
 - seq: 5
   pubid: OIML Bulletin 1988-02-05
   slug: list-of-papers-presented-at-the-international-seminar-on
@@ -88,7 +88,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-list-of-papers-presented-at-the-international-seminar-on.md
 - seq: 6
   pubid: OIML Bulletin 1988-02-06
   slug: report-on-oiml-activities-for-developing-countries
@@ -102,7 +102,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-report-on-oiml-activities-for-developing-countries.md
 - seq: 7
   pubid: OIML Bulletin 1988-02-07
   slug: april-1986
@@ -116,7 +116,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-april-1986.md
   title_en: April 1986
 - seq: 8
   pubid: OIML Bulletin 1988-02-08
@@ -132,7 +132,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-rep-de-coree-liquid-flow-calibration-using-a-load-cell.md
 - seq: 9
   pubid: OIML Bulletin 1988-02-09
   slug: royaume-uni-bulk-measurement-of-liquid-fuel-in-the-united
@@ -147,7 +147,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-royaume-uni-bulk-measurement-of-liquid-fuel-in-the-united.md
 - seq: 10
   pubid: OIML Bulletin 1988-02-10
   slug: suede-experience-from-field-calibration-with-a-mobile-piston
@@ -162,7 +162,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-suede-experience-from-field-calibration-with-a-mobile-piston.md
 - seq: 11
   pubid: OIML Bulletin 1988-02-12
   slug: francais
@@ -176,7 +176,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-francais.md
   title_fr: Français
 - seq: 12
   pubid: OIML Bulletin 1988-02-13
@@ -191,7 +191,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-english.md
 - seq: 13
   pubid: OIML Bulletin 1988-02-15
   slug: publications-liste-complete-a-jour
@@ -205,7 +205,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-publications-liste-complete-a-jour.md
   title_fr: 'Publications : Liste complète à jour'
 - seq: 14
   pubid: OIML Bulletin 1988-02-16
@@ -220,7 +220,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 15
   pubid: OIML Bulletin 1988-02-17
@@ -235,7 +235,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 16
   pubid: OIML Bulletin 1988-02-18
@@ -250,7 +250,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-adresses-des-services-des-membres-correspondants.md
   title_fr: Adresses des Services des Membres Correspondants
 edge_cases:
   multi_article_pages: []

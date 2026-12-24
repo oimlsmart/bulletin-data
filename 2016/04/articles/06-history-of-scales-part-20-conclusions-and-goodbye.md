@@ -29,7 +29,11 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: true
 ---
 
-**Sigurd Reinhard**
+e v o l u ti o n s Technology moving into the future:
+
+Wolfgang Euler
+
+WOLFGANG EULER, Hennef (Sieg), Germany
 
 Ladies and Gentlemen, Esteemed readers, To all of those who have accompanied us on the path of international legal metrology, Around five years ago in December of 2011, the city of Detmold bore happy witness to a comingtogether (via divergent paths) of several minds who were actively working in international metrology. It quickly became apparent that we shared a common goal
 
@@ -67,15 +71,9 @@ Time to say goodbye!
 
 On behalf of the entire editorial team and all of the authors and contributors, thank you for your interest in our work.
 
-Wolfgang Euler
-
 ## 18 September 2016
 
 D-53773 Hennef/Sieg (Cologne/Bonn) Germany HISTORY OF SCALES Weights, scales and weighing in the course of time up to digital measurement – International information on metrology and legal metrology Part 20: Time to say goodbye!
-
-WOLFGANG EULER, Hennef (Sieg), Germany
-
-e v o l u ti o n s Technology moving into the future:
 
 Evolutions in mechanical and electronic non-automatic and automatic scales
 

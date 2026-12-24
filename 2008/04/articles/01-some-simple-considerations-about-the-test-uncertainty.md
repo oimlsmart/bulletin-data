@@ -58,6 +58,8 @@ series_continuation: false
 
 ## Introduction
 
+UNCERTAINTY Some simple considerations about the Test-Uncertainty Ratio (TUR) in legal metrology GIUSEPPE ARDIMENTO Former Head of the Ufficio Metrico – Camera di Commercio Industria Artigianato e Agricoltura di Napoli (Local Metrology Authority of Naples – Italy) EMILIO CLEMENTE Head of the Ufficio Metrico - Camera di Commercio Industria Artigianato e Agricoltura di Genova (Local Metrology Authority of Genua – Italy)
+
 Over almost twenty working years in the Italian Metrology Service, the authors have witnessed a generalized lack of awareness about the relationship between maximum permissible error (mpe) and uncertainty of the verification processes (the so-called TestUncertainty Ratio, TUR). This was also due, in the authors’ opinion, to the fact that in the old metrological approach, every instrument was the object of particular legal provisions, which were made by the technical central metrology service that, in providing the local inspectors with the operating procedures, also listed, among other things, the “precision” requirements which the field standards had to fulfil as well as the verification conditions and procedures that had to assure the overall uncertainty requirements for the verification to be carried out in an adequate manner. With the introduction of the New Approach Directive on Measuring Instruments [1], the metrological requirements became, as practitioners used to say, performance requirements, independent of the particular instrument technology on which the measurement principle is based.
 
 In this new scenario, the need for a simplified and standardized approach to uncertainty evaluation in the legal verification processes becomes more and more necessary, in order to have, for the use of field inspectors, often not familiar with the uncertainty estimation procedures [2], a simple tool to overcome difficulties related to the uncertainty evaluation theory and so to evaluate the TUR which must usually not be greater than 1/3 of the mpe.
@@ -76,7 +78,29 @@ u(E): STANDARD UNCERTAINTY of the measurement error in the verification process.
 
 u(e), U(e): For the relative error they have the same meaning, mutatis mutandis, as for the two last definitions.
 
-UNCERTAINTY Some simple considerations about the Test-Uncertainty Ratio (TUR) in legal metrology GIUSEPPE ARDIMENTO Former Head of the Ufficio Metrico – Camera di Commercio Industria Artigianato e Agricoltura di Napoli (Local Metrology Authority of Naples – Italy) EMILIO CLEMENTE Head of the Ufficio Metrico - Camera di Commercio Industria Artigianato e Agricoltura di Genova (Local Metrology Authority of Genua – Italy)
+From the definition above, an uncertainty evaluation model can be written as follows and the standard uncertainty can be obtained by applying the variance propagation law [2]:
+
+(1) where:
+
+u(I) is the standard uncertainty due to the instrument indication. Usually this term can be split into two uncorrelated parts:
+
+(2) with:
+
+ud(I): Uncertainty due to the instrument’s finite resolution. Assuming a rectangular distribution centred on the mean value (midpoint between two consecutive indications) having a “half division” amplitude. Indicating with “d” the division, this term can be written as:
+
+(3) urep(I): Uncertainty due to the repeatability features of the instrument during its use. This term generally depends on several environmental causes (influence quantities) and thus it does not uniquely depend on the stand-alone instrument.
+
+This is why it is not usually considered when evaluating the verification process uncertainty:
+
+the repeatability features of the instruments are evaluated on site, in the environmental conditions as installed in the place of use by means of proper test procedures, according to the relevant standard or normative document.
+
+U(V): is the standard uncertainty of the artefact representing the known value (physical standard) at the input of the instrument under verification. The standards are generally provided with certificates where a statement on the expanded uncertainty at a 95 % confidence level U95 is given. Thus we have:
+
+The expanded uncertainty is plotted versus the interval number (see Figure 1).
+
+(4) where k is the coverage factor which assures that the measurement result falls within a certain coverage interval (95 % for k = 2).
+
+Sometimes the need to express the error in relative terms arises due to the fact that the instrument type is regulated by means of error limits expressed as a percentage. From the expression of the relative error, the standard uncertainty can be derived as follows:
 
 (5) The meaning and considerations for the quantities above are the same as for the absolute error E.
 
@@ -98,57 +122,55 @@ Due to the fact that in a verification process the “rounding error” has to b
 
 (6) The “true value” uncertainty term can be evaluated as:
 
-From the definition above, an uncertainty evaluation model can be written as follows and the standard uncertainty can be obtained by applying the variance propagation law [2]:
+NAWI - Uncertainty vs Error - 2,00 4,00 6,00 8,00 10,00 12,00 0 1000 2000 3000 4000 Load (n) kg Uncertainty Error limit Figure 1 Non-automatic weighing instruments - Verification uncertainty vs. mass standard error limit
 
-(1) where:
-
-u(I) is the standard uncertainty due to the instrument indication. Usually this term can be split into two uncorrelated parts:
-
-(2) with:
-
-ud(I): Uncertainty due to the instrument’s finite resolution. Assuming a rectangular distribution centred on the mean value (midpoint between two consecutive indications) having a “half division” amplitude. Indicating with “d” the division, this term can be written as:
-
-(3) urep(I): Uncertainty due to the repeatability features of the instrument during its use. This term generally depends on several environmental causes (influence quantities) and thus it does not uniquely depend on the stand-alone instrument.
-
-This is why it is not usually considered when evaluating the verification process uncertainty:
-
-the repeatability features of the instruments are evaluated on site, in the environmental conditions as installed in the place of use by means of proper test procedures, according to the relevant standard or normative document.
-
-U(V): is the standard uncertainty of the artefact representing the known value (physical standard) at the input of the instrument under verification. The standards are generally provided with certificates where a statement on the expanded uncertainty at a 95 % confidence level U95 is given. Thus we have:
-
-(4) where k is the coverage factor which assures that the measurement result falls within a certain coverage interval (95 % for k = 2).
-
-Sometimes the need to express the error in relative terms arises due to the fact that the instrument type is regulated by means of error limits expressed as a percentage. From the expression of the relative error, the standard uncertainty can be derived as follows:
-
-The expanded uncertainty is plotted versus the interval number (see Figure 1).
+![](../figures/fig-p008-01.png)
 
 From the plot it can be seen that the Test/Uncertainty Ratio condition is fulfilled.
 
+(14) It can be seen that:
+
+(7) where mpeV is the maximum permissible error of the mass standards used in the verification process; the standard uncertainty is evaluated by assuming a rectangular probability density distribution extending right over the maximum permissible error range [5]. The Italian Metrology Authorities usually require for the mpeV [6] that the following condition holds:
+
 2. Road fuel dispenser verification uncertainty Let us assume that a fuel dispenser has to be verified. Let its main metrological characteristic be:
+
+mpev = 1.25 × 10-4 M where M is the mass standard nominal value. This constraint ensures fulfilment of the standard clause for a single mass standard to have an error which, at the maximum extent, equals 1/3 of the permissible error for the weighing instrument at the prescribed test loads. Expressing the whole test load as the sum of mass standards and translating the latter into a total division number “n” corresponding to the test load, the standard uncertainty can be written as:
 
 Maximum flowrate (Qmax): 50 L/min Minimum flowrate (Qmin): 5 L/min Minimum delivery (or Minimum Measured Quantity MMQ): 2 L Display interval (d): 0.01 L As in the weighbridge case, repeatability tests are carried out on site, in order to check that the instrument is properly installed (efficiency of the air/gas extractor and strainer/filter assembly).
 
 The main uncertainty causes in the verification process are:
 
+(8) The assumption that the total mass standard error equals the quantity “n × e” stems from the hypothesis that the single mass standard uncertainty is fully correlated.
+
 resolution of the display indication;
 
 temperature gradients between the measuring instrument and the standard measure;
+
+ρ(tI ) ⋅ I(tI ) = ρ(tV) ⋅ I(tV) (11) where tI , , tV are the temperatures at the instrument and the standard measure; with obvious notation, the densities are also indicated with the letter “ρ”.
+
+From equation 11, we have:
+
+From equations 6 and 8 the expanded uncertainty can be written as a function of the interval number n corresponding to the test load:
 
 standard measure uncertainty;
 
 standard measure sight glass resolution.
 
-(7) where mpeV is the maximum permissible error of the mass standards used in the verification process; the standard uncertainty is evaluated by assuming a rectangular probability density distribution extending right over the maximum permissible error range [5]. The Italian Metrology Authorities usually require for the mpeV [6] that the following condition holds:
+The error in the verification process is:
 
-mpev = 1.25 × 10-4 M where M is the mass standard nominal value. This constraint ensures fulfilment of the standard clause for a single mass standard to have an error which, at the maximum extent, equals 1/3 of the permissible error for the weighing instrument at the prescribed test loads. Expressing the whole test load as the sum of mass standards and translating the latter into a total division number “n” corresponding to the test load, the standard uncertainty can be written as:
+E = I – V (9) Since it is necessary to compare instrument indication and the value indicated by the standard measure (measure sight glass reading) at the same temperature, the temperature of the standard measure is chosen as the reference temperature, thus the error becomes:
 
-(8) The assumption that the total mass standard error equals the quantity “n × e” stems from the hypothesis that the single mass standard uncertainty is fully correlated.
+E = I(tv) – V (10) To convert the instrument indication to the standard measure temperature, the mass conservation principle can be written:
 
-From equations 6 and 8 the expanded uncertainty can be written as a function of the interval number n corresponding to the test load:
+(12) with F(tI ;tV) being the so-called Volume Correction Factor (VCF).
 
-NAWI - Uncertainty vs Error - 2,00 4,00 6,00 8,00 10,00 12,00 0 1000 2000 3000 4000 Load (n) kg Uncertainty Error limit Figure 1 Non-automatic weighing instruments - Verification uncertainty vs. mass standard error limit
+Thus the equation becomes:
 
-![](../figures/fig-p008-01.png)
+(12’) In order to obtain a simpler expression for the VCF, the fuel density can be written as:
+
+(13) with t0 being an arbitrary reference temperature. From equation 12, we have:
+
+where α is the volume expansion coefficient for the fuel.
 
 From the expression of density at a temperature t, it can be written:
 
@@ -173,28 +195,6 @@ By writing I(tI ) as I, the relative error can be written as:
 δV is the reading error due to the finite resolution of the standard measure resolution on the sight-glass.
 
 In evaluating the overall uncertainty the measure volume standard u(V) obviously needs to be considered. Considering that the mpe for that standard measures equals in relative terms 5 × 10-4 of the nominal capacity value [7] and assuming that the field inspector usually does not correct the measure reading, the standard uncertainty can be written as:
-
-The error in the verification process is:
-
-E = I – V (9) Since it is necessary to compare instrument indication and the value indicated by the standard measure (measure sight glass reading) at the same temperature, the temperature of the standard measure is chosen as the reference temperature, thus the error becomes:
-
-E = I(tv) – V (10) To convert the instrument indication to the standard measure temperature, the mass conservation principle can be written:
-
-ρ(tI ) ⋅ I(tI ) = ρ(tV) ⋅ I(tV) (11) where tI , , tV are the temperatures at the instrument and the standard measure; with obvious notation, the densities are also indicated with the letter “ρ”.
-
-From equation 11, we have:
-
-(12) with F(tI ;tV) being the so-called Volume Correction Factor (VCF).
-
-Thus the equation becomes:
-
-(12’) In order to obtain a simpler expression for the VCF, the fuel density can be written as:
-
-(13) with t0 being an arbitrary reference temperature. From equation 12, we have:
-
-(14) It can be seen that:
-
-where α is the volume expansion coefficient for the fuel.
 
 (operating temperature varies in normal conditions in a range from 10 °C to 20 °C), this uncertainty term can be neglected.
 

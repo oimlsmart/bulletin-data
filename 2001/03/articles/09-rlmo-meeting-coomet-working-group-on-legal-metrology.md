@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-**HARTMUT APEL**
-
 COOMET is the Regional Organization for the European-Asian Cooperation of National Metrological Institutions and comprises twelve member countries.
 
 The second international meeting of the COOMET Working Group (WG) on Legal Metrology was held at the Belarus State Institute of Metrology (BelGIM) in Minsk, from March 28 to 30, 2001. The meeting was organized by BelGIM staff under the leadership of its Director, Mr. N. Zhagora. Over 20 delegates attended, representing the following COOMET member countries:

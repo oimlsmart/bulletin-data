@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-**John Birch**
-
 ## 1 Introduction
 
 In recent years there has been an increased interest in metrology legislation in developing countries, reflecting the growth in their economies, the expanding scope of metrology and the need to modernize metrology systems. In 1996 a Survey of Legal Metrology Infrastructure Needs in Asia Pacific Developing Economies conducted for the Asia Pacific Legal Metrology Forum (APLMF) by the late Knut Birkeland found that metrology legislation in developing countries in the region was in differing stages of revision. These revisions were motivated by the need to modernize the legislation to meet the requirements of both technical and political/economic developments. However, it was noted that in most cases the revisions were extrapolations of existing legislation. Arising from this Survey in September 1997 the APLMF organized a three-day workshop on Legislation and Administration in Tsukuba, Japan, which considered existing legislative and administrative systems, current challenges to legal metrology and the role of accreditation. Since then a number of APLMF member countries have been revising their metrology legislation.
@@ -23,6 +21,8 @@ In recent years there has been an increased interest in metrology legislation in
 ## 2 Background
 
 When legal metrology developed some 5000 years ago there were only developing countries. However, the development of state structures created a need for the information provided by measurement to organize, plan, defend and tax with efficiency. Such accounting required metrology systems that could provide consistency of measurement across a wide range of practical measurements. The mandate of the state was essential to ensure conformity to measurement requirements, suppress fraud and provide trust and confidence in the measurement system.
+
+Why and how to legislate on metrology Shanghai, 23 October 2007
 
 China [1] well illustrates this traditional relationship between the state and metrology. During the Shang Dynasty some 3500 years ago a system of standard measuring instruments for length, mass and capacity was established. A state organization with special officials was assigned responsibility for checking the accuracy of these instruments twice a year. As well as trade in commodities, these standards were also mandatory for the production of weapons, vehicles, a wide range of handicrafts and the construction of buildings.
 
@@ -42,7 +42,27 @@ George Washington in his first Presidential address to Congress identified a sta
 
 With the development of the modern state, royal decrees and religious commandments were replaced by OIML SEMINAR ON D 1 Legislating for metrology in developing countries JOHN BIRCH AM Hon. Member CIML, Hon. Member APLMF OIML Seminar on D 1 Elements for a Law on Metrology:
 
-Why and how to legislate on metrology Shanghai, 23 October 2007
+## 1 It ensures the consistency of measurements by giving
+
+legal standing to the national standards and units of measurement, and requires all measurements used for legal purposes to be traceable to these national standards and that only legal units to be used.
+
+## 2 By providing a legal definition of traceability and by
+
+certifying working standards it provides a sound evidential basis for measurements.
+
+This was essential for the effective operation of trade measurement enforcement and has become increasingly important with legal challenges to regulatory requirements based on measurement, particularly traffic speed measurement, breathalyzers and environmental measurements. It avoids the difficulties that can be encountered when lawyers in court cases attempt to define the meaning of measurements i.e. “lawyers’ metrology” rather than legal metrology.
+
+## 3 By having well defined requirements and an
+
+enforcement mechanism, it minimizes fraud in transactions based on measurements.
+
+## 4 Legislation and enforcement will also provide trust
+
+“Virtually every commercial transaction has within itself an element of trust, certainly any transaction conducted over a period of time. It can be plausibly argued that much of the economic backwardness in the world can be explained by the lack of mutual confidence.”
+
+## 5 The legislative requirement for traceability, together
+
+with certification of working standards, can provide
 
 an effective mechanism for overcoming fragmentation of the measurement system and coordinating the measurement activities of regulatory authorities.
 
@@ -75,62 +95,6 @@ tended to follow the path of development of developed countries, and this has be
 measurement legislation should be limited to those measurements, which are of significant economic and social importance and for which it is practical to maintain national standards. Many developing countries have established niche markets in particular products, which should be given priority. weights and measures legislation and administration, which have been most effective in providing trust and confidence in market place measurements. However, regulatory metrology has a different enforcement structure with the government authority operating the measuring instruments. This has led to a legislative fragmentation of legal metrology and in many countries there is now a need for a comprehensive and unified legislative basis for the national measurement system.
 
 ## 3 Why legislate for metrology?
-
-Metrology legislation is central to the development of a metrology system. In developing or revising measurement legislation the following roles of legislation need to be taken into account.
-
-## 1 It ensures the consistency of measurements by giving
-
-legal standing to the national standards and units of measurement, and requires all measurements used for legal purposes to be traceable to these national standards and that only legal units to be used.
-
-## 2 By providing a legal definition of traceability and by
-
-certifying working standards it provides a sound evidential basis for measurements.
-
-This was essential for the effective operation of trade measurement enforcement and has become increasingly important with legal challenges to regulatory requirements based on measurement, particularly traffic speed measurement, breathalyzers and environmental measurements. It avoids the difficulties that can be encountered when lawyers in court cases attempt to define the meaning of measurements i.e. “lawyers’ metrology” rather than legal metrology.
-
-## 3 By having well defined requirements and an
-
-enforcement mechanism, it minimizes fraud in transactions based on measurements.
-
-## 4 Legislation and enforcement will also provide trust
-
-and confidence in measurements, which will significantly reduce transaction costs and contribute to the social capital and maintenance of a civil society. The Nobel economic Laureate Kenneth Arrow stated [4]:
-
-“Virtually every commercial transaction has within itself an element of trust, certainly any transaction conducted over a period of time. It can be plausibly argued that much of the economic backwardness in the world can be explained by the lack of mutual confidence.”
-
-## 5 The legislative requirement for traceability, together
-
-with certification of working standards, can provide
-
-developing countries. The World Disaster Report estimated [5] that 70 % of road fatalities occur in developing countries and that the current cost of traffic accidents in these countries roughly equaled the level of all international aid.
-
-The OECD has noted the need for a stringent enforcement regime and a consistent penalty system to address this problem. Legal metrology can make a significant contribution to such a program.
-
-## 12 Privatization of government measurement related
-
-services, e.g. utility services could result in an increased demand for measurement [5] and a loss of trust and confidence in these measurements.
-
-Metrology legislation needs to accommodate these changes
-
-## 13 Overseas Development Assistance (ODA) has been a
-
-major source of funds for the development of metrology systems in developing countries. However, ODA is increasingly being directed to achieve the Millennium Development Goals as expressed in the National Development Plans of each developing country. Generally these plans do not recognize metrology and if this is not corrected it will become increasingly difficult to obtain funding. An important way to obtain this recognition and commitment from government is to enact metrology legislation.
-
-## 14 Harmonizing legislation and administration both
-
-regionally and internationally to reduce technical barriers to trade.
-
-## 15 Finally, a most important issue in drafting metrology
-
-legislation is to have a well-defined structure for the administration of the legislation. Too often metrology legislation is enacted that turns out to be unadministrable.
-
-## 5 Legal metrology in the Pacific Islands
-
-In the last few years I have been involved in trying to establish or develop metrology systems in East Timor and the Pacific Islands. Progress has been slow, partly due to civil unrest, however I would like to describe the metrology situation in the Pacific Islands.
-
-In 2005 I conducted a study [8] for the Pacific Islands Forum on the appropriate legal and physical metrology infrastructure in the fourteen Forum Island Countries (FICs). This was to assist the consistency of measurement in the FICs and support regional and international trade.
-
-The topic was not new to me. I had organized a meeting of trade measurement authorities from the
 
 ## 5 Enacting comprehensive legislation based on the SI
 
@@ -168,6 +132,46 @@ for developing countries as I mentioned in my paper given in Cape Town in 2006 [
 
 11 Introducing regulatory metrology for environmental, health and safety control is also a challenge for
 
+developing countries. The World Disaster Report estimated [5] that 70 % of road fatalities occur in developing countries and that the current cost of traffic accidents in these countries roughly equaled the level of all international aid.
+
+The OECD has noted the need for a stringent enforcement regime and a consistent penalty system to address this problem. Legal metrology can make a significant contribution to such a program.
+
+## 12 Privatization of government measurement related
+
+services, e.g. utility services could result in an increased demand for measurement [5] and a loss of trust and confidence in these measurements.
+
+Metrology legislation needs to accommodate these changes
+
+## 13 Overseas Development Assistance (ODA) has been a
+
+major source of funds for the development of metrology systems in developing countries. However, ODA is increasingly being directed to achieve the Millennium Development Goals as expressed in the National Development Plans of each developing country. Generally these plans do not recognize metrology and if this is not corrected it will become increasingly difficult to obtain funding. An important way to obtain this recognition and commitment from government is to enact metrology legislation.
+
+## 14 Harmonizing legislation and administration both
+
+regionally and internationally to reduce technical barriers to trade.
+
+## 15 Finally, a most important issue in drafting metrology
+
+Metrology legislation is central to the development of a metrology system. In developing or revising measurement legislation the following roles of legislation need to be taken into account.
+
+legislation is to have a well-defined structure for the administration of the legislation. Too often metrology legislation is enacted that turns out to be unadministrable.
+
+## 5 Legal metrology in the Pacific Islands
+
+In the last few years I have been involved in trying to establish or develop metrology systems in East Timor and the Pacific Islands. Progress has been slow, partly due to civil unrest, however I would like to describe the metrology situation in the Pacific Islands.
+
+In 2005 I conducted a study [8] for the Pacific Islands Forum on the appropriate legal and physical metrology infrastructure in the fourteen Forum Island Countries (FICs). This was to assist the consistency of measurement in the FICs and support regional and international trade.
+
+The topic was not new to me. I had organized a meeting of trade measurement authorities from the
+
+Whilst international trade in bulk commodities, particularly sugar, timber, minerals and gold have been important for some FICs it has recently been noted [9] that the revolution that is occurring in the export of high value agricultural and spice exports from developing countries provides a significant trading opportunity for FICs which is yet to be realized. A recent success story has been the production and export of vanilla from Papua New Guinea, which is now the second largest producer in the world.
+
+The Pacific Islands Forum comprises the cultural and geographic regions of Melanesia, Micronesia and Polynesia. There are fourteen independent and self governing island member countries in the Forum, of which Papua New Guinea with a population of six million is the most populace and Nuie with a population of 1,800 and a further 30,000 living overseas in New Zealand and Australia the least populace. A median country would be Tonga with a population of 100,000. The total land area of the fourteen countries is about 500,000 km2, primarily [5], and a sea area of 20,000,000 km2.
+
+There is significant regional cooperation among Forum members that has as its goals economic growth, sustainable development, good governance and security. However, this cooperation is based on independent sovereign states and there is no political or legal integration as in the European Union.
+
+Due to limited capabilities and resources, consideration was given to a regional metrology system. Apart from the political/legal impediments mentioned above, geographical isolation is a further impediment. Whilst there will be a place for regional calibration and testing laboratories for primary standards and pattern approval, most regulatory measurements and enforcement activities will be conducted locally. Those countries that have established systems have had to establish a number of local facilities to service trade and industry.
+
 Most of the countries had weights and measures systems derived from their relationship before independence with Britain, the USA, Australia and New Zealand. However, lack of resources and unstable government has seen many of these weights and measurement systems cease. Of the fourteen countries only three (Papua New Guinea, Fiji and Tonga) have well-established measurement systems, with metrology legislation, national standards of measurement and specialized metrology staff/inspectors. Three other countries (Solomon Islands, Cook Islands and Kiribati) have metrology legislation and limited standards facilities but lack specialized staff.
 
 The other eight countries have yet to establish metrology systems and have no standards or metrology legislation. However, measurements are used extensively in these countries, e.g. sale of petroleum and meat, prepackaged goods, utility metering, weighing of freight, export of commodities, quarantine, surveying, medical and meteorological applications, manufacturing and construction industries and collection of government excise, and there were complaints about many of these measurements in all countries.
@@ -178,19 +182,13 @@ Whilst conducting the study opposition to the introduction of metrology systems 
 
 For this reason I stressed in my report the role of metrology in establishing trust and confidence in transactions based on measurement and the support given to the ethical nature of metrology by the holy books of the world.
 
+and confidence in measurements, which will significantly reduce transaction costs and contribute to the social capital and maintenance of a civil society. The Nobel economic Laureate Kenneth Arrow stated [4]:
+
 However, the comments opposing measurement also reflected a lack of understanding of the wide use of measurement in these countries, and the contribution it makes to economic and social development, a lack of understanding that is also quite common among governments and industry in developed countries.
 
 Without this understanding there are difficulties in obtaining the commitment of governments to establish and maintain a metrology system.
 
 In addition the Pacific Island countries receive a very large amount per capita of overseas development assistance much of which has been ineffective. I detailed in another study [5] the analysis by the Asian Pacific Islands in association with the Eighth International Conference of Legal Metrology held in Sydney in October 1988. A second meeting was held in Sydney in 1994 in association with the First Asia Pacific Legal Metrology Forum meeting. Whilst these meetings adopted recommendations on regional co-operation in metrology, no progress was made in harmonization of metrology legislation and training of staff due to a lack of commitment by Pacific Island governments and a lack of interest by bilateral donors. A further meeting held in Auckland in 2001 agreed that before deciding on a detailed program of regional co-operation, a sectorial and institutional analysis and needs assessment should be undertaken. The 2005 study was stimulated by discussions on meeting WTO requirements for international trade and had some degree of government commitment.
-
-Whilst international trade in bulk commodities, particularly sugar, timber, minerals and gold have been important for some FICs it has recently been noted [9] that the revolution that is occurring in the export of high value agricultural and spice exports from developing countries provides a significant trading opportunity for FICs which is yet to be realized. A recent success story has been the production and export of vanilla from Papua New Guinea, which is now the second largest producer in the world.
-
-The Pacific Islands Forum comprises the cultural and geographic regions of Melanesia, Micronesia and Polynesia. There are fourteen independent and self governing island member countries in the Forum, of which Papua New Guinea with a population of six million is the most populace and Nuie with a population of 1,800 and a further 30,000 living overseas in New Zealand and Australia the least populace. A median country would be Tonga with a population of 100,000. The total land area of the fourteen countries is about 500,000 km2, primarily [5], and a sea area of 20,000,000 km2.
-
-There is significant regional cooperation among Forum members that has as its goals economic growth, sustainable development, good governance and security. However, this cooperation is based on independent sovereign states and there is no political or legal integration as in the European Union.
-
-Due to limited capabilities and resources, consideration was given to a regional metrology system. Apart from the political/legal impediments mentioned above, geographical isolation is a further impediment. Whilst there will be a place for regional calibration and testing laboratories for primary standards and pattern approval, most regulatory measurements and enforcement activities will be conducted locally. Those countries that have established systems have had to establish a number of local facilities to service trade and industry.
 
 A fourth and key recommendation was for:
 

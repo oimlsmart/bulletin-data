@@ -79,11 +79,12 @@ series_continuation: false
 
 # Control on prepackaged goods within the Asia-Pacific Region and challenges faced by the local authorities
 
-RIFAN ARDIANTO¹  
 BONITA OKTRIANA²  
 TSUYOSHI MATSUMOTO³
 
 ## 1 Introduction
+
+The metrological control system of prepackaged goods aims to protect consumers regarding the net quantity of products, and also helps international trade of prepackaged goods through maintaining confidence in the goods. Controlling prepackaged goods is not only a legal requirement for the packers, but it also helps consumers by enabling informed decisions to be made when purchasing prepackaged products based on the reliability of the declared net quantity. Therefore, governments, businesses, and consumers should work together to improve the metrological control system on prepackaged goods. ■
 
 According to OIML R 87 *Quantity of product in prepackages*, a prepackaged product (also called prepackaged goods) is defined as:
 
@@ -95,6 +96,12 @@ Therefore, control of their net content is an important role of the legal metrol
 
 Over the last few decades, trade of goods has moved from a form of bulk commodities to prepackaged goods. Nowadays, approximately 95 percent of all goods sold in the market are prepackaged goods. Prepackaged goods
 
+¹ Chair of APLMF Working Group on Goods Packaged by Measure / Director of E-Commerce and Trade in Service, Ministry of Trade, Indonesia  
+² Senior Policy Analyst at the Directorate of Metrology, Indonesia  
+³ Training Coordinator of APLMF, Japan
+
+![](../figures/fig-p042-01.png)
+
 traded all over the world are estimated to account for more than 75 percent of the total value of all traded commodities [2]. In 2020, the COVID-19 outbreak had a big impact not only on daily life but also on commerce, i.e. from face-to-face transactions to commerce using online technologies and delivery systems. Distribution of prepackaged goods has significantly increased, especially through e-commerce. Prepackaged goods are easier to distribute across local regions, and also within countries. It is difficult to block the flow of prepackaged goods around the world. As part of consumer-packaged goods (CPG), more economies have expanded their market for prepackaged goods from local areas to the global market. McKinsey Global Institute reported that some economies within the Asia-Pacific Region had concerns about putting their products onto the global market, as shown in Figure 1 [3]. Asian countries such as Indonesia and Thailand are moving their packaged foods onto the global market, while other countries still focus on local markets. In line with this, the World Bank noted in 2021 that within the ASEAN (Association of Southeast Asian Nations) countries, for instance, the exported value of selected prepackaged goods would reach USD 11.9 billion.
 
 Interestingly, demand for prepackaged goods has tended to significantly increase in the aftermath of COVID-19. The pandemic altered consumers’ behavior. Digitalization in the economy has also driven the market to shift from conventional in-store shopping to e-commerce. Some global companies reported in 2022 that in the South-East Asian Region, e-commerce was persistently growing despite the resumption of in-store transactions after the peak of the pandemic as shown in Figure 2 [4]. In fact, online retail channels are still gaining ground even if consumers have partially moved back to in-store shopping [4]. As for household goods, during the pandemic years the global market witnessed significant demand that increased almost 15 percent in 2021 compared to the quantity in 2020. Regarding the packaged foods and beverages sectors, the 2021 performance in the global market was generally increasing with modest increases in the production of rice, pasta, flour, coffee, milk, yogurt, butter and cheese. However, not all commodities showed a positive trend during the pandemic years. Sub-sectors for packaged water and soft drinks were undoubtedly impacted by a decrease in demand.
@@ -102,12 +109,6 @@ Interestingly, demand for prepackaged goods has tended to significantly increase
 Interestingly, the global companies reported that about 40 percent of South-East Asian consumers care about sustainability issues when they purchase foods through e-commerce in the form of prepackaged goods as shown in Figure 3 [4]. Sustainability in the global environment is taken into consideration in the materials, methods and procedures employed for the production, packaging and transportation of the products.
 
 ---
-
-¹ Chair of APLMF Working Group on Goods Packaged by Measure / Director of E-Commerce and Trade in Service, Ministry of Trade, Indonesia  
-² Senior Policy Analyst at the Directorate of Metrology, Indonesia  
-³ Training Coordinator of APLMF, Japan
-
-![](../figures/fig-p042-01.png)
 
 Figure 1: Consumer-packaged goods (CPG) market share [3]
 
@@ -123,8 +124,6 @@ Figure 3: Consumer perception for purchasing packaged foods considering sustaina
 
 Figure 4: Example of prepackaged goods control with market surveillance
 
-Prepackaged goods are considered to provide confidence in availability due to their long shelf-life, and high quality at a relatively reasonable price guaranteed by the manufacturer. These positive factors will potentially lead to the growth of the prepackaged goods market. For instance, prepackaged foods such as frozen food, canned food, cereals, instant noodles, and others which are sealed in a box, bag, can or another container, are easily transported to the global marketplace and can be stored over a sufficiently long period of time. For environmental issues, consumers can also make purchases that best align with their values such as a preference for green and sustainable products.
-
 However, although 40 percent of consumers care about sustainability, only 3–15 percent actually act on their intentions by purchasing prepackaged goods including foods which are considered to be sustainable (Figure 3). One reason of this behavior is the fact that consumers generally have insufficient information about the available sustainable options when they purchase prepackaged goods. In addition, they do not necessarily trust the sustainability claims provided by the manufacturer when they select the foods.
 
 However, in local and international trading, some prepackaged goods are often rejected due to a non-conformity in the indicated net quantity. This is referred to as “short weight”, where the actual net content is below the predetermined amount (declared net content minus an allowance), which leads to a non-conformity with the labelling. The main reasons for this are the limitations of government resources to control a wide range of prepackaged goods produced by a large number of packers operating both domestically and internationally. Hence, legal metrology authorities play a key role to control and regulate prepackaged goods in term of conformity with the quantity requirements. The scheme for regulating prepackaged goods around the world is generally based on relevant domestic and international standards which are represented by OIML R 87 *Quantity of product in prepackages* [1] and OIML R 79 *Labeling requirements for prepackages* [5]. It is clear that regulations, or the development of a legal metrological control for prepackaged goods, aim not only at increasing consumer protection but also at establishing fair trade among the operators in the economy and the provision of value-added products [6, 7].
@@ -134,6 +133,8 @@ However, in local and international trading, some prepackaged goods are often re
 Legal metrological control systems for prepackaged goods employed by the economies within the Asia-Pacific Region are mostly based on the 2004 edition of OIML R 87. Some are aligned with the 2016 edition.
 
 In order to ensure that prepackaged goods are aligned with the technical regulations (both labelling and quantity requirements), most legal metrology authorities within the Asia-Pacific Region conduct market surveillance (Figure 4). Metrological supervision of prepackaged goods is a control exercised over the manufactures or packers, and is performed in order to check the correctness of the net quantities contained in prepackages based on the laws and regulations on metrology [8, 9]. Traditional metrological supervision is conducted based on both complaints from consumers and regular inspections in the market. Prepackaged goods are also inspected by inspectors at warehouses, factories, wholesalers, and retailers. If a non-conformity is found among the inspected products, the inspectors may trace back to the manufacturer or packer. In some cases of imported goods, the associated legal metrology authorities take collaborative action with the customs authority in order to control the prepackaged goods under cross border issues.
+
+Prepackaged goods are considered to provide confidence in availability due to their long shelf-life, and high quality at a relatively reasonable price guaranteed by the manufacturer. These positive factors will potentially lead to the growth of the prepackaged goods market. For instance, prepackaged foods such as frozen food, canned food, cereals, instant noodles, and others which are sealed in a box, bag, can or another container, are easily transported to the global marketplace and can be stored over a sufficiently long period of time. For environmental issues, consumers can also make purchases that best align with their values such as a preference for green and sustainable products.
 
 In the economies in this Region, there is not much statistical information related to the outcomes of inspection of prepackaged goods. However, major non-conformities are associated with either the labelling requirement in terms of the font size of the quantity indication, or a short weight below the declared net quantity. Two general actions are carried out by the legal metrology authorities:
 
@@ -195,8 +196,6 @@ Indonesia also has concerns in promoting prepackaged goods to increase consumer 
 
 Figure 6: Examples of educational material on prepackaged goods in Indonesia
 
-## 5 Asia-Pacific Legal Metrology Forum’s strategies under the *Working Group on Goods Packaged by Measure*
-
 Vast quantities of goods are traded in the form of prepackages and accordingly, their metrological control becomes an essential part of a viable control system for the economies within the APLMF. This Forum, through its *Working Group on Goods Packaged by Measure*, has strategies for promoting the harmonization, uniform interpretation and implementation of the legal metrological requirements for the quantities of products in prepackages including labelling requirements and production systems. These strategies are summarized below:
 
 i) facilitation of the removal of technical barriers to trade through harmonization of the requirements for prepackaged goods;
@@ -209,9 +208,9 @@ iv) collaboration for delivering the necessary information on prepackaged goods 
 
 The APLMF *Working Group on Goods Packaged by Measure* has conducted many training courses in this field (Figure 7). It is also developing an e-Learning module based on OIML R 87 and R 79. The contents of this e-Learning module were drawn from practical training experiences, including textbooks. The module is developed to be used by the APLMF economies for conducting online training courses and/or allowing self-learning to refresh the competencies of the legal metrology authorities.
 
-## 6 Closing remarks
+## 5 Asia-Pacific Legal Metrology Forum’s strategies under the *Working Group on Goods Packaged by Measure*
 
-The metrological control system of prepackaged goods aims to protect consumers regarding the net quantity of products, and also helps international trade of prepackaged goods through maintaining confidence in the goods. Controlling prepackaged goods is not only a legal requirement for the packers, but it also helps consumers by enabling informed decisions to be made when purchasing prepackaged products based on the reliability of the declared net quantity. Therefore, governments, businesses, and consumers should work together to improve the metrological control system on prepackaged goods. ■
+## 6 Closing remarks
 
 ## 7 References
 

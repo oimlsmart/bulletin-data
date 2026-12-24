@@ -29,31 +29,33 @@ source_pdf: oiml_bulletin_apr_2004.pdf
 series_continuation: false
 ---
 
-E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
+The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument pattern complies with the requirements of relevant OIML International Recommendations. Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument patterns certified. The rules and conditions for the application, issuing and use of OIML Certificates are included in the 2003 edition of OIML P 1 OIML Certificate System for Measuring Instruments.
+
+OIML Certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the pattern approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures. K Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
+
+- OIML Certificate System for Measuring Instruments P 1 -
+
+For each Member State, certificates are numbered in the order of their issue (renumbered annually).
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
 
 OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified pattern(s) Modèle(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
 
-Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
-
-For each Member State, certificates are numbered in the order of their issue (renumbered annually).
-
 Pour chaque État Membre, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
 
 Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
 
-The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument pattern complies with the requirements of relevant OIML International Recommendations. Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument patterns certified. The rules and conditions for the application, issuing and use of OIML Certificates are included in the 2003 edition of OIML P 1 OIML Certificate System for Measuring Instruments.
-
-OIML Certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the pattern approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures. K Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
-
-Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un modèle d’instrument satisfait aux exigences des Recommandations OIML applicables. Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs modèles d’instruments.
+Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
 
 Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication P 1 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de modèle pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:
 
 Certificats enregistrés 2003.11–2004.01 Informations à jour (y compris le P1): www.oiml.org OIML Certificate System:
 
 Certificates registered 2003.11–2004.01 Up to date information (including P1): www.oiml.org
+
+Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un modèle d’instrument satisfait aux exigences des Recommandations OIML applicables. Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs modèles d’instruments.
+
+E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
 E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R051/1996-NL1-2003.02 W-9000 for accuracy classes Y(a) and Y(b) Welvaarts weegsystemen, De Tweeling 4, NL-5215 MC’s-Hertogenbosch, The Netherlands E Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R051/1996-DE1-2002.05 Rev. 2 CWM... with weighing system type WS... (accuracy class X(1) and Y(a)) Bizerba GmbH & Co. KG, Wilhelm-Kraut-Straße 65, D-72336 Balingen, Germany R051/1996-DE1-2003.12 DISOMAT B plus SWE for accuracy class Y(a) or Y(b) Schenk Process GmbH, Landwehrstraße 55, D-64293 Darmstadt, Germany E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R060/2000-NL1-2003.26 PWS / PWSM (Class C) Hottinger Baldwin Measurements, Inc., 19 Bartlett Street, Marlboro, MA 01752, United States R060/2000-NL1-2003.27 1130 (Class C) Vishay Tedea Huntleigh International Ltd., 5a Hatzoran Street, New Industrial Zone, Netanya 42506, Israel R060/2000-NL1-2003.28 BCL-… (Class C) Minebea Co. Ltd., Measuring Components Div., Kuruizawa Factory Miyota-Machi, Kitasakugun Nagano-Ken, Japan E Issuing Authority / Autorité de délivrance Inspecta Oy, Finland R076/1992-FI1-2003.01 MCS5 PLUS Crane scale (Class III) Tamtron Oy, Vehnämyllynkatu 18, FIN-33700, Tampere, Finland R076/1992-FI1-2003.02 EVOCAR 2000 series (classes III and IIII) Teknoscale Oy, Kiitoradantie 11, FIN-01530, Vantaa, Finland INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic catchweighing instruments Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique R 51 (1996) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Nonautomatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (1992), R 76-2 (1993)
 
@@ -87,11 +89,7 @@ OIML TECHNICAL ACTIVITIES 2003 2004 TC 2 Units of measurement
 
 - Expression of uncertainty in measurement 2 WD 3 WD/1 CD in legal metrology applications
 
-- OIML Certificate System for Measuring Instruments P 1 -
-
 - Checklists for Issuing Authorities and testing laboratories Approval To be published carrying out OIML type evaluations
-
-- Interpretation document on application of ISO/IEC 17025 for assessment (WD) 2 WD/1 CD of laboratories performing type evaluations
 
 - Interpretation document on application of ISO/IEC Guide 65 for assessment (WD) 2 WD/1 CD of legal metrology certification bodies TC 4 Measurement standards and calibration and verification devices
 
@@ -102,6 +100,16 @@ OIML TECHNICAL ACTIVITIES 2003 2004 TC 2 Units of measurement
 - Revision D 6 + D 8: Measurement standards. 3 CD DD/Vote Requirements and documentation
 
 - Revision D 10: Guidelines for the determination of calibration DD Vote/Approval intervals of measuring equipment (Revision developed by ILAC) E
+
+- Interpretation document on application of ISO/IEC 17025 for assessment (WD) 2 WD/1 CD of laboratories performing type evaluations
+
+- Revision R 102: Sound calibrators WD 2 WD/1 CD
+
+OIML TECHNICAL ACTIVITIES 2003 2004 TC 16/SC 1 Air pollution
+
+- Measuring instruments used for protein determination in grains WD 2 WD/1 CD TC 18 Medical instruments
+
+- Ophtalmic instruments: Impression and applanation tonometers - WD TC 18/SC 2 Medical thermometers
 
 OIML TECHNICAL ACTIVITIES 2003 2004 TC 5/SC 1 Electronic instruments
 
@@ -124,6 +132,8 @@ OIML TECHNICAL ACTIVITIES 2003 2004 TC 5/SC 1 Electronic instruments
 - Vessels for public use 2 WD 1 CD (Combined revision of:
 
 R 4: Volumetric flasks (one mark) in glass;
+
+- Combined revision of R 101: Indicating and recording pressure gauges, 1 CD 2 CD vacuum gauges and pressure vacuum gauges with elastic sensing elements (ordinary instruments) and R 109: Pressure gauges and vacuum gauges with elastic sensing elements (standard instruments) TC 10/SC 5 Hardness standardized blocks and hardness testing machines
 
 R 29: Capacity serving measures;
 
@@ -159,9 +169,9 @@ R 45: Casks and barrels; and R 96: Measuring container bottles)
 
 - Annex D to R 81: Test report format - R To be published TC 8/SC 7 Gas metering
 
-- Metering systems for gaseous fuel 2 CD/ 3 CD/DR
-
 - Compressed gaseous fuel measuring systems for vehicles 3 CD 4 CD/DR OIML TECHNICAL ACTIVITIES E
+
+- Metering systems for gaseous fuel 2 CD/ 3 CD/DR
 
 OIML TECHNICAL ACTIVITIES 2003 2004 TC 8/SC 8 Gas meters
 
@@ -171,15 +181,15 @@ OIML TECHNICAL ACTIVITIES 2003 2004 TC 8/SC 8 Gas meters
 
 - Revision R 76: Nonautomatic weighing instruments WD 1 CD TC 9/SC 2 Automatic weighing instruments
 
-- R 134: Automatic instruments for weighing road vehicles in motion Part A - Total vehicle weighing R -
-
-- R 134: Part A - Annex C: Test report format Approval R To be published
-
 - Automatic instruments for weighing road vehicles in motion. 4 CD 5 CD/DR Total load and axle weighing. Part 1: Metrological and technical requirements. Tests
 
 - Revision R 51: Automatic catchweighing instruments 3 CD DR/Vote
 
 - Revision R 61: Automatic gravimetric filling instruments Approval R To be published TC 9/SC 3 Weights
+
+- R 134: Automatic instruments for weighing road vehicles in motion Part A - Total vehicle weighing R -
+
+- R 134: Part A - Annex C: Test report format Approval R To be published
 
 - Revision R 111: Weights of accuracy classes E1, E2, F1, F2, M1, M2, M3 DR Approval (including requirements of R 47: Standard weights for testing (CIML postal high capacity weighing machines) approval)
 
@@ -195,8 +205,6 @@ OIML TECHNICAL ACTIVITIES 2003 2004 E TC 10/SC 2 Pressure gauges with elastic se
 
 - Pressure transmitters with elastic sensing elements 1 CD 2 CD
 
-- Combined revision of R 101: Indicating and recording pressure gauges, 1 CD 2 CD vacuum gauges and pressure vacuum gauges with elastic sensing elements (ordinary instruments) and R 109: Pressure gauges and vacuum gauges with elastic sensing elements (standard instruments) TC 10/SC 5 Hardness standardized blocks and hardness testing machines
-
 - Revision R 39: Rockwell hardness testing machines 2 CD 3 CD TC 11 Instruments for measuring temperature and associated quantities
 
 - R 75-3: Heat meters. Test report format WD 1 CD TC 11/SC 1 Resistance thermometers
@@ -210,10 +218,6 @@ OIML TECHNICAL ACTIVITIES 2003 2004 E TC 10/SC 2 Pressure gauges with elastic se
 - Procedures for control of main parameters and characteristics of WD 1 CD thermovision instruments TC 12 Instruments for measuring electrical quantities
 
 - Revision R 46: Active electrical energy meters for direct WD 1 CD connection of class 2 TC 13 Measuring instruments for acoustics and vibration
-
-- Revision R 102: Sound calibrators WD 2 WD/1 CD
-
-OIML TECHNICAL ACTIVITIES 2003 2004 TC 16/SC 1 Air pollution
 
 - Amendment to ISO 3930/OIML R 99 Approval Amendment (by ISO & OIML) To be published
 
@@ -254,10 +258,6 @@ OIML TECHNICAL ACTIVITIES 2003 2004 TC 17/SC 5 Viscometry
 - Procedures for calibration of alarms of combustible gases and vapors WD 1 CD TC 17/SC 7 Breath testers
 
 - Revision R 126: Evidential breath analyzers WD 1 CD TC 17/SC 8 Instruments for quality analysis of agricultural products (New SC established in 2002)
-
-- Measuring instruments used for protein determination in grains WD 2 WD/1 CD TC 18 Medical instruments
-
-- Ophtalmic instruments: Impression and applanation tonometers - WD TC 18/SC 2 Medical thermometers
 
 - Revision R 7: Clinical thermometers, mercury-in-glass with 1 CD - maximum device (Revision R 7 proposed to be stopped. New project on clinical infrared thermometers will be proposed instead) TC 18/SC 4 Bio-electrical measurements
 

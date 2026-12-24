@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-**JIM WILLIAMSON**
-
 Ameeting of OIML TC 8/SC 5 Water meters was hosted by Mr. R. Eggermont at the Metrology Department, Ministry of Economic Affairs, Brussels on 9 October 2001. The meeting, which was chaired by Dr Michael Reader-Harris, was attended by 27 delegates, representing 11 countries.
 
 Progress on R 49: Water meters intended for the metering of cold potable water Part 1: Metrological and technical requirements Since the previous meeting of the Subcommittee in November 2000, an addendum listing the current editions of IEC standards referenced in R 49-1 had been prepared by WG3 under the convenorship of Mr.

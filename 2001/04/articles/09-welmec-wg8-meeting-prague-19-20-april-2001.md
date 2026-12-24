@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-**GÉRARD LAGAUTERIE**
-
 A Welcome and opening by Mr. Pavel Klenovsky´, CMI Director A Adoption of the Agenda A Report on the last meeting by Messrs. Lagauterie and Freistetter J The outcome of the last meeting on the MID was very useful for Council discussions J A report concerning WG8 activity was distributed to WELMEC Committee members J Mr. Freistetter reiterated the remaining issues to be discussed concerning Annex I: direct sales, and marking.
 
 A Report on Council work by Mr. Nyström J The main articles of the Directive and Annex I had been discussed; no major problems had been encountered so far J Discussions about sub assemblies were quite close to conclusion J Cooperation with the Commission was good, though there was no chance of finishing the work under the Swedish presidency J Contacts with the Parliament rapporteur (questions about reference to the OIML) and with the Social and Economical Council were not posing any particular problems.

@@ -125,9 +125,11 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-**ROGER KLEPPAN**
-
 ## Introduction
+
+VOLUME Mobile calibration rig for volumetric testing ROGER KLEPPAN, Formerly Senior Engineer, Justervesenet, Norway Fig. 1 Mobile calibration rig for volumetric testing
+
+![](../figures/fig-p001-01.png)
 
 In January 1999 the Norwegian Metrology and Accreditation Service (Justervesenet) took delivery of a mobile calibration rig for volumetric testing, consisting of a truck with several standard capacity measures (volume standards), a reference meter, instrumentation (temperature, pressure) and supplementary equipment such as valves, a pump, etc. The rig is also equipped with a computer and instrumentation which automatically record and calculate the measurement results, and which generate the calibration certificate and the historical data for each meter. This rig is a great improvement in efficiency, accuracy and working conditions for the volumetric control of flowmeters. Background The acquisition of the rig was initially envisaged in the light of a report drawn up in April 1996 which concluded that an improvement in efficiency potentially as high as 30 % could be achieved compared to the traditional method based on separate volume standards. Positive changes were also anticipated concerning safety, accuracy, the environment, and operator working conditions.
 
@@ -141,9 +143,11 @@ Design and construction The main challenges for the rig are to handle large capa
 
 Figure 2 shows the control room at the rear of the truck. From this room the operator can control the rig and access the following functions:
 
-VOLUME Mobile calibration rig for volumetric testing ROGER KLEPPAN, Formerly Senior Engineer, Justervesenet, Norway Fig. 1 Mobile calibration rig for volumetric testing
+Fig. 2 Control room and pipe fittings Fig. 3 Volume standards
 
-![](../figures/fig-p001-01.png)
+![](../figures/fig-p002-01.png)
+
+![](../figures/fig-p002-02.png)
 
 - leveling of the truck by means of hydraulically supported legs;
 
@@ -171,12 +175,6 @@ Microsoft Visual Basic® is used for the interface and control of the process.
 
 The instrumentation system can automatically read the temperature, the level or volume in the volume standard and also the results from the reference meter. The operator has to manually read the indication of the measuring object and enter the value into the terminal. Based on this information the instrumentation will automatically perform the corrections in line with the thermal expansion of the standard, calculate the result, generate the calibration certificate and record the historical trend. These documents are printed out and handed over to the customer on site.
 
-Fig. 2 Control room and pipe fittings Fig. 3 Volume standards
-
-![](../figures/fig-p002-01.png)
-
-![](../figures/fig-p002-02.png)
-
 Figure 4 shows a small office towards the back of the truck where the computer, printer and other electrical equipment that is not Ex-proof are stored. The room is not defined as an Ex-zone as long as the door is locked. Manuals, data sheets, documentation, historical data on CD-ROM, etc. are also stored in this room.
 
 Instrumentation - reference meter As a supplement to the volume standards, a reference standard flowmeter is installed in the rig (100 mm Smith meter, stainless steel, Qmax = 4000 l/min). The flow can be directed in two ways, either in a loop from the filling rack, through the meter and back to the filling rack, or from the meter to a volume standard. In this way the reference meter can be calibrated on site with the actual liquid. The flow computer has a 5-point flow characteristic for each liquid and the operator can decide the actual placing (in the capacity range) for each point. This means that a special curve can be plotted for each case, illustrating not only the k-factor but also the gap between the points. The reference meter allows for much larger measured quantities and is a good alternative for checking meters used for loading ships, for example, where there are no possibilities of presetting the measured quantity. Instrumentation - level metering The level is measured by means of differential pressure transducers. Differential pressure transducers were chosen since they are very robust, compact, accurate and inexpensive; the drawback, however, is that the density influences the result, since the density varies according to the type of liquid, temperature and from batch to batch. When the operator begins the measuring operation he chooses a liquid from a menu, the computer checks the actual density from a database and calculates the temperature-induced density variations. The transducer is placed just below the scale of the capacity measure, in order to reduce the effect of these density variations. The transducer is a ceramic differential pressure transducer with a range of 0–50 mbar and repeatability &lt; 0.01 %.
@@ -201,11 +199,11 @@ To avoid flashover inside the standard from the staticcharged liquid, the temper
 
 There are two kinds of overfill protection: firstly an optical sensor that detects if the level becomes too high. This sensor can activate a shut-off valve in the filling rack. There is also an overflow pipe that feeds the liquid to the slop tank. If any liquid is spilt, equipment is on hand to handle such a situation in the truck and the operator is also required to be aware of the emergency routines on the actual site.
 
-The rig has also a Gas Recovery System (stage 1) to lead the vapor back to the filling rack.
-
 Test period During the test period the rig was serviced several times. Typical problems encountered - and fixed - were leakage in the liquid and pneumatic valve systems, and some software bugs. The test period was also used to make some small modifications and to add some other functions. Testing was carried out during ordinary verification. The rig has worked very well and depending on the filling rack, the average time required to check each flowmeter is one to one and a half hours.
 
 ## Conclusion
+
+The rig has also a Gas Recovery System (stage 1) to lead the vapor back to the filling rack.
 
 As a conclusion, the rig presents a number of advantages compared to the former method using separate standards. It is very functional and the practical solutions seem to be successful. The accuracy of the measurement is increased due to better sensitivity and leveling possibilities and efficiency appears to have increased by approximately 30 %, which is consistent with pre-launch expectations. Operator working conditions are very good, the rig meets the requirements concerning environmental and safety regulations and the total cost of the rig was in line with the budget. Running expenses are even lower than expected and due to the gain in efficiency, customers get a better service for a lower cost.
 

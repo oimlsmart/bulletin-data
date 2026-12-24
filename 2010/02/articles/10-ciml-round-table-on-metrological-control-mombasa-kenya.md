@@ -20,7 +20,9 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-**Manfred Kochsiek**
+## 28 October 2009
+
+MANFRED KOCHSIEK, Former Vice-President of the Physikalisch-Technische Bundesanstalt (PTB), Germany
 
 Eighty participants from 55 countries and economies participated in the CIML Round Table on Metrological Control in Mombasa, held in conjunction with the 44th CIML Meeting in October
 
@@ -40,27 +42,37 @@ After the introduction by the moderator Prof.
 
 Manfred Kochsiek , five presentations were given:
 
-1. Conformity assessment: a new approach (JeanFrançois Magaña);
-
 2. Metrological control in developing economies within Africa (Stuart Carstens);
 
 3. Metrological control today and in the future (Pavel Klenovsky´);
 
+3. Metrological control today and in the future Mr. Klenovsky´, responsible for OIML Document D 16 on metrological control, examined different models:
+
 4. The European approach, the expected role of manufacturers, notified bodies and Member States (Corinne Lagauterie); and
 
-5. The evolution of legal metrology (Jean-François Magaña).
-
-The presentations are available at:
+4. The European approach, the expected role of manufacturers, notified bodies and Member States Mrs. Lagauterie first explained the European approach, especially regarding the essential requirements for the instrument, putting into service and onto the market, and also the duties of manufacturers, notified bodies and Member States.
 
 http://workgroups.oiml.org/ciml-2009/ round-table-on-metrological-control/
+
+1. Conformity assessment: a new approach (JeanFrançois Magaña);
 
 1. Conformity assessment: a new approach Mr. Magaña pointed out that in addition to traditional type approval and initial verification a third new element was necessary for the assessment of instruments: a procedure for conformity to type, which meant it must be ensured that a measuring instrument which would later be put into series production complied with the requirements of the type approval, for example with regard to the components and material, something that cannot be verified during initial verification.
 
 2. Metrological control in developing economies within Africa Mr. Carstens said he intended to cover the points from the perspective of the developing countries in Africa. He explained their concept of metrological control, total systems approach, the comparison of pre-market versus post-market, state versus private competence, the different MPEs and the advantages of verified procedures to form the basis for the OIML MAA which MOMBASA 2009 CIML Round Table on Metrological Control Mombasa, Kenya
 
-## 28 October 2009
+would give effect to the obligations of the WTO TBT Agreement. In developing countries only two MPEs were needed, for verification and for in-service inspection.
 
-MANFRED KOCHSIEK, Former Vice-President of the Physikalisch-Technische Bundesanstalt (PTB), Germany
+the German or traditional European model: verification of legally controlled measuring instruments, charged to their users, complemented by in-service surveillance as a form of metrological supervision the American model (used in some states of the US) involving subsequent verification of measuring instruments, not charged to the user so that the operation is paid for by the government.
+
+Mr. Klenovsky´ explained the advantages and disadvantages of both models, especially the role of manufacturers, government and authorized bodies. In passing he expressed the wish for more active participation on the part of some of the P-Members of TC 3/SC 2 concerning the finalization of the revision of OIML D 16.
+
+She explained that WELMEC played an important role in terms of the development of European legal metrology. A general agreement on metrological control in Europe is still under discussion.
+
+5. The evolution of legal metrology (Jean-François Magaña).
+
+The presentations are available at:
+
+5. The evolution of legal metrology Mr. Magaña pointed out that confidence in measurement results under real working conditions had
 
 always been a major challenge. When he had started working in legal metrology some 30 years ago, authorities had had to edict regulations and to carry out all the necessary operations. In the 90s operations were taken over by public or private laboratories. Today, authorities conferred more and more tasks to accreditors and others. Only surveillance of measuring instruments and defining laws and decrees should remain a governmental task, with the risk that the distance between the authorities and the “others” might become too big.
 
@@ -87,17 +99,3 @@ Need for clarification of terminology in OIML Document D 9;
 Market surveillance;
 
 Reflection of the Round Table discussions for the revision of OIML D 1, D 16, D 19 and D 20.
-
-would give effect to the obligations of the WTO TBT Agreement. In developing countries only two MPEs were needed, for verification and for in-service inspection.
-
-3. Metrological control today and in the future Mr. Klenovsky´, responsible for OIML Document D 16 on metrological control, examined different models:
-
-the German or traditional European model: verification of legally controlled measuring instruments, charged to their users, complemented by in-service surveillance as a form of metrological supervision the American model (used in some states of the US) involving subsequent verification of measuring instruments, not charged to the user so that the operation is paid for by the government.
-
-Mr. Klenovsky´ explained the advantages and disadvantages of both models, especially the role of manufacturers, government and authorized bodies. In passing he expressed the wish for more active participation on the part of some of the P-Members of TC 3/SC 2 concerning the finalization of the revision of OIML D 16.
-
-4. The European approach, the expected role of manufacturers, notified bodies and Member States Mrs. Lagauterie first explained the European approach, especially regarding the essential requirements for the instrument, putting into service and onto the market, and also the duties of manufacturers, notified bodies and Member States.
-
-She explained that WELMEC played an important role in terms of the development of European legal metrology. A general agreement on metrological control in Europe is still under discussion.
-
-5. The evolution of legal metrology Mr. Magaña pointed out that confidence in measurement results under real working conditions had

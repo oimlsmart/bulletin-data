@@ -58,13 +58,15 @@ source_pdf: oiml_bulletin_jan_2004.pdf
 series_continuation: false
 ---
 
-**Richard Sanders and Christine Munteanu**
-
 ## Abstract
+
+The complexity of tests may in some cases preclude a rigorous evaluation of uncertainty. In such cases, at least a list of the potential contributors to uncertainty can be made and include reasonable estimates of the magnitude of each component uncertainty. One of the most important aspects of uncertainty evaluation is the need for a detailed understanding of the measurement process and hence all potential sources of the measurement uncertainty. The identification of uncertainty sources begins by examining the measurement process in detail. There is a lot of thinking time during the early stages of uncertainty formulation. All aspects of the test have to be considered and any potential sources of uncertainty identified. A clear grasp of the exact reason for the test and what it is trying to prove is required at this stage so usually there are factors which are not important for the test result and so can be ignored.
 
 This paper describes NWML’s approach to measurement uncertainty evaluation in the weighing performance test carried out during type approval of nonautomatic weighing instruments under OIML R 76 [1]. The results show that although the maximum permissible errors (mpe) for these instruments are generally sufficient to cater for the uncertainties encountered during the testing, care must be taken to ensure that the test methods do not introduce excessive errors during the evaluation of the instrument.
 
 ## Introduction
+
+“The uncertainty of test results has to be handled in a uniform way. In accord with the general view and tradition in legal metrology, the ‘shared risk concept’ will generally be applied. This means that provided the uncertainty of the test system is small compared to the limits of error for instruments under test, uncertainty is not considered when using the test result for the conformity assessment procedure. In this way there will be an equally shared risk that a test result for an instrument on the borderline of the tolerances will be inside or outside these limits.”
 
 Within Europe, laboratories carrying out EC type examination of nonautomatic weighing instruments must meet the requirements of WELMEC Guide No. 4.1 [2]. One of the requirements of the Guide is: ‘In view of the importance of test results at the type examination stage the uncertainty of the system used in EC-type examination shall not be greater than 1/5 of the maximum permissible error.’ Additionally, it is NWML’s policy to carry out type approval testing of nonautomatic weighing instruments in compliance with ISO/IEC 17025 [3]. This standard also has a requirement that uncertainties are evaluated. The general approach to evaluating and expressing uncertainty is based on the recommendations produced by the International Committee for Weights and Measures or Comité International des Poids et Measures (CIPM). This is described in the Guide to the Expression of Uncertainty in Measurement (GUM) [4].
 
@@ -82,6 +84,20 @@ GUM 3.4.8 states: “Although this Guide provides a framework for assessing unce
 
 Basic to all science and engineering is that the making of measurements and the collection of measurement results is usually achieved by establishing a measurement procedure. Once the measurements have been made they must be organised, evaluated and the results interpreted. It has long been recognised that most measurements in calibration and testing work are subject to errors which are not perfectly quantifiable UNCERTAINTY Uncertainty of measurement calculations for the "Weighing Performance Test" under OIML R 76 RICHARD SANDERS Assistant Director Type Approval NWML, Teddington, UK CHRISTINE MUNTEANU Senior Approvals Engineer NWML, Teddington, UK
 
+### 1.3 Reporting and evaluation of uncertainty
+
+### 1.4 Sources of uncertainty
+
+J Equipment calibration and acceptability factors;
+
+J Instrument resolution;
+
+J Drift;
+
+J Errors in values of constants used in correction formulae;
+
+J Errors associated with formulae used to correct data; J Repeatability of the test using different observers; and J Assumptions or approximations made in the measurement process. There are two types of uncertainty contributions labelled type A or type B.
+
 Type A contributions are based on analysis of a number of repeat readings, to obtain the standard deviation. The number of observations must be large enough to obtain the desired level of uncertainty. If the actual test is performed more than once, this standard deviation is divided by the square root of ‘n’ where ‘n’ is the number of times the particular test is carried out. This is because every time a test is repeated, knowledge of the measurand increases.
 
 Type B contributions are those obtained by non statistical methods, e.g. previous measurement data, experience or knowledge of the measurement system and materials used, manufacturer’s specification, calibration certificates, quoted uncertainties of reference data quoted in handbooks. Type A contributions are usually gaussian distributions with n–1 degrees of freedom (where n is the number of repeatability measurements made). Type B are usually rectangular, occasionally triangular or gaussian with an infinite number of degrees of freedom if they are uncertainties taken from calibration certificates or the manufacturer’s specifications.
@@ -96,25 +112,25 @@ All the contributions are combined by the root sum square combination to produce
 
 Once all the contributions and sensitivity coefficients have been established and the distribution types decided and that, therefore, there is uncertainty associated with the results of such measurements. A measurement result is clearly incomplete, and of extremely limited use in research, development, conformity assessment, calibration and production without a statement of the corresponding measurement uncertainty.
 
-### 1.3 Reporting and evaluation of uncertainty
+### 1.7 Uncertainties in relation to pass/fail criteria
 
-The complexity of tests may in some cases preclude a rigorous evaluation of uncertainty. In such cases, at least a list of the potential contributors to uncertainty can be made and include reasonable estimates of the magnitude of each component uncertainty. One of the most important aspects of uncertainty evaluation is the need for a detailed understanding of the measurement process and hence all potential sources of the measurement uncertainty. The identification of uncertainty sources begins by examining the measurement process in detail. There is a lot of thinking time during the early stages of uncertainty formulation. All aspects of the test have to be considered and any potential sources of uncertainty identified. A clear grasp of the exact reason for the test and what it is trying to prove is required at this stage so usually there are factors which are not important for the test result and so can be ignored.
+of an instrument - the shared risk concept In the field of legal metrology, measurement results, maximum permissible errors, and pass/fail criteria must be unambiguous so that they are not subject to challenge in a court of law. The shared risk concept is thus applied. This is defined in WELMEC Guide 4.1 as follows:
 
-### 1.4 Sources of uncertainty
+## 2 Example uncertainty budget calculation -
+
+R 76 Weighing Performance Test
+
+### 2.1 Background to test
+
+This uncertainty evaluation covers the weighing performance test (A.4.4.1) under OIML R 76 on a Class III nonautomatic weighing instrument. The errors are reported in terms of “e”, the verification scale interval. The uncertainty of measurement will be expressed in terms of “e”.
+
+A scale with 3 kg Max, scale interval e = 1 g, and 3000 divisions, with high-resolution capability has been used for random effect experiments. The “e” of this scale has also been used to enter all other uncertainties involved in this test. Most weighing instruments now have highresolution capabilities, but if this is not available, change point weights of 0.1 e are used.
+
+R 76 requires that errors are evaluated “under normal test conditions”, that is: “errors shall be determined under normal test conditions. When the effect of one factor is being evaluated, all other factors are to be held relatively constant, at a value close to normal.” It should be noted that contributions obtained experimentally using a weighing machine, e.g. the repeatability standard deviation, may include a factor due to a change in instrument performance in addition to the variations due to the measurement procedure and the test person.
 
 The measurement procedure must be studied in detail and then an initial list of factors having an influence on the test result noted down. Each aspect which influences the test will then be considered individually in more detail and then the contribution type is decided upon. Typical contributions would be:
 
 J Environmental conditions;
-
-J Equipment calibration and acceptability factors;
-
-J Instrument resolution;
-
-J Drift;
-
-J Errors in values of constants used in correction formulae;
-
-J Errors associated with formulae used to correct data; J Repeatability of the test using different observers; and J Assumptions or approximations made in the measurement process. There are two types of uncertainty contributions labelled type A or type B.
 
 Uncertainties have been evaluated at four points in the weighing range (the mpe changes as one moves up the weighing range):
 
@@ -150,23 +166,25 @@ The effect of tilt on the instrument is tested elsewhere during the conformity a
 
 The effect of eccentric loading of the instrument is what is being tested for during the random effect testing performed and shown later in this report. All test engineers performing this test would have been trained to place weights as close to the centre of the weighing platform as possible, and to use the largest single weight available and not use multiple weights for each weighing level. This would be checked periodically during internal upon, the budget can be calculated using the standard formulae contained in the GUM. A computer spreadsheet is well suited to perform the calculations.
 
-### 1.7 Uncertainties in relation to pass/fail criteria
+### 2.2.4 Stability of the table on which the test instrument
 
-of an instrument - the shared risk concept In the field of legal metrology, measurement results, maximum permissible errors, and pass/fail criteria must be unambiguous so that they are not subject to challenge in a court of law. The shared risk concept is thus applied. This is defined in WELMEC Guide 4.1 as follows:
+is placed All tables used in the laboratory are made of solid construction and are therefore not liable to unsteadiness or flexing during weighing tests performed with the level of masses applied to all scales being tested at table height. If large weights are used, the scale is placed on the laboratory floor. The effect of table instability is zero and is therefore disregarded.
 
-“The uncertainty of test results has to be handled in a uniform way. In accord with the general view and tradition in legal metrology, the ‘shared risk concept’ will generally be applied. This means that provided the uncertainty of the test system is small compared to the limits of error for instruments under test, uncertainty is not considered when using the test result for the conformity assessment procedure. In this way there will be an equally shared risk that a test result for an instrument on the borderline of the tolerances will be inside or outside these limits.”
+### 2.2.5 Force applied when applying test weights
 
-## 2 Example uncertainty budget calculation -
+All testing requires that the load “is gently placed on the load receptor”. The effect of the force applied during loading is probably minimal but is included in the random effect testing influences shown later in this report.
 
-R 76 Weighing Performance Test
+### 2.2.6 Time dependence (creep)
 
-### 2.1 Background to test
+The effect of creep on the results of a measurement can only be accurately measured after the instrument is subjected to a creep test. This is because the assessment of the effect of creep on the uncertainty of results of this test, for all measurements, can only be assessed for the time period of the test itself. The average time span of the test is 15 minutes and weights are not left on for longer than this. The creep effect would therefore be negligible. The creep test is also performed at maximum load so as far as the uncertainty of measurement is concerned, this effect will be disregarded.
 
-This uncertainty evaluation covers the weighing performance test (A.4.4.1) under OIML R 76 on a Class III nonautomatic weighing instrument. The errors are reported in terms of “e”, the verification scale interval. The uncertainty of measurement will be expressed in terms of “e”.
+### 2.2.7 Electrical disturbance during test
 
-A scale with 3 kg Max, scale interval e = 1 g, and 3000 divisions, with high-resolution capability has been used for random effect experiments. The “e” of this scale has also been used to enter all other uncertainties involved in this test. Most weighing instruments now have highresolution capabilities, but if this is not available, change point weights of 0.1 e are used.
+The electrical environment of the laboratory is considered to be “clean”. Also, the instrument is tested separately for immunity to electrical disturbances so will not be affected should disturbances arise. The contribution is therefore disregarded.
 
-R 76 requires that errors are evaluated “under normal test conditions”, that is: “errors shall be determined under normal test conditions. When the effect of one factor is being evaluated, all other factors are to be held relatively constant, at a value close to normal.” It should be noted that contributions obtained experimentally using a weighing machine, e.g. the repeatability standard deviation, may include a factor due to a change in instrument performance in addition to the variations due to the measurement procedure and the test person.
+### 2.2.8 Random errors due to test person or testing method
+
+This effect will also include repeatability of performing this test. To assess this effect the testing was performed
 
 ten times by one test person over a one-month period with different lengths of instrument warm-up and reset of instrument levelling on each occasion. The test was then performed five times by an experienced test person and five times by a new test person. This gave a final figure of twenty repeated tests. The standard deviation for each weight level on both increasing and decreasing load was calculated and the largest of these figures used for the uncertainty.
 
@@ -187,26 +205,6 @@ If the scale does not have the extra digit then up to 13 change-point weights of
 ### 2.2.11 Aerodynamics
 
 Tests being performed in the controlled laboratory environment are in still air so that little effect of laminar airflow or positive pressure would be seen. Also, the and external audits of the test. The effect of eccentric loading is therefore ignored as a separate issue.
-
-### 2.2.4 Stability of the table on which the test instrument
-
-is placed All tables used in the laboratory are made of solid construction and are therefore not liable to unsteadiness or flexing during weighing tests performed with the level of masses applied to all scales being tested at table height. If large weights are used, the scale is placed on the laboratory floor. The effect of table instability is zero and is therefore disregarded.
-
-### 2.2.5 Force applied when applying test weights
-
-All testing requires that the load “is gently placed on the load receptor”. The effect of the force applied during loading is probably minimal but is included in the random effect testing influences shown later in this report.
-
-### 2.2.6 Time dependence (creep)
-
-The effect of creep on the results of a measurement can only be accurately measured after the instrument is subjected to a creep test. This is because the assessment of the effect of creep on the uncertainty of results of this test, for all measurements, can only be assessed for the time period of the test itself. The average time span of the test is 15 minutes and weights are not left on for longer than this. The creep effect would therefore be negligible. The creep test is also performed at maximum load so as far as the uncertainty of measurement is concerned, this effect will be disregarded.
-
-### 2.2.7 Electrical disturbance during test
-
-The electrical environment of the laboratory is considered to be “clean”. Also, the instrument is tested separately for immunity to electrical disturbances so will not be affected should disturbances arise. The contribution is therefore disregarded.
-
-### 2.2.8 Random errors due to test person or testing method
-
-This effect will also include repeatability of performing this test. To assess this effect the testing was performed
 
 ## 3 Summary and recommendation
 

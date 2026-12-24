@@ -111,8 +111,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-**Wilfried Schulz, Klaus-Dieter Sommer**
-
 ## Abstract
 
 Whenever standards are used for testing measuring instruments, they must be traceable to national or international standards. When the instruments have been calibrated, the measurement uncertainty is normally given on the certificate. If, however, the measuring instruments have been verified, the measurement uncertainty is not always quoted. This may be due to the maximum permissible errors (mpe) both on initial verification and in service. Generally, the requirements for calibration and testing are met by legal metrology, however some measures may have to be taken to ensure transparency and documentation.

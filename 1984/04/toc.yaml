@@ -29,7 +29,7 @@ articles:
   series_continuation: false
   bilingual_pair: 2
   source_url: null
-  file: null
+  file: articles/01-breves-informations-sur-la-septieme-conference.md
   title_fr: Brèves informations sur la Septième Conférence Internationale de Métrologie
     Légale et la Vingtième Réunion du Comité International de Métrologie Légale
 - seq: 2
@@ -48,7 +48,7 @@ articles:
   series_continuation: false
   bilingual_pair: 1
   source_url: null
-  file: null
+  file: articles/02-brief-note-on-the-seventh-international-conference-of.md
 - seq: 3
   pubid: OIML Bulletin 1984-04-03
   slug: republique-federale-d-allemagne-pattern-approval
@@ -66,7 +66,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-republique-federale-d-allemagne-pattern-approval.md
   title_fr: REPUBLIQUE FEDERALE D’ALLEMAGNE — Pattern approval principles for electronic
     measuring instruments, par E.SEILER
 - seq: 4
@@ -84,7 +84,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-republique-democratique-allemande-a-standard-calibrator.md
 - seq: 5
   pubid: OIML Bulletin 1984-04-05
   slug: australie-calibration-of-weighbridges-used-for-weighing
@@ -102,7 +102,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-australie-calibration-of-weighbridges-used-for-weighing.md
   title_fr: AUSTRALIE — Calibration of weighbridges used for weighing trains in motion
     par I. HOERLEIN
 - seq: 6
@@ -120,7 +120,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-literature.md
   title_en: Literature
 - seq: 7
   pubid: OIML Bulletin 1984-04-08
@@ -137,7 +137,7 @@ articles:
   series_continuation: false
   bilingual_pair: 8
   source_url: null
-  file: null
+  file: articles/07-francais.md
   title_fr: FRANÇAIS
 - seq: 8
   pubid: OIML Bulletin 1984-04-09
@@ -154,7 +154,7 @@ articles:
   series_continuation: false
   bilingual_pair: 7
   source_url: null
-  file: null
+  file: articles/08-english.md
 - seq: 9
   pubid: OIML Bulletin 1984-04-10
   slug: imeko
@@ -170,7 +170,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-imeko.md
   title_en: IMEKO
 - seq: 10
   pubid: OIML Bulletin 1984-04-11
@@ -187,7 +187,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-reunions.md
   title_fr: Réunions
 - seq: 11
   pubid: OIML Bulletin 1984-04-13
@@ -204,7 +204,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-centre-de-documentation-documents-recus-au-cours-du-4eme.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 4ème trimestre
     1984'
 - seq: 12
@@ -222,7 +222,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-publications-liste-complete-ajour.md
   title_fr: Publications:Liste complète àjour
 - seq: 13
   pubid: OIML Bulletin 1984-04-15
@@ -239,7 +239,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 14
   pubid: OIML Bulletin 1984-04-16
@@ -256,7 +256,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-membres-actuelsdu-comite-international-de-metrologie-legale.md
   title_fr: Membres actuelsdu Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages:

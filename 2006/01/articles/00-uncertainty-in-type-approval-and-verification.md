@@ -132,7 +132,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-**H. Morinaka**  
 National Metrology Institute of Japan / AIST
 
 ## Abstract
@@ -145,6 +144,8 @@ This paper investigates how to introduce the concept of uncertainty in the crite
 ## 1 Introduction
 
 In Japan, measuring instruments for commercial transactions and certification are regulated by the Measurement Law and are termed “specified measuring instruments”. The legal regulatory system demands that they pass type approval tests and be subject to verification before they are placed on the market. In this paper, the criteria for deciding conformity of measuring instruments at the type approval stage and on verification will be discussed.
+
+In this paper, type approval and verification will be defined respectively and the uncertainty in measurement will be discussed based on these definitions.
 
 In the current type approval tests and verification the evaluation is only based on whether or not the test results fall within the MPE specified by the Measurement Law, and the uncertainty in measurement is not considered at all. The current criteria for deciding conformity is not wholly reliable because of the uncertainty of measurement results of tests. To improve the reliability, the uncertainty in measurement needs to be taken into account. Research institutes in several countries have begun to consider how to introduce the concept of uncertainty in measurement into the criteria for deciding conformity [1–8].
 
@@ -160,6 +161,14 @@ The test requirements for type approval and verification of NAWIs, as stipulated
 
 The MPE is specified for each test. If the measurement errors are within the specified MPE in every test, then the test result is deemed to conform. If the errors exceed the MPE, then it is decided as non-conforming. Thus, only a NAWI that passes all the tests will be accepted, and one that fails to pass any one of the tests will be rejected.
 
+### 2.2 Definition of type approval and verification
+
+In type approval tests, the design of a new type of specified measuring instrument is examined in order to ascertain its conformity with the technical requirements. Type approval tests consist of tests on the characteristics that solely depend on the design.
+
+In type approval tests, each factor of the errors related to the performance of NAWIs is tested one by one. Other factors are small enough to be ignored when estimating the total uncertainty under standard conditions. As shown in Equation (2), error factors of the uncertainty of NAWIs are the variance of rounding errors and that of the test load of the weights.
+
+Type approval tests and verification are basic rules provided by the Japanese Measurement Law and related regulation. If the enforcement of requirements is tightened, this will increase production costs and retail prices of the specified measuring instruments, which would finally act against the public interests [15, 16]. Setting stricter standards should be left to the voluntary control of the manufacturing industry, since their requirements in general are stricter than those of national regulations. If the national law is tightened, they will make their standards stricter than ever. This situation could increase the cost considerably and never benefit the public.
+
 **Table 1** Test requirements of type approval and verification
 
 | Type approval | Verification |
@@ -173,12 +182,6 @@ The MPE is specified for each test. If the measurement errors are within the spe
 | Repeatability test with series of loading | |
 | Indication limit test | |
 | Creep characteristics *(about 30 items)* | |
-
-### 2.2 Definition of type approval and verification
-
-In this paper, type approval and verification will be defined respectively and the uncertainty in measurement will be discussed based on these definitions.
-
-In type approval tests, the design of a new type of specified measuring instrument is examined in order to ascertain its conformity with the technical requirements. Type approval tests consist of tests on the characteristics that solely depend on the design.
 
 Therefore, one or several samples of a measuring instrument are submitted to type approval tests. When type approval is obtained, the design of this type of instrument shall meet the requirements laid down by the relevant legal regulation and it shall perform adequately under the conditions of practical specified use.
 
@@ -207,15 +210,11 @@ where:
 
 Regarding (i) above, each term in Equation (1) is chosen from major factors of the uncertainty in measurement in type approval tests. This information is what users will need as well as the satisfactory performance of NAWIs.
 
-In type approval tests, each factor of the errors related to the performance of NAWIs is tested one by one. Other factors are small enough to be ignored when estimating the total uncertainty under standard conditions. As shown in Equation (2), error factors of the uncertainty of NAWIs are the variance of rounding errors and that of the test load of the weights.
+The uncertainty of verification can also be evaluated in the following way:
 
 The reason why the variance of the rounding errors should be considered as a factor of the uncertainty in measurement is as follows: If six measurements gave the same values, each value might fall under one scale interval but be spread over the interval. Therefore, the variance within one scale interval should be considered. In this respect, the variance of the rounding errors should be included in the factors of the uncertainty of the type approval test. However, if all the values measured six times are totally different, rounding errors are naturally included and they do not need to be included in the uncertainty of the type approval test. Here, assuming that all the values are almost equivalent, rounding errors should be included in the factors of uncertainty of the type approval test.
 
 Regarding the specified measuring instruments whose conformity is decided based on the average of measurement results or standard deviation, the variance of repeatability is included in the factors of the uncertainty. But concerning NAWIs, it is not included due to the following reason: Regarding repeatability test on NAWIs, a series of six measurements is taken and the results of each measurement are assessed separately. In other words, if one of the six measurement results fails to pass the test despite the other five passing, the instrument will be rejected as a non-conforming item. Thus the average or standard deviation of the measurement results is not used for the assessment of NAWIs. This is why the variance of repeatability is not included as a factor of the uncertainty in measurement here.
-
-Type approval tests and verification are basic rules provided by the Japanese Measurement Law and related regulation. If the enforcement of requirements is tightened, this will increase production costs and retail prices of the specified measuring instruments, which would finally act against the public interests [15, 16]. Setting stricter standards should be left to the voluntary control of the manufacturing industry, since their requirements in general are stricter than those of national regulations. If the national law is tightened, they will make their standards stricter than ever. This situation could increase the cost considerably and never benefit the public.
-
-The uncertainty of verification can also be evaluated in the following way:
 
 1. Estimate the uncertainty by the same way as at type approval.
 2. Not consider the uncertainty because the main purpose of verification is to ensure that the structure of each instrument conforms to the design.
@@ -246,17 +245,17 @@ Market surveillance was carried out focusing on the performance of NAWIs which a
 
 Classes of NAWIs are shown in Table 2. The accuracy is classified from class 1 to class 4. A NAWI of class 1 has the narrowest range of MPE, whereas one of class 4 has the largest. As to NAWIs of classes 3 and 4, the range of MPE is larger, while the uncertainty in measurement is quite small. Therefore, the uncertainty in measurement does not affect the conformity decision on the instruments of classes 3 and 4. The uncertainty in measurement will greatly affect the conformity decision on NAWIs of class 1. Incidentally, a scale interval of a NAWI of class 1 is specified to be equal to or more than 0.01 g in Japan while that in some of EU countries is 0.001 g. Therefore, the uncertainty in measurement will significantly affect NAWIs of class 1 in those countries.
 
-In Japan, there are several manufacturers of NAWIs of class 1. Through voluntary cooperation between three companies, the instrumental error tests in type approval were carried out on the NAWIs of class 1 of some of EU countries and the NAWIs of classes 1 and 2 of Japan. The relationship between the measurement results, uncertainty in measurement and the MPE is shown in Figures 2–7.
-
-On the horizontal axis of each figure, the mass of the weights loaded on the NAWIs is shown, and on the vertical axis, the deviation between the indication of the NAWIs and the mass of a weight. The dashed line in each figure shows the range of the MPE. If the deviation is within the dashed line range, the instruments will be deemed to be conforming.
-
 In the case of Figure 2, weights of 50 g, 100 g, 150 g and 200 g were loaded. When a weight of 50 g was loaded, the indication was 50.000 g and when 100 g was loaded, it was 100.001 g, with a deviation of 0.001 g.
 
 It was confirmed that the test result of domestic NAWIs of classes 1 and 2 lay well within the range of MPE, even inclusive of the uncertainty in measurement (Figures 2–5). The test results of NAWIs of class 1 of some EU countries also lay within the range of MPE inclusive of the uncertainty, whereas one of them gave a little larger degree of uncertainty (Figures 6 and 7). In fact, for these manufacturers, it is acceptable that the uncertainty in measurement is introduced into the conformity decision in type approval and verification.
 
 Accordingly, this paper proposes that only Case 1 should be accepted in type approval tests for NAWIs.
 
+In Japan, there are several manufacturers of NAWIs of class 1. Through voluntary cooperation between three companies, the instrumental error tests in type approval were carried out on the NAWIs of class 1 of some of EU countries and the NAWIs of classes 1 and 2 of Japan. The relationship between the measurement results, uncertainty in measurement and the MPE is shown in Figures 2–7.
+
 As Case 2 is also accepted under current legislation the downside of rejecting Case 2 shall be discussed. The downside would be as follows: an increase in the proportion of defective items at the manufacturer’s before shipping, an increase in the time needed for inspection and an increase in the retail price. If these downsides exceed the advantage of an improvement in performance, then the revision of the Measurement Law would not be preferable. Conversely, the revision would be desirable when the advantage exceeds the downside.
+
+On the horizontal axis of each figure, the mass of the weights loaded on the NAWIs is shown, and on the vertical axis, the deviation between the indication of the NAWIs and the mass of a weight. The dashed line in each figure shows the range of the MPE. If the deviation is within the dashed line range, the instruments will be deemed to be conforming.
 
 **Table 2** Relationship between accuracy class of domestic NAWIs and uncertainty
 

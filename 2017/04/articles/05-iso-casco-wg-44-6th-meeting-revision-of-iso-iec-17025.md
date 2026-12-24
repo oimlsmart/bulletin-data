@@ -48,15 +48,21 @@ source_pdf: oiml_bulletin_october_2017.pdf
 series_continuation: false
 ---
 
-**Kai Stoll-Malke and Paul Dixon**
-
 ## Introduction
 
 ISO CASCO WG 44 is responsible for the revision of ISO/IEC 17025 General requirements for the competence of testing and calibration laboratories. As an A-Liaison in ISO CASCO, the OIML is a member of WG 44 since testing and calibration is linked to OIML technical work, in particular in the following areas:
 
+31 (including Federations of Testing and Calibration Laboratories).
+
+As an A-Liaison in ISO/CASCO, the OIML is a member of WG 49 as conformity assessment vocabulary is linked to OIML technical work, in particular in the following areas:
+
 - OIML TC 3, which is responsible for metrological control; and
 
 - OIML TC 4, which is responsible for measurement standards and calibration and verification devices.
+
+ISO/IEC 17000 is referred to in a number of OIML publications including OIML V 1 International vocabulary of terms in legal metrology (VIML), OIML B 3 OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments and OIML B 10-1 Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations. The revision of OIML B 18 Framework for the OIML Certification System (OIML-CS) that has been submitted for CIML approval also references, and uses terms and definitions from ISO/IEC 17000.
+
+- OIML Certification System (OIML-CS).
 
 ISO/IEC 17025 is referred to in OIML B 3 OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments and OIML B 10-1 Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations as a tool for Issuing Authorities and Issuing Participants respectively to demonstrate their competence. Reference to ISO/IEC 17025 is also made in OIML B 18 Framework for the OIML Certification System (OIML-CS) as the basis for testing laboratories to demonstrate their competence. This is significant considering the OIML-CS is due to come into operation in January 2018.
 
@@ -84,8 +90,6 @@ Seventy ISO CASCO WG 44 members participated in the meeting, with representative
 
 ![](../figures/fig-p031-01.png)
 
-31 (including Federations of Testing and Calibration Laboratories).
-
 Even though 91 % of ISO CASCO Members and 85 % of IEC P-members voted in favor of the DIS, a significant number of comments were received. The WG
 
 ## 44 Drafting Group met in April 2017 and had addressed
@@ -104,15 +108,9 @@ LIAISON ACTIVITIES ISO CASCO WG 49 Revision of ISO/IEC 17000 26–28 June and 18
 
 A New Work Item Proposal (NWIP) to revise ISO/IEC 17000 Conformity assessment – Vocabulary and general principles was approved by ISO/CASCO P-members and IEC P-members in March 2017. ISO/CASCO WG 49 has been established to develop the revision of ISO/IEC 17000.
 
-As an A-Liaison in ISO/CASCO, the OIML is a member of WG 49 as conformity assessment vocabulary is linked to OIML technical work, in particular in the following areas:
-
 - OIML TC 1, which is responsible for terminology;
 
 - OIML TC 3/SC 5, which is responsible for conformity assessment; and
-
-- OIML Certification System (OIML-CS).
-
-ISO/IEC 17000 is referred to in a number of OIML publications including OIML V 1 International vocabulary of terms in legal metrology (VIML), OIML B 3 OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments and OIML B 10-1 Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations. The revision of OIML B 18 Framework for the OIML Certification System (OIML-CS) that has been submitted for CIML approval also references, and uses terms and definitions from ISO/IEC 17000.
 
 In addition, ISO/IEC 17000 is referenced in the range of ISO/CASCO standards that are used by the OIML, including ISO/IEC 17025 General requirements for the competence of testing and calibration laboratories and ISO/IEC 17065 Conformity assessment - Requirements for bodies certifying products, processes and services. The revision of ISO/IEC 17000 will directly impact on a number of OIML publications, most notably OIML V 1, including the online vocabulary (http://viml.oiml.info/en/index.html), and OIML B 18.
 
@@ -123,6 +121,24 @@ In addition, ISO/IEC 17000 is referenced in the range of ISO/CASCO standards tha
 32 Meetings The ISO/CASCO WG 49 held its first meeting in Geneva on 26–28 June 2017. As this was the first meeting of a new CASCO WG, the meeting addressed the following:
 
 - reviewing the WG 49 terms of reference and membership;
+
+ISO/CASCO NWIP The NWIP has a very specific scope because ISO/IEC 17000 is a terminology that adheres to the principles in ISO 704 Terminology work – Principles and methods. Per ISO 704, the terms and definitions in ISO/IEC 17000 are based on a concept system that establishes concepts in the field of conformity assessment and their relationship to one another in the terminology. All ISO/CASCO standards that reference ISO/IEC 17000 are based on this concept system so altering the concept system would require the review and possible revision of all standards in the ISO CASCO Toolbox.
+
+Consequently, the NWIP does not permit changes or deletions to the current ISO/IEC 17000 concept system, including the terms used for each concept. However, all of the definition text in ISO/IEC 17000 is open for revision so long as the revised definition text does not alter the concept. Additions to the ISO/IEC 17000 concept system, in adherence with ISO 704, are also permitted.
+
+The purpose of the NWIP is therefore to update the existing definition text in the standard and to add any needed concepts, terms and definitions without altering the underlying concept system or current terms in order to take into account:
+
+- updated terminology reflected in ISO 9000:2015, Annex SL of the ISO/IEC directives (high level structure), and other conformity assessment standards (e.g. ISO/IEC 17027);
+
+- development of new conformity assessment standards that have added new terms that need to be added to 17000;
+
+- technological advances that may result in new terms and/or change existing definition text;
+
+- discussions reflecting recent developments in the ISO CASCO toolbox resulting in new terms or changes in definition text;
+
+- changing modes of business operations in the conformity assessment sector; and
+
+- address terms that have different meanings for different circumstances.
 
 - introducing the CASCO WG rules and processes;
 
@@ -157,21 +173,3 @@ Next steps With the text of WD1 ISO/IEC 17000 developed at the second meeting, t
 - If an FDIS is required then publication is planned for November 2019;
 
 - If no FDIS is required then publication is planned for July 2019.
-
-ISO/CASCO NWIP The NWIP has a very specific scope because ISO/IEC 17000 is a terminology that adheres to the principles in ISO 704 Terminology work – Principles and methods. Per ISO 704, the terms and definitions in ISO/IEC 17000 are based on a concept system that establishes concepts in the field of conformity assessment and their relationship to one another in the terminology. All ISO/CASCO standards that reference ISO/IEC 17000 are based on this concept system so altering the concept system would require the review and possible revision of all standards in the ISO CASCO Toolbox.
-
-Consequently, the NWIP does not permit changes or deletions to the current ISO/IEC 17000 concept system, including the terms used for each concept. However, all of the definition text in ISO/IEC 17000 is open for revision so long as the revised definition text does not alter the concept. Additions to the ISO/IEC 17000 concept system, in adherence with ISO 704, are also permitted.
-
-The purpose of the NWIP is therefore to update the existing definition text in the standard and to add any needed concepts, terms and definitions without altering the underlying concept system or current terms in order to take into account:
-
-- updated terminology reflected in ISO 9000:2015, Annex SL of the ISO/IEC directives (high level structure), and other conformity assessment standards (e.g. ISO/IEC 17027);
-
-- development of new conformity assessment standards that have added new terms that need to be added to 17000;
-
-- technological advances that may result in new terms and/or change existing definition text;
-
-- discussions reflecting recent developments in the ISO CASCO toolbox resulting in new terms or changes in definition text;
-
-- changing modes of business operations in the conformity assessment sector; and
-
-- address terms that have different meanings for different circumstances.

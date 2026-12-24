@@ -30,11 +30,11 @@ source_pdf: oiml_bulletin_jan_2004.pdf
 series_continuation: false
 ---
 
-**Mitsuru Tanaka**
-
 seminar 2020 This presentation relates to what will doubtless be new territory for the OIML in 2020.
 
 Let us first briefly consider the relationship between metrology and the activity of society’s economic players (individuals, industry, associations), who each have their own strategies. Metrology plays an important role, since measurement results allow evaluation. Then the players predict, and play according to their predictions. The results of their actions will be applied again to the measurements which become optimized, and this sequence continues for as long as the players continue to play in the economy.
+
+The activity of non-profitable organizations must be based on impartial evaluation. Rigid application and high dependability should be taken care of by legal metrology, while flexible and cost-oriented dependability should be taken care of by voluntary certification. As for the contractor of new metrology, a global metrology system should be the ultimate contractor.
 
 It is true that metrology is one of the most important techno-infrastructures for the intellectual activity of the economy, and broadens the individual activity of the players.
 
@@ -56,6 +56,18 @@ The basic idea is the following: society in 2020 will still have both an existin
 
 ![](../figures/fig-p030-01.png)
 
+creating a new social system. The economy will evolve and its metrological needs will change. Certainly, new metrology will benefit from new technology. The new social system and new metrology will be the contractors of legal metrology.
+
+The author points out three examples of new technology (from among many other fields) with which readers will already be familiar: information technology, environmental technology and biotechnology.
+
+Information technology provides many other technologies with economies of scale and faster processing speeds. Typical products are telecommunications media, miniaturized devices, large-screen displays, wearable computing elements, or robotics with integrated sensors. It can be noted that current information technology appears to be focused on the human interface. Besides hardware technology, information processing technology enables us to design intelligent devices such as electronic signature and security features.
+
+As for environmental technology, new technology takes care of weather forecasting, the ocean or pollution; the special feature of this technology will be to deal with complex multi-component systems within global environmental technologies, and simulation technologies ranging from nanoscopic to gigascopic scales. In the biotechnology field, much innovative R&D is ongoing in such fields as gene technology, directly influencing the quality of life, including DNA appraisal for both humans and whales. Specific metrological issues arise particularly in this field: for example the systematization of metrology, the establishment of measurement traceability, and the certification of measuring instruments. The author gives typical examples of new technology products, probably requiring changes in metrology: intelligent mobile phones incorporating sensor systems, wearable computers, robots, DNA chips, or micro chips for micro totalizing analytical systems, which consist of tiny manifold systems and multi-sensor systems; the fluid specimen is analyzed chemically and the results are fed into the computer.
+
+Before discussing what possible future implications these new R&D products will have on metrology, the author first describes those arising from the normal evolution of the economy itself.
+
+Conventional metrology was supported for its features such as mass production and harmonized instructions for the use of products, and measurements were mainly intended to ensure quality control for the uniformity and stability of production. Since the new economy will be based on such features as high value added product, market research, short technology life cycle and a wide product range, new metrology must meet these requirements in terms
+
 seminar 2020 of cost, time and dependability. Attention must also be paid to global production and marketing systems, deregulation, and flexible certification for personal activity. Now the metrological needs originating from such new technology can be discussed.
 
 Conventional metrology involved the application of objects to measuring instruments, measuring instruments themselves, their operation, and the display and transmission of the measurement data.
@@ -76,25 +88,11 @@ J Systematic software verification;
 
 J Technical requirements described not by their character, but by video and audio media, which will enable quick and remote certification and surveillance; J Systematic semantic analysis of “natural” language and software language descriptions concerning technical requirements; J Artificial intelligence appraisal will contribute to the impartial coexistence of certification and the production of measuring instruments or measurements themselves;
 
-creating a new social system. The economy will evolve and its metrological needs will change. Certainly, new metrology will benefit from new technology. The new social system and new metrology will be the contractors of legal metrology.
-
-The author points out three examples of new technology (from among many other fields) with which readers will already be familiar: information technology, environmental technology and biotechnology.
-
-Information technology provides many other technologies with economies of scale and faster processing speeds. Typical products are telecommunications media, miniaturized devices, large-screen displays, wearable computing elements, or robotics with integrated sensors. It can be noted that current information technology appears to be focused on the human interface. Besides hardware technology, information processing technology enables us to design intelligent devices such as electronic signature and security features.
-
-As for environmental technology, new technology takes care of weather forecasting, the ocean or pollution; the special feature of this technology will be to deal with complex multi-component systems within global environmental technologies, and simulation technologies ranging from nanoscopic to gigascopic scales. In the biotechnology field, much innovative R&D is ongoing in such fields as gene technology, directly influencing the quality of life, including DNA appraisal for both humans and whales. Specific metrological issues arise particularly in this field: for example the systematization of metrology, the establishment of measurement traceability, and the certification of measuring instruments. The author gives typical examples of new technology products, probably requiring changes in metrology: intelligent mobile phones incorporating sensor systems, wearable computers, robots, DNA chips, or micro chips for micro totalizing analytical systems, which consist of tiny manifold systems and multi-sensor systems; the fluid specimen is analyzed chemically and the results are fed into the computer.
-
-Before discussing what possible future implications these new R&D products will have on metrology, the author first describes those arising from the normal evolution of the economy itself.
-
-Conventional metrology was supported for its features such as mass production and harmonized instructions for the use of products, and measurements were mainly intended to ensure quality control for the uniformity and stability of production. Since the new economy will be based on such features as high value added product, market research, short technology life cycle and a wide product range, new metrology must meet these requirements in terms
-
 seminar 2020 J Simulation technology will improve both the precision and speed of pattern evaluation; and J Robotics and e-measurements (measurements based on electronic information technology) will be useful in avoiding human errors in verification and testing.
 
 If two players are involved in a transaction, they may wish to evaluate each others’ products. However, it is difficult for each to evaluate the other alone and the assistance of a consultant might be sought so a transaction occurs between each player and their consultant. This continues until dependability is guaranteed by the authority.
 
 These new recursive certification structures will lead to new certification business, and measurement results must be certified.
-
-The activity of non-profitable organizations must be based on impartial evaluation. Rigid application and high dependability should be taken care of by legal metrology, while flexible and cost-oriented dependability should be taken care of by voluntary certification. As for the contractor of new metrology, a global metrology system should be the ultimate contractor.
 
 However, private organizations should be counted among these, if impartiality is guaranteed by new R&D. And the role of the government as a coordinator of legal metrology players is very important.
 

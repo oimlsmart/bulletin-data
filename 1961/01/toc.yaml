@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-document-sur-l-histoire-de-la-metrologie-loi-sur-les-poids.md
   title_fr: Document sur l'histoire de la Métrologie, loi sur les Poids et Mesures
     du 23 août 1777
 - seq: 2
@@ -43,7 +43,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-decret-sur-la-metrologie-legale.md
   title_fr: Décret sur la Métrologie légale,
 - seq: 3
   pubid: OIML Bulletin 1961-01-03
@@ -58,7 +58,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-service-des-poids-et-mesures-hongrie.md
   title_fr: Service des Poids et Mesures - Hongrie .
 - seq: 4
   pubid: OIML Bulletin 1961-01-04
@@ -74,7 +74,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-motorisation-des-services-de-metrologie-legale.md
   title_fr: 'Motorisation des Services de Métrologie légale : camionnettes de contrôle
     des compteurs de carburant, E. PLUNIAN, Service des Instruments de mesure'
 - seq: 5
@@ -91,7 +91,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-conference-de-normalisation-du-moyen-orient-resolutions.md
   title_fr: 'Conférence de Normalisation du Moyen-Orient : résolutions intéressant
     la Métrologie,'
 - seq: 6
@@ -107,7 +107,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-a-trabelsi-maroc.md
 - seq: 7
   pubid: OIML Bulletin 1961-01-08
   slug: cessation-de-fonctions-m-r-vieweg
@@ -121,7 +121,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-cessation-de-fonctions-m-r-vieweg.md
 - seq: 8
   pubid: OIML Bulletin 1961-01-09
   slug: anniversaire-m-a-c-kolossov-u-r-s-s
@@ -135,7 +135,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-anniversaire-m-a-c-kolossov-u-r-s-s.md
 - seq: 9
   pubid: OIML Bulletin 1961-01-11
   slug: travaux-de-l-organisation-internationale-de-metrologie
@@ -149,7 +149,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-travaux-de-l-organisation-internationale-de-metrologie.md
   title_fr: 'Travaux de l''Organisation internationale de Métrologie légale :'
 - seq: 10
   pubid: OIML Bulletin 1961-01-12
@@ -166,7 +166,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-conseil-de-la-presidence-du-comite-international-de.md
   title_fr: Conseil de la Présidence du Comité international de Métrologie Légale,
     compte rendu - préparation de la Deuxième Conférence de Métrologie légale -1962
     44 Comité International de Métrologie Légale, convocation
@@ -184,7 +184,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-comite-international-de-metrologie-legale-fin-de-mandat.md
   title_fr: Comité International de Métrologie Légale, fin de mandat - élection d’un
     nouveau Comité
 - seq: 12
@@ -201,7 +201,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-travaux-des-secretariats-rapporteurs-b-1-et-2-belgique-poids.md
   title_fr: Travaux des Secrétariats-Rapporteurs B.1 et 2- Belgique, poids utilisés
     dans l’industrie et le commerce
 - seq: 13
@@ -217,7 +217,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-liste-des-etudes-entreprises-et-des-sujets-restant-proposes.md
   title_fr: Liste des Études entreprises et des Sujets restant proposés
 - seq: 14
   pubid: OIML Bulletin 1961-01-16
@@ -232,7 +232,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-constitution-et-methode-de-travail-des-secretariats.md
   title_fr: Constitution et méthode de travail des Secrétariats-rapporteurs.
 - seq: 15
   pubid: OIML Bulletin 1961-01-17
@@ -247,7 +247,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-Membres de l'Organisation internationale de Métrologie légale
 - seq: 16
   pubid: OIML Bulletin 1961-01-18
@@ -262,7 +262,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-nouvel-etat-membre-japan.md
   title_fr: 'Nouvel État-Membre : Japan'
 - seq: 17
   pubid: OIML Bulletin 1961-01-19
@@ -277,7 +277,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-membres-du-comite-international-de-metrologie-legale.md
   title_fr: Membres du Comité International de Métrologie Légale.
 edge_cases:
   multi_article_pages: []

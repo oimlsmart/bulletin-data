@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-**IAN DUNMILL**
-
 In opening this workshop on the theme Facilitating recognition of conformity assessment activities in the 21st century, Fabio Tobón (Executive Director, ICONTEC, Colombia) said that the issues of accreditation, certification, testing, inspection and calibration, all covered by the term “conformity assessment activities”, were becoming increasingly urgent in a world where trade was of primary importance for world peace and prosperity.
 
 World commerce is now underpinned by the two pillars of standardization and conformity assessment. It is frequently the repetition of testing caused by different systems of conformity assessment in different countries which leads to serious non-tariff barriers to trade. Building confidence in conformity assessment activities is therefore of high priority. It is essential that the needs of developing countries are taken into account in elaborating conformity assessment procedures if solutions to the problems are going to be found which are applicable at a global level.

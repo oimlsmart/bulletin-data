@@ -29,11 +29,13 @@ source_pdf: oiml_bulletin_oct_2003.pdf
 series_continuation: false
 ---
 
-**Jackai Derrick Mosima**
-
 30 seminar 2020
 
 ## Introduction
+
+Impact of globalization Following the demise of communism about fifteen years ago, the process of globalization characterized by Legal metrology in 2020 – Role of Governments in Africa’s developing countries JACKAI DERRICK MOSIMA Department of Prices and Metrology, Cameroon
+
+![](../figures/fig-p030-01.png)
 
 In Africa, as in every other society, weights and measures are ranked among the necessities of life. They feature among the earliest tools invented because rudimentary measurements were needed for tasks such as the construction of dwellings of an appropriate size and shape, fashioning cloth, or bartering food or raw materials. As contacts with the international community developed during the colonial era, the international exchange of raw materials, goods, and communication led societies to evolve, and weights and measures became increasingly complex. It therefore became necessary for Africans and their trade partners to use measurement systems in which both parties had confidence. This led to the adoption of European and Asian measurement systems which were comparatively more accurate, consistent, and coherent. Retrospective overview of governments’ role At independence some forty years ago, these systems were inherited by the new national governments for the following reasons:
 
@@ -67,10 +69,6 @@ J Unsustainable development;
 
 J Unemployment; and J Social instability which in most cases leads to social unrest.
 
-Impact of globalization Following the demise of communism about fifteen years ago, the process of globalization characterized by Legal metrology in 2020 – Role of Governments in Africa’s developing countries JACKAI DERRICK MOSIMA Department of Prices and Metrology, Cameroon
-
-![](../figures/fig-p030-01.png)
-
 seminar 2020 the expansion of cross-border flows of ideas and information, goods and services, technology and capital, has advanced rapidly and broadly in Africa.
 
 Most African developing countries have realized that in order to facilitate their progressive integration into the world economy, they have to:
@@ -92,6 +90,8 @@ J Support entrepreneurship;
 J Remove restrictions on investment;
 
 J Observe the rule of law; and J Set up measurement systems with a coherent structure which ensure that measurements can be made in a constant, accurate, transparent, and internationally accepted manner. As far as metrology is concerned, legal metrology is no longer considered as just “weights and measures”, but rather as a science which is indispensable in fields such as health and safety, resource and environmental control, and other domains where accurate measurements also serve as a basis for important government decisions.
+
+- environmental control and pollution such as automobile exhaust gases,
 
 With the advent of globalization, small and medium sized enterprises which help in:
 
@@ -123,8 +123,6 @@ J units of measurement, J methods of measurement, J measuring instruments and me
 
 - resource control such as oil and fishing quotas,
 
-- environmental control and pollution such as automobile exhaust gases,
-
 - health care such as temperature and blood pressure measurements,
 
 - human safety matters such as radar speed control;
@@ -134,6 +132,16 @@ J Draw up coherent and non-fragmented laws and ensure that enforcement is unifor
 J Urge metrologists to provide them with analysis and guidance on realistic infrastructural needs which are necessary for the implementation of legislation; and J Take measures to increase the availability of high quality education and training in metrology.
 
 It should be noted that the above-mentioned duties are related to legislating and regulating metrology. On the other hand, enforcement can no longer be a government monopoly and should be carried out by government services, para-statals and private bodies. The lack of the capacity to invest in the enforcement of laws and regulations in modern fields of metrology
+
+This supervisory role makes it necessary for:
+
+J All mandatory legal and technical metrological requirements to be registered, made public, and available to all; and J All conformity assessment bodies to be registered. Government should create a forum which will permit cooperation, consultation, coordination, and the development of fruitful relations between all the actors of the metrology sector (legislating and regulating bodies, enforcement bodies, and clients). Such a forum could be called “National Metrology Council”.
+
+Government should create conditions that will attract investors into the metrology sector because metrology infrastructures are expensive and government alone cannot bear the cost. Legal metrology department For government to play its role fully, it must have a department which is solely in charge of legal metrology. The form and structure of such a department will definitely depend on the political organization of each country. However, by the year 2020, a Legal Metrology Department placed directly under the authority of a member of government should be in charge of the following: J The conception, definition, and implementation of a national legal metrology policy;
+
+J The drafting of coherent legal metrology laws and regulations which meet national and international concerns for consistent, credible, and appropriately accurate measurements;
+
+J The authorization, registration, and control of private legal metrology bodies delegated the responsi-
 
 seminar 2020 bility to enforce mandatory technical and legal requirements. The aim here is to ensure and guarantee uniformity of enforcement; J The secretariat of a national metrology council or any national forum set up to promote consensus, debates, discussions, consultations, cooperation, and good relations between all legal metrology bodies in the country; J The drawing up of guidelines and the implementation of measures aimed at providing appropriate training and education in legal metrology;
 
@@ -148,13 +156,3 @@ As the world’s last great emerging market, Africa offers tremendous opportunit
 The answer to this is regional and international cooperation. Africa is today divided into economic zones such as ECOWAS, CEMAC, SADEC, etc.
 
 Development of legal metrology along the same lines is both less expensive and faster. K such as health, safety, and pollution monitoring by government, makes the use of the private sector indispensable. However, the existence of a multitude of enforcement bodies might lead to the existence of multiple unrelated methods and procedures creating a state of incoherence and non-uniformity of assessment procedures. For there to be confidence in the measurement system, the government has to monitor and supervise the activities of conformity assessment bodies to ensure uniformity and coherence.
-
-This supervisory role makes it necessary for:
-
-J All mandatory legal and technical metrological requirements to be registered, made public, and available to all; and J All conformity assessment bodies to be registered. Government should create a forum which will permit cooperation, consultation, coordination, and the development of fruitful relations between all the actors of the metrology sector (legislating and regulating bodies, enforcement bodies, and clients). Such a forum could be called “National Metrology Council”.
-
-Government should create conditions that will attract investors into the metrology sector because metrology infrastructures are expensive and government alone cannot bear the cost. Legal metrology department For government to play its role fully, it must have a department which is solely in charge of legal metrology. The form and structure of such a department will definitely depend on the political organization of each country. However, by the year 2020, a Legal Metrology Department placed directly under the authority of a member of government should be in charge of the following: J The conception, definition, and implementation of a national legal metrology policy;
-
-J The drafting of coherent legal metrology laws and regulations which meet national and international concerns for consistent, credible, and appropriately accurate measurements;
-
-J The authorization, registration, and control of private legal metrology bodies delegated the responsi-

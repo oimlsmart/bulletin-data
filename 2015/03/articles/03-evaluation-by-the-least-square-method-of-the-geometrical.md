@@ -22,8 +22,6 @@ source_pdf: oiml_bulletin_july_2015.pdf
 series_continuation: false
 ---
 
-**Oleksandr Samoylenko and Volodymyr Zaets**
-
 TANK CAPACITY Evaluation by the least square method of the geometrical parameters and capacity of all tank types by the results of laser scanning OLEKSANDR SAMOYLENKO and VOLODYMYR ZAETS, Ukrmetrteststandard, Ukraine 14
 
 ## 1 Introduction

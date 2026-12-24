@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: 2
   source_url: null
-  file: null
+  file: articles/01-21e-reunion-du-ciml.md
   title_fr: 21e Réunion du CIML
 - seq: 2
   pubid: OIML Bulletin 1986-02-02
@@ -41,7 +41,7 @@ articles:
   series_continuation: false
   bilingual_pair: 1
   source_url: null
-  file: null
+  file: articles/02-21st-ciml-meeting.md
 - seq: 3
   pubid: OIML Bulletin 1986-02-03
   slug: reunion-du-conseil-de-developpement-de-l-oiml
@@ -55,7 +55,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-reunion-du-conseil-de-developpement-de-l-oiml.md
   title_fr: Réunion du Conseil de Développement de l’OIML
 - seq: 4
   pubid: OIML Bulletin 1986-02-04
@@ -70,7 +70,7 @@ articles:
   series_continuation: false
   bilingual_pair: 5
   source_url: null
-  file: null
+  file: articles/04-rapport-sur-les-activites-de-l-oiml-pour-les-pays-en.md
   title_fr: Rapport sur les activités de l’OIML pour les pays en développement
 - seq: 5
   pubid: OIML Bulletin 1986-02-05
@@ -85,7 +85,7 @@ articles:
   series_continuation: false
   bilingual_pair: 4
   source_url: null
-  file: null
+  file: articles/05-meeting-of-the-oiml-development-council.md
   title_en: Meeting of the OIML Development Council
 - seq: 6
   pubid: OIML Bulletin 1986-02-06
@@ -100,7 +100,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-report-on-oiml-activities-for-developing-countries.md
 - seq: 7
   pubid: OIML Bulletin 1986-02-07
   slug: italie-aspects-juridiques-et-aspects-techniques-de-la
@@ -115,7 +115,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-italie-aspects-juridiques-et-aspects-techniques-de-la.md
   title_fr: ITALIE — Aspects juridiques et aspects techniques de la métrologie légale,
     par E. MENNA
 - seq: 8
@@ -131,7 +131,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-norvege-high-capacity-belt-weigher-for-iron-ore-by-jens.md
 - seq: 9
   pubid: OIML Bulletin 1986-02-09
   slug: royaume-uni-testing-of-static-weighbridges-by-b-j-anthony
@@ -145,7 +145,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-royaume-uni-testing-of-static-weighbridges-by-b-j-anthony.md
 - seq: 10
   pubid: OIML Bulletin 1986-02-10
   slug: royaume-uni-metrology-facilities-of-south-yorkshire
@@ -160,7 +160,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-royaume-uni-metrology-facilities-of-south-yorkshire.md
 - seq: 11
   pubid: OIML Bulletin 1986-02-11
   slug: cuba-cours-de-metrologie-pour-pays-en-developpement
@@ -174,7 +174,7 @@ articles:
   series_continuation: false
   bilingual_pair: 12
   source_url: null
-  file: null
+  file: articles/11-cuba-cours-de-metrologie-pour-pays-en-developpement.md
   title_fr: CUBA — Cours de métrologie pour pays en développement
 - seq: 12
   pubid: OIML Bulletin 1986-02-12
@@ -189,7 +189,7 @@ articles:
   series_continuation: false
   bilingual_pair: 11
   source_url: null
-  file: null
+  file: articles/12-cuba-metrology-course-fordeveloping-countries.md
 - seq: 13
   pubid: OIML Bulletin 1986-02-13
   slug: litterature
@@ -203,7 +203,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-litterature.md
   title_fr: Littérature
 - seq: 14
   pubid: OIML Bulletin 1986-02-14
@@ -218,7 +218,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-literature.md
   title_en: Literature
 - seq: 15
   pubid: OIML Bulletin 1986-02-16
@@ -233,7 +233,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-francais.md
   title_fr: FRANÇAIS
 - seq: 16
   pubid: OIML Bulletin 1986-02-17
@@ -248,7 +248,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-english.md
 - seq: 17
   pubid: OIML Bulletin 1986-02-18
   slug: reunions
@@ -262,7 +262,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-reunions.md
   title_fr: Réunions
 - seq: 18
   pubid: OIML Bulletin 1986-02-20
@@ -277,7 +277,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-publications-liste-completea-jour.md
   title_fr: 'Publications : Liste complèteà jour'
 - seq: 19
   pubid: OIML Bulletin 1986-02-21
@@ -292,7 +292,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 20
   pubid: OIML Bulletin 1986-02-22
@@ -307,7 +307,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 21
   pubid: OIML Bulletin 1986-02-23
@@ -322,7 +322,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-adresses-des-services-des-membres-correspondants.md
   title_fr: Adresses des Services des Membres Correspondants
 edge_cases:
   multi_article_pages: []

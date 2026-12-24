@@ -39,8 +39,6 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-**Manfred Kochsiek and Hans-Dieter Velfe**
-
 26 Introduction to SAARC The South Asian Association for regional Cooperation (SAARC) is a regional intergovernmental organization and geopolitical union in South Asia. Its member states include Afghanistan, Bangladesh, Bhutan, India, Nepal, the Maldives, Pakistan and Sri Lanka. SAARC comprises 3 % of the world’s area, 21 % of the world’s population (1.6 billion inhabitants) and 9.12 % of the global economy, as of 2015.
 
 SAARC was founded in Dhaka in 1985. Its secretariat is based in Kathmandu, Nepal. The organization promotes the development of economic and regional integration. It launched the South Asian Free Trade Area in 2006. SAARC maintains permanent diplomatic relations at the UN as an observer and has developed links with multilateral entities, including the EU.
@@ -48,6 +46,10 @@ SAARC was founded in Dhaka in 1985. Its secretariat is based in Kathmandu, Nepal
 South Asian Free Trade Area (SAFTA) SAFTA was envisaged primarily as the first step towards transition to a South Asian Free Trade Area, leading subsequently towards a Customs Union, Common Market and Economic Union. In 1995, the Sixteenth session of the Council of Ministers (New Delhi, 18–19 December 1995) agreed on the need to strive for the realization of SAFTA and to this end an InterGovernmental Expert Group (IGEG) was set up in 1996 to identify the necessary steps for progressing to a free trade area.
 
 SAARC Workshop The two-day SAARC workshop was organized by the NBSM (Nepal Bureau of Standards & Metrology) in Kathmandu from 30 to 31 March 2016. It was facilitated by Prof. Manfred Kochsiek, former CIML Acting President and Vice-president of the PTB, Dr. V.T. Chitnis, India, and Dr. G.M.S. De Silva, Sri Lanka, PTB Experts. SAARC SOUTH ASIAN ASSOCIATION FOR REGIONAL COOPERATION Workshop on Best Practice in Metrology Law Development 30–31 March 2016 Kathmandu, Nepal MANFRED KOCHSIEK Former CIML Acting President / PTB Consultant HANS-DIETER VELFE PTB Consultant Fig. 1 SAARC members
+
+Fig. 2 Delegates attending the Workshop
+
+![](../figures/fig-p028-01.png)
 
 The main objective was to develop a better understanding of best practice for developing legislation for metrology. Topics discussed at the workshop were, among others:
 
@@ -71,18 +73,6 @@ Mr. Tashi Wagchuk, the representative from the SARSO Secretariat and Mr. Daniel 
 
 Mr. Böhme and Mr. Pudasaini, Director General of NBSM, stated that the workshop would provide a good platform for sharing information and planning activities. They also stated that legal metrology is an important aspect in technical barriers to trade and is important for export/import and for the benefit of consumers.
 
-Fig. 2 Delegates attending the Workshop
-
-![](../figures/fig-p028-01.png)
-
-28 “Benchmarking the Metrology laws of the 10 ASEAN countries”, and “Benchmarking the Metrology laws in SAARC Member countries”. Brief discussions were also held on the status of laws in the SAARC region and delegates from Member States gave updates on the legal metrology status.
-
-Case studies were presented by two countries: Nepal and Pakistan. Prof. Kochsiek gave an overview of the benchmarking of the legal metrology legislation in the eight member countries against international best practice, especially OIML D 1:2012 Considerations for a Law on Metrology. The outcome was that some countries have acceptable legislation and others have just started to develop legislation from scratch.
-
-Workshop As a follow-up to benchmarking metrology legislations in SAARC Member States, the meeting decided that detailed feedback on the legislation would be circulated during the first week of May 2016 by the PTB. The Member States were requested to comment and send feedback to the PTB by 15 June 2016. The meeting recommended using the feedback from the Member States as a basis for all future activities; it also decided to circulate the report of the workshop to the Metrology Coordination Meeting.
-
-Prof. Kochsiek delivered a presentation on the OIML Certificate Systems. He explained the benefits of the Certificate System and the OIML Mutual Acceptance Arrangement (OIML MAA), the requirements, and recent developments. A question and answer session was held to clarify the presentation.
-
 Seminar Delegates from the Member States gave brief reports on the status of laws and legal metrology enforcement mechanisms available in their respective Member States:
 
 ANSA, Afghanistan The Standards law is in place. The legal metrology law is at initial draft stage.
@@ -102,6 +92,14 @@ During the two-day workshop, the experts gave presentations on “Quality infras
 Chitnis and Dr. G.M.S. Dec Silva). Prof. Manfred Kochsiek gave presentations on “Metrological infrastructure of a country based on international best practice - legal metrology as an important part”, Fig. 3 SAARC logo
 
 ![](../figures/fig-p029-01.png)
+
+28 “Benchmarking the Metrology laws of the 10 ASEAN countries”, and “Benchmarking the Metrology laws in SAARC Member countries”. Brief discussions were also held on the status of laws in the SAARC region and delegates from Member States gave updates on the legal metrology status.
+
+Case studies were presented by two countries: Nepal and Pakistan. Prof. Kochsiek gave an overview of the benchmarking of the legal metrology legislation in the eight member countries against international best practice, especially OIML D 1:2012 Considerations for a Law on Metrology. The outcome was that some countries have acceptable legislation and others have just started to develop legislation from scratch.
+
+Workshop As a follow-up to benchmarking metrology legislations in SAARC Member States, the meeting decided that detailed feedback on the legislation would be circulated during the first week of May 2016 by the PTB. The Member States were requested to comment and send feedback to the PTB by 15 June 2016. The meeting recommended using the feedback from the Member States as a basis for all future activities; it also decided to circulate the report of the workshop to the Metrology Coordination Meeting.
+
+Prof. Kochsiek delivered a presentation on the OIML Certificate Systems. He explained the benefits of the Certificate System and the OIML Mutual Acceptance Arrangement (OIML MAA), the requirements, and recent developments. A question and answer session was held to clarify the presentation.
 
 29 Planning session and further steps A one-day Legal Metrology Activity Planning workshop was held on 1 April 2016; this was a roadmap workshop to discuss potential activities and develop an action plan that can be implemented within the next few months.
 

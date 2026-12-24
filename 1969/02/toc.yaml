@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-errors-in-the-measurement-of-mass-caused-b-thermal.md
 - seq: 2
   pubid: OIML Bulletin 1969-02-02
   slug: projet-de-recommandation-internationale-relative-aux-classes
@@ -42,7 +42,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-projet-de-recommandation-internationale-relative-aux-classes.md
   title_fr: Projet de recommandation internationale relative aux classes de précision
     des instruments de mesurage
 - seq: 3
@@ -59,7 +59,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-secretariat-rapporteur-oiml-c-3-urss-proposition.md
   title_fr: Secrétariat-rapporteur OIML-C.3. — URSS (proposition rédactionnelle du
     Bureau International de Métrologie Légale)
 - seq: 4
@@ -75,7 +75,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-loi-sur-les-poids-et-mesures-cuba.md
   title_fr: Loi sur les Poids et Mesures — Cuba
 - seq: 5
   pubid: OIML Bulletin 1969-02-05
@@ -91,7 +91,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-a-propos-des-nombres-relatifs-et-de-leurs-proprietes.md
   title_fr: A propos des nombres relatifs et de leurs propriétés latentes
 - seq: 6
   pubid: OIML Bulletin 1969-02-06
@@ -106,7 +106,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 7
   pubid: OIML Bulletin 1969-02-07
@@ -122,7 +122,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-introduction-de-la-grandeur-poids-dans-les-automatismes.md
   title_fr: « Introduction de la grandeur « poids » dans les automatismes industriels
     », par H. ISCHETELAT
 - seq: 8
@@ -138,7 +138,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-dizionario-de-metrologia-generale-par-alfredo-ferraro.md
   title_fr: « Dizionario de Metrologia generale », par Alfredo FERRARO
 - seq: 9
   pubid: OIML Bulletin 1969-02-10
@@ -153,7 +153,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-compte-rendu-du-conseil-de-la-presidence-paris-mai-1969.md
   title_fr: Compte rendu du Conseil de la Présidence, Paris-mai 1969
 - seq: 10
   pubid: OIML Bulletin 1969-02-11
@@ -168,7 +168,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-comite-international-de-metrologie-legale.md
   title_fr: Comité International de Métrologie Légale
 - seq: 11
   pubid: OIML Bulletin 1969-02-12
@@ -183,7 +183,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-vocabulaire-de-metrologie-legale.md
   title_fr: Vocabulaire de métrologie légale
 - seq: 12
   pubid: OIML Bulletin 1969-02-13
@@ -198,7 +198,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-secretariats-rapporteurs.md
   title_fr: Secrétariats-rapporteurs
 - seq: 13
   pubid: OIML Bulletin 1969-02-15
@@ -213,7 +213,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 14
   pubid: OIML Bulletin 1969-02-16
@@ -228,7 +228,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l'Organisation Internationale de Métrologie Légale
 - seq: 15
   pubid: OIML Bulletin 1969-02-17
@@ -243,7 +243,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages: []

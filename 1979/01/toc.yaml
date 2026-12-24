@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-kessler-et-f-bernhard.md
 - seq: 2
   pubid: OIML Bulletin 1979-01-03
   slug: adoption-des-recommandations-de-01-ml
@@ -40,7 +40,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-adoption-des-recommandations-de-01-ml.md
   title_fr: Adoption des Recommandations de ¡’01 ML
 - seq: 3
   pubid: OIML Bulletin 1979-01-04
@@ -55,7 +55,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-minutes-of-the-first-meeting-of-oiml-sp-16-sr-2-secondary.md
 - seq: 4
   pubid: OIML Bulletin 1979-01-05
   slug: laboratories-budapest-4-6-october-1978
@@ -69,7 +69,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-laboratories-budapest-4-6-october-1978.md
 - seq: 5
   pubid: OIML Bulletin 1979-01-06
   slug: unesco-regional-seminar-on-metrology-and-legal-metrology
@@ -83,7 +83,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-unesco-regional-seminar-on-metrology-and-legal-metrology.md
 - seq: 6
   pubid: OIML Bulletin 1979-01-07
   slug: colombo-sri-lanka-4-9-december-1978
@@ -98,7 +98,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-colombo-sri-lanka-4-9-december-1978.md
 - seq: 7
   pubid: OIML Bulletin 1979-01-08
   slug: symposium-insymet-78
@@ -112,7 +112,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-symposium-insymet-78.md
 - seq: 8
   pubid: OIML Bulletin 1979-01-09
   slug: bratislava-tchecoslovaquie-du-31-octobre-su-1er-novembre
@@ -126,7 +126,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-bratislava-tchecoslovaquie-du-31-octobre-su-1er-novembre.md
   title_fr: Bratislava, Tchécoslovaquie, du 31 octobre su 1er novembre 1378
 - seq: 9
   pubid: OIML Bulletin 1979-01-10
@@ -141,7 +141,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-nouveau-membre-correspondant-le-portugal.md
 - seq: 10
   pubid: OIML Bulletin 1979-01-11
   slug: nouveaux-membres-du-comite-international-de-metrologie
@@ -156,7 +156,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-nouveaux-membres-du-comite-international-de-metrologie.md
   title_fr: Nouveaux Membres du Comité International de Métrologie Légale Deuil —
     Disparition de Monsieur l’ingénieur F, BQSAN, Monaco
 - seq: 11
@@ -172,7 +172,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-erratum.md
   title_en: Erratum
 - seq: 12
   pubid: OIML Bulletin 1979-01-13
@@ -187,7 +187,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-prochaines-reunions.md
   title_fr: Prochaines réunions
 - seq: 13
   pubid: OIML Bulletin 1979-01-15
@@ -204,7 +204,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-centre-de-documentation-documents-recus-au-cours-du-1er.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 1er trimestre 1979'
 - seq: 14
   pubid: OIML Bulletin 1979-01-16
@@ -221,7 +221,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations internationales : liste complète à jour Etats-membres
     de l''Organisation Internationale de Métrologie Légale Membres actuels du Comité
     International de Métrologie Légale'

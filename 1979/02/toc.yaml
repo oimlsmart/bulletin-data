@@ -32,7 +32,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-republique-federale-d-allemagne-contribution-to-the.md
   title_fr: REPUBLIQUE FEDERALE D’ALLEMAGNE — « Contribution to the testing of strain
     gauge load cells for suitability for use in electromechanical weighing machines,
     par B. MEISSNER et R. SUSS
@@ -52,7 +52,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-republique-democratique-allemande-neues-verfahren-bei-der.md
 - seq: 3
   pubid: OIML Bulletin 1979-02-03
   slug: autriche-attemp-of-a-graphical-representation-of-si-by-f
@@ -69,7 +69,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-autriche-attemp-of-a-graphical-representation-of-si-by-f.md
 - seq: 4
   pubid: OIML Bulletin 1979-02-05
   slug: publication-of-an-english-russian-dictionary-on-metrology
@@ -85,7 +85,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-publication-of-an-english-russian-dictionary-on-metrology.md
 - seq: 5
   pubid: OIML Bulletin 1979-02-06
   slug: technology
@@ -99,7 +99,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-technology.md
   title_en: Technology
 - seq: 6
   pubid: OIML Bulletin 1979-02-07
@@ -116,7 +116,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-calendars-to-foster-si.md
 - seq: 7
   pubid: OIML Bulletin 1979-02-08
   slug: summary-report-on-inaugural-meeting-of-oiml-iso-water
@@ -132,7 +132,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-summary-report-on-inaugural-meeting-of-oiml-iso-water.md
 - seq: 8
   pubid: OIML Bulletin 1979-02-09
   slug: london-2-4-april-1979
@@ -146,7 +146,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-london-2-4-april-1979.md
   title_en: London, 2-4 April 1979
 - seq: 9
   pubid: OIML Bulletin 1979-02-10
@@ -163,7 +163,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-nouvel-etat-membre.md
   title_en: Nouvel Etat-Membre
 - seq: 10
   pubid: OIML Bulletin 1979-02-11
@@ -180,7 +180,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-nouveaux-membres-correspondants.md
 - seq: 11
   pubid: OIML Bulletin 1979-02-12
   slug: erratum
@@ -196,7 +196,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-erratum.md
   title_en: Erratum
 - seq: 12
   pubid: OIML Bulletin 1979-02-13
@@ -213,7 +213,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-prochaines-reunions.md
   title_fr: Prochaines réunions
 - seq: 13
   pubid: OIML Bulletin 1979-02-15
@@ -230,7 +230,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-centre-de-documentation-documents-recus-au-cours-du-2e.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 2e trimestre 1979'
 - seq: 14
   pubid: OIML Bulletin 1979-02-16
@@ -247,7 +247,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations internationales : liste complète à jour Etats-membres
     de l’Organisation Internationale de Métrologie Légale Membres actuels du Comité
     International de Métrologie Légale'

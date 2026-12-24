@@ -31,9 +31,13 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-**Kai Stoll-Malke and Paul Dixon**
-
 ## Introduction
+
+Paul Dixon is currently on assignment at the BIML on a specific task of limited duration. His previous position was Head of Technical Services at Regulatory Delivery (formerly NMRO) in the UK.
+
+LIAISON ACTIVITIES ISO CASCO WG 44 5th meeting Revision of ISO/IEC 17025 20–23 September 2016 Geneva, Switzerland KAI STOLL-MALKE, PTB PAUL DIXON, BIML
+
+![](../figures/fig-p031-01.png)
 
 ISO CASCO WG 44 is responsible for the revision of ISO/IEC 17025 General requirements for the competence of testing and calibration laboratories. As an A-Liaison in ISO CASCO, the OIML is a member of WG 44 since testing and calibration is linked to OIML technical work, in particular in the following areas:
 
@@ -65,10 +69,6 @@ requirements for securing a sample, and addressing uncertainty in sampling;
 
 requirements for evaluation of measurement uncertainty; requirements for reporting the decision rule in statements of conformity; and information on principles of Metrological Traceability in Annex A.
 
-LIAISON ACTIVITIES ISO CASCO WG 44 5th meeting Revision of ISO/IEC 17025 20–23 September 2016 Geneva, Switzerland KAI STOLL-MALKE, PTB PAUL DIXON, BIML
-
-![](../figures/fig-p031-01.png)
-
 Finally, the WG 44 decided to advance to the next step in the standardization process and to issue the Draft International Standard (DIS) ISO/IEC 17025. The ballot on the DIS is due to start at the beginning of January 2017 and in this phase the DIS will be accessible to the public and discussed in the national mirror committees.
 
 Next steps Having addressed the outstanding comments on the CD2, the time schedule for ISO CASCO WG 44 is as follows:
@@ -84,5 +84,3 @@ early July 2017: Tentative sixth WG 44 meeting to review the DIS comments and pr
 Autumn 2017: FDIS or publication of ISO/IEC 17025.
 
 The ISO CASCO WG 44 meeting was held in Geneva, Switzerland Dr.-Ing. Kai Stoll-Malke is Quality Manager, Physikalisch-Technische Bundesanstalt (PTB). He is the Head of the Section PSt 2 “Central Quality Management”.
-
-Paul Dixon is currently on assignment at the BIML on a specific task of limited duration. His previous position was Head of Technical Services at Regulatory Delivery (formerly NMRO) in the UK.

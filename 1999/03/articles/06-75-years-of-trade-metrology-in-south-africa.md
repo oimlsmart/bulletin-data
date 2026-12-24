@@ -110,8 +110,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-**Stuart Carstens**
-
 ## Introduction
 
 Legal, or Trade Metrology as it is known in South Africa, was established as a Central Government function on 1 May 1923 with the promulgation of the Weights & Measures Act (Act 32 of 1922). May 1998 therefore heralded in 75 years of service to South Africa. The culminating highlights of our celebratory year were a seminar on the latest developments in South African Trade Metrology and a banquet for staff and other dignitaries.

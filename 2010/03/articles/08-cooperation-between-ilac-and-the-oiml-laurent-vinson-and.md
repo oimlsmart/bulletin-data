@@ -183,8 +183,6 @@ source_pdf: oiml_bulletin_jul_2010.pdf
 series_continuation: false
 ---
 
-**Régine Gaucher SADCMEL 24th Annual Meeting - Katima Temba**
-
 ## Introduction
 
 On the basis of the Memorandum of Understanding (MoU) signed between ILAC (International Laboratory Accreditation Cooperation), IAF (International Accreditation Forum) and the OIML, a joint ILAC/OIML Working Program was developed. It is revised every year during an annual tripartite meeting.
@@ -223,6 +221,42 @@ LIAISON ACTIVITIES Cooperation between ILAC and the OIML RÉGINE GAUCHER, BIML O
 
 ![](../figures/fig-p026-03.png)
 
+Type approval required?
+
+Accreditation of type approval body required?
+
+Fig. 4 Number of countries which request type approval of certain categories of measuring instruments and where accreditation is required Fig. 5 Number of countries regarding the requirements applicable to type approval bodies Fig. 6 Number of countries which request initial verification of certain categories of measuring instruments and where accreditation is required ISO/IEC 17025 ISO/IEC 17020 ISO/IEC 17020 and ISO/IEC 17025 ISO 9001 and ISO/IEC 17025 National requirements based on ISO/IEC 17020 National requirements based on ISO/IEC 17025 National requirements based on ISO 9001 Notified bodies Fig. 7 Number of countries regarding the requirements applicable to initial verification bodies
+
+![](../figures/fig-p027-01.png)
+
+![](../figures/fig-p027-02.png)
+
+![](../figures/fig-p027-03.png)
+
+![](../figures/fig-p027-04.png)
+
+Notified Body ISO/IEC 17025 ISO/IEC Guide 65 and ISO/IEC 17025 ISO/IEC 17020 and ISO/IEC 17025 Initial verification required?
+
+Accreditation of the verification body required?
+
+Yes No ISO/IEC 17025 (Manufacturer's test laboratory) ISO 9001 certification by an accredited Certification Body ISO 9001 certification by an accredited Certification Body + ISO/IEC 17025 (manufacturer's testing laboratory) Subsequent verification required Accreditation required Fig. 8 Initial verification by the manufacturer Fig. 9 Reference requirements applicable to the manufacturer in the event that accreditation is required Fig. 10 Number of countries which request subsequent verification and which request accreditation of subsequent verification bodies ISO/IEC 17205 ISO/IEC 17020 + ISO/IEC 17205 ISO 9001 + ISO/IEC 17025 ISO/IEC 17020 National requirements based on ISO 9001 National requirements based on ISO/IEC 17020 National requirements based on ISO/IEC 17025 Other national requirements Fig. 11 Number of countries regarding the requirements applicable to subsequent verification bodies when accreditation is required Joint ILAC/OIML Working Program 2010–2011 In accordance with the Memorandum of Understanding (MoU) signed in November 2007 between ILAC and the OIML, the joint Working Program has now been revised on the basis of the conclusions of the ILAC/OIML Meeting held on 1 April 2010 and approved by the ILAC Chair and CIML President. Laurent Vinson (ILAC) and Régine Gaucher (OIML) are responsible for the implementation of this Program, which is published on the following page.
+
+![](../figures/fig-p028-01.png)
+
+![](../figures/fig-p028-02.png)
+
+![](../figures/fig-p028-03.png)
+
+![](../figures/fig-p028-04.png)
+
+Renewal of the R 60 and R 76 DoMCs BIML BIML Circular to be sent to Issuing Participants (with copy to CIML Members) before launching the renewal of the R 60 and R 76 DoMCs September 2010 Development of training material BIML Presentation to be used for the training December 2010 Training for lead assessors from Accreditation Bodies, ILAC full Members Training organization OIML One-day training sessions To be decided Training for technical and metrological experts To train technical and metrological experts on accreditation on the basis of ISO/IEC 17025 and related assessments ILAC One-day training sessions To be decided Procedure for assessment in the field of legal metrology Draft OIML/ILAC procedure to be prepared by a joint ILAC/OIML Working Group to be set up BIML/ILAC Joint ILAC/OIML Publication September 2010 Communication on the use of accreditation in legal metrology Article to be drawn up jointly by ILAC and the OIML to present the results of the two surveys conducted in 2009 BIML Article to be published in ILAC News, posted on the ILAC web site, published in the OIML Bulletin and posted on the OIML web site.
+
+BIML Circular to CIML Members and OIML Corresponding Members Mid-2010 Joint ILAC/OIML Working Program 2010–2011
+
+![](../figures/fig-p029-01.png)
+
+![](../figures/fig-p029-02.png)
+
 Among those national accreditation bodies that declared having accredited testing laboratories in these three domains of legal metrology, six indicated that the accreditations were delivered on the basis of ISO/IEC 17025 General requirements for the competence of testing and calibration laboratories. One mentioned the use of ISO/IEC 17020 General criteria for the operation of various types of bodies performing inspection. It should be highlighted that most of the time, legal metrology or even testing according to the relevant OIML Recommendations is not clearly indicated in the accreditation scope. This means that the current replies may not be representative of the real situation.
 
 In addition, if we consider the accreditation of notified bodies for the implementation of the Directive for Measuring Instruments (MID), notified bodies for module B (Type Examination) may be accredited as product certification bodies on the basis of EN 45011 (ISO/IEC Guide 65 General requirements for bodies operating product certification systems) and the accreditation of the associated laboratories may not be visible as an accreditation in the field of legal metrology. Survey conducted by the OIML The questionnaire sent out by the OIML requested answers to the following questions:
@@ -242,42 +276,6 @@ Twenty OIML Members sent in replies. Among them, twelve were sent by countries o
 No formal conclusions may be drawn. Analysis of the figures may demonstrate a tendency for accreditation to be more widely required for bodies responsible for subsequent verification. This is probably due to the fact that for several years, national regulations authorize designated third-party bodies to perform subsequent (in service) verifications of measuring instruments.
 
 The joint ILAC/OIML Working Program (which has just been revised for 2010–2011) is given below.
-
-Type approval required?
-
-Accreditation of type approval body required?
-
-Notified Body ISO/IEC 17025 ISO/IEC Guide 65 and ISO/IEC 17025 ISO/IEC 17020 and ISO/IEC 17025 Initial verification required?
-
-Accreditation of the verification body required?
-
-Fig. 4 Number of countries which request type approval of certain categories of measuring instruments and where accreditation is required Fig. 5 Number of countries regarding the requirements applicable to type approval bodies Fig. 6 Number of countries which request initial verification of certain categories of measuring instruments and where accreditation is required ISO/IEC 17025 ISO/IEC 17020 ISO/IEC 17020 and ISO/IEC 17025 ISO 9001 and ISO/IEC 17025 National requirements based on ISO/IEC 17020 National requirements based on ISO/IEC 17025 National requirements based on ISO 9001 Notified bodies Fig. 7 Number of countries regarding the requirements applicable to initial verification bodies
-
-![](../figures/fig-p027-01.png)
-
-![](../figures/fig-p027-02.png)
-
-![](../figures/fig-p027-03.png)
-
-![](../figures/fig-p027-04.png)
-
-Yes No ISO/IEC 17025 (Manufacturer's test laboratory) ISO 9001 certification by an accredited Certification Body ISO 9001 certification by an accredited Certification Body + ISO/IEC 17025 (manufacturer's testing laboratory) Subsequent verification required Accreditation required Fig. 8 Initial verification by the manufacturer Fig. 9 Reference requirements applicable to the manufacturer in the event that accreditation is required Fig. 10 Number of countries which request subsequent verification and which request accreditation of subsequent verification bodies ISO/IEC 17205 ISO/IEC 17020 + ISO/IEC 17205 ISO 9001 + ISO/IEC 17025 ISO/IEC 17020 National requirements based on ISO 9001 National requirements based on ISO/IEC 17020 National requirements based on ISO/IEC 17025 Other national requirements Fig. 11 Number of countries regarding the requirements applicable to subsequent verification bodies when accreditation is required Joint ILAC/OIML Working Program 2010–2011 In accordance with the Memorandum of Understanding (MoU) signed in November 2007 between ILAC and the OIML, the joint Working Program has now been revised on the basis of the conclusions of the ILAC/OIML Meeting held on 1 April 2010 and approved by the ILAC Chair and CIML President. Laurent Vinson (ILAC) and Régine Gaucher (OIML) are responsible for the implementation of this Program, which is published on the following page.
-
-![](../figures/fig-p028-01.png)
-
-![](../figures/fig-p028-02.png)
-
-![](../figures/fig-p028-03.png)
-
-![](../figures/fig-p028-04.png)
-
-Renewal of the R 60 and R 76 DoMCs BIML BIML Circular to be sent to Issuing Participants (with copy to CIML Members) before launching the renewal of the R 60 and R 76 DoMCs September 2010 Development of training material BIML Presentation to be used for the training December 2010 Training for lead assessors from Accreditation Bodies, ILAC full Members Training organization OIML One-day training sessions To be decided Training for technical and metrological experts To train technical and metrological experts on accreditation on the basis of ISO/IEC 17025 and related assessments ILAC One-day training sessions To be decided Procedure for assessment in the field of legal metrology Draft OIML/ILAC procedure to be prepared by a joint ILAC/OIML Working Group to be set up BIML/ILAC Joint ILAC/OIML Publication September 2010 Communication on the use of accreditation in legal metrology Article to be drawn up jointly by ILAC and the OIML to present the results of the two surveys conducted in 2009 BIML Article to be published in ILAC News, posted on the ILAC web site, published in the OIML Bulletin and posted on the OIML web site.
-
-BIML Circular to CIML Members and OIML Corresponding Members Mid-2010 Joint ILAC/OIML Working Program 2010–2011
-
-![](../figures/fig-p029-01.png)
-
-![](../figures/fig-p029-02.png)
 
 I n the framework of the strategic partnership with the International Bureau of Weights and Measures (BIPM) and the International Organization of Legal Metrology (OIML), the United Nations Industrial Development Organization (UNIDO) celebrated for the first time the World Metrology Day on May 20th through the organization of a conference called “Metrology for Sustainable Development”. The BIPM is an international standards organization, established to maintain the International System of Units (SI) under the terms of the Convention du Mètre (Metre Convention). Regarding the area of metrology, the BIPM is the main player as it carries out measurement-related research. It takes part in, and organizes, international comparisons of national measurement standards, and it carries out calibrations for its member states. Having the BIPM as a partner will enhance UNIDO implementation programmes in the field of metrology laboratories support among others. The OIML is an intergovernmental treaty organization; it promotes the global harmonization of legal metrology procedures. The OIML has developed a worldwide technical structure that provides its Members with metrological guidelines for the elaboration of national and regional requirements concerning the manufacture and use of measuring instruments for legal metrology applications. During the World Metrology Day, more than eighty States celebrate the impact of measurement on our daily life, no part of which is untouched by this essential and largely hidden aspect of modern society. Previous themes have included topics such as measurements in sport, environment, medicine, and trade. The 2010 theme concentrated on how measurement influences science and stimulates innovation. As the world strives to move on from its recent financial problems, and Governments work to regenerate economies, we shall find that science and technology are the engines of economic growth and prosperity. These, in turn, rely on being able to measure correctly and to refer measurements to the same international reference standards. A world without accurate measurement is a world where science, technology, trade and society cannot communicate/ interact and where error and uncertainty would reign supreme.
 
@@ -329,16 +327,6 @@ Next steps Considering the large number of comments and the number of changes ag
 
 LIAISON ACTIVITIES ISO CASCO WG 29 4th meeting 7–9 April 2010 Geneva, Switzerland RÉGINE GAUCHER, BIML
 
-The CASCO Secretariat will elaborate observations on the comments received and circulate the compilation of comments to the WG 29 members;
-
-7–9 February 2011: ISO CASCO WG 29 meeting in order to review and discuss the critical comments and decide on developing the DIS. This meeting will be coordinated with the third meeting of ISO CASCO WG 32 (revision of ISO/IEC Guide 67) to be held on 10–11 February;
-
-June 2011: DIS to be circulated among ISO Members for a five-month consultation;
-
-February 2012: FDIS to be circulated among ISO Members for a two-month consultation;
-
-Summer 2012: ISO/IEC 17065 to be published.
-
 Consequently, the revised time schedule should now be the following:
 
 Mid June 2010: the WG 29 Drafting Group will meet to draw up the CD 2 which will take into account the recommendations from the WG 29 meeting;
@@ -349,9 +337,21 @@ Beginning of August: CD 2 to be circulated among ISO CASCO Members for a two-mon
 
 Mid January 2011: the WG 29 Drafting Group will meet to prepare the synthesis of the comments received on the CD 2 and the appropriate replies.
 
+The CASCO Secretariat will elaborate observations on the comments received and circulate the compilation of comments to the WG 29 members;
+
+7–9 February 2011: ISO CASCO WG 29 meeting in order to review and discuss the critical comments and decide on developing the DIS. This meeting will be coordinated with the third meeting of ISO CASCO WG 32 (revision of ISO/IEC Guide 67) to be held on 10–11 February;
+
+June 2011: DIS to be circulated among ISO Members for a five-month consultation;
+
+February 2012: FDIS to be circulated among ISO Members for a two-month consultation;
+
+Summer 2012: ISO/IEC 17065 to be published.
+
 The ISO CASCO WG 29 meeting was held in Geneva (Switzerland)
 
 ![](../figures/fig-p032-01.png)
+
+LIAISON ACTIVITIES SADCMEL 24th Annual Meeting March 2010 Mbabane, Swaziland KATIMA TEMBA SADCMEL and AFRIMETS Regional Coordinator
 
 Current membership and office bearers SADCMEL consists of 14 member states that go to make up the Southern African Development Community.
 
@@ -367,14 +367,6 @@ Report by TC 1 (Packaging and sale of goods) TC 1 proposed amendments to SADCMEL
 
 Capacity building Funding for capacity building in the area of standardization, quality assurance, accreditation and metrology (SQAM) is approaching the end of its life span. This project is an initiative between SADC and the European Union, intended to run for a period of three years.
 
-LIAISON ACTIVITIES SADCMEL 24th Annual Meeting March 2010 Mbabane, Swaziland KATIMA TEMBA SADCMEL and AFRIMETS Regional Coordinator
-
-requested by each country could not be accommodated and the number of participants per country was restricted on a pro rata basis after also considering actual circumstances pertaining in member countries. After the allocation of participants per activity was complete, Seychelles became a member of SADC and therefore also of SADCMEL, and their requirements were addressed when rescheduling postponed activities and when planning activities under PE2.
-
-Elections Botswana was elected SADCMEL Chair for next two years in terms of the SADCMEL rules of procedure.
-
-SADCMEL also expressed its appreciation to the outgoing Chair from the Democratic Republic of Congo. Participation in AFRIMETS AFRIMETS held its General Assembly in July 2009 in Magaliesburg, South Africa. The General Assembly was represented by all five sub-Regional Metrology Organizations (legal and scientific), including its associates and observers from the OIML, EURAMET, PTB and IAEA. It was during this meeting that AFRIMETS elected its Chairperson, Dr. Wynand Louw, from South Africa.
-
 Funding from the SADC/EU project for capacity building within the SADC SQAM structures is being provided in two phases (termed Project Estimates for budgetary purposes) of twelve months each with any funds left unspent after each phase being forfeited. Funds for Project Estimate 1 (PE1) were due to become available in June 2008 but due to delays they only became available in September 2008. This resulted in the need to condense the planned activities for PE1 into a period of 8 months. To provide time for suitable international trainers to be sourced the Legal Metrology Department of the NRCS of South Africa offered to provide trainers for the initial activities where competence and resources were available. Local expertise was also sourced from the National Measuring Institute of South Africa (NMISA) and the National Laboratory Association (NLA) for various activities. As secretariat for SADCMEL the Legal Metrology Department of the NRCS was also responsible for facilitating arrangements for the activities.
 
 The project is managed by a Project Team consisting of SQAM experts contracted by the EU but is subject to the rules of the SADC Secretariat for certain aspects such as the release of funds and authorization of those countries in which the training takes place.
@@ -384,3 +376,9 @@ Activities were planned after circulating a needs analysis amongst members to up
 ![](../figures/fig-p034-01.png)
 
 ![](../figures/fig-p034-02.png)
+
+requested by each country could not be accommodated and the number of participants per country was restricted on a pro rata basis after also considering actual circumstances pertaining in member countries. After the allocation of participants per activity was complete, Seychelles became a member of SADC and therefore also of SADCMEL, and their requirements were addressed when rescheduling postponed activities and when planning activities under PE2.
+
+Elections Botswana was elected SADCMEL Chair for next two years in terms of the SADCMEL rules of procedure.
+
+SADCMEL also expressed its appreciation to the outgoing Chair from the Democratic Republic of Congo. Participation in AFRIMETS AFRIMETS held its General Assembly in July 2009 in Magaliesburg, South Africa. The General Assembly was represented by all five sub-Regional Metrology Organizations (legal and scientific), including its associates and observers from the OIML, EURAMET, PTB and IAEA. It was during this meeting that AFRIMETS elected its Chairperson, Dr. Wynand Louw, from South Africa.

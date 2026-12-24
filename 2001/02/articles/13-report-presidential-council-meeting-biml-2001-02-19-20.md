@@ -48,15 +48,17 @@ REPORT Presidential Council Meeting BIML, 2001.02.19–20 The Presidential Counc
 
 ## Introduction
 
+CIML Members
+
+CIML Members
+
 Mr. Faber welcomed the participants and reminded them of the role of the Presidential Council in preparing OIML long-term policy and financial and technical matters, with a view to their approval by the CIML or OIML Conference. He indicated that he had given specific responsibilities to the two VicePresidents: developing countries and certification to M. Kochsiek and technical work to L. Issaev. He pointed out the increasing role of regional legal metrology organizations and underlined the fact that practically all regions were now represented at the Presidential Council.
 
 He then asked the BIML Director to rapidly review the decisions made in October 2000 by the Conference and the CIML in order to make sure that all the relevant decisions would be duly considered during this Presidential Council meeting.
 
-The financial situation of the Organization was examined and found to be satisfactory - as was the membership which is increasing, the OIML comprising a total of 109 Members (57 Member States and 52 Corresponding Members) at the time of the meeting.
+Participation G. Faber CIML President M. Kochsiek CIML First Vice-President L. Issaev CIML Second Vice-President G.E.M. Annabi (Mrs) Chairperson, Development Council B. Beard Council Member C. Ehrlich Council Member H. Imai Council Member A. Johnston Council Member Messrs. Li Zhonghai, Liu Xinmin, and Han Jianping represented Mr. Li Chuanqing, Council Member.
 
-The situation of certain Members which are very late in the payment of their contributions or subscriptions was examined and instructions were given to the BIML Director to try to solve the problem. The composition of the staff of the Bureau was also rapidly examined.
-
-Agenda
+BIML staff B. Athané Director J.F. Magaña Appointed Director A. Szilvássy Assistant Director I. Dunmill Assistant Director C. Pulham Editor E. Weber Engineer
 
 ## 1 Opening by President Faber - Attendance list -
 
@@ -84,8 +86,6 @@ activities under the responsibility of TC 3/SC 5 and horizontal matters: uncerta
 
 ### 7.1 Examination of comments received from certain
 
-CIML Members
-
 ### 7.2 Review of the analysis made by J.F. Magaña
 
 ### 7.3 Views expressed by Council Members
@@ -95,8 +95,6 @@ CIML Members
 ## 8 IQ mark
 
 ### 8.1 Examination of comments received from certain
-
-CIML Members
 
 ### 8.2 Views expressed by Council Members
 
@@ -116,6 +114,8 @@ metrology
 
 ### 11.2 Market surveillance
 
+Preparations for the 36th CIML Meeting Mr. Issaev gave information concerning the current state of preparations for this Meeting and the proposed agenda. In addition to the CIML Meeting on Tuesday 25–Thursday 27 September, a Development Council Meeting will take place on Monday 24 and Tuesday 25 morning.
+
 ### 11.3 Inter-relations between the OIML and European
 
 bodies
@@ -128,9 +128,11 @@ bodies
 
 ## 13 Closure
 
-Participation G. Faber CIML President M. Kochsiek CIML First Vice-President L. Issaev CIML Second Vice-President G.E.M. Annabi (Mrs) Chairperson, Development Council B. Beard Council Member C. Ehrlich Council Member H. Imai Council Member A. Johnston Council Member Messrs. Li Zhonghai, Liu Xinmin, and Han Jianping represented Mr. Li Chuanqing, Council Member.
+The financial situation of the Organization was examined and found to be satisfactory - as was the membership which is increasing, the OIML comprising a total of 109 Members (57 Member States and 52 Corresponding Members) at the time of the meeting.
 
-BIML staff B. Athané Director J.F. Magaña Appointed Director A. Szilvássy Assistant Director I. Dunmill Assistant Director C. Pulham Editor E. Weber Engineer
+The situation of certain Members which are very late in the payment of their contributions or subscriptions was examined and instructions were given to the BIML Director to try to solve the problem. The composition of the staff of the Bureau was also rapidly examined.
+
+Agenda
 
 Action Plan The 1999–2002 Action Plan which had been developed by the Presidential Council, approved by the CIML and endorsed by the Conference was reviewed point by point. It was found that certain deadlines should be changed owing to specific problems in the achievement of related actions. Working groups responsible for certain other actions were also reestablished in order to take into consideration changes at CIML/BIML levels. A number of new or extended actions were also identified and the BIML Director was requested to prepare a draft action plan covering also the years 2003–2004 and to submit it to the Presidential Council before its possible approval by the CIML.
 
@@ -145,8 +147,6 @@ IQ mark Mr. Ehrlich summarized the results of the postal consultations amongst P
 mark - however the two topics should be separated, the IQ-mark being the subject of an individual work project. It was also concluded that if for the time being an IQ-mark could coexist or supersede the current emark, the situation might change within some years following a reexamination of this e-mark by the European Commission.
 
 Meter Convention/ILAC/OIML joint meeting The Presidential Council examined the proposed agenda for this joint meeting (BIML, 21 February 2001) and Council members presented President Faber their views concerning the items to be discussed.
-
-Preparations for the 36th CIML Meeting Mr. Issaev gave information concerning the current state of preparations for this Meeting and the proposed agenda. In addition to the CIML Meeting on Tuesday 25–Thursday 27 September, a Development Council Meeting will take place on Monday 24 and Tuesday 25 morning.
 
 Long-term evolution of metrology and market surveillance Mr. Magaña developed his views concerning the organization - if possible in February 2002 - of a workshop intending to evaluate the possible developments of legal metrology during the next fifteen years. This workshop should closely associate experts from national legal metrology services, representatives of regional legal metrology organizations, manufacturers and users of measuring instruments, consumer associations, etc. One important topic would be market surveillance since there may be a need for metrology to focus less on type evaluation and more on verification and supervision of measuring instruments in use.
 

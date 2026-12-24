@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-france-etalonnage-des-ensembles-de-mesurage-routiers-pour.md
   title_fr: FRANCE — Etalonnage des ensembles de mesurage routiers pour gaz de pétrole
     liquéfiés
 - seq: 2
@@ -49,7 +49,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-par-jauge-a-piston.md
   title_fr: par jauge à piston
 - seq: 3
   pubid: OIML Bulletin 1982-03-03
@@ -64,7 +64,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-par-l-silvert.md
   title_fr: par L. SILVERT
 - seq: 4
   pubid: OIML Bulletin 1982-03-04
@@ -82,7 +82,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-royaume-uni-measurements-in-the-u-k-market-place.md
 - seq: 5
   pubid: OIML Bulletin 1982-03-05
   slug: par-f-l-n-samuels
@@ -96,7 +96,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-par-f-l-n-samuels.md
   title_fr: par F.L.N. SAMUELS
 - seq: 6
   pubid: OIML Bulletin 1982-03-06
@@ -115,7 +115,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-royaume-uni-pattern-examination-and-verification-of.md
 - seq: 7
   pubid: OIML Bulletin 1982-03-07
   slug: par-f-a-rasey
@@ -129,7 +129,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-par-f-a-rasey.md
   title_fr: par F. A. RASEY
 - seq: 8
   pubid: OIML Bulletin 1982-03-08
@@ -146,7 +146,7 @@ articles:
   series_continuation: false
   bilingual_pair: 9
   source_url: null
-  file: null
+  file: articles/08-iso-activites-de-l-iso-dans-le-domaine-de-la-metrologie.md
   title_fr: ISO — Activités de l'ISO dans le domaine de la métrologie
 - seq: 9
   pubid: OIML Bulletin 1982-03-09
@@ -163,7 +163,7 @@ articles:
   series_continuation: false
   bilingual_pair: 8
   source_url: null
-  file: null
+  file: articles/09-iso-iso-activities-in-the-field-of-metrology.md
 - seq: 10
   pubid: OIML Bulletin 1982-03-10
   slug: enseignement-de-la-metrologie-litterature
@@ -179,7 +179,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-enseignement-de-la-metrologie-litterature.md
   title_fr: ENSEIGNEMENT DE LA METROLOGIE— Littérature
 - seq: 11
   pubid: OIML Bulletin 1982-03-11
@@ -196,7 +196,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-metrology-education-literature.md
   title_en: METROLOGY EDUCATION—Literature
 - seq: 12
   pubid: OIML Bulletin 1982-03-13
@@ -213,7 +213,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-francais-membres-du-comite-finlande-et-israel.md
   title_fr: 'FRANÇAIS : Membres du Comité : Finlande et Israël'
 - seq: 13
   pubid: OIML Bulletin 1982-03-14
@@ -230,7 +230,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-english-members-of-the-committee-finland-and-israel.md
 - seq: 14
   pubid: OIML Bulletin 1982-03-15
   slug: reunions
@@ -246,7 +246,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-reunions.md
   title_fr: Réunions
 - seq: 15
   pubid: OIML Bulletin 1982-03-17
@@ -263,7 +263,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-centre-de-documentation-documents-recus-au-cours-du-3e.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 3e trimestre 1982'
 - seq: 16
   pubid: OIML Bulletin 1982-03-18
@@ -280,7 +280,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations Internationales : Liste complète à jour'
 - seq: 17
   pubid: OIML Bulletin 1982-03-19
@@ -297,7 +297,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 18
   pubid: OIML Bulletin 1982-03-20
@@ -314,7 +314,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages:

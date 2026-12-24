@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-adresse-aux-etats-membres-de-l-organisation-internationale.md
   title_fr: Adresse aux États-Membres de l’Organisation Internationale de Métrologie
     Légale
 - seq: 2
@@ -48,7 +48,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-loi-du-29-mars-1962-sur-le-service-de-metrologie.md
   title_fr: Loi du 29 mars 1962 sur le Service de Métrologie,
 - seq: 3
   pubid: OIML Bulletin 1962-03-03
@@ -63,7 +63,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-service-de-la-metrologie-tchecoslovaquie.md
   title_fr: Service de la Métrologie, Tchécoslovaquie
 - seq: 4
   pubid: OIML Bulletin 1962-03-04
@@ -80,7 +80,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-programme-de-l-enseignement-de-la-metrologie-legale.md
   title_fr: Programme de l’Enseignement de la Métrologie Légale
 - seq: 5
   pubid: OIML Bulletin 1962-03-05
@@ -95,7 +95,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-service-des-instruments-de-mesure-france.md
   title_fr: Service des Instruments de Mesure, France
 - seq: 6
   pubid: OIML Bulletin 1962-03-06
@@ -114,7 +114,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-valeurs-de-la-livre-etalon-primaire-du-royaume-uni-et-de-ses.md
   title_fr: Valeurs de la Livre étalon primaire du Royaume-Uni et de ses copies parlementaires
     en fonction du Kilogramme international
 - seq: 7
@@ -133,7 +133,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-bureau-de-verification-ambulant-motorise-du-deutsches-amt.md
   title_fr: Bureau de vérification ambulant motorisé du Deutsches Amt für Messwesen
 - seq: 8
   pubid: OIML Bulletin 1962-03-09
@@ -150,7 +150,7 @@ articles:
   series_continuation: false
   bilingual_pair: 9
   source_url: null
-  file: null
+  file: articles/08-belgique-distinction-honorifique.md
 - seq: 9
   pubid: OIML Bulletin 1962-03-10
   slug: b-l-m-l-compte-rendu-de-la-conference-internationale-de
@@ -168,7 +168,7 @@ articles:
   series_continuation: false
   bilingual_pair: 8
   source_url: null
-  file: null
+  file: articles/09-b-l-m-l-compte-rendu-de-la-conference-internationale-de.md
   title_fr: B.l.M.L. — Compte rendu de la Conférence Internationale de Métrologie
     Légale de Vienne 1962.— Abonnement au Bulletin de l'Organisation Internationale
     de Métrologie Légale

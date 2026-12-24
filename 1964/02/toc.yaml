@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-recommandations-internationales-provisoires-de-la-deuxieme.md
   title_fr: RECOMMANDATIONS INTERNATIONALES provisoires de la Deuxième Conference
     Internationale de Métrologie Légale — Vienne, Autriche — juin 1962
 - seq: 2
@@ -43,7 +43,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-n-1-poids-cylindriques-de-1-gramme-a-10-kilogrammes.md
   title_fr: N ° 1 — Poids cylindriques de 1 gramme à 10 kilogrammes
 - seq: 3
   pubid: OIML Bulletin 1964-02-03
@@ -58,7 +58,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-n5-2-poids-parallelepipediques-de-5-a-50-kilogrammes.md
   title_fr: N5 2 — Poids parallélépipédiques de 5 à 50 kilogrammes
 - seq: 4
   pubid: OIML Bulletin 1964-02-04
@@ -74,7 +74,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-le-kilogramme-etalon-par-a-bonhoure-bureau-international-des.md
   title_fr: Le Kilogramme étalon, par A. BONHOURE — Bureau International des Poids
     et Mesures
 - seq: 5
@@ -90,7 +90,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-inde-adoption-du-systeme-metrique.md
   title_fr: Inde — Adoption du Système ¡Métrique,
 - seq: 6
   pubid: OIML Bulletin 1964-02-06
@@ -105,7 +105,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-extrait-de-cinq-ans-de-progres-par-le-ministere-de-l.md
   title_fr: Extrait de « Cinq ans de progrès » par le Ministère de l'Industrie de
     New-Delhi.
 - seq: 7
@@ -121,7 +121,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-nouveaux-camions-de-verification-des-ponts-a-peser-les.md
   title_fr: Nouveaux camions de vérification des ponts à peser les véhicules routiers
 - seq: 8
   pubid: OIML Bulletin 1964-02-08
@@ -137,7 +137,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-les-problemes-de-organisation-des-services-nationaux-de.md
   title_fr: Les problèmes de ¡’organisation des Services nationaux de Métrologie —
     les études de la métrologie, les étudiants en métrologie
 - seq: 9
@@ -154,7 +154,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-reunion-du-conseil-de-la-presidence-du-comite-internationa.md
   title_fr: Réunion du Conseil de la Présidence du Comité Internationa! de Métrologie
     Légale
 - seq: 10
@@ -170,7 +170,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-compte-rendu-sommaire.md
 - seq: 11
   pubid: OIML Bulletin 1964-02-12
   slug: inauguration-du-nouveau-siege-du-bureau-international-de
@@ -185,7 +185,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-inauguration-du-nouveau-siege-du-bureau-international-de.md
   title_fr: Inauguration du nouveau Siège du Bureau International de Métrologie Légale
     .
 - seq: 12
@@ -201,7 +201,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 13
   pubid: OIML Bulletin 1964-02-14
@@ -216,7 +216,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-compte-rendu-par-m-jacob-belgique.md
   title_fr: Compte rendu par M, JACOB — Belgique,
 - seq: 14
   pubid: OIML Bulletin 1964-02-15
@@ -232,7 +232,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-le-developpement-historique-du-systeme-metrique-et-sa.md
   title_fr: Le développement historique du Système Métrique et sa signification pour
     la métrologie moderne,
 - seq: 15
@@ -248,7 +248,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-par-le-dr-h-g-laporte.md
   title_fr: par le Dr H.G. LAPORTE.
 - seq: 16
   pubid: OIML Bulletin 1964-02-18
@@ -263,7 +263,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-etudes-rnetrologiques-entreprises.md
   title_fr: Etudes rnétrologiques entreprises
 - seq: 17
   pubid: OIML Bulletin 1964-02-19
@@ -278,7 +278,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-etals-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Étals-membres de l’Organisation Internationale de Métrologie Légale
 - seq: 18
   pubid: OIML Bulletin 1964-02-20
@@ -293,7 +293,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité international de Métrologie Légale
 edge_cases:
   multi_article_pages: []

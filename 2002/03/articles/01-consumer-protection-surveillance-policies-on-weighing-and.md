@@ -78,8 +78,6 @@ source_pdf: oiml_bulletin_july_2002.pdf
 series_continuation: false
 ---
 
-**GIUSEPPE ARDIMENTO and EMILIO CLEMENTE**
-
 ## 1 Introduction
 
 The surveillance policy operated by a Local Metrology Authority (LMA) is the means by which both consumer protection and the fairness of commercial transactions are ensured in the marketplace.

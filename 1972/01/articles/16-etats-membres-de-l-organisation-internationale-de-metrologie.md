@@ -90,22 +90,6 @@ figures:
   source_pixel_width: 1042
   source_pixel_height: 378
   source_dpi: 387.76
-- file: figures/fig-p146-01.png
-  page: 146
-  bbox:
-  - 0.0
-  - 0.0
-  - 1000.0
-  - 1000.0
-  width_px: 3296
-  height_px: 2550
-  extraction_method: scan_native_render
-  pixel_width: 3296
-  pixel_height: 2550
-  effective_dpi: 232.1
-  source_pixel_width: 1616
-  source_pixel_height: 1616
-  source_dpi: 387.76
 source_pdf: 1972-bulletin-46.pdf
 series_continuation: false
 ---
@@ -2601,9 +2585,6 @@ H. KÖNIG, Suisse — Vice-Président du Comité
 H. MOSER, Rép. Féd. d'Allemagne — Membre du Conseil de la Présidence
 F. VIAUD, France — Membre du Conseil de la Présidence,
 J.A. de ARTIGAS, Espagne — Membre du Comité.
-
-![](../figures/fig-p146-01.png)
-
 GRANDE IMPRIMERIE
 
 DE TROYES

@@ -46,11 +46,9 @@ source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-**Bruno Amado Rodrigues Filho**
+- u p d a t e
 
 19 Measuring the benefits of legal metrology to place it in the National Quality Infrastructure Bruno Amado Rodrigues Filho
-
-- u p d a t e
 
 - Editorial OIML technical work I n recent years, the OIML has made extensive efforts to improve the procedures used in its technical work. This has meant significant changes to the Directives for OIML technical work (OIML B 6), resulting in revisions in 2012,
 
@@ -92,11 +90,11 @@ course under strapping conditions
 
 course under unstressed condition
 
-### 2.3 Tank bottom course inside diameter variation
+under unstressed condition
 
 ### 2.2.3 Internal diameter of the bottom course
 
-under unstressed condition
+### 2.3 Tank bottom course inside diameter variation
 
 ### 2.4 Criteria for deciding the volume variation
 

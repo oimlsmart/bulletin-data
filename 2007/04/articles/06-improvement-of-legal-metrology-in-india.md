@@ -29,7 +29,7 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-**Manfred Kochsiek**
+- particularly in Europe - to assign technical testing to private companies. Mr. Manfred Kochsiek, former CIML Vice-President and Acting President, reported on experiences in Germany with the state-approved testing bodies as well as on initial verification/conformity assessment carried out by manufacturers of weighing instruments.
 
 I ndia, with its 1.1 billion inhabitants, is not only the second most populous country in the world, it also belongs to the circle of the ten greatest national economies. In a number of fields it has attained the highest level internationally. Within the framework of globalization, it is adjusting from considering only its domestic market to the context of world trade.
 
@@ -59,11 +59,9 @@ She underlined the need for posting technically qualified personnel as well as f
 
 that would effectively take care of future requirements in line with technology changes. An agenda item of particular interest was the discussion on the international trend in legal metrology
 
-- particularly in Europe - to assign technical testing to private companies. Mr. Manfred Kochsiek, former CIML Vice-President and Acting President, reported on experiences in Germany with the state-approved testing bodies as well as on initial verification/conformity assessment carried out by manufacturers of weighing instruments.
+The Additional Secretary, Government of India, further added that independent third party verification/certification is now a well recognized practice aimed at improving industry, while reenforcing consumer confidence. She stated that there appear to be fears within the enforcement staff of the State Government vis-à-vis the proposed Special Verification Agency; however, these were misplaced. She cited instances of similar doubts expressed in other areas of technology, which were subsequently found to be unfounded. She stated that Government regulations and third party verifications can go hand in hand, as the two are mutually complementary and not mutually exclusive.
 
 Since these thoughts are new for Indian verification officials, further discussion is required. The Additional Secretary, Govt. of India has, however, ruled out the possibility of doubling the number of verification officials in order to adapt to the internationally customary ratio of about 20 verification officials per one million inhabitants. Therefore, the positive experiences in Europe regarding the implementation of the Measuring Instruments Directive (MID) shall be incorporated. Moreover, questions concerning training and further education were discussed. On the basis of OIML D 14, the training parts of relevance for India have to be worked out and implemented. Also new tasks such as public relations (see consumer helpline) as well as new areas (LPG, software testing) must be tackled. The new CIML Member, Mr. R. Mathurbootham, Director, Department of Legal Metrology, has good qualifications, not only for the Indian verification system, but also to assume a greater role internationally. by ensuring the prevention of various offences related to weights and measures, which would definitely benefit the consumer.
-
-The Additional Secretary, Government of India, further added that independent third party verification/certification is now a well recognized practice aimed at improving industry, while reenforcing consumer confidence. She stated that there appear to be fears within the enforcement staff of the State Government vis-à-vis the proposed Special Verification Agency; however, these were misplaced. She cited instances of similar doubts expressed in other areas of technology, which were subsequently found to be unfounded. She stated that Government regulations and third party verifications can go hand in hand, as the two are mutually complementary and not mutually exclusive.
 
 7. The fuel analyzer for checking adulteration in petroleum products was commissioned by Sri K.V.
 

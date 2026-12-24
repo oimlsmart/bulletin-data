@@ -273,9 +273,9 @@ source_pdf: oiml_bulletin_jan_2010.pdf
 series_continuation: false
 ---
 
-**Merih Malmqvist Nilsson**
-
 ## Introduction
+
+ACCREDITATION Tested/certified once, accepted everywhere OECD Workshop and Policy Dialogue on TBT 5–6 October 2009 MERIH MALMQVIST NILSSON SWEDAC
 
 This is a topic which has been the object of numerous jokes, especially amongst the users of certificates and reports issued by accredited conformity assessment bodies. Traditionally, producers have had to have their products re-tested and re-verified for each country/ economy in which they planned to put their product on the market. This is clearly a costly process which does not necessarily increase the quality of the product or the service provided.
 
@@ -295,7 +295,13 @@ EU regulators through the new “Goods Package”
 
 The biggest success story, all categories and all times, in the accreditation arena is probably the fact that the regulators of the European Union have now chosen to take accreditation as the preferred route for the assessment of conformity assessment bodies to be used in the regulated area. The EU regulators thus acknowledge that this will provide the quality, harmonization, transparency and level playing ground required in the market in order to guarantee the safety of products and services.
 
-ACCREDITATION Tested/certified once, accepted everywhere OECD Workshop and Policy Dialogue on TBT 5–6 October 2009 MERIH MALMQVIST NILSSON SWEDAC
+OIML Legal metrology is probably the oldest field of conformity assessment as regulators have always wanted to make sure that commerce is not performed in a manner that may disadvantage the private individuals involved. Assey offices (institutions to test the purity of precious metals), and the verification of scales and volumetric instruments have been part of the local quality infrastructure of each country for a long time. Today there is very close cooperation between the OIML, ILAC and the IAF where the OIML acknowledges the value of accreditation as a tool providing the necessary confidence in the work of the conformity assessment bodies active in field of legal metrology.
+
+BIPM The BIPM is the central organization whose members provide traceability of measurements to the market.
+
+Traditionally, the recognition of traceability provided by the BIPM has relied on the key comparisons it arranges and the peer evaluation system its members are involved in. Today, there is close cooperation between ILAC and the BIPM, which requests that its members seek accreditation as the primary route for recognition. The BIPM actively participates in the work of ILAC and its members.
+
+Sector schemes in the area of food and feed Today, no less than eight food safety and food quality schemes are seeking cooperation with accreditation
 
 body organizations to ensure that the name and quality of their schemes are not jeopardized. Many of these are certification schemes either as product certification or as certification of management systems and work in cooperation with the IAF or regional coordination bodies.
 
@@ -307,13 +313,7 @@ USA Regulators There are now three USA regulators citing the ILAC MRA in either 
 
 There are many other organizations, regulators and specifiers who rely on accreditation to provide confidence to the market. IECEE CB scheme (IEC System for Conformity testing and Certification of Electrotechnical Equipment and Components) The IECEE CB scheme is one of the oldest schemes providing recognition around the world, through peer evaluation among its member bodies. Today it is in close partnership with ILAC and IAF promoting both accreditation and certificates issued by accredited bodies. In particular, the cooperation between the IECEE CB scheme and ILAC has been developed to a level where laboratories are assessed only once for acceptance. This assessment is provided through accreditation where the technical expertise of the IECEE CB scheme experts is used in the process.
 
-OIML Legal metrology is probably the oldest field of conformity assessment as regulators have always wanted to make sure that commerce is not performed in a manner that may disadvantage the private individuals involved. Assey offices (institutions to test the purity of precious metals), and the verification of scales and volumetric instruments have been part of the local quality infrastructure of each country for a long time. Today there is very close cooperation between the OIML, ILAC and the IAF where the OIML acknowledges the value of accreditation as a tool providing the necessary confidence in the work of the conformity assessment bodies active in field of legal metrology.
-
-BIPM The BIPM is the central organization whose members provide traceability of measurements to the market.
-
-Traditionally, the recognition of traceability provided by the BIPM has relied on the key comparisons it arranges and the peer evaluation system its members are involved in. Today, there is close cooperation between ILAC and the BIPM, which requests that its members seek accreditation as the primary route for recognition. The BIPM actively participates in the work of ILAC and its members.
-
-Sector schemes in the area of food and feed Today, no less than eight food safety and food quality schemes are seeking cooperation with accreditation
+However, it would take time to list them all. The choice is not based on degree of importance or any other grading but aims mainly at giving a fair mixture of the different categories of organizations.
 
 Participate in standardization;
 
@@ -325,10 +325,6 @@ The peer evaluation system of ILAC and the IAF relies in turn on the peer evalua
 
 What happens now?
 
-The number of success stories has increased substantially during the past few years. One may think that now is time for “business as usual”, but that would be a very dangerous move. Confidence takes a long time to gain and can be lost instantly and it is just when we have built confidence that we have a lot to loose. We need to focus more than ever on doing our job properly according to international standards and in line with the expectations of the market, regulators, industrial specifiers and last but not least our clients, the work of which is the utmost proof of our success.
-
-However, it would take time to list them all. The choice is not based on degree of importance or any other grading but aims mainly at giving a fair mixture of the different categories of organizations.
-
 What do ILAC and the IAF do to maintain the confidence of the market?
 
 The main tool for creating confidence is the effort put into harmonizing the work of accreditation bodies around the world in order to achieve reliability and comparability of results.
@@ -336,6 +332,8 @@ The main tool for creating confidence is the effort put into harmonizing the wor
 There are two main pillars to the work of ILAC and IAF:
 
 Manage and monitor a robust peer evaluation process to promote mutual recognition of results;
+
+The number of success stories has increased substantially during the past few years. One may think that now is time for “business as usual”, but that would be a very dangerous move. Confidence takes a long time to gain and can be lost instantly and it is just when we have built confidence that we have a lot to loose. We need to focus more than ever on doing our job properly according to international standards and in line with the expectations of the market, regulators, industrial specifiers and last but not least our clients, the work of which is the utmost proof of our success.
 
 Facilitate harmonization of accreditation processes between accreditation bodies in different economies. To achieve this ILAC and the IAF use, among others, the following tools:
 
@@ -345,23 +343,17 @@ After working for eight years as research engineer in the computerization of mec
 
 ![](../figures/fig-p027-01.png)
 
-The Kenyan Ministry of Trade hosted the following Meetings at the Sarova Whitesands Beach Resort & Spa, from 26 through 30 October 2009:
-
-44th CIML Meeting, Seminar “Stakes and priorities of legal metrology for trade” Regional Bodies Round Table, and CIML Round Table on “Metrological Control”.
-
 MOMBASA 2009 44th CIML Meeting and Associated Events Mombasa, Kenya 26–30 OCTOBER 2009 27 Mombasa 2009
 
 ![](../figures/fig-p028-01.png)
 
 ![](../figures/fig-p028-02.png)
 
-As you may be aware, one of the mandates of the Ministry of Trade of the Republic of Kenya is to ensure fair trade and consumer protection, a mandate that is well articulated by the Weights and Measures Department of the Ministry. You will agree with me that fair trade and consumer protection is not possible without standards and an elaborate system of regulation of measurement.
+MOMBASA 2009 44th CIML Meeting:
 
-The Government of Kenya recently launched a new blueprint for its economic development. This blueprint, commonly known as Edition 2030, envisages an economic growth rate of 10 %. To achieve this growth rate, we will be engaging the global economy through exports and imports. Our expectation is that we will consolidate our exports in realizing uniformity of measurements that will help, guide and simplify both national and international trade.
+The Kenyan Ministry of Trade hosted the following Meetings at the Sarova Whitesands Beach Resort & Spa, from 26 through 30 October 2009:
 
-With these few remarks, may I now invite the Minister for Trade of the Republic of Kenya, the Honorable Amos Kimunya, to make his remarks and declare the CIML Meeting open. Thank you.
-
-I would like to take this opportunity to thank the International Committee of Legal Metrology for choosing Kenya as the venue for its 44th Meeting.
+44th CIML Meeting, Seminar “Stakes and priorities of legal metrology for trade” Regional Bodies Round Table, and CIML Round Table on “Metrological Control”.
 
 I wish to extend a warm welcome to you all to Kenya and to Mombasa City, a city well known all over the world as a wonderful destination for tourism.
 
@@ -369,25 +361,25 @@ I am aware that during the CIML Meeting you will deliberate on metrology standar
 
 Opening Address Eng. Abdulrazaq Ali Permanent Secretary, Ministry of Trade Thank you very much, Permanent Secretary. Alan Johnston, President of the International Committee of Legal Metrology, distinguished delegates, ladies and gentlemen:
 
+Opening Address Hon. Amos Kimunya, MP Minister for Trade
+
+![](../figures/fig-p029-01.png)
+
+Ladies and gentlemen, as you all know, the regime has greatly been affected by the OIML in supporting national enforcement authorities. This involves assessment of resources and facilities in terms of metrology that are not always available in all countries. Yet if done independently this would be very costly for the
+
 It is indeed a great pleasure for me to join you this afternoon and to welcome you to the 44th Meeting of the International Committee of Legal Metrology that is being held in Mombasa, Kenya.
+
+As you may be aware, one of the mandates of the Ministry of Trade of the Republic of Kenya is to ensure fair trade and consumer protection, a mandate that is well articulated by the Weights and Measures Department of the Ministry. You will agree with me that fair trade and consumer protection is not possible without standards and an elaborate system of regulation of measurement.
+
+The Government of Kenya recently launched a new blueprint for its economic development. This blueprint, commonly known as Edition 2030, envisages an economic growth rate of 10 %. To achieve this growth rate, we will be engaging the global economy through exports and imports. Our expectation is that we will consolidate our exports in realizing uniformity of measurements that will help, guide and simplify both national and international trade.
+
+With these few remarks, may I now invite the Minister for Trade of the Republic of Kenya, the Honorable Amos Kimunya, to make his remarks and declare the CIML Meeting open. Thank you.
 
 As you know, Mombasa City is a gateway and a major port to East and Central Africa. It is also a leading tourist destination with all kinds of entertainment and therefore at the very outset I wish to invite you to take full advantage of your being here to tour the city, to tour the environs, to relax on the beaches, to swim in the deep sea (there are no sharks!) and explore the coral reef whilst sampling some of Kenya’s best tourism sites beyond Mombasa.
 
 And perhaps, at the end of all that, since you are here as the experts on weights and measurements, in line with the modern trends in the world, to start looking at other measures, other indicators of development. You may wish to come up with a measure of happiness, so that we have now a standard measure for happiness which will come from your own experience in Mombasa. We may well wish, Mr. President, to call it the Mombasa Standard, as a measure of happiness. That will become legally enforceable, so that we can now start looking at development from how happy people are, based on the Mombasa Standard!
 
 Now, ladies and gentlemen, I am sure you are the experts in this field. I do not want to get into the technical issues of measurements or why they are important, MOMBASA 2009 44th CIML Meeting:
-
-Opening Address Hon. Amos Kimunya, MP Minister for Trade
-
-![](../figures/fig-p029-01.png)
-
-29 Mombasa 2009 individual countries. Now such facilities include obviously the international systems for the evolution of measuring instruments as well as international systems for individual certification of the measurement results. The OIML also offers exchange of knowledge and confidence to its Members, through accessing technical information concerning new measurement technologies, their performance, reliability, test and evolution methods for measuring equipment. Furthermore, the OIML has a broad program for supporting Developing Countries with the following objectives.
-
-First, and I believe the most important, facilitating the participation of the Developing Countries in the work of the OIML, taking account of specific Developing Countries’ needs in OIML work, providing Developing Countries with appropriate credence for the development of legal metrology and facilitating Developing Countries’ access to assistance and development programs for legal metrology. That is why I emphasize the fact that this Meeting is taking place within Africa, and I do hope there will be many more Meetings taking place in all the various corners so that the work of the OIML can actually be brought and be seen. Because, as we are talking here this week, there are so many Kenyans who know there is a difference between metrology and meteorology. Initially when we were discussing hosting of this Meeting, everyone was saying, “Why is the Minister of Trade interested in matters to do with the weather? That should be the Ministry of the Environment.” But, as reality struck that there is a clear difference between metrology and the work that you do, and what the weather men do, which is a different technology but sounds the same, people get to understand the importance of those measurements in terms of promoting fair trade and in terms of ensuring that people get full value for the goods and services they are purchasing, and, indeed, on all the other health and safety issues that you are spending so much time working on the standards for.
-
-In terms of the forum, I think it also allows the legal metrology services, the laboratories and factories, to have access to information on legal metrology in Member States and Corresponding Members. Through the OIML, countries obtain information on national legal metrology regulations, procedures to access markets, and the organization of national legal metrology systems. It also addresses the national and local responsible bodies and national conformity assessment procedures and markings. For the economy, legal metrology reduces both disputes and the need for duplicating measurements, while protecting those trading partners who have neither the skills not the facilities to perform their own measurements.
-
-It contributes to fair trade and more generally facilitates both domestic and international trade. And this is a key factor for economic development.
 
 why they are not. I would just want to take this time to look at it from a user’s perspective, representing all the various people who are affected and impacted on by the work you do.
 
@@ -399,15 +391,23 @@ You are here to deliberate on metrology standards for the provision of credible 
 
 Allow me to clarify the well known fact that fair trade will not drive without standards and regulations in measurement. The role of the OIML in developing metrology standards, therefore, cannot be ignored, since it champions fair trade practices and consumer protection by realizing uniformity of measurement. I wish to assure you that conformity by the business community to these Recommendations will ensure them access to international markets with reduced technical barriers. National domestication of the Recommendations through legislation will be a big motivation for investors to venture into the national markets, thereby creating more jobs for our youth.
 
-Ladies and gentlemen, as you all know, the regime has greatly been affected by the OIML in supporting national enforcement authorities. This involves assessment of resources and facilities in terms of metrology that are not always available in all countries. Yet if done independently this would be very costly for the
+29 Mombasa 2009 individual countries. Now such facilities include obviously the international systems for the evolution of measuring instruments as well as international systems for individual certification of the measurement results. The OIML also offers exchange of knowledge and confidence to its Members, through accessing technical information concerning new measurement technologies, their performance, reliability, test and evolution methods for measuring equipment. Furthermore, the OIML has a broad program for supporting Developing Countries with the following objectives.
 
-30 Mombasa 2009 80 % of business, for example, in this country, is carried out by the micro and small to medium enterprises. They are not sophisticated. They do not have calibration to micro something. But how do we ensure that the customer at the other end is actually getting value, and on a consistent basis? And I believe that is the challenge I represent in the way the public I want to throw to this group of experts who have been drawn from all around the world, so that even as we think of that international standard, let us think of how that standard will benefit and apply to the welfare of the very lowest of the lowest as they are moving out of the range of economic development. In what we are doing today, how can the work of the OIML be mid-streamed to ensure that those people benefit and feel that benefit into the future? I could go on and on. I must remind you that, probably by the end of Friday, I will be asking from Cairo whether the Mombasa Standard on Happiness has been developed, because we believe that in all this there should be something that we should be telling people - “people are now happier than they were last year because of A, B, C, D …” Think about it. And I think with these remarks and those challenges it is my pleasure to declare this 44th Meeting of the International Committee of Legal Metrology officially open and to wish you all the very best during your seminars, during your meetings, during interactions and I do hope that output of the Mombasa Meeting will change this world one way or the other. I wish to thank you very much and I will be with you for the rest of the day. I was told that because of the slight delays I have been forced to have lunch, which I have gladly accepted, and then I also have some time in the afternoon for any interaction you might wish to have, and then I will leave you to continue with your technical work. So thank you and welcome to Mombasa and to Kenya.
+First, and I believe the most important, facilitating the participation of the Developing Countries in the work of the OIML, taking account of specific Developing Countries’ needs in OIML work, providing Developing Countries with appropriate credence for the development of legal metrology and facilitating Developing Countries’ access to assistance and development programs for legal metrology. That is why I emphasize the fact that this Meeting is taking place within Africa, and I do hope there will be many more Meetings taking place in all the various corners so that the work of the OIML can actually be brought and be seen. Because, as we are talking here this week, there are so many Kenyans who know there is a difference between metrology and meteorology. Initially when we were discussing hosting of this Meeting, everyone was saying, “Why is the Minister of Trade interested in matters to do with the weather? That should be the Ministry of the Environment.” But, as reality struck that there is a clear difference between metrology and the work that you do, and what the weather men do, which is a different technology but sounds the same, people get to understand the importance of those measurements in terms of promoting fair trade and in terms of ensuring that people get full value for the goods and services they are purchasing, and, indeed, on all the other health and safety issues that you are spending so much time working on the standards for.
+
+In terms of the forum, I think it also allows the legal metrology services, the laboratories and factories, to have access to information on legal metrology in Member States and Corresponding Members. Through the OIML, countries obtain information on national legal metrology regulations, procedures to access markets, and the organization of national legal metrology systems. It also addresses the national and local responsible bodies and national conformity assessment procedures and markings. For the economy, legal metrology reduces both disputes and the need for duplicating measurements, while protecting those trading partners who have neither the skills not the facilities to perform their own measurements.
+
+It contributes to fair trade and more generally facilitates both domestic and international trade. And this is a key factor for economic development.
 
 Turning to Kenya, and the results of our membership within the OIML: Kenya has continuously established through the Weights and Measures Act, which is the law governing weights and measures, various legislation on various categories of measuring instruments, based on the implementation of OIML guidelines. We are committed as a country not just to participate but to domesticate whatever it turns out at national and international level, because, partly in addition to all we do within our own borders, Kenya is a gateway to the way that trading blocks of East Africa Community, the Common Market for East and Southern Africa, COMESA, as well as the wider Africa, and we believe that we have been given that opportunity to be a gateway, but that opportunity also comes with some searching responsibility to play the role of big brother in terms of being the first to implement what comes out; and we hope with your support we will be able to domesticate as much as possible and then to ensure that it cascades to our sister states and neighboring blocks. The Government has also ensured that its instruments meet international specifications for metrological performance and testing. The adoption of OIML guidelines has helped our domestic markets to operate effectively and increase our competitiveness, as well as providing an excellent source of technology transfer. For the last few years, technology has been advancing rapidly; many areas, including communications, automation, software and measurement instrumentation. There have been major changes in the ways in which the world communicates, trades and generally does business. Accordingly, the role of the OIML is becoming increasingly important in this new age of technology. I note that the OIML has observer status on the Committee on Technical Barriers to Trade, the TBT Committee of the World Trade Organization, and consequently, its Recommendations, or model regulations, are critical to national and international trade. By hosting this Conference, the Government of Kenya is indicating its continued support for international cooperation in metrology. It is also saying we are committed to fair trade, through ensuring that our measures and weights conform to an international standard. This collaboration with the OIML is critical in supporting the ability of nations to provide and to trade products and services globally.
 
 As I conclude I wish to reiterate that the authorities which include the above responsibility in each country should work for the benefit of the business community and consumers in general. This forum is therefore a great opportunity for us to address international metrology issues that may have hampered trade in the past, I believe. That is why I want you to go around, go and see the chaps selling their curios on the beach, and see between any two traders, what measure they are using. Let us bring it down to that basic level, because
 
 ![](../figures/fig-p031-01.png)
+
+30 Mombasa 2009 80 % of business, for example, in this country, is carried out by the micro and small to medium enterprises. They are not sophisticated. They do not have calibration to micro something. But how do we ensure that the customer at the other end is actually getting value, and on a consistent basis? And I believe that is the challenge I represent in the way the public I want to throw to this group of experts who have been drawn from all around the world, so that even as we think of that international standard, let us think of how that standard will benefit and apply to the welfare of the very lowest of the lowest as they are moving out of the range of economic development. In what we are doing today, how can the work of the OIML be mid-streamed to ensure that those people benefit and feel that benefit into the future? I could go on and on. I must remind you that, probably by the end of Friday, I will be asking from Cairo whether the Mombasa Standard on Happiness has been developed, because we believe that in all this there should be something that we should be telling people - “people are now happier than they were last year because of A, B, C, D …” Think about it. And I think with these remarks and those challenges it is my pleasure to declare this 44th Meeting of the International Committee of Legal Metrology officially open and to wish you all the very best during your seminars, during your meetings, during interactions and I do hope that output of the Mombasa Meeting will change this world one way or the other. I wish to thank you very much and I will be with you for the rest of the day. I was told that because of the slight delays I have been forced to have lunch, which I have gladly accepted, and then I also have some time in the afternoon for any interaction you might wish to have, and then I will leave you to continue with your technical work. So thank you and welcome to Mombasa and to Kenya.
+
+I would like to take this opportunity to thank the International Committee of Legal Metrology for choosing Kenya as the venue for its 44th Meeting.
 
 31 Mombasa 2009 Good afternoon everybody and welcome to Mombasa. I would like to thank our hosts for the excellent organization of this meeting and also the Minister of Trade for his Opening Remarks yesterday.
 
@@ -425,6 +425,12 @@ We congratulate a number of new CIML Members:
 
 Mr. Philippe Antognelli, Monaco Mr. Salesio Paul Njiru, Kenya Mr. Iksoo Kim, Republic of Korea Mr. Frans Deleu, Belgium Mr. Kresimir Buntak, Croatia Mr. Charles Sagala, Indonesia Mr. Dimitar Parnardziev, Macedonia Mrs. Magdalena Chuwa, Tanzania Dr. Tanasko Tasic, Slovenia Mr. K. Premasiri Kumara, Sri Lanka Prof. Dr. Mohamed Mokhtar Ahmed Ali Sharaf, Egypt Mr. Israfil Celik, Turkey.
 
+Dr. Tanasko Tasic´ Sri Lanka:
+
+Mr. K. Premasiri Kumara Corresponding Member UEMOA (Union Economique et Monétaire Ouest Africaine) www.oiml.org Stay informed www.metrologyinfo.org Joint BIPM-BIML Web Portal Committee Drafts Received by the BIML, 2009.09 – 2009.12 Ophthalmic instruments - Impression and applanation tonometers E 4 CD TC 18 DE Revision OIML B 3: OIML Certificate System for E 2 CD TC 3SC 5 US + BIML OIML Type Evaluations of Measuring Instruments Revision OIML B 10-1: Framework for a Mutual Acceptance E 1 CD TC 3SC 5 US + BIML Arrangement on OIML Type Evaluations (MAA) Bulletin Subscribers:
+
+Prof. Dr. Mohamed Mokhtar Ahmed Ali Sharaf Slovenia:
+
 I would also like to thank the BIPM (Dr. Pedro Espina) and ILAC (Mr. Chesolokile) for attending, as their support is extremely important to us.
 
 Unfortunately we do not have the usual stakeholders in attendance at this meeting, as most of them are facing travel budget restrictions due to the economic crisis. You can obtain further insight into this matter if you read the report sent to us by CECIP. Of course we will continue to consult with stakeholders and include them in our work; this is a priority for the OIML.
@@ -437,27 +443,11 @@ First we will report to you about the discussions we had in the Presidential Cou
 
 Secondly tomorrow we will have a Round Table session, chaired by Manfred Kochsiek, concerning legal metrological control and our discussions should result in some direction related to the revision of D 1 and other OIML publications related to metrological control and supervision. I hope you will take an active part in these discussions tomorrow morning.
 
-MOMBASA 2009 44th CIML Meeting:
-
-Opening Address Mr. Alan E. Johnston CIML President
-
-personnel, notably to enhance the level of professionalism in our service delivery. All the above has harmonized our Nation’s legal metrology system with that of other Nations of the world, thus facilitating trade with other nations.
-
-I wish to assure you that Kenya is committed to legal metrology and to prove that, I invite you to note that we have high ranking government representation here today, among which the Honourable Minister who has kindly set aside some time out of his busy schedule to open this great event. Indeed I wish to inform this gathering that the encouragement to bid for the hosting of this CIML Meeting came from the office of the Permanent Secretary; throughout the preparations his office has monitored progress very closely to ensure that no details were left aside.
-
-With those introductory remarks I now take this opportunity to welcome the Permanent Secretary of the Ministry of Trade to address us, and also to invite the Minister of Trade to officially open this 44th CIML Meeting.
-
-32 Mombasa 2009 We will also have, for the first time, the Award for contributions to legal metrology in a developing country. We hope this new Award, which was adopted at the last CIML Meeting, will provide recognition to legal metrologists in developing countries who work towards the improvement of their legal metrology system.
-
-That concludes my opening remarks. I hope that you will enjoy your time in Mombasa. Thank you very much for your attention.
-
 The financial issues are also a very important issue in this CIML Meeting. Following the Resolutions of the 43rd CIML Meeting, a new external auditor was appointed and she carried out both a financial and management audit of the accounts of the BIML. She also examined the rules proposed for accounting for the OIML pension scheme and agreed these rules can be used pending a revision of the OIML Financial Regulations. This topic is also likely to generate some discussion.
 
-The Honourable Minister of Trade, The Permanent Secretary, Ministry of Trade, The President of the CIML, Your Excellency the Ambassador of Algeria, Other Distinguished Guests, Fellow Metrologists from the Member States, Ladies and Gentlemen, At this juncture I would like to warmly welcome the Permanent Secretary of the Ministry of Trade to invite the Honourable Minister who will officially open the 44th CIML Meeting. Before that, as CIML Member for Kenya I personally wish to welcome all of you to this very important meeting and to our great Nation – Kenya.
+## 2 Approval of the minutes of the 43rd CIML Meeting
 
-Kenya became an OIML Member in 1973 and since then we have benefited greatly from this membership and have participated in numerous CIML Meetings. We have continually revised our Weights and Measures Act which was first introduced in 1912, basing it on OIML Recommendations in order to ensure that we have in place a document that will help us reduce barriers to trade, since we trade internationally.
-
-We have also developed technical procedures in the field of legal metrology. The Ministry of Trade has developed curricula for training Weights and Measures MOMBASA 2009 44th CIML Meeting:
+Opening Address Mr. Alan E. Johnston CIML President
 
 Opening Address Mr. Salesio Paul Njiru Acting Director of Weights and Measures, Kenya CIML Member for Kenya
 
@@ -466,6 +456,22 @@ Opening Address Mr. Salesio Paul Njiru Acting Director of Weights and Measures, 
 ![](../figures/fig-p033-02.png)
 
 33 Mombasa 2009 Letters of Appreciation were also awarded to:
+
+The Honourable Minister of Trade, The Permanent Secretary, Ministry of Trade, The President of the CIML, Your Excellency the Ambassador of Algeria, Other Distinguished Guests, Fellow Metrologists from the Member States, Ladies and Gentlemen, At this juncture I would like to warmly welcome the Permanent Secretary of the Ministry of Trade to invite the Honourable Minister who will officially open the 44th CIML Meeting. Before that, as CIML Member for Kenya I personally wish to welcome all of you to this very important meeting and to our great Nation – Kenya.
+
+Kenya became an OIML Member in 1973 and since then we have benefited greatly from this membership and have participated in numerous CIML Meetings. We have continually revised our Weights and Measures Act which was first introduced in 1912, basing it on OIML Recommendations in order to ensure that we have in place a document that will help us reduce barriers to trade, since we trade internationally.
+
+We have also developed technical procedures in the field of legal metrology. The Ministry of Trade has developed curricula for training Weights and Measures MOMBASA 2009 44th CIML Meeting:
+
+32 Mombasa 2009 We will also have, for the first time, the Award for contributions to legal metrology in a developing country. We hope this new Award, which was adopted at the last CIML Meeting, will provide recognition to legal metrologists in developing countries who work towards the improvement of their legal metrology system.
+
+That concludes my opening remarks. I hope that you will enjoy your time in Mombasa. Thank you very much for your attention.
+
+personnel, notably to enhance the level of professionalism in our service delivery. All the above has harmonized our Nation’s legal metrology system with that of other Nations of the world, thus facilitating trade with other nations.
+
+I wish to assure you that Kenya is committed to legal metrology and to prove that, I invite you to note that we have high ranking government representation here today, among which the Honourable Minister who has kindly set aside some time out of his busy schedule to open this great event. Indeed I wish to inform this gathering that the encouragement to bid for the hosting of this CIML Meeting came from the office of the Permanent Secretary; throughout the preparations his office has monitored progress very closely to ensure that no details were left aside.
+
+With those introductory remarks I now take this opportunity to welcome the Permanent Secretary of the Ministry of Trade to address us, and also to invite the Minister of Trade to officially open this 44th CIML Meeting.
 
 Mr. Alexey B. Diatlev, Russian Federation Mr. Wilhelm Kolaczia, Austria Mr. Momyshev Talgat Amangeldievich, Kazakhstan MOMBASA 2009 Awards and Letters of Appreciation The OIML made two Awards in Mombasa for contributions to legal metrology, and four Letters of Appreciation The Committee made an Award to Dr. Arnold Leitner (Austria) in recognition of his outstanding contribution to legal metrology
 
@@ -494,8 +500,6 @@ Article by Eberhard Seiler (pictured left) with Osama Melhem (center) and Alan J
 35 Mombasa 2009 MOMBASA 2009 44th CIML Meeting Agenda Opening speeches Roll call Approval of the Agenda
 
 ## 1 Preliminary item: working language
-
-## 2 Approval of the minutes of the 43rd CIML Meeting
 
 ## 3 Liaisons
 
@@ -583,17 +587,15 @@ metrology for trade”
 
 ![](../figures/fig-p036-01.png)
 
-36 Mombasa 2009 Resolution no. 1:
-
 The Committee instructed the CIML President and the BIML Director to prepare a detailed note on the use of French and English, to be submitted for approval at the 14th Conference in 2012. Resolution no. 2:
-
-The Committee approved the Minutes of the 43rd CIML Meeting with the following modification: On page 51, Resolution 7, after “Switzerland”, insert: “and France”. Resolution no. 3:
 
 The Committee expressed its appreciation for the good cooperation between the Presidential Council and the Bureau of the CIPM, as well as between the BIML and the BIPM. The Committee asked the Director of the Bureau to prepare a draft report on the rapprochement in order to inform the Member States of the two Organizations about this issue and to encourage further discussion during the 45th CIML Meeting. This report should be mainly strategic in nature and should consider the point of view of stakeholders of both Organizations, as well as consider the comments received from CIML Members.
 
-This report will be discussed with the BIPM Director. The Committee recommends that the report be sent to all Member States by the two Directors. Resolution no. 4:
-
 The Committee expressed its appreciation for the continued cooperation with ILAC and the IAF. In order to develop this cooperation at national level, CIML Members are invited, within the applicable national legal framework and regarding the responsibilities of the relevant national bodies, to contact their National Accreditation Bodies and promote the use of appropriate technical and metrological experts and lead assessors and the associated requirements in the OIML Systems in accreditation or peer assessment wherever appropriate.
+
+The Committee expressed its appreciation for the training provided to TC/SC Secretariats and instructed the Bureau to continue to develop formats and templates for use by the TC/SC Secretariats. Resolution no. 15:
+
+This report will be discussed with the BIPM Director. The Committee recommends that the report be sent to all Member States by the two Directors. Resolution no. 4:
 
 Resolution no. 5:
 
@@ -601,23 +603,35 @@ The Committee instructed the Bureau to start a revision of the OIML/IEC Memorand
 
 37 Mombasa 2009 Résolution n° 1:
 
+QUARANTE-QUATRIÈME RÉUNION du COMITÉ INTERNATIONAL de MÉTROLOGIE LÉGALE Mombasa, 27–30 octobre 2009 RÉSOLUTIONS
+
 Le Comité a donné instruction au Président du CIML et au Directeur du BIML de préparer une note détaillée sur l’utilisation du français et de l’anglais et de la soumettre à l’approbation de la 14ème Conférence en 2012. Résolution n° 2:
 
 Le Comité a approuvé le Compte-rendu de la 43ème Réunion du CIML avec les modifications suivantes: En page 51, Résolution 7, après “Suisse”, insérer: “et la France”. Résolution n° 3:
 
+Le Comité a approuvé les publications suivantes:
+
+Le Comité a approuvé le retrait des publications suivantes: R 70 Détermination des erreurs de base et d’hystérésis des analyseurs de gaz; R 73 Prescriptions pour les gaz purs CO, CO2, CH4, H2, O2, N2 et Ar destinés à la préparation des mélanges de gaz de référence;
+
+Le Comité a approuvé les nouveaux sujets de travail suivants: TC 3/SC 5: Révision du D 30 Guide pour l’application de la Norme ISO/CEI 17025 à l’évaluation des Laboratoires d’Essais intervenant en métrologie légale; TC 6: Révision de la R 87 Quantité de produit dans les préemballages; TC 6: Nouvelle publication sur les méthodes pour déterminer la quantité réelle de produit contenue dans un préemballage (poids égoutté, etc.) en collaboration avec le Groupe de Travail 6 de WELMEC; TC 8: Révision de la R 63 Tables de mesure du pétrole; TC 8: Révision de la R 119 Tubes étalons pour l’essai des ensembles de mesurage de liquides autres que l’eau.
+
+Résolution n° 20:
+
 Le Comité a exprimé son appréciation pour la bonne coopération entre le Conseil de la Présidence et le Bureau du CIPM ainsi qu’entre le BIML et le BIPM.
-
-Le Comité a demandé au Directeur du Bureau de préparer un projet de rapport sur le rapprochement, de manière à informer les Etats Membres des deux Organisations sur ce sujet et afin d’encourager davantage de discussion durant la 45ème Réunion du CIML. Ce rapport doit être principalement de nature stratégique et doit prendre en compte le point de vue des parties prenantes des deux Organisations, tout comme tenir compte des commentaires reçus de la part des Membres du CIML. Ce rapport sera discuté avec le Directeur du BIPM.
-
-Le Comité recommande que ce rapport soit adressé par les deux Directeurs à tous les Etats Membres. Résolution n° 4:
 
 Le Comité a exprimé son appréciation pour la coopération continue avec ILAC et IAF. Afin de développer cette coopération au niveau national, les Membres du CIML sont invités, dans le cadre légal applicable et au regard des différents organismes nationaux pertinents, de contacter leur Organisme National d’Accréditation et de promouvoir l’emploi des experts métrologiques et techniques appropriés, ainsi que les responsables d’audit et les exigences associées, lors d’accréditation ou d’évaluation par pairs dans les Systèmes OIML, lorsque cela est approprié.
 
 Résolution n° 5:
 
-Le Comité a donné instruction au Bureau de commencer la révision de l’Accord de Reconnaissance OIML/CEI et de développer avec la CEI, une coopération similaire à celle suivie lors de la révision de l’Accord de Reconnaissance OIML/ISO.
+Le Comité a exprimé son appréciation pour la formation dispensée aux Secrétariats des TC/SCs et a instruit le Bureau de continuer le développement de formats et modèles à l’usage des Secrétariats des TC/SCs. Résolution n° 15:
 
-QUARANTE-QUATRIÈME RÉUNION du COMITÉ INTERNATIONAL de MÉTROLOGIE LÉGALE Mombasa, 27–30 octobre 2009 RÉSOLUTIONS
+Le Comité a demandé au Directeur du Bureau de préparer un projet de rapport sur le rapprochement, de manière à informer les Etats Membres des deux Organisations sur ce sujet et afin d’encourager davantage de discussion durant la 45ème Réunion du CIML. Ce rapport doit être principalement de nature stratégique et doit prendre en compte le point de vue des parties prenantes des deux Organisations, tout comme tenir compte des commentaires reçus de la part des Membres du CIML. Ce rapport sera discuté avec le Directeur du BIPM.
+
+Le Comité a demandé que des recherches supplémentaires soient effectuées afin d’établir le meilleur moyen de présenter le passif du Système de Retraite OIML, vu les obligations des Etats Membres, dans le but de proposer une nouvelle règle à inclure dans un projet de révision du Règlement Financier de l’OIML (B 8) à soumettre pour approbation par la Quatorzième Conférence en 2012. Attendant la décision sur cette nouvelle règle, le Comité n’a pas approuvé les “Comptes du BIML pour l’Année 2008”.
+
+Le Comité recommande que ce rapport soit adressé par les deux Directeurs à tous les Etats Membres. Résolution n° 4:
+
+Le Comité a donné instruction au Bureau de commencer la révision de l’Accord de Reconnaissance OIML/CEI et de développer avec la CEI, une coopération similaire à celle suivie lors de la révision de l’Accord de Reconnaissance OIML/ISO.
 
 38 Mombasa 2009 Resolution no. 5a:
 
@@ -635,7 +649,13 @@ Resolution no. 8:
 
 The Committee took note of the report given by its President. Resolution no. 9:
 
+The Committee took note of the progress on the revision of part 1 of the Directives for OIML Technical Work and requested the Bureau and the Working Group to complete this revision with a view to submitting it to the CIML at its meeting in 2010 for approval.
+
+The Committee took note of the information given on the election of a President to be held in 2010 and reminded CIML Members that candidacies must be sent to the Bureau at the latest by the end of May 2010. Resolution no. 22:
+
 The Committee took note of the report on the activities of the Bureau. Resolution no. 10:
+
+36 Mombasa 2009 Resolution no. 1:
 
 The Committee asked that further work be carried out to establish the best way of reporting the OIML’s pension liabilities, having regard to the obligations of Member States, with a view to proposing a new rule in a draft revision of the OIML Financial Regulations (B 8) to be submitted to the Fourteenth Conference in 2012 for approval.
 
@@ -644,6 +664,8 @@ The Committee did not approve the “BIML Accounts for the Year 2008” pending 
 The Committee took note of the oral information about the report on the management and the accounts of the Bureau and confirmed the need for the President to provide the written report, or at least a resumé of the report (if necessary for the protection of privacy without names) and the follow-up of actions taken. 1 UEMOA = Union Economique et Monétaire Ouest Africaine (West African Economic and Monetary Union)
 
 39 Mombasa 2009 Résolution n° 5a:
+
+## 1 UEMOA = Union Economique et Monétaire Ouest Africaine
 
 Le Comité a donné instruction au Bureau de faire circuler aux Secrétariats Techniques de l’OIML la “Table de correspondance entre les TCs OIML et les TCs ISO”. Résolution n° 6:
 
@@ -657,17 +679,7 @@ Le Comité a requis de la Zambie la reprise du paiement de ses arriérés et de 
 
 Résolution n° 8:
 
-Le Comité a pris note du rapport donné par son Président Résolution n° 9:
-
-Le Comité a pris note du rapport donné sur les activités du Bureau. Résolution n° 10:
-
-Le Comité a demandé que des recherches supplémentaires soient effectuées afin d’établir le meilleur moyen de présenter le passif du Système de Retraite OIML, vu les obligations des Etats Membres, dans le but de proposer une nouvelle règle à inclure dans un projet de révision du Règlement Financier de l’OIML (B 8) à soumettre pour approbation par la Quatorzième Conférence en 2012. Attendant la décision sur cette nouvelle règle, le Comité n’a pas approuvé les “Comptes du BIML pour l’Année 2008”.
-
 Le Comité a accepté dans un même temps que la règle d’enregistrement dans la comptabilité OIML des Provisions du Système de Retraite, telle qu’utilisée pour préparer les comptes 2008, soit également utilisée pour compiler le projet des comptes pour l’année 2009. Résolution n° 11:
-
-Le Comité a pris note de l’information orale sur le rapport portant sur la gestion et la comptabilité du Bureau. Il a confirmé la nécessité que le Président fournisse le rapport écrit ou, au minimum, un résumé du rapport (non nominatif, si nécessaire pour la protection la vie privée) ainsi que le suivi des actions résultantes.
-
-## 1 UEMOA = Union Economique et Monétaire Ouest Africaine
 
 40 Mombasa 2009 Resolution no. 12:
 
@@ -675,27 +687,15 @@ The Committee took note of the report on Developing Country activities and expre
 
 Resolution no. 13:
 
-The Committee took note of the progress on the revision of part 1 of the Directives for OIML Technical Work and requested the Bureau and the Working Group to complete this revision with a view to submitting it to the CIML at its meeting in 2010 for approval.
-
 Resolution no. 14:
-
-The Committee expressed its appreciation for the training provided to TC/SC Secretariats and instructed the Bureau to continue to develop formats and templates for use by the TC/SC Secretariats. Resolution no. 15:
-
-The Committee approved the launching of an R 117 DoMC limited to fuel dispensers and based on OIML R 117:1995 and R 118:1995, including the requirements of OIML R 117-1 edition 2007 as additional requirements.
 
 Resolution no. 16:
 
-The Committee approved the following publications:
-
 Amendment to R 138 Vessels for commercial transactions; R 143 Instruments for the continuous measurement of SO2 in stationary source emissions. Resolution no. 16a:
-
-The Committee approved the proposal to submit the DR of the following publication to direct CIML online approval:
 
 Revision of R 106-1 Automatic rail-weighbridges. Part 1: Metrological and technical requirements – Tests. Resolution no. 17:
 
 The Committee took note of the confirmation of the following publications: R 14 Polarimetric saccharimeters graduated in accordance with the ICUMSA International Sugar Scale; R 48 Tungsten ribbon lamps for the calibration of radiation thermometers; R 75-1 Heat meters. Part 1: General requirements;
-
-R 75-2 Heat meters. Part 2: Type approval tests;
 
 R 75-3 Heat meters. Part 3: Test Report Format;
 
@@ -703,17 +703,25 @@ R 84 Platinum, copper, and nickel resistance thermometers (for industrial and co
 
 41 Mombasa 2009 Résolution n° 12:
 
+Le Comité a pris note du rapport donné par son Président Résolution n° 9:
+
+Le Comité a pris note du rapport donné sur les activités du Bureau. Résolution n° 10:
+
+Le Comité a pris note de l’information orale sur le rapport portant sur la gestion et la comptabilité du Bureau. Il a confirmé la nécessité que le Président fournisse le rapport écrit ou, au minimum, un résumé du rapport (non nominatif, si nécessaire pour la protection la vie privée) ainsi que le suivi des actions résultantes.
+
 Le Comité a pris note du rapport donné sur les activités des Pays en Développement et exprimé ses remerciements au Facilitateur pour les questions de Pays en Développement. Résolution n° 13:
 
 Le Comité a pris note des progrès effectués dans la révision de la partie 1 des Directives OIML pour les Travaux Techniques et a requis du Bureau et du Groupe de Travail, de terminer cette révision dans le but de la soumettre pour approbation par le CIML lors de sa réunion en 2010. Résolution n° 14:
 
-Le Comité a exprimé son appréciation pour la formation dispensée aux Secrétariats des TC/SCs et a instruit le Bureau de continuer le développement de formats et modèles à l’usage des Secrétariats des TC/SCs. Résolution n° 15:
+Le Comité a pris note de la confirmation des publications suivantes: R 14 Saccharimètres polarimétriques gradués selon l’Echelle internationale de Sucre de l’ICUMSA; R 48 Lampes à ruban de tungstène pour l’étalonnage des thermomètres à radiation; R 75-1 Compteurs d’énergie thermique. Partie 1: Exigences générales; R 75-2 Compteurs d’énergie thermique. Partie 2: Essais d’approbation de type et essais de vérification primitive;
+
+Le Comité a pris note des informations fournies relatives à l’élection du Président, devant se tenir en 2010, et a rappelé aux Membres du CIML que les candidatures devaient être adressées au Bureau au plus tard fin mai 2010.
+
+Résolution n° 22:
 
 Le Comité a approuvé le lancement d’une DoMC R 117 limitée aux ensembles de mesurage routiers et basée sur l’OIML R 117:1995 et l’OIML R 118:1995, tout en incluant les exigences de l’OIML R 117-1 édition 2007 en tant qu’exigences additionnelles.
 
 Résolution n° 16:
-
-Le Comité a approuvé les publications suivantes:
 
 Amendement à la R 138 Récipients pour transactions commerciales; R 143 Instruments pour le mesurage continu de SO2 dans les émissions de sources fixes. Résolution n° 16a:
 
@@ -721,13 +729,21 @@ Le Comité a approuvé la proposition de soumettre à une approbation directe en
 
 Révision de la R 106-1 Ponts-bascules ferroviaires à fonctionnement automatique. Partie 1: Exigences métrologiques et techniques - Essais Résolution n° 17:
 
-Le Comité a pris note de la confirmation des publications suivantes: R 14 Saccharimètres polarimétriques gradués selon l’Echelle internationale de Sucre de l’ICUMSA; R 48 Lampes à ruban de tungstène pour l’étalonnage des thermomètres à radiation; R 75-1 Compteurs d’énergie thermique. Partie 1: Exigences générales; R 75-2 Compteurs d’énergie thermique. Partie 2: Essais d’approbation de type et essais de vérification primitive;
+R 75-2 Heat meters. Part 2: Type approval tests;
 
 R 75-3 Compteurs d’énergie thermique. Partie 3: Format du rapport d’essai; R 84 Thermomètres à résistance de platine, de cuivre, et de nickel (à usages techniques et commerciaux);
 
 R 124 Réfractomètres pour la mesure de la teneur en sucre des moûts de raisin.
 
 42 Mombasa 2009 Resolution no. 18:
+
+The Committee approved the Minutes of the 43rd CIML Meeting with the following modification: On page 51, Resolution 7, after “Switzerland”, insert: “and France”. Resolution no. 3:
+
+The Committee approved the launching of an R 117 DoMC limited to fuel dispensers and based on OIML R 117:1995 and R 118:1995, including the requirements of OIML R 117-1 edition 2007 as additional requirements.
+
+The Committee approved the following publications:
+
+The Committee approved the proposal to submit the DR of the following publication to direct CIML online approval:
 
 The Committee approved the withdrawal of the following publications: R 70 Determination of intrinsic and hysteresis errors of gas analyzers; R 73 Requirements concerning pure gases CO, CO2, CH4, H2, O2, N2 and Ar intended for the preparation of reference gas mixtures;
 
@@ -739,25 +755,17 @@ TC 6: Revision of R 87 Quantity of product in prepackages; TC 6: New publication
 
 The Committee noted that the outcome of the periodic review by TC 8 on the confirmation, revision or withdrawal of the following publications:
 
+The Committee noted that:
+
 R 120 Standard capacity measures for testing measuring systems for liquids other than water; D 25 Vortex meters used in measuring systems for fluids; and D 26 Glass delivery measures - Automatic pipettes was indecisive, but that for each there was a majority of P-members in favor of retaining the publications. The Committee further noted that a number of references in these publications are no longer up-to-date and that this was the reason for some P-members to vote for a revision. The Committee, therefore:
 
 requests the secretariat of TC 8 to submit to the Bureau listings of updated references for these publications; and instructs the Bureau to publish the lists of updated references and updated versions of these publications. Resolution no. 21:
-
-The Committee took note of the information given on the election of a President to be held in 2010 and reminded CIML Members that candidacies must be sent to the Bureau at the latest by the end of May 2010. Resolution no. 22:
 
 The Committee noted that the term of the BIML Director will expire at the end of 2010. The Committee decided to advertise the position of Director of BIML in 2010 with the aim of either appointing a new Director or reappointing the present Director.
 
 43 Mombasa 2009 Résolution n° 18:
 
-Le Comité a approuvé le retrait des publications suivantes: R 70 Détermination des erreurs de base et d’hystérésis des analyseurs de gaz; R 73 Prescriptions pour les gaz purs CO, CO2, CH4, H2, O2, N2 et Ar destinés à la préparation des mélanges de gaz de référence;
-
 D 7 Evaluation des étalons de débitmétrie et des dispositifs utilisés pour l’essai des compteurs d’eau. Résolution n° 19:
-
-Le Comité a approuvé les nouveaux sujets de travail suivants: TC 3/SC 5: Révision du D 30 Guide pour l’application de la Norme ISO/CEI 17025 à l’évaluation des Laboratoires d’Essais intervenant en métrologie légale; TC 6: Révision de la R 87 Quantité de produit dans les préemballages; TC 6: Nouvelle publication sur les méthodes pour déterminer la quantité réelle de produit contenue dans un préemballage (poids égoutté, etc.) en collaboration avec le Groupe de Travail 6 de WELMEC; TC 8: Révision de la R 63 Tables de mesure du pétrole; TC 8: Révision de la R 119 Tubes étalons pour l’essai des ensembles de mesurage de liquides autres que l’eau.
-
-Résolution n° 20:
-
-Le Comité a noté que le résultat de la revue périodique du TC 8 portant sur la confirmation, la révision ou le retrait des publications suivantes:
 
 R 120 Mesures de capacité étalons pour l’essai des ensembles de mesurage de liquides autres que l’eau; D 25 Compteurs à vortex utilisés dans les ensembles de mesurage de fluides; et D 26 Mesures en verre à délivrer - Pipettes automatiques n’était pas concluant, mais que pour chacune d’entre elles, une majorité de Membres-P était favorable au maintien de ces publications.
 
@@ -767,9 +775,7 @@ a requis du Secrétariat du TC 8 de soumettre au Bureau les listes des référen
 
 Résolution n° 21:
 
-Le Comité a pris note des informations fournies relatives à l’élection du Président, devant se tenir en 2010, et a rappelé aux Membres du CIML que les candidatures devaient être adressées au Bureau au plus tard fin mai 2010.
-
-Résolution n° 22:
+Le Comité a noté que le résultat de la revue périodique du TC 8 portant sur la confirmation, la révision ou le retrait des publications suivantes:
 
 Le Comité a noté que le terme du contrat du Directeur du BIML arriverait à échéance à la fin de l’année 2010.
 
@@ -784,8 +790,6 @@ The Committee thanked the Czech Republic for inviting the Committee to hold its 
 Resolution no. 25:
 
 In the seminar on Priorities for Legal Metrology for Trade, the issue of international standards to facilitate trade was raised.
-
-The Committee noted that:
 
 the increasing importance of prepackaged foods and beverages in global trade now accounts for over 75 % of agri-foods exports;
 
@@ -821,14 +825,6 @@ REGIONS Mass Metrology Workshop for Caribbean countries Report compiled by CROSQ
 
 ![](../figures/fig-p047-01.png)
 
-Participants A total of 21 technicians from Antigua and Barbuda, Barbados, Belize, Grenada, Guyana, Dominica, Haiti, Montserrat, St. Vincent and Grenadines, St. Lucia, Suriname, St. Kitts and Nevis participated in the workshop.
-
-Facilitators Facilitators were drawn from countries within SIM including some CARIMET countries and also Germany.
-
-They included Barbados (CROSQ Secretariat), Chile (Centro de Estudios de Medición y Certificación de Calidad – CESMEC, the National Laboratory for Mass in Chile), Germany (PTB), Jamaica (BSJ), Mexico (Centro Nacional de Metrologia – CENAM, the National Metrology Institute of Mexico) and Trinidad and Tobago (Trinidad and Tobago Bureau of Standards – TTBS).
-
-Workshop activities The aim of the workshop was to address the needs relevant to the other laboratories and focused on mass and weighing instruments calibration. The program was for a period of five days. The facilitators were experienced metrologists who were well-versed in their respective topics, which were technical in nature; the Workshop - venue and logistics A workshop was undertaken at the Bureau of Standards Jamaica (BSJ) in Kingston, Jamaica from 8–12 September 2008, with participants from every CROSQ member country, except The Bahamas (due to a hurricane). The Workshop was planned by the Project Execution Unit (PEU) of the CROSQ-RQI project in collaboration with BSJ and the PTB. BSJ was requested to host the workshop and accepted the challenge; they did an excellent job. In addition to the logistic arrangements, BSJ also contributed financially to the workshop.
-
 The program
 
 1. Welcome and opening remarks
@@ -859,6 +855,40 @@ The program
 
 ![](../figures/fig-p048-01.png)
 
+Participants A total of 21 technicians from Antigua and Barbuda, Barbados, Belize, Grenada, Guyana, Dominica, Haiti, Montserrat, St. Vincent and Grenadines, St. Lucia, Suriname, St. Kitts and Nevis participated in the workshop.
+
+Facilitators Facilitators were drawn from countries within SIM including some CARIMET countries and also Germany.
+
+They included Barbados (CROSQ Secretariat), Chile (Centro de Estudios de Medición y Certificación de Calidad – CESMEC, the National Laboratory for Mass in Chile), Germany (PTB), Jamaica (BSJ), Mexico (Centro Nacional de Metrologia – CENAM, the National Metrology Institute of Mexico) and Trinidad and Tobago (Trinidad and Tobago Bureau of Standards – TTBS).
+
+Workshop activities The aim of the workshop was to address the needs relevant to the other laboratories and focused on mass and weighing instruments calibration. The program was for a period of five days. The facilitators were experienced metrologists who were well-versed in their respective topics, which were technical in nature; the Workshop - venue and logistics A workshop was undertaken at the Bureau of Standards Jamaica (BSJ) in Kingston, Jamaica from 8–12 September 2008, with participants from every CROSQ member country, except The Bahamas (due to a hurricane). The Workshop was planned by the Project Execution Unit (PEU) of the CROSQ-RQI project in collaboration with BSJ and the PTB. BSJ was requested to host the workshop and accepted the challenge; they did an excellent job. In addition to the logistic arrangements, BSJ also contributed financially to the workshop.
+
+presentations were quite intensive but very interactive with participation by the entire group, both facilitators and participants.
+
+The training was intended to develop the capability and competence of the participating laboratories in mass and weighing instruments calibration so that they can effectively participate in the Regional Network and ensure that the national physical standards are maintained and relevant services provided efficiently and with traceability.
+
+At the end of the training, participants should have been able to:
+
+i identify calibration needs from industry and the Public and Private Sectors;
+
+ii maintain and store the instruments in a condition that would not impair their reliability;
+
+iii calibrate basic mass and weighing instruments;
+
+iv develop and calculate an uncertainty budget for the relevant measurements;
+
+v document the calibration system and procedures in order to obtain recognition and conform to ISO/IEC 17025;
+
+vii support the Regional Metrology Network.
+
+Evaluation The following key points were noted:
+
+1. The workshop was rated high (good or above) by 95 % of the participants with respect to impression, Practical exercise II
+
+![](../figures/fig-p049-01.png)
+
+## Acknowledgements
+
 quality, and use of equipment, tools and techniques.
 
 2. Objectives i–iii (above) were listed as being achieved by 90 % of the participants, objective v by 85 % and objective vii by 95 %.
@@ -877,41 +907,7 @@ Facilitators opined that their audience was very interested in the proceedings a
 
 Clearly, more work needs to be done in the area of calculating uncertainty budgets and participation in inter-comparisons – the two areas that received low scores in the evaluation.
 
-presentations were quite intensive but very interactive with participation by the entire group, both facilitators and participants.
-
-The training was intended to develop the capability and competence of the participating laboratories in mass and weighing instruments calibration so that they can effectively participate in the Regional Network and ensure that the national physical standards are maintained and relevant services provided efficiently and with traceability.
-
-At the end of the training, participants should have been able to:
-
-i identify calibration needs from industry and the Public and Private Sectors;
-
-ii maintain and store the instruments in a condition that would not impair their reliability;
-
-iii calibrate basic mass and weighing instruments;
-
-iv develop and calculate an uncertainty budget for the relevant measurements;
-
-v document the calibration system and procedures in order to obtain recognition and conform to ISO/IEC 17025;
-
 vi initiate participation in inter-comparisons;
-
-vii support the Regional Metrology Network.
-
-Evaluation The following key points were noted:
-
-1. The workshop was rated high (good or above) by 95 % of the participants with respect to impression, Practical exercise II
-
-![](../figures/fig-p049-01.png)
-
-## Acknowledgements
-
-We wish to acknowledge the following for their contribution to the success of the workshop:
-
-BSJ - Management and Staff PTB - Technical Cooperation Working Group for Latin America and the Caribbean CROSQ Member States in Attendance: Management and Participants CROSQ: Management and Staff The facilitators / presenters:
-
-Giselle Guevara EU-funded CROSQ-Caribbean Laboratory Accreditation Services (CLAS) Project Luis Omar Becerra CENAM Francisco Garcia CESMEC Tweedsmuir Mitchell BSJ Francis Hamilton TTBS Friedrich Pietsch PTB
-
-## Conclusion
 
 The planning and implementation of the workshop was efficient and effective. The program was relevant to the needs of the participants. It was well attended, with the exception of the Bahamas who could not attend because of hurricane Ike. An important recommendation is that CROSQ should carefully analyze the professional education and experience of the nominated participants as part of the selection process in order to ensure that all participants have the capacity and competence to participate effectively in the program.
 
@@ -923,6 +919,22 @@ Facilitators and participants in the Mass Metrology Workshop, Jamaica
 
 ISOCASCO Working Group 29 has started the revision of ISO/IEC Guide 65:1996 General requirements for bodies operating product certification systems.
 
+We wish to acknowledge the following for their contribution to the success of the workshop:
+
+BSJ - Management and Staff PTB - Technical Cooperation Working Group for Latin America and the Caribbean CROSQ Member States in Attendance: Management and Participants CROSQ: Management and Staff The facilitators / presenters:
+
+Giselle Guevara EU-funded CROSQ-Caribbean Laboratory Accreditation Services (CLAS) Project Luis Omar Becerra CENAM Francisco Garcia CESMEC Tweedsmuir Mitchell BSJ Francis Hamilton TTBS Friedrich Pietsch PTB
+
+## Conclusion
+
+LIAISONS ISO CASCO WG 29 Meeting:
+
+Revision of ISO/IEC Guide 65
+
+## 29 June – 1 July 2009
+
+Geneva, Switzerland RÉGINE GAUCHER, BIML Objectives and structure of CASCO ISO/CASCO is ISO’s policy development committee on conformity assessment, reporting to the ISO Council. CASCO, as it is commonly referred to, was established in 1970 to study means of conformity assessment, prepare documents concerning the practice and operation of conformity assessment, and to promote their use.
+
 The revision will lead to a new standard ISO/IEC 17065 being published which will define the requirements for certification bodies certifying products, services and processes.
 
 The last Working Draft (WD6) has been circulated amongst ISO CASCO WG 29 members. The comments received were discussed at the meeting held on 29–30 June and 1 July 2009 in Geneva, Switzerland.
@@ -932,14 +944,6 @@ On the basis of the conclusions of the meeting, a first Committee Draft has been
 OIML TC 3, which is responsible for metrological control;
 
 OIML TC 3/SC 5 which is responsible for the OIML Certificate System and the MAA and in particular OIML D 29, OIML B 3 and OIML B 10; and OIML TC 6 which is setting up a certification system for prepackages.
-
-LIAISONS ISO CASCO WG 29 Meeting:
-
-Revision of ISO/IEC Guide 65
-
-## 29 June – 1 July 2009
-
-Geneva, Switzerland RÉGINE GAUCHER, BIML Objectives and structure of CASCO ISO/CASCO is ISO’s policy development committee on conformity assessment, reporting to the ISO Council. CASCO, as it is commonly referred to, was established in 1970 to study means of conformity assessment, prepare documents concerning the practice and operation of conformity assessment, and to promote their use.
 
 CASCO’s terms of reference and objectives are to:
 
@@ -952,6 +956,12 @@ www.iso.org/iso/resources/ conformity_assessment/ objectives_and_structure_of_ca
 Table showing the status (as at November 2009) of current Standards and Documents developed by ISO CASCO
 
 V OLUME LI • N UMBER 1 • J ANUARY 2010 Ref. Scope Title of the Standard or Document Edition Additional information ISO 9000 Quality management systems Quality management systems - Fundamentals and Vocabulary 2005 Confirmed in 2009 ISO 9001 Quality management systems Quality management systems - Requirements 2008 ISO 9004 Quality management systems Managing for the sustained sucess of an organization - 2009 A quality management approach ISO/IEC 17000 Vocabulary and general Conformity assessment - Vocabulary and general principles 2004 Confirmed in 2008 ISO/IEC 17025 Calibration and testing General requirements for the competence of 2005 EN 45001 has been withdrawn. A Technical testing and calibration laboratories Corrigendum was published on 15 August 2006 Guide ISO/IEC 43-1 Calibration and testing Proficiency testing by interlaboratory comparisons - 1997 ISO/IEC DIS 17043 Conformity assessment - General Part 1: Development and operation of proficiency testing schemes requirements for proficiency testing approved. Next step FDIS (April 2010) Guide ISO/IEC 43-2 Calibration and testing Proficiency testing by interlaboratory comparisons - 1997 ISO/IEC DIS 17043 Conformity assessment - General Part 2: Selection and use of proficiency testing schemes by requirements for proficiency testing approved. Next step laboratory accreditation bodies FDIS (April 2010) Guide ISO/IEC 68 Calibration and testing Arrangements for recognition and acceptance of 2002 Confirmed in 2009 conformity assessment results ISO/IEC 17020 Inspection General criteria for the operation of various types of 1998 Under revision bodies performing inspection ISO/IEC Guide 65 Product cerfication General requirements for bodies operating product 1996 Under revision. ISO/IEC 17065 is under development certification systems ISO/IEC Guide 67 Product cerfication Conformity assessment - Fundamentals of product certification 2004 Under revision (ISO/IEC 17067) ISO/IEC 17021-1 Management systems certification Conformity assessment - Requirements for bodies providing 2006 audit and certification of management systems ISO/IEC 17021-2 Management systems certification Conformity assessment - Part 2: Requirements for third party DIS ballot ending 02/2010 certification auditing of management systems ISO/IEC 17024 Certification of persons Conformity assessment - General requirements for bodies 2003 Under revision operating certification of persons ISO/IEC 17040 Peer assessments General requirements for peer assessment of conformity 2005 Confirmed in 2009 assessment bodies and accreditation bodies ISO/IEC 19011 Audits Guidelines for quality and/or environmental management 2002 Under revision systems auditing ISO/IEC 17011 Accreditation Conformity assessment - General requirements for 2004 Confirmed in 2008 accreditation bodies accrediting conformity assessment bodies ISO Guide 27 Mark of conformity Guidelines for corrective action to be taken by a certification 1983 Under revision. Will be included in the revision of body in the event of misuse of its mark of conformity ISO/IEC Guide 67 (ISO/IEC 17067)
+
+CECIP Working Group Meetings and General Assembly Saint Petersburg, Russian Federation 21–22 May 2009 VINCENT VAN DER WEL, CECIP President
+
+![](../figures/fig-p053-01.png)
+
+![](../figures/fig-p053-02.png)
 
 Even CECIP has noticed the effects of the recent economic uncertainty. Companies’ turnover has in many cases decreased significantly, resulting in the need for earnings and spending to be rebalanced. Travel costs are often the first area in which cuts have to be made, and for CECIP’s Working Group meetings as well as the annual General Assembly, this unfortunately resulted in fewer participants than in previous years. Fortunately though, this development did not have a negative effect on the fighting spirit, which continues to go from strength to strength. The Working Groups met on 21 May 2009, followed by the General Assembly on
 
@@ -981,35 +991,25 @@ A new design was unveiled for the web site:
 
 http://www.cecip.eu The Russian Federation hosted an excellent gala dinner with a top-notch show of typical Russian ballet and singers with deep bass voices. The next day the program concluded with a tour round Saint Petersburg’s palaces and a boat trip along the canals and the river Neva.
 
-CECIP Working Group Meetings and General Assembly Saint Petersburg, Russian Federation 21–22 May 2009 VINCENT VAN DER WEL, CECIP President
-
-![](../figures/fig-p053-01.png)
-
-![](../figures/fig-p053-02.png)
-
-This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
-
-Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
-
-OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified type(s) Type(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
-
-Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
-
-For each instrument category, certificates are numbered in the order of their issue (renumbered annually).
-
-Pour chaque catégorie d’instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
-
-Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
-
 The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument type complies with the requirements of relevant OIML International Recommendations. Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument types certified. The rules and conditions for the application, issuing and use of OIML Certificates are included in the 2003 edition of OIML B 3 OIML Certificate System for Measuring Instruments.
 
 OIML Certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the type approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures.
 
 Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
 
-Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un type d’instrument satisfait aux exigences des Recommandations OIML applicables.
+This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
-Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs types d’instruments.
+For each instrument category, certificates are numbered in the order of their issue (renumbered annually).
+
+Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
+
+OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified type(s) Type(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
+
+Pour chaque catégorie d’instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
+
+Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
+
+Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
 
 Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication B 3 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de type pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. Système de Certificats OIML:
 
@@ -1019,13 +1019,15 @@ Certificates registered 2009.09–2009.11 Up to date information (including B 3)
 
 ![](../figures/fig-p054-01.png)
 
-INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Diaphragm gas meters Compteurs de gaz à parois déformables R 31 (1995) Issuing Authority / Autorité de délivrance State General Administration for Quality Supervision and Inspection and Quarantine (AQSIQ), China R031/1995-CN1-2009.01 Diaphragm gas meter - Type: J2.5 ChongqingJinGYi Gas Meter Co. Ltd., Sanggongliban, Nanan District, CN-400067 Chongqing, P.R. China R031/1995-CN1-2009.02 IC card gas meter - Type: CG-L-J4 Beijing Jinchuang Combined Gas Meter Co. Ltd., Room 5-7B, Huateng International, No. 2, Dajiaoting Middle Street, Choayang District, CN-100124 Beijing, P.R. China Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R031/1995-NL1-2009.01 Diaphragm gas meter: model EM-G4, EM-G2,5, EM-G1,6 Elektrometal S.A., ul. Stawowa 71, PL-43-400 Cieszyn, Poland INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters intended for the metering of cold potable water Compteurs d'eau destinés au mesurage de l'eau potable froide R 49 (2006) Issuing Authority / Autorité de délivrance Office Fédéral de Métrologie METAS, Switzerland R049/2006-CH1-2009.04 Cylindrical piston meter intended for the metering of cold water (T30) - Type: RTK-OPV or -OPX, RTK-HPV or -HPX, RTK-SPV or -SPX, RTK-APV or -APX E. Wehrle GmbH, Obertalstrasse 8, DE-78120 Furtwangen, Germany Issuing Authority / Autorité de délivrance National Measurement Institute (NMI), Australia R049/2006-AU1-2009.01 Sensus model 220C water meter Sensus Metering Systems GmbH, Industriestrasse 16, DE-67063 Ludwigshafen, Germany Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R049/2006-GB1-2007.01 Rev. 1 Family of cold water meters - V100 to V230 Elster Metering Ltd., Pondwicks Road, Luton LU1 3LJ, Bedfordshire, United Kingdom Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R049/2006-NL1-2009.01 Water meter intended for the metering of cold potable water and hot water, model “waterflux” class 1 and 2 Krohne Altometer, Kerkeplaat 12, NL-3313 LC Dordrecht, The Netherlands OIML Certificates, Issuing Authorities, Categories, Recipients:
+Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un type d’instrument satisfait aux exigences des Recommandations OIML applicables.
 
-www.oiml.org
+Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs types d’instruments.
 
 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic catchweighing instruments Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique R 51 (2006) Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R051/2006-GB1-2009.05 D3 family of checkweighers Prisma Industriale S.R.L., Via la Bionda, 17, IT-43036 Fidenza (PR), Italy R051/2006-GB1-2009.07 Venus 300 checkweigher / weight or weight-price labeller Societa Cooperativa Bilanciai a.r.l, Via S. Ferrari No. 16, IT-41011 Campogalliano, Modena, Italy Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R051/2006-DE1-2009.01 Rev. 1 Automatic catchweighing instrument - Type: GLM-E Bizerba GmbH & Co. KG, Wilhelm-Kraut-Strasse 65, DE-72336 Balingen, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000) Issuing Authority / Autorité de délivrance State General Administration for Quality Supervision and Inspection and Quarantine (AQSIQ), China R060/2000-CN1-2009.03 (MAA) Electronic load cell - Model CC1 Kubota Corporation, 1-2-47 Shikitsu-higashi, Naniwa-ku, Osaka, Japan R060/2000-CN1-2009.04 (MAA) Load cell - Model PE NH Zhejiang South-Ocean Sensor Manufacturing Co. Ltd., No. 888, Xingyuan Street, Qianlong Development Zone, CN-313216 Qianyuan Town, Deqing County, Zhejiang Province, P.R. China Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R060/2000-GB1-2009.06 (MAA) Stainless steel bending single point load cell CAS Corporation, #19, Ganap-ri, Gwangjuk-Myoun, Yangju-Si, KR-482-841 Gyeonggi-Do, Korea (R.) R060/2000-GB1-2009.07 Stainless steel compression strain gauge load cell Leon Engineering S.A., 8 Tsoka Street, GR-19600 Mandra Attica, Greece R060/2000-GB1-2009.09 Stainless steel shear beam load cell BWT B.V., Havervelden 8, NL-5281 PT Boxtel, The Netherlands
 
 ![](../figures/fig-p056-01.png)
+
+INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Diaphragm gas meters Compteurs de gaz à parois déformables R 31 (1995) Issuing Authority / Autorité de délivrance State General Administration for Quality Supervision and Inspection and Quarantine (AQSIQ), China R031/1995-CN1-2009.01 Diaphragm gas meter - Type: J2.5 ChongqingJinGYi Gas Meter Co. Ltd., Sanggongliban, Nanan District, CN-400067 Chongqing, P.R. China R031/1995-CN1-2009.02 IC card gas meter - Type: CG-L-J4 Beijing Jinchuang Combined Gas Meter Co. Ltd., Room 5-7B, Huateng International, No. 2, Dajiaoting Middle Street, Choayang District, CN-100124 Beijing, P.R. China Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R031/1995-NL1-2009.01 Diaphragm gas meter: model EM-G4, EM-G2,5, EM-G1,6 Elektrometal S.A., ul. Stawowa 71, PL-43-400 Cieszyn, Poland INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters intended for the metering of cold potable water Compteurs d'eau destinés au mesurage de l'eau potable froide R 49 (2006) Issuing Authority / Autorité de délivrance Office Fédéral de Métrologie METAS, Switzerland R049/2006-CH1-2009.04 Cylindrical piston meter intended for the metering of cold water (T30) - Type: RTK-OPV or -OPX, RTK-HPV or -HPX, RTK-SPV or -SPX, RTK-APV or -APX E. Wehrle GmbH, Obertalstrasse 8, DE-78120 Furtwangen, Germany Issuing Authority / Autorité de délivrance National Measurement Institute (NMI), Australia R049/2006-AU1-2009.01 Sensus model 220C water meter Sensus Metering Systems GmbH, Industriestrasse 16, DE-67063 Ludwigshafen, Germany Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R049/2006-GB1-2007.01 Rev. 1 Family of cold water meters - V100 to V230 Elster Metering Ltd., Pondwicks Road, Luton LU1 3LJ, Bedfordshire, United Kingdom Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R049/2006-NL1-2009.01 Water meter intended for the metering of cold potable water and hot water, model “waterflux” class 1 and 2 Krohne Altometer, Kerkeplaat 12, NL-3313 LC Dordrecht, The Netherlands OIML Certificates, Issuing Authorities, Categories, Recipients:
 
 Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R060/2000-NL1-2004.16 Rev. 2 Load cell, with a digital output - Type: RC3D Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany R060/2000-NL1-2009.11 (MAA) Single point bending beam load cell - Type: C2X1-... Minebea Co. Ltd. Measuring Components Business Unit, 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R060/2000-DE1-2009.10 Strain gauge double bending beam load cell - Type: ILEC-SS Keli Electric Manufacturing (Ningbo) Co. Ltd., No. 199 Changxing Road, Jiangbei District, CN-315033 Ningbo, P.R. China INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic gravimetric filling instruments Doseuses pondérales à fonctionnement automatique R 61 (2004) Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R061/2004-NL1-2009.01 Automatic gravimetric filling instrument - Type:
 
@@ -1047,6 +1049,8 @@ R076/2006-GB1-2009.03 Weighing indicator, as part of a non-automatic weighing in
 
 R117/1995-CN1-2008.03 Fuel dispenser - Model SK52GF222A, SK52QF222A, SK52GF111A, SK52QF111A Beijing Sanki Petroleum Technology Co. Ltd., No. 7 Third Kechuang Street, Economic Technological Development Area, CN-100023 Beijing, P.R. China R117/1995-CN1-2008.04 Fuel dispenser - Model RXJ-6323L, RXJ-4222L, RXJ6320L, RXJ-4220L, RXJ-8440L, RXJ-8420L Xiamen RongXing New Century Petroleum Equipment Mfg. Co. Ltd., No. 1299 TongJi M. Rd, CN-361100 Tongan, Xiamen, P.R. China R117/1995-CN1-2008.05 Fuel dispenser - Model RXJ-2240JN, RXJ-2220JN, RXJ2120JN Xiamen RongXing New Century Petroleum Equipment Mfg. Co. Ltd., No. 1299 TongJi M. Rd, CN-361100 Tongan, Xiamen, P.R. China R117/1995-CN1-2008.06 Fuel dispenser - Model RXJ-2140JN Xiamen RongXing New Century Petroleum Equipment Mfg. Co. Ltd., No. 1299 TongJi M. Rd, CN-361100 Tongan, Xiamen, P.R. China R117/1995-CN1-2009.01 Fuel dispenser - Model CS30J1110G, CS30J2120G, CS30J2220G, CS30D1110F, CS30D2120F, CS30D2220F Censtar Science & Technology Co. Ltd., No. 4 Xuesong Road, High-Tech Development Area, CN-100023 Zhengzhou, P.R. China Issuing Authority / Autorité de délivrance Russian Research Institute for Metrological Service (VNIIMS) R117/1995-RU1-2004.01 Rev. 1 L&T Fuel dispensing pump SPRINT series/Z-line series/PaceMaker-IV series Larsen & Toubro Ltd. (L&T), Petrol Dispensing Pumps & Systems, Gate No. 1 “C” Building 1st Floor, Powai works, IN-400072 Mumbai, India R117/1995-RU1-2004.01 Rev. 2 L&T Fuel dispensing pump SPRINT series / Z-line series / Pace Maker-IV series Larsen & Toubro Ltd. (L&T), Petrol Dispensing Pumps & Systems, Gate No. 1 “C” Building 1st Floor, Powai works, IN-400072 Mumbai, India R117/1995-RU1-2006.08 Rev. 1 Fuel dispensers SWADES I and SWADES II SERIES Aplab Ltd., Plot-12, TTC Industrial Area, Digha, Airoli Post, IN-400 708 Navi Mumbai, India R117/1995-RU1-2009.03 L&T Extra heavy duty pump-SPRINT Series Larsen & Toubro Ltd. (L&T), Petrol Dispensing Pumps & Systems, Gate No. 1 “C” Building 1st Floor, Powai works, IN-400072 Mumbai, India INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Evidential breath analyzers Éthylomètres R 126 (1998) Issuing Authority / Autorité de délivrance Centro Español de Metrologia, Spain R126/1998-ES1-2009.02 Evidential breath analyzers SAF’IR Evolution SERES Environnement, 360 rue Louis de Broglie, Parc de la Duranne, B.P. 20 087, FR-13793 Aix en Provence, France INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Instruments for measuring the areas of leathers Instruments pour la mesure de la surface des cuirs R 136 (2006) Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R136/2006-DE1-2009.01 Instrument for measuring the areas of leathers - Type: LQScan 1809 GFal, Rudower Chaussee 30, D-12489 Berlin, Germany
 
+www.oiml.org
+
 AUSTRALIA AU1 - National Measurement Institute R 49 R 50 R 51 R 60 R 76 R 85 R 106 R 107 R 117/118 R 126 R 129 AUSTRIA AT1 - Bundesamt für Eich- und Vermessungswesen R 50 R 51 R 58 R 61 R 76 R 85 R 88 R 97 R 98 R 102 R 104 R 106 R 107 R 110 R 114 R 115 R 117/118 BELGIUM BE1 - Metrology Division R 76 R 97 R 98 BRAZIL BR1 - Instituto Nacional de Metrologia, Normalização e R 76 Qualidade Industrial BULGARIA BG1 - State Agency for Metrology and Technical Surveillance R 76 R 98 CHINA CN1 - State General Administration for Quality Supervision R 60 R 76 R 97 R 98 and Inspection and Quarantine CZECH REPUBLIC CZ1 - Czech Metrology Institute R 49 R 76 R 81 R 85 R 105 R 117/118 R 134 DENMARK DK1 - The Danish Accreditation and Metrology Fund R 50 R 51 R 60 R 61 R 76 R 98 R 105 R 106 R 107 R 117/118 R 129 R 134 DK2 - FORCE Technology, FORCE-Dantest CERT R 49 FINLAND FI1 - Inspecta Oy R 50 R 51 R 60 R 61 R 76 R 85 R 106 R 107 R 117/118 OIML CERTIFICATE SYSTEM List of OIML Issuing Authorities (by Country) The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin. For more details, please refer to our web site: www.oiml.org/certificates. There are no changes since the October 2009 issue of the Bulletin.
 
 FRANCE FR1 - Bureau de la Métrologie All activities and responsibilities were transferred to FR2 in 2003 FR2 - Laboratoire National de Métrologie et d’Essais R 31 R 49 R 50 R 51 R 58 R 60 R 61 R 76 R 85 R 88 R 97 R 98 R 102 R 105 R 106 R 107 R 110 R 114 R 115 R 117/118 R 126 R 129 GERMANY DE1 - Physikalisch-Technische Bundesanstalt (PTB) R 16 R 31 R 49 R 50 R 51 R 58 R 60 R 61 R 76 R 85 R 88 R 97 R 98 R 99 R 102 R 104 R 105 R 106 R 107 R 110 R 114 R 115 R 117/118 R 126 R 128 R 129 R 133 R 136 HUNGARY HU1 - Országos Mérésügyi Hivatal R 76 JAPAN JP1 - National Metrology Institute of Japan R 60 R 76 R 115 R 117/118 KOREA (R.) KR1 - Korean Agency for Technology and Standards R 76 THE NETHERLANDS NL1 - NMi Certin B.V. R 21 R 31 R 49 R 50 R 51 R 60 R 61 R 76 R 81 R 85 R 97 R 105 R 106 R 107 R 117/118 R 126 R 129 R 134 NEW ZEALAND NZ1 - Ministry of Consumer Affairs, Measurement and R 76 Product Safety Service NORWAY NO1 - Norwegian Metrology Service R 50 R 51 R 61 R 76 R 105 R 106 R 107 R 117/118 R 129 POLAND PL1 - Central Office of Measures R 76 R 98 R 102 ROMANIA RO1 - Romanian Bureau of Legal Metrology R 97 R 98 R 110 R 114 R 115
@@ -1054,12 +1058,6 @@ FRANCE FR1 - Bureau de la Métrologie All activities and responsibilities were t
 RUSSIAN FEDERATION RU1 - Russian Research Institute for Metrological Service R 31 R 50 R 51 R 58 R 60 R 61 R 76 R 85 R 88 R 93 R 97 R 98 R 102 R 104 R 105 R 106 R 107 R 110 R 112 R 113 R 114 R 115 R 117/118 R 122 R 126 R 128 R 129 R 133 R 134 SLOVAKIA SK1 - Slovak Legal Metrology (Banska Bystrica) R 49 R 76 R 117/118 SLOVENIA SI1 - Metrology Institute of the Republic of Slovenia R 76 SPAIN ES1 - Centro Español de Metrología R 51 R 60 R 61 R 76 R 97 R 98 R 126 SWEDEN SE1 - Swedish National Testing and Research Institute AB R 50 R 51 R 60 R 61 R 76 R 85 R 98 R 106 R 107 R 117/118 SWITZERLAND CH1 - Federal Office of Metrology METAS R 16 R 31 R 49 R 50 R 51 R 60 R 61 R 76 R 97 R 98 R 105 R 106 R 107 R 117/118 UNITED KINGDOM GB1 - National Weights and Measures Laboratory R 49 R 50 R 51 R 60 R 61 R 76 R 85 R 98 R 105 R 106 R 107 R 117/118 R 129 R 134 GB2 - National Physical Laboratory R 97 UNITED STATES US1 - NCWM, Inc. R 60 R 76 VIETNAM VN1 - Directorate for Standards and Quality (STAMEQ) R 76
 
 OIML Meetings TC 6 Prepackaged products Meeting scheduled for 1–5 March 2010 - NCRS (Pretoria, South Africa) TC 8/SC 5 Water meters Meeting scheduled for 22 April 2010 - AFNOR (Paris, France) TC 1 Terminology Meeting scheduled for 29–30 September 2010 - GUM (Warsaw, Poland) TC 3/SC 5 Conformity assessment Meeting scheduled for October 2010 (Dates and venue to be confirmed shortly) The OIML is pleased to welcome the following new CIML Members Egypt:
-
-Prof. Dr. Mohamed Mokhtar Ahmed Ali Sharaf Slovenia:
-
-Dr. Tanasko Tasic´ Sri Lanka:
-
-Mr. K. Premasiri Kumara Corresponding Member UEMOA (Union Economique et Monétaire Ouest Africaine) www.oiml.org Stay informed www.metrologyinfo.org Joint BIPM-BIML Web Portal Committee Drafts Received by the BIML, 2009.09 – 2009.12 Ophthalmic instruments - Impression and applanation tonometers E 4 CD TC 18 DE Revision OIML B 3: OIML Certificate System for E 2 CD TC 3SC 5 US + BIML OIML Type Evaluations of Measuring Instruments Revision OIML B 10-1: Framework for a Mutual Acceptance E 1 CD TC 3SC 5 US + BIML Arrangement on OIML Type Evaluations (MAA) Bulletin Subscribers:
 
 Did you know that the OIML Bulletin is available online?
 
@@ -1070,12 +1068,6 @@ bulletin@oiml.org
 Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
 
 OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
-
-The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
-
-- a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
-
-- the paper originals of any relevant photos, illustrations, diagrams, etc.;
 
 - a photograph of the author(s) suitable for publication together with full contact details: name, position, institution, address, telephone, fax and e-mail. Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Technical articles selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to: The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org) CIML meets in Mombasa, Kenya ISSN 0473-2812 OIML BULLETIN VOLUME LI • NUMBER 1 JANUARY 2010 Quarterly Journal Organisation Internationale de Métrologie Légale Legal metrology in the field of oenology ISSN 0473-2812 OIML BULLETIN VOLUME L • NUMBER 4 OCTOBER 2009 Quarterly Journal Organisation Internationale de Métrologie Légale Master meter used for the verification of bottom loading road tankers in Naples ISSN 0473-2812 OIML BULLETIN VOLUME L • NUMBER 3 JULY 2009 Quarterly Journal Organisation Internationale de Métrologie Légale Feature: Metrology in Jordan and Slovenia Editorial by Eberhard Seiler ISSN 0473-2812 OIML BULLETIN VOLUME L • NUMBER 2 APRIL 2009 Quarterly Journal Organisation Internationale de Métrologie Légale
 
@@ -1094,3 +1086,9 @@ The OIML Bulletin is a forum for the publication of technical papers and diverse
 ![](../figures/fig-p066-07.png)
 
 ![](../figures/fig-p066-08.png)
+
+The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
+
+- a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
+
+- the paper originals of any relevant photos, illustrations, diagrams, etc.;

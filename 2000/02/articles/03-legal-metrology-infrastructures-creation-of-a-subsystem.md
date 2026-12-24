@@ -15,8 +15,6 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-**YSABEL REYES PONCE and LUIS REVUELTA FORMOSO**
-
 ## 1 Summary
 
 The importation, production or use of measuring instruments which do not guarantee measurement reliability because they either fail to fulfill the relevant technical and/or metrological requirements or operate in an unsatisfactory manner under environmental conditions, led to the need for an in-depth, objective study of the situation that existed some years ago in Cuba and for efforts to find a solution to achieve a progressive decrease in the negative economic, social and technical consequences that resulted from such a situation.

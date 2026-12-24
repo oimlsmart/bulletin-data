@@ -14,7 +14,11 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-**JEAN-FRANÇOIS MAGAÑA**
+- for the first principle, incentive actions for investment, for opening up the share capital of enterprises, and for the development of industrial partnerships,
+
+Or, à l’heure actuelle, les pays en développement ne disposent pas de ressources budgétaires, ni d’aides suffisantes d’autres États ou d’organismes de développement, permettant de développer ces infrastructures.
+
+de métrologie L’importance et la nature de la métrologie sont mal connues de nombre d’opérateurs de l’aide au développement et des administrations nationales. La métrologie comporte trois volets:
 
 Aseminar was organized by the French Secretariat of State to Industry on 30 November and 1 December 2000, under the aegis of the WTO, UNIDO and the OIML. This seminar, opened by Mr.
 
@@ -44,29 +48,9 @@ The technical infrastructure that exists in developing countries does not genera
 
 - to provide industry with technological support to enhance the quality of their products,
 
-- to give local staff the technical training that is necessary for the development of quality, SEMINAR REPORT Conclusions of the EuroMediterranean Seminar on metrology serving economic and social development 2000.11.30 – 2000.12.01 JEAN-FRANÇOIS MAGAÑA, Appointed BIML Director MICHÈLE FRITZ, Sous-Direction de la Métrologie, France
-
-- International standardization organizations, in particular ISO and IEC, develop international standards, which are generally transposed by the Regional and national standardization bodies when they exist, or otherwise by national standardization organizations. Concerning measuring instrument regulations, the OIML develops International Recommendations which are models of technical regulations that are recommended to States.
-
-- Concerning product certification and quality system certification, IAF coordinates the bodies in charge of accrediting the certification bodies, and sets up a multilateral recognition agreement for such accreditations.
-
-- For regular tests and calibration, ILAC coordinates the bodies in charge of accrediting the test and calibration laboratories, and sets up a multilateral recognition agreement for these laboratory accreditations.
-
-- For the national measurement standards and their implementation, the Meter Conference and its permanent office, the BIPM, are developing an international arrangement on the equivalence of these standards.
-
-- For the regulatory certification of measuring instruments, the OIML is working to establish an international recognition arrangement.
-
-All these recognition agreements and arrangements allow the compatibility of the products with the market requirements to be demonstrated, and forms a coherent technical system. In order to allow the reciprocal opening of markets among developing and industrialized countries and to promote economic development in the former, it is necessary that developing countries have access to the above-mentioned agreements.
-
-## 5 Technical assistance programs
-
-to developing countries Technical assistance programs to developing countries, either bilateral or multilateral (for example the MEDA program between Europe and Mediterranean countries) generally include a sub-program dedicated to quality and standardization. This sub-program mainly concerns two fields:
-
-- industrial cooperation, industrial partnership and development of technical centers and training centers in the developing countries,
-
-- setting up and development of standardization systems, accreditation bodies and certification bodies in these countries.
-
 - to put at the disposal of these enterprises the technical means to demonstrate the quality of their products, this demonstration having to be recognized in industrialized countries,
+
+- to give local staff the technical training that is necessary for the development of quality, SEMINAR REPORT Conclusions of the EuroMediterranean Seminar on metrology serving economic and social development 2000.11.30 – 2000.12.01 JEAN-FRANÇOIS MAGAÑA, Appointed BIML Director MICHÈLE FRITZ, Sous-Direction de la Métrologie, France
 
 - to bring to these countries the technical means to control the regulatory quality of their products, in conditions comparable to those existing in industrialized countries.
 
@@ -88,13 +72,31 @@ So the basis of this whole system is measurement, and its discipline is metrolog
 
 and their coherence International organizations work for the rapprochement and the recognition of national systems.
 
+- International standardization organizations, in particular ISO and IEC, develop international standards, which are generally transposed by the Regional and national standardization bodies when they exist, or otherwise by national standardization organizations. Concerning measuring instrument regulations, the OIML develops International Recommendations which are models of technical regulations that are recommended to States.
+
+- Concerning product certification and quality system certification, IAF coordinates the bodies in charge of accrediting the certification bodies, and sets up a multilateral recognition agreement for such accreditations.
+
+- For regular tests and calibration, ILAC coordinates the bodies in charge of accrediting the test and calibration laboratories, and sets up a multilateral recognition agreement for these laboratory accreditations.
+
+- For the national measurement standards and their implementation, the Meter Conference and its permanent office, the BIPM, are developing an international arrangement on the equivalence of these standards.
+
+- For the regulatory certification of measuring instruments, the OIML is working to establish an international recognition arrangement.
+
+All these recognition agreements and arrangements allow the compatibility of the products with the market requirements to be demonstrated, and forms a coherent technical system. In order to allow the reciprocal opening of markets among developing and industrialized countries and to promote economic development in the former, it is necessary that developing countries have access to the above-mentioned agreements.
+
+## 5 Technical assistance programs
+
+to developing countries Technical assistance programs to developing countries, either bilateral or multilateral (for example the MEDA program between Europe and Mediterranean countries) generally include a sub-program dedicated to quality and standardization. This sub-program mainly concerns two fields:
+
+- industrial cooperation, industrial partnership and development of technical centers and training centers in the developing countries,
+
+- setting up and development of standardization systems, accreditation bodies and certification bodies in these countries.
+
 This approach is based on general principles known and agreed to by States and by development bodies, and especially promoted by the national and international standardization bodies:
 
 - technical development activities of industry and of services to industry are the responsibility of the competitive sector,
 
 - standardization, accreditation and certification are necessary activities which belong to independent bodies of general interest (generally non profitmaking organizations in the first two cases). The application of these two principles is the following:
-
-- for the first principle, incentive actions for investment, for opening up the share capital of enterprises, and for the development of industrial partnerships,
 
 - for the second principle, training and actions mainly of an organizational and documentary nature (setting up standardization bodies, accreditation bodies, quality system certification bodies, general training in quality). These programs are often designed and implemented by the standardization bodies of industrialized countries.
 
@@ -136,6 +138,20 @@ It is necessary for all the development bodies to take account of the need to de
 
 It is also imperative for the States themselves to allocate the appropriate level of priority to the development of these metrological infrastructures, and that the governments of developing countries consider metrology as an essential issue both when applying for assistance as well as in their internal autonomous policy. K
 
+Un séminaire a été organisé par le Secrétariat d’État français à l’Industrie les 30 novembre et 1er décembre 2000 sous l’égide de l’OMC, de l’ONUDI et de l’OIML. Le séminaire, ouvert par Monsieur Pierret, Secrétaire d’État à l’Industrie, a réuni des experts internationaux, européens et méditerranéens de l’accréditation, de la métrologie (scientifique, industrielle et légale) et des essais, ainsi que des industriels européens et méditerranéens. Les échanges d’expériences entre les participants ont permis d’éclairer un aspect particulier des mécanismes de développement économique, commercial et social, qui apparaît dans le partenariat Euro-Méditerranéen, mais qui est en fait présent dans toutes les zones de développement.
+
+Les différents mécanismes techniques qui contribuent au développement des échanges internationaux, au développement économique, à la protection des consommateurs et des citoyens, à la protection de l’environnement et de la santé, présentent une très grande complémentarité. La métrologie, les essais, la certification, la mise en application des normes, la protection des consommateurs, la protection de l’environnement et de la santé, le développement de la qualité et de la compétitivité dans les industries, nécessitent une infrastructure technique globale. Ainsi qu’il est exposé ciaprès, la métrologie est à la base de cet édifice.
+
+- la mise en place et le développement de systèmes de normalisation, d’organismes d’accréditation et d’organismes de certification dans ces pays. Cette approche est fondée sur des principes généraux connus et admis par les États et les organismes de développement, et promus notamment par les organismes nationaux et internationaux de normalisation:
+
+de la qualité L’ensemble des disciplines qui contribuent à la compatibilité des marchés et des productions et qui permettent la démonstration de la qualité des produits est généralement désigné par les initiales “MSTQ”, en anglais “metrology, standardization, testing and quality”. Il faut ajouter à cette contraction les notions d’accréditation et de certification. Cet ensemble de disciplines forme un tout interdépendant et complémentaire.
+
+À la base de tout l’édifice se trouvent donc les mesures et leur discipline, la métrologie. Les mesures doivent être représentatives, fiables, d’une exactitude appropriée, et elles doivent être comparables dans les différents pays et pour les différentes parties intéressées.
+
+## 1 Harmonisation, confiance et maîtrise
+
+des marchés Réaliser la libre circulation des produits de consommation exige d’harmoniser les exigences réglementaires des marchés. Un niveau d’exigences réglementaires COMPTE RENDU DE SÉMINAIRE Conclusions du Séminaire Euro-Méditerranéen sur la métrologie au service du développement économique et social 2000.11.30 – 2000.12.01 JEAN-FRANÇOIS MAGAÑA, Directeur Nommé du BIML MICHÈLE FRITZ, Sous-Direction de la Métrologie, France
+
 injustifié est une barrière aux échanges, mais un niveau d’exigences réglementaires anormalement bas introduit une concurrence inégale.
 
 Mais la libre circulation exige aussi que l’on puisse démontrer que les produits satisfont aux exigences des marchés. Les producteurs doivent avoir des moyens aisés de prouver aux autorités des autres pays que leurs produits satisfont aux exigences applicables. Ceci exige a fortiori que les producteurs soient en mesure de livrer des produits du niveau de qualité requis, et qu’ils disposent par conséquent d’un accès aux technologies, aux compétences et aux prestations techniques nécessaires.
@@ -156,14 +172,6 @@ L’alignement des exigences réglementaires et des normes des pays en développ
 
 L’infrastructure technique existant dans les pays en développement ne permet pas en général d’assurer ces trois conditions. Il est nécessaire que se mette en place dans ces pays une infrastructure adaptée:
 
-Un séminaire a été organisé par le Secrétariat d’État français à l’Industrie les 30 novembre et 1er décembre 2000 sous l’égide de l’OMC, de l’ONUDI et de l’OIML. Le séminaire, ouvert par Monsieur Pierret, Secrétaire d’État à l’Industrie, a réuni des experts internationaux, européens et méditerranéens de l’accréditation, de la métrologie (scientifique, industrielle et légale) et des essais, ainsi que des industriels européens et méditerranéens. Les échanges d’expériences entre les participants ont permis d’éclairer un aspect particulier des mécanismes de développement économique, commercial et social, qui apparaît dans le partenariat Euro-Méditerranéen, mais qui est en fait présent dans toutes les zones de développement.
-
-Les différents mécanismes techniques qui contribuent au développement des échanges internationaux, au développement économique, à la protection des consommateurs et des citoyens, à la protection de l’environnement et de la santé, présentent une très grande complémentarité. La métrologie, les essais, la certification, la mise en application des normes, la protection des consommateurs, la protection de l’environnement et de la santé, le développement de la qualité et de la compétitivité dans les industries, nécessitent une infrastructure technique globale. Ainsi qu’il est exposé ciaprès, la métrologie est à la base de cet édifice.
-
-## 1 Harmonisation, confiance et maîtrise
-
-des marchés Réaliser la libre circulation des produits de consommation exige d’harmoniser les exigences réglementaires des marchés. Un niveau d’exigences réglementaires COMPTE RENDU DE SÉMINAIRE Conclusions du Séminaire Euro-Méditerranéen sur la métrologie au service du développement économique et social 2000.11.30 – 2000.12.01 JEAN-FRANÇOIS MAGAÑA, Directeur Nommé du BIML MICHÈLE FRITZ, Sous-Direction de la Métrologie, France
-
 - pour apporter aux industriels un soutien technologique en matière de qualité de leurs produits,
 
 - pour dispenser aux personnels des entreprises locales les formations techniques nécessaires au développement de la qualité,
@@ -174,8 +182,6 @@ des marchés Réaliser la libre circulation des produits de consommation exige d
 
 ## 3 La métrologie, discipline de base
 
-de la qualité L’ensemble des disciplines qui contribuent à la compatibilité des marchés et des productions et qui permettent la démonstration de la qualité des produits est généralement désigné par les initiales “MSTQ”, en anglais “metrology, standardization, testing and quality”. Il faut ajouter à cette contraction les notions d’accréditation et de certification. Cet ensemble de disciplines forme un tout interdépendant et complémentaire.
-
 - La normalisation définit des niveaux d’exigences de qualité auxquels les contrats feront référence. Par analogie, la réglementation, qui s’appuie souvent sur la normalisation, fixe les niveaux d’exigences qualité requises pour accéder aux marchés.
 
 - La certification, volontaire ou réglementaire, des produits, démontre leur conformité aux exigences des normes ou règlements; elle se base sur des essais et des mesures.
@@ -183,8 +189,6 @@ de la qualité L’ensemble des disciplines qui contribuent à la compatibilité
 - L’accréditation démontre la crédibilité des certifications, des essais et des mesures. Elle est l’outil essentiel de la confiance mutuelle et des reconnaissances mutuelles.
 
 - Les essais donnent des preuves documentées de la conformité aux exigences, qui sont utilisées comme base des certifications. Les essais permettent également aux producteurs de développer leurs produits et de qualifier leurs procédés. Les essais sont fondés sur des mesures.
-
-À la base de tout l’édifice se trouvent donc les mesures et leur discipline, la métrologie. Les mesures doivent être représentatives, fiables, d’une exactitude appropriée, et elles doivent être comparables dans les différents pays et pour les différentes parties intéressées.
 
 ## 4 Les accords de reconnaissance
 
@@ -204,7 +208,23 @@ internationaux et leur cohérence Des organismes internationaux œuvrent pour le
 
 Les programmes d’assistance technique aux pays en développement, programmes bilatéraux ou programmes multilatéraux (par exemple le programme MEDA entre l’Europe et les pays méditerranéens), comportent généralement un volet consacré à la qualité et à la normalisation. Le contenu de ces programmes est essentiellement consacré à deux domaines:
 
+- la normalisation, l’accréditation et la certification sont des activités nécessaires relevant d’organismes d’intérêt général autonomes (généralement associations à but non lucratif pour les deux premiers cas). Les deux volets ci-dessus se traduisent:
+
+- le premier par des actions d’incitation à l’investissement, à l’ouverture du capital des entreprises, à l’établissement de partenariats industriels,
+
 - les coopérations industrielles, les partenariats industriels et le développement de centres techniques et de centres de formation dans les pays en développement,
+
+- les activités de développement technique des industries et des services à l’industrie relèvent du secteur concurrentiel,
+
+- le second par des formations et par des actions de nature essentiellement documentaire et organisationnelle (mise en place d’organismes de normalisation, d’accréditation, de certification de systèmes qualité, de formations générales à la qualité). Ces programmes sont souvent conçus et mis en œuvre par les organismes de normalisation des pays industrialisés. Les actions évoquées ci-dessus sont certes importantes, mais il ne suffit pas de diffuser des normes si les industriels ne peuvent les respecter, ou de mettre en place des organismes d’accréditation si les candidats à l’accréditation ne peuvent matériellement accéder à une accréditation sérieuse.
+
+## 6 La nécessité d’une infrastructure globale
+
+- la métrologie industrielle, prestataire de services à l’industrie (étalonnages, conseil, formation),
+
+- la métrologie primaire, qui ne peut être financée que par les États,
+
+- la métrologie légale, qui est un domaine spécifiquement régalien et relève de l’autorité de l’État. Le développement de l’ensemble des aspects liés à la qualité, à la certification et à l’évaluation de la conformité, nécessite que soit mise en place une infrastructure métrologique dans les pays en développement. Cette infrastructure doit pouvoir bénéficier de reconnaissances internationales. À défaut d’une telle infrastructure, l’accès aux différents accords de recon-
 
 naissance internationaux ci-dessus évoqués est difficile, voire impossible.
 
@@ -222,8 +242,6 @@ Une telle infrastructure doit notamment comporter:
 
 Les trois premières composantes de cette infrastructure doivent être financées, en investissement et en fonctionnement, par les États. La quatrième composante peut nécessiter, pour sa mise en place, un soutien de l’État en matière d’investissement.
 
-Or, à l’heure actuelle, les pays en développement ne disposent pas de ressources budgétaires, ni d’aides suffisantes d’autres États ou d’organismes de développement, permettant de développer ces infrastructures.
-
 ## 7 Le rôle des organismes d’aide au
 
 développement et des États L’Organisation Mondiale du Commerce, qui était à l’origine de l’organisation de ce séminaire, peut appuyer la mise en place de programmes sur la métrologie dans les pays en développement.
@@ -233,23 +251,3 @@ Pour sa part, l’ONUDI prend déjà en compte les aspects relatifs à la métro
 Il est indispensable que l’ensemble des organismes d’aide au développement prennent en compte la nécessité de développer des infrastructures métrologiques dans les pays en développement, comme condition amont du développement de la qualité et de l’ouverture des marchés.
 
 Il est également indispensable que les États euxmêmes accordent au développement de ces infrastructures métrologiques le degré de priorité qui convient, et que les gouvernements des pays en développement inscrivent la métrologie parmi les sujets essentiels, tant dans les demandes d’aide au développement que dans les actions menées de façon autonome. K
-
-- la mise en place et le développement de systèmes de normalisation, d’organismes d’accréditation et d’organismes de certification dans ces pays. Cette approche est fondée sur des principes généraux connus et admis par les États et les organismes de développement, et promus notamment par les organismes nationaux et internationaux de normalisation:
-
-- les activités de développement technique des industries et des services à l’industrie relèvent du secteur concurrentiel,
-
-- la normalisation, l’accréditation et la certification sont des activités nécessaires relevant d’organismes d’intérêt général autonomes (généralement associations à but non lucratif pour les deux premiers cas). Les deux volets ci-dessus se traduisent:
-
-- le premier par des actions d’incitation à l’investissement, à l’ouverture du capital des entreprises, à l’établissement de partenariats industriels,
-
-- le second par des formations et par des actions de nature essentiellement documentaire et organisationnelle (mise en place d’organismes de normalisation, d’accréditation, de certification de systèmes qualité, de formations générales à la qualité). Ces programmes sont souvent conçus et mis en œuvre par les organismes de normalisation des pays industrialisés. Les actions évoquées ci-dessus sont certes importantes, mais il ne suffit pas de diffuser des normes si les industriels ne peuvent les respecter, ou de mettre en place des organismes d’accréditation si les candidats à l’accréditation ne peuvent matériellement accéder à une accréditation sérieuse.
-
-## 6 La nécessité d’une infrastructure globale
-
-de métrologie L’importance et la nature de la métrologie sont mal connues de nombre d’opérateurs de l’aide au développement et des administrations nationales. La métrologie comporte trois volets:
-
-- la métrologie industrielle, prestataire de services à l’industrie (étalonnages, conseil, formation),
-
-- la métrologie primaire, qui ne peut être financée que par les États,
-
-- la métrologie légale, qui est un domaine spécifiquement régalien et relève de l’autorité de l’État. Le développement de l’ensemble des aspects liés à la qualité, à la certification et à l’évaluation de la conformité, nécessite que soit mise en place une infrastructure métrologique dans les pays en développement. Cette infrastructure doit pouvoir bénéficier de reconnaissances internationales. À défaut d’une telle infrastructure, l’accès aux différents accords de recon-

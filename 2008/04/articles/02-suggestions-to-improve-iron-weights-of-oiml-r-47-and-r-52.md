@@ -219,6 +219,8 @@ series_continuation: false
 
 ## Abstract
 
+WEIGHTS Suggestions to improve iron weights of OIML R 47 and R 52
+
 The author has been engaged exclusively in the design and development of cast iron weights since 1961, and has been following the relevant OIML International Recommendations since 1973. He has noted what he considers to be certain shortfalls in OIML R 47 Standard weights for testing of high capacity weighing machines and R 52 Hexagonal weights - Metrological and technical requirements. In the author’s opinion, while in some cases sufficient design details of weights are not provided in the Recommendation, in other cases the existing design technically exposes the weights to the possibility of alteration of their calibration accuracy without this being properly visible. This can lead to a lack of confidence amongst users.
 
 In this paper the author endeavors to highlight some of these perceived shortfalls, along with his suggestions to improve them with the aim of serving the best interests of society by shifting the adjustment cavity to the top surface instead of the bottom surface, providing a lifting provision for heavy cylindrical weights to facilitate their handling and transportation from one place to another, and also by working out the dimensional parameters of various weights.
@@ -238,8 +240,6 @@ A brief description of the author’s opinion of some possible shortfalls in the
 Metrological and technical requirements R 52 provides the adjusting cavity at the bottom of the weight, and the control mark as required by law is placed on the lead cast in the adjusting cavity. The accuracy of these weights is equivalent to class M3. People are concerned mostly with these weights in their day to day life. As the control mark is placed at the bottom of the weights, it is not visible to the consumer and does therefore not create confidence for the user concerning its accuracy.
 
 In view of the above, a model diagram and legend have been drawn with a loading hole located at the centre of the upper surface of the hexagonal commercial weights of 50 g to 2 kg as shown in Figure 1. This provides:
-
-WEIGHTS Suggestions to improve iron weights of OIML R 47 and R 52
 
 ## 5 Conclusions
 

@@ -29,7 +29,11 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-**JEAN-FRANÇOIS MAGAÑA**
+- On the basis of the present paper, the Bureau will prepare a policy paper for the 37th CIML Meeting, presenting the situation, the long term orientations and the questions to be solved. This paper should make provisions to set up transitional mechanisms (task force mentioned below) with a view to a final restructuring of the Development Council by the Conference in 2004.
+
+- A number of points concerning the BIML Staff Regulations were discussed including probationary period, notice period, family allowances, death grant and staff evaluation. The revised document will be submitted to the CIML for approval.
+
+- The possibility to accept not only international and regional organizations, but also national organizations will be studied.
 
 K Financial matters
 
@@ -38,8 +42,6 @@ K Financial matters
 - The BIML will prepare the transition towards the application of a standardized general accountancy scheme, which is more appropriate than the system currently used for taking into account depreciation of equipment, etc. The adoption of the new scheme will be discussed at the 12th Conference.
 
 K Staff of the Bureau
-
-- A number of points concerning the BIML Staff Regulations were discussed including probationary period, notice period, family allowances, death grant and staff evaluation. The revised document will be submitted to the CIML for approval.
 
 - Mr. Faber outlined Mr. Athané’s responsibilities as Consultant up to the end of 2002, which include formalizing the existing BIML procedures that form the Quality System of the Bureau. These procedures will in particular allow the references of decisions relating to the different issues of the life of the Organization to be more readily retrieved.
 
@@ -63,11 +65,11 @@ K Internet and electronic documentation
 
 K Braunschweig Seminar and the World Bank
 
+- The Bureau will prepare a policy paper concerning the setting up and the Terms of Reference of a “Council for the Cooperation with the RLMOs”, advisory to the President of the CIML, and which will complete the future advisory infrastructure:
+
 - Contacts must be maintained and followed with the World Bank, and the Seminar envisaged at the World Bank premises should be coupled with the Second Seminar which is planned at NIST in line with the last Braunschweig Seminar.
 
 K Policy on formalized relations with other organizations
-
-- The BIML Director will prepare a second draft document to be presented at the CIML Meeting.
 
 This policy will make a distinction between three categories of bodies:
 
@@ -77,11 +79,15 @@ This policy will make a distinction between three categories of bodies:
 
 - organizations representing manufacturers of instruments, users, consumers, etc.
 
-- The possibility to accept not only international and regional organizations, but also national organizations will be studied.
+- The BIML Director will prepare a second draft document to be presented at the CIML Meeting.
 
 - The BIML Director will initiate discussions with CEN and CENELEC in order to take into account the comments received and to make these agreements more symmetrical when required. The outcome of the discussions will be presented to the Presidential Council in order to submit them to the CIML.
 
 MEETING REPORT Presidential Council 25–26 February 2002 (BIML) JEAN-FRANÇOIS MAGAÑA
+
+- The BIML Director will contact the lecturers to draw their attention to the need to focus their presentations on the long term evolutions of legal metrology and not on the present state of legal metrology.
+
+- Presidential Council;
 
 K Horizontal Documents
 
@@ -93,10 +99,6 @@ K IQ Mark and individual conformity marking of instruments
 
 K RLMOs
 
-- The Bureau will prepare a policy paper concerning the setting up and the Terms of Reference of a “Council for the Cooperation with the RLMOs”, advisory to the President of the CIML, and which will complete the future advisory infrastructure:
-
-- Presidential Council;
-
 - Development Council in its future configuration;
 
 and
@@ -106,8 +108,6 @@ and
 - This policy paper will be discussed by correspondence with the members of the Presidential Council, and will then be presented to the CIML at its 37th Meeting.
 
 - There will not be a meeting of the OIML with the RLMOs in September, a decision on the establishment of this new Council shall be awaited first. K Development Council
-
-- On the basis of the present paper, the Bureau will prepare a policy paper for the 37th CIML Meeting, presenting the situation, the long term orientations and the questions to be solved. This paper should make provisions to set up transitional mechanisms (task force mentioned below) with a view to a final restructuring of the Development Council by the Conference in 2004.
 
 - A task force consisting of 9 individuals will be appointed by the CIML President to start working on these issues and to prepare the Development Council meetings. This task force will anticipate the proposed future configuration of the Council.
 
@@ -126,8 +126,6 @@ K 37th CIML Meeting
 - Tuesday p.m. to Friday a.m. (except Wednesday p.m.): CIML Meeting.
 
 K Seminar What Will Legal Metrology Be In The Year 2020
-
-- The BIML Director will contact the lecturers to draw their attention to the need to focus their presentations on the long term evolutions of legal metrology and not on the present state of legal metrology.
 
 - The Seminar will be chaired by Bernard Athané.
 

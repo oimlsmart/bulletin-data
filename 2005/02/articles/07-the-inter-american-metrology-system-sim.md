@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_apr_2005.pdf
 series_continuation: false
 ---
 
-**Dianne Lalla-Rodrigues**
-
 Overview Although efforts to form a metrological cooperation in the western hemisphere in the 1960’s were thwarted, this did not deter the dedicated metrologists of the region who were given new hope when the fourth meeting of the Inter-American Council for Education, Science and Culture (Consejo Inter-Americano para la Educación, la Ciencia y la Cultura, CIECC), in Mar del Plata, Argentina, in 1972, passed Resolution #174, establishing a regional system for metrology and calibration (Sistema Inter-Americano de Metrología y Calidad, SIMYC).
 
 In 1974, the Organization of American States (OAS) and the National Bureau of Standards (NBS, now National Institute of Standards and Technology, NIST, USA) organized an international meeting on industrialization and standardization in Gaithersburg, Maryland, where regional metrology needs were discussed. The OAS (former Departamento de Asuntos Científicos y Tecnológicos, DACYT) convened a meeting in Buenos Aires, Argentina, at the Instituto Nacional de TecnologÌa Industrial (INTI), in 1975, to design a special project in the area of metrology, focusing on scientific, industrial and legal metrology. In 1979, as part of the special project on metrology, the Inter-American Metrology System (SIM) was created, consisting of thirteen Latin American countries.

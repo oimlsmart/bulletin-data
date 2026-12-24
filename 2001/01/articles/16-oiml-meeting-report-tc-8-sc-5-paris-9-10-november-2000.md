@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-**JIM WILLIAMSON**
-
 The meeting, which was chaired by Dr. Michael Reader-Harris (NEL, UK), was held at the offices of AFNOR, Paris La Défense. 22 delegates attended representing 12 Member States.
 
 It was reported that since the previous meeting in November 1999, International Recommendation R 49-1 Water meters intended for the metering of cold potable water, Part 1: Metrological and technical requirements, has been published and drafts of R 49-2 (Method of test) and R 49-3 (Test report format) had been sent to SC 5 for comment.

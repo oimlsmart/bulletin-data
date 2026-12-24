@@ -47,7 +47,7 @@ source_pdf: oiml_bulletin_october_2022.pdf
 series_continuation: false
 ---
 
-**Peter Mason**
+The 2013 Resolution introduced the phrase “Countries and Economies with Emerging Metrology Systems” (CEEMS). It also saw the beginning of an intensive process of identifying the actual needs of the CEEMS community through wide-ranging consultations. The initial work of the ad hoc group set up in response to the Resolution concentrated on conducting surveys and organising workshops in order to gather ideas which would feed into a work programme of activities. This culminated in the Resolution adopted in 2015 at the 50th CIML Meeting in Arcachon (Resolution 2015/10), which set out the direction of the OIML’s CEEMS activities.
 
 Introduction and background There is a long history of efforts within the OIML aimed at making its work more relevant to the needs of less developed economies. For many years, there was a Permanent Working Group on Developing Countries, which met at the same time as the CIML. In 2008 the Conference dissolved that Permanent Working Group and established the position of “Facilitator on developing country matters”. In 2009, on the Facilitator’s recommendation, the CIML established an Award for “Excellent achievements in legal metrology in developing countries” (now the OIML CEEMS Award).
 
@@ -57,7 +57,11 @@ There has also been a well-established history of the OIML and the BIPM working 
 
 That situation changed significantly following the initiative proposed in 2013 at the 48th CIML Meeting in Ho Chi Minh City by the then CIML Member for the People’s Republic of China, Mr Pu Changcheng, which led to the creation of what is now the Advisory Group on matters concerning Countries and Economies with Emerging Metrology Systems – the “CEEMS AG”.
 
-The 2013 Resolution introduced the phrase “Countries and Economies with Emerging Metrology Systems” (CEEMS). It also saw the beginning of an intensive process of identifying the actual needs of the CEEMS community through wide-ranging consultations. The initial work of the ad hoc group set up in response to the Resolution concentrated on conducting surveys and organising workshops in order to gather ideas which would feed into a work programme of activities. This culminated in the Resolution adopted in 2015 at the 50th CIML Meeting in Arcachon (Resolution 2015/10), which set out the direction of the OIML’s CEEMS activities.
+e v o l u ti o n s OIML Pilot Training Center: First OIML OPTC NAWI training course 17–21 July 2016 - Beijing, P.R. China
+
+![](../figures/fig-p007-01.png)
+
+e v o l u ti o n s
 
 The Arcachon Resolution had three main components:
 
@@ -73,10 +77,6 @@ A pilot initiative in P.R. China was already planned, and the Resolution both ex
 
 The Arcachon Resolution, followed by an updated Resolution adopted at the 53rd CIML Meeting in Hamburg in 2018, continued to provide the framework within which the Advisory Group has organised its work programme and has reported progress annually to the CIML. A key feature was the recognition that projects and initiatives promoted by the OIML had to complement, rather than compete with, the activities of individual Member States and other bodies with an interest in promoting the economic development of countries and economies with emerging metrology systems. So too was the need to work with the Regional CEEMS The development of the OIML’s CEEMS activities PETER MASON CEEMS Advisory Group (CEEMS AG) Chairperson
 
-OIML website From the beginning, it was recognised that a welldesigned website is an essential part of explaining the OIML’s CEEMS activities and making available the information which will be of greatest use within the CEEMS community. At an early stage, we decided that this should be a prominent section within the OIML website rather than something completely separate. The progressive development of the OIML website over recent years has given us the opportunity to take a fresh look at its structure so that the most important information is now clear and readily available. For instance, one of our first projects – the creation of an “Experts Database” – features prominently on the OIML’s CEEMS pages.
-
-e-Learning Also prominent on the website are certain e-Learning packages, and the further development of this material is certain to be an important focus of future activity. An early source of our material was the result of a project carried out by the ACP EU TBT Programme – another example of the benefits of working with other organisations. Since then, this area has been given additional impetus by the Workshop held in Bratislava alongside the 54th CIML Meeting in 2019 and more material has been offered by both individual Member States and RLMOs.
-
 Legal Metrology Organisations (RLMOs). This theme of partnership with the programmes of others has been central to the way the OIML’s CEEMS activities have developed.
 
 The Advisory Group, which had begun as an ad hoc task group, was made permanent at the 51st CIML Meeting in Strasbourg in 2016, with its objectives, functions and composition set out in a new Basic Publication (B 19:2017). Its composition is unique, membership being a mix of:
@@ -91,9 +91,9 @@ This ensures that there is a wide pool of talent to call upon when we are carryi
 
 Since the Advisory Group became permanent there has been a lot more emphasis on specific projects, led by various individuals within the AG, set out in the rolling Work Plan that we maintain. The most significant of these projects are presented below.
 
-e v o l u ti o n s OIML Pilot Training Center: First OIML OPTC NAWI training course 17–21 July 2016 - Beijing, P.R. China
+OIML website From the beginning, it was recognised that a welldesigned website is an essential part of explaining the OIML’s CEEMS activities and making available the information which will be of greatest use within the CEEMS community. At an early stage, we decided that this should be a prominent section within the OIML website rather than something completely separate. The progressive development of the OIML website over recent years has given us the opportunity to take a fresh look at its structure so that the most important information is now clear and readily available. For instance, one of our first projects – the creation of an “Experts Database” – features prominently on the OIML’s CEEMS pages.
 
-![](../figures/fig-p007-01.png)
+e-Learning Also prominent on the website are certain e-Learning packages, and the further development of this material is certain to be an important focus of future activity. An early source of our material was the result of a project carried out by the ACP EU TBT Programme – another example of the benefits of working with other organisations. Since then, this area has been given additional impetus by the Workshop held in Bratislava alongside the 54th CIML Meeting in 2019 and more material has been offered by both individual Member States and RLMOs.
 
 OIML Training Centres and OIML Training Events The pilot in P.R. China mentioned above proved to be very successful. The model provided an inspiration for events in Kenya and Cuba in 2018, in addition to further events in P.R. China. There were a number of other proposals put forward in other parts of the world before the COVID-19 pandemic intervened.
 
@@ -135,14 +135,6 @@ OIML Pilot Training Center: Prepackaged goods. Group discussion during the train
 
 ![](../figures/fig-p008-01.png)
 
-reductions in availability of legal metrology staff, and reduced funding. All of this is likely to result in much more use of online technology such as videoconferencing across the whole range of CEEMS activities. The Advisory Group’s recent work has therefore been largely devoted to looking at how legal metrology authorities in CEEMS can make the best use of online technology to function in a world where there are fewer and less experienced staff, with a particular focus on how online technology can be used to conduct CEEMS support activities.
-
-Arising from this work, the Group expects to publish shortly a document (probably as an OIML Guide) which will provide guidance on how online technology can be applied to a wide range of different activities – the development of documents and materials of interest to CEEMS; e-learning; interactive training courses;
-
-consultancy and advisory services; informal contacts between legal metrologists; and engagement with development agencies and government decision-makers. At the same time, the new document will also contain a number of recommendations to the BIML, the CEEMS Advisory Group and other OIML bodies on actions they can take. The most significant of the recommendations have been added to the Advisory Group’s Work Plan.
-
-The Advisory Group’s work on the online technology project has also highlighted the wider CEEMS interest in various aspects of digital transformation. This notably includes the different issues and opportunities arising from:
-
 metrology systems. The 2020 revision involved a complete restructuring and expansion of its contents, along with a new title. It is now published as a joint OIML/BIPM Document.
 
 The success of the D 1 project has also led to the AG identifying certain other publications where it can perform a similar role – in effect acting in the same way as a TC or SC would in forming the Project Groups which undertake the actual revision within the framework of OIML B 6:2019. This is particularly appro - priate in the case of publications with a wide application but of particular interest to the CEEMS community – documents such as D 14 Training and qualification of legal metrology personnel, D 19 Pattern evaluation and pattern approval and D 20 Initial and subsequent verification of measuring instruments and processes. Work has already started on the first two of these revisions.
@@ -151,13 +143,13 @@ Use of online technology for CEEMS activities With the COVID-19 pandemic disrupt
 
 ![](../figures/fig-p009-01.png)
 
-The future Looking forward to the next few years, there is still much to be done in taking further many of the initiatives already mentioned. And there is certainly scope, as the COVID-19 pandemic recedes, to do more to ensure that full use is made of the revised D 1.
+reductions in availability of legal metrology staff, and reduced funding. All of this is likely to result in much more use of online technology such as videoconferencing across the whole range of CEEMS activities. The Advisory Group’s recent work has therefore been largely devoted to looking at how legal metrology authorities in CEEMS can make the best use of online technology to function in a world where there are fewer and less experienced staff, with a particular focus on how online technology can be used to conduct CEEMS support activities.
 
-In addition to this, as noted above, there is a pressing need to make sure that the CEEMS community is able to cope with the challenges of digital transformation. The use of digital technology in CEEMS activities has preoccupied us for the last two years. But this is only part of the wider range of opportunities which digitalisation offers for the improved efficiency of legal metrology authorities all over the world. Businesses and the public also have increased expectations of better access to information and services. In addition to that, there are the technical demands of supervising and regulating measuring systems which will be increasingly digitised. Globalisation means that these new generations of measuring systems will be deployed in CEEMS areas with increasing rapidity, posing new challenges to their legal metrology authorities.
+Arising from this work, the Group expects to publish shortly a document (probably as an OIML Guide) which will provide guidance on how online technology can be applied to a wide range of different activities – the development of documents and materials of interest to CEEMS; e-learning; interactive training courses;
 
-Close collaboration between the Advisory Group and the OIML DTG will thus be essential. Applying our experience when the Advisory Group was being set up, an early task will be to seek input from the CEEMS community themselves about the priorities they see in meeting these challenges.
+consultancy and advisory services; informal contacts between legal metrologists; and engagement with development agencies and government decision-makers. At the same time, the new document will also contain a number of recommendations to the BIML, the CEEMS Advisory Group and other OIML bodies on actions they can take. The most significant of the recommendations have been added to the Advisory Group’s Work Plan.
 
-At the end of this year, I will be stepping down as Chairperson of the CEEMS Advisory Group. Having been closely involved in its work from the very beginning, first as CIML President and later as ViceChairperson and then Chairperson, it has given me great satisfaction to see its work develop and for the CEEMS agenda to have become so prominent within the wider work of the OIML. I am confident that I will be leaving the CEEMS AG in competent hands and that its development will continue for many years to come. And lastly, may I express my sincere thanks to all those who have been – and who will continue to be – involved in this development. I have very much enjoyed working with everyone and wish you every success in the future. - the regulatory and enforcement challenges posed by the increased use of digital technology in measuring instruments;
+The Advisory Group’s work on the online technology project has also highlighted the wider CEEMS interest in various aspects of digital transformation. This notably includes the different issues and opportunities arising from:
 
 changed expectations on how the legal metrology community carries out its dealings with business and the general public; and increased use of digital technology within legal metrology authorities and the organisations that support them.
 
@@ -169,4 +161,10 @@ As a result of successive revisions of B 6 and the greater use of modern online 
 
 This is even more apparent in the way the OIML Certification System is perceived as operating. I do not think it is an exaggeration to say that in the past OIML certificates were seen as mainly of interest to Issuing Authorities in the most developed countries and to manufacturers in those countries. Under the revised arrangements there is much more emphasis on users, notably CEEMS authorities operating type approval systems. There has been a continued demand within the CEEMS community for presentations of the new system and explanations of how it can be used effectively in their jurisdictions.
 
-e v o l u ti o n s
+The future Looking forward to the next few years, there is still much to be done in taking further many of the initiatives already mentioned. And there is certainly scope, as the COVID-19 pandemic recedes, to do more to ensure that full use is made of the revised D 1.
+
+In addition to this, as noted above, there is a pressing need to make sure that the CEEMS community is able to cope with the challenges of digital transformation. The use of digital technology in CEEMS activities has preoccupied us for the last two years. But this is only part of the wider range of opportunities which digitalisation offers for the improved efficiency of legal metrology authorities all over the world. Businesses and the public also have increased expectations of better access to information and services. In addition to that, there are the technical demands of supervising and regulating measuring systems which will be increasingly digitised. Globalisation means that these new generations of measuring systems will be deployed in CEEMS areas with increasing rapidity, posing new challenges to their legal metrology authorities.
+
+Close collaboration between the Advisory Group and the OIML DTG will thus be essential. Applying our experience when the Advisory Group was being set up, an early task will be to seek input from the CEEMS community themselves about the priorities they see in meeting these challenges.
+
+At the end of this year, I will be stepping down as Chairperson of the CEEMS Advisory Group. Having been closely involved in its work from the very beginning, first as CIML President and later as ViceChairperson and then Chairperson, it has given me great satisfaction to see its work develop and for the CEEMS agenda to have become so prominent within the wider work of the OIML. I am confident that I will be leaving the CEEMS AG in competent hands and that its development will continue for many years to come. And lastly, may I express my sincere thanks to all those who have been – and who will continue to be – involved in this development. I have very much enjoyed working with everyone and wish you every success in the future. - the regulatory and enforcement challenges posed by the increased use of digital technology in measuring instruments;

@@ -37,13 +37,9 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-J An exhibition of 70 stands with professional firms in the voluntary or regulated measurements domains.
+40th CIML Meeting International Metrology Congress Lyon (France), 17–23 June 2005 Monday 20 June Tuesday 21 June Wednesday 22 June Thursday 23 June Congress Program Oral Sessions J Legal metrology J Fluids flow & volume J Round Table Salle Blanche Poster Sessions J Chemical metrology J Uncertainties J Health Oral Sessions J Euromet J OIML Closing of the CIML and Opening of the Congress Reception offered by the OIML on the occasion of its 50th Anniversary Poster Sessions J Materials J Hydraulic units J Legal metrology Poster Sessions J Dimensional J Mass & mechanical units J Metrology organization Closing of the Congress Oral Sessions J Traceability & uncertainty in chemistry J Fluids flow & speed J Uncertainties J Round Table Health Oral Sessions J Quality of measures J Electricity Oral Sessions J Data processing J Materials J Time-frequency Poster Sessions J Thermal units J Electricity J Time-Frequency Poster Sessions J Optics, Training J Data processing J Process monitoring Oral Sessions J Dimensional J Mass J Round Table Environment Oral Sessions J Sensorial & immaterial metrology J Materials J Temperature J RT Metrology function
 
-Fees: Between 350 and 700 euros (VAT not included) according the number of participation days (reduction for CFM members).
-
-Information, details of the program, registration, CFM membership:
-
-Tel.: +33 (0)4 67 06 20 36 Web site: www.cfmetrologie.com E-mail: info@cfmetrologie.com The 40th CIML Meeting will be held from 17–20 June 2005 in conjunction with the 12th International Metrology Congress in Lyon, France, organized with the support of the “Bureau National de Métrologie” and N-MERA (Nordic Metrology Research Area). The OIML, which is also participating in the organization of this Congress, will celebrate its 50th Anniversary on this occasion.
+![](../figures/fig-p054-01.png)
 
 This Congress, which will address a number of issues concerning legal metrology, represents:
 
@@ -51,9 +47,13 @@ J A meeting place for exchanges between 800 to 1000 industrialists and specialis
 
 J 200 oral and poster conferences, 4 round tables dedicated to industrialists’ questions, and 5 technical visits.
 
-40th CIML Meeting International Metrology Congress Lyon (France), 17–23 June 2005 Monday 20 June Tuesday 21 June Wednesday 22 June Thursday 23 June Congress Program Oral Sessions J Legal metrology J Fluids flow & volume J Round Table Salle Blanche Poster Sessions J Chemical metrology J Uncertainties J Health Oral Sessions J Euromet J OIML Closing of the CIML and Opening of the Congress Reception offered by the OIML on the occasion of its 50th Anniversary Poster Sessions J Materials J Hydraulic units J Legal metrology Poster Sessions J Dimensional J Mass & mechanical units J Metrology organization Closing of the Congress Oral Sessions J Traceability & uncertainty in chemistry J Fluids flow & speed J Uncertainties J Round Table Health Oral Sessions J Quality of measures J Electricity Oral Sessions J Data processing J Materials J Time-frequency Poster Sessions J Thermal units J Electricity J Time-Frequency Poster Sessions J Optics, Training J Data processing J Process monitoring Oral Sessions J Dimensional J Mass J Round Table Environment Oral Sessions J Sensorial & immaterial metrology J Materials J Temperature J RT Metrology function
+J An exhibition of 70 stands with professional firms in the voluntary or regulated measurements domains.
 
-![](../figures/fig-p054-01.png)
+Fees: Between 350 and 700 euros (VAT not included) according the number of participation days (reduction for CFM members).
+
+Information, details of the program, registration, CFM membership:
+
+Tel.: +33 (0)4 67 06 20 36 Web site: www.cfmetrologie.com E-mail: info@cfmetrologie.com The 40th CIML Meeting will be held from 17–20 June 2005 in conjunction with the 12th International Metrology Congress in Lyon, France, organized with the support of the “Bureau National de Métrologie” and N-MERA (Nordic Metrology Research Area). The OIML, which is also participating in the organization of this Congress, will celebrate its 50th Anniversary on this occasion.
 
 La 40ème Réunion du CIML se tiendra du 17 au 20 juin 2005 en conjonction avec le Congrès International de Métrologie à Lyon, qui est organisé cette année avec avec le support du Bureau National de Métrologie (France) et du N-MERA (Nordic Metrology Research Area). L’OIML, qui participe également à l’organisation de ce Congrès, célèbrera à cette occasion son 50ème Anniversaire.
 

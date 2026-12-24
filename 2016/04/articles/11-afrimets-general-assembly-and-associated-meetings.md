@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-**Wynand Louw**
-
 ## Introduction
 
 The AFRIMETS General Assembly and associated meetings were held from 25 to 28 July in Giza, Egypt. From Monday 25 July the Technical Committee meetings took place, including TC-Legal. An AFRIMETS Sustainability Workshop was coordinated by UNIDO during which strategies were discussed on how to ensure the future sustainability of the organisation. It was concluded that the organisation is sustainable at present, but that NMIs and Legal Metrology Organisations should support staff to attend meetings and a larger number of NMIs should pilot benchmarking exercises. For the time being the Secretariat will be hosted by one of the larger NMIs. Membership fees will be considered in future, but not before a comprehensive study has been performed on the pros and cons and the administrative issues have been dealt with.

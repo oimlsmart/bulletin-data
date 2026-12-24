@@ -48,8 +48,6 @@ source_pdf: oiml_bulletin_april_2020_part1.pdf
 series_continuation: false
 ---
 
-BRUNO AMADO RODRIGUES FILHO $ ^{1} $ MARCOS TREVISAN VASCONCELLOS $ ^{1} $ RODRIGO FRANCO GONCALVES $ ^{2} $
-
 $ ^{1} $ National Institute of Metrology, Quality and Technology, Legal Metrology Directory, Rio de Janeiro, Brazil
 
 $ ^{2} $ Production Engineering Department, Polytechnic School, University of Sao Paulo, Brazil

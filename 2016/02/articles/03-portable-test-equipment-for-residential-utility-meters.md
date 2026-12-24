@@ -84,7 +84,11 @@ source_pdf: oiml_bulletin_april_2016.pdf
 series_continuation: true
 ---
 
-**Dug-Ki Lee**
+HEAT METERS Portable test equipment for residential utility meters Part 2: Portable test equipment for residential gas meters DUG-KI LEE, Daedeok Hi-tech, Republic of Korea YOUNG-MUN KWEON and SEUNG-JIN KIM, Metrology Industry Division, Korea Testing Certification (KTC), Republic of Korea 21 Figure 1: Procedure to resolve bill complaints Figure 2: Portable gas meter test equipment components User Repairer Administrator Inspector
+
+![](../figures/fig-p022-01.png)
+
+![](../figures/fig-p022-02.png)
 
 ## 1 General
 
@@ -106,21 +110,9 @@ The components of the portable test equipment for gas meters include: an air com
 
 The test equipment is divided into two different types: the sonic nozzle type and the rotary type depending on the reference flow meters. Tables 1 and 2 show the specifications of each type.
 
-HEAT METERS Portable test equipment for residential utility meters Part 2: Portable test equipment for residential gas meters DUG-KI LEE, Daedeok Hi-tech, Republic of Korea YOUNG-MUN KWEON and SEUNG-JIN KIM, Metrology Industry Division, Korea Testing Certification (KTC), Republic of Korea 21 Figure 1: Procedure to resolve bill complaints Figure 2: Portable gas meter test equipment components User Repairer Administrator Inspector
-
-![](../figures/fig-p022-01.png)
-
-![](../figures/fig-p022-02.png)
-
 The sonic nozzle type uses sonic nozzles to measure flow, while rotary type utilizes rotary meters to measure flow.
 
 The sonic nozzle type has a better flow rate range and is more accurate than the rotary type. Both types have a test bench that can examine three pieces of gas meters at the same time. They are both provided in different sizes of G1.6, G2.5, and G4.0, while offering testing for both left-handed and right-handed types. Although portability is important since they are not used in a laboratory, given the substantial sizes and weights of most gas meters and their compo nents, such as com - pressors, filters, and dryers, con venience and accuracy are prioritized over porta bility.
-
-Figure 4 shows the whole test unit, which can be divided into a reference flow meter, a test bench, and a workbench on which the two previous apparatus can be placed for work. Figures 5 and 6 are the reference flow meters of the sonic nozzle and rotary types. The reference meter calculates reference flow rates based on temperature and pressure given from the reference flow meter, while the gas meter calculates its flow rates using temperature, pressure, and pulse from the test bench. The deviation values are calculated by comparing the two sets of information. Gas meters produce one pulse output per cycle and come in three different types:
-
-optical, mechanical, and zero pulse. For optical and mechanical contact outputs, the reference total flow is started and stopped by automatically receiving outputs from DAQ. However, in the case of a zero contact output, the operator should start and stop the reference total flow manually by observing the rotation of the gas meter. The display is implemented via a tablet PC whose specifications are CPU Core i3, Memory 4 GB, HDD 128 GB, Touch SC, and an 11.4-inch LCD. The software is based on LabVIEW 2010 SP1 and the data processor is NI DAQ.
-
-An evaluation of the on-site test devices conducted by the Korea Research Institute of Standards and Science (KRISS) has shown a maximum measurement deviation of 0.23 % for the sonic nozzle type and 0.36 % for the rotary type.
 
 Table 2: Specifications of rotary type portable gas meter test equipment Table 1: Specifications of sonic nozzle type portable gas meter test equipment Figure 3: Display of portable gas meter test equipment Figure 4: Portable gas meter test equipment
 
@@ -128,15 +120,11 @@ Table 2: Specifications of rotary type portable gas meter test equipment Table 1
 
 ![](../figures/fig-p023-02.png)
 
-on-site visit, time and financial savings can be made and consumer complaints can be promptly resolved as a result.
+Figure 4 shows the whole test unit, which can be divided into a reference flow meter, a test bench, and a workbench on which the two previous apparatus can be placed for work. Figures 5 and 6 are the reference flow meters of the sonic nozzle and rotary types. The reference meter calculates reference flow rates based on temperature and pressure given from the reference flow meter, while the gas meter calculates its flow rates using temperature, pressure, and pulse from the test bench. The deviation values are calculated by comparing the two sets of information. Gas meters produce one pulse output per cycle and come in three different types:
 
-Second, when the managing agency utilizes the present equipment, independent performance inspec - tion can be conducted for the gas meter when the effective calibration period arrives, enabling accurate predictions to be made regarding the replacement of the measuring instrument.
+optical, mechanical, and zero pulse. For optical and mechanical contact outputs, the reference total flow is started and stopped by automatically receiving outputs from DAQ. However, in the case of a zero contact output, the operator should start and stop the reference total flow manually by observing the rotation of the gas meter. The display is implemented via a tablet PC whose specifications are CPU Core i3, Memory 4 GB, HDD 128 GB, Touch SC, and an 11.4-inch LCD. The software is based on LabVIEW 2010 SP1 and the data processor is NI DAQ.
 
-For a gas meter for which the effective verification period has expired, the economic burden the user incurs related to replacement can be reduced by avoiding unnecessary disposal from the inability to verify its performance.
-
-## Acknowledgment
-
-This paper is the result of a study performed in collaboration with the Korean Agency for Technology and Standards (KATS). -
+An evaluation of the on-site test devices conducted by the Korea Research Institute of Standards and Science (KRISS) has shown a maximum measurement deviation of 0.23 % for the sonic nozzle type and 0.36 % for the rotary type.
 
 ## 3 Discussion and concluding remarks
 
@@ -149,3 +137,13 @@ First, on-site civil complaints occurring between the administrator and the user
 ![](../figures/fig-p024-02.png)
 
 ![](../figures/fig-p024-03.png)
+
+on-site visit, time and financial savings can be made and consumer complaints can be promptly resolved as a result.
+
+Second, when the managing agency utilizes the present equipment, independent performance inspec - tion can be conducted for the gas meter when the effective calibration period arrives, enabling accurate predictions to be made regarding the replacement of the measuring instrument.
+
+For a gas meter for which the effective verification period has expired, the economic burden the user incurs related to replacement can be reduced by avoiding unnecessary disposal from the inability to verify its performance.
+
+## Acknowledgment
+
+This paper is the result of a study performed in collaboration with the Korean Agency for Technology and Standards (KATS). -

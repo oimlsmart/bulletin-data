@@ -65,8 +65,6 @@ source_pdf: oiml_bulletin_july_2003.pdf
 series_continuation: false
 ---
 
-**Thierry Gaudin**
-
 seminar 2020 Most of the work I will present was carried out for the French Ministry for Research in order to gain a foresight into the 21st century. The first point I will stress is the speed of change. But we do not believe in the acceleration of history - let me give an example. At the time of the French Revolution, for the first time hot air balloons could transport people. At last man could fly, and thus century-long dreams became reality. One hundred and twenty years later airships were invented, and it was only after another hundred years that the first useful application was conceived in Germany - a cargo-lifter, which was in fact an airship used as a crane which transformed rescue operations and was also of use in the construction industry.
 
 So the lead time for concrete technical changes to happen in this example was over two centuries.

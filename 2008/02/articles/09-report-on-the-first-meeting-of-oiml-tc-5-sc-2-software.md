@@ -20,9 +20,11 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-**Samuel Just**
-
 OIML TC 5/SC 2 Software was established at the end of 1999 in application of the decision of the 34th CIML Meeting, held in Tunis. Its Secretariat is held jointly by Germany (PTB, represented by Ulrich Grottker) and the BIML (represented by Samuel Just). This Technical Subcommittee is responsible for the key task of drawing up the first OIML International Document related to software. It is composed of 20 P-Members and 14 O-Members (see table) and Liaisons such as CECIP or CECOD.
+
+OIML TC/SC MEETING OIML TC 5/SC 2 “Software”
+
+First meeting 13–14 December 2007 Berlin, Germany SAMUEL JUST TC 5/SC 2 Co-Secretariat/BIML Contact Person
 
 P-Members:
 
@@ -44,14 +46,6 @@ Basically, an audit trail (e.g. an event logger) can be considered as an electro
 
 Software identification The last important issue discussed during this meeting was software identification; the means of identification are well known and have been well accepted for a long time. But the way to indicate the software identification was actively discussed during the meeting and finally the following consensus was reached:
 
-OIML TC/SC MEETING OIML TC 5/SC 2 “Software”
-
-First meeting 13–14 December 2007 Berlin, Germany SAMUEL JUST TC 5/SC 2 Co-Secretariat/BIML Contact Person
-
-identification is correctly marked on the concerned hardware.
-
-It was clearly accepted during the meeting that this technical solution is not acceptable for all the categories of measuring instruments, but limited to noninterruptible measurements. Follow up This first TC 5/SC 2 meeting was a great success, and the time schedule presented at the beginning of the meeting appears to represent a reasonable forecast. This means that the final Draft Document can be submitted to the October 2008 Conference/CIML Meeting for approval, and this important field is now being actively researched and solutions worked out by the OIML to adapt to our continuously changing technological environment.
-
 The software identification shall be displayed at the start up of the measuring instrument if the latter can be turned off and on again, or the software identification may be displayed on command during operation. An alternative solution was proposed during the meeting: the imprint of the software identification on the housing of the measuring instrument. This solution has to be considered under specific circumstances:
 
 A. The user interface does not have any control capability to activate the indication of the software identification on the display, or the display does not technically allow the identification of the software to be shown (mechanical counter).
@@ -59,3 +53,7 @@ A. The user interface does not have any control capability to activate the indic
 B. After production of a meter a change in the software is not possible, or only possible if the hardware (or a hardware component) is also changed.
 
 The manufacturer of the hardware (or hardware component) is responsible for ensuring that the software
+
+identification is correctly marked on the concerned hardware.
+
+It was clearly accepted during the meeting that this technical solution is not acceptable for all the categories of measuring instruments, but limited to noninterruptible measurements. Follow up This first TC 5/SC 2 meeting was a great success, and the time schedule presented at the beginning of the meeting appears to represent a reasonable forecast. This means that the final Draft Document can be submitted to the October 2008 Conference/CIML Meeting for approval, and this important field is now being actively researched and solutions worked out by the OIML to adapt to our continuously changing technological environment.

@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-republique-democratique-allemande-die-nacheichung-von.md
   title_fr: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — « Die Nacheichung von Elektrizitätszählern
     in der D.D.R. unter Berücksichtigung ökonomischer Gesichtspunkte » par Horst SOLGA
 - seq: 2
@@ -50,7 +50,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-bulgarie-distributions-de-probabilites-entrainant-un.md
   title_fr: BULGARIE — « Distributions de probabilités entraînant un extrêmum de l'erreur
     de premier ordre lors de la vérification des moyens de mesurage »
 - seq: 3
@@ -70,7 +70,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-pologne-uniformisation-des-schemas-de-hierarchie-des.md
   title_fr: POLOGNE — « Uniformisation des schémas de hiérarchie des instruments de
     mesure &gt;, par Tadeusz MACZUBSKI
 - seq: 4
@@ -89,7 +89,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-seventh-conference-of-the-association-for-science.md
 - seq: 5
   pubid: OIML Bulletin 1979-04-06
   slug: report-on-seminar-standardization-for-industrial-development
@@ -103,7 +103,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-report-on-seminar-standardization-for-industrial-development.md
 - seq: 6
   pubid: OIML Bulletin 1979-04-07
   slug: u-r-s-s-monsieur-ermakov-est-devenu-grand-pere
@@ -119,7 +119,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-u-r-s-s-monsieur-ermakov-est-devenu-grand-pere.md
   title_fr: U.R.S.S. — Monsieur ERMAKOV est devenu grand-père
 - seq: 7
   pubid: OIML Bulletin 1979-04-08
@@ -136,7 +136,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-table-of-densities-in-air-of-aqueous-alcohol-mixtures.md
 - seq: 8
   pubid: OIML Bulletin 1979-04-09
   slug: nouvel-etat-membre-nouveaux-membres-du-comite
@@ -152,7 +152,7 @@ articles:
   series_continuation: false
   bilingual_pair: 9
   source_url: null
-  file: null
+  file: articles/08-nouvel-etat-membre-nouveaux-membres-du-comite.md
   title_fr: Nouvel Etat Membre — Nouveaux Membres du Comité
 - seq: 9
   pubid: OIML Bulletin 1979-04-10
@@ -169,7 +169,7 @@ articles:
   series_continuation: false
   bilingual_pair: 8
   source_url: null
-  file: null
+  file: articles/09-deferment-of-u-k-training-course-in-metrology-quality.md
 - seq: 10
   pubid: OIML Bulletin 1979-04-11
   slug: erratum
@@ -185,7 +185,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-erratum.md
   title_en: Erratum
 - seq: 11
   pubid: OIML Bulletin 1979-04-12
@@ -202,7 +202,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-prochaines-reunions.md
   title_fr: Prochaines réunions
 - seq: 12
   pubid: OIML Bulletin 1979-04-14
@@ -219,7 +219,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-centre-de-documentation-documents-recus-au-cours-du-4e.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 4e trimestre 1979'
 - seq: 13
   pubid: OIML Bulletin 1979-04-15
@@ -236,7 +236,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations internationales : liste complète à jour Etats-membres
     de l’Organisation Internationale de Métrologie Légale Membres actuels du Comité
     International de Métrologie Légale'

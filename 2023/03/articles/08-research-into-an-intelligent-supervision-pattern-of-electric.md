@@ -42,6 +42,12 @@ proposed a remote verification method for the metering devices of DC electric ve
 
 The second method is based on the data-driven measurement accuracy verification method. Liu Fangxing et al. proposed a smart meter error estimation method, which constructed an instrument data matrix with data sets of different energy consumption behaviors and calculated the instrument error from the solution obtained from the matrix equation to achieve EV CHARGING Research into an intelligent supervision pattern of electric vehicle charging pile metering SHAOHUI CHEN, RUIHENG CHEN, DI ZHOU Shenzhen Academy of Metrology & Quality Inspection National Electric Vehicle Industry Measurement Center, P.R. China 48
 
+### 3.1 AC charging pile
+
+According to the principle of conservation of energy, the big data remote metering method of AC charging piles is studied, which comes from the online metering method of smart electric energy meters.
+
+In a tree structure, install a main meter and several sub-meters. At the same time, without considering the line loss, the electric energy passing through the main meter is equal to the electric energy flowing into all the sub-meters; the electric energy flowing into the main meter is equal to the sum of electric energy flowing into the sub-meters, and a mathematical equation can be established based on this relationship. An equation can be established by using the data of multiple measurements, and the error of the meter can be obtained by solving this equation. For the problem of line loss, use the method of data analysis to complete the error Figure 1: Schematic diagram of the big data remote metering method Figure 2: Schematic diagram of remote metering based on mesh charging data
+
 estimation of the instrument and the meter, and finally realize AC charging remote metrological assessment of facilities.
 
 ### 3.2 Off-board charger
@@ -49,22 +55,6 @@ estimation of the instrument and the meter, and finally realize AC charging remo
 Select a charging pile from an installation address as the metering standard in order to assign the error elimination to the BMS (Battery Management System) of the electric vehicle by the charging process, and take the BMS of the electric vehicle as the standard value dissemination. Carry out the value transfer of the charging piles, use the online charging process data analysis to screen abnormal stations. At the same time, install some remote metering devices at different installation addresses in order to ensure the reliability of the online data.
 
 Because the chargers may be accessed by many users, a single electric vehicle may be charged using multiple chargers, and similarly the same charging pile will doubtless also be used by multiple electric vehicles. At the same time, in order to meet the charging requirements, charging operation companies use charging pile data platforms to record the charging the purpose of remote verification [6]. The method introduced in this paper is mainly based on collecting interactive charging data on the charging data platform to further estimate the electric energy measurement error of the charging pile to achieve the purpose of remote metering.
-
-### 3.1 AC charging pile
-
-According to the principle of conservation of energy, the big data remote metering method of AC charging piles is studied, which comes from the online metering method of smart electric energy meters.
-
-In a tree structure, install a main meter and several sub-meters. At the same time, without considering the line loss, the electric energy passing through the main meter is equal to the electric energy flowing into all the sub-meters; the electric energy flowing into the main meter is equal to the sum of electric energy flowing into the sub-meters, and a mathematical equation can be established based on this relationship. An equation can be established by using the data of multiple measurements, and the error of the meter can be obtained by solving this equation. For the problem of line loss, use the method of data analysis to complete the error Figure 1: Schematic diagram of the big data remote metering method Figure 2: Schematic diagram of remote metering based on mesh charging data
-
-calibration equipment to calibrate the current and voltage in the charging piles, the current and voltage measurement errors in the charging pile are known, and the estimated values of the current and voltage measurement errors of the electric vehicle BMS system can be calculated.
-
-If the electric vehicle uses another uncertified charging pile for the next charging, the current and voltage error estimates of the uncertified charging cycle can be obtained after the data in the charging process is obtained. Thus, the charging behavior of the electric vehicle can be used to transmit the standard value to each uncertified charging pile, so as to achieve an estimation of the measurement error of the current and voltage of the uncertified charging pile.
-
-## 4 Practice
-
-According to the technical implementation plan, a mandatory verification management platform for electric vehicle charging piles in Shenzhen, China (hereinafter referred to as the “measurement management platform”) was built. A mathematical equation was established to realize the function of real-time online measurement data verification of charging piles. The combination of online measurement data verification and supervision spot check verification was used to realize the innovation of the mandatory verification management mode, and this was applied to 7 corporations of electric vehicles charging and 24 typical charging stations for measurement pilot demonstration. By combining the verification of the measurement data, offline verification and simulation experiments for pilot verification, the supervision mode of “measurement data verification + spot check verification” is feasible.
-
-## 5 Improving the remote measurement
 
 methods The information data of the charging stations in Shenzhen have been sorted and summarized, and the data of the charging stations are connected to the metering management platform to further expand the data access of the charging stations. The remote DC and AC metering modules have been installed gradually, and the consistency among the data provided by the operators and the data displayed by the users is checked and confirmed, which serves to improve the effectiveness of metering data verification. process and the resulting data. Charging piles and electric vehicles are also charged in accordance with the national standard GB/T 27930-2015 (electric communication between the machine and the battery management system) for data interaction.
 
@@ -77,3 +67,13 @@ In this article, the error of one measurement system relative to another measure
 Therefore, this paper proposes to use charging process data uploaded in the database to remotely estimate the error of electric energy measurement of the unverified charging pile, so as to achieve satisfactory remote monitoring.
 
 After obtaining the charging process data, if the current and voltage measurement values of the electric vehicle BMS are compared with the measured current and voltage values of the charging piles at the same time, the current and voltage measurements error of the electric vehicle BMS system relative to the charging pile at each time can be obtained. If a suitable mathematical model is established for the current and voltage errors, and the parameters of the model are estimated using the current and voltage measurement error data of the electric vehicle BMS system relative to the charging pile each time, the current and voltage measurement error estimate of the electric vehicle BMS system relative to the charging pile can be obtained. After using the
+
+calibration equipment to calibrate the current and voltage in the charging piles, the current and voltage measurement errors in the charging pile are known, and the estimated values of the current and voltage measurement errors of the electric vehicle BMS system can be calculated.
+
+If the electric vehicle uses another uncertified charging pile for the next charging, the current and voltage error estimates of the uncertified charging cycle can be obtained after the data in the charging process is obtained. Thus, the charging behavior of the electric vehicle can be used to transmit the standard value to each uncertified charging pile, so as to achieve an estimation of the measurement error of the current and voltage of the uncertified charging pile.
+
+## 4 Practice
+
+According to the technical implementation plan, a mandatory verification management platform for electric vehicle charging piles in Shenzhen, China (hereinafter referred to as the “measurement management platform”) was built. A mathematical equation was established to realize the function of real-time online measurement data verification of charging piles. The combination of online measurement data verification and supervision spot check verification was used to realize the innovation of the mandatory verification management mode, and this was applied to 7 corporations of electric vehicles charging and 24 typical charging stations for measurement pilot demonstration. By combining the verification of the measurement data, offline verification and simulation experiments for pilot verification, the supervision mode of “measurement data verification + spot check verification” is feasible.
+
+## 5 Improving the remote measurement

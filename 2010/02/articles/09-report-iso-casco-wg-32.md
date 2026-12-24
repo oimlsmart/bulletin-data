@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-**First meeting - Régine Gaucher**
-
 ## Introduction
 
 The OIML is an A liaison in ISO/CASCO and may therefore participate in ISO/CASCO technical work;

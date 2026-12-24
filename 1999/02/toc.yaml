@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-technique.md
   title_en: ■ technique
 - seq: 2
   pubid: OIML Bulletin 1999-02-02
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-best-measurement-capability.md
 - seq: 3
   pubid: OIML Bulletin 1999-02-03
   slug: an-in-field-survey-scheme-for-the-surveillance-of-accredited
@@ -61,7 +61,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-an-in-field-survey-scheme-for-the-surveillance-of-accredited.md
 - seq: 4
   pubid: OIML Bulletin 1999-02-04
   slug: evolutions
@@ -75,7 +75,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-evolutions.md
 - seq: 5
   pubid: OIML Bulletin 1999-02-05
   slug: security-of-computerized-instruments
@@ -91,7 +91,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-security-of-computerized-instruments.md
 - seq: 6
   pubid: OIML Bulletin 1999-02-06
   slug: in-french-english-translation-to-be-published-in-the-july
@@ -108,7 +108,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-in-french-english-translation-to-be-published-in-the-july.md
 - seq: 7
   pubid: OIML Bulletin 1999-02-07
   slug: legal-metrology-in-tunisia
@@ -123,7 +123,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-legal-metrology-in-tunisia.md
 - seq: 8
   pubid: OIML Bulletin 1999-02-08
   slug: update
@@ -137,7 +137,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-update.md
   title_en: ■ update
 - seq: 9
   pubid: OIML Bulletin 1999-02-09
@@ -155,7 +155,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-oiml-meetings-tc-1-terminology-tc-8-sc-7-gas-metering-tc-8.md
 - seq: 10
   pubid: OIML Bulletin 1999-02-10
   slug: fifth-aplmf-meeting
@@ -171,7 +171,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-fifth-aplmf-meeting.md
   title_en: Fifth APLMF Meeting
 - seq: 11
   pubid: OIML Bulletin 1999-02-11
@@ -188,7 +188,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-legal-metrology-in-the-americas-workshop-account.md
 - seq: 12
   pubid: OIML Bulletin 1999-02-12
   slug: welmec-committee-meeting
@@ -202,7 +202,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-welmec-committee-meeting.md
   title_en: WELMEC Committee Meeting
 - seq: 13
   pubid: OIML Bulletin 1999-02-13
@@ -217,7 +217,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-oiml-certificate-system.md
 - seq: 14
   pubid: OIML Bulletin 1999-02-14
   slug: report-on-oiml-technical-activities-1998
@@ -231,7 +231,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-report-on-oiml-technical-activities-1998.md
 - seq: 15
   pubid: OIML Bulletin 1999-02-15
   slug: seminar-on-software-in-measuring-instruments-announcement
@@ -247,7 +247,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-seminar-on-software-in-measuring-instruments-announcement.md
 - seq: 16
   pubid: OIML Bulletin 1999-02-16
   slug: new-oiml-publications-committee-drafts-received
@@ -261,7 +261,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-new-oiml-publications-committee-drafts-received.md
 - seq: 17
   pubid: OIML Bulletin 1999-02-17
   slug: biml-internet-survey-interim-results-the-wto-and-the-oiml
@@ -275,7 +275,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-biml-internet-survey-interim-results-the-wto-and-the-oiml.md
 - seq: 18
   pubid: OIML Bulletin 1999-02-18
   slug: calendar-miscellaneous-information
@@ -289,7 +289,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-calendar-miscellaneous-information.md
 edge_cases:
   multi_article_pages:
   - page: 17

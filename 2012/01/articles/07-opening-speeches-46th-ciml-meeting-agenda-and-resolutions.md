@@ -188,9 +188,9 @@ PRAGUE 2011 46th CIML Meeting and Associated Events Prague, Czech Republic 10–
 
 15 Pr a g u e 2 0 1 1 PRAGUE 2011 46th CIML Meeting:
 
-Opening Address Mr. Jiri Jirka, Deputy Minister for Economy in the Ministry of Industry and Trade, Czech Republic Dear Mr. President, Dear CIML Members and Corresponding Members, Ladies and Gentlemen, Dear Guests, It is my great pleasure to welcome you all, on behalf of the Ministry of Industry and Trade of the Czech Republic, to Prague, our capital, on the occasion of the 46th Meeting of the International Committee of Legal Metrology. I must apologize for the absence of the Minister, who is currently on a business trip abroad. After meeting in several world capitals and cities, this year you are finally meeting in the capital of the Czech Republic, one of the founding signatories of the Convention establishing an International Organization of Legal Metrology. It is a great honor for us that the International Committee of Legal Metrology has chosen our country and its capital to host its annual meeting, organized jointly by our Ministry, the Czech Office for Standards, Metrology and Testing (in Czech its abbreviation is UNMZ) and the Czech Metrology Institute (CMI).
+Opening Remarks Mr. Alan E. Johnston CIML President
 
-Let me say a couple of words about our country. The Czech Republic, as it is known now, was established in 1993 as a result of a split of the Czechoslovak Federation. It is a landlocked Mid-European country with a population of roughly 10 million. It is a country of colorful history originating in the 10th Century as the Czech, or Bohemian knighthood, later kingdom. In the 13th century it became a regional powerhouse;
+![](../figures/fig-p016-01.png)
 
 unfortunately for a relatively short time – about 200 years only. The nation is one of the family of Western Slavs, with Latinate alphabet. It has always been in a strong relationship with its neighbors, especially Germany. In modern times the Czech Republic has become a highly industrialized country. It was an industrial workhorse in the former Austro-Hungarian Empire, and thanks to a recent wave of foreign direct investment it has preserved this characteristic still now. Ladies and Gentlemen, Good afternoon, everybody. I would like to call the 46th CIML Meeting to order. I would first like to thank our Czech colleagues for hosting this meeting in the beautiful city of Prague. Judging by the number of delegates and accompanying persons, it appears everybody shares my opinion of the city, so again thank you to them.
 
@@ -198,13 +198,11 @@ It is now my great pleasure to introduce our opening speaker for this year’s M
 
 2010. Mr. Jirka, please. - PRAGUE 2011 46th CIML Meeting:
 
-Opening Remarks Mr. Alan E. Johnston CIML President
+and Corresponding Members
 
-![](../figures/fig-p016-01.png)
+Opening Address Mr. Jiri Jirka, Deputy Minister for Economy in the Ministry of Industry and Trade, Czech Republic Dear Mr. President, Dear CIML Members and Corresponding Members, Ladies and Gentlemen, Dear Guests, It is my great pleasure to welcome you all, on behalf of the Ministry of Industry and Trade of the Czech Republic, to Prague, our capital, on the occasion of the 46th Meeting of the International Committee of Legal Metrology. I must apologize for the absence of the Minister, who is currently on a business trip abroad. After meeting in several world capitals and cities, this year you are finally meeting in the capital of the Czech Republic, one of the founding signatories of the Convention establishing an International Organization of Legal Metrology. It is a great honor for us that the International Committee of Legal Metrology has chosen our country and its capital to host its annual meeting, organized jointly by our Ministry, the Czech Office for Standards, Metrology and Testing (in Czech its abbreviation is UNMZ) and the Czech Metrology Institute (CMI).
 
-16 Pr a g u e 2 0 1 1 supported the decision of the European Commission to use OIML Recommendations and the MID as an important step to harmonization in the spirit of WTO Technical Barriers to Trade. We are active in the OIML Certificate System, notably in the area of water meters and gauge levels, and in future we might also join the OIML Mutual Acceptance Arrangement.
-
-I believe that apart from the work at the Meeting and its associated events you will have time to see a little of our city and its cultural life. I will also use this opportunity to extend our invitation once again to join us at the Czech Republic Reception on Thursday. I hope all of you will acquire a lot of information, and that you have a successful meeting, interesting discussions and enjoyable days in Prague. Thank you for your attention. - PRAGUE 2011 46th CIML Meeting:
+Let me say a couple of words about our country. The Czech Republic, as it is known now, was established in 1993 as a result of a split of the Czechoslovak Federation. It is a landlocked Mid-European country with a population of roughly 10 million. It is a country of colorful history originating in the 10th Century as the Czech, or Bohemian knighthood, later kingdom. In the 13th century it became a regional powerhouse;
 
 Opening Address Mr. Alan E. Johnston CIML President Good afternoon everyone. At this time this is usually my opening speech but it is also my closing speech as President. I would like to thank you all for allowing me to make a few remarks as my term as President draws to an end. I must say that the last six years have passed very quickly. The time has been filled with a number of great experiences and interesting people. I enjoyed working directly with many of you and visiting Member It is the most industrialized EU Member State in terms of share of GDP. Industry therefore creates a large demand for various metrological services, and metrology is an important element in the business environment. It follows from here that legal metrology has a long history and tradition in our country. We can say that legal metrology in the Czech Republic can be dated back to the year 1269, when King Ottokar II of Bohemia issued the ordinance, the first regulation of weights and measures, called the Royal Measures. The scope of legal metrology has recently been reduced and is comparable with that of neighboring countries.
 
@@ -216,6 +214,24 @@ In relation to the OIML, our country has always fully supported OIML activities 
 
 ![](../figures/fig-p017-01.png)
 
+16 Pr a g u e 2 0 1 1 supported the decision of the European Commission to use OIML Recommendations and the MID as an important step to harmonization in the spirit of WTO Technical Barriers to Trade. We are active in the OIML Certificate System, notably in the area of water meters and gauge levels, and in future we might also join the OIML Mutual Acceptance Arrangement.
+
+I believe that apart from the work at the Meeting and its associated events you will have time to see a little of our city and its cultural life. I will also use this opportunity to extend our invitation once again to join us at the Czech Republic Reception on Thursday. I hope all of you will acquire a lot of information, and that you have a successful meeting, interesting discussions and enjoyable days in Prague. Thank you for your attention. - PRAGUE 2011 46th CIML Meeting:
+
+Opening Address Mr. Peter Mason, CIML President-elect Thank you, ladies and gentlemen. I think it is fitting that my first task as President should be to express on behalf of the whole Committee our thanks to Alan Johnston for the contribution he has made over the last six years. I have seen that the burden of being a President is a heavy one, and I would like to record my admiration for the good humor and the professionalism with which he has carried that burden. I would also like to express my own very great appreciation for the support Alan has provided during the year’s transfer. The transfer has indeed been a smooth one and Alan has been generous in introducing me gently. I am pleased to say that I will legal metrology organizations in many countries. What has always impressed me when I make these visits is the professionalism, enthusiasm and commitment I have witnessed during these travels. It is probably the most enjoyable part of my role as President. The world today is undergoing a significant period of development and transformation. The field of legal metrology is changing and expanding as the boundaries between legal metrology and scientific metrology lower. Measurement applications in non traditional areas such as renewable and non-renewable resources, road safety and environmental protection are increasing. The demands on Member legal metrology organizations have probably never been greater than they are today. At the same time, many legal metrology organizations are faced with reductions in funding, demands to demonstrate the value of their participation in international forums and increasing pressure to continue to provide the same or better consumer protection while at the same time reducing barriers to trade and competitiveness.
+
+of the OIML
+
+One of the other goals I set myself was to encourage Member countries to express their positions and concerns during the CIML Meetings and the decisions regarding the OIML. World events continue to demonstrate how closely Members’ economies are interrelated and it is more important today than ever before that Member countries feel their positions are heard and considered. I believe my efforts in this area will serve the OIML in the future. But I must admit that sometimes that little voice in the back of my head says, “be careful what you wish for!”
+
+During my term as President, I believe I have improved the accountability of the OIML for the expenditure of the financial resources and the management of human resources. With the CIML’s approval, I approved a management audit of the BIML and took steps to address concerns identified as a result of the audit. The actions taken to resolve these concerns were not easy, but I believe the result is stronger corporate governance and accountability. This was an important asset, given the pressure that Members are increasingly under pressure to justify their budgets and participation in the OIML.
+
+During my term as President I have worked with you to develop a closer working relationship with other standard-setting organizations. Over the past six years, a number of MoUs have been signed, or renewed, with UNIDO and ILAC/IAF, and progress has been made in strengthening the working relationship between the OIML and the Metre Convention. It will be interesting to see how this relationship progresses in the future.
+
+Progress has also been made in relation to the MAA.
+
+Although it has not moved as quickly as I had hoped, I believe it has a good foundation for the future and that it will continue to expand and be an asset to the OIML.
+
 17 Pr a g u e 2 0 1 1 I would now like to “return to the future”. I know the CIML is in good hands. Since last year’s Meeting in Orlando I have worked with Peter Mason and I have appreciated his approach on a number of issues that we have worked on over the course of the year. In many cases our positions on these issues were very similar, making the transition to the new Presidency that much easier. I also believe Peter’s representation within both the OIML and the Metre Convention will serve the OIML extremely well.
 
 I would now like to mention Stephen Patoray, who is still called the “new Director” of the BIML. I believe he has thoroughly demonstrated the type of leadership we were looking for in managing the BIML, and I am sure he will continue to provide this type of accountability. I would ask you to provide Stephen and his Staff with the support they need to continue the important work of the Organization.
@@ -223,18 +239,6 @@ I would now like to mention Stephen Patoray, who is still called the “new Dire
 In closing, I would like to say thank you for the encouragement and support you have given me during my term as President, and, with the leadership provided by Peter and the Presidential Council, you have a great team to lead the Organization forward. It has been a pleasure; thank you very much; merci beaucoup.
 
 I would now like to invite Peter Mason up to the front to take over the Meeting. - PRAGUE 2011 46th CIML Meeting:
-
-Opening Address Mr. Peter Mason, CIML President-elect Thank you, ladies and gentlemen. I think it is fitting that my first task as President should be to express on behalf of the whole Committee our thanks to Alan Johnston for the contribution he has made over the last six years. I have seen that the burden of being a President is a heavy one, and I would like to record my admiration for the good humor and the professionalism with which he has carried that burden. I would also like to express my own very great appreciation for the support Alan has provided during the year’s transfer. The transfer has indeed been a smooth one and Alan has been generous in introducing me gently. I am pleased to say that I will legal metrology organizations in many countries. What has always impressed me when I make these visits is the professionalism, enthusiasm and commitment I have witnessed during these travels. It is probably the most enjoyable part of my role as President. The world today is undergoing a significant period of development and transformation. The field of legal metrology is changing and expanding as the boundaries between legal metrology and scientific metrology lower. Measurement applications in non traditional areas such as renewable and non-renewable resources, road safety and environmental protection are increasing. The demands on Member legal metrology organizations have probably never been greater than they are today. At the same time, many legal metrology organizations are faced with reductions in funding, demands to demonstrate the value of their participation in international forums and increasing pressure to continue to provide the same or better consumer protection while at the same time reducing barriers to trade and competitiveness.
-
-During my term as President, I believe I have improved the accountability of the OIML for the expenditure of the financial resources and the management of human resources. With the CIML’s approval, I approved a management audit of the BIML and took steps to address concerns identified as a result of the audit. The actions taken to resolve these concerns were not easy, but I believe the result is stronger corporate governance and accountability. This was an important asset, given the pressure that Members are increasingly under pressure to justify their budgets and participation in the OIML.
-
-One of the other goals I set myself was to encourage Member countries to express their positions and concerns during the CIML Meetings and the decisions regarding the OIML. World events continue to demonstrate how closely Members’ economies are interrelated and it is more important today than ever before that Member countries feel their positions are heard and considered. I believe my efforts in this area will serve the OIML in the future. But I must admit that sometimes that little voice in the back of my head says, “be careful what you wish for!”
-
-During my term as President I have worked with you to develop a closer working relationship with other standard-setting organizations. Over the past six years, a number of MoUs have been signed, or renewed, with UNIDO and ILAC/IAF, and progress has been made in strengthening the working relationship between the OIML and the Metre Convention. It will be interesting to see how this relationship progresses in the future.
-
-Progress has also been made in relation to the MAA.
-
-Although it has not moved as quickly as I had hoped, I believe it has a good foundation for the future and that it will continue to expand and be an asset to the OIML.
 
 18 Pr a g u e 2 0 1 1 continue to be able to draw on that support since Alan has agreed to remain on the Presidential Council. So I would just like to thank you once again, Alan. Thank you.
 
@@ -286,8 +290,6 @@ and perspectives
 
 ### 5.2 Outstanding arrears of Member States
 
-and Corresponding Members
-
 ## 6 Developing countries
 
 ### 6.1 Report by the Facilitator on Developing Country
@@ -304,13 +306,15 @@ matters
 
 ### 7.3 Report on the Round Table with Regional Bodies
 
+Pavel Klenovský, Jiri Jirka, Milan Holec˘ek
+
+![](../figures/fig-p020-01.png)
+
 ## 8 Report on cooperation between the BIML
 
 and the BIPM
 
 ## 9 Discussion of the future strategic direction
-
-of the OIML
 
 ## 10 Technical activities
 
@@ -338,9 +342,9 @@ publications
 
 ### 12.1 CIML interpretation of the OIML Convention
 
-(OIML B 1) – Article XVII - use of the term “colleague”
-
 ### 12.2 CIML interpretation of the OIML Convention
+
+(OIML B 1) – Article XVII - use of the term “colleague”
 
 (OIML B 1) - Article XXIX - Member States’ non-payment of subscriptions
 
@@ -358,13 +362,7 @@ publications
 
 15.1 2012 CIML Meeting and 14th OIML Conference 15.2 2013 CIML Meeting Left to right:
 
-Pavel Klenovský, Jiri Jirka, Milan Holec˘ek
-
-![](../figures/fig-p020-01.png)
-
 Resolution no. 6 The Committee, Noting the accounts for the year 2010 and the BIML Director’s comments, Considering the external auditor’s approval of the 2010 accounts, Approves the 2010 accounts, and Instructs its President to present them to the 14th OIML Conference.
-
-Resolution no. 7 The Committee, Recalling its Resolution “CIML 1975-IXc” establishing the BIML Translation Center, Considering a) the original purpose of the BIML Translation Center, i.e. to make information, contained in certain working documents and publications, available to non-French speaking Members, b) that the BIML Translation Center is funded by voluntary subsidies made by certain Member States and that the use of these funds is restricted to the translation of documents from French to English, c) the increased use of English as the working language of the Organization and, consequently, the decrease in demand for translations into English, resulting in ever growing funds in the special account of the BIML Translation Center, d) that it is considered necessary to make certain OIML Publications available in both English and French, e) that, to increase the efficiency and effectiveness of the BIML, in particular regarding the dissemination of information to Members, it is desirable to make (historical) documents (Conference and Committee minutes and resolutions, OIML Bulletins, etc.) available in electronic format, Resolves a) that the funds in the special account of the BIML Translation Center may be used, as necessary, for 20 Pr a g u e 2 0 1 1 Resolution no. 1 The Committee approves the minutes of the 45th CIML Meeting with the following modifications:
 
 In 3.1.1, third paragraph on page 28 (“Mr. Issaev agreed …”), fourth line: replace “Seville” with “Sèvres”;
 
@@ -373,6 +371,8 @@ In 3.1.2.5 (page 33), first line, delete “was”;
 Under the heading of 8.1 (page 72), insert a subheading “8.1.1 – 8.1.3 Confirmation of publications” and in the first line, replace “8.1.1 to 8.1.4” with “8.1.1 to 8.1.3”;
 
 8.1.3 (page 73) to be renumbered “8.1.4”.
+
+Resolution no. 7 The Committee, Recalling its Resolution “CIML 1975-IXc” establishing the BIML Translation Center, Considering a) the original purpose of the BIML Translation Center, i.e. to make information, contained in certain working documents and publications, available to non-French speaking Members, b) that the BIML Translation Center is funded by voluntary subsidies made by certain Member States and that the use of these funds is restricted to the translation of documents from French to English, c) the increased use of English as the working language of the Organization and, consequently, the decrease in demand for translations into English, resulting in ever growing funds in the special account of the BIML Translation Center, d) that it is considered necessary to make certain OIML Publications available in both English and French, e) that, to increase the efficiency and effectiveness of the BIML, in particular regarding the dissemination of information to Members, it is desirable to make (historical) documents (Conference and Committee minutes and resolutions, OIML Bulletins, etc.) available in electronic format, Resolves a) that the funds in the special account of the BIML Translation Center may be used, as necessary, for 20 Pr a g u e 2 0 1 1 Resolution no. 1 The Committee approves the minutes of the 45th CIML Meeting with the following modifications:
 
 Resolution no. 2 The Committee notes the report given by its President. Resolution no. 3 The Committee notes the general report given by the BIML Director and his report on BIML staff matters and expresses its appreciation for the full and clear explanation of the improvements introduced in the operation of the Bureau since he took up his post.
 
@@ -422,8 +422,6 @@ Draft Revision of OIML R 137 (Parts 1 and 2) Gas meters.
 
 Resolution no. 18 The Committee reassigns the responsibility for the secretariat of TC 8 Measurement of quantities of fluids to Japan.
 
-Resolution no. 19 The Committee, Approves the following Draft Basic Publications:
-
 Revision of OIML B 3 OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments;
 
 Revision of OIML B 10-1 and OIML B 10-2 Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations.
@@ -440,25 +438,17 @@ the information provided at the seminars held in June and October 2011; and the 
 
 Resolution no. 23 The Committee, Approves, subject to re-titling the proposed “working groups” as “Project Groups” and other necessary editorial changes, the revision of:
 
-23 Pr a g u e 2 0 1 1 Instructs the BIML to monitor the correct implementation of this Resolution at all stages of the preparation of OIML Publications.
-
-Resolution no. 25 The Committee, Expresses its appreciation to Dr. Philippe Richard and to Dr. Arnold Leitner for their presentation about the proposed changes to the SI (International System of Units), currently discussed by the BIPM and the impact of those changes on legal metrology, Encourages all its Members and relevant Technical Committees, in particular TC 2, TC 9, TC 9/SC 3 and TC 11, to actively participate in the discussion and provide comments to the ad-hoc OIML Working Group “New SI” before 24 February 2012, Thanks Dr. Arnold Leitner for representing the OIML in the CCU (Consultative Committee of Units of the BIPM) over many years, and, Welcomes the nomination by TC 2 of Dr. Philippe Richard as the new OIML representative in the CCU.
-
-Resolution no. 26 The Committee, Considering a) that, when the OIML was established in 1955, its Organization was modeled after the BIPM, established by the Metre Convention in 1875, b) that, in view of the history of the text of the OIML Convention, it is likely that the term ‘colleague’ used in Article XVII of the OIML Convention refers to another CIML Member, c) the role of the OIML as an international standardsetting organization, and the evolution of the functioning of the CIML in the light of that role, namely that CIML decisions are increasingly viewed as decisions of the OIML Members, Noting that Article XIII of the OIML Convention was amended in 1968, changing the composition of the CIML from a maximum of 20 members elected by the Conference to one representative per OIML Member, designated by his/her government, Is of the opinion that it may sometimes be more appropriate for a CIML Member who is unable to attend a CIML Meeting, to delegate his/her vote to someone from his/her own government or administration, instead of to another CIML Member, Resolves to request the 14th OIML Conference to approve the following interpretation, applicable to the first paragraph of Article XVII of the OIML Convention: OIML B 6-1 Directives for OIML technical work.
-
 Part 1: Structures and procedures for the development of OIML publications; and OIML B 6-2 Directives for OIML technical work.
 
 Part 2: Guide to the drafting and presentation of OIML publications, Instructs the Bureau to produce a guidance document no later than 1 December 2011 setting out the arrangements for implementation and to introduce the new arrangements from 1 January 2012 in an orderly way, Establishes an ad-hoc working group, chaired by the Second Vice-President, to consider improvements to OIML B 6-1 and OIML B 6-2, suggested by CIML Members in the light of the experience of operating the new procedures, and Instructs the ad-hoc working group to present proposals for the amendment of OIML B 6-1 and OIML B 6-2 for consideration at its 47th Meeting.
 
 Resolution no. 24 The Committee, Noting the development of the 3rd edition of the International Vocabulary of Metrology - Basic and General Concepts and Associated Terms (VIM) by the Joint Committee for Guides in Metrology (JCGM) of which the OIML is a Member Organization, Noting the publication of the 3rd edition of the VIM as an OIML Vocabulary (OIML V 2-200:2010), Recalling the requirements for the drafting and presentation of terms and definitions in OIML Recommendations and Documents as laid down in Annex B of OIML B 6-2:1993, and in particular paragraph B.1.2 “Avoidance of duplications and contradictions”, Considering the imminent completion of the revision of the International Vocabulary of Legal Metrology (VIML) by OIML TC 1, Resolves a) that new, and revisions of existing OIML Recommendations and Documents should apply the terminology and definitions of the VIM and the VIML without amendment, b) that terms and definitions from international vocabularies from other fields (for instance statistics) may be adapted when the concept that they pertain to in legal metrology is different and that such conceptual differences should be explained in a note, c) that when, in OIML Publications other than Recommendations and Documents, terms and definitions are used that differ from those in the VIM and the VIML, these differences should be indicated in notes, as appropriate,
 
-24 Pr a g u e 2 0 1 1 Of the opinion that the OIML Bulletin should be rendered free of charge;
+23 Pr a g u e 2 0 1 1 Instructs the BIML to monitor the correct implementation of this Resolution at all stages of the preparation of OIML Publications.
 
-electronic versions of all issues of the OIML Bulletin should be available for download on the OIML web site without restriction;
+Resolution no. 25 The Committee, Expresses its appreciation to Dr. Philippe Richard and to Dr. Arnold Leitner for their presentation about the proposed changes to the SI (International System of Units), currently discussed by the BIPM and the impact of those changes on legal metrology, Encourages all its Members and relevant Technical Committees, in particular TC 2, TC 9, TC 9/SC 3 and TC 11, to actively participate in the discussion and provide comments to the ad-hoc OIML Working Group “New SI” before 24 February 2012, Thanks Dr. Arnold Leitner for representing the OIML in the CCU (Consultative Committee of Units of the BIPM) over many years, and, Welcomes the nomination by TC 2 of Dr. Philippe Richard as the new OIML representative in the CCU.
 
-printed copies of the OIML Bulletin should be provided only to OIML Member States and Corresponding Members, Requests the 14th Conference to take account of this opinion in the budget for the 2013–2016 budget period. Resolution no. 29 The Committee approves the Terms of Reference for the Presidential Council and their publication as OIML Basic Publication B 16, with the following amendments: in the second bullet under “Composition of the Council”, replace “represent” with “reflect”; and after “appointed” insert “in a personal capacity”.
-
-Resolution no. 30 The Committee decides to award Prof. Dr. Lev Issaev, its former Member for the Russian Federation, the title of Member of Honor, in recognition of his work for the OIML over a period of more than 30 years.
+Resolution no. 26 The Committee, Considering a) that, when the OIML was established in 1955, its Organization was modeled after the BIPM, established by the Metre Convention in 1875, b) that, in view of the history of the text of the OIML Convention, it is likely that the term ‘colleague’ used in Article XVII of the OIML Convention refers to another CIML Member, c) the role of the OIML as an international standardsetting organization, and the evolution of the functioning of the CIML in the light of that role, namely that CIML decisions are increasingly viewed as decisions of the OIML Members, Noting that Article XIII of the OIML Convention was amended in 1968, changing the composition of the CIML from a maximum of 20 members elected by the Conference to one representative per OIML Member, designated by his/her government, Is of the opinion that it may sometimes be more appropriate for a CIML Member who is unable to attend a CIML Meeting, to delegate his/her vote to someone from his/her own government or administration, instead of to another CIML Member, Resolves to request the 14th OIML Conference to approve the following interpretation, applicable to the first paragraph of Article XVII of the OIML Convention: OIML B 6-1 Directives for OIML technical work.
 
 Resolution no. 31 The Committee thanks Romania for its presentation on the venue for the 14th OIML Conference and the 47th CIML Meeting in 2012. - “A ‘colleague’ may be: either another CIML Member or someone designated by the absent CIML Member to represent him/her. In the latter case, the representative shall be from the same government or administration as the absent CIML Member and may not represent other CIML Members, i.e. may not receive proxies from other CIML Members”.
 
@@ -470,11 +460,19 @@ that the OIML Bulletin is still an indispensible means of communication to the M
 
 ![](../figures/fig-p025-01.png)
 
-A Bronze Medal was presented to Mr. Jacques Bourgeois, who had served at the BIML as Archivist and subsequently Office Clerk. Mr Bourgeois retired in June 2011 after 33 years of loyal service - see the July 2011 OIML Bulletin for more details.
+24 Pr a g u e 2 0 1 1 Of the opinion that the OIML Bulletin should be rendered free of charge;
+
+electronic versions of all issues of the OIML Bulletin should be available for download on the OIML web site without restriction;
+
+printed copies of the OIML Bulletin should be provided only to OIML Member States and Corresponding Members, Requests the 14th Conference to take account of this opinion in the budget for the 2013–2016 budget period. Resolution no. 29 The Committee approves the Terms of Reference for the Presidential Council and their publication as OIML Basic Publication B 16, with the following amendments: in the second bullet under “Composition of the Council”, replace “represent” with “reflect”; and after “appointed” insert “in a personal capacity”.
+
+Resolution no. 30 The Committee decides to award Prof. Dr. Lev Issaev, its former Member for the Russian Federation, the title of Member of Honor, in recognition of his work for the OIML over a period of more than 30 years.
 
 A Gold Medal was presented to Prof. Dr. Lev Issaev for his outstanding contribution to the development of international legal metrology. Prof Dr. Issaev had begun in legal metrological control of measuring instruments in 1960, then worked in one of his country’s major institutions for technical regulation and standardization, as Deputy Chief, then Chief of the Metrology Department, Vice President and, from 1997 to 1998, Acting President. Since 1992 he had been Vice President of the Metrological Academy and member of the editorial board of several journals in the field of metrology. Since 1993 he had been Professor in Legal Metrology in the Legal Metrology Chair of the Academy for Training in Standardization, Metrology and Conformity Assessment. He had been active in the OIML for more than 30 years, starting in 1977.
 
 In 1980 and again in 1986 and 2000 he had been elected CIML Vice President. He had been a member of the Presidential Council since 1992 and his contributions had included work on reference materials, bio-mechanical measurement, biomedical measurements, measuring systems, physical and chemical measurements, personnel training, development of terminology, accreditation work and much else.
+
+A Bronze Medal was presented to Mr. Jacques Bourgeois, who had served at the BIML as Archivist and subsequently Office Clerk. Mr Bourgeois retired in June 2011 after 33 years of loyal service - see the July 2011 OIML Bulletin for more details.
 
 25 Pr a g u e 2 0 1 1 PRAGUE 2011 OIML Medals and the 2011 Award for Excellent Achievements in Legal Metrology The OIML made two Awards in Prague and extends its appreciation to the 2011 winners of the OIML Medals The 2011 Award for Excellent Achievements in Legal Metrology was made to Juan Carlos Castillo (IBMETRO, Bolivia) and José Antonio Dajes (INDECOPI, Peru).
 
@@ -483,3 +481,5 @@ The Editors of the Bulletin are pleased to publish an article (see p. 5) co-writ
 ![](../figures/fig-p026-01.png)
 
 ![](../figures/fig-p026-02.png)
+
+Resolution no. 19 The Committee, Approves the following Draft Basic Publications:

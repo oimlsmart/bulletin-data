@@ -13,6 +13,8 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
+- Requirements applicable to the Accreditation Body. K LIAISON NEWS ILAC ARC Meeting 20–21 February 2006 Tel Aviv, Israel RÉGINE GAUCHER MAA Project Leader, BIML
+
 ILAC MRA and ILAC ARC In order to facilitate the acceptance of tests and measurements performed by accredited laboratories, in 2002 the International Laboratory Accreditation Cooperation (ILAC) draw up a Mutual Recognition Arrangement (MRA), the aim of which is to have test and/or calibration certificates issued by an accredited laboratory accepted internationally.
 
 The ILAC Arrangement Committee (ARC) meets twice a year and is responsible for managing and maintaining this MRA. In particular, it is in charge of harmonizing the accreditation process and is responsible for the application of ISO/IEC 17011 among ILAC MRA signatories.
@@ -21,6 +23,8 @@ The ARC is composed of representatives of each National Accreditation Body, sign
 
 Cooperation between ILAC and the OIML in the implementation of the OIML Mutual Acceptance Arrangement (OIML MAA) OIML B 10-1 Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations requires that all the Testing Laboratories involved in tests and examinations under the MAA be assessed according to the criteria of ISO/IEC 17025 either by accreditation or by peer assessment.
 
+- The implementation of the MAA.
+
 Harmonization between both processes (accreditation and peer assessment) is an important issue to avoid any discrepancy between Testing Laboratories. For that purpose, ILAC and the OIML started discussions several months ago and a draft Memorandum of Understanding (MoU) is currently under discussion to develop closer cooperation in the application of ISO/IEC 17025 to legal metrology and in assessing in the field of legal metrology.
 
 OIML participation in the 3rd ILAC ARC Meeting Mrs. Orna Dreazen, ILAC ARC Chairwoman, invited the OIML to present its MAA and the intended cooperation with ILAC at its 3rd Committee Meeting on 20–21 February 2006 in Tel Aviv, Israel. Twenty Accreditation Bodies and the four regional observers attended the meeting. The BIML presented an overview of:
@@ -28,8 +32,6 @@ OIML participation in the 3rd ILAC ARC Meeting Mrs. Orna Dreazen, ILAC ARC Chair
 - OIML goals and activities;
 
 - The operation of the OIML Certificate System;
-
-- The implementation of the MAA.
 
 Concerning the implementation of the MAA, the following particular issues were developed:
 
@@ -58,5 +60,3 @@ will prepare a work program in order to define the common actions to be develope
 - Procedures for conducting assessments;
 
 - Guidelines for the application of ISO/IEC 17025;
-
-- Requirements applicable to the Accreditation Body. K LIAISON NEWS ILAC ARC Meeting 20–21 February 2006 Tel Aviv, Israel RÉGINE GAUCHER MAA Project Leader, BIML

@@ -29,7 +29,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-bref-apercu-de-la-sixieme-conference-internationale-de.md
   title_fr: Bref aperçu de la Sixième Conférence Internationale de Métrologie Légale
     et de la
 - seq: 2
@@ -45,7 +45,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-dix-septieme-reunion-du-comite-international-de-metrologie.md
   title_fr: Dix-septième Réunion du Comité International de Métrologie Légale
 - seq: 3
   pubid: OIML Bulletin 1980-03-03
@@ -63,7 +63,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-brief-account-of-the-sixth-international-conference-of-legal.md
 - seq: 4
   pubid: OIML Bulletin 1980-03-04
   slug: seventeenth-meeting-of-the-international-committee-of
@@ -77,7 +77,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-seventeenth-meeting-of-the-international-committee-of.md
 - seq: 5
   pubid: OIML Bulletin 1980-03-05
   slug: republique-federale-d-allemagne-the-testing-of-weighing
@@ -96,7 +96,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-republique-federale-d-allemagne-the-testing-of-weighing.md
   title_fr: REPUBLIQUE FEDERALE D'ALLEMAGNE — The Testing of Weighing Machines dependent
     on the Acceleration due to Gravity, par M. KOCHSIEK et W. WÜNSCHE
 - seq: 6
@@ -114,7 +114,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-grande-bretagne-hierarchy-schemes.md
 - seq: 7
   pubid: OIML Bulletin 1980-03-07
   slug: pays-bas-calculation-of-the-maximum-number-of-scale
@@ -132,7 +132,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-pays-bas-calculation-of-the-maximum-number-of-scale.md
   title_fr: PAYS-BAS — Calculation of the maximum Number of Scale Divisions allowable
     for Non- Automatic Weighing Machines using Load Cells, par G.H. ENGLER
 - seq: 8
@@ -150,7 +150,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-etat-d-avancement-des-travaux-de-la-c-e-e-dans-le-domaine-de.md
   title_fr: Etat d'Avancement des Travaux de la C.E.E. dans le domaine de la Métrologie
 - seq: 9
   pubid: OIML Bulletin 1980-03-10
@@ -167,7 +167,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-etats-membres.md
   title_fr: Etats Membres
 - seq: 10
   pubid: OIML Bulletin 1980-03-11
@@ -184,7 +184,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-activites-regionales.md
   title_fr: Activités Régionales
 - seq: 11
   pubid: OIML Bulletin 1980-03-12
@@ -201,7 +201,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-litterature-et-divers.md
   title_fr: Littérature et Divers
 - seq: 12
   pubid: OIML Bulletin 1980-03-13
@@ -218,7 +218,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-reunions.md
   title_fr: Réunions
 - seq: 13
   pubid: OIML Bulletin 1980-03-15
@@ -235,7 +235,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-centre-de-documentation-documents-recus-au-cours-du-3e.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 3e trimestre 1980'
 - seq: 14
   pubid: OIML Bulletin 1980-03-16
@@ -252,7 +252,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations Internationales : liste complète à jour'
 - seq: 15
   pubid: OIML Bulletin 1980-03-17
@@ -269,7 +269,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l'Organisation Internationale de Métrologie Légale
 - seq: 16
   pubid: OIML Bulletin 1980-03-18
@@ -286,7 +286,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 17
   pubid: OIML Bulletin 1980-03-19
@@ -301,7 +301,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-notre-nouveau-president-monsieur-knut-birkeland.md
   title_fr: 'Notre nouveau Président : Monsieur Knut BIRKELAND'
 - seq: 18
   pubid: OIML Bulletin 1980-03-20
@@ -317,7 +317,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-societal-and-technological-demands-upon-legal-metrology-a.md
   title_fr: Societal and technological demands upon legal metrology — A strategy for
     meeting increased national and international needs, par K. BIRKELAND
 - seq: 19
@@ -334,7 +334,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-republique-federale-d-allemagne-zur-eichung-von.md
   title_fr: REPUBLIQUE FEDERALE d'ALLEMAGNE — Zur Eichung von Kohlenmonoxid-Messgeräten
     für das Abgas von Kraftfahrzeugen, par W. GÖGGE
 - seq: 20
@@ -351,7 +351,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-tchecoslovaquie-l-influence-de-la-metrologie-sur-la.md
   title_fr: TCHECOSLOVAQUIE — L'influence de la métrologie sur la qualité des produits,
     par T. BILL
 - seq: 21
@@ -367,7 +367,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-accord-de-cooperation-avecl-onudi.md
   title_fr: Accord de coopération avecl'ONUDI
 - seq: 22
   pubid: OIML Bulletin 1980-03-24
@@ -382,7 +382,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/22-cooperation-agreement-withunido.md
   title_fr: Coopération agreement withUNIDO
 - seq: 23
   pubid: OIML Bulletin 1980-03-26
@@ -397,7 +397,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/23-distinction-honorifique-monsieur-aj-van-male.md
 - seq: 24
   pubid: OIML Bulletin 1980-03-27
   slug: obituary-notice-william-e-andrus-jr
@@ -411,7 +411,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/24-obituary-notice-william-e-andrus-jr.md
 - seq: 25
   pubid: OIML Bulletin 1980-03-28
   slug: membres-du-comite-republique-de-coree-pays-bas-et
@@ -425,7 +425,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/25-membres-du-comite-republique-de-coree-pays-bas-et.md
   title_fr: 'Membres du Comité : République de Corée, Pays-Bas et Yougoslavie'
 - seq: 26
   pubid: OIML Bulletin 1980-03-29
@@ -440,7 +440,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/26-ilac-80.md
   title_en: ILAC 80
 - seq: 27
   pubid: OIML Bulletin 1980-03-30
@@ -455,7 +455,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/27-prochaines-manifestations.md
 - seq: 28
   pubid: OIML Bulletin 1980-03-31
   slug: reunions
@@ -469,7 +469,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/28-reunions.md
   title_fr: Réunions
 - seq: 29
   pubid: OIML Bulletin 1980-03-33
@@ -484,7 +484,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/29-centre-de-documentation-documents-recus-au-cours-du-4e.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 4e trimestre 1980'
 - seq: 30
   pubid: OIML Bulletin 1980-03-34
@@ -499,7 +499,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/30-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations Internationales : Liste complète à jour'
 - seq: 31
   pubid: OIML Bulletin 1980-03-35
@@ -514,7 +514,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/31-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 32
   pubid: OIML Bulletin 1980-03-36
@@ -529,7 +529,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/32-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages:

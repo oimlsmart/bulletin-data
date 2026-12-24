@@ -270,9 +270,9 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-**CLAUDE RICARD and MICHEL LE FAOU**
-
 ## Introduction
+
+Claude Ricard Gleike Inc.
 
 In any major city, the words “taxi” and “taximeter”
 
@@ -310,6 +310,10 @@ Main types of fraud that can be found in the field The traditional targets for t
 
 ![](../figures/fig-p005-02.png)
 
+- Consumer information Table 1 Fraud detectable by the customer
+
+Fraud Extent Detection Solution difficulty Wrong data displayed Low Easy • Type approval: data displayed (totalizers, internal information) must be clearly and unambiguously identified Meter starts counting Medium Easy • Display of the applied tariff on before trip begins roof for police control;
+
 potential source of cheating. This form of fraud consists in modifying the taximeter system to artificially increase the measurement of the journey distance (see Table 2). The following can be observed:
 
 - injecting extra pulses into the sensor line by means of a small device called a “zapper” (also known as a “sugar” in the United Kingdom);
@@ -320,6 +324,14 @@ potential source of cheating. This form of fraud consists in modifying the taxim
 
 Due to the large variety of sensors that exist on the market, many of which differ in impedance and in signal shape, the most widely-used anti-zapper may or may not function efficiently depending on the model of car and on the distance sensor installed in the vehicle. The authors have observed that defrauders tend to buy and use those models of cars on which it is easy to commit fraud.
 
+- Tariff simplification and automatic changes;
+
+- Printed receipt mandatory Use of a higher tariff High Easy • Display of the applied tariff on roof for police control;
+
+- Printed receipt mandatory;
+
+- Printed receipt mandatory Internal modification Low Not very easy • Mechanical and of the taximeter electronic sealing;
+
 To better understand how it is possible to “mislead” a taximeter, it is important to understand what kinds of signals the sensors and zappers generate.
 
 The main features of the sensor line are the signal shape (square or sine) and the impedance level (low or high). Accordingly, one can group the sensor generators into three families:
@@ -327,16 +339,6 @@ The main features of the sensor line are the signal shape (square or sine) and t
 ## 1 Alternator type (coil) providing alternative or positive
 
 sine pulses. The signal amplitude depends on the rotation speed of the magnet facing the coil. Sensor impedance is roughly 1 kΩ, the same value for the high and low levels:
-
-Fraud Extent Detection Solution difficulty Wrong data displayed Low Easy • Type approval: data displayed (totalizers, internal information) must be clearly and unambiguously identified Meter starts counting Medium Easy • Display of the applied tariff on before trip begins roof for police control;
-
-- Printed receipt mandatory Use of a higher tariff High Easy • Display of the applied tariff on roof for police control;
-
-- Tariff simplification and automatic changes;
-
-- Printed receipt mandatory;
-
-- Consumer information Table 1 Fraud detectable by the customer
 
 ## 2 Hall effect sensor type, with open collector output
 
@@ -360,18 +362,6 @@ Zapper type 1: Fixed frequency generator with open collector output:
 
 Zapper type 2: Fixed frequency generator with analog amplifier output:
 
-Zapper type 3: Smart zapper that generates 1 pulse (high level) every n pulses:
-
-Zapper type 4: Smart zapper that generates 1 pulse (low level) every n pulses:
-
-Zapper type 5: Smooth on frequency generator with open collector output:
-
-It can be observed that a zapper is generally able to inject signals on the line due to the difference in impedance between the two generators (the sensor does generally not have a very low output impedance due to current protection).
-
-The first security devices designed only verified whether the distance signal seemed to be perturbed. But very rapidly new zappers came onto the market with technology capable of taking control of the sensor line by injecting pulses with the same shape, at a very low impedance, and providing a smooth acceleration after Fraud Extent Detection Solution difficulty Change of tires Low Easy • Controls in the field;
-
-- Printed receipt mandatory Internal modification Low Not very easy • Mechanical and of the taximeter electronic sealing;
-
 (program memory, • Software protections parameters change); Taximeter programming not Low (Very) difficult • Agreement and control compliant with regulation of installers and meter shops Injection of abnormal pulses High (Very) difficult • Security device inside the meter able to detect any fraudulent injection;
 
 - Distance sensor devoted to the taximeter Table 2 Fraud not detectable by the customer
@@ -388,7 +378,21 @@ The first security devices designed only verified whether the distance signal se
 
 ![](../figures/fig-p007-06.png)
 
+Zapper type 3: Smart zapper that generates 1 pulse (high level) every n pulses:
+
+Zapper type 4: Smart zapper that generates 1 pulse (low level) every n pulses:
+
+Zapper type 5: Smooth on frequency generator with open collector output:
+
+It can be observed that a zapper is generally able to inject signals on the line due to the difference in impedance between the two generators (the sensor does generally not have a very low output impedance due to current protection).
+
+The first security devices designed only verified whether the distance signal seemed to be perturbed. But very rapidly new zappers came onto the market with technology capable of taking control of the sensor line by injecting pulses with the same shape, at a very low impedance, and providing a smooth acceleration after Fraud Extent Detection Solution difficulty Change of tires Low Easy • Controls in the field;
+
 power-up. This kind of zapper is difficult to detect using rudimentary techniques.
+
+- speed of the car.
+
+A practical way is to check all the possible combinations of sensor and zapper families, for three speeds:
 
 This zapper (type 5 - see page 11) comes into action either when the speed of the car is low or when the car has stopped. Generally equipped with an amplifier output, it generates pulses at a frequency that increases until a fixed or adjustable medium speed is reached, at which time the frequency is stabilized at a predetermined speed or decreased slowly. The latest techniques designed by ATA are able to detect such zappers.
 
@@ -429,10 +433,6 @@ Note: The solutions presented here can be applied to other classes of instrument
 - diversity of sensor technologies (grouped into 3 families);
 
 - diversity of zapper technologies (grouped into 5 families - today at least!); and
-
-- speed of the car.
-
-A practical way is to check all the possible combinations of sensor and zapper families, for three speeds:
 
 - vehicle has stopped;
 
@@ -476,15 +476,25 @@ Only security devices integrated within the instrument are able to effectively f
 
 - similar phenomena can be observed with sine pulses. HE/AMP sensor versus zapper type 2 OR 5
 
-- the fraudulent signal is injected through a low impedance. Then the zapper dominates the sensor;
-
-- injection also generates an amplitude modulation; and
-
 - similar phenomena can be observed with sine pulses.
 
 ![](../figures/fig-p009-01.png)
 
 ![](../figures/fig-p009-02.png)
+
+- the fraudulent signal is injected through a low impedance. Then the zapper dominates the sensor;
+
+- injection also generates an amplitude modulation; and
+
+- for instance, if n = 5, the distance is up 20 %; and
+
+- similar phenomena can be observed with sine pulses. HE sensor versus smart zapper (low level)
+
+![](../figures/fig-p010-01.png)
+
+![](../figures/fig-p010-02.png)
+
+![](../figures/fig-p010-03.png)
 
 in the field (ATA has been working on this issue since 1991 and 15 000 anti-zapper systems operate in cabs daily).
 
@@ -502,18 +512,6 @@ Europe Area Contact:
 
 Michel Le Faou ATA (Automatismes et Techniques Avancées) Route de Trets 13710 La Barque France Tel.: +33 (0)4 42 58 53 53 Fax: +33 (0)4 42 58 62 82 E-mail: mlf@gleike.com USA Area Contact:
 
-Claude Ricard Gleike Inc.
-
 1206, Fairfield Road Glencoe, IL 60022 Tel.: +1 847 835 7055 Fax.: +1 847 835 7063 E-mail: cr@gleike.com
 
 - the smart zapper watches the line (in high impedance), counts n pulses and injects an additional pulse, (of very low impedance);
-
-- for instance, if n = 5, the distance is up 20 %; and
-
-- similar phenomena can be observed with sine pulses. HE sensor versus smart zapper (low level)
-
-![](../figures/fig-p010-01.png)
-
-![](../figures/fig-p010-02.png)
-
-![](../figures/fig-p010-03.png)

@@ -28,6 +28,14 @@ source_pdf: oiml_bulletin_apr_2013.pdf
 series_continuation: false
 ---
 
+In 2011, a revision of the resolution related to the labeling requirements of pre-packaged products was started (GMC Res. Nº 22/02) . One of the requirements in MERCOSUR is that the nominal quantity be expressed on the principal display panel. In spite of this requirement being present in OIML R 79:1997, there are many pre-packaged products that do not comply with this.
+
+Also, in MERCOSUR the term “pre-measured products”, and not “pre-packaged products” has been defined. These terms and definitions are being analyzed to determine which is best fitted to MERCOSUR’s needs. Simultaneously this year, the resolution on Quantity of product in pre-packages” (GMC Res. No. 07/08) is in revision because in the present sampling plan both consumer and producer risk are too high; one of the greatest challenges is to find a solution for checking the www.mercosur.int
+
+![](../figures/fig-p030-01.png)
+
+Mercado Común del Sur QF KATHERINE MCCONNELL Departamento de Análisis y Laboratorio Dirección de Metrología Legal LATU
+
 Dirección de Metrología Legal
 
 ## 1 Introduction
@@ -70,16 +78,6 @@ The first measuring instrument to be regulated by MERCOSUR was material measures
 
 REGIONAL NEWS MERCOSUR:
 
-Mercado Común del Sur QF KATHERINE MCCONNELL Departamento de Análisis y Laboratorio Dirección de Metrología Legal LATU
-
-amount of product in pre-packages when the batch size is less than 100 pre-packages. This situation is quite frequent. In some cases, the actual batch sizes are small, for example retailers that buy bulk commodities and fraction only what they expect to sell per day or per week, due to restricted storage space. In other cases lot sizes are small for imported pre-packages which may only be destined for a restricted population group. These small inspection lots are usually a sub-lot of a regular sized batch in the country of origin. In the first case, one option could be to check all the prepackages in the inspection lot. The second case is more complex, specially when it is necessary to consider every individual tare weight.
-
-It is necessary to learn to discern when a common position must be reached, and when this is not necessary, as with special products that are specific to a small region.
-
-## 5 The future
-
-In the future, all aspects of legal metrology should be regulated by resolutions which include mutual recognition agreements, so that the metrological aspects do not prevent MERCOSUR from reaching its objective of free circulation of goods. - 17/01, followed by taximeters also in 2001 (GMC Res. No. 15/01).
-
 All these resolutions have been incorporated into the Argentine, Brazilian, Paraguayan and Uruguayan legislation.
 
 In spite of there being three resolutions for measuring instruments, at the time they were approved no measures were taken by this committee as to how to go about mutual recognition of type approval and initial verification, so measuring instruments with type approval in one Member State might be re-tested in another.
@@ -96,8 +94,10 @@ Training took place with the help of other Member States and SIM.
 
 The first regulations for pre-packages date back to MERCOSUR’s origins in 1992.
 
-In 2011, a revision of the resolution related to the labeling requirements of pre-packaged products was started (GMC Res. Nº 22/02) . One of the requirements in MERCOSUR is that the nominal quantity be expressed on the principal display panel. In spite of this requirement being present in OIML R 79:1997, there are many pre-packaged products that do not comply with this.
+amount of product in pre-packages when the batch size is less than 100 pre-packages. This situation is quite frequent. In some cases, the actual batch sizes are small, for example retailers that buy bulk commodities and fraction only what they expect to sell per day or per week, due to restricted storage space. In other cases lot sizes are small for imported pre-packages which may only be destined for a restricted population group. These small inspection lots are usually a sub-lot of a regular sized batch in the country of origin. In the first case, one option could be to check all the prepackages in the inspection lot. The second case is more complex, specially when it is necessary to consider every individual tare weight.
 
-Also, in MERCOSUR the term “pre-measured products”, and not “pre-packaged products” has been defined. These terms and definitions are being analyzed to determine which is best fitted to MERCOSUR’s needs. Simultaneously this year, the resolution on Quantity of product in pre-packages” (GMC Res. No. 07/08) is in revision because in the present sampling plan both consumer and producer risk are too high; one of the greatest challenges is to find a solution for checking the www.mercosur.int
+It is necessary to learn to discern when a common position must be reached, and when this is not necessary, as with special products that are specific to a small region.
 
-![](../figures/fig-p030-01.png)
+## 5 The future
+
+In the future, all aspects of legal metrology should be regulated by resolutions which include mutual recognition agreements, so that the metrological aspects do not prevent MERCOSUR from reaching its objective of free circulation of goods. - 17/01, followed by taximeters also in 2001 (GMC Res. No. 15/01).

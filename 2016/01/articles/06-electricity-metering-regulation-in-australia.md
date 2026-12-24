@@ -14,9 +14,11 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-**Valerie Villiere**
-
 ## Introduction
+
+e v o l u ti o n s market. For some manufacturers there is an expectation that because their meter is approved for the European market, it should also be accepted in Australia. However, Australia participated in the development of OIML R 46 on the understanding that it would be the appropriate international standard. The Australian government is also focussed on regulation reform and there is an emphasis on reducing the regulatory burden placed on industry.
+
+ELECTRICITY METERS Electricity metering regulation in Australia DR. VALERIE VILLIERE General Manager, Legal Metrology Dept. of Industry, Innovation, Science, Research and Tertiary Education National Measurement Institute (NMI) Australia, Institution
 
 This article discusses electricity metering regulation in Australia. It provides some background to electricity metering, regulations in Australia, OIML Recommendations, challenges for Australia, and future work. Background Since the 1990s in Australia, various functions in the electricity market – generation, transmission, distribution and retail – have increasingly transitioned from state-owned, vertically-integrated functions, to separate private sector functions. This shift to the private sector and increased separation of functions relating to metering is changing the landscape for the regulation of electricity meters.
 
@@ -34,9 +36,13 @@ In the early 2000s, NMI (Australia) developed a national type approval standard 
 
 For type approval, NMI (Australia) appoints thirdparty laboratories called “Approving Authorities” to conduct the approval testing. NMI assesses applications and test reports and determines whether to issue an approval. For verification, NMI appoints third-party laboratories, called Utility Meter Verifiers (UMVs), to verify meters. These UMVs are appointed to test and mark instruments as verified.
 
-ELECTRICITY METERS Electricity metering regulation in Australia DR. VALERIE VILLIERE General Manager, Legal Metrology Dept. of Industry, Innovation, Science, Research and Tertiary Education National Measurement Institute (NMI) Australia, Institution
+In the late 2000s, NMI (Australia) took over the secretariat for OIML TC 12. OIML R 46 was finalised, approved and published as an OIML Recommendation in 2012.
 
-e v o l u ti o n s market. For some manufacturers there is an expectation that because their meter is approved for the European market, it should also be accepted in Australia. However, Australia participated in the development of OIML R 46 on the understanding that it would be the appropriate international standard. The Australian government is also focussed on regulation reform and there is an emphasis on reducing the regulatory burden placed on industry.
+During the development of OIML R 46 there were discussions within TC 12 on the existing metering standards. Primarily, these standards were the IEC standards (predominantly in Europe), and the ANSI C 12 standards (predominately in North America). For Europe, the focus was also on alignment between OIML R 46 and the European Measuring Instruments Directive (MID).
+
+NMI (Australia) has not yet adopted OIML R 46, but has commenced consultation with Australian stakeholders. NMI understands that the implementation under the MID in Europe represents two pathways for manufacturers. One pathway is assessment against OIML R 46, the other is assessment against IEC standards. Manufacturers may choose either pathway for approval.
+
+Challenges for regulation in Australia Many manufacturers seeking approval for the Australian market have already obtained approval in the European
 
 Australia faces the following challenges:
 
@@ -47,11 +53,3 @@ Given the different types and applications for electricity meters, what is the a
 What is the role of the indicator on the meter? What about alternatives such as summated or compiled measurement data made available through internet portals or other network connected devices? What is the appropriate regulation to provide confidence in such measurement data?
 
 Future work As secretariat of OIML TC 12, NMI (Australia) surveyed member nations in 2012 on future projects, however none have yet been proposed. This is partly due to competing priorities at NMI, and partly due to the challenges outlined above. Australia will continue to hold the secretariat for OIML TC 12, and intends to review proposals for new projects in the near future. - OIML Recommendations In parallel with developing national regulations for electricity meters, NMI (Australia) participated in OIML TC 12 Instruments for measuring electrical quantities in the development of OIML R 46 Active electrical energy meters. The aim was to develop an internationally harmonised OIML Recommendation for active electrical energy meters, sometimes referred to as kilowatt-hour meters.
-
-In the late 2000s, NMI (Australia) took over the secretariat for OIML TC 12. OIML R 46 was finalised, approved and published as an OIML Recommendation in 2012.
-
-During the development of OIML R 46 there were discussions within TC 12 on the existing metering standards. Primarily, these standards were the IEC standards (predominantly in Europe), and the ANSI C 12 standards (predominately in North America). For Europe, the focus was also on alignment between OIML R 46 and the European Measuring Instruments Directive (MID).
-
-NMI (Australia) has not yet adopted OIML R 46, but has commenced consultation with Australian stakeholders. NMI understands that the implementation under the MID in Europe represents two pathways for manufacturers. One pathway is assessment against OIML R 46, the other is assessment against IEC standards. Manufacturers may choose either pathway for approval.
-
-Challenges for regulation in Australia Many manufacturers seeking approval for the Australian market have already obtained approval in the European

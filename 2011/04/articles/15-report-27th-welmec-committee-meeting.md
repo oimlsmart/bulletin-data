@@ -30,6 +30,8 @@ series_continuation: false
 
 ## Introduction
 
+RLMO NEWS 27th WELMEC Committee Meeting 12–13 May 2011 Valletta, Malta GREGA KOVAčIč, WELMEC Secretary
+
 The 27th WELMEC Committee Meeting was opened by Ms. Nataša Mejak-Vukovicˇ (WELMEC Chairperson), who thanked Malta for its invitation to hold the meeting in Valletta.
 
 The Committee elected Ms. Anneke van Spronssen (The Netherlands) as the new WELMEC Chairperson for the next three years, and expressed its thanks to Ms. Nataša Mejak-Vukovicˇ for her work as Chairperson during the previous three-year period.
@@ -43,6 +45,8 @@ A new version of the Strategy Document is scheduled to be issued in 2012.
 Ms. Mejak-Vukovicˇ gave a presentation of the events at the most recent meeting of the Focus Group in December 2010 in Budva, Montenegro, at which the formal establishment of the Joint EURAMET-WELMEC Focus Group on Facilitating National Metrology Infrastructure Development was approved. On this occasion the Action Plan for 2011, which also covers legal metrology activities, was adopted.
 
 The Committee took note of the report on the WELMEC Seminar “Legal Metrology & EU Directives, specific issue of national legislation” which took place last November in Zagreb, Croatia. It supported the proposal to organize a WELMEC Workshop on specific issues related to the implementation of the MID in the autumn of 2011 in Croatia.
+
+Took note of the report on the EURAMET-WELMEC Focus Group on Facilitating National Metrology Infrastructure Development and asked interested WELMEC Members to nominate contact persons.
 
 The report on the management of the WELMEC web site was presented; the main improvement is the possibility for the Working Groups to create their own pages on the WELMEC intranet, and the fact that various forums could be opened up for internal discussion and debate.
 
@@ -62,47 +66,11 @@ Working Group 4 (General Aspects of Legal Metrology) Mr. Knut Lindløf presented
 
 Working Group 5 (Metrological Supervision) The report and working program were presented by Mr. Lindløf.
 
-WELMEC Guide 5.3 “Risk Assessment Guide for Market Surveillance: Weighing and Measuring Instruments” was adopted.
-
 Ms. Pia Larsen and Ms. Ann Nilsson Frödeen were elected as the new conveners.
 
 Working Group 6 (Prepackages) Mr. Howard Burnett presented the report and the working program.
 
 WELMEC Guide 6.10 “Information on Controls on Prepacked Products” was adopted. This Document is not written as a Guide but has rather been produced to provide collated information regarding national implementation and requirements.
-
-RLMO NEWS 27th WELMEC Committee Meeting 12–13 May 2011 Valletta, Malta GREGA KOVAčIč, WELMEC Secretary
-
-The Committee approved the principles of “Harmonized EU Approach on Self-Service Devices for Fuel Dispensers” and supported its development into a WELMEC Guide.
-
-Working Group 11 (Utility Meters) The report and working program were presented by Mr. Rainer Kramer. WG11 should appoint a co-Convenor who will work with Mr. Rainer Kramer.
-
-Main decisions of the 27th WELMEC Committee Meeting Accepted the Chairperson’s Report.
-
-Approved the financial report for 2010.
-
-Approved the subscriptions for 2012 to be the same as in 2011.
-
-Approved the proposed amendment to the financial guidelines on travel expenses.
-
-Elected Ms. Anneke van Spronssen as the new WELMEC Chairperson.
-
-Approved the payment to Verispect of the actual costs for running the WELMEC Secretariat.
-
-Took note of the Progress Report on actions arising from the WELMEC Strategy Document 2010 and the need to prepare a new version of the Strategy Document by the next Committee meeting in 2012.
-
-Took note of the information on the WELMEC Seminar “Legal Metrology & EU Directives, specific issues of national legislation” which took place on 3 and 4 November 2010 in Zagreb, Croatia.
-
-Took note of the report on the EURAMET-WELMEC Focus Group on Facilitating National Metrology Infrastructure Development and asked interested WELMEC Members to nominate contact persons.
-
-Approved the project to study the possibility to establish a permanent WELMEC Secretariat in one of the WELMEC Member countries and present the proposal for a decision at the Committee Meeting in 2012.
-
-Proposed NoBoMet to pass market surveillance issues to WG5.
-
-Took note of the new Comitology Rules.
-
-Took note of all WG Reports and Programs with a few modifications (WG).
-
-Confirmed the need to liaise with EC and CEN/CENELEC to speed up the revision of EN 45501 Recognized the question from multiple manufacturers, discussed in WG2, as being a horizontal issue and decided to pass it to WG8.
 
 The guidance “Requirements for pre-packages whose quantity changes after packing” was approved and forwarded to the European Commission with a recommendation that it be published for guidance.
 
@@ -132,27 +100,59 @@ Guide 10.7 “Guide on evaluating purely digital selfservice devices for direct 
 
 45 Asked the Commission to address a questionnaire to NBs on software issues.
 
+The Committee approved the principles of “Harmonized EU Approach on Self-Service Devices for Fuel Dispensers” and supported its development into a WELMEC Guide.
+
+Approved the principles of the “Harmonized EU Approach on Self-Service Devices for Fuel Dispensers” and approved its development into a WELMEC Guide.;
+
+Asked WG10 to prepare the guidance document on the basis of the “living guide” to be adopted in 2012. Approved WELMEC Guide 10.7 on evaluating purely digital self-service devices for direct sales to the public. It will be revised if the EC will not reference it. Asked to further develop the draft revision of WELMEC Guide 11.1 on Common Application for utility meters.
+
+Working Group 11 (Utility Meters) The report and working program were presented by Mr. Rainer Kramer. WG11 should appoint a co-Convenor who will work with Mr. Rainer Kramer.
+
+Main decisions of the 27th WELMEC Committee Meeting Accepted the Chairperson’s Report.
+
+Approved the financial report for 2010.
+
+Approved the subscriptions for 2012 to be the same as in 2011.
+
+Approved the proposed amendment to the financial guidelines on travel expenses.
+
+Elected Ms. Anneke van Spronssen as the new WELMEC Chairperson.
+
+Approved the payment to Verispect of the actual costs for running the WELMEC Secretariat.
+
+Took note of the Progress Report on actions arising from the WELMEC Strategy Document 2010 and the need to prepare a new version of the Strategy Document by the next Committee meeting in 2012.
+
+Took note of the information on the WELMEC Seminar “Legal Metrology & EU Directives, specific issues of national legislation” which took place on 3 and 4 November 2010 in Zagreb, Croatia.
+
+Approved the project to study the possibility to establish a permanent WELMEC Secretariat in one of the WELMEC Member countries and present the proposal for a decision at the Committee Meeting in 2012.
+
+Proposed NoBoMet to pass market surveillance issues to WG5.
+
+Took note of the new Comitology Rules.
+
+Took note of all WG Reports and Programs with a few modifications (WG).
+
+Confirmed the need to liaise with EC and CEN/CENELEC to speed up the revision of EN 45501 Recognized the question from multiple manufacturers, discussed in WG2, as being a horizontal issue and decided to pass it to WG8.
+
+Confirmed Mr. Gulian Couvreur (Switzerland) as WG2 Convenor for the next three years.
+
+Agreed to disband WG4 and to accept the proposed addition to “Country Info” on the WELMEC web site for the use of accuracy classes from the MID.
+
 Confirmed Ms. Corinne Lagauterie as WG8 Convenor for the next three years.
 
 Approved WELMEC Guide 8.10 “MID (2004/22/EC):
 
 Guide for generating sampling plans for statistical verification according to Annex F and F1 of the MID”. Approved the revision of WELMEC Guide 8.8 on the modular approach (“Guide on the General and Administrative Aspects of the Voluntary System of Modular Evaluation of Measuring Instruments”).
 
-Asked other WGs to take into account the evolution of Guide 8.8 and to develop the necessary technical papers.
-
-Approved the principles of the “Harmonized EU Approach on Self-Service Devices for Fuel Dispensers” and approved its development into a WELMEC Guide.;
-
-Asked WG10 to prepare the guidance document on the basis of the “living guide” to be adopted in 2012. Approved WELMEC Guide 10.7 on evaluating purely digital self-service devices for direct sales to the public. It will be revised if the EC will not reference it. Asked to further develop the draft revision of WELMEC Guide 11.1 on Common Application for utility meters.
-
-Confirmed Mr. Gulian Couvreur (Switzerland) as WG2 Convenor for the next three years.
-
-Agreed to disband WG4 and to accept the proposed addition to “Country Info” on the WELMEC web site for the use of accuracy classes from the MID.
-
 Elected Ms. Pia Larsen and Ms. Ann Nilsson Frödeen as new WG5 Convenors.
 
 Decided not to accept CECIP’s offer of 50.000 EUR to fund a market surveillance project.
 
 Approved WELMEC Guide 5.3 “Risk Assessment Guide for Market Surveillance: Weighing and Measuring Instruments”, Issue 1.
+
+WELMEC Guide 5.3 “Risk Assessment Guide for Market Surveillance: Weighing and Measuring Instruments” was adopted.
+
+Asked other WGs to take into account the evolution of Guide 8.8 and to develop the necessary technical papers.
 
 Confirmed Mr. Howard Burnett (UK) as WG6 Convenor for next three years.
 

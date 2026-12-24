@@ -80,8 +80,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-**Roman Schwartz, Panagiotis Zervos**
-
 On 5 February 2006 Prof. Dr. Manfred Kochsiek, Vice President of the Physikalisch-Technische Bundesanstalt (PTB), celebrated his 65th birthday. With this, his well-deserved retirement began on 1 March 2006. Manfred Kochsiek began his career at the PTB some forty years ago as a certified mechanical engineer. After obtaining a doctorate from the Faculty of Engineering at Hanover Technical University with a dissertation on the topic For determination of the pitch diameter and the partial flat angle at threads he took over key tasks, successively becoming head of the PTB Mass Unit and Mechanical Scales laboratories. He was then appointed head of the Technical-Scientific Services department from 1985 to 1993. During this time questions concerning the international integration of the PTB in the field of legal metrology, metrological and technical cooperation as well as standardization were the focal points of his work. In 1993 he became a Member of the PTB Presidential Board and in 1998 he became Vice President.
 
 On 7 February 2006, during an official ceremony in the auditorium of the PTB, Prof. Kochsiek officially stepped down as PTB Vice President at the end of an international metrology workshop, the theme of which was “The Road to the Global Measurement System”.

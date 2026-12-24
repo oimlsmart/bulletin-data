@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: 2
   source_url: null
-  file: null
+  file: articles/01-weighing-in-braunschweig-15-18-may-1990.md
 - seq: 2
   pubid: OIML Bulletin 1990-03-02
   slug: seminaire-de-i-oiml-sur-le-pesage-braunschweig-15-18-mai
@@ -40,7 +40,7 @@ articles:
   series_continuation: false
   bilingual_pair: 1
   source_url: null
-  file: null
+  file: articles/02-seminaire-de-i-oiml-sur-le-pesage-braunschweig-15-18-mai.md
   title_fr: Séminaire de i’OIML sur le pesage, Braunschweig — 15-18 mai 1990
 - seq: 3
   pubid: OIML Bulletin 1990-03-03
@@ -56,7 +56,7 @@ articles:
   series_continuation: false
   bilingual_pair: 4
   source_url: null
-  file: null
+  file: articles/03-australie-trends-in-weighing-instrument-design-and-their.md
 - seq: 4
   pubid: OIML Bulletin 1990-03-04
   slug: australie-les-tendances-de-conception-des-instruments-de
@@ -71,7 +71,7 @@ articles:
   series_continuation: false
   bilingual_pair: 3
   source_url: null
-  file: null
+  file: articles/04-australie-les-tendances-de-conception-des-instruments-de.md
   title_fr: AUSTRALIE — Les tendances de conception des instruments de pesage et leurs
     effets sur la performance et le contrôle métrologique, par C. DAVIES
 - seq: 5
@@ -87,7 +87,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-cooperation-internationale-dans-le-domaine-des-materiaux.md
   title_fr: Coopération internationale dans le domaine des matériaux de référence
 - seq: 6
   pubid: OIML Bulletin 1990-03-06
@@ -103,7 +103,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-iso-remco-materiaux-de-reference-l-exactitude-objectif-a.md
   title_fr: ISO — REMCO — Matériaux de référence — L'exactitude, objectif à atteindre,
     par S.D. RASBERRY
 - seq: 7
@@ -119,7 +119,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-international-cooperation-in-the-field-of-reference.md
 - seq: 8
   pubid: OIML Bulletin 1990-03-08
   slug: iso-remco-reference-materials-meeting-the-accuracy-target-by
@@ -134,7 +134,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-iso-remco-reference-materials-meeting-the-accuracy-target-by.md
 - seq: 9
   pubid: OIML Bulletin 1990-03-09
   slug: suede-georg-stiernhielm-and-his-swedish-system-of-units
@@ -149,7 +149,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-suede-georg-stiernhielm-and-his-swedish-system-of-units.md
 - seq: 10
   pubid: OIML Bulletin 1990-03-10
   slug: seminaire-international-de-metrologie-metrologia-90
@@ -163,7 +163,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-seminaire-international-de-metrologie-metrologia-90.md
   title_fr: Séminaire international de métrologie "Metrologia '90”
 - seq: 11
   pubid: OIML Bulletin 1990-03-11
@@ -178,7 +178,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-ixtapa-mexique-8-11-mai-1990.md
   title_en: Ixtapa, Mexique — 8-11 mai 1990
 - seq: 12
   pubid: OIML Bulletin 1990-03-12
@@ -193,7 +193,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-international-seminar-on-metrology-metrologia-90.md
 - seq: 13
   pubid: OIML Bulletin 1990-03-13
   slug: ixtapa-mexico-8-11-may-1990
@@ -207,7 +207,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-ixtapa-mexico-8-11-may-1990.md
   title_en: Ixtapa, Mexico — 8-11 May 1990
 - seq: 14
   pubid: OIML Bulletin 1990-03-14
@@ -222,7 +222,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-cooperation-metrologique-en-europe-welmec-western-european.md
 - seq: 15
   pubid: OIML Bulletin 1990-03-15
   slug: cooperation-three-new-publications-on-the-measurement-of
@@ -237,7 +237,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-cooperation-three-new-publications-on-the-measurement-of.md
 - seq: 16
   pubid: OIML Bulletin 1990-03-17
   slug: francais
@@ -251,7 +251,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-francais.md
   title_fr: Français
 - seq: 17
   pubid: OIML Bulletin 1990-03-18
@@ -266,7 +266,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-english.md
 - seq: 18
   pubid: OIML Bulletin 1990-03-19
   slug: reunions-oiml
@@ -280,7 +280,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-reunions-oiml.md
   title_fr: Réunions OIML
 - seq: 19
   pubid: OIML Bulletin 1990-03-21
@@ -295,7 +295,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-publications-liste-completea-jour.md
   title_fr: 'Publications: Liste complèteà jour'
 - seq: 20
   pubid: OIML Bulletin 1990-03-22
@@ -310,7 +310,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l'Organisation Internationale de Métrologie Légale
 - seq: 21
   pubid: OIML Bulletin 1990-03-23
@@ -325,7 +325,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 22
   pubid: OIML Bulletin 1990-03-24
@@ -340,7 +340,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/22-adresses-des-services-des-membres-correspondants.md
   title_fr: Adresses des Services des Membres Correspondants
 edge_cases:
   multi_article_pages: []

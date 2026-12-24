@@ -48,7 +48,7 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-**Morayo Awosola, Michael Reader-Harris**
+WATER METERS Harmonization of OIML R 49, ISO 4064 and CEN EN 14154 (Water meters) standards and its impacts MR. MORAYO AWOSOLA (NMO), OIML TC 8/SC 5 Secretariat DR. MICHAEL READER-HARRIS (NEL), Convenor ISO/TC 30/SC 7, OIML TC 8/SC 5, CEN/TC 92 Joint Working Group
 
 The changing face of the global economy, international trade, health, safety, and environmental concerns have led to the requirement by national governments and manufacturers to have single, globally acceptable technical standards and conformance tests. Unharmonized national and regional standards increase the cost of doing business. In contrast, harmonized standards which cover the same product but which are approved by different standardizing bodies are increasingly becoming a means of promoting the free circulation of products, reducing repeated testing and ultimately eliminating regulatory barriers to trade.
 
@@ -68,17 +68,15 @@ The JWG activity was undertaken by the appropriate technical committees of the s
 
 During the harmonization activity several joint meetings were held:
 
-British Standards Institution, London, 20–21 November 2006;
-
 Swiss Association for Standardization, Switzerland, 18–21 February 2008;
-
-WATER METERS Harmonization of OIML R 49, ISO 4064 and CEN EN 14154 (Water meters) standards and its impacts MR. MORAYO AWOSOLA (NMO), OIML TC 8/SC 5 Secretariat DR. MICHAEL READER-HARRIS (NEL), Convenor ISO/TC 30/SC 7, OIML TC 8/SC 5, CEN/TC 92 Joint Working Group
 
 40 Meeting of the Joint ISO/CEN/OIML Water meters Joint Working Group at the National Institute of Standards and Technology (NIST) in Gaithersburg, Maryland, USA on 8–10 November 2011 Meeting of the OIML TC 8/SC 5 - ISO/TC 30/SC 7 Joint Working Group Water meters for cold potable and hot water at the BSI, Chiswick, London, on 22–23 October 2012 Measurement Canada, Ottawa, Canada, 12–15 May 2009;
 
 AFNOR, Paris, 19–21 April 2010. A notable feature of this meeting was the lack of participation of most of the intercontinental members of the JWG because of cancellation of flights due to the recent eruptions from the Eyjafjallajökull volcano;
 
 National Institute of Standards and Technology, Gaithersburg, 8–9 November 2011;
+
+British Standards Institution, London, 20–21 November 2006;
 
 British Standards Institution, London, 22–23 October 2012.
 

@@ -21,8 +21,6 @@ source_pdf: oiml_bulletin_apr_2003.pdf
 series_continuation: false
 ---
 
-**Ulrich Grottker &amp; Roman Schwartz**
-
 ## 1 Special features of software in
 
 legal metrology Software has gained much in importance since the introduction of microprocessor technology in metrology. Due to the high precision of the manufacturing processes for mechanical and electronic components, the metrological behavior and the functionality of measuring instruments are today mainly determined by software and, consequently, by the programmer. This applies even more to PC-based measuring instruments which can be programmed to meet the specific needs of the customer. Measuring instruments subject to legal control have also benefited from this development.

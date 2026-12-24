@@ -135,6 +135,8 @@ source_pdf: oiml_bulletin_jan_2015.pdf
 series_continuation: false
 ---
 
+49th Meeting of the International Committee of Legal Metrology Auckland, New Zealand 4–6 November 2014 Opening speeches
+
 41 Matua Matt Maihi, Kaumatua from the Komiti Marae, Auckland Good morning, good morning; I want to say good morning in Maori. Ladies and gentlemen, can I ask you to be upstanding as we call on our representatives. [Maori song and words in Maori] I am pleased to open the Conference. We are not an old country, we are going to celebrate a hundred and seventy five years of the establishment of Auckland, so that is not long ago, when I see the nationalities that are here. Next year, Auckland will celebrate its founding a hundred and seventy five years ago. For us, Tamatufinua, the people who were here first, we have been here a thousand years, as long as a lot of you in your own country. But anyway, I just want to say, our National Anthem was initially a hymn, so when you hear “all the gods” in our national anthem, well, that’s what it is. I am just going to read it, because there are five verses and we only sang the first verse. I want to read the second verse, because it includes all of us. And this is our prayer, as we stand: Men of every created race, Gathered here before thy face, Asking thee to bless this place, God defend our free land, From dissension and hate And corruption, guard our state.
 
 Make our country good and great:
@@ -145,8 +147,6 @@ Can I just pray:
 
 Father, we bow in reverence before your holy, friendly face. We come humbly as people from all nationalities and countries. We ask indeed that you will bless this conference, as those who have come to these shores to discuss and deliberate the business relating to their measurements and weights, and so undertake for us, our God, in this Conference, we ask [Maori words]. Please be seated. [Maori chant] As I look around this room, and I am engulfed by a nation of people of the world, can I say to you all, welcome, welcome, welcome. Welcome to New Zealand. Welcome to Autilwa. Welcome in relationship to the work that you do for the benefit of all peoples, to ensure that the roles of our people in every country are treated equally in relationship to weights and measures. While you have come from afar, while you have loved ones at home, I invite you, under the mantle of humanistic love and Autilwa Foeso, that you make us your family while you are here. And with that, we open our doors, we open our hearts, we open our minds to you all.
 
-49th Meeting of the International Committee of Legal Metrology Auckland, New Zealand 4–6 November 2014 Opening speeches
-
 Picture: Ian Dunmill, BIML
 
 ![](../figures/fig-p042-01.png)
@@ -156,6 +156,14 @@ Picture: Ian Dunmill, BIML
 ![](../figures/fig-p042-03.png)
 
 ![](../figures/fig-p042-04.png)
+
+Picture: Ian Dunmill, BIML
+
+![](../figures/fig-p044-01.png)
+
+![](../figures/fig-p044-02.png)
+
+![](../figures/fig-p044-03.png)
 
 42 Auckland region scenery Pictures: Patricia Saint-Germain, BIML OIML Awards During the 49th CIML Meeting, OIML medals were awarded to Dr. Grahame Harvey (Former CIML Vice-President), Mr. Stuart Carstens (CIML Member for South Africa) and Ms. Veronika Martens (CECIP) for their outstanding contributions to international legal metrology.
 
@@ -176,14 +184,6 @@ This is a special day for us, as New Zealanders, to have the opportunity to expr
 He also recognized the fact that, while English was their working language, the official language of the Organization continued to be French, and therefore he would also say, merci, merci, merci.
 
 Mr. Mason confirmed that what delegates had heard that day was undoubtedly the warmest and most memorable welcome that he had ever experienced in his years with the Organization. It was something that they would carry away with them as a memory; it would also, he thought, be an inspiration for the work that they were going to do over the next three days, so once again he said thank you, thank you, thank you for the warmth that had been expressed, and for the description that Mr. Matua Matt Maihi had given of his beautiful country. New Zealand was a country which many of those present had already had an opportunity to see, and which he knew some of them would be taking more time to see since they had travelled this long distance in order to be there. Thank you, thank you, thank you, he repeated. This was followed by a Waiata (or song) sung by a group representing the CIML: Te aroha - Love Te whakapono - Faith Me te rangimarie - Peace Tatou tatou e - For us all Mr. Mason then told delegates that it was his very great pleasure to introduce, and to invite to address the CIML, the honorable Paul Goldsmith, newly appointed Minister of Commerce. He knew that CIML Members were doubly honored to have Mr. Goldsmith with them that day: this would be one of his first official engagements in his new role, and he had also had to miss some important meetings in the Capital in order to attend the CIML meeting. Members should be extremely grateful that he had been able to address them. Looking at Mr. Goldsmith’s CV, Mr. Mason said that he also saw what would be called in his own country “a local lad”, and that he was therefore probably better placed than most to give Members a welcome to the city of Auckland and the vibrant commercial heart of the country. Without any further ado, therefore, he would invite Minister Goldsmith address the meeting.
-
-Picture: Ian Dunmill, BIML
-
-![](../figures/fig-p044-01.png)
-
-![](../figures/fig-p044-02.png)
-
-![](../figures/fig-p044-03.png)
 
 The Honorable Paul Goldsmith, Minister of Commerce and Consumer Affairs In English and in Maori, Mr. Goldsmith greeted Mr. Mason, Members of the CIML and guests. He said that he very much appreciated the opportunity to speak to them all and to open this, the 49th CIML Meeting.
 

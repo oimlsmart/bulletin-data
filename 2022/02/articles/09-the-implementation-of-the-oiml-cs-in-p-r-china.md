@@ -66,8 +66,6 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-**Cai Changqing, Li Xiaomeng**
-
 ## 0 Introduction
 
 In recent years, with the rapid development of science and technology and the acceleration of the globalization process, the regulation system for measuring instruments in China has been continuously improving and increasingly conforms to international standards. In the meantime, in the context of global integration, the mutual recognition of international metrology is becoming an important vehicle for advancing global trade cooperation, infrastructure interconnection, and economic growth. Since 2017, in order to adapt to the development of the OIML Certification System (OIML-CS), China has also undergone considerable changes in the structure of its legal metrology system. This article presents China’s participation in the activities of the OIML over the years, and the work that has been done for China’s participation in the OIML-CS, such as the adjustment and reconstruction of the OIML Issuing Authority and Utilizer in China. It also briefly introduces China’s current regulatory requirements for new measuring instruments and the various work that China has done to promote the effective implementation of the OIML-CS.
@@ -84,10 +82,6 @@ OIML-CS The implementation of the OIML-CS in P.R. China CAI CHANGQING 1 , LI XIA
 
 ![](../figures/fig-p043-01.png)
 
-As the former OIML MAA test laboratory, NIM possesses complete and advanced test equipment and professional personnel. Its quality system continuously meets the requirements of ISO/IEC 17025. The thirdparty laboratories of NIM, the Shanghai Institute of Measurement and Testing Technology (SIMT), the Zhejiang Province Institute of Metrology (ZJIM) and the Beijing Institute of Metrology (BJIM), were also the designated test laboratories under the OIML Basic System. These three test laboratories are all provincial metrology institutes in China and have participated in the drafting or revision work of the international and national metrological standards of the relevant instrument categories. The personnel of these third-party laboratories has participated in the relevant technical committees and has rich experience in the field of type evaluation of relevant measuring instruments. Their quality system and technical capability meet the requirement of the relevant OIML documents. At that point, the scope of the OIML Issuing Authority of China covered multiple legal measuring instruments such as nonautomatic weighing instruments (R 76), automatic weighing instruments (R 51, R 61) load cells (R 60), and active electrical energy meters (R 46).
-
-In November 2018, NIM went through international peer assessment for its OIML Issuing Authority and internal test laboratory, during which the assessors spoke highly of NIM’s quality management system and technical capability. Based on this assessment, NIM applied to modify the scope of the relevant measuring instruments from Scheme B to Scheme A respectively according to the OIML-CS transition period arrangement (NAWI and AWI). From this moment on, NIM can conduct OIML type evaluations and issue OIML certificates under Scheme A for relevant types of measuring instruments based on the requirements of OIML Recommendations.
-
 ### 1.2 Establishment of a new OIML Issuing Authority
 
 in China At the initial stage of the development of the OIML-CS, China sent experts to participate in the work of the MAA Ad-hoc Working Group, the provisional Management Committee, and other relevant working groups.
@@ -97,6 +91,10 @@ Through these working groups, Chinese experts participated in and followed up on
 As for the establishment of an OIML Issuing Authority in China, AQSIQ could no longer meet the requirements of being an OIML IA under the OIML-CS due to its administrative nature. NIM became the natural alternative, given the institute’s consistent participation in OIML work and its strict quality system, advanced metrological technology, and high quality human resources. Accordingly, on May 20, 2017, with the joint efforts of AQSIQ and NIM, the former CIML Member for China and former Vice Minister of AQSIQ, Mr. Wu Qinghai wrote to the BIML to designate NIM as the OIML Issuing Authority of China.
 
 Subsequently, NIM actively invested in the establishment of the new OIML Issuing Authority. In 2017, NIM established an OIML certification office on its Changping campus. In the same year, NIM drafted a Quality Manual and relevant quality documents and completed the construction of the quality system of its OIML Issuing Authority according to the requirements of ISO/IEC 17065 and OIML D 29. In addition to the OIML IA quality system, the OIML-CS is also highly dependent on the testing capabilities of test laboratories. Regarding the construction of OIML test laboratories, in 1999 NIM obtained the qualification to perform OIML tests as a designated test laboratory.
+
+As the former OIML MAA test laboratory, NIM possesses complete and advanced test equipment and professional personnel. Its quality system continuously meets the requirements of ISO/IEC 17025. The thirdparty laboratories of NIM, the Shanghai Institute of Measurement and Testing Technology (SIMT), the Zhejiang Province Institute of Metrology (ZJIM) and the Beijing Institute of Metrology (BJIM), were also the designated test laboratories under the OIML Basic System. These three test laboratories are all provincial metrology institutes in China and have participated in the drafting or revision work of the international and national metrological standards of the relevant instrument categories. The personnel of these third-party laboratories has participated in the relevant technical committees and has rich experience in the field of type evaluation of relevant measuring instruments. Their quality system and technical capability meet the requirement of the relevant OIML documents. At that point, the scope of the OIML Issuing Authority of China covered multiple legal measuring instruments such as nonautomatic weighing instruments (R 76), automatic weighing instruments (R 51, R 61) load cells (R 60), and active electrical energy meters (R 46).
+
+In November 2018, NIM went through international peer assessment for its OIML Issuing Authority and internal test laboratory, during which the assessors spoke highly of NIM’s quality management system and technical capability. Based on this assessment, NIM applied to modify the scope of the relevant measuring instruments from Scheme B to Scheme A respectively according to the OIML-CS transition period arrangement (NAWI and AWI). From this moment on, NIM can conduct OIML type evaluations and issue OIML certificates under Scheme A for relevant types of measuring instruments based on the requirements of OIML Recommendations.
 
 Figure 2: Current OIML structure in China
 
@@ -120,6 +118,20 @@ Currently, the Provincial Administration Bureaus for Market Regulation are respo
 
 Per the description above, the technical institutes are only responsible for performing type evaluation testing on measuring instruments. It is the metrology administrative department that undertakes the responsibility of issuing national type approval certificates. Despite these differences, SAMR, as the Utilizer, has also done a lot of work to promote the implementation of the use of OIML certificates.
 
+### 2.2 The Utilizer promotes the use of
+
+OIML certificates In order to actively participate in international mutual recognition and promote the use of OIML certificates in China, in 1991 the former State Bureau of Technical Supervision (SBTS) issued the Notice on the implementation of the OIML Certificate System nationwide. This marked the official implementation of the OIML Basic Certificate System in China. In 2005, China revised the Measures for the Administration of New Products of Measuring Instruments implemented in 1987. The document referred to OIML D 19 Pattern evaluation and pattern approval and adopted a unified management mode type approval, including type evaluation and the decision of type approval. The concepts of pattern evaluation and prototype testing were unified into type evaluation. This revision made China’s regulation more consistent with international conventions and common practices. The unified type approval management is conducive to strengthening the supervision and management of government and improving the quality of measuring instruments. This also provided the possibility to use OIML certificates widely.
+
+continue to pay close attention to the implementation of the OIML-CS and promote the use of OIML-CS certificates in China and abroad.
+
+In March 2018, due to the institutional reform of the State Council, AQSIQ merged with the State Administration for Industry and Commerce (SAIC) and the China Food and Drug Administration (CFDA) to form the SAMR. After the reform, as an active response to the development of the OIML-CS and its implementation in China, SAMR issued the Notice of the General Office of SAMR of using OIML Certificates to issue Type Approval Certificates. According to this document, the applicant only needs to have its OIML certificate and relevant test reports reviewed by the designated technical institutes, before applying to SAMR for a national type approval certificate. This will help manufacturers to avoid unnecessary re-testing when obtaining national type approvals.
+
+Through years of hard work and the series of reforms mentioned above, China’s type approval system of measuring instruments is now even more in line with international standards and compatible with the OIMLCS. This extends the scope and enhances the level of China’s metrology mutual recognition, further realizing the interconnection of international metrology.
+
+## 3 Raising the awareness of the OIML-CS
+
+China is not only deeply involved in the development of the OIML-CS, but also carries out a lot of work to promote the awareness of the OIML-CS in China and around the world.
+
 In order to successfully implement the requirements of the OIML-CS in China, after OIML B 18 Framework for the OIML Certification System was approved by the CIML the former AQSIQ and NIM cooperated many times to hold promotion meetings, trainings and other activities in Hangzhou, Shanghai, Beijing and elsewhere. These activities publicized the direction and specific content of the development of the OIML-CS to various market supervision and management departments, provincial metrology institutes, and manufacturers. The changes and challenges were also pointed out. To ensure that the process of issuing OIML certificates meets the requirements of ISO/IEC 17065 and OIML D 32, NIM held several seminars in 2018 to develop relevant quality documents to coordinate the interface between the Issuing Authority and its internal and third-party laboratories.
 
 At the end of 2019, with the support and help of the BIML, the Chinese translations of B 18 and related Procedural and Operational Documents were published by NIM and provided to the public for free. The translations are also available for download on the OIML website.
@@ -134,30 +146,16 @@ In 2018 and 2019, seminars organized by the PTB and NIM were held in Jingdezhen,
 
 In 2018 at the 25th Asia-Pacific Legal Metrology Forum (APLMF) meeting, the APLMF established an
 
-### 2.2 The Utilizer promotes the use of
-
-OIML certificates In order to actively participate in international mutual recognition and promote the use of OIML certificates in China, in 1991 the former State Bureau of Technical Supervision (SBTS) issued the Notice on the implementation of the OIML Certificate System nationwide. This marked the official implementation of the OIML Basic Certificate System in China. In 2005, China revised the Measures for the Administration of New Products of Measuring Instruments implemented in 1987. The document referred to OIML D 19 Pattern evaluation and pattern approval and adopted a unified management mode type approval, including type evaluation and the decision of type approval. The concepts of pattern evaluation and prototype testing were unified into type evaluation. This revision made China’s regulation more consistent with international conventions and common practices. The unified type approval management is conducive to strengthening the supervision and management of government and improving the quality of measuring instruments. This also provided the possibility to use OIML certificates widely.
-
-In March 2018, due to the institutional reform of the State Council, AQSIQ merged with the State Administration for Industry and Commerce (SAIC) and the China Food and Drug Administration (CFDA) to form the SAMR. After the reform, as an active response to the development of the OIML-CS and its implementation in China, SAMR issued the Notice of the General Office of SAMR of using OIML Certificates to issue Type Approval Certificates. According to this document, the applicant only needs to have its OIML certificate and relevant test reports reviewed by the designated technical institutes, before applying to SAMR for a national type approval certificate. This will help manufacturers to avoid unnecessary re-testing when obtaining national type approvals.
-
-Through years of hard work and the series of reforms mentioned above, China’s type approval system of measuring instruments is now even more in line with international standards and compatible with the OIMLCS. This extends the scope and enhances the level of China’s metrology mutual recognition, further realizing the interconnection of international metrology.
-
-## 3 Raising the awareness of the OIML-CS
-
-China is not only deeply involved in the development of the OIML-CS, but also carries out a lot of work to promote the awareness of the OIML-CS in China and around the world.
-
 46 OIML-CS working group and SAMR sent staff to participate and took on the role of WG chair. This working group is committed to raising awareness of the OIML-CS and to promoting the acceptance and use of OIML certificates in emerging economies. As the chair of the OIML-CS working group, China drafted a questionnaire to obtain feedback and information on experiences concerning the OIML-CS from the group members. In 2021, a promotional animation about the OIML-CS was also completed by China. The animation starts with the introduction of legal metrology and international mutual recognition, and then leads on to the OIML and the OIML-CS. It also provides an example of the process for obtaining an OIML certificate and how to use it. The animation introduces and promotes the OIML-CS to interested parties in a more vivid way. Figure 3 (a): OPTC Figure 3 (b): Seminars between the PTB and NIM in Jingdezhen
 
 ![](../figures/fig-p047-01.png)
 
 ![](../figures/fig-p047-02.png)
 
-continue to pay close attention to the implementation of the OIML-CS and promote the use of OIML-CS certificates in China and abroad.
-
-With the goal of improving the product quality of measuring instruments, facilitating the trade of measuring instruments and enhancing the level of international mutual recognition, China will reach and build more milestones in the reform and development of international legal metrology.
-
 ## 4 Concluding remarks
 
 Through the work described above, China is striving to establish a complete legal metrology system that can be accepted domestically and internationally. In the meantime, China is also committed to creating a cooperation and exchange platform for the dissemination and implementation of the OIML-CS. China will Figure 3 (c): Animation schematic
 
 ![](../figures/fig-p048-01.png)
+
+With the goal of improving the product quality of measuring instruments, facilitating the trade of measuring instruments and enhancing the level of international mutual recognition, China will reach and build more milestones in the reform and development of international legal metrology.

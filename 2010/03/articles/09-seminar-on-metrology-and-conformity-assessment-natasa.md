@@ -40,11 +40,17 @@ series_continuation: false
 
 ## Abstract
 
+The area of quality-assured measurement technology
+
+NATASˇA MEJAK-VUKOVICˇ WELMEC Chair LESLIE PENDRILL EURAMET Chair
+
 Metrology and conformity assessment for the benefit of European Neighborhood Policy (ENP) countries (Algeria, Armenia, Azerbaijan, Belarus, Egypt, Georgia, Israel, Jordan, Lebanon, Libya, Moldova, Morocco, Palestinian Authority, Syria, Tunisia and Ukraine) and Russia were addressed in a seminar jointly organized by the European metrology organizations EURAMET and WELMEC in Brussels in March 2010 for Ministry of Trade and National Metrological Institute representatives from 16 countries. Lecturers from EURAMET, WELMEC, plus EC DG Enterprise and Industry, EMLMF and COOMET, gave presentations covering both scientific, industrial and legal metrology as well as conformity assessment, and the links between these. Liaison with the African regional metrology organization AFRIMETS to which several ENP countries belong was also made. Among seminar conclusions were a number of topics and suggested mechanisms for future work, including the strengthening of metrological and quality infrastructure in these European Neighborhood Policy countries, as formulated in group discussions by the participants themselves. The seminar was made in co-operation with the Directorate General for Enterprise and Industry and supported by TAIEX, the Technical Assistance Information Exchange Instrument of the European Commission.
 
 ## Introduction
 
 Conformity assessment of products and processes of all kinds is receiving increased attention. Some of the major challenges of modern society, such as energy and the environment, are being met by a strengthening of quality infrastructures, an umbrella covering: metrology, standardization, testing, certification, quality management systems and accreditation. Traditional conformity assessment is typically made in situations where products and processes are legally regulated because of economic, safety or other serious societal concerns. The field has widened recently, both in the scope of legal metrology as well as to cover even non-regulated areas and the common marketing of products, as for example in the New Legislative Framework of the European Commission [Decision No 768/2008/EC].
+
+“Some of the developing countries in the Arabic countries have small NMI metrology institutes.
 
 Metrology – quality-assured measurement – is a key element in conformity assessment since measurement quality determines product quality. The main objective of this EURAMET - WELMEC seminar was to give appropriate support to European Neighborhood Policy (ENP) countries in the area of metrology and conformity assessment. Participants were representatives of Ministries of Trade and National Metrological Institutes of the ENP countries and Russia.
 
@@ -68,24 +74,6 @@ Harmonized Measurements and their International Recognition by Mr. Wolfgang Schm
 
 ## 2 March 2010
 
-NATASˇA MEJAK-VUKOVICˇ WELMEC Chair LESLIE PENDRILL EURAMET Chair
-
-modern society – this TAIEX seminar is one example of this cooperation.
-
-Metrology has key roles to play in product conformity assessment. Measuring equipment and the measurement data itself from testing of product quality characteristics for conformity assessment have to be accurately and correctly used and interpreted. The two main components of metrology – traceability and uncertainty, respectively – ensure the reliability of conformity assessment as follows:
-
-Measurements of products can be made at different times and places, such as when complex products consisting of several parts are made at different locations or at different times. Products will be interoperable, robust and of good quality if they are based on accurate measurements with metrological traceability to the international SI unit system (under the Metre Convention). Calibration of measurement systems is a sure way of avoiding the circular arguments of the so-called ‘Zanzibar’ effect!
-
-When assessing compliance of product characteristics with requirements (e.g. for health, safety or environmental reasons), the risks of incorrect decisions (e.g. approval of defective products) arising from limited measurement quality can be explicitly quantified since metrology declares limits on measurement quality in terms of measurement uncertainty.
-
-The area of quality-assured measurement technology
-
-- “Metrology” – provides an essential support for sustained growth and innovation in many sectors and industries.
-
-Accurate measurement is, however, not an end in itself, but when planning a particular measurement, it is important to adapt the measurement quality to the task at hand, that is, one seeks “fitness for purpose”.
-
-Traditional ‘rules of thumb’ have set more or less arbitrary limits on measurement uncertainty (MPU – maximum permissible uncertainty) as some fraction of product tolerances. In recent years, new decision-theory tools – such as optimized uncertainty methodology and cost characteristics – have been developed which put an explicit value (often economic) on measurement uncertainty (see Figure 1). This provides arguably more objectivity and facilitates dialogue between the metrologist and decision- and policy-makers, where a balance usually has to be struck between the costs of measurement and the costs of the consequences of incorrect decisions of conformity, for instance customer risk when non-conforming product is erroneously accepted. Examples include many instruments of the EU Measurement Instruments Directive as well as the calibration and measurement capabilities of national metrology institutes.
-
 Role of quality-assured measurement (traceability, uncertainty) in Conformity Assessment. European cooperation by Mr. Leslie Pendrill (EURAMET), Example of Metrology Infrastructure Development:
 
 South-East Europe – current status and future developments by Mr. Janko Drnovsˇek (WELMEC), Market Surveillance: Checking compliance with conformity regulations by Mr. Gerald Freistetter (WELMEC).
@@ -98,25 +86,25 @@ The new European Metrology Research program, implemented by EURAMET on behalf of
 
 In the innovation value chain linking academic research and commercial measurement services, national metrology institutes (NMIs) have a unique, intermediary position. In the context of conformity assessment of products and services of all kinds, metrology provides invaluable support, ultimately in setting an objective value of impact and risk in decisions of compliance. Proactive policy advice to regulatory bodies, where new technology and new metrology anticipate emerging challenges, such as safe nanoproduction, is a particular focus. Colleagues in regulation, standardization, legal metrology and accreditation, can usefully work together in providing the necessary technological quality infrastructure for
 
-International recognition or accreditation for these NMI including an integrated quality management system and regional agreements”.
+modern society – this TAIEX seminar is one example of this cooperation.
 
-All the seminar topics presented are considered of utmost importance for ENP countries, which have a very strong need to acquire first hand information on the basic principles and EU requirements related to metrology as well as to be informed of all the latest developments related to conformity assessment, the Measuring Instruments Directive and to the functioning of the internal market.
+Metrology has key roles to play in product conformity assessment. Measuring equipment and the measurement data itself from testing of product quality characteristics for conformity assessment have to be accurately and correctly used and interpreted. The two main components of metrology – traceability and uncertainty, respectively – ensure the reliability of conformity assessment as follows:
 
-## 4 Conclusions, future work and
+Measurements of products can be made at different times and places, such as when complex products consisting of several parts are made at different locations or at different times. Products will be interoperable, robust and of good quality if they are based on accurate measurements with metrological traceability to the international SI unit system (under the Metre Convention). Calibration of measurement systems is a sure way of avoiding the circular arguments of the so-called ‘Zanzibar’ effect!
 
-suggested actions The development of European Neighboring Policy countries in the field of metrology can usefully take place in a coordinated effort with the assistance of European organizations such as EURAMET and WELMEC, alongside other organizations active in these countries in the wider quality infrastructure context. Liaison and cooperation with Euro-Asian COOMET and the African regional metrology organization AFRIMETS and sub-regional groupings to which several ENP countries belong are also to be encouraged.
+When assessing compliance of product characteristics with requirements (e.g. for health, safety or environmental reasons), the risks of incorrect decisions (e.g. approval of defective products) arising from limited measurement quality can be explicitly quantified since metrology declares limits on measurement quality in terms of measurement uncertainty.
 
-The main areas for ENP development in the field of metrology are:
+- “Metrology” – provides an essential support for sustained growth and innovation in many sectors and industries.
 
-1 How to establish a national metrology system, national regulations and needs analysis; organization of regional and sub-regional metrology cooperations in these neighboring countries.
+Accurate measurement is, however, not an end in itself, but when planning a particular measurement, it is important to adapt the measurement quality to the task at hand, that is, one seeks “fitness for purpose”.
+
+Traditional ‘rules of thumb’ have set more or less arbitrary limits on measurement uncertainty (MPU – maximum permissible uncertainty) as some fraction of product tolerances. In recent years, new decision-theory tools – such as optimized uncertainty methodology and cost characteristics – have been developed which put an explicit value (often economic) on measurement uncertainty (see Figure 1). This provides arguably more objectivity and facilitates dialogue between the metrologist and decision- and policy-makers, where a balance usually has to be struck between the costs of measurement and the costs of the consequences of incorrect decisions of conformity, for instance customer risk when non-conforming product is erroneously accepted. Examples include many instruments of the EU Measurement Instruments Directive as well as the calibration and measurement capabilities of national metrology institutes.
 
 This kind of needs-based metrological planning is essential not only in an individual conformity assessment but in performing a needs-based dimensioning of national metrology systems, for instance in the ENP countries.
 
 ENP country future needs An important final session of this Seminar consisted of group discussions where the participants themselves considered, debated and formulated recommendations about their needs and mechanisms to meet these needs in strengthening metrological and quality infrastructures in these European Neighborhood Policy countries, including alignment to EU requirements where appropriate.
 
 Examples of some recommendations from the group discussions were:
-
-“Some of the developing countries in the Arabic countries have small NMI metrology institutes.
 
 Individually these institutes not cover all the metrology activities. Sharing facilities of neighboring Arabic countries can help build a good and strong NMI.”
 
@@ -128,15 +116,17 @@ Exchange of calibration services between each other; Figure 1 Balancing the cost
 
 ![](../figures/fig-p037-01.png)
 
-systematic basis in this area of conformity assessment and metrology. Being now in possession of the list of responsible metrology experts from ENP countries and having identified areas and mechanisms for cooperation where more support is needed (see above), with the support of TAIEX we could prepare a second workshop in the period before June 2011 to tackle some of those issues which are of special interest to ENP countries.
+International recognition or accreditation for these NMI including an integrated quality management system and regional agreements”.
 
-## Acknowledgments
+All the seminar topics presented are considered of utmost importance for ENP countries, which have a very strong need to acquire first hand information on the basic principles and EU requirements related to metrology as well as to be informed of all the latest developments related to conformity assessment, the Measuring Instruments Directive and to the functioning of the internal market.
 
-This seminar, Metrology & Conformity Assessment (INT MARKT 34468) was organized by WELMEC and EURAMET in co-operation with Directorate General for Enterprise and Industry. We express our deep gratitude to all the lecturers and participants for their active engagement in making this event such a success.
+## 4 Conclusions, future work and
 
-Support for the meeting was provided by TAIEX, the Technical Assistance Information Exchange Instrument of the European Commission. All the presentations of the seminar can be found at:
+suggested actions The development of European Neighboring Policy countries in the field of metrology can usefully take place in a coordinated effort with the assistance of European organizations such as EURAMET and WELMEC, alongside other organizations active in these countries in the wider quality infrastructure context. Liaison and cooperation with Euro-Asian COOMET and the African regional metrology organization AFRIMETS and sub-regional groupings to which several ENP countries belong are also to be encouraged.
 
-http://ec.europa.eu/enlargement/taiex/dyn/ taiex-events/library/detail_en.jsp?EventID=34468
+The main areas for ENP development in the field of metrology are:
+
+1 How to establish a national metrology system, national regulations and needs analysis; organization of regional and sub-regional metrology cooperations in these neighboring countries.
 
 ## 2 Evaluation of NMIs, organization of inter-laboratory
 
@@ -161,3 +151,13 @@ A recommendation would be to continue with the activities supporting ENP countri
 ![](../figures/fig-p038-01.png)
 
 V OLUME LI • N UMBER 3 • J ULY 2010 OIML CERTIFICATE SYSTEM List of OIML Issuing Authorities The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin. For more details, please refer to our web site: www.oiml.org/certificates. Changes since the last issue of the Bulletin are marked by a red square.
+
+systematic basis in this area of conformity assessment and metrology. Being now in possession of the list of responsible metrology experts from ENP countries and having identified areas and mechanisms for cooperation where more support is needed (see above), with the support of TAIEX we could prepare a second workshop in the period before June 2011 to tackle some of those issues which are of special interest to ENP countries.
+
+## Acknowledgments
+
+This seminar, Metrology & Conformity Assessment (INT MARKT 34468) was organized by WELMEC and EURAMET in co-operation with Directorate General for Enterprise and Industry. We express our deep gratitude to all the lecturers and participants for their active engagement in making this event such a success.
+
+Support for the meeting was provided by TAIEX, the Technical Assistance Information Exchange Instrument of the European Commission. All the presentations of the seminar can be found at:
+
+http://ec.europa.eu/enlargement/taiex/dyn/ taiex-events/library/detail_en.jsp?EventID=34468

@@ -83,8 +83,6 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-**Morteza Pooyan**
-
 ## Abstract
 
 Dynamic weighing devices are designed to measure the weight of a vehicle while it is moving over a scale at different speeds. So unlike static scales, there is no need to stop the vehicle for accurate weighing; this makes the weighing process more efficient. One such dynamic weighing system is Weigh-In-Motion (WIM) vehicle scales, which estimate vehicle axle loads without affecting the flow of traffic. WIM technologies allow trucks to be weighed in the traffic flow, without any disruption to operations.
