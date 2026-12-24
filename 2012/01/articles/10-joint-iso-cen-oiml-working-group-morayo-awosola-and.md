@@ -63,8 +63,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-**John Barton**
-
 28 Background The reasons for the harmonisation of CEN/ISO 4064 / OIML R 49 and for the revision of OIML R 49 are as follows:
 
 It is inconvenient to have minor differences between different water meter standards/regulations; the differences arose because each document was revised separately, so an improvement in one was not necessarily included in the others.
@@ -93,20 +91,6 @@ and hot water.
 
 Part 1: Metrological and technical requirements Part 2: Test methods Part 3: Test Report Format Part 4: Non-metrological requirements not covered in Part 1 Part 5: Installation requirements
 
-e) Drafts to be edited to remove the potential for inconsistency between “type approval” and “initial verification”.
-
-f) TC 8/SC 5 Secretariat to review the drafts for consistency with the VIML and OIML D 11.
-
-BIML Director Stephen Patoray gave an update of BIML activities that might have an impact on the work of the JWG.
-
-He mentioned that the revision of the OIML B 6 Directives for Technical Work had been finalised and was about to be published. He explained that changes in the Directives included the amendment of the TC/SC voting system which now requires a majority of the votes cast rather than a majority of the total TC/SC members as previously required. This means that non-voters and abstentions will be excluded from the final vote count. Mr. Patoray supported the JWG decision to submit the drafts as a 3 CD for TC/SC voting because of the technical changes and inconsistencies indentified in the 2 CD.
-
-TC 8/SC 5 meeting resolutions OIML TC 8/SC 5 agreed to reissue the 2 CD Parts 1, 2 and 3 as a 3 CD in view of the technical changes made to the 2 CD at the JWG meeting.
-
-The BIML and ISO editors are to be approached to liaise regarding the final structure and format of the harmonised drafts.
-
-OIML TC 8/SC 5 expresses its thanks to NIST, Ralph Richter and the US water meter manufacturers for their support in making the meeting a successful event. -
-
 ## 3 CD drafts before submission for ISO FDIS and CIML
 
 votes.
@@ -118,6 +102,8 @@ TC 8/SC 5 meeting The meeting of OIML TC 8/SC 5 held on 10 November discussed th
 It was also agreed at the meeting that the TC 8/SC 5 Secretariat would approach those TC 8/SC 5 members that had voted against the 2 CD to assess their response to the JWG decisions.
 
 The current timetable is to issue the 3 CD drafts early in 2012 and for the drafts to be processed and ready for submission to the 2012 CIML Meeting.
+
+e) Drafts to be edited to remove the potential for inconsistency between “type approval” and “initial verification”.
 
 OIML TC 8/SC 5 supported the JWG decisions, including the following:
 
@@ -132,6 +118,18 @@ d) The word ‘endurance’ to be replaced with “durability” throughout the 
 ![](../figures/fig-p030-01.png)
 
 30 Revision of OIML R 60 This meeting of OIML TC 9 Instruments for measuring mass and density was hosted by the PhysikalischTechnische Bundesanstalt (PTB) and was held in the newly constructed conference center, the Kohlrausch Building located at the PTB’s Braunschweig facilities. It was convened by TC 9 Secretariat John Barton (USA) and was attended by representatives from ten Member States/liaisons.
+
+f) TC 8/SC 5 Secretariat to review the drafts for consistency with the VIML and OIML D 11.
+
+BIML Director Stephen Patoray gave an update of BIML activities that might have an impact on the work of the JWG.
+
+He mentioned that the revision of the OIML B 6 Directives for Technical Work had been finalised and was about to be published. He explained that changes in the Directives included the amendment of the TC/SC voting system which now requires a majority of the votes cast rather than a majority of the total TC/SC members as previously required. This means that non-voters and abstentions will be excluded from the final vote count. Mr. Patoray supported the JWG decision to submit the drafts as a 3 CD for TC/SC voting because of the technical changes and inconsistencies indentified in the 2 CD.
+
+TC 8/SC 5 meeting resolutions OIML TC 8/SC 5 agreed to reissue the 2 CD Parts 1, 2 and 3 as a 3 CD in view of the technical changes made to the 2 CD at the JWG meeting.
+
+The BIML and ISO editors are to be approached to liaise regarding the final structure and format of the harmonised drafts.
+
+OIML TC 8/SC 5 expresses its thanks to NIST, Ralph Richter and the US water meter manufacturers for their support in making the meeting a successful event. -
 
 This meeting was convened primarily to allow OIML TC 9 members to consider the appropriate limits for the scope of the next draft (1 CD) of OIML R 60 Metrological regulation for load cells.
 
@@ -151,16 +149,6 @@ An additional item on the meeting agenda was to secure the opinions of TC 9 memb
 
 ![](../figures/fig-p031-01.png)
 
-that any testing to verify the performance of the load cell under these conditions would be best placed in those Recommendations that are applicable to complete weighing instruments.
-
-If software associated with a load cell influences no more than the two processes of: (1) analog to digital conversion and (2) the linearization of the load cell output, then the software should be evaluated using R 60. If the function of the software results in an indication of mass, then that function should be evaluated under other Recommendations (e.g. R 76).
-
-This evaluation of the software should include the identification of the software used and the method used to secure the software.
-
-Further definition of a “family” is needed to use as the basis for classifying load cells.
-
-A draft in the form of an annex to R 60, including examples of required information needed on OIML Certificates, will be developed by a working group. This draft will then be included in the 1 CD at which time it may be commented on by all TC 9 members. - (to the greatest extent possible) followed the prescribed structure of this template. It was critical to determine whether the use of this template would be sanctioned by TC 9.
-
 The following summary includes the notable points of discussion and also the conclusions expressed at the meeting.
 
 Because load cells are not complete weighing instruments, it was recognized that R 60 will not easily conform to the BIML template that has been suggested for use in the revision of all Recommendations. It was decided however, to follow the BIML template wherever possible for the formatting of R 60 during this revision.
@@ -170,3 +158,13 @@ A guide (such as the one found in Part A of the European Cooperation in Legal Me
 There should not be any requirements included in R 60 regarding the effects of eccentric loading, and Metrological regulation for load cells Réglementation métrologique des cellules de pesée OIML R 60 Edition 2000 (E) OIML R 60 Edition 2000 (E) ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE INTERNATIONAL ORGANIZATION OF LEGAL METROLOGY INTERNATIONAL RECOMMENDATION
 
 ![](../figures/fig-p032-01.png)
+
+that any testing to verify the performance of the load cell under these conditions would be best placed in those Recommendations that are applicable to complete weighing instruments.
+
+If software associated with a load cell influences no more than the two processes of: (1) analog to digital conversion and (2) the linearization of the load cell output, then the software should be evaluated using R 60. If the function of the software results in an indication of mass, then that function should be evaluated under other Recommendations (e.g. R 76).
+
+This evaluation of the software should include the identification of the software used and the method used to secure the software.
+
+Further definition of a “family” is needed to use as the basis for classifying load cells.
+
+A draft in the form of an annex to R 60, including examples of required information needed on OIML Certificates, will be developed by a working group. This draft will then be included in the 1 CD at which time it may be commented on by all TC 9 members. - (to the greatest extent possible) followed the prescribed structure of this template. It was critical to determine whether the use of this template would be sanctioned by TC 9.

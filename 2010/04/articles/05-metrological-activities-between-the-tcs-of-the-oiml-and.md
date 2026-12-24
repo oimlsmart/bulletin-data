@@ -48,6 +48,8 @@ series_continuation: false
 
 ## Abstract
 
+### 2.1 ISO
+
 The main scope of the activities of both international metrological and standardization organizations is described in this paper. The extent of the implementation in Ukraine of OIML Publications and ISO/IEC Standards relating to metrology is analyzed.
 
 ## Introduction
@@ -72,9 +74,27 @@ The Metre Convention is the treaty that created the BIPM, an intergovernmental o
 
 The CGPM receives the report of the CIPM on work accomplished; it discusses and examines the arrangements required to ensure the propagation and improvement of the International System of Units (SI); it endorses the results of new fundamental metrological determinations and various scientific resolutions of international scope; and it decides all major issues concerning the organization and development of the BIPM.
 
+The International System of Units (SI) brochure [12] is the essential reference for all those who wish to use the SI correctly. It contains the official definitions of the base units of the SI, and all the decisions of the CIPM and CGPM related to the SI, its formalism and use. The brochure is periodically updated after detailed discussion by the CC for Units (CCU).
+
 The CIPM MRA is a response to a growing need for an open, transparent and comprehensive scheme to give users reliable quantitative information on the comparability of national metrology services and to provide the technical basis for wider agreements negotiated for international trade, commerce and regulatory affairs.
 
 The CIPM has set up a number of CCs, which bring together the world’s experts in their specified fields as advisers on scientific and technical matters. Among the tasks of these CCs are the detailed considerations of advances in physics that directly influence metrology, the preparation of recommendations for discussion at the CIPM, the identification, planning and execution of key comparisons of national measurement standards, UKRAINE Metrological activities between the TCs of the OIML and other International Organizations OLEH VELYCHKO Director of the Institute of State Enterprise “Ukrmetrteststandard”, Kyiv, Ukraine TETYANA GORDIYENKO Head of Department of State Enterprise “UkrSREC”, Kyiv, Ukraine
+
+and the provision of advice to the CIPM on the scientific work in the laboratories of the BIPM. Since the beginning of 2004 the reports of the CCs are only published electronically.
+
+## 2 Main activities of International
+
+Organizations for Standardization in the field of metrology
+
+The International Organization for Standardization (ISO) is a non-governmental organization and one of the world’s foremost developers of voluntary technical standards. The ISO Central Secretariat manages an international standardization system, prepares, produces and disseminates international standards and standards-related documents. These services include coordination of the standards development program, administration of voting on draft standards, the final editing and publication of standards, and information, communication and public relations [7].
+
+The Technical Management Board (TMB) is an ISO body which develops standards or guides on all matters concerning the organization, coordination, strategic planning, and programming of the technical work of ISO including the establishment and dissolution of technical committees (TCs), particularly in the field of metrology.
+
+ISO standards are developed by TCs, SCs or project committees comprising experts from the industrial, technical and business sectors which have asked for the standards, and which subsequently put them to use.
+
+These experts may be joined by representatives of government agencies, testing laboratories, consumer associations, non-governmental organizations and academic circles. Each TC and SC has a secretariat assigned to an ISO member national body (for example, AFNOR, DIN, ANSI, etc.).
+
+Stakeholders in international standardization comprise all those groups having an interest in international standardization because they are affected by it and wish therefore to contribute to the process of the development of international standards. Stakeholders participate in the technical work of ISO through national delegations appointed by the member national
 
 bodies of ISO or, if they are organized in international or broadly-based organizations, through liaison organizations. In addition to international standards, ISO can also offer other forms of normative agreements (e.g. ISO Guide, ISO Publicly Available Specification (PAS), ISO Technical Specification (TS), ISO Technical Report (TR) for situations where speedy publication is important, and has developed a schematic representation of the different types of agreements.
 
@@ -88,31 +108,11 @@ ISO collaborates with its two sector based, international partners, the Internat
 
 The IEC is the leading global organization that prepares and publishes international standards for all electrical, electronic and related technologies. These serve as a basis for national standardization and as references when drafting international tenders and contracts. The IEC charter embraces all electrotechnologies including electronics, magnetic and electromagnetic, electroacoustics, multimedia, telecommunication, and energy production and distribution, as well as associated general disciplines such as terminology and symbols, electromagnetic compatibility, measurement and performance, dependability, design and development, safety and the environment [8].
 
-and the provision of advice to the CIPM on the scientific work in the laboratories of the BIPM. Since the beginning of 2004 the reports of the CCs are only published electronically.
-
-The International System of Units (SI) brochure [12] is the essential reference for all those who wish to use the SI correctly. It contains the official definitions of the base units of the SI, and all the decisions of the CIPM and CGPM related to the SI, its formalism and use. The brochure is periodically updated after detailed discussion by the CC for Units (CCU).
-
-## 2 Main activities of International
-
-Organizations for Standardization in the field of metrology
-
-### 2.1 ISO
-
-The International Organization for Standardization (ISO) is a non-governmental organization and one of the world’s foremost developers of voluntary technical standards. The ISO Central Secretariat manages an international standardization system, prepares, produces and disseminates international standards and standards-related documents. These services include coordination of the standards development program, administration of voting on draft standards, the final editing and publication of standards, and information, communication and public relations [7].
-
-The Technical Management Board (TMB) is an ISO body which develops standards or guides on all matters concerning the organization, coordination, strategic planning, and programming of the technical work of ISO including the establishment and dissolution of technical committees (TCs), particularly in the field of metrology.
-
-ISO standards are developed by TCs, SCs or project committees comprising experts from the industrial, technical and business sectors which have asked for the standards, and which subsequently put them to use.
-
-These experts may be joined by representatives of government agencies, testing laboratories, consumer associations, non-governmental organizations and academic circles. Each TC and SC has a secretariat assigned to an ISO member national body (for example, AFNOR, DIN, ANSI, etc.).
-
-Stakeholders in international standardization comprise all those groups having an interest in international standardization because they are affected by it and wish therefore to contribute to the process of the development of international standards. Stakeholders participate in the technical work of ISO through national delegations appointed by the member national
+Table 1 Structure of OIML Publications developed by OIML TCs, and of National Standards of Ukraine in the field of metrology Total publications Designation of the OIML TC OIML (D/R/V) DSTU OIML TC 1 Terminology 0/0/1 - TC 2 Units of measurement 1/0/0 1 TC 3 Metrological control 12/2/0 9 TC 4 Measurement standards and calibration and verification devices 4/0/0 3 TC 5 General requirements for measuring instruments 2/0/0 - TC 6 Prepackaged products 0/3/0 - TC 7 Measuring instruments for length and associated quantities 0/10/0 1 TC 8 Measurement of quantities of fluids 2/26/0 8 TC 9 Instruments for measuring mass and density 1/22/0 5 TC 10 Instruments for measuring pressure, force and associated quantities 0/7/1 1 TC 11 Instruments for measuring temperature and associated quantities 1/8/0 - TC 12 Instruments for measuring electrical quantities 0/0/0 - TC 13 Measuring instruments for acoustics and vibration 0/10/0 - TC 14 Measuring instruments for used for optics 0/1/0 - TC 15 Measuring instruments for ionizing radiations 1/3/0 - TC 16 Instruments for measuring pollutants 1/10/0 - TC 17 Instruments for physical-chemical measurements 1/11/0 - TC 18 Medical measuring instruments 0/11/0 - Total: 26/124/2 28
 
 ## 3 Joint activities of the Technical
 
 Committees of the OIML and other International Organizations in the field of metrology A joint declaration was signed by the BIPM, the OIML and ILAC. In preparing it, the CIPM recognized that its MRA was complemented by similar Arrangements drawn up by the OIML and ILAC. Indeed all three are interlinked and all support the equivalence and acceptability of SI-traceable measurements world-wide. The aim of this international measurement system is to provide users with measurement results which can be accepted everywhere without the need for further measurements.
-
-The BIPM works in close cooperation with several other international bodies concerned with metrology. Relations are also maintained through representation of the bodies on relevant CCs, and through the activities of the BIPM staff on external committees.
 
 The TCs and SCs, and many project teams/ maintenance teams carry out the standards work of the IEC. These working groups (WG) are composed of people from all around the world who are experts in electrotechnology. The great majority of them come from industry, while others from commerce, government, test laboratories, research laboratories, academia, and consumer groups also contribute to the work.
 
@@ -120,17 +120,17 @@ ISO and IEC publications can be identified by their ISO or IEC number, through t
 
 Ukraine has been an ISO and an IEC full member since 1993 and participates in its TC and SC projects for the preparation of international standards and other normative documents.
 
-Table 1 Structure of OIML Publications developed by OIML TCs, and of National Standards of Ukraine in the field of metrology Total publications Designation of the OIML TC OIML (D/R/V) DSTU OIML TC 1 Terminology 0/0/1 - TC 2 Units of measurement 1/0/0 1 TC 3 Metrological control 12/2/0 9 TC 4 Measurement standards and calibration and verification devices 4/0/0 3 TC 5 General requirements for measuring instruments 2/0/0 - TC 6 Prepackaged products 0/3/0 - TC 7 Measuring instruments for length and associated quantities 0/10/0 1 TC 8 Measurement of quantities of fluids 2/26/0 8 TC 9 Instruments for measuring mass and density 1/22/0 5 TC 10 Instruments for measuring pressure, force and associated quantities 0/7/1 1 TC 11 Instruments for measuring temperature and associated quantities 1/8/0 - TC 12 Instruments for measuring electrical quantities 0/0/0 - TC 13 Measuring instruments for acoustics and vibration 0/10/0 - TC 14 Measuring instruments for used for optics 0/1/0 - TC 15 Measuring instruments for ionizing radiations 1/3/0 - TC 16 Instruments for measuring pollutants 1/10/0 - TC 17 Instruments for physical-chemical measurements 1/11/0 - TC 18 Medical measuring instruments 0/11/0 - Total: 26/124/2 28
+The BIPM works in close cooperation with several other international bodies concerned with metrology. Relations are also maintained through representation of the bodies on relevant CCs, and through the activities of the BIPM staff on external committees.
 
 Table 2 Structure of ISO and IEC standards developed by ISO and IEC TCs, and of the national standards of Ukraine in the field of metrology Total no. of standards Name of ISO or IEC TC ISO or IEC DSTU ISO, DSTU IEC ISO TCs TC 12 Quantities, units, symbols, conversion factors 14 1 (MOD)* TC 30 Measurement of fluid flow in closed conduits 37 8 TC 48 Laboratory equipment 87 4 TC 69 Applications of statistical methods 23 6 TC 85 Nuclear energy 52 10 TC 108 Mechanical vibration, shock and condition monitoring 106 32 TC 113 Hydrometry 72 7 TC 158 Analysis of gases 23 8 TC 172 Optics and photonics 22 8 TC 213 Dimensional and geometrical product specifications and verification 105 15 Total: 541 99 IEC TCs TC 1 Terminology (for MI) 9 1 TC 13 Electrical energy measurement, tariff- and load control 15 4 TC 25 Quantities and units 11 1 TC 29 Electroacoustics 46 4 TC 38 Instrument transformers 8 2 TC 45 Nuclear instrumentation 25 2 TC 65 Industrial-process measurement, control and automation 11 3 TC 66 Safety of measuring, control and laboratory equipment 8 4 TC 85 Measuring equipment for electrical and electromagnetic quantities 41 13 3 (MOD)* Total: 174 34 The OIML, BIPM, ISO and IEC participate in the Joint Committee for Guides in Metrology (JCGM), and the Joint Committee on Coordination of Assistance to Developing Countries in Metrology, Accreditation and Standardization (JCDCMAS).
 
 The JCGM has responsibility for the Guide to the Expression of Uncertainty in Measurement (GUM) [10] and the International Vocabulary of Metrology – Basic and General Concepts and Associated Terms (VIM) [11]. The JCGM-WG1 recently completed its first Supplement to the GUM, and JCGM-WG2 recently completed a revised edition of the VIM (VIM 3).
 
-Developing and publishing joint international standards and guides are an important element of the activity of international organizations for standardization. International Standard ISO/IEC 17025 “General requirements for the competence of testing and calibration laboratories” and international Guide ISO/IEC Guide 43 “Proficiency testing by interlaboratory comparisons” (two parts), ISO/IEC Guide 2 “Standardization and related activities” establish requirements for quality systems, especially for NMIs, and requirements for the accreditation of independent laboratories, especially calibration laboratories.
-
 ## 4 Harmonization of Ukrainian National
 
 Standards with OIML Publications and ISO/IEC Standards and Guides The general structure of OIML publications and the corresponding harmonization of national standards of Ukraine (DSTU OIML) is given in Table 1 [1–5].
+
+Developing and publishing joint international standards and guides are an important element of the activity of international organizations for standardization. International Standard ISO/IEC 17025 “General requirements for the competence of testing and calibration laboratories” and international Guide ISO/IEC Guide 43 “Proficiency testing by interlaboratory comparisons” (two parts), ISO/IEC Guide 2 “Standardization and related activities” establish requirements for quality systems, especially for NMIs, and requirements for the accreditation of independent laboratories, especially calibration laboratories.
 
 The structure of the ISO and IEC standards developed by ISO and IEC TCs, and of the national standards of Ukraine (DSTU ISO or DSTU IEC) in the
 

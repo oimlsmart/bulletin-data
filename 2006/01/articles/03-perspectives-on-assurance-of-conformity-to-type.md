@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-AMBLER THOMPSON
-
 NIST, USA
 
 Certain weaknesses may be identified in the current OIML Certificate System for Measuring Instruments, and these are discussed in this paper:

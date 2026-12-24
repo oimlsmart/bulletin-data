@@ -383,13 +383,25 @@ series_continuation: false
 
 10 h a m b u r g 2 0 1 8 Hamburg 2018 The Guest Speakers were Dr. Ole Janssen, Deputy Director General, Directorate “Innovation and Technology Policies”, Federal Ministry for Economic Affairs and Energy (BMWI) and Dr. Torsten Sevecke, State Counsel of the Hamburg Ministry of Economy, Transport and Innovation.
 
+17 h a m b u r g 2 0 1 8 metrology as an important element of the quality infrastructure of a country makes perfect sense in an interconnected world.
+
+2018 OIML CEEMS Award The 2018 OIML CEEMS Award was made to Prof. Carlos Augusto de Azevedo of the Ministerio Da Industria, Comercio Exterior e Serviços – MDIC, Instituto Nacional De Metrologia, Qualidade E Tecnologia – INMETRO, Brazil. He has made a major contribution to bringing legal metrology services to the most remote populations along the Amazon River.
+
+BIPM and the RLMOs to “sell” metrology as a package that is part of the QI for a country. We will work on this together.
+
+## 4 Closer cooperation is required with other
+
+international organizations, especially the BIPM.
+
+h a m b u r g 2 0 1 8 successful in finding the right candidate to be proposed for appointment as the new BIML Director. There will be a presentation by the candidate under agenda item 4.2 and you will have the opportunity to discuss his candi - dacy during the meeting.
+
+The 53rd CIML Meeting and associated events were held at the Radisson Blu Hotel in Hamburg, Germany, during the week of 8–12 October 2018.
+
 Their Welcome Speeches are reproduced in full.
 
 CIML President Dr. Roman Schwartz also gave a full report to the CIML.
 
 The Resolutions of the CIML Meeting are available on the OIML website under the “Structure” section.
-
-The 53rd CIML Meeting and associated events were held at the Radisson Blu Hotel in Hamburg, Germany, during the week of 8–12 October 2018.
 
 Sunset over Hamburg Harbor (Photo: BIML) Radisson Blu Hotel, Hamburg (Photo: BIML)
 
@@ -398,6 +410,8 @@ Sunset over Hamburg Harbor (Photo: BIML) Radisson Blu Hotel, Hamburg (Photo: BIM
 ![](../figures/fig-p011-02.png)
 
 Opening address by Dr. Roman Schwartz, CIML President Ladies and Gentlemen, dear Colleagues and Friends, It is my very great pleasure to welcome you to the FiftyThird Meeting of the International Committee of Legal Metrology. Welcome to Germany, welcome to Hamburg!
+
+The International Committee of Legal Metrology is holding its 53rd meeting here in Hamburg for the first time in my city and we are very proud to have you here. We asked in the “upper circles” if it was possible to give you the best weather ever, and He decided yes! So what you see outside is the legal standard here in Hamburg, the best weather for your conference Ladies and Gentlemen. As my colleague told you, I am responsible for the Harbor and for other matters here in Hamburg. You have seen our shipping lines and the big cargo terminals; this is the heart of our city and all of industry transits through the port. For over a hundred years Hamburg has been a major industrial port, moving people and goods all over the world and so we are very proud to see you here in our beautiful city especially with these excellent weather conditions. You have been holding your meetings worldwide since 1955 and you have seen different cities; you have a very interesting agenda for your meeting and from my point of view legal metrology is very important for human beings considering all the industrial products they will use in their lifetime. We are very happy to have you here and I know you will be visiting the Airbus site. The aviation industry here is responsible for even more metrology questions than the shipping lines or the Harbor. The aviation industry here in Hamburg is the second largest in Europe and, together with our colleagues in France, we try to be much better than our colleagues in the United States! The people of Hamburg have worked hard to hold your congress here in Hamburg. It took us nearly ten years to build a new opera house! This is not as long as some colleagues in other cities such as Berlin to build the airport and I haven’t yet seen it’s finished! So please feel free to visit the opera house in the center of the Harbor – it is free of charge to visit but you may not be able to buy a ticket for a music concert, although there is a beautiful view with this beautiful weather. I hope you enjoy visiting my city here in Hamburg. Thank you very much.
 
 I thank you all for coming!
 
@@ -471,6 +485,8 @@ Germany is a founding member of the OIML, which was created in 1955. Germany ful
 
 OIML Certification System I am pleased that an important step in that direction was taken by the OIML with the launch of the new OIML Certification System on the 1st of January 2018. I am optimistic that the stakeholders in that system – most importantly the manufacturers of measuring instru - ments and the utilizing National Authorities – will soon discover the benefits: namely that unnecessary and costly double testing is avoided by mutually recognizing qualified certificates and related test results.
 
+I am pleased that the Selection Committee was very
+
 German Metrology Law Legal Metrology is an important pillar of Germany’s quality infrastructure.
 
 Verifiably safe products, efficient market surveil - lance and a consistent metrology system guarantee fair trade and are important factors for a competitive business location.
@@ -505,8 +521,6 @@ Containers being loaded in the Harbor (Photo: BIML)
 
 14 h a m b u r g 2 0 1 8 Dear Mr. President, Ladies and Gentlemen, Thank you very much for the opportunity to speak to you. On behalf of the Senate of the Free and Hanseatic and the City of Hamburg I would like to welcome you here in my home town.
 
-The International Committee of Legal Metrology is holding its 53rd meeting here in Hamburg for the first time in my city and we are very proud to have you here. We asked in the “upper circles” if it was possible to give you the best weather ever, and He decided yes! So what you see outside is the legal standard here in Hamburg, the best weather for your conference Ladies and Gentlemen. As my colleague told you, I am responsible for the Harbor and for other matters here in Hamburg. You have seen our shipping lines and the big cargo terminals; this is the heart of our city and all of industry transits through the port. For over a hundred years Hamburg has been a major industrial port, moving people and goods all over the world and so we are very proud to see you here in our beautiful city especially with these excellent weather conditions. You have been holding your meetings worldwide since 1955 and you have seen different cities; you have a very interesting agenda for your meeting and from my point of view legal metrology is very important for human beings considering all the industrial products they will use in their lifetime. We are very happy to have you here and I know you will be visiting the Airbus site. The aviation industry here is responsible for even more metrology questions than the shipping lines or the Harbor. The aviation industry here in Hamburg is the second largest in Europe and, together with our colleagues in France, we try to be much better than our colleagues in the United States! The people of Hamburg have worked hard to hold your congress here in Hamburg. It took us nearly ten years to build a new opera house! This is not as long as some colleagues in other cities such as Berlin to build the airport and I haven’t yet seen it’s finished! So please feel free to visit the opera house in the center of the Harbor – it is free of charge to visit but you may not be able to buy a ticket for a music concert, although there is a beautiful view with this beautiful weather. I hope you enjoy visiting my city here in Hamburg. Thank you very much.
-
 Dr. Torsten Sevecke gives his welcome speech (Photo: PTB) Welcome speech by Dr. Torsten Sevecke, State Council of the Hamburg Ministry of Economy, Transportation and Innovation Fountain in the city center (Photo: BIML)
 
 ![](../figures/fig-p015-01.png)
@@ -527,6 +541,8 @@ Membership Concerning the changes in membership of our Committee, I am pleased t
 
 Ms. Diane Allan — Canada Mr. QIN Yizhi — China Mr. Jairo Enrique Malaver Barbosa — Colombia Eng. Abdallah Moantasser — Egypt Dott. Giuseppe Capuano — Italy Mrs. Merita Mustafai — Macedonia Dr. Bobjoseph Mathew — Switzerland Dr. Ludovic Manege — Tanzania Mr. Boonyarit Kalayanamit — Thailand Mr. Richard Sanders — United Kingdom I am also pleased to welcome the Republic of Kiribati as a new Corresponding Member.
 
+I am also pleased to point out that all the RLMOs have been invited to participate in the OIML-CS Management Committee as observers. Dr. Miki will be giving a comprehensive oral report during our meeting. Other organizations I would like to mention four other organizations with which we maintain regular contacts: the International Organization for Standardization (ISO), the World Health Organization (WHO) concerning medical devices, CODEX Alimentarius concerning food packag - ing labelling, and UNECE WP.6 regarding regulatory cooperation.
+
 As President Mason stated in Colombia last year, we can again confirm that interest in the work of the OIML across the globe has never been greater and we can all be proud of this fact. We will certainly not rest on our laurels, but take this as an incentive and motivation to work hard in order to keep this high level of interest and remain relevant in a rapidly changing world.
 
 Presidential Council As CIML President, I have reviewed and slightly modified the composition of the Presidential Council (PC). I appreciate that Charles Ehrlich, Sergey Golubev, Yukinobu Miki and Corinne Lagauterie continue to be members of the Council, and I have also invited Bill Loizides, Mairead Buckley, Himba Cheelo, and Bobjoseph Mathew to join as new members. Their support and advice is precious to me as President and I value their contributions.
@@ -537,21 +553,9 @@ Convener training and support You will be given detailed information on convener
 
 I understand that the situation of Project Group conveners is often difficult. I have great respect for the conveners and for the work they carry out, which is often in addition to their work in their national institute, however one of the concerns I have is that globally, the project management needs to be analyzed and improved. I personally attended a convener training HAMBURG 2018 53rd CIML Meeting 9–12 October 2018 Hamburg, Germany
 
-h a m b u r g 2 0 1 8 successful in finding the right candidate to be proposed for appointment as the new BIML Director. There will be a presentation by the candidate under agenda item 4.2 and you will have the opportunity to discuss his candi - dacy during the meeting.
-
-Still on the subject of the Bureau Staff, in January 2018 we were pleased to welcome Paul Dixon into his role as BIML Assistant Director, having been appointed by the CIML in Colombia.
-
-Finally, also during our meeting in Hamburg the CIML will be discussing and voting on the renewal of the contract of Ian Dunmill. You will recall that in Colombia, the CIML voted to not appoint a Selection Committee for the renewal of his contract.
-
-Financial status Under item 8, the BIML Director will give a detailed report on the financial situation of the Organization. The global financial health of the Organization is good. I would like to emphasize, however, that in addition to this overall financial situation, it is necessary to keep a close watch on the cash position, and in particular the cash flow, if the Organization is to continue to function smoothly. Our dependence on subscriptions from Member States as the principal source of income means that we rely on timely payments coming in from our Members, in particular the larger ones.
-
-At the 15th International Conference in Strasbourg we discussed the surplus which built up in the accounting period 2012–2016, and decided that this surplus should primarily be used for PG training, in order to improve the efficiency of our technical work. Related to that discussion, at the last CIML meeting we started to think about the appropriate level of reserves that the Organization should hold. Under agenda item 8.5 of this meeting we will resume the discussion on the surplus and reserves with the aim of submitting a proposal for consideration by the 16th Conference in 2020. It is my firm belief and strong recommendation that we focus the discussion on investment in the future of our Organization in order to ensure that the OIML remains viable and be well prepared for the future. I will come back to this at the end of my report when I will speak about my vision and goals for the Organization.
-
-Corresponding Members Corresponding Members now benefit much more than in the past from their membership thanks mainly to the interactivity of the OIML website. They can now also participate actively in our technical work, though of course they do not have voting rights.
-
-After discussion at the PC meeting in 2018 it was agreed that a proposal should be developed to ask CIML Members about the possibility of introducing four session at the BIML to provide my thoughts on how good project management would help the delivery of Draft Recommendations and Documents. This was based on my personal experience with the revision of R 76. It is my intention that information on project management be incorporated into future training courses.
-
 At our CIML meeting in 2017 I said that I consider it crucial for our Organization that we keep the relevant publications up to date. As we have limited resources, these must be allocated to carrying out key tasks. I have therefore asked the BIML to produce a list of all the Recommendations so that priorities for publication reviews can be identified.
+
+At our CIML meeting in 2017 I summarized my vision as follows:
 
 I also asked if the BIML would be able to offer even more support, at least for high priority projects, so that the conveners can focus on the technical aspects of their projects. This is certainly something I will discuss further with the new BIML Director and the PC.
 
@@ -561,15 +565,19 @@ BIML staff I would now like to report to you on the BIML staff, especially the s
 
 As you know, Stephen Patoray will retire at the end of 2018 after eight years as BIML Director. At last year’s meeting in Colombia, Resolution no. 2017/3 was approved with the aim of appointing a new BIML Director at the 2018 CIML meeting. Based on that Resolution and on B 13:2004 Procedure for the appoint - ment of the BIML Director and Assistant Directors, a Selection Committee was established, composed of six members of the Presidential Council. I have informed CIML Members about the selection process and its outcome by letter, and I will be giving a report under agenda item 4.1.
 
-I am pleased that the Selection Committee was very
+Still on the subject of the Bureau Staff, in January 2018 we were pleased to welcome Paul Dixon into his role as BIML Assistant Director, having been appointed by the CIML in Colombia.
 
-17 h a m b u r g 2 0 1 8 metrology as an important element of the quality infrastructure of a country makes perfect sense in an interconnected world.
+Finally, also during our meeting in Hamburg the CIML will be discussing and voting on the renewal of the contract of Ian Dunmill. You will recall that in Colombia, the CIML voted to not appoint a Selection Committee for the renewal of his contract.
 
-OIML-IEC and OIML-ILAC/IAF cooperation I am pleased to report that the liaisons with the IEC and ILAC/IAF also remain a very significant part of the OIML’s work. We are going to renew our MoUs with both the IEC and ILAC/IAF at our meeting in Hamburg and I very much look forward to the signing ceremony under agenda item 9.4. I am pleased that Mr. Frans Vreeswijk, IEC General Secretary and CEO, Mrs. Merih Malmqvist Nilsson, ILAC Chair, and Mr. Xiao Jianhua, IAF Chair, will personally attend the CIML meeting in Hamburg to represent their organizations.
+Financial status Under item 8, the BIML Director will give a detailed report on the financial situation of the Organization. The global financial health of the Organization is good. I would like to emphasize, however, that in addition to this overall financial situation, it is necessary to keep a close watch on the cash position, and in particular the cash flow, if the Organization is to continue to function smoothly. Our dependence on subscriptions from Member States as the principal source of income means that we rely on timely payments coming in from our Members, in particular the larger ones.
 
-One of the key reasons for updating our MoUs is to address the new OIML Certification System (OIML-CS) which came into force on 1 January 2018.
+At the 15th International Conference in Strasbourg we discussed the surplus which built up in the accounting period 2012–2016, and decided that this surplus should primarily be used for PG training, in order to improve the efficiency of our technical work. Related to that discussion, at the last CIML meeting we started to think about the appropriate level of reserves that the Organization should hold. Under agenda item 8.5 of this meeting we will resume the discussion on the surplus and reserves with the aim of submitting a proposal for consideration by the 16th Conference in 2020. It is my firm belief and strong recommendation that we focus the discussion on investment in the future of our Organization in order to ensure that the OIML remains viable and be well prepared for the future. I will come back to this at the end of my report when I will speak about my vision and goals for the Organization.
 
-Concerning the cooperation with IEC, Paul Dixon and myself met several times with representatives of the IEC (Chris Agius, Executive Secretary of IECEx; Mark Amos, IECEx secretariat; Dr. Thorsten Arnhold, IECEx Management Committee Chair) to discuss the renewal of our MoU and possibilities to strengthen our cooperation in the future. Paul Dixon and I were also distinct classes for Corresponding Members. So under agenda item 8.5 I propose that we have an initial discussion with a view to presenting a proposal that could be put to the 16th Conference in 2020.
+Vision and goals I spoke of my vision and goals a year ago in Colombia. I believe that our Organization is in very good shape, but that we still face some challenges to ensure that we are well prepared for the future.
+
+Corresponding Members Corresponding Members now benefit much more than in the past from their membership thanks mainly to the interactivity of the OIML website. They can now also participate actively in our technical work, though of course they do not have voting rights.
+
+After discussion at the PC meeting in 2018 it was agreed that a proposal should be developed to ask CIML Members about the possibility of introducing four session at the BIML to provide my thoughts on how good project management would help the delivery of Draft Recommendations and Documents. This was based on my personal experience with the revision of R 76. It is my intention that information on project management be incorporated into future training courses.
 
 The revised SI and cooperation with the BIPM As I said last year in Colombia, I consider the good and fruitful cooperation with other International Organizations as very important.
 
@@ -583,21 +591,11 @@ In my new role as CIML President I have not yet had very many opportunities to m
 
 ![](../figures/fig-p018-02.png)
 
-18 h a m b u r g 2 0 1 8 OIML-CS On 1 January 2018, the new OIML Certification System (OIML-CS) came into force and replaced the former Basic Certificate System and the Mutual Acceptance Arrangement (MAA). The first OIML-CS Management Committee (MC) meeting was held in Sydney, Australia on 21–22 March 2018, in conjunction with a meeting of the Review Committee, which is a sub-committee of the MC, and a lab-tour and symposium organized by the host, NMI Australia. As the Chairman of the provisional Management Committee (prMC) I attended all the meetings, which were very successful with almost 50 participants from 18 countries. At the time of compiling this report there are 12 OIML Issuing Authorities, 20 Utilizers, two Associates and 19 categories of measuring instruments. The objective for 2020 is 36 categories. I would again like to stress the importance of awareness raising and identifying potential opportuni - ties. ‘Standard’ presentations will be made available which can then be used when talking about or promoting the OIML-CS. It is important, for instance, to get the message across that a Member State does benefit from the OIML-CS not only as an OIML Issuing Authority, but also as a Utilizer, with full voting rights in the MC. In addition, Corresponding Members can also benefit as Associates.
+OIML-IEC and OIML-ILAC/IAF cooperation I am pleased to report that the liaisons with the IEC and ILAC/IAF also remain a very significant part of the OIML’s work. We are going to renew our MoUs with both the IEC and ILAC/IAF at our meeting in Hamburg and I very much look forward to the signing ceremony under agenda item 9.4. I am pleased that Mr. Frans Vreeswijk, IEC General Secretary and CEO, Mrs. Merih Malmqvist Nilsson, ILAC Chair, and Mr. Xiao Jianhua, IAF Chair, will personally attend the CIML meeting in Hamburg to represent their organizations.
 
-Together, we can all help promote the OIML-CS and ensure it is successful. It is also important to ensure that the OIML-CS is included on the agenda of RLMO meetings.
+One of the key reasons for updating our MoUs is to address the new OIML Certification System (OIML-CS) which came into force on 1 January 2018.
 
-We will be given detailed reports during our meeting from the MC Chairperson, Cock Oosterman and from the Executive Secretary, Paul Dixon under agenda item 11.
-
-Vision and goals I spoke of my vision and goals a year ago in Colombia. I believe that our Organization is in very good shape, but that we still face some challenges to ensure that we are well prepared for the future.
-
-At our CIML meeting in 2017 I summarized my vision as follows:
-
-## 1 Technical work – there is a need to improve the
-
-effectiveness of our technical work with the aim of keeping the relevant Recommendations and Docu - ments up to date. It is therefore important that we identify the priority for reviewing and updating publications. We must use all available resources to carry out key tasks and identify possibilities to further support conveners.
-
-## 2 OIML-CS – to make it a success we need to continue
+Concerning the cooperation with IEC, Paul Dixon and myself met several times with representatives of the IEC (Chris Agius, Executive Secretary of IECEx; Mark Amos, IECEx secretariat; Dr. Thorsten Arnhold, IECEx Management Committee Chair) to discuss the renewal of our MoU and possibilities to strengthen our cooperation in the future. Paul Dixon and I were also distinct classes for Corresponding Members. So under agenda item 8.5 I propose that we have an initial discussion with a view to presenting a proposal that could be put to the 16th Conference in 2020.
 
 to promote it to manufacturers and to potential Utilizers and Associates. To support this, further promotional activities will be undertaken and invited to attend the IECEx Management Committee meeting in Cannes, France, on 20–21 September 2018, where we gave a report primarily about the current status of the OIML-CS.
 
@@ -606,8 +604,6 @@ Please refer to CIML agenda items 9.3 and 9.4 for more information.
 RLMOs I am pleased to report that as in previous years, over the past year BIML staff have attended meetings of a number of regional legal metrology organizations.
 
 I personally hope to be able to accept invitations to RLMO meetings in the future.
-
-I am also pleased to point out that all the RLMOs have been invited to participate in the OIML-CS Management Committee as observers. Dr. Miki will be giving a comprehensive oral report during our meeting. Other organizations I would like to mention four other organizations with which we maintain regular contacts: the International Organization for Standardization (ISO), the World Health Organization (WHO) concerning medical devices, CODEX Alimentarius concerning food packag - ing labelling, and UNECE WP.6 regarding regulatory cooperation.
 
 CEEMS Advisory Group (AG) and CEEMS activities Concerning CEEMS, the Advisory Group is now established and B 19 Terms of Reference for the Advisory Group on matters concerning Countries and Economies with Emerging Metrology Systems (CEEMS) has been published. A joint project of the CEEMS AG with the BIPM is the revision of D 1 Considerations for a Law on Metrology, and in the future we envisage even closer cooperation with the BIPM, especially in capacity building and Quality Infrastructure (QI) activities. Improvements have been made to the webpages for CEEMS activities (including translation into French) and some further upgrading is ongoing to address the training centers.
 
@@ -619,13 +615,19 @@ There have been three successful Pilot Training Center events in Kenya, P.R. Chi
 
 19 h a m b u r g 2 0 1 8 additional promotional materials made available.
 
+18 h a m b u r g 2 0 1 8 OIML-CS On 1 January 2018, the new OIML Certification System (OIML-CS) came into force and replaced the former Basic Certificate System and the Mutual Acceptance Arrangement (MAA). The first OIML-CS Management Committee (MC) meeting was held in Sydney, Australia on 21–22 March 2018, in conjunction with a meeting of the Review Committee, which is a sub-committee of the MC, and a lab-tour and symposium organized by the host, NMI Australia. As the Chairman of the provisional Management Committee (prMC) I attended all the meetings, which were very successful with almost 50 participants from 18 countries. At the time of compiling this report there are 12 OIML Issuing Authorities, 20 Utilizers, two Associates and 19 categories of measuring instruments. The objective for 2020 is 36 categories. I would again like to stress the importance of awareness raising and identifying potential opportuni - ties. ‘Standard’ presentations will be made available which can then be used when talking about or promoting the OIML-CS. It is important, for instance, to get the message across that a Member State does benefit from the OIML-CS not only as an OIML Issuing Authority, but also as a Utilizer, with full voting rights in the MC. In addition, Corresponding Members can also benefit as Associates.
+
+Together, we can all help promote the OIML-CS and ensure it is successful. It is also important to ensure that the OIML-CS is included on the agenda of RLMO meetings.
+
+We will be given detailed reports during our meeting from the MC Chairperson, Cock Oosterman and from the Executive Secretary, Paul Dixon under agenda item 11.
+
+## 1 Technical work – there is a need to improve the
+
+effectiveness of our technical work with the aim of keeping the relevant Recommendations and Docu - ments up to date. It is therefore important that we identify the priority for reviewing and updating publications. We must use all available resources to carry out key tasks and identify possibilities to further support conveners.
+
+## 2 OIML-CS – to make it a success we need to continue
+
 ## 3 CEEMS – greater cooperation is required with the
-
-BIPM and the RLMOs to “sell” metrology as a package that is part of the QI for a country. We will work on this together.
-
-## 4 Closer cooperation is required with other
-
-international organizations, especially the BIPM.
 
 A small task group should look at this within the current framework. A suggestion is for the Directors and Presidents to meet, which would result in a winwin situation if done in the right way. My proposal is that after the PC meeting in March 2019, a respective “Task Group 2023” be formed, including the President, the two Vice-Presidents, the new BIML Director, the two Assistant Directors, and one or two PC members, with a view to elaborating proposals to be put forward to the CIML in 2019 or the 16th Conference in 2020. Leading on from this, it is crucial that the OIML adapts to address the key challenges of the 21st century such as digitization, analysis of big data, better market surveillance and remote verification.
 
@@ -643,15 +645,9 @@ Group visit to Airbus (Photo: PTB)
 
 Three OIML Medals, and Five Letters of Appreciation.
 
-2018 OIML CEEMS Award The 2018 OIML CEEMS Award was made to Prof. Carlos Augusto de Azevedo of the Ministerio Da Industria, Comercio Exterior e Serviços – MDIC, Instituto Nacional De Metrologia, Qualidade E Tecnologia – INMETRO, Brazil. He has made a major contribution to bringing legal metrology services to the most remote populations along the Amazon River.
-
 Brazil is a country covering 8.5 million km2, in which creating an adequate infra structure to provide legal metrology services is a major challenge.
 
 In the case of the Amazon River this challenge is even larger, as access to the most remote populations is only by the river itself.
-
-To resolve this problem, Prof. Azevedo is the mentor of a fluvial unit containing a total infrastructure to provide legal metrology services, among other research activities. In 2017 the first unit was released and recently a second unit was inaugurated providing, in addition to the legal metrology services, a DNA research laboratory.
-
-The fluvial units will cover 61 municipalities along the Amazon River during one year, performing inspections on behalf of the Weights and Measurements Institute of the Amazon State (IPEM-AM) in Brazil. One vessel is equipped with three laboratories (prepackage, health and chrono-tacographs) and one multimedia center and the second has volume, mass and length laboratories.
 
 CIML Member for Brazil Mr. Raimundo Alves de Rezende (right) receives the OIML CEEMS Award from Dr. Roman Schwartz (left) on behalf of Prof. Carlos Augusto de Azevedo (Photo: PTB) Prof. Carlos Augusto de Azevedo (Photo: INMETRO)
 
@@ -659,11 +655,9 @@ CIML Member for Brazil Mr. Raimundo Alves de Rezende (right) receives the OIML C
 
 ![](../figures/fig-p021-04.png)
 
-21 h a m b u r g 2 0 1 8 Dr. Roman Schwartz presents an OIML Medal to Mrs. Annecke van Spronssen (Photo: PTB) Dr. Roman Schwartz presents an OIML Medal to Mr. George Teunisse (Photo: PTB)
+To resolve this problem, Prof. Azevedo is the mentor of a fluvial unit containing a total infrastructure to provide legal metrology services, among other research activities. In 2017 the first unit was released and recently a second unit was inaugurated providing, in addition to the legal metrology services, a DNA research laboratory.
 
-- Dr. Roman Schwartz presents an OIML Medal to Mr. Stephen Patoray (Photo: PTB) 2018 Letters of Appreciation During the Awards ceremony at the 53rd CIML Meeting, the OIML President also gave Letters of Appreciation to the following individuals in recognition of their contribution to the work of the OIML:
-
-George Teunisse, Dr. Toshiyuki Takatsuji, Mr. Jaco Marneweck, Ms. Galina Bityukova, and Mr. Roland Nater.
+The fluvial units will cover 61 municipalities along the Amazon River during one year, performing inspections on behalf of the Weights and Measurements Institute of the Amazon State (IPEM-AM) in Brazil. One vessel is equipped with three laboratories (prepackage, health and chrono-tacographs) and one multimedia center and the second has volume, mass and length laboratories.
 
 2018 OIML Medals During the Awards ceremony at the 53rd CIML Meeting, the CIML President gave OIML Medals to the following individuals in recognition of their contribution to the work of the OIML: Ms. Anneke van Spronssen, Mr. George Teunisse, and Mr. Stephen Patoray.
 
@@ -676,6 +670,14 @@ George Teunisse, Dr. Toshiyuki Takatsuji, Mr. Jaco Marneweck, Ms. Galina Bityuko
 ![](../figures/fig-p022-08.png)
 
 22 h a m b u r g 2 0 1 8 CEEMS Workshop Ensuring Quality to Access Markets: A Reform Toolkit “This is exactly what we needed!”
+
+21 h a m b u r g 2 0 1 8 Dr. Roman Schwartz presents an OIML Medal to Mrs. Annecke van Spronssen (Photo: PTB) Dr. Roman Schwartz presents an OIML Medal to Mr. George Teunisse (Photo: PTB)
+
+George Teunisse, Dr. Toshiyuki Takatsuji, Mr. Jaco Marneweck, Ms. Galina Bityukova, and Mr. Roland Nater.
+
+- Dr. Roman Schwartz presents an OIML Medal to Mr. Stephen Patoray (Photo: PTB) 2018 Letters of Appreciation During the Awards ceremony at the 53rd CIML Meeting, the OIML President also gave Letters of Appreciation to the following individuals in recognition of their contribution to the work of the OIML:
+
+A Reform Toolkit” was co-hosted by the PTB and the World Bank Group. Eighty-eight participants from 48 countries and 17 participants from separate institutions attended the seminar. During the workshop, the new Quality Infrastructure (QI) Reform Toolkit was presented. In today’s highly competitive global markets, a country’s ability to produce high-quality products is directly linked to its economic success. Product quality is at the root of Germany’s economic growth and prosperity, with the trademark “Made in Germany”
 
 The Seminar “Legal metrology in practice” was open to representatives of OIML Member States and Corresponding Member countries, representatives from RLMOs, potential OIML Issuing Authorities, Utilizers and Associates, and manufacturer representatives. It took place on Monday 8 October 2018 and comprised two main parts: 1 - Monday morning: Technical visit – “Post-market” activities The objective of the first part of the Seminar was to show how national regulations for measuring instruments are enforced. Examples are taximeters, storage tanks for mineral oil in harbors, and truck scales that are verified regularly by the “Verification Authority North” based in Hamburg. Delegates were able to visit both the Authority with its test facilities for taxis etc., located in the center of Hamburg, and also the harbor area with storage tanks for mineral oil.
 
@@ -693,8 +695,6 @@ Honorary Professor Dr. Roman Schwartz, CIML President and Vice President of the 
 
 The seminar “Ensuring Quality to Access Markets:
 
-A Reform Toolkit” was co-hosted by the PTB and the World Bank Group. Eighty-eight participants from 48 countries and 17 participants from separate institutions attended the seminar. During the workshop, the new Quality Infrastructure (QI) Reform Toolkit was presented. In today’s highly competitive global markets, a country’s ability to produce high-quality products is directly linked to its economic success. Product quality is at the root of Germany’s economic growth and prosperity, with the trademark “Made in Germany”
-
 being a selling point across the globe.
 
 Therefore, the German government is naturally committed to enabling its partners in emerging and developing countries to access new markets and strengthen their competitiveness by enhancing the quality of their products. In the framework of its tech - nical cooperation, it places special emphasis on the core of its own quality production: a well-functioning quality infrastructure (QI). Such a QI system offers proof that products and services comply with the necessary market requirements regarding quality and safety. It can therefore boost trade and reduce trade costs, enhance technology transfer and innovation, increase invest - ments and competitiveness, and protect consumers. The importance of QI for economic, ecological and social development is reflected in the development agenda of the German government and the European Union. In the new German Aid for Trade strategy, quality infrastructure was identified as one of the main pillars for enhancing the capabilities of developing countries to reap the benefits of free, fair and safe trade.
@@ -707,6 +707,12 @@ On behalf of the Federal Ministry for Economic Cooperation and Development (BMZ)
 
 24 h a m b u r g 2 0 1 8 example of Legal Metrology. Therefore, after the presentation of the toolkit as a whole, participants split into working groups during a break-out session in order to apply the Rapid Diagnostic Tool to Legal Metrology. In lively discussions the participants used the toolkit questionnaires and tested for their applicability. During the break-out sessions and in the following plenary session, input and feedback on the main findings were provided to the World Bank and PTB Team, and open questions were discussed.
 
+structure institutions and supports small and mediumsized enterprises. This is realized following a demandoriented and systematic approach, oriented towards international good practices. The outstanding effects of this cooperation are reflected in economic development and the strengthening of consumer protection.
+
+In 2016, the World Bank Group and the PTB formally established a partnership which increased their collaboration in the implementation of QI development cooperation and led to the elaboration of this QI diagnostic and reform toolkit.
+
+This product will help practitioners and governments to analyze and assess the QI system in a particular country in a holistic manner. It also provides an overview of international good practices, recom - mendations on QI reforms and on coherent support for those reforms and the necessary capacity development. The presentation of the QI Reform toolkit in the framework of the CIML Meeting aimed at publicizing the toolkit to the participants, especially to countries who may use it to evaluate their QI systems, as well as to obtain feedback from the experts in usability and content of the instruments and raise awareness on the importance of quality infrastructure for economic, environmental and social development. Participants were made familiar with the QI Reform toolkit, its instruments and its practical application, using the Contact:
+
 Using the toolkit questionnaires, the quality of the metrological infrastructure of a country can be assessed and also the further necessary development steps can be identified. This lively practical test of the toolkit has demonstrated that it passed its baptism of fire with distinction. Andy Henson, Director of the International Liaison and Communication Department of the BIPM, was very impressed with the concept and the functionality of the QI toolkit: “This is exactly what we needed!” he said.
 
 The feedback obtained is currently being incorporated into the final publication which is scheduled to be published in March 2019.
@@ -714,12 +720,6 @@ The feedback obtained is currently being incorporated into the final publication
 In the meanwhile, more information on its content and related topics can be found here:
 
 www.worldbank.org/qi or www.ptb.de/qitoolkit.
-
-structure institutions and supports small and mediumsized enterprises. This is realized following a demandoriented and systematic approach, oriented towards international good practices. The outstanding effects of this cooperation are reflected in economic development and the strengthening of consumer protection.
-
-In 2016, the World Bank Group and the PTB formally established a partnership which increased their collaboration in the implementation of QI development cooperation and led to the elaboration of this QI diagnostic and reform toolkit.
-
-This product will help practitioners and governments to analyze and assess the QI system in a particular country in a holistic manner. It also provides an overview of international good practices, recom - mendations on QI reforms and on coherent support for those reforms and the necessary capacity development. The presentation of the QI Reform toolkit in the framework of the CIML Meeting aimed at publicizing the toolkit to the participants, especially to countries who may use it to evaluate their QI systems, as well as to obtain feedback from the experts in usability and content of the instruments and raise awareness on the importance of quality infrastructure for economic, environmental and social development. Participants were made familiar with the QI Reform toolkit, its instruments and its practical application, using the Contact:
 
 Susanne Wendt Project Coordinator German Institute of Metrology (PTB) Susanne.Wendt@ptb.de
 

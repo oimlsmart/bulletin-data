@@ -130,6 +130,8 @@ series_continuation: false
 
 ## Abstract
 
+OIML R 125 Measuring systems for the determination of the mass of liquids in storage tanks W. KOLACZIA, BEV – Bundesamt für Eich- und Vermessungswesen OIML TC8/SC1 Secretariat
+
 OIML R 125 specifies the metrological and technical requirements for the pattern approval and verification of instruments used to determine the mass of liquid contained in a tank using methods which measure the mass-related properties of the liquid while it is in a static state. But it does not include instruments which determine the mass of the liquid by methods such as weighing, or measuring the volume and the density and converting this into mass. This paper presents a method based on the hydrostatic pressure of the liquid determining the mass of the liquid directly in accordance with OIML R 125.
 
 ## 1 Scope
@@ -146,13 +148,33 @@ The procedure for a direct mass determination of liquids in vertical cylindrical
 
 The liquid column above the dip-plate level gives rise to a hydrostatic pressure, which also depends on the height of the column and on the density of the liquid in the storage tank. If h is the height of the liquid column and ρ the density of the liquid, then:
 
+Vo ⋅ Uρ/mo = Uρ/ρ (13) Therefore the contribution of the relative uncertainty of the determination of the density to the total relative uncertainty Um+m0 / (m + m0) of the mass of the total amount of liquid in the storage tank is:
+
+≤ [3.5 × 10-3 m/(m + mo)+ mo/(m + mo)] ⋅ Uρ/ρ (14)
+
 Δp = ρ ⋅ g ⋅ h (1) where Δp is the difference of pressure between the surface of the liquid and the (lower) reference level and g is the acceleration due to gravity. For the mass m the following applies:
 
 m = ρ ⋅ V = ρ ⋅ h ⋅ A (2) where A is the mean cross-sectional area of the storage tank between the surface of the liquid and the reference level. Substituting for h according to (1) in (2) leads to (3) This shows that the mass is completely determined by the parameters Δp, A and g. In order to determine the mass, it is therefore sufficient if one knows the difference of the pressure at the surface of the liquid and that in the lower reference level, the mean crosssectional area of the storage tank and the acceleration due to gravity at the site of the storage tank.
 
 Equation (3) is only a first approximation, of course, which has to be corrected. It is assumed implicitly that the density of air above the surface of the liquid is the same everywhere. This is not the case, since the air density and pressure increase as height decreases. The change in pressure can be assumed as linear within the measuring range of the tank; so for the change of the air pressure ΔpA applies:
 
-OIML R 125 Measuring systems for the determination of the mass of liquids in storage tanks W. KOLACZIA, BEV – Bundesamt für Eich- und Vermessungswesen OIML TC8/SC1 Secretariat
+ΔpA = f A ⋅ (hmax – h) (4) where hmax is the distance between the upper reference level and the lower reference level. Therefore we have to complete equation (1) as follows:
+
+Δp – ΔpA = Δp – f A ⋅ (hmax – h) = ρ ⋅ g ⋅ h (5) where Δp is now the pressure difference between the upper and the lower reference level. This leads to:
+
+(6) But also the mean cross-sectional area of the storage tank changes due to the head of liquid in the tank. If ΔA represents this change of the cross-sectional area, then for the mass m of the liquid equation (7) applies:
+
+(16) If one takes into account the corrections for the change of air pressure which is dependent on height and the change of the mean cross-sectional area of the storage tank because of the liquid head, for the calculation of the mass m the following equation applies: (17) where:
+
+(18) applies.
+
+For the mass m of the liquid equation (9) applies:
+
+(9)
+
+(7) For the change of the mean cross-sectional area of the storage tank equation (8) applies [2]:
+
+(8) where ρref is the density, which is the base for the calculation of the capacity table, E is Young’s modulus of elasticity, ri are the mean radii of the single courses, ti is the thickness of the courses, Δhi is the height of the courses and hi is the distance of the upper edge of the i th course from the lower reference level, where hn = h applies.
 
 If all corrections shall be carried out as given above, a series of parameters has to be known besides the difference of pressure, the mean cross-sectional area of the storage tank and the acceleration due to gravity. These include, especially, the factor f A for the correction of the air pressure for the altitude and the density ρ of the liquid. The remaining parameters are constant quantities, which can be taken either from the calibration certificate or from the tank calibration data. The factor f A has to be determined as follows [1]:
 
@@ -162,37 +184,13 @@ f A = 1.25 × 10-4 m-1 × 101 325 Pa = 12.67 Pa ⋅ m-1 The density ρ of the li
 
 Δp’ = ρ ⋅ g ⋅Δh and therefore:
 
+mtotal = m + mo = m + Vo ⋅ ρ (12) where Vo can be found in the calibration certificate. The relative uncertainty of the determination of the density ρ of the liquid adds to the relative uncertainty of the determination of the mass mo of the amount of liquid below the reference level and is:
+
 (11) The relative uncertainty of the determination of the density ρ of the liquid adds to the relative uncertainty of the determination of the mass m as follows: for a density ρ ≥ 650 kg/m3 the contribution due to the correction of the air pressure is ≤ 2.0 × 10-3 Uρ/ρ and a deformation of the storage tank due to hydrostatic pressure is ≤ 1.5 × 10-3 Uρ/ρ; Therefore, even in the case of a strict correlation of the two uncertainty components where they have to be added arithmetically this leads to a contribution to the relative uncertainty Um/m of the mass being ≤ 3.5 × 10-3 Uρ/ρ .
 
 The mass m of an amount of liquid above the lower reference level can be determined by the procedure as described above. For inventory or for fiscal control the mass of the whole amount of liquid in the storage tank has to be determined. This is the sum of the mass m of the amount of liquid above the lower reference level and the mass mo of the amount of liquid below, which can be determined as the product of the volume Vo below the lower reference level and the density ρ of the liquid. For the mass mtotal of the total amount of liquid in the storage tank, equation (12) applies:
 
-ΔpA = f A ⋅ (hmax – h) (4) where hmax is the distance between the upper reference level and the lower reference level. Therefore we have to complete equation (1) as follows:
-
-Δp – ΔpA = Δp – f A ⋅ (hmax – h) = ρ ⋅ g ⋅ h (5) where Δp is now the pressure difference between the upper and the lower reference level. This leads to:
-
-(6) But also the mean cross-sectional area of the storage tank changes due to the head of liquid in the tank. If ΔA represents this change of the cross-sectional area, then for the mass m of the liquid equation (7) applies:
-
-(7) For the change of the mean cross-sectional area of the storage tank equation (8) applies [2]:
-
-(8) where ρref is the density, which is the base for the calculation of the capacity table, E is Young’s modulus of elasticity, ri are the mean radii of the single courses, ti is the thickness of the courses, Δhi is the height of the courses and hi is the distance of the upper edge of the i th course from the lower reference level, where hn = h applies.
-
-For the mass m of the liquid equation (9) applies:
-
-(9)
-
-the pipe above the upper edge of the storage tank (see Fig. 2), to a pressure sensor installed outside the storage tank. The transfer of pressure of the head of liquid on the pressure sensor is carried out without loss by the gas column standing in this pipe.
-
-Figure 2 Bubbling system In order to compensate the gas pressure above the liquid, the pressure in a specific reference level is transferred by a pipe without loss at the same time to a pressure sensor (see Fig. 4), acting as a transducer. This reference level has to be situated above the maximum filling height. The force resulting from the pressure difference and the piston cross-sectional area is transferred by a lever transmission to an automatic selfindicating weighing instrument of accuracy class II and indicated in units of mass (g or kg), taking into account the acceleration due to gravity. The indicated value is transferred to evaluation electronics where data processing, indication of the value and registration take place.
-
-For the determination of the density of the liquid in the storage tank, a further pipe is installed in a given distance Δh. The pressure difference Δp’ between this level and that in the lower reference level is used for the calculation of the density according to equation (11). By a check switch system (see Fig. 3) a particular storage tank out of several tanks can be chosen and connected to a weighing unit consisting of a pressure sensor, a lever transmission and a weighing instrument. So, valves are installed in the pressure lines as well as in the bubble gas lines of each storage tank which are switched and controlled by a central control unit.
-
-Systems with continuous bubbling comprise additional valves in the bubble gas lines (see Fig. 2). The pressure and bubble gas lines are always under measuring pressure up to these valves, by which on the one hand the pressure lines are kept clean and on the other hand the switching time is reduced essentially.
-
-mtotal = m + mo = m + Vo ⋅ ρ (12) where Vo can be found in the calibration certificate. The relative uncertainty of the determination of the density ρ of the liquid adds to the relative uncertainty of the determination of the mass mo of the amount of liquid below the reference level and is:
-
-Vo ⋅ Uρ/mo = Uρ/ρ (13) Therefore the contribution of the relative uncertainty of the determination of the density to the total relative uncertainty Um+m0 / (m + m0) of the mass of the total amount of liquid in the storage tank is:
-
-≤ [3.5 × 10-3 m/(m + mo)+ mo/(m + mo)] ⋅ Uρ/ρ (14)
+where Apiston is the cross-sectional area of the piston in the pressure sensor. According to equation (3) the mass m of a liquid in a storage tank can be calculated in a first approximation as follows:
 
 ## 3 Technical realization
 
@@ -214,11 +212,13 @@ Figure 1 Measuring system for the determination of the mass of liquids in storag
 
 ![](../figures/fig-p013-02.png)
 
-where Apiston is the cross-sectional area of the piston in the pressure sensor. According to equation (3) the mass m of a liquid in a storage tank can be calculated in a first approximation as follows:
+the pipe above the upper edge of the storage tank (see Fig. 2), to a pressure sensor installed outside the storage tank. The transfer of pressure of the head of liquid on the pressure sensor is carried out without loss by the gas column standing in this pipe.
 
-(16) If one takes into account the corrections for the change of air pressure which is dependent on height and the change of the mean cross-sectional area of the storage tank because of the liquid head, for the calculation of the mass m the following equation applies: (17) where:
+Figure 2 Bubbling system In order to compensate the gas pressure above the liquid, the pressure in a specific reference level is transferred by a pipe without loss at the same time to a pressure sensor (see Fig. 4), acting as a transducer. This reference level has to be situated above the maximum filling height. The force resulting from the pressure difference and the piston cross-sectional area is transferred by a lever transmission to an automatic selfindicating weighing instrument of accuracy class II and indicated in units of mass (g or kg), taking into account the acceleration due to gravity. The indicated value is transferred to evaluation electronics where data processing, indication of the value and registration take place.
 
-(18) applies.
+For the determination of the density of the liquid in the storage tank, a further pipe is installed in a given distance Δh. The pressure difference Δp’ between this level and that in the lower reference level is used for the calculation of the density according to equation (11). By a check switch system (see Fig. 3) a particular storage tank out of several tanks can be chosen and connected to a weighing unit consisting of a pressure sensor, a lever transmission and a weighing instrument. So, valves are installed in the pressure lines as well as in the bubble gas lines of each storage tank which are switched and controlled by a central control unit.
+
+Systems with continuous bubbling comprise additional valves in the bubble gas lines (see Fig. 2). The pressure and bubble gas lines are always under measuring pressure up to these valves, by which on the one hand the pressure lines are kept clean and on the other hand the switching time is reduced essentially.
 
 ### 3.1 Pressure sensor
 

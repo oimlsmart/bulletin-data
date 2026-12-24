@@ -56,11 +56,6 @@ source_pdf: oiml_bulletin_july_2018.pdf
 series_continuation: false
 ---
 
-OIML-CS
-
-# Update on the OIML Certification System (OIML-CS)
-
-Cock Oosterman (Netherlands)  
 MC Chairperson
 
 ## Introduction
@@ -69,9 +64,17 @@ The OIML Certification System (OIML-CS) came into operation on 1 January 2018 wi
 
 The objective of the OIML-CS is to avoid unnecessary re-testing when obtaining national type evaluations and approvals. OIML Issuing Authorities approved by the OIML-CS Management Committee issue OIML Certificates and OIML type evaluation reports for measuring instruments according to the relevant OIML Recommendation. National or regional authorities then utilize these OIML Certificates and/or OIML type evaluation reports to issue national or regional approvals. By this approach, the measuring instrument type needs to be tested only once by an approved test laboratory.
 
+On 1 January 2018 the OIML-CS was launched. The OIML-CS consists of two schemes: Scheme A (comparable with the MAA) and Scheme B (comparable with the Basic Certificate System). Furthermore, OIML Issuing Authorities shall comply with ISO/IEC 17065 requirements and the Test Laboratories shall comply with ISO/IEC 17025. The OIML-CS was launched with non-automatic weighing instruments (R 76) and load cells (R 60) in Scheme A. All other categories of measuring instruments started in Scheme B and will be transferred to scheme A within two years. In 2020, all instruments shall be under Scheme A, meaning that Scheme B Certificates will no longer be issued. By this approach, the OIML-CS will have succeeded in upgrading all certificates to a level that meets the
+
+![](../figures/fig-p029-01.png)
+
 At present, ten OIML Issuing Authorities and 21 Test Laboratories are approved under the OIML-CS as competent bodies to perform tests and examinations according to the relevant OIML Recommendations. These authorities are located in Australia (NMIA), Denmark (Force), France (LNE), Germany (PTB), Japan (NMIJ), Netherlands (NMi), P.R. China (NIM), Slovakia (SLM), Switzerland (METAS) and the United Kingdom (NMO). These countries, plus Belgium, Cambodia, Canada, Colombia, Cuba, India, Korea (R.), Latvia, Namibia, New Zealand, South Africa and the United States, have committed to utilize OIML Certificates and/or OIML type evaluation reports for issuing national type approvals.
 
 The OIML-CS covers 18 categories of measuring instruments such as utility meters, automatic and non-automatic weighing instruments, taximeters and fuel measuring instruments (including fuel dispensers).
+
+OIML-CS
+
+# Update on the OIML Certification System (OIML-CS)
 
 ## OIML Certification System development
 
@@ -87,29 +90,25 @@ Although the Basic Certificate System functioned correctly, improvements were ne
 
 To improve the system, the OIML Mutual Acceptance Arrangement (MAA) was established in 2005, which led to the creation of a Declaration of Mutual Confidence (DoMC) between different countries for each category of measuring instrument. The MAA was based on accreditation or peer assessment of the testing laboratory according to ISO/IEC 17025. By December 2017 over 4000 certificates had been issued under the Basic System and the MAA, of which more than 1000 were issued under the MAA. However, the MAA was limited to only three categories of measuring instruments – water meters (R 49), load cells (R 60) and non-automatic weighing instruments (R 76). Having two systems in parallel, with a limited number of categories of instruments under the MAA and having no requirements for determining the competence of the Issuing Authority led to the need to revise the complete system.
 
-On 1 January 2018 the OIML-CS was launched. The OIML-CS consists of two schemes: Scheme A (comparable with the MAA) and Scheme B (comparable with the Basic Certificate System). Furthermore, OIML Issuing Authorities shall comply with ISO/IEC 17065 requirements and the Test Laboratories shall comply with ISO/IEC 17025. The OIML-CS was launched with non-automatic weighing instruments (R 76) and load cells (R 60) in Scheme A. All other categories of measuring instruments started in Scheme B and will be transferred to scheme A within two years. In 2020, all instruments shall be under Scheme A, meaning that Scheme B Certificates will no longer be issued. By this approach, the OIML-CS will have succeeded in upgrading all certificates to a level that meets the
-
-![](../figures/fig-p029-01.png)
-
 OIML Basic Certificate System, Mutual Aceptance Arrangement and OIML Certification System
 
 current international standards (instead of self-declaration). Meeting the International Accreditation Forum (IAF) and the International Laboratory Accreditation Cooperation (ILAC) accreditation requirements should encourage potential authorities to participate in the OIML-CS and accept OIML Certificates and/or OIML type evaluation reports. All OIML Certificates issued under the Basic System and the MAA remain valid, and transition arrangements have been established to use “old” test data under the new system.
 
 ## OIML-CS operational on 1 January 2018
 
-The first OIML-CS Scheme A Certificates started to be issued directly after the OIML-CS became operational. Potential OIML Issuing Authorities had already taken steps to prepare for the new system in 2017 and had provided their applications and supporting documentation to the Executive Secretary for review. Issuing Participants under the MAA who applied for the OIML-CS were able to directly continue their work as an OIML Issuing Authority under Scheme A without further assessment of their Test Laboratory(ies). The first certificates for OIML R 60 and R 76 were issued in January 2018.
+Members of the Management Committee (MC)
 
 Potential OIML Issuing Authorities (IAs) who applied under Scheme B had to first be reviewed by the experts on the Review Committee (RC). The Management Committee members were consulted by the Executive Secretary by email and conducted an electronic vote on the OIML IAs based on the recommendations from the RC. The Management Committee members approved these bodies as OIML Issuing Authorities under the OIML-CS. As a result, the first Scheme B Certificates were issued in March 2018.
 
 With this recognition, OIML Issuing Authorities under the OIML-CS are able to serve their clients with OIML Certificates from the outset of the system in 2018 and can continue their activities under the OIML-CS. More countries have shown an interest in participating or are already in the process of participating. These developments will provide manufacturers with more opportunities to place their products on a global market.
 
-## First OIML-CS Management Committee meeting
+The first OIML-CS Scheme A Certificates started to be issued directly after the OIML-CS became operational. Potential OIML Issuing Authorities had already taken steps to prepare for the new system in 2017 and had provided their applications and supporting documentation to the Executive Secretary for review. Issuing Participants under the MAA who applied for the OIML-CS were able to directly continue their work as an OIML Issuing Authority under Scheme A without further assessment of their Test Laboratory(ies). The first certificates for OIML R 60 and R 76 were issued in January 2018.
 
 The first OIML-CS Management Committee (MC) meeting took place on 21–22 March 2018 at NMI Australia. In total 21 countries (Australia, Belgium,
 
 ![](../figures/fig-p030-01.png)
 
-Members of the Management Committee (MC)
+## First OIML-CS Management Committee meeting
 
 P.R. China, Cambodia, Colombia, Cuba, Denmark, France, Germany, India Japan, Korea, Latvia, Netherlands, New Zealand, Russian Federation, Slovakia, South Africa, Switzerland, United Kingdom and United States) were represented as members of the Management Committee. In addition, liaison organizations (SIM, ILAC, IAF, WELMEC and IEC) and manufacturers’ associations (CECIP and CECOD) participated in the meeting.
 
@@ -125,9 +124,9 @@ Smart utility meters are already widely installed in different regions. These me
 
 Countries such as Colombia, Cambodia, Cuba and India now draw full benefit from the OIML-CS as Utilizers to overcome this obstacle. They trust the competence of approved OIML Issuing Authorities which perform type examination of measuring instruments. Their trust in the OIML Certificates and associated type evaluation reports is based on the quality infrastructures of the OIML Issuing Authorities and accompanying Test Laboratories.
 
-## Transition arrangements from OIML Basic/MAA to OIML-CS
-
 In October 2017 at the 52nd CIML meeting in Colombia, CIML Members approved a resolution to replace the OIML Basic System and the MAA with the OIML-CS from 1 January 2018. OIML certificates (and associated type evaluation reports) issued under the previous Systems remain valid. However, transition arrangements are still needed to enable the use of “old” test data for certification under the OIML-CS.
+
+## Transition arrangements from OIML Basic/MAA to OIML-CS
 
 As previously mentioned, the OIML-CS consist of two schemes, A and B, which are comparable to the MAA and Basic systems. The main difference between Scheme A and Scheme B is that a Test Laboratory has to demonstrate its competence by peer assessment or accreditation in order to participate in Scheme A. The participation of a Legal Metrology Expert in these assessments is mandatory. To give the opportunity to Test Laboratories to demonstrate their compliance for a specific instrument (the specific OIML Recommendation), Test Laboratories are allowed to issue Scheme B Certificates for a two-year period. Thereafter, no Scheme B Certificates may be issued for that category of instrument. According to the OIML-CS, test data obtained under the Basic System cannot be used for Scheme A. Hence, the instruments that were tested under the Basic System have to be retested if the manufacturer wants a Scheme A Certificate. Both OIML Issuing Authorities and manufacturers agreed that this is an unfavorable situation and the test data should be trusted when this data is obtained under certain conditions, e.g. accreditation.
 

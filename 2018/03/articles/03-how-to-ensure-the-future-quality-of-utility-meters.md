@@ -39,16 +39,13 @@ source_pdf: oiml_bulletin_july_2018.pdf
 series_continuation: false
 ---
 
-UTILITY METERS
-
-# How to ensure the future quality of utility meters
-
-KATY KLAUENBERG and CLEMENS ELSTER  
 Physikalisch-Technische Bundesanstalt (PTB), Germany
 
 ## Abstract
 
 OIML Guide 20 [1] states that the key elements of metrological quality control for utility meters are initial verification, followed by subsequent verification at periodic intervals.
+
+UTILITY METERS
 
 Focusing on subsequent verification, the PTB has developed a procedure that guarantees with high confidence that 95 % of the measuring instruments fulfil conformance standards at all times. This procedure exceeds the scope of OIML Guide 20, current practices and former German regulations that merely guarantee that measuring instruments fulfil conformance standards at the time of inspection.
 
@@ -96,6 +93,8 @@ OIML G 20 [1] states, “one generally accepted aim of legal metrology is that a
 
 Standard sampling methods [20, 2, 21] verify the compliance of measuring instruments at the time of inspection. They do not verify compliance during an extension of the period of validity (as acknowledged in the introduction to [1]). To predict future compliance based on a sample of devices, a so-called reliability function needs to be assumed. Section 2.1 describes the linear reliability function, which allows the future requirement of 95 % to be transformed into a higher requirement at the time of verification.
 
+The linear reliability function is the simplest such function and is approximately equivalent to the well-known exponential reliability model, which has a constant failure rate. (Cf. [11] for detailed reasoning and limitations.)
+
 Based on this transformation, the method in section 2.2 (called the Default Method here) applies standard attribute sampling methods [2]. Application of this method relies on minimum assumptions. Section 2.3 relies on the linear transformation as well, but makes use of a more efficient method for meters whose measurement deviation is known to take a certain form and for which measurement deviation is the only cause of failure. A theorem [8] has shown that verifying stricter thresholds for the measurement deviation then guarantees regulation (R) when the well-known sampling plans in [1] are applied.
 
 These two alternative methods are combined in section 2.4.
@@ -111,8 +110,6 @@ for validity extension periods $T$ and ages at the time of inspection $t_i$. Thi
 ![](../figures/fig-p019-01.png)
 
 **Figure 1** Transformation of the 95 % reliability required at the time of the next inspection $t_2 + T$ into a reliability $p_i$ at the time of the current inspection $t_2$ for a linearly decreasing number of functioning meters in a lot (Cf. equation (1).)
-
-The linear reliability function is the simplest such function and is approximately equivalent to the well-known exponential reliability model, which has a constant failure rate. (Cf. [11] for detailed reasoning and limitations.)
 
 When the time periods $T$ and $t_i$ are not known exactly, [11] also generalizes the linear transformation (1). For example, when authorities know the date of the next inspection only in terms of the calendar year, and when in addition the lot is composed of meters with different ages (where $d$ is the maximum age difference in a lot, and $t_i = t_1 + T(i - 1)$ composed of the initial period of validity $t_1$ and $(i - 1)$ extensions of length $T$), then the required proportion of compliant meters increases to
 
@@ -159,10 +156,6 @@ Regulation (R) can be guaranteed by verifying the transformed reliability $p_i$ 
 
 [^1]: The specification of test properties is a subjective decision. Typically, a type I error of 10 % – or equivalently a confidence of 90 % – is chosen at the required reliability $p_i$ (that is, no more than every 10th lot of unsatisfactory quality is to be falsely accepted), and a type II error of 5 % is chosen at the reliability level $q_i &gt; p_i$ (that is, no more than every 20th lot of satisfactory quality is to be falsely rejected).
 
-Specific sampling plans may be calculated efficiently via software or may be retrieved from look-up tables. Table 1 in the Appendix contains an extract of typical settings for ease of application. In brief, the default procedure for guaranteeing regulation (R) is summarized as follows:
-
----
-
 **Procedure 1:** Default Method
 
 - provide evidence verifying assumptions (1) and (2);
@@ -172,6 +165,15 @@ Specific sampling plans may be calculated efficiently via software or may be ret
 - the lot is accepted when $c$ or fewer devices are non-conforming, and is not accepted otherwise.
 
 ---
+
+- provide evidence verifying assumptions (1), (2) and (3);
+- look up $1/\gamma$ in Table 2 (or use equations (2) and (3));
+- decide on single or double sampling;
+- choose the row in Table 3 or 4 according to the lot size;
+- verify $n$ randomly selected utility meters;
+- the lot is accepted when
+  - all meters are compliant with respect to all criteria other than measurement deviation, and
+  - no more than $c$ devices have a measurement deviation larger than $\Delta/\gamma$;
 
 **Example 2:** Default Method
 
@@ -186,6 +188,8 @@ The main advantage of these default sampling plans is their simplicity: look-up 
 ### 2.3 The Efficient Method
 
 When, in addition to the minimum assumptions of the Default Method, knowledge about the quality of utility meters is available, more efficient sampling plans are conceivable. The high costs associated with replacing in-service utility meters may be reduced, allowing effort to instead be directed towards improving specific quality characteristics of meters and obtaining evidence verifying these characteristics.
+
+evidence verifying the above assumptions does application of the sampling plans in [1] guarantee future conformance of 95 %.
 
 A quality characteristic whose quantitative impact was proven in [8] is measurement deviation. Specifically, when the following assumptions hold, it is now known that at least $100p_i$ % of a population meets specification $\Delta$:
 
@@ -211,24 +215,17 @@ That is, instead of requiring a large sample to verify the high reliability $p_i
 
 To verify the stricter specification above, standard sampling procedures such as [2] can again be applied. Consequently, the more efficient sampling plans in [1] (which were formerly used in Germany) guarantee regulation (R) when the assumptions (3) apply. These sampling plans are more efficient than the Default Method yet also provide a higher level of protection to consumers against malfunctioning meters and incorrect utility bills than with previous practice. That is, only with the mathematical proof in [8] and only with
 
-evidence verifying the above assumptions does application of the sampling plans in [1] guarantee future conformance of 95 %.
-
 For ease of application, the single and double sampling plans of [1, 2] are reproduced in Tables 3 and 4 in the Appendix.
 
 In brief, the efficient procedure for guaranteeing regulation (R) is summarized as follows:
 
 ---
 
-**Procedure 2:** Efficient Method
+Specific sampling plans may be calculated efficiently via software or may be retrieved from look-up tables. Table 1 in the Appendix contains an extract of typical settings for ease of application. In brief, the default procedure for guaranteeing regulation (R) is summarized as follows:
 
-- provide evidence verifying assumptions (1), (2) and (3);
-- look up $1/\gamma$ in Table 2 (or use equations (2) and (3));
-- decide on single or double sampling;
-- choose the row in Table 3 or 4 according to the lot size;
-- verify $n$ randomly selected utility meters;
-- the lot is accepted when
-  - all meters are compliant with respect to all criteria other than measurement deviation, and
-  - no more than $c$ devices have a measurement deviation larger than $\Delta/\gamma$;
+---
+
+**Procedure 2:** Efficient Method
 
 otherwise, the lot is not accepted.
 

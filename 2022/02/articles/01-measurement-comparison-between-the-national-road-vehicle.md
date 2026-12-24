@@ -55,8 +55,6 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-**T. Beckmann, W. Siemann, F. Märtens, R. Wynands, E. Chatagny, S. Farron, D. Sprecher, F. Assi**
-
 ## Abstract
 
 In this paper we report on a measurement comparison between different reference installations for the measurement of road vehicle speed. The mobile reference systems of the Federal Institute of Metrology (METAS) in a first step and of the Federal Office of Metrology and Surveying (BEV) in a second step were installed in parallel along each of the two fixed reference systems of the Physikalisch-Technische Bundesanstalt (PTB), one on a rural road, another on a motorway. All the devices were found to be fully in pairwise agreement with each other, with offsets much smaller than the combined measurement uncertainty of the devices.
@@ -64,6 +62,8 @@ In this paper we report on a measurement comparison between different reference 
 ## 1 Introduction
 
 In view of the fact that there are more than 1.25 million road deaths worldwide per year [1, 2] it is an important task for public authorities to implement suitable measures for traffic safety. To save lives, several fields of action are involved: inherently safe construction of roads and roadsides, safer cars (to avoid accidents and to reduce the severity of injuries), better emergency assistance infrastructures, effective education of drivers about proper behavior, and enforcement of traffic rules by the police or other authorities [3–5]. A particularly prominent role is played by speed enforcement because about one third of all road deaths are due to inappropriate or excessive speed [2, 6, 7].
+
+* ORCID numbers of certain authors (https://orcid.org): Robert Wynands: 0000-0002-4518-9703 Daniel Sprecher: 0000-0003-2739-6431
 
 Each country has its own rules for traffic enforcement. In general, speed measuring instruments must fulfill formal and metrological requirements, for instance inspired by OIML R 91:1990 Radar equipment for the measurement of the speed of vehicles [8]. An obvious requirement for a speed measuring instrument is the correctness of the speed value that is displayed. This can be tested by setting up the device under test next to a reference speed measuring instrument and comparing the outputs. Performing this test on a public road offers the advantage that the full spectrum of vehicle types (cars, trucks, motorcycles, etc.) and vehicle makes is present.
 
@@ -76,8 +76,6 @@ Implicit in this strategy is the fact that the reference instrument has a suffic
 PTB operates two fixed reference installations for measuring vehicle speed. One is installed on a rural road (one lane in each direction, speed limit 70 km/h), the other one is on a motorway. Up to 2018, a section of the A39 motorway was used (two lanes in the same direction, no speed limit). When the A39 sensors were lost due to roadworks, a new site was chosen on the A2 motorway (three lanes in the same direction, dynamically changing speed limits, sometimes no limit at all).
 
 On the rural road and on the A39, the system consists of two sets of four piezoelectric sensors mounted flush with the road surface; one set each on neighboring lanes. Within each set the sensors are TRAFFIC Measurement comparison between the national road vehicle speed standards of Germany, Austria and Switzerland T. BECKMANN, W. SIEMANN, F. MÄRTENS, R. WYNANDS* Physikalisch-Technische Bundesanstalt (PTB), Bundesallee 100, 38116 Braunschweig, Germany E. CHATAGNY, S. FARRON, D. SPRECHER*, F. ASSI Federal Institute of Metrology (METAS), Lindenweg 50, 3003 Bern-Wabern, Switzerland P. ROSENKRANZ, B. SAHLENDER Federal Office of Metrology and Surveying (BEV), Arltgasse 35, 1160 Vienna, Austria 5
-
-* ORCID numbers of certain authors (https://orcid.org): Robert Wynands: 0000-0002-4518-9703 Daniel Sprecher: 0000-0003-2739-6431
 
 the comparison with BEV, a sensor pair with a 5 m separation was chosen, so that here the PTB uncertainty on the A2 motorway site is correspondingly larger than on the rural site or on the A39 motorway site.
 
@@ -93,14 +91,6 @@ On the new A2 motorway site the system is similar, but contains more than 20 sen
 
 ![](../figures/fig-p007-01.png)
 
-differential-illumination sensors and a laser distance measuring unit. As in the “ESO 4” device used by METAS, three of the five optical sensors are aligned in parallel and are used for the speed determination while the other two determine the distance between the vehicle and the sensor unit, i.e. they facilitate a discrimination between the lanes. The laser supports the triggering of the measurement, the distance determination, and the cancellation of measurements in unclear situations.
-
-The mobile reference device was calibrated at BEV’s fixed reference installation, based on piezoelectric sensors buried in the road surface, by placing it in the emergency stopping lane next to the central piezo sensor in lane 1 (Fig. 2). For each lane, two velocity measurement values are obtained: from the first and second sensors, and from the second and third sensors. Calibration is obtained by comparing the velocity of passing vehicles as measured by both devices.
-
-The uncertainty us of the distance s of the piezo sensors of the stationary reference installation is estimated as us = 0.0620 %, the timing uncertainty is ut = 0.0014 %. During calibration of the mobile reference device the type A uncertainty [10] sr of the difference between v12 and v23 is sr = 0.0250 %.
-
-The mean offset of the mobile device from the stationary device was not corrected, which results in a contribution of ucorr = 0.0358 % to the measurement uncertainty. During the calibration of the mobile reference device the type A uncertainty s of the difference of the velocity values measured by the correlated with respect to time to determine the speed of vehicles passing in front of the device. Two more sensors, aligned at 89.6° and 90.4°, serve to determine the distance of the vehicle to the sensor unit, thus allowing discrimination between lanes.
-
 The mobile reference is subject to a yearly measurement comparison with the METAS stationary reference installation. For details about the METAS piezo-based stationary reference installation, we refer to [12]. Each comparison includes about 400 measurements of vehicles with speeds in the range from 75 km/h to 135 km/h. In the five measurement comparisons carried out since August 2016, the mean differences were in the range from −0.09 % to 0.05 % and the standard deviations were in the range from 0.13 % to 0.24 %.
 
 A complete evaluation of the measurement uncertainty is not available. For the comparison described here, the following expanded uncertainty (k = 2) was estimated: .
@@ -111,19 +101,13 @@ The BEV mobile reference system is a commercial ES 8.0 device manufactured by es
 
 ![](../figures/fig-p008-01.png)
 
-vehicles separately when they pass the sensor at the same time, unlike the PTB fixed sensors.
+differential-illumination sensors and a laser distance measuring unit. As in the “ESO 4” device used by METAS, three of the five optical sensors are aligned in parallel and are used for the speed determination while the other two determine the distance between the vehicle and the sensor unit, i.e. they facilitate a discrimination between the lanes. The laser supports the triggering of the measurement, the distance determination, and the cancellation of measurements in unclear situations.
 
-Data processing was carried out offline and separately for each of the mobile devices in combination with the PTB stationary device. In a first step, an automated routine matched the data records of the PTB device with that of the respective METAS or BEV device, based on the time stamps that each device stored together with the velocity data. In dense traffic, and particularly in multi-lane traffic, it can happen that the automated routine cannot decide which of two successive vehicles should be matched to the time stamp of the other device. The matching routine indicates such a possible mismatch by flagging the respective measurement. These cases are then examined manually by checking the video recording of the traffic scene. Only the correctly matched pair is retained.
+The mobile reference device was calibrated at BEV’s fixed reference installation, based on piezoelectric sensors buried in the road surface, by placing it in the emergency stopping lane next to the central piezo sensor in lane 1 (Fig. 2). For each lane, two velocity measurement values are obtained: from the first and second sensors, and from the second and third sensors. Calibration is obtained by comparing the velocity of passing vehicles as measured by both devices.
 
-In the next step, for each matched pair of speed data the difference of the measured velocities is computed. The series of velocity differences of a measurement run is examined for obvious outliers, defined as a velocity difference exceeding the expanded uncertainty in section 2.4. For each of those outlier cases, the video recording is examined. The data point is excluded from further analysis when one of the following conditions is true:
+The uncertainty us of the distance s of the piezo sensors of the stationary reference installation is estimated as us = 0.0620 %, the timing uncertainty is ut = 0.0014 %. During calibration of the mobile reference device the type A uncertainty [10] sr of the difference between v12 and v23 is sr = 0.0250 %.
 
-the devices have measured vehicles in different lanes; two vehicles in the same lane are present at the same time in the space between the two innermost sensors of the PTB device;
-
-a vehicle changes lane while within the PTB measurement section. We are aware that in principle one should check every pair of velocities for the presence of one of these annulment criteria, to exclude data points where an accidental cancellation of error conditions leads to a velocity difference that is too small to be noticed as an outlier. However, this check was not performed because of the huge effort this would require for thousands of vehicle passes, given that the calculation of the average velocity difference would not be affected much by such a rare and hypothetical event.
-
-### 2.6 Results
-
-Table 1 and Figure 3 present the key data of the various data runs. The terms “near” and “far” refer to the lane of interest. On the rural road, speeds and traffic composition are in principle the same in both lanes whereas on the motorway sites the “far” lane is the fast lane (lane 2 on the A39 and lane 3 on the A2) and the near lane is used mostly by heavy goods vehicles.
+The mean offset of the mobile device from the stationary device was not corrected, which results in a contribution of ucorr = 0.0358 % to the measurement uncertainty. During the calibration of the mobile reference device the type A uncertainty s of the difference of the velocity values measured by the correlated with respect to time to determine the speed of vehicles passing in front of the device. Two more sensors, aligned at 89.6° and 90.4°, serve to determine the distance of the vehicle to the sensor unit, thus allowing discrimination between lanes.
 
 stationary and the mobile device was s = 0.2465 %. This results in a total calibration uncertainty uBEV of the mobile reference device of uBEV = 0.2580 %. The expanded uncertainty is UBEV = 2 ⋅ uBEV = 0.52 %.
 
@@ -144,6 +128,20 @@ The measurements were performed in two sets of two measurement days each. In May
 In November 2019 the BEV ES 8.0 device was set up at the rural road site and the next day at the new A2 site. Each time, the mobile device was placed on the grassy shoulder of the road, facing perpendicularly to the travel direction. Data was recorded for a period of 1–2 hours each, with both devices recording their own data.
 
 Each system aimed to measure the speed of each car passing in the targeted lane within the normal flow of public traffic. No discrimination was made in the data with regard to vehicle type. Not all vehicles could be measured by all the systems. For instance, while the two mobile systems can measure the velocity of cars in either of the two lanes, they cannot measure both
+
+vehicles separately when they pass the sensor at the same time, unlike the PTB fixed sensors.
+
+Data processing was carried out offline and separately for each of the mobile devices in combination with the PTB stationary device. In a first step, an automated routine matched the data records of the PTB device with that of the respective METAS or BEV device, based on the time stamps that each device stored together with the velocity data. In dense traffic, and particularly in multi-lane traffic, it can happen that the automated routine cannot decide which of two successive vehicles should be matched to the time stamp of the other device. The matching routine indicates such a possible mismatch by flagging the respective measurement. These cases are then examined manually by checking the video recording of the traffic scene. Only the correctly matched pair is retained.
+
+In the next step, for each matched pair of speed data the difference of the measured velocities is computed. The series of velocity differences of a measurement run is examined for obvious outliers, defined as a velocity difference exceeding the expanded uncertainty in section 2.4. For each of those outlier cases, the video recording is examined. The data point is excluded from further analysis when one of the following conditions is true:
+
+the devices have measured vehicles in different lanes; two vehicles in the same lane are present at the same time in the space between the two innermost sensors of the PTB device;
+
+a vehicle changes lane while within the PTB measurement section. We are aware that in principle one should check every pair of velocities for the presence of one of these annulment criteria, to exclude data points where an accidental cancellation of error conditions leads to a velocity difference that is too small to be noticed as an outlier. However, this check was not performed because of the huge effort this would require for thousands of vehicle passes, given that the calculation of the average velocity difference would not be affected much by such a rare and hypothetical event.
+
+### 2.6 Results
+
+Table 1 and Figure 3 present the key data of the various data runs. The terms “near” and “far” refer to the lane of interest. On the rural road, speeds and traffic composition are in principle the same in both lanes whereas on the motorway sites the “far” lane is the fast lane (lane 2 on the A39 and lane 3 on the A2) and the near lane is used mostly by heavy goods vehicles.
 
 9 Table 1: Results of the comparisons Data run METAS @ rural near METAS @ rural far METAS @ A39 near METAS @ A39 far BEV @ rural near BEV @ rural far BEV @ A2 near BEV @ A2 far No. of vehicles 1316 571 1577 1189 756 814 1178 1119 vmin / (km/h) 27 24 52 65 26 21 51 86 vmax / (km/h) 88 88 187 232 104 88 132 191 mean of differences / (km/h) 0.019 –0.027 0.107 0.086 0.015 –0.049 –0.015 –0.003 standard deviation of differences / (km/h) 0.16 0.18 0.23 0.36 0.14 0.17 0.16 0.32 minimum deviation / (km/h) –0.83 –1.47 –1.47 –1.45 –0.71 –0.69 –0.80 –1.25 maximum deviation / (km/h) 1.09 0.90 1.07 1.36 0.73 0.73 0.80 1.58 combined uncertainty range / (km/h) 0.70 to 0.72 0.70 to 0.72 0.70 to 1.37 0.71 to 1.70 0.60 to 0.66 0.60 to 0.62 0.61 to 0.85 0.63 to 1.24 Fraction outside combined uncertainty 0.2 % 0.5 % 1.0 % 2.0 % 0.4 % 1.2 % 0.4 % 1.7 % Gcrit 4.11 3.90 4.15 4.08 3.97 3.99 4.08 4.07 max(|G|) 3.04 2.73 3.63 3.95 2.36 2.55 2.57 3.93 In each case, the mean value of the velocity differences Dv is negligibly small compared to the combined measurement uncertainty. The fraction of values outside the interval of the combined uncertainty, however, is substantially smaller than 5 %.
 

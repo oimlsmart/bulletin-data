@@ -47,6 +47,8 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
+INFRASTRUCTURES Slovenian experiences in establishing a modern system of legal metrology NATASˇ A MEJAK VUKOVICˇ AND DR. IGOR KOVSˇ E Metrology Institute of the Republic of Slovenia (MIRS) Ljubljana, Slovenia
+
 ## 1 Introduction
 
 This paper addresses one of the most important elements of legal metrology in Slovenia, namely the system and experiences in the area of verifications. Before June 1991, when Slovenia gained its independence, the metrology system was established and directed from the former federal level. The scope of legal metrology was very broad, containing more than 300 regulations for practically all measuring instruments which were subject to mandatory type approval and verification. The system was highly over-regulated, which was common practice in the region in that period. The procedures for all type approvals, initial and subsequent verifications and in-service metrological inspection were centralized and performed by the Federal Institute for Measures and Precious Metals, which had its verification offices dispersed around the country.
@@ -61,6 +63,8 @@ Being a small Central European country with the ambition to become a member of t
 
 With regard to these emerging challenges Slovenia developed a national strategy in the field of legal metrology with the objective of obtaining an effective and efficient national legal metrology system. The main strategic decision was to review the existing legislation in order to limit the scope of legal metrology solely to those areas were there were identified national needs for verification, adequate national capabilities and international requirements. All the existing metrological regulations were studied from different points of view such as risk assessment, the number of verifications performed, the system in other EU countries, etc. As a rule only those regulations that were based on EU Directives or OIML Recommendations were kept in force [1].
 
+the number of verifications performed by MIRS has dropped dramatically, a reorganization of MIRS resulted in the transfer of verification officers from the verification department to the market surveillance unit. The basic task of the Department for Metrological Supervision with 11 authorized officials (inspectors and metrological supervisors) is to perform supervision of: the measuring instruments (MI) in use and on the market;
+
 The development of the national legal metrology strategy was based on three concepts: the role of legal metrology in modern society, national requirements, and national capabilities.
 
 Legal metrology is the responsibility of the public authorities and has a long historical tradition. From the traditional areas (taxation, consumer protection) legal metrology is widening its scope to also cover health care and the environment. Thus, legal metrology is an important horizontal activity, covering in principle environmental protection, health care, trade, agriculture, internal affairs, taxation activities, judicial affairs, etc.
@@ -71,11 +75,27 @@ adequate support to the national economy;
 
 requirements from the private sector (adequate assistance of relevant conformity assessment bodies, removing technical barriers to trade);
 
-INFRASTRUCTURES Slovenian experiences in establishing a modern system of legal metrology NATASˇ A MEJAK VUKOVICˇ AND DR. IGOR KOVSˇ E Metrology Institute of the Republic of Slovenia (MIRS) Ljubljana, Slovenia
+Based on the assessment of national capabilities it was concluded that the national metrology infrastructure is a very expensive system and that all available human and material resources should be employed in building up an adequate metrology system. Closer interrelations between scientific/industrial and legal metrology were almost inevitable - resulting in much smaller overall infrastructural costs and increased effectiveness of the system.
 
-and seed of oil plants. The regulations for these instruments were repealed because they did not fit into any of the areas of intended use mentioned above (they were mostly used in an industrial environment and subject to internal calibrations) or because their function could be taken over by other types of legally controlled instruments. Most of these instruments were rarely used, and for most of them there was no international standard or OIML Recommendation available.
+## 3 The national Law on Metrology
+
+The national strategy later resulted in the first Slovenian Law on Metrology [2], which was adopted in 1995. One of the important documents which served as a reference for the new law was OIML Document D 1 [3], Elements for a Law on Metrology. The national Law on Metrology covers all the basic issues of national importance in metrology, among which vital topics such as the system of units (SI), measuring instruments under legal control, and metrological supervision.
+
+measuring instruments under the scope of their designation.
+
+The intended use of the measuring instrument was defined as the main criterion for deciding whether it falls under the scope of legal metrology. The scope of the Law on Metrology covers four areas of intended use:
+
+protection of human and animal health (e.g. blood pressure meters);
+
+protection of the environment, and general technical safety (e.g. automatic instruments for weighing road vehicles, instruments for measuring vehicle exhaust emissions, tire pressure gauges);
+
+transactions in goods and services (e.g. utility meters (water, gas, heat and electricity meters), nonautomatic weighing instruments, fuel dispensers, taximeters, fixed storage tanks); and proceedings of the administrative and judicial authorities (e.g. breath analyzers, fixed storage tanks, radar equipment for the measurement of the speed of vehicles).
 
 Instruments which were not included in the above areas of intended use were no longer subject to legal regulations in terms of mandatory type approvals and verifications.
+
+A list of the measuring instruments which were no longer required to be maintained under the scope of legal metrology was drawn up. This list included instruments such as photo-electrical instruments for measuring luminosity, measuring instruments for freeflowing substances, metrological requirements for road and rail tankers, and humidity meters for cereal grains
+
+and seed of oil plants. The regulations for these instruments were repealed because they did not fit into any of the areas of intended use mentioned above (they were mostly used in an industrial environment and subject to internal calibrations) or because their function could be taken over by other types of legally controlled instruments. Most of these instruments were rarely used, and for most of them there was no international standard or OIML Recommendation available.
 
 Therefore, a clear distinction had to be made between mandatory verifications and voluntary calibrations.
 
@@ -87,23 +107,13 @@ Users of measuring instruments who were used to requesting verifications by SMIS
 
 appropriate infrastructure for regular and extraordinary verifications; and effective metrological supervision.
 
-Based on the assessment of national capabilities it was concluded that the national metrology infrastructure is a very expensive system and that all available human and material resources should be employed in building up an adequate metrology system. Closer interrelations between scientific/industrial and legal metrology were almost inevitable - resulting in much smaller overall infrastructural costs and increased effectiveness of the system.
+As a rule, SMIS financially supported laboratories which proved their competence by being accredited according to ISO/IEC 17025. The importance of accreditation as the best tool for proving competence also in legal metrology activities was promoted. SMIS was accredited for most of its activities and had its quality system certified according to ISO 9001.
 
-## 3 The national Law on Metrology
+## 4 Distributed metrological system
 
-The national strategy later resulted in the first Slovenian Law on Metrology [2], which was adopted in 1995. One of the important documents which served as a reference for the new law was OIML Document D 1 [3], Elements for a Law on Metrology. The national Law on Metrology covers all the basic issues of national importance in metrology, among which vital topics such as the system of units (SI), measuring instruments under legal control, and metrological supervision.
+Due to EU requirements, in 2001 SMIS was transformed into three new entities: the Slovenian Institute for Standardization (SIST), the Accreditation Service (SA) and the Metrology Institute of the Republic of Slovenia (MIRS). Because of the numerous tasks in the area of legal metrology, as well as in the field of scientific metrology, MIRS realized the importance of trying to utilize all potentially available resources in Slovenia, thus creating a distributed metrology system, complemented by an effective coordination policy [4]. In addition to the above issues, the national Law on Metrology provided the legal basis for outsourcing verifications from MIRS to competent private and public bodies designated [5] by MIRS after proving their competence by an accreditation according to ISO/IEC 17020 as inspection bodies. This means that MIRS relies on the competence and experience of the Slovenian Accreditation Service which was engaged in the assessment of bodies seeking designation for verification activities. Before designation, MIRS performs an additional assessment of the already accredited bodies to check their knowledge of regulations and specific technical issues, not covered by accreditation, for the Figure 1 Share of verifications between MIRS and designated bodies (DB)
 
-The intended use of the measuring instrument was defined as the main criterion for deciding whether it falls under the scope of legal metrology. The scope of the Law on Metrology covers four areas of intended use:
-
-protection of human and animal health (e.g. blood pressure meters);
-
-protection of the environment, and general technical safety (e.g. automatic instruments for weighing road vehicles, instruments for measuring vehicle exhaust emissions, tire pressure gauges);
-
-transactions in goods and services (e.g. utility meters (water, gas, heat and electricity meters), nonautomatic weighing instruments, fuel dispensers, taximeters, fixed storage tanks); and proceedings of the administrative and judicial authorities (e.g. breath analyzers, fixed storage tanks, radar equipment for the measurement of the speed of vehicles).
-
-A list of the measuring instruments which were no longer required to be maintained under the scope of legal metrology was drawn up. This list included instruments such as photo-electrical instruments for measuring luminosity, measuring instruments for freeflowing substances, metrological requirements for road and rail tankers, and humidity meters for cereal grains
-
-measuring instruments under the scope of their designation.
+![](../figures/fig-p025-01.png)
 
 MIRS was among the few national metrology authorities that have insisted from the beginning on laboratory accreditation (except for the transition periods, so as not to generate legal problems) in order to optimize the metrological quality. There have been a number of associated problems, however, emerging from all parties involved, but it can be said that the decision to ask for accreditation as such was well founded [6].
 
@@ -125,15 +135,15 @@ The fees charged by the designated bodies for their services are not regulated b
 
 MIRS regularly surveys the work of the designated bodies to ensure their continuing competence and compliance with the regulations. Designated bodies pay annual fees for the surveying activities to MIRS. The fees standards to the international level were recognized at the national level.
 
-As a rule, SMIS financially supported laboratories which proved their competence by being accredited according to ISO/IEC 17025. The importance of accreditation as the best tool for proving competence also in legal metrology activities was promoted. SMIS was accredited for most of its activities and had its quality system certified according to ISO 9001.
+MIRS still performs some of the verifications, mostly in domains where there is not enough economic interest for verifications, where there are no other competent entities, or where a high degree of independence and impartiality is needed.
 
-## 4 Distributed metrological system
+Besides the designated bodies, a system of authorized manufacturers with an approved quality system has been established. This means that such manufacturers are authorized to perform initial verifications of the measuring instruments from their own production. At the moment we have six manufacturers with an approved quality system in Slovenia. Finally, MIRS retained its responsibility for the metrology system, being in charge of legislation and surveillance of designated entities and of measuring instruments on the market and in use. Also, type approval responsibility remains within MIRS. For type approval activities MIRS may use other test laboratories which comply with the requirements of ISO/IEC 17025. MIRS acts as an OIML Issuing Authority for nonautomatic weighing instruments (OIML R 76). Due to the new European internal market legislative package, containing the principle of mutual recognition [7], and which was adopted in 2008, MIRS accepts type approvals and verifications in non-harmonized areas, originating from other EU Member States and EFTA countries.
 
-Due to EU requirements, in 2001 SMIS was transformed into three new entities: the Slovenian Institute for Standardization (SIST), the Accreditation Service (SA) and the Metrology Institute of the Republic of Slovenia (MIRS). Because of the numerous tasks in the area of legal metrology, as well as in the field of scientific metrology, MIRS realized the importance of trying to utilize all potentially available resources in Slovenia, thus creating a distributed metrology system, complemented by an effective coordination policy [4]. In addition to the above issues, the national Law on Metrology provided the legal basis for outsourcing verifications from MIRS to competent private and public bodies designated [5] by MIRS after proving their competence by an accreditation according to ISO/IEC 17020 as inspection bodies. This means that MIRS relies on the competence and experience of the Slovenian Accreditation Service which was engaged in the assessment of bodies seeking designation for verification activities. Before designation, MIRS performs an additional assessment of the already accredited bodies to check their knowledge of regulations and specific technical issues, not covered by accreditation, for the Figure 1 Share of verifications between MIRS and designated bodies (DB)
+The national legal metrology system is thus based on the participation of all competent bodies where MIRS has a central role as the national body responsible for: drafting and executing the strategy;
 
-![](../figures/fig-p025-01.png)
+enhancing good metrology practice; and adaptation to technical progress.
 
-the number of verifications performed by MIRS has dropped dramatically, a reorganization of MIRS resulted in the transfer of verification officers from the verification department to the market surveillance unit. The basic task of the Department for Metrological Supervision with 11 authorized officials (inspectors and metrological supervisors) is to perform supervision of: the measuring instruments (MI) in use and on the market;
+The crucial point of MIRS activities is metrological supervision which includes market surveillance, supervision of instruments in service and monitoring the work of designated bodies in the field of legal metrology. In this respect MIRS has invested significant human and other resources over the last years, but as Figure 2 Number of inspections in relation to irregularities (violations) brought to evidence in the period from 2002 to 2008
 
 the correct use of the units of measurement;
 
@@ -148,16 +158,6 @@ For the training of the designated bodies, MIRS organizes an annual meeting at t
 ## 5 Harmonization in the EU –
 
 NAWI, Welmec and the MID In 1999 Slovenia became an Associate Member of WELMEC (European Cooperation in Legal Metrology) which enabled MIRS to participate in its activities. One of the main objectives of WELMEC is to assist its members in the harmonized implementation and to a certain degree depend on the number of verifications. Figure 1 illustrates the change in the number of verifications since the adoption of the system of designated bodies in 2002.
-
-MIRS still performs some of the verifications, mostly in domains where there is not enough economic interest for verifications, where there are no other competent entities, or where a high degree of independence and impartiality is needed.
-
-Besides the designated bodies, a system of authorized manufacturers with an approved quality system has been established. This means that such manufacturers are authorized to perform initial verifications of the measuring instruments from their own production. At the moment we have six manufacturers with an approved quality system in Slovenia. Finally, MIRS retained its responsibility for the metrology system, being in charge of legislation and surveillance of designated entities and of measuring instruments on the market and in use. Also, type approval responsibility remains within MIRS. For type approval activities MIRS may use other test laboratories which comply with the requirements of ISO/IEC 17025. MIRS acts as an OIML Issuing Authority for nonautomatic weighing instruments (OIML R 76). Due to the new European internal market legislative package, containing the principle of mutual recognition [7], and which was adopted in 2008, MIRS accepts type approvals and verifications in non-harmonized areas, originating from other EU Member States and EFTA countries.
-
-The national legal metrology system is thus based on the participation of all competent bodies where MIRS has a central role as the national body responsible for: drafting and executing the strategy;
-
-enhancing good metrology practice; and adaptation to technical progress.
-
-The crucial point of MIRS activities is metrological supervision which includes market surveillance, supervision of instruments in service and monitoring the work of designated bodies in the field of legal metrology. In this respect MIRS has invested significant human and other resources over the last years, but as Figure 2 Number of inspections in relation to irregularities (violations) brought to evidence in the period from 2002 to 2008
 
 ments which have resulted in setting up a modern system that is well suited to an EU Member State.
 

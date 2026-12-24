@@ -307,8 +307,6 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-K technique
-
 ## 5 Metrological surveillance in public utilities measurements
 
 Paul Dârvariu
@@ -321,15 +319,13 @@ Boudewijn Hoogvelt, Nol van Asseldonk, Ronald Henny, Hans van Loo and Gerben Vis
 
 Pavel Klenovsky´
 
-## 32 Dreams about legal gas metering
+Pavel Klenovsky´
 
-Jos G.M. van der Grinten K update
+DECISIONS AND RESOLUTIONS OIML BULLETIN VOLUME XLVI • NUMBER 1 JANUARY 2005 K Contents
 
-## 37 OIML Certificate System: Certificates registered by the BIML, 2004.08 – 2004.10
+![](../figures/fig-p002-01.png)
 
-## 42 In memoriam: Knut Birkeland, 1929–2004
-
-## 44 Decisions and Resolutions: 12th International Conference
+![](../figures/fig-p002-02.png)
 
 39th CIML Meeting Development Council Meeting
 
@@ -345,31 +341,13 @@ Jos G.M. van der Grinten K update
 
 TWELFTH INTERNATIONAL OIML CONFERENCE, BERLIN:
 
-DECISIONS AND RESOLUTIONS OIML BULLETIN VOLUME XLVI • NUMBER 1 JANUARY 2005 K Contents
-
-![](../figures/fig-p002-01.png)
-
-![](../figures/fig-p002-02.png)
-
-K technique
-
 ## 5 Surveillance métrologique des mesurages sur les réseaux publics de distribution
 
 Paul Dârvariu 12 Véhicule pour l’étalonnage dynamique d’un système de pesage en mouvement, à capteurs multiples Boudewijn Hoogvelt, Nol van Asseldonk, Ronald Henny, Hans van Loo et Gerben Visser K évolutions
 
 ## 23 Évaluation de conformité et métrologie: Quelle direction prendre?
 
-Pavel Klenovsky´
-
 ## 32 Idées concernant le contrôle légal des compteurs de gaz
-
-Jos G.M. van der Grinten K informations
-
-## 37 Système de Certificats OIML: Certificats enregistrés par le BIML, 2004.08 – 2004.10
-
-## 42 En mémoire: Knut Birkeland, 1929–2004
-
-## 44 Décisions and Résolutions: 12ème Conférence Internationale
 
 39ème Réunion du CIML Réunion du Conseil de Développement
 
@@ -409,11 +387,11 @@ Il ne faudrait surtout pas oublier le 50ème Anniversaire de l’OIML qui se tie
 
 Foreword The International Vocabulary of Terms in Legal Metrology defines metrological surveillance as a “control exercised in respect of the manufacture, import, installation, use, maintenance and repair of measuring instruments, performed in order to check that they are used correctly as regards the observance of metrology laws and regulations” [1]. On first reading this definition appears contradictory: how can one obtain information on the correct use of a measuring instrument by exercising controls over its manufacturer or importer? In fact though, the definition becomes clear when metrological surveillance is perceived as an overall activity performed after measuring instruments have been placed on the market, including both market surveillance and surveillance of instruments in service. There is a distinction between the two components: since the aim of market surveillance is to be sure that manufacturers and importers have only placed instruments on the market which meet legal requirements, in service surveillance is essentially targeted at the user, who is responsible for the suitability of the instrument to the process, its installation and maintenance, data acquisition, processing and use in transactions involving the public [2] [3].
 
+Market surveillance is performed in order to check that instruments intended for regulated use have been placed on the market and put into service on the basis of appropriate conformity assessment procedures and appropriate markings. For instruments not intended for regulated use, only the correctness of markings is checked. It is not the intention of this paper to go into market surveillance in depth, though in service surveillance of some instruments used in the field of public utilities will be detailed here. In this particular field, in service surveillance consists essentially in checking that:
+
 However, sometimes feedback to the manufacturer or importer is necessary, for instance when the measuring instrument is not suitable for its intended use (taking normal operating conditions into account).
 
 Despite the distinction between the two kinds of activities, there is a smooth passage from market surveillance to surveillance in service. Although the Measuring Instruments Directive 2004/22/EC (MID) [4] deals only with market surveillance, it does also contain some prescriptions that can be extended to in service surveillance. For instance, in all the four Annexes specific to instruments destined for public utilities measurements (MI-001, MI-002, MI-003 and MI-004), there is a requirement that obliges the distributor or the installer of a meter to determine the range of operating conditions (flow rate, temperature, pressure, current, etc.), “so that the meter is appropriate for the accurate measurement of consumption that is foreseen or foreseeable”.
-
-Market surveillance is performed in order to check that instruments intended for regulated use have been placed on the market and put into service on the basis of appropriate conformity assessment procedures and appropriate markings. For instruments not intended for regulated use, only the correctness of markings is checked. It is not the intention of this paper to go into market surveillance in depth, though in service surveillance of some instruments used in the field of public utilities will be detailed here. In this particular field, in service surveillance consists essentially in checking that:
 
 K The instrument was properly chosen according to:
 
@@ -437,14 +415,6 @@ K The instrument was subjected to legal metrological controls and is properly ma
 
 Free movement of measuring instruments in the global market will dramatically reduce the activities of legal metrology services in the stages before placing on the market and putting into use [4]. Generally speaking in those countries that import measuring instruments, the workload relating to type evaluations and initial verifications will substantially decrease. On the other hand the increase in utilities costs and new developments in measuring technologies (most of which are software-based) will lead to the temptation for the user to manipulate the instruments - or at least the measurement results. These factors create new responsibilities SURVEILLANCE Metrological surveillance in public utilities measurements PAUL DÂRVARIU Romanian Bureau of Legal Metrology (BRML)
 
-if all the apartments had been equipped with individual meters, the difference between volumes measured by the custody transfer meter and the sum of volumes measured by individual meters could be about (16…56)%. Split up between the three apartments only, that difference becomes statistically significant: at least 6 times higher than a normal consumption!
-
-Fig. 1 Water balance in a block of apartments Conclusions: In this case, the individual water meters cannot be used as custody transfer meters, but their measurement results can be used as inputs into a cost allocation system. From a metrological point of view, that approach has significant consequences: although these instruments are normal water meters, they should not be subjected to mandatory legal control, because of their particular use. Consequently, the meters could be checked as and when required on site using portable equipment. On the other hand, some national regulations have been proposed in order to recommend fair methods for water costs allocation.
-
-2 “Uncle Frost” and legal metrology Facts: Many instruments from a large batch of a particular type of imported gas meters failed, only a few months after their putting into use. The failures ranged from measuring errors outside the permissible range to outright blocking of the mechanism.
-
-Actions and findings: 65 gas meters were sampled from the total batch of 37.500 installed meters. The sampled meters were uninstalled from the pipes and taken to the for legal metrology services, but since surveillance can only be partly performed within the scope of subsequent verifications, they must concentrate on other activities. The future of legal metrology will be characterized by a shift from a metrology system based on preventive measures to a rather repressive system, but supported by more advanced technical competence and by efficient cooperation with manufacturers, importers and installers [2] [5] [6] [7].
-
 This paper presents some possible implications of a legal metrology service within the scope of surveillance of measuring instruments used for certain public utilities such as water, gas and heat. The following examples attempt to demonstrate that although there is not necessarily any fraudulent intention in a commercial transaction and the manufacturer’s instructions are fully met, simply neglecting basic metrological principles can sometimes cause major conflicts between parties.
 
 ## 1 A balance that never closes
@@ -453,15 +423,13 @@ Facts: After 1990, many Romanian housing associations decided to install small w
 
 ![](../figures/fig-p006-02.png)
 
-circuits. In that case, the very warm and wet air from the thermal substations was absorbed into the cold bodies of the meters, where condensation occurred on the electronic circuits. A simulation test (cold body inside a warm, wet room) subsequently confirmed that assumption. Conclusions: Although the manufacturer’s instructions were followed and the specific tests were passed, both the user and the manufacturer must observe all the specific on site conditions that could affect the instrument. In the case under consideration, the manufacturer had to withdraw all the meters and improve their waterproof qualities.
+if all the apartments had been equipped with individual meters, the difference between volumes measured by the custody transfer meter and the sum of volumes measured by individual meters could be about (16…56)%. Split up between the three apartments only, that difference becomes statistically significant: at least 6 times higher than a normal consumption!
 
-## 4 A strange “perpetuum mobile”
+Fig. 1 Water balance in a block of apartments Conclusions: In this case, the individual water meters cannot be used as custody transfer meters, but their measurement results can be used as inputs into a cost allocation system. From a metrological point of view, that approach has significant consequences: although these instruments are normal water meters, they should not be subjected to mandatory legal control, because of their particular use. Consequently, the meters could be checked as and when required on site using portable equipment. On the other hand, some national regulations have been proposed in order to recommend fair methods for water costs allocation.
 
-Facts: The housing associations of 6 blocks of apartments fed from a thermal substation claimed that every month the sum of the heat metered at the building inlets was about equal to or even higher than the heat measured at the level of the thermal substation. They asked for an explanation for this strange “perpetuum mobile” that resulted in unfair over-billing of their heat consumption.
+2 “Uncle Frost” and legal metrology Facts: Many instruments from a large batch of a particular type of imported gas meters failed, only a few months after their putting into use. The failures ranged from measuring errors outside the permissible range to outright blocking of the mechanism.
 
-Actions and findings: The surveillance over five years of almost 6000 heat meters led to some interesting conclusions concerning the operating conditions inside the blocks’ basements. The first conclusion is that the poor conditions at the place of installation usually reduce the measurement accuracy and sometimes jeopardize the integrity of the meters. For example, the filling of the installations through the return pipe, the poor quality of the hot water as well as the negligence in repairing broken pipes, caused a build-up of solids in the flow meters, eventually blocking them. Generally speaking, the older buildings were not ready to “receive” heat-metering systems. Moreover, the working conditions in the basements (high levels of humidity and temperature, floods, rodents, insects, etc.) were not appropriate for the correct operation of such accurate instruments. All these negative factors increased the measurement uncertainties, making both the maintenance and metrological surveillance too laborious and expensive.
-
-The surveillance action finally established that although in both primary and secondary heating circuits there were similar metering solutions, the accuracy in the secondary circuit was substantially worse.
+Actions and findings: 65 gas meters were sampled from the total batch of 37.500 installed meters. The sampled meters were uninstalled from the pipes and taken to the for legal metrology services, but since surveillance can only be partly performed within the scope of subsequent verifications, they must concentrate on other activities. The future of legal metrology will be characterized by a shift from a metrology system based on preventive measures to a rather repressive system, but supported by more advanced technical competence and by efficient cooperation with manufacturers, importers and installers [2] [5] [6] [7].
 
 laboratory, where they were verified. The verification results (shown in Figure 2) were obviously unsuitable. Checking the instruments and the pattern approval certificate, the inspectors found that these gas meters were not designed to work in a such a very large ambient temperature range as that commonly found on the external walls of houses (usually – 20 ºC ... + 60 ºC). Therefore, strong winter frosts combined with some of the liquid components in the gas (water, hydrocarbons) irretrievably damaged most of the meters.
 
@@ -473,9 +441,17 @@ Actions and findings: Since drops of water were found inside the waterproof case
 
 ![](../figures/fig-p007-02.png)
 
-measurement uncertainties in that particular case, most of the conclusions could be extrapolated to the whole heat distribution system in Bucharest or even in the whole country.
+circuits. In that case, the very warm and wet air from the thermal substations was absorbed into the cold bodies of the meters, where condensation occurred on the electronic circuits. A simulation test (cold body inside a warm, wet room) subsequently confirmed that assumption. Conclusions: Although the manufacturer’s instructions were followed and the specific tests were passed, both the user and the manufacturer must observe all the specific on site conditions that could affect the instrument. In the case under consideration, the manufacturer had to withdraw all the meters and improve their waterproof qualities.
 
-a) Errors in the temperature difference measurement In Romania, in the secondary heating circuits, the energy is delivered at relatively low temperatures. Figure 4 shows that about one third of the heat is supplied during one year at low flow temperatures (lower than 50 °C). Consequently, inside old buildings the temperature difference will have very low values (less than 6 K); this leads to serious problems in heat metering accuracy. Fig. 4 Typical heat distribution chart Our study confirmed the theoretical diagram, showing that during 35 consecutive days the temperature difference in the secondary circuit remained within the interval (4.2…5.8) K, for temperature differences in the primary circuit of (40…60) K. The curves in Figure 5 show the simultaneous variation of the primary/secondary temperature differences within a given interval (34 hours, on January 26 and 27, 1998, external temperatures between – 10 ºC and – 3 ºC) for one of the blocks of apartments under consideration. A simple analysis of the two curves leads to the conclusion that the same error in measuring the differential temperature gives heat measurement errors in the secondary circuit 10 times higher than in the primary circuit. This contributes to the lower accuracy of the integrating calculator and the pair of temperature sensors, at low values of temperature difference.
+## 4 A strange “perpetuum mobile”
+
+Facts: The housing associations of 6 blocks of apartments fed from a thermal substation claimed that every month the sum of the heat metered at the building inlets was about equal to or even higher than the heat measured at the level of the thermal substation. They asked for an explanation for this strange “perpetuum mobile” that resulted in unfair over-billing of their heat consumption.
+
+Actions and findings: The surveillance over five years of almost 6000 heat meters led to some interesting conclusions concerning the operating conditions inside the blocks’ basements. The first conclusion is that the poor conditions at the place of installation usually reduce the measurement accuracy and sometimes jeopardize the integrity of the meters. For example, the filling of the installations through the return pipe, the poor quality of the hot water as well as the negligence in repairing broken pipes, caused a build-up of solids in the flow meters, eventually blocking them. Generally speaking, the older buildings were not ready to “receive” heat-metering systems. Moreover, the working conditions in the basements (high levels of humidity and temperature, floods, rodents, insects, etc.) were not appropriate for the correct operation of such accurate instruments. All these negative factors increased the measurement uncertainties, making both the maintenance and metrological surveillance too laborious and expensive.
+
+Actions and findings: The accuracy of warm water metering was also monitored. Figure 3 shows the method used for metering warm water in Bucharest.
+
+The surveillance action finally established that although in both primary and secondary heating circuits there were similar metering solutions, the accuracy in the secondary circuit was substantially worse.
 
 A heat meter consists of a flow sensor (in principle, a hot water meter with a pulse generator), a pair of temperature sensors to measure the difference between temperatures at the inlet and the outlet of the energyconveying liquid and a calculator, which solves the equation:
 
@@ -489,13 +465,9 @@ In order to evaluate the measurement uncertainties in the above-mentioned heat d
 
 much poorer operating conditions and the 2-year regulated interval between two successive metrological verifications, one can estimate the average level of the systematic error given by “under-measurement” at – 1 %. Deposits of solids in meters can cause blockages during certain time periods, depending on the quality of the meter surveillance. In the case of common surveillance, considering the sometimes difficult access to locked or flooded basements, the value of (– 2 ± 1)% is a reasonable statistical average. These two additional sources are less effective in the primary circuits where the heat-conveying liquid is of high quality, the circuits are carefully monitored and breakdowns are more carefully dealt with.
 
-c) Calculator errors Operating conditions in the blocks’ basements (humidity, heat, floods, rodents, insects, etc.) are not normal operating conditions for accurate electronic instruments. These conditions cause additional errors to the calculators, especially those used for secondary circuits.
+measurement uncertainties in that particular case, most of the conclusions could be extrapolated to the whole heat distribution system in Bucharest or even in the whole country.
 
-d) Combined uncertainty in heat measurement Table 1 (see next page) shows the measurement uncertainties of similar heat meters installed in primary and secondary heating circuits. The results in the last row were obtained simply by using the equation of MPEs applicable to complete heat meters, according to the MID (requirement 3 in Annex MI-004) [4]. It clearly follows that the same heat meter has a much poorer accuracy when it is installed in the secondary circuit. Conclusions: Using similar heat meters in both primary and secondary heating circuits, a much larger uncertainty range in heat measurement in blocks of apartments is estimated. Since the most important uncertainty source is the temperature difference measurement, the simplest solution seems to be the improvement of installation and operating conditions for temperature sensors. Unfortunately, this action sometimes becomes impossible because of the age of certain buildings and many influence factors, which are usually unpredictable.
-
-## 5 Returning to the heat balance
-
-Facts: During the above-mentioned surveillance action, a bad energy balance in the warm water distribution was found, although no substantial warm water losses were Practice has demonstrated that many errors in temperature difference occur at the installation place in the secondary circuit. Both the different installation features of each temperature sensor and different operating conditions give rise to potential sources of errors. They consist in the difference in:
+a) Errors in the temperature difference measurement In Romania, in the secondary heating circuits, the energy is delivered at relatively low temperatures. Figure 4 shows that about one third of the heat is supplied during one year at low flow temperatures (lower than 50 °C). Consequently, inside old buildings the temperature difference will have very low values (less than 6 K); this leads to serious problems in heat metering accuracy. Fig. 4 Typical heat distribution chart Our study confirmed the theoretical diagram, showing that during 35 consecutive days the temperature difference in the secondary circuit remained within the interval (4.2…5.8) K, for temperature differences in the primary circuit of (40…60) K. The curves in Figure 5 show the simultaneous variation of the primary/secondary temperature differences within a given interval (34 hours, on January 26 and 27, 1998, external temperatures between – 10 ºC and – 3 ºC) for one of the blocks of apartments under consideration. A simple analysis of the two curves leads to the conclusion that the same error in measuring the differential temperature gives heat measurement errors in the secondary circuit 10 times higher than in the primary circuit. This contributes to the lower accuracy of the integrating calculator and the pair of temperature sensors, at low values of temperature difference.
 
 K Immersion depths;
 
@@ -515,6 +487,20 @@ K Ambient temperatures in the two installation places. Fig. 5 Comparison between
 
 ![](../figures/fig-p009-02.png)
 
+c) Calculator errors Operating conditions in the blocks’ basements (humidity, heat, floods, rodents, insects, etc.) are not normal operating conditions for accurate electronic instruments. These conditions cause additional errors to the calculators, especially those used for secondary circuits.
+
+d) Combined uncertainty in heat measurement Table 1 (see next page) shows the measurement uncertainties of similar heat meters installed in primary and secondary heating circuits. The results in the last row were obtained simply by using the equation of MPEs applicable to complete heat meters, according to the MID (requirement 3 in Annex MI-004) [4]. It clearly follows that the same heat meter has a much poorer accuracy when it is installed in the secondary circuit. Conclusions: Using similar heat meters in both primary and secondary heating circuits, a much larger uncertainty range in heat measurement in blocks of apartments is estimated. Since the most important uncertainty source is the temperature difference measurement, the simplest solution seems to be the improvement of installation and operating conditions for temperature sensors. Unfortunately, this action sometimes becomes impossible because of the age of certain buildings and many influence factors, which are usually unpredictable.
+
+## 5 Returning to the heat balance
+
+Facts: During the above-mentioned surveillance action, a bad energy balance in the warm water distribution was found, although no substantial warm water losses were Practice has demonstrated that many errors in temperature difference occur at the installation place in the secondary circuit. Both the different installation features of each temperature sensor and different operating conditions give rise to potential sources of errors. They consist in the difference in:
+
+The meter consists in a typical heat meter that measures both the volume of consumed water and the heat consumed to produce that volume of warm water.
+
+Although the volume metering is quite simple, the heat metering requires some special precautions. Since the warm water is supplied through an open circuit, the temperature of the cold water pipe, present in every basement, is taken to simulate the return temperature at the entry of the heat meter. The method is, apparently, quite accurate: in fact the warm water meter installed in the thermal substation uses the same cold water as in blocks of apartments. However, in practice, there are many uncertainty sources that deserve careful analysis, as detailed below.
+
+a) Errors in the temperature difference measurement Contrary to the heat metering in a secondary heating circuit, the temperature difference has higher values (20…30) K, that puts to advantage the measurement of the heat used to prepare domestic warm water. The only source of significant additional errors is the difference between the cold water temperatures measured in the thermal substation and in the block’s basement, respectively. In the present case study, the mean daily variation was + 0.35 °C, which is much lower than the Intrinsic error of the pair of temperature sensors ± 0.68 % ± 2.3 % Additional error of temperature sensors given by operating conditions (± 0.5 K) ± 1 % ± 10 % Intrinsic error of the flow sensor ± 3 % ± 3 % “Under-measurement” error – 1 % – 1 % Flow disturbances - ± 1 % Temporary blocking of the flow sensor - (– 2 ± 1) % Intrinsic error of the calculator ± 0.56 % ± 1.1 % Additional calculator error given by operating conditions - ± 1.5 % Temporary blocking of the calculator - (– 1.5 ± 0.75) % Combined uncertainty (– 1 ± 5.2) % (– 4.5 ± 20.7) % Primary (∆Θmed = 50 K) Where the measurement is performed Sources of uncertainty Secondary (∆Θmed = 5 K) Table 1 Combined uncertainty in heat measurement
+
 cooling of warm water between the thermal substation and the consumer (about 6.5 °C, giving energy losses of up to 20 %). Therefore, the uncertainties in the heat measurement caused by the errors in the temperature difference are not very significant.
 
 b) Errors in the warm water volume measurement “Under-measurement” and temporary blocking of mechanical water meters exist in this case, too.
@@ -529,13 +515,27 @@ d) Combined uncertainty in the measurement of heat used to produce warm water Ta
 
 Conclusions: Most energy losses in the monitored warm water distribution were given by the cooling of warm water between the thermal substation and the blocks of apartments. As for the measurement accuracy, the most detected. A low accuracy of measurement was incriminated.
 
-Actions and findings: The accuracy of warm water metering was also monitored. Figure 3 shows the method used for metering warm water in Bucharest.
+K technique
 
-The meter consists in a typical heat meter that measures both the volume of consumed water and the heat consumed to produce that volume of warm water.
+K technique
 
-Although the volume metering is quite simple, the heat metering requires some special precautions. Since the warm water is supplied through an open circuit, the temperature of the cold water pipe, present in every basement, is taken to simulate the return temperature at the entry of the heat meter. The method is, apparently, quite accurate: in fact the warm water meter installed in the thermal substation uses the same cold water as in blocks of apartments. However, in practice, there are many uncertainty sources that deserve careful analysis, as detailed below.
+Jos G.M. van der Grinten K update
 
-a) Errors in the temperature difference measurement Contrary to the heat metering in a secondary heating circuit, the temperature difference has higher values (20…30) K, that puts to advantage the measurement of the heat used to prepare domestic warm water. The only source of significant additional errors is the difference between the cold water temperatures measured in the thermal substation and in the block’s basement, respectively. In the present case study, the mean daily variation was + 0.35 °C, which is much lower than the Intrinsic error of the pair of temperature sensors ± 0.68 % ± 2.3 % Additional error of temperature sensors given by operating conditions (± 0.5 K) ± 1 % ± 10 % Intrinsic error of the flow sensor ± 3 % ± 3 % “Under-measurement” error – 1 % – 1 % Flow disturbances - ± 1 % Temporary blocking of the flow sensor - (– 2 ± 1) % Intrinsic error of the calculator ± 0.56 % ± 1.1 % Additional calculator error given by operating conditions - ± 1.5 % Temporary blocking of the calculator - (– 1.5 ± 0.75) % Combined uncertainty (– 1 ± 5.2) % (– 4.5 ± 20.7) % Primary (∆Θmed = 50 K) Where the measurement is performed Sources of uncertainty Secondary (∆Θmed = 5 K) Table 1 Combined uncertainty in heat measurement
+## 37 OIML Certificate System: Certificates registered by the BIML, 2004.08 – 2004.10
+
+## 42 In memoriam: Knut Birkeland, 1929–2004
+
+## 44 Decisions and Resolutions: 12th International Conference
+
+Jos G.M. van der Grinten K informations
+
+## 37 Système de Certificats OIML: Certificats enregistrés par le BIML, 2004.08 – 2004.10
+
+## 42 En mémoire: Knut Birkeland, 1929–2004
+
+## 44 Décisions and Résolutions: 12ème Conférence Internationale
+
+## 32 Dreams about legal gas metering
 
 ## References
 

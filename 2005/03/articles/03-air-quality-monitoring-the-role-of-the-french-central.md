@@ -78,13 +78,9 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-**Gilles Hervouët**
-
 ## 1 Abstract
 
 In France, four institutions support the national air quality monitoring system:
-
-- The Ministry of the Environment which is responsible for drawing up the regulations and monitoring policy;
 
 - ADEME (Government Agency for Environment and Energy Management) which is mandated to coordinate the technical aspects of the monitoring system;
 
@@ -124,16 +120,6 @@ The role of the LCSQA structure is to:
 
 - Take part in national and international standardization. AIR QUALITY MONITORING The role of the French Central Laboratory GILLES HERVOUËT Laboratoire National de Métrologie et d’Essais, Chef de la Division Métrologie Chimique Paris, France
 
-Poids et Mesures): international comparisons by the Comité Consultatif pour la Qualité de Matière (CCQM) with the CIPM Mutual Recognition Arrangement (CIPM MRA) and European comparisons by EUROMET.
-
-At level 2, for the AASQA regional laboratories, the French accreditation body (COFRAC) delivers ISO 17025 accreditation for the calibrations. To date, the majority of the seven “level 2” laboratories are accredited by COFRAC.
-
-At level 3, for the measurement stations, the French Ministry of Ecology does not impose any accreditation but some AASQA stations nevertheless choose to be accredited.
-
-The national traceability chain is applied within the French territory and the distribution of the seven regional laboratories is represented in Fig. 2.
-
-The national calibration chain is a highly important tool to perform the data quality objectives fixed by European Directive 1999/30/EC. The whole of France is covered, and additional coverage for overseas departments is in progress for four pollutants: sulphur dioxide (SO2), nitrogen oxides (NO/NOX), carbon monoxide (CO) and ozone (O3). For benzene (C6H6), there is a direct transfer standard between Level 1 and Level 2 and calibration operations take place every three months. Figure 3 describes the metrological connection between the three levels of the traceability chain.
-
 ## 5 Traceability of measurements
 
 One of the main roles of the LNE in the LCSQA structure is to ensure the good quality and reliability of measurements on a long-term basis:
@@ -146,15 +132,35 @@ One of the main roles of the LNE in the LCSQA structure is to ensure the good qu
 
 - To perform uncertainty analysis calculations.
 
+The national traceability chain is applied within the French territory and the distribution of the seven regional laboratories is represented in Fig. 2.
+
 ## 6 Description of the LCSQA national
 
 traceability chain Figure 1 shows the French calibration chain structure for measurements. Each metrological level is linked to an official body, which recognizes the quality of the calibrations and measurements.
 
 At level 1, the national reference level, a link is assured within the CIPM (Comité International des National References Level 1 Network Labs Level 2 LNE LCSQA Measurement Stations Level 3 International comparisons BIPM/MRA NPL, NMi, etc.
 
+Poids et Mesures): international comparisons by the Comité Consultatif pour la Qualité de Matière (CCQM) with the CIPM Mutual Recognition Arrangement (CIPM MRA) and European comparisons by EUROMET.
+
+At level 2, for the AASQA regional laboratories, the French accreditation body (COFRAC) delivers ISO 17025 accreditation for the calibrations. To date, the majority of the seven “level 2” laboratories are accredited by COFRAC.
+
+At level 3, for the measurement stations, the French Ministry of Ecology does not impose any accreditation but some AASQA stations nevertheless choose to be accredited.
+
+The national calibration chain is a highly important tool to perform the data quality objectives fixed by European Directive 1999/30/EC. The whole of France is covered, and additional coverage for overseas departments is in progress for four pollutants: sulphur dioxide (SO2), nitrogen oxides (NO/NOX), carbon monoxide (CO) and ozone (O3). For benzene (C6H6), there is a direct transfer standard between Level 1 and Level 2 and calibration operations take place every three months. Figure 3 describes the metrological connection between the three levels of the traceability chain.
+
 EA/MLA agreement Accreditation French accreditation body COFRAC COFRAC accreditation (Quality of pollutants measurements) Stations Stations Stations AASQA1 Stations AASQA2 Stations Metrology Laboratory AASQA2 Metrology Laboratory AASQA1 ... Gas manufacturers and suppliers FE Figure 1 The traceability chain
 
 ![](../figures/fig-p016-01.png)
+
+In practice and periodically (every 3 months), the transfer standards circulate between the three laboratory levels. For example, the Level 2 laboratory sends to the Level 1 laboratory (LNE) a cylinder containing compressed gas at a particular concentration (generally given by a gas manufacturer). The Level 1 laboratory provides the concentration of gas and the uncertainty of measurement to the Level 2 laboratory. Thus, the Level 2 laboratory has a standard of reference connected to Level 1.
+
+Figure 3 Transfer standards for the three levels Figure 2 The seven regional laboratories Figure 4 Schematic view of the French ambient air monitoring system National reference standard Reference analyzer LEVEL 1 - LNE Reference standard Reference analyzer LEVEL 2 - Inter-Regional Lboratories Check standard Analyzer LEVEL 3 - Monitoring Stations Transfer standard 1-2 Transfer standard 2-3 ADEME Agency for Environment and Energy Management (Technical coordination) Ministry of the Environment (General monitoring policy) National Laboratory for Air Quality LCSQA (Technical expertise and support) LOCAL LEVEL Air Quality Monitoring Associations (AASQA) (Implementation of monitoring locally, information, forecasting NATIONAL LEVEL
+
+![](../figures/fig-p017-01.png)
+
+![](../figures/fig-p017-02.png)
+
+![](../figures/fig-p017-03.png)
 
 Then the Level 3 laboratory sends a cylinder of compressed gas at a particular concentration (generally given by a gas manufacturer) to the Level 2 laboratory, which in turn provides the value of the gas concentration and the uncertainty of measurement to the Level 3 laboratory.
 
@@ -166,17 +172,29 @@ Figure 4 shows a schematic diagram of the national and regional levels implement
 
 At national level At national level, the two national organizations (Ministry of the Environment and the Agency for Environment and Energy Management) are the major actors in the monitoring of the air quality: the Ministry of the Environment is responsible for drawing up regulations and operating the air quality monitoring network, and the Agency for Environment and Energy Management is involved in the technical coordination of the research programs and studies.
 
+- The Ministry of the Environment which is responsible for drawing up the regulations and monitoring policy;
+
 The ADEME plays a role in harmonizing the metrology of measurement devices, the chain of data acquisition (acquisition stations, control language, central processors and the Air Quality Database host unit), and in data processing.
 
-In practice and periodically (every 3 months), the transfer standards circulate between the three laboratory levels. For example, the Level 2 laboratory sends to the Level 1 laboratory (LNE) a cylinder containing compressed gas at a particular concentration (generally given by a gas manufacturer). The Level 1 laboratory provides the concentration of gas and the uncertainty of measurement to the Level 2 laboratory. Thus, the Level 2 laboratory has a standard of reference connected to Level 1.
+- Mercury (Hg) At local level The 38 certified monitoring organizations consist of four types of partners: national government, the territorial communities, the emitters (carriers, industrial establishments, etc.) and the AASQA organizations.
 
-Figure 3 Transfer standards for the three levels Figure 2 The seven regional laboratories Figure 4 Schematic view of the French ambient air monitoring system National reference standard Reference analyzer LEVEL 1 - LNE Reference standard Reference analyzer LEVEL 2 - Inter-Regional Lboratories Check standard Analyzer LEVEL 3 - Monitoring Stations Transfer standard 1-2 Transfer standard 2-3 ADEME Agency for Environment and Energy Management (Technical coordination) Ministry of the Environment (General monitoring policy) National Laboratory for Air Quality LCSQA (Technical expertise and support) LOCAL LEVEL Air Quality Monitoring Associations (AASQA) (Implementation of monitoring locally, information, forecasting NATIONAL LEVEL
+Each organization manages one or more measurement networks composed of stations. These stations are equipped with one or more analyzers, which automatically and regularly measure one or more specific pollutants and in some case other parameters (weather, vehicle counts, etc). The stations are located at sites representative of different types of exposure. The results are transmitted automatically to the central computers of the certified organizations where they are validated, analyzed and distributed over servers (Internet, responders, etc).
 
-![](../figures/fig-p017-01.png)
+## 8 Regulations
 
-![](../figures/fig-p017-02.png)
+European Directives The adoption in 1996 of the framework Directive on assessment and management of air quality can be considered as a major development in the field of air quality. This Directive introduces a general framework dealing with a larger list of air pollutants in a common way and retains the idea of the ozone Directive of obliging authorities to provide adequate information on pollution levels to the public and even to alert people in the event of pollution exceeding a certain short-term threshold.
 
-![](../figures/fig-p017-03.png)
+Details of the air quality standards and specific monitoring strategies for the various pollutants are subjects of a series of “daughter Directives”.
+
+The first of the new daughter Directives (99/30/EC) with revised limit values for SO2, fine particulate matter (PM 10: particulate matter with an effective diameter of ten micrometers or less, “inhalable” particles), NO2 and lead came into force in 1999.
+
+The second daughter Directive (2000/69/EC) relating to limit values for benzene and carbon monoxide came into force on 13 December 2000.
+
+The third daughter Directive relating to ozone (2002/3/EC) was adopted on 12 February 2002 and sets long-term objectives equivalent to the World Health Organization’s guideline values and target values for ozone in ambient air to be attained where possible by 2010.
+
+The fourth and final daughter Directive (2004/107/EC) relating to arsenic, cadmium, mercury, nickel and polycyclic aromatic hydrocarbons in ambient air was adopted on December 2004.
+
+- 4 pollutants (SO2, NO2, O3, particles);
 
 The French Air Act and implementation decrees The adoption of a new French Air Act on 30 December 1996 and its implementation decrees gave a new impulse to the assessment and management of air quality in France, setting the preventive, monitoring, reduction or suppression of atmospheric pollution objectives and the goals for preserving air quality. As an example, the “Monitoring” part indicated that monitoring equipment must be installed:
 
@@ -220,25 +238,21 @@ Nevertheless, some specific pollutants can be monitored in the regional areas co
 
 - Pesticides
 
-- Mercury (Hg) At local level The 38 certified monitoring organizations consist of four types of partners: national government, the territorial communities, the emitters (carriers, industrial establishments, etc.) and the AASQA organizations.
+- Passive samplers (more than 1000 sites investigated in 2001)
 
-Each organization manages one or more measurement networks composed of stations. These stations are equipped with one or more analyzers, which automatically and regularly measure one or more specific pollutants and in some case other parameters (weather, vehicle counts, etc). The stations are located at sites representative of different types of exposure. The results are transmitted automatically to the central computers of the certified organizations where they are validated, analyzed and distributed over servers (Internet, responders, etc).
+- Mobile labs: 1 unit per region
 
-## 8 Regulations
+- Models: real time mapping of traffic pollution, ozone forecast, scenarios, etc. (emissions)
 
-European Directives The adoption in 1996 of the framework Directive on assessment and management of air quality can be considered as a major development in the field of air quality. This Directive introduces a general framework dealing with a larger list of air pollutants in a common way and retains the idea of the ozone Directive of obliging authorities to provide adequate information on pollution levels to the public and even to alert people in the event of pollution exceeding a certain short-term threshold.
+## 12 Air Quality Index: ATMO index
 
-Details of the air quality standards and specific monitoring strategies for the various pollutants are subjects of a series of “daughter Directives”.
+The Decree of 10 January 2000 relative to the air-quality index represents an important element in the policy on air-quality management, and provides definitions of the ATMO index and the recommendations required for its calculation. The effort provided by the Ministry of the Environment, the ADEME and the monitoring agencies, made possible the definition of a single index for whole large urban areas (&gt; 100,000 inhabitants). The index gives explanations in a common language easily understandable to a non-specialist public, which can now understand the overall air quality in different urban areas.
 
-The first of the new daughter Directives (99/30/EC) with revised limit values for SO2, fine particulate matter (PM 10: particulate matter with an effective diameter of ten micrometers or less, “inhalable” particles), NO2 and lead came into force in 1999.
+As is the case for all aggregate indicators of the same kind, the ATMO index is designed as a tool that makes it possible to translate in a quantitative and simple way the synthesis of numerous measurement data recorded daily by official air quality monitoring agencies (AASQA). Criteria used to provide the ATMO index are:
 
-The second daughter Directive (2000/69/EC) relating to limit values for benzene and carbon monoxide came into force on 13 December 2000.
+- In urban and suburban sites;
 
-The third daughter Directive relating to ozone (2002/3/EC) was adopted on 12 February 2002 and sets long-term objectives equivalent to the World Health Organization’s guideline values and target values for ozone in ambient air to be attained where possible by 2010.
-
-The fourth and final daughter Directive (2004/107/EC) relating to arsenic, cadmium, mercury, nickel and polycyclic aromatic hydrocarbons in ambient air was adopted on December 2004.
-
-- 4 pollutants (SO2, NO2, O3, particles);
+- Daily;
 
 - 2 urban sites per pollutant;
 
@@ -269,19 +283,3 @@ Today, important work is being carried out to give to the LCSQA a new national a
 ## 11 Various instruments
 
 Nationally used devices for monitoring the ambient air quality are equipped with tools complementary to the measurements of traditional parameters (SO2, NO/NOX, CO, O3, etc.). In particular, the national air quality network is equipped with:
-
-- Passive samplers (more than 1000 sites investigated in 2001)
-
-- Mobile labs: 1 unit per region
-
-- Models: real time mapping of traffic pollution, ozone forecast, scenarios, etc. (emissions)
-
-## 12 Air Quality Index: ATMO index
-
-The Decree of 10 January 2000 relative to the air-quality index represents an important element in the policy on air-quality management, and provides definitions of the ATMO index and the recommendations required for its calculation. The effort provided by the Ministry of the Environment, the ADEME and the monitoring agencies, made possible the definition of a single index for whole large urban areas (&gt; 100,000 inhabitants). The index gives explanations in a common language easily understandable to a non-specialist public, which can now understand the overall air quality in different urban areas.
-
-As is the case for all aggregate indicators of the same kind, the ATMO index is designed as a tool that makes it possible to translate in a quantitative and simple way the synthesis of numerous measurement data recorded daily by official air quality monitoring agencies (AASQA). Criteria used to provide the ATMO index are:
-
-- In urban and suburban sites;
-
-- Daily;

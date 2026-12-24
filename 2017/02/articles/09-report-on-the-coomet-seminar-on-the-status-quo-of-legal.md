@@ -31,8 +31,6 @@ source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---
 
-**Peter Ulbig**
-
 31 I n conjunction with the annual meeting of COOMET TC 2 Legal Metrology, a seminar on the status quo of legal metrology in COOMET member countries was held from 27 to 28 September 2016 in Tashkent, Uzbekistan. It was supported by Uzstandard.
 
 27 persons from 13 countries participated in the seminar: Azerbaijan, Belarus, Cuba, Germany, Georgia, Kazakhstan, Kyrgyzstan, Moldova, Russia, Slovakia, Ukraine, Tajikistan, and Uzbekistan.

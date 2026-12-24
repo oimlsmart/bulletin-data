@@ -182,8 +182,6 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-**Adriana Valcu**
-
 An interlaboratory comparison between INM and sixteen regional laboratories
 
 ## Abstract
@@ -206,12 +204,6 @@ In line with general intercomparison practice [1], the laboratories were assigne
 
 The artifacts were initially calibrated by LP and then circulated among the participating laboratories in two waves. At the end of each wave, the artifacts were returned to LP for re-calibration, before being sent back out to the participating laboratories in the second wave. The 10 kg, 1 kg, 200 g, and 20 g transfer standard weights were made of stainless steel, the 500 g and 100 g weights were made of drawn brass, and the 100 mg weight was made of nickel silver polygonal sheet.
 
-The density of the weights was provided by LP as follows:
-
-- for the 10 kg, 1 kg, 200 g, and 20 g weights:
-
-7950 kg/m3, U = 140 kg/m3
-
 - for the 500 g and 100 g weights:
 
 8400 kg/m3, U = 170 kg/m3
@@ -223,6 +215,12 @@ The density of the weights was provided by LP as follows:
 ## 3 Measurement instructions
 
 The participants carried out the calibrations without redetermining the density of the weights. The following information about the transfer standards was given in advance to the participants:
+
+The density of the weights was provided by LP as follows:
+
+- for the 10 kg, 1 kg, 200 g, and 20 g weights:
+
+7950 kg/m3, U = 140 kg/m3
 
 nominal masses, densities and their uncertainties, and magnetic proprieties. Instructions were also given on how to handle, store and transport the weights. For each laboratory the measurement time was two weeks, and participants were requested to send their results back to LP within two weeks after the end of the measurements. No detailed calibration instructions were given to the laboratories.
 
@@ -237,38 +235,6 @@ where:
 En = normalized error;
 
 xlab = result of the measurement carried out by the participating laboratory;
-
-xref = comparison reference value of LP;
-
-Uref = measurement uncertainty of LP;
-
-Ulab = measurement uncertainty reported by the participating laboratory.
-
-Using this formula, an acceptable measurement and reported uncertainty would result in an En, value of between –1 and +1, with a desired value close to zero. The En data for each laboratory are presented in Table 2. This computation provides supplemental information concerning the measurement capability of the participating laboratories.
-
-The measurement uncertainty of LP, Uref, contains a component associated with the drift of the weights, during the interlaboratory comparison.
-
-Graph 1 represents a centralization chart for the normalized deviations En for all the laboratories and all the weights.
-
-Graphs 2 to 8 present the differences between participants’ results and the reference value, and the uncertainty (k = 2) for all the weights. The reference value is represented by a red line and the associated uncertainty by two green lines.
-
-Graphs 2’ to 8’ give detailed views of graphs 2–8.
-
-Legend:
-
-Reference value Measurement uncertainty U (k = 2) of LP Result of measurement carried out by a participating laboratory I Measurement uncertainty U (k = 2) reported by a participating laboratory
-
-## 7 Discussion
-
-Six participating laboratories (6, 9, 11, 12, 15, 16) obtained results that are compatible with those of LP for all the weights;
-
-For the 10 kg weight, five participating laboratories (5, 7, 10, 14, 17) differ from the results of LP;
-
-For the 1 kg weight, three participating laboratories (4, 7, 8) differ from the result of LP;
-
-For the 500 g weight, two participating laboratories (4, 13) differ from the result of LP;
-
-For the 200 g weight, four participating laboratories (3, 13, 14, 17) differ from the results of LP;
 
 accordance with the date in the first column (it was considered as being a linear drift).
 
@@ -298,6 +264,48 @@ All data are reported on the sample as received. The results are presented exact
 
 One tool that is often used in analyzing the results from interlaboratory comparisons is the normalized error En, which takes into account both the result and its uncertainty. The normalized error En is given as:
 
+xref = comparison reference value of LP;
+
+Uref = measurement uncertainty of LP;
+
+Ulab = measurement uncertainty reported by the participating laboratory.
+
+Using this formula, an acceptable measurement and reported uncertainty would result in an En, value of between –1 and +1, with a desired value close to zero. The En data for each laboratory are presented in Table 2. This computation provides supplemental information concerning the measurement capability of the participating laboratories.
+
+The measurement uncertainty of LP, Uref, contains a component associated with the drift of the weights, during the interlaboratory comparison.
+
+Graph 1 represents a centralization chart for the normalized deviations En for all the laboratories and all the weights.
+
+Graphs 2 to 8 present the differences between participants’ results and the reference value, and the uncertainty (k = 2) for all the weights. The reference value is represented by a red line and the associated uncertainty by two green lines.
+
+Graphs 2’ to 8’ give detailed views of graphs 2–8.
+
+Legend:
+
+Reference value Measurement uncertainty U (k = 2) of LP Result of measurement carried out by a participating laboratory I Measurement uncertainty U (k = 2) reported by a participating laboratory
+
+## 7 Discussion
+
+Six participating laboratories (6, 9, 11, 12, 15, 16) obtained results that are compatible with those of LP for all the weights;
+
+For the 10 kg weight, five participating laboratories (5, 7, 10, 14, 17) differ from the results of LP;
+
+For the 100 g weight, three participating laboratories (7, 13, 17) differ from the results of LP;
+
+For the 1 kg weight, three participating laboratories (4, 7, 8) differ from the result of LP;
+
+For the 500 g weight, two participating laboratories (4, 13) differ from the result of LP;
+
+For the 200 g weight, four participating laboratories (3, 13, 14, 17) differ from the results of LP;
+
+For the 20 g weight, three participating laboratories (2, 3, 8) differ from the results of LP;
+
+For the 100 mg weight, one participating laboratory
+
+(4) differs from the results of LP;
+
+LP asked the participants to review their results for confirmation. All the participating laboratories Table 1 Deviation from nominal mass (E) and expanded uncertainty (U) for the corresponding values Table 2 Normalized deviations En from the reference values
+
 replied to LP, three of which made some insignificant changes in their calculations.
 
 Two participating laboratories (5, 11) took into account uncertainty due to eccentricity, even though the balances have a suspended load receptor;
@@ -317,16 +325,6 @@ Two participating laboratories did not take into account the air buoyancy effect
 ## 8 Conclusions
 
 Analyzing the results of the interlaboratory comparison it can be seen that 17 % of the total results give rise to discrepancies.
-
-For the 100 g weight, three participating laboratories (7, 13, 17) differ from the results of LP;
-
-For the 20 g weight, three participating laboratories (2, 3, 8) differ from the results of LP;
-
-For the 100 mg weight, one participating laboratory
-
-(4) differs from the results of LP;
-
-LP asked the participants to review their results for confirmation. All the participating laboratories Table 1 Deviation from nominal mass (E) and expanded uncertainty (U) for the corresponding values Table 2 Normalized deviations En from the reference values
 
 Otherwise, the uncertainty of this component should be increased;
 

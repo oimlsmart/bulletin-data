@@ -31,8 +31,6 @@ source_pdf: oiml_bulletin_jan_2018.pdf
 series_continuation: false
 ---
 
-**S.S. Golubev, A. Yu. Kuzin**
-
 43 I n the age of economic globalization, the development of specialization and cooperation as well the demand for high-technology products requires conformity assessment at all stages of their life cycle, and scientific and technological progress requires assurance of measurement uniformity in an individual country or on an international scale.
 
 Almost any physical characteristics can be measured today regardless of the range of their variations.

@@ -68,8 +68,8 @@ figures:
   - 598.0
   - 863.0
   - 881.0
-  width_px: 1448
-  height_px: 758
+  width_px: 5762
+  height_px: 2984
 source_pdf: oiml_bulletin_july_2018.pdf
 series_continuation: false
 ---
@@ -79,13 +79,20 @@ TRAINING
 # OIML/APLMF Training Course on prepackaged goods
 
 ## 10–13 April 2018
-### Nanning, P.R. China
 
-GUO Su, Secretary, CEEMS Advisory Group
+### Nanning, P.R. China
 
 An OIML Pilot Training Center (OPTC) event, the “OIML/APLMF Training Course on Prepackaged Goods” was held in Nanning, Guangxi, P.R. China from 10–13 April, 2018. This training course was jointly organized by the OIML, the Asia-Pacific Legal Metrology Forum (APLMF) and the State Administration for Market Regulation (SAMR), P.R. China. It was supported by the Physikalisch-Technische Bundesanstalt (PTB) and the OIML Pilot Training Center (OPTC).
 
 Mr. Stephen Patoray, BIML Director, Mr. Qin Yizhi, Vice Minister of the SAMR, and Mr. Li Bin, Vice Chairman of the People's Government of Guangxi Zhuang Autonomous Region attended the opening ceremony and delivered speeches. Mr. Pu Changcheng, the OIML Advisory Group (AG) Chair and over 70 representatives from Bhutan, Botswana, Brazil, Cambodia, China, Colombia, Denmark, India, Indonesia, Iran, Lithuania, Malawi, Malaysia, Mongolia, Myanmar, Namibia, New Zealand, Pakistan, Philippines, Solomon Islands, South Africa, Sri Lanka, Switzerland, Sudan, Thailand, Turkey, Vietnam, Zambia and the USA participated.
+
+**Mr. Stephen Patoray**
+BIML Director
+
+**Mr. Li Bin**
+Vice Chairman of the People's Government of Guangxi Zhuang Autonomous Region
+
+![](../figures/fig-p039-02.png)
 
 The aim of this training course was to help improve and harmonize metrological capability in the OIML Member States and in the Asia-Pacific region and facilitate trade development through the removal of technical barriers and the application of consistent regulatory practice. The training was primarily focused on the practical application of the Average Quality System (AQS) through the presentation of the relevant OIML international requirements in both classroom style learning and through practical exercises. It covered OIML R 79 *Labelling requirements for prepackaged goods* and R 87 *Quantity of product in prepackages* in addition to providing valuable insights into ‘best practice’ in this area of legal metrology, including guidance on system requirements for a certification system for prepackages.
 
@@ -97,18 +104,10 @@ Following on from the three successful events already held in P.R. China, this f
 
 ![](../figures/fig-p039-01.png)
 
-**Mr. Li Bin**
-Vice Chairman of the People's Government of Guangxi Zhuang Autonomous Region
-
-![](../figures/fig-p039-02.png)
-
 **Mr. Qin Yizhi**
 Vice Minister of the SAMR
 
 ![](../figures/fig-p039-03.png)
-
-**Mr. Stephen Patoray**
-BIML Director
 
 and Economies with Emerging Metrology System (CEEMS). In recent years, at the suggestion of Mr. Pu Changcheng the OIML has continuously enriched and innovated both the form and the scope of its activities to assist the CEEMS community, and has also made a great contribution through the establishment of the OIML AG and OPTC.
 

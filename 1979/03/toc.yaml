@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-danemark-a-20-m-measuring-machine-for-the-calibration-of.md
   title_fr: DANEMARK — « A 20 m measuring machine for the calibration of steel tape
     measures constructed by the Danish National Bureau of Weights and Measures »,
     par L. ROSENKILDE
@@ -50,7 +50,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-finlande-development-of-metrological-service-in-finland.md
   title_fr: FINLANDE — « Development of Metrological Service in Finland », par F.
     KIVALO
 - seq: 3
@@ -71,7 +71,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-grande-bretagne-an-inter-laboratory-comparison-of-volumetric.md
   title_fr: GRANDE-BRETAGNE — « An inter-laboratory comparison of volumetric standards
     in Holland, France and the United Kingdom », par P.L. LANGBORNE et R.S. BAILEY
 - seq: 4
@@ -89,7 +89,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-publication-d-un-guide-du-systeme-international-d-unites.md
   title_fr: Publication d'un « Guide du Système International d’Unités »
 - seq: 5
   pubid: OIML Bulletin 1979-03-06
@@ -108,7 +108,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-ville-congres-imeko-some-characteristic-recent-changes-in.md
   title_fr: Ville Congrès IMEKO — « Some characteristic recent changes in the verification
     of measuring instruments », par F. PETIK
 - seq: 6
@@ -128,7 +128,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-summary-report-on-the-first-caribbean-metrology-project.md
   title_fr: Summary Report on the First Caribbean Metrology Project Group Meeting,
     held in Port-of-Spain, Trinidad, 23-37 April 1979, par G. SOUGH
 - seq: 7
@@ -147,7 +147,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-nouveaux-etats-membres-nouveaux-membres-correspondants.md
   title_fr: Nouveaux Etats Membres — Nouveaux Membres Correspondants — Etat en suspens
     —
 - seq: 8
@@ -163,7 +163,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-membres-du-comite.md
   title_fr: Membres du Comité
 - seq: 9
   pubid: OIML Bulletin 1979-03-10
@@ -180,7 +180,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-prochaines-reunions.md
   title_fr: Prochaines réunions
 - seq: 10
   pubid: OIML Bulletin 1979-03-12
@@ -197,7 +197,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-centre-de-documentation-documents-recus-au-cours-du-3e.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 3e trimestre 1979'
 - seq: 11
   pubid: OIML Bulletin 1979-03-13
@@ -214,7 +214,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations internationales : liste complète à jour Etats-membres
     de l’Organisation internationale de Métrologie Légale Membres actuels du Comité
     International de Métrologie Légale'

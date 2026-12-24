@@ -28,7 +28,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-le-systeme-international-d-unites-essai-de-classification-de.md
   title_fr: Le Système International d’Unités —■ Essai de classification de ses Unités,
     par le Dr. F. ROTTER— Autriche
 - seq: 2
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-the-weights-and-measures-service-of-the-state-of-israel.md
   title_fr: The Weights and Measures Service of the State of Israël par Monsieur S.
     ZEEVI,
 - seq: 3
@@ -60,7 +60,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-membre-du-comite-international-de-metrologie-legale-israel.md
   title_fr: Membre du Comité International de Métrologie Légale — Israël
 - seq: 4
   pubid: OIML Bulletin 1969-04-04
@@ -75,7 +75,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-conversion-de-l-australie-au-systeme-metrique.md
   title_fr: Conversion de l’Australie au Système Métrique
 - seq: 5
   pubid: OIML Bulletin 1969-04-05
@@ -90,7 +90,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-communication-du-ministere-de-l-education-et-de-la-science-d.md
   title_fr: Communication du Ministère de l’Éducation et de la Science d’Australie
 - seq: 6
   pubid: OIML Bulletin 1969-04-06
@@ -106,7 +106,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-deuxieme-avant-projet-de-recommandation-internationale.md
   title_fr: Deuxième Avant-projet de Recommandation internationale relative aux Mesures
     en ruban ou fil pour grandes longueurs
 - seq: 7
@@ -122,7 +122,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-secretariat-rapporteur-oiml-d-2-hongrie.md
   title_fr: Secrétariat-rapporteur OIML-D.2—Hongrie
 - seq: 8
   pubid: OIML Bulletin 1969-04-08
@@ -137,7 +137,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 9
   pubid: OIML Bulletin 1969-04-09
@@ -153,7 +153,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-loi-sur-la-metrologie-et-la-verification-des-poids-et.md
   title_fr: Loi sur la Métrologie et la vérification des Poids et Mesures — République
     Fédérale d’Allemagne
 - seq: 10
@@ -169,7 +169,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-analyse-et-commentaires-d-apres-le-dr-a-strecker-e-w-a-biml.md
   title_fr: Analyse et commentaires d’après le Dr A. STRECKER — (E.W.A. — BIML)
 - seq: 11
   pubid: OIML Bulletin 1969-04-12
@@ -184,7 +184,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-nouveaux-membres-du-comite-international-de-metrologie.md
   title_fr: Nouveaux membres du Comité international de Métrologie légale
 - seq: 12
   pubid: OIML Bulletin 1969-04-13
@@ -199,7 +199,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-r-f-allemagne-suisse.md
 - seq: 13
   pubid: OIML Bulletin 1969-04-14
   slug: secretariats-rapporteurs
@@ -213,7 +213,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-secretariats-rapporteurs.md
   title_fr: Secrétariats-rapporteurs
 - seq: 14
   pubid: OIML Bulletin 1969-04-16
@@ -228,7 +228,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 15
   pubid: OIML Bulletin 1969-04-17
@@ -244,7 +244,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l’Organisation Internationale de Métrologie Légale Membres
     actuels du Comité International de Métrologie Légale
 edge_cases:

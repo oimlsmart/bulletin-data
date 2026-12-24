@@ -46,19 +46,9 @@ series_continuation: false
 
 26 12th Metrology Congress
 
-- Storage of data, transmission via communication systems,
-
-- Compatibility of operating systems and hardware, and portability,
-
-- Conformity of production devices with the approved type, and
-
-- Maintenance and re-configuration.
-
-As an example, the specific requirement for software update is explained in more detail. Taking into consideration manufacturers’ need to update the software in their instruments, special attention was paid to updating the legally relevant parts of the instrument software. The Document provides for such updating only with approved versions of legally relevant software. The software to be updated can be loaded locally (i.e. directly on the measuring device) or remotely via a network. Two ways to handle the update process are suggested: the first (verified update) is obligatorily followed by legal verification of the measuring instrument. After updating of the legally relevant software of a measuring instrument (exchange with another approved version or reinstallation) it is necessary to perform a verification of the instrument and renew the securing means (if not otherwise stated in the approval certificate). The second way (traced update) does not require verification of the measuring instrument, but requires recording the event in the measuring instrument’s audit trail. The procedure of a traced update comprises several steps: loading, integrity checking, checking of the origin (authentication), installation, logging and activation. The update procedure is presented in Figure 2.
-
-Type approval Test procedures in the framework of the type approval (e.g. those described in Document D 11) are based on well-defined test setups and test conditions and can rely on precise comparative measurements. “Testing” and “validating” software means something different. The accuracy or correctness of software in general cannot be measured in a metrological sense though there are standards how to “measure” software quality. The procedures described in the draft Document take into consideration both the needs in legal metrology and well-known validation and test methods in software engineering not having the same goal, for example the software developer who is searching for errors and optimizing performance. For each software requirement an individual adaptation of suitable validation procedures is proposed in the Document. The effort for the procedure should reflect the importance of the requirement in terms of accuracy, reliability and protection against corruption.
-
 In the continuation of the work, existing software requirements and validation guidance documents were analyzed. The first group of documents formed metrology software-related documents (WELMEC, FDA, and Canadian specifications). The aim of this analysis was to make the most use of existing knowledge in this area. Another group gave consideration to OIML Recommendations issued after 1990. The objectives of this analysis were to extract existing requirements for software in legal metrology instruments and to avoid the introduction of possible contradictory requirements in the newly developed Document.
+
+Requirements In the draft Document two sets of software requirements are defined. The first set comprises general requirements that are in principle applicable to all kinds of software-controlled instruments. The second set deals with more complex instruments and measuring systems. The general software requirements address:
 
 After compiling all the necessary input data, the drafting of the skeleton and contents began in several iterations.
 
@@ -67,8 +57,6 @@ Document content The Document consists of an introduction, an explanation of the
 The requirements are additionally clarified by means of a description of practical examples.
 
 Below, only the most noteworthy and specific issues are explained.
-
-Requirements In the draft Document two sets of software requirements are defined. The first set comprises general requirements that are in principle applicable to all kinds of software-controlled instruments. The second set deals with more complex instruments and measuring systems. The general software requirements address:
 
 - Identification of software,
 
@@ -83,6 +71,22 @@ Requirements specific for complex configurations of measuring instruments addres
 - Specifying and separating relevant parts and specifying interfaces of parts,
 
 - Shared indications,
+
+- Storage of data, transmission via communication systems,
+
+- Compatibility of operating systems and hardware, and portability,
+
+- Conformity of production devices with the approved type, and
+
+- Maintenance and re-configuration.
+
+As an example, the specific requirement for software update is explained in more detail. Taking into consideration manufacturers’ need to update the software in their instruments, special attention was paid to updating the legally relevant parts of the instrument software. The Document provides for such updating only with approved versions of legally relevant software. The software to be updated can be loaded locally (i.e. directly on the measuring device) or remotely via a network. Two ways to handle the update process are suggested: the first (verified update) is obligatorily followed by legal verification of the measuring instrument. After updating of the legally relevant software of a measuring instrument (exchange with another approved version or reinstallation) it is necessary to perform a verification of the instrument and renew the securing means (if not otherwise stated in the approval certificate). The second way (traced update) does not require verification of the measuring instrument, but requires recording the event in the measuring instrument’s audit trail. The procedure of a traced update comprises several steps: loading, integrity checking, checking of the origin (authentication), installation, logging and activation. The update procedure is presented in Figure 2.
+
+Type approval Test procedures in the framework of the type approval (e.g. those described in Document D 11) are based on well-defined test setups and test conditions and can rely on precise comparative measurements. “Testing” and “validating” software means something different. The accuracy or correctness of software in general cannot be measured in a metrological sense though there are standards how to “measure” software quality. The procedures described in the draft Document take into consideration both the needs in legal metrology and well-known validation and test methods in software engineering not having the same goal, for example the software developer who is searching for errors and optimizing performance. For each software requirement an individual adaptation of suitable validation procedures is proposed in the Document. The effort for the procedure should reflect the importance of the requirement in terms of accuracy, reliability and protection against corruption.
+
+Table 1 Important issues and their priorities
+
+28 12th Metrology Congress
 
 27 12th Metrology Congress The idea of the Document is to provide the TCs responsible for elaborating Recommendations with a set of methods from which they can select the appropriate ones according to the severity level of the respective kind of measuring instrument and area of application. The following validation methods are proposed:
 
@@ -99,10 +103,6 @@ Requirements specific for complex configurations of measuring instruments addres
 - Software module testing.
 
 The first three validation methods proposed above are based on the documentation of the software and do not presuppose deep IT knowledge. Dataflow analysis, code inspection and walk through require some programming experience on the part of the examiner, however, no expensive software tools are necessary as prerequisites. Only the last one, software module testing requires both higher expertise and software testing tools. To perform the latter three methods the source code of the measuring instrument’s software is needed. The selection of the validation method depends on several factors which are described in chapter 8 “Assessment of severity (risk) levels”, e.g. the foreseen on-site environment in which the measuring instrument will be used, the consequences of the measurement results for human or animal health, or the financial consequences and legal implications of the measurement result. Verification For legal verification of the instrument it is proposed to identify the software, check the validity of adjustment and check the conformity with the approved type.
-
-Table 1 Important issues and their priorities
-
-28 12th Metrology Congress
 
 ## References
 

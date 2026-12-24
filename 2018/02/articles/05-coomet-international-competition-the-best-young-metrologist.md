@@ -21,8 +21,6 @@ source_pdf: oiml_bulletin_april_2018_part1.pdf
 series_continuation: false
 ---
 
-**Pavel Neyezhmakov and Yuliya Bunyayeva**
-
 ## Abstract
 
 One of the ways to assure the quality of measurement results is represented by participation in interlaboratory comparisons (ILC) or proficiency testing (PT). In this way the laboratory’s performance, as well the quality of their measurement system (method, equipment, personnel) can be assessed and demonstrated. In 2016, a proficiency testing in the field of legal mass metrology (verification of Non-automatic Weighing Instruments, NAWI) was organized in Romania for the first time. This paper presents the results obtained by nine participating laboratories. The performance of the participating laboratories was evaluated according to the statistical methods used in quantitative proficiency testing and was based on the “z” score.
@@ -32,6 +30,8 @@ One of the ways to assure the quality of measurement results is represented by p
 In Romania, the only accredited provider for ILC/PT in the field of metrology is the ROLAB-IC Association (Association of Romanian Laboratories). Thus, ROLAB organizes ILC/PT schemes which aim to assess performance of laboratories performing calibrations or metrological verifications in different fields.
 
 According to [2], the measurement results obtained in the inter-laboratory experiment were evaluated for outliers. Firstly, the Cochran test was applied. Because the results were not conclusive, the Grubbs test was used for the extreme values of the string data (maximum and minimum). The critical values of these statistics for significance levels α =5 % and α = 1 %, for p laboratories and n repeated measurements in the laboratories, are provided in the respective ISO standard.
+
+According to [2], the measurement results obtained in the inter-laboratory experiment were inspected for aberrant values by application of outlier detection techniques. First, the Cochran test was applied. As the Table 1 Maximum Permissible Errors for verification of NAWI Table 3 Results obtained by participants for the weighing test (* Stragglers * * Outliers) Table 2 Standard weights used for the verification of NAWI
 
 The “z” score of the participating laboratories was calculated for every test performed (accuracy, repeatability, eccentricity and tare) and for each load provided in the PT protocol.
 
@@ -61,19 +61,11 @@ repeatability test at 3 kg and 6 kg;
 
 weighing test using a load of 2 kg eccentrically placed; weighing tests for tare (loading and unloading) were performed with different tare values as follows:
 
-a) tare at 2 kg: 0, 0.5 g, 500 g, 1 kg, 2 kg and 4 kg; b) tare at 4 kg: 0, 0.5 g, 500 g, 1 kg, 1.5 kg and 2 kg. The maximum permissible errors (MPEs) of NAWI for increasing and decreasing loads (expressed in verification scale intervals “e”) are given in Table 1 [1]. VERIFICATION IN ROMANIA Investigation into the performance of laboratories that carry out verifications in legal mass metrology ADRIANA VÂLCU Regional Directorate of Legal Metrology, Bucharest FăNEL IACOBESCU Romanian Bureau of Legal Metrology, Bucharest ROBERTA TODOR Regional Directorate of Legal Metrology, Bucharest STERICă BAICU National Institute of Metrology, Bucharest 5 The content of the paper was presented at the 18th International Metrology Congress which took place in Paris in September 2017
+a) tare at 2 kg: 0, 0.5 g, 500 g, 1 kg, 2 kg and 4 kg;
 
-6 results were not conclusive (some of the Cochran test statistic values were at the border), it was followed by the Grubbs test used for the extreme values of the string data (maximum and minimum).
-
-Critical values of these statistics for significance levels α = 5 % and α = 1 % and for p laboratories and n repeated measurements in the laboratories are provided in the respective ISO standard. Outliers were neither used to determine the assigned value nor the standard deviation for the proficiency assessment of the participants. Laboratories that provided these aberrant values received results that were calculated using with the parameters above, determined for the group from which they belong. Thus:
-
-for the weighing test in Table 3, laboratory No. 5 has 2 outliers (at 0.5 g and 500 g loads) and 2 straggler values (at 1 kg and 2 kg loads);
-
-for the weighing test using a tare:
+b) tare at 4 kg: 0, 0.5 g, 500 g, 1 kg, 1.5 kg and 2 kg. The maximum permissible errors (MPEs) of NAWI for increasing and decreasing loads (expressed in verification scale intervals “e”) are given in Table 1 [1]. VERIFICATION IN ROMANIA Investigation into the performance of laboratories that carry out verifications in legal mass metrology ADRIANA VÂLCU Regional Directorate of Legal Metrology, Bucharest FăNEL IACOBESCU Romanian Bureau of Legal Metrology, Bucharest ROBERTA TODOR Regional Directorate of Legal Metrology, Bucharest STERICă BAICU National Institute of Metrology, Bucharest 5 The content of the paper was presented at the 18th International Metrology Congress which took place in Paris in September 2017
 
 - tare at 2 kg: laboratory No. 5 has a straggler for 0.5 g net load;
-
-- tare at 4 kg: laboratory No. 5 has a straggler at 0.5 g net load and an outlier at 500 g net load.
 
 ### 2.3 Participating laboratories
 
@@ -87,15 +79,17 @@ laboratories The accuracy class of the standard weights used by the participatin
 
 ### 3.1 Procedure used to identify outliers
 
-According to [2], the measurement results obtained in the inter-laboratory experiment were inspected for aberrant values by application of outlier detection techniques. First, the Cochran test was applied. As the Table 1 Maximum Permissible Errors for verification of NAWI Table 3 Results obtained by participants for the weighing test (* Stragglers * * Outliers) Table 2 Standard weights used for the verification of NAWI
+6 results were not conclusive (some of the Cochran test statistic values were at the border), it was followed by the Grubbs test used for the extreme values of the string data (maximum and minimum).
 
-## 4 Calculation of the performance criteria
+Critical values of these statistics for significance levels α = 5 % and α = 1 % and for p laboratories and n repeated measurements in the laboratories are provided in the respective ISO standard. Outliers were neither used to determine the assigned value nor the standard deviation for the proficiency assessment of the participants. Laboratories that provided these aberrant values received results that were calculated using with the parameters above, determined for the group from which they belong. Thus:
 
-The performance of the participating laboratories was calculated according to the statistical methods used in the quantitative proficiency testing and was based on the “z” score which was calculated for every test (accuracy, repeatability, eccentricity and tare) and for each load provided in the PT protocol using the following formula:
+for the weighing test in Table 3, laboratory No. 5 has 2 outliers (at 0.5 g and 500 g loads) and 2 straggler values (at 1 kg and 2 kg loads);
 
-Where:
+for the weighing test using a tare:
 
-xi represents the result (or the average of the results) reported by a participant for the measurement, X is the assigned value, and s^ is the standard deviation for the proficiency assessment.
+- tare at 4 kg: laboratory No. 5 has a straggler at 0.5 g net load and an outlier at 500 g net load.
+
+Table 4 Results obtained by each laboratory during the weighing tests for net loads Table 4a Tare at 2 kg Table 4b Tare at 4 kg Table 5 Results obtained by the participants for the eccentricity test Table 6 Results obtained by the participants for the repeatability test
 
 In the tables containing the results, the stragglers and outliers are identified by either one or two asterisks respectively.
 
@@ -105,7 +99,31 @@ Table 3 presents the results obtained by each participating laboratory for the w
 
 Tables 4a and 4b present the results obtained by each laboratory for the weighing tests for net loads using a tare of 2 kg and 4 kg respectively. Table 5 shows the results obtained by each participant for the eccentricity test and Table 6 shows the results for the repeatability test.
 
-Table 4 Results obtained by each laboratory during the weighing tests for net loads Table 4a Tare at 2 kg Table 4b Tare at 4 kg Table 5 Results obtained by the participants for the eccentricity test Table 6 Results obtained by the participants for the repeatability test
+9 Table 8a “z” score obtained by the participants for the tare test, T = 2 kg Table 8b “z” score obtained by the participants for the tare test, T=4 kg Table 9 “z” score obtained by the participants for the eccentricity test Table 10 “z” score obtained by the participants for the repeatability test
+
+The performance of the participating laboratories was calculated according to the statistical methods used in quantitative proficiency testing and was based on the “z” score.
+
+## 4 Calculation of the performance criteria
+
+The performance of the participating laboratories was calculated according to the statistical methods used in the quantitative proficiency testing and was based on the “z” score which was calculated for every test (accuracy, repeatability, eccentricity and tare) and for each load provided in the PT protocol using the following formula:
+
+Where:
+
+Depending on the tests performed on the balance, the calculation for X and were carried out as follows: a) for accuracy and tare tests, where 2 measurements were performed for each load, the basic method for determining the repeatability and reproducibility of a standard measurement method according to [2] was used. In this case, the standard deviation for the proficiency assessment, spt , was calculated according to [3], as follows:
+
+where:
+
+xi represents the result (or the average of the results) reported by a participant for the measurement, X is the assigned value, and s^ is the standard deviation for the proficiency assessment.
+
+sR and sr represent the reproducibility and repeatability standard deviations, m is the number of replicate measurements each participant is to perform in a round of the proficiency testing scheme. The assigned value for this case was based on the results reported by all the participants and consisted in their average.
+
+b) for the eccentricity and repeatability tests, the standard deviation for the proficiency assessment was estimated from “expectations based on experience”. In this case, the value attributed to the standard deviation for the proficiency assessment was calculated using the maximum permissible error (MPE) of the balance at the considered loads, in accordance with 8.1.2 of [3], as follows:
+
+The factor “3.0” represents an action limit for an evaluation with a “z” score and the MPEs of the balance are shown in Table 1.
+
+The assigned value X for case b) was calculated from the average of the RL/PL values obtained for each test (eccentricity and repeatability).
+
+Table 7 “z” score obtained by the participants for the accuracy test
 
 ## 5 Performance evaluation of participating
 
@@ -129,23 +147,7 @@ Table 9 presents the “z” score obtained by the participants for the eccentri
 
 Table 10 presents the “z” score obtained by the participants for the repeatability test, for 3000 g and 6000 g loads.
 
-Depending on the tests performed on the balance, the calculation for X and were carried out as follows: a) for accuracy and tare tests, where 2 measurements were performed for each load, the basic method for determining the repeatability and reproducibility of a standard measurement method according to [2] was used. In this case, the standard deviation for the proficiency assessment, spt , was calculated according to [3], as follows:
-
-where:
-
-sR and sr represent the reproducibility and repeatability standard deviations, m is the number of replicate measurements each participant is to perform in a round of the proficiency testing scheme. The assigned value for this case was based on the results reported by all the participants and consisted in their average.
-
-b) for the eccentricity and repeatability tests, the standard deviation for the proficiency assessment was estimated from “expectations based on experience”. In this case, the value attributed to the standard deviation for the proficiency assessment was calculated using the maximum permissible error (MPE) of the balance at the considered loads, in accordance with 8.1.2 of [3], as follows:
-
-The factor “3.0” represents an action limit for an evaluation with a “z” score and the MPEs of the balance are shown in Table 1.
-
-The assigned value X for case b) was calculated from the average of the RL/PL values obtained for each test (eccentricity and repeatability).
-
-Table 7 “z” score obtained by the participants for the accuracy test
-
-9 Table 8a “z” score obtained by the participants for the tare test, T = 2 kg Table 8b “z” score obtained by the participants for the tare test, T=4 kg Table 9 “z” score obtained by the participants for the eccentricity test Table 10 “z” score obtained by the participants for the repeatability test
-
-The performance of the participating laboratories was calculated according to the statistical methods used in quantitative proficiency testing and was based on the “z” score.
+for the accuracy test using a tare of 4 kg, laboratory No. 5 obtained results with questionable performance at 0.5 g and 500 g loads.
 
 From the analysis of the results obtained in the evaluation, the following resulted:
 
@@ -156,8 +158,6 @@ for the accuracy test, two laboratories obtained results with questionable perfo
 laboratory No. 5 at 0.5 g. 500 g, 1 kg and 2 kg loads; laboratory No. 8 at 6 kg load.
 
 for the accuracy test using a tare of 2 kg, laboratory No.5 obtained a questionable performance result at 0.5 g load.
-
-for the accuracy test using a tare of 4 kg, laboratory No. 5 obtained results with questionable performance at 0.5 g and 500 g loads.
 
 Those participants whose results led to a “questionable” performance, which generated a “warning signal”, should analyze the reasons in order to remedy and correct them.
 

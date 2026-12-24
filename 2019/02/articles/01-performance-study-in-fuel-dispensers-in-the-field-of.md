@@ -112,22 +112,28 @@ source_pdf: oiml_bulletin_april_2019.pdf
 series_continuation: false
 ---
 
-**FUEL DISPENSERS**
-
-# Performance study in fuel dispensers in the field of volume measurements
-
-**E. Batista, M. Condeço, A. Almeida, J. Alves e Sousa and I. Godinho**  
 *Instituto Português da Qualidade, I.P., Caparica, Portugal*
 
 ## Abstract
 
 Like any type of measuring instruments used for commercial transactions, fuel dispensers, commonly known as petrol pumps, are submitted to metrological control in order to ensure adequate consumer protection and guarantee accurate measurements to society in general and citizens in particular, the verification being directly linked with the volume measurement of the delivered fuel.
 
+**FUEL DISPENSERS**
+
 In Portugal, fuel dispensers approved under the MID are subject to in-service metrological control. They are verified annually by the verification bodies, following the procedures defined by IPQ, according to specific national regulations.
 
 Presently there are 45 000 fuel dispenser hoses in Portugal, verified by several verification bodies which are evenly distributed over the national territory.
 
 In order to evaluate the influence factors in volume error determination of fuel dispensers, a study using standard test measures of different types, materials and volumes was designed and implemented. The uncertainty of the volume determination was evaluated according to the GUM methodology, considering different atmospheric conditions, volume variation over time, different fuel types and determination of the error in different types of standard test measures.
+
+In order to evaluate the influence of factors such as environmental conditions (air temperature and humidity), fuel temperature, evaporation and fuel type in the measurement of the volume of the SMDC, the following tests were performed:
+
+- uncertainty of the RVG;
+- RVG resolution;
+- SMDC resolution;
+- uncertainty in reading the meniscus;
+- liquid temperature;
+- expansion of the material of the RVG.
 
 There was some difference in performance and error determination when using different standard test measures, but in all implemented tests, the maximum permissible error was not exceeded.
 
@@ -163,16 +169,9 @@ where $\gamma$ is the coefficient of the cubic thermal expansion of the RVG and 
 
 The uncertainty components associated with the volume determination of the fuel dispensers are:
 
-- uncertainty of the RVG;
-- RVG resolution;
-- SMDC resolution;
-- uncertainty in reading the meniscus;
-- liquid temperature;
-- expansion of the material of the RVG.
+The uncertainty component with the greatest influence on the determination of the volume of SMDCs is the resolution of the measuring instrument (SMDC). In the case of PWLite and stainless steel equipment, the resolution of the RVG and the value of its calibration are also relevant.
 
 An example for uncertainty calculation of the SMDC volume determination using a 20 L CFX measure can be found in Table 2.
-
-The uncertainty component with the greatest influence on the determination of the volume of SMDCs is the resolution of the measuring instrument (SMDC). In the case of PWLite and stainless steel equipment, the resolution of the RVG and the value of its calibration are also relevant.
 
 **Table 1** Environmental conditions of the tests
 
@@ -183,9 +182,11 @@ The uncertainty component with the greatest influence on the determination of th
 | **Gasoline temperature (°C)** | 25 | 20 | 16 |
 | **Diesel temperature (°C)** | 25 | 22 | 17 |
 
-## 4 Results
+**Figure 1** SMDC used in the tests
 
-In order to evaluate the influence of factors such as environmental conditions (air temperature and humidity), fuel temperature, evaporation and fuel type in the measurement of the volume of the SMDC, the following tests were performed:
+![](../figures/fig-p007-02.png)
+
+## 4 Results
 
 - determination of the SMDC error at different atmospheric conditions, in different months of the year (reproducibility);
 - determination of the repeatability of the assay, with different types of RVG;
@@ -193,18 +194,14 @@ In order to evaluate the influence of factors such as environmental conditions (
 
 ![](../figures/fig-p007-01.png)
 
-**Figure 1** SMDC used in the tests
-
-![](../figures/fig-p007-02.png)
-
-a) Left: CFX standard test measure
-
-![](../figures/fig-p007-03.png)
-
 **Figure 2**  
 b) Centre: PWLite measure
 
 ![](../figures/fig-p007-04.png)
+
+a) Left: CFX standard test measure
+
+![](../figures/fig-p007-03.png)
 
 c) Right: Stainless steel measure
 

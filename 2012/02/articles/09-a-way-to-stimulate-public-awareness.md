@@ -109,19 +109,23 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-**Rifan Ardianto**
-
 ## Introduction
+
+legal metrology.
+
+order to provide confidence in measurements.
+
+As can be seen from the national data provided, the total number of measuring instruments used for trade throughout Indonesia in 2011 was approximately 68.6 million units, consisting of: ± 44.7 million electrical energy meters (see Fig. 1, left), ± 11.5 million water meters (see Fig. 1, right), and ± 12.4 million other instruments such as nonautomatic weighing instruments, taximeters, gas meters, fuel dispensers, etc.
 
 In the framework of ensuring adequate consumer protection, legal metrology plays a role in facilitating both domestic and international trade by providing assurance of correct measurements for the trade of goods and services.
 
 In domestic trade facilitation, the consumer needs to have confidence in measurements and in the use of the measuring instruments that produce the measurements which are subsequently used to determine the quantity of goods and services, and their cost.
 
+CONFIDENCE IN MEASUREMENTS A way to stimulate public awareness RIFAN ARDIANTO, Head of Section of Cooperation, Directorate of Metrology, Indonesia
+
 In international trade facilitation, every economy needs assurance of the accuracy of measurement results for its exported and imported goods, as well as ensuring that no losses are encountered as a result of inaccurate or non-conforming measurement results.
 
-Legal metrology activities in Indonesia are governed by the Act on Legal Metrology, aimed at protecting public interest by ensuring the truthfulness of measurement processes and legal confidence in the use of units, standards, methods of measurement, and measuring instruments.
-
-As a part of trade development, one element noted in the national policy on long-term and mid-term national development is that economic growth must be accompanied by strong domestic trade in order to maintain the stability of prices and domestic logistics, the competitiveness of domestic products, market trust, and fair trade.
+the public, especially in providing a basis for the accuracy of measurement results in trade transactions.
 
 It was considered that legal metrology is an effective tool for market surveillance, and should be used as a focus for strategies aimed at establishing fair trade, both for consumers and suppliers as market players, with the objective of boosting the growth of the domestic economy.
 
@@ -153,15 +157,13 @@ comfortable in facing the free trade area as a consequence of the global market.
 
 technology (in particular instruments used for trade) serve to improve the accuracy of and confidence in measurement results.
 
-CONFIDENCE IN MEASUREMENTS A way to stimulate public awareness RIFAN ARDIANTO, Head of Section of Cooperation, Directorate of Metrology, Indonesia
+Fig. 1 Map of electrical energy meter dispersion (left) and water meter dispersion (right). Source: National Center of Statistics
 
-However, the resources available to local governments to carry out metrological activities are limited. A survey conducted by the Japan International Cooperation Agency (JICA) in 2006 shows that there is a change in the function of the regions as a result of regional autonomy, resource constraints, and equipment limitations.
+![](../figures/fig-p035-01.png)
 
-A review of the legal metrology system by the Center for Domestic Trade, Research and Development Board of the Ministry of Trade in 2007 found that one obstacle is the discrepancy in local government and institutional resources between the area of Java Island (e.g. Jakarta, East Java, West Java) and the rest of Indonesia, both in terms of human resources and technical infrastructure. A comparison of performance shows that on average, each regional legal metrology authority has approximately 18 inspectors serving 9.13 Districts or City Districts, with around 1200 villages and a population of more than 4 million. In the whole country, some 230 million people must be protected.
+![](../figures/fig-p035-02.png)
 
-The scope of consumer protection activities, especially in the field of legal metrology, is widely associated with the large number of consumers who must be protected, the broad range of legal metrology activities, and the broad variety of supervised prepackaged products and measuring instruments. Meanwhile, activities relating to consumer protection in the field of legal metrology consist of verification of measuring instruments, surveillance of measuring instruments in use, of prepackaged products and of the use of SI units, law enforcement, and also the handling of consumer complaints.
-
-Considering this very broad scope and the increased importance of consumer protection in the field of legal metrology, there must be coordination between legal metrology stakeholders so that the implementation of consumer protection can proceed more dynamically and more efficiently.
+these policies by reducing law-breaking practices.
 
 ## 6 Legal metrology provides a positive contribution
 
@@ -171,51 +173,37 @@ Metrological assurance in using measuring instruments (in particular in trade) h
 
 A study1 in Australia estimated that the total volume of measurement-related trade transactions in the period 1990–1991 was about AUD 322 billion or 60 % of GNP. A study in the USA in 1996 had estimated that the total volume of measurementrelated trade transactions was about USD 4 130 billion or 54.5 % of GNP. In Indonesia, a rough estimation of the same figure amounted to ± 52.6 % of GNP2.
 
-As can be seen from the national data provided, the total number of measuring instruments used for trade throughout Indonesia in 2011 was approximately 68.6 million units, consisting of: ± 44.7 million electrical energy meters (see Fig. 1, left), ± 11.5 million water meters (see Fig. 1, right), and ± 12.4 million other instruments such as nonautomatic weighing instruments, taximeters, gas meters, fuel dispensers, etc.
-
 1 Benefit of Legal Metrology for the Economy and Society, John Birch A.M, CIML Honorary Member
 
 ## 2 Source form National Center of Statistics
 
-Fig. 1 Map of electrical energy meter dispersion (left) and water meter dispersion (right). Source: National Center of Statistics
+However, the resources available to local governments to carry out metrological activities are limited. A survey conducted by the Japan International Cooperation Agency (JICA) in 2006 shows that there is a change in the function of the regions as a result of regional autonomy, resource constraints, and equipment limitations.
 
-![](../figures/fig-p035-01.png)
+A review of the legal metrology system by the Center for Domestic Trade, Research and Development Board of the Ministry of Trade in 2007 found that one obstacle is the discrepancy in local government and institutional resources between the area of Java Island (e.g. Jakarta, East Java, West Java) and the rest of Indonesia, both in terms of human resources and technical infrastructure. A comparison of performance shows that on average, each regional legal metrology authority has approximately 18 inspectors serving 9.13 Districts or City Districts, with around 1200 villages and a population of more than 4 million. In the whole country, some 230 million people must be protected.
 
-![](../figures/fig-p035-02.png)
+The scope of consumer protection activities, especially in the field of legal metrology, is widely associated with the large number of consumers who must be protected, the broad range of legal metrology activities, and the broad variety of supervised prepackaged products and measuring instruments. Meanwhile, activities relating to consumer protection in the field of legal metrology consist of verification of measuring instruments, surveillance of measuring instruments in use, of prepackaged products and of the use of SI units, law enforcement, and also the handling of consumer complaints.
 
-these policies by reducing law-breaking practices.
-
-Furthermore, central and local government should establish, to the greatest extent possible, their legal metrology activities within the framework of a national traceability system.
-
-To facilitate local government efforts to increase confidence in measurements, Legal Metrology Standardization Agencies (LMSAs) were formed in 2005 for four regions, thus facilitating the technical assistance offered by local government which can now be provided directly, effectively and efficiently. The LMSAs are the central government facilitators in accelerating the improvement of metrological services in the regions by making available human resources for metrological activities, testing equipment, and technical assistance to the Regional Verification Offices. The LMSAs also play a role in maintaining the traceability of the measurement standards used in legal metrology so that the accuracy of the measurement results is maintained throughout the country. Thus, the regions are coordinated and are able to work efficiently by means of an infrastructure which is maintained and supervised by central government.
-
-The fundamental principle of ensuring confidence in measurements has led to the use of regulated measuring instruments (in particular those used for trade), net content of pre-packed products, and to the use of SI units in accordance with statutory regulations. The successful way to provide confidence in measurements is determined as follows:
+Considering this very broad scope and the increased importance of consumer protection in the field of legal metrology, there must be coordination between legal metrology stakeholders so that the implementation of consumer protection can proceed more dynamically and more efficiently.
 
 Strategy to increase public confidence in measurements Public confidence in measurements must be increased so that the impact of legal metrology developments can be directly felt by the whole community. The way to achieve this is by formulating strategic steps, which requires a change of mindset based on the spirit of transformation.
 
 The most fundamental change of mindset is in understanding that the development of legal metrology as a tool to increase public confidence in measurements requires a joint collaboration between central government, local government, private enterprise and the community (in the spirit of mutual recognition and acceptance). It should also be understood that ultimately, development will depend on the role of the public/community and the private sector.
 
+The role of the government is to provide the necessary tools to ensure confidence in measurement results. This requires that the government implements the necessary strategies to promote metrology issues, to develop adequate metrological infrastructures, and to support research in the field of metrology in order to protect the public and businesses against measurement-related fraud.
+
 This understanding should be reflected in government policy so that existing regulations are used to actively engage the public and private sectors to promote the establishment of maximum confidence in measurements. The role of government is to develop policies to build regulations that stimulate the community, users, and those engaged in trade. This stimulus may take the form of metrological service policy, fees for verification services, competitiveness of domestic products, import-export of measuring instruments, etc. The objective of law enforcement is to ensure the smooth operation of Fig. 2 Network of the Regional Legal Metrology Standardization Agencies
 
 ![](../figures/fig-p036-01.png)
 
-competence in accordance with specified requirements.
+Furthermore, central and local government should establish, to the greatest extent possible, their legal metrology activities within the framework of a national traceability system.
 
-## 3 Governments should ensure that all standards and
+Legal metrology activities in Indonesia are governed by the Act on Legal Metrology, aimed at protecting public interest by ensuring the truthfulness of measurement processes and legal confidence in the use of units, standards, methods of measurement, and measuring instruments.
 
-equipment used for metrological services are traceable nationally.
+As a part of trade development, one element noted in the national policy on long-term and mid-term national development is that economic growth must be accompanied by strong domestic trade in order to maintain the stability of prices and domestic logistics, the competitiveness of domestic products, market trust, and fair trade.
 
-## 4 Government shall adopt appropriate legislation to
+To facilitate local government efforts to increase confidence in measurements, Legal Metrology Standardization Agencies (LMSAs) were formed in 2005 for four regions, thus facilitating the technical assistance offered by local government which can now be provided directly, effectively and efficiently. The LMSAs are the central government facilitators in accelerating the improvement of metrological services in the regions by making available human resources for metrological activities, testing equipment, and technical assistance to the Regional Verification Offices. The LMSAs also play a role in maintaining the traceability of the measurement standards used in legal metrology so that the accuracy of the measurement results is maintained throughout the country. Thus, the regions are coordinated and are able to work efficiently by means of an infrastructure which is maintained and supervised by central government.
 
-provide legal assurance.
-
-## 5 Government encourages the creation of public
-
-awareness so that members of the public understand their rights and obligations in areas covered by legal metrology.
-
-The role of the government is to provide the necessary tools to ensure confidence in measurement results. This requires that the government implements the necessary strategies to promote metrology issues, to develop adequate metrological infrastructures, and to support research in the field of metrology in order to protect the public and businesses against measurement-related fraud.
-
-Metrological activities for socio-economic development require a comprehensive and coherent metrology policy which takes into account issues related to consumers, trade, public safety and security. In the development of its national metrology system, the government should ensure transparency for all stakeholders.
+The fundamental principle of ensuring confidence in measurements has led to the use of regulated measuring instruments (in particular those used for trade), net content of pre-packed products, and to the use of SI units in accordance with statutory regulations. The successful way to provide confidence in measurements is determined as follows:
 
 ## 1 The use of measuring instruments is analyzed
 
@@ -233,8 +221,6 @@ unit symbols in accordance with statutory regulations.
 
 However, these measures are insufficient to describe the overall and holistic measures. A number of more institutional measures are needed, as indicated below:
 
-## 1 Governments should ensure that all the
-
 implementing agencies responsible in the field of legal metrology act in accordance with statutory regulations.
 
 ## 2 Governments should ensure that the inspectors or
@@ -243,41 +229,31 @@ verification officers have the necessary Fig. 3 Fundamental principle of confide
 
 ![](../figures/fig-p037-01.png)
 
-The expected outcomes of the implementation of the Flagship are as follows:
+competence in accordance with specified requirements.
 
-## 1 To minimize losses incurred as a result of
+## 1 Governments should ensure that all the
 
-inaccurate measurements in trade transactions both for consumers and sellers.
+## 3 Governments should ensure that all standards and
 
-## 2 To reduce losses incurred in both domestic and
+equipment used for metrological services are traceable nationally.
 
-international trade transactions (exports and imports).
+## 4 Government shall adopt appropriate legislation to
 
-## 3 To enhance the image and competitiveness of
+provide legal assurance.
 
-traditional markets for the community so that SME businesses may benefit from better market opportunities.
+## 5 Government encourages the creation of public
 
-## 4 To increase national metrological performance in
+awareness so that members of the public understand their rights and obligations in areas covered by legal metrology.
 
-order to provide confidence in measurements.
-
-Overview of the Fair Traditional Market The launching of the Fair Traditional Market is an attempt to improve the image of traditional markets, particularly in urban areas that cannot compete with modern markets. In addition, the lack of understanding of traditional marketing managers and users of measuring instruments as to the importance of legal metrology forms the background to this activity. Fraud often occurs in trade transactions in the traditional markets; ultimately, therefore, consumers will naturally turn to modern markets.
-
-However, this is not necessarily beneficial for small communities, whose regional economic growth may suffer as a consequence. This is because the number of traditional markets in Indonesia is estimated at more than 13 450, which sustain approximately 12 or 13 million trading companies each with the capacity to hire 2–3 sales people (APKASI, 2003). From a regional point of view, this is an advantage and adds value to economic growth.
+Metrological activities for socio-economic development require a comprehensive and coherent metrology policy which takes into account issues related to consumers, trade, public safety and security. In the development of its national metrology system, the government should ensure transparency for all stakeholders.
 
 Metrological award as a National Flagship The National Flagship is designed to build public awareness, notably concerning the importance of the integrity of the measurement results. The Flagship is intended to aid fair measurement as an added value that supports a stronger economy, improves the image of the Indonesian people, and improves national metrological performance, one of the indicators for which is the use of measuring instruments in accordance with applicable regulations. The Flagship consists of launching the Fair Market award, the Fair City award and the Metrological Prime Award, in order to increase confidence in measurements and to protect against the impact of inaccurate measurements and trade activities that are against the interests of consumers. The objectives of the Flagship are as follows:
 
 ## 1 To create fair markets by promoting interest in
 
-legal metrology.
-
 ## 2 To enhance the image of traditional markets for
 
-the public, especially in providing a basis for the accuracy of measurement results in trade transactions.
-
 ## 3 To increase the understanding and awareness of
-
-users of measuring instruments for trade concerning the importance of using correct and valid measuring instruments in building consumer and market trust.
 
 ## 4 To enhance the image of local government in
 
@@ -299,17 +275,27 @@ to boost regional economic growth as a result of increased trade transactions, t
 
 ![](../figures/fig-p038-01.png)
 
-## 2 The award for the best inspectors/verification
+The expected outcomes of the implementation of the Flagship are as follows:
 
-officers who have demonstrated performance, competence and dedication in conducting legal metrology activities.
+## 1 To minimize losses incurred as a result of
 
-## 3 The award for the best traditional markets which
+inaccurate measurements in trade transactions both for consumers and sellers.
 
-have continuously and consistently shown proficiency in ensuring that all measuring instruments in their market fulfill the regulations. Closing remarks This Flagship is a strategic way to accelerate providing confidence in measurement results as part of the objective of legal metrology.
+## 2 To reduce losses incurred in both domestic and
 
-In addition, the challenges faced in organizing both domestic and international legal metrology activities often require quick, focused action, with benchmarks and a clear pattern of management.
+international trade transactions (exports and imports).
 
-Every level of government should accelerate the process of providing confidence in measurement results nationally, provincially and in the districts, especially in providing added value to the communities and regions. The Flagship could also be implemented with the direct participation of the community and the expected benefits of these activities will also be directly felt by the community. - There are several activities in support of the Fair Traditional Market Award:
+## 3 To enhance the image and competitiveness of
+
+traditional markets for the community so that SME businesses may benefit from better market opportunities.
+
+## 4 To increase national metrological performance in
+
+Overview of the Fair Traditional Market The launching of the Fair Traditional Market is an attempt to improve the image of traditional markets, particularly in urban areas that cannot compete with modern markets. In addition, the lack of understanding of traditional marketing managers and users of measuring instruments as to the importance of legal metrology forms the background to this activity. Fraud often occurs in trade transactions in the traditional markets; ultimately, therefore, consumers will naturally turn to modern markets.
+
+However, this is not necessarily beneficial for small communities, whose regional economic growth may suffer as a consequence. This is because the number of traditional markets in Indonesia is estimated at more than 13 450, which sustain approximately 12 or 13 million trading companies each with the capacity to hire 2–3 sales people (APKASI, 2003). From a regional point of view, this is an advantage and adds value to economic growth.
+
+There are several activities in support of the Fair City Award, as follows:
 
 ## 1 To gather data and information on measuring
 
@@ -321,11 +307,11 @@ activities.
 
 ## 3 To provide technical assistance to users of
 
+users of measuring instruments for trade concerning the importance of using correct and valid measuring instruments in building consumer and market trust.
+
 measuring instruments and to supervisors of traditional markets, thus providing an understanding of the importance of ensuring reliable measurement results in trade transactions.
 
 Overview of the Fair City Award The Fair City Award was launched in an effort to improve the image of cities or regions and to prepare them for the era of global trade, notably the free flow of goods, services and investments. Accurate measurement results create fair competition and foster a sense of mutual recognition and acceptance in trade.
-
-There are several activities in support of the Fair City Award, as follows:
 
 Gathering data and information on measuring instruments in each traditional market to ensure that 100 % of measuring instruments are correctly identified (in particular electrical energy meters, water meters, nonautomatic weighing instruments, fuel dispensers and taximeters).
 
@@ -338,6 +324,18 @@ Prime Metrological Award The Prime Metrological Award is awarded to individuals,
 ## 1 The award for the best Regional Verification
 
 Offices which have demonstrated a sense of responsibility in conducting legal metrology activities in their region.
+
+## 2 The award for the best inspectors/verification
+
+officers who have demonstrated performance, competence and dedication in conducting legal metrology activities.
+
+## 3 The award for the best traditional markets which
+
+have continuously and consistently shown proficiency in ensuring that all measuring instruments in their market fulfill the regulations. Closing remarks This Flagship is a strategic way to accelerate providing confidence in measurement results as part of the objective of legal metrology.
+
+In addition, the challenges faced in organizing both domestic and international legal metrology activities often require quick, focused action, with benchmarks and a clear pattern of management.
+
+Every level of government should accelerate the process of providing confidence in measurement results nationally, provincially and in the districts, especially in providing added value to the communities and regions. The Flagship could also be implemented with the direct participation of the community and the expected benefits of these activities will also be directly felt by the community. - There are several activities in support of the Fair Traditional Market Award:
 
 Our Organization:
 

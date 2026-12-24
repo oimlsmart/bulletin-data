@@ -56,8 +56,6 @@ source_pdf: oiml_bulletin_jan_2015.pdf
 series_continuation: false
 ---
 
-**Ingolf Bork**
-
 ## Abstract
 
 Exponential sweep signals are used for various measurements whenever a broadband excitation is required for supplying constant energy in frequency bands of constant relative bandwidth. A method is described which enables the detection of inaccurate exponential frequency increase with time by submitting the test signal to a Hilbert transform. This mathematical procedure furnishes the time dependence of amplitude as well as the instantaneous frequency. The capability of this method is demonstrated on a 1/3 octave filter bank which should be tested by an exponential swept sine according to the standard IEC 61260. Due to the detected stepwise linearized exponential frequency increase of the generator under test, by using this generator, a correct filter bank erroneously indicates level differences of several dBs in adjacent bands.

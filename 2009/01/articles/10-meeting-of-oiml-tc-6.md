@@ -29,11 +29,9 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-**Report - Willem Kool**
+IQ-Mark Scheme In the previous meeting (Gaithersburg, USA, September 2007), TC 6 started to discuss the IQ-Mark Scheme Working Draft 2 (WD 2, 2007-02-20) “Scheme for the acceptance of prepackages complying with requirements for accuracy of packaging and labeling”. The main principle of the system as described in WD 2 is that signatories to an agreement would be the National Responsible Bodies of countries (OIML Members and Corresponding Members), represented by their CIML Member or Contact person in the case of Corresponding Members, and, although participation would not be mandatory, the participants would mutually accept each other’s certificates. The certificate would attest that the packer’s quantity control system on the facilities used to fill prepackages covered by the certificate and his ability to control the quantity of product in those prepackages comply with the requirements of OIML R 87 and that the labeling of those prepackages complies with the requirements of OIML R 79.
 
 At the invitation of the Czech Metrology Institute (CMI) in Brno, Czech Republic, OIML Technical Committee 6 Prepackaged products met to discuss issues related to the proposed system for the certification of packers’ quantity control systems (provisionally named the IQ-Mark Scheme, where “IQMark” stands for International Quantity Mark) and some other issues, such as the revision of OIML Recommendation R 79 Labeling requirements for prepackaged products and certain amendments to the requirements for measuring container bottles (MCBs) that would allow them to be used in a quantity control system complying with the requirements of OIML Recommendation R 87 Quantity of product in prepackages. The following is a summary of the discussions.
-
-IQ-Mark Scheme In the previous meeting (Gaithersburg, USA, September 2007), TC 6 started to discuss the IQ-Mark Scheme Working Draft 2 (WD 2, 2007-02-20) “Scheme for the acceptance of prepackages complying with requirements for accuracy of packaging and labeling”. The main principle of the system as described in WD 2 is that signatories to an agreement would be the National Responsible Bodies of countries (OIML Members and Corresponding Members), represented by their CIML Member or Contact person in the case of Corresponding Members, and, although participation would not be mandatory, the participants would mutually accept each other’s certificates. The certificate would attest that the packer’s quantity control system on the facilities used to fill prepackages covered by the certificate and his ability to control the quantity of product in those prepackages comply with the requirements of OIML R 87 and that the labeling of those prepackages complies with the requirements of OIML R 79.
 
 This basic principle of the system envisaged in WD 2, i.e. that the participants were obliged to accept each other’s certificates, met with fierce opposition from several members of TC 6 for various reasons:
 
@@ -49,12 +47,6 @@ Another concern expressed during the 2007 Gaithersburg meeting was that, before 
 
 In Brno, TC 6 discussed all those reservations and arguments concerning the viability of such a certification system, but decided to continue the project. However, it was agreed that the basic principles of the TC/SC NEWS OIML TC 6 Meeting 1–3 September 2008 Czech Metrology Institute, Brno, Czech Republic WILLEM KOOL, Assistant Director, BIML
 
-and 10.3 of WD 2 which deal with the requirements for the packers’ quantity control systems. Various amendments were made to the text of these sections which will be incorporated in the next Working Draft. The meeting agreed that the requirements should be detailed in an annex or in a separate guidance document, in particular with regard to the suitability and accuracy of measuring instruments used in the quantity control system and on how to establish that the sampling plans used by the packers comply with the requirements in R 87.
-
-So far, only prepackages that are filled under the “average system” of R 87 (the quantity of product in prepackages must, on average, be equal to the quantity declared on the prepackage) are considered for inclusion in the IQ-Mark Scheme. The meeting, recognizing that many countries apply the minimum system (the quantity of product in each prepackage must be at least the quantity declared on the prepackage) agreed to continue to develop requirements for such a minimum system and, at a later stage, decide whether or not, and under which conditions, to include the minimum system in the IQ-Mark Scheme.
-
-Revision of R 79 In 2007, the CIML approved the revision of OIML Recommendation R 79 Labeling requirements for prepackages products as a new work item for TC 6. The Secretariat had subsequently asked the TC 6 members to IQ-Mark Scheme need to be amended in order to overcome most, if not all, of the reservations expressed that would prevent successful implementation of the system.
-
 In particular, the system would have to be based on the following principles:
 
 Participants (issuing certificates) may be national authorities responsible for the control of prepackages, or private certification bodies and there may be more than one participant in a country. The arrangement would be a private agreement between all participating bodies. The system has to be voluntary. Not only for the packers, who may or may not want to have their quantity control systems certified, or for authorities and private certification bodies to participate, but also as concerns the acceptance of certificates. No authority (market surveillance authorities, customs, and inspection bodies) would be obliged to accept the certificates issued under the system.
@@ -65,13 +57,11 @@ The meeting then continued to discuss sections 10.2
 
 ![](../figures/fig-p063-01.png)
 
-R 87 Sampling plans In 2007, C.H. Sim, of the Institute of Mathematical Sciences of the University of Malaya in Kuala Lumpur, Malaysia, published a paper in Metrologia1 in which he criticized the sampling plans for use by market surveillance authorities provided in section 4.2 of R 87 as not meeting the requirements for the statistical control of prepackages in section 4.1 of R 87. Several statisticians have since confirmed this observation. As a result, the sampling plans would not provide sufficient protection for the consumer.
+and 10.3 of WD 2 which deal with the requirements for the packers’ quantity control systems. Various amendments were made to the text of these sections which will be incorporated in the next Working Draft. The meeting agreed that the requirements should be detailed in an annex or in a separate guidance document, in particular with regard to the suitability and accuracy of measuring instruments used in the quantity control system and on how to establish that the sampling plans used by the packers comply with the requirements in R 87.
 
-The meeting noted that the sampling plans in R 87 were often used by packers to control their filling process, although R 87 clearly states that they are for use by market surveillance authorities only. The packer, however, has to implement a quantity control system that includes sampling procedures that ensure that the statistical requirements of R 87 are met. R 87 does not specify how those requirements have to be met.
+So far, only prepackages that are filled under the “average system” of R 87 (the quantity of product in prepackages must, on average, be equal to the quantity declared on the prepackage) are considered for inclusion in the IQ-Mark Scheme. The meeting, recognizing that many countries apply the minimum system (the quantity of product in each prepackage must be at least the quantity declared on the prepackage) agreed to continue to develop requirements for such a minimum system and, at a later stage, decide whether or not, and under which conditions, to include the minimum system in the IQ-Mark Scheme.
 
-The BIML will prepare an article for publication in the OIML Bulletin to explain the observed discrepancies in R 87.
-
-Next meeting of TC 6 The next meeting of TC 6 will be held in South Africa, early in 2009 (dates and venue to be confirmed). The main topic will again be the development of an IQ-Mark Scheme.
+Revision of R 79 In 2007, the CIML approved the revision of OIML Recommendation R 79 Labeling requirements for prepackages products as a new work item for TC 6. The Secretariat had subsequently asked the TC 6 members to IQ-Mark Scheme need to be amended in order to overcome most, if not all, of the reservations expressed that would prevent successful implementation of the system.
 
 submit comments and proposals. These had been circulated to the TC 6 members and were now discussed by the meeting. Where consensus was reached on proposals to amend the existing text of R 79, the Secretariat will include those in a first Working Draft revision of R 79 to be distributed for comment within TC 6.
 
@@ -80,6 +70,14 @@ Requirements for MCBs Requirements for measuring container bottles (MCBs) are cu
 The meeting discussed an issue that had been raised some time ago and was discussed in an exchange of e-mails between TC 6 members earlier this year concerning the suitability for use of MCBs that comply with the requirements of OIML R 138 in a quantity control system according to OIML R 87. It appears that, even if the MCBs comply with those requirements, the resulting prepackages may not comply with the averagerequirement of R 87. The requirements for MCBs would have to be amended accordingly.
 
 The meeting decided to ask the CIML to approve the revision of the requirements for measuring container bottles as a new work item for TC 6. This revision will also include some other issues, for instance relating to the marking of the brim capacity in addition to the nominal capacity (the brim capacity should be marked without the unit, to avoid confusion).
+
+R 87 Sampling plans In 2007, C.H. Sim, of the Institute of Mathematical Sciences of the University of Malaya in Kuala Lumpur, Malaysia, published a paper in Metrologia1 in which he criticized the sampling plans for use by market surveillance authorities provided in section 4.2 of R 87 as not meeting the requirements for the statistical control of prepackages in section 4.1 of R 87. Several statisticians have since confirmed this observation. As a result, the sampling plans would not provide sufficient protection for the consumer.
+
+The meeting noted that the sampling plans in R 87 were often used by packers to control their filling process, although R 87 clearly states that they are for use by market surveillance authorities only. The packer, however, has to implement a quantity control system that includes sampling procedures that ensure that the statistical requirements of R 87 are met. R 87 does not specify how those requirements have to be met.
+
+The BIML will prepare an article for publication in the OIML Bulletin to explain the observed discrepancies in R 87.
+
+Next meeting of TC 6 The next meeting of TC 6 will be held in South Africa, early in 2009 (dates and venue to be confirmed). The main topic will again be the development of an IQ-Mark Scheme.
 
 ## 1 C.H. Sim (2007) Requirements and process control for quantity of
 

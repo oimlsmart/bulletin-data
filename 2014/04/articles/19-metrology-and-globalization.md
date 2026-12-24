@@ -47,9 +47,17 @@ source_pdf: oiml-bulletin-october-2014.pdf
 series_continuation: false
 ---
 
-**Ysabel Reyes Ponce**
-
 ## Introduction
+
+e v o l u ti o n s that everyone clearly understands what needs to be done and how to do it. The correct use of terms and their definitions, which opens the door to comprehension among the parties by facilitating the identification and understanding of the relevant activity, is pivotal.
+
+e v o l u ti o n s Uniformity and accuracy of measurements Uniformity and accuracy of measurements means that measurement results should be expressed in legal units and with a given level of probability (uncertainty). Traceability of measuring equipment, referred to calibration through a chain of metrological traceability or to verification in the case of legal metrology, leads to the establishment of its level of accuracy and reliability. The OIML counts on its various technical committees to develop recommended normative documents of methods to carry out measurements. As far as it is possible and necessary, the OIML Member Countries – 60 Member States, including Cuba, and 67 Corresponding Members
+
+e v o l u ti o n s In addition to the fact that all units are derivable from constants of nature, the new SI will allow significant changes in the standard relative uncertainty of some fundamental physical constants.
+
+e v o l u ti o n s This model makes possible to manage the risk that measurement processes and measuring equipment give wrong results in detriment of product quality, to guarantee that both the equipment and the processes are adequate for an intended use. If the system is effective, this is applicable to:
+
+e v o l u ti o n s
 
 Globalization reaches all fields of human development, and therefore metrology is no exception.
 
@@ -60,6 +68,8 @@ In this situation they play a key role, as they must design policies and infrast
 In today’s globalized world, metrology is responsible for identifying the determinants to guarantee the fulfillment of requirements, indicators and specifications needed to make competitive quality goods and services of international acceptance, which facilitates the elimination of technical barriers to trade on the basis of the mutual recognition of reliable, safe and comparable measurement results.
 
 Globalization in metrology involves the use, insofar as it is possible, of widely recognized international documents – in the broadest sense of the word document
+
+Globalization in metrology is evidenced by the fact that, nowadays, measurement results are often not accepted without a statement of uncertainty. We speak of measurements in general, that is, for any purpose: calibration, testing, special measurements and, recently, verification as well.
 
 [1] – that is, policy statements, procedures, specifications, calibration tables, charts, manuals, posters, signs, memoranda, software, drawings, plans, etc. that lay the foundations of the aforesaid documentary infrastructure. In the case of international normative documents, they can be adopted as recommended or mandatory, according to each country’s needs and interests. Globalization in metrology also entails, among other things, the use of the SI as an expression of uniformity in reporting measurement results and the reproduction of units of measurements, i.e., their realization as established at international level by official organizations and bodies.
 
@@ -82,22 +92,6 @@ International Accreditation Forum (IAF).
 According to their field of knowledge, each of them makes the following contributions.
 
 Basic regulations on metrology In its capacity as facilitator to unify metrology-related activities in its member countries, the OIML provides guidance on how to deal with every aspect of measurement and its legal treatment – based on OIML D 1 – and the criteria to be followed in order to set CUBA Metrology and globalization YSABEL REYES PONCE, INIMET, Cuba
-
-e v o l u ti o n s that everyone clearly understands what needs to be done and how to do it. The correct use of terms and their definitions, which opens the door to comprehension among the parties by facilitating the identification and understanding of the relevant activity, is pivotal.
-
-For the sake of communication among metrologists, the OIML published OIML V 2-200:2010 International Vocabulary of Metrology – Basic and General Concepts and Associated Terms (VIM), adopted by Cuba [4]. Today we already apply the 2012 edition of the VIM (OIML V 2- 200:2012). Among others, the terms and definitions described in this document relate to:
-
-field of application;
-
-quantities and units;
-
-measurements;
-
-devices for measurement;
-
-properties of measuring devices; and measurement standards.
-
-Regarding the use of the words measure and measurement, the document itself underscores the possibility of using either, so in this article preference is given to the term measurement taking into account the traditional and widespread use of this term. The VIM is the kind of document that all metrologists should rely upon on a daily basis, as it provides all the necessary elements of global communication on metrology and states that, when it comes to this field, it will have priority of use if any of its terms is defined in the vocabulary of other fields of knowledge or by another organization. Laboratory competence Mutual recognition of measurement results is based on the laboratory’s demonstration of technical competence. up the Law and its purposes [2]. Globalization in metrology presupposes that each country abides by these recommendations in such a way that their metrological infrastructure complies with the relevant provisions and thus contributes to the mutual recognition of results and the elimination of technical barriers to trade, among other goals.
 
 Cuba relies on its Law of Metrologyía [3] – DecreeLaw 183, currently under revision – which covers the following subjects:
 
@@ -125,27 +119,19 @@ Competence of personnel As stated above, a globalized world imposes the use of a
 
 ![](../figures/fig-p034-02.png)
 
-e v o l u ti o n s Uniformity and accuracy of measurements Uniformity and accuracy of measurements means that measurement results should be expressed in legal units and with a given level of probability (uncertainty). Traceability of measuring equipment, referred to calibration through a chain of metrological traceability or to verification in the case of legal metrology, leads to the establishment of its level of accuracy and reliability. The OIML counts on its various technical committees to develop recommended normative documents of methods to carry out measurements. As far as it is possible and necessary, the OIML Member Countries – 60 Member States, including Cuba, and 67 Corresponding Members
+For the sake of communication among metrologists, the OIML published OIML V 2-200:2010 International Vocabulary of Metrology – Basic and General Concepts and Associated Terms (VIM), adopted by Cuba [4]. Today we already apply the 2012 edition of the VIM (OIML V 2- 200:2012). Among others, the terms and definitions described in this document relate to:
 
-- adopt these documents, which allows them to optimize their resources by avoiding duplicate measurements and thus eliminate technical barriers to trade.
+field of application;
 
-Cuba has normative documents in place for the calibration and verification of measuring instruments and systems for conventional mass, pressure, volume, electricity, density, dimensional, physicochemical, temperature and radiation measurements, among other quantities.
+quantities and units;
 
-OIML Recommendations have been the basis of our normative documentary infrastructure for the calibration and verification of measuring equipment and, as such, they have contributed to the uniformity of our results.
+measurements;
 
-From time immemorial, the units of measurement have been pivotal to materialize the exchange of goods and trade in general. All countries need to speak a single language and be able to mutually recognize their results based on a common way of expression using widely accepted units of measurement.
+devices for measurement;
 
-Within the global measurement system, the uniformity of measurement results and traceability are indissolubly linked to one another. Although the traditional concept of traceability refers to the measurement units of the International System of Units (SI), its meaning has extended to make room for other references for the benefit of a uniform expression of results of other kinds of measurements, for instance, chemical, biological and microbiological.
+properties of measuring devices; and measurement standards.
 
-To this end, the BIPM [6] has issued a guide to preserve the uniformity and proper use of measurement units worldwide that includes:
-
-definitions of measurement units;
-
-classification;
-
-conversion from other systems of units; and SI grammar.
-
-More and more countries are joining the Metre Convention and thus adhering to this form of global expression of measurement units as a way to eliminate technical barriers to trade. In this connection and taking ISO and the IEC published a document describing how competent laboratories should perform and the management and technical requirements they should meet if they expect international recognition of their measurements.
+Regarding the use of the words measure and measurement, the document itself underscores the possibility of using either, so in this article preference is given to the term measurement taking into account the traditional and widespread use of this term. The VIM is the kind of document that all metrologists should rely upon on a daily basis, as it provides all the necessary elements of global communication on metrology and states that, when it comes to this field, it will have priority of use if any of its terms is defined in the vocabulary of other fields of knowledge or by another organization. Laboratory competence Mutual recognition of measurement results is based on the laboratory’s demonstration of technical competence. up the Law and its purposes [2]. Globalization in metrology presupposes that each country abides by these recommendations in such a way that their metrological infrastructure complies with the relevant provisions and thus contributes to the mutual recognition of results and the elimination of technical barriers to trade, among other goals.
 
 To this end, Cuba adopted the said document [1] and has used it since 2006 as a stepping stone to meet the requirements that make it possible for testing and calibration laboratories to prove their competence in measurement.
 
@@ -181,19 +167,25 @@ reference standards and reference materials; and sampling.
 
 Laboratory accreditation, a voluntary act that gives organizations an advantage and provides confidence among customers, can help provide evidence of competence. If a laboratory is evaluated as competent and its competence is supported by accreditation, then it can be deemed to be a laboratory accredited to the international requirements of ISO/IEC 17025 and operating under an ISO 9000 [5] management system.
 
-e v o l u ti o n s In addition to the fact that all units are derivable from constants of nature, the new SI will allow significant changes in the standard relative uncertainty of some fundamental physical constants.
+- adopt these documents, which allows them to optimize their resources by avoiding duplicate measurements and thus eliminate technical barriers to trade.
 
-All this will surely have practical, technical and legal implications for some (mainly developing) countries. Expression of measurement uncertainty For all purposes, measurement uncertainty provides information about the quality of the result, which the lower it is, the better the result, as long as no source of uncertainty or element of interest has been distorted or neglected during the estimation.
+Cuba has normative documents in place for the calibration and verification of measuring instruments and systems for conventional mass, pressure, volume, electricity, density, dimensional, physicochemical, temperature and radiation measurements, among other quantities.
 
-Various international bodies and organizations approach the estimation of uncertainty in areas of their interests. The Joint Committee for Guides in Metrology (JCGM) of which the OIML is a member organization developed the Guide to the expression of uncertainty in measurement [9], known as the GUM, as the starting point for the scientific community to develop specific procedures for this parameter.
+OIML Recommendations have been the basis of our normative documentary infrastructure for the calibration and verification of measuring equipment and, as such, they have contributed to the uniformity of our results.
 
-This is a topic of concern to some metrologists because of the difficulties for several fields of knowledge and the form that some concepts are presented in the GUM, which is not easy to understand and lacks examples for some kinds of measurements. In order to estimate uncertainty in biological and microbiological measurements – mostly linked to an exponential distribution – a broader treatment of chemical measurements and more specific information and examples are needed. Lack of total competence to estimate uncertainty calls for the establishment of a working group whose members have deep knowledge of, for instance, the parameter to be measured, its process of origin, its method of measurement, mathematics, and statistics.
+From time immemorial, the units of measurement have been pivotal to materialize the exchange of goods and trade in general. All countries need to speak a single language and be able to mutually recognize their results based on a common way of expression using widely accepted units of measurement.
 
-This is a topical subject that Possolo [10], 2013, recently discussed in depth and to which efforts are being devoted for the sake of better understanding and more representative examples.
+Within the global measurement system, the uniformity of measurement results and traceability are indissolubly linked to one another. Although the traditional concept of traceability refers to the measurement units of the International System of Units (SI), its meaning has extended to make room for other references for the benefit of a uniform expression of results of other kinds of measurements, for instance, chemical, biological and microbiological.
 
-Globalization in metrology is evidenced by the fact that, nowadays, measurement results are often not accepted without a statement of uncertainty. We speak of measurements in general, that is, for any purpose: calibration, testing, special measurements and, recently, verification as well.
+To this end, the BIPM [6] has issued a guide to preserve the uniformity and proper use of measurement units worldwide that includes:
 
-Despite these considerations, many editorial boards or committees – even top-ranking ones – often fail to demand information about the expression of the measurement uncertainty as a requirement of acceptance of a journal article, even if it is valid scientific proof of the relevant result.
+definitions of measurement units;
+
+classification;
+
+conversion from other systems of units; and SI grammar.
+
+More and more countries are joining the Metre Convention and thus adhering to this form of global expression of measurement units as a way to eliminate technical barriers to trade. In this connection and taking ISO and the IEC published a document describing how competent laboratories should perform and the management and technical requirements they should meet if they expect international recognition of their measurements.
 
 into account that the transition to a different system of units has strong economic implications, alternatives are allowed at international level to keep such a transition on hold until a definitive solution to that problem is found, for instance, through the visible use of conversion tables for the said units.
 
@@ -221,23 +213,15 @@ the Avogadro constant, NA, is exactly 6,022 14 × 1023 mol -1;
 
 the luminous efficacy of monochromatic radiation of frequency 540 × 1012 Hertz is exactly 683 lumen per watt, lm·W-1.
 
-e v o l u ti o n s This model makes possible to manage the risk that measurement processes and measuring equipment give wrong results in detriment of product quality, to guarantee that both the equipment and the processes are adequate for an intended use. If the system is effective, this is applicable to:
+All this will surely have practical, technical and legal implications for some (mainly developing) countries. Expression of measurement uncertainty For all purposes, measurement uncertainty provides information about the quality of the result, which the lower it is, the better the result, as long as no source of uncertainty or element of interest has been distorted or neglected during the estimation.
 
-for measuring equipment used to prove compliance with specified requirements, testing and calibration laboratories, for suppliers whose Quality Management System uses measurement results to prove compliance with specified requirements, for other organizations which use measurements to prove compliance with specified requirements.
+Various international bodies and organizations approach the estimation of uncertainty in areas of their interests. The Joint Committee for Guides in Metrology (JCGM) of which the OIML is a member organization developed the Guide to the expression of uncertainty in measurement [9], known as the GUM, as the starting point for the scientific community to develop specific procedures for this parameter.
 
-Aspects related to management responsibility – i.e.
+This is a topic of concern to some metrologists because of the difficulties for several fields of knowledge and the form that some concepts are presented in the GUM, which is not easy to understand and lacks examples for some kinds of measurements. In order to estimate uncertainty in biological and microbiological measurements – mostly linked to an exponential distribution – a broader treatment of chemical measurements and more specific information and examples are needed. Lack of total competence to estimate uncertainty calls for the establishment of a working group whose members have deep knowledge of, for instance, the parameter to be measured, its process of origin, its method of measurement, mathematics, and statistics.
 
-human resources, information resources, records, identification and material resources – are approached from the same viewpoints and as profoundly as the ISO documents related to the aforesaid Management Systems. In this case, metrological confirmation is the distinguishing element of the process, and its fundamental principles can be summarized as follows: declaration that the equipment is fit for use, that is, already calibrated or verified, as applicable. Failure to meet this requirement makes confirmation impossible;
+This is a topical subject that Possolo [10], 2013, recently discussed in depth and to which efforts are being devoted for the sake of better understanding and more representative examples.
 
-identification of the equipment’s metrological characteristics, either on the basis of the manufacturer’s specifications or through experimental practice, since they must be checked within the framework of the process. For this reason, knowing the measurement requirements of the process whose quality needs to be guaranteed is also indispensable;
-
-satisfaction of the characteristics that guarantee the process requirements;
-
-checking of the expression of measurement results in SI units to guarantee uniformity and contribute to consumer protection;
-
-estimation of measurement uncertainty through every known source of measurement variability, in such a way that measurement quality can be established and its result subsequently compared with itself or a similar one;
-
-issuance of the relevant certificate stating the conditions under which this result was and will thereafter be achieved.
+Despite these considerations, many editorial boards or committees – even top-ranking ones – often fail to demand information about the expression of the measurement uncertainty as a requirement of acceptance of a journal article, even if it is valid scientific proof of the relevant result.
 
 Measurement management system Many examples can be cited of the importance of measurements. Quality becomes obvious in production and service processes that use measurements through the guarantee of compliance with the standards and the metrological confirmation of the measuring equipment involved to make sure that they give the right indications. Quality cannot be achieved without quality measurements.
 
@@ -259,7 +243,21 @@ Figure 3 Measurement Management System model
 
 ![](../figures/fig-p037-01.png)
 
-e v o l u ti o n s
+for measuring equipment used to prove compliance with specified requirements, testing and calibration laboratories, for suppliers whose Quality Management System uses measurement results to prove compliance with specified requirements, for other organizations which use measurements to prove compliance with specified requirements.
+
+Aspects related to management responsibility – i.e.
+
+human resources, information resources, records, identification and material resources – are approached from the same viewpoints and as profoundly as the ISO documents related to the aforesaid Management Systems. In this case, metrological confirmation is the distinguishing element of the process, and its fundamental principles can be summarized as follows: declaration that the equipment is fit for use, that is, already calibrated or verified, as applicable. Failure to meet this requirement makes confirmation impossible;
+
+identification of the equipment’s metrological characteristics, either on the basis of the manufacturer’s specifications or through experimental practice, since they must be checked within the framework of the process. For this reason, knowing the measurement requirements of the process whose quality needs to be guaranteed is also indispensable;
+
+satisfaction of the characteristics that guarantee the process requirements;
+
+checking of the expression of measurement results in SI units to guarantee uniformity and contribute to consumer protection;
+
+estimation of measurement uncertainty through every known source of measurement variability, in such a way that measurement quality can be established and its result subsequently compared with itself or a similar one;
+
+issuance of the relevant certificate stating the conditions under which this result was and will thereafter be achieved.
 
 ## Bibliography
 

@@ -125,8 +125,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-**Report CHRIS PULHAM**
-
 11TH OIML CONFERENCE Opening Address - Dr. Kim Howells (MP) MINISTER FOR CONSUMERS AND CORPORATE AFFAIRS assessment of symptoms and accurate measurement of doses, whether of medicine or of radiation.
 
 Today in many countries, legislation is largely based on Recommendations prepared by you in the OIML. In the UK, we have aligned our requirements for trade measuring instruments with OIML specifications. Thus collaboration at the international level not only facilitates the sharing of best practice, it is also helping to remove barriers to trade which had grown up as nations developed their national laws.

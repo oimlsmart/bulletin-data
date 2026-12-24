@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-republique-federale-d-allemagne-pattern-approval-testing.md
 - seq: 2
   pubid: OIML Bulletin 1987-04-02
   slug: etats-unis-d-amerique-direct-mass-flow-measurement-a
@@ -48,7 +48,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-etats-unis-d-amerique-direct-mass-flow-measurement-a.md
   title_fr: ETATS-UNIS D’AMERIQUE — Direct mass flow measurement - A metrological
     perspective by B. HOOVER
 - seq: 3
@@ -69,7 +69,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-republique-federale-d-allemagne-direct-mass-flow-metering-in.md
 - seq: 4
   pubid: OIML Bulletin 1987-04-04
   slug: royaume-uni-a-proposed-verification-scheme-in-great
@@ -87,7 +87,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-royaume-uni-a-proposed-verification-scheme-in-great.md
 - seq: 5
   pubid: OIML Bulletin 1987-04-05
   slug: espagne-les-nouveaux-laboratoires-du-centre-espagnol-de
@@ -103,7 +103,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-espagne-les-nouveaux-laboratoires-du-centre-espagnol-de.md
   title_fr: ESPAGNE — Les nouveaux laboratoires du Centre Espagnol de Métrologie
 - seq: 6
   pubid: OIML Bulletin 1987-04-06
@@ -120,7 +120,7 @@ articles:
   series_continuation: false
   bilingual_pair: 7
   source_url: null
-  file: null
+  file: articles/06-centenaire-de-la-physikalisch-technische-reichanstalt-1887.md
   title_fr: Centenaire de la Physikalisch-Technische Reichanstalt 1887-1987
 - seq: 7
   pubid: OIML Bulletin 1987-04-07
@@ -135,7 +135,7 @@ articles:
   series_continuation: false
   bilingual_pair: 6
   source_url: null
-  file: null
+  file: articles/07-centenary-of-physikalisch-technischereichanstalt1887-1987.md
 - seq: 8
   pubid: OIML Bulletin 1987-04-08
   slug: cooperations-metrologiques-en-europe-metrological
@@ -151,7 +151,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-cooperations-metrologiques-en-europe-metrological.md
   title_fr: Coopérations métrologiques en Europe/Metrological cooperation in Europe
 - seq: 9
   pubid: OIML Bulletin 1987-04-09
@@ -168,7 +168,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-litterature.md
   title_fr: Littérature
 - seq: 10
   pubid: OIML Bulletin 1987-04-10
@@ -185,7 +185,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-literature.md
   title_en: Literature
 - seq: 11
   pubid: OIML Bulletin 1987-04-12
@@ -202,7 +202,7 @@ articles:
   series_continuation: false
   bilingual_pair: 12
   source_url: null
-  file: null
+  file: articles/11-francais.md
   title_fr: FRANÇAIS
 - seq: 12
   pubid: OIML Bulletin 1987-04-13
@@ -219,7 +219,7 @@ articles:
   series_continuation: false
   bilingual_pair: 11
   source_url: null
-  file: null
+  file: articles/12-english.md
 - seq: 13
   pubid: OIML Bulletin 1987-04-14
   slug: reunions-oiml
@@ -235,7 +235,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-reunions-oiml.md
   title_fr: Réunions OIML
 - seq: 14
   pubid: OIML Bulletin 1987-04-16
@@ -252,7 +252,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-publications-liste-complete-a-jour.md
   title_fr: 'Publications : Liste complète à jour'
 - seq: 15
   pubid: OIML Bulletin 1987-04-17
@@ -269,7 +269,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l'Organisation Internationale de Métrologie Légale
 - seq: 16
   pubid: OIML Bulletin 1987-04-18
@@ -286,7 +286,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 17
   pubid: OIML Bulletin 1987-04-19
@@ -303,7 +303,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-adresses-des-services-des-membres-correspondants.md
   title_fr: Adresses des Services des Membres Correspondants
 edge_cases:
   multi_article_pages:

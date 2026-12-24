@@ -58,6 +58,8 @@ series_continuation: false
 
 ## Abstract
 
+Dr.-Ing. Federico Grasso Toro Scientist research and development federico.grasso@metas.ch +41 58 387 02 94 This first set of research and development opportunities entails:
+
 Since the redefinition of the SI in May 2019, the metrology community has started defining how metrology will evolve during the current century.
 
 Significant updates of existing metrological services and metrological services required by the digital age can be conceived under the term “digital” metrology. How will digitalization affect current and future metrological services? This article tries to clarify terms and organize ideas to identify a clearer path for the evolution of metrology.
@@ -86,25 +88,31 @@ DIGITAL TRANSFORMATION The future of metrology – digitalization of metrology i
 
 ![](../figures/fig-p036-01.png)
 
-36 Digitalization of metrology and the metrology of digitalization While other institutes of metrology are trying to catch up with these digital trends, here in METAS we are aiming to prepare ourselves before the innovation storm to come, dividing on-going trends into two clear sets of research and development opportunities: The digitalization of metrology and the metrology of digitalization. Digitalization of Metrology in METAS Data science approaches, including big data, artificial intelligence, machine learning, will allow new innovative measuring systems. Existing regulations and guidelines are being updated to establish clear procedures to streamline innovation, allowing the creation of additional value for “digital” metrological services.
-
-Smart City: a Bosch and Intel concept for smart cities includes 24/7 real-time monitoring systems with air quality alerts for specific city sectors. These new modular sensor networks will require “digital trust” for their collected data, as well as new methods to certify said modules. Ongoing research aims to establish a new metrology called “urban metabolism metrology”, converging metrological and legal metrology requirements. Digital Identification: based on pattern recognition technologies from fingerprint, gait and other personidentifiers, a new emerging metrology sometimes called “human metrology” will require traceability of results and verification of processes related to person recognition.
-
-Trustworthy AI: new methods to verify data quality will be required to achieve reasonable and trustworthy datadriven decisions from innovative systems aided by artificial intelligence (AI) and machine learning (ML) techniques, also described as “AI metrology”.
-
 Smart City requires new metrologies, such as measuring sensor networks metrology and Urban Metabolism Metrology (© Smart City Verein Bern)
 
 ![](../figures/fig-p037-01.png)
 
 37 Contact:
 
-Dr.-Ing. Federico Grasso Toro Scientist research and development federico.grasso@metas.ch +41 58 387 02 94 This first set of research and development opportunities entails:
+Smart City: a Bosch and Intel concept for smart cities includes 24/7 real-time monitoring systems with air quality alerts for specific city sectors. These new modular sensor networks will require “digital trust” for their collected data, as well as new methods to certify said modules. Ongoing research aims to establish a new metrology called “urban metabolism metrology”, converging metrological and legal metrology requirements. Digital Identification: based on pattern recognition technologies from fingerprint, gait and other personidentifiers, a new emerging metrology sometimes called “human metrology” will require traceability of results and verification of processes related to person recognition.
+
+Trustworthy AI: new methods to verify data quality will be required to achieve reasonable and trustworthy datadriven decisions from innovative systems aided by artificial intelligence (AI) and machine learning (ML) techniques, also described as “AI metrology”.
+
+36 Digitalization of metrology and the metrology of digitalization While other institutes of metrology are trying to catch up with these digital trends, here in METAS we are aiming to prepare ourselves before the innovation storm to come, dividing on-going trends into two clear sets of research and development opportunities: The digitalization of metrology and the metrology of digitalization. Digitalization of Metrology in METAS Data science approaches, including big data, artificial intelligence, machine learning, will allow new innovative measuring systems. Existing regulations and guidelines are being updated to establish clear procedures to streamline innovation, allowing the creation of additional value for “digital” metrological services.
+
+Metrology of Digitalization – Digital trust for AI: A new interesting opportunity is using metrological approaches towards developing trustworthy AI
+
+![](../figures/fig-p038-01.png)
+
+![](../figures/fig-p038-02.png)
 
 the inclusion of features such as integrity, availability and quality of measurement data from sensor networks;
 
 the digitalization of calibration data, reports and certificates; and the establishing of data governance policies, towards improving internal traceability and complying with FAIR (Findable, Accessible, Interoperable and Reusable) principles for Open Science.
 
 METAS is currently working in collaboration with other NMIs to develop, test and deploy these new tools required by the digitalization of current metrological services (e.g. Digital Calibration Certificates, KCDB-API). Metrology of Digitalization in METAS By including metrology approaches to all new digital trends and technologies, the future institutes of “digital” metrology will ensure the placing on the market of innovative measuring systems, as one of the main actors in the Quality Infrastructure updated process.
+
+METAS is currently establishing national and international collaborative efforts, bringing our competences to EURAMET TC-IM working group “Metrology for Digital Transformation” (WG M4D).
 
 This second set of research and development opportunities entails:
 
@@ -116,8 +124,6 @@ digital models, digital shadows and digital twins);
 
 Certification and calibration of Industry 4.0.
 
-METAS is currently establishing national and international collaborative efforts, bringing our competences to EURAMET TC-IM working group “Metrology for Digital Transformation” (WG M4D).
-
 Digitalization in METAS This article is the first of a series of METInfo articles that will introduce the ongoing evolution of metrology in METAS.
 
 Topics in follow up articles will include:
@@ -127,9 +133,3 @@ Interdisciplinary framework of METAS Laboratories for in-novation in research an
 Update Metrological Services by/with digital technologies;
 
 New METAS Data Governance Policy, towards better data-driven decision making in METAS; and Potential Research Topics for Digital Services for innovative/complex systems in METAS laboratories.
-
-Metrology of Digitalization – Digital trust for AI: A new interesting opportunity is using metrological approaches towards developing trustworthy AI
-
-![](../figures/fig-p038-01.png)
-
-![](../figures/fig-p038-02.png)

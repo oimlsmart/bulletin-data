@@ -28,7 +28,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-150-annees-de-systeme-metrique-en-pologne-par-j-obalski.md
   title_fr: 150 années de Système Métrique en Pologne, par J. OBALSKI — Pologne
 - seq: 2
   pubid: OIML Bulletin 1967-03-02
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-a-new-alcoholmetrlc-specifie-gravity-table.md
   title_fr: A new alcoholmetrlc spécifie gravity table
 - seq: 3
   pubid: OIML Bulletin 1967-03-03
@@ -59,7 +59,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-importancia-de-la-metrologia.md
   title_fr: Importancia de la Metrologia,
 - seq: 4
   pubid: OIML Bulletin 1967-03-04
@@ -76,7 +76,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-extrait-de-la-revue-unc-n-3-1966-cuba.md
   title_fr: Extrait de la revue « UNC », n° 3 - 1966 — Cuba
 - seq: 5
   pubid: OIML Bulletin 1967-03-05
@@ -95,7 +95,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-jadis-les-aubergistes-achetaient-du-vin-en-poincons-par-m.md
   title_fr: Jadis, les aubergistes achetaient du vin en ..... poinçons, par M. JACOB
     — Belgique
 - seq: 6
@@ -112,7 +112,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-pourquoi-si-lentement-par-e-w-allwright-b-i-m-l.md
   title_fr: Pourquoi si lentement, par E.W. ALLWRIGHT — B.I.M.L
 - seq: 7
   pubid: OIML Bulletin 1967-03-08
@@ -127,7 +127,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-reunion-du-conseil-de-la-presidence.md
   title_fr: Réunion du Conseil de la Présidence
 - seq: 8
   pubid: OIML Bulletin 1967-03-09
@@ -144,7 +144,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-du-comite-international-de-metrologie-legale.md
   title_fr: du Comité International de Métrologie Légale
 - seq: 9
   pubid: OIML Bulletin 1967-03-10
@@ -161,7 +161,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-reunions-des-secretariats-rapporteurs-pour-1967.md
   title_fr: Réunions des Secrétariats-Rapporteurs pour 1967
 - seq: 10
   pubid: OIML Bulletin 1967-03-11
@@ -176,7 +176,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 11
   pubid: OIML Bulletin 1967-03-12
@@ -191,7 +191,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-compte-rendu-par-m-jacob-belgique.md
   title_fr: Compte rendu par M. JACOB — Belgique
 - seq: 12
   pubid: OIML Bulletin 1967-03-13
@@ -206,7 +206,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-le-probleme-du-kilogramme-poids-par-m-danloux-dumesnils0.md
   title_fr: Le problème du kilogramme-poids par M. DANLOUX-DUMESNILS0
 - seq: 13
   pubid: OIML Bulletin 1967-03-15
@@ -223,7 +223,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 14
   pubid: OIML Bulletin 1967-03-16
@@ -240,7 +240,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
 - seq: 15
   pubid: OIML Bulletin 1967-03-17
@@ -255,7 +255,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 16
   pubid: OIML Bulletin 1967-03-18
@@ -272,7 +272,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-regles-generales-pour-l-emploi-des-unites-du-systeme.md
   title_fr: Règles générales pour l’emploi des unités du Système International (SI)
     de leurs multiples’ et sous-multiples dans les diverses industries, par M. AMBARD
     — France
@@ -289,7 +289,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-unites-de-mesure-par-j-jasnorzewski-biml.md
   title_fr: Unités de mesure, par J. JASNORZEWSKI — BIML
 - seq: 18
   pubid: OIML Bulletin 1967-03-20
@@ -305,7 +305,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-historique-du-developpement-de-l-administration-des.md
   title_fr: Historique du développement de l'Administration des Mesures en Pologne,
     par Z. KOWALCZYK — Pologne
 - seq: 19
@@ -321,7 +321,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-a-propos-de-turgot-par-m-jacob-belgique.md
   title_fr: A propos de Turgot, par M. JACOB — Belgique
 - seq: 20
   pubid: OIML Bulletin 1967-03-23
@@ -339,7 +339,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-reunion-du-conseil-de-la-presidence-du-comite.md
   title_fr: Réunion du Conseil de la Présidence du Comité International de Métrologie
     Légale
 - seq: 21
@@ -355,7 +355,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-treizieme-conference-generale-des-poids-et-mesures.md
   title_fr: Treizième Conférence Générale des Poids et Mesures
 - seq: 22
   pubid: OIML Bulletin 1967-03-25
@@ -370,7 +370,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/22-paris-10-16-octobre-1967.md
 - seq: 23
   pubid: OIML Bulletin 1967-03-26
   slug: reunions-des-secretariats-rapporteurs-pour-1968
@@ -384,7 +384,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/23-reunions-des-secretariats-rapporteurs-pour-1968.md
   title_fr: Réunions des Secrétariats-Rapporteurs pour 1968
 - seq: 24
   pubid: OIML Bulletin 1967-03-27
@@ -399,7 +399,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/24-institution-britannique-des-ingenieurs-electriciens.md
   title_fr: Institution Britannique des Ingénieurs Électriciens — Royaume-Uni
 - seq: 25
   pubid: OIML Bulletin 1967-03-28
@@ -414,7 +414,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/25-distinction-honorifique-dr-j-stulla-gotz.md
 - seq: 26
   pubid: OIML Bulletin 1967-03-30
   slug: etudes-metrologiques-entreprises
@@ -428,7 +428,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/26-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 27
   pubid: OIML Bulletin 1967-03-31
@@ -443,7 +443,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/27-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l'Organisation Internationale de Métrologie Légale
 - seq: 28
   pubid: OIML Bulletin 1967-03-32
@@ -458,7 +458,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/28-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages: []

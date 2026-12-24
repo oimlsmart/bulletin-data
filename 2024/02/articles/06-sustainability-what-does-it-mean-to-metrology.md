@@ -46,9 +46,11 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-## 1 Introduction
+e v o l u ti o n s control of natural resources;
 
 Sustainability is a term that is commonly used in our daily lives, but does anyone really know what it means or is it just another buzz word that everyone uses?
+
+## 1 Introduction
 
 Sustainability means simply living within our planet’s resources and re-using resources and materials so that our natural resources are not exhausted.
 
@@ -59,8 +61,6 @@ Legal metrology ensures legal and accurate measurements enabling consumer, busin
 supporting the local and global economy;
 
 supporting innovation and technical development;
-
-and assisting in protecting the environment.
 
 ## 2 Global economy role
 
@@ -94,7 +94,15 @@ development The metrology system is a key resource for effective innovation and,
 
 ![](../figures/fig-p035-03.png)
 
-e v o l u ti o n s control of natural resources;
+National Measurement Systems are part of, and directly support several types of innovation polices, and strategy and can have a distinct impact on productivity. The innovation and efficiency-promoting roles of the infrastructure contribute to economic growth and productivity as well as to international competitiveness. Results of the research in metrology science and technology can stimulate new product development in the scientific and precision instrument and equipment sector, which then ‘fans out’ into use in industry, raising productivity through improved process and quality control. Accurate measurement “standards” underpin the technical standards that help to spread new and improved technologies through businesses and support international trade.
+
+Measurement data underpin a wide range of public goods and services, including consumer protection (legal metrology), forensic science, environmental controls, safe medical treatment and food safety regulation.
+
+## 4 Protecting the environment
+
+and assisting in protecting the environment.
+
+Monitoring the environment is a key factor for measuring our impact on the planet and assessing how sustainable a society we are. Metrology, through accurate reliable measurements, allows for the quantification of our planet resources and their depletion, which can then be used to assess our sustainability. Metrology provides the mechanism for performing accurate measurements which quantify the emissions of our activities on the planet, and which are critical for climate science and climate impacts. The importance of accurate measurement cannot be understated as it forms the basis of our climate baseline and sets the net zero targets for each country/ organisation and in turn for each individual so we can protect our planet, future generations and ultimately our ability to survive on this planet. These metrological data assist climate scientists and governments in the formulation of climate action policies. These decisions made by governments which affect both the environment and how we live require the support of accurate traceable measurements. These policies and decisions can impact how we live, such as:
 
 accurate assessment of environmental quality and indicators such as water, air and soil quality testing; and transport.
 
@@ -113,11 +121,3 @@ assisting in creating a circular economy by promoting the repair, reuse, recycli
 Sustainability requires everyone to become involved and to play their part in providing a sustainable future for all. Governments, industry, society, and individuals all play an important role in this, with measurement being a critical part of achieving sustainability as without accurate measurements, baselines cannot be relied upon or targets achieved.
 
 The OIML and metrologists around the world will continue to provide confidence and assurance in measurements and provide consumers and businesses with confidence, while supporting national and international policy as we all strive to be a sustainable society. - drivers of innovation, such as new technologies, knowledge from the research base, organisational and managerial changes, and marketing strategies.
-
-National Measurement Systems are part of, and directly support several types of innovation polices, and strategy and can have a distinct impact on productivity. The innovation and efficiency-promoting roles of the infrastructure contribute to economic growth and productivity as well as to international competitiveness. Results of the research in metrology science and technology can stimulate new product development in the scientific and precision instrument and equipment sector, which then ‘fans out’ into use in industry, raising productivity through improved process and quality control. Accurate measurement “standards” underpin the technical standards that help to spread new and improved technologies through businesses and support international trade.
-
-Measurement data underpin a wide range of public goods and services, including consumer protection (legal metrology), forensic science, environmental controls, safe medical treatment and food safety regulation.
-
-## 4 Protecting the environment
-
-Monitoring the environment is a key factor for measuring our impact on the planet and assessing how sustainable a society we are. Metrology, through accurate reliable measurements, allows for the quantification of our planet resources and their depletion, which can then be used to assess our sustainability. Metrology provides the mechanism for performing accurate measurements which quantify the emissions of our activities on the planet, and which are critical for climate science and climate impacts. The importance of accurate measurement cannot be understated as it forms the basis of our climate baseline and sets the net zero targets for each country/ organisation and in turn for each individual so we can protect our planet, future generations and ultimately our ability to survive on this planet. These metrological data assist climate scientists and governments in the formulation of climate action policies. These decisions made by governments which affect both the environment and how we live require the support of accurate traceable measurements. These policies and decisions can impact how we live, such as:

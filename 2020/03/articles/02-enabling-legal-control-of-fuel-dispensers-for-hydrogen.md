@@ -71,12 +71,6 @@ The second reason is a depressurization loss.
 
 In order to extend the driving distance of hydrogen vehicles, hydrogen should be filled at as high a pressure as possible. Compared to the pressure of the filling for OIML R 139 Enabling legal control of fuel dispensers for hydrogen – Fast and efficient revision of OIML R 139:2014 DR TOSHIYUKI TAKATSUJI Supervisory Innovation Coordinator Research Promotion Division National Metrology Institute of Japan (NMIJ), AIST
 
-procedures and culture of publication production in both Organizations are not the same, the experience and hindsight I obtained through the ISO roles helped me to some extent in revising R 139. In terms of drafting document standards, or rather in terms of working cooperatively in making international agreements, there are similarities.
-
-### 4.2 Before starting the revision of R 139:2014
-
-The revision of OIML R 139 was an urgent matter since hydrogen, as a next generation fuel, was anticipated by many people. Because many OIML Member States were aware of the necessity of this revision, it was possible to shorten the lead-time needed from the project proposal to the final publication. In addition, in order to raise the awareness of OIML Members, at the 2016 CIML meeting when the revision process started, we gave a presentaconventional natural gas of 20 MPa (200 times higher than atmospheric pressure), hydrogen is filled at more than 70 MPa. If the filling nozzle is suddenly detached from the hydrogen vehicle after the filling, the highly pressurized hydrogen will gush out. To avoid such an incident, a cutoff valve is installed between the meter and the filling port (receptacle) of the vehicle, and the gas between them will be vented into the atmosphere after the filling (shown by the red lines in Figure 2). Despite the fact that this gas has already gone through the meter, it will not be filled in the fuel tank. The amount of this gas is called depressurization loss. The manufacturers of hydrogen dispensers are trying hard to minimize the loss, but it cannot be zero.
-
 Due to the numerous technical difficulties, the achievable measurement accuracy for hydrogen dispensers is limited to a few percent which is much larger than for other fuel measuring instruments. For example, the maximum permissible error (MPE) of fuel dispensers defined in OIML R 117 is 0.5 %. This MPE value is considerably large and is unacceptable for the customer, and therefore this was the most controversial issue when the accuracy class was defined.
 
 There are many other technical issues. When hydrogen is filled at an extremely high pressure, adiabatic compression occurs and the temperature of the hydrogen increases; it is cooled when the hydrogen is vented. Even if the testing procedure including the repeated cycle of filling and venting is defined, an extremely long waiting time is necessary until the heating and cooling processes stop, and therefore the execution of the test becomes unrealistic.
@@ -87,13 +81,35 @@ Each issue was examined from both technological and economic points of views, an
 
 ### 4.1 Commonality in making document standards
 
-OIML R 139:2018 was published in a very short period of time following the proposal to revise it. The key factor leading to this success was the cooperation of the many people involved – and also good fortune! In addition to that, I kept some “secrets” in mind throughout the revision process and I also learned some lessons. Let me explain them.
-
 To be honest, this was my first experience of playing the PG convener role and producing an OIML publication. Indeed, I had not been involved in this role before; instead, I had played the role of project leader in developing a number of ISO standards. Although the e v o l u ti o n s Figure 1 Dr. Morioka (right) and Dr. Takatsuji (left) with the Toyota MIRAI hydrogen fuel cell vehicle Figure 2 Explanation of depressurization loss – the hydrogen between the valve and the filling port is vented after filling
 
 ![](../figures/fig-p022-01.png)
 
 ![](../figures/fig-p022-02.png)
+
+procedures and culture of publication production in both Organizations are not the same, the experience and hindsight I obtained through the ISO roles helped me to some extent in revising R 139. In terms of drafting document standards, or rather in terms of working cooperatively in making international agreements, there are similarities.
+
+### 4.2 Before starting the revision of R 139:2014
+
+The revision of OIML R 139 was an urgent matter since hydrogen, as a next generation fuel, was anticipated by many people. Because many OIML Member States were aware of the necessity of this revision, it was possible to shorten the lead-time needed from the project proposal to the final publication. In addition, in order to raise the awareness of OIML Members, at the 2016 CIML meeting when the revision process started, we gave a presentaconventional natural gas of 20 MPa (200 times higher than atmospheric pressure), hydrogen is filled at more than 70 MPa. If the filling nozzle is suddenly detached from the hydrogen vehicle after the filling, the highly pressurized hydrogen will gush out. To avoid such an incident, a cutoff valve is installed between the meter and the filling port (receptacle) of the vehicle, and the gas between them will be vented into the atmosphere after the filling (shown by the red lines in Figure 2). Despite the fact that this gas has already gone through the meter, it will not be filled in the fuel tank. The amount of this gas is called depressurization loss. The manufacturers of hydrogen dispensers are trying hard to minimize the loss, but it cannot be zero.
+
+Despite the rapid spread of hydrogen fuel, not many Member States were actually using it. Before the proposal, we visited a few countries in which hydrogen fuel was in use, and had a technical exchange concerning the revision. The technical suggestions we received largely orientated the revision process.
+
+Component 1: Advance preparation
+
+### 4.3 Before the Project Group meeting
+
+Needless to say, the meeting preparation stage is very important. As shown in Component 1 above, the opinions of stakeholders should be collected to make the discussion points clearer. Generally speaking, by the first meeting project leaders like to make a draft containing these points, and the meeting participants also expect such a draft. Nevertheless, I do not recommend this practice.
+
+This is a lesson I learned through my long experience in ISO standardization. Once the participants take a look at the draft text, the discussion is likely to deviate from the essential points and center around trivial and editorial issues. Instead, a summary document which contains only unresolved issues should be prepared. Any unresolved points need to be itemized and agreement sought one by one. Once agreement is reached for all the points, it just remains to document them.
+
+Component 2: Summarizing the discussion points and building consensus
+
+### 4.4 Calling the meeting
+
+Each Member State decides who will participate in the meeting; however, it is desirable to have participants from as many diverse sectors as possible. As the role of legal metrology is to draft and implement legal regulations, participants from regulatory authorities are also required. Additionally, legal metrology deals with measuring instruments, so technical discussions are also indispensable.
+
+Thanks to the participation of major hydrogen dispenser manufacturers, technical issues which emerged in the meeting were resolved immediately. Any requirements which are technically difficult or impossible must not be included. It was rare to revert to issues and discuss them again at the following meeting. Component 3: Participation of essential stakeholders e v o l u ti o n s
 
 ### 4.5 During the meeting
 
@@ -117,23 +133,19 @@ The R 139 revision was accomplished in a very short period of time, but this did
 
 Component 6: Intensive discussions in a short time tion showing the necessity to revise this Recommendation and the critical technical points that needed to be dealt with.
 
-Despite the rapid spread of hydrogen fuel, not many Member States were actually using it. Before the proposal, we visited a few countries in which hydrogen fuel was in use, and had a technical exchange concerning the revision. The technical suggestions we received largely orientated the revision process.
+### 4.8 Understanding the rules
 
-Component 1: Advance preparation
+There are many complex procedures in accordance with OIML B 6 until a draft is actually published, and the timeline to carry out these procedures must also be adhered to. If the publication development schedule is not planned with the CIML meeting in mind, a slight delay can cause a year’s delay in obtaining CIML approval at a CIML meeting (Note: online CIML approval is possible, though it has often proved to be difficult to obtain the required number of votes using the online vote). In the revision of R 139, Mr. George Teunisse (NL) and I played the PG co-convener roles collaboratively. With his long experience and knowledge of OIML work, he led the discussions and devoted himself to this project. Although Mr. Teunisse has now retired, I would like to take this opportunity to thank him for his work on the revision of R 139.
 
-### 4.3 Before the Project Group meeting
+Component 7: Deep understanding of the rules and meticulous scheduling
 
-Needless to say, the meeting preparation stage is very important. As shown in Component 1 above, the opinions of stakeholders should be collected to make the discussion points clearer. Generally speaking, by the first meeting project leaders like to make a draft containing these points, and the meeting participants also expect such a draft. Nevertheless, I do not recommend this practice.
+## 5 Acknowledgements
 
-This is a lesson I learned through my long experience in ISO standardization. Once the participants take a look at the draft text, the discussion is likely to deviate from the essential points and center around trivial and editorial issues. Instead, a summary document which contains only unresolved issues should be prepared. Any unresolved points need to be itemized and agreement sought one by one. Once agreement is reached for all the points, it just remains to document them.
+The seven components mentioned above undoubtedly had some effect in ensuring that R 139 was revised in a timely manner. However, the largest factor of this success was the cooperation by all the international and national participants. I would like to extend my gratitude to all of them, especially to Dr. Yoshiya Terao of NMIJ who carried out the secretarial work, and Dr. Toshihiro Morioka who provided technical assistance (see Figure 1). I would also like to express my thanks to the BIML, which played a significant role in ensuring that R 139 was developed and published as quickly as possible.
 
-Component 2: Summarizing the discussion points and building consensus
+Sufficient time should be allowed for the necessary discussion, and we should not waste precious time on e v o l u ti o n s Figure 3 Group photo of the OIML R 139 revision kick-off meeting in 2017 in Yokohama, Japan
 
-### 4.4 Calling the meeting
-
-Each Member State decides who will participate in the meeting; however, it is desirable to have participants from as many diverse sectors as possible. As the role of legal metrology is to draft and implement legal regulations, participants from regulatory authorities are also required. Additionally, legal metrology deals with measuring instruments, so technical discussions are also indispensable.
-
-Thanks to the participation of major hydrogen dispenser manufacturers, technical issues which emerged in the meeting were resolved immediately. Any requirements which are technically difficult or impossible must not be included. It was rare to revert to issues and discuss them again at the following meeting. Component 3: Participation of essential stakeholders e v o l u ti o n s
+![](../figures/fig-p024-01.png)
 
 unproductive argument or repetitions of previous discussions. To achieve this objective, the mood of the meeting is particularly important. Throughout the revision of R 139, the discussion was efficient and the mood was friendly (see Figure 3).
 
@@ -149,16 +161,4 @@ There are many remaining issues concerning hydrogen measurement. For example, re
 
 We would appreciate receiving as much cooperation and assistance as possible from the international community for this long-term task. -
 
-### 4.8 Understanding the rules
-
-There are many complex procedures in accordance with OIML B 6 until a draft is actually published, and the timeline to carry out these procedures must also be adhered to. If the publication development schedule is not planned with the CIML meeting in mind, a slight delay can cause a year’s delay in obtaining CIML approval at a CIML meeting (Note: online CIML approval is possible, though it has often proved to be difficult to obtain the required number of votes using the online vote). In the revision of R 139, Mr. George Teunisse (NL) and I played the PG co-convener roles collaboratively. With his long experience and knowledge of OIML work, he led the discussions and devoted himself to this project. Although Mr. Teunisse has now retired, I would like to take this opportunity to thank him for his work on the revision of R 139.
-
-Component 7: Deep understanding of the rules and meticulous scheduling
-
-## 5 Acknowledgements
-
-The seven components mentioned above undoubtedly had some effect in ensuring that R 139 was revised in a timely manner. However, the largest factor of this success was the cooperation by all the international and national participants. I would like to extend my gratitude to all of them, especially to Dr. Yoshiya Terao of NMIJ who carried out the secretarial work, and Dr. Toshihiro Morioka who provided technical assistance (see Figure 1). I would also like to express my thanks to the BIML, which played a significant role in ensuring that R 139 was developed and published as quickly as possible.
-
-Sufficient time should be allowed for the necessary discussion, and we should not waste precious time on e v o l u ti o n s Figure 3 Group photo of the OIML R 139 revision kick-off meeting in 2017 in Yokohama, Japan
-
-![](../figures/fig-p024-01.png)
+OIML R 139:2018 was published in a very short period of time following the proposal to revise it. The key factor leading to this success was the cooperation of the many people involved – and also good fortune! In addition to that, I kept some “secrets” in mind throughout the revision process and I also learned some lessons. Let me explain them.

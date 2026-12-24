@@ -182,9 +182,9 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-**Michael Denzel**
-
 ## Introduction
+
+weighing instruments (NAWIs) In the following we will refer to the 2006 edition of R 76-1 [5] if not otherwise indicated. This edition allows OIML CERTIFICATION The modular concept for weighing instruments MICHAEL DENZEL, KARSTEN SCHULZ, ROMAN SCHWARTZ, Physikalisch-Technische Bundesanstalt, Germany
 
 Recent OIML Recommendations on weighing instruments, especially R 76-1:2006 and R 76-2:2007 Nonautomatic weighing instruments, make use of the modular concept and even allow OIML Certificates of conformity to be issued for certain modules of these instruments. Also for certain automatic weighing instruments the modular concept offers advantages.
 
@@ -206,21 +206,11 @@ With some delay the modular concept for NAWIs was - step by step - also introduc
 
 ## 2 Modular concept for non-automatic
 
-weighing instruments (NAWIs) In the following we will refer to the 2006 edition of R 76-1 [5] if not otherwise indicated. This edition allows OIML CERTIFICATION The modular concept for weighing instruments MICHAEL DENZEL, KARSTEN SCHULZ, ROMAN SCHWARTZ, Physikalisch-Technische Bundesanstalt, Germany
-
-an OIML Certificate for a complete NAWI making use of existing module Certificates. In that case he will be responsible for checking and declaring the compatibility of modules according to 3.10.2.3 and Annex F. To avoid misunderstandings it is, however, mentioned that R 76 does not demand a Certificate for a complete NAWI to be issued at all times. If, for instance under the OIML MAA [8], a manufacturer applies for a national type approval certificate for a complete NAWI in a country which has signed the Declaration of Mutual Confidence (DoMC) for R 60 and R 76, and he is able to provide the necessary module Certificates according to Annex C, or D, or E and R 60, he will not be obliged to apply for an OIML Certificate for the complete instrument as a prerequisite to obtain the national type approval certificate. He is, of course, responsible for checking and declaring the compatibility of modules according to Annex F as explained above.
-
-It should be mentioned that under the modular approach, i.e. if an OIML Certificate does not (yet) exist for the complete NAWI, the responsible authority may require a representative complete instrument to be submitted for testing of correct functioning and check of compatibility if this is considered necessary. This may include filling in the checklist form according to R 76-2 [9].
-
-On the other hand - as was common practice in many OIML Member States in the past - R 76 still provides the option that an OIML Certificate of conformity may be issued for a complete NAWI on the basis of indicator tests plus “certain conditions” for load receptors. As this option has often led to discussions in the past we shall try to explain the situation referring to R 76-1, 3.10.2.1 (“Acceptable solution”):
-
-“For mechanical structures such as weighbridges, load transmitting devices and mechanical or electrical connecting elements evidently designed and manufactured according to sound engineering practice, an overall fraction pi = 0.5 may be applied without any test, e.g. when levers are made of the same material and when the chain of levers has two planes of symmetry (longitudinal and transversal), or when the stability characteristics of electrical connecting elements are appropriate for the signals transmitted, such as load cell output, impedance, etc.”
-
-This means that if mechanical structures such as weighbridges, load transmitting devices and mechanical or electrical connecting elements are evidently designed and manufactured according to sound engineering practice, they need not be tested and can be treated as a module with a pi factor of 0.5. In fact this component (“Mechanical and electrical connecting elements”) is meant under no. 1 in Figure 1, upper part.
-
 either a Certificate for a complete NAWI, or for certain modules of a NAWI to be issued. The preferred solution is to test a complete instrument comprising an indicator and a load receptor, and to issue a Certificate for a complete instrument. However, as mentioned above, for some instruments (e.g. high capacity weighbridges) this is practically impossible. Moreover, at the stage of OIML certification the manufacturer of, for example, an indicator often does not know about the load receptor which will be used later together with the indicator. Thus, the certification bodies (Issuing Authorities) had to create a concept that allows metrologically relevant parts to be tested separately, yet, with the final objective of certifying a complete weighing instrument which is supposed to fulfil all applicable requirements.
 
 The upper part of Figure 1 shows the mechanical, electronic and digital components of a NAWI (numbered 1 to 7) and their functions. The NAWI can be supplemented by peripheral devices. The lower part of Fig. 1 contains the definition of typical modules of a NAWI. For the modules listed in the left column an OIML module Certificate can be issued. For analogue and digital load cells, of course, OIML R 60 [7] is applicable. Basically, it is the choice of the manufacturer whether he applies for a module Certificate or for a Certificate for a complete instrument. The important difference is that with a Certificate for a complete instrument he will take over full responsibility for the NAWI, including the indicator, the load receptor, etc. With a module Certificate he will be responsible only for his own module, e.g. an indicator.
+
+Fig. 1 Typical parts, components and modules of a NAWI as defined in R 76-1 (T.2.2). Upper part: mechanical, electronic and digital components of a NAWI (numbered 1 to 7) and their functions.
 
 Thus, a manufacturer of components would normally apply for a module Certificate. In the case of indicators or analogue data processing devices, the tests would then be performed in accordance with 3.10.2 and Annex C, and a module Certificate would be issued providing - among other relevant information - the pi factor that defines the applicable fraction of the maximum permissible error for the complete NAWI.
 
@@ -230,11 +220,27 @@ It is essential for the modular concept that finally the compatibility of all mo
 
 Normally there is an applicant (manufacturer) who finally wants to take over full responsibility and receive
 
-Fig. 1 Typical parts, components and modules of a NAWI as defined in R 76-1 (T.2.2). Upper part: mechanical, electronic and digital components of a NAWI (numbered 1 to 7) and their functions.
+an OIML Certificate for a complete NAWI making use of existing module Certificates. In that case he will be responsible for checking and declaring the compatibility of modules according to 3.10.2.3 and Annex F. To avoid misunderstandings it is, however, mentioned that R 76 does not demand a Certificate for a complete NAWI to be issued at all times. If, for instance under the OIML MAA [8], a manufacturer applies for a national type approval certificate for a complete NAWI in a country which has signed the Declaration of Mutual Confidence (DoMC) for R 60 and R 76, and he is able to provide the necessary module Certificates according to Annex C, or D, or E and R 60, he will not be obliged to apply for an OIML Certificate for the complete instrument as a prerequisite to obtain the national type approval certificate. He is, of course, responsible for checking and declaring the compatibility of modules according to Annex F as explained above.
+
+Alternatively, the applicant may provide no drawings of the mechanical design at all. Even then an OIML Certificate could be issued for the complete truck scale if the certification body fixes the mechanical structures of the weighbridges and load transmitting devices according to Tables 1 to 4 in the Annex to this paper. In that case, it is important that the Tables and Figures are copied into or annexed to the OIML Certificate for the complete instrument.
+
+It should be mentioned that under the modular approach, i.e. if an OIML Certificate does not (yet) exist for the complete NAWI, the responsible authority may require a representative complete instrument to be submitted for testing of correct functioning and check of compatibility if this is considered necessary. This may include filling in the checklist form according to R 76-2 [9].
+
+On the other hand - as was common practice in many OIML Member States in the past - R 76 still provides the option that an OIML Certificate of conformity may be issued for a complete NAWI on the basis of indicator tests plus “certain conditions” for load receptors. As this option has often led to discussions in the past we shall try to explain the situation referring to R 76-1, 3.10.2.1 (“Acceptable solution”):
+
+“For mechanical structures such as weighbridges, load transmitting devices and mechanical or electrical connecting elements evidently designed and manufactured according to sound engineering practice, an overall fraction pi = 0.5 may be applied without any test, e.g. when levers are made of the same material and when the chain of levers has two planes of symmetry (longitudinal and transversal), or when the stability characteristics of electrical connecting elements are appropriate for the signals transmitted, such as load cell output, impedance, etc.”
+
+This means that if mechanical structures such as weighbridges, load transmitting devices and mechanical or electrical connecting elements are evidently designed and manufactured according to sound engineering practice, they need not be tested and can be treated as a module with a pi factor of 0.5. In fact this component (“Mechanical and electrical connecting elements”) is meant under no. 1 in Figure 1, upper part.
 
 Lower part: definition of typical modules (other combinations are possible): part or component always present optionally present
 
 ![](../figures/fig-p014-01.png)
+
+Now, there remains the question of whether everybody has the same understanding and interpretation of what has been “evidently designed and manufactured according to sound engineering practice”. To be clear, the interpretation is and will remain the responsibility of the certification body (Issuing Authority). It should be mentioned, however, that in the European Union one has tried to arrive at a common understanding of “generally acceptable constructions of load transmissions and load receptors” as laid down in a WELMEC Guide [10]. These constructions are shown in the Annex to this paper (Tables 1 to 4). It is proposed that these Tables and Figures can (voluntarily) be used by OIML Issuing Authorities if they issue an OIML Certificate for a complete instrument on the basis of indicator tests. In this case the four Tables and Figures should be an inherent part of (or annex to) the OIML Certificate issued.
+
+The advantage for a manufacturer is that he need not deliver specific drawings of load receptors and load transmission elements. At the verification stage the person in charge (verification officer or field inspector) could check whether the load receptor and the load transmissions conform to the examples given in the drawings and sketches listed in the OIML Certificate or national type approval certificate, respectively. In addition, of course, the manufacturer has to duly fill in the compatibility form according to Annex F as explained above.
+
+Let us consider a truck scale as an example to illustrate the situation. Let the truck scale consist of two weighbridges and an electronic indicator, and let the weighbridges be equipped with compression strain gauge load cells for which an OIML R 60 Certificate exists. Let the indicator be tested separately, too, and have an OIML module Certificate. The manufacturer has applied for a “complete instrument Certificate” and has submitted - among other documentation - the drawings of the weighbridges, and of the load transmission elements for the load cells, and the compatibility check and declaration according to 3.10.2.3. Now, the certification body (the Issuing Authority) rechecks the compatibility of all data, also using the compatibility checklist in Annex F. If everything conforms to R 76, an OIML Certificate for the truck scale can be issued without any repeated testing.
 
 ## 3 Modular concept for automatic weighing
 
@@ -246,21 +252,13 @@ Rail-weighbridges as per OIML R 106 [15] and road vehicles weighers as per R 134
 
 Notwithstanding the reflections above, module Certificates for AWIs can, of course, not be issued so far. This possibility should be discussed in the responsible Technical Committee (TC 9/SC 2).
 
-As mentioned above, some AWIs can hardly be tested as a whole nor in automatic mode in test laboratories because these instruments are far too large, for example, for any climatic chamber. Typical types of instruments of this category are totalizing hopper weighers (weighing bulk material), catchweighers, designed as hopper weighers (concrete ready mix plants), automatic gravimetric filling instruments (selective combination weighers, consisting of even more than a dozen separate weighing instruments) and, of course, rail weighbridges. The results of laboratory tests are evaluated according to the special requirements of AWIs (e.g.
-
-weighing performance under different temperatures;
-
-Now, there remains the question of whether everybody has the same understanding and interpretation of what has been “evidently designed and manufactured according to sound engineering practice”. To be clear, the interpretation is and will remain the responsibility of the certification body (Issuing Authority). It should be mentioned, however, that in the European Union one has tried to arrive at a common understanding of “generally acceptable constructions of load transmissions and load receptors” as laid down in a WELMEC Guide [10]. These constructions are shown in the Annex to this paper (Tables 1 to 4). It is proposed that these Tables and Figures can (voluntarily) be used by OIML Issuing Authorities if they issue an OIML Certificate for a complete instrument on the basis of indicator tests. In this case the four Tables and Figures should be an inherent part of (or annex to) the OIML Certificate issued.
-
-The advantage for a manufacturer is that he need not deliver specific drawings of load receptors and load transmission elements. At the verification stage the person in charge (verification officer or field inspector) could check whether the load receptor and the load transmissions conform to the examples given in the drawings and sketches listed in the OIML Certificate or national type approval certificate, respectively. In addition, of course, the manufacturer has to duly fill in the compatibility form according to Annex F as explained above.
-
-Let us consider a truck scale as an example to illustrate the situation. Let the truck scale consist of two weighbridges and an electronic indicator, and let the weighbridges be equipped with compression strain gauge load cells for which an OIML R 60 Certificate exists. Let the indicator be tested separately, too, and have an OIML module Certificate. The manufacturer has applied for a “complete instrument Certificate” and has submitted - among other documentation - the drawings of the weighbridges, and of the load transmission elements for the load cells, and the compatibility check and declaration according to 3.10.2.3. Now, the certification body (the Issuing Authority) rechecks the compatibility of all data, also using the compatibility checklist in Annex F. If everything conforms to R 76, an OIML Certificate for the truck scale can be issued without any repeated testing.
-
-Alternatively, the applicant may provide no drawings of the mechanical design at all. Even then an OIML Certificate could be issued for the complete truck scale if the certification body fixes the mechanical structures of the weighbridges and load transmitting devices according to Tables 1 to 4 in the Annex to this paper. In that case, it is important that the Tables and Figures are copied into or annexed to the OIML Certificate for the complete instrument.
-
 NAWIs” in the static weighing mode, i.e. to instruments that operate with a stable equilibrium based measuring system. This is not possible so far, but should be discussed in the responsible Technical Committee (TC 9/SC 2). For all other AWIs, modular testing and certification makes sense and is necessary, too, but an OIML Certificate covering the complete instrument seems to be indispensable.
 
 ## Acknowledgement
+
+As mentioned above, some AWIs can hardly be tested as a whole nor in automatic mode in test laboratories because these instruments are far too large, for example, for any climatic chamber. Typical types of instruments of this category are totalizing hopper weighers (weighing bulk material), catchweighers, designed as hopper weighers (concrete ready mix plants), automatic gravimetric filling instruments (selective combination weighers, consisting of even more than a dozen separate weighing instruments) and, of course, rail weighbridges. The results of laboratory tests are evaluated according to the special requirements of AWIs (e.g.
+
+weighing performance under different temperatures;
 
 The authors would like to thank Mrs. Corinne Lagauterie (France) for valuable suggestions and information, especially concerning the history of the modular concept for weighing instruments (chapter 1).
 

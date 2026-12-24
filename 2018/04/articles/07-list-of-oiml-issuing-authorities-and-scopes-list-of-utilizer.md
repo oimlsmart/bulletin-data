@@ -24,17 +24,8 @@ figures:
   - 113.0
   - 575.0
   - 244.0
-  width_px: 155
-  height_px: 109
-- file: figures/fig-p041-01.png
-  page: 41
-  bbox:
-  - 421.0
-  - 113.0
-  - 607.0
-  - 244.0
-  width_px: 155
-  height_px: 109
+  width_px: 708
+  height_px: 708
 source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---
@@ -63,9 +54,6 @@ series_continuation: false
 | **NL1** | NMi Certin B.V. | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ |
 | **SE1** | Research Institutes of Sweden (RISE) | | | ■ | ■ | | ■ | | ■ | | | | ■ | | | | ■ | ■ | | | | | |
 | **SK1** | Slovak Legal Metrology (SLM) | | | ■ | ■ | | | | | | | ■ | | | | | | | | | | | |
-
-![](../figures/fig-p041-01.png)
-
 # OIML Certification System (OIML-CS)
 
 ## List of Utilizer and Associate scopes

@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-australie-intercomparison-of-the-pressure-standards-of-the.md
 - seq: 2
   pubid: OIML Bulletin 1981-03-02
   slug: applied-physics-and-the-materials-research-laboratories-of
@@ -42,7 +42,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-applied-physics-and-the-materials-research-laboratories-of.md
 - seq: 3
   pubid: OIML Bulletin 1981-03-03
   slug: suede-directions-for-swedish-verification-officers
@@ -57,7 +57,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-suede-directions-for-swedish-verification-officers.md
 - seq: 4
   pubid: OIML Bulletin 1981-03-04
   slug: the-stucture-and-the-function-of-a-national-service-of-legal
@@ -71,7 +71,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-the-stucture-and-the-function-of-a-national-service-of-legal.md
 - seq: 5
   pubid: OIML Bulletin 1981-03-05
   slug: final-report
@@ -85,7 +85,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-final-report.md
   title_en: Final report
 - seq: 6
   pubid: OIML Bulletin 1981-03-07
@@ -100,7 +100,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-conseil-de-la-presidence-1981.md
   title_fr: Conseil de la Présidence 1981
 - seq: 7
   pubid: OIML Bulletin 1981-03-08
@@ -115,7 +115,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-membres-ducomite-indonesie.md
   title_fr: 'Membres duComité : INDONESIE'
 - seq: 8
   pubid: OIML Bulletin 1981-03-09
@@ -130,7 +130,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-insymet-82-infoterm-ilac.md
 - seq: 9
   pubid: OIML Bulletin 1981-03-10
   slug: cee-nations-unies-flow-measurement-courses-united-kingdom
@@ -144,7 +144,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-cee-nations-unies-flow-measurement-courses-united-kingdom.md
 - seq: 10
   pubid: OIML Bulletin 1981-03-11
   slug: manuel-de-pesage-handbook-of-weighing
@@ -158,7 +158,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-manuel-de-pesage-handbook-of-weighing.md
 - seq: 11
   pubid: OIML Bulletin 1981-03-12
   slug: reunions
@@ -172,7 +172,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-reunions.md
   title_fr: Réunions
 - seq: 12
   pubid: OIML Bulletin 1981-03-14
@@ -187,7 +187,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-centre-de-documentation-documents-recus-au-cours-du-3e.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 3e trimestre 1981'
 - seq: 13
   pubid: OIML Bulletin 1981-03-15
@@ -202,7 +202,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations Internationales : Liste complète à jour'
 - seq: 14
   pubid: OIML Bulletin 1981-03-16
@@ -217,7 +217,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 15
   pubid: OIML Bulletin 1981-03-17
@@ -232,7 +232,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 16
   pubid: OIML Bulletin 1981-03-18
@@ -248,7 +248,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-france-analyse-du-1er-circuit-international-de-dosage-de-l.md
   title_fr: FRANCE — Analyse du 1er circuit international de dosage de l’eau dans
     les céréales, par J. BOESCH et P. RUSSAC
 - seq: 17
@@ -264,7 +264,7 @@ articles:
   series_continuation: false
   bilingual_pair: 18
   source_url: null
-  file: null
+  file: articles/17-biml-le-projet-du-systeme-de-certification-oiml.md
   title_fr: BIML — Le Projet du système de certification OIML
 - seq: 18
   pubid: OIML Bulletin 1981-03-20
@@ -279,7 +279,7 @@ articles:
   series_continuation: false
   bilingual_pair: 17
   source_url: null
-  file: null
+  file: articles/18-biml-the-oiml-certification-system.md
 - seq: 19
   pubid: OIML Bulletin 1981-03-21
   slug: oiml-seminar-electronic-devices-incorporated-in-weighing-and
@@ -294,7 +294,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-oiml-seminar-electronic-devices-incorporated-in-weighing-and.md
 - seq: 20
   pubid: OIML Bulletin 1981-03-22
   slug: boras-sweden-21-to-25-september-1981
@@ -308,7 +308,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-boras-sweden-21-to-25-september-1981.md
 - seq: 21
   pubid: OIML Bulletin 1981-03-23
   slug: etats-unis-d-amerique-the-influence-of-electromagnetic
@@ -323,7 +323,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-etats-unis-d-amerique-the-influence-of-electromagnetic.md
   title_fr: ETATS-UNIS d’AMERIQUE — The influence of electromagnetic interference
     on electronic devices, par F.X. RIES et C.K.S. MILLER
 - seq: 22
@@ -340,7 +340,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/22-republique-federale-d-allemagne-the-influence-of.md
   title_fr: REPUBLIQUE FEDERALE d’ALLEMAGNE — The influence of electromagnetic interference
     on weighing machines equipped with electronic devices, par B. HENTE et E. SEILER
 - seq: 23
@@ -356,7 +356,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/23-membres-du-comite-irlande.md
   title_fr: 'Membres du Comité : Irlande'
 - seq: 24
   pubid: OIML Bulletin 1981-03-27
@@ -371,7 +371,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/24-etats-unis-d-amerique-amerique-du-sud.md
   title_fr: Etats-Unis d’Amérique, Amérique du Sud
 - seq: 25
   pubid: OIML Bulletin 1981-03-28
@@ -386,7 +386,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/25-republique-arabe-d-egypte-royaume-uni.md
   title_fr: République Arabe d’Egypte, Royaume-Uni
 - seq: 26
   pubid: OIML Bulletin 1981-03-29
@@ -401,7 +401,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/26-imeko.md
   title_en: IMEKO
 - seq: 27
   pubid: OIML Bulletin 1981-03-30
@@ -416,7 +416,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/27-committee-members-ireland.md
 - seq: 28
   pubid: OIML Bulletin 1981-03-31
   slug: usa-south-america
@@ -430,7 +430,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/28-usa-south-america.md
 - seq: 29
   pubid: OIML Bulletin 1981-03-32
   slug: arab-republic-of-egypt-united-kingdom
@@ -444,7 +444,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/29-arab-republic-of-egypt-united-kingdom.md
   title_en: Arab Republic of Egypt, United Kingdom
 - seq: 30
   pubid: OIML Bulletin 1981-03-33
@@ -459,7 +459,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/30-imeko.md
   title_en: IMEKO
 - seq: 31
   pubid: OIML Bulletin 1981-03-34
@@ -474,7 +474,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/31-reunions.md
   title_fr: Réunions
 - seq: 32
   pubid: OIML Bulletin 1981-03-36
@@ -489,7 +489,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/32-centre-de-documentation-documents-recus-au-cours-du-4e.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 4e trimestre 1981'
 - seq: 33
   pubid: OIML Bulletin 1981-03-37
@@ -504,7 +504,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/33-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations Internationales : Liste complète à jour'
 - seq: 34
   pubid: OIML Bulletin 1981-03-38
@@ -519,7 +519,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/34-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 35
   pubid: OIML Bulletin 1981-03-39
@@ -534,7 +534,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/35-membres-actuels-ducomite-international-de-metrologie-legale.md
   title_fr: Membres actuels duComité International de Métrologie Légale
 edge_cases:
   multi_article_pages: []

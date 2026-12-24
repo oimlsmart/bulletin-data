@@ -24,8 +24,8 @@ figures:
   - 168.0
   - 859.0
   - 687.0
-  width_px: 2790
-  height_px: 1931
+  width_px: 2350
+  height_px: 2646
 - file: figures/fig-p032-01.png
   page: 32
   bbox:
@@ -33,8 +33,8 @@ figures:
   - 390.0
   - 918.0
   - 710.0
-  width_px: 1116
-  height_px: 766
+  width_px: 1293
+  height_px: 738
 source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---

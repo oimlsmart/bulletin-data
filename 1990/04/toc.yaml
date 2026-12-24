@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-25e-reunion-du-comite-international-de-metrologie-legale.md
   title_fr: 25e Réunion du Comité International de Métrologie Légale
 - seq: 2
   pubid: OIML Bulletin 1990-04-02
@@ -41,7 +41,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-25th-meeting-of-the-international-committee-of-legal.md
   title_en: 25th Meeting of the International Committee of Legal Metrology
 - seq: 3
   pubid: OIML Bulletin 1990-04-03
@@ -57,7 +57,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-allemagne-practical-application-of-certain-requirements-in.md
 - seq: 4
   pubid: OIML Bulletin 1990-04-04
   slug: chine-the-development-of-weighing-instruments-and-the
@@ -72,7 +72,7 @@ articles:
   series_continuation: false
   bilingual_pair: 5
   source_url: null
-  file: null
+  file: articles/04-chine-the-development-of-weighing-instruments-and-the.md
 - seq: 5
   pubid: OIML Bulletin 1990-04-05
   slug: etats-unis-d-amerique-the-weight-classifier-is-there-a-place
@@ -87,7 +87,7 @@ articles:
   series_continuation: false
   bilingual_pair: 4
   source_url: null
-  file: null
+  file: articles/05-etats-unis-d-amerique-the-weight-classifier-is-there-a-place.md
   title_fr: ETATS-UNIS D'AMERIQUE — The weight classifier — Is there a place for it
     in R 76, by S. FEIN LAND
 - seq: 6
@@ -104,7 +104,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-finlande-gravity-compensation-of-weighing-instruments-in.md
 - seq: 7
   pubid: OIML Bulletin 1990-04-07
   slug: royaume-uni-the-impact-of-the-gravity-effect-on-weighing
@@ -119,7 +119,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-royaume-uni-the-impact-of-the-gravity-effect-on-weighing.md
 - seq: 8
   pubid: OIML Bulletin 1990-04-08
   slug: rqyaume-uni-a-new-weighbridge-test-unit-for-hampshire-county
@@ -134,7 +134,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-rqyaume-uni-a-new-weighbridge-test-unit-for-hampshire-county.md
 - seq: 9
   pubid: OIML Bulletin 1990-04-09
   slug: european-cooperation-in-the-field-of-testing-eotc-and
@@ -148,7 +148,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-european-cooperation-in-the-field-of-testing-eotc-and.md
 - seq: 10
   pubid: OIML Bulletin 1990-04-11
   slug: francais-english
@@ -162,7 +162,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-francais-english.md
   title_fr: Français/English
 - seq: 11
   pubid: OIML Bulletin 1990-04-12
@@ -177,7 +177,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-quelques-evenements-a-venir-some-coming-events.md
   title_fr: Quelques événements à venir — Some coming events
 - seq: 12
   pubid: OIML Bulletin 1990-04-13
@@ -192,7 +192,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-reunions-oiml-meetings.md
   title_fr: Réunions OIML/Meetings
 - seq: 13
   pubid: OIML Bulletin 1990-04-15
@@ -207,7 +207,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-publications-liste-complete-a-jour.md
   title_fr: 'Publications: Liste complète à jour'
 - seq: 14
   pubid: OIML Bulletin 1990-04-16
@@ -222,7 +222,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 15
   pubid: OIML Bulletin 1990-04-17
@@ -237,7 +237,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 16
   pubid: OIML Bulletin 1990-04-18
@@ -252,7 +252,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-adresses-des-services-des-membres-correspondants.md
   title_fr: Adresses des Services des Membres Correspondants
 edge_cases:
   multi_article_pages: []

@@ -47,17 +47,29 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-**Howard Burnett**
-
 ## Introduction
 
 One of the outcomes of the OIML Seminar on Prepackages in Cape Town in October 2006 was the need to review OIML R 791 Labelling requirements for prepackaged products. It was recognised that all stakeholders should be consulted, including consumers. This paper gives the results of consumers’ views and indicates how R 79 could address their concerns.
 
 Besides legal metrology labelling requirements for prepackaged goods, other requirements for food labelling are to be found in certain international documents2. These have been reflected in European legislation3, which EU Member States have to implement by way of their national laws.
 
+labelling requirements
+
 Although there have been various consultations in Europe on labelling issues these have tended to look at specific aspects such as food labelling or quantity4. These tend to involve consultation with all stakeholders and there is often no agreement between the groupings consulted as the various stakeholders each have their own needs.
 
 There are fundamentally three major stakeholders when it comes to labelling product: the consumer, business, and law enforcement bodies, and each of these has different requirements. Business will want packaging to attract consumers and to give information to promote their product. Consumers will want certain information so that they can make a decision as to whether to purchase the product. Law enforcement bodies will need information indentifying the person responsible for labelling so that they can verify the information provided.
+
+## 2 Codex Stan 1-1985: General Standard for the Labelling
+
+of Prepackaged Foods
+
+## 3 Directives 76/211/EEC; 2007/45/EC and 2000/13/EC are the
+
+substantive ones 4 Metrological requirements for prepackaged goods,
+
+## 24 August 2005
+
+Labelling: Competitiveness, Consumer Information and Better Regulation for the EU, DG SANCO, December 2006 5 Howard Burnett, ‘Consultation on Consumer Labels’, copy of questionnaire & collated results in Annex A
 
 The current international standards specify the minimum information that should be given, primarily to inform the consumer so that they can decide whether the product meets their needs.
 
@@ -81,22 +93,6 @@ Information Relevance: Consumers were asked to rank the relevance of thirteen pi
 
 - ingredients list; and
 
-- quantity or size.
-
-PREPACKAGES Labelling of prepackaged products HOWARD BURNETT Group Manager - Trading Standards Somerset County Council (UK) 1 OIML R 79: Labeling requirements for prepackaged products, OIML, 1997
-
-## 2 Codex Stan 1-1985: General Standard for the Labelling
-
-of Prepackaged Foods
-
-## 3 Directives 76/211/EEC; 2007/45/EC and 2000/13/EC are the
-
-substantive ones 4 Metrological requirements for prepackaged goods,
-
-## 24 August 2005
-
-Labelling: Competitiveness, Consumer Information and Better Regulation for the EU, DG SANCO, December 2006 5 Howard Burnett, ‘Consultation on Consumer Labels’, copy of questionnaire & collated results in Annex A
-
 These were seen as being much more relevant than the other pieces of information. The next most relevant information was given as nutrition data, unit price and origin. Some consumers wanted other information such as whether a product was vegetarian, and also allergy information.
 
 Front of pack: Consumers were also asked to rank the importance of information presented on the package so as to be visible when displayed on the shop shelf. The three most important to consumers were:
@@ -104,8 +100,6 @@ Front of pack: Consumers were also asked to rank the importance of information p
 - full product description, which for food would be the full legal description;
 
 - trade name of the product; and
-
-- quantity or size.
 
 This reflects the current requirements specified in the international standards and in European legislation. Internet buying: Consumers were also asked what information was important to them when buying over the internet. The same top three (description, trade name and quantity) were given, with the ingredients list being the next most important. Consumers were not asked about information requirements when purchasing from vending machines.
 
@@ -129,6 +123,8 @@ The survey asked consumers to consider five specified packed products, and to in
 
 Consumer labelling issues Consumers were asked an open question as to what really annoys them about product labelling and packaging:
 
+Consumer average acceptable minimum quantity Product OIML R 87 acceptable minimum quantity Table 1 Consumers’ expectations with regard to minimum quantities
+
 - 40 % indicated that they found the information unclear, in that there was too much information (e.g. promotional information, information in various languages);
 
 - 36 % complained about print being too small and difficult to read (e.g. bad print / background contrast);
@@ -149,17 +145,11 @@ weight between 5 g and 50 g
 
 ## 8 Weights & Measures (Packaged Goods) Regulations 2006 –
 
-Guidance Notes, NWML URN 07/1343 9 http://www.rnib.org.uk/xpedio/groups/public/ documents/publicwebsite/public_printdesign.hcsp
+50 g spices 48.5 g (3 %) 41 g (18 %) 100 g cold meat 97.1 g (2.9 %) 91 g (9 %) 190 g can of potatoes 183 g (3.7 %) 172.9 g (9 %) 400 g loaf 392 g (2 %) 376 g (6 %)
 
-## 10 Recital (12) of the Directive 2007/45/EC of 5 September 2007
+## 1 L orange juice 992 ml (0.8 %) 970 ml (1.5 %)
 
-These consumer desires re-enforce the guidance given for legibility in the NWML document8, which is derived from the Royal National Institute for the Blind’s (RNIB) clear print guidelines9.
-
-The European Commission10 has recognised the needs of vulnerable consumers such as the elderly with disabilities, and has indicated that “proper attention should be paid to ensuring that the weight and volume indications on consumer product labelling are more easily legible and visible on the prepackage under normal conditions of presentation”.
-
-A quick survey of a range of common consumer products showed that packers have taken this guidance on board and product quantity markings at present meet the larger of the US and EU height requirements, with a minimum font size of 16. This indicates that the majority of businesses are customer-focused and want to provide easily read information.
-
-Identity of product The identity (description) of the product on the goods surveyed was, in half the products, less than the recommended 14 point font, and in two cases was only 1 mm high. Also, the contrast of print colour against background colour varied considerably from black on white, through green on peach to gold on purple. Where the packaging was shiny, the information could only be read when illuminated in a certain way.
+## 1 L Orange juice |——-X———|——-|——-|—————-|—————-|—————-|—————-|
 
 This confirms previous research that when consumers are not given information about quantity they base their decision on the size of the packaging/ container. Many consumers indicated that they would look for the quantity markings.
 
@@ -171,19 +161,17 @@ Position of information The current R 79 requirement of having the quantity and 
 
 Size and legibility of information Consumers want the information to be given in a font larger than is given at present on many products, and for it to be easy to read.
 
-50 g spices 48.5 g (3 %) 41 g (18 %) 100 g cold meat 97.1 g (2.9 %) 91 g (9 %) 190 g can of potatoes 183 g (3.7 %) 172.9 g (9 %) 400 g loaf 392 g (2 %) 376 g (6 %)
+These consumer desires re-enforce the guidance given for legibility in the NWML document8, which is derived from the Royal National Institute for the Blind’s (RNIB) clear print guidelines9.
 
-## 1 L orange juice 992 ml (0.8 %) 970 ml (1.5 %)
+The European Commission10 has recognised the needs of vulnerable consumers such as the elderly with disabilities, and has indicated that “proper attention should be paid to ensuring that the weight and volume indications on consumer product labelling are more easily legible and visible on the prepackage under normal conditions of presentation”.
 
-Consumer average acceptable minimum quantity Product OIML R 87 acceptable minimum quantity Table 1 Consumers’ expectations with regard to minimum quantities
+A quick survey of a range of common consumer products showed that packers have taken this guidance on board and product quantity markings at present meet the larger of the US and EU height requirements, with a minimum font size of 16. This indicates that the majority of businesses are customer-focused and want to provide easily read information.
 
-method of test, which will enable the information to be verified.
+Identity of product The identity (description) of the product on the goods surveyed was, in half the products, less than the recommended 14 point font, and in two cases was only 1 mm high. Also, the contrast of print colour against background colour varied considerably from black on white, through green on peach to gold on purple. Where the packaging was shiny, the information could only be read when illuminated in a certain way.
 
-‘Supplementary indications’ can also be indications that are in other units of measurement or other quantities, for example drained weight and gross weight. So that consumers are not misled, any ‘supplementary indication’ should only be permitted if it accompanies the net weight or nominal quantity and should be no more prominent than these. This will address issues such as the gross weight being prominently displayed while the net weight resides on the base of a product. Misleading practices Excessive and deceptive packaging annoys consumers, as does the unclear information provided. R 7913 and R 87 covers deceptive packaging14 at present although guidance could usefully be given on acceptable tolerances for settlement, etc. of product. Quantity in a package Consumers do not want to be misled as to the quantity a package contains. Their expectations as to the minimum quantity that a package may contain are at variance with the existing tolerances permitted for packages.
+Guidance Notes, NWML URN 07/1343 9 http://www.rnib.org.uk/xpedio/groups/public/ documents/publicwebsite/public_printdesign.hcsp
 
-Recent European legislation15 has been introduced to ensure consumers are not misled, even if the information given is true.
-
-This issue regarding quantity tolerances could usefully be explored in the current discussions on a ‘minimum system’ being proposed to sit alongside the existing OIML R 87 ‘average system’. It may be that this consumer concern can be addressed by appropriate marking requirements so that consumers are not misled. These consumer views, and good customer-focused business practices, should be taken into account when reviewing the current recommendations on labelling and quantity of product in prepackages.
+## 10 Recital (12) of the Directive 2007/45/EC of 5 September 2007
 
 The current requirements11 that the product identity “shall be a conspicuous feature of the principal display panel and shall be in such type size and so positioned as to make it easy to read and understand” also reflects current consumer preferences. When reviewing R 79 the issue of contrast between the type and background, the use of shiny materials and use of italics, etc. can also be addressed so that no group of consumers is disadvantaged. Name and place of business Consumers would prefer to contact a company by phone and e-mail and R 79 could ensure that this information is given as well as a postal address.
 
@@ -195,7 +183,13 @@ For some products this requirement is not the most helpful and other supplementa
 
 ## 12 Regulation (EC) No 648/2004 of 31 March 2004, Annex VII B
 
-labelling requirements
+method of test, which will enable the information to be verified.
+
+‘Supplementary indications’ can also be indications that are in other units of measurement or other quantities, for example drained weight and gross weight. So that consumers are not misled, any ‘supplementary indication’ should only be permitted if it accompanies the net weight or nominal quantity and should be no more prominent than these. This will address issues such as the gross weight being prominently displayed while the net weight resides on the base of a product. Misleading practices Excessive and deceptive packaging annoys consumers, as does the unclear information provided. R 7913 and R 87 covers deceptive packaging14 at present although guidance could usefully be given on acceptable tolerances for settlement, etc. of product. Quantity in a package Consumers do not want to be misled as to the quantity a package contains. Their expectations as to the minimum quantity that a package may contain are at variance with the existing tolerances permitted for packages.
+
+Recent European legislation15 has been introduced to ensure consumers are not misled, even if the information given is true.
+
+This issue regarding quantity tolerances could usefully be explored in the current discussions on a ‘minimum system’ being proposed to sit alongside the existing OIML R 87 ‘average system’. It may be that this consumer concern can be addressed by appropriate marking requirements so that consumers are not misled. These consumer views, and good customer-focused business practices, should be taken into account when reviewing the current recommendations on labelling and quantity of product in prepackages.
 
 ## 13 OIML R 79 1997 paragraph 6 Misleading practices
 
@@ -209,6 +203,12 @@ Annex A: Consultation on Consumer Labels (Results in Blue) The purpose of this c
 
 - if buying over the internet, what information they would like to see on the web site,
 
+- on the web page, when buying over the internet.
+
+Information Front Web site (front panel) Trade name (e.g. Snickers) 651 423 Product description (Choc + nougat & nuts) 551 354 Quantity or size 893 576 Ingredients list 1020 645 Best before date 1065 627 Country or area of origin of the product 1364 933 Quality marks (e.g. organic, farm assured) 1289 906 Compliance with law marks (e, CE, etc. marks) 1596 1053 Nutrition – traffic lights (red, orange, green) 1314 965 Nutrition – data (figures) 1393 932 Company contact details 1789 1087 Other (state) ………………………………… ……. …….
+
+![](../figures/fig-p015-01.png)
+
 - where they would like the information presented on the packaging,
 
 - the minimum size the information should be presented in, and
@@ -217,15 +217,15 @@ Annex A: Consultation on Consumer Labels (Results in Blue) The purpose of this c
 
 1 In order to give an indication of the relevance of the information to you, please rank the information below from 1 being generally the most important or useful to 14 being generally the least important or useful Information — Ranking Trade name (e.g. Snickers) — 999 Product description (Chocolate with nougat and nuts) — 712 Quantity or size — 1088 Ingredients list — 995 Best before date — 845 Price of the product — 948 Unit price (price per 100 g or 1 kg) — 1572 Country or area of origin of the product — 1566 Quality marks (e.g. organic, farm assured tractor) — 2487 Compliance with law marks (e, CE, etc. marks) — 1844 Nutrition – traffic lights (red, orange, green indications) — 1577 Nutrition – data (figures) — 1573 Company contact details — 2038 Other (state)
 
+- quantity or size.
+
+PREPACKAGES Labelling of prepackaged products HOWARD BURNETT Group Manager - Trading Standards Somerset County Council (UK) 1 OIML R 79: Labeling requirements for prepackaged products, OIML, 1997
+
+- quantity or size.
+
 ## 2 Rank the importance to you for the information to be:
 
 - facing you as the package is displayed on the shop shelf, and
-
-- on the web page, when buying over the internet.
-
-Information Front Web site (front panel) Trade name (e.g. Snickers) 651 423 Product description (Choc + nougat & nuts) 551 354 Quantity or size 893 576 Ingredients list 1020 645 Best before date 1065 627 Country or area of origin of the product 1364 933 Quality marks (e.g. organic, farm assured) 1289 906 Compliance with law marks (e, CE, etc. marks) 1596 1053 Nutrition – traffic lights (red, orange, green) 1314 965 Nutrition – data (figures) 1393 932 Company contact details 1789 1087 Other (state) ………………………………… ……. …….
-
-![](../figures/fig-p015-01.png)
 
 ## 3 Circle the minimum size for each of the three following pieces of information
 
@@ -238,8 +238,6 @@ Consumers’ reactions:
 Responses indicated generally that the Mitchum product looked larger, but that many would look for the quantity declaration. 6 Some packages are packed to ensure an average system. This means that the average quantity contained in the packages will be the labelled quantity, but that also means that some packages will contain less than the labelled quantity. For the products below, put a cross on the scale at the minimum quantity you would consider to be acceptable.
 
 Product Scale 50 g spices |———|—-X—-|———|———|—-|—-|———|———|———|———|———| Av. 48.5 g 50 g 48 g 46 g 44 g 42 g 40 g 100 g cold meat |————X——|-|—————-|—|——————-|——————-|——————-| Av. 97.1 g 100 g 95 g 90 g 85 g 80 g 75 g 190 g can potatoes |———|-X——|-|———|—-|—-|———|———|———|———|———|———| Av. 183 g 190 g 180 g 170 g 160 g 150 g 140 g 400 g loaf |———|-X——-|—|——|———|——-|-|———|———|———|———|———| Av. 392 g 400 g 390 g 380 g 370 g 360 g 350 g
-
-## 1 L Orange juice |——-X———|——-|——-|—————-|—————-|—————-|—————-|
 
 Av. 992 ml 1000 ml 980 ml 960 ml 940 ml
 

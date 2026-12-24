@@ -28,7 +28,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-avertissement.md
 - seq: 2
   pubid: OIML Bulletin 1983-03-02
   slug: republique-federale-d-allemagne-electrical-clinical
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-republique-federale-d-allemagne-electrical-clinical.md
 - seq: 3
   pubid: OIML Bulletin 1983-03-03
   slug: republique-democratique-allemande-dynamische-eigenschaften
@@ -62,7 +62,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-republique-democratique-allemande-dynamische-eigenschaften.md
   title_fr: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — Dynamische Eigenschaften von Medizinischen
     Quecksilberglasthermometern mit Maximumvorrichtung, par G.M. KESSLER
 - seq: 4
@@ -81,7 +81,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-pays-bas-disposable-clinical-thermometers-par-g-j-c-nipper.md
   title_fr: PAYS-BAS — Disposable clinical thermometers,par G.J.C. NIPPER
 - seq: 5
   pubid: OIML Bulletin 1983-03-05
@@ -100,7 +100,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-roumanie-a-general-classification-of-the-methods-of.md
   title_fr: ROUMANIE — A general classification of the methods of measurement, par
     A. MILLEA
 - seq: 6
@@ -119,7 +119,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-metrologie-historique-legal-metrology-in-denmark-1283-1683.md
   title_fr: METROLOGIE HISTORIQUE — Legal metrology in Denmark 1283-1683, par A. HAEGSTAD
 - seq: 7
   pubid: OIML Bulletin 1983-03-07
@@ -136,7 +136,7 @@ articles:
   series_continuation: false
   bilingual_pair: 8
   source_url: null
-  file: null
+  file: articles/07-biml-retentissement-des-activites-de-i-oiml-dans-la-presse.md
   title_fr: BIML — Retentissement des activités de I’OIML dans la presse technique
 - seq: 8
   pubid: OIML Bulletin 1983-03-08
@@ -153,7 +153,7 @@ articles:
   series_continuation: false
   bilingual_pair: 7
   source_url: null
-  file: null
+  file: articles/08-biml-echoes-of-oiml-activities-in-the-technical-press.md
 - seq: 9
   pubid: OIML Bulletin 1983-03-10
   slug: francais-republique-federale-d-allemagne-litterature
@@ -169,7 +169,7 @@ articles:
   series_continuation: false
   bilingual_pair: 10
   source_url: null
-  file: null
+  file: articles/09-francais-republique-federale-d-allemagne-litterature.md
   title_fr: 'FRANÇAIS : République Fédérale d''Allemagne — Littérature'
 - seq: 10
   pubid: OIML Bulletin 1983-03-11
@@ -186,7 +186,7 @@ articles:
   series_continuation: false
   bilingual_pair: 9
   source_url: null
-  file: null
+  file: articles/10-english-federal-republic-of-germany-literature.md
 - seq: 11
   pubid: OIML Bulletin 1983-03-12
   slug: reunions
@@ -202,7 +202,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-reunions.md
   title_fr: Réunions
 - seq: 12
   pubid: OIML Bulletin 1983-03-14
@@ -219,7 +219,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-centre-de-documentation-documents-recus-au-cours-du-3e.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 3e trimestre 1983'
 - seq: 13
   pubid: OIML Bulletin 1983-03-15
@@ -236,7 +236,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations Internationales : Liste complète à jour'
 - seq: 14
   pubid: OIML Bulletin 1983-03-16
@@ -253,7 +253,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l'Organisation Internationale de Métrologie Légale
 - seq: 15
   pubid: OIML Bulletin 1983-03-17
@@ -270,7 +270,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages:

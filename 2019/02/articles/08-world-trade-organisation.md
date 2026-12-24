@@ -21,15 +21,6 @@ series_continuation: false
 
 ### WTO
 
-# World Trade Organisation Committee on Technical Barriers to Trade
-
-Geneva, Switzerland  
-6-7 March 2019
-
-The WTO TBT Committee normally holds three formal meetings per year. These are frequently preceded by workshops or thematic sessions. On this occasion, the regular meeting of the TBT Committee was preceded by thematic sessions dedicated to *Good Regulatory Practice* and *Conformity Assessment Procedures*, held on 5 March 2019.
-
-A representative of the BIML attends the regular meetings and is given the opportunity to present a brief report on activities of the OIML which are of interest to members of the TBT Committee. This usually consists of three to four points of the OIML’s work which have been significant since the previous meeting. The OIML is also sometimes asked to speak at the thematic sessions held in association with the TBT Committee meetings, as well as at regional events organised by the secretariat of the TBT Committee.
-
 The agenda for this meeting included the following items:
 
 1. Adoption of the agenda
@@ -51,7 +42,11 @@ The agenda for this meeting included the following items:
 7. Other business
 8. Date of next meeting
 
+A representative of the BIML attends the regular meetings and is given the opportunity to present a brief report on activities of the OIML which are of interest to members of the TBT Committee. This usually consists of three to four points of the OIML’s work which have been significant since the previous meeting. The OIML is also sometimes asked to speak at the thematic sessions held in association with the TBT Committee meetings, as well as at regional events organised by the secretariat of the TBT Committee.
+
 ## About the WTO TBT Agreement
+
+The WTO TBT Committee normally holds three formal meetings per year. These are frequently preceded by workshops or thematic sessions. On this occasion, the regular meeting of the TBT Committee was preceded by thematic sessions dedicated to *Good Regulatory Practice* and *Conformity Assessment Procedures*, held on 5 March 2019.
 
 The Technical Barriers to Trade (TBT) Agreement aims to ensure that technical regulations, standards, and conformity assessment procedures are non-discriminatory and do not create unnecessary obstacles to trade. At the same time, it recognises WTO members’ right to implement measures to achieve legitimate policy objectives, such as the protection of human health and safety, or protection of the environment. The TBT Agreement strongly encourages members to base their measures on international standards as a means to facilitate trade. Through its transparency provisions, it also aims to create a predictable trading environment.
 
@@ -68,3 +63,8 @@ Members exchange experiences on the implementation of the Agreement with a view 
 The TBT Committee is mandated to perform annual reviews of activities relating to the implementation and operation of the TBT Agreement, including notifications, specific trade concerns, technical assistance activities, and TBT related disputes. It also conducts triennial reviews of the operation and implementation of the TBT Agreement. The Eighth Triennial Review was completed on 15 November 2018.
 
 More information can be found on the World Trade Organisation’s website www.wto.org and the full text of the TBT Agreement can be found at: https://www.wto.org/english/docs_e/legal_e/17-tbt_e.htm
+
+# World Trade Organisation Committee on Technical Barriers to Trade
+
+Geneva, Switzerland  
+6-7 March 2019

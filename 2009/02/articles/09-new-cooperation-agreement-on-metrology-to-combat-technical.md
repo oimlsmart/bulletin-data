@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-**Ian Dunmill**
-
 On 3 December 2008, the OIML, the International Bureau of Weights and Measure (BIPM), and the United Nations Industrial Development Organization (UNIDO) agreed to establish a strategic partnership on metrology by signing a Memorandum of Understanding (MoU).
 
 The aim of the partnership is to enhance the impact of industrial development on economic growth and to minimize technical barriers to trade (TBT) which are still a major obstacle to exports from developing countries and countries with economies in transition. The MoU was signed by UNIDO’s Director-General, Kandeh Yumkella, CIML President Alan Johnston and BIPM Director Andrew Wallard. The new partners agreed to join forces to help developing countries integrate more beneficially into the global economy. During the signature event, concrete technical areas of cooperation were discussed. These areas – such as the establishment of training guides to assist developing countries overcome metrology, and legal metrology issues at the laboratory level – will provide the springboard to launch the cooperation.

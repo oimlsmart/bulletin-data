@@ -40,6 +40,8 @@ The feedback to the German Verification Authorities about this high demand, and 
 
 The list of second hand equipment shipped to selected countries is given below:
 
+Second hand equipment used again EBERHARD SEILER Chairman, OIML Permanent Working Group on Developing Countries (PWGDC)
+
 6 scales 20 sets of weights (1 kg to 10 kg) 300 pieces of 50 kg weights 10 testing devices for petrol pumps 11 volume standards (2 to 200 L) 2 oval gear meters for water 2 dip tapes (20 m) The equipment was shipped to the following countries:
 
 Albania Guinea Angola Jordan Benin Madagascar Burkina Faso Mali Bolivia Niger Cameroon Peru Ecuador Togo Ethiopia Ukraine The 50 kg weights were adjusted to class M1 (with a few exceptions) for those countries able to carry out the adjustment themselves. The scales were checked by the manufacturer (Mettler Toledo) prior to shipment. The volume standards and the oval gear meters were delivered with a calibration certificate issued by a German Verification Office.
@@ -56,14 +58,6 @@ Only those applicants who were willing to deliver such a report were selected; l
 
 FORUM: METROLOGY - TRADE FACILITATOR?
 
-Second hand equipment used again EBERHARD SEILER Chairman, OIML Permanent Working Group on Developing Countries (PWGDC)
-
-qualitative statements were received with regard to the results. Perhaps more time is needed before detailed reports can be expected. Hopefully, such reports will be published by some of the countries concerned in the future. This would be helpful in taking the decision as to whether the efforts of mobilizing second hand equipment to be used again should be envisaged in the future.
-
-## Acknowledgements
-
-I would like to take this opportunity to express my thanks to the Verification Authorities of BadenWürttemberg, Berlin, Mecklenburg-Vorpommern and Nord for providing equipment and calibrations, and to Mettler Toledo for checking the scales. Thanks also to the PTB for facilitating the shipment; without this support I would not have been able to carry out this work.
-
 A high degree of interest was shown in the equipment for verifying petrol pumps. For many countries the donation offered the first and only possibility to carry out such checks.
 
 ## 4 Concluding remarks
@@ -71,3 +65,9 @@ A high degree of interest was shown in the equipment for verifying petrol pumps.
 The dispatch of second hand equipment to countries in need of measuring instruments requires a lot of logistics work and the active support of an organization or institute ready to facilitate the shipment. The transportation costs are fairly high in the case of landlocked countries. In some cases customs created problems, despite the equipment having been declared a donation. Some reports sent in showed that the preparation of the verification work with the new equipment was underestimated in terms of time and additional resources needed. This might be one reason why mainly Volume standards, polished and assembled on a trolley by the receiving metrology service for the checking of petrol stations
 
 ![](../figures/fig-p042-01.png)
+
+qualitative statements were received with regard to the results. Perhaps more time is needed before detailed reports can be expected. Hopefully, such reports will be published by some of the countries concerned in the future. This would be helpful in taking the decision as to whether the efforts of mobilizing second hand equipment to be used again should be envisaged in the future.
+
+## Acknowledgements
+
+I would like to take this opportunity to express my thanks to the Verification Authorities of BadenWürttemberg, Berlin, Mecklenburg-Vorpommern and Nord for providing equipment and calibrations, and to Mettler Toledo for checking the scales. Thanks also to the PTB for facilitating the shipment; without this support I would not have been able to carry out this work.

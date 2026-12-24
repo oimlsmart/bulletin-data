@@ -83,8 +83,6 @@ source_pdf: oiml_bulletin_april_2020_part1.pdf
 series_continuation: false
 ---
 
-MAXIMILIAN DOHLUS, MARTIN NISCHWITZ, ARTEM YURCHENKO, REINHARD MEYER, JAN WETZLICH AND FLORIAN THIEL
-
 Physikalisch-Technische Bundesanstalt (PTB), Berlin, Germany
 
 ## Abstract
@@ -109,9 +107,9 @@ Fig.1 How documentation finds its way to the examination laboratory
 
 Bodies, market surveillance/verification authorities (MS/VA))[6], have their own internal computer network of workstations and data-, compute- or applicationservers as well as peripheral systems. All such interrelated internal processes are already highly digitized and thus the data produced is available in the digital domain. Since most organizations use their own purpose-built systems, the data generated will differ in structure, format, language, encoding, physical units used, nomenclature for formulas and thus be, in general, highly heterogeneous. Additionally, on the European level, regulatory demands might differ from country to country due to the concept of the European legal framework, which in turn leads to slightly differently structured processes. In broad terms, the EMC's goal translates into creating a way for all these systems to be easily integrated into a metrology network, to manage and streamline processes and exchange related data. In research, this subject is mostly referred to as data integration (DI) and described as the "800-pound gorilla in the corner" [7] by the well-known expert Michael Stonebraker. This metaphor stands for the often vastly underestimated effort required to integrate even low numbers of data sources. The EMC's goal is thus to integrate thousands of data sources and allow for the implementation of relevant legal processes such as preparing a new measuring device for market deployment (type examination, etc.) or updating the software of existing measuring instruments (MI) in the field.
 
-describe in detail our own use case and show why it also pertains to many other real-world scenarios. We consider that such systems are often influenced by policies between participants as well as regulatory constraints and not solely by technical optimization.
-
 In simple terms, the EMC aims to create an Integrated Information System (IIS) within the realm of legal metrology [6]. We present an overview of the main design decisions involved in creating such an IIS,
+
+describe in detail our own use case and show why it also pertains to many other real-world scenarios. We consider that such systems are often influenced by policies between participants as well as regulatory constraints and not solely by technical optimization.
 
 For the EMC, there are four requirements set by the consortium:
 
@@ -128,6 +126,14 @@ In section I, we identify seven major design options for an IIS fulfilling all f
 ## I Design options for integrated information systems
 
 Many options for designing an IIS are described in the literature. Some of these options contradict each other or lack practicality. Thus, we aim to present an overview
+
+Designing an IIS for a consortial platform is a relevant task for various other scenarios in the industry. Combining the varying interests of different stakeholders in a system that implements immutable logging of processes to be available as legal proof can be applied to areas such as healthcare, insurance policies, and similar scenarios. The design decisions presented in
+
+this paper give an overview of what technologies we consider appropriate for a consortial platform. There is still a lot of room for deciding which specific implementations are the most efficient. An evaluation of existing and comparable solutions is required in order to decide which implementations can be applied to our scenario.
+
+![](../figures/fig-p017-01.png)
+
+Fig. 4 All design options we identified and the choices we made (red bar). Dependencies among decisions are indicated by a chain linking the items.
 
 of current design options and explain how our own approach fits within the described range of possible configurations.
 
@@ -178,6 +184,16 @@ way, there is no need for a centralized data cluster and every participant can c
 ## C. PACELC
 
 Another degree of freedom for distributed data systems is based on the PACELC theorem. It states the following: in the case of having network partitioning (P), a system designer must choose between availability (A) of the system and consistency (C) (of data replicated across multiple machines). When there is no network partition (E), the designer still must choose between latency (L) and consistency (C). The first part is equivalent to the well-known CAP-theorem. The reason for this is easily explained: to achieve better availability, data can be replicated such that when one of the data nodes A gets too many calls to handle, some of those requests can be transferred to one of its replicas $ A_{i}^{*} $ , thus increasing availability. Using replication also means that, in case a data change needs to be applied to A, only one replica gets the update, which then would need to be propagated to all other replicas $ A_{i}^{*} $ (including A itself). This is what introduces the consistency problem where systems using replication only get eventual consistency or lose out on the availability side of things while the system asserts consistency after value updates, which is only achieved once all replicas $ A_{i}^{*} $ again hold the same values as A.
+
+Based on the design decisions detailed above, we developed a first demonstrator of such an information system, which was presented at last year's EMC consortium meeting (see Figure 3). An advanced version implementing a number of improvements will be ready for test deployment to interested stakeholders sometime this year and is going to be demonstrated at our consortium meeting in May 2020.
+
+## VII Conclusion
+
+We showed that our consortial platform setting is a new challenge and we developed an appropriate solution for it. Some design decisions are cascading (see Figure 4), as data locality implies different requirements for all the following decisions. We described our solution that satisfies all the given requirements, including data locality, data integration, a platform trust anchor and tamper-proof logging with an emphasis on privacy issues.
+
+![](../figures/fig-p016-01.png)
+
+Fig. 3 First demonstrator of the described system approach
 
 Design decision: PACELC: As consistency of the data is of utmost importance to fulfill regulatory demands and maintain data integrity, we do not use node-replication. What we might have is a situation where two or more participants have several data cells or even full relations duplicated. In that case, our approach is to solve these issues on query execution when the node merging the result sets gets conflicting overlapping information from other nodes. Thus, we focus on consistency in the nonpartitioned case. When dealing with network partitioning, we lose data from other partitions while those nodes cannot be reached, only preventing processes needing that data from continuing.
 
@@ -272,24 +288,6 @@ Design decision: privacy vs verifiability: Privacy on DLs is always based on enc
 relevance to the verification process. This variant can be described as a hybrid approach between verifiability and privacy.
 
 ## VI Current demonstrator state
-
-Based on the design decisions detailed above, we developed a first demonstrator of such an information system, which was presented at last year's EMC consortium meeting (see Figure 3). An advanced version implementing a number of improvements will be ready for test deployment to interested stakeholders sometime this year and is going to be demonstrated at our consortium meeting in May 2020.
-
-## VII Conclusion
-
-We showed that our consortial platform setting is a new challenge and we developed an appropriate solution for it. Some design decisions are cascading (see Figure 4), as data locality implies different requirements for all the following decisions. We described our solution that satisfies all the given requirements, including data locality, data integration, a platform trust anchor and tamper-proof logging with an emphasis on privacy issues.
-
-![](../figures/fig-p016-01.png)
-
-Fig. 3 First demonstrator of the described system approach
-
-Designing an IIS for a consortial platform is a relevant task for various other scenarios in the industry. Combining the varying interests of different stakeholders in a system that implements immutable logging of processes to be available as legal proof can be applied to areas such as healthcare, insurance policies, and similar scenarios. The design decisions presented in
-
-this paper give an overview of what technologies we consider appropriate for a consortial platform. There is still a lot of room for deciding which specific implementations are the most efficient. An evaluation of existing and comparable solutions is required in order to decide which implementations can be applied to our scenario.
-
-![](../figures/fig-p017-01.png)
-
-Fig. 4 All design options we identified and the choices we made (red bar). Dependencies among decisions are indicated by a chain linking the items.
 
 ## References
 

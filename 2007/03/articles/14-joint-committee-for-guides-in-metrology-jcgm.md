@@ -61,25 +61,13 @@ Following the publication of the GUM, many organizations have felt the need to d
 
 JCGM: NEWS & UPDATE Joint Committee for Guides in Metrology (JCGM) WILLEM KOOL, BIML
 
-## 1 For general information about the JCGM see:
-
-http://www.bipm.org/en/committees/jc/jcgm/
-
-(represented in terms of their real and imaginary components, or their magnitude and phase) and the coefficients of a calibration curve. Supplement 2 extends the application of the GUM to multivariate models.
-
-Modelling (Supplement 3). This document will provide guidance on developing and working with a model of measurement (construction, classification and computation). The Supplement will include examples from a range of metrology disciplines as well as guidance on numerical analysis issues.
-
-The role of measurement uncertainty in deciding conformance to specified requirements. As in the case of type approval and verification of measuring instruments, measurement is often used as the basis for deciding whether a quantity (the measurand) falls within a specified interval of permissible values. Because of the uncertainty, there is a risk of error: to accept a quantity as conforming, although it may actually be non-conforming, or vice versa. This document addresses the problem of calculating the conformance probability and the probabilities of the two types of error, the specification limits and the limits of the acceptance zone. The choice of acceptance zone limits as such depends on the implications of the accept/reject decision errors, and is not the subject of this document.
-
-Application of the least-squares method 3. This document will provide guidance on the application of the least-squares method, or least-squares adjustment to data evaluation problems in metrology.
-
-Supplement 1 is now in the final stage of preparation and will be published shortly. The introductory document and the concepts and principles documents are also at an advanced stage and are expected to be published in the coming year. Following discussions in the JCGM on the importance of the document on the role of measurement uncertainty in deciding conformance to specified requirements, which is of particular interest to the OIML, this document now has a very high priority.
-
-For more information about the documents that WG1 is preparing, see the article “Evolution of the Guide to the Expression of Uncertainty in Measurment” by Bich, et.al. [9].
-
 “The expression of uncertainty and confidence in measurement” (UKAS Guide) [6];
 
 “Quantifying uncertainty in analytical measurement”
+
+## 1 For general information about the JCGM see:
+
+http://www.bipm.org/en/committees/jc/jcgm/
 
 (EURACHEM/CITEC) [7];
 
@@ -105,6 +93,32 @@ http://en.wikipedia.org/wiki/Monte_carlo_method
 
 http://en.wikipedia.org/wiki/Least-squares_method
 
+(represented in terms of their real and imaginary components, or their magnitude and phase) and the coefficients of a calibration curve. Supplement 2 extends the application of the GUM to multivariate models.
+
+Application of the least-squares method 3. This document will provide guidance on the application of the least-squares method, or least-squares adjustment to data evaluation problems in metrology.
+
+Modelling (Supplement 3). This document will provide guidance on developing and working with a model of measurement (construction, classification and computation). The Supplement will include examples from a range of metrology disciplines as well as guidance on numerical analysis issues.
+
+The role of measurement uncertainty in deciding conformance to specified requirements. As in the case of type approval and verification of measuring instruments, measurement is often used as the basis for deciding whether a quantity (the measurand) falls within a specified interval of permissible values. Because of the uncertainty, there is a risk of error: to accept a quantity as conforming, although it may actually be non-conforming, or vice versa. This document addresses the problem of calculating the conformance probability and the probabilities of the two types of error, the specification limits and the limits of the acceptance zone. The choice of acceptance zone limits as such depends on the implications of the accept/reject decision errors, and is not the subject of this document.
+
+Supplement 1 is now in the final stage of preparation and will be published shortly. The introductory document and the concepts and principles documents are also at an advanced stage and are expected to be published in the coming year. Following discussions in the JCGM on the importance of the document on the role of measurement uncertainty in deciding conformance to specified requirements, which is of particular interest to the OIML, this document now has a very high priority.
+
+The document on the role of measurement uncertainty in deciding conformance to specified requirements, now being prepared by JCGM-WG1, is of major importance to most of the OIML TCs and SCs and has considerable impact on the specification of metrological requirements and test procedures for measuring instruments. OIML Secretariats will be asked to comment on draft version of the document and may contribute to its development by providing WG1 with examples of practical problems in the application of the GUM uncertainty framework to measurements performed in the context of type evaluation and verification of measuring instruments. A first draft for comment may be distributed in 2008.
+
+For more information about the documents that WG1 is preparing, see the article “Evolution of the Guide to the Expression of Uncertainty in Measurment” by Bich, et.al. [9].
+
+## 4 WG2: Revision of the VIM
+
+Working Group 2 has completed the revision of the VIM. The document is now being edited for publication. The title will change to “International Vocabulary of Metrology – Basic and General Concepts and Associated Terms” (VIM, 3rd edition).
+
+The following text is from the introduction to the final draft of the revised VIM:
+
+“The 2nd edition of the International Vocabulary of Basic and General Terms in Metrology was published in 1993. The need to cover measurements in chemistry and laboratory medicine for the first time, as well as to incorporate concepts such as those that relate to metrological traceability, measurement uncertainty, and nominal properties, led to this 3rd edition. Its title is now International Vocabulary of Metrology – Basic and General Concepts and Associated Terms, (VIM), in order to emphasize the primary role of concepts in developing a vocabulary.
+
+In this Vocabulary, it is taken for granted that there is no fundamental difference in the basic principles of measurement in physics, chemistry, laboratory medicine, biology, or engineering. Furthermore, an attempt has been made to meet conceptual needs of measurement in fields such as biochemistry, food science, forensic science, and molecular biology. [,,,] The change of the treatment of measurement uncertainty from an Error Approach (sometimes called Traditional Approach or True Value Approach) to an Uncertainty Approach necessitated reconsideration of some of the related concepts appearing in the 2nd edition of the VIM. The objective of measurement in the Error Approach is to determine an estimate of the true value that is as close as possible to that single true value. The deviation from the true value is composed of random and systematic errors. The two kinds of error, assumed to be always distinguishable, have to be treated differently. No rule can be derived on how they combine to form the total error of any given measurement result, usually taken as the estimate.
+
+Usually, only an upper limit of the absolute value of the total error is estimated, sometimes loosely named “uncertainty”. […] The objective of measurement in the Uncertainty Approach is not to determine a true value as closely as possible. Rather, it is assumed that the information from measurement only permits assignment of an interval of reasonable values to the measurand, based on the assumption that no mistakes have been made in performing the measurement. Additional relevant information may reduce the range of the interval of values that can reasonably be attributed to the
+
 measurand. However, even the most refined measurement cannot reduce the interval to a single value because of the finite amount of detail in the definition of a measurand. The definitional uncertainty, therefore, sets a minimum limit to any measurement uncertainty. The interval can be represented by one of its values, called a “measured quantity value”.
 
 In the GUM, the definitional uncertainty is considered to be negligible with respect to the other components of measurement uncertainty. The objective of measurement is then to establish a probability that this essentially unique value lies within an interval of measured quantity values, based on the information available from measurement.
@@ -123,23 +137,9 @@ All future JCGM publications may be published by each of the members of the JCGM
 
 The GUM will be made available free of charge on a web site in HTML format; this site is currently being developed by ISO.
 
-## 4 WG2: Revision of the VIM
-
-Working Group 2 has completed the revision of the VIM. The document is now being edited for publication. The title will change to “International Vocabulary of Metrology – Basic and General Concepts and Associated Terms” (VIM, 3rd edition).
-
-The following text is from the introduction to the final draft of the revised VIM:
-
-“The 2nd edition of the International Vocabulary of Basic and General Terms in Metrology was published in 1993. The need to cover measurements in chemistry and laboratory medicine for the first time, as well as to incorporate concepts such as those that relate to metrological traceability, measurement uncertainty, and nominal properties, led to this 3rd edition. Its title is now International Vocabulary of Metrology – Basic and General Concepts and Associated Terms, (VIM), in order to emphasize the primary role of concepts in developing a vocabulary.
-
-In this Vocabulary, it is taken for granted that there is no fundamental difference in the basic principles of measurement in physics, chemistry, laboratory medicine, biology, or engineering. Furthermore, an attempt has been made to meet conceptual needs of measurement in fields such as biochemistry, food science, forensic science, and molecular biology. [,,,] The change of the treatment of measurement uncertainty from an Error Approach (sometimes called Traditional Approach or True Value Approach) to an Uncertainty Approach necessitated reconsideration of some of the related concepts appearing in the 2nd edition of the VIM. The objective of measurement in the Error Approach is to determine an estimate of the true value that is as close as possible to that single true value. The deviation from the true value is composed of random and systematic errors. The two kinds of error, assumed to be always distinguishable, have to be treated differently. No rule can be derived on how they combine to form the total error of any given measurement result, usually taken as the estimate.
-
-Usually, only an upper limit of the absolute value of the total error is estimated, sometimes loosely named “uncertainty”. […] The objective of measurement in the Uncertainty Approach is not to determine a true value as closely as possible. Rather, it is assumed that the information from measurement only permits assignment of an interval of reasonable values to the measurand, based on the assumption that no mistakes have been made in performing the measurement. Additional relevant information may reduce the range of the interval of values that can reasonably be attributed to the
-
 ## 6 Impact on OIML work
 
 The new edition of the VIM will require a review and revision of the VIML (International Vocabulary of Terms in Legal Metrology) [11]. This work will be undertaken by OIML TC 1 (Terminology), for which Poland holds the Secretariat, and will start within the next few months.
-
-The document on the role of measurement uncertainty in deciding conformance to specified requirements, now being prepared by JCGM-WG1, is of major importance to most of the OIML TCs and SCs and has considerable impact on the specification of metrological requirements and test procedures for measuring instruments. OIML Secretariats will be asked to comment on draft version of the document and may contribute to its development by providing WG1 with examples of practical problems in the application of the GUM uncertainty framework to measurements performed in the context of type evaluation and verification of measuring instruments. A first draft for comment may be distributed in 2008.
 
 ## 7 References
 

@@ -56,9 +56,9 @@ source_pdf: oiml_bulletin_jul_2007.pdf
 series_continuation: false
 ---
 
-**Mirela Adelaida Anghel**
-
 ## Abstract
+
+BREATH TESTING Traceability of breath alcohol concentrations in Romania MIRELA ADELAIDA ANGHEL Scientific Researcher III, Physico-Chemical Laboratory, National Institute of Metrology, Bucharest, Romania
 
 The aim of this article is to provide results obtained by specialists from the Romanian National Institute of Metrology (INM) in their attempt to ensure traceability of breath alcohol measurement in Romania.
 
@@ -88,7 +88,25 @@ It is well known that water and alcohol can be mixed in any ratio, resulting in 
 
 Cair = 0.041445 × 10-3 CH2O × e0.06583 t where t is the solution temperature in °C.
 
-BREATH TESTING Traceability of breath alcohol concentrations in Romania MIRELA ADELAIDA ANGHEL Scientific Researcher III, Physico-Chemical Laboratory, National Institute of Metrology, Bucharest, Romania
+If t = 34.0 ± 0.1 °C, Cair = 0.38866 × 10-3 CH2O Henry’s law applies to the exchange processes in the human body, especially in the lungs. The balance between the alcohol in the blood and in the breath is created in the lungs in the same way as described for alcohol in an aqueous solution and air in a semi-closed system.
+
+In accordance with this law, the diffusion processes (which are also what cause oxygen to be taken up in the lungs) achieve a balance between the alcohol concentration in the blood and that in the air in the lungs. Thus, the breath alcohol measurement involves directly determining this concentration.
+
+Evidential breath analyzers are instruments that automatically measure the mass concentration of alcohol in exhaled breath that originates from the alveoli of the lungs.
+
+Although the relationship between the breath and blood alcohol concentrations is still uncertain, evidential breath-alcohol instruments are used in many countries to determine the alcohol concentration level for prosecution purposes.
+
+National authorities may require a specific conversion device that converts the measurement result obtained in terms of ethanol content and that can approve evidential breath analyzers for law enforcement purposes with a threshold limit of breath-alcohol concentration alongside the existing statutory bloodalcohol concentration limits. Quality assurance has become an indispensable accompaniment to forensic breath-alcohol analysis.
+
+The INM Gas Concentration Laboratory is prepared to provide the following control procedures:
+
+- type approval;
+
+- initial and periodic verification of new evidential breath analyzers; and
+
+- performance tests and calibrations.
+
+It focuses on the development, implementation and use of such quality assurance programs for breathalcohol testing. An evidential breath analyzer is an instrument which accurately measures the concentration of alcohol in “end-expiratory” air to provide a result which can be used as evidence in drink-driving offences. Endexpiratory air is a breath sample containing air from the end of a forced expiration from the lungs. An evidential breath analyzer, once type approved and having undergone independent official verification, ensures that the measurement results attain the extremely high level of reliability that European and national standards demand.
 
 Traceability of breath alcohol concentration is a new field of interest in Romania. About 1700 breath alcohol analyzers were purchased by the Ministry of the Interior (Police Department) a few years ago following a European project to equip East-European Police Departments. Since then, the traceability of measurements performed by such instruments was a priority in order to ensure accurate measurements and especially acceptance in court. Measurements made at different times or in different places are thus directly related to a common reference. Applying the concept of traceability to breath alcohol measurements is not easy, but traceability has to provide qualitative results using analytical techniques used in calibration laboratories. Specialists from the INM have started to prepare the basis necessary to transmit the specific measuring units from high level standards (reference materials) to the working level measurements.
 
@@ -112,31 +130,49 @@ The measurements and tests were performed using the following equipment, in orde
 
 The evidential breath alcohol analyzers Alcotest 7110 MK III satisfy the requirements of DIN VDE 0405 and OIML R 126 and were approved by the PTB and also by the Romanian INM following a series of tests according to the above Standard/Recommendation. This kind of measuring system can be used for breath alcohol concentration measurements either in Germany or in Romania [4-7].
 
-If t = 34.0 ± 0.1 °C, Cair = 0.38866 × 10-3 CH2O Henry’s law applies to the exchange processes in the human body, especially in the lungs. The balance between the alcohol in the blood and in the breath is created in the lungs in the same way as described for alcohol in an aqueous solution and air in a semi-closed system.
+## 2 Preparation of calibration standards
 
-In accordance with this law, the diffusion processes (which are also what cause oxygen to be taken up in the lungs) achieve a balance between the alcohol concentration in the blood and that in the air in the lungs. Thus, the breath alcohol measurement involves directly determining this concentration.
+Traceability is defined as the property of the result of a measurement or the value of a standard whereby it can be related to stated references, usually national or international standards, through an unbroken chain of comparisons all having stated uncertainties.
 
-Evidential breath analyzers are instruments that automatically measure the mass concentration of alcohol in exhaled breath that originates from the alveoli of the lungs.
+It is known that traceability requires an ‘unbroken chain of comparisons’ between a measurement and the ‘stated references’.
 
-Although the relationship between the breath and blood alcohol concentrations is still uncertain, evidential breath-alcohol instruments are used in many countries to determine the alcohol concentration level for prosecution purposes.
+The first step in this project was preparing standard mixtures. Table 1 presents alcohol concentrations, expressed in ‰ (promile) and mg/L (milligram alcohol in a liter of air) obtained by mixing certain quantities of pure alcohol (ethanol) in distilled water.
 
-National authorities may require a specific conversion device that converts the measurement result obtained in terms of ethanol content and that can approve evidential breath analyzers for law enforcement purposes with a threshold limit of breath-alcohol concentration alongside the existing statutory bloodalcohol concentration limits. Quality assurance has become an indispensable accompaniment to forensic breath-alcohol analysis.
+## 3 Quantifying the uncertainty components
 
-The INM Gas Concentration Laboratory is prepared to provide the following control procedures:
+In order to estimate the associated uncertainty for each prepared concentration, all the possible sources of uncertainties were taken into consideration. The influence quantities that can affect the measurement result are generated by the following devices: syringe, recipient, purity of the ethanol, and the temperature established by the simulator’s thermostat.
 
-- type approval;
+by the simulator’s thermostat The simulator’s thermostat was set to (34.0 ± 0.2) °C during the experiments. The standard uncertainty, calculated assuming a rectangular distribution for the variation of the thermostat’s temperature, has the value:
 
-- initial and periodic verification of new evidential breath analyzers; and
+### 3.1 Uncertainty due to the syringe
 
-- performance tests and calibrations.
+One important source of uncertainty is related to the syringe, which has a nominal range of (0...10) mL. To establish this contribution to the final uncertainty budget, ten weighings were performed of 4.60 mL H2O Table 1 Alcohol concentrations obtained by mixing certain quantities of pure alcohol (ethanol) in distilled water No.
 
-It focuses on the development, implementation and use of such quality assurance programs for breathalcohol testing. An evidential breath analyzer is an instrument which accurately measures the concentration of alcohol in “end-expiratory” air to provide a result which can be used as evidence in drink-driving offences. Endexpiratory air is a breath sample containing air from the end of a forced expiration from the lungs. An evidential breath analyzer, once type approved and having undergone independent official verification, ensures that the measurement results attain the extremely high level of reliability that European and national standards demand.
+CC2H5-OH CH2O Cair Cair mL g ‰ mg/L 1 0.31 0.245 0.2 0.0952 2 0.62 0.490 0.4 0.1905 3 0.93 0.735 0.6 0.2857 4 1.24 0.980 0.8 0.3810 5 1.56 1.225 1.0 0.4762 6 2.33 1.838 1.5 0.7143 7 3.12 2.450 2.0 0.9524 8 3.90 3.063 2.5 1.1905 9 4.68 3.676 3.0 1.4286 Table 2 Result of 10 weighings (uncertainty related to the syringe) Conventional Measured Average Standard value of mass of value experimental distilled water distilled water deviation, s g ggg 4.60 4.59318; 4.60088 0.01859 4.57837;
+
+4.61531;
 
 distilled water with a Mettler Toledo precision balance. The results are presented in Table 2.
+
+4.59736;
+
+4.59305;
+
+4.59063;
+
+4.61904;
+
+4.63416;
+
+4.61148;
+
+4.57626
 
 The associated uncertainty was estimated according to [1,2]. The combined standard uncertainty is:
 
 where:
+
+The combined standard uncertainty is:
 
 - s is the standard deviation for 10 measurements of the weight of 4.60 mL H2O distilled water;
 
@@ -156,67 +192,23 @@ V_seringa = (4.60 ± 0.04) mL
 
 The standard uncertainty specified by the manufacturer in the recipient’s Calibration Certificate, calculated assuming a rectangular distribution, is:
 
-## 2 Preparation of calibration standards
-
-Traceability is defined as the property of the result of a measurement or the value of a standard whereby it can be related to stated references, usually national or international standards, through an unbroken chain of comparisons all having stated uncertainties.
-
-It is known that traceability requires an ‘unbroken chain of comparisons’ between a measurement and the ‘stated references’.
-
-The first step in this project was preparing standard mixtures. Table 1 presents alcohol concentrations, expressed in ‰ (promile) and mg/L (milligram alcohol in a liter of air) obtained by mixing certain quantities of pure alcohol (ethanol) in distilled water.
-
-## 3 Quantifying the uncertainty components
-
-In order to estimate the associated uncertainty for each prepared concentration, all the possible sources of uncertainties were taken into consideration. The influence quantities that can affect the measurement result are generated by the following devices: syringe, recipient, purity of the ethanol, and the temperature established by the simulator’s thermostat.
-
-### 3.1 Uncertainty due to the syringe
-
-One important source of uncertainty is related to the syringe, which has a nominal range of (0...10) mL. To establish this contribution to the final uncertainty budget, ten weighings were performed of 4.60 mL H2O Table 1 Alcohol concentrations obtained by mixing certain quantities of pure alcohol (ethanol) in distilled water No.
-
-CC2H5-OH CH2O Cair Cair mL g ‰ mg/L 1 0.31 0.245 0.2 0.0952 2 0.62 0.490 0.4 0.1905 3 0.93 0.735 0.6 0.2857 4 1.24 0.980 0.8 0.3810 5 1.56 1.225 1.0 0.4762 6 2.33 1.838 1.5 0.7143 7 3.12 2.450 2.0 0.9524 8 3.90 3.063 2.5 1.1905 9 4.68 3.676 3.0 1.4286 Table 2 Result of 10 weighings (uncertainty related to the syringe) Conventional Measured Average Standard value of mass of value experimental distilled water distilled water deviation, s g ggg 4.60 4.59318; 4.60088 0.01859 4.57837;
-
-4.61531;
-
-4.59736;
-
-4.59305;
-
-4.59063;
-
-4.61904;
-
-4.63416;
-
-4.61148;
-
-4.57626
-
 ### 3.4 Uncertainty due to the temperature established
 
-by the simulator’s thermostat The simulator’s thermostat was set to (34.0 ± 0.2) °C during the experiments. The standard uncertainty, calculated assuming a rectangular distribution for the variation of the thermostat’s temperature, has the value:
-
-## 4 Example of a total uncertainty budget
-
-calculation for a concentration of 0.8 ‰ corresponding to a concentration of 0.381 mg/L (alcohol in a liter of air) For the uncertainty of the alcohol concentration in air generated by the temperature:
-
 The standard uncertainty, calculated assuming a rectangular distribution for the coefficient of the volume expansion, has the value:
-
-The combined standard uncertainty is:
 
 which gives the following value for the volume of the recipient used for preparing the standard mixture:
 
 V_volum = (1.000.00 ± 0.59) mL
 
+## 4 Example of a total uncertainty budget
+
 ### 3.3 Uncertainty due to the purity of the ethanol
+
+calculation for a concentration of 0.8 ‰ corresponding to a concentration of 0.381 mg/L (alcohol in a liter of air) For the uncertainty of the alcohol concentration in air generated by the temperature:
 
 The ethanol used for the preparation of the various standards was 99.8 % by volume. The standard uncertainty has the value:
 
 Table 3 Spreadsheet showing the uncertainty calculation Cethanol 0.98625 uethanol, g 0.016045 1.00230 0.98625 0.98625 Purity 0.998 up 0.001155 0.998 0.991955 0.998 Volume 1 uV 0.00059 1 1 1.00059 C0(ethanol/L) 0.984278 u(ethanol/L) 0.016013 Ci(ethanol/L) 1.000291 0.978315 0.983697 C0-Ci 0.016013 -0.00596 -0.00058 (C0-Ci )2 0.000256 3.55E-05 3.37E-07 Σ(C0-Ci )2 0.000256 Table 4 Uncertainty calculation for a temperature value t = 34 °C C0(ethanol/L) 0.984278 usolution 0.016013 1.000291 0.984278 t, °C 34 utemperature 0.011547 34 34.01155 C0(ethanol/L air) 0.38255 uethanol/L air 0.006230 Ci(ethanol/L air) 0.388774 0.382841 ‰ 0.80 Index, % 1.63 C0-Ci 0.006224 0.000291 (C0-Ci )2 3.87E-05 8.46E-08 (C0-Ci )2 3.88E-05 Index, % 99.78 0.22
-
-Using the equipment in the INM Gas Concentration Laboratory the ethanol concentrations presented in Table 6 were prepared.
-
-C0 Conventional true value of alcohol concentration, mg/L Ci Prepared alcohol concentration, mg/L The graph presents the final alcohol concentrations prepared in the laboratory (Ci , mg/L) against the theoretical concentrations (C0, mg/L) calculated according to the Dubowsky formula.
-
-The differences between the desired and the prepared concentrations are very small; this means that from the theoretical and practical point of view the INM laboratory is prepared to ensure traceability to the existing measuring analyzers of breath alcohol concentration.
 
 The simulator’s temperature was set to (34.0 ± 0.2) °C according to the Dubowsky formula:
 
@@ -228,8 +220,6 @@ The alcohol concentration, expressed as mg in a litre of air, is then:
 
 Cair = (0.382550 ± 0.006230) mg/L or taking into account the number of digits available on the breath alcohol analyzers:
 
-Cair = (0.382 ± 0.006) mg/L Table 5 and its associated graph present the alcohol concentration prepared according to the Dubowsky formula and the associated uncertainties calculated according to the most recent edition of the Guide to the expression of Uncertainty in Measurement (GUM) [1,2].
-
 ## 1 Alcohol concentration in air
 
 ## 2 Associated uncertainty
@@ -239,6 +229,14 @@ Table 5 Alcohol concentration prepared according to the Dubowsky formula and the
 ![](../figures/fig-p020-01.png)
 
 ![](../figures/fig-p020-02.png)
+
+Cair = (0.382 ± 0.006) mg/L Table 5 and its associated graph present the alcohol concentration prepared according to the Dubowsky formula and the associated uncertainties calculated according to the most recent edition of the Guide to the expression of Uncertainty in Measurement (GUM) [1,2].
+
+Using the equipment in the INM Gas Concentration Laboratory the ethanol concentrations presented in Table 6 were prepared.
+
+C0 Conventional true value of alcohol concentration, mg/L Ci Prepared alcohol concentration, mg/L The graph presents the final alcohol concentrations prepared in the laboratory (Ci , mg/L) against the theoretical concentrations (C0, mg/L) calculated according to the Dubowsky formula.
+
+The differences between the desired and the prepared concentrations are very small; this means that from the theoretical and practical point of view the INM laboratory is prepared to ensure traceability to the existing measuring analyzers of breath alcohol concentration.
 
 ## References
 

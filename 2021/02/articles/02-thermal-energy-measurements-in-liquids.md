@@ -274,8 +274,6 @@ source_pdf: oiml_bulletin_april_2021.pdf
 series_continuation: false
 ---
 
-**Heat and cooling meters in legal metrology - Sebastian Baack, Jürgen Rose, Martin Straka**
-
 H
 
 ## 1 Abstract

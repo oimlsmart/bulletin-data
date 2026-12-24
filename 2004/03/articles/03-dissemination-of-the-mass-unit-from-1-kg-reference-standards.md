@@ -22,11 +22,25 @@ source_pdf: oiml_bulletin_july_2004.pdf
 series_continuation: false
 ---
 
-**Adriana Valcu and Constantin Militaru**
-
 ## Abstract
 
+(2) – (1) – (1*) = y9
+
+(5) – (2) – (2*) – (1) = y3
+
+(5) – (2) – (2*) – (1*) = y4
+
+(2) – (2*) + (1) – (1*) = y5 (2.2)
+
+(2) – (2*) + (1) – (1*) = y6
+
+(2) – (2*) – (1) + (1*) = y7
+
+(2) – (2*) – (1) + (1*) = y8
+
 The realization, maintenance and dissemination of the SI base unit the kilogram is one of the tasks of the INM Mass Laboratory and is carried out by means of reference standards which are traceable to the International Kilogram Prototype through the mass of the National Prototype No.2.
+
+Weights of Class E1 are used as reference standards at the Regional Romanian Calibration Laboratories. For this reason, their calibration provides the technical basis for metrological verification and conformity assessment, thus ensuring the traceability and comparability of measurement results both in legal and industrial metrology in our country.
 
 This paper describes the dissemination of the mass unit from 1 kg reference standards to weights of Class E1 between (1...10) kg and deals with the new link of standards (using the Romanowski model), by means of which the mass scale of the INM is achieved, in the abovementioned range. The mass standards, equipment used for the comparisons, calculations, results and the associated uncertainties for all the weights involved are also described.
 
@@ -52,6 +66,8 @@ y = the corrected indication ∆m = the difference in balance readings calculate
 
 The observations are of the same accuracy (for all mass comparisons only one comparator was used in the calibration). One weighing series comprises six weighing cycles.
 
+A CC10000 U-L comparator has been available since March 2002; this is the only comparator that has been used for all comparisons and consequently the observations are of the same accuracy.
+
 The system of equations, which is an orthogonal one (i.e. the covariances are equal to zero), is as follows:
 
 (10) = M
@@ -60,41 +76,7 @@ The system of equations, which is an orthogonal one (i.e. the covariances are eq
 
 - (10) + (5) + (2) + (2*) + (1*) = y2
 
-(5) – (2) – (2*) – (1) = y3
-
-(5) – (2) – (2*) – (1*) = y4
-
-(2) – (2*) + (1) – (1*) = y5 (2.2)
-
-(2) – (2*) + (1) – (1*) = y6
-
-(2) – (2*) – (1) + (1*) = y7
-
-(2) – (2*) – (1) + (1*) = y8
-
-(2) – (1) – (1*) = y9
-
 (2) – (1) – (1*) = y10 (2*) – (1) – (1*) = y11 (2*) – (1) – (1*) = y12 MASS STANDARDS Dissemination of the mass unit from 1 kg reference standards to weights of Class E1 between (1...10) kg ENG. ADRIANA VÂLCU BRML (National Institute of Metrology), Romania PROF. DR. ENG. CONSTANTIN MILITARU University “Politehnica” of Bucharest, Romania
-
-(XT ⋅ X) ⋅ β = XT ⋅ Y (2.5) where XT is the transpose of X.
-
-The best estimate of β, 〈β〉 for an over-determined system of equations “X” is given by:
-
-〈β〉 = (XT ⋅ X)-1 XT ⋅ Y (2.6) (XT ⋅ X)-1 is termed the inverse of (XT ⋅ X) and takes the form:
-
-(XT ⋅ X)-1 = (2.7)
-
-## 3 Example of a least-squares analysis
-
-### 3.1 Equipment, standards and results
-
-### 3.1.1 Equipment
-
-A CC10000 U-L comparator has been available since March 2002; this is the only comparator that has been used for all comparisons and consequently the observations are of the same accuracy.
-
-Comparison weighings are carried out completely automatically and measurement data are gathered, evaluated and recorded.
-
-A precise “climate station” system YCM02C is used for accurate determination of air density. This system consists of a data collection unit with a built-in power supply, a precision sensor for barometric pressure, an electrical aspiration pshychrometer, and data evaluation software for installation in a PC. The technical requirements for the YCM02C are: Temperature: Measuring range: (0...40) °C Readability: 0.01 K U (k=2): 0.1 K Relative humidity: Measuring range: (0...100) % Resolution: 0.1 % U (k=2): 1.0 % Barometric pressure: Measuring range: (35...1310) hPa Readability: 0.1 hPa U (k=2): 0.25 hPa From the air parameters, the air density is calculated using the equation recommended by the CIPM [2].
 
 To convert the natural system into an orthogonal one, the following sentence has been taken into account: “an orthogonal system of equation of condition can be formed only if the defining weight that is included in the system has the largest mass” [5]. For this reason, the preliminary equation of the definition is introduced into the system (eq. 2.2).
 
@@ -116,21 +98,23 @@ If (XT ⋅ X) is the matrix of the normal equations, this gives:
 
 X = Y =
 
-If each mass difference Yi is determined from ni repeated weighing cycles RTTR with the standard deviation si (of the mean value Yi ), a better estimate of the group standard deviation “s” is calculated as follows [3]:
+(XT ⋅ X) ⋅ β = XT ⋅ Y (2.5) where XT is the transpose of X.
 
-s2 = [Σ(si 2(ni – 1)/ni + resi
+The best estimate of β, 〈β〉 for an over-determined system of equations “X” is given by:
 
-2) ⋅ Wi ] /f (4.2) where:
+〈β〉 = (XT ⋅ X)-1 XT ⋅ Y (2.6) (XT ⋅ X)-1 is termed the inverse of (XT ⋅ X) and takes the form:
 
-f = number of the degrees of freedom: f = (Σni – k) ni = the number of repeated weighing cycles k = numbers of the unknown parameters W, the weighting factor, is calculated as follows:
+(XT ⋅ X)-1 = (2.7)
 
-W = ni (sbal 2/si
+## 3 Example of a least-squares analysis
 
-2) (4.3) According to equation (4.2) the group standard deviation is:
+### 3.1 Equipment, standards and results
 
-s = 0.0289 mg The variance - covariance matrix for 〈β〉 is given by: Vβ = s2(XT ⋅ X)-1 (4.4) Vβ = 0.0008351 ⋅ (4.5) Where the variances on the values of the solutions 〈β〉 are given by the diagonal elements of the matrix (XT ⋅ X)-1 denoted with cij. The off-diagonal elements of the matrix give the covariance between the weights.
+### 3.1.1 Equipment
 
-The standard deviation (uncertainty of type A) of a particular unknown weight is:
+Comparison weighings are carried out completely automatically and measurement data are gathered, evaluated and recorded.
+
+A precise “climate station” system YCM02C is used for accurate determination of air density. This system consists of a data collection unit with a built-in power supply, a precision sensor for barometric pressure, an electrical aspiration pshychrometer, and data evaluation software for installation in a PC. The technical requirements for the YCM02C are: Temperature: Measuring range: (0...40) °C Readability: 0.01 K U (k=2): 0.1 K Relative humidity: Measuring range: (0...100) % Resolution: 0.1 % U (k=2): 1.0 % Barometric pressure: Measuring range: (35...1310) hPa Readability: 0.1 hPa U (k=2): 0.25 hPa From the air parameters, the air density is calculated using the equation recommended by the CIPM [2].
 
 ### 3.1.2 Standards and results
 
@@ -152,25 +136,21 @@ If the adjusted mass difference of the weighing equations is 〈Y〉 = X ⋅ 〈
 
 resi = Yi – 〈Yi 〉 = (4.1)
 
-uρa = the uncertainty for the air density ρo 1.2 kg⋅m-3 = the reference air density u2 Vj, u2 Vr = the uncertainty of the volume of the test weight and the reference standard, respectively.
+If each mass difference Yi is determined from ni repeated weighing cycles RTTR with the standard deviation si (of the mean value Yi ), a better estimate of the group standard deviation “s” is calculated as follows [3]:
 
-ub (βj) = mg (4.11)
+s2 = [Σ(si 2(ni – 1)/ni + resi
 
-### 4.2.3 Uncertainty due to the center of gravity correction
+2) ⋅ Wi ] /f (4.2) where:
 
-This correction is applied to the mass difference obtained (eq. 2.2) and its formula is [9]:
+f = number of the degrees of freedom: f = (Σni – k) ni = the number of repeated weighing cycles k = numbers of the unknown parameters W, the weighting factor, is calculated as follows:
 
-Cg = m ⋅ γ ⋅ δh/g (4.12) where:
+W = ni (sbal 2/si
 
-m = the nominal value of the weight γ = the gravitational gradient: γ = 3.086 ⋅ 10-6 m⋅s-2 ⋅ m-1 U = 2 ⋅ 10-8 m⋅s-2⋅m-1 g = the acceleration due to gravity: g = 9.805 396 m/s2 U = 2 ⋅ 10-6 m/s2 δh = the difference in the height of the centers of gravity The table below shows the corrections due to the different centers of mass levels “δh” for the comparison between mass standards and combinations of mass standards of nominal values Mr and Mj .
+2) (4.3) According to equation (4.2) the group standard deviation is:
 
-The uncertainty in the height of the center of gravity is less than 2 mm. An error of 2 mm in the height leads to a systematic error in the mass which is not significant in the context of the kilogram uncertainty budget.
+s = 0.0289 mg The variance - covariance matrix for 〈β〉 is given by: Vβ = s2(XT ⋅ X)-1 (4.4) Vβ = 0.0008351 ⋅ (4.5) Where the variances on the values of the solutions 〈β〉 are given by the diagonal elements of the matrix (XT ⋅ X)-1 denoted with cij. The off-diagonal elements of the matrix give the covariance between the weights.
 
-### 4.2.4 Uncertainty due to the display resolution
-
-of a digital balance For a digital balance with scale interval d = 0.01 mg, the uncertainty due to the resolution is [1]:
-
-### 4.2 Type B uncertainty
+The standard deviation (uncertainty of type A) of a particular unknown weight is:
 
 The components of type B uncertainties are as below.
 
@@ -192,29 +172,33 @@ Vj ,Vr = the volume of the test weight and the reference standard, respectively 
 
 ## 5 Uncertainty budget
 
-The table on page 19 shows the results obtained from the least squares analysis of the weighing data and their associated uncertainties. It also lists the contribution due to the uncertainty in the value of the standard, in the buoyancy correction, the centre of gravity and in the balance.
+∆Is = the change in the indication of the balance due to the weight sensitivity u(∆Is ) = the uncertainty of ∆Is ∆mc = the average mass difference between the test weight and the reference weight.
 
-## 6 Implications for legal metrology
+uρa = the uncertainty for the air density ρo 1.2 kg⋅m-3 = the reference air density u2 Vj, u2 Vr = the uncertainty of the volume of the test weight and the reference standard, respectively.
 
-Calibration of weights of Class E1 ensures traceability between the National Mass Standard and weights of Class E2 and lower, up to weights of Class M1 and M2. According to ISO 9000 and ISO/IEC 17025, “traceability of measuring and test equipment to the realization of SI units must be guaranteed by an unbroken chain of comparison measurements to allow the necessary statements about their metrological quality”.
+ub (βj) = mg (4.11)
 
-Weights of Class E1 are used as reference standards at the Regional Romanian Calibration Laboratories. For this reason, their calibration provides the technical basis for metrological verification and conformity assessment, thus ensuring the traceability and comparability of measurement results both in legal and industrial metrology in our country.
+### 4.2.3 Uncertainty due to the center of gravity correction
 
-Confidence in measurement results is therefore achieved by establishing a traceability route to the SI Unit and by indicating the uncertainty of the measurement results, leading to appropriate, recognized and reliable measurements to protect both people and the environment.
+This correction is applied to the mass difference obtained (eq. 2.2) and its formula is [9]:
 
-## 7 Conclusions
+Cg = m ⋅ γ ⋅ δh/g (4.12) where:
 
-A calibration scheme for mass standards from (1 …10) kg has been described. The test procedure described led to an efficient calibration of sets of Class E1 weights in the said range, these weights also being used to calibrate laboratory standards with lower uncertainty.
+m = the nominal value of the weight γ = the gravitational gradient: γ = 3.086 ⋅ 10-6 m⋅s-2 ⋅ m-1 U = 2 ⋅ 10-8 m⋅s-2⋅m-1 g = the acceleration due to gravity: g = 9.805 396 m/s2 U = 2 ⋅ 10-6 m/s2 δh = the difference in the height of the centers of gravity The table below shows the corrections due to the different centers of mass levels “δh” for the comparison between mass standards and combinations of mass standards of nominal values Mr and Mj .
 
-The weighing scheme and the automatic electronic mass comparator used have led to an appreciable reduction in uncertainty in each mass value, compared with previous calibrations. K Author’s e-mail: adriana@inm.ro ur = = 0.0041 mg (4.13)
+The uncertainty in the height of the center of gravity is less than 2 mm. An error of 2 mm in the height leads to a systematic error in the mass which is not significant in the context of the kilogram uncertainty budget.
+
+This uncertainty component is not significant in the context of the kilogram uncertainty budget.
+
+### 4.2.4 Uncertainty due to the display resolution
+
+of a digital balance For a digital balance with scale interval d = 0.01 mg, the uncertainty due to the resolution is [1]:
+
+### 4.2 Type B uncertainty
 
 ### 4.2.5 Uncertainty due to the sensitivity of the balance
 
 If the balance is calibrated with a sensitivity weight (or weights) of mass, ms , and of standard uncertainty, u(ms), the uncertainty contribution due to sensitivity is: us 2 =∆mc 2 ⋅ [ums 2 /ms 2 + u2 (∆Is )/ ∆Is 2] (4.14) where:
-
-∆Is = the change in the indication of the balance due to the weight sensitivity u(∆Is ) = the uncertainty of ∆Is ∆mc = the average mass difference between the test weight and the reference weight.
-
-This uncertainty component is not significant in the context of the kilogram uncertainty budget.
 
 ### 4.3 Combined standard uncertainty
 
@@ -227,6 +211,20 @@ uc(βj) = mg (4.16)
 ### 4.4 Expanded uncertainty
 
 The expanded uncertainty U (with k=2) of the conventional mass of the weights βj is as follows [8]: U = k uc(βj) = 2 ⋅ = mg (4.17)
+
+The table on page 19 shows the results obtained from the least squares analysis of the weighing data and their associated uncertainties. It also lists the contribution due to the uncertainty in the value of the standard, in the buoyancy correction, the centre of gravity and in the balance.
+
+## 6 Implications for legal metrology
+
+Calibration of weights of Class E1 ensures traceability between the National Mass Standard and weights of Class E2 and lower, up to weights of Class M1 and M2. According to ISO 9000 and ISO/IEC 17025, “traceability of measuring and test equipment to the realization of SI units must be guaranteed by an unbroken chain of comparison measurements to allow the necessary statements about their metrological quality”.
+
+Confidence in measurement results is therefore achieved by establishing a traceability route to the SI Unit and by indicating the uncertainty of the measurement results, leading to appropriate, recognized and reliable measurements to protect both people and the environment.
+
+## 7 Conclusions
+
+A calibration scheme for mass standards from (1 …10) kg has been described. The test procedure described led to an efficient calibration of sets of Class E1 weights in the said range, these weights also being used to calibrate laboratory standards with lower uncertainty.
+
+The weighing scheme and the automatic electronic mass comparator used have led to an appreciable reduction in uncertainty in each mass value, compared with previous calibrations. K Author’s e-mail: adriana@inm.ro ur = = 0.0041 mg (4.13)
 
 (Currently being revised)
 

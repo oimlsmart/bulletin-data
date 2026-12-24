@@ -237,17 +237,25 @@ source_pdf: oiml_bulletin_jan_2015.pdf
 series_continuation: false
 ---
 
-**Naoya Shinozaki, Kohei Okamoto, Masaru Ikeshima**
-
 Keywords:
 
+PERFORMANCE OF “TUNING FORK” LOAD CELLS Development of modularizing technology and its application NAOYA SHINOZAKI, KOHEI OKAMOTO, MASARU IKESHIMA, KOZO TERUNUMA, KAZUFUMI NAITO, Shinko Denshi Co. Ltd.
+
 Double ended tuning fork sensor, tuning fork scale, tuning fork load cell, OIML R 76 [1], OIML R 60 [2], load cell [1,2], module1, digital load cell, legal metrology
+
+load cell
 
 ## 1 Abstract
 
 Sensors currently used in electronic weighing instruments are mainly electromagnetic force balances, strain gauges, and tuning forks. Among them, double ended tuning fork sensors (DETF sensors) have been put into practical use by Shinko Denshi Co. Ltd.
 
 DETF sensors have superior long-term stability, and their resolution and repeatability are equivalent to those of electromagnetic force balance sensors. The sensors are also as suitable for measuring relatively heavy loads as strain gauge load cells (SG load cells) are. Tuning fork scales share the above-mentioned advantages of both sensors, and are widely used in places where strict quality control is required such as in the pharmaceutical and automotive industries as well as chemical plants and precious metal processing plants.
+
+## 1 OIML R 76:2006 [1] T.2.2 Module
+
+Identifiable part of an instrument that performs a specific function or functions, and that can be separately evaluated according to specific metrological and technical performance requirements in the relevant Recommendation. The modules of a weighing instrument are subject to specified partial error limits.
+
+Note: Typical modules of a weighing instrument are: load cell, indicator, analog or digital data processing device, weighing module, terminal, primary display. 2 The founder of Shinko Denshi Co. Ltd. Later on, the assembly type with a Roberval mechanism (see Figure 1) was further developed into a mono-block structure, illustrated in Figure 2; both were chosen according to the intended use.
 
 This paper describes how the authors confirmed the sensor’s conformity to accuracy class B 50 in OIML R 60:2000 [2], whose requirements are difficult to achieve even for conventional SG load cells, while detailing its verification outcomes. Fundamental principles and modularizing technology of DETF sensors are also introduced as well as examples of their application.
 
@@ -257,15 +265,7 @@ DETF sensor development originated when Yuzuru Nishiguchi 2 studied scales with 
 
 Table 1 shows the basic structures of mass-detecting DETF sensor units according to the maximum capacities of tuning fork scales.
 
-PERFORMANCE OF “TUNING FORK” LOAD CELLS Development of modularizing technology and its application NAOYA SHINOZAKI, KOHEI OKAMOTO, MASARU IKESHIMA, KOZO TERUNUMA, KAZUFUMI NAITO, Shinko Denshi Co. Ltd.
-
 20 Table 1 Structures of DETF sensor units
-
-## 1 OIML R 76:2006 [1] T.2.2 Module
-
-Identifiable part of an instrument that performs a specific function or functions, and that can be separately evaluated according to specific metrological and technical performance requirements in the relevant Recommendation. The modules of a weighing instrument are subject to specified partial error limits.
-
-Note: Typical modules of a weighing instrument are: load cell, indicator, analog or digital data processing device, weighing module, terminal, primary display. 2 The founder of Shinko Denshi Co. Ltd. Later on, the assembly type with a Roberval mechanism (see Figure 1) was further developed into a mono-block structure, illustrated in Figure 2; both were chosen according to the intended use.
 
 21 Integrating a lever with a Roberval mechanism (see Photo 1) enabled the unit to be employed in a tuning fork scale with a maximum capacity of 30 kg and above. Utilizing a plurality of these units also contributed to the expansion of the weighing pans.
 
@@ -281,11 +281,7 @@ In light of the above, it is planned to apply for OIML certificates of conformit
 
 ## 3 Design and development of the tuning fork
 
-load cell
-
 ### 3.1 Principle and structure of DETF sensor
-
-The basic principle of a DETF sensor is that it utilizes a physical phenomenon where the resonant frequency (f) of a double ended tuning fork resonator changes as tension (T) changes.
 
 Practically, the tension (T) and the resonant frequency (f) of a vibrating wire are represented by formula (1), so that the tension (T) can be determined by measuring the frequency (f).
 
@@ -297,15 +293,11 @@ Practically, the tension (T) and the resonant frequency (f) of a vibrating wire 
 
 ![](../figures/fig-p022-03.png)
 
-22 DETF sensors fall into a category of force sensors that convert the vibration frequency (f) into a weight value. As illustrated in Figure 5, the basic structure of the DETF sensor is an integration of a double-ended tuning fork and a lever. The leverage ratio and thickness of the body have a variation according to the maximum capacities of the sensors.
+Figure 3 DETF resonator Figure 4 Relation between force (F) and frequency (f)
 
-As formula (2) explains, the resonant frequency (f) of a DETF sensor varies according to temperature changes on Young’s modulus, therefore the temperature variation needs to be small. Given this situation, a constant modulus alloy having a small temperature coefficient of Young’s modulus was adopted as the DETF sensor material.
+![](../figures/fig-p023-01.png)
 
-Generally, a constant-modulus alloy is widely used in spring scales as well as hairsprings in watches [5]. The thermal coefficient of Young’s modulus of the constantmodulus alloy currently used for the DETF sensor is about one-hundredth that of stainless steel. The alloy used for the sensor also has tensile and yield strengths equal to or better than that of spring steel, resulting in better creep and durability performance.
-
-A DETF sensor is cut out from a constant-modulus alloy plate with a wire electrical discharged machine with a precision of 10 mm (see Photo 2).
-
-### 3.2 Design and development of the tuning
+![](../figures/fig-p023-02.png)
 
 fork scale Recent electronic weighing instruments are classified into the categories of force balance, electrical resistance and resonant sensors according to their mass-detecting functions. Figure 6 shows a relation between maximum capacities and scale intervals (e) that pertain to each category of electric weighing instruments. Electrical resistance sensors are used to measure greater masses, whereas force balance sensors are for smaller masses. Figure 3 shows a diagram of a double-ended tuning fork resonator whose shape resembles two common tuning forks joined at each end.
 
@@ -315,19 +307,15 @@ Two piezo-ceramic elements (exciting and sensing), attached to the lower ends of
 
 (2) where L = Length of a vibrating beam t = Thickness of a vibrating beam E = Young’s modulus (N/mm2) r = Density K and C are constants By counting the clock pulses per cycle, the frequency (f) can be converted into digital values. A microprocessor performs compensation and linearization accordingly.
 
-Figure 3 DETF resonator Figure 4 Relation between force (F) and frequency (f)
+22 DETF sensors fall into a category of force sensors that convert the vibration frequency (f) into a weight value. As illustrated in Figure 5, the basic structure of the DETF sensor is an integration of a double-ended tuning fork and a lever. The leverage ratio and thickness of the body have a variation according to the maximum capacities of the sensors.
 
-![](../figures/fig-p023-01.png)
+As formula (2) explains, the resonant frequency (f) of a DETF sensor varies according to temperature changes on Young’s modulus, therefore the temperature variation needs to be small. Given this situation, a constant modulus alloy having a small temperature coefficient of Young’s modulus was adopted as the DETF sensor material.
 
-![](../figures/fig-p023-02.png)
+Generally, a constant-modulus alloy is widely used in spring scales as well as hairsprings in watches [5]. The thermal coefficient of Young’s modulus of the constantmodulus alloy currently used for the DETF sensor is about one-hundredth that of stainless steel. The alloy used for the sensor also has tensile and yield strengths equal to or better than that of spring steel, resulting in better creep and durability performance.
 
-explosive atmospheres (IEC60079: Ex ia IIB T4) [7], which are hard to follow for scales with electrical resistance or force balance sensors in the category of accuracy class II (OIML R 76:2006) or higher standards. Explosion-proof tuning fork scales with high accuracy have been made into products [5, 6].
+A DETF sensor is cut out from a constant-modulus alloy plate with a wire electrical discharged machine with a precision of 10 mm (see Photo 2).
 
-The temperature increase by self-heating in a DETF sensor is negligibly small so that the sensor has a shorter warm-up time and can be used within one minute after switching on the electrical power, which is of benefit on site.
-
-As of September 2014, tuning fork scales have obtained more than 30 approvals of types according to OIML R 76:2000, EC Directives and the Measurement Act of Japan. Among them, Japanese type approvals of Class I (number of verification scale intervals 220 000) and Class II (80 000) were granted.
-
-To meet the demands of various industries, the current product lineup includes analytical balances with a maximum capacity of 220 g and the smallest scale interval of 0.1 mg, high accuracy weighing platforms with a maximum capacity of 300 kg and the smallest scale interval of 1 g, as well as high accuracy explosionproof scales. Two types of resonant sensors are incorporated into scales; one is with a wire and the other is with a DETF resonator. In the 1970s, scales with wire resonators were produced for practical use in Western countries, but today, tuning fork scales are widely used. Major features of the tuning fork scales are as follows:
+### 3.2 Design and development of the tuning
 
 fewer breakdowns are expected thanks to their simple structure (using fewer components), compared to scales with force balance sensors;
 
@@ -344,6 +332,30 @@ A further advantage of tuning fork scales is that the scales can be explosion-pr
 ![](../figures/fig-p024-03.png)
 
 ![](../figures/fig-p024-04.png)
+
+explosive atmospheres (IEC60079: Ex ia IIB T4) [7], which are hard to follow for scales with electrical resistance or force balance sensors in the category of accuracy class II (OIML R 76:2006) or higher standards. Explosion-proof tuning fork scales with high accuracy have been made into products [5, 6].
+
+The temperature increase by self-heating in a DETF sensor is negligibly small so that the sensor has a shorter warm-up time and can be used within one minute after switching on the electrical power, which is of benefit on site.
+
+As of September 2014, tuning fork scales have obtained more than 30 approvals of types according to OIML R 76:2000, EC Directives and the Measurement Act of Japan. Among them, Japanese type approvals of Class I (number of verification scale intervals 220 000) and Class II (80 000) were granted.
+
+To meet the demands of various industries, the current product lineup includes analytical balances with a maximum capacity of 220 g and the smallest scale interval of 0.1 mg, high accuracy weighing platforms with a maximum capacity of 300 kg and the smallest scale interval of 1 g, as well as high accuracy explosionproof scales. Two types of resonant sensors are incorporated into scales; one is with a wire and the other is with a DETF resonator. In the 1970s, scales with wire resonators were produced for practical use in Western countries, but today, tuning fork scales are widely used. Major features of the tuning fork scales are as follows:
+
+Photo 3 Outline of a tuning fork load cell Figure 8 Diagram of a DETF sensor unit
+
+![](../figures/fig-p025-01.png)
+
+![](../figures/fig-p025-02.png)
+
+### 3.3 Development of tuning fork load cells
+
+### 3.3.1 Structure of tuning fork load cells
+
+A recently developed tuning fork load cell comprises a DETF sensor unit (see Photo 1) and an electric circuit; both are enclosed in an airtight and dustproof stainless steel case, which leads to high durability and makes them corrosion-resistant. The outline is shown in Photo 3.
+
+The structure of a DETF sensor unit has a strain body consisting of a lever and a Roverbal mechanism integrally cut out from a metallic block. Additionally, a DETF sensor is incorporated within it. Its diagram is shown in Figure 8.
+
+A load applied on the strain body is diminished by the lever mechanism then transmitted to the DETF sensor. The leverage ratio is 10:1, and the maximum capacity of 110 kg is thus diminished to a tenth of the capacity. Therefore, a load of 11 kg is to be transmitted to the DETF sensor.
 
 When the maximum capacity is applied, the frequency of the DETF sensor changes by Df / f ≈ 10 %, whereas the resistance change rate of a SG load cell is DR / R ≈ 0.2 %. This explains why the output signal variation rate of the DETF sensor is 50 times greater than that of a SG load cell, resulting in higher repeatability. To ensure its metrological properties remain intact while maintaining water and dustproof performance high, the DETF sensor unit and the case are attached with a diaphragm made of silicon rubber. Also, a breathable and water and dustproof sheet is installed at the bottom of the case to eliminate the internal and external pressure differences of the case. The water and dustproof performance conforms to IP65 (IEC/EN60529)[8].
 
@@ -363,27 +375,11 @@ Performance tests on a tuning fork load cell were conducted on the load cell mou
 
 A loading jig of the machine was set at a point on the tuning fork load cell to prevent any force except that applied vertically. The mass of the jig was about 1.4 kg. The machine applied loads of the deadweights on the load cell by lowering the elevating device.
 
-### 3.3 Development of tuning fork load cells
-
-### 3.3.1 Structure of tuning fork load cells
-
-A recently developed tuning fork load cell comprises a DETF sensor unit (see Photo 1) and an electric circuit; both are enclosed in an airtight and dustproof stainless steel case, which leads to high durability and makes them corrosion-resistant. The outline is shown in Photo 3.
-
-The structure of a DETF sensor unit has a strain body consisting of a lever and a Roverbal mechanism integrally cut out from a metallic block. Additionally, a DETF sensor is incorporated within it. Its diagram is shown in Figure 8.
-
-A load applied on the strain body is diminished by the lever mechanism then transmitted to the DETF sensor. The leverage ratio is 10:1, and the maximum capacity of 110 kg is thus diminished to a tenth of the capacity. Therefore, a load of 11 kg is to be transmitted to the DETF sensor.
-
-Photo 3 Outline of a tuning fork load cell Figure 8 Diagram of a DETF sensor unit
-
-![](../figures/fig-p025-01.png)
-
-![](../figures/fig-p025-02.png)
+Table 2 Test items evaluated Figure 9 Order of test items Figure 11 Keys Figure 12 Load cell error (at 20 °C) Figure 13 Load cell error (at 40 °C) Figure 14 Load cell error (at –10 °C) Figure 15 Load cell error (at return 20 °C) Figure 10 Diagram of test equipment in the temperaturecontrolled chamber
 
 During the test, air was circulated in the temperature-controlled chamber to keep the temperature constant. A wind protection sheet enveloped the deadweights to prevent them from swinging, which would cause dispersion in the measured values.
 
 The deadweights were calibrated using weights of class E2. Loads were applied to the tuning fork load cell by adding weights in the order of 10 kg, 20 kg, 20 kg, 20 kg and 30 kg.
-
-Table 2 Test items evaluated Figure 9 Order of test items Figure 11 Keys Figure 12 Load cell error (at 20 °C) Figure 13 Load cell error (at 40 °C) Figure 14 Load cell error (at –10 °C) Figure 15 Load cell error (at return 20 °C) Figure 10 Diagram of test equipment in the temperaturecontrolled chamber
 
 ### 3.3.4 Test result
 
@@ -405,9 +401,13 @@ Figures 12 to 15 show the determined errors of the load cell. Figure 11 shows ke
 
 at every temperature. Temperature effects on span, linearity and hysteresis, whose characteristics depend on temperature changes, varied at a negligible level on the basis of the standards.
 
-Table 3 shows the repeatability errors determined in the test. It was also confirmed that each maximum error was below one third of the maximum permissible error (MPE) at each test temperature. The maximum errors did not vary by temperature or load. In this test, large errors were found while testing with a load of 70 kg at 40 °C and with a load of 10 kg at a temperature returned to 20 °C, respectively. A cause of the errors could be a condition under which the deadweights swung along with the loading jig that was blown by the air in the chamber. The errors would be smaller if the swing could be suppressed.
-
 Figure 16 and Table 4 show the results of creep and minimum dead load output return (DR), respectively.
+
+Currently, 15 organizations are registered as issuing authorities regarding OIML R 60:2000. Among them, seven organizations, including Germany and Japan, are appointed as issuing authorities for OIML MAA Figure 16 Creep Table 4 Minimum dead load output return (DR) Table 3 Repeatability error Table 5 Temperature effect on DR
+
+![](../figures/fig-p027-01.png)
+
+Table 3 shows the repeatability errors determined in the test. It was also confirmed that each maximum error was below one third of the maximum permissible error (MPE) at each test temperature. The maximum errors did not vary by temperature or load. In this test, large errors were found while testing with a load of 70 kg at 40 °C and with a load of 10 kg at a temperature returned to 20 °C, respectively. A cause of the errors could be a condition under which the deadweights swung along with the loading jig that was blown by the air in the chamber. The errors would be smaller if the swing could be suppressed.
 
 The maximum rates of creep change at each temperature tend to be greater according to the temperature rise. Likewise, differences in DRs and in 30 - 20 minute creeps became greater as the test temperatures were increased. However, the maximum change rates of both test items at each test temperature were confirmed to be below the MPEs. The increasing creep rate at a higher temperature can be attributed to the metal form of the DETF sensor unit, especially the Roberval mechanism with an integrated lever, whose characteristic of creep is affected by high temperature.
 
@@ -419,11 +419,9 @@ Therefore, the above results prove the tuning fork load cell’s conformity to t
 
 The authors introduced the basic principles and modularizing technology of a DETF sensor as well as examples of its application.
 
+The basic principle of a DETF sensor is that it utilizes a physical phenomenon where the resonant frequency (f) of a double ended tuning fork resonator changes as tension (T) changes.
+
 The test results proved that the performance of the tuning fork load cell conformed to Accuracy Class B 50 in OIML R 60:2000, whose requirements are difficult to achieve for conventional SG load cells. It is planned to apply for OIML MAA certificates of conformity for tuning fork load cells.
-
-Currently, 15 organizations are registered as issuing authorities regarding OIML R 60:2000. Among them, seven organizations, including Germany and Japan, are appointed as issuing authorities for OIML MAA Figure 16 Creep Table 4 Minimum dead load output return (DR) Table 3 Repeatability error Table 5 Temperature effect on DR
-
-![](../figures/fig-p027-01.png)
 
 ## 5 Acknowledgments
 

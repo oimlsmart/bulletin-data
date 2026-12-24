@@ -30,6 +30,12 @@ series_continuation: false
 
 OIML technical activities A 1999 Review A 2000 Forecasts Activités techniques de l’OIML A Rapport 1999 A Prévisions 2000 WD Working draft (Preparatory stage) Projet de travail (Stade de préparation) CD Committee draft (Committee stage) Projet de comité (Stade de comité) DR/DD/DV Draft Recommendation/Document/Vocabulary (Approval stage) Projet de Recommandation/Document/Vocabulaire (Stade d’approbation) Vote CIML postal vote on the draft Vote postal CIML sur le projet Approval Approval or submission to CIML/Conference for approval Approbation ou présentation pour approbation par CIML/Conférence R/D International Recommendation/Document (Publication stage) For availability: see list of publications Recommandation/Document International (Stade de publication) Pour disponibilité: voir liste des publications Postponed Development of project suspended pending completion of relevant document by other international organization(s) Développement du projet suspendu en attendant l’achèvement d’un document correspondant par une (d’)autre(s) organisation(s) internationale(s) KEY TO ABBREVIATIONS USED Les informations données en pages 40–44 sont basées sur les rapports annuels de 1999, fournis par les secrétariats OIML. Les thèmes de travail sont donnés pour chaque comité technique ou sous-comité actif qui a produit et/ou distribué un WD ou un CD pendant 1999, avec l’état d’avancement à la fin de 1999 et les prévisions pour 2000, si approprié.
 
+- Software in legal metrology - WD TC 6 Prepackaged products
+
+- OIML Certificate System for Measuring Instruments WD 1 CD
+
+- Interpretation document for application of ISO DIS 17025 WD 1 CD in the assessment of laboratories performing pattern evaluation tests
+
 The information given on pages 40–44 is based on 1999 annual reports submitted by OIML secretariats.
 
 Work projects are listed for each active technical committee and subcommittee that produced and/or circulated a WD or CD during 1999, together with the state of progress at the end of 1999 and projections for 2000, where appropriate.
@@ -54,13 +60,7 @@ OIML TECHNICAL ACTIVITIES 1999 2000 TC 1 Terminology
 
 - Applications of statistical methods for measuring instruments WD 1 CD in legal metrology TC 3/SC 5 Conformity assessment
 
-- Mutual acceptance agreement on OIML pattern evaluations 5 CD DD
-
 - Expression of uncertainty in measurement WD 1 CD in legal metrology applications
-
-- OIML Certificate System for Measuring Instruments WD 1 CD
-
-- Interpretation document for application of ISO DIS 17025 WD 1 CD in the assessment of laboratories performing pattern evaluation tests
 
 - Interpretation document for application of ISO/IEC Guide 65 WD 1 CD in the assessment of legal metrology certification bodies
 
@@ -69,8 +69,6 @@ OIML TECHNICAL ACTIVITIES 1999 2000 TC 1 Terminology
 OIML TECHNICAL ACTIVITIES 1999 2000 TC 5/SC 1 Electronic instruments
 
 - Revision D 11: General requirements for electronic WD WD/1 CD measuring instruments TC 5/SC 2 Software (new SC established by the CIML in 1999)
-
-- Software in legal metrology - WD TC 6 Prepackaged products
 
 - Revision R 87: Net content in packages 1 CD 2 CD TC 7/SC 5 Dimensional measuring instruments
 
@@ -96,11 +94,11 @@ R 45: Casks and barrels; and R 96: Measuring container bottles TC 8/SC 3 Dynamic
 
 - Annex to R 49: Test procedures and test report format WD 1 CD E
 
-1999 2000 TC 8/SC 6 Measurement of cryogenic liquids
-
 - Annex to R 81: Test report format Vote R TC 8/SC 7 Gas metering
 
 - Metering systems for gaseous fuel 1 CD 2 CD
+
+1999 2000 TC 8/SC 6 Measurement of cryogenic liquids
 
 - Compressed gaseous fuel measuring systems for vehicles WD 1 CD TC 9 Instruments for measuring mass and density
 
@@ -154,16 +152,18 @@ R 45: Casks and barrels; and R 96: Measuring container bottles TC 8/SC 3 Dynamic
 
 - Radiochromic film dosimetry system for ionizing radiation processing R - of materials and products (R 127)
 
-- Polymethylmethacrylate (PMMA) dosimetry system for measuring 2 CD DR ionizing radiations absorbed dose in materials and products
-
 - Alanine (EPR) dosimetry system for measuring ionizing 2 CD DR radiations absorbed dose in materials and products TC 16/SC 1 Air pollution
 
 - Annex to R 99: Test report format for the evaluation of Postponed 1 CD instruments for measuring vehicle exhaust emissions (pending joint ISO 3930/OIML 99 publication) TC 18 Medical measuring instruments
 
 - Ergometers for foot crank work (R 128) Vote R (including Test report format) (Test report format) TC 18/SC 1 Blood pressure instruments
 
-- Revision R 16: Manometers for instruments for measuring blood (Redrafted in DR pressure (sphygmomanometers) plus Test report format two parts: 4 CD (Revision R 16) 2 CD (Test report format) TC 18/SC 4 Bio-electrical measurements
-
 - Annex to R 90: Test report format 1 CD 2 CD TC 18/SC 5 Measuring instruments for medical laboratories
 
 - Absorption spectrometers for medical laboratories WD 1 CD OIML TECHNICAL ACTIVITIES
+
+- Revision R 16: Manometers for instruments for measuring blood (Redrafted in DR pressure (sphygmomanometers) plus Test report format two parts: 4 CD (Revision R 16) 2 CD (Test report format) TC 18/SC 4 Bio-electrical measurements
+
+- Polymethylmethacrylate (PMMA) dosimetry system for measuring 2 CD DR ionizing radiations absorbed dose in materials and products
+
+- Mutual acceptance agreement on OIML pattern evaluations 5 CD DD

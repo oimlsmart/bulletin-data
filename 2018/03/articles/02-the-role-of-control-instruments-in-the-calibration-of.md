@@ -23,9 +23,10 @@ series_continuation: false
 
 **AGFI**
 
+It is a well-known fact that a weighing instrument, which serves to determine the mass of a load by using the action of gravity on it, is classified as automatic or non-automatic according to the operation method [1].
+
 # The role of control instruments in the calibration of automatic gravimetric filling instruments in dynamic mode
 
-SEVDA KAÇMAZ
 TübitakUME National Metrology Institute
 Gebze-Kocaeli, Turkey
 
@@ -33,9 +34,9 @@ Gebze-Kocaeli, Turkey
 
 In order to determine the preset value error of an automatic gravimetric filling instrument, the reference value of the mass of the test fills needs to be known. This value can be determined in various ways at the time and place of calibration of the instrument in dynamic mode. This article describes the effect of the control instrument in three different methods used to determine the reference value of the mass of the test fills and the estimated measurement uncertainty to be attributed to the results.
 
-## 1 Introduction
+To determine the reference value of the mass of the test fills and the preset value error at the different preset values and also the repeatability of the results, the tests on the instrument were carried out on-site by TUBITAK (Turkey), MIRS (Slovenia), IMBiH (Bosnia Herzegovina) and DMDM (Serbia) in the context of the AWICAL Project according to the developed draft calibration guidelines. The metrological properties of the tested instruments and the control instruments are given in Tables 1 and 2.
 
-It is a well-known fact that a weighing instrument, which serves to determine the mass of a load by using the action of gravity on it, is classified as automatic or non-automatic according to the operation method [1].
+## 1 Introduction
 
 With the development of weighing technology, the number of Automatic Weighing Instruments (AWIs), which carry out measurements in a dynamic mode has increased. Although AWIs generally cost more than Non-automatic Weighing Instruments (NAWIs), AWIs are more effective and efficient for their users in the long term. Improvements in the accuracy of AWIs mean that they are now used in an increasing number of applications from micro to macro weighing. Automatic catchweighers and automatic gravimetric filling instruments are by far the two most common groups of AWIs, and are used extensively in the preparation, production and quality assurance of pre-packed products and other products, where their content or composition is determined by weighing. Also concerned are automatic instruments for weighing road vehicles in motion, which are mostly used for weighing trucks for trade and law enforcement purposes.
 
@@ -61,7 +62,15 @@ The control instrument is calibrated at the time and place of the calibration of
 
 $$m_{cTL} = W_{CI} \left[ 1 + (\rho_{aCI} - \rho_0) \left( \frac{1}{\rho_{TL}} - \frac{1}{\rho_{sCI}} \right) \right] \qquad (1)$$
 
+The preset value error $E_{pj}$ for each nominal fill value $F_{pj}$ is calculated based on the measurement of $n$ test fills as follows:
+
+$$E_{Pj} = \frac{1}{n} \sum_{i=1}^{n} m_{ref,ij} - F_{Pj} \qquad (14)$$
+
 $$W_{CI} = R_{CI} - E_{CI} \qquad (2)$$
+
+$$W_{CI} = R_{CI} \qquad (11)$$
+
+$$W_{CI} = R_{CI} \qquad (13)$$
 
 $$R_{CI} = R_{LCI} - R_{0CI} \qquad (3)$$
 
@@ -112,8 +121,6 @@ $$W_{CI} = E_{CI} - E_{CI} \qquad (10)$$
 
 If the value of the filled and empty containers are not close to the calibration point of the control instrument, the error of the control instrument is not applied to the weighing results $W_{CI}$ and also the air buoyancy correction factor $\delta m_{BTot}$ since both have a negligible effect on the results.
 
-$$W_{CI} = R_{CI} \qquad (11)$$
-
 The reference value of the mass of the test fills $m_{ref}$ is
 
 $$m_{ref} = W_{CI,B} - W_{CI,T} + \delta m_{BTot} \qquad (12)$$
@@ -127,11 +134,7 @@ where
 
 The reference value of the mass of the test fills is determined by weighing the filled and empty containers on the previously verified control instrument and no correction is applied to the weighing results $W_{CI}$:
 
-$$W_{CI} = R_{CI} \qquad (13)$$
-
 ## 3 Comparison of the applied methods in determining the reference value of the mass of the test fills in the dynamic mode and discussion
-
-To determine the reference value of the mass of the test fills and the preset value error at the different preset values and also the repeatability of the results, the tests on the instrument were carried out on-site by TUBITAK (Turkey), MIRS (Slovenia), IMBiH (Bosnia Herzegovina) and DMDM (Serbia) in the context of the AWICAL Project according to the developed draft calibration guidelines. The metrological properties of the tested instruments and the control instruments are given in Tables 1 and 2.
 
 **Table1** Metrological properties of the AGFIs utilized by the participants
 
@@ -164,22 +167,18 @@ To determine the reference value of the mass of the test fills and the preset va
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMDM | 15 kg | 30 kg | | -22.9 g | -10.2 g | | 1. | | | 17.3 g | 18.7 g | |
 | IMBiH | 5 kg | | | -4.0 g | | | 2. | | | 28.94 g | | |
-| MIRS | 10 kg | 20 kg | 50 kg | 19.4 g (A)&lt;br&gt;15.4 g (B) | -18.7 g (A)&lt;br&gt;-27.7 (B) | -27.3 g (A)&lt;br&gt;-48.3 g (B) | 3. | 4. | | 4.5 g (A)&lt;br&gt;7.7 g (B) | 4.1 g(A)&lt;br&gt;16.6 g (B) | 8.1 g (A)&lt;br&gt;44.8 g(B) |
-| TUBITAK | 400 g | 1000 g | | -1.1 g (A, B, C) | -1.2 g (A, B, C) | | 5. | 6. | 7. | 0.78 g (A, B)&lt;br&gt;3.30 g(C) | 0.79 g (A, B)&lt;br&gt;3.30 g(C) | |
+| MIRS | 10 kg | 20 kg | 50 kg | 19.4 g (A)44.8 g(B) |
+| TUBITAK | 400 g | 1000 g | | -1.1 g (A, B, C) | -1.2 g (A, B, C) | | 5. | 6. | 7. | 0.78 g (A, B)3.30 g(C) | |
 
 DMDM and IMBiH employed method A, MIRS employed methods A and B and TUBITAK used methods A, B and C in the comparison of the three methods. The results are given in Table 3.
 
-The preset value error $E_{pj}$ for each nominal fill value $F_{pj}$ is calculated based on the measurement of $n$ test fills as follows:
-
-$$E_{Pj} = \frac{1}{n} \sum_{i=1}^{n} m_{ref,ij} - F_{Pj} \qquad (14)$$
+In method B, the control instrument is calibrated previously. The contribution of the control instrument to the standard uncertainty of the weighing results is the standard reading uncertainty and the combined standard measurement uncertainty and indication error at each nominal value of the filled and empty containers.
 
 As shown in equation 14, the reference value of the mass of the test fills $m_{ref,ij}$ was determined in accordance with the method chosen and the preset value error and the standard uncertainty of the weighing results were calculated for each nominal fill value.
 
-When the methods are compared, in method A the control instrument is calibrated at the same time and place as the instrument to be calibrated. The calibration points of the control instrument are close to the nominal fill values of the instrument to be calibrated. The indication errors of the control instrument are used to determine the mass of the reference mass value of the test fills at each nominal fill value. The contribution of the control instrument to the standard uncertainty of the weighing results is the standard indication uncertainty and the standard reading uncertainty and also the standard uncertainty of the weights used for calibration of the control instrument at each nominal value of the filled and empty containers.
-
-In method B, the control instrument is calibrated previously. The contribution of the control instrument to the standard uncertainty of the weighing results is the standard reading uncertainty and the combined standard measurement uncertainty and indication error at each nominal value of the filled and empty containers.
-
 In method C, the control instrument has a verification certificate. To estimate the contribution of the control instrument to the standard uncertainty of the weighing results the maximum permissible error of the control instrument at each nominal value of the filled and empty containers is used.
+
+When the methods are compared, in method A the control instrument is calibrated at the same time and place as the instrument to be calibrated. The calibration points of the control instrument are close to the nominal fill values of the instrument to be calibrated. The indication errors of the control instrument are used to determine the mass of the reference mass value of the test fills at each nominal fill value. The contribution of the control instrument to the standard uncertainty of the weighing results is the standard indication uncertainty and the standard reading uncertainty and also the standard uncertainty of the weights used for calibration of the control instrument at each nominal value of the filled and empty containers.
 
 According to the information given above, method A is better than the other methods, as can be seen from the results in Table 3. The reason for the larger standard measurement uncertainty in method B is that the control instrument used has large indication errors. Method C also increases the uncertainty of the measurement because the maximum errors of the control instrument are used.
 

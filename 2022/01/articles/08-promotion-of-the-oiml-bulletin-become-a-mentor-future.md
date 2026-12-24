@@ -60,17 +60,9 @@ A summary of the approved OIML Issuing Authorities is published on the next page
 
 The Seventh OIML-CS Management Committee Meeting will be held as an online meeting on 22-23 March 2022.
 
-&lt;div align="center"&gt;
-
 # OIML Certification System (OIML-CS)
 
-&lt;/div&gt;
-
-&lt;div align="center"&gt;
-
 # List of OIML Issuing Authorities and their scopes
-
-&lt;/div&gt;
 
 The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/oiml-issuing-authorities
 
@@ -89,17 +81,9 @@ Updated: 2022-01-19
 | JP1 | NMIJ/AIST |  |  |  |  |  |  | ■ | ■ |  |  |  | ■ | ■ |  |  |  |  | ■ | ■ | ■ |  |  |  |  |  |  |
 | NL1 | NMi Certin B.V. | ■ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-&lt;div align="center"&gt;
-
 # OIML Certification System (OIML-CS)
 
-&lt;/div&gt;
-
-&lt;div align="center"&gt;
-
 # List of Utilizers, Associates and their scopes
-
-&lt;/div&gt;
 
 The list of Utilizer and Associate scopes is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/utilizers-and-associates
 
@@ -128,17 +112,9 @@ Updated: 2022-01-19
 | KR | Korea Testing Certification(KTC) |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 | 2 |  |  |  |  |  |  |  |  |
 | LV | LNMC Ltd.Metrology Bureau |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-&lt;div align="center"&gt;
-
 # OIML Certification System (OIML-CS)
 
-&lt;/div&gt;
-
-&lt;div align="center"&gt;
-
 # List of Utilizers, Associates and their scopes (Cont'd)
-
-&lt;/div&gt;
 
 The list of Utilizer and Associate scopes is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/utilizers-and-associates
 
@@ -147,8 +123,4 @@ Updated: 2022-01-19
 |  | 1=SchemeAonly5=SchemeBonly |  |
 | --- | --- | --- |
 
-&lt;div align="center"&gt;
-
 # Promotion of the OIML Bulletin: Become a Mentor
-
-&lt;/div&gt;

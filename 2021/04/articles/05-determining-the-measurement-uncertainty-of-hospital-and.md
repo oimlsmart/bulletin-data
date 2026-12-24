@@ -48,11 +48,17 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-**A study survey in Ruvuma - Henry Geoffrey Maeda**
-
 ## Abstract
 
+HEALTH Determining the measurement uncertainty of hospital and healthcare centre weighing systems A study survey in Ruvuma (Southern Region of Tanzania) HENRY GEOFFREY MAEDA Metrologist, Weights and Measures Tanzania 35
+
+## 1 Measurement traceability (VIM 2.41)
+
 In modern medical practices it is now a trend to transfer much of the diagnosis of disease and patient treatment monitoring from the clinician to medical devices. This study examines the measurement uncertainties of medical weighing devices presented to support physicians and healthcare personnel decisions concerning the diagnosis, monitoring, treatment and prescription of medical treatments with a degree of assurance. The study stresses the need for enhanced measurement traceability1, and highlights the specific role of the science of measurement in healthcare and strategic methods to improve the legal control framework for medical device regulations, taking into consideration the fact that measurement is a tool that underpins other areas of scientific research.
+
+In modern medical practices it is now a trend to transfer much of the diagnosis of disease and patient treatment monitoring from the clinician to medical devices [7]. A study conducted in the USA and the UK shows that technical complications represent the third largest category of adverse events, accounting for 13 % of adverse events [8].
+
+property of a measurement result whereby the result can be related to a reference through a documented unbroken chain of calibrations, each contributing to the measurement uncertainty
 
 ## 1 Introduction
 
@@ -62,27 +68,13 @@ The International Federation of Clinical Chemistry and Laboratory Medicine (IFCC
 
 The concept of measurement traceability and its benefit of improving the overall measurement process in clinical and laboratory medicines is explained in reference [6]. Generating analytical results that are comparable with and independent of the measurement system, time, and location is essential for the utility of laboratory information supplied in healthcare.
 
-In modern medical practices it is now a trend to transfer much of the diagnosis of disease and patient treatment monitoring from the clinician to medical devices [7]. A study conducted in the USA and the UK shows that technical complications represent the third largest category of adverse events, accounting for 13 % of adverse events [8].
+A study conducted by Squara P., Imhoff M., and Cecconi M. [21] describes how erroneous measurements can jeopardize patient safety and expose critically ill patients to severe hazards. They concluded that a basic understanding of metrology is essential for the daily practice of medicine. In intensive care, clinical decisionmaking is often determined by measurements of physiological 2 and other variables to an extent unrivalled by most other medical specialties.
 
 According to the World Health Organization (WHO), the term medical device means:
 
 Any instrument, apparatus, implement, machine, appliance, implant, reagent for in vitro use, software, material or other similar or related article, intended by the manufacturer to be used, alone or in combination, for human beings, for one or more of the specific medical purpose(s) of a) diagnosis, prevention, monitoring, treatment or alleviation of disease, b) diagnosis, monitoring, treatment, alleviation of or compensation for an injury, c) investigation, replacement, modification, or support of the anatomy or of a physiological process, d) supporting or sustaining life, e) control of conception, f) disinfection of medical devices providing information by means of in vitro examination of specimens derived from the human body;
 
 and does not achieve its primary intended action by pharmacological, immunological or metabolic means, in or on the human body, but which may be assisted in its intended function by such means [9].
-
-HEALTH Determining the measurement uncertainty of hospital and healthcare centre weighing systems A study survey in Ruvuma (Southern Region of Tanzania) HENRY GEOFFREY MAEDA Metrologist, Weights and Measures Tanzania 35
-
-## 1 Measurement traceability (VIM 2.41)
-
-property of a measurement result whereby the result can be related to a reference through a documented unbroken chain of calibrations, each contributing to the measurement uncertainty
-
-36 [14], the Guide produced as a collaborative project among several renowned global bodies:
-
-Bureau International des Poids et Mesures (BIPM), International Electrotechnical Commission (IEC), International Federation of Clinical Chemistry and Laboratory Medicine (IFCC), International Laboratory Accreditation Cooperation (ILAC) International Organization for Standardization (ISO), International Union of Pure and Applied Chemistry (IUPAC), International Union of Pure and Applied Physics (IUPAP), International Organization of Legal Metrology (OIML).
-
-(i) Measurement uncertainty Measurement uncertainty is defined as a “parameter, associated with the result of a measurement, that characterizes the dispersion of the values that could reasonably be attributed to the measurand” [15].
-
-The technical definition of standard uncertainty is obtained from NPL guidance in The Beginner’s Guide to Uncertainty of Measurement by Stephanie Bell that the uncertainty of a measurement is expressed as a margin equivalent to ± one standard deviation.
 
 The same definition is also provided by the International Organization for Standardization (ISO) through its standard ISO 13485 for medical devices [10]. In any instrument or apparatus, the measurement process is to determine a value and provide some sort of information known as “measured values”. In all cases, the measurement gives only incomplete information and is always corrupted by errors and thus generates uncertainty [11,12]. Measurements provided by an instrument provide quantitative knowledge and information about things and phenomena and are frequently used to support or disprove a model or theory [12].
 
@@ -96,15 +88,13 @@ Uncertainty and error of measurement always surface and they are often incorrect
 
 ![](../figures/fig-p037-01.png)
 
-### 1.1.2 Research objective
+36 [14], the Guide produced as a collaborative project among several renowned global bodies:
 
-(i) General objective The general objective is to investigate the accuracy and measurement uncertainty of weighing devices in providing reliable indications of patient mass measurements in healthcare. (ii) Specific objectives to test and verify conditions of hospital weighing scales devices;
+Bureau International des Poids et Mesures (BIPM), International Electrotechnical Commission (IEC), International Federation of Clinical Chemistry and Laboratory Medicine (IFCC), International Laboratory Accreditation Cooperation (ILAC) International Organization for Standardization (ISO), International Union of Pure and Applied Chemistry (IUPAC), International Union of Pure and Applied Physics (IUPAP), International Organization of Legal Metrology (OIML).
 
-to examine the uncertainty of measurement results obtained through tests conducted to determine the device performance;
+(i) Measurement uncertainty Measurement uncertainty is defined as a “parameter, associated with the result of a measurement, that characterizes the dispersion of the values that could reasonably be attributed to the measurand” [15].
 
-to investigate technical mis-measurements exhibited by medical practitioners on devices operating in the field;
-
-to propose the legal metrological control for medical devices.
+The technical definition of standard uncertainty is obtained from NPL guidance in The Beginner’s Guide to Uncertainty of Measurement by Stephanie Bell that the uncertainty of a measurement is expressed as a margin equivalent to ± one standard deviation.
 
 (ii) Error of measurement Error of measurement is defined as a result of a measurement minus a true value of the measurand.
 
@@ -130,19 +120,15 @@ The model diagram below shows the framework for the proposed legal control requi
 
 ![](../figures/fig-p038-01.png)
 
-### 2.1 Related work
+### 1.1.2 Research objective
 
-The issue of the miscalculation of a body mass, incorrect reading, or incorrect indication of a measuring device have been reported in many countries. In the state of Pennsylvania, statistics show that the number of cases of error recorded by the Pennsylvania Patient Safety Authority is 480. Breakdowns described in the reports most frequently involved failures to obtain accurate patient body mass measurements [20].
+(i) General objective The general objective is to investigate the accuracy and measurement uncertainty of weighing devices in providing reliable indications of patient mass measurements in healthcare. (ii) Specific objectives to test and verify conditions of hospital weighing scales devices;
 
-A study conducted by Squara P., Imhoff M., and Cecconi M. [21] describes how erroneous measurements can jeopardize patient safety and expose critically ill patients to severe hazards. They concluded that a basic understanding of metrology is essential for the daily practice of medicine. In intensive care, clinical decisionmaking is often determined by measurements of physiological 2 and other variables to an extent unrivalled by most other medical specialties.
+to examine the uncertainty of measurement results obtained through tests conducted to determine the device performance;
 
-To identify the important factors of medical metrology, a study carried out by Shirmohammadi S, Barbe K, Grimaldi D, Rapuano S, and Grassini S. [22] explains the basis for medical diagnosis, prognosis, and evaluation and identifies metrology as a cornerstone of medical research and clinical practice; this implies clinical laboratory scientists must have confidence in the results indicated by their instruments or their measurement methods to make the correct decisions for their patients’ health.
+to investigate technical mis-measurements exhibited by medical practitioners on devices operating in the field;
 
-A study was conducted by Badnjevi A., Gurbeta L., Boškovi D., and Džemi Z. [23] on the importance of legal metrology in medical devices. They concluded that in spite of the experience and medical knowledge of the medical practitioner, correct diagnosis and appropriate patient treatment largely depend on the accuracy and functionality of medical devices. Hence it is necessary to carry out as strict and independent testing of the functionalities of medical devices as possible in order to obtain the most accurate and reliable diagnosis and therefore decide on the patient’s treatment.
-
-The study by Karaböce B., Durmu H.O., and Çetin E. [19] demonstrates a lack of measurement traceability in the medical field compared to the military, industrial and trade fields. The study concluded that all measurement devices used in the medical field must be controlled periodically and all measurements must be standardized as a quality control regime.
-
-Reports published in the New York Times have considered the medical problems that can arise when
+to propose the legal metrological control for medical devices.
 
 ### 1.2 Problem statement
 
@@ -170,6 +156,38 @@ Studies have been conducted in medical metrology which led to further studies to
 
 bodily part functions.
 
+### 2.1 Related work
+
+The issue of the miscalculation of a body mass, incorrect reading, or incorrect indication of a measuring device have been reported in many countries. In the state of Pennsylvania, statistics show that the number of cases of error recorded by the Pennsylvania Patient Safety Authority is 480. Breakdowns described in the reports most frequently involved failures to obtain accurate patient body mass measurements [20].
+
+To identify the important factors of medical metrology, a study carried out by Shirmohammadi S, Barbe K, Grimaldi D, Rapuano S, and Grassini S. [22] explains the basis for medical diagnosis, prognosis, and evaluation and identifies metrology as a cornerstone of medical research and clinical practice; this implies clinical laboratory scientists must have confidence in the results indicated by their instruments or their measurement methods to make the correct decisions for their patients’ health.
+
+A study was conducted by Badnjevi A., Gurbeta L., Boškovi D., and Džemi Z. [23] on the importance of legal metrology in medical devices. They concluded that in spite of the experience and medical knowledge of the medical practitioner, correct diagnosis and appropriate patient treatment largely depend on the accuracy and functionality of medical devices. Hence it is necessary to carry out as strict and independent testing of the functionalities of medical devices as possible in order to obtain the most accurate and reliable diagnosis and therefore decide on the patient’s treatment.
+
+The study by Karaböce B., Durmu H.O., and Çetin E. [19] demonstrates a lack of measurement traceability in the medical field compared to the military, industrial and trade fields. The study concluded that all measurement devices used in the medical field must be controlled periodically and all measurements must be standardized as a quality control regime.
+
+Reports published in the New York Times have considered the medical problems that can arise when
+
+the patient’s mass is not correctly measured; this can have serious consequences for the patient including liver functions, kidney functions and multiple effects on the body’s metabolism [24].
+
+The Institute for Safe Medication Practices of Canada (ISMP) published a report in 2016, describing a case concerning a patient who was weighed inaccurately and who was prescribed medication, and later diagnosed with an intracranial haemorrhage after taking pills which were not intended for his mass category and which necessitated emergency surgery.
+
+Another similar case is described in the report where a patient was prescribed an incorrect dose of medicine due to an incorrect calculation. It was only after several days of treatment that the physician noticed the Body Mass Index (BMI) was incorrectly recorded.
+
+The accuracy of the measurement results in monitoring the growth of children under the age of five years old is also important to the wellbeing of the country. Looking into recommendations by the World Health Organization (WHO) in their publications Child growth standards based on length/height, mass and age this information shows that, obtaining quality measured data is needed for evaluating the healthy growth of children up to the age of five [25].
+
+A physician needs to be sure of the body mass of their patients. This information is important in monitoring for example the progress of pregnancies, heart failure, and when adjusting medications.
+
+According to the referenced medical studies, clinical decisions based on inaccurate scales have the potential to cause iatrogenic complications in patient care [26]. In one case, three London hospitals carried out a study on 474 out of the 1012 patients. The body masses of those 474 patients were not recorded. The results were not surprising, as out of those 474 patients 39 % were prescribed a narrow therapeutic3 antibiotic (a small difference between the minimum effective concentrations and the minimum toxic concentrations in the blood). The observation shows that without proper body mass measurement the number of therapeutic prescriptions is higher than necessary, resulting in potential toxicity to patients [27].
+
+The study conducted by Harris, Ellison, Holliday, & Nickson (1998) did show inaccuracy of weighing scales at clinics in a South Thames Region NHS. The study found an inconsistency in the weighing practices of about 1–1.5 % conducted by medical practitioners [28]. A study conducted by Kerac, Seal, Blencowe, & Bunn (2009) [29] confirmed the importance of
+
+## 3 Therapeutic is the branch of medicine concerned with the
+
+treatment of disease and the action of remedial agents.
+
+## 4 Working standards are working tools to a high degree of
+
 improving mass-for-height assessment and classification of nutritional status, and it also described the improvement of weighing systems as an equal tool for monitoring children’s progress towards nutritional recovery.
 
 The objective of this study is an attempt to highlight the scientific facts of the situation and investigate the damage which might occur if simple systems and the proper medical metrological framework are not installed in a country’s health sector.
@@ -196,37 +214,17 @@ A questionnaire will be used to collect comments from individual users (physicia
 
 The study will use the R Statistical package for the analysis of data.
 
-the patient’s mass is not correctly measured; this can have serious consequences for the patient including liver functions, kidney functions and multiple effects on the body’s metabolism [24].
-
-The Institute for Safe Medication Practices of Canada (ISMP) published a report in 2016, describing a case concerning a patient who was weighed inaccurately and who was prescribed medication, and later diagnosed with an intracranial haemorrhage after taking pills which were not intended for his mass category and which necessitated emergency surgery.
-
-Another similar case is described in the report where a patient was prescribed an incorrect dose of medicine due to an incorrect calculation. It was only after several days of treatment that the physician noticed the Body Mass Index (BMI) was incorrectly recorded.
-
-The accuracy of the measurement results in monitoring the growth of children under the age of five years old is also important to the wellbeing of the country. Looking into recommendations by the World Health Organization (WHO) in their publications Child growth standards based on length/height, mass and age this information shows that, obtaining quality measured data is needed for evaluating the healthy growth of children up to the age of five [25].
-
-A physician needs to be sure of the body mass of their patients. This information is important in monitoring for example the progress of pregnancies, heart failure, and when adjusting medications.
-
-According to the referenced medical studies, clinical decisions based on inaccurate scales have the potential to cause iatrogenic complications in patient care [26]. In one case, three London hospitals carried out a study on 474 out of the 1012 patients. The body masses of those 474 patients were not recorded. The results were not surprising, as out of those 474 patients 39 % were prescribed a narrow therapeutic3 antibiotic (a small difference between the minimum effective concentrations and the minimum toxic concentrations in the blood). The observation shows that without proper body mass measurement the number of therapeutic prescriptions is higher than necessary, resulting in potential toxicity to patients [27].
-
-The study conducted by Harris, Ellison, Holliday, & Nickson (1998) did show inaccuracy of weighing scales at clinics in a South Thames Region NHS. The study found an inconsistency in the weighing practices of about 1–1.5 % conducted by medical practitioners [28]. A study conducted by Kerac, Seal, Blencowe, & Bunn (2009) [29] confirmed the importance of
-
-## 3 Therapeutic is the branch of medicine concerned with the
-
-treatment of disease and the action of remedial agents.
-
-## 4 Working standards are working tools to a high degree of
-
 accuracy which are used by the regulatory authority to verify any measuring device used in a commercial, industrial, medical, etc. situation.
-
-Eval Meas Data—Supplement 2 to ‘Guide to Expr Uncertain Meas with any Number Output Quant.
-
-2011.
 
 ## 4 Data analysis and simulation
 
 The data obtained will be simulated to mimic the conditions and performance illustrated by the medical devices. The performance will be compared to the legal allowable tolerance for the device class as categorized by manufacturers and the regulatory body.
 
 The output of the data will be determined based on the data science concepts of understanding and learning through the data produced by the machine. The results will give a perspective as to whether the devices are in an adequate condition to support medical personal in healthcare service provisions. -
+
+Eval Meas Data—Supplement 2 to ‘Guide to Expr Uncertain Meas with any Number Output Quant.
+
+2011.
 
 ## 5 References
 

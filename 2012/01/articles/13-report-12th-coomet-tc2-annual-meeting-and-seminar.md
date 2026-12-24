@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-**Olaf Kühn**
-
 The 12th Annual Meeting of COOMET TC2 Legal Metrology took place on 6–7 September 2011 in Tsakhkadzor, Armenia, with the support of the National Metrology Institute of Armenia. Representatives of 11 countries participated: Armenia, Belarus, Georgia, Germany, Kyrgyzstan, Moldova, Russian Federation, Slovenia, Tadzhikistan, Ukraine and Uzbekistan.
 
 The meeting was followed by an international Seminar Experiences and Developments in Legal Metrology, actively supported by experts from the Physikalisch-Technische Bundesanstalt (PTB), Germany and organized by COOMET TC2 and SC4.5. The objective was to exchange experience of the basic principles regarding installing legal metrology systems and to strengthen the possibilities of harmonization within COOMET countries and also with the European Union. The program focused on general aspects of implementing legal metrology systems and also showed possibilities for adapting to country-specific conditions. The seminar was split into four sections:
@@ -58,8 +56,6 @@ Opening Session and Impact of the Participants Fundamentals of Legal Metrology P
 Fourteen experts and a number of young metrology staff attended the meeting. Two experts from the EUadvisory group took notes on the seminar and attended the session on information exchange, in order to become familiar with developments in legal metrology in COOMET member countries and to make new contacts.
 
 COOMET 12th COOMET TC2 Annual Meeting and Seminar “Experiences and Developments in Legal Metrology”
-
-OLAF KÜHN, Chairman, COOMET TC2
 
 ![](../figures/fig-p045-01.png)
 

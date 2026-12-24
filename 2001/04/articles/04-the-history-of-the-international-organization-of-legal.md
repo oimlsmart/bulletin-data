@@ -15,6 +15,8 @@ series_continuation: false
 
 ## 1 The gestation period, up to 1956
 
+It is not possible to retrace the history of the OIML without mentioning the names of those who contributed significantly to its establishment and first steps. This is however a difficult task owing to the risk of forgetting specific persons whose names do not explicitly appear in the archives of the OIML although they may have positively influenced - sometimes just at the national level - the existence of the OIML.
+
 Despite the fact that the International Organization of Legal Metrology is relatively young (it is not yet 50 years old), in fact discussions concerning its establishment started at the dawn of the 20th century. When the Meter Convention was signed in 1875, participants in the founding Conference referred to National Weights and Measures Offices, which were in fact legal metrology bodies since at that time National Measurement Institutes did not yet exist. It was the opinion of these participants that the harmonization of national measurement standards for the kilogram and the meter would be sufficient to eliminate barriers to trade resulting from divergences in measurement results, but in fact it was quickly realized that this harmonization was far from sufficient. Divergences in measurement results exist not only when primary standards are different, but also when the traceability schemes between primary standards and measuring instruments are different or when the accuracy requirements for measuring instruments and verification procedures are not harmonized. This is why the participants in several General Conferences of Weights and Measures (CGPM) discussed, during the first decades of the 20th century, the possibility of enlarging BIPM responsibilities to cover practical and legal metrology aspects, these being mainly matters of calibration and verification of measuring instruments. Following decisions made by the CGPM and by the CIPM (International Committee of Weights and Measures) in 1933 and 1935, a first International Conference on Practical Metrology was convened by the French Government in July 1937, in the context of the Paris Exhibition. This Conference, which was attended by representatives from forty countries, was intended to establish a Permanent International Consultative Committee for Practical Metrology acting as an advisory body to the CGPM. Very quickly however, it was decided that the objectives of the Conference should cover “legal metrology” and the main output of three days of discussions was to create a Provisional Committee of Legal Metrology aimed at preparing the establishment of a permanent international body for legal metrology. The Provisional Committee should have met in Berlin in
 
 1938. Owing to the prevailing international situation, it was only in 1950 in Paris that it was able to meet for the first time, to start developing the layout of a Convention Establishing an International Organization of Legal Metrology. Then during two years the Provisional Committee pursued its activities by correspondence and met again in 1952 in Brussels. This meeting and the intense activity which followed resulted in two essential steps in the life of the OIML:
@@ -24,8 +26,6 @@ J in 1955, the signature by 24 countries of the Convention Establishing an Inter
 J in 1956, the First International Conference of Legal Metrology, held in Paris.
 
 ## 2 The OIML Founder Fathers
-
-It is not possible to retrace the history of the OIML without mentioning the names of those who contributed significantly to its establishment and first steps. This is however a difficult task owing to the risk of forgetting specific persons whose names do not explicitly appear in the archives of the OIML although they may have positively influenced - sometimes just at the national level - the existence of the OIML.
 
 To diminish this risk, the names given below are extracted from the addresses delivered at the First OIML International Conference and the attendance list of this Conference.
 
@@ -101,17 +101,19 @@ J as already mentioned, the participation in the organization, in cooperation wi
 
 J a drastic revision of the OIML technical work program in order to focus on those work items which are considered as priority topics by a number of OIML Members or the study of which is requested by another international or regional body;
 
-J a restructuring of OIML technical bodies (Technical Committees and Subcommittees) with new work methods (inspired from ISO/IEC rules) in order to introduce better efficiency, rapidity and flexibility in the work;
-
 J a new layout for OIML Recommendations to be developed in terms of performance requirements and supplemented by test procedures and a format to report test results;
 
 J the definition of new responsibilities for the Presidential Council, to better advise the CIML President and Vice-Presidents;
+
+J a restructuring of OIML technical bodies (Technical Committees and Subcommittees) with new work methods (inspired from ISO/IEC rules) in order to introduce better efficiency, rapidity and flexibility in the work;
 
 J a restructuring of the OIML Development Council;
 
 J the establishment of a certification system (the OIML Certificate System for Measuring Instruments) through which certificates may be issued for types of instruments that meet the requirements specified in the relevant OIML Recommendations;
 
 J a re-evaluation of the liaisons between the OIML and international and regional bodies, especially Regional Legal Metrology Organizations;
+
+The extension of the certification system to cover initial verification of measuring instruments, the enforcement of mutual acceptance agreements of test results associated with OIML certificates, the international marking of prepacked products, evolutions in the cooperation between the OIML and international and regional bodies, an acceleration in the production of OIML technical publications and perhaps a new approach in their content, all these developments will probably change the OIML deeply during the next ten years.
 
 J the development of modern communication and information tools (OIML Bulletin, OIML web site, use of electronic communication means, etc.);
 
@@ -124,7 +126,5 @@ As at mid 2001, the OIML has 57 Member States, 51 Corresponding Members, liaison
 The division of the life of an international body such as the OIML into well-identified periods of time is of course artificial - or at least subjective. There are
 
 however signals which show that the OIML could now enter a new period of its life with, beyond the necessary continuity, new developments in its role and its activities.
-
-The extension of the certification system to cover initial verification of measuring instruments, the enforcement of mutual acceptance agreements of test results associated with OIML certificates, the international marking of prepacked products, evolutions in the cooperation between the OIML and international and regional bodies, an acceleration in the production of OIML technical publications and perhaps a new approach in their content, all these developments will probably change the OIML deeply during the next ten years.
 
 At the end of September 2001, a new Director took over the responsibility of leading the BIML in such a way that the OIML will be able to follow the new directions defined by its Members, in order to contribute to better satisfying the needs of our society. K

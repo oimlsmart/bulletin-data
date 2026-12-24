@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-**Eberhard Seiler**
-
 ## 1 Background
 
 The 13th OIML International Conference adopted the following Resolutions concerning Developing Country issues in Sydney in October 2008:

@@ -74,7 +74,13 @@ source_pdf: oiml_bulletin_jul_2011.pdf
 series_continuation: false
 ---
 
-**Pavel Neyezhmakov**
+## 7 Conclusion
+
+RLMO NEWS 20 years of COOMET:
+
+We Measure Together for a Better Tomorrow PAVEL NEYEZHMAKOV Head of COOMET Secretariat National Scientific Centre “Institute of Metrology”, Ukraine
+
+![](../figures/fig-p033-01.png)
 
 ## 1 Background and areas of COOMET
 
@@ -105,6 +111,8 @@ Azerbaijan and Armenia in 2007; and Tajikistan in 2009.
 Thus, COOMET now comprises 18 member countries.
 
 The supreme body is the COOMET Committee, consisting of the heads of the national metrological institutions of COOMET member countries. The COOMET Committee meets at least once a year and the President is elected by the COOMET Committee from among its members. The President provides the COOMET Secretariat.
+
+The COOMET Secretariat gave information on the implementation of the Resolutions of the 20th meeting of the COOMET Committee.
 
 Past Presidents of COOMET were:
 
@@ -140,24 +148,6 @@ assistance in effectively addressing problems relating to the uniformity of meas
 
 assistance in promoting cooperation of national economies and eliminating technical barriers to international trade; and harmonization of the activities of the metrology services of Euro-Asian countries with similar activities in other regions.
 
-RLMO NEWS 20 years of COOMET:
-
-We Measure Together for a Better Tomorrow PAVEL NEYEZHMAKOV Head of COOMET Secretariat National Scientific Centre “Institute of Metrology”, Ukraine
-
-![](../figures/fig-p033-01.png)
-
-SC 2.2 Technologies of Measuring Devices and Systems in Legal Metrology Tasks: development of test procedures for measuring instruments (MI), including software, measuring systems, but also data transfer and other future technologies.
-
-SC 2.3 Competence Assessment of Bodies in Legal Metrology Tasks: development of criteria for assessment of verification laboratories and other parties.
-
-SC 2.4 Legal Metrological Control (LMC) Tasks: establishment of projects for the elements of LMC (Surveillance QM, Market Surveillance, Field Surveillance).
-
-The main purpose of the changes in the structure of TC 2 is to improve the efficiency and optimization of the legal metrology activity based on the experience of the OIML and other regional legal metrology organizations. The new structure of TC 2 allows for further expansion of cooperation in the field of legal metrology.
-
-The discussion about the new content of work within TC 2 shows that the country-specific interests should be considered. But all TC 2 member states have the same aim, which is to build and enforce an operational, effective system for legal metrology. The new subcommittee structure is open for different realizations and also for future changes in the methods for legal metrology. One example is the current low interest in market surveillance of several states. But others use this system more than the preventive verification system. So the question for all is how mutual acceptance can be created in the case of free trade of products, i.e. prepackaged goods or measuring instruments. In this context, the growing importance of conformity assessment was noted.
-
-TC 2 plans to hold its next meeting at the beginning of September 2011 in Armenia.
-
 COOMET realizes its activities through its five structural bodies:
 
 1) Joint Committee for Measurement Standards (JCMS);
@@ -192,7 +182,39 @@ Delegates attending the 21st meeting of the COOMET Committee
 
 ![](../figures/fig-p034-01.png)
 
+SC 2.2 Technologies of Measuring Devices and Systems in Legal Metrology Tasks: development of test procedures for measuring instruments (MI), including software, measuring systems, but also data transfer and other future technologies.
+
+SC 2.3 Competence Assessment of Bodies in Legal Metrology Tasks: development of criteria for assessment of verification laboratories and other parties.
+
+SC 2.4 Legal Metrological Control (LMC) Tasks: establishment of projects for the elements of LMC (Surveillance QM, Market Surveillance, Field Surveillance).
+
+The main purpose of the changes in the structure of TC 2 is to improve the efficiency and optimization of the legal metrology activity based on the experience of the OIML and other regional legal metrology organizations. The new structure of TC 2 allows for further expansion of cooperation in the field of legal metrology.
+
+The discussion about the new content of work within TC 2 shows that the country-specific interests should be considered. But all TC 2 member states have the same aim, which is to build and enforce an operational, effective system for legal metrology. The new subcommittee structure is open for different realizations and also for future changes in the methods for legal metrology. One example is the current low interest in market surveillance of several states. But others use this system more than the preventive verification system. So the question for all is how mutual acceptance can be created in the case of free trade of products, i.e. prepackaged goods or measuring instruments. In this context, the growing importance of conformity assessment was noted.
+
+TC 2 plans to hold its next meeting at the beginning of September 2011 in Armenia.
+
+## 3 New areas of COOMET activities
+
+COOMET covers a large geographical zone and its member countries have reached different levels of economical and metrological development. A number of new COOMET members (from the Central Asian and Caucasian region) are now at the stage of creating their own national measurement standard bases, but they are all at different levels of metrological infrastructure development and so they need procedural assistance in elaborating normative documents, training personnel, and making up specifications for the required equipment of metrology institutes. To expedite the integration of these member countries into COOMET and the global metrological system, a new area of cooperation was established in 2008 within the TC for Information and Training – a Subcommittee for Cooperation in Developing the Basic Metrological Infrastructure of COOMET Member Countries was created. These activities provide an opportunity to bridge the metrological gap between COOMET members.
+
+As a result of many years of discussion of the possibility to realize joint research projects and their sources of finance, a Technical Committee for Joint Research in Metrology was established in 2009. The tasks of this TC for the near future are:
+
+to identify common research areas;
+
+to determine priority fields in research and development; to determine the efficiency of projects for the economy of COOMET member countries; and to identify those interested groups that benefit the most from the implementation of the projects.
+
+Implementation of the project on the development of a procedure for rating technical devices to measuring instruments;
+
+The development and implementation of joint projects in COOMET will contribute to science and technology as well as stimulate innovations to solve metrological problems in COOMET member countries.
+
+Opening panel
+
+![](../figures/fig-p035-01.png)
+
 ## 4 COOMET activity on information
+
+COOMET activity on information and training;
 
 and training The third International Competition “The Best Young Metrologist of COOMET” took place in April 2009 in Minsk, Belarus. The organizers of the competition were BelGIM and the PTB. 28 young metrologists from Belarus, Russia, Germany, Ukraine, Uzbekistan, Cuba, and DPR of Korea participated in the event. Since 2005 the competition is held every other year in different COOMET countries. The first two competitions took place at the NSC “Institute of Metrology”, Ukraine, and the fourth International Competition “The Best Young Metrologist of COOMET” was held in Russia on 15–17 June 2011.
 
@@ -208,29 +230,11 @@ and coordination, organization of meetings and events, promotion of the RMO and 
 
 Two training workshops were held in March and December 2010 for online editors of the pages of COOMET member countries and those of COOMET Technical Committees. These pages are now filled in by designated online editors.
 
-## 3 New areas of COOMET activities
+Group photo of delegates attending the Committee meeting
 
-COOMET covers a large geographical zone and its member countries have reached different levels of economical and metrological development. A number of new COOMET members (from the Central Asian and Caucasian region) are now at the stage of creating their own national measurement standard bases, but they are all at different levels of metrological infrastructure development and so they need procedural assistance in elaborating normative documents, training personnel, and making up specifications for the required equipment of metrology institutes. To expedite the integration of these member countries into COOMET and the global metrological system, a new area of cooperation was established in 2008 within the TC for Information and Training – a Subcommittee for Cooperation in Developing the Basic Metrological Infrastructure of COOMET Member Countries was created. These activities provide an opportunity to bridge the metrological gap between COOMET members.
+![](../figures/fig-p036-01.png)
 
-As a result of many years of discussion of the possibility to realize joint research projects and their sources of finance, a Technical Committee for Joint Research in Metrology was established in 2009. The tasks of this TC for the near future are:
-
-to identify common research areas;
-
-to determine priority fields in research and development; to determine the efficiency of projects for the economy of COOMET member countries; and to identify those interested groups that benefit the most from the implementation of the projects.
-
-The development and implementation of joint projects in COOMET will contribute to science and technology as well as stimulate innovations to solve metrological problems in COOMET member countries.
-
-Opening panel
-
-![](../figures/fig-p035-01.png)
-
-6 21st meeting of the COOMET Committee The 21st meeting of the COOMET Committee was held on 27–28 April 2011 in Yerevan, Armenia.
-
-The participants of the meeting were COOMET Committee members, Chairpersons of the Technical Committees of COOMET, representatives of National COOMET Secretariats from 14 COOMET member countries (Armenia, Belarus, Cuba, Georgia, Germany, Kazakhstan, Kyrgyzstan, Lithuania, Moldova, Romania, Russia, Slovakia, Ukraine, and Uzbekistan), as well as the following representatives of international metrology organizations: CIML President Mr. Alan E. Johnston, BIML Director Mr. Stephen Patoray, BIPM International Liaison Officer Mr. Andrew Henson, and WELMEC Chairperson Mrs. Natasˇa Mejak Vukovicˇ.
-
-The aims of the meeting were to discuss the strategy and tasks of COOMET development for 2011–2013, the implementation of the Mutual Recognition Arrangement of national measurement standards and of calibration and measurement certificates issued by national metrology institutes (CIPM MRA), the results of activity on legal metrology, and information and training.
-
-Nineteen agenda items were considered at the meeting, including:
+Holding workshops on practical preparation for comparisons and CMC submission;
 
 ## 5 Strengthening of COOMET relations with
 
@@ -242,11 +246,35 @@ COOMET representatives participated in the 13th OIML Conference, CIML Meetings, 
 
 Our liaisons with NCSL International moved to a new qualitative level in 2010. Following the resolution of the 20th meeting of the COOMET Committee a Memorandum of Understanding was signed between COOMET and NCSLI in September 2010.
 
-Group photo of delegates attending the Committee meeting
+6 21st meeting of the COOMET Committee The 21st meeting of the COOMET Committee was held on 27–28 April 2011 in Yerevan, Armenia.
 
-![](../figures/fig-p036-01.png)
+The participants of the meeting were COOMET Committee members, Chairpersons of the Technical Committees of COOMET, representatives of National COOMET Secretariats from 14 COOMET member countries (Armenia, Belarus, Cuba, Georgia, Germany, Kazakhstan, Kyrgyzstan, Lithuania, Moldova, Romania, Russia, Slovakia, Ukraine, and Uzbekistan), as well as the following representatives of international metrology organizations: CIML President Mr. Alan E. Johnston, BIML Director Mr. Stephen Patoray, BIPM International Liaison Officer Mr. Andrew Henson, and WELMEC Chairperson Mrs. Natasˇa Mejak Vukovicˇ.
 
-Holding workshops on practical preparation for comparisons and CMC submission;
+The aims of the meeting were to discuss the strategy and tasks of COOMET development for 2011–2013, the implementation of the Mutual Recognition Arrangement of national measurement standards and of calibration and measurement certificates issued by national metrology institutes (CIPM MRA), the results of activity on legal metrology, and information and training.
+
+Nineteen agenda items were considered at the meeting, including:
+
+Development of long-term programs for training and raising the professional level of young metrologists; Award presented to Prof. O. Hakimov by COOMET Vice-President V. Krutikov
+
+![](../figures/fig-p037-01.png)
+
+main results of COOMET activity in 2010;
+
+presentation of the Draft COOMET Development Program for 2011–2013;
+
+comparisons in COOMET and publication of CMC in the KCDB;
+
+results of QMS peer reviews at the NMIs of COOMET member countries in 2010, and peer reviews in 2011;
+
+COOMET activity on legal metrology;
+
+results of the 45th CIML Meeting and the RLMO Round Table;
+
+approval of COOMET publications; and formation of COOMET structural bodies and appointment of chairpersons of its technical committees and subcommittees.
+
+The report of the COOMET President provided an analysis of COOMET activity in 2010 in the areas and subject fields of cooperation stipulated by the MoU and formulated the tasks for 2011–2013:
+
+Evaluation of the implementation of the COOMET Cooperation and Activity Conception;
 
 Completing the pages of the COOMET web portal (www.coomet.net);
 
@@ -254,17 +282,15 @@ Creation of a database of normative documents on metrology from COOMET member co
 
 Creation of a database of translated international documents on metrology;
 
-Implementation of the project on the development of a procedure for rating technical devices to measuring instruments;
-
 Promotion of COOMET at the international level and in member countries.
 
 Participants discussed the results of the RLMO Round Table and the 45th CIML Meeting, as well as the outcomes of the 25th and 26th JCRB meetings.
 
-Delegates were very attentive to discussions on CIPM MRA related issues and comparisons of measurement standards and QMS peer reviews of the NMIs of COOMET member countries. The NMIs of Ukraine (NSC “Institute of Metrology” and DP “Ukrmetrteststandart”) and Belarus (BelGIM) were under the second QMS peer review in the spring of 2011.
-
 The results of the following COOMET-based training workshops were also discussed at the meeting:
 
 Training Workshop for Online Editors of the New COOMET Web portal (18–23 March 2010, Braunschweig, Germany);
+
+Delegates were very attentive to discussions on CIPM MRA related issues and comparisons of measurement standards and QMS peer reviews of the NMIs of COOMET member countries. The NMIs of Ukraine (NSC “Institute of Metrology” and DP “Ukrmetrteststandart”) and Belarus (BelGIM) were under the second QMS peer review in the spring of 2011.
 
 Workshop on Evaluation of the PTB-COOMET Project and Planning of the Second Phase within SC 4.5 (1 July 2010, Kharkov, Ukraine);
 
@@ -280,42 +306,14 @@ The COOMET Vice-President V. Krutikov presented “Honorary Metrologist of COOME
 
 Participants also discussed preparations for further meetings of the COOMET Committee and a decision was made to accept the proposal to hold the 22nd meeting of the COOMET Committee in April 2012 in Bishkek, Kyrgyzstan.
 
-main results of COOMET activity in 2010;
-
-presentation of the Draft COOMET Development Program for 2011–2013;
-
-comparisons in COOMET and publication of CMC in the KCDB;
-
-results of QMS peer reviews at the NMIs of COOMET member countries in 2010, and peer reviews in 2011;
-
-COOMET activity on legal metrology;
-
-results of the 45th CIML Meeting and the RLMO Round Table;
-
-COOMET activity on information and training;
-
-approval of COOMET publications; and formation of COOMET structural bodies and appointment of chairpersons of its technical committees and subcommittees.
-
-The COOMET Secretariat gave information on the implementation of the Resolutions of the 20th meeting of the COOMET Committee.
-
-The report of the COOMET President provided an analysis of COOMET activity in 2010 in the areas and subject fields of cooperation stipulated by the MoU and formulated the tasks for 2011–2013:
-
-Evaluation of the implementation of the COOMET Cooperation and Activity Conception;
-
-Development of long-term programs for training and raising the professional level of young metrologists; Award presented to Prof. O. Hakimov by COOMET Vice-President V. Krutikov
-
-![](../figures/fig-p037-01.png)
-
 Young Metrologist of COOMET”. During these years COOMET has improved the efficiency of cooperation and gained more authority at both the national level in member countries and at international level.
-
-A workshop devoted to the 20th anniversary of COOMET was held on 15 June in conjunction with the Fourth Competition “The Best Young Metrologist of COOMET”.
-
-The official motto of this year’s anniversary events is ‘We measure together for a better tomorrow’ which reflects the main target of our regional metrology organization.
-
-## 7 Conclusion
 
 COOMET celebrated its 20th anniversary on 12 June.
 
 A huge role in the creation of the Euro-Asian Cooperation of National Metrological Institutions was played by its first president Zbignev Referovsky (GUM, Poland). During the years of cooperation COOMET has formed a generation of active participants in COOMET activities. They include both the founders of the organization and relatively young specialists who joined COOMET through participating in the Competition “The Best Pavel Neyezhmakov, Head of COOMET Secretariat National Scientific Centre “Institute of Metrology”, Ukraine
 
 ![](../figures/fig-p038-01.png)
+
+A workshop devoted to the 20th anniversary of COOMET was held on 15 June in conjunction with the Fourth Competition “The Best Young Metrologist of COOMET”.
+
+The official motto of this year’s anniversary events is ‘We measure together for a better tomorrow’ which reflects the main target of our regional metrology organization.

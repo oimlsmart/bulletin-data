@@ -112,9 +112,9 @@ source_pdf: oiml_bulletin_oct_2009.pdf
 series_continuation: false
 ---
 
-**Rusmin Amin, Amoranto Trisnobudi, Deddy Kurniadi**
-
 ## Abstract
+
+WOOD MOISTURE Development of an ultrasonic method for measuring the moisture content of wood RUSMIN AMIN, AMORANTO TRISNOBUDI, DEDDY KURNIADI, AGUS SAMSI Applied Physics, Faculty of Industrial Technology, Institute Technology of Bandung, Bandung, Indonesia
 
 The economic value of wood depends both on its quality and on its moisture content, the latter being one of the key quality components especially in trade transactions. To determine the moisture content, many methods can be used - for example the ultrasonic method. This study has proved that moisture can be measured using the ultrasonic method by means of the relation between the velocity of the wave and the moisture content: the greater the moisture content, the slower the velocity. The velocity of the wave in the axial direction is compared with that in the radial and transversal directions.
 
@@ -140,18 +140,6 @@ Moisture was created by putting the sample in water for a few days, and then hea
 
 Instruments used included two ultrasonic 50 kHz transducers, a digital oscilloscope, and other electronic instruments. The travel time of the ultrasonic wave through the wood sample was measured in three directions: axial, radial, and tangential, and was determined by observing the digital oscilloscope. The velocity of the wave was calculated using the following equation:
 
-WOOD MOISTURE Development of an ultrasonic method for measuring the moisture content of wood RUSMIN AMIN, AMORANTO TRISNOBUDI, DEDDY KURNIADI, AGUS SAMSI Applied Physics, Faculty of Industrial Technology, Institute Technology of Bandung, Bandung, Indonesia
-
-The actual moisture content for each wood sample can be determined using the oven method (reference method), based on OIML R 92, as follows:
-
-where: M = moisture (%) m = mass of the wood (g) m0 = mass of the dry wood (g)
-
-## 3 Result and discussion
-
-Referring to the result of the data analysis, the relationship between the velocity of the ultrasonic wave in the sample and the moisture is displayed in Figure 6. In the graphic, we see that the velocity of the ultrasonic wave in different types of wood sample decreases linearly with increasing moisture. The slope and correlation in the graph for each type of wood are: Alba (Albizzia Falcata Back) (slope = – 0.015, R2 = 0.831) Keruing (DipterocarpusSpp) (slope = – 0.017, R2 = 0.893) Borneo (Dryobalanops Camphora) (slope = – 0.013, R2 = 0.893) Jati (Tectona Grandis) (slope = – 0.041, R2 = 0.816).
-
-where:
-
 v: velocity of the ultrasonic wave in the sample (cm/s) d: thickness of the sample (cm) t: travel time of the ultrasonic wave (s) Fig.1 Wood in the axial, radial and tangential axes (Sankey) Fig. 2 (b) Zooming of the signal Fig. 2 (a) Determination of the time of flight Fig. 3 Schematic of the ultrasonic instrument The travel time of the ultrasonic wave in the Fig. 4 Ultrasonic transducers, holder and wood sample oscilloscope is displayed in Figure 2.
 
 The block diagram of the ultrasonic measuring system is shown in Figure 3 and the instruments are shown in Figure 4.
@@ -165,6 +153,16 @@ The block diagram of the ultrasonic measuring system is shown in Figure 3 and th
 ![](../figures/fig-p020-04.png)
 
 ![](../figures/fig-p020-05.png)
+
+The actual moisture content for each wood sample can be determined using the oven method (reference method), based on OIML R 92, as follows:
+
+where: M = moisture (%) m = mass of the wood (g) m0 = mass of the dry wood (g)
+
+## 3 Result and discussion
+
+Referring to the result of the data analysis, the relationship between the velocity of the ultrasonic wave in the sample and the moisture is displayed in Figure 6. In the graphic, we see that the velocity of the ultrasonic wave in different types of wood sample decreases linearly with increasing moisture. The slope and correlation in the graph for each type of wood are: Alba (Albizzia Falcata Back) (slope = – 0.015, R2 = 0.831) Keruing (DipterocarpusSpp) (slope = – 0.017, R2 = 0.893) Borneo (Dryobalanops Camphora) (slope = – 0.013, R2 = 0.893) Jati (Tectona Grandis) (slope = – 0.041, R2 = 0.816).
+
+where:
 
 ## 5 References
 

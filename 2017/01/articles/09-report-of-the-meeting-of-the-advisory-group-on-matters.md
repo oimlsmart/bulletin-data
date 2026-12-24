@@ -14,9 +14,9 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-**Paul Dixon**
-
 ## Introduction
+
+BIML Director;
 
 The CEEMS Advisory Group was established at the 48th CIML Meeting under CIML Resolution 2013/9. It was set up following a proposal from China to establish a leadership mechanism to provide guidance to the OIML on its activities associated with Countries and Economies with Emerging Metrology Systems (CEEMS).
 
@@ -30,13 +30,13 @@ In the April 2016 Bulletin, CIML President Mr. Peter Mason presented an analysis
 
 2016 Advisory Group meeting The 2016 meeting of the Advisory Group took place on 17 October prior to the 51st CIML Meeting in conjunction with the Regional Legal Metrology Organizations (RLMO) Round Table. In the absence of Mr. Pu Changcheng the meeting was chaired by Mr. Peter Mason, with secretariat support provided by Mr. Guo Su of AQSIQ, P.R. China. The meeting was well attended with representatives from each RLMO, co-opted experts and a number of CIML Members.
 
+Mr. Guo Su provided a report on the activities that have taken place under the authority of or supported by the Advisory Group since it was established in 2013. The key achievements during that time were:
+
 The meeting began with a discussion on the composition of the Advisory Group as set out in the Terms of Reference (ToR) on the OIML website. It was agreed that membership of the Advisory Group should continue to comprise of:
 
 The Advisory Group Chair;
 
 The CIML President and Vice-Presidents;
-
-BIML Director;
 
 Advisory Group Secretariat;
 
@@ -49,8 +49,6 @@ Individual experts co-opted by the Advisory Group and that it should continue to
 It was emphasised that it was important that there were sufficient members from CEEMS countries.
 
 However, it was also considered to be equally important to encourage participation from people that have an interest and relevant experience.
-
-Mr. Guo Su provided a report on the activities that have taken place under the authority of or supported by the Advisory Group since it was established in 2013. The key achievements during that time were:
 
 Terms of Reference developed;
 

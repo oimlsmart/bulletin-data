@@ -75,8 +75,6 @@ source_pdf: oiml_bulletin_oct_2013.pdf
 series_continuation: false
 ---
 
-**Furio Cascetta**
-
 ## Abstract
 
 This paper presents two calibration results carried out by means of two different, independent, accredited metrology laboratories, on two samples of commercial CTTMFs (capillary type thermal mass flowmeter), for natural gas in domestic/residential (G4) applications. The aim of this study is to evaluate the degree of metrological agreement between different calibration results, by means of the assessment of a suitable factor (compatibility index, also known as normalized error). This application study is quite interesting in the field of “legal metrology”, where conformity assessment is required in order to ensure the adequate behaviour of a domestic gas meter.
@@ -99,9 +97,13 @@ turbine meters, differential pressure meters;
 
 new technology-based meters: ultrasonic meters, thermal mass flowmeters, Coriolis meters.
 
+New technology-based gas meters are usually static, smart (fully electronic or digital meters) and therefore typically have a more stable metrological performance. In addition, mass flow metering technologies (Coriolis GAS MEASUREMENT Calibration results of a new generation capillary type thermal mass flowmeter for natural gas FURIO CASCETTA, Seconda Università di Napoli, D.I.I.I., Italy FRANCESCO RAMPAZZO, Metersit, Padova, Italy GIUSEPPE ROTONDO, Seconda Università di Napoli, D.I.I.I., Italy 5
+
 2 conversion device:
 
 auxiliary instrument for the conversion of gas volume in function of its pressure, temperature and compressibility factor; such types of instruments are usually not required for domestic gas metering. A gas volume converter is usually composed of (i) a pressure probe (such as a piezo-resistive sensor), (ii) a temperature probe (such as a 4-wire platinum resistance detector), (iii) an electronic unit which converts the gas volume measured/registered by the meter (gas sensor) into “reference thermodynamic conditions” (or reference conditions: 1.013 bar and 15 °C) through the standard formula (compliant to AGA NX19, AGA8, S-GERG):
+
+The gas volume converter typically also has a function of data storage (local data logger) and remote data transmission through several integrated communication media and protocols. Traditional mechanical gas meters are analogue (dynamic), and are therefore influenced by the effects of wear (more sensitive to performance degradation pattern).
 
 (1) where:
 
@@ -116,16 +118,6 @@ Tb = reference (base) temperature (15 °C = 288 K);
 pm = gas pressure in operating conditions (bar);
 
 pb = reference (base) pressure (1.013 bar= 1013 hPa); zm = compressibility factor in operating conditions (-); zb= compressibility factor in reference (base) conditions (-).
-
-The gas volume converter typically also has a function of data storage (local data logger) and remote data transmission through several integrated communication media and protocols. Traditional mechanical gas meters are analogue (dynamic), and are therefore influenced by the effects of wear (more sensitive to performance degradation pattern).
-
-New technology-based gas meters are usually static, smart (fully electronic or digital meters) and therefore typically have a more stable metrological performance. In addition, mass flow metering technologies (Coriolis GAS MEASUREMENT Calibration results of a new generation capillary type thermal mass flowmeter for natural gas FURIO CASCETTA, Seconda Università di Napoli, D.I.I.I., Italy FRANCESCO RAMPAZZO, Metersit, Padova, Italy GIUSEPPE ROTONDO, Seconda Università di Napoli, D.I.I.I., Italy 5
-
-6 Gas enters the meter and is divided into two flow paths; in both, laminar flow is ensured: in the bypass capillary tube by the very small diameter of the capillary, and in the main tube by the pressure dropper/laminar flow element. Most of the flow (mm = main mass flow rate) goes through the main pipe with pressure dropper: the pressure drop (p1 – p2) forces a small fraction (mc = capillary mass flow rate) of flow through the bypass capillary tube.
-
-At the maximum flowrate, the pressure dropper placed in the main gas flow generates a pressure drop typically &lt; 2 mbar. Less than 1 % (a very small amount) of the gas stream, i.e. the mass flow rate in the capillary circuit (mc) is thereby forced to flow through the bypass capillary tube and over the sensor.
-
-In the micro-thermal mass flow sensor, the temperature difference between two temperature sensors placed symmetrically upstream and downstream of the micro heater (see Figure 2) detects the passage of gas flow. If no gas is flowing over the sensor, the two thermo-elements measure the same rise in temperature (see Figure 2). If a gas stream flows through the micro heater the temperature symmetry is disturbed, and the asymmetry can be expressed as a temperature difference between the two temperature sensors (see Figure 2). This temperature difference signal, which exists in the form of a voltage difference (thermopile), is processed in the analogue part of the sensor chip and then digitalized in the digital part. This measurement signal (voltage difference) is proportional to the mass flowrate of the gas flowed over the sensorchip. Basically, the micro-thermal mass flow sensor uses the thermal properties of the gas to directly measure the mass flow rate (considering the electric power supply, Qel , provided to the micro heater as being equal to the thermal power, Qth, generated by the Joule’s effect (RI2) and lost to the gas flow by means of forced convective heat transfer (see ISO 14511:2001):
 
 Qel = RI2 = Qth = mccpDT (2) and thermal) do not require an external volume conversion unit, since they directly display the gas volume expressed in reference/standard thermodynamic conditions.
 
@@ -147,6 +139,30 @@ Figure 1 Basic elements of a by-pass capillary thermal mass flowmeter Figure 2 T
 
 ![](../figures/fig-p007-02.png)
 
+6 Gas enters the meter and is divided into two flow paths; in both, laminar flow is ensured: in the bypass capillary tube by the very small diameter of the capillary, and in the main tube by the pressure dropper/laminar flow element. Most of the flow (mm = main mass flow rate) goes through the main pipe with pressure dropper: the pressure drop (p1 – p2) forces a small fraction (mc = capillary mass flow rate) of flow through the bypass capillary tube.
+
+At the maximum flowrate, the pressure dropper placed in the main gas flow generates a pressure drop typically &lt; 2 mbar. Less than 1 % (a very small amount) of the gas stream, i.e. the mass flow rate in the capillary circuit (mc) is thereby forced to flow through the bypass capillary tube and over the sensor.
+
+In the micro-thermal mass flow sensor, the temperature difference between two temperature sensors placed symmetrically upstream and downstream of the micro heater (see Figure 2) detects the passage of gas flow. If no gas is flowing over the sensor, the two thermo-elements measure the same rise in temperature (see Figure 2). If a gas stream flows through the micro heater the temperature symmetry is disturbed, and the asymmetry can be expressed as a temperature difference between the two temperature sensors (see Figure 2). This temperature difference signal, which exists in the form of a voltage difference (thermopile), is processed in the analogue part of the sensor chip and then digitalized in the digital part. This measurement signal (voltage difference) is proportional to the mass flowrate of the gas flowed over the sensorchip. Basically, the micro-thermal mass flow sensor uses the thermal properties of the gas to directly measure the mass flow rate (considering the electric power supply, Qel , provided to the micro heater as being equal to the thermal power, Qth, generated by the Joule’s effect (RI2) and lost to the gas flow by means of forced convective heat transfer (see ISO 14511:2001):
+
+The sensor chip detects the mass flow rate in the capillary tube (mc): if the flow is laminar in both the circuits (the capillary one and the main one) the ratio mc/mm (mass flow rate in the capillary circuit/mass flow rate in the main pipe) is constant (typically equal to the ratio between the cross section areas Ac/Am).
+
+A is the cross section of flow at nozzle throat (m²), M is the molar mass of the gas (kg/mol), m is the mass flow rate (kg/s), p is the upstream gas pressure, at the nozzle inlet (Pa), r is the ratio of the universal ideal gas constant to molar mass of the gas (J/kg K), R is the universal ideal gas constant (J mol -1K-1), T is the upstream gas temperature, at the nozzle inlet (K), Cd is the discharge coefficient, Cc is the critical flow factor.
+
+The sensor uses the basic principle that each gas molecule has the specific ability to pick up heat (forced convective heat transfer). This property, called the specific heat for a constant pressure (cp), directly relates to the mass and physical structure of the molecule and can be determined experimentally. The physical structure of molecules varies widely from gas to gas, as does the specific heat, cp, which varies depending on the gas composition and temperature (for a gas with a “real” behavior, not ideal gas). Changes in cp also imply changes in the thermal conductivity λ of the gas, since the thermal diffusivity a of the gas is a = λ/(cp ⋅ r), where r is the gas density.
+
+The gas sensitivity (or gas identification/recognition) represents a crucial feature for the measurement reliability. Nowadays, the new and improved generations of CTTMF are able to sense gas composition, providing possible corrections to all current gas families (compliant to EN 437:2009).
+
+## 3 Calibration technologies
+
+Gas metering in legal metrology utilizes the meters mainly as volume counters (meter reading expressed in m3) rather than as volumetric flow meters (meter reading expressed in m3/s).
+
+In the case of a thermal mass flowmeter, the gas volume – expressed at stated thermodynamic condi- Figure 3 prover (primary calibration) measurement scheme
+
+![](../figures/fig-p008-01.png)
+
+8 where:
+
 tions: i.e. volume at reference conditions (or base conditions or standard conditions) – is inferred from the measurement of the mass flow rate (by density conversion).
 
 The percentage error e (%) (also called deviation) is defined as follows:
@@ -163,47 +179,11 @@ secondary calibration (also called “referencecalibration”), in which the gas
 
 ### 3.1 Primary calibration volume standard
 
-The bell prover principle of operation consists in measuring the time interval required to collect a known volume of gas at a measured temperature and pressure. The bell prover typically is composed (see Figure 3) of a cylindrical tank which forms an annulus filled with sealing oil. Into this annulus is placed the bell, open at the bottom and having a dome-shaped top. Its weight is where:
-
-Qel is the heat power produced by the micro heater [W], Qth is the heat power transferred to the gas flow [W], R is electrical resistance [W], I is current intensity [A], mc is the mass flow rate in the capillary bypass [kg/s], cp is specific heat of the gas at constant pressure [J/(kg K)], DT = T2 – T1 is the net difference in gas temperature [K], T1 is the temperature detected by the upstream sensor [K], T2 is the temperature detected by the downstream sensor [K].
-
-The sensor chip detects the mass flow rate in the capillary tube (mc): if the flow is laminar in both the circuits (the capillary one and the main one) the ratio mc/mm (mass flow rate in the capillary circuit/mass flow rate in the main pipe) is constant (typically equal to the ratio between the cross section areas Ac/Am).
-
-The sensor uses the basic principle that each gas molecule has the specific ability to pick up heat (forced convective heat transfer). This property, called the specific heat for a constant pressure (cp), directly relates to the mass and physical structure of the molecule and can be determined experimentally. The physical structure of molecules varies widely from gas to gas, as does the specific heat, cp, which varies depending on the gas composition and temperature (for a gas with a “real” behavior, not ideal gas). Changes in cp also imply changes in the thermal conductivity λ of the gas, since the thermal diffusivity a of the gas is a = λ/(cp ⋅ r), where r is the gas density.
-
-The gas sensitivity (or gas identification/recognition) represents a crucial feature for the measurement reliability. Nowadays, the new and improved generations of CTTMF are able to sense gas composition, providing possible corrections to all current gas families (compliant to EN 437:2009).
-
-## 3 Calibration technologies
-
-Gas metering in legal metrology utilizes the meters mainly as volume counters (meter reading expressed in m3) rather than as volumetric flow meters (meter reading expressed in m3/s).
-
-In the case of a thermal mass flowmeter, the gas volume – expressed at stated thermodynamic condi- Figure 3 prover (primary calibration) measurement scheme
-
-![](../figures/fig-p008-01.png)
-
-8 where:
-
-A is the cross section of flow at nozzle throat (m²), M is the molar mass of the gas (kg/mol), m is the mass flow rate (kg/s), p is the upstream gas pressure, at the nozzle inlet (Pa), r is the ratio of the universal ideal gas constant to molar mass of the gas (J/kg K), R is the universal ideal gas constant (J mol -1K-1), T is the upstream gas temperature, at the nozzle inlet (K), Cd is the discharge coefficient, Cc is the critical flow factor.
-
-Typical extended uncertainties of a secondary standard (flow nozzle) range from ±0.30 to ±0.60 % (with a coverage factor k=2, i.e. 95 % coverage interval);
-
-## 4 Calibration and metrological compatibility
-
-The metrological characterization of a gas meter, in legal metrology applications, is carried out by means of suitable calibration. The main aim of the gas meter calibration is to determine the measurement errors, and the comparison with the MPE.
-
-For the two tested G4 capillary type thermal mass CTTMF gas meters (called “meter A” and “meter B”
-
-below) the maximum permissible errors are:
-
-± 3 % for Qmin ≤ Q ≤ Qt ;
-
-± 1.5 % for Qt ≤ Q ≤ Qmax, where Qt is the transitional flow rate that divides the flowrate range into two fields (the upper and the lower zones).
-
-The minimum uncertainty (or the BMC) of the test facilities during the test are the following (for k=2): nearly balanced by counterweights so that it can be raised or lowered by a small differential pressure (0.3 kPa) to collect and measure a volume of gas.
-
 A smaller counterweight is mounted on a cam so that it provides a correction for buoyancy effects as the bell immersion in the sealing liquid changes. Rollers and guide rods provide lateral stability in the bell position as it moves upwards. A control valve system provides firstly the filling of the bell by means of an air blower, and then (switching the position open/close of the valves) the gas contained in the bell flows through the meter under test for different fixed flow rate values. The accurate measurement of the gas volume depends on the bell position assessment (by index), measured either manually (by a graduated scale) or automatically (by an opto-electronic system).
 
 Typical extended uncertainties of a primary standard bell prover range from ±0.10 to ±0.30 % (with a coverage factor k=2, i.e. 95 % coverage interval);
+
+Typical extended uncertainties of a secondary standard (flow nozzle) range from ±0.30 to ±0.60 % (with a coverage factor k=2, i.e. 95 % coverage interval);
 
 ### 3.2 Secondary calibration volume standard
 
@@ -219,21 +199,19 @@ The characteristic sonic nozzle equation is as follows:
 
 ![](../figures/fig-p009-01.png)
 
-9 En1,2 ≤ 1 indicates that the metrological agreement is good (full metrological compatibility between couples of calibration measurements).
+## 4 Calibration and metrological compatibility
 
-Eni,j &gt; 1 means that the difference between the two error values determined by different calibrations cannot be covered by the uncertainty of the same difference; in other words, the two calibration results are not mutually compatible and therefore the calibration performances of the two laboratories must be improved and “aligned”.
+The metrological characterization of a gas meter, in legal metrology applications, is carried out by means of suitable calibration. The main aim of the gas meter calibration is to determine the measurement errors, and the comparison with the MPE.
 
-## 5 Discussion and conclusions
+For the two tested G4 capillary type thermal mass CTTMF gas meters (called “meter A” and “meter B”
 
-In Tables 1 and 2 the calibration results obtained respectively in the primary standard calibration laboratory (Lab 1) and in the secondary standard calibration laboratory (Lab 2) are reported.
+below) the maximum permissible errors are:
 
-In Figures 5 and 6 the calibration results plotted with respect to the MPE are shown.
+± 3 % for Qmin ≤ Q ≤ Qt ;
 
-In Table 3 the values of the compatibility index between the primary standard and the secondary standard calibration approaches are reported.
+± 1.5 % for Qt ≤ Q ≤ Qmax, where Qt is the transitional flow rate that divides the flowrate range into two fields (the upper and the lower zones).
 
-It should be noted that the method of determining the normalized errors is based on the hypothesis that no changes in status (or in performance) of the instrument under test occur. Possible, unavoidable, slight changes of the meter status (caused by transportation and storage condition) can affect the calibration results. In the case study presented here, the the time period in which the calibrations were performed is about 15 months. The good agreement of the calibration results is probably due to the static measurement principle of the CTTMF.
-
-Finally, it is possible to summarize the following conclusions for the new generation of CTTMFs tested: Bell prover - primary calibration rig:
+The minimum uncertainty (or the BMC) of the test facilities during the test are the following (for k=2): nearly balanced by counterweights so that it can be raised or lowered by a small differential pressure (0.3 kPa) to collect and measure a volume of gas.
 
 BMCLab 1 = ± 0.30 % (for all the test flow rates).
 
@@ -257,6 +235,22 @@ For each test flow rate, the extended uncertainty (ULab) of the calibration labo
 
 is the type A uncertainty (i.e. the ratio between the experimental standard deviation “s” of a series of six measurement repetitions, and the square root of the number of repetitions N=6), uB is the type B uncertainty occurred during actual measurements (also called CMC o BMC), UCLab is the combined standard uncertainty, k is the coverage factor, usually chosen to ensure a 95 % coverage interval.
 
+9 En1,2 ≤ 1 indicates that the metrological agreement is good (full metrological compatibility between couples of calibration measurements).
+
+Eni,j &gt; 1 means that the difference between the two error values determined by different calibrations cannot be covered by the uncertainty of the same difference; in other words, the two calibration results are not mutually compatible and therefore the calibration performances of the two laboratories must be improved and “aligned”.
+
+## 5 Discussion and conclusions
+
+In Tables 1 and 2 the calibration results obtained respectively in the primary standard calibration laboratory (Lab 1) and in the secondary standard calibration laboratory (Lab 2) are reported.
+
+In Figures 5 and 6 the calibration results plotted with respect to the MPE are shown.
+
+In Table 3 the values of the compatibility index between the primary standard and the secondary standard calibration approaches are reported.
+
+It should be noted that the method of determining the normalized errors is based on the hypothesis that no changes in status (or in performance) of the instrument under test occur. Possible, unavoidable, slight changes of the meter status (caused by transportation and storage condition) can affect the calibration results. In the case study presented here, the the time period in which the calibrations were performed is about 15 months. The good agreement of the calibration results is probably due to the static measurement principle of the CTTMF.
+
+Finally, it is possible to summarize the following conclusions for the new generation of CTTMFs tested: Bell prover - primary calibration rig:
+
 Table 3 Compatibility index of the two calibrations (Lab 1 vs. Lab 2)
 
 10 Table 1 Results of the primary calibration Table 2 Results of the secondary calibration Figure 5 Comparison between the calibration results carried out in the two different laboratories on the same meter A Figure 6 Comparison between the calibration results carried out in the two different laboratories on the same meter B
@@ -264,6 +258,18 @@ Table 3 Compatibility index of the two calibrations (Lab 1 vs. Lab 2)
 ![](../figures/fig-p011-01.png)
 
 ![](../figures/fig-p011-02.png)
+
+1) for both the tested meters the errors are within the MPE;
+
+2) the two calibration results show a satisfactory compatibility index;
+
+3) the calibration results obtained in the two different test laboratories are in good agreement: such a feature is particularly interesting and meaningful since the two calibration approaches are quite different: in the primary calibration rig (using the bell prover) the primary measured quantity is the gas volume and the flow rate is inferred from the test time measurement; instead in the secondary calibration rig (using critical nozzle) the primary measured quantity is the gas flow rate, and the gas volume is inferred also measuring the test time;
+
+The bell prover principle of operation consists in measuring the time interval required to collect a known volume of gas at a measured temperature and pressure. The bell prover typically is composed (see Figure 3) of a cylindrical tank which forms an annulus filled with sealing oil. Into this annulus is placed the bell, open at the bottom and having a dome-shaped top. Its weight is where:
+
+Qel is the heat power produced by the micro heater [W], Qth is the heat power transferred to the gas flow [W], R is electrical resistance [W], I is current intensity [A], mc is the mass flow rate in the capillary bypass [kg/s], cp is specific heat of the gas at constant pressure [J/(kg K)], DT = T2 – T1 is the net difference in gas temperature [K], T1 is the temperature detected by the upstream sensor [K], T2 is the temperature detected by the downstream sensor [K].
+
+4) a slight misalignment occurred only for Meter A at the minimum flow rate (Qmin).
 
 11 WELMEC guide 8.1 (issue 1), Guide on Terms and definitions in MID and their relation to terms defined in other international metrologically relevant documents, June 2006.
 
@@ -282,14 +288,6 @@ EN 437:2009, Test gases – Test pressures – Appliance categories.
 Cascetta F., Rotondo G., Vacchina M.: A comparison among the new domestic smart static gas meters, To contact the Authors:
 
 Furio Cascetta furio.cascetta@unina2.it Francesco Rampazzo francesco.rampazzo@metersit.com Giuseppe Rotondo giuseppe.rotondo@unina2.it
-
-1) for both the tested meters the errors are within the MPE;
-
-2) the two calibration results show a satisfactory compatibility index;
-
-3) the calibration results obtained in the two different test laboratories are in good agreement: such a feature is particularly interesting and meaningful since the two calibration approaches are quite different: in the primary calibration rig (using the bell prover) the primary measured quantity is the gas volume and the flow rate is inferred from the test time measurement; instead in the secondary calibration rig (using critical nozzle) the primary measured quantity is the gas flow rate, and the gas volume is inferred also measuring the test time;
-
-4) a slight misalignment occurred only for Meter A at the minimum flow rate (Qmin).
 
 ## References
 

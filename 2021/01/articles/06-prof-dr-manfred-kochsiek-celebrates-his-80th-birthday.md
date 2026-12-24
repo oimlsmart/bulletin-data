@@ -28,11 +28,19 @@ source_pdf: oiml_bulletin_jan_2021.pdf
 series_continuation: false
 ---
 
+Prof. Dr. Manfred Kochsiek celebrates his 80th birthday!
+
+DR ROMAN SCHWARTZ, CIML President
+
+![](../figures/fig-p024-01.png)
+
 On 5 February 2021 Professor Dr. Manfred Kochsiek, CIML Past Acting President and Honorary Member, will celebrate his 80th birthday. In the name of the OIML and of his many longstanding metrology colleagues worldwide, I congratulate him on this occasion and wish him all the best for many more years to come!
 
 This date also marks a very special anniversary that only a few can celebrate: almost 50 years of commitment and faithful service to (legal) metrology and to the OIML! These two anniversaries are reason enough to prompt me to shine the spotlight on his outstanding career and to share his achievements with the metrology community in this edition of the OIML Bulletin.
 
 Manfred Kochsiek was born in 1941 in Gadderbaum near Bielefeld, Germany. He studied mechanical engineering at the Technical University of Hanover and graduated in 1966. As a young graduate mechanical engineer, Manfred started working at the PTB in Braunschweig on 15 April 1966, initially as a scientific assistant in the field of industrial metrology.
+
+In the field of weighing technology, Manfred was significantly involved in the revision of OIML Recommendations Nos. 3 and 28 in the 1970s, important forerunners of today’s OIML R 76, which harmonizes the technical and metrological requirements for nonautomatic weighing instruments almost worldwide. In 1988 he became CIML Member for West Germany and from 1990 CIML Member for the reunited Germany.
 
 After his doctorate as Dr.-Ing. at the Faculty of Mechanical Engineering of the Technical University of Hanover in 1972, he took over a number of key tasks at the PTB. Subsequently, he became Head of the “Mass Unit” and “Mechanical Weighing Instruments” laboratories in 1974, Head of the “Mass Unit and Weighing Instruments” department in 1979, Head of the “Technical-Scientific Services” division and Head of the “Metrological Development Cooperation” Presidential Staff Unit in 1985.
 
@@ -40,15 +48,7 @@ During this time, questions about the international integration of the PTB in th
 
 In addition to his tasks at the PTB, from the very beginning Manfred Kochsiek dedicated a considerable part of his professional career to international cooperation, firstly in the scientific field of mass metrology as BIPM rapporteur for the Consultative Committee “Mass and Derived Quantities” (CCM). Here, together with the responsible person at the BIPM, Mr. Girard, he achieved, among other things, fundamental research results on the most important influencing factors in mass determinations of high accuracy, such as air buoyancy correction and the influence of adsorption layers on the HAPPY BIRTHDAY!
 
-Prof. Dr. Manfred Kochsiek celebrates his 80th birthday!
-
-DR ROMAN SCHWARTZ, CIML President
-
-![](../figures/fig-p024-01.png)
-
 surface of mass standards, which ultimately contributed to the redefinition of the kilogram in 2018.
-
-In the field of weighing technology, Manfred was significantly involved in the revision of OIML Recommendations Nos. 3 and 28 in the 1970s, important forerunners of today’s OIML R 76, which harmonizes the technical and metrological requirements for nonautomatic weighing instruments almost worldwide. In 1988 he became CIML Member for West Germany and from 1990 CIML Member for the reunited Germany.
 
 From 1991 to 2003 he was CIML Vice President, from 2003 to 2005 CIML Acting President, and in 2006, on the occasion of his retirement, he was appointed Honorary Member of the CIML.
 

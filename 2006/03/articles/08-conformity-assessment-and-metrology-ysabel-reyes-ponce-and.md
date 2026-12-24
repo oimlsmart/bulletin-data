@@ -56,6 +56,10 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
+Conformity assessment is present in each of the stages of a product’s life-cycle [4], shown in Fig. 1 with remarks made by A. El-Tawil.
+
+(10) (10) (1) (1) (1) (9) (9) (2) (2) (2) (8) (8) (3) (3) (3) (7) (7) (6) (6) (4) (4) (4) Sales and Distribution Installation Servicing Market research Design and development Process planning Contracting Production and verification Supplies Acquisition Packaging and Storage Fig. 1 Product’s life-cycle
+
 ## 1 Introduction
 
 Conformity assessment is defined as the demonstration that the specified requirements for a product, process, system, person or body are fulfilled [1], and its field includes such activities as testing, inspection, certification, and accreditation of conformity assessment bodies. Also defined are the terms requirement as a stated need or expectation, generally implicit or obligatory, and specified requirement, which is declared, for example, in a document, and could be a product standard and specifications or society-stated legal regulations of another kind [2].
@@ -64,9 +68,9 @@ In this paper we try to approach the topic of conformity assessment when the “
 
 ## 2 Developments in conformity assessment
 
-Conformity assessment aims to provide confidence in the quality of the assessed item, and since each of its techniques and activities contributes to that confidence they can be represented as a pyramid, on whose top we find the most complex and important activities to achieve such a desired level of confidence [3].
+CONFORMITY ASSESSMENT Conformity assessment and metrology YSABEL REYES PONCE and ALEJANDRA R. HERNÁNDEZ LEONARD National Metrology Research Institute, NC - CITMA, Cuba
 
-Conformity assessment has a functional approach
+Conformity assessment aims to provide confidence in the quality of the assessed item, and since each of its techniques and activities contributes to that confidence they can be represented as a pyramid, on whose top we find the most complex and important activities to achieve such a desired level of confidence [3].
 
 [1] through three functions that satisfy a need or a request to demonstrate that specified requirements are fulfilled, namely:
 
@@ -82,6 +86,8 @@ complete information about the fulfillment of requirements specified by the obje
 
 before the important decision on whether or not the object of conformity assessment has been shown to reliably fulfill specified requirements, ending with a statement based on a decision taken after the review that the specified requirements have been fulfilled.
 
+Conformity assessment has a functional approach
+
 Such demonstration can strengthen the statements that the specified requirements have been fulfilled and make them more reliable, thus providing more confidence among users [1]. In general, the standards used are “specified requirements”, since they represent a wide consensus of what is pursued in a given situation. As a result, conformity assessment is often deemed to be a standardrelated activity [1]. Conformity assessment involves various levels, all of which are committed to product quality. In this connection, a laboratory is conducting an internal conformity assessment when it pays attention to the fulfillment of requirements that prove its competence, as in the case of a supplier’s conformity statement which is made by the supplier himself to provide a certain confidence but falls short of a certification process [3].
 
 Conformity is also assessed when a given product is found to fulfill the requirements specified in normative documents concerning quantified parameters and tests, and the relevant certificate is issued. Certification entails highly complicated processes and decisions and many demanding requirements laid down in relevant International Standards and Guides and periodically evaluated by the accreditation body, and also because of its third-party status that makes it independent from the manufacturer and the buyer, free of any conflict of interests in its assessments, and therefore highly reliable [3].
@@ -90,7 +96,21 @@ As conformity assessment bodies, the testing and calibration laboratories must p
 
 Consequently, the accreditation body is assessing conformity when it evaluates the competence of a laboratory to work in a given nomenclature.
 
-CONFORMITY ASSESSMENT Conformity assessment and metrology YSABEL REYES PONCE and ALEJANDRA R. HERNÁNDEZ LEONARD National Metrology Research Institute, NC - CITMA, Cuba
+Accreditation provides the necessary confidence that the conformity of a product, service or management system has been assessed with the sufficient degree of objectivity, impartiality and competence [3].
+
+In this regard it is important to mention peer assessment, defined as the conformity assessment system applied to a body by representatives of other bodies that are members of, or applicants to, an agreement group [1], and it is one of the most important definition activities in the field of metrology.
+
+## 3 Metrology and trade
+
+Measurements have to become international, for the world’s economy is defined by worldwide trade [5].
+
+Today’s global economy depends on safe and reliable, internationally accepted measurements and tests.
+
+Add to all this that recognition of the role played by both metrology and measuring and testing systems as the mainstay of social and economic development is growing at international level and will help eliminate TBTs, mainly in developing countries [6].
+
+Today’s metrology is based on broad and close cooperation and collaboration worldwide. It is no longer
+
+![](../figures/fig-p037-01.png)
 
 possible today for metrology bodies to carry out their work by themselves and only with their own resources. They need to share resources and services with neighboring countries, and each national body must specialize in specific, complementary technical fields and rely on bodies from other countries for other fields as the only way to fulfill their assignments. International harmonization, mutual confidence and mutual recognition among legal metrology bodies and authorities are needed to facilitate trade.
 
@@ -109,26 +129,6 @@ The checking of measuring instrument conformity to ensure that they give correct
 - Assessment of qualitative and quantitative tests to make sure the instrument meets the legal requirements; and
 
 - A decision to approve the instrument if the assessment is satisfactory and apply the relevant marks and certificates, for instance, the verification mark.
-
-Accreditation provides the necessary confidence that the conformity of a product, service or management system has been assessed with the sufficient degree of objectivity, impartiality and competence [3].
-
-In this regard it is important to mention peer assessment, defined as the conformity assessment system applied to a body by representatives of other bodies that are members of, or applicants to, an agreement group [1], and it is one of the most important definition activities in the field of metrology.
-
-Conformity assessment is present in each of the stages of a product’s life-cycle [4], shown in Fig. 1 with remarks made by A. El-Tawil.
-
-(10) (10) (1) (1) (1) (9) (9) (2) (2) (2) (8) (8) (3) (3) (3) (7) (7) (6) (6) (4) (4) (4) Sales and Distribution Installation Servicing Market research Design and development Process planning Contracting Production and verification Supplies Acquisition Packaging and Storage Fig. 1 Product’s life-cycle
-
-## 3 Metrology and trade
-
-Measurements have to become international, for the world’s economy is defined by worldwide trade [5].
-
-Today’s global economy depends on safe and reliable, internationally accepted measurements and tests.
-
-Add to all this that recognition of the role played by both metrology and measuring and testing systems as the mainstay of social and economic development is growing at international level and will help eliminate TBTs, mainly in developing countries [6].
-
-Today’s metrology is based on broad and close cooperation and collaboration worldwide. It is no longer
-
-![](../figures/fig-p037-01.png)
 
 We must point out that using legally verified instruments within the framework of Quality Management sometimes poses a problem since only the maximum permissible error is established for instruments without an explicit statement about uncertainty, which makes users feel concerned about equivalence and the measurement results given by calibrated and verified instruments [8].
 
@@ -172,12 +172,6 @@ In this regard, the OIML also produces Recommendations for measurements in the v
 
 ![](../figures/fig-p038-02.png)
 
-For instance, the US Food and Drug Administration which modified the regulation on bottled water quality regarding the requirement “permissible level of arsenic concentration”.
-
-In El Salvador, the minimum specifications regarding quality and testing methods of oil products such as asphalt and asphaltic emulsions, among others used in pavement construction and treatment are reviewed, as well as other products such as civil aviation kerosene and fuel.
-
-In China, regulations are periodically updated and made available for the metrological supervision of prepackaged products. Mutual recognition of Certificates in international trade is an advantage for society and for the manufacturers of measuring instruments in particular, since they can dispense with testing and conformity assessment. Ideal for a manufacturer would be worldwide acceptance of a Certificate for a test carried out once by a selected laboratory, as shown in Fig. 4 [12].
-
 Among the regulations linked with this topic, we can point out OIML D 19 on Pattern evaluation and approval
 
 [13] which assesses the conformity of instruments to their patterns and plays a major role in laying down guidelines to know or specify the following:
@@ -220,21 +214,27 @@ Any problems that can become a TBT may be notified by the WTO at the earliest st
 
 Harmonization
 
+For instance, the US Food and Drug Administration which modified the regulation on bottled water quality regarding the requirement “permissible level of arsenic concentration”.
+
+In El Salvador, the minimum specifications regarding quality and testing methods of oil products such as asphalt and asphaltic emulsions, among others used in pavement construction and treatment are reviewed, as well as other products such as civil aviation kerosene and fuel.
+
+In China, regulations are periodically updated and made available for the metrological supervision of prepackaged products. Mutual recognition of Certificates in international trade is an advantage for society and for the manufacturers of measuring instruments in particular, since they can dispense with testing and conformity assessment. Ideal for a manufacturer would be worldwide acceptance of a Certificate for a test carried out once by a selected laboratory, as shown in Fig. 4 [12].
+
 - Physical Units (SI)
 
 - Legislation
-
-- Norms of products
-
-- Calibration and test procedures
-
-- Conformity assessment Mutual trust
 
 - Interlaboratory comparisons
 
 - Systems of quality
 
+- Norms of products
+
 - Accreditation or self-declaration
+
+- Calibration and test procedures
+
+- Conformity assessment Mutual trust
 
 - Mutual recognition agreements Test once and for all World acceptance of the Certificates Fig. 4 Steps for the Global Measurement System
 

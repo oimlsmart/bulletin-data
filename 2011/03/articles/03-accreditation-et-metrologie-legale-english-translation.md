@@ -40,13 +40,11 @@ source_pdf: oiml_bulletin_jul_2011.pdf
 series_continuation: false
 ---
 
-**Gérard Lagauterie and Gilles Pecchioli**
-
 ## 1 Objet
 
-L’accréditation est considérée aujourd’hui comme le moyen de référence pour qu’un organisme démontre sa compétence. Ceci dans tous les domaines où elle peut s’appliquer.
-
 Le présent article relate les cas où la métrologie légale peut recourir à l’accréditation, sous toutes ses formes, sur la base de l’expérience française en ce domaine. Il expose les solutions retenues pour y parvenir et les relations induites entre l’administration française responsable de la métrologie légale, aujourd’ hui le Bureau de la métrologie, au sein du ministère chargé de l’industrie, et l’organisme français d’accréditation, le Cofrac. Il indique au paragraphe 4.2, l’ensemble des actions que l’Etat doit mener en vue d’imposer l’accréditation aux organismes chargés d’opérations du contrôle métrologique.
+
+La métrologie légale, comme indiqué ci-dessus, relève du Bureau de la métrologie, sous l’autorité du ministre chargé de l’industrie et, bien évidemment, de la hiérarchie intermédiaire. Le Bureau de la métrologie est chargé principalement :
 
 Le présent article fait également le point de situation en Europe et au sein de la communauté de l’OIML.
 
@@ -66,8 +64,6 @@ Le COFRAC, association Loi 1901, est reconnu par décret comme unique organisme 
 
 Ainsi, concernant les laboratoires d’étalonnages accrédités, un rapport sur les résultats émis sous accréditation assure le raccordement de l’étalon ou de l’équipement de mesure associé au Système international d’unités (SI). Le Cofrac est donc un rouage essentiel de la métrologie industrielle.
 
-La métrologie légale, comme indiqué ci-dessus, relève du Bureau de la métrologie, sous l’autorité du ministre chargé de l’industrie et, bien évidemment, de la hiérarchie intermédiaire. Le Bureau de la métrologie est chargé principalement :
-
 d’élaborer la réglementation, de veiller à sa bonne application, de désigner certains organismes de certification en métrologie légale, à caractère national, d’animer et de coordonner l’activité des services de L’Etat chargés du contrôle dans les régions et des organismes, des relations internationales en métrologie légale.
 
 Chacune de ces trois formes de métrologie ne peut pas s’exercer sans se préoccuper des deux autres :
@@ -78,9 +74,11 @@ les unités de mesure sont définies par la métrologie scientifique, mais sont 
 
 métrologie et raccordement aux étalons Dans de nombreux pays, l’accréditation des laboratoires de métrologie relève du domaine volontaire et n’est donc pas directement imposée par la métrologie légale. Elle ne répond donc pas à l’objet principal de cet article. Néanmoins, pour ne pas risquer que cet article soit considéré incomplet, le sujet sera rapidement abordé. L’accréditation des laboratoires d’étalonnage sur la base du référentiel constitué par la norme NF EN ISO/CEI 17025 : Prescriptions générales concernant la compétence des laboratoires d’étalonnages et d’essais, est devenu incontournable au titre des chaînes d’étalonnage, en France, depuis le début des années 2000. La première accréditation délivrée à un laboratoire d’étalonnage (suivant le guide ISO/CEI 25) date quant à elle de 1973.
 
+Les entités responsables de chacun des domaines ont toujours entretenu de bonnes relations et des agents de la métrologie légale ont de tout temps participé aux travaux des chaînes d’étalonnage dans les domaines intéressant la métrologie légale. Tout cela a contribué à la cohérence du système métrologique français, malgré la séparation des pouvoirs décrite ci-dessus. De plus, aujourd’hui, le bureau de la métrologie est chargé d’une mission de promotion de la métrologie dans les petites et moyennes entreprises et son responsable représente le ministère de l’industrie au Comité de la métrologie auprès du LNE, chargé de proposer des orientations pour les activités de métrologie scientifique, ce qui ne peut que renforcer la cohérence du système métrologique. Encadré 1 - Rôle et situation du LNE en matière de métrologie et d’accréditation Comme indiqué dans l’article principal, l’Etat a confié au Laboratoire national de métrologie et d’essais (LNE), d’une part, le pilotage de la métrologie (hors aspects réglementaires), et, d’autre part, des activités de certification dans le cadre de la métrologie légale. Le LNE joue ainsi un rôle tout-à-fait particulier en matière de métrologie, le conduisant à intervenir à divers titres. Aussi, lorsque l’on évoque le LNE, il convient de bien savoir de quoi l’on parle. Tout cela conduit par ailleurs le LNE à avoir un regard particulier sur l’accréditation. Le LNE assure donc l’animation et la coordination de la métrologie scientifique, donc des laboratoires primaires chargés de la définition et de la mise en oeuvre des unités fondamentales de plus haut niveau au niveau national. A ce titre, en s’appuyant sur les décisions ou avis de commissions appropriées, il gère les crédits mis à disposition de la métrologie scientifique par L’Etat. Il représente la France au niveau international pour ce qui se rapporte à la métrologie scientifique, notamment au sein de la Convention du mètre.
+
 Sans remettre en cause la bonne qualité des normes, pour un bon fonctionnement, elles doivent être explicitées par des guides développés de façon horizontale par des instances internationales ou européenne : International Laboratory Accreditation ne débouchait pas sur des applications pratiques de métrologie industrielle ou légale, la métrologie industrielle se raccorde par les chaînes d’étalonnage aux étalons primaires développés et entretenus par la métrologie scientifique, les vérifications en métrologie légale sont effectuées avec des étalons raccordés au même titre que la métrologie industrielle.
 
-Les entités responsables de chacun des domaines ont toujours entretenu de bonnes relations et des agents de la métrologie légale ont de tout temps participé aux travaux des chaînes d’étalonnage dans les domaines intéressant la métrologie légale. Tout cela a contribué à la cohérence du système métrologique français, malgré la séparation des pouvoirs décrite ci-dessus. De plus, aujourd’hui, le bureau de la métrologie est chargé d’une mission de promotion de la métrologie dans les petites et moyennes entreprises et son responsable représente le ministère de l’industrie au Comité de la métrologie auprès du LNE, chargé de proposer des orientations pour les activités de métrologie scientifique, ce qui ne peut que renforcer la cohérence du système métrologique. Encadré 1 - Rôle et situation du LNE en matière de métrologie et d’accréditation Comme indiqué dans l’article principal, l’Etat a confié au Laboratoire national de métrologie et d’essais (LNE), d’une part, le pilotage de la métrologie (hors aspects réglementaires), et, d’autre part, des activités de certification dans le cadre de la métrologie légale. Le LNE joue ainsi un rôle tout-à-fait particulier en matière de métrologie, le conduisant à intervenir à divers titres. Aussi, lorsque l’on évoque le LNE, il convient de bien savoir de quoi l’on parle. Tout cela conduit par ailleurs le LNE à avoir un regard particulier sur l’accréditation. Le LNE assure donc l’animation et la coordination de la métrologie scientifique, donc des laboratoires primaires chargés de la définition et de la mise en oeuvre des unités fondamentales de plus haut niveau au niveau national. A ce titre, en s’appuyant sur les décisions ou avis de commissions appropriées, il gère les crédits mis à disposition de la métrologie scientifique par L’Etat. Il représente la France au niveau international pour ce qui se rapporte à la métrologie scientifique, notamment au sein de la Convention du mètre.
+dans le cadre d’opérations de contrôle similaires aux opérations prévues par les directives européennes, mais relevant du contrôle national : approbation de modèle, approbation du système-qualité des fabricants ou réparateurs, vérification primitive… Cette décision est d’autant plus logique qu’un même organisme peut intervenir pour application d’une directive européenne pour une catégorie d’instruments de mesure et pour application d’une réglementation nationale pour une autre.
 
 Le LNE est lui-même laboratoire primaire de métrologie pour plusieurs grandeurs. A ce jour, il n’est pas de règle que les laboratoires primaires soient accrédités en tant que tels. Sous le pilotage du LNE, il a été décidé que les laboratoires primaires de métrologie français devaient être accrédités.
 
@@ -122,20 +120,6 @@ Pour faciliter l’exercice des organismes, des guides avaient été établis, e
 
 Il a fallu reporter l’échéance, et organiser et assurer les formations nécessaires pour mettre les organismes à niveau. Grâce à cela, l’objectif a pu être atteint quelques mois plus tard, démontrant par les difficultés rencontrées, que l’exigence d’accréditation apportait une garantie par rapport à la compétence de chacun des organismes et l’harmonisation des compétences. En effet, préalablement les organismes avaient été provisoirement agréés par les autorités régionales, en attendant l’accréditation obligatoire. Ceci montre bien que l’accréditation apporte un complément notable par rapport à l’action que l’Etat peut mener en matière d’évaluation des organismes de contrôle.
 
-des organismes. Il faut que les organismes soient susceptibles de franchir suffisamment aisément le pas.
-
-c) Enfin, l’accréditation engendre des surcoûts, même si l’administration et l’instance d’accréditation s’accordent pour les minimiser en mettant en place, notamment, des dispositions adaptées à la structure et à la taille des organismes de vérification.
-
-Avant d’imposer l’accréditation aux organismes chargés du contrôle, l’administration doit peser le pour et le contre et, notamment, considérer ce qu’elle apporte en matière de compétence, au regard de la capacité des organismes à y parvenir sur le plan intellectuel et financier. Pour ce dernier aspect, il faut en particulier prendre en compte le nombre de vérifications effectuées par an par un organisme, le prix des vérifications avant accréditation et le surcoût engendré par cette dernière. Ces considérations font que, schématiquement et à l’heure actuelle, en France, on peut estimer que l’accréditation a été rendue obligatoire dans la moitié des cas de contrôles d’instruments en service. Le service en charge de la métrologie légale (Bureau de la métrologie) a toutefois prévu de généraliser le recours à l’accréditation obligatoire pour les organismes de vérification.
-
-### 4.1.3 L’approche européenne
-
-Les directives européennes, tout du moins celles publiées jusqu’en 2008, ne mentionnent pas « l’accréditation » pour les organismes d’évaluation de la conformité.
-
-Elles précisent que les organismes qui sont conformes aux normes qui sont applicables à la gestion de leur activité sont présumés répondre aux exigences qui s’appliquent en vue de leur désignation et notification par l’Etat dont ils ressortissent. L’accréditation n’était donc pas obligatoire et chaque Etat a pu décider de l’imposer ou non à ses organismes. Comme indiqué ci-dessus, la France avait décidé de l’imposer.
-
-En vue d’améliorer l’efficacité et l’harmonisation de l’application des directives européennes et d’assurer la compétence des organismes chargés de l’évaluation de la conformité des produits, la Commission européenne et les Etats membres de l’Union européenne ont entrepris des réflexions sur la rédaction et l’application de ces directives. Ces réflexions ont abouti à la rédaction de divers textes communautaires dont le Règlement CE n° 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le
-
 ### 4.1.2 Autres applications nationales
 
 La première expérience en matière d’accréditation des organismes de contrôle avait conduit à la conclusion que l’accréditation avait des conséquences positives concernant la compétence des organismes et l’harmonisation des pratiques. Malgré les légères difficultés pour y parvenir, il fut décidé d’exiger l’accréditation des organismes dans les conditions suivantes.
@@ -145,8 +129,6 @@ La première expérience en matière d’accréditation des organismes de contr�
 intervenir pour application d’une directive européenne.
 
 ## 2 Systématiquement pour les organismes intervenant
-
-dans le cadre d’opérations de contrôle similaires aux opérations prévues par les directives européennes, mais relevant du contrôle national : approbation de modèle, approbation du système-qualité des fabricants ou réparateurs, vérification primitive… Cette décision est d’autant plus logique qu’un même organisme peut intervenir pour application d’une directive européenne pour une catégorie d’instruments de mesure et pour application d’une réglementation nationale pour une autre.
 
 ## 3 Au cas par cas, jusqu’à présent, pour les autres
 
@@ -162,35 +144,23 @@ b) Comme notre première expérience l’a montré, imposer l’accréditation c
 
 structure d’accréditation européenne pour ce qui concerne la nature des activités d’accréditation effectuées par son organisme national.
 
-Lorsqu’un Etat membre décide de ne pas recourir à l’accréditation, il fournit à la Commission européenne et aux autres Etats membres toutes les preuves documentaires nécessaires à la vérification de la compétence des organismes d’évaluation de la conformité. Dans ce cas, un organisme d’évaluation de la conformité peut néanmoins demander l’accréditation auprès de l’organisme national d’accréditation de l’Etat membre dans lequel il est établi ou, pour des cas particuliers, à l’organisme national d’accréditation d’un autre Etat membre.
+des organismes. Il faut que les organismes soient susceptibles de franchir suffisamment aisément le pas.
 
-Sans rendre l’accréditation des organismes d’évaluation de la conformité strictement obligatoire, ce règlement devrait donc, à terme, rendre l’accréditation difficilement évitable. Ce Règlement européen est applicable depuis le 1er janvier 2010.
+c) Enfin, l’accréditation engendre des surcoûts, même si l’administration et l’instance d’accréditation s’accordent pour les minimiser en mettant en place, notamment, des dispositions adaptées à la structure et à la taille des organismes de vérification.
 
-La Commission européenne a choisi European Coopération for Accreditation (EA) comme infrastructure d’accréditation européenne (voir Encadré 2).
+Avant d’imposer l’accréditation aux organismes chargés du contrôle, l’administration doit peser le pour et le contre et, notamment, considérer ce qu’elle apporte en matière de compétence, au regard de la capacité des organismes à y parvenir sur le plan intellectuel et financier. Pour ce dernier aspect, il faut en particulier prendre en compte le nombre de vérifications effectuées par an par un organisme, le prix des vérifications avant accréditation et le surcoût engendré par cette dernière. Ces considérations font que, schématiquement et à l’heure actuelle, en France, on peut estimer que l’accréditation a été rendue obligatoire dans la moitié des cas de contrôles d’instruments en service. Le service en charge de la métrologie légale (Bureau de la métrologie) a toutefois prévu de généraliser le recours à l’accréditation obligatoire pour les organismes de vérification.
 
-### 4.1.4 Le point de vue de WELMEC
+### 4.1.3 L’approche européenne
 
-WELMEC est l’instance de coordination européenne en métrologie légale. Cette instance produit notamment des guides destinés à faciliter l’harmonisation de l’application des directives de type « nouvelle approche ». WELMEC travaille en collaboration étroite avec la Commission européenne qui publie la référence des guides utiles pour application des directives.
+Les directives européennes, tout du moins celles publiées jusqu’en 2008, ne mentionnent pas « l’accréditation » pour les organismes d’évaluation de la conformité.
 
-Les guides qui ont été produits à ce jour ont été publiés avant la publication du Règlement CE relatif à l’accréditation mentionné au 4.1.3. Néanmoins, WELMEC à déjà présenté dans certains de ses guides l’accréditation comme le moyen privilégié de démontrer sa compétence pour un organisme, tout en admettant que d’autres règles démontrant une compétence sur la bases de critères équivalents soient acceptables pour application des guides.
-
-Les trois guides de WELMEC les plus utiles dans le cadre de l’évaluation et de l’accréditation des organismes d’évaluation de la conformité sont :
-
-1) Le guide 8.0 Généralités sur l’évaluation et le fonctionnement des organismes notifiés procédant à l’évaluation de conformité,
-
-2) Le guide 8.5 Evaluation des organismes notifiés chargés de l’examen de type Présomption de conformité basée sur EN 45011,
-
-3) Le guide 8.7 Evaluation des organismes notifiés chargés du module F basée sur EN ISO/IEC 17020.
-
-règlement CEE n° 339/93 du Conseil (JO UE du 13 août 2008), appelé ci-après dans le présent article « le Règlement CE relatif à l’accréditation ».
-
-L’accréditation y est présentée comme le moyen privilégié pour évaluer la compétence des organismes chargés de l’évaluation de la conformité des produits. Le Règlement CE relatif à l’accréditation fixe ou prévoit :
-
-1) Les principes généraux relatifs à l’accréditation, notamment :
+Elles précisent que les organismes qui sont conformes aux normes qui sont applicables à la gestion de leur activité sont présumés répondre aux exigences qui s’appliquent en vue de leur désignation et notification par l’Etat dont ils ressortissent. L’accréditation n’était donc pas obligatoire et chaque Etat a pu décider de l’imposer ou non à ses organismes. Comme indiqué ci-dessus, la France avait décidé de l’imposer.
 
 chaque Etat désigne un organisme national d’accréditation unique ;
 
 ou, à défaut et après en avoir informé la Commission européenne et les autres Etats membres, reconnaît les évaluations effectuées par l’organisme national d’un autre Etat membre ; la Commission tient à jour la liste des organismes nationaux d’accréditation et la rend publique ;
+
+L’accréditation est considérée aujourd’hui comme le moyen de référence pour qu’un organisme démontre sa compétence. Ceci dans tous les domaines où elle peut s’appliquer.
 
 l’accréditation est une « activité de puissance publique qui doit être reconnue de façon formelle par les Autorités publiques ».
 
@@ -208,9 +178,31 @@ l’accréditation est une « activité de puissance publique qui doit être rec
 
 8) Les obligations d’information faites aux organismes d’accréditation vis-à-vis de l’Etat membre, vis-à-vis des autres organismes nationaux d’accréditation, voire du public, concernant les résultats de leur évaluation par les pairs, ainsi que de l’Etat membre vis-à-vis de la Commission européenne et de l’infra-
 
-certification bodies in legal metrology » (D 29) et « Guide for the application of ISO/CEI 17025 to the assessment of testing laboratories in legal metrology » (D 30).
+Lorsqu’un Etat membre décide de ne pas recourir à l’accréditation, il fournit à la Commission européenne et aux autres Etats membres toutes les preuves documentaires nécessaires à la vérification de la compétence des organismes d’évaluation de la conformité. Dans ce cas, un organisme d’évaluation de la conformité peut néanmoins demander l’accréditation auprès de l’organisme national d’accréditation de l’Etat membre dans lequel il est établi ou, pour des cas particuliers, à l’organisme national d’accréditation d’un autre Etat membre.
 
-Le premier de ces deux guides est établi dans le même esprit que le guide WELMEC 8.5, à la différence près que le guide de WELMEC, s’il est évidemment établi en prenant en compte les principes fondamentaux qui régissent la certification de conception d’instruments de mesure, est destiné à l’application de la directive européenne MID, alors que le guide OIML a été défini pour l’application générale des opérations de certification de conception d’instruments de mesure, tout en y précisant les modalités spécifiques pour application du Système de Certificats OIML et du MAA en particulier.
+Sans rendre l’accréditation des organismes d’évaluation de la conformité strictement obligatoire, ce règlement devrait donc, à terme, rendre l’accréditation difficilement évitable. Ce Règlement européen est applicable depuis le 1er janvier 2010.
+
+La Commission européenne a choisi European Coopération for Accreditation (EA) comme infrastructure d’accréditation européenne (voir Encadré 2).
+
+### 4.1.4 Le point de vue de WELMEC
+
+WELMEC est l’instance de coordination européenne en métrologie légale. Cette instance produit notamment des guides destinés à faciliter l’harmonisation de l’application des directives de type « nouvelle approche ». WELMEC travaille en collaboration étroite avec la Commission européenne qui publie la référence des guides utiles pour application des directives.
+
+Les guides qui ont été produits à ce jour ont été publiés avant la publication du Règlement CE relatif à l’accréditation mentionné au 4.1.3. Néanmoins, WELMEC à déjà présenté dans certains de ses guides l’accréditation comme le moyen privilégié de démontrer sa compétence pour un organisme, tout en admettant que d’autres règles démontrant une compétence sur la bases de critères équivalents soient acceptables pour application des guides.
+
+Les trois guides de WELMEC les plus utiles dans le cadre de l’évaluation et de l’accréditation des organismes d’évaluation de la conformité sont :
+
+règlement CEE n° 339/93 du Conseil (JO UE du 13 août 2008), appelé ci-après dans le présent article « le Règlement CE relatif à l’accréditation ».
+
+L’accréditation y est présentée comme le moyen privilégié pour évaluer la compétence des organismes chargés de l’évaluation de la conformité des produits. Le Règlement CE relatif à l’accréditation fixe ou prévoit :
+
+1) Les principes généraux relatifs à l’accréditation, notamment :
+
+1) Le guide 8.0 Généralités sur l’évaluation et le fonctionnement des organismes notifiés procédant à l’évaluation de conformité,
+
+2) Le guide 8.5 Evaluation des organismes notifiés chargés de l’examen de type Présomption de conformité basée sur EN 45011,
+
+3) Le guide 8.7 Evaluation des organismes notifiés chargés du module F basée sur EN ISO/IEC 17020.
 
 Comme son titre l’indique, le guide 8.0 est un guide horizontal et général pour application de la Directive Européenne sur les Instruments de Mesure (MID). Ce guide est utile pour tous les partenaires concernés : Autorités nationales, organismes d’évaluation de la conformité et fabricants. Il cite notamment les normes génériques permettant une évaluation appropriée des systèmes-qualité des organismes d’évaluation de la conformité et des fabricants.
 
@@ -224,6 +216,12 @@ Les Autorités de délivrance des certificats doivent fonctionner conformément 
 
 L’accréditation est évidemment un des moyens pour le démontrer. Les laboratoires effectuant des essais dans le cadre de l’examen de type doivent fonctionner conformément à la norme ISO/CEI 17025. L’accréditation est un des deux seuls moyens acceptés pour le démontrer, avec pour solution alternative l’évaluation par les pairs. L’OIML entretient des relations suivies avec les instances internationales d’accréditation en vue de définir des programmes spécifiques d’accréditation pour les opérations effectués en métrologie légale. Un protocole d’accord tripartite (MoU) a été signé avec ILAC pour les essais effectués en métrologie légale et avec IAF (International Accreditation Forum) pour les organismes certificateurs. Un programme de travail commun est défini chaque année dans le cadre de ce MoU. Conscient de la nécessité d’expliciter les normes pour les applications de la métrologie légale, l’OIML a établi deux guides spécifiques : « Guide for the application of ISO 65 to the assessment of measuring instruments Encadré 2 - Accréditation et notification L’accréditation et la notification sont deux activités dissociées, qui sont conduites séparément, selon des processus spécifiques. Ainsi, un organisme d'accréditation ne se substitue pas à une autorité notifiante.
 
+En vue d’améliorer l’efficacité et l’harmonisation de l’application des directives européennes et d’assurer la compétence des organismes chargés de l’évaluation de la conformité des produits, la Commission européenne et les Etats membres de l’Union européenne ont entrepris des réflexions sur la rédaction et l’application de ces directives. Ces réflexions ont abouti à la rédaction de divers textes communautaires dont le Règlement CE n° 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le
+
+certification bodies in legal metrology » (D 29) et « Guide for the application of ISO/CEI 17025 to the assessment of testing laboratories in legal metrology » (D 30).
+
+Le premier de ces deux guides est établi dans le même esprit que le guide WELMEC 8.5, à la différence près que le guide de WELMEC, s’il est évidemment établi en prenant en compte les principes fondamentaux qui régissent la certification de conception d’instruments de mesure, est destiné à l’application de la directive européenne MID, alors que le guide OIML a été défini pour l’application générale des opérations de certification de conception d’instruments de mesure, tout en y précisant les modalités spécifiques pour application du Système de Certificats OIML et du MAA en particulier.
+
 D’une manière générale, l’accréditation est de plus en plus exigée en tant que préalable à une notification ou pour maintenir une notification, dans le cadre de l’application des directives européennes.
 
 Cette tendance au recours à l’accréditation comme pré-requis à la notification s’est accrue depuis la parution du règlement européen du 9 juillet 2008 relatif à l’accréditation et à la surveillance du marché.
@@ -233,6 +231,26 @@ La décision de notification demeure cependant de la responsabilité de l’auto
 L’application harmonisée des exigences de ce guide est sous la responsabilité du HHC (Comité d’Harmonisation Horizontal) d’EA.
 
 Le respect de la mise en application effective, par les organismes nationaux d’accréditation, de ces exigences relatives à l’accréditation des organismes notifiés, est notamment vérifié à l’occasion des audits réalisés par les pairs, diligentés par EA/ILAC/IAF.
+
+Encadré 3 - La reconnaissance du Cofrac comme unique organisme d’accréditation en France La publication de la loi française du 4 août 2008, dite de modernisation de l’économie, instaure au travers de l’article 137 la notion d’organisme national d’accréditation unique. Le décret du 19 décembre 2008, pris en application de l’article pré-cité, désigne le Cofrac comme l’instance nationale d’accréditation seule habilitée à délivrer des certificats d’accréditation aux organismes d’évaluation de la conformité, tant dans le secteur réglementaire que dans le secteur volontaire.
+
+L’instauration d’un monopole de droit pour le Cofrac, via une loi nationale, a été rendu possible par l’adoption du règlement européen du 9 juillet 2008 qui reconnaît, entre autres, à l’accréditation un statut de service public. C’est pour cela que, jusqu’alors, la reconnaissance officielle du Cofrac comme organisme d’accréditation national et non comme l’unique organisme d’accréditation national n’avait fait l’objet que d’une convention entre le Président du Cofrac et certains ministres.
+
+Cette reconnaissance entérine une situation de monopole de fait qui date d’une quinzaine d’années.
+
+activités pour application de la décision ministérielle n° 08.00.110.007.1 du 4 juillet 2008 établissant les exigences spécifiques applicables aux systèmes d’assurance de la qualité des organismes désignés ou agréés pour la vérification des instruments de mesure réglementés. Cette décision, tout comme les documents du Cofrac constituant les exigences d’accréditation (LAB ML Réf 02, LAB ML Réf 05), sont établis sur la base de la norme ISO/CEI 17020. Pour revenir sur ce qui a été évoqué un peu plus haut, bien que cette norme concerne de façon générique les organismes d’inspection, le Cofrac a décidé que cette accréditation relèverait de la section gérant les laboratoires et non celle gérant les organismes d’inspection en général, compte tenu de la préoccupation du Bureau de la métrologie, que les calculs d’incertitudes soient traités avec toute l’attention nécessaire.
+
+### 4.2 Mise en œuvre pratique
+
+Le présent chapitre évoque les démarches à entreprendre dans le cadre de la mise en place d’une accréditation obligatoire en métrologie légale et les conséquences potentielles d’une telle décision.
+
+### 4.2.1 Prérequis
+
+Avant d’imposer toute accréditation, l’Etat doit commencer par définir le cadre général dans lequel les accréditations seront prononcées et désigner un organisme qui en aura la charge : prendre les textes législatifs, réglementaires ou simplement administratifs nécessaires pour instituer le système, choisir le modèle de structure juridique pour l’entité en charge de la procédure, choisir l’organisme ou le créer.
+
+Dans un contexte de mondialisation, il ne serait pas impossible d’imposer l’accréditation pour application d’une réglementation sans avoir d’organisme national d’accréditation, mais cela compliquerait singulièrement la tâche du service responsable de cette réglementation et des organismes de certification.
+
+En France, le Cofrac a été choisi dès le début comme organisme unique d’accréditation (voir Encadré 3 sur le Cofrac pour plus de détail).
 
 ### 4.2.2 Création de l’obligation
 
@@ -252,26 +270,6 @@ De son côté, l’instance d’accréditation devra définir un règlement d’
 
 Si applicable, l’instance d’accréditation doit également décider de quelle section l’accréditation relève : celle en charge des laboratoires d’étalonnage ou d’essai, celle en charge des organismes d’inspection ou encore celle en charge des évaluations de systèmes de management de la qualité. Si dans certains cas le choix est évident, cela peut ne pas toujours l’être (voir ci-après). En France, pour les activités relevant de la métrologie légale, le Cofrac a adopté le système suivant : Pour les organismes chargés des activités d’évaluation de la conception d’instruments de mesure (un seul organisme concerné en France à ce jour, le LNE), il n’y a pas de référentiel spécifique : la norme EN 45011 s’applique de façon générique, mais un guide spécifique à l’activité d’approbation de modèle a été établi en concertation avec le Bureau de la métrologie.
 
-### 4.2 Mise en œuvre pratique
-
-Le présent chapitre évoque les démarches à entreprendre dans le cadre de la mise en place d’une accréditation obligatoire en métrologie légale et les conséquences potentielles d’une telle décision.
-
-### 4.2.1 Prérequis
-
-Avant d’imposer toute accréditation, l’Etat doit commencer par définir le cadre général dans lequel les accréditations seront prononcées et désigner un organisme qui en aura la charge : prendre les textes législatifs, réglementaires ou simplement administratifs nécessaires pour instituer le système, choisir le modèle de structure juridique pour l’entité en charge de la procédure, choisir l’organisme ou le créer.
-
-Dans un contexte de mondialisation, il ne serait pas impossible d’imposer l’accréditation pour application d’une réglementation sans avoir d’organisme national d’accréditation, mais cela compliquerait singulièrement la tâche du service responsable de cette réglementation et des organismes de certification.
-
-En France, le Cofrac a été choisi dès le début comme organisme unique d’accréditation (voir Encadré 3 sur le Cofrac pour plus de détail).
-
-Encadré 3 - La reconnaissance du Cofrac comme unique organisme d’accréditation en France La publication de la loi française du 4 août 2008, dite de modernisation de l’économie, instaure au travers de l’article 137 la notion d’organisme national d’accréditation unique. Le décret du 19 décembre 2008, pris en application de l’article pré-cité, désigne le Cofrac comme l’instance nationale d’accréditation seule habilitée à délivrer des certificats d’accréditation aux organismes d’évaluation de la conformité, tant dans le secteur réglementaire que dans le secteur volontaire.
-
-L’instauration d’un monopole de droit pour le Cofrac, via une loi nationale, a été rendu possible par l’adoption du règlement européen du 9 juillet 2008 qui reconnaît, entre autres, à l’accréditation un statut de service public. C’est pour cela que, jusqu’alors, la reconnaissance officielle du Cofrac comme organisme d’accréditation national et non comme l’unique organisme d’accréditation national n’avait fait l’objet que d’une convention entre le Président du Cofrac et certains ministres.
-
-Cette reconnaissance entérine une situation de monopole de fait qui date d’une quinzaine d’années.
-
-activités pour application de la décision ministérielle n° 08.00.110.007.1 du 4 juillet 2008 établissant les exigences spécifiques applicables aux systèmes d’assurance de la qualité des organismes désignés ou agréés pour la vérification des instruments de mesure réglementés. Cette décision, tout comme les documents du Cofrac constituant les exigences d’accréditation (LAB ML Réf 02, LAB ML Réf 05), sont établis sur la base de la norme ISO/CEI 17020. Pour revenir sur ce qui a été évoqué un peu plus haut, bien que cette norme concerne de façon générique les organismes d’inspection, le Cofrac a décidé que cette accréditation relèverait de la section gérant les laboratoires et non celle gérant les organismes d’inspection en général, compte tenu de la préoccupation du Bureau de la métrologie, que les calculs d’incertitudes soient traités avec toute l’attention nécessaire.
-
 Pour les organismes chargés des activités d’évaluation de systèmes d’assurance de la qualité de fabricants ou de réparateurs d’instruments de mesure (un seul organisme concerné en France à ce jour, le LNE), il n’y a pas de référentiel spécifique : la norme EN 45012, remplacée depuis par la norme ISO/CEI 17021, s’applique de façon générique. Il n’a pas été jugé utile de définir un guide spécifique à l’activité d’évaluation de l’organisme, mais il va de soit que le Cofrac doit s’assurer que l’organisme prend en compte tout ce qui a été défini par le pouvoir réglementaire pour évaluer les systèmes-qualité des fabricants ou réparateurs d’instruments de mesure.
 
 Pour les organismes chargés des activités de vérification primitive ou de vérification périodique, le Cofrac a établi des documents spécifiques à ces Encadré 4 - La gestion des évaluateurs et experts du Cofrac Afin d’être en phase avec le vocabulaire employé dans la norme NF EN ISO/CEI 17011, référentiel applicable aux organismes d’accréditation, le terme « audit » a été remplacé par « évaluation » dans les documents Cofrac applicables. Cette mise à jour à également conduit à remplacer le terme « auditeur » par « évaluateur ». Ces modifications sont en vigueur au Cofrac depuis la mise en oeuvre du nouveau processus de gestion des évaluateurs et experts, en 2007.
@@ -283,18 +281,6 @@ Un évaluateur technique (précédemment dénommé expert technique) est une per
 Le processus de recrutement et de gestion des évaluateurs et experts du Cofrac fait l’objet de cinq étapes principales : la sélection, après identification du besoin, consistant à valider les capacités personnelles et les compétences techniques attendues du candidat.
 
 la formation au référentiel et aux techniques d’évaluation, dispensée par la structure permanente du Cofrac. la qualification, prononcée à l’issue des étapes ci-dessus, si les conditions requises sont respectées. le suivi de la performance et de la compétence tout au long de la période de qualification. le renouvellement de qualification, fondé sur l’examen de l’ensemble des éléments de suivi de la performance et de la compétence, complété par l’examen d’un rapport de supervision pour les évaluateurs.
-
-différents au cours des audits successifs. On comprend bien qu’un système-qualité nouvellement audité ne puisse prétendre à la perfection à l’issue du premier audit et ne tendra vers cette perfection qu’au bout de plusieurs évaluations. L’impossibilité de relever toutes les imperfections d’un système d’assurance de la qualité du premier coup est due à l’impossibilité d’être exhaustif lors d’une évaluation et à la sensibilité ou aux centres d’intérêts favoris des évaluateurs.
-
-De plus, à de rares exceptions près, dans les premiers temps de la mise en œuvre d’un domaine d’accréditation de métrologie légale, toutes les compétences techniques et réglementaires requises ne peuvent être disponibles qu’au sein des agents qui étaient en charge des opérations de contrôle en question, souvent des agents de l’Etat, lorsque la mise en place du domaine d’accréditation se fait conjointement à la délégation des opérations à des organismes. On se heurte alors à plusieurs difficultés :
-
-1) La disponibilité des agents susceptibles d’apporter une contribution aux évaluations : si on a décidé de déléguer les contrôles, c’est souvent parce que l’on avait trop de choses à faire et que l’on souhaite recentrer ses activités sur d’autres domaines. Sur ce plan, la hiérarchie de l’agent peut avoir un effet très important.
-
-2) La volonté des agents de contribuer à l’effort de délégation des contrôles à des organismes : si ce n’est heureusement pas l’avis de tous, certains ressentent comme une frustration qu’on confie leur activité, qu’ils aimaient, à d’autres. Il faut aussi accepter d’acquérir des connaissances en matière d’assurance de la qualité car l’organisme accréditeur ne peut se permettre de recourir à des personnes n’ayant aucune notion dans ce domaine, même pour évaluer les aspects réglementaires et techniques.
-
-3) Le maintien des compétences des agents initialement en charge des activités : si l’Etat doit prendre toutes les dispositions pour assurer une compétence appropriée de ses agents en vue d’effectuer une surveillance efficace des organismes, il est indéniable que le fait de ne plus effectuer les opérations de contrôle métrologique soi-même contribue à une baisse du niveau des compétences techniques antérieures, tout en nécessitant l’acquisition de nouvelles compétences, notamment en matière de gestion et de surveillance des organismes.
-
-Enfin, il faut prendre en compte le fait que les organismes à qui l’on veut déléguer des contrôles doivent faire de gros efforts pour y parvenir : développer des systèmes-qualité, des procédures de vérification, des calculs d’incertitudes… A priori, ils peuvent être réticents à ce que les équipes d’évaluation comprennent des personnes venant de sociétés potentiellement Bien entendu, le Cofrac applique également les guides horizontaux établis par EA ou ILAC.
 
 Pour les raisons indiquées en 4.1.2, il faut également consulter les autres partenaires concernés, sans ignorer leur aptitude à évoluer et sans oublier les aspects financiers.
 
@@ -310,15 +296,17 @@ La MID comporte de telles exigences sur la compétence que doit avoir l’équip
 
 Le « monde de la métrologie légale » est relativement restreint et, par conséquent, le nombre d’évaluateurs techniques compétents peut être parfois limité, notamment lorsqu’il s’agit d’avoir des compétences en matière de vérification primitive et surtout d’approbation de modèle pour application à une catégorie d’instruments de mesure donnée d’autant que parfois certaines catégories donnent lieu à un volume d’activité limité.
 
-Par ailleurs, il est fortement souhaitable qu’un organisme soit évalué par des évaluateurs techniques
+différents au cours des audits successifs. On comprend bien qu’un système-qualité nouvellement audité ne puisse prétendre à la perfection à l’issue du premier audit et ne tendra vers cette perfection qu’au bout de plusieurs évaluations. L’impossibilité de relever toutes les imperfections d’un système d’assurance de la qualité du premier coup est due à l’impossibilité d’être exhaustif lors d’une évaluation et à la sensibilité ou aux centres d’intérêts favoris des évaluateurs.
 
-Ainsi, si les décisions de renouvellement des habilitations sont prononcées sur la base d’évaluations moins approfondies qu’au moyen d’audits classiques, l’administration continue à procéder à des évaluations périodiques systématiques (tous les ans, de façon plus ou moins approfondie d’une année sur l’autre), sous formes de visites dites « approfondies » (appellation retenue pour contraster avec les visites inopinées également pratiquées). L’accréditation est supposée avoir pris en compte tous les aspects, mais, néanmoins, ces visites approfondies donnent lieu à des compléments de vérifications sur des points essentiels relatifs à l’application de la réglementation. Il est par ailleurs toujours utile de garder le contact avec les organismes pour mieux appréhender leurs problèmes particuliers ou les problèmes génériques potentiels.
+De plus, à de rares exceptions près, dans les premiers temps de la mise en œuvre d’un domaine d’accréditation de métrologie légale, toutes les compétences techniques et réglementaires requises ne peuvent être disponibles qu’au sein des agents qui étaient en charge des opérations de contrôle en question, souvent des agents de l’Etat, lorsque la mise en place du domaine d’accréditation se fait conjointement à la délégation des opérations à des organismes. On se heurte alors à plusieurs difficultés :
 
-Chaque fois qu’approprié, l’administration organise également des visites de surveillance inopinées destinées à vérifier comment les opérateurs des organismes travaillent en dehors de la présence des autorités. Cela apparaît comme un complément très utile, voire nécessaire par rapport à l’activité de l’organisme accréditeur, qui conventionnellement travaille uniquement sur la base d’évaluations, donc ne rencontre l’organisme accrédité et ses opérateurs qu’après avoir averti l’organisme de sa visite.
+1) La disponibilité des agents susceptibles d’apporter une contribution aux évaluations : si on a décidé de déléguer les contrôles, c’est souvent parce que l’on avait trop de choses à faire et que l’on souhaite recentrer ses activités sur d’autres domaines. Sur ce plan, la hiérarchie de l’agent peut avoir un effet très important.
 
-b) Suivi Par ailleurs, il ne faut pas croire qu’une fois l’accréditation mise en place, l’administration n’a plus rien à faire. A sa mise en place, il faut gérer les difficultés, notamment gérer les besoins éventuels de report d’échéance d’exigibilité de l’accréditation. L’expérience française est significative à ce sujet : si l’accréditation s’est toujours révélée possible lorsqu’elle a été décidée, jusqu’à un passé récent, ce ne fut pas possible à l’échéance initiale fixée : il fallu alors reporter l’échéance fixée initialement par le texte réglementaire imposant l’accréditation.
+2) La volonté des agents de contribuer à l’effort de délégation des contrôles à des organismes : si ce n’est heureusement pas l’avis de tous, certains ressentent comme une frustration qu’on confie leur activité, qu’ils aimaient, à d’autres. Il faut aussi accepter d’acquérir des connaissances en matière d’assurance de la qualité car l’organisme accréditeur ne peut se permettre de recourir à des personnes n’ayant aucune notion dans ce domaine, même pour évaluer les aspects réglementaires et techniques.
 
-En régime de croisière, outre les problèmes habituels d’application de la réglementation, l’administration peut être sollicitée pour donner un avis sur des aspects induits de l’accréditation, liés à l’interprétation d’une exigence réglementaire. Il faut évidemment savoir gérer cela sans porter préjudice aux prérogatives de l’organisme d’accréditation et en se concertant avec lui. L’administration peut également devoir gérer un dilemme lorsque l’habilitation est conditionnée à l’accréditation, que les opérations de contrôle métrologique sont effectuées par un organisme en situation de monopole ou de quasi-monopole d’activité, et que cet organisme ne répond plus aux critères d’accréditation. L’administration doit alors se préparer à faire face à cette carence susceptible de remettre en cause l’application de la réglementation.
+3) Le maintien des compétences des agents initialement en charge des activités : si l’Etat doit prendre toutes les dispositions pour assurer une compétence appropriée de ses agents en vue d’effectuer une surveillance efficace des organismes, il est indéniable que le fait de ne plus effectuer les opérations de contrôle métrologique soi-même contribue à une baisse du niveau des compétences techniques antérieures, tout en nécessitant l’acquisition de nouvelles compétences, notamment en matière de gestion et de surveillance des organismes.
+
+Enfin, il faut prendre en compte le fait que les organismes à qui l’on veut déléguer des contrôles doivent faire de gros efforts pour y parvenir : développer des systèmes-qualité, des procédures de vérification, des calculs d’incertitudes… A priori, ils peuvent être réticents à ce que les équipes d’évaluation comprennent des personnes venant de sociétés potentiellement Bien entendu, le Cofrac applique également les guides horizontaux établis par EA ou ILAC.
 
 concurrentes. Cependant, l’accréditation repose sur le principe de l’évaluation par les pairs. Des dispositions sont donc mises en œuvre pour qu’un évaluateur technique issu d’un organisme de vérification puisse intervenir au sein d’un organisme potentiellement concurrent en garantissant toute l’impartialité et la confidentialité nécessaires, que les organismes évalués sont en droit d’attendre.
 
@@ -332,15 +320,19 @@ a) Surveillance et renouvellement des décisions Le Règlement CE relatif à l�
 
 En attendant, jusqu’ici, comme cela a déjà été indiqué, les Autorités françaises chargées de la métrologie ont considéré que le recours à l’accréditation ne les délivre pas de leur responsabilité et de toute action qu’elles jugent utile pour évaluer un organisme. Elles habilitent des organismes pour exercer des activités relevant de la responsabilité de l’Etat, dites régaliennes, et elles estiment qu’il est de leur devoir, parallèlement à l’action menée par l’organisme accréditeur de se forger une conviction personnelle sur la qualité de l’action des organismes.
 
-Cela nécessitera néanmoins quelques réflexions.
+Ainsi, si les décisions de renouvellement des habilitations sont prononcées sur la base d’évaluations moins approfondies qu’au moyen d’audits classiques, l’administration continue à procéder à des évaluations périodiques systématiques (tous les ans, de façon plus ou moins approfondie d’une année sur l’autre), sous formes de visites dites « approfondies » (appellation retenue pour contraster avec les visites inopinées également pratiquées). L’accréditation est supposée avoir pris en compte tous les aspects, mais, néanmoins, ces visites approfondies donnent lieu à des compléments de vérifications sur des points essentiels relatifs à l’application de la réglementation. Il est par ailleurs toujours utile de garder le contact avec les organismes pour mieux appréhender leurs problèmes particuliers ou les problèmes génériques potentiels.
 
-L’expérience française a notamment démontré qu’il faut se préoccuper de questions philosophiques du style « Qui a fait l’œuf, qui a fait la poule ? ». En termes plus concrets : l’accréditation doit-elle être un préalable à l’habilitation des organismes ou doit-elle intervenir après un certain lapse de temps après une habilitation provisoire ? En toute rigueur, la pleine compétence des organismes ne peut être constatée que lorsqu’ils accomplissent réellement les tâches pour lesquels ils sont habilités. Or, dans le cas d’une réglementation, l’organisme ne peut opérer sans avoir été habilité par l’Etat. On le voit, si l’on conditionne l’habilitation à l’accréditation préalable, en théorie, on se mord la queue. Ceci avait conduit les Autorités françaises en charge de la métrologie et l’organisme d’accréditation à conclure qu’une habilitation provisoire, préalable à toute accréditation, devait constituer la règle. Il semble que l’Europe considère aujourd’hui que l’accréditation doive constituer un préalable à toute intervention des organismes. Cela méritera quelques réflexions sur la manière d’y parvenir.
+Chaque fois qu’approprié, l’administration organise également des visites de surveillance inopinées destinées à vérifier comment les opérateurs des organismes travaillent en dehors de la présence des autorités. Cela apparaît comme un complément très utile, voire nécessaire par rapport à l’activité de l’organisme accréditeur, qui conventionnellement travaille uniquement sur la base d’évaluations, donc ne rencontre l’organisme accrédité et ses opérateurs qu’après avoir averti l’organisme de sa visite.
 
-Indépendamment de la nécessité pour les Autorités d’avoir ou non à évaluer la compétence des organismes préalablement à toute accréditation, le recours à l’accréditation, ne décharge pas les Autorités de leurs responsabilités et ne devrait donc pas les conduire à se reposer exclusivement sur les évaluations réalisées par les organismes d’accréditation. Les Autorités devraient conserver une capacité d’évaluation des organismes, ce qui n’est pas contradictoire avec la prise en compte des conclusions des évaluations organisées par les organismes d’accréditation. Rappelons que les Autorités en charge d’une réglementation ont des prérogatives qu’un organisme d’accréditation ne possède pas, ce qui peut les amener à investiguer sur des aspects complémentaires par rapport à ce que peut faire un organisme d’accréditation.
+Par ailleurs, il est fortement souhaitable qu’un organisme soit évalué par des évaluateurs techniques
 
-En conséquence, et pour conclure, une habilitation d’organisme chargé d’opérations du contrôle métrologique devrait être subordonnée à l’obtention d’une accréditation spécifique, permettant d’établir sa compétence et son impartialité. Cette accréditation devrait être considérée comme une condition nécessaire, mais non suffisante pour obtenir l’habilitation. Le recours à l’accréditation ne décharge pas l’Autorité de ses responsabilités et, notamment, de la nécessité de mettre en œuvre les formes appropriées de surveillance des organismes chargs d’opérations du contrôle métrologique.
+b) Suivi Par ailleurs, il ne faut pas croire qu’une fois l’accréditation mise en place, l’administration n’a plus rien à faire. A sa mise en place, il faut gérer les difficultés, notamment gérer les besoins éventuels de report d’échéance d’exigibilité de l’accréditation. L’expérience française est significative à ce sujet : si l’accréditation s’est toujours révélée possible lorsqu’elle a été décidée, jusqu’à un passé récent, ce ne fut pas possible à l’échéance initiale fixée : il fallu alors reporter l’échéance fixée initialement par le texte réglementaire imposant l’accréditation.
+
+En régime de croisière, outre les problèmes habituels d’application de la réglementation, l’administration peut être sollicitée pour donner un avis sur des aspects induits de l’accréditation, liés à l’interprétation d’une exigence réglementaire. Il faut évidemment savoir gérer cela sans porter préjudice aux prérogatives de l’organisme d’accréditation et en se concertant avec lui. L’administration peut également devoir gérer un dilemme lorsque l’habilitation est conditionnée à l’accréditation, que les opérations de contrôle métrologique sont effectuées par un organisme en situation de monopole ou de quasi-monopole d’activité, et que cet organisme ne répond plus aux critères d’accréditation. L’administration doit alors se préparer à faire face à cette carence susceptible de remettre en cause l’application de la réglementation.
 
 ## 5 Conclusion
+
+L’expérience française a notamment démontré qu’il faut se préoccuper de questions philosophiques du style « Qui a fait l’œuf, qui a fait la poule ? ». En termes plus concrets : l’accréditation doit-elle être un préalable à l’habilitation des organismes ou doit-elle intervenir après un certain lapse de temps après une habilitation provisoire ? En toute rigueur, la pleine compétence des organismes ne peut être constatée que lorsqu’ils accomplissent réellement les tâches pour lesquels ils sont habilités. Or, dans le cas d’une réglementation, l’organisme ne peut opérer sans avoir été habilité par l’Etat. On le voit, si l’on conditionne l’habilitation à l’accréditation préalable, en théorie, on se mord la queue. Ceci avait conduit les Autorités françaises en charge de la métrologie et l’organisme d’accréditation à conclure qu’une habilitation provisoire, préalable à toute accréditation, devait constituer la règle. Il semble que l’Europe considère aujourd’hui que l’accréditation doive constituer un préalable à toute intervention des organismes. Cela méritera quelques réflexions sur la manière d’y parvenir.
 
 L’expérience française a montré que l’accréditation conduisait toujours à améliorer la compétence des organismes chargés des opérations du contrôle métrologique, et à harmoniser le niveau des compétences et la qualité des prestations des différents organismes, dans les domaines ou la concurrence entres organismes est nécessaire.
 
@@ -351,6 +343,12 @@ Les opérations du contrôle métrologique sont très spécifiques. Si elles pr�
 Il en résulte qu’une accréditation d’un point de vue universel n’a pas de sens, mais qu’il faut être accrédité pour une opération spécifique. En conséquence, le référentiel d’accréditation, notamment la norme utilisée, pour évaluer les organismes peut être différent d’une opération de contrôle à l’autre. Souvent, la spécificité des métiers liés à la métrologie et la spécificité de chacune des diverses opérations du contrôle conduit à compléter les normes génériques par des guides spécifiques pour mieux préciser les référentiels d’accréditation.
 
 Jusqu’ici, relativement peu d’Autorités nationales ont recouru à l’accréditation pour évaluer la compétence des organismes. L’Union européenne vient de prendre conscience que l’accréditation était pratiquement incontournable pour ce faire. Les auteurs du présent article font le pari que d’ici quelques années, le recours à l’accréditation sera la règle générale.
+
+Cela nécessitera néanmoins quelques réflexions.
+
+Indépendamment de la nécessité pour les Autorités d’avoir ou non à évaluer la compétence des organismes préalablement à toute accréditation, le recours à l’accréditation, ne décharge pas les Autorités de leurs responsabilités et ne devrait donc pas les conduire à se reposer exclusivement sur les évaluations réalisées par les organismes d’accréditation. Les Autorités devraient conserver une capacité d’évaluation des organismes, ce qui n’est pas contradictoire avec la prise en compte des conclusions des évaluations organisées par les organismes d’accréditation. Rappelons que les Autorités en charge d’une réglementation ont des prérogatives qu’un organisme d’accréditation ne possède pas, ce qui peut les amener à investiguer sur des aspects complémentaires par rapport à ce que peut faire un organisme d’accréditation.
+
+En conséquence, et pour conclure, une habilitation d’organisme chargé d’opérations du contrôle métrologique devrait être subordonnée à l’obtention d’une accréditation spécifique, permettant d’établir sa compétence et son impartialité. Cette accréditation devrait être considérée comme une condition nécessaire, mais non suffisante pour obtenir l’habilitation. Le recours à l’accréditation ne décharge pas l’Autorité de ses responsabilités et, notamment, de la nécessité de mettre en œuvre les formes appropriées de surveillance des organismes chargs d’opérations du contrôle métrologique.
 
 Les Auteurs Les auteurs de l'article remercient Roger Flandrin, Chef du Bureau de la métrologie, et Daniel Pierre, Directeur Général du Cofrac, pour leurs suggestions. GILLES PECCHIOLI GÉRARD LAGAUTERIE
 

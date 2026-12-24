@@ -94,8 +94,6 @@ source_pdf: oiml_bulletin_jan_2013.pdf
 series_continuation: false
 ---
 
-**Ian Dunmill Meeting Report: OIML TC 8/SC 3 - Ralph Richter**
-
 Participating countries/organisations:
 
 Australia Canada P.R China Czech Republic France Israel Japan Romania United Republic of Tanzania Turkey United Kingdom United States of America BIML ISO The OIML TC 8/SC 5 - ISO TC 30/SC 7 - CEN/TC 92 Joint Working Group (JWG) “Water meters for cold potable and hot water” was established to finalise a harmonised international standard for water meters that will help to reduce the costs to manufacturers of obtaining water meter certification across the world.

@@ -16,8 +16,6 @@ source_pdf: 1971-bulletin-44.pdf
 series_continuation: false
 ---
 
-by G.R. BOREHAM,
-
 Deputy Controller of Gas Standards, Gas Standards Branch United Kingdom Department of Trade and Industry.
 
 ## 1. INTRODUCTION

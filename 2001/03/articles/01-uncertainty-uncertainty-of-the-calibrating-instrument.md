@@ -142,13 +142,19 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-**TADEUSZ SKWIRCZYN´SKI**
-
 ## Abstract
+
+UNCERTAINTY Uncertainty of the calibrating instrument, confidence in the measurement process and the relation between them TADEUSZ SKWIRCZYN´SKI Independent Consultant, Warsaw, Poland Calibrator (test signal) EUT EUT reading Fig. 1 Measurement system used in calibration
+
+![](../figures/fig-p001-01.png)
 
 For a given error distribution, confidence in the measurement process depends on the test uncertainty ratio (TUR) and on the confidence interval. When selecting a measuring instrument or measurement standard to carry out a calibration or verification or, in general, a measurement, this dependence becomes a vital issue. The author has considered the effect of several TURs encountered in practical situations on incorrect test decisions. This consideration has also been extended to the effect on correct test decisions, reliability of test results and confidence in the measurement process for normal error distribution, for both the equipment under test (EUT) and the calibrating instrument, at two confidence interval specifications.
 
+the measurement process Actual measuring instrument test results can contain four kinds of test decisions:
+
 This paper contains a short presentation of specific relevant definitions and issues, results of the study and discussion, and two examples of a lack of specific information on the TUR in certain standards. The analysis has been performed for TURs ranging from 1:1 to 100:1 and for confidence interval specifications of 2σ and 3σ. Both the information given and the conclusions which have been drawn can be used in calibration and verification and, generally, also in measurement.
+
+information on the TUR A lack of adequate or complete specific information on the TUR can be noticed even in some official documents and measurement procedures. In effect, in such cases inexperienced persons can have some difficulties in making proper measurements. For illustration, two examples concerning measurement uncertainty requirements of standards are discussed below. ISO 10012-1 standard [7] The requirements on the TUR arise from clause 4.3 of this standard, which reads: “The error attributable to calibration should be as small as possible. In most cases of measurement, it should be no more than one third and preferably one tenth of the permissible error of the confirmed equipment when in use”. If normal error distribution is assumed for both the EUT and the calibrating instrument then the TUR is 3:1 for the lower permissible limit of error ratio, according to the abovementioned requirements of the standard. Thus, even for 3σ specifications (see Figs. 6 and 7), there will be about 2.28 % of incorrect test decisions when the calibrating instrument error is just within specifications at the ± 3σ specification limit, and as much as about 8.7 % of incorrect test decisions for 2σ
 
 ## 1 Introduction
 
@@ -164,10 +170,6 @@ Uncertainty of measurement is a parameter associated with the result of a measur
 
 Figure 2 illustrates the meaning of uncertainty and error of measurement using the normal distribution curve and shows a situation where the confidence interval ranges from – 2σ to + 2σ which corresponds to an uncertainty of 2σ at about 95.45 % confidence level, where σ is the standard deviation. In metrological practice the confidence interval is usually assumed to be from – 2σ to + 2σ or from – 3σ to + 3σ [3, 4]. In Fig. 2, the true value is – 1σ and the EUT reading is 0, so the error is + 1σ.
 
-UNCERTAINTY Uncertainty of the calibrating instrument, confidence in the measurement process and the relation between them TADEUSZ SKWIRCZYN´SKI Independent Consultant, Warsaw, Poland Calibrator (test signal) EUT EUT reading Fig. 1 Measurement system used in calibration
-
-![](../figures/fig-p001-01.png)
-
 Fig. 2 Error and uncertainty Fig. 3 Illustration of incorrect test decisions for 2σ specifications for calibrator and EUT and normal distribution of errors in their populations
 
 ![](../figures/fig-p002-01.png)
@@ -179,8 +181,6 @@ Fig. 2 Error and uncertainty Fig. 3 Illustration of incorrect test decisions for
 The TUR for a measurand is defined as the standard uncertainty of the EUT divided by that of the calibrating instrument (measurement standard) used to test it [4, 5, 6]. A reliable TUR is only obtained when the specifications for the EUT and the calibrating instrument are correlated according to their error distributions and confidence intervals. It can be said that a reliable TUR is a sine qua non condition for good quality calibration. The purpose of calibration is to gain confidence that the EUT is capable of making measurements within the specifications. And, generally, the purpose of measurement is to gain confidence that the value of the measurand is within its tolerance limits. Testing laboratories need to use measuring instruments that have uncertainty specifications which are adequate for the measurements they perform.
 
 ## 3 Incorrect test decisions and confidence in
-
-the measurement process Actual measuring instrument test results can contain four kinds of test decisions:
 
 - acceptance of good units,
 
@@ -224,13 +224,13 @@ Graphs 4 and 5 refer to 2σ specifications and graphs 6 and 7 refer to 3σ speci
 
 But increasing the TUR requires the use of measuring (calibrating) instruments of higher accuracy, which can be more costly. An increase in the confidence interval increases the uncertainty of measurement. As long as the minimum TUR is met or exceeded, the uncertainties of the measurement standard when assigning an uncertainty to the calibration can be ignored.
 
+As long as the minimum TUR is met or exceeded, at an assumed value of confidence interval, the uncertainties of the measurement standard (or, generally, of the measuring instrument) when assigning an uncertainty to the calibration or measurement can be ignored. K
+
 The results of analysis indicate that 2σ confidence interval specifications require a much larger TUR value than 3σ confidence interval specifications in order to ensure the same percentage of correct test decisions. For example, assuming the 3:1 TUR, the percentage of incorrect fail test decisions is circa 6.85 % (see Fig. 4) and the percentage of incorrect pass test decisions is circa 1.89 % (see Fig. 5) for 2σ specifications when the calibrator output is just within specifications at the ± 2σ limit. For the same TUR, the percentage of incorrect fail test decisions is circa 2.14 % (see Fig. 6) and the percentage of incorrect pass test decisions is circa 0.13 % (see Fig. 7) for 3σ specifications when the calibrator output is just within specifications at the ± 3σ limit. It is necessary to increase the TUR more than two times, i.e. to more than 6:1 for 2σ specifications if the percentage of incorrect fail test decisions is not to exceed 2.14 % too. The percentage of incorrect pass test decisions circa 0.13 % for 2σ specifications is at circa 85:1 TUR. The last condition requires using very accurate measurement standards to perform the measurement. In some cases it is possible to find measured instruments with the uncertainty being de facto nearly the same as the uncertainty of the calibrating instrument used to calibrate them, i.e. the TUR is about 1:1. In the case of 2σ specifications, taking into consideration the data from Figs. 4 and 5 for 1:1 TUR, one can say that about 50 % of test decisions would be incorrect, i.e. about 47.7 % of the good EUT units would be rejected (Fig. 4) and about 2.27 % of the bad EUT units would be accepted (Fig. 5), when the calibrator output is just within specifications at the ± 2σ specification limit. Similarly, in case of 3σ specifications, the percentage of incorrect test decisions would be about 50 % too, i.e. about 49.8 % of the good EUT units would be rejected (Fig. 6) and about 0.14 % of the bad EUT units would be accepted (Fig. 7), when the calibrator output is just within specifications at the ± 3σ specification limit. As one assumes normal error distribution in the calibrator population, about 2.28 % of that population for 2σ specifications and about 0.14 % for 3σ specifications will fall under this condition.
 
 There are some practical activities in science and technology fields where TUR values as large as 100:1 are required. Such TUR values enable a high reliability of test results and high confidence in the measurement process to be obtained. In such cases the percentage of incorrect test decisions would be as low as about 0.22 % when the calibrator error is just within specifications at the ± 2σ specification limit (see Figs. 4 and 5) for 2σ specifications and incorrect test decisions as low as about 0.027 % when the calibrator error is just within specifications at the ± 3σ specification limit (see Figs. 6 and 7) for 3σ specifications.
 
 ## 5 Two examples of a lack of specific
-
-information on the TUR A lack of adequate or complete specific information on the TUR can be noticed even in some official documents and measurement procedures. In effect, in such cases inexperienced persons can have some difficulties in making proper measurements. For illustration, two examples concerning measurement uncertainty requirements of standards are discussed below. ISO 10012-1 standard [7] The requirements on the TUR arise from clause 4.3 of this standard, which reads: “The error attributable to calibration should be as small as possible. In most cases of measurement, it should be no more than one third and preferably one tenth of the permissible error of the confirmed equipment when in use”. If normal error distribution is assumed for both the EUT and the calibrating instrument then the TUR is 3:1 for the lower permissible limit of error ratio, according to the abovementioned requirements of the standard. Thus, even for 3σ specifications (see Figs. 6 and 7), there will be about 2.28 % of incorrect test decisions when the calibrating instrument error is just within specifications at the ± 3σ specification limit, and as much as about 8.7 % of incorrect test decisions for 2σ
 
 specifications (see Figs. 4 and 5) when the calibrating instrument error is just within specifications at the ± 2σ specification limit.
 
@@ -245,8 +245,6 @@ Results of the study indicate the way in which the TUR and confidence interval a
 Larger TUR values and confidence intervals signify lower percentages of incorrect test decisions, higher reliability of test results and higher confidence in the measurement process.
 
 But larger TUR values require the calibrating instrument to be of higher accuracy, which usually implies a higher cost. A larger confidence interval signifies a higher uncertainty of measurement.
-
-As long as the minimum TUR is met or exceeded, at an assumed value of confidence interval, the uncertainties of the measurement standard (or, generally, of the measuring instrument) when assigning an uncertainty to the calibration or measurement can be ignored. K
 
 ## 7 References
 

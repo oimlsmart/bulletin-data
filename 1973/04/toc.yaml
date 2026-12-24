@@ -29,7 +29,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-plan-d-echantillonnage-sequentiel-adopte-par-la-suisse.md
   title_fr: Plan d'échantillonnage séquentiel adopté par la Suisse pour le contrôle
     officiel des quantités de remplissage
 - seq: 2
@@ -45,7 +45,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-avant-propos-de-mr-e-w-allwright-biml.md
   title_fr: Avant-propos de Mr E.W. Allwright (BIML)
 - seq: 3
   pubid: OIML Bulletin 1973-04-03
@@ -61,7 +61,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-verification-des-thermometres-medicaux-a-mercure-en-verre.md
   title_fr: Vérification des thermomètres médicaux (à mercure en verre) avec dispositif
     à maximum (INDE)
 - seq: 4
@@ -77,7 +77,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-nouveaux-membres-du-comite-iran-japan-pakistan-pologne.md
   title_fr: 'Nouveaux Membres du Comité : Iran, Japan, Pakistan, Pologne'
 - seq: 5
   pubid: OIML Bulletin 1973-04-06
@@ -92,7 +92,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-nouveau-membre-correspondant-irlande.md
 - seq: 6
   pubid: OIML Bulletin 1973-04-07
   slug: sri-lanka-adoption-du-systeme-metrique
@@ -106,7 +106,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-sri-lanka-adoption-du-systeme-metrique.md
   title_fr: 'SRI LANKA : adoption du Système métrique'
 - seq: 7
   pubid: OIML Bulletin 1973-04-08
@@ -121,7 +121,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-depart-en-retraite-de-mr-m-costamagna-directeur-du-bureau.md
   title_fr: Départ en retraite de Mr M. COSTAMAGNA, Directeur du Bureau
 - seq: 8
   pubid: OIML Bulletin 1973-04-09
@@ -136,7 +136,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-centre-de-documentation-documents-recus-au-cours-du-4e.md
   title_fr: 'Centre de Documentation : documents reçus au cours du 4e trimestre 1973'
 - seq: 9
   pubid: OIML Bulletin 1973-04-10
@@ -151,7 +151,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-prochaines-reunions-conseil-de-la-presidence-secretariats.md
   title_fr: 'Prochaines réunions : Conseil de la Présidence, Secrétariats-Rapporteurs'
 - seq: 10
   pubid: OIML Bulletin 1973-04-12
@@ -166,7 +166,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 11
   pubid: OIML Bulletin 1973-04-13
@@ -183,7 +183,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations Internationales : liste complète à jour États-membres
     de l''Organisation Internationale de Métrologie Légale Membres actuels du Comité
     International de Métrologie Légale'

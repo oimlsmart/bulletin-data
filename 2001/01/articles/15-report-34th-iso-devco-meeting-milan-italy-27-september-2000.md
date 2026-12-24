@@ -13,7 +13,9 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-**IAN DUNMILL**
+During the last year, a further project to upgrade analytical laboratories had been undertaken in Botswana, Mauritius and Mozambique.
+
+Technical assistance:
 
 Summary of the most significant points on the agenda:
 
@@ -43,8 +45,6 @@ A survey examining ways in which consumer issues are addressed in developing cou
 
 Cooperation between DEVCO and REMCO:
 
-During the last year, a further project to upgrade analytical laboratories had been undertaken in Botswana, Mauritius and Mozambique.
-
 Revision of ISO 9000:
 
 It was reported that by the end of 2000, around 400 000 ISO 9000 certificates are likely to have been issued by 150 countries. The revisions of the three core documents (ISO 9000, 9001, 9004) were expected to be available by the end of 2000. Certificates based on the previous versions of the documents could be maintained for up to three years after the issue of the new ones.
@@ -56,8 +56,6 @@ This round table will discuss programs, projects and studies in standards and re
 Collaboration with WTO TBT:
 
 Mrs. Vivien Liu reported on this year’s Workshop on Technical Assistance and Special and Differential Treatment which she said had been very practical and solutions-orientated. There had also been excellent cooperation between the WTO and ISO DEVPRO in holding training seminars.
-
-Technical assistance:
 
 It was suggested that a committee be formed to discuss the financing of technical assistance projects, especially in the light of the WTO’s emphasis on international standardization. The possibility of cooperation between ISO and the OIML was also mentioned since the OIML has just established a list of experts available for projects in the field of metrology.
 

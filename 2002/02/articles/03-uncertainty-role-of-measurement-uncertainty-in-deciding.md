@@ -127,13 +127,15 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-**KLAUS-DIETER SOMMER and MANFRED KOCHSIEK**
-
 ## Abstract
 
 The method used to decide whether an instrument conforms with the requirements for legal metrology has an important impact on the accuracy that can be subsequently achieved. There are two approaches to deciding on conformity, the classical approach that does not take uncertainty directly into account, and a more modern approach that is consistent with the industrial decision rules for proving conformity with specifications. On the basis of a consistent mathematical treatment, the consequences of using the different approaches are demonstrated, along with their influence on the uncertainty contribution of verified instruments that are being used.
 
 ## Introduction
+
+- Modern approach to deciding on conformity:
+
+|∆x| ≤ MPE – U95 and Umax = MPE / 3 In both cases, the quantity XDelta (see equation (8)) may be understood as an unknown measurement error, δXDelta, inside the above given limits.
 
 The accuracy of measuring instruments must be consistent with their intended use. ISO 9001: 2000 and ISO / IEC 17025: 2000 standards [1] [2], require that traceability of measuring and test results to national or international standards must be given in order to allow the necessary statements about their metrological quality. The most important methodologies used to ensure that measuring instruments are giving the correct indication are:
 
@@ -175,11 +177,17 @@ XINDX is the indication of the instrument under test; δXP may be the combinatio
 
 δXPS is the unknown error of the standard due to its susceptibility to the (incompletely known) environmental conditions;
 
-δXCPL is the unknown error due to the imperfect coupling of the measurand with the instrument under test, e.g. caused by temperature difference, pressure loss, electrical mismatch, etc.; δXPX is the unknown error due to the imperfection of the instrument under test and its susceptibility to the (incompletely known) environmental conditions; δXINDX is the unknown error due to the digital resolution or the need to estimate an analogue reading.
-
 The expectation of the measurement error E[∆X] = ∆x is:
 
 ∆x = E[XINDX] – E[XS] – E[δXCS] – E[δXP] (3) where the capital E symbolizes the expectation value of the respective quantity in brackets.
+
+Fig. 1 Comparison method for quantitative testing and calibration using a material measure [3] as a standard. SRC - source of the quantity XS ; other quantities - see text
+
+![](../figures/fig-p016-01.png)
+
+![](../figures/fig-p016-02.png)
+
+Fig. 2 Calibration result: Illustration of the relationship between the expected value of the measurement error, ∆x, and the associated (expanded) uncertainty, U, U = k ⋅ u(∆x) [5] a) when stating the conventional true value together with the indicated value, b) when stating the conventional true value or the indicated value together with the error ∆x.
 
 Assuming that all quantities are independent, the square of the standard uncertainty associated with the expectation value of the measurement error can be calculated by:
 
@@ -191,14 +199,6 @@ Equation (4) demonstrates the key problems associated with calibrations:
 
 - The result is valid only for the specific calibration conditions.
 
-Fig. 2 Calibration result: Illustration of the relationship between the expected value of the measurement error, ∆x, and the associated (expanded) uncertainty, U, U = k ⋅ u(∆x) [5] a) when stating the conventional true value together with the indicated value, b) when stating the conventional true value or the indicated value together with the error ∆x.
-
-Fig. 1 Comparison method for quantitative testing and calibration using a material measure [3] as a standard. SRC - source of the quantity XS ; other quantities - see text
-
-![](../figures/fig-p016-01.png)
-
-![](../figures/fig-p016-02.png)
-
 - The result and, therefore, the quality of dissemination of a physical unit, depend on the performance of the individual instrument under test.
 
 It must be accepted that instruments are often used in environments that are different from the calibration or test conditions.
@@ -209,17 +209,7 @@ Assessment of compliance in legal metrology Specification limits and uncertainty
 
 IMPE- = [MPE- – U; MPE- + U] and IMPE+ = [MPE+ – U; MPE+ + U].
 
-According to the explanation of the expanded uncertainty of measurement given in the Guide to the expression of uncertainty in measurement (GUM) [5], it can be expected that values lying outside the uncertainty intervals, can be assigned with a high probability, either to the conformance or to the nonconformance zones.
-
-When instruments are bought and sold, this conclusion forms the basis for demonstrating conformity or nonconformity. Decision criteria Classical approach of legal metrology The classical approach of legal verification does not take measurement uncertainty directly into consideration. Measuring instruments are normally considered to comply with the MPE requirement if they meet the following criteria:
-
-(a) The value of the instrumental error of the instrument under test is found to be equal to or less than the value of the prescribed maximum permissible error on verification (MPE):
-
-|∆x| ≤ MPE (5) (b) The expanded uncertainty of measurement associated with the value of the measurement error, for a coverage probability of 95 %, is small compared with the legally prescribed error limits.
-
-In verification, the expanded uncertainty of measurement U95 is usually considered to be small enough if it does not exceed 1/3 of the value of the respective error limit:
-
-U95 ≤ Umax = 1/3 ⋅ MPE (6) where Umax is the maximum acceptable value of the expanded uncertainty of measurement associated with the value of the measurement error.
+|∆x| ≤ MPE – U95 (7) where U95 is the actual expanded uncertainty of measurement associated with the value of the instrumental error ∆x.
 
 On type testing, the maximum acceptable value of the expanded uncertainty of measurement is reduced to: U95type ≤ Umaxtype = 1/5 ⋅ MPE (6a) Fig. 3 Specification and measurement uncertainty, U(∆x), which is associated with the value of the measurement error, ∆x, according to ISO 14253-1 [4].
 
@@ -227,27 +217,25 @@ IMPE- and IMPE+ are the lower / upper uncertainty intervals (see text)
 
 ![](../figures/fig-p017-01.png)
 
-The decision criteria for verification are illustrated in Fig. 4. The legally prescribed error limits, MPE- and MPE+, are equal to the acceptance limits of the instrumental error ∆x. Because of the associated uncertainty, which may extend up to the value Umax, it can be expected that, in the worst case, the given error limits on verification will be exceeded by the value of Umax, i.e. by 33 % (see equation (6)). It should be noted that in many economies with developed legal metrology systems, a second kind of error limits has been defined: the maximum permissible errors in service (MPES). These are normally twice the maximum permissible errors on verification. For the instrument user, the maximum permissible errors in service are the error limits that are legally relevant [6]. Therefore, there is only a negligible risk in the sense that no measured value under verification, even if the measurement uncertainty is taken into account, will be outside the tolerance band which is given by the error limits in service (see Fig. 4).
+U95 ≤ Umax = 1/3 ⋅ MPE (6) where Umax is the maximum acceptable value of the expanded uncertainty of measurement associated with the value of the measurement error.
 
-Modern approach to deciding on conformity In today’s metrology, another approach is widely used too. In the regulated area, it is applied to testing of working standards, e.g. weights [7]. This approach is consistent with the prescribed procedures for statements of conformance of calibration results in industrial metrology [8] and with the decision rules given to ISO 14253-1 [4].
+According to the explanation of the expanded uncertainty of measurement given in the Guide to the expression of uncertainty in measurement (GUM) [5], it can be expected that values lying outside the uncertainty intervals, can be assigned with a high probability, either to the conformance or to the nonconformance zones.
 
-Here, instruments are considered to comply with a given specification or with the legal requirements for error limits if they meet the following criteria:
+When instruments are bought and sold, this conclusion forms the basis for demonstrating conformity or nonconformity. Decision criteria Classical approach of legal metrology The classical approach of legal verification does not take measurement uncertainty directly into consideration. Measuring instruments are normally considered to comply with the MPE requirement if they meet the following criteria:
 
-(a) The value of the instrumental error ∆x of the instrument under test is found to be equal to or less than the difference between the value of the prescribed error limits, MPE, and the actual expanded uncertainty of measurement, U95:
-
-|∆x| ≤ MPE – U95 (7) where U95 is the actual expanded uncertainty of measurement associated with the value of the instrumental error ∆x.
+(a) The value of the instrumental error of the instrument under test is found to be equal to or less than the value of the prescribed maximum permissible error on verification (MPE):
 
 (b) The expanded uncertainty of measurement associated with the value of the instrumental error, for a coverage probability of 95 %, is small compared with the prescribed error limits.
 
-When verifying weights [7], the expanded uncertainty of measurement, U95, is usually considered to be small enough if it does not exceed 1/3 of the respective error limit. Therefore, equation (6) also applies.
-
-In practice, this means that with respect to measurement errors, ∆x, an acceptance interval is defined that is significantly reduced when compared with the range between the prescribed error limits. The magnitude of this interval may be defined by:
-
-[MPE- + U95; MPE+ –U95].
-
-This approach is illustrated in Fig. 5.
+In verification, the expanded uncertainty of measurement U95 is usually considered to be small enough if it does not exceed 1/3 of the value of the respective error limit:
 
 Fig. 4 Illustration of the decision criteria according to the classical verification approach.
+
+Umax see equation (6) Fig. 5 Illustration of the decision criteria according to the modern approach of evaluating conformity.
+
+- Classical verification approach to deciding on conformity: |∆x| ≤ MPE and Umax = MPE / 3
+
+MPE- and MPE+ are the lower / upper maximum permissible errors on verification;
 
 MPE- and MPE+ are the lower / upper maximum permissible errors on verification;
 
@@ -256,10 +244,6 @@ MPES- and MPES+ are the lower / upper maximum permissible errors in service;
 ∆x value of the instrumental error;
 
 I∆x error acceptance interval;
-
-Umax see equation (6) Fig. 5 Illustration of the decision criteria according to the modern approach of evaluating conformity.
-
-MPE- and MPE+ are the lower / upper maximum permissible errors on verification;
 
 ∆x value of the instrumental error;
 
@@ -273,6 +257,24 @@ U95 actual expanded uncertainty of measurement associated with ∆x
 
 This approach ensures that there is a high probability that the prescribed error limits are hardly ever exceeded. But, when compared with the classical approach of legal metrology, its practical result is a reduction in the given error limits. Due to the commercial impact of such a de-facto reduction, common use in legal metrology seems to be unlikely.
 
+The decision criteria for verification are illustrated in Fig. 4. The legally prescribed error limits, MPE- and MPE+, are equal to the acceptance limits of the instrumental error ∆x. Because of the associated uncertainty, which may extend up to the value Umax, it can be expected that, in the worst case, the given error limits on verification will be exceeded by the value of Umax, i.e. by 33 % (see equation (6)). It should be noted that in many economies with developed legal metrology systems, a second kind of error limits has been defined: the maximum permissible errors in service (MPES). These are normally twice the maximum permissible errors on verification. For the instrument user, the maximum permissible errors in service are the error limits that are legally relevant [6]. Therefore, there is only a negligible risk in the sense that no measured value under verification, even if the measurement uncertainty is taken into account, will be outside the tolerance band which is given by the error limits in service (see Fig. 4).
+
+Modern approach to deciding on conformity In today’s metrology, another approach is widely used too. In the regulated area, it is applied to testing of working standards, e.g. weights [7]. This approach is consistent with the prescribed procedures for statements of conformance of calibration results in industrial metrology [8] and with the decision rules given to ISO 14253-1 [4].
+
+Here, instruments are considered to comply with a given specification or with the legal requirements for error limits if they meet the following criteria:
+
+(a) The value of the instrumental error ∆x of the instrument under test is found to be equal to or less than the difference between the value of the prescribed error limits, MPE, and the actual expanded uncertainty of measurement, U95:
+
+|∆x| ≤ MPE (5) (b) The expanded uncertainty of measurement associated with the value of the measurement error, for a coverage probability of 95 %, is small compared with the legally prescribed error limits.
+
+When verifying weights [7], the expanded uncertainty of measurement, U95, is usually considered to be small enough if it does not exceed 1/3 of the respective error limit. Therefore, equation (6) also applies.
+
+In practice, this means that with respect to measurement errors, ∆x, an acceptance interval is defined that is significantly reduced when compared with the range between the prescribed error limits. The magnitude of this interval may be defined by:
+
+[MPE- + U95; MPE+ –U95].
+
+This approach is illustrated in Fig. 5.
+
 Furthermore, it should be noted that, according to equation (7), the acceptance limits of the error value ∆x depend on the value obtained for the expanded uncertainty U95 by the performing laboratory. This means that the acceptance limits are not constant, but may vary depending on the competence of the laboratory.
 
 Use of legally verified instruments In practice, it is often necessary or desirable to determine the uncertainty of measurements that are carried out using legally verified instruments.
@@ -281,7 +283,7 @@ The uncertainty of measurement attributed to the measurand is to be estimated ac
 
 Y = XIND – δXM – XDelta (8) Where:
 
-Y is the measurand, XIND the indication of the measuring instrument;
+δXCPL is the unknown error due to the imperfect coupling of the measurand with the instrument under test, e.g. caused by temperature difference, pressure loss, electrical mismatch, etc.; δXPX is the unknown error due to the imperfection of the instrument under test and its susceptibility to the (incompletely known) environmental conditions; δXINDX is the unknown error due to the digital resolution or the need to estimate an analogue reading.
 
 δXM represents a combined unknown measurement error that comprises all unknown measurement errors due to the imperfection of the measurement procedure and of the measuring instrument in use; and XDelta is the output quantity either from the instrument’s verification or from a calibration. As an aid to understanding, the uncertainty contribution of a calibrated instrument may first be evaluated. In this case, the output quantity XDelta of the previous calibration of the instrument is the measurement error, and equation (8) becomes:
 
@@ -301,6 +303,8 @@ y = E[Y] = E [XINDM] – E[∆X] – E [δXM] (9) The following standard uncerta
 
 Fig. 6 Direct measurement of the quantity Y (measurand). SRC is the source of the measurand; other quantities - see text Fig. 7 Suggested probability distributions for evaluating the standard uncertainty contributions of verified measuring instruments. Plot a: for the classical verification approach;
 
+for the classical approach, a = Umax + MPE; β = 0.75– , and, for the modern approach, a = MPE; β = 0.60 ... 0.80.
+
 Plot b: for the modern approach.
 
 MPE value of the maximum permissible errors;
@@ -317,12 +321,6 @@ ABBBBBBBBBB
 
 In the case of a verified or conformity tested instrument, only the positive statement of conformity, the legally prescribed error limits and the decision criteria are known. With regard to the quantity XDelta (see equation (8)), the following is known:
 
-- Classical verification approach to deciding on conformity: |∆x| ≤ MPE and Umax = MPE / 3
-
-- Modern approach to deciding on conformity:
-
-|∆x| ≤ MPE – U95 and Umax = MPE / 3 In both cases, the quantity XDelta (see equation (8)) may be understood as an unknown measurement error, δXDelta, inside the above given limits.
-
 For verified instruments, equation (10) becomes:
 
 u(y) = u2(δ xM) + u2(δxDelta) (10a) The contribution u(δxM) must be estimated in the same way as for calibrated instruments.
@@ -335,11 +333,11 @@ u(δxDelta) can be estimated on the basis of the following knowledge:
 
 This knowledge corresponds more or less to a trapezoidal probability distribution as shown in Fig. 7. Therefore, the uncertainty contribution of newly verified measuring instruments may be estimated by u(δxDelta) = a ⋅ (1 + β2) / 6 [5] (11) Where:
 
-for the classical approach, a = Umax + MPE; β = 0.75– , and, for the modern approach, a = MPE; β = 0.60 ... 0.80.
-
 As a result we obtain u (δxDelta) ≈ 0.7 ⋅ MPE (classical approach) and ≈ 0.5 ⋅ MPE (modern approach).
 
 It should be emphasized that in comparison with calibration results, simplicity and confidence in conformity statements which are provided to the instrument user must be “bought” by keeping a considerable “error reserve”. This “error reserve” corresponds to the ratio of maximum permissible errors to the maximum acceptable expanded uncertainty. It also depends on the methodology used to consider the measurement uncertainty.
+
+Y is the measurand, XIND the indication of the measuring instrument;
 
 ## References
 

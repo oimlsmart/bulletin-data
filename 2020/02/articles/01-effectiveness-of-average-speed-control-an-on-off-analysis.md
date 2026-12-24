@@ -47,8 +47,6 @@ source_pdf: oiml_bulletin_april_2020_part1.pdf
 series_continuation: false
 ---
 
-J. KUPPER AND R. WYNANDS
-
 Physikalisch-Technische Bundesanstalt (PTB), Braunschweig, Germany
 
 ## Introduction

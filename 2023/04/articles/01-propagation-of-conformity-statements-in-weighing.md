@@ -38,8 +38,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part1.pdf
 series_continuation: false
 ---
 
-**Gisa Foyer, Katy Klauenberg, John Greenwood**
-
 ## 1 Abstract
 
 In some practical cases direct weighing is not feasible and weights have to be calculated from several weighing results. For most legal purposes, a risk-based evaluation of the non-conformance is still necessary. This paper focuses on the use of decision rules to derive conformity statements and technical rules that comply with ISO 17025 in these cases.
@@ -52,10 +50,6 @@ The main aim of legal metrology is to ensure trust and fairness in measurements 
 
 Some use cases require the combination of several measurement results, each with limited conformity information, to come to an overall measurement result, as well as a statement of conformity about this.
 
-Reference [4] gives an overview of the propagation of conformity statements in accordance with [2], [3], [6] when linearly combining quantities. For instance, it is argued and demonstrated in [4] that simply combining specification limits might lead, in the worst case scenario, to the wrong acceptance of the combined measurement results. The guidance provided and the decision rules developed in [4] enable the risk of the non-conformance of linearly combined quantities to be calculated.
-
-This summary paper gives an overview of the results found in [4] and focusses on their practical application in developing technical rules for legally regulated measuring instruments. Conformity statements in legal metrology generally include a minimum amount of information, without additional information on the measurement uncertainty and the corresponding probability distribution, complicating their dissemination. This is discussed in [4] with reference among others to OIML G 19:2017 [5]. The example of weighing long trucks for law enforcement purposes as taken from
-
 [4] clarifies these conditions. Weighing procedures for long trucks and rules for the propagation of conformity statements are developed on a national level and are influenced by national laws and regulations. The main question to be answered in this summary paper is whether guidance provided in [4] on new decision rules is sufficient to determine the acceptance of a linearly combined measurement result in advance of the execution of each input measurement. Moreover, can such guidance be considered in the decision-making process for new technical rules?
 
 ## 3 Summary of options to propagate
@@ -66,25 +60,25 @@ conformity In [4] the topic of propagating conformity statements is discussed. I
 
 i) classifying the scenario based on the amount and quality of the knowledge on the input statements of conformity, and ii) mathematically deriving the risk of nonconformance for common scenarios. Let us summarise both steps in the following.
 
+In the following, the risk of the calculated truck weight not conforming to the sum of the in-service specifications for each input measurement is calculated for different weighing procedures, which are shown in Figure 1. It should be noted that this paper focuses solely on the impact of the propagation of conformity statements and not on any metrological effects the described procedures might be involved with, e.g.
+
 Knowledge on input statements of conformity can vary greatly. This might range from the complete measurement results including probability distributions on all inputs to just conformity to specification statements. In [4] four main cases are distinguished, resulting in different approaches. A brief overview of the four cases and general guidance on risk calculation is summarised in Table 1.
 
 instructions for different weighing procedures exist worldwide, for example in Germany [9], Australia [10], and the United Kingdom [11]. In the German document, the specification that the truck weight is said to conform to is the sum of the specifications for each input measurement e.g. the maximum permissible error (MPE) in service. The other two documents do not give any specifications that the sum of the input measurements must conform to. The risk of non-conformance is not quantified in any of the documents even though [2] requires risk-based statements.
 
-In the following, the risk of the calculated truck weight not conforming to the sum of the in-service specifications for each input measurement is calculated for different weighing procedures, which are shown in Figure 1. It should be noted that this paper focuses solely on the impact of the propagation of conformity statements and not on any metrological effects the described procedures might be involved with, e.g.
+Reference [4] gives an overview of the propagation of conformity statements in accordance with [2], [3], [6] when linearly combining quantities. For instance, it is argued and demonstrated in [4] that simply combining specification limits might lead, in the worst case scenario, to the wrong acceptance of the combined measurement results. The guidance provided and the decision rules developed in [4] enable the risk of the non-conformance of linearly combined quantities to be calculated.
 
-shifting of loads during moving of the vehicle or influences of the alignment of the weighing instruments. First of all, procedures a)-d) have to be classified into one of the cases of G, C, S, or M from [4]. Therefore, the amount and quality of knowledge on the weighing instruments has to be analysed. For all four procedures, it is assumed that weighing instruments are used that Cases S and M are the prevailing ones in the use of measuring instruments in legal metrology. Reference [4] gives general guidance for stating conformity in the cases of G, C, S and M. It also provides two sets of examples, one of which is presented and discussed in more detail in the following section.
+This summary paper gives an overview of the results found in [4] and focusses on their practical application in developing technical rules for legally regulated measuring instruments. Conformity statements in legal metrology generally include a minimum amount of information, without additional information on the measurement uncertainty and the corresponding probability distribution, complicating their dissemination. This is discussed in [4] with reference among others to OIML G 19:2017 [5]. The example of weighing long trucks for law enforcement purposes as taken from
 
 ## 4 Example of weighing for law enforcement
+
+shifting of loads during moving of the vehicle or influences of the alignment of the weighing instruments. First of all, procedures a)-d) have to be classified into one of the cases of G, C, S, or M from [4]. Therefore, the amount and quality of knowledge on the weighing instruments has to be analysed. For all four procedures, it is assumed that weighing instruments are used that Cases S and M are the prevailing ones in the use of measuring instruments in legal metrology. Reference [4] gives general guidance for stating conformity in the cases of G, C, S and M. It also provides two sets of examples, one of which is presented and discussed in more detail in the following section.
 
 purposes The propagation of statements of conformity may in general be avoided by directly using measurement results for which a statement of conformity is available. One such instance might be the reading on a conformity-assessed weighing instrument. However, in some cases this is not possible practically, for example, when weighing very long trucks especially for law enforcement purposes. Trucks may be too long to fit on a single weighbridge (e.g. due to having loaded long logs) or no suitable weighing instrument may be available. The issue of non-compatibility between the weighing instrument and the object to be weighed is neither new nor specific to a single nation. Furthermore, Table 1: Four main cases (G,C, S, and M) of risk calculation for the propagation of conformity statements and a summary of the methods to calculate the risk of non-conformance (based on [4]) Figure 1: Different weighing procedures for weighing a long vehicle. a) Sequential weighing on the same instrument. b) Simultaneous weighing on different instruments of the same type (axle weighers). c) Simultaneous weighing on different instruments of the same type (short bridge). d) Simultaneous weighing on different instruments of different types
 
 ![](../figures/fig-p007-01.png)
 
-The results in Table 1 show large differences in the risks of non-conformance between the four scenarios. Case M1 stands out in particular because the input risks accumulate. The resulting risk thus increases with the number of input quantities, which is not expected for the other cases. However, case M1 is the only one applicable for correlated input quantities whose correlation is unknown. The assumption of independence needed for the scenarios in case S is thus a vital one and should be valid.
-
-## 5 Application of results in developing
-
-technical rules Knowledge on the risk of non-conformance can be used for developing technical rules in several ways. These include evaluating existing rules and determining the most suitable procedures, as well as more detailed requirements. One common approach for propagating conformity statements for all cases and measurement scenarios is however not possible as this depends on the measurement procedure and the purpose of the measurement, as well as legal or technical restrictions. In the following, a few examples of the requirements needed for technical rules when weighing very long trucks are given along with further details.
+Table 2: Resulting risk of non-conformance for the linear combination in different weighing procedures
 
 Procedure a) with the highest risk of nonconformance might be considered for very specific purposes, such as weighing clearly heavily overloaded and dangerous vehicles. The risk of harm to others may outweigh the risk of wrongly accusing someone of overloading in this case. Therefore, a description of the measurement scenario, the protection goal and the mathematical methods used for the risk analysis should be included in the decision for a technical rule. are conformity assessed in line with OIML Recommendation R 76 [12]. The relevant metrological specification for the displayed weight during initial or subsequent verification is given in the form of an MPE, and the conformity is established using weights with expanded uncertainty (k = 2), being smaller than or equal to 1/3 of the MPE. For procedures b)-d), a sufficient degree of independence can be assumed between the input measurements, thus allowing the application of the decision rules of case S. In contrast, procedure a) requires the classification of the decision rules in case M as the input measurement values are clearly correlated (cf. [4] for details).
 
@@ -92,7 +86,11 @@ Within case S, several scenarios permit a particularly simple evaluation of the 
 
 Table 1 summarises the appropriate cases and assumptions for all the procedures shown in Figure 1 to give the resulting risk of non-conformance for in-service MPEs. For comparison, the results of a single weighing on a suitable weighbridge are given as well using case S0. For this case, the assumptions of case S apply, and an online app [8] was used to calculate the risk of nonconformance based on distributional assumptions taking into account MPE and measurement uncertainty information (see Theorem 1 in [4]).
 
-Table 2: Resulting risk of non-conformance for the linear combination in different weighing procedures
+The results in Table 1 show large differences in the risks of non-conformance between the four scenarios. Case M1 stands out in particular because the input risks accumulate. The resulting risk thus increases with the number of input quantities, which is not expected for the other cases. However, case M1 is the only one applicable for correlated input quantities whose correlation is unknown. The assumption of independence needed for the scenarios in case S is thus a vital one and should be valid.
+
+## 5 Application of results in developing
+
+technical rules Knowledge on the risk of non-conformance can be used for developing technical rules in several ways. These include evaluating existing rules and determining the most suitable procedures, as well as more detailed requirements. One common approach for propagating conformity statements for all cases and measurement scenarios is however not possible as this depends on the measurement procedure and the purpose of the measurement, as well as legal or technical restrictions. In the following, a few examples of the requirements needed for technical rules when weighing very long trucks are given along with further details.
 
 A technical rule might restrict the number of input values for procedure a) to limit the increase in the risk of non-conformance.
 

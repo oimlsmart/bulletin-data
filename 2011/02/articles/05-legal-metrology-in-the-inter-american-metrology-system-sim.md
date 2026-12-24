@@ -49,6 +49,10 @@ series_continuation: false
 
 ## Introduction
 
+INFRASTRUCTURES Legal metrology in the Inter-American Metrology System (SIM) MARCOS J. H. SENNA Chairman of the SIM Legal Metrology Working Group
+
+## Conclusions
+
 Organized in five subregions (Noramet, Carimet, Camet, Andimet and Suramet), SIM is comprised of the National Metrology Institutes from 34 countries in the Americas.
 
 In SIM, legal metrology subjects are discussed in the Legal Metrology Working Group (LMWG). It is the responsibility of LMWG, among others, to promote closer cooperation between SIM and the OIML, to encourage the utilization of OIML Recommendations and Documents among SIM Members, and to coordinate, with the Profesional Development Committee, SIM training activities in the field of legal metrology.
@@ -69,6 +73,12 @@ Below are some examples of typical topics covered in the training courses concer
 
 Examples of metrological and technical requirements for mechanical sphygmomanometers:
 
+Examples of metrological and technical requirements for evidential breath analyzers: maximum permissible errors;
+
+repeatability;
+
+drift;
+
 maximum permissible errors of the cuff pressure indication;
 
 technical requirements for the cuff and bladder;
@@ -77,13 +87,9 @@ technical requirements for the pneumatic system: air leakage, pressure reduction
 
 technical requirements for pressure indicating devices: nominal range and measuring range, scale interval, length and thickness of the pointer, hysteresis error, construction and materials;
 
+scale interval;
+
 safety technical requirements: Resistance to vibration and shock, mechanical safety, tamper proofing.
-
-Examples of metrological and technical requirements for evidential breath analyzers: maximum permissible errors;
-
-repeatability;
-
-drift;
 
 memory and residual effect;
 
@@ -93,19 +99,7 @@ physical disturbances;
 
 durability;
 
-INFRASTRUCTURES Legal metrology in the Inter-American Metrology System (SIM) MARCOS J. H. SENNA Chairman of the SIM Legal Metrology Working Group
-
-## Conclusions
-
-It is expected that the demand for training activities will continue to be high, since legal metrology structures are being implemented and are expanding in the region.
-
-Periodic surveys have been carried out to check both the adequacy of the program and the degree of satisfaction with the training courses and associated events. The feedback indicates that the current format should be kept for now.
-
-The activities of the group have led to an increase in the awareness on legal metrology in all of the subregions. There have been a number of bilateral and multilateral initiatives for the implementation of cooperation projects in the field of legal metrology, with participation of National Metrology Institutes from SIM countries and other organizations, such as PTB and ABC (the Brazilian Cooperation Agency).
-
 measurement range;
-
-scale interval;
 
 minimum exhaled volume;
 
@@ -114,6 +108,12 @@ software requirements: identification and validation, fraud protection, storage 
 The same rationale applies to courses on requirements for evidential breath analyzers, which are better understood when topics of mass flow controllers, gas flow measurement, chemical thermodynamics and chemical metrology are also presented to the audience. Venue Date Theme Quito, Ecuador March 11, 2008 Verification of material measures of volume Quito, Ecuador March 12, 2008 Authentication of hardware and software in fuel dispensers Quito, Ecuador March 13 and 14, 2008 Prepackages (OIML R 87) Buenos Aires, Argentina August 27 and 28, 2008 International Seminar on Software in Legal Metrology Rio de Janeiro, Brazil October 6, 2008 Mechanical sphygmomanometers Rio de Janeiro, Brazil October 7, 2008 Quantity of product in prepackages Rio de Janeiro, Brazil October 8-10, 2008 1st International Congress on Mechanical Metrology St. George’s, Grenada March 16 and 17, 2009 Non-automatic weighing instruments (OIML R 76) St. George’s, Grenada March 18, 2009 Liquid fuel dispensers Tegucigalpa, Honduras March 23 and 24, 2009 Electrical active energy meters Tegucigalpa, Honduras March 25 and 26, 2009 Taximeters Joao Pessoa, Brazil June 15 and 16, 2009 Equipment for the measurement of the speed of vehicles Joao Pessoa, Brazil June 17 – 19, 2009 8th International Seminar on Electrical Metrology Rio de Janeiro, Brazil Sept. 22 and 23, 2009 Electrical clinical thermometers Rio de Janeiro, Brazil Sept. 24 and 25, 2009 Automated sphygmomanometers San José, Costa Rica Nov. 24 and 25, 2009 Verification of road tankers San José, Costa Rica Nov. 26 and 27, 2009 Verification of liquid fuel dispensers Georgetown, Guyana March 22 and 23, 2010 Verification of non-automatic weighing instruments Georgetown, Guyana March 24 and 25, 2010 Verification of liquid fuel dispensers Buenos Aires, Argentina December 9-10, 2010 Seminar ‘Legal Metrology and Road Safety’ Table 1 Events with the participation of the SIM Legal Metrology Working Group
 
 ![](../figures/fig-p018-01.png)
+
+It is expected that the demand for training activities will continue to be high, since legal metrology structures are being implemented and are expanding in the region.
+
+Periodic surveys have been carried out to check both the adequacy of the program and the degree of satisfaction with the training courses and associated events. The feedback indicates that the current format should be kept for now.
+
+The activities of the group have led to an increase in the awareness on legal metrology in all of the subregions. There have been a number of bilateral and multilateral initiatives for the implementation of cooperation projects in the field of legal metrology, with participation of National Metrology Institutes from SIM countries and other organizations, such as PTB and ABC (the Brazilian Cooperation Agency).
 
 Training course on the verification of liquid fuel dispensers for the Carimet subregion held in Georgetown, Guyana, in March 2010 Marcos J. H. Senna Directorate of Legal Metrology INMETRO - National Institute of Metrology, Standardization and Industrial Quality Av. Nossa Senhora das Gracas, 50 – Xerém 25250-020 Duque de Caxias, RJ - Brazil E-mail: mjsenna@inmetro.gov.br
 

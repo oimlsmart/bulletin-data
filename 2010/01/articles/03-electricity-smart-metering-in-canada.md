@@ -65,13 +65,9 @@ source_pdf: oiml_bulletin_jan_2010.pdf
 series_continuation: false
 ---
 
-**Michael Abraham**
-
 The Canadian electricity marketplace is presently undergoing a relatively rapid deployment of “smart”
 
 electricity metering. To provide some background as to the environment that is facilitating this rapid deployment it is important to understand the regulatory structure that exists in Canada.
-
-Regulatory structure The regulation of the sale of electricity in Canada is overseen by multiple jurisdictions and authorities. The federal government is responsible for establishing national marketplace measurement/accuracy standards and for ensuring a fair, efficient and competitive marketplace for producers, distributors and consumers. The Institute for National Measurement Standards maintains national primary reference standards for Canada.
 
 Measurement Canada is the administrative body which oversees the accuracy of trade measurement (legal metrology) pursuant to the Electricity and Gas Inspection Act and Regulations. Measurement Canada regulates only the measurement aspect of a trade transaction and establishes policies and technical specifications pursuant to the Act and Regulations.
 
@@ -83,11 +79,23 @@ On the provincial side, most provincial governments have an energy ministry whic
 
 Population and generation Canada has a population of over 33 million people served by over 10 million electricity meters, according to the Canadian Electricity Association. Approximately one million of those meters are connected to commercial or industrial customers. In 2008, over 600 TeraWatt-hours of electric energy were generated in Canada.
 
-History Historically in Canada, most electricity utilities have been provincial crown corporations with a few municipally-owned smaller local utilities in some provinces. Currently many provincial utilities still exist as crown corporations, but some have been fully or partially privatized and there is an increasing number of smaller investor-owned utilities emerging. The province of Alberta has been particularly active in deregulating the electricity sale and distribution markets, resulting in a high percentage of that population being serviced by investor-owned utilities.
-
 In the past the Canadian marketplace was serviced by fully or almost fully integrated utilities. Generation, transmission, distribution, sale, metering and customer SMART METERS Electricity smart metering in Canada MICHAEL ABRAHAM Senior Program Officer Measurement Canada Conventional steam 20.6 % Nuclear 14.7 % Combustion turbine 4.1 % & internal combustion 0.2 % Hydro, wind & tidal 60.4 % Total electricity generation in Canada, 2007 = 602.4 TWh Source: Statistics Canada, Survey 2151, 2008
 
 ![](../figures/fig-p012-01.png)
+
+History Historically in Canada, most electricity utilities have been provincial crown corporations with a few municipally-owned smaller local utilities in some provinces. Currently many provincial utilities still exist as crown corporations, but some have been fully or partially privatized and there is an increasing number of smaller investor-owned utilities emerging. The province of Alberta has been particularly active in deregulating the electricity sale and distribution markets, resulting in a high percentage of that population being serviced by investor-owned utilities.
+
+Nowadays the electricity market is deregulated; most large provincial utilities have been un-bundled along business lines (generation, transmission, distribution), and employ a variety of structural models. Unbundling and privatization were intended to accommodate the wholesale competitive market, and now facilitate a growing competitive retail market as well.
+
+The provinces of Ontario and Alberta have had full retail competition for some years now. Alberta has been very active and at the forefront of deregulating the sale of electricity which created many “energy sale” brokers which own no real utility infrastructure but simply trade the commodity itself using existing utility infrastructure. In both Ontario and Alberta (two provinces which account for half of Canadian electricity consumption) there now exists a growing number of independent power producers, micro-generation and customer generation. It is possible that many organizations can be involved in the electricity trade transaction between seller and customer: (1) seller, (2) meter owner,
+
+(3) distributor, (4) settlement organization, (5) purchaser. The first four of these typically would have their own independent customer service departments for their respective areas. This provides competition, and perhaps savings, but can be much more complex for the customer. In this environment, the use of Advanced Metering Infrastructure (AMI) and smart meters may help to mitigate some of that complexity.
+
+Advanced Metering Infrastructure regulatory structure The Canadian provinces of Ontario, Alberta and British Columbia are the three most advanced in AMI implementation and/or regulation.
+
+Regulatory structure The regulation of the sale of electricity in Canada is overseen by multiple jurisdictions and authorities. The federal government is responsible for establishing national marketplace measurement/accuracy standards and for ensuring a fair, efficient and competitive marketplace for producers, distributors and consumers. The Institute for National Measurement Standards maintains national primary reference standards for Canada.
+
+In Ontario, broad energy policy is established by the Ministry of Energy and regulatory functions are administered by the Ontario Energy Board (OEB). The OEB has mandated that all Ontario electricity utilities implement smart metering by 2010. The Independent Electricity System Operator (IESO) is a not-for-profit corporation which has full legislative authority for establishing, monitoring and enforcing reliability standards in the province. All companies that make up the power system in Ontario must meet the IESO’s standards. The IESO manages the power system and evolutions
 
 connects all participants (generators, transmitters, retailers, large power consuming industries and businesses, and local distribution companies). Every five minutes, the IESO forecasts consumption throughout the province and collects bids from generators to provide the required amount of electricity.
 
@@ -103,15 +111,17 @@ may be a generator, transmitter, distributor, large customer, wholesaler or reta
 
 British Columbia was the second provincial government to mandate smart metering. The situation in service were all performed by one organization, the utility. There was effectively no competition and, for the most part, the mandate of utilities was primarily to provide service rather than generate profit, hence the term “public utility”. The customer’s main concern was being supplied power at a reasonable cost.
 
-Nowadays the electricity market is deregulated; most large provincial utilities have been un-bundled along business lines (generation, transmission, distribution), and employ a variety of structural models. Unbundling and privatization were intended to accommodate the wholesale competitive market, and now facilitate a growing competitive retail market as well.
+Utilities in Ontario do expect to benefit from additional functionalities of AMI. These include outage management, remote connect/disconnect, power quality, load control, outage notification/restoration, tamper detection and the performance of firmware upgrades.
 
-The provinces of Ontario and Alberta have had full retail competition for some years now. Alberta has been very active and at the forefront of deregulating the sale of electricity which created many “energy sale” brokers which own no real utility infrastructure but simply trade the commodity itself using existing utility infrastructure. In both Ontario and Alberta (two provinces which account for half of Canadian electricity consumption) there now exists a growing number of independent power producers, micro-generation and customer generation. It is possible that many organizations can be involved in the electricity trade transaction between seller and customer: (1) seller, (2) meter owner,
+Some utilities indicated that they will use AMI to perform additional system studies as well as asset management and support for home area networks.
 
-(3) distributor, (4) settlement organization, (5) purchaser. The first four of these typically would have their own independent customer service departments for their respective areas. This provides competition, and perhaps savings, but can be much more complex for the customer. In this environment, the use of Advanced Metering Infrastructure (AMI) and smart meters may help to mitigate some of that complexity.
+In British Columbia, the government has not yet decided on a definition for a “smart meter”. However, British Columbia Hydro anticipates that a smart meter will be capable of two-way communication, record hourly (minimum) load profile data to support TOU rates, provide “near real-time” energy usage to customers through in-home display devices, and support automated outage/restoration detection and energy diversion (theft).
 
-Advanced Metering Infrastructure regulatory structure The Canadian provinces of Ontario, Alberta and British Columbia are the three most advanced in AMI implementation and/or regulation.
+The provincial Government of Alberta has not yet mandated implementation of smart metering at this time; however, they have established a provincial energy strategy.
 
-In Ontario, broad energy policy is established by the Ministry of Energy and regulatory functions are administered by the Ontario Energy Board (OEB). The OEB has mandated that all Ontario electricity utilities implement smart metering by 2010. The Independent Electricity System Operator (IESO) is a not-for-profit corporation which has full legislative authority for establishing, monitoring and enforcing reliability standards in the province. All companies that make up the power system in Ontario must meet the IESO’s standards. The IESO manages the power system and evolutions
+The provincial Government of Manitoba has not yet mandated implementation of smart metering at this time; however, Manitoba Hydro did decide to implement a smart meter project in order to assess the potential benefits of new technology and prepare for future use of new and emerging technologies.
+
+In its initial stages, Manitoba Hydro expects the twoway communication to provide operational efficiencies concerning remote connect/disconnect, load limiting/ firmware upgrades, as well as theft detection and other event reporting. Manitoba Hydro recognizes the potential for providing customers with a gateway for home evolutions
 
 area networks and devices. Manitoba Hydro is also the natural gas provider for most of the province of Manitoba and is looking at what additional functionalities of AMI might be gained specific to natural gas meters such as leak detection and communication.
 
@@ -123,8 +133,6 @@ An additional pilot project was initiated to implement critical peak period rate
 
 Hydro-Québec anticipates AMI will also allow for greater “at the meter” functionalities which may provide additional information for customers and benefits for the utility. Such functionalities may include bidirectional communication, remote connect/disconnect, load control, energy theft detection and real-time information retrieval. At this time however HydroQuébec has not yet determined whether the additional functionalities will provide benefits which offset the costs of AMI infrastructure.
 
-The provincial Government of Alberta has not yet mandated implementation of smart metering at this time; however, they have established a provincial energy strategy.
-
 FortisAlberta initiated a project to implement smart metering in order to increase meter reading frequency while decreasing costs of manual reads. Another goal of the project was to improve data accuracy and reduce estimated reads.
 
 In light of the provincial energy strategy, FortisAlberta implemented AMI with the expectation that it would provide consumers with information that will allow them to reduce their energy consumption.
@@ -134,28 +142,6 @@ Additional functionalities that are expected to benefit the utility are related 
 Technologies used Due to the large number and diversity of utilities in Ontario, a wide range of smart metering and AMI British Columbia is a little less complex as there are only a small handful of electricity utilities in British Columbia with the vast majority of service provided by British Columbia Hydro. Additionally, the market there is not fully open to the extent of Ontario and Alberta so there is not yet any independent “settlement organization”. Smart meter definition and additional functionalities As “smart metering” has been mandated by the Government of Ontario, they have established a general definition of a “smart meter” which applies to all utilities under their jurisdiction. In general for Ontario, “smart metering” is about obtaining interval data in order to better approximate “real-time” billing at the wholesale market and more generally, time-of-use (TOU) billing at the retail market.
 
 Ontario’s prescribed definition of a smart meter is as follows: “Allows for measurement in hourly (minimum) intervals, stores data, and transmits meter readings to a central billing system on a daily basis for customer access and billing purposes”.
-
-Utilities in Ontario do expect to benefit from additional functionalities of AMI. These include outage management, remote connect/disconnect, power quality, load control, outage notification/restoration, tamper detection and the performance of firmware upgrades.
-
-Some utilities indicated that they will use AMI to perform additional system studies as well as asset management and support for home area networks.
-
-In British Columbia, the government has not yet decided on a definition for a “smart meter”. However, British Columbia Hydro anticipates that a smart meter will be capable of two-way communication, record hourly (minimum) load profile data to support TOU rates, provide “near real-time” energy usage to customers through in-home display devices, and support automated outage/restoration detection and energy diversion (theft).
-
-The provincial Government of Manitoba has not yet mandated implementation of smart metering at this time; however, Manitoba Hydro did decide to implement a smart meter project in order to assess the potential benefits of new technology and prepare for future use of new and emerging technologies.
-
-In its initial stages, Manitoba Hydro expects the twoway communication to provide operational efficiencies concerning remote connect/disconnect, load limiting/ firmware upgrades, as well as theft detection and other event reporting. Manitoba Hydro recognizes the potential for providing customers with a gateway for home evolutions
-
-customer service and satisfaction, as well as improved responsiveness to, and faster resolution of, remaining customer service issues.
-
-Additional benefits that some customers may want to take advantage of are: customized energy pricing / conservation packages and connectivity to home area network devices. Also, it is expected utilities will be able to respond more quickly and effectively in restoring power outages.
-
-Obstacles One of the greatest challenges is simply the efficient management of large-scale and rapid deployments involving a variety of resources, labor, and data. Also, as the smart metering implementation process was new, some utilities indicated an increase in complaints from customers. This is understandable as the volume of work was substantially higher during roll-out than normal; it was anticipated the number of occasional mistakes would increase. This resulted in the utilities having to perform greater public relations efforts.
-
-At the time when some of the surveyed utilities were starting initial or pilot projects in AMI implementation, there were only a limited number of approved technologies available. In some cases the “smart meters” used by the utility had slightly different physical dimensions (such as depth) from existing meters. This necessitated the modification of some installations where meters were located close to gates/doorways or installed in cabinets.
-
-In many cases, multiple AMI and metering technologies were utilized by a utility due to the diversity of their service territory and customer demographics - an added complexity to get all systems “working together”. Many utilities service a large, often vastly diverse, geographical territory with a variety of demographics ranging from dense urban areas to rural, to remote isolated communities. This makes the meter change-out process more onerous and adds to the complexity of the AMI communications systems required.
-
-Bringing new systems and technologies online required upgrades to existing systems and the need to manage the integration of all the inter-related systems as seamlessly as possible, which is often a challenge. In some cases there was a need to upgrade customer information systems, integrate billing systems with the MDM/R (in Ontario), and integrate head-end computers with billing systems. Finally, in terms of utilizing communications infrastructure, utilities often had to develop solutions that would be effective in areas where there are limited or no existing communications infrastructure.
 
 technologies were employed. The common factor in Ontario is that all utilities had to comply with the IESO rules for AMI and settlement procedures.
 
@@ -169,13 +155,17 @@ Utilities generally see AMI and smart metering as having a number of significant
 
 ![](../figures/fig-p015-01.png)
 
-Illustration of the Hydro One AMI system Figure 1 identifies the links between the home Advanced Metering Communication Device (AMCD) to the other homes, to a repeater, to a regional collector - [Advanced Metering Regional Collector (AMRC)] - with communication through cellular or broadband to the head-end computer - [Advanced Metering Control Computer (AMCC)] - which transmits the customer billing presentment and sends information back to the AMCD and in-home Conservation and Demand Management Devices (CDMD). The AMCC also communicates bidirectionally with the MDM/R - the data repository and settlement system in Ontario.
+customer service and satisfaction, as well as improved responsiveness to, and faster resolution of, remaining customer service issues.
 
-Figure 2 (see next page) depicts Hydro One’s vision of the change from today’s distribution infrastructure to tomorrow’s “Smart Network”.
+Additional benefits that some customers may want to take advantage of are: customized energy pricing / conservation packages and connectivity to home area network devices. Also, it is expected utilities will be able to respond more quickly and effectively in restoring power outages.
 
-Considerations from the perspective of the “Measurement Regulator”
+Obstacles One of the greatest challenges is simply the efficient management of large-scale and rapid deployments involving a variety of resources, labor, and data. Also, as the smart metering implementation process was new, some utilities indicated an increase in complaints from customers. This is understandable as the volume of work was substantially higher during roll-out than normal; it was anticipated the number of occasional mistakes would increase. This resulted in the utilities having to perform greater public relations efforts.
 
-Measurement Canada does not currently recognize nor assess load profile data; however, based on stakeholder consultations, is considering regulatory changes to the Electricity and Gas Inspection Regulations which would establish technical and Experiences The Canadian experience with smart meter implementation, which is driven mostly by utilities in Ontario at this point in time, has been generally positive for utilities identified in this article. As with any new technology and mass deployment there have been minor unexpected issues with supplier production, programming and functionality, and resource and customer service issues that utilities have had to deal with. Utilities have reported positive experiences with “ease of use” and “adaptability” of most technologies to their particular needs.
+At the time when some of the surveyed utilities were starting initial or pilot projects in AMI implementation, there were only a limited number of approved technologies available. In some cases the “smart meters” used by the utility had slightly different physical dimensions (such as depth) from existing meters. This necessitated the modification of some installations where meters were located close to gates/doorways or installed in cabinets.
+
+In many cases, multiple AMI and metering technologies were utilized by a utility due to the diversity of their service territory and customer demographics - an added complexity to get all systems “working together”. Many utilities service a large, often vastly diverse, geographical territory with a variety of demographics ranging from dense urban areas to rural, to remote isolated communities. This makes the meter change-out process more onerous and adds to the complexity of the AMI communications systems required.
+
+Bringing new systems and technologies online required upgrades to existing systems and the need to manage the integration of all the inter-related systems as seamlessly as possible, which is often a challenge. In some cases there was a need to upgrade customer information systems, integrate billing systems with the MDM/R (in Ontario), and integrate head-end computers with billing systems. Finally, in terms of utilizing communications infrastructure, utilities often had to develop solutions that would be effective in areas where there are limited or no existing communications infrastructure.
 
 Some of the more specific adversities which had to be overcome were:
 
@@ -187,9 +177,13 @@ evolutions Figure 1 Smart metering system Illustration provided by Hydro One
 
 ![](../figures/fig-p016-01.png)
 
-and/or who owns electricity or natural gas meters) in a deregulated and unbundled market can be more complicated as many separate parties may play a role in an electricity trade transaction.
+Illustration of the Hydro One AMI system Figure 1 identifies the links between the home Advanced Metering Communication Device (AMCD) to the other homes, to a repeater, to a regional collector - [Advanced Metering Regional Collector (AMRC)] - with communication through cellular or broadband to the head-end computer - [Advanced Metering Control Computer (AMCC)] - which transmits the customer billing presentment and sends information back to the AMCD and in-home Conservation and Demand Management Devices (CDMD). The AMCC also communicates bidirectionally with the MDM/R - the data repository and settlement system in Ontario.
 
-The application of TOU and critical peak pricing (CPP) tariffs has added an additional element of complexity as utilities are increasingly relying on the use of metering functions such as load profile. Such functions, which were previously used for load monitoring by utilities, are now being used in a manner that could be deemed subject to legal metrology regulation. Additionally, smart meter technologies provide utilities with the capability of performing modifications to meters which may or may not be permitted under federal legislation. Such modifications may include firmware upgrades, cumulative register resets, modification of measurement algorithms or demand intervals, and determination of legal-units-ofmeasure outside of an approved, verified and sealed meter.
+Figure 2 (see next page) depicts Hydro One’s vision of the change from today’s distribution infrastructure to tomorrow’s “Smart Network”.
+
+Considerations from the perspective of the “Measurement Regulator”
+
+Measurement Canada does not currently recognize nor assess load profile data; however, based on stakeholder consultations, is considering regulatory changes to the Electricity and Gas Inspection Regulations which would establish technical and Experiences The Canadian experience with smart meter implementation, which is driven mostly by utilities in Ontario at this point in time, has been generally positive for utilities identified in this article. As with any new technology and mass deployment there have been minor unexpected issues with supplier production, programming and functionality, and resource and customer service issues that utilities have had to deal with. Utilities have reported positive experiences with “ease of use” and “adaptability” of most technologies to their particular needs.
 
 Many non-metrological functions have been either integrated with metrological functions (i.e. same firmware) or have been integrated in a platform which would necessitate “breaking” a meter seal in order to administrative specifications to address industry’s growing desire for use of load profile data in trade measurement. Any proposed regulatory changes will be subject to the normal consultation process.
 
@@ -202,6 +196,10 @@ In Canada, current legal metrology legislation is based on the traditional elect
 ![](../figures/fig-p017-01.png)
 
 ![](../figures/fig-p017-02.png)
+
+and/or who owns electricity or natural gas meters) in a deregulated and unbundled market can be more complicated as many separate parties may play a role in an electricity trade transaction.
+
+The application of TOU and critical peak pricing (CPP) tariffs has added an additional element of complexity as utilities are increasingly relying on the use of metering functions such as load profile. Such functions, which were previously used for load monitoring by utilities, are now being used in a manner that could be deemed subject to legal metrology regulation. Additionally, smart meter technologies provide utilities with the capability of performing modifications to meters which may or may not be permitted under federal legislation. Such modifications may include firmware upgrades, cumulative register resets, modification of measurement algorithms or demand intervals, and determination of legal-units-ofmeasure outside of an approved, verified and sealed meter.
 
 modify the functionality. In Canada, if a meter seal is broken, for whatever reason, the meter is no longer legally valid to be used and must be re-verified by an inspector or accredited meter verifier before being placed into service.
 

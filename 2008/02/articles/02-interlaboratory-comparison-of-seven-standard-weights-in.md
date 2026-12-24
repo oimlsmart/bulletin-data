@@ -83,8 +83,6 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-**Adriana Valcu**
-
 ## 1 Introduction
 
 This paper reports the results of measurements performed in an interlaboratory comparison of seven mass standards between fourteen metrology laboratories throughout Romania. The goal in making these inter-laboratory measurements was to provide verification of each participating laboratory’s measurement capability by obtaining a measurement that agrees with the pilot (coordinating) laboratory (called the “LP”).
@@ -113,6 +111,8 @@ The following information about the transfer standards was given in advance to t
 
 nominal masses, densities and their uncertainties and magnetic proprieties. Also, instructions were given concerning how to handle, store and transport the weights. For each laboratory the measurement time was two weeks, and the participants were asked to send their results to the LP within two weeks after the completion of the measurements.
 
+The participants were requested to specify the uncertainty budget in sufficient detail.
+
 In line with customary intercomparison practice, the laboratories were assigned numeric codes (1…15).
 
 No detailed calibration instructions were given to the laboratories.
@@ -135,15 +135,7 @@ Table 1 Deviation from nominal mass (E) and expanded uncertainty (U) for the cor
 
 En = normalized error;
 
-xlab = result of measurement carried out by a participating laboratory; xref = comparison reference value of the LP;
-
-Uref = measurement uncertainty of the LP;
-
-Ulab = measurement uncertainty reported by the participating laboratory.
-
 - ambient atmospheric conditions at the time of each measurement.
-
-The participants were requested to specify the uncertainty budget in sufficient detail.
 
 ## 5 Results
 
@@ -153,11 +145,21 @@ All data are reported on the sample as received. The results are presented exact
 
 Each laboratory reported the measured mass value assigned to each of the seven artifacts, together with an expanded uncertainty for each weight. For all laboratories, the coverage factor was 2.
 
+xlab = result of measurement carried out by a participating laboratory; xref = comparison reference value of the LP;
+
+Uref = measurement uncertainty of the LP;
+
+Ulab = measurement uncertainty reported by the participating laboratory.
+
+Utilizing this formula. an acceptable measurement and reported uncertainty would result in an En value of between –1 and +1 with a desired value close to zero. The En data for each laboratory is presented in Table 2. This computation provides supplementary information concerning the measurement capability of the participating laboratories.
+
+The xref and Uref used for the computations was the mean of the opening and closing LP measurements.
+
+Graphs 1 to 7 present the differences between participants’ results and the reference value, with the uncertainty (k = 2) for all the weights. Table 2
+
 ## 6 Discussion
 
 - Six participating laboratories (3, 6, 10, 11, 13 and 15) obtained comparable results with that of the LP for all the weights;
-
-- For the 10 kg weight, five participating laboratories (2, 7, 8, 12 and 14) differed significantly from the results of the LP;
 
 - For the 1 kg weight, one participating laboratory (7) differed from the result of the LP;
 
@@ -165,11 +167,7 @@ Each laboratory reported the measured mass value assigned to each of the seven a
 
 - For the 200 g weight, three participating laboratories (5, 7 and 12) differed from the results of the LP;
 
-Utilizing this formula. an acceptable measurement and reported uncertainty would result in an En value of between –1 and +1 with a desired value close to zero. The En data for each laboratory is presented in Table 2. This computation provides supplementary information concerning the measurement capability of the participating laboratories.
-
-The xref and Uref used for the computations was the mean of the opening and closing LP measurements.
-
-Graphs 1 to 7 present the differences between participants’ results and the reference value, with the uncertainty (k = 2) for all the weights. Table 2
+- For the 10 kg weight, five participating laboratories (2, 7, 8, 12 and 14) differed significantly from the results of the LP;
 
 Graph 1 Graph 2 Graph 3 Graph 6 Graph 5 Graph 4
 

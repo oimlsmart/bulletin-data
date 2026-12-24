@@ -39,6 +39,12 @@ series_continuation: false
 
 ![](../figures/fig-p007-01.png)
 
+Fifty-sixth meeting of the International Committee of Legal Metrology
+
+18,19 and 22 October 2021 (Online)
+
+Mr Anthony Donnellan - BIML Director (Pictured during the 16th Conference)
+
 Dr Charles Ehrlich - President of the 16th Conference
 
 from Members in the form of articles. The concept of "Mentors" to manage specific topics or themes, launched in 2020, has been very successful: the July 2021 Bulletin featured the topic "Digital transformation" and the theme for the October edition was "Legal metrology and health".
@@ -59,6 +65,12 @@ La Seizième Conférence Internationale de Métrologie Légale (la Conférence) 
 
 Le Dr Charles Ehrlich (USA, Premier Vice-Président du Comité International de Métrologie Légale (CIML)) a été elu Président de la Conférence, et le Dr Roman Schwartz (Allemagne, Président du CIML) et le Dr Bobjoseph Mathew (Suisse, Second Vice-Président du CIML) ont été elus Vice-Présidents de la Conférence.
 
+## Cinquante-sixième Réunion du Comité International de Métrologie Légale
+
+## 18,19 et 22 octobre 2021 (en ligne)
+
+La Cinquante-sixième Réunion du Comité International de Métrologie Légale (CIML) s'est tenue les 18, 19 et 22 octobre 2021 sous forme de réunion en ligne en raison de la pandémie de COVID-19. Il y avait plus de 160 participants, provenant des États Membres de l'OIML, des Membres Correspondants de l'OIML et des organisations en liaison.
+
 Le Dr Roman Schwartz a rendu compte des principales activités qui ont eu lieu au cours des cinq années écoulées depuis la 15ème Conférence Internationale de Métrologie Légale en 2016, y compris la manière dont l'OIML a organisé ses activités pendant la pandémie, notamment en tenant ses réunions du CIML, sa Conférence, ses réunions techniques et d'autres réunions telles que le Comité de Management (MC) du Système de Certification OIML (OIML-CS) et la Table Ronde RLMO en ligne. Il a résumé la situation finan-
 
 cière de l'Organisation et la proposition faite à la Conférence concernant les cotisations des Membres pour la période financière 2022-2025. Il a également parlé de l'introduction du concept de « piliers » dans l'approche de l'OIML concernant ses travaux techniques, le système OIML-CS, les pays et Economies dotés de Systèmes de Métrologie Emergents (CEEMS) et les travaux de coopération internationale.
@@ -75,21 +87,9 @@ M. Donnellan a souligné les initiatives mises en place par le BIML pour minimis
 
 Le Dr Schwartz a parlé de la communication avec les parties prenantes de l'OIML. Il a notamment mentionné le Bulletin de l'OIML et le besoin permanent de davantage de contributions des Membres sous forme d'articles. Le concept de « Mentors » pour gérer des sujets ou des thèmes spécifiques, lancé en 2020, a connu un grand succès : le Bulletin de juillet 2021 a présenté le sujet « Transformation numérique » et le thème de l'édition d'octobre était « Métrologie légale et santé ».
 
-Il est prévu d'organiser la 17ème Conférence en 2025. Les résolutions, documents et présentations de la 16ème Conférence peuvent être consultés sur le site web de l'OIML à l'adresse suivante :
+Les résolutions, documents et présentations de la 56ème Réunion du CIML sont disponibles sur le site de l'OIML à l'adresse
 
 https://www.oiml.org/fr/structure/conference/sites
-
-&lt;div align="center"&gt;
-
-# 56TH CIML MEETING Online 56th CIML meeting 18,19 and 22 October 2021 BIML
-
-&lt;/div&gt;
-
-## Summary report
-
-Fifty-sixth meeting of the International Committee of Legal Metrology
-
-18,19 and 22 October 2021 (Online)
 
 The Fifty-sixth meeting of the International Committee of Legal Metrology (CIML) was held on 18, 19 and 22 October 2021 as an online meeting due to the COVID-19 pandemic. There were over 160 participants, from OIML Member States, OIML Corresponding Members, and organisations in liaison.
 
@@ -98,8 +98,6 @@ The CIML President, Dr Roman Schwartz, reported on the major activities that had
 The BIML Director, Mr Anthony Donnellan, reported on the various activities and achievements of the BIML and its staff, particularly the continued efforts to improve the effectiveness of OIML technical work and activities in favour of Countries and Economies with Emerging Metrology Systems (CEEMS), the OIML Certification System (OIML-CS), World Metrology Day in close cooperation with the BIPM, and work with other liaison organisations. He emphasised the initiatives introduced by the BIML to minimise the impact of the pandemic and to ensure business continuity, and he outlined the budget planning process for the next financial period. Finally, he also presented the efforts that are ongoing to encourage new economies to join the Organisation, which currently has 125 Members.
 
 ![](../figures/fig-p008-01.png)
-
-Mr Anthony Donnellan - BIML Director (Pictured during the 16th Conference)
 
 Following on from 2020, when the CIML meeting resolutions were voted on in the weeks following the meeting, this year a system was implemented by the BIML to enable the CIML and Conference to approve Resolutions at the end of each meeting session.
 
@@ -145,23 +143,23 @@ The OIML-CS Management Committee Chairperson, Mr Mannie Panesar, reported on the
 
 An OIML medal was awarded to Dr Stephan Mieke for his contribution to the work of the OIML. Letters of Appreciation were presented to Mrs Laetitia Delette, Mrs Regina Kluß, Mr Peter Eekhout, Mr Ken Butcher,
 
-and Mr Chris Pulham for their contribution to the work of the OIML.
-
 The 2021 OIML CEEMS Award was awarded to Mr Sophors Em, Cambodia, for his outstanding contributions to the work of the OIML.
+
+and Mr Chris Pulham for their contribution to the work of the OIML.
 
 It is planned to hold the 57th CIML Meeting in Suzhou, P.R. China, in October 2022.
 
 The 56th CIML Meeting Resolutions, documents, and presentations can be found on the OIML website at
 
+# 56TH CIML MEETING Online 56th CIML meeting 18,19 and 22 October 2021 BIML
+
+## Summary report
+
 https://www.oiml.org/en/structure/ciml/sites
 
 ## Rapport succinct
 
-## Cinquante-sixième Réunion du Comité International de Métrologie Légale
-
-## 18,19 et 22 octobre 2021 (en ligne)
-
-La Cinquante-sixième Réunion du Comité International de Métrologie Légale (CIML) s'est tenue les 18, 19 et 22 octobre 2021 sous forme de réunion en ligne en raison de la pandémie de COVID-19. Il y avait plus de 160 participants, provenant des États Membres de l'OIML, des Membres Correspondants de l'OIML et des organisations en liaison.
+https://www.oiml.org/en/structure/ciml/sites
 
 Le Président du CIML, Dr Roman Schwartz, a présenté les principales activités qui ont eu lieu au cours de l'année, notamment les préparatifs de la 56ème Réunion du CIML et de la 16ème Conférence Internationale de Métrologie Légale (16ème Conférence), la préparation du budget pour le prochain exercice financier, et une coopération plus étroite avec d'autres organisations internationales. Enfin, il a présenté sa vision pour l'OIML, en collaboration avec le BIPM, afin de soutenir conjointement le processus mondial de transformation numérique en ce qui concerne les processus métrologiques clés.
 
@@ -197,13 +195,13 @@ Révision de la R 126 Éthylomètres ; et
 
 - Révision de la OIML R 148:2020
 
-  Sphygmomanomètres non invasifs non automatiques ;
-
 - Révision de la OIML R 149:2020
 
-  Sphygmomanomètres non invasifs automatiques ;
-
 - Révision de la OIML B 12:2004 Document de
+
+Sphygmomanomètres non invasifs non automatiques ;
+
+Sphygmomanomètres non invasifs automatiques ;
 
 politique générale sur les liaisons entre l'OIML et les autres organismes ; et
 
@@ -219,8 +217,6 @@ Une medaille OIML a été décernée au Dr Stephan Mieke pour sa contribution au
 
 Le prix OIML CEEMS 2021 a été décerné à M. Sophors Em, Cambodge, pour sa contribution exceptionnelle aux travaux de l'OIML.
 
+Il est prévu d'organiser la 17ème Conférence en 2025. Les résolutions, documents et présentations de la 16ème Conférence peuvent être consultés sur le site web de l'OIML à l'adresse suivante :
+
 Il est prévu d'organiser la 57ème Réunion du CIML à Suzhou, en République Populaire de Chine, en octobre 2022.
-
-Les résolutions, documents et présentations de la 56ème Réunion du CIML sont disponibles sur le site de l'OIML à l'adresse
-
-https://www.oiml.org/en/structure/ciml/sites

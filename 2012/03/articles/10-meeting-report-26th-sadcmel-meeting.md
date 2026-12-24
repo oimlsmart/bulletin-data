@@ -93,7 +93,7 @@ source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: false
 ---
 
-**Brian Beard**
+![](../figures/fig-p031-01.png)
 
 ## 1 General
 
@@ -119,28 +119,6 @@ The Annual Report summarized the activities undertaken during the previous twelv
 
 ## 20 March 2012
 
-BRIAN BEARD, SADCMEL Secretariat
-
-![](../figures/fig-p031-01.png)
-
-31 Intentions of the BIML to work with the PTB to assist developing countries.
-
-Information on the OIML Award for excellent contributions to legal metrology in developing countries.
-
-Information on the 2012 World Metrology Day poster.
-
-### 4.5 Discussion on activities under the
-
-COMESA/EAC/SADC Tripartite Annex
-
-### 4.5.1 Report on Expert Group meeting
-
-The Common Market for Eastern and Southern Africa (COMESA), East African Community (EAC) and Southern African Development Community (SADC) have signed a “Memorandum of Understanding on Inter Regional Cooperation and Integration” (Tripartite MOU). In terms of the MOU various agreements are being negotiated. One of these is an agreement establishing a Free Trade Area (FTA) which has an annex dealing with cooperation in the fields of Standardization, Metrology, Conformity Assessment and Accreditation (SMCA Annex). In anticipation of the finalization of the SMCA Annex a meeting of Experts from the three Regional Economic Communities (RECs) was called in October 2012 to establish a working programme for the various SMCA fields including legal metrology.
-
-The meeting consisted of a one day opening plenary, two day parallel sessions for the various SMCA fields and a closing plenary on the final day where reports back were given.
-
-The meeting was attended by 59 persons (varied slightly per day). SADCMEL was represented by Mr. Brian Beard (Secretariat) and Messrs S. Chilembo and K. Kapembwa (Zambia).
-
 ### 4.2 Member country and associated
 
 institution reports Members presented a report of activities over the previous 12 months. Many members are in the process of upgrading outdated legislation to be in line with OIML Recommendations and SADCMEL harmonized requirements. In several cases the scope of enabling Acts is being broadened to cover health, safety and environmental measurements. A general problem is the lack of infrastructure and equipment suitable for verifying instruments according to latest requirements. Several members are in the process of purchasing new equipment. A number of members celebrated World Metrology Day 2011 by hosting events in one form or another.
@@ -159,19 +137,23 @@ Other items of feedback included:
 
 ![](../figures/fig-p032-02.png)
 
-32 Regional Coordinator, would be nominated to represent SADCMEL on the Tripartite Legal Metrology Coordinating Committee.
+31 Intentions of the BIML to work with the PTB to assist developing countries.
 
-### 4.6 SADCMEL Website
+Information on the OIML Award for excellent contributions to legal metrology in developing countries.
 
-The new SADCMEL website which is hosted by the National Regulator for Compulsory Specifications (NRCS) of South Africa is operational although there are various technical glitches to be sorted out. The address is www.sadcmel.org.
+Information on the 2012 World Metrology Day poster.
 
-### 4.7 Support from the PTB
+### 4.5 Discussion on activities under the
 
-The PTB representative, Ms. K. Wunderlich, indicated that there were funds available for assisting with “Regional integration” in the SADC Region and in deserving cases individual countries could be assisted with legal metrology projects towards regional integration. The PTB was thanked for their attendance of the meeting and support offered.
+COMESA/EAC/SADC Tripartite Annex
 
-## 5 Conclusion
+### 4.5.1 Report on Expert Group meeting
 
-It was encouraging that almost all member countries were able to attend the meeting which is an indication of government support for SADCMEL activities. All arrangements were excellent thanks to our hosts, the Government of Malawi and the Malawi Bureau of Standards. Activities within SADCMEL, including infrastructure development and training have slowed down due to a lack of funding. - As there were several experts representing both legal and scientific metrology it was decided to hold a single meeting covering both legal and scientific metrology. The outcome of discussions on the way forward included the following decisions:
+The Common Market for Eastern and Southern Africa (COMESA), East African Community (EAC) and Southern African Development Community (SADC) have signed a “Memorandum of Understanding on Inter Regional Cooperation and Integration” (Tripartite MOU). In terms of the MOU various agreements are being negotiated. One of these is an agreement establishing a Free Trade Area (FTA) which has an annex dealing with cooperation in the fields of Standardization, Metrology, Conformity Assessment and Accreditation (SMCA Annex). In anticipation of the finalization of the SMCA Annex a meeting of Experts from the three Regional Economic Communities (RECs) was called in October 2012 to establish a working programme for the various SMCA fields including legal metrology.
+
+The meeting consisted of a one day opening plenary, two day parallel sessions for the various SMCA fields and a closing plenary on the final day where reports back were given.
+
+The meeting was attended by 59 persons (varied slightly per day). SADCMEL was represented by Mr. Brian Beard (Secretariat) and Messrs S. Chilembo and K. Kapembwa (Zambia).
 
 a) Each REC should establish suitable structures to cover cooperation between member countries in legal and scientific metrology. These structures should participate in AFRIMETS. SADCMEL will represent the SADC Region.
 
@@ -194,3 +176,17 @@ O. Muke of Botswana and Mr. K. Temba, the SADCMEL
 ![](../figures/fig-p033-01.png)
 
 ![](../figures/fig-p033-02.png)
+
+32 Regional Coordinator, would be nominated to represent SADCMEL on the Tripartite Legal Metrology Coordinating Committee.
+
+### 4.6 SADCMEL Website
+
+The new SADCMEL website which is hosted by the National Regulator for Compulsory Specifications (NRCS) of South Africa is operational although there are various technical glitches to be sorted out. The address is www.sadcmel.org.
+
+### 4.7 Support from the PTB
+
+The PTB representative, Ms. K. Wunderlich, indicated that there were funds available for assisting with “Regional integration” in the SADC Region and in deserving cases individual countries could be assisted with legal metrology projects towards regional integration. The PTB was thanked for their attendance of the meeting and support offered.
+
+## 5 Conclusion
+
+It was encouraging that almost all member countries were able to attend the meeting which is an indication of government support for SADCMEL activities. All arrangements were excellent thanks to our hosts, the Government of Malawi and the Malawi Bureau of Standards. Activities within SADCMEL, including infrastructure development and training have slowed down due to a lack of funding. - As there were several experts representing both legal and scientific metrology it was decided to hold a single meeting covering both legal and scientific metrology. The outcome of discussions on the way forward included the following decisions:

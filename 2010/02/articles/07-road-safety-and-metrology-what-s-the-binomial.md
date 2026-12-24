@@ -48,9 +48,9 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-**Maria do Céu Ferreira and António Cruz**
-
 ## Abstract
+
+What’s the binomial?
 
 Efficient traffic enforcement requires regulations in which the role of metrology is very important. It is imperative for both authorities and manufacturers to have a system of measurement traceability within the framework of conformity assessment of those instruments that are placed on the market. There is an increasing interest in the role of metrological decisions in conformity assessment, particularly where measurements are used as the basis for health and safety such as in road traffic.
 
@@ -82,10 +82,6 @@ The only category of instruments in the field of road safety that is included in
 
 The OIML plays an important role in the harmonization of regulations applied to metrological control. ROAD SAFETY Road safety and metrology:
 
-What’s the binomial?
-
-MARIA DO CÉU FERREIRA, ANTÓNIO CRUZ Instituto Português da Qualidade
-
 OIML R Application Metrological function R 23 Tire pressure gauges Define the metrological characteristics Measure the direct influence of a for motor vehicles to which pressure gauges intended mechanical transmission and the for the measurement of the inflation elastic deformation of a sensing pressures in motor vehicle tires element.
 
 must conform.
@@ -99,22 +95,6 @@ R 99-1&2&3 Instruments for measuring Inspection and maintenance of Measure the v
 R 126 Evidential breath analyzers Define the performance requirements Measure accurately and display of EBAs and the means and methods numerically the breath alcohol mass employed in testing them. concentration of persons (drivers, workers, etc.) who may have consumed alcohol.
 
 R 134-1& 2 Automatic instruments for Evaluate the metrological and technical Measure the vehicle mass and axle weighing road vehicles requirements of automatic weighing loads and, if applicable, the axle-group in motion and measuring instruments, having a load receptor loads of a road vehicle while the axle loads and aprons, that determine the vehicle vehicle is crossing over the load mass and axle loads. receptor of the weighing instrument. Table 1 Application of OIML Recommendations for road safety enforcement
-
-### 3.1 Alcohol and speed control
-
-The major causes of fatal road accidents are related to driving under the influence of alcohol or excessive speed. IPQ plays a major role by improving the traceability of the measurements of the instruments used by the police for driver controls. Furthermore, measuring instruments used for evidential purposes under the Portuguese Highway Code, namely EBA and radar devices, must have Portuguese type approval as well as initial verification and subsequent annual verification.
-
-### 3.2 Evidential breath analyzers (EBA)
-
-Evidential breath analyzers are instruments that automatically measure the mass concentration of alcohol in exhaled breath. They can be used to measure accurately and display numerically the breath alcohol mass concentration of persons who may have drunk alcohol. Over the years, breath testing has become a widely used method for the qualitative and quantitative determination of the alcohol level of persons suspected for driving under the influence of alcohol.
-
-All over the world, scientists started to look for new non-invasive methods to determine the alcohol concentration in the human body. Depending on the accuracy, specifically alcohol-related, cross sensitivity, long term stability, etc, a number of measuring principles are used for breath alcohol determination: chemical, biochemical (system based on oral fluids), physical (semiconductor cell - surface reaction), electrochemical (fuel cell), infrared spectroscopy, and gas chromatography.
-
-Breath-alcohol testing methods have changed over the years from chemical oxidation and calorimetric procedures to physico-chemical techniques such as gas chromatography, electrochemical oxidation and multiple wavelength infrared spectrophotometers.
-
-However, in the field of metrological control and in the scope of Portuguese regulation, an infrared spectometry EBA was adopted.
-
-The emphasis on police enforcement to ensure road safety is related to the estimation that 2 % of all journeys across the EU take place with an illegal blood alcohol concentration (BAC). In Portugal, the legal limit is 0.5 g/L BAC, however, different EU Member States have different legal BAC limits (see Fig. 1).
 
 Regarding these different limits, the various countries have also established different penalties. Many countries, such as Portugal, have developed national regulations based on OIML Recommendations where metrological control is mandatory for the National Road Code.
 
@@ -144,13 +124,21 @@ IPQ works closely with regional metrology offices and collaborates with manufact
 
 According to national regulations (see list above), only breath analyzers and radar equipment for vehicles are verified directly by IPQ; the other instruments are verified by qualified entities after recognition and supervision carried out by IPQ.
 
-In the framework of Portuguese Legislation (according to national regulation no. 1542/07 and OIML R 91), radar instruments are submitted to a metrological control. By this approach, IPQ carries out the type approval and verifications of the microwave Doppler radar [1]. Emphasizing the traceability of measurements, the suitability of these instruments is fully guaranteed, allowing them to be used legally for enforcement purposes (police enforcement and Highway Code).
+### 3.1 Alcohol and speed control
 
-Speed limits are at the core of any speed management policy, despite the fact that current speed limit policies differ between EU countries. The general speed limit for motorways in EU Member States is in most cases 120 or 130 km/h, for rural roads it is 80 or 90 km/h and for urban roads 30 to 50 km/h (see Table 4). According to EU Directive 92/24/EEC and its recent adaptation (2004/11/EEC), speed limits are compulsory for heavy goods vehicles (HGVs) of 3 500 kg and more as well as for buses weighing 5 000 kg or more. However, some countries apply lower values for bus speed limits on different road types.
+The major causes of fatal road accidents are related to driving under the influence of alcohol or excessive speed. IPQ plays a major role by improving the traceability of the measurements of the instruments used by the police for driver controls. Furthermore, measuring instruments used for evidential purposes under the Portuguese Highway Code, namely EBA and radar devices, must have Portuguese type approval as well as initial verification and subsequent annual verification.
 
-## 4 Technology improvement
+### 3.2 Evidential breath analyzers (EBA)
 
-According to EU recommendations aimed at enforcing traffic law [9], the three priority areas for technology An increase in the blood alcohol concentration causes a number of psychomotor and behavioral patterns to change, directly increasing the risk of accidents (see Table 3).
+Evidential breath analyzers are instruments that automatically measure the mass concentration of alcohol in exhaled breath. They can be used to measure accurately and display numerically the breath alcohol mass concentration of persons who may have drunk alcohol. Over the years, breath testing has become a widely used method for the qualitative and quantitative determination of the alcohol level of persons suspected for driving under the influence of alcohol.
+
+All over the world, scientists started to look for new non-invasive methods to determine the alcohol concentration in the human body. Depending on the accuracy, specifically alcohol-related, cross sensitivity, long term stability, etc, a number of measuring principles are used for breath alcohol determination: chemical, biochemical (system based on oral fluids), physical (semiconductor cell - surface reaction), electrochemical (fuel cell), infrared spectroscopy, and gas chromatography.
+
+Breath-alcohol testing methods have changed over the years from chemical oxidation and calorimetric procedures to physico-chemical techniques such as gas chromatography, electrochemical oxidation and multiple wavelength infrared spectrophotometers.
+
+However, in the field of metrological control and in the scope of Portuguese regulation, an infrared spectometry EBA was adopted.
+
+The emphasis on police enforcement to ensure road safety is related to the estimation that 2 % of all journeys across the EU take place with an illegal blood alcohol concentration (BAC). In Portugal, the legal limit is 0.5 g/L BAC, however, different EU Member States have different legal BAC limits (see Fig. 1).
 
 It is mandatory for all EU Member Sates to carry out breath tests and they are advised to monitor the prevalence of drink driving.
 
@@ -168,9 +156,17 @@ Figure 1 Legal alcohol limits for drivers g/L Sanction / Fine 0.5 ≤ BAC ≤ 0.
 
 ![](../figures/fig-p039-01.png)
 
-transport (school buses) and rehabilitation programs. In Portugal the implementation of interlocks has not had a significant impact on society. These instruments are not covered by national metrological legislation but should rather be submitted to a calibration program in order to provide the traceability of their results to SI units. Furthermore, it covers some advances in road safety technology such as the integration of cameras into the device to identify the person who provided the breath sample.
+In the framework of Portuguese Legislation (according to national regulation no. 1542/07 and OIML R 91), radar instruments are submitted to a metrological control. By this approach, IPQ carries out the type approval and verifications of the microwave Doppler radar [1]. Emphasizing the traceability of measurements, the suitability of these instruments is fully guaranteed, allowing them to be used legally for enforcement purposes (police enforcement and Highway Code).
+
+Speed limits are at the core of any speed management policy, despite the fact that current speed limit policies differ between EU countries. The general speed limit for motorways in EU Member States is in most cases 120 or 130 km/h, for rural roads it is 80 or 90 km/h and for urban roads 30 to 50 km/h (see Table 4). According to EU Directive 92/24/EEC and its recent adaptation (2004/11/EEC), speed limits are compulsory for heavy goods vehicles (HGVs) of 3 500 kg and more as well as for buses weighing 5 000 kg or more. However, some countries apply lower values for bus speed limits on different road types.
+
+## 4 Technology improvement
+
+According to EU recommendations aimed at enforcing traffic law [9], the three priority areas for technology An increase in the blood alcohol concentration causes a number of psychomotor and behavioral patterns to change, directly increasing the risk of accidents (see Table 3).
 
 improvement are speeding, drink driving and the use of seatbelts. Regarding drink driving, some countries have implemented new devices for alcohol breath testing, linked to locks connected to the vehicle [7]. This type of device prevents the vehicle from being started unless the driver has undergone a breath test. If the system indicates a breath alcohol concentration over the threshold level, it inhibits the vehicle from being driven. The implementation of this alcohol ignition interlock program is ongoing in some countries with significant progress being made in areas such as commercial Table 4 Speed limits on EU roads (source: J-P Cauzard, SARTRE 3, 2005) Country In built-up areas Outside built-up areas Motorways (km/h) (km/h) (km/h) Austria 50 100 130 Belgium 50 90 120 Bulgaria 50 90 130 Cyprus 50 80 100 Czech Republic 50 90 130 Denmark 50 80 110 or 130 Estonia 50 90 or 100 or 110 - France 50 90 or 110 130 Finland 50 80 or 100 100 or 120 Greece 50 90 or 110 130 Germany 50 100 130 (*) Hungary 50 90 or 110 130 Italy 50 90 or 110 130 Ireland 50 80 or 100 120 Latvia 60 90 100 Luxembourg 50 90 130 Lithuania 50 90 110 or 130 Netherlands 50 80-100 120 Malta 50 80 100 Poland 50 90-110 130 Portugal 50 90-100 120 Slovenia 50 90 130 Spain 50 90 or 100 120 Sweden 50 70-90 110 United Kingdom 48 96 or 112 112 (30 mph) (60 or 70 mph) (70 mph)
+
+transport (school buses) and rehabilitation programs. In Portugal the implementation of interlocks has not had a significant impact on society. These instruments are not covered by national metrological legislation but should rather be submitted to a calibration program in order to provide the traceability of their results to SI units. Furthermore, it covers some advances in road safety technology such as the integration of cameras into the device to identify the person who provided the breath sample.
 
 ## References
 

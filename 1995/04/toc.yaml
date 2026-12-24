@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-technique.md
   title_en: ■ technique
 - seq: 2
   pubid: OIML Bulletin 1995-04-02
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-la-dosimetrie-des-rayonnements-en-medecine-expansion-des.md
   title_fr: 'La dosimétrie des rayonnements en médecine: expansion des réseaux mondiaux
     - P. Nette et H. Svensson'
 - seq: 3
@@ -63,7 +63,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-etalonnage-des-generateurs-de-rayons-x-a-haute-tension.md
   title_fr: 'Etalonnage des générateurs de rayons X à haute tension: procédures de
     mesurage et résultats - W. de Vries'
 - seq: 4
@@ -82,7 +82,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-mesurage-sans-contact-de-la-pression-intra-oculaire.md
   title_fr: Mesurage sans contact de la pression intra-oculaire - vérification des
     instruments utilisés - M. Speicher
 - seq: 5
@@ -102,7 +102,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-approbation-de-modeles-et-verification-des-instruments-de.md
   title_fr: Approbation de modèles et vérification des instruments de pesage construits
     à partir de modules
 - seq: 6
@@ -121,7 +121,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-un-instrument-etalon-multi-fonction-pour-l-etalonnage-des.md
   title_fr: Un instrument étalon multi-fonction pour l’étalonnage des transformateurs
     de courant - I. Zoltân
 - seq: 7
@@ -137,7 +137,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-evolutions.md
 - seq: 8
   pubid: OIML Bulletin 1995-04-08
   slug: metrologie-legale-pour-les-instruments-de-mesure-medicaux-au
@@ -153,7 +153,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-metrologie-legale-pour-les-instruments-de-mesure-medicaux-au.md
   title_fr: Métrologie légale pour les instruments de mesure médicaux au Japan - H.
     Yamamoto
 - seq: 9
@@ -171,7 +171,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-le-controle-metrologique-des-thermometres-medicaux-au-bresil.md
   title_fr: Le contrôle métrologique des thermomètres médicaux au Brésil - S. H. M.
     Rabelo
 - seq: 10
@@ -190,7 +190,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-le-controle-metrologique-des-photometres-a-absorption-et-des.md
   title_fr: Le contrôle métrologique des photomètres à absorption et des spectrophotomètres
     en Pologne - J. Pietrzykowski
 - seq: 11
@@ -208,7 +208,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-technologies-et-instruments-de-mesure-medicaux-rapport-sur.md
   title_fr: Technologies et instruments de mesure médicaux Rapport sur METROMED 95
 - seq: 12
   pubid: OIML Bulletin 1995-04-12
@@ -225,7 +225,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-ifcc-comite-sur-les-systemes-analytiques.md
   title_fr: 'IFCC: Comité sur les systèmes analytiques'
 - seq: 13
   pubid: OIML Bulletin 1995-04-13
@@ -242,7 +242,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-organisation-internationale-de-metrologie-legale.md
   title_fr: 'Organisation Internationale de Métrologie Légale:'
 - seq: 14
   pubid: OIML Bulletin 1995-04-14
@@ -258,7 +258,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-comite-technique-18.md
   title_fr: Comité technique 18
 - seq: 15
   pubid: OIML Bulletin 1995-04-15
@@ -276,7 +276,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-cours-de-formation-international-la-determination-du.md
   title_fr: 'Cours de formation international: la détermination du volume des réservoirs
     de stockage fixes Système de Certificats OIML'
 - seq: 16
@@ -295,7 +295,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-les-etats-de-l-oea-collaborent-pour-ameliorer-la-qualite-les.md
   title_fr: Les Etats de l'OEA collaborent pour améliorer la qualité, les normes et
     le comm
 edge_cases:

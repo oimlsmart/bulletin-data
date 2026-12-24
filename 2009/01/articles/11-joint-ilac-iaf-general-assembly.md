@@ -65,7 +65,9 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
-**Report - Régine Gaucher**
+## 20 October 2008
+
+Stockholm, Sweden RÉGINE GAUCHER MAA Project Leader OIML Liaison Officer with ILAC and IAF BIML
 
 On the occasion of the joint ILAC/IAF/OIML Meeting held on 6 March 2008, it was agreed that the OIML should give a presentation at the joint General Assembly in particular on the current status of cooperation between the OIML and ILAC and IAF.
 
@@ -87,8 +89,6 @@ The implementation of the OIML MAA requires that the assessment team includes at
 
 Assessors who are responsible for assessing the management system requirements are qualified as lead assessors by the relevant national accreditation body and are trained by the OIML on legal metrology issues to be able to participate in OIML peer assessments.
 
-Technical and metrological experts are validated by an ad-hoc OIML Committee and are specially trained in assessing on the basis of ISO/IEC 17025 in cooperation with ILAC.
-
 ILAC and the OIML have agreed to not restrict this cooperation to the implementation of the OIML MAA, but to extend it to the accreditation of Testing Laboratories whenever legal metrology is included in the scope of the accreditation. To this end, the OIML will draw up a list of experts which is not limited to those categories of measuring instruments that are covered by a Declaration of Mutual Confidence.
 
 A joint assessment procedure is also currently being drafted, in particular to define the operating rules of cooperation within the OIML MAA when the evaluation of a testing laboratory is based on its accreditation. For the purpose of the MAA, an accreditation assessment has already been conducted by a national accreditation body which included a technical and metrological expert from the joint list in its assessment team.
@@ -101,19 +101,15 @@ The level of cooperation between the IAF and the OIML is not as developed as tha
 
 LIAISON ACTIVITIES Joint ILAC/IAF General Assembly
 
-## 20 October 2008
-
-Stockholm, Sweden RÉGINE GAUCHER MAA Project Leader OIML Liaison Officer with ILAC and IAF BIML
+The provisions in the MoU related to cooperation between the IAF and the OIML are similar to those
 
 defined between ILAC and the OIML. They include recognition of experts and common interpretation of the appropriate ISO/IEC Standard.
-
-The OIML has this year finalized a guide for the application of ISO/IEC Guide 65 (OIML D 30, approved at the 43rd CIML Meeting) to the assessment of certification bodies in the field of legal metrology. This guide will be updated to include a common interpretation of the future ISO/IEC 17065 which will replace ISO/IEC Guide 65.
 
 Consequently, the use of ISO/IEC Guide 65, ISO/IEC Guide 17021 and ISO/IEC 17020 is recommended only in certain OIML Documents and Basic Publications.
 
 Nevertheless, OIML Member States may already render them mandatory in their national regulations (e.g. ISO/ IEC Guide 65 for bodies responsible for type evaluation of measuring instruments, and ISO/IEC 17020 for bodies responsible for initial verification of measuring instruments).
 
-The provisions in the MoU related to cooperation between the IAF and the OIML are similar to those
+The OIML has this year finalized a guide for the application of ISO/IEC Guide 65 (OIML D 30, approved at the 43rd CIML Meeting) to the assessment of certification bodies in the field of legal metrology. This guide will be updated to include a common interpretation of the future ISO/IEC 17065 which will replace ISO/IEC Guide 65.
 
 ## 1 Lead Assessors
 
@@ -131,10 +127,12 @@ Nominated by ILAC/IAF Full Member Accreditation Bodies to Participate in OIML Pe
 
 ## 2 Technical and Metrological Experts validated by the OIML
 
+Technical and metrological experts are validated by an ad-hoc OIML Committee and are specially trained in assessing on the basis of ISO/IEC 17025 in cooperation with ILAC.
+
 Committees on Participation Reviews (Ad-hoc OIML Committees)
 
 ### 2.1 Category of measuring instrument: Load cells on the basis of OIML R 60
 
-Expert Institute Country Mr. Chris Davies National Measurement Institute (NMI) Australia Ms. Cai Changqing National Institute of Metrology (NIM) China (P.R.) Mr. Denis Vogel Laboratoire National de Métrologie et d’Essais (LNE) France Mr. Olivier Mack Physikalisch-Technische Bundesanstalt (PTB) Germany Dr. Bernd Meissner Physikalisch-Technische Bundesanstalt (PTB) Germany National Metrology Institute of Japan/ Mr. Kazuo Neda National Institute of Advanced Industrial Japan Science and Technology (NMIJ/AIST) Mr. Aad AC Pauwels NMi Certin B.V. The Netherlands Mr. Eugeni Vilalta Appluscorp Spain Expert Institute Country Mr. Chris Davies National Measurement Institute (NMI) Australia Ms. Cai Changqing National Institute of Metrology (NIM) China (P.R.) Mr. Denis Vogel Laboratoire National de Métrologie et d’Essais (LNE) France Mr. Michael Denzel Physikalisch-Technische Bundesanstalt (PTB) Germany Dr. Panagiotis Zervos Physikalisch-Technische Bundesanstalt (PTB) Germany National Metrology Institute of Japan/ Mr. Kazuo Neda National Institute of Advanced Industrial Japan Science and Technology (NMIJ/AIST) Mr. Aad AC Pauwels NMi Certin B.V. The Netherlands Mr. Jan Konijnenburg NMi Certin B.V. The Netherlands Mr. Matej Grum Metrology Institute of the Republic of Slovenia (MIRS) Slovenia Mr. H.F. Ferreira National Regulator for Compulsory Specifications (NRCS) South Africa 2.2 Category of measuring instrument: Nonautomatic weighing instruments on the basis of OIML R 76 Expert Institute Country Mr. Fabrice Baron Veolia Eau, Direction Technique France Mr. Banislav Tanasic Directorate of Measures and Precious Metals (DMDM) Serbia Ms. Noelia Herrero Centro Español de Metrología (CEM) Spain
-
 ### 2.3 Category of measuring instrument: Water meters on the basis of OIML R 49
+
+Expert Institute Country Mr. Chris Davies National Measurement Institute (NMI) Australia Ms. Cai Changqing National Institute of Metrology (NIM) China (P.R.) Mr. Denis Vogel Laboratoire National de Métrologie et d’Essais (LNE) France Mr. Olivier Mack Physikalisch-Technische Bundesanstalt (PTB) Germany Dr. Bernd Meissner Physikalisch-Technische Bundesanstalt (PTB) Germany National Metrology Institute of Japan/ Mr. Kazuo Neda National Institute of Advanced Industrial Japan Science and Technology (NMIJ/AIST) Mr. Aad AC Pauwels NMi Certin B.V. The Netherlands Mr. Eugeni Vilalta Appluscorp Spain Expert Institute Country Mr. Chris Davies National Measurement Institute (NMI) Australia Ms. Cai Changqing National Institute of Metrology (NIM) China (P.R.) Mr. Denis Vogel Laboratoire National de Métrologie et d’Essais (LNE) France Mr. Michael Denzel Physikalisch-Technische Bundesanstalt (PTB) Germany Dr. Panagiotis Zervos Physikalisch-Technische Bundesanstalt (PTB) Germany National Metrology Institute of Japan/ Mr. Kazuo Neda National Institute of Advanced Industrial Japan Science and Technology (NMIJ/AIST) Mr. Aad AC Pauwels NMi Certin B.V. The Netherlands Mr. Jan Konijnenburg NMi Certin B.V. The Netherlands Mr. Matej Grum Metrology Institute of the Republic of Slovenia (MIRS) Slovenia Mr. H.F. Ferreira National Regulator for Compulsory Specifications (NRCS) South Africa 2.2 Category of measuring instrument: Nonautomatic weighing instruments on the basis of OIML R 76 Expert Institute Country Mr. Fabrice Baron Veolia Eau, Direction Technique France Mr. Banislav Tanasic Directorate of Measures and Precious Metals (DMDM) Serbia Ms. Noelia Herrero Centro Español de Metrología (CEM) Spain

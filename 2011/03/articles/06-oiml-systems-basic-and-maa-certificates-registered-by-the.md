@@ -49,19 +49,17 @@ series_continuation: false
 
 Issuing Authority Office Fédéral de Métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
 
-For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
-
-The System provides the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report (called “Test Report” in the appropriate OIML Recommendations) indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation.
-
-An OIML Recommendation can automatically be included within the System as soon as all the parts - including the Evaluation Report Format - have been published. Consequently, OIML Issuing Authorities may issue OIML Certificates for the relevant category from the date on which the Evaluation Report Format was published; this date is now given in the column entitled “Uploaded” on the Publications Page. Other information on the System, particularly concerning the rules and conditions for the application, issue, and use of OIML Certificates, may be found in OIML Publication B 3 OIML Certificate System for Measuring Instruments (Edition 2003, ex. P 1) and its Amendment (2006) which may be downloaded from the Publications page.
-
 The OIML MAA In addition to the Basic System, the OIML has developed a Mutual Acceptance Arrangement (MAA) which is related to OIML Type Evaluations. This Arrangement - and its framework - are defined in OIML B 10-1 (Edition 2004) and its Amendment (2006), and B 10-2 (2004).
 
 The OIML MAA is an additional tool to the OIML Basic Certificate System in particular to increase the existing mutual confidence through the System. It is still a voluntary system but with the following specific aspects:
 
+The System provides the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report (called “Test Report” in the appropriate OIML Recommendations) indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation.
+
 Increase in confidence by setting up an evaluation of the Testing Laboratories involved in type testing;
 
 Assistance to Member States who do not have their own test facilities; Possibility to take into account (in a Declaration of Mutual Confidence, or DoMC) additional national requirements (to those of the relevant OIML Recommendation).
+
+An OIML Recommendation can automatically be included within the System as soon as all the parts - including the Evaluation Report Format - have been published. Consequently, OIML Issuing Authorities may issue OIML Certificates for the relevant category from the date on which the Evaluation Report Format was published; this date is now given in the column entitled “Uploaded” on the Publications Page. Other information on the System, particularly concerning the rules and conditions for the application, issue, and use of OIML Certificates, may be found in OIML Publication B 3 OIML Certificate System for Measuring Instruments (Edition 2003, ex. P 1) and its Amendment (2006) which may be downloaded from the Publications page.
 
 The aim of the MAA is for the participants to accept and utilize MAA Evaluation Reports validated by an OIML MAA Certificate of Conformity. To this end, participants in the MAA are either Issuing Participants or Utilizing Participants.
 
@@ -74,6 +72,8 @@ OIML Systems Basic and MAA Certificates registered 2011.03–2011.06 Information
 ![](../figures/fig-p025-01.png)
 
 ![](../figures/fig-p025-02.png)
+
+For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
 
 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters intended for the metering of cold potable water R 49 (2006) Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R049/2006-GB1-2011.01 Family of cold water meters named Aquamaster 3 with main powering, utilising a common, electromagnetic principle - Type: MM/GA & FER2, Mains powered ABB Ltd., Oldends Lane, Stonehouse, Gloucestershire GL10 3TA, United Kingdom R049/2006-GB1-2011.02 Family of cold water meters named Aquamaster 3 with battery powering, utilising a common, electromagnetic principle - Type: MM/GA & FER2, battery or renewable powered ABB Ltd., Oldends Lane, Stonehouse, Gloucestershire GL10 3TA, United Kingdom R049/2006-GB1-2011.03 (MAA) Family of cold water meters utilising a common volumetric measuring element, with a nominal capacity of 3.25 revs/litre and having a Q3 of 10 m3/h or 16 m3/h.
 

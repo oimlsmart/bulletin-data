@@ -57,8 +57,6 @@ source_pdf: oiml_bulletin_oct_2012.pdf
 series_continuation: false
 ---
 
-**Jeroen Rommerts**
-
 Metrology becomes legal metrology when fair competition and the interests of consumers are at risk in the absence of government intervention. Government must lay down the rules for prepackages in legislation and take care of the enforcement of the rules, which must cover:
 
 the quantity declaration, the way the actual quantity is measured, and the tolerances for the difference.
@@ -89,27 +87,27 @@ Terminology There are two purposes of defining terminology:
 
 1 to make clear to which part of a prepackage a quantity claim on the label applies, and 2 to cross-reference ‘non-metrology’ legislation and standards that use other terms for the same part of a prepackage.
 
+1. to make clear to which part of a prepackage a quantity claim on the label applies, and
+
+1. to make clear to which part of a prepackage a quantity claim on the label applies, and
+
+2. to cross-reference ‘non-metrology’ legislation and standards that use other terms for the same part of a prepackage.
+
+2. to cross-reference ‘non-metrology’ legislation and standards that use other terms for the same part of a prepackage.
+
 Terms should preferably not be in use already, to avoid confusion with terms that are used elsewhere.
 
 PREPACKAGES Legal metrology in prepackages – The difference between declared quantity and actual quantity JEROEN ROMMERTS, NMi, The Netherlands
 
-Basic term 1: Prepackage OIML R 87 contains a definition of ‘prepacked product’ and of ‘prepackage’. Both can be combined into one definition of prepackage:
-
-Figure 2 shows how the ‘parts’ of a prepackage relate to each other. This relation is achieved by defining three basic terms (prepackage, packing material and medium). The rest of the terms (product, content and container) are derived from the basic terms.
-
 Figure 1 Aspects that concern metrology for prepackages Figure 2 ‘Parts’ of a prepackage Figure 1 Aspects that concern metrology for prepackages Terminology There are two purposes of defining terminology:
-
-1. to make clear to which part of a prepackage a quantity claim on the label applies, and
-
-2. to cross-reference ‘non-metrology’ legislation and standards that use other terms for the same part of a prepackage.
-
-Terms should preferably not be in use already, to avoid confusion with terms that are used elsewhere. Figure 2 shows how the ‘parts’ of a prepackage relate to each other. This relation is achieved by defining three basic terms (prepackage, packing material and medium). The rest of the terms (product, content and container) derive out of the basic terms. Figure 2 ‘Parts’ of a prepackage
 
 Figure 1 Aspects that concern metrology for prepackages Terminology There are two purposes of defining terminology:
 
-1. to make clear to which part of a prepackage a quantity claim on the label applies, and
+Figure 2 shows how the ‘parts’ of a prepackage relate to each other. This relation is achieved by defining three basic terms (prepackage, packing material and medium). The rest of the terms (product, content and container) are derived from the basic terms.
 
-2. to cross-reference ‘non-metrology’ legislation and standards that use other terms for the same part of a prepackage.
+Basic term 1: Prepackage OIML R 87 contains a definition of ‘prepacked product’ and of ‘prepackage’. Both can be combined into one definition of prepackage:
+
+Terms should preferably not be in use already, to avoid confusion with terms that are used elsewhere. Figure 2 shows how the ‘parts’ of a prepackage relate to each other. This relation is achieved by defining three basic terms (prepackage, packing material and medium). The rest of the terms (product, content and container) derive out of the basic terms. Figure 2 ‘Parts’ of a prepackage
 
 Terms should preferably not be in use already, to avoid confusion with terms that are used elsewhere. Figure 2 shows how the ‘parts’ of a prepackage relate to each other. This relation is achieved by defining three basic terms (prepackage, packing material and medium). The rest of the terms (product, content and container) derive out of the basic terms. Figure 2 ‘Parts’ of a prepackage
 
@@ -117,31 +115,17 @@ Terms should preferably not be in use already, to avoid confusion with terms tha
 
 ![](../figures/fig-p020-02.png)
 
-about and serve as an aid (e.g. food serving tray) while using the product it contains.
-
-For food packed in a liquid medium, the Codex standard defines mediums that are intended to be left over after use.
-
-This definition separates the product from the packing material, which includes:
-
-- containers such as cans, jars, bottles, bags, vessels, etc.,
-
-- sticks of lollypops, immediate wrappers, wax around cheese, labels, etc.,
-
-- liquid or gaseous mediums packed with the product. Sometimes it is not evident which part of the prepackage is intended to be left over after use. This is the case when parts might or might not be used, for instance fruits in sweetened fruit juice, meat in fat or fish in edible oil. The description of the product, or a recipe on the label might help to decide.
-
-The packer can also decide to declare two products on the label.
-
 Prepackage – combination of a product and the packing material in which it was put,
 
 - without the purchaser present at the time the quantity of product was determined, and
-
-- whether the nominal quantity of product has a predetermined value or not, and
 
 - whether the packing material encloses the product completely or only partially, but in any case in such a way that the actual quantity of product cannot be altered without the packing material either being opened or undergoing a perceptible modification.
 
 This definition excludes product weighed and packed in front of the consumer. It includes prepackages with a quantity declaration that is predetermined, and also prepackages with a quantity declaration that is measured (also called random packs or catch-weight prepackages).
 
 Authorities must be able to see from the label whether the nominal quantity is predetermined or measured to make sure that the proper tolerances are used when checking the actual quantity.
+
+- whether the nominal quantity of product has a predetermined value or not, and
 
 The definition ensures that the claim remains relevant over time by ensuring the integrity of the packing material. The actual quantity of products that suffer from moisture loss can change over time, usually under the influence of environmental conditions.
 
@@ -153,13 +137,13 @@ Packing material – everything of the prepackage that is intended to be left ov
 
 Use includes consumption or subjecting to a treatment.
 
-Note: packing material also includes:
-
 - the container, and
 
-- solid items that were put in the prepackage together with the product and the medium, such as (soluble) wrappers, sticks of lollypops, wax around cheese, and
+- the product, and
 
 - a medium that was put in the prepackage together with the product and that is intended to be left over after use of the product.
+
+Note: packing material also includes:
 
 Note: packing material is sometimes referred to as individual package, tare, packaging, packaging material or liquid packing medium.
 
@@ -167,27 +151,17 @@ Note: Packing material is generally used to contain, protect, handle, deliver, p
 
 ![](../figures/fig-p021-01.png)
 
-Derived term 1: Product What product is becomes apparent via the definitions of prepackage and packing material.
+about and serve as an aid (e.g. food serving tray) while using the product it contains.
 
-Product – everything of the prepackage that is not packing material.
+For food packed in a liquid medium, the Codex standard defines mediums that are intended to be left over after use.
 
-Note: the product is the content net of the medium.
+- containers such as cans, jars, bottles, bags, vessels, etc.,
 
-Note: the quantity of ‘product’ is equivalent to:
+- sticks of lollypops, immediate wrappers, wax around cheese, labels, etc.,
 
-- the ‘drained weight of the food’, for food packed in a liquid medium as specified in chapter 4.3.3 of the CODEX STAN 1-1985 ‘Labelling of Prepackaged Foods, and to
+- liquid or gaseous mediums packed with the product. Sometimes it is not evident which part of the prepackage is intended to be left over after use. This is the case when parts might or might not be used, for instance fruits in sweetened fruit juice, meat in fat or fish in edible oil. The description of the product, or a recipe on the label might help to decide.
 
-- the ‘net contents of the food … exclusive of the glaze’ as specified in CODEX standards on iceglazed foods. Note: product includes fluids or gasses that were put in the prepackage together with the product and that are not intended to be left over after use of the product (e.g. air in chocolate mousse).
-
-Note: product includes fluids or gasses that were not put in the prepackage with the product and that are intended to be left over after use of the product (e.g. mozzarella cheese, carbon dioxide in beer, air in hair gel).
-
-Note: product includes fluids of gases that were not put in the prepackage with the product and that are not intended to be left over after use of the product (e.g. curdling of yoghurt or honey or clotting of paint).
-
-The product is what is left of a ‘food packed in a liquid medium’ 1 after drainage of the liquid medium.
-
-The propellant used to expel the content from the bi-compartmented aerosol dispenser shall not be regarded as part of the product2.
-
-Another way of expressing this is that the product is everything of the content that is not packing material. The product can include mediums that are not intended to be left over after use, such as oil in canned fish, air trapped in chocolate mousse or ice-cream, carbon dioxide in soft drinks or beer.
+The packer can also decide to declare two products on the label.
 
 Basic term 3: Medium For foods packed in a liquid medium, the Codex standard defines a liquid medium as water, aqueous solutions of sugar and salt, fruit and vegetable juices in canned fruits and vegetables only, or vinegar, either singly or in combination.
 
@@ -209,9 +183,13 @@ Note: medium also includes:
 
 - the liquid mediums as specified in chapter 4.3.3 of the CODEX STAN 1-1985 ‘Labelling of Prepackaged Foods’, and
 
+- the ‘drained weight of the food’, for food packed in a liquid medium as specified in chapter 4.3.3 of the CODEX STAN 1-1985 ‘Labelling of Prepackaged Foods, and to
+
 - the ice-glaze as specified in CODEX standards on ice-glazed foods.
 
 This definition also includes gaseous mediums in which foods are packed and liquid or gaseous mediums in which non-food products are packed.
+
+This definition separates the product from the packing material, which includes:
 
 This definition separates the product from the medium. The medium can be located in the product, vice versa, or both.
 
@@ -237,6 +215,28 @@ Examples of mediums are:
 
 ## 1 Labelling of Prepackaged Foods (CODEX STAN 1-1985), chapter 2
 
+Derived term 1: Product What product is becomes apparent via the definitions of prepackage and packing material.
+
+Note: the product is the content net of the medium.
+
+Note: the quantity of ‘product’ is equivalent to:
+
+- the ‘net contents of the food … exclusive of the glaze’ as specified in CODEX standards on iceglazed foods. Note: product includes fluids or gasses that were put in the prepackage together with the product and that are not intended to be left over after use of the product (e.g. air in chocolate mousse).
+
+Container – everything of the packing material that is not the medium or solid items that were put in the prepackage together with the product and the medium, such as (soluble) wrappers, sticks of lollypops, wax around cheese.
+
+Note: product includes fluids or gasses that were not put in the prepackage with the product and that are intended to be left over after use of the product (e.g. mozzarella cheese, carbon dioxide in beer, air in hair gel).
+
+Note: product includes fluids of gases that were not put in the prepackage with the product and that are not intended to be left over after use of the product (e.g. curdling of yoghurt or honey or clotting of paint).
+
+The product is what is left of a ‘food packed in a liquid medium’ 1 after drainage of the liquid medium.
+
+The propellant used to expel the content from the bi-compartmented aerosol dispenser shall not be regarded as part of the product2.
+
+Another way of expressing this is that the product is everything of the content that is not packing material. The product can include mediums that are not intended to be left over after use, such as oil in canned fish, air trapped in chocolate mousse or ice-cream, carbon dioxide in soft drinks or beer.
+
+Product – everything of the prepackage that is not packing material.
+
 Definition of terms
 
 ## 2 FEA 224 - Product volume and nominal capacity of the outer
@@ -251,29 +251,27 @@ The container includes:
 
 - sticks of lollypops, immediate wrappers, wax around cheese, labels, etc.
 
-ISO 90 specifies definitions and methods for the determination of the dimensions and capacities of containers.
-
-Derived term 3: Content Content – everything of the prepackage that is not the container.
-
-Note: content includes:
-
-- the product, and
-
-- a medium, and
+- solid items that were put in the prepackage together with the product and the medium, such as (soluble) wrappers, sticks of lollypops, wax around cheese, and
 
 - items that were put in the prepackage together with the product and the medium, such as wrappers and sticks of lollypops.
 
-Note: content is referred to as ‘net contents’ in CODEX STAN 1-1985 ‘Labelling of Prepackaged Foods’. Content is referred to as ‘net quantity’ in EU food labelling legislation. - Derived term 2: Container This definition of container separates the medium from the packing material.
-
-Container – everything of the packing material that is not the medium or solid items that were put in the prepackage together with the product and the medium, such as (soluble) wrappers, sticks of lollypops, wax around cheese.
+ISO 90 specifies definitions and methods for the determination of the dimensions and capacities of containers.
 
 Note: the container also includes labels, glue, ties, prizes, gifts, coupons, or decorations that remain after separation of the content.
+
+Derived term 3: Content Content – everything of the prepackage that is not the container.
 
 Note: this definition also includes:
 
 - that which is defined in chapter 2 Definition of terms of CODEX STAN 1-1985 ‘Labelling of Prepackaged Foods’.
 
 - ‘packaging material’ as defined in Quality assurance of pharmaceuticals - A compendium of guidelines and related materials - Volume 2, 2nd updated edition of the WHO.
+
+Note: content includes:
+
+- a medium, and
+
+Note: content is referred to as ‘net contents’ in CODEX STAN 1-1985 ‘Labelling of Prepackaged Foods’. Content is referred to as ‘net quantity’ in EU food labelling legislation. - Derived term 2: Container This definition of container separates the medium from the packing material.
 
 About the Author Mr. Jeroen Rommerts
 

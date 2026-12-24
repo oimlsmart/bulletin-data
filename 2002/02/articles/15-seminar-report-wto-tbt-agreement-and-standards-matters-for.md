@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-**IAN DUNMILL**
-
 The Seminar on the WTO/TBT Agreement and Standards Matters for Caribbean Countries took place as part of the WTO’s technical assistance activities linked to the Technical Barriers to Trade (TBT) Agreement. It was the result of requests from the secretariats of the Caribbean Community (CARICOM) and the Organization of Eastern Caribbean States (OECS).
 
 Forty-six participants took part, representing Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Jamaica, St. Kitts and Nevis, St. Lucia, St. Vincent and the Grenadines, Suriname and Trinidad and Tobago.

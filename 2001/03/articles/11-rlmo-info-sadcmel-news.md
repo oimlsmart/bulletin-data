@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_july_2001.pdf
 series_continuation: false
 ---
 
-**BRIAN BEARD**
-
 The Southern African Development Community Cooperation in Legal Metrology (SADCMEL) was established in 1996 mainly to give effect to the SADC Protocol on Trade which aims to promote trade within the Region. SADCMEL meets bi-annually to discuss issues pertaining to the aims of the Organization.
 
 Briefly these aims are as follows:

@@ -48,8 +48,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: false
 ---
 
-**Andrey Gridasov**
-
 30 Introduction and opening On 17 May 2016 Mr. Gleb Nikitin, First Deputy Minister of Industry and Trade of the Russian Federation and Alexey Abramov, Head of the Federal Agency on Technical Regulating and Metrology (Rosstandart), officially opened the International exhibition of measuring instruments, testing equipment and metrological provision “MetrolExpo-2016” in the VDNH pavilion (Moscow).
 
 In his opening speech Mr. Nikitin emphasized that all aspects of Russia’s industrial development are dependent on measuring matters. Industrial dynamics are impossible without the establishment of a strong infrastructure for ensuring the accuracy of measurements, the foundation of trust between the parties, and only trust will allow accurate technology transfer and implementation of new developments. Mr. Nikitin also stressed that today the main driver of industrial development in Russia lies in reducing imports by encouraging the use of domestic products, which must be of high quality and equal to that of globally available competitive products. Improving product quality is impossible without accurate measurements and metrological provision.

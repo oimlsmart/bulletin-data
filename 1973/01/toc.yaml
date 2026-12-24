@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-l-administration-des-poids-et-mesures-aux-u-s-a-extraits.md
   title_fr: L’Administration des Poids et Mesures aux U.S.A. (extraits du Handbook,
     n° 82, par Mr E. ALLWRIGHT-BIML)
 - seq: 2
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-u-s-a-extraits-du-report-upon-weights-and-measures-adresse.md
   title_fr: U.S.A. — Extraits du « Report upon Weights and Measures » adressé au Gouvernement
     des États-Unis en 1821
 - seq: 3
@@ -60,7 +60,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-report-on-asmo-activities-in-the-field-of-legal-metrology.md
 - seq: 4
   pubid: OIML Bulletin 1973-01-04
   slug: la-metrologie-legale-doit-elle-se-preoccuper-de-la
@@ -78,7 +78,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-la-metrologie-legale-doit-elle-se-preoccuper-de-la.md
   title_fr: La métrologie légale doit-elle se préoccuper de la sécurité d'emploi des
     instruments de mesure
 - seq: 5
@@ -94,7 +94,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-necrologie-mr-m-oberziner-italie.md
   title_fr: Nécrologie — Mr M. OBERZINER, Italie
 - seq: 6
   pubid: OIML Bulletin 1973-01-07
@@ -109,7 +109,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-etats-membres-monaco-italie.md
   title_fr: 'États-Membres : Monaco, Italie'
 - seq: 7
   pubid: OIML Bulletin 1973-01-08
@@ -124,7 +124,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-centre-de-documentation-documents-recus-au-cours-du-1er.md
   title_fr: Centre de Documentation — documents reçus au cours du 1er trimestre 1973
 - seq: 8
   pubid: OIML Bulletin 1973-01-09
@@ -139,7 +139,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-reunions-des-secretariats-rapporteurs-oiml-en-1973.md
   title_fr: Réunions des Secrétariats-rapporteurs OIML en 1973
 - seq: 9
   pubid: OIML Bulletin 1973-01-10
@@ -154,7 +154,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 10
   pubid: OIML Bulletin 1973-01-11
@@ -170,7 +170,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-cooperation-des-etats-membres-du-conseil-d-assistance.md
   title_fr: Coopération des États-membres du Conseil d'Assistance Économique Mutuelle
     (SEV) dans le
 - seq: 11
@@ -186,7 +186,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-domaine-de-la-metrologie.md
   title_fr: domaine de la Métrologie
 - seq: 12
   pubid: OIML Bulletin 1973-01-14
@@ -201,7 +201,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 13
   pubid: OIML Bulletin 1973-01-15
@@ -217,7 +217,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l’Organisation Internationale de Métrologie Légale Membres
     actuels du Comité International de Métrologie Légale
 edge_cases:

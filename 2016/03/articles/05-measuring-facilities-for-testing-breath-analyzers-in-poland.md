@@ -103,14 +103,6 @@ To ensure the technical competence of GUM in the field of breath analyzer calibr
 
 ## 2 Measuring facilities for breath analyzer
 
-testing by means of wet gas ethanol standards The test rig consists of two cylinders with gas mixtures, an air compressor, an artificial lung, a mass flow controller, and a system generating test gases – wet ethanol standards with different mass concentrations. OIML R 126 Measuring facilities for testing breath analyzers in Poland ROBERT KORDULASIŃSKI, JOLANTA WASILEWSKA, PIOTR KOLASIŃSKI, ELżBIETA LENARD, PIOTR JANKO and GRZEGORZ OCHMAN Physical Chemistry Department, Central Office of Measures, Poland 12 Fig. 1: Scheme of the test rig for testing breath analyzers by means of wet ethanol standards Fig. 2: Test rig for testing breath analyzers by means of wet gas ethanol standards
-
-![](../figures/fig-p013-01.png)
-
-![](../figures/fig-p013-02.png)
-
-13 where:
-
 met – ethanol mass, m’ et – result of ethanol weighing in air, mw – water mass, m’ w – result of water weighing in air, wet – mass fraction of ethanol in reagent grade ethanol, ret – density of ethanol (calculated according to [2]), ra – density of air (calculated according to [3]), rw – density of water (calculated according to [4]). The system generating wet ethanol standards consists of eight individual units – measurement channels. Each unit consists of three simulators connected in series. The vessels filled with ethanol aqueous solution of well known ethanol mass fraction w are maintained at the constant temperature of 34 °C. Air flowing through a vessel is saturated with water and ethanol vapors. The ethanol mass concentration value in the gas standard Cet(g) in equilibrium with the liquid phase obeys Henry’s law and may be quantitatively described by the Dubowski formula [1]:
 
 where:
@@ -131,11 +123,25 @@ breath analyzers by means of dry ethanol standards The Dubowski formula includes
 
 The test rig consists of nine cylinders with test gases, one of them with pure nitrogen, pressure and temperature sensors, valve manifold, mass flow controller, by-pass system and computer control system.
 
+One of the gas mixtures prepared on the new stand, of mass concentration (0.400 ± 0.004) mg/L, was validated at the NPL in 2014. The amount of ethanol Fig. 4: Scheme of the stand for preparing ethanol in nitrogen mixtures (dry ethanol standards) Fig 5: Stand for preparing ethanol in nitrogen mixtures (dry ethanol standards) Fig. 6: Scheme of the test rig for testing breath analyzers by means of dry ethanol standards
+
+![](../figures/fig-p015-01.png)
+
+![](../figures/fig-p015-02.png)
+
+![](../figures/fig-p015-03.png)
+
 ## 5 Facilities for dry ethanol
 
 standards preparation Dry gas standards – ethanol and nitrogen mixtures of different mass concentration – are prepared gravimetrically in internally treated aluminum cylinders [5]. An appropriate amount of anhydrous ethanol in the liquid phase is injected by micro-syringe into the evacuated cylinder with a high vacuum (about 10-6 mbar). Ethanol under low pressure in the cylinder is decompressed into the gas phase. Then an appropriate amount of pure nitrogen is introduced into the cylinder. Nitrogen also washes the ethanol injection system. The whole process is assisted by a computer control system [6].
 
 ![](../figures/fig-p014-01.png)
+
+The ethanol mole fraction in the gas standard is given by equation [7]:
+
+where:
+
+met – ethanol mass, Met – ethanol molar mass, mN2 – nitrogen mass, M N2 – nitrogen molar mass.
 
 determined by the NPL was equal to (0.398 ± 0.004) mg/L.
 
@@ -145,19 +151,13 @@ Therefore, three-component mixtures (nitrogen, ethanol and an interferent) are n
 
 The ethanol and interferent mole fractions in 3-component gas mixtures are given by the equations: The filled cylinders are placed in the test rig for breath analyzer testing by means of dry ethanol standards.
 
-The ethanol mole fraction in the gas standard is given by equation [7]:
+testing by means of wet gas ethanol standards The test rig consists of two cylinders with gas mixtures, an air compressor, an artificial lung, a mass flow controller, and a system generating test gases – wet ethanol standards with different mass concentrations. OIML R 126 Measuring facilities for testing breath analyzers in Poland ROBERT KORDULASIŃSKI, JOLANTA WASILEWSKA, PIOTR KOLASIŃSKI, ELżBIETA LENARD, PIOTR JANKO and GRZEGORZ OCHMAN Physical Chemistry Department, Central Office of Measures, Poland 12 Fig. 1: Scheme of the test rig for testing breath analyzers by means of wet ethanol standards Fig. 2: Test rig for testing breath analyzers by means of wet gas ethanol standards
 
-where:
+![](../figures/fig-p013-01.png)
 
-met – ethanol mass, Met – ethanol molar mass, mN2 – nitrogen mass, M N2 – nitrogen molar mass.
+![](../figures/fig-p013-02.png)
 
-One of the gas mixtures prepared on the new stand, of mass concentration (0.400 ± 0.004) mg/L, was validated at the NPL in 2014. The amount of ethanol Fig. 4: Scheme of the stand for preparing ethanol in nitrogen mixtures (dry ethanol standards) Fig 5: Stand for preparing ethanol in nitrogen mixtures (dry ethanol standards) Fig. 6: Scheme of the test rig for testing breath analyzers by means of dry ethanol standards
-
-![](../figures/fig-p015-01.png)
-
-![](../figures/fig-p015-02.png)
-
-![](../figures/fig-p015-03.png)
+13 where:
 
 15 to organize national comparisons and to participate in international comparisons. In 2015, ten Polish calibration laboratories (accredited or applying for accreditation) participated in the national comparisons in the field of breath analyzers, conducted by GUM. All measurements were performed by means of wet gas standards using the test rig described above.
 

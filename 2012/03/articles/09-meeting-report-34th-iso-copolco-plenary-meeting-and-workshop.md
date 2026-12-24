@@ -29,7 +29,7 @@ source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: false
 ---
 
-**John Birch**
+ENGAGING WITH CONSUMERS Report of the 34th ISO COPOLCO Plenary meeting and workshop 15–17 May 2012 Nadi, Fiji JOHN BIRCH AM, CIML Honorary Member 28
 
 Traditionally, consumer protection was the major rationale for weights and measures systems, and informed consumers performed an important role in market surveillance. However technological change, the expanding scope of legal metrology, regulatory reform and changing expenditure patterns have contributed to a decline in consumer interest in metrology and currently there is no direct consumer input into the technical work of the OIML.
 
@@ -49,20 +49,6 @@ A consultation identified counterfeit goods and legal metrology as the focus for
 
 In his presentation Mr. Birch mentioned that the change from mechanical to electronic measuring instruments had resulted in reduced transparency for consumers with a reduction in trust in some measurements and the possibility of fraud. He detailed the rapid growth of global trade in prepacked goods and the challenges in controlling net quantity, and the deregulation in some countries which had reduced consumer protection provided by standard pack sizes and deceptive packing requirements. The control of the quantity of goods in the market place is being replaced by control and certification at the packer using quality systems and accreditation. The “e” mark system in the European Community is one response to this problem.
 
-ENGAGING WITH CONSUMERS Report of the 34th ISO COPOLCO Plenary meeting and workshop 15–17 May 2012 Nadi, Fiji JOHN BIRCH AM, CIML Honorary Member 28
-
-international Standard Guideline for the assessment and improvement of energy services to users;
-
-Product safety group, which is considering linkages between nanotechnology and sustainable development;
-
-Developing countries group which met in association with the COPOLCO meeting, and which considered the creation of a secure and reliable “Chat Forum”;
-
-Report from the Asian Network on Consumer Participation (ANCO) which is developing a information sharing system on product safety funded by the APEC Support Fund;
-
-Reports were also received from IEC and OECD and Mr. Birch presented the OIML report.
-
-The OIML report included current work by TCs on prepackages and utility meters. Mr. Birch stressed that OIML Recommendations when adopted are expected to be legislated for by OIML Member States to the extent possible. The role of Regional Legal Metrology Organisations was also described as well as the OIML’s interest in the economic and social benefits of legal metrology. There was a range of questions arising from the presentation including telephone metering, smart meters and economic and social benefits of metrology. The 2013 COPOLCO plenary meeting will be held in Malta and hosted by Mr. Farrugia who is also the CIML Member for Malta.
-
 Consumers are a major stakeholder of legal metrology but are little involved in the OIML work program. The liaison with COPOLCO provides an opportunity to explore how consumer concerns could be incorporated into the OIML work plan. - The deregulation of the electricity and gas industries is having a significant impact on consumers.The introduction of time of usage tariffs and smart meters provides the opportunity for consumers to adjust their usage to take account of market prices. However, this will be dependent on effective in-house meter displays and programs that inform and engage consumers. Legal metrology will generally have responsibility for approving smart meters and (sometimes) the time measurement and associated software but not the mechanisms for alerting consumers to tariff changes. Following the presentations the participants considered a number of case studies from Fiji, Indonesia, Brazil and Argentina and the European consumer perspective which was presented by Arnold Pindar, President of ANEC.
 
 Following on from the Workshop discussions, delegates expressed strong support for increased market surveillance and consumer compensation for fraud but expressed limited support for accreditation and certification systems.
@@ -78,3 +64,15 @@ Training group where there was significant interest from developing countries in
 Consumer protection in the global market place group, which proposed the production of an John Birch discusses metrology with Hon. Alyan Sayed-Khalyum, Fiji Attorney-General and Minister for Industry and Trade
 
 ![](../figures/fig-p030-01.png)
+
+international Standard Guideline for the assessment and improvement of energy services to users;
+
+Product safety group, which is considering linkages between nanotechnology and sustainable development;
+
+Developing countries group which met in association with the COPOLCO meeting, and which considered the creation of a secure and reliable “Chat Forum”;
+
+Report from the Asian Network on Consumer Participation (ANCO) which is developing a information sharing system on product safety funded by the APEC Support Fund;
+
+Reports were also received from IEC and OECD and Mr. Birch presented the OIML report.
+
+The OIML report included current work by TCs on prepackages and utility meters. Mr. Birch stressed that OIML Recommendations when adopted are expected to be legislated for by OIML Member States to the extent possible. The role of Regional Legal Metrology Organisations was also described as well as the OIML’s interest in the economic and social benefits of legal metrology. There was a range of questions arising from the presentation including telephone metering, smart meters and economic and social benefits of metrology. The 2013 COPOLCO plenary meeting will be held in Malta and hosted by Mr. Farrugia who is also the CIML Member for Malta.

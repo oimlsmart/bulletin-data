@@ -39,9 +39,13 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-**Stefan Kothe, Sascha Meyne**
-
 16 Imagine you are sitting alone in your car, enjoying your favorite book, while your car smoothly navigates through traffic-filled roads and takes you safely home...
+
+TRAFFIC Autonomous driving − Overview and challenges STEFAN KOTHE, SASCHA MEYNE, ROBERT WYNANDS AND THORSTEN SCHRADER Physikalisch-Technische Bundesanstalt (PTB) Berlin and Braunschweig, Germany*
+
+* ORCID numbers of the authors (https://orcid.org):
+
+Stefan Kothe: 0000-0001-6255-3581 Sascha Meyne: 0000-0002-0347-1663 Robert Wynands: 0000-0002-4518-9703 Thorsten Schrader: 0000-0002-7073-2106
 
 ## 1 Introduction
 
@@ -63,22 +67,6 @@ Machine-learning techniques are commonly used in the field of autonomous driving
 
 This same fusion of data from various sources represents a strong point of many AD vehicle designs. Sensors such as cameras, radars, lidars, ultrasonic sensors, inertial sensors (IMUs), satellite navigation (GNSS), and V2X-connectors (car to everything) present different advantages and disadvantages. For example, the performance of a camera is reduced in rain, fog, and snow. These conditions, however, have negligible impact on the operation of radar sensors. In turn, radars cannot obtain detailed information on an object’s shape and texture. While many vehicle designs rely on cameras and radars, lidar sensors can add complementary capabilities. Reference [7] provides a technical overview of sensor data fusion.
 
-TRAFFIC Autonomous driving − Overview and challenges STEFAN KOTHE, SASCHA MEYNE, ROBERT WYNANDS AND THORSTEN SCHRADER Physikalisch-Technische Bundesanstalt (PTB) Berlin and Braunschweig, Germany*
-
-* ORCID numbers of the authors (https://orcid.org):
-
-Stefan Kothe: 0000-0001-6255-3581 Sascha Meyne: 0000-0002-0347-1663 Robert Wynands: 0000-0002-4518-9703 Thorsten Schrader: 0000-0002-7073-2106
-
-there are different numbers of potential victims involved in each action’s prospect? Will the safety of the vehicle’s passengers be rated more highly by the vehicle? Is it possible to anticipate these situations on an abstract level and pre-decide them on a technical level? Should this even be done? These moral dilemmas are the focus of complex ethical discussions [9] and cannot be answered in this article. However, they are crucially important for the future development of legislation and also to ensure public acceptance of this new technology. An example of a law which addresses these situations is given in the German Act on Autonomous Driving which states that the vehicle’s system must not take any personal attributes into account when deciding on a course of action ([5] Section 1e, Paragraph 2 (2c)). In addition to these ethical questions, there are also legal aspects to be considered. The international acceptance of vehicle type approvals rests on the 1968 Vienna Convention on Road Traffic [10]. It stipulates that every vehicle shall have a driver in control of the vehicle. The German law therefore requires a technical supervisor (in the vehicle or in a remote location) who can control the vehicle if needed [5], but one could argue that in the long run maybe the Convention needs to be adapted to allow fully driverless operation. Traditionally, the driver carries a large part of the responsibility regarding liability. But who will assume this responsibility in the case of accidents involving vehicles driven in fully autonomous mode? The vehicle’s owner, the manufacturer as a company, or the programmer who developed the algorithms guiding the vehicle?
-
-Finally, we would like to raise a question that is intended to encourage discussion among the readers of this edition of the OIML Bulletin and indeed among all OIML stakeholders:
-
-What can or should be the role of legal metrology (and therefore of the OIML) in the context of the emerging validation methods for autonomous vehicles?
-
-From the point of view of (systemic) metrology, there are many possibilities to contribute to the development of precise, reproducible, and reliable validation methods. The question of explainable AIs could benefit from our experience in the field of traceability. Is that sufficient (or necessary) to derive a mandate for the inclusion of automated vehicles into the realm of legal metrology?
-
-The authors welcome feedback on this article and are keen to learn the experiences of readers in this field. -
-
 ## 4 Validation of autonomous driving functions
 
 Validation concepts for ADAS/AD vehicles (especially those of Levels 4 and 5) must accommodate the complexity that is inherent in an inhomogeneous set of sensors. Current approval guidelines for non-automated vehicles assume that in real traffic conditions everyone in possession of a driver’s license can master the scenarios examined during vehicle validation. Consequently, the test cases exclusively focus on the validation of the vehicle under test. However, for autonomous systems the vehicle-guiding AD functions must also be tested as part of the complete system. Therefore, new test concepts must be established.
@@ -92,6 +80,16 @@ Recent studies conclude that the number of accidents – especially fatal ones �
 Nevertheless, situations in which people will be injured are inevitable. This raises another ethical question. We can assume that future vehicles will be able to react faster than any human driver and will in addition have a more comprehensive perception of the situation. But how shall an autonomous vehicle react in a situation where an accident can no longer be prevented or avoided? Especially situations in which an evasive action might save one person but cause fatal harm to another. How should the vehicle react when
 
 ![](../figures/fig-p018-01.png)
+
+there are different numbers of potential victims involved in each action’s prospect? Will the safety of the vehicle’s passengers be rated more highly by the vehicle? Is it possible to anticipate these situations on an abstract level and pre-decide them on a technical level? Should this even be done? These moral dilemmas are the focus of complex ethical discussions [9] and cannot be answered in this article. However, they are crucially important for the future development of legislation and also to ensure public acceptance of this new technology. An example of a law which addresses these situations is given in the German Act on Autonomous Driving which states that the vehicle’s system must not take any personal attributes into account when deciding on a course of action ([5] Section 1e, Paragraph 2 (2c)). In addition to these ethical questions, there are also legal aspects to be considered. The international acceptance of vehicle type approvals rests on the 1968 Vienna Convention on Road Traffic [10]. It stipulates that every vehicle shall have a driver in control of the vehicle. The German law therefore requires a technical supervisor (in the vehicle or in a remote location) who can control the vehicle if needed [5], but one could argue that in the long run maybe the Convention needs to be adapted to allow fully driverless operation. Traditionally, the driver carries a large part of the responsibility regarding liability. But who will assume this responsibility in the case of accidents involving vehicles driven in fully autonomous mode? The vehicle’s owner, the manufacturer as a company, or the programmer who developed the algorithms guiding the vehicle?
+
+Finally, we would like to raise a question that is intended to encourage discussion among the readers of this edition of the OIML Bulletin and indeed among all OIML stakeholders:
+
+What can or should be the role of legal metrology (and therefore of the OIML) in the context of the emerging validation methods for autonomous vehicles?
+
+From the point of view of (systemic) metrology, there are many possibilities to contribute to the development of precise, reproducible, and reliable validation methods. The question of explainable AIs could benefit from our experience in the field of traceability. Is that sufficient (or necessary) to derive a mandate for the inclusion of automated vehicles into the realm of legal metrology?
+
+The authors welcome feedback on this article and are keen to learn the experiences of readers in this field. -
 
 A Survey; IEEE Access, Vol. 8 p. 2847-2868.
 

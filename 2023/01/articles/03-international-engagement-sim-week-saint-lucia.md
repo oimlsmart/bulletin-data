@@ -36,7 +36,6 @@ INTERNATIONAL ENGAGEMENT
 **31 October – 4 November 2022**
 **Saint Lucia**
 
-ANTHONY DONNELLAN
 BIML Director
 
 ![](../figures/fig-p016-01.png)

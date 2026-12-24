@@ -227,11 +227,11 @@ source_pdf: oiml_bulletin_jul_2009.pdf
 series_continuation: false
 ---
 
-**Giuseppe Ardimento**
-
 ## Introduction
 
-In Italy, a recently adopted regulation [1] provides for the simplification of the legal procedures intended to establish conformity to the essential metrological requirements for road tankers.
+ROAD TANKERS A survey on the test methods used in Italy to verify road tankers GIUSEPPE ARDIMENTO Former Head, Local Metrology Unit of the Camera di Commercio di Napoli;
+
+Officer in charge of the Facility Manteinance, Supply and Project Management Unit of the Camera di Commercio di Napoli General requirements Clause description Italian Regulation (DPR 58/2003) OIML R 80 Remarks Tank classification Annex 1.1 2.1.1 In Italy only classification by nominal values in S.I.
 
 Although the relevant OIML Recommendation [2] provides for the type approval, initial and periodic verification of road tankers, currently the Italian legal provisions in force allow for the curtailment of the conformity assessment procedure by eliminating the obligation for manufacturers to submit to the Central Metrology Authority (Ministero dello Sviluppo Economico – Direzione Generale per l’Armonizzazione del Mercato e la Tutela dei Consumatori – Ufficio D3: Strumenti di Misura) prototype designs in order to have the type approval procedure carried out.
 
@@ -239,19 +239,13 @@ This simplification process caused the devolution to the local Metrology Authori
 
 The essential requirements The essential requirements are derived substantially from the relevant OIML Recommendation [2]. They are listed in an Annex to the Regulation; below and on the following pages are cross-reference tables between the clauses of the Italian Regulation and those of the relevant OIML Recommendation.
 
-ROAD TANKERS A survey on the test methods used in Italy to verify road tankers GIUSEPPE ARDIMENTO Former Head, Local Metrology Unit of the Camera di Commercio di Napoli;
-
-Officer in charge of the Facility Manteinance, Supply and Project Management Unit of the Camera di Commercio di Napoli General requirements Clause description Italian Regulation (DPR 58/2003) OIML R 80 Remarks Tank classification Annex 1.1 2.1.1 In Italy only classification by nominal values in S.I.
-
 units is allowed Tank mounting methods Annex 1.2 2.1.1.1 In Italy verification is only allowed with tanks mounted on the vehicle Tank system description Annex 1.3 From 2.1.2 to 2.1.3 Ancillary installations Annex 1.4 2.1.3.2 Tank full draining Annex 1.5 2.1.3.1 Discharge devices Annex 1.6 2.1.3.3 Access ancillary devices Annex 1.7 2.1.3.4 Technical and metrological characteristics Clause description Italian Regulation (DPR 58/2003) OIML R 80 Remarks Tank stability Annex 2.1 4.1.1.4 Air entrapment Annex 2.2 4.1.1.5 Remaining water volumes after delivery Annex 2.3 4.1.1.5 Tank compartment integrity after test Annex 2.4 4.1.1.7 In Italy a sound method to preserve the integrity of tank compartments after test (sealed grid or equivalent) is required
 
-By substituting equations (2) in equation (1) we have:
+In Italy, a recently adopted regulation [1] provides for the simplification of the legal procedures intended to establish conformity to the essential metrological requirements for road tankers.
 
-(3) In equation (3), amongst other things, the simplification =1 has been made because the difference between VT and Vp is negligible when evaluating the expansion terms. The relevant OIML Recommendation [2] sets up, for the evaluation of the relative error in verification, the two following constraints:
+In the case of bottom-loading tankers, use is made of the master method described below. The method is derived from that described in the relevant document of the French Metrology Service [3] and the main operations in the verification process are the following: From equation (5) we have:
 
-(4) These two constraints are such that the verification uncertainty is bound to an upper value whose magnitude is in the order of 0.1 %. Let the following equalities be:
-
-(5) Verification of road tankers by means of top loading transfer methods – An uncertainty analysis In the case of top loading tanks, the usual method for verifying them is generally the volume transfer method via the top loading dome from calibrated test measures to the tank under test.
+(6) Since equations (6) holds, the relative error can be written as:
 
 Due to the environmental conditions in which the verification is usually carried out (typically outdoor use of tap water), it is not possible to perform any kind of control over the temperatures of the test liquid at the relevant place in the test circuit, nor to accurately measure them in order to make corrections.
 
@@ -263,15 +257,19 @@ It is possible to relate the volumes VT15 and Vp15 to the actual volumes at the 
 
 (2) Dome and level gauging device Clause description Italian Regulation (DPR 58/2003) OIML R 80 Remarks Level gauging device 3.1 4.1.2.3 Level gauging device scale marks 3.2 4.1.2.6 In the Italian Regulation, no size for the values of scale marks are prescribed, as the corresponding values depend on the dome sensitivity characteristics Minimum sensitivity characteristics 3.3 4.1.2.4 The dome as a measuring zone 3.4 4.1.2.1 4.1.2.2 Transverse section of the shell and the dome 3.5 4.1.2.1 4.1.2.2 Ancillary gauge readout devices 3.6 4.1.2.6
 
+By substituting equations (2) in equation (1) we have:
+
+(3) In equation (3), amongst other things, the simplification =1 has been made because the difference between VT and Vp is negligible when evaluating the expansion terms. The relevant OIML Recommendation [2] sets up, for the evaluation of the relative error in verification, the two following constraints:
+
+(4) These two constraints are such that the verification uncertainty is bound to an upper value whose magnitude is in the order of 0.1 %. Let the following equalities be:
+
+(5) Verification of road tankers by means of top loading transfer methods – An uncertainty analysis In the case of top loading tanks, the usual method for verifying them is generally the volume transfer method via the top loading dome from calibrated test measures to the tank under test.
+
 Relative standard uncertainty:
 
 Relative expanded uncertainty:
 
 Verification of bottom-loading road tankers by means of a master meter method – An uncertainty analysis In the case of bottom-loading of road tankers, it is impractical to use the top loading transfer method for the verification, because the tank domes are sealed from the initial calibration and conceived in such a way that their removal is difficult. In some instances, the volume indicating gauge is physically joined to the dome, thus, even in the case of dome removal, the verification process can not be carried out without introducing supplementary uncertainty sources due to the test liquid detection after the dome replacement (imperfect dome replacement introducing a level detection error when reading the gauge); moreover this process is very expensive in terms of time and work needed for its correct implementation.
-
-In the case of bottom-loading tankers, use is made of the master method described below. The method is derived from that described in the relevant document of the French Metrology Service [3] and the main operations in the verification process are the following: From equation (5) we have:
-
-(6) Since equations (6) holds, the relative error can be written as:
 
 (7) Defining the following:
 
@@ -287,9 +285,21 @@ Discharge devices Clause argument Italian Regulation (DPR 58/2003) OIML R 80 Rem
 
 Maximum permissible errors and identification plate Clause argument Italian Regulation (DPR 58/2003) OIML R 80 Remarks Tank nominal capacity definition 5.1 4.1.6.1 The Italian Regulation does not allow for fitting bottom manifolds to be used as tank discharge collecting devices Maximum permissible errors 5.2 5.3 4.1.6.2 4.1.6.3 MPEs in the Italian Regulation:
 
+new master method calibration in order to ascertain whether a drift for the MF is present.
+
+1. Master meter calibration The Meter Factor (MF) is given by the expression:
+
+(9) where:
+
 - 0.2 % in initial verification (calibration) of the nominal value;
 
 - 0.5 % in in-service (subsequent) verification other than calibration after repair (including errors of calibration, liquid level determination, etc.) Tank identification number and plate 6.1 4.1.7 Subsequent verification sticker 6.4 According to the Italian Regulation a 50 mm  50 mm area must be left on the identification plate to permit the application of subsequent verification stickers Input quantity Uncertainty sources VT - resolution of the volume gauge of the tank under test MF - master meter repeatability (during master meter calibration)
+
+Vp is the volume reading on the prover gauge β is the prover expansion coefficient tp and t0 are respectively the temperature in the prover and the reference temperature of the traceable prover Vm is the indicated volume by the Master Meter The error E (at the reference temperature – set to 15 °C) which can be attributed to the tank under test is: (10) In order to make an uncertainty estimate, equation 10, by neglecting the expansion factors, can be rewritten as follows:
+
+(10’) From equation 10’ it can be seen that the verification error uncertainty basically depends on the input uncertainty sources given in the table below.
+
+(14) As can be seen from equation 14, the expanded uncertainty depends on the meter performances (repeatability relative standard uncertainty:
 
 - prover calibration uncertainty
 
@@ -298,28 +308,6 @@ Maximum permissible errors and identification plate Clause argument Italian Regu
 - master meter reading resolution (during master meter calibration) Vm - master meter repeatability
 
 - master meter reading resolution calibration of the master meter by means of a traceable prover (Meter Factor – MF – determination); verification of not more than 10 road tankers by pumping the test liquid into the tanker inlet through the calibrated meter;
-
-new master method calibration in order to ascertain whether a drift for the MF is present.
-
-1. Master meter calibration The Meter Factor (MF) is given by the expression:
-
-(9) where:
-
-Vp is the volume reading on the prover gauge β is the prover expansion coefficient tp and t0 are respectively the temperature in the prover and the reference temperature of the traceable prover Vm is the indicated volume by the Master Meter The error E (at the reference temperature – set to 15 °C) which can be attributed to the tank under test is: (10) In order to make an uncertainty estimate, equation 10, by neglecting the expansion factors, can be rewritten as follows:
-
-(10’) From equation 10’ it can be seen that the verification error uncertainty basically depends on the input uncertainty sources given in the table below.
-
-(14) As can be seen from equation 14, the expanded uncertainty depends on the meter performances (repeatability relative standard uncertainty:
-
-and drift relative standard uncertainty):
-
-In order to achieve a maximum estimate of the verification uncertainty not depending on the actual master meter performance (the so-called verification uncertainty or verification capability), the values in the table at the top of the next page can be reasonably attributed to the terms in equation 14; from this table the relative maximum verification uncertainty is:
-
-In this case, the Test Uncertainty Ratio is:
-
-which is slightly greater than 1_ 3 .
-
-It can be deemed that when evaluating the verification uncertainty in the actual conditions, some uncertainty sources such as, for example, the master meter repeatability, could contribute in a lesser way (as, in fact, it generally does) to the total verification uncertainty. Thus the verification process can be deemed, also in this case, to be less than 1/3.
 
 From equation 10’, the standard uncertainty of the error E can be obtained from the following:
 
@@ -332,6 +320,16 @@ From equation 10’, the standard uncertainty of the error E can be obtained fro
 The error standard uncertainty can be written as:
 
 Considering Vp as being almost equal to Vm, the relative expanded uncertainty can be written as follows:
+
+and drift relative standard uncertainty):
+
+In order to achieve a maximum estimate of the verification uncertainty not depending on the actual master meter performance (the so-called verification uncertainty or verification capability), the values in the table at the top of the next page can be reasonably attributed to the terms in equation 14; from this table the relative maximum verification uncertainty is:
+
+In this case, the Test Uncertainty Ratio is:
+
+which is slightly greater than 1_ 3 .
+
+It can be deemed that when evaluating the verification uncertainty in the actual conditions, some uncertainty sources such as, for example, the master meter repeatability, could contribute in a lesser way (as, in fact, it generally does) to the total verification uncertainty. Thus the verification process can be deemed, also in this case, to be less than 1/3.
 
 ## References
 

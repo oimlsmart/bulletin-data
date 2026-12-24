@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-**Manfred Kochsiek**
-
 COOMET (Euro-Asian Cooperation of National Metrological Institutions) is an organization of National Metrology Institutes (NMIs) in 17 Central European, East European, and Asian countries. In 2007, COOMET organized a second scientific conference for young metrologists up to 35 years of age. A total of 24 young scientists from nine countries participated in the two-day event at the Ukrainian Metrology Institute in Charkov.
 
 The lectures were held in Russian and English. On 19 and 20 June, lecturers from the Ukrainian Metrology Institute in Charkov had the opportunity to present their work.

@@ -57,7 +57,7 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
-**Manfred Kochsiek**
+![](../figures/fig-p047-01.png)
 
 46 COOMET, the Euro-Asian Cooperation of National Metrology Institutions, comprises the NMIs of 18 countries, mainly members of the former COMECON block.
 
@@ -75,13 +75,13 @@ flow of liquified gases;
 
 diagnostic dosimeters;
 
-metrological assurance.
-
 The competition was chaired by L. Issaev (see Figure 2). A high ranking jury comprising experts from five countries assessed the presentations according to a predefined basis of seven criteria to evaluate both innovation and quality of presentation. The jury noted a remarkable increase in the quality of the papers and their presentation.
 
 The winners were:
 
 1st prize: Sergey Golubev (VNIIMS Russia), on Metrological Assurance of Scanning Probe Microscopes (see Figure 3);
+
+metrological assurance.
 
 2nd prize: Fatemeh Yaghobian (guest scientist at the PTB from Iran), on Primary Reference Method for the Quantification of Biomarkers;
 
@@ -98,10 +98,6 @@ A COOMET seminar to train young metrologists in presentation techniques was held
 Some of the competition participants took part in that seminar; obviously they were able to draw benefits from that training.
 
 It has been proposed that the 5th competition for young metrologists should be held in Braunschweig, Germany, in 2013. - COOMET NEWS “20th Anniversary of COOMET” Workshop and the Competition for the “Best Young Metrologist of COOMET – 2011”
-
-PROF. DR. MANFRED KOCHSIEK Germany
-
-![](../figures/fig-p047-01.png)
 
 47 Figure 1: Participants at the workshop “20th Anniversary of COOMET” and “Competition for the best young metrologist” Figure 2: S. Kononogov, New CIML Member for Russia (left), L. Issaev, M. Kochsiek Figure 3: (Left to right) Winner of the competition, Sergey Golubev, Tobias Klein (3rd prize, PTB Germany), Fatemeh Yaghobian (2nd prize, guest scientist at the PTB from Iran)
 

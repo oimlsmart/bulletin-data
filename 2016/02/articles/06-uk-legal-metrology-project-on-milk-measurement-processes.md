@@ -65,13 +65,17 @@ source_pdf: oiml_bulletin_april_2016.pdf
 series_continuation: false
 ---
 
-**Christine Munteanu**
-
 Following concerns raised by dairy farmers, the UK’s legal metrology authorities carried out a factfinding enquiry to establish whether a problem existed that was sufficient to warrant government intervention, new regulation, or further testing work to be carried out in the milk measurement process.
 
 The investigation, which was a joint initiative involving both the then National Measurement and Regulation Office (NMRO) and Local Authority Trading Standards Departments, found no evidence of inaccuracies in milk measurements; however, it did conclude that the methods used varied considerably and could not be easily checked, leading to a lack of transparency in the process and giving rise to doubt and uncertainty. As a result of follow-up work involving both farmers and the dairy industry, a new industry code of practice for milk measurement from farm to dairy is set to be introduced which should improve confidence in the milk measurement process.
 
 Dairy farming is an important agricultural sector for the UK and in particular for many rural communities. It is the single largest agricultural sector in the UK, accounting for around 17 % of agricultural production by value. For dairy farmers, the measurement of the milk they sell has become increasingly important as the margins on milk production have narrowed as a result of falling prices and oversupply in global markets.
+
+MILK MEASUREMENT UK legal metrology project on milk measurement processes from farm to dairy CHRISTINE MUNTEANU, NMRO, UK Tanker meter measuring systems for milk (1/4) Tanker meter measuring systems for milk (2/4)
+
+![](../figures/fig-p033-01.png)
+
+![](../figures/fig-p033-02.png)
 
 Milk from cows produced by farmers is sold to dairies mainly on the basis of volume measurement, but measuring instruments used for this purpose are not regulated in the UK. They fall under the Measuring Instruments Directive (MID) which allows optionality for countries not to prescribe if they do not consider there is the need for prescription in their country. Historically, the milk industry has regulated itself effectively in this area with no proven need for government intervention. However, NMRO received information from their Trading Standards Expert Panel and the Chartered Institute of Trading Standards Lead Officers for Metrology that complaints had been received from farmers across the country, particularly in Scotland, about the accuracy of milk measurement from farms to the dairies.
 
@@ -81,11 +85,13 @@ NMRO therefore initiated a fact-finding project in conjunction with a number of 
 
 Seventeen Local Weights and Measures Authorities from across the UK took part in the project and seventyseven farms, twelve dairies and six tanker depots were visited. Nine tanker meter measuring systems were examined for evidence of measurement traceability.
 
-MILK MEASUREMENT UK legal metrology project on milk measurement processes from farm to dairy CHRISTINE MUNTEANU, NMRO, UK Tanker meter measuring systems for milk (1/4) Tanker meter measuring systems for milk (2/4)
+The examinations of the measurement methods, practices and records did not find any objective evidence showing that milk measurement is not accurate. The fact-finding project did not, therefore, uncover any evidence that warranted further detailed testing work being carried out, which would have been the necessary next step if formal regulation were to be considered. However, what the project did find was that the process was not transparent and this was causing doubt and uncertainty for the farmers who were unable to check measurements themselves. Different methods are used by the different dairies to provide assurance to the farmers and this had contributed to a perceived lack of confidence by some farmers in the measurement process. In light of this it was suggested that the industry itself would benefit from better transparency and consistency in measurement of milk when collected e v o l u ti o n s Christine Munteanu Assistant Director, Regulation Team National Measurement and Regulation Office (NMRO), United Kingdom christine.munteanu@nmro.gov.uk Tanker meter measuring systems for milk (3/4) Tanker meter measuring systems for milk (4/4)
 
-![](../figures/fig-p033-01.png)
+![](../figures/fig-p034-01.png)
 
-![](../figures/fig-p033-02.png)
+![](../figures/fig-p034-02.png)
+
+![](../figures/fig-p034-03.png)
 
 from farms and that this would be best achieved through an industry code of practice for milk measurement which would standardise the process and provide the transparency that farmers need to have confidence that the measurement process is accurate and fair.
 
@@ -94,11 +100,3 @@ To follow this up, NMRO met with Dairy UK, the trade association representing th
 The full project report is available from the NMRO website here:
 
 https://www.gov.uk/government/uploads/system/uploads /attachment_data/file/468644/ National_Project_Milk_Measurement_ from_Farm_to_Dairy_Final.pdf Measurement methods, practices and records were examined, some calibrations were witnessed and feedback from all those involved and affected by the measurement process was gathered so that a number of different perspectives could be taken into account.
-
-The examinations of the measurement methods, practices and records did not find any objective evidence showing that milk measurement is not accurate. The fact-finding project did not, therefore, uncover any evidence that warranted further detailed testing work being carried out, which would have been the necessary next step if formal regulation were to be considered. However, what the project did find was that the process was not transparent and this was causing doubt and uncertainty for the farmers who were unable to check measurements themselves. Different methods are used by the different dairies to provide assurance to the farmers and this had contributed to a perceived lack of confidence by some farmers in the measurement process. In light of this it was suggested that the industry itself would benefit from better transparency and consistency in measurement of milk when collected e v o l u ti o n s Christine Munteanu Assistant Director, Regulation Team National Measurement and Regulation Office (NMRO), United Kingdom christine.munteanu@nmro.gov.uk Tanker meter measuring systems for milk (3/4) Tanker meter measuring systems for milk (4/4)
-
-![](../figures/fig-p034-01.png)
-
-![](../figures/fig-p034-02.png)
-
-![](../figures/fig-p034-03.png)

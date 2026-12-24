@@ -28,7 +28,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-oiml-seminar-prepackaged-products-berne-switzerland-6-8-june.md
 - seq: 2
   pubid: OIML Bulletin 1983-04-02
   slug: republique-federale-d-allemagne-legal-requirements-and
@@ -46,7 +46,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-republique-federale-d-allemagne-legal-requirements-and.md
   title_fr: REPUBLIQUE FEDERALE D’ALLEMAGNE — Legal requirements and enforcement of
     prepackage control in the F.R.G., par A. STRECKËR
 - seq: 3
@@ -65,7 +65,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-etats-unis-d-amerique-packaging-and-labelling-in-the-u-s-par.md
   title_fr: ETATS-UNIS D’AMERIQUE — Packaging and labelling in the U.S., par E. VADELUND
 - seq: 4
   pubid: OIML Bulletin 1983-04-04
@@ -84,7 +84,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-etats-unis-d-amerique-net-contents-requirements-and-their.md
   title_fr: ETATS-UNIS D’AMERIQUE — Net contents requirements and their application
     in the U.S., par C.S. BRICKENKAMP
 - seq: 5
@@ -104,7 +104,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-france-experience-francaise-dans-le-controle-metrologique.md
   title_fr: FRANCE — Expérience française dans le contrôle métrologique des préemballages,
     par D. ZANKEVITCH
 - seq: 6
@@ -124,7 +124,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-suede-error-statistics-for-petrol-meters-and-scales.md
   title_fr: SUEDE — Error statistics for petrol meters and scales inspected in 1982,
     par R. OH LON
 - seq: 7
@@ -142,7 +142,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-enseignement-de-la-metrologie-litterature.md
   title_fr: 'Enseignement de la métrologie : littérature'
 - seq: 8
   pubid: OIML Bulletin 1983-04-08
@@ -159,7 +159,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-training-in-metrology-literature.md
   title_en: Training in metrology:literature
 - seq: 9
   pubid: OIML Bulletin 1983-04-10
@@ -176,7 +176,7 @@ articles:
   series_continuation: false
   bilingual_pair: 10
   source_url: null
-  file: null
+  file: articles/09-francais.md
   title_fr: FRANÇAIS
 - seq: 10
   pubid: OIML Bulletin 1983-04-11
@@ -193,7 +193,7 @@ articles:
   series_continuation: false
   bilingual_pair: 9
   source_url: null
-  file: null
+  file: articles/10-english.md
 - seq: 11
   pubid: OIML Bulletin 1983-04-12
   slug: reunions
@@ -209,7 +209,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-reunions.md
   title_fr: Réunions
 - seq: 12
   pubid: OIML Bulletin 1983-04-14
@@ -226,7 +226,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-centre-de-documentation-documents-recus-au-cours-du-4e.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 4e trimestre 1983'
 - seq: 13
   pubid: OIML Bulletin 1983-04-15
@@ -243,7 +243,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations Internationales : Liste complète à jour'
 - seq: 14
   pubid: OIML Bulletin 1983-04-16
@@ -260,7 +260,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 15
   pubid: OIML Bulletin 1983-04-17
@@ -277,7 +277,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-membres-actuels-ducomiteinternational-de-metrologie-legale.md
   title_fr: Membres actuels duComitéInternational de Métrologie Légale
 edge_cases:
   multi_article_pages:

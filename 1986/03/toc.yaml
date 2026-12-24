@@ -28,7 +28,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-etats-unis-d-amerique-bulk-material-weighing-applications.md
   title_fr: ETATS-UNIS d'AMERIQUE — Bulk material weighing applications and problem
     solving
 - seq: 2
@@ -48,7 +48,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-etats-unis-d-amerique-considerations-in-testing-belt-weigher.md
   title_fr: ETATS-UNIS d'AMERIQUE — Considerations in testing belt weigher systems
     by P.W. CHASE
 - seq: 3
@@ -68,7 +68,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-france-la-nouvelle-organisation-de-la-metrologie-legale-en.md
   title_fr: FRANCE — La nouvelle organisation de la métrologie légale en France, par
     Ph. BERTRAN
 - seq: 4
@@ -88,7 +88,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-u-r-s-s-evolution-and-standardization-of-the-meaning-of-some.md
 - seq: 5
   pubid: OIML Bulletin 1986-03-05
   slug: arso-activities-of-african-regional-organization-for
@@ -105,7 +105,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-arso-activities-of-african-regional-organization-for.md
 - seq: 6
   pubid: OIML Bulletin 1986-03-06
   slug: pays-en-developpement
@@ -119,7 +119,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-pays-en-developpement.md
 - seq: 7
   pubid: OIML Bulletin 1986-03-07
   slug: republique-federale-d-allemagne-la-cooperation-de-la-r-fa
@@ -135,7 +135,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-republique-federale-d-allemagne-la-cooperation-de-la-r-fa.md
   title_fr: République Fédérale d'Allemagne — La coopération de la R.FA
 - seq: 8
   pubid: OIML Bulletin 1986-03-08
@@ -152,7 +152,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-france-la-cooperation-francaise.md
   title_fr: France — La coopération française
 - seq: 9
   pubid: OIML Bulletin 1986-03-09
@@ -169,7 +169,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-japan-japanese-assistance-in-metrology.md
 - seq: 10
   pubid: OIML Bulletin 1986-03-10
   slug: training-in-metrology-in-the-united-kingdom
@@ -185,7 +185,7 @@ articles:
   series_continuation: false
   bilingual_pair: 11
   source_url: null
-  file: null
+  file: articles/10-training-in-metrology-in-the-united-kingdom.md
   title_en: Training in metrology in the United Kingdom
 - seq: 11
   pubid: OIML Bulletin 1986-03-11
@@ -202,7 +202,7 @@ articles:
   series_continuation: false
   bilingual_pair: 10
   source_url: null
-  file: null
+  file: articles/11-formation-en-metrologie-au-royaume-uni.md
   title_fr: Formation en métrologie au Royaume-Uni
 - seq: 12
   pubid: OIML Bulletin 1986-03-12
@@ -219,7 +219,7 @@ articles:
   series_continuation: false
   bilingual_pair: 13
   source_url: null
-  file: null
+  file: articles/12-l-oiml-a-travers-la-presse.md
   title_fr: L’OIML à travers la presse
 - seq: 13
   pubid: OIML Bulletin 1986-03-13
@@ -236,7 +236,7 @@ articles:
   series_continuation: false
   bilingual_pair: 12
   source_url: null
-  file: null
+  file: articles/13-oiml-in-the-press.md
 - seq: 14
   pubid: OIML Bulletin 1986-03-15
   slug: francais
@@ -252,7 +252,7 @@ articles:
   series_continuation: false
   bilingual_pair: 15
   source_url: null
-  file: null
+  file: articles/14-francais.md
   title_fr: FRANÇAIS
 - seq: 15
   pubid: OIML Bulletin 1986-03-16
@@ -269,7 +269,7 @@ articles:
   series_continuation: false
   bilingual_pair: 14
   source_url: null
-  file: null
+  file: articles/15-english.md
 - seq: 16
   pubid: OIML Bulletin 1986-03-17
   slug: reunions
@@ -285,7 +285,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-reunions.md
   title_fr: Réunions
 - seq: 17
   pubid: OIML Bulletin 1986-03-19
@@ -302,7 +302,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-publications-liste-completea-jour.md
   title_fr: 'Publications : Liste complèteà jour'
 - seq: 18
   pubid: OIML Bulletin 1986-03-20
@@ -319,7 +319,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l'Organisation Internationale de Métrologie Légale
 - seq: 19
   pubid: OIML Bulletin 1986-03-21
@@ -336,7 +336,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 20
   pubid: OIML Bulletin 1986-03-22
@@ -353,7 +353,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-adresses-des-services-des-membres-correspondants.md
   title_fr: Adresses des Services des Membres Correspondants
 edge_cases:
   multi_article_pages:

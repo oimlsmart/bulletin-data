@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-la-structure-les-problemes-et-les-methodes-de-travail-des.md
   title_fr: La structure, les problèmes et les méthodes de travail des Bureaux de
     vérification des Poids et Mesures dans la Deutsche Demokratische Republik
 - seq: 2
@@ -46,7 +46,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-reglementation-du-controle-des-taximetres.md
   title_fr: Réglementation du contrôle des taximètres,
 - seq: 3
   pubid: OIML Bulletin 1961-02-03
@@ -61,7 +61,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-service-de-la-metrologie-belgique.md
   title_fr: Service de la Métrologie, Belgique
 - seq: 4
   pubid: OIML Bulletin 1961-02-04
@@ -79,7 +79,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-appareil-de-controle-des-taximetres.md
   title_fr: Appareil de contrôle des Taximètres
 - seq: 5
   pubid: OIML Bulletin 1961-02-05
@@ -98,7 +98,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-propagande-internationale-en-faveur-du-systeme-metrique.md
   title_fr: Propagande internationale en faveur du Système Métrique Document sur l’histoire
     de la métrologie légale
 - seq: 6
@@ -114,7 +114,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-manifestations-internationales-de-metrologie-mesucora-france.md
   title_fr: Manifestations internationales de Métrologie, MESUCORA, France — IMEKO,
     Hongrie.
 - seq: 7
@@ -130,7 +130,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-nouveaux-membres-du-comite-international-de-metrologie.md
   title_fr: Nouveaux membres du Comité international de Métrologie légale, Allemagne
 - seq: 8
   pubid: OIML Bulletin 1961-02-09
@@ -145,7 +145,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-belgique-promotion-m-le-president-jacob.md
   title_fr: 'Belgique. — Promotion : M. le Président JACOB'
 - seq: 9
   pubid: OIML Bulletin 1961-02-10
@@ -160,7 +160,7 @@ articles:
   series_continuation: false
   bilingual_pair: 10
   source_url: null
-  file: null
+  file: articles/09-france-distinction-honorifique-m-l-ingenieur-general.md
   title_fr: 'France. — Distinction honorifique : M. l''Ingénieur général DOLIMIER'
 - seq: 10
   pubid: OIML Bulletin 1961-02-11
@@ -175,7 +175,7 @@ articles:
   series_continuation: false
   bilingual_pair: 9
   source_url: null
-  file: null
+  file: articles/10-allemagne-distinction-honorifique-m-le-professeur-vieweg.md
 - seq: 11
   pubid: OIML Bulletin 1961-02-12
   slug: suede-retraite-m-le-docteur-swensson
@@ -189,7 +189,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-suede-retraite-m-le-docteur-swensson.md
   title_fr: 'Suède. — Retraite : M, le Docteur SWENSSON'
 - seq: 12
   pubid: OIML Bulletin 1961-02-14
@@ -204,7 +204,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-travaux-de-l-organisation-internationale-de-metrologie.md
   title_fr: 'Travaux de l''Organisation internationale de Métrologie légale :'
 - seq: 13
   pubid: OIML Bulletin 1961-02-15
@@ -219,7 +219,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-deuxieme-conference-internationale-de-metrologie-legale.md
   title_fr: Deuxième conférence internationale de Métrologie légale, Vienne 1962
 - seq: 14
   pubid: OIML Bulletin 1961-02-16
@@ -234,7 +234,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-convocation-ordre-du-jour-emploi-du-temps.md
   title_fr: Convocation. — Ordre du jour. — Emploi du temps
 - seq: 15
   pubid: OIML Bulletin 1961-02-17
@@ -249,7 +249,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-travaux-des-secretariats-rapporteurs.md
   title_fr: 'Travaux des Secrétariats-rapporteurs :'
 - seq: 16
   pubid: OIML Bulletin 1961-02-18
@@ -264,7 +264,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-autriche-i-3-instruments-de-mesure-de-la-tension-arterielle.md
   title_fr: Autriche I. 3. — Instruments de mesure de la tension artérielle
 - seq: 17
   pubid: OIML Bulletin 1961-02-19
@@ -279,7 +279,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-reunion-des-groupes-de-travail-pesage.md
   title_fr: Réunion des Groupes de travail « Pesage ».
 - seq: 18
   pubid: OIML Bulletin 1961-02-20
@@ -294,7 +294,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-liste-des-etudes-entreprises.md
   title_fr: Liste des Études entreprises
 - seq: 19
   pubid: OIML Bulletin 1961-02-21
@@ -309,7 +309,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-constitution-des-secretariats-rapporteurs.md
   title_fr: Constitution des Secrétariats-rapporteurs
 - seq: 20
   pubid: OIML Bulletin 1961-02-22
@@ -324,7 +324,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/20-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-Membres de l'Organisation internationale de Métrologie légale
 - seq: 21
   pubid: OIML Bulletin 1961-02-23
@@ -339,7 +339,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/21-nouvel-etat-membre-republique-arabe-unie.md
   title_fr: 'Nouvel État-membre : République Arabe Unie'
 - seq: 22
   pubid: OIML Bulletin 1961-02-24
@@ -354,7 +354,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/22-membres-du-comite-international-de-metrologie-legale.md
   title_fr: Membres du Comité international de Métrologie légale
 edge_cases:
   multi_article_pages: []

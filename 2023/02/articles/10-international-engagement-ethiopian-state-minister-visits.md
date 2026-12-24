@@ -46,7 +46,6 @@ INTERNATIONAL ENGAGEMENT
 **1 February 2023**
 **BIML, Paris**
 
-Anthony Donnellan
 BIML Director
 
 ![](../figures/fig-p055-01.png)

@@ -78,13 +78,15 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
-**Elena Dugheanu**
-
 ## Abstract
+
+The measurement uncertainty due to the thermometer’s resolution, for a trapezoidal distribution, is equal to:
 
 This paper describes a modern method used for the calibration of line standards with marks using a longitudinal comparator with an He-Ne frequencystabilized laser source, and the subsequent estimation of the errors which occur during the measurement of line standards with such a longitudinal comparator. The author’s contribution consists of:
 
 - the analyses of the sources of error which occur during the measurement due to the line standard, longitudinal comparator, electronic equipment and temperature;
+
+- The line standard (supporting of the line, thermal coefficient of expansion);
 
 - the estimation of the measurement uncertainty budget according to the specifications of the GUM [1]; and
 
@@ -102,6 +104,8 @@ This article also presents the evaluation of components of standard uncertaintie
 
 In Romania, the transmission of the unit of length to standard lines of high accuracy is done using a longitudinal comparator with an He-Ne laser source, stabilized in frequency, presenting the following advantages:
 
+## 11 Stabilized frequency He-Ne laser
+
 - It uses as a measurement unit the wavelength of an He-Ne laser stabilized in frequency that can take the measurement unit directly from the national standard of length. The laser is connected to the cesium standard of frequency and the velocity of light in a vacuum;
 
 - There is high reproducibility of the measurement unit (10-10…10-8);
@@ -116,9 +120,9 @@ The results obtained by the INM Length Laboratory take into account the limits o
 
 The longitudinal comparator is a unique reference standard installation, designed and built by the Length Laboratory. It is based on the cinematic method according to the Abbe principle: the reference line measures must be aligned on the same longitudinal axis as the laser beam in the measurement direction, with the objective of eliminating first order errors. During the measurements, the line is placed in a closed box situated on the granite plane base that offers a constant temperature and ensures insulation according to the ambient temperature of the room. The installation is equipped with a view microscope (made by Hirox Japan, type CX-5040SZ), which permits the magnification of LINE STANDARDS Method for calibrating line standards with marks, with nominal length up to 1000 mm: Uncertainty budget ELENA DUGHEANU Romanian Length Laboratory, INM
 
-by counting the interferential fringes which appear in the Michelson interferometer when the mobile mirror of the interferometer is displaced from the carriage that supports it. The measurement method is a direct comparison method. The measurement method consists in displacing the reference line measure along the measurement direction. The speed of displacement is about max. 10 mm/min. Viewing of the marks line measure is done using a view microscope with a CCD camera and is captured with special custom-designed software for this the image from 50 to 400 × and a field of view from 6,1 mm to 0,78 mm, a CCD camera (made by Lumenera Scientific, Canada) with a maximum resolution of 1280 × 1024 pixels and software for the image capture. The interferometer comparator is presented in Fig. 1. The view microscope has a vertical optical axis and is fixed on the granite plane base with a rigid support, equipped with vertical and transversal adjusters for viewing the line marks.
+Fig.1 The longitudinal comparator Table 1 Comparative results between the BIPM and INM certificates
 
-The frequency stabilized laser interferometer permits the measurement of the displacement of the line
+![](../figures/fig-p015-01.png)
 
 ## 1 Granite plane base supported on the pneumatic suspension
 
@@ -138,9 +142,11 @@ The frequency stabilized laser interferometer permits the measurement of the dis
 
 ## 9 Microscope for viewing the marks of lines and CCD Camera
 
-## 10 Reference line measure to calibrate
+by counting the interferential fringes which appear in the Michelson interferometer when the mobile mirror of the interferometer is displaced from the carriage that supports it. The measurement method is a direct comparison method. The measurement method consists in displacing the reference line measure along the measurement direction. The speed of displacement is about max. 10 mm/min. Viewing of the marks line measure is done using a view microscope with a CCD camera and is captured with special custom-designed software for this the image from 50 to 400 × and a field of view from 6,1 mm to 0,78 mm, a CCD camera (made by Lumenera Scientific, Canada) with a maximum resolution of 1280 × 1024 pixels and software for the image capture. The interferometer comparator is presented in Fig. 1. The view microscope has a vertical optical axis and is fixed on the granite plane base with a rigid support, equipped with vertical and transversal adjusters for viewing the line marks.
 
-## 11 Stabilized frequency He-Ne laser
+The frequency stabilized laser interferometer permits the measurement of the displacement of the line
+
+## 10 Reference line measure to calibrate
 
 ## 12 Michelson interferometer
 
@@ -153,22 +159,6 @@ The frequency stabilized laser interferometer permits the measurement of the dis
 PC for data laser system
 
 ## 16 Closed box
-
-Fig.1 The longitudinal comparator Table 1 Comparative results between the BIPM and INM certificates
-
-![](../figures/fig-p015-01.png)
-
-are in the same vertical plane, which means that viewing the marks should be done perpendicular to the mark (see Fig. 2).
-
-Fig. 2 By placing the line on the view axis of the laser interferometer, Abbe’s principle is respected, so the errors produced by the deviations from the rectilinear of the carriage carrier (line displacement) are only second order errors. If the viewing axis is tilted about β = 5’ from the normal, for a focusing height of the image of 6 mm, the error is equal to:
-
-H = (H + ΔH) sinβ H = 0.008 mm But this error is systematic and constant all along the line, so it can be eliminated.
-
-b) The maximum rectilinear error (δl r ) of the guide which supports the carrier line carriage is no more than 3 µm/m all along the guide. If one considers the deviations from the rectilinear of the guide to be about 3 µm/m, the measurement errors will be very small, about 4 ⋅ 10-7 mm, as in Fig. 3.
-
-Fig. 3 L = 1 m – line length L + ΔL = 1000,0000004 mm (2) (δl r ) = 0 c) Error due the winding of the guide (δl s ) From experimental evaluations, a maximum winding of 0.5 µm / 1m results, which introduces a measurement error equal to 0.12 µm.
-
-d) Viewing error of the microscope (δl vm) Viewing of the line marks is done using the microscope and the magnification of the image of the mark is projected on the computer’s monitor. The CCD camera permits a magnification from 50 to 400 ×. If one considers the width of the mark as equipment. The image of the mark appears magnified on the computer monitor. The line is put on the mobile arm of the interferometer and the distance between marks is directly measured in length units.
 
 The appearance of a fringe in the view field of the interferometer is determined by a deviation of the optical path from the measurement arm of the interferometer equal to λ/2, where λ is the wavelength in the propagating medium at the medium’s temperature, pressure and humidity of the He-Ne radiation laser, used as a monochromatic light source.
 
@@ -184,6 +174,12 @@ Ln nominal length in meters;
 
 t line temperature indicated by electronic thermometers for U = 0,05 °C and resolution 0,01 °C;
 
+L measured length;
+
+n refractive index of air;
+
+nN refractive index of air at t = 20 °C;
+
 (ΔL) λ correction of the wavelength due to the medium conditions.
 
 ## 2 Study of the errors which appear at the
@@ -191,8 +187,6 @@ t line temperature indicated by electronic thermometers for U = 0,05 °C and res
 line standards measurement using a longitudinal comparator These errors can be caused by:
 
 - The geometry of the measurement system, such as the comparator and viewing microscope or the CCD camera apparatus;
-
-- The line standard (supporting of the line, thermal coefficient of expansion);
 
 - Temperature errors; and
 
@@ -212,17 +206,41 @@ uc = 0.01°C / √⎯12 = 0,003 °C (4) The measurement uncertainty due to the n
 
 ug = αLΔt/ √⎯ 3 = 0.08⋅10-6 L/1.73 = 0.143⋅10-6 L (5)
 
-### 2.4 Errors due to the laser interferometer
+are in the same vertical plane, which means that viewing the marks should be done perpendicular to the mark (see Fig. 2).
+
+Fig. 2 By placing the line on the view axis of the laser interferometer, Abbe’s principle is respected, so the errors produced by the deviations from the rectilinear of the carriage carrier (line displacement) are only second order errors. If the viewing axis is tilted about β = 5’ from the normal, for a focusing height of the image of 6 mm, the error is equal to:
+
+H = (H + ΔH) sinβ H = 0.008 mm But this error is systematic and constant all along the line, so it can be eliminated.
+
+b) The maximum rectilinear error (δl r ) of the guide which supports the carrier line carriage is no more than 3 µm/m all along the guide. If one considers the deviations from the rectilinear of the guide to be about 3 µm/m, the measurement errors will be very small, about 4 ⋅ 10-7 mm, as in Fig. 3.
+
+Fig. 3 L = 1 m – line length L + ΔL = 1000,0000004 mm (2) (δl r ) = 0 c) Error due the winding of the guide (δl s ) From experimental evaluations, a maximum winding of 0.5 µm / 1m results, which introduces a measurement error equal to 0.12 µm.
+
+d) Viewing error of the microscope (δl vm) Viewing of the line marks is done using the microscope and the magnification of the image of the mark is projected on the computer’s monitor. The CCD camera permits a magnification from 50 to 400 ×. If one considers the width of the mark as equipment. The image of the mark appears magnified on the computer monitor. The line is put on the mobile arm of the interferometer and the distance between marks is directly measured in length units.
+
+Under experimental conditions, a vibration value smaller than 0.5 nm was obtained.
+
+### 2.2 Errors due to the line standards
 
 a) Error due to the influence of environmental parameters on the refractive index Corrections to the wavelength of the interferometer’s radiation are determined by environmental conditions in which the laser radiation travels, respective of temperature, pressure and environmental humidity, according to the Owens-Edlen formula:
 
+a) Error due to the setting of the line The supporting mode of the line, universally adopted, consists in setting the line on two supports, one fixed and one mobile, adjustable in height and length, to permit the setting of the line in Bessel points, situated at 0.2203 L from the edges. This setting ensures the minimum shortage of the line and a negligible error due to the deformation of the line.
+
+b) Error due to the non uniformity of the thermal coefficient of expansion of material of the line At 20 °C, the thermal coefficient of expansion has a value equal to 8.302⋅10-6 °C-1. Its variation along the line has Δα = 0.5⋅10-6 °C-1 limits. The line temperature measured inside the closed box is 20 °C ± 0.03 °C.
+
+The assignment uncertainty for a rectangular distribution is:
+
+(Δα ⋅Δt)/ √⎯ 3 = 0,5⋅10-6 °C-1⋅0,03 °C/1,73 = 0,0087⋅10-6 (3)
+
+### 2.3 Errors due to the temperature
+
+These types of errors come from the calibration of thermometers, reading errors (resolution of thermometers) and the non uniformity of the temperature along the line.
+
+The expanded measurement uncertainty of the thermometers, according to the calibration certificate, is equal to Ut = 0.05 °C. For an extended factor k = 2 and a normal distribution type B, the standard uncertainty is equal to: ut = 0.025 °C;
+
+### 2.4 Errors due to the laser interferometer
+
 (ΔL)λ = (1 – n/nN) ⋅ L (6) where:
-
-L measured length;
-
-n refractive index of air;
-
-nN refractive index of air at t = 20 °C;
 
 p = 760 torr; and u = 10 torr (pressure of water vapor in air).
 
@@ -240,25 +258,11 @@ This results in the fact that the measurement error of the wavelength according 
 
 b) The error due to the flatness deviation of the retroreflectors’ mirrors is equal to λ/8 = 0.08 µm. c) Cosines error between incident laser beam and reflective laser beam Experimentally, a maximum error was obtained equal to 0.002⋅10-6L, where L is measured in meters. being equal to 0.01 mm, for a magnification of 200 ×, this will be projected on the screen with a width of 2 mm. Because of the resolution of the camera (1280 × 1024 pixels) the framing of the middle of the mark can be done with an uncertainty better then 0.004 µm, for a rectangular distribution. e) Due to the electric motor which displaces the line carrier - line ensemble (δl v) During the measurement process, vibrations can occur which can lead to non alignment of the line.
 
-Under experimental conditions, a vibration value smaller than 0.5 nm was obtained.
+Eachiz = vretroreflector ⋅ Δt / 20 = 0.012 μm (8) e) Error due to the electronic block, according to the signal filter and the fringe counter The system resolution is 0.3 nm, and the counter accuracy can be situated between 1.3 … 1.5 increments. By multiplying both values, the error can be estimated at about 0.45 nm.
 
-### 2.2 Errors due to the line standards
+## 3 Uncertainty budget
 
-a) Error due to the setting of the line The supporting mode of the line, universally adopted, consists in setting the line on two supports, one fixed and one mobile, adjustable in height and length, to permit the setting of the line in Bessel points, situated at 0.2203 L from the edges. This setting ensures the minimum shortage of the line and a negligible error due to the deformation of the line.
-
-b) Error due to the non uniformity of the thermal coefficient of expansion of material of the line At 20 °C, the thermal coefficient of expansion has a value equal to 8.302⋅10-6 °C-1. Its variation along the line has Δα = 0.5⋅10-6 °C-1 limits. The line temperature measured inside the closed box is 20 °C ± 0.03 °C.
-
-The assignment uncertainty for a rectangular distribution is:
-
-(Δα ⋅Δt)/ √⎯ 3 = 0,5⋅10-6 °C-1⋅0,03 °C/1,73 = 0,0087⋅10-6 (3)
-
-### 2.3 Errors due to the temperature
-
-These types of errors come from the calibration of thermometers, reading errors (resolution of thermometers) and the non uniformity of the temperature along the line.
-
-The expanded measurement uncertainty of the thermometers, according to the calibration certificate, is equal to Ut = 0.05 °C. For an extended factor k = 2 and a normal distribution type B, the standard uncertainty is equal to: ut = 0.025 °C;
-
-The measurement uncertainty due to the thermometer’s resolution, for a trapezoidal distribution, is equal to:
+According to the errors which appear in the measurement of the line standards using the longitudinal Table 1 Comparative results between the BIPM and INM certificates
 
 comparator for line standards, the following uncertainty budget results (see Table 2):
 
@@ -271,12 +275,6 @@ With the acquisition of the microscope made by Hirox Japan, together with a CCD 
 Analyzing the uncertainty components to obtain better results, it transpires that it could be necessary to acquire thermometers having a resolution equal to 0.001 °C and an expanded uncertainty equal to 0.005 °C, which could contribute to a decrease in the influence of temperature-dependent factors.
 
 But even under these conditions and applying the method of calibration using an interferential compard) For the delay error for data acquisition due to inertia and the swinging of the system around the measurement point, in case the retro-reflector displaces during the time when the measurement takes place with a time equal to 25 ns. We can estimate that the analyses of the measurements can be made in a time equal to 1/20 of the time necessary to make the measurement, and the error depends on the velocity of the retro-reflector. If we suppose a maximum velocity of about 10 mm/m, the error is given by the formula:
-
-Eachiz = vretroreflector ⋅ Δt / 20 = 0.012 μm (8) e) Error due to the electronic block, according to the signal filter and the fringe counter The system resolution is 0.3 nm, and the counter accuracy can be situated between 1.3 … 1.5 increments. By multiplying both values, the error can be estimated at about 0.45 nm.
-
-## 3 Uncertainty budget
-
-According to the errors which appear in the measurement of the line standards using the longitudinal Table 1 Comparative results between the BIPM and INM certificates
 
 ## References
 

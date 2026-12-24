@@ -223,8 +223,6 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-**Agustín Falcón López**
-
 ## Introduction
 
 This article presents an accurate and reliable system for measuring the speed and acceleration of motor vehicles. Known as the PISYS system (from piezoelectric system speed), it calculates speed through the magnitudes that define it: distance and time.
@@ -249,6 +247,20 @@ SPEED MEASUREMENT A complete and accurate system for the measurement of speed an
 
 ![](../figures/fig-p015-01.png)
 
+Beginning of section C. piezos End of section Video recorder / detection time Time / frequency counter Counter Counter PC Piezoelectric wires SIGNAL CONDITIONING Vehicle in t2 Vehicle in t1 Time interval register t2 – t1 Fig. 2b The system records the signals and measures the time between them v = dp t2 – t1
+
+![](../figures/fig-p016-01.png)
+
+![](../figures/fig-p016-02.png)
+
+![](../figures/fig-p016-03.png)
+
+The system measures the speed in the slow lane or in the fast lane depending on the wires the user has selected for each lane. If the user wishes to carry out measurements in one lane, he should choose at least two barriers of that lane. The system considers all the selected barriers for determining the speed value, and it allows for certain measures to be dismissed in line with specific criteria.
+
+If the user chooses wires in both lanes the system returns a speed in the slow lane and a speed in the fast lane, as long as a vehicle crosses at least two barriers of each lane.
+
+After conditioning and processing the signals, the passing of the vehicle through the barriers is recorded to obtain the intermediate speeds depending of the combinations of the signals obtained and the distances between the wires. These intermediate speeds make it Fig. 2a Arrangement of the sensors for average speeds Fig. 3 Arrangement of the sensors for the measurement of the different speeds Cameras Piezos c.
+
 possible to obtain an accurate measurement of the vehicle’s speed and to consider the situations of dismissal.
 
 In this way the system will show, for the lane through which the vehicle has traveled, the following information:
@@ -259,27 +271,9 @@ the instant at which the measurement was recorded;
 
 the estimated acceleration of the vehicle (as long as there are more than two selected barriers per lane); and an indication or warning if there is a deviation greater than a programmed tolerance % between partial speeds.
 
-The system measures the speed in the slow lane or in the fast lane depending on the wires the user has selected for each lane. If the user wishes to carry out measurements in one lane, he should choose at least two barriers of that lane. The system considers all the selected barriers for determining the speed value, and it allows for certain measures to be dismissed in line with specific criteria.
+Fig. 4 Desktop application
 
-If the user chooses wires in both lanes the system returns a speed in the slow lane and a speed in the fast lane, as long as a vehicle crosses at least two barriers of each lane.
-
-After conditioning and processing the signals, the passing of the vehicle through the barriers is recorded to obtain the intermediate speeds depending of the combinations of the signals obtained and the distances between the wires. These intermediate speeds make it Fig. 2a Arrangement of the sensors for average speeds Fig. 3 Arrangement of the sensors for the measurement of the different speeds Cameras Piezos c.
-
-Beginning of section C. piezos End of section Video recorder / detection time Time / frequency counter Counter Counter PC Piezoelectric wires SIGNAL CONDITIONING Vehicle in t2 Vehicle in t1 Time interval register t2 – t1 Fig. 2b The system records the signals and measures the time between them v = dp t2 – t1
-
-![](../figures/fig-p016-01.png)
-
-![](../figures/fig-p016-02.png)
-
-![](../figures/fig-p016-03.png)
-
-Therefore, two components of time measurement uncertainty have been considered: one due to the differences in the waveform of the signals received and another due to the sampling instant of the signal. The environmental influences are not considered since they affect both wires equally; the offset and non-linearity parameters are not considered either since they do not affect the signal form, they only slightly affect the response amplitude and this does not influence the time calculation.
-
-c) Other uncertainties associated with the system resolution and calibration.
-
-The following charts and figures show an estimation of the uncertainty considering the previous sources of error and assuming the following data:
-
-minimum distance between wires, d = 4 m calibration uncertainty = 0.003 m deviation between calibrations = 0.005 m error due to temperature variation = 0.01 m Sampling frequency of the signals fs = 100 kHz Error due to the signal waveform = 40 μs Error due to the sampling instant = 20 μs When processing the previous data and applying the Guide to the Expression of Uncertainty in Measurement, GUM, we have an approximate representation of the measurement, which is indicated in Chart 1.
+![](../figures/fig-p017-01.png)
 
 Estimation of measurement uncertainty It has been determined that the most significant sources of error come from the measurement of the distance between the wires, dx; the different waveform in the signals received, and the error due to the sampling instant of the signal that may cause the peak of the cross correlation to be displaced by a time of Ts = 1/f s , where f s is the sampling frequency in the acquisition of the analogical signals from the wires.
 
@@ -289,15 +283,19 @@ Therefore, the sources that contribute to the uncertainty can be summarized as: 
 
 - component due to the deviation between distance calibrations, considering a triangular distribution;
 
+- component due to the sampling instant, considering a rectangular distribution.
+
 - component due to the variation in the distance due to temperature, considering a rectangular distribution. b) Uncertainties associated with the time measurement:
 
 - component due to the waveform considering a rectangular distribution;
 
-- component due to the sampling instant, considering a rectangular distribution.
+Therefore, two components of time measurement uncertainty have been considered: one due to the differences in the waveform of the signals received and another due to the sampling instant of the signal. The environmental influences are not considered since they affect both wires equally; the offset and non-linearity parameters are not considered either since they do not affect the signal form, they only slightly affect the response amplitude and this does not influence the time calculation.
 
-Fig. 4 Desktop application
+c) Other uncertainties associated with the system resolution and calibration.
 
-![](../figures/fig-p017-01.png)
+The following charts and figures show an estimation of the uncertainty considering the previous sources of error and assuming the following data:
+
+minimum distance between wires, d = 4 m calibration uncertainty = 0.003 m deviation between calibrations = 0.005 m error due to temperature variation = 0.01 m Sampling frequency of the signals fs = 100 kHz Error due to the signal waveform = 40 μs Error due to the sampling instant = 20 μs When processing the previous data and applying the Guide to the Expression of Uncertainty in Measurement, GUM, we have an approximate representation of the measurement, which is indicated in Chart 1.
 
 used in traffic control, an application (CRONOS) has been developed with the aim of speeding up, automating and integrating the assessment controls between the different speedometers.
 
@@ -305,9 +303,9 @@ The CRONOS application collects time and speed data in real time, which is captu
 
 The recorded data is stored together with the picture and can be recovered at any time for repeatability, traceability and evidence of the test purposes.
 
-All the equipment and infrastructure needed for this project is located at a service area of the DGT (Spanish Validation tests and results For the validation of the PISYS system presented here, several speed tests have been carried out and their readings compared with those obtained by our vehicle speed measuring system, equipped with two independent speed measuring systems: the Correvit LFII optical system is one of the systems installed in the vehicle which instantaneously measures the path and speed of the vehicle, as well as other parameters;
-
 the GPS system VBOX 3i by Racelogic Ltd., equipped with an inertial measurement unit, is the other system installed in the vehicle, which also instantaneously measures its path and speed.
+
+All the equipment and infrastructure needed for this project is located at a service area of the DGT (Spanish Validation tests and results For the validation of the PISYS system presented here, several speed tests have been carried out and their readings compared with those obtained by our vehicle speed measuring system, equipped with two independent speed measuring systems: the Correvit LFII optical system is one of the systems installed in the vehicle which instantaneously measures the path and speed of the vehicle, as well as other parameters;
 
 Both the above systems, used by CEM, complement and validate each other. They are appropriately calibrated and synchronized and make up an effective tool for determining distances and speeds, contributing to conformity assessment of instruments subject to legal control, which require the determination of these magnitudes. The results obtained showed an excellent rate of compatibility.
 
@@ -316,12 +314,6 @@ Integration and automation Considering that one of the aims of these installatio
 ![](../figures/fig-p018-01.png)
 
 ![](../figures/fig-p018-02.png)
-
-The speedometers to be verified are located in a standard cabin at the roadside, which includes the necessary security and surveillance devices. The cabin is equipped with all the necessary material for the correct operation of both the speedometers from different manufacturers, which will be operating inside it, and the control application CRONOS, which includes a gigabitethernet camera to collect photographic evidence of the PISYS system detections.
-
-18 Traffic Department) next to a highway near Madrid. This area, offered by the DGT free of charge, was built for drivers to rest in a comfortable place. It has medical services, showers, bathrooms, etc. and was designed specially for North African citizens returning from long journeys through central Europe, especially France and Belgium.
-
-In addition to these facilities, a building which comprises all the necessary equipment for the operation and control of the system was designed and built. It has a GPS receiver for measurement synchronization tasks, as well as surveillance and security services.
 
 Fig. 6 Online recording Fig. 7 Panoramic view, DGT Burgos-Madrid highway rest area Fig. 8 View of the facilities building or control center Fig. 9 Standard cabin for the assessment of speedometers
 
@@ -336,6 +328,12 @@ Fig. 6 Online recording Fig. 7 Panoramic view, DGT Burgos-Madrid highway rest ar
 ![](../figures/fig-p019-05.png)
 
 ## Summary
+
+18 Traffic Department) next to a highway near Madrid. This area, offered by the DGT free of charge, was built for drivers to rest in a comfortable place. It has medical services, showers, bathrooms, etc. and was designed specially for North African citizens returning from long journeys through central Europe, especially France and Belgium.
+
+In addition to these facilities, a building which comprises all the necessary equipment for the operation and control of the system was designed and built. It has a GPS receiver for measurement synchronization tasks, as well as surveillance and security services.
+
+The speedometers to be verified are located in a standard cabin at the roadside, which includes the necessary security and surveillance devices. The cabin is equipped with all the necessary material for the correct operation of both the speedometers from different manufacturers, which will be operating inside it, and the control application CRONOS, which includes a gigabitethernet camera to collect photographic evidence of the PISYS system detections.
 
 The Spanish Center of Metrology (CEM) has permanent and modern facilities with the following specifications: they are equipped with an automatic and accurate reference system for measuring speed and acceleration;
 

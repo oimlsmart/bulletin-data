@@ -29,13 +29,13 @@ source_pdf: oiml_bulletin_jul_2011.pdf
 series_continuation: false
 ---
 
-**Morayo Awosola**
-
 ## 1 Goals of the meeting
 
 The main objectives of the meeting were:
 
-a) to address the TC 9/SC 2 comments on the third Committee Draft (3 CD) of Recommendation R 50-1 Beltweighers; and b) to decide on the appropriate wording for the durability requirements in R 50-1.
+a) to address the TC 9/SC 2 comments on the third Committee Draft (3 CD) of Recommendation R 50-1 Beltweighers; and
+
+b) to decide on the appropriate wording for the durability requirements in R 50-1.
 
 ## 2 Welcome agenda, roll call, facilities
 

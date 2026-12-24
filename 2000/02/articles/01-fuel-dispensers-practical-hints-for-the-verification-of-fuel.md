@@ -191,13 +191,13 @@ emptied into the storage tanks of the gas station which are most often located u
 
 When working with volume standards, damage is sometimes inevitable (for example bulges which reduce the volume). But if this damage is not noticed, a fuel dispenser might appear to measure wrong, therefore other procedures have proved to be a viable alternative. Practical testing issues The provers are firmly mounted on a vehicle (Fig. 1) or on a small cart, which can be unloaded off the car with the help of a ramp or lifting device (Figs. 2 and 3); both these procedures protect the provers from damage. In order to conduct the tests in as rational a manner as possible it is advisable to provide a storage tank in which the test fluid can be discharged. In this way multiple consecutive tests can be performed without the need to empty the test fluid into the gas station storage tank after each individual test.
 
-One disadvantage of standards being permanently installed in a vehicle is that this vehicle has to be maneuvered onto the gas station forecourt, whereas the smaller cart (Fig. 4) has the advantage of being easily movable by hand.
-
-The volume standards themselves do not always have to be cylindrical, they can also be rectangular - in fact they can be of any shape. The important principles are that they can be entirely filled, that they do not in6 OIML BULLETIN V OLUME XLI • N UMBER 2 • APRIL 2000 technique Fig. 1 Built-in testing facility in a car. While filling, the verification officer stands on the grating which is fixed to the tailboard. There is no intermediate storage of the product to be measured.
-
 Fig. 2 Vehicle with loaded testing facility.
 
 Fig. 3 Testing facility which can be taken out of the vehicle for filling.
+
+One disadvantage of standards being permanently installed in a vehicle is that this vehicle has to be maneuvered onto the gas station forecourt, whereas the smaller cart (Fig. 4) has the advantage of being easily movable by hand.
+
+The volume standards themselves do not always have to be cylindrical, they can also be rectangular - in fact they can be of any shape. The important principles are that they can be entirely filled, that they do not in6 OIML BULLETIN V OLUME XLI • N UMBER 2 • APRIL 2000 technique Fig. 1 Built-in testing facility in a car. While filling, the verification officer stands on the grating which is fixed to the tailboard. There is no intermediate storage of the product to be measured.
 
 Fig. 4 Wheeled testing facility with storage tank container underneath the provers. The pump on the left is for emptying the container if discharge by gravity is not possible (see dark hose, bottom left).
 
@@ -209,11 +209,9 @@ Fig. 4 Wheeled testing facility with storage tank container underneath the prove
 
 ![](../figures/fig-p002-04.png)
 
-clude air, that they have a scale from which the content can be read and that they can be completely emptied. In the past provers used to be made from steel, brass or copper; nowadays they are increasingly manufactured using stainless steel (Fig. 5). A manufacturer in Ireland produces volume standards made out of a special plastic (with carbon fiber); they were featured in the July 1995 OIML Bulletin (Fig. 6). Provers of this type have been intensively tested by the Rhineland-Palatinate Verification Authority, with good results. They have an excellent volume stability even when changing temper- ature. Furthermore they all have a special feature: they are all provided with a vertical mounted pipe with a separation edge connected to the inside of the tight neck. When the tank has been filled up to this edge the remaining fluid to be measured is drained off automatically into this pipe with almost the same height as the prover. It is thus possible to read off exactly how much volume has been filled.
-
-Another aspect should also be considered concerning the filling of provers: the fuel or diesel oil will be dumped into the provers from the top, from where air will be displaced. The air will become partially saturated with fuel and comes back out of the volume standard. Therefore, a small proportion of the filled fuel will not be measured inside the flask. Experts are in disagreement as to how much fuel evaporates in the form of gas. A quantity of 0.15 % is estimated depending on the form of the prover. This effect can be reduced by using builtin filling pipes, which are firmly affixed to the inner side of the prover, fastened to the neck and the end of the pipe is situated close to the bottom of the prover (Fig. 7). In this way the mixture of gas and air will be less than in the case when fuel “falls freely” into the prover.
-
 Fig. 5 Testing facility, normally mounted in a car for filling. Note the horizontally placed cylindrical provers made of stainless steel and the intermediate large storage tank lying on the ground.
+
+clude air, that they have a scale from which the content can be read and that they can be completely emptied. In the past provers used to be made from steel, brass or copper; nowadays they are increasingly manufactured using stainless steel (Fig. 5). A manufacturer in Ireland produces volume standards made out of a special plastic (with carbon fiber); they were featured in the July 1995 OIML Bulletin (Fig. 6). Provers of this type have been intensively tested by the Rhineland-Palatinate Verification Authority, with good results. They have an excellent volume stability even when changing temper- ature. Furthermore they all have a special feature: they are all provided with a vertical mounted pipe with a separation edge connected to the inside of the tight neck. When the tank has been filled up to this edge the remaining fluid to be measured is drained off automatically into this pipe with almost the same height as the prover. It is thus possible to read off exactly how much volume has been filled.
 
 Fig. 6 Schematic description of an integrated measure. Fig. 7 Part of a patented testing facility with an outlet for the gas close to the bottom of the prover. The displaced air gas mixture escapes through openings nos. 13 and 18 in a folding receptacle (also see Fig. 8). Pipe no. 24 is made of glass, so that the filling height can be read off a scale (not on the sketch).
 
@@ -222,6 +220,8 @@ Fig. 6 Schematic description of an integrated measure. Fig. 7 Part of a patented
 ![](../figures/fig-p003-02.png)
 
 ![](../figures/fig-p003-03.png)
+
+Another aspect should also be considered concerning the filling of provers: the fuel or diesel oil will be dumped into the provers from the top, from where air will be displaced. The air will become partially saturated with fuel and comes back out of the volume standard. Therefore, a small proportion of the filled fuel will not be measured inside the flask. Experts are in disagreement as to how much fuel evaporates in the form of gas. A quantity of 0.15 % is estimated depending on the form of the prover. This effect can be reduced by using builtin filling pipes, which are firmly affixed to the inner side of the prover, fastened to the neck and the end of the pipe is situated close to the bottom of the prover (Fig. 7). In this way the mixture of gas and air will be less than in the case when fuel “falls freely” into the prover.
 
 In any case, escaping gas and air should be sucked off by hoses in order to avoid the operator breathing in this air when filling the flasks.
 

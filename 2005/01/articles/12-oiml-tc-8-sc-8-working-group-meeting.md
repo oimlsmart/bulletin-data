@@ -28,7 +28,9 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-The TC 8/SC 8 Working Group for the combined revision of the International Recommendations on Gas meters (OIML R 6, R 31 and R 32) held a oneday meeting on 11 October 2004 in Dordrecht, The Netherlands. Thirty delegates from eleven countries (9 P-Members and 2 O-Members) attended the meeting, which was kindly hosted by NMi Certin.
+JOS G.M. VAN DER GRINTEN NMi Certin, The Netherlands
+
+![](../figures/fig-p051-01.png)
 
 The draft of the Recommendation on Gas meters is intended to replace the existing R 6, R 31 and R 32 and this First Committee Draft aims to modernize the existing Recommendations with respect to technology and metrology, taking into account the increasing pace of technological developments and the liberalization of the gas markets in the different parts of the world. In May 2004 the 1 CD on Gas meters was sent out for comments; by early September more than 250 comments had been received from 23 countries.
 
@@ -54,10 +56,8 @@ Discussions both during the meeting and during the breaks were vivid and constru
 
 The detailed comments received by the TC 8/SC 8 Secretariat before and after the meeting will certainly lead to an improved 2 CD, which it is planned to publish in December 2004 or early January 2005. Comments on this 2 CD are welcomed before 31 March 2005.
 
+The TC 8/SC 8 Working Group for the combined revision of the International Recommendations on Gas meters (OIML R 6, R 31 and R 32) held a oneday meeting on 11 October 2004 in Dordrecht, The Netherlands. Thirty delegates from eleven countries (9 P-Members and 2 O-Members) attended the meeting, which was kindly hosted by NMi Certin.
+
 The next meeting is scheduled to be held in June 2005 at a venue still to be decided. K TC/SC NEWS OIML TC 8/SC 8 Working Group Meeting Dordrecht, The Netherlands
 
 ## 11 October 2004
-
-JOS G.M. VAN DER GRINTEN NMi Certin, The Netherlands
-
-![](../figures/fig-p051-01.png)

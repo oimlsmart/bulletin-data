@@ -78,7 +78,11 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---
 
-**Christine Munteanu**
+e v o l u ti o n s significant errors at the upper end of the instruments’ capacity.
+
+Christine Munteanu Assistant Director, Regulation Team National Measurement and Regulation Office (NMRO), United Kingdom christine.munteanu@nmro.gov.uk The full project report is available from the NMRO website at: https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/441291/2014-15_National_Legal_Metrology_Project_Report_-_BRDO.docx
+
+![](../figures/fig-p022-01.png)
 
 Since 1st January 2003 medical weighing equipment used in the practice of medicine has been prescribed under the Non Automatic Weighing Instruments Directive (NAWI) across the European Economic Area and Switzerland. This brought the weighing of patients and the prescribing of medicines within legal control for the first time in the UK and was a key step towards ensuring accurate measurements in medicine. Measurements are used throughout medicine and are often fundamental to treatments or interventions. For example, weight is used to determine treatment and dosage in many medical situations and often the measurement is critical for determining this, for example chemotherapy doses for small children and babies. Even weight gain/loss in infants and the elderly is critical for deciding what treatment or medical interventions may or may not be necessary. If measurements are wrong things could be missed or unnecessary interventions made.
 
@@ -98,16 +102,10 @@ In light of this, NMRO co-ordinated a project from 2014 to 2015 focussing on equ
 
 ![](../figures/fig-p021-03.png)
 
-e v o l u ti o n s significant errors at the upper end of the instruments’ capacity.
+Standard advice was issued to staff regarding the use of weighing equipment and appropriate equipment use. Where extensive problems were found in a particular area, then advice was offered to both inspected and uninspected premises. The overall results of the project showed that there was a 23 % non-compliance rate. This was a disappointingly high non-compliance rate and especially as 23 % of the equipment was also found to be not suitable for the medical purpose it was being used for. Examples of unsuitability were weighing equipment not having the correct scale interval for its intended use and a bathroom scale that was not approved. In some circumstances, the use of such equipment could have lead to errors in diagnosis or treatment.
 
 One of the main problems identified was the lack of knowledge of all involved with this equipment and the legal and technical requirements that are there to ensure accurate measurement. This project has already gone some way to addressing the problems found through Inspectors of Weights and Measures helping bring those visited into compliance and through raising awareness. However, NMRO is also working with manufacturers of medical weighing equipment, those offering calibration services, the NHS Supply Chain and Trading Standards to increase knowledge and raise standards further within this area.
 
-NMRO will add medical weighing equipment as a separate category to the risk matrix issued annually to LWMAs to help them make assessments of how to deploy their resources. The equipment will be rated as ‘very likely to fail’ with a ‘high risk of impact’.
-
-Standard advice was issued to staff regarding the use of weighing equipment and appropriate equipment use. Where extensive problems were found in a particular area, then advice was offered to both inspected and uninspected premises. The overall results of the project showed that there was a 23 % non-compliance rate. This was a disappointingly high non-compliance rate and especially as 23 % of the equipment was also found to be not suitable for the medical purpose it was being used for. Examples of unsuitability were weighing equipment not having the correct scale interval for its intended use and a bathroom scale that was not approved. In some circumstances, the use of such equipment could have lead to errors in diagnosis or treatment.
-
 Two case studies, included in the project report, revealed examples of inadequately trained staff and inadequate test methods for the calibration of the instruments. Examples found in-house testing being carried out by untrained staff and no testing of the instruments at maximum capacity, which led to Author contact details:
 
-Christine Munteanu Assistant Director, Regulation Team National Measurement and Regulation Office (NMRO), United Kingdom christine.munteanu@nmro.gov.uk The full project report is available from the NMRO website at: https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/441291/2014-15_National_Legal_Metrology_Project_Report_-_BRDO.docx
-
-![](../figures/fig-p022-01.png)
+NMRO will add medical weighing equipment as a separate category to the risk matrix issued annually to LWMAs to help them make assessments of how to deploy their resources. The equipment will be rated as ‘very likely to fail’ with a ‘high risk of impact’.

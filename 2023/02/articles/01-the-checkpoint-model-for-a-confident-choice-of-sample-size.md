@@ -57,10 +57,6 @@ source_pdf: oiml_bulletin_april_2023.pdf
 series_continuation: false
 ---
 
-SAMPLE SIZE
-
-# The checkpoint model for a confident choice of sample size
-
 DR MANUEL BASTUCK, Wipotec GmbH, Germany  
 DR YOSHITADA TANAKA, AIST, Japan
 
@@ -69,6 +65,10 @@ DR YOSHITADA TANAKA, AIST, Japan
 All measuring instruments that are put on the market must comply with certain regulations. Arguably, the most important aspect of this is the precision and accuracy of the actual measurement result. Testing for compliance is often done by measuring known objects and, from the measurement error, determining whether all the relevant parameters are within the prescribed limits. The number of such measurements, although crucial to the confidence in the result, is often not given much thought. It is then either too high, wasting resources, or too low, lowering the confidence. In this paper we present the checkpoint model which, given a tolerable risk for false decisions, increases the sample size gradually just until the decision can be taken with enough confidence. Applied to the real-world data of checkweighers, the sample size can be reduced from 60 with the classical approach to as low as around 20 with the checkpoint model.
 
 ## Introduction
+
+# The checkpoint model for a confident choice of sample size
+
+SAMPLE SIZE
 
 It is a basic principle in measurement technology that the confidence¹ in the result of a measurement increases with sample size. Therefore, the larger the sample size, the better – at least in theory. In reality, increasing the sample size often requires considerable resources such as time, money, or effort. Thus, a compromise between the sample size and the confidence in the result must be found.
 
@@ -146,27 +146,23 @@ Step 4 can be interpreted as a checkpoint for the current sample size which only
 
 We would currently recommend limiting the number of checkpoints to a “reasonable” amount, e.g., not more than one checkpoint every ten measurements. In principle, each checkpoint is a new test, and in statistics, testing too often or indiscriminately easily produces wrong results. The amount of dependence between two following tests is yet to be investigated, so the checkpoints should neither be considered fully dependent nor fully independent from each other.
 
-Figure 2b shows an example of using the checkpoint model for testing a (simulated) instrument with an SD&lt;sub&gt;real&lt;/sub&gt; of 0.6 and a worst-case false decision risk of 1 %. In roughly 25 % of cases, this instrument can already be “passed” with a sample size of only 10. Two thirds of all cases have been decided at a sample size of 20, and over 90 % at a sample size of 30. The average sample size is around 20 which is a large improvement over the classical approach with a sample size of 60 as currently used in [3]. Both approaches produce no false decisions in this relatively easy case.
-
 Even with 60 samples, there is still a very small number of cases (invisible in Figure 2b) in the safety margin and not passing the checkpoint. Instead of increasing the sample size over and over, it is often useful in reality to implement a maximum permissible number of samples. Then the decision can either be a default, e.g. “fail due to insufficient confidence”, or the decision can be made according to the classical approach. This is easily incorporated into the model by setting both boundaries at the maximum permissible number of samples equal to the MPSD. Obviously, the desired confidence is void in this case.
 
 ![](../figures/fig-p009-01.png)
 
+Figure 2b shows an example of using the checkpoint model for testing a (simulated) instrument with an SD&lt;sub&gt;real&lt;/sub&gt; of 0.6 and a worst-case false decision risk of 1 %. In roughly 25 % of cases, this instrument can already be “passed” with a sample size of only 10. Two thirds of all cases have been decided at a sample size of 20, and over 90 % at a sample size of 30. The average sample size is around 20 which is a large improvement over the classical approach with a sample size of 60 as currently used in [3]. Both approaches produce no false decisions in this relatively easy case.
+
 **Figure 3:** The risk of a false decision when SD&lt;sub&gt;real&lt;/sub&gt; is close to the MPSD is around 50 % for any approach. However, simply reducing the sample size of the classical approach results in a higher risk, as shown by the widening of the red curve in the top plot. The checkpoint model can make “easy” decisions with sample sizes as small as 10 or 20, and increases the sample size automatically when the decision is harder to make, i.e. when SD&lt;sub&gt;real&lt;/sub&gt; is close to the MPSD. This keeps the risk constant despite varying sample sizes. Note that the checkpoint model was configured to enforce a “classical” decision at *n*=60 in this case, otherwise the sample size would increase more around SD&lt;sub&gt;real&lt;/sub&gt;.
+
+Collecting 60 measurements, even if one intuitively knows that the instrument “will obviously pass” after 20 measurements, wastes resources. One initial proposal was to reduce the required sample size to 30. However, this comes with a seriously increased risk of false decision, as discussed earlier. Instead, the checkpoint model has been developed and proposed as an alternative approach for the next edition of R 51. Discussions about this are still ongoing at the time of writing this article.
 
 Figure 3 compares the checkpoint model with a maximum permissible number of samples of 60 with the classical approach with two different sample sizes, 60 and 30. The risk of a false decision is almost equivalent between the checkpoint model and the classical approach with sample size 60 and increases significantly for the classical approach with sample size 30. It can be seen that the checkpoint model dynamically increases the sample size for values close to the MPSD while, at the same time, reaching a very quick decision (with only a small sample size) for values far from the MPSD.
 
 ## Practical application: checkweigher testing
 
-This work was motivated by a practical issue in the revision of OIML R 51:2006 [3], which currently requires that checkweighers for loads below 1 kg shall be tested by measuring 60 known masses. The “mean error” (ME, computed as the absolute mean) and standard deviation of their measurement errors are computed and individually compared against the maximum permissible mean error (MPME) and the maximum permissible standard deviation (MPSD). If both the ME and the SD are below their individual limits, the instrument passes the test, otherwise it fails.
-
-Collecting 60 measurements, even if one intuitively knows that the instrument “will obviously pass” after 20 measurements, wastes resources. One initial proposal was to reduce the required sample size to 30. However, this comes with a seriously increased risk of false decision, as discussed earlier. Instead, the checkpoint model has been developed and proposed as an alternative approach for the next edition of R 51. Discussions about this are still ongoing at the time of writing this article.
-
 Checkweighers must pass two independent tests, one for the mean error and one for the standard deviation, in order to be considered acceptable. Combining the tests in this way makes it less likely to pass both tests at the same time as compared to passing either one of the individual tests. This will increase the sample size at decision, but also add another layer of safety to the final decision. Any decrease in sample size can save a lot of resources as this test is done for a checkweigher at four different loads and potentially at two different speeds, multiplying resource savings by a factor of eight.
 
-In order to validate the checkpoint model, 95 datasets from 21 checkweighers at different masses, mass locations, and speeds were collected, all of which passed the classical test with a sample size of 60. Although this test also has a considerable risk of false decision, it is the best estimate for the true result. The following will thus compare the differences between a
-
-![](../figures/fig-p010-01.png)
+This work was motivated by a practical issue in the revision of OIML R 51:2006 [3], which currently requires that checkweighers for loads below 1 kg shall be tested by measuring 60 known masses. The “mean error” (ME, computed as the absolute mean) and standard deviation of their measurement errors are computed and individually compared against the maximum permissible mean error (MPME) and the maximum permissible standard deviation (MPSD). If both the ME and the SD are below their individual limits, the instrument passes the test, otherwise it fails.
 
 **Figure 4a:** The portion of instruments for which a final decision has been made after a certain sample size (given on the abscissa) for different worst-case risks for false acceptance and false rejection. The model was configured to make a final decision at a sample size of 60 at most.
 
@@ -174,15 +170,15 @@ In order to validate the checkpoint model, 95 datasets from 21 checkweighers at 
 
 decision based on the checkpoint model with the decision the current, classical approach would have taken.
 
+In order to validate the checkpoint model, 95 datasets from 21 checkweighers at different masses, mass locations, and speeds were collected, all of which passed the classical test with a sample size of 60. Although this test also has a considerable risk of false decision, it is the best estimate for the true result. The following will thus compare the differences between a
+
+![](../figures/fig-p010-01.png)
+
 In order to obtain better statistics, 1 000 unique datasets were generated from each of the 95 datasets by shuffling, resulting in 95 000 datasets. The shuffling changes the order of the data points in the sample, i.e. it simulates a plausible, alternative reality in which the same values were measured, but in a different order. This influences the statistical values computed at the checkpoints. Regarding for example the first checkpoint, each shuffling essentially draws 10 random data points from the original dataset and uses them to evaluate the first checkpoint. The checkpoint model was configured to take a classical decision at a sample size of 60. The results are shown in Figure 4a and Table 1.
 
 Obviously, the tolerable risk (for both false acceptance and false rejection in this case) influences how early decisions are taken and, thus, the average sample size. It goes from 21 at 5 % risk up to 36 at 0.1 % risk, both of which are still significantly less than the sample size of 60 required classically. The ratio of wrong decisions is in all cases very small, always far below the worst-case risk and comprises only wrong fails, which shows a slight bias on the side of caution.
 
 As data for failing instruments were not available, but would be interesting to investigate, the MPME and MPSD were set to 80 % of their real values for a second experiment. The results are shown in Figure 4b and Table 1. As expected, there is now a considerable portion of correct fails. The more complicated decision task increases the average sample size by approximately five, still remaining far below 60. The number of wrong passes stays at zero for all cases, and the portion of wrong fails is, while higher than before, still far below the tolerable worst-case risk.
-
-The investigated data shows no obvious outliers. However, one might still want to investigate the possibility that outliers appear every now and then. If outliers are introduced artificially into the data, the wrong decisions increase depending on the outlier strength and frequency. However, the checkpoint model
-
-Table 1: The ratios of correct and wrong decisions (with respect to the decision at a sample size of 60) based on real data.
 
 | worst-case risk offalse decision | Only passing instruments(Figure 4a) | Passing and failing instruments(Figure 4b) |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -192,6 +188,10 @@ Table 1: The ratios of correct and wrong decisions (with respect to the decision
 | correct fails | 0.000 % | 0.000 % | 0.000 % | 10.810 % | 10.812 % | 10.811 % |
 | wrong passes | 0.000 % | 0.000 % | 0.000 % | 0.000 % | 0.000 % | 0.000 % |
 | wrong fails | 0.200 % | 0.022 % | 0.003 % | 0.760 % | 0.197 % | 0.065 % |
+
+The investigated data shows no obvious outliers. However, one might still want to investigate the possibility that outliers appear every now and then. If outliers are introduced artificially into the data, the wrong decisions increase depending on the outlier strength and frequency. However, the checkpoint model
+
+Table 1: The ratios of correct and wrong decisions (with respect to the decision at a sample size of 60) based on real data.
 
 Table 2: Tabulated values for acceptance and rejection boundaries for mean error and standard deviation and for different risks and sample sizes. These values can be interpreted as factors for a maximum permissible value (e.g. the MPSD) to yield the acceptance and rejection boundary for that decision task. The boundaries are not generally located symmetrically around the 1 since, for example, the distribution of standard deviations is not symmetric.
 

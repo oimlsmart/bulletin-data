@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-republique-federale-d-allemagne-the-design-of-air.md
 - seq: 2
   pubid: OIML Bulletin 1990-01-02
   slug: republique-populaire-de-chine-a-method-for-automatic
@@ -42,7 +42,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-republique-populaire-de-chine-a-method-for-automatic.md
 - seq: 3
   pubid: OIML Bulletin 1990-01-03
   slug: royalime-lini-automatic-rail-weighbridges-by-r-robinson
@@ -56,7 +56,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-royalime-lini-automatic-rail-weighbridges-by-r-robinson.md
 - seq: 4
   pubid: OIML Bulletin 1990-01-04
   slug: urss-gosstandart-s-experience-in-designing-and-equipping
@@ -71,7 +71,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-urss-gosstandart-s-experience-in-designing-and-equipping.md
 - seq: 5
   pubid: OIML Bulletin 1990-01-05
   slug: travaux-de-l-oiml-work-of-oiml-1989-1990
@@ -85,7 +85,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-travaux-de-l-oiml-work-of-oiml-1989-1990.md
 - seq: 6
   pubid: OIML Bulletin 1990-01-07
   slug: francais
@@ -99,7 +99,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-francais.md
   title_fr: Français
 - seq: 7
   pubid: OIML Bulletin 1990-01-08
@@ -114,7 +114,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-english.md
 - seq: 8
   pubid: OIML Bulletin 1990-01-09
   slug: reunions-oiml
@@ -128,7 +128,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-reunions-oiml.md
   title_fr: Réunions OIML
 - seq: 9
   pubid: OIML Bulletin 1990-01-11
@@ -143,7 +143,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-publications-liste-completea-jour.md
   title_fr: 'Publications: Liste complèteà jour'
 - seq: 10
   pubid: OIML Bulletin 1990-01-12
@@ -158,7 +158,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 11
   pubid: OIML Bulletin 1990-01-13
@@ -173,7 +173,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 12
   pubid: OIML Bulletin 1990-01-14
@@ -188,7 +188,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-adresses-des-services-des-membres-correspondants.md
   title_fr: Adresses des Services des Membres Correspondants
 edge_cases:
   multi_article_pages: []

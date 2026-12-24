@@ -46,8 +46,6 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
-**HARTMUT APEL, PTB, Brauschweig**
-
 On November 7 and 8, 2001, an international meeting on metrology was held at the Congress Centre of the Federal Ministry of Economics and Technology. The topic was New challenges to legal metrology in Europe, and the event was jointly organized by the PhysikalischTechnische Bundesanstalt (PTB) and the Federal Ministry of Economics and Technology (BMWi).
 
 Globalization, deregulation and harmonization of the European measuring instrument market on the basis of a separate Measuring Instruments Directive (MID) will lead to changes in the classical structures of legal metrology, which have up to now largely been tailored to suit domestic needs.

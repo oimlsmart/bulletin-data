@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_april_2016.pdf
 series_continuation: false
 ---
 
-**Peter Mason**
-
 ## Introduction
 
 In the January Edition of the Bulletin we published an account of the second Seminar held in 2015 concerning Countries and Economies with Emerging Metrology Systems (CEEMS) and the subsequent discussion during the 50th CIML meeting which resulted in the adoption of Resolution 2015/10.
@@ -38,13 +36,17 @@ These can be grouped into three categories:
 
 ## 1 Instructions to the BIML and CIML Office Holders;
 
+## 1 Instructions to the BIML and CIML
+
 ## 2 Direction of Technical Work; and
+
+## 2 Direction of technical work
 
 ## 3 Recommendations to Member States and other
 
 organisations.
 
-## 1 Instructions to the BIML and CIML
+## 3 Recommendations to Member States and
 
 office holders There are seven paragraphs which are directed primarily at the BIML:
 
@@ -56,7 +58,7 @@ The significance of some of these items – for instance the support for Bureau 
 
 CEEMS Analysis of CIML Resolution 2015/10 PETER MASON, CIML President
 
-## 2 Direction of technical work
+Finally, there is one part of the resolution directly addressed to the CEEMS among OIML Membership – this is to ask them to look for opportunities to second staff to the Bureau in order to develop their skills and experience. In itself, the small size of the Bureau means that this will be a limited opportunity, but if the arrangement proves successful we hope that individual Member states will also set up similar schemes.
 
 Four paragraphs in the resolution directly relate to how technical work, one of the core OIML activities, is conducted:
 
@@ -64,14 +66,10 @@ Requests relevant Technical Committees and Subcommittees to take note of the dem
 
 Two of these concern Project Groups – one developing the new OIML Certificate System and the other undertaking the revision of B 6:2013 – set up at the same CIML meeting; these paragraphs will be built into the work of those groups from the beginning. A third relates to two projects, a guide on Premarket surveillance activities (often called “Conformity to Type”) and Guidance on the certification system for prepackages, which have from the beginning been recognised as important to the CEEMS community and which are both nearing completion. Perhaps the most significant, however, is the paragraph asking Technical Committees and Subcommittees to take note of the demand that Recommendations take more account of the needs of CEEMS. One particular area in which this might be followed up is for OIML Recommendations on specific types of instrument to contain provisions that are relevant to verification activities as well as type approval applications, which is where the main emphasis tends to be at the moment.
 
-## 3 Recommendations to Member States and
-
 other organisations The remaining paragraphs of the resolution are more varied as they are directed at several different audiences: Expresses its support for the work of the DCMAS Network, Endorses the proposal of the advisory group, set up by Resolution no. 2013/9, to establish a “pilot training center” and encourages the authorities in P.R. China to give their full support to this initiative, Urges other Member States to study the results of this first pilot and to consider, in the light of an evaluation of the pilot, whether they are able to initiate something similar, Urges Member States to be ready to propose conveners for projects to produce other documents proposed during the two seminars organized in 2015, Urges both Member States and Corresponding Members to consider opportunities to second staff to the Bureau in order to develop the skills and experience of appropriate individuals.
 
 Along with the two paragraphs instructing the Bureau to work with other organisations involved in capacity building activities, directly or through DCMAS, the paragraph expressing support for the work of the DCMAS Network, represent encouragement to those organisations to continue and indeed extend their work. A further paragraph is particularly addressed to the authorities in China, encouraging them to support the “pilot training center” which has been proposed by the Advisory Group; another is addressed to Member States in a position to do something similar to ask them to study the results of this pilot to see if they wish to make a similar iniative. Harnessing the resources of Member States who have their own development programmes and forging closer links between the OIML and these programmes is likely to enhance the effectiveness of both.
 
 More generally, the resolution asks Member States to volunteer conveners to produce other documents proposed during the 2015 seminars. This is important because producing more documents will inevitably result in an increase in technical work and this will be feasible only if there are sufficient numbers of conveners available to take these projects forward.
-
-Finally, there is one part of the resolution directly addressed to the CEEMS among OIML Membership – this is to ask them to look for opportunities to second staff to the Bureau in order to develop their skills and experience. In itself, the small size of the Bureau means that this will be a limited opportunity, but if the arrangement proves successful we hope that individual Member states will also set up similar schemes.
 
 At the Presidential Council meeting in March it was agreed that the above framework would be used to monitor progress in all the various areas covered by Resolution 2015/10. We will therefore be looking to use it for the report to be provided at the CIML meeting to be held in October.

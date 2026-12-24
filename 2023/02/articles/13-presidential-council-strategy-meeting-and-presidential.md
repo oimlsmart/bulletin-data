@@ -33,7 +33,10 @@ PRESIDENCY
 
 # Presidential Council meetings
 
-**Chris Pulham**
+## Strategy Meeting
+
+## Presidential Council Meeting
+
 Editor/Webmaster, BIML
 
 *The OIML Presidency holds two high-level meetings in Paris*
@@ -42,11 +45,7 @@ The President of the International Committee of Legal Metrology (CIML) convened 
 
 Participating at the meetings were the CIML President, the two CIML Vice-Presidents, members of the Presidential Council, and staff of the International Bureau of Legal Metrology (BIML).
 
-## Strategy Meeting
-
 Key topics discussed at the Strategy Meeting were ways to improve the effectiveness of OIML technical work, the development and future growth of the OIML Certification System (OIML-CS), improving the focus and impact of activities in favour of Countries and Economies with Emerging Metrology Systems (CEEMS), digital transformation of legal metrology, and international cooperation.
-
-## Presidential Council Meeting
 
 Following a review by the Council of actions arising from previous meetings, the BIML Director, Anthony Donnellan, reported to the Presidential Council on the Organisation’s financial status, preparations for the 58th CIML Meeting in Thailand in October 2023, the work programme of the BIML, and a number of core items concerning the Organisation’s communication strategy.
 

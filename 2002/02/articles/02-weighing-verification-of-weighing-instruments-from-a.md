@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-**TEUVO LAMMI**
-
 ## 1 Introduction
 
 This paper deals with the verification of nonautomatic, single interval weighing instruments from a statistical point of view.

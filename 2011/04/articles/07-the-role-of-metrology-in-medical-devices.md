@@ -74,9 +74,9 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
-**Maria do Ceu Ferreira**
-
 ## Abstract
+
+MEDICAL The role of metrology in medical devices MARIA DO CÉU FERREIRA Instituto Português da Qualidade, Portugal
 
 Medical measurements are present in everyday life and are fundamental processes in the prevention, diagnosis and treatment of diseases. There is therefore growing interest in the role of metrological decisions and conformity assessment, notably where measurements are made to safeguard health.
 
@@ -87,6 +87,8 @@ Keywords: Metrology, Traceability, Medical measurements
 ## 1 Introduction
 
 The science of measurement, as a field of technical and scientific activity, comprises a range of activities with a key role in all sectors of society. In the health sector, due to the inherent potential risk to life it is necessary to measure quantities as accurately as possible.
+
+In the context of metrology, “trust” means traceability of measurements to the SI with a certain confidence level. In the health sector, due to the inherent risk to human life it is necessary to measure quantities as accurately as possible [8].
 
 Although measurements that are used to arrive at a medical diagnosis are only “pieces” within the complex process of medical decision-making in general, they contribute incrementally. Therefore, the accuracy and reliability of medical measurements have direct consequences on each individual’s health.
 
@@ -104,21 +106,7 @@ The regulatory framework for medical devices consists of three main Directives:
 
 Directive 90/385/EEC regarding active implantable medical devices;
 
-Directive 93/42/EEC regarding medical devices; and Directive 98/79/EEC regarding in-vitro diagnostic medical devices.
-
 These Directives create new responsibilities and technical requirements related to the design and manufacture of instruments prior to their being placed on the market, where each participant (manufacturer, distributer/importer, user, public and government) plays an important role.
-
-MEDICAL The role of metrology in medical devices MARIA DO CÉU FERREIRA Instituto Português da Qualidade, Portugal
-
-### 2.2 The impact of medical devices in the
-
-world economy In the health sector, medical technology offers a wide range of products covered by community legislation and consequently transposed into national law. This sector has a dynamic and competitive industry within a global market of nearly 10 000 types of products.
-
-According to the Eucomed database [5], in 2007 the community market amounted to €72 billion with an upwards trend (annual growth up to 6 %). It is the second biggest market worldwide (approx. 33 %) after the USA (± 37 %) and before Japan (± 15 %). The medical device industry employs more than 500 000 people in Europe. Table 1 shows the number of employees in the European Zone in 2007. In Portugal, it can be seen from Table 1 that the medical technology industry has a low impact on the trade balance.
-
-### 2.3 The life-span of a medical device
-
-The principal phases in the life-span of a medical device include the conception and development, planning, manufacturing, packaging and labeling, advertising, sale and use. Any of these may overlap and interactions can affect the safety and performance of a medical device. Although many instruments are covered by the Medical Devices Directive, this sphere of regulation allows each Member State to consider additional measures to protect public health and its citizens. In fact, after placing them on the market and putting them into service no further regulated control (according to EU policy) exists for those medical devices.
 
 Products that fall within the scope of these Directives must meet all the applicable essential requirements and must be CE marked to show that they comply. Such products may then be freely sold throughout the European Economic Area (EEA) without being subject to additional national legislation, except in the field of funding and reimbursement [2].
 
@@ -138,9 +126,29 @@ research, replacement or modification of the anatomy or of a physiological proce
 
 control of conception, and which does not achieve its principal intended action in or on the human body by pharmacological, immunological or metabolic means, but which may be assisted in its function by such means.
 
+### 2.2 The impact of medical devices in the
+
+world economy In the health sector, medical technology offers a wide range of products covered by community legislation and consequently transposed into national law. This sector has a dynamic and competitive industry within a global market of nearly 10 000 types of products.
+
+According to the Eucomed database [5], in 2007 the community market amounted to €72 billion with an upwards trend (annual growth up to 6 %). It is the second biggest market worldwide (approx. 33 %) after the USA (± 37 %) and before Japan (± 15 %). The medical device industry employs more than 500 000 people in Europe. Table 1 shows the number of employees in the European Zone in 2007. In Portugal, it can be seen from Table 1 that the medical technology industry has a low impact on the trade balance.
+
 Table 1 European Medical Technology Employment.
 
 Source: Eucomed, ‘An introduction to the Medical Technology industry’ [5]
+
+### 2.3 The life-span of a medical device
+
+The principal phases in the life-span of a medical device include the conception and development, planning, manufacturing, packaging and labeling, advertising, sale and use. Any of these may overlap and interactions can affect the safety and performance of a medical device. Although many instruments are covered by the Medical Devices Directive, this sphere of regulation allows each Member State to consider additional measures to protect public health and its citizens. In fact, after placing them on the market and putting them into service no further regulated control (according to EU policy) exists for those medical devices.
+
+The notified body is another actor with an important responsibility for carrying out tasks relating to the procedures of conformity assessment. This is a competent authority appointed by the government of each Member State with authority to act on behalf of the government in order to ensure that the requirements of the appropriate Directive(s) are transposed into national law, and that they are subsequently applied.
+
+### 2.3.1 Registration, control and supervision of
+
+medical devices Once an assessment has been made of the compliance of a medical device with the relevant requirements and the CE mark affixed to it, it can be traded freely. However, several EU Member States (including Portugal) require a registration system for products, so that the number of products that are actually in circulation in their market can be controlled.
+
+All EU Member States are subjected to the same European regulations, up until the moment that the devices are placed on the market and put into service. In today’s global market with so many products and of such diversity, associated with limited public authority resources, more and more Member States set up surveillance systems for the users of these products in order to detect suspicious errors or failures in the field. A surveillance system for the in-service use of instruments is a requirement for all medical devices, meaning that the manufacturer has to identify all those events that are likely to cause serious injury or death to a patient, user or third party [6].
+
+Due to this knowledge, to the politics of medicine, and also to the assessment of medical devices and health technology, manufacturers are obliged to submit a report on any such occurrences to the competent authority of the country in which the device is manufactured, in order to centrally analyze and register the event and, consequently, trigger the appropriate measures to eliminate or minimize the possibility of recurrence thereof. Regarding the undeniable importance of this approach, the impact of the metrological traceability of medical devices with measuring functions is very important and must be highlighted by the competent authorities. However, in the current situation, it seems that this matter is often somewhat neglected.
 
 All medical devices must satisfy the systems of premarket review, such as risk management for the requirements of safety and performance, quality system (some low-risk devices may be exempt) and labeling.
 
@@ -153,34 +161,6 @@ In Portugal, the regulatory surveillance system for medical devices in use is st
 of medical measurements The science of measurements is part of a technical community as a whole, providing tools to ensure the reliability of the technologies used. To the common user, these metrology tools can either be relevant or irrelevant, but for the safety of human lives, the benefits provided by metrology are present every day and everywhere.
 
 Measurements are essential in medical diagnosis and the prevention and treatment of diseases, risk assessment and monitoring of patients. Such measurements are performed every day; moreover, as the measurement results become more important in medicine so they must be more accurate and also comparable in different locations over time. Only then is it possible to optimize patient care and to efficiently manage healthcare funds. In the Portuguese health sector, a large number of initiatives have been implemented that aim at ensuring the certification/accreditation of public and private hospitals. In this context, the use of medical devices that incorporate a measuring function should not be omitted from the qualification process. However, at the present time, the requirements of the metrological traceability standard are sometimes neglected. Thus, as a part of accredited/certified activities, the measuring instruments must demonstrate compliance with the metrological traceability chain by means of their calibration/ verification certificates on the basis of voluntary or policy regulation. These certificates are valid if issued by Usually, the manufacturer is engaged in the first three phases of the medical device’s life-span and the user is a professional in a healthcare facility (but the user may also be the patient). The manufacturer is responsible for ensuring that products conform to the applicable legal requirements, and plays an important role in a) producing the device and b) representing the principal entity (technology/industry sector) involved in the pre-marketing device.
-
-The notified body is another actor with an important responsibility for carrying out tasks relating to the procedures of conformity assessment. This is a competent authority appointed by the government of each Member State with authority to act on behalf of the government in order to ensure that the requirements of the appropriate Directive(s) are transposed into national law, and that they are subsequently applied.
-
-### 2.3.1 Registration, control and supervision of
-
-medical devices Once an assessment has been made of the compliance of a medical device with the relevant requirements and the CE mark affixed to it, it can be traded freely. However, several EU Member States (including Portugal) require a registration system for products, so that the number of products that are actually in circulation in their market can be controlled.
-
-All EU Member States are subjected to the same European regulations, up until the moment that the devices are placed on the market and put into service. In today’s global market with so many products and of such diversity, associated with limited public authority resources, more and more Member States set up surveillance systems for the users of these products in order to detect suspicious errors or failures in the field. A surveillance system for the in-service use of instruments is a requirement for all medical devices, meaning that the manufacturer has to identify all those events that are likely to cause serious injury or death to a patient, user or third party [6].
-
-Due to this knowledge, to the politics of medicine, and also to the assessment of medical devices and health technology, manufacturers are obliged to submit a report on any such occurrences to the competent authority of the country in which the device is manufactured, in order to centrally analyze and register the event and, consequently, trigger the appropriate measures to eliminate or minimize the possibility of recurrence thereof. Regarding the undeniable importance of this approach, the impact of the metrological traceability of medical devices with measuring functions is very important and must be highlighted by the competent authorities. However, in the current situation, it seems that this matter is often somewhat neglected.
-
-On the other hand, Directive 93/42/EEC, 10th item, Annex I related to the requirements of the devices, states that those devices with a measuring function must be designed in such a way as to ensure measurement accuracy. This requirement is referred to throughout the Directive [16]. Moreover, as part of quality assurance, this Directive is relatively demanding as it is based on ISO 13485 [17] as the reference standard for the regulatory requirements. However, the 8th section of this standard introduces the requirements for measurement systems which are not that stringent. Through its supplement, the technical report ISO/TR 14969 [19] deepens the measurement requirements. In order to enforce this approach, Table 2 shows the relation between the relevant OIML Recommendations and the corresponding European standards.
-
-### 3.1.1 A new approach for medical measurements
-
-International Organizations such as the WHO and the European Commission identify medical technology and medical devices as being key to ensuring public health [20]. Training of health professionals is also essential. Another fundamental pillar is the consolidation of metrological knowledge, which must be part of any organization’s strategy. The development of this culture and its consequent application to safety and the performance of instruments require long-term actions with widespread monitoring. Probably, these aspects are as important as the concerns about the technical and legal regulatory framework.
-
-According to the group of risk, medical devices fall into four groups [21]:
-
-Group I requires declaration of correspondence;
-
-Group IIa requires declaration of correspondence and certification of the quality system;
-
-Group IIb requires declaration of correspondence and independent testing and certification of the quality system; and Group III requires independent assessment of the design, declaration of correspondence, and independent testing and certification of the quality system.
-
-These modules can be compared to the Directive on Measuring Instruments 2004/22/EC (MID). As we know, the philosophy of the MID was to adopt a decisively modern regulatory approach, leaving much more room for technological innovation and more choice for manufacturers in conformity assessment procedures, aligning Community legislation with international standards. The objective was to allow free movement of goods between the Member States, while allowing for a laboratory accredited for the activities concerned, or by a national metrology laboratory (both signatories of their corresponding mutual recognition agreements).
-
-In the context of metrology, “trust” means traceability of measurements to the SI with a certain confidence level. In the health sector, due to the inherent risk to human life it is necessary to measure quantities as accurately as possible [8].
 
 A simple example is incorrectly measured blood pressure, which is a major risk to an individual’s health. Here, metrological control has to play a key role through technical guidelines.
 
@@ -196,13 +176,23 @@ The classification of medical devices by potential risk and by methods of risk a
 
 The combined application of medical safety by measurement standards and reference standards reduces the potential health hazard to both patients and medical personnel to a minimum. Therefore, standardization should include requirements for technical service and calibration of medical devices, software control, etc.
 
-limits for each group of medical devices, as a holistic approach. The role of metrology in this field must also be highlighted by new International Standards, in order to improve the definition of the metrological requirements, focusing on those medical devices that have an in-built measuring function.
+On the other hand, Directive 93/42/EEC, 10th item, Annex I related to the requirements of the devices, states that those devices with a measuring function must be designed in such a way as to ensure measurement accuracy. This requirement is referred to throughout the Directive [16]. Moreover, as part of quality assurance, this Directive is relatively demanding as it is based on ISO 13485 [17] as the reference standard for the regulatory requirements. However, the 8th section of this standard introduces the requirements for measurement systems which are not that stringent. Through its supplement, the technical report ISO/TR 14969 [19] deepens the measurement requirements. In order to enforce this approach, Table 2 shows the relation between the relevant OIML Recommendations and the corresponding European standards.
 
-In this context, the verification requirements could be drawn up for each type of instrument of an enforcement system and based on specific national regulations. Special attention must be paid to all systems including software, to ensure the integrity, authenticity and privacy of the data.
+Directive 93/42/EEC regarding medical devices; and Directive 98/79/EEC regarding in-vitro diagnostic medical devices.
 
-Some countries have already successfully implemented metrological verification for several categories of medical devices. In the legal framework of Portuguese legislation, certain measuring instruments used in the field of x-rays are submitted to metrological control, according to national regulation No. 1106/2009, dated 24 September 2009.
+### 3.1.1 A new approach for medical measurements
 
-## 4 Conclusions
+International Organizations such as the WHO and the European Commission identify medical technology and medical devices as being key to ensuring public health [20]. Training of health professionals is also essential. Another fundamental pillar is the consolidation of metrological knowledge, which must be part of any organization’s strategy. The development of this culture and its consequent application to safety and the performance of instruments require long-term actions with widespread monitoring. Probably, these aspects are as important as the concerns about the technical and legal regulatory framework.
+
+According to the group of risk, medical devices fall into four groups [21]:
+
+Group IIa requires declaration of correspondence and certification of the quality system;
+
+Group I requires declaration of correspondence;
+
+Group IIb requires declaration of correspondence and independent testing and certification of the quality system; and Group III requires independent assessment of the design, declaration of correspondence, and independent testing and certification of the quality system.
+
+These modules can be compared to the Directive on Measuring Instruments 2004/22/EC (MID). As we know, the philosophy of the MID was to adopt a decisively modern regulatory approach, leaving much more room for technological innovation and more choice for manufacturers in conformity assessment procedures, aligning Community legislation with international standards. The objective was to allow free movement of goods between the Member States, while allowing for a laboratory accredited for the activities concerned, or by a national metrology laboratory (both signatories of their corresponding mutual recognition agreements).
 
 This paper has presented a brief overview of the key role of metrology and legal control in the field of medical the possibility of continuing to manufacture in conformity with national rules for the home market.
 
@@ -214,11 +204,19 @@ Indeed, this new approach will cover the specific metrological requirements for 
 
 Each Member State should strive to improve its national legislation in order to apply the specific requirements for the instruments they are placing on the market and putting into use. Prior to being placed on the market, the devices must meet the applicable metrological requirements and if they are in use for some time then they are subject to re-verification tests. If it is demonstrated that they are operating outside their metrological limits (i.e. the maximum permissible errors) then they will be rejected.
 
-Taking into account specific national operating conditions, Member Sates should set up a generic network to support and harmonize the metrological Table 2 OIML Recommendations and European Standards for certain categories of medical devices
+limits for each group of medical devices, as a holistic approach. The role of metrology in this field must also be highlighted by new International Standards, in order to improve the definition of the metrological requirements, focusing on those medical devices that have an in-built measuring function.
+
+In this context, the verification requirements could be drawn up for each type of instrument of an enforcement system and based on specific national regulations. Special attention must be paid to all systems including software, to ensure the integrity, authenticity and privacy of the data.
+
+Some countries have already successfully implemented metrological verification for several categories of medical devices. In the legal framework of Portuguese legislation, certain measuring instruments used in the field of x-rays are submitted to metrological control, according to national regulation No. 1106/2009, dated 24 September 2009.
+
+## 4 Conclusions
 
 The Author Engª Maria do Céu Ferreira Portuguese Institute for Quality Department of Metrology Rua C. à Av. dos três Vales 2825 Monte de Caparica, Portugal Tel.: +351 212 948 100 - Fax: +351 212 948 188 E-mail: mcferreira@mail.ipq.pt measurements, and has also provided some suggestions for a new approach focusing on the present national and European regulatory system. Taking into account technological innovations, economic significance and technical barriers, an explanation was provided concerning the legal framework of Member States and the consequent impact of metrological regulations. The current situation in Portugal was also highlighted, where no further regulatory metrological control exists for the majority of medical devices with measuring functions exists after they are placed on the market and put into service. Undoubtedly, this issue plays an important role in the field of medical measurements. -
 
 ## Acknowledgements
+
+Taking into account specific national operating conditions, Member Sates should set up a generic network to support and harmonize the metrological Table 2 OIML Recommendations and European Standards for certain categories of medical devices
 
 The author expresses her thanks to Engº Cartaxo Reis (Director of the Legal Metrology Unit of the IPQ) for his contribution to the revision of this paper.
 

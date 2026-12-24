@@ -31,7 +31,6 @@ series_continuation: false
 
 **OIML DTG**
 
-**Sascha Eichstaedt**  
 OIML DTG Chairperson
 
 In recent years, several initiatives have been started to investigate the potential use of distributed ledger technologies, also known as blockchain, in metrology. Proposed applications range from making traceability in calibration hierarchies more transparent and efficient to distributed infrastructures for processes in the quality infrastructure. The general advantage of blockchains is that they are designed to store information such that it is immutable without the need for a central storage and processing entity.

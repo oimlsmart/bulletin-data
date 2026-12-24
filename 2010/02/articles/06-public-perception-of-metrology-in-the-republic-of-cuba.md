@@ -75,9 +75,11 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-**Ysabel Reyes Ponce and Alejandra Regla Hernández Leonard**
-
 ## Abstract
+
+INFRASTRUCTURES Public perception of metrology in the Republic of Cuba DR. YSABEL REYES PONCE MSC. ALEJANDRA REGLA HERNÁNDEZ LEONARD National Metrology Research Institute (INIMET), Republic of Cuba
+
+The following methods were used to develop the manual:
 
 In this paper, the results of research on Cuban society’s current perception of metrology are presented, based on case studies conducted in seven companies in Havana. It is demonstrated that there is a real potential to have a positive impact on the Cuban people’s knowledge of this topic by means of well-designed actions aimed directly at meeting their previously identified training needs. The methods used and the results of this research work contribute to studies currently being undertaken in Cuba about society’s scientific culture and the public perception of science and technology.
 
@@ -93,20 +95,6 @@ Launched in 2005 mainly by a group of researchers from INIMET, this work focused
 
 For the purposes of this research, metrological culture was understood as the intellectual level achieved after a learning process about measurements and units of measurement, measuring instruments and methods and other related subjects, with the hopes that we would help people to both assume a more proactive attitude towards the defense of their rights as consumers of goods and services and increase their overall culture. Development Since the dawn of civilization, measurements have been paramount to society’s scientific-technical development. No technological production, service or research process can exist today without the use of measuring equipment.
 
-INFRASTRUCTURES Public perception of metrology in the Republic of Cuba DR. YSABEL REYES PONCE MSC. ALEJANDRA REGLA HERNÁNDEZ LEONARD National Metrology Research Institute (INIMET), Republic of Cuba
-
-The following methods were used to develop the manual:
-
-interviews with key staff in charge of the functions included in the scope of the diagnosis and surveys among managers and technicians to assess their level of awareness of the studied topics and general knowledge about the organization and to identify the prevailing opinion about these subjects;
-
-analysis of the organization documentation to establish metrology’s position in the flow diagram, the level of metrological management pursuant to the process requirements, and whether the relevant regulations were being fulfilled;
-
-gather evidence on site during the metrological survey to assess the status of the equipment, the use of legal units of measurement and certified reference materials, and the existing needs;
-
-exchange experience on site with the relevant staff about the measuring process to identify opportunities and weaknesses for improvement in every workstation. One of the tools included in the manual is a metrological survey that includes 26 variables aimed at obtaining information about the measuring and testing equipment and the reference materials: for instance, their denomination, role within the process, original purpose, brand, model, country, date of manufacture, metrological characteristics, technical condition, and date of the last metrological control. In the case of the reference materials, we stated whether or not they are certified, information about the certifying body, and the needs for measuring and testing equipment and reference materials.
-
-Our survey also gave us information about the units of measurement used to express the results in order to define whether non-legal units were used at any time, and enabled us to make plans to implement the International System of Units (SI). Metrology is the scientific basis on which all measurement processes are developed, and plays a major role in every country’s daily life and economic progress, regardless of its level of development.
-
 However, this fact is hardly in keeping with the Cuban society’s perception of metrology.
 
 Faced with this situation, INIMET was charged with the design of an action plan to increase the level of metrological culture in Havana-based enterprises, and the resulting study included middle-sized and large companies involved in production (veterinary drugs, cosmetics and foods) and services (industrial design, housing and social projects, hotel management and food sales).
@@ -120,6 +108,30 @@ Given their significance, we list below the benefits derived from our study.
 Instruction manual to make a metrological diagnosis [2] As a first step in our research we made a diagnosis of the situation in the target enterprises. To this end a number of reliable tools were created that provided information about the existing levels of metrological culture and consumer protection. We used these tools to develop a scientific-technical methodological and organizational document called “Instruction manual for the diagnosis of metrological performance” that we registered with CENDA (Cuba’s Copyright Center). This manual also made it possible to have all the elements we needed to design actions for improvement in these enterprises using the knowledge about the status of the existing organizational culture regarding metrology.
 
 ![](../figures/fig-p032-01.png)
+
+interviews with key staff in charge of the functions included in the scope of the diagnosis and surveys among managers and technicians to assess their level of awareness of the studied topics and general knowledge about the organization and to identify the prevailing opinion about these subjects;
+
+analysis of the organization documentation to establish metrology’s position in the flow diagram, the level of metrological management pursuant to the process requirements, and whether the relevant regulations were being fulfilled;
+
+gather evidence on site during the metrological survey to assess the status of the equipment, the use of legal units of measurement and certified reference materials, and the existing needs;
+
+exchange experience on site with the relevant staff about the measuring process to identify opportunities and weaknesses for improvement in every workstation. One of the tools included in the manual is a metrological survey that includes 26 variables aimed at obtaining information about the measuring and testing equipment and the reference materials: for instance, their denomination, role within the process, original purpose, brand, model, country, date of manufacture, metrological characteristics, technical condition, and date of the last metrological control. In the case of the reference materials, we stated whether or not they are certified, information about the certifying body, and the needs for measuring and testing equipment and reference materials.
+
+Our survey also gave us information about the units of measurement used to express the results in order to define whether non-legal units were used at any time, and enabled us to make plans to implement the International System of Units (SI). Metrology is the scientific basis on which all measurement processes are developed, and plays a major role in every country’s daily life and economic progress, regardless of its level of development.
+
+The survey, which was answered by technicians and managers who were directly involved in measurement, includes three types of questions addressing the following objectives:
+
+type I, to evaluate their knowledge about these topics; type II, to request information; and type III, to identify the prevailing opinion about these topics.
+
+Types II and III questions provided the most widespread opinions about the required performance established in the reference documents or by the organization. Thus we found out what the surveyed staff thought about metrology, its importance in the production or service process, and the operation of the organization. The purpose of this information was to correct any deviation.
+
+Statistical and functional validation of the survey In order to make sure our survey provided reliable, homogeneous information, we made a statistical validation using Cronbach’s alpha, a very common psychometric coefficient to measure survey reliability (Oviedo and Campos-Arias (2005) [3]). Thus we evaluated an index of internal consistency with values ranging from 0 to 1. Most authors agreed that a value between 0.70 and 0.90 shows a correct degree of internal consistency.
+
+The assessment of all items in Type I questions gave us a Cronbach’s alpha value of 0.78, which meets the reliability requirement of the test.
+
+For its functional validation, the survey was applied by seven different researchers to a wide cross section of over 100 people in the organizations. The results achieved confirmed the validity of the survey given the low sensitivity to the differences between the surveytakers and the respondents. As confirmed by both the data and the results about the existing knowledge, one enterprise scored as a high level organization, while the others received qualifications ranging from low level to very low level. None was found to be at a very high level. The findings of the diagnosis allowed us to identify opportunities for management improvement, namely:
+
+to provide training on metrology, metrological assurance and consumer protection;
 
 to carry out the metrological control of all measuring instruments used in the main production or service processes and to provide internal services in the organization;
 
@@ -140,28 +152,6 @@ One major result of our project was the identification of training needs among t
 Many Cuban organizations have undertaken a process to improve and certify their quality management system to the NC ISO 9001:2008 standard, “General requirements of a quality management system”, in which metrology plays a significant role in the provision of products and services of sufficient quality to be competitive in international markets.
 
 In our experience, failure to be thorough in the execution of metrological work has a negative impact on process and product quality and paves the way for poor management of resources and metrological violations linked to a lack of confidence in the quality of measurements made in various economic areas and consumer protection practices, to name but a few consequences. In this regard, man is at the center of any action designed to assure the proper process quality and performance. Therefore, the staff must have the necessary For the interviews we identified the Director General of each organization as key staff, and they had the chance to express their points of view and affirm their willingness to correct the problems detected.
-
-The survey, which was answered by technicians and managers who were directly involved in measurement, includes three types of questions addressing the following objectives:
-
-type I, to evaluate their knowledge about these topics; type II, to request information; and type III, to identify the prevailing opinion about these topics.
-
-Types II and III questions provided the most widespread opinions about the required performance established in the reference documents or by the organization. Thus we found out what the surveyed staff thought about metrology, its importance in the production or service process, and the operation of the organization. The purpose of this information was to correct any deviation.
-
-Statistical and functional validation of the survey In order to make sure our survey provided reliable, homogeneous information, we made a statistical validation using Cronbach’s alpha, a very common psychometric coefficient to measure survey reliability (Oviedo and Campos-Arias (2005) [3]). Thus we evaluated an index of internal consistency with values ranging from 0 to 1. Most authors agreed that a value between 0.70 and 0.90 shows a correct degree of internal consistency.
-
-The assessment of all items in Type I questions gave us a Cronbach’s alpha value of 0.78, which meets the reliability requirement of the test.
-
-For its functional validation, the survey was applied by seven different researchers to a wide cross section of over 100 people in the organizations. The results achieved confirmed the validity of the survey given the low sensitivity to the differences between the surveytakers and the respondents. As confirmed by both the data and the results about the existing knowledge, one enterprise scored as a high level organization, while the others received qualifications ranging from low level to very low level. None was found to be at a very high level. The findings of the diagnosis allowed us to identify opportunities for management improvement, namely:
-
-to provide training on metrology, metrological assurance and consumer protection;
-
-Designed to be used in Cuban schools at all levels of education, the booklet is also useful to professionals and citizens in general, as it includes the SI and other units legally applied in Cuba and related information. It was launched at the 7th International Symposium “Metrology 2008”, held in Havana.
-
-Training actions in the target organizations Eight training workshops were organized for 252 specialists from the organizations which benefited from our research and other interested enterprises. We also trained their board members in subjects like metrology and consumer protection, and upgraded the staff’s level of metrological culture through exchanges organized during the fieldwork.
-
-Introduction of a new course and redesign of another as part of INIMET’s training service program as of 2009 Our experience in workshop organization made it possible to extend our training by redesigning a course on metrological assurance introduced in INIMET’s qualification program and provided to specialists from our economy with good results. In reply to requests from several organizations, a new course was added to teach how to use the instruction manual to carry out a metrological diagnosis, also with good results.
-
-Course, tabloid and book “Metrología para la Vida¨ (Metrology for Life)© for the scientific dissemination of metrology The course Metrology for Life, offered through the TV program Universidad para Todos (Open University) in one-hour, nationwide broadcasts for 16 weeks, together with a two-part 32-page tabloid and a book with the qualification and skills to increase the level of metrological management in their organization and identify any strength, weakness, opportunity and threat in order to plan for improvement.
 
 Teaching aids to train human resources involved in measurement The following topics must be covered:
 
@@ -188,6 +178,14 @@ This booklet was updated to the eighth edition in 2006 of Le Système Internatio
 ![](../figures/fig-p034-01.png)
 
 ![](../figures/fig-p034-02.png)
+
+Designed to be used in Cuban schools at all levels of education, the booklet is also useful to professionals and citizens in general, as it includes the SI and other units legally applied in Cuba and related information. It was launched at the 7th International Symposium “Metrology 2008”, held in Havana.
+
+Training actions in the target organizations Eight training workshops were organized for 252 specialists from the organizations which benefited from our research and other interested enterprises. We also trained their board members in subjects like metrology and consumer protection, and upgraded the staff’s level of metrological culture through exchanges organized during the fieldwork.
+
+Introduction of a new course and redesign of another as part of INIMET’s training service program as of 2009 Our experience in workshop organization made it possible to extend our training by redesigning a course on metrological assurance introduced in INIMET’s qualification program and provided to specialists from our economy with good results. In reply to requests from several organizations, a new course was added to teach how to use the instruction manual to carry out a metrological diagnosis, also with good results.
+
+Course, tabloid and book “Metrología para la Vida¨ (Metrology for Life)© for the scientific dissemination of metrology The course Metrology for Life, offered through the TV program Universidad para Todos (Open University) in one-hour, nationwide broadcasts for 16 weeks, together with a two-part 32-page tabloid and a book with the qualification and skills to increase the level of metrological management in their organization and identify any strength, weakness, opportunity and threat in order to plan for improvement.
 
 occurred in the mindset of managers and trainees, allow us to assert that it is possible to make a positive difference in society’s knowledge about the above topics by implementing well-designed actions directly aimed at fulfilling previously identified training needs.
 

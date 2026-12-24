@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-finlande-legal-metrology-in-finland-par-u-lahteenmaki-et-e.md
   title_fr: FINLANDE — Legal metrology in Finland, par U. LÀHTEENMÀKI et E. RAITANEN
 - seq: 2
   pubid: OIML Bulletin 1984-02-02
@@ -41,7 +41,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-tchecoslovaquie-organization-of-metrology-in.md
   title_fr: TCHECOSLOVAQUIE — Organization of metrology in Czechoslovakia, par V.SINDELAR
 - seq: 3
   pubid: OIML Bulletin 1984-02-03
@@ -57,7 +57,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-u-r-s-s-l-heritage-createur-de-d-l-mendeleev-et-l-etat.md
   title_fr: U.R.S.S. — L'héritage créateur de D.l. Mendeleev et l’état actuel du progrès
     de la métrologie, par Yu.V. TARBEEV
 - seq: 4
@@ -73,7 +73,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-reunion-du-conseil-de-developpement-de-l-oiml.md
   title_fr: Réunion du Conseil de Développement de l’OIML
 - seq: 5
   pubid: OIML Bulletin 1984-02-05
@@ -88,7 +88,7 @@ articles:
   series_continuation: false
   bilingual_pair: 6
   source_url: null
-  file: null
+  file: articles/05-rapport-sur-les-activites-de-l-oiml-pour-les-pays-en.md
   title_fr: Rapport sur les activités de l’OIML pour les pays en développement
 - seq: 6
   pubid: OIML Bulletin 1984-02-06
@@ -103,7 +103,7 @@ articles:
   series_continuation: false
   bilingual_pair: 5
   source_url: null
-  file: null
+  file: articles/06-meeting-of-the-oiml-development-council.md
   title_en: Meeting of the OIML Development Council
 - seq: 7
   pubid: OIML Bulletin 1984-02-07
@@ -118,7 +118,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-report-on-oiml-activities-for-developing-countries.md
 - seq: 8
   pubid: OIML Bulletin 1984-02-08
   slug: asmo-metrology-activities-of-the-arab-organization-for
@@ -133,7 +133,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-asmo-metrology-activities-of-the-arab-organization-for.md
   title_fr: ASMO — Metrology activities of the Arab Organization for Standardization
     and Metrology, par A. HADDAD
 - seq: 9
@@ -150,7 +150,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-unido-quality-control-standardization-and-metrology.md
   title_fr: UNIDO — Quality control, standardization and metrology programme of the
     United Nations Industrial Development Organization, par R. SCUMlED
 - seq: 10
@@ -166,7 +166,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-litterature.md
   title_fr: Littérature
 - seq: 11
   pubid: OIML Bulletin 1984-02-11
@@ -181,7 +181,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-vocabulaire-international-de-metrologie.md
   title_fr: Vocabulaire International de Métrologie
 - seq: 12
   pubid: OIML Bulletin 1984-02-13
@@ -196,7 +196,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-francais.md
   title_fr: FRANÇAIS
 - seq: 13
   pubid: OIML Bulletin 1984-02-14
@@ -211,7 +211,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-english.md
 - seq: 14
   pubid: OIML Bulletin 1984-02-15
   slug: reunions
@@ -225,7 +225,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-reunions.md
   title_fr: Réunions
 - seq: 15
   pubid: OIML Bulletin 1984-02-17
@@ -240,7 +240,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-centre-de-documentation-documents-recus-au-cours-du-2eme.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 2ème trimestre
     1984'
 - seq: 16
@@ -256,7 +256,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations Internationales : Liste complète à jour'
 - seq: 17
   pubid: OIML Bulletin 1984-02-19
@@ -271,7 +271,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-etats-membres-de-l-organisation-internationale.md
   title_fr: Etats membres de l’Organisation internationale deMétrologie Légale
 - seq: 18
   pubid: OIML Bulletin 1984-02-20
@@ -286,7 +286,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages: []

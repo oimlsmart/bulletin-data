@@ -46,11 +46,7 @@ source_pdf: oiml_bulletin_july_2017_part1.pdf
 series_continuation: false
 ---
 
-**Hans-Peter Vaterlaus**
-
 - t e c h n i q u e 5 Performance based method for determining the calibration frequency of upright cylindrical tanks in custody/royalty service James Clyde Hassell and Luiz Gustavo do Val 13 Controlling the quantity of prepackages using OIML R 87:2016 – Statistical outline of sampling plans Hans-Peter Vaterlaus, Tsuyoshi Matsumoto and Hideyuki Tanaka
-
-- e v o l u t i o n s
 
 - Editorial OIML technical work I n recent years, the OIML has made extensive efforts to improve the procedures used in its technical work. This has meant significant changes to the Directives for OIML technical work (OIML B 6), resulting in revisions in 2012,
 
@@ -92,11 +88,11 @@ course under strapping conditions
 
 course under unstressed condition
 
-### 2.3 Tank bottom course inside diameter variation
+under unstressed condition
 
 ### 2.2.3 Internal diameter of the bottom course
 
-under unstressed condition
+### 2.3 Tank bottom course inside diameter variation
 
 ### 2.4 Criteria for deciding the volume variation
 
@@ -107,6 +103,8 @@ of a tank
 ## 4 Conclusions
 
 12 The Authors
+
+- e v o l u t i o n s
 
 ## 5 References
 

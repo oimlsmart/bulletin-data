@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-**GHAÏET-EL-MOUNA ANNABI**
-
 Promulgation de la loi n˚ 99-40 du 10 mai 1999 relative à la métrologie légale, entrée en vigueur le 14 novembre 1999 L’esprit de cette loi s’inspire des normes et publications internationales, en l’occurrence les Documents et Recommandations de l’OIML, et tient compte des orientations économiques de la Tunisie tournées vers la libéralisation des produits et services, et la déréglementation.
 
 Cette loi propose ainsi des réformes quant aux structures fonctionnelles et organisationnelles du service chargé de la métrologie légale, et se caractérise par une meilleure définition des contrôles métrologiques légaux et des instruments et méthodes de mesure soumis à des exigences réglementées.

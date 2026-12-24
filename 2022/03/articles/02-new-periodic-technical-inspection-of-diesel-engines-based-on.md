@@ -35,9 +35,17 @@ source_pdf: oiml_bulletin_july_2022.pdf
 series_continuation: false
 ---
 
-**Konstantina Vasilatou, Paul Kok, Sonja Pratzler, Andreas Nowak, Anza Waheed, Pascal Buekenhoudt**
-
 ## Abstract
+
+## 4 Summary and conclusions
+
+As opposed to opacity meters, PN-measuring instruments can efficiently detect even fine “cracks” in DPFs
+
+- Measurement stability and accuracy with laboratory conditions except immunity to interference ± 25 % of measured value with at least 5 000 cm- ³.
+
+### 2.1.1 Follow-up inspection of diesel vehicles
+
+Metrology METAS, Bern 3003, Switzerland 2 NMi Certin B.V., Thijsseweg 11, 2629 JA Delft, The Netherlands 3 Physikalisch-Technische Bundesanstalt, Braunschweig 38116, Germany 4 GOCA Vlaanderen, Technologiestraat 21-25, 1082 Brussels, Belgium 11
 
 Combustion particles must be monitored closely because of their role in climate change and their adverse health effects. Modern combustion engines emit small particles with negligible mass, but still at high number concentrations. The conventional metric, particle mass (PM) concentration fails to measure correctly the particle load in the exhaust gas. There is a need for a new metric, particle number (PN) concentration, and novel portable PN-measuring instruments suitable for tests directly at the vehicle tailpipe. European countries have recently started to develop new PN-based technical inspection procedures for vehicles. However, the lack of standardization/harmonization causes confusion among end-users and has to be urgently addressed.
 
@@ -53,33 +61,9 @@ Countries such as Switzerland, Germany, the Netherlands and Belgium have recentl
 
 ## 1 Department of Chemistry, Federal Institute of
 
-Metrology METAS, Bern 3003, Switzerland 2 NMi Certin B.V., Thijsseweg 11, 2629 JA Delft, The Netherlands 3 Physikalisch-Technische Bundesanstalt, Braunschweig 38116, Germany 4 GOCA Vlaanderen, Technologiestraat 21-25, 1082 Brussels, Belgium 11
-
-The first PN-PTI instrument approved by METAS was the Nanoparticle Emission Tester Model 3795 (NPET, TSI Inc., USA) in 2015. Recently, three instruments, the HEPaC (University of Applied Sciences Northwestern Switzerland, Switzerland), the CAP3070 (Capelec, France) and the DiTEST Counter (AVL, Austria) were also approved according to Swiss Regulation SR 941.242. More type-approvals are currently under way.
-
-### 2.1.2 Technical requirements according to Swiss
-
-Regulation SR 941.242 The technical requirements for PN-PTI instruments are described in Annex 4 of the Ordinance of the FDJP on Exhaust Gas Analysers (SR 941.242; in German also known by the acronym VAMV). Interested readers are referred to the original documents published in German, French and Italian [8]. Here, only a selection of the technical specifications will be listed to support the discussion in Section 3.
-
-Measuring range The measuring range for the nanoparticle number concentration is at least between 5 × 104 cm-3 and 5× 106 cm-3.
-
-Nominal operating conditions Climatic, mechanical and electromagnetic ambient conditions:
-
-- Range for ambient pressure from 860 hPa to 1060 hPa;
-
-- Mechanical environment class M2 [9];
-
-- Electromagnetic environment class E2 [9].
-
-Error limits Depending on the particle size and particle composition, the measuring instrument must exhibit an efficiency E over the entire measurement range within the limits specified in Table 1.
-
-Table 1: Counting efficiency of measuring instruments for nanoparticles Geometric mean mobility diameter Limits of efficiency, E 23 nm nanoparticles E &lt; 50 % 41 nm nanoparticles E &gt; 40 % 80 nm nanoparticles 70 % &lt; E &lt; 130 % 200 nm nanoparticles E &lt; 300 % 30 nm droplets of tetracontane E &lt; 5 % (number concentration up to 105 cm-3)
-
 - There are two types of technical inspection under the EU Roadworthiness Package: on-the-spot roadside inspections and periodic checks, where owners have to take the vehicle to a specialist center. Under EU law, unannounced roadside inspections of commercial vehicles can be carried out in any EU country, whether or not the vehicle is registered in the EU.
 
 These checks include emissions among other tests.
-
-The measurement protocol for the new periodic technical inspection needs therefore to be harmonized in Europe to ensure fair and effective implementation of regulations across the continent.
 
 - National Metrology Institutes (NMIs) need to standardize and validate their primary and secondary standards at high particle number concentrations, i.e. up to several hundred thousand particles per cm3, to meet the demands of PN-PTI regulations and industry.
 
@@ -89,23 +73,39 @@ This article summarizes the current legislation in Switzerland, Germany, the Net
 
 ### 2.1 Regulations in Switzerland
 
-### 2.1.1 Follow-up inspection of diesel vehicles
-
 A vehicle registered in Switzerland must be inspected regularly. During the official follow-up checks, tests are also carried out to ensure that the exhaust-relevant equipment does not have any defects. Since the opacity and filter measurement methods prescribed so far are not sensitive enough to detect every defect in the particle filters, in the future a more accurate measurement procedure based on PN concentration measurements will be used for vehicles with a mandatory diesel particulate filter. This ensures that defective particulate filters in exhaust gas purification systems are detected quickly and reliably. The Federal Department of the Environment, Transport, Energy and Communications (DETEC) has amended the Ordinance on the Maintenance and Re-inspection of Motor Vehicles concerning Exhaust and Smoke Emissions (SR 741.437) accordingly. The amendment will come into force on 1 January 2023 [7]. The PN limit values are 2.5 × 105 cm-3 at 2 000 revolutions min-1 and no load, or 1 × 105 cm-3 at low idle conditions. The measurement must be performed using a particle counter approved under Swiss Regulation SR 941.242 [8]. This regulation, first adopted in 2013, was originally developed for PN testers for non-road mobile machinery in Switzerland and subsequently revised three times.
 
-### 2.2.2 Belgian regulations
+The first PN-PTI instrument approved by METAS was the Nanoparticle Emission Tester Model 3795 (NPET, TSI Inc., USA) in 2015. Recently, three instruments, the HEPaC (University of Applied Sciences Northwestern Switzerland, Switzerland), the CAP3070 (Capelec, France) and the DiTEST Counter (AVL, Austria) were also approved according to Swiss Regulation SR 941.242. More type-approvals are currently under way.
 
-GOCA, the association of PTI centres in Belgium, also participated in the VERT association. Their research was focused on the detection of defective and manipulated DPFs. After an extensive 18-month study commissioned by the Flemish, Walloon and BrusselsCapital Region in Belgium, it was concluded that a new emission measurement that uses PN measurement instruments can reliably assess the quality of the DPF during the periodic technical inspection (PTI) of diesel vehicles. With the cooperation of the inspection centres, GOCA and its members evaluated 1006 diesel vehicles with a Euro 5 or higher Euro standard.
+### 2.1.2 Technical requirements according to Swiss
 
-Vehicle exhaust particulate emissions increase with age and mileage. A significant increase in PN emissions increase was observed especially after six years and/or after 150 000 km. As the costs for replacing or repairing a DPF can be high, some end users decide to remove it completely. Thanks to the use of PN meters and their high sensitivity, manipulations of DPFs will be easily detectable in the future.
+Regulation SR 941.242 The technical requirements for PN-PTI instruments are described in Annex 4 of the Ordinance of the FDJP on Exhaust Gas Analysers (SR 941.242; in German also known by the acronym VAMV). Interested readers are referred to the original documents published in German, French and Italian [8]. Here, only a selection of the technical specifications will be listed to support the discussion in Section 3.
 
-Contrary to PN counters, current opacimeters suffer from a poor detection limit. Practical tests showed that only 0.49 % of all vehicles were rejected because of an exceeded opacity standard in accordance with the current European PTI legislation (Directive 2014/45/EU [12]). None of the vehicles tested showed any problems via the EOBD MIL indicator. On the other hand, via a PN measurement, 8.7 % of these vehicles would be rejected with an assessment criterion of 2.5 × 105 cm-3. The detection rate of a PN measurement is therefore considerably better than that of an opacity test. Thus, if a stationary PN test is to be used for vehicle inspection, an opacity test as imposed by the European Directive 2014/45/EU [12], seems unnecessary. Furthermore, 86 % of the diesel vehicles with a Euro 5b or higher standard have low particulate emissions, namely lower than 5 × 104 cm-3, in contrast to a small number of vehicles that emit a lot more. For example, 1.9 % of the Euro 6 diesel vehicles in the test sample emitted more than 106 cm-3 particles. Such extremely high emission values were also observed when testing vehicles with removed DPF. The introduction of a PN inspection on diesel vehicles equipped with DPF, where the large polluters are detected and remedied, means that an enormous reduction in total PN emissions from diesel vehicles can be reached. With an assessment criterion of
+Measuring range The measuring range for the nanoparticle number concentration is at least between 5 × 104 cm-3 and 5× 106 cm-3.
 
-### 2.50 × 105 cm-3, a 90 % reduction in PN emissions can be
+Measuring range The measuring range for particle number concentration must be between 5 000 and 500 000 cm- ³ for particle sizes of 23 nm up to 200 nm in terms of solid soot particles.
 
-achieved from the inspection of euro 5b and 6 diesel vehicles alone.
+Measuring range The measuring range must be at least 5 000 cm-3 and up to 5 000 000 cm-3.
 
-These conclusions were the outcome of the study, together with an implementation file including the technical requirements of the measuring devices as worked out by the VERT association, as well as the Counting efficiency is defined as the particle number concentration reported by the measuring instrument under test divided by the particle number concentration reported by the reference instrument.
+Resolution Less than or equal to 1000 cm-3.
+
+Nominal operating conditions Climatic, mechanical and electromagnetic ambient conditions:
+
+Nominal operating conditions
+
+- Range for ambient pressure from 860 hPa to 1060 hPa;
+
+- Mechanical environment class M2 [9];
+
+- Mechanical environment class M2 [9];
+
+- Electromagnetic environment class E2 [9].
+
+- Electromagnetic environment class E2 [9].
+
+Error limits Depending on the particle size and particle composition, the measuring instrument must exhibit an efficiency E over the entire measurement range within the limits specified in Table 1.
+
+Table 1: Counting efficiency of measuring instruments for nanoparticles Geometric mean mobility diameter Limits of efficiency, E 23 nm nanoparticles E &lt; 50 % 41 nm nanoparticles E &gt; 40 % 80 nm nanoparticles 70 % &lt; E &lt; 130 % 200 nm nanoparticles E &lt; 300 % 30 nm droplets of tetracontane E &lt; 5 % (number concentration up to 105 cm-3)
 
 Official measurement The mean value is obtained from three measured values which are determined as follows:
 
@@ -121,6 +121,48 @@ That made the ministry of Transport and Water management decide that DPF checkin
 
 At the time of writing this text (April 2022), 10 types of Particulate Number Counters have already received a Dutch national type approval certificate.
 
+### 2.2.2 Belgian regulations
+
+GOCA, the association of PTI centres in Belgium, also participated in the VERT association. Their research was focused on the detection of defective and manipulated DPFs. After an extensive 18-month study commissioned by the Flemish, Walloon and BrusselsCapital Region in Belgium, it was concluded that a new emission measurement that uses PN measurement instruments can reliably assess the quality of the DPF during the periodic technical inspection (PTI) of diesel vehicles. With the cooperation of the inspection centres, GOCA and its members evaluated 1006 diesel vehicles with a Euro 5 or higher Euro standard.
+
+Vehicle exhaust particulate emissions increase with age and mileage. A significant increase in PN emissions increase was observed especially after six years and/or after 150 000 km. As the costs for replacing or repairing a DPF can be high, some end users decide to remove it completely. Thanks to the use of PN meters and their high sensitivity, manipulations of DPFs will be easily detectable in the future.
+
+Contrary to PN counters, current opacimeters suffer from a poor detection limit. Practical tests showed that only 0.49 % of all vehicles were rejected because of an exceeded opacity standard in accordance with the current European PTI legislation (Directive 2014/45/EU [12]). None of the vehicles tested showed any problems via the EOBD MIL indicator. On the other hand, via a PN measurement, 8.7 % of these vehicles would be rejected with an assessment criterion of 2.5 × 105 cm-3. The detection rate of a PN measurement is therefore considerably better than that of an opacity test. Thus, if a stationary PN test is to be used for vehicle inspection, an opacity test as imposed by the European Directive 2014/45/EU [12], seems unnecessary. Furthermore, 86 % of the diesel vehicles with a Euro 5b or higher standard have low particulate emissions, namely lower than 5 × 104 cm-3, in contrast to a small number of vehicles that emit a lot more. For example, 1.9 % of the Euro 6 diesel vehicles in the test sample emitted more than 106 cm-3 particles. Such extremely high emission values were also observed when testing vehicles with removed DPF. The introduction of a PN inspection on diesel vehicles equipped with DPF, where the large polluters are detected and remedied, means that an enormous reduction in total PN emissions from diesel vehicles can be reached. With an assessment criterion of
+
+### 2.50 × 105 cm-3, a 90 % reduction in PN emissions can be
+
+achieved from the inspection of euro 5b and 6 diesel vehicles alone.
+
+These conclusions were the outcome of the study, together with an implementation file including the technical requirements of the measuring devices as worked out by the VERT association, as well as the Counting efficiency is defined as the particle number concentration reported by the measuring instrument under test divided by the particle number concentration reported by the reference instrument.
+
+metrological verifications and tests, a proposal for a test procedure based on a low idle test, and an assessment criterion.
+
+The three regions published the regulations in order to start with PN counting on diesel M1, N1 vehicles on
+
+## 1 July 2022. (Flemish part: BVR of 14 January 2022 –
+
+Belgisch Staatsblad 24255 of 24.03.2022 [13]; BrusselsCapital Region: BHR of 17 February 2022 - Belgisch Staatsblad 24273 of 24.03.2022 [14] and Walloon region: AGW 12 March 2022 - Belgisch Staatsblad 35106 of 14.04.2022 [15]). These requirements for the PN-PTI counters are the same as in the Netherlands, thus a type approval by NMi is also accepted by the Belgian authorities.
+
+### 2.2.3 Technical requirements
+
+- Ambient temperature range +5 to +40 °C;
+
+- Relative humidity up to 95 % RH;
+
+- Ambient pressure range 860 hPa to 1060 hPa;
+
+Counting efficiency Particle size Detection efficiency 23 nm ± 5 % 20 – 60 % 50 nm ± 5 % 60 – 130 % 80 nm ± 5 % 70 – 130 % 30 nm droplets of tetracontane: removal efficiency &gt; 95 % Response time The response time must be ≤ 15 s.
+
+Registration frequency The registration frequency must be at least 1 Hz.
+
+Maximum permissible error The maximum permissible error must be ±25 000 or ±25 % of real value (whichever is greater).
+
+Official measurement Limit 1 000 000 cm-3.
+
+seconds stabilization time, 15 seconds recording time, average over recording time.
+
+Fast fail if value exceeds 2 times the limit (2 000 000 cm-3).
+
 ### 2.3 Regulations in Germany
 
 Due to the increasing need for the identification of manipulated exhaust system and the detection of defective after-treatment components for diesel passenger cars, measurements for particle number (PN) were introduced for the very first time in the German PTI system. They will replace the opacity measurement for diesel vehicles from emission class EUR 6/VI at the beginning of 2023. Therefore, the national PTI directive sets a limit value for EUR VI/6 diesel vehicles of about 250 000 cm- ³ and defines a test procedure for checks in the field by the legal German vehicle inspection organization [16]. The PTI PN devices must be approved by national regulations in Germany. Two technical procedures have to be followed:
@@ -135,65 +177,19 @@ Additionally, the devices must fulfil all the general requirements of the German
 
 The main technical requirements are summarized below.
 
-Measuring range The measuring range for particle number concentration must be between 5 000 and 500 000 cm- ³ for particle sizes of 23 nm up to 200 nm in terms of solid soot particles.
-
 Measurement error limits The prescribed error limits for particle number concentration are ± 75 % of the measured value with at least 10 000 cm- ³. This relatively high error limit was chosen because a very large number of measuring devices will be expected. The associated large number of calibrations per year can only be realized by a multistage traceability chain (see Figure 1). Within each step of the traceability chain, the measurement uncertainty of the particle number standard increases and so does the achievable measurement uncertainty of the calibration for the PN-PTI counters. In the case of type examination, the PN devices must fulfil the following error limits:
 
 - Immunity to interference: ± 75 % of measured valued with at least 10 000 cm- ³.
 
-metrological verifications and tests, a proposal for a test procedure based on a low idle test, and an assessment criterion.
-
-The three regions published the regulations in order to start with PN counting on diesel M1, N1 vehicles on
-
-## 1 July 2022. (Flemish part: BVR of 14 January 2022 –
-
-Belgisch Staatsblad 24255 of 24.03.2022 [13]; BrusselsCapital Region: BHR of 17 February 2022 - Belgisch Staatsblad 24273 of 24.03.2022 [14] and Walloon region: AGW 12 March 2022 - Belgisch Staatsblad 35106 of 14.04.2022 [15]). These requirements for the PN-PTI counters are the same as in the Netherlands, thus a type approval by NMi is also accepted by the Belgian authorities.
-
-### 2.2.3 Technical requirements
-
-Measuring range The measuring range must be at least 5 000 cm-3 and up to 5 000 000 cm-3.
-
-Resolution Less than or equal to 1000 cm-3.
-
-Nominal operating conditions
-
-- Ambient temperature range +5 to +40 °C;
-
-- Relative humidity up to 95 % RH;
-
-- Ambient pressure range 860 hPa to 1060 hPa;
-
-- Mechanical environment class M2 [9];
-
-- Electromagnetic environment class E2 [9].
-
-Counting efficiency Particle size Detection efficiency 23 nm ± 5 % 20 – 60 % 50 nm ± 5 % 60 – 130 % 80 nm ± 5 % 70 – 130 % 30 nm droplets of tetracontane: removal efficiency &gt; 95 % Response time The response time must be ≤ 15 s.
-
-Registration frequency The registration frequency must be at least 1 Hz.
-
-Maximum permissible error The maximum permissible error must be ±25 000 or ±25 % of real value (whichever is greater).
-
-Official measurement Limit 1 000 000 cm-3.
-
-seconds stabilization time, 15 seconds recording time, average over recording time.
-
-Fast fail if value exceeds 2 times the limit (2 000 000 cm-3).
-
 15 Official measurement procedure for PTI In 2021, a new procedure for PTI of diesel passenger cars (class EUR 6/VI) was published in the national PTI directive [16]. There is a warm up time for about 60 s in which an acceleration is carried out (activation of exhaust gas recirculation system) and then three consecutive measurements for every 30 s are measured by the PTI particle number counter. The mean of all three single intervals will be chosen as the reference value for pass or fail criteria within the stated measurement uncertainties. In general, two criteria have to be demonstrated, a fast pass criterion is achieved if the particle number emission stays below 50 000 cm- ³ in the first period after a warming up phase. In the second period, a passed limit value is achieved if concentration is below 250 000 cm-3 and a fail criterion when the limit value is above 250 000 cm- ³.
-
-## 3 Towards a harmonization of the PN-PTI
-
-measurements in Europe National Measurement Institutes (NMIs) in Europe and elsewhere have decided to standardize and validate their primary and secondary standards at high particle number concentrations, i.e. up to several hundred thousand particles per cm3, to meet the demands of the new PTI scheme. With this aim, an international intercomparison (Euramet Pilot Study 1480) with NMIs from Europe and Asia will take place at PTB, Germany, at the end of 2022. Moreover, the Joint Research Centre of the EU is currently working on the harmonization of the PN-PTI regulations in Europe. As more countries introduce PN measurements for the periodic technical inspection of vehicles, standardization efforts will need to be intensified and geared towards ensuring international implementation of the regulations through wide consensus. To this end, the OIML TC 16/SC 1/p4 Project Group is able to play an important role.
-
-## 4 Summary and conclusions
-
-As opposed to opacity meters, PN-measuring instruments can efficiently detect even fine “cracks” in DPFs
-
-- Measurement stability and accuracy with laboratory conditions except immunity to interference ± 25 % of measured value with at least 5 000 cm- ³.
 
 - Measurements against a reference device with real exhaust gas emissions: ± 50 % of measured value with at least 5 000 cm- ³.
 
 For particle counting efficiency at different monodisperse electrical mobility diameters, see Table 2. The counting efficiency for PN-PTI devices during type examination at PTB is related to the requirements for Portable Emission Measurement Systems (PEMS) introduced in 2017 by the European Commission for Real Driving Emissions [20]. The counting efficiency is validated with monodisperse soot aerosols under laboratory conditions against reference particle number counters.
+
+## 3 Towards a harmonization of the PN-PTI
+
+measurements in Europe National Measurement Institutes (NMIs) in Europe and elsewhere have decided to standardize and validate their primary and secondary standards at high particle number concentrations, i.e. up to several hundred thousand particles per cm3, to meet the demands of the new PTI scheme. With this aim, an international intercomparison (Euramet Pilot Study 1480) with NMIs from Europe and Asia will take place at PTB, Germany, at the end of 2022. Moreover, the Joint Research Centre of the EU is currently working on the harmonization of the PN-PTI regulations in Europe. As more countries introduce PN measurements for the periodic technical inspection of vehicles, standardization efforts will need to be intensified and geared towards ensuring international implementation of the regulations through wide consensus. To this end, the OIML TC 16/SC 1/p4 Project Group is able to play an important role.
 
 Operating conditions PN-PTI devices must work between:
 
@@ -218,6 +214,8 @@ fi ze 23 nm ting efficiency 20 % ounting efficiency 60 %
 70 nm 100 nm 200 nm 70 % 50 % 130 % 130 % 200 %
 
 ![](../figures/fig-p016-01.png)
+
+The measurement protocol for the new periodic technical inspection needs therefore to be harmonized in Europe to ensure fair and effective implementation of regulations across the continent.
 
 ## References
 

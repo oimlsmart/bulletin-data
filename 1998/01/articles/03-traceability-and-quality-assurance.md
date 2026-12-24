@@ -33,8 +33,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-DR. D. KISETS, National Physical Laboratory, Jerusalem, Israel
-
 Abstract
 
 Two kinds of traceability hierarchies exist which interact to give the quality of measuring instruments or other entity: the tree of quality characteristics and the measurement traceability chains which ensure traceable measurements of all characteristics.

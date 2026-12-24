@@ -159,6 +159,20 @@ LIAISON ACTIVITIES Expert Group Meetings on Global Quality Tools IAN DUNMILL, BI
 
 ![](../figures/fig-p060-05.png)
 
+The outputs of the EGM were as follows:
+
+Expert feedback was obtained on the QI4SD Index Methodology, which validated its approach, but which also identified a number of minor areas for improvement which could be incorporated into the next edition of the Index.
+
+Some areas for improvement and fine-tuning of the QI4SD Index were identified. These areas include data collection, methodology, a redefinition of some indicators, and the inclusion of QI dimensions not adequately addressed in the first iteration of the Index, such as market surveillance.
+
+The EGM importantly enabled broader UNIDO engagement with INetQI and Member States’ technical counterparts. The EGM also encouraged broader dissemination and recognition of the value of the QI4SD index by UNIDO, INetQI, and Member States.
+
+The EGM was attended by participants from the INetQI organisations who were involved in bilateral meetings and discussions during the development of the first iteration of the QI4SD Index:
+
+International Organization for Standardisation (ISO) International Electrotechnical Commission (IEC) International Telecommunications Union (ITU) International Bureau of Weights and Measures (BIPM) International Organization of Legal Metrology (OIML) International Accreditation Forum (IAF) United Nations Economic Commission for Europe (UNECE) The International Certification Network (IQNet)
+
+![](../figures/fig-p061-01.png)
+
 EGM on Digital Transformation of National Standards Bodies (NSBs) Background Digital Transformation is described as a process that leverages digital technologies to foster organisational changes in areas such as strategy, business models, processes, leadership, and culture, all with the goal of adding value to society. On the other hand, digitisation is primarily about using technology to enhance efficiency, reduce costs, and optimise operations within an organisation. UNIDO is conscious of the relevance of standardisation as one of the pillars of quality infrastructure, and developed a methodology for undertaking a Digital Maturity Assessment, as a more precise and secure first stage of the digital transformation journey for national standards bodies.
 
 Objectives of the Expert Group Meeting (EGM) The EGM had three main objectives:
@@ -173,20 +187,6 @@ Digital Transformation of NSBs and its application in different countries, follo
 
 its improvement.
 
-The outputs of the EGM were as follows:
-
 Expert feedback was obtained on the NSB digital transformation methodology, with clear areas for improvement and potential expansion to include other quality infrastructure (QI) institutions and services (metrology, accreditation, conformity assessment etc.). The common methodology was validated.
 
 The implementation of the practical results achieved by more mature projects was explained and discussed. A key follow-up action following the EGM will be the development of a document outline setting out the entire methodology, together with the process and steps towards developing a roadmap for the digitalisation of NSBs. - The outputs of the EGM were as follows:
-
-Expert feedback was obtained on the QI4SD Index Methodology, which validated its approach, but which also identified a number of minor areas for improvement which could be incorporated into the next edition of the Index.
-
-Some areas for improvement and fine-tuning of the QI4SD Index were identified. These areas include data collection, methodology, a redefinition of some indicators, and the inclusion of QI dimensions not adequately addressed in the first iteration of the Index, such as market surveillance.
-
-The EGM importantly enabled broader UNIDO engagement with INetQI and Member States’ technical counterparts. The EGM also encouraged broader dissemination and recognition of the value of the QI4SD index by UNIDO, INetQI, and Member States.
-
-The EGM was attended by participants from the INetQI organisations who were involved in bilateral meetings and discussions during the development of the first iteration of the QI4SD Index:
-
-International Organization for Standardisation (ISO) International Electrotechnical Commission (IEC) International Telecommunications Union (ITU) International Bureau of Weights and Measures (BIPM) International Organization of Legal Metrology (OIML) International Accreditation Forum (IAF) United Nations Economic Commission for Europe (UNECE) The International Certification Network (IQNet)
-
-![](../figures/fig-p061-01.png)

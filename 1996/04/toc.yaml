@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-technique.md
   title_en: ■ technique
 - seq: 2
   pubid: OIML Bulletin 1996-04-02
@@ -49,7 +49,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-software-verification-for-measuring-instruments-a-european.md
 - seq: 3
   pubid: OIML Bulletin 1996-04-03
   slug: using-networks-to-study-and-control-the-maintenance-and
@@ -66,7 +66,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-using-networks-to-study-and-control-the-maintenance-and.md
 - seq: 4
   pubid: OIML Bulletin 1996-04-04
   slug: practical-problems-of-using-non-automatic-weighing
@@ -83,7 +83,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-practical-problems-of-using-non-automatic-weighing.md
 - seq: 5
   pubid: OIML Bulletin 1996-04-05
   slug: evolutions
@@ -97,7 +97,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-evolutions.md
 - seq: 6
   pubid: OIML Bulletin 1996-04-06
   slug: standard-type-approval-and-test-certificates-p-eekhout
@@ -113,7 +113,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-standard-type-approval-and-test-certificates-p-eekhout.md
 - seq: 7
   pubid: OIML Bulletin 1996-04-07
   slug: accreditation-of-the-inimet-testing-laboratory
@@ -130,7 +130,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-accreditation-of-the-inimet-testing-laboratory.md
 - seq: 8
   pubid: OIML Bulletin 1996-04-08
   slug: goals-and-approaches-for-legal-metrology-development
@@ -146,7 +146,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-goals-and-approaches-for-legal-metrology-development.md
 - seq: 9
   pubid: OIML Bulletin 1996-04-09
   slug: slow-speed-weigh-in-motion-how-it-has-evolved-and-why-l-f
@@ -162,7 +162,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-slow-speed-weigh-in-motion-how-it-has-evolved-and-why-l-f.md
 - seq: 10
   pubid: OIML Bulletin 1996-04-10
   slug: update
@@ -176,7 +176,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-update.md
   title_en: ■ update
 - seq: 11
   pubid: OIML Bulletin 1996-04-11
@@ -193,7 +193,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-oiml-meetings-oiml-certificate-system.md
 - seq: 12
   pubid: OIML Bulletin 1996-04-12
   slug: metrology-for-health-france-is-now-equipped-with-a
@@ -210,7 +210,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-metrology-for-health-france-is-now-equipped-with-a.md
 edge_cases:
   multi_article_pages: []
   bilingual_pairs: []

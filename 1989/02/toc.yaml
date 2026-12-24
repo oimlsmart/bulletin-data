@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-1789-1889-1989-turgot-condorcet-et-la-recherche-d-une-mesure.md
   title_fr: 1789 - 1889 - 1989 Turgot, Condorcet et la recherche d’une mesure universelle,
     par L. MARQUET
 - seq: 2
@@ -49,7 +49,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-la-metrologie-legale-sous-la-revolution-francaise-par-b.md
   title_fr: La métrologie légale sous la Révolution française, par B. ATHANÉ
 - seq: 3
   pubid: OIML Bulletin 1989-02-03
@@ -66,7 +66,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-legal-metrology-under-the-french-revolution.md
   title_en: Legal metrology under the French Revolution
 - seq: 4
   pubid: OIML Bulletin 1989-02-04
@@ -85,7 +85,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-le-chevalier-delambre-1889-1989-centenary-of-national-metric.md
 - seq: 5
   pubid: OIML Bulletin 1989-02-05
   slug: royaume-lini-the-yard-and-the-pound-a-short-history-by-s
@@ -102,7 +102,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-royaume-lini-the-yard-and-the-pound-a-short-history-by-s.md
 - seq: 6
   pubid: OIML Bulletin 1989-02-06
   slug: international-comparisons-of-standards-1820-1850-by-a-thulin
@@ -119,7 +119,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-international-comparisons-of-standards-1820-1850-by-a-thulin.md
 - seq: 7
   pubid: OIML Bulletin 1989-02-07
   slug: litterature-sur-la-metrologie-historique
@@ -135,7 +135,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-litterature-sur-la-metrologie-historique.md
   title_fr: Littérature sur la métrologie historique
 - seq: 8
   pubid: OIML Bulletin 1989-02-08
@@ -152,7 +152,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-literature-on-historical-metrology.md
 - seq: 9
   pubid: OIML Bulletin 1989-02-09
   slug: reunions-oiml
@@ -168,7 +168,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-reunions-oiml.md
   title_fr: Réunions OIML
 - seq: 10
   pubid: OIML Bulletin 1989-02-11
@@ -185,7 +185,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-publications-liste-complete-a-jour.md
   title_fr: 'Publications : Liste complète à jour'
 - seq: 11
   pubid: OIML Bulletin 1989-02-12
@@ -202,7 +202,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 12
   pubid: OIML Bulletin 1989-02-13
@@ -219,7 +219,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 13
   pubid: OIML Bulletin 1989-02-14
@@ -236,7 +236,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-adresses-des-services-des-membres-correspondants.md
   title_fr: Adresses des Services des Membres Correspondants
 edge_cases:
   multi_article_pages: []

@@ -46,11 +46,23 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-**MRS. LOON KHOO**
+- Measurement of uncertainty in legal metrology.
+
+J Consideration be given to organizing a seminar/ workshop for training providers in legal metrology 3throughout the region.
+
+J Consideration also be given in the future to organizing training courses on:
+
+- High capacity weighing;
+
+- High capacity flow measurement;
 
 The Seventh meeting of the Asia-Pacific Legal Metrology Forum and Working Group meetings were held at the Grand Hotel, Taipei, Chinese Taipei on 2–4 October 2000.
 
 Mr. Ruey-Jong Chen, Vice-Minister for Economic Affairs (Chinese Taipei) officiated at the opening ceremony. He highlighted the achievements of the APLMF, which has provided a forum for measurement authorities in the Asia-Pacific area to exchange their experience in the area of legal measurements, and emphasized the need to unify the system of measurements and the promotion of cooperation between economies.
+
+J A workshop or seminar be run on accreditation and quality certification on legal metrology aimed at highlighting possible issues, in particular those concerning: RLMO MEETING Seventh meeting of the Asia-Pacific Legal Metrology Forum (APLMF) 2–4 October 2000 Grand Hotel Taipei, Chinese Taipei MRS. LOON KHOO, APLMF Secretariat Welcome address by Mr. John Birch AM, APLMF President
+
+![](../figures/fig-p044-01.png)
 
 In his welcome address to delegates, Mr. John Birch AM, President of the APLMF, emphasized the role of legal metrology and the relationship between the government and metrology in the area of measurement for trade in commodities. He highlighted the role of the APLMF in facilitating trade and in developing trust and confidence amongst members through Forum activities and programs.
 
@@ -68,47 +80,17 @@ J Ensure that areas of inconsistency between economies identified through the re
 
 J An APLMF train-the-trainer course for the verification of fuel dispensers and LPG dispensers be completed, trialed and run in China in March 2001.
 
-J A workshop or seminar be run on accreditation and quality certification on legal metrology aimed at highlighting possible issues, in particular those concerning: RLMO MEETING Seventh meeting of the Asia-Pacific Legal Metrology Forum (APLMF) 2–4 October 2000 Grand Hotel Taipei, Chinese Taipei MRS. LOON KHOO, APLMF Secretariat Welcome address by Mr. John Birch AM, APLMF President
-
-![](../figures/fig-p044-01.png)
-
 Seventh APLMF Meeting and Working Group Meetings Front row, left to right:
 
 Ms. Angela Chang, Chinese Taipei Mr. H. Prawoko, Indonesia Mr. Gunaryo, Indonesia Mr. G. Faber, CIML President Mr. Ruey-Long Chen, Vice Minister of Economic Affairs, Chinese Taipei Mr. John Birch AM, APLMF President Mr. Neng Jong-Lin, Chinese Taipei Mr. J.F. Magaña, Appointed BIML Director Mrs. Loon Khoo, APLMF Secretary of medical measuring instruments, particularly sphygmomanometers. It was noted that Austria held the secretariat for this OIML Recommendation (R 16) and could be invited to give the presentation. J Conduct a study of the Rice Measurement Control System of Japan in the last week of August 2001.
-
-J Seek funding from the APEC SCSC to continue the project after the study tour of Japan.
-
-J APLMF support the OIML revision of its Recommendation on taximeters (R 21). J The report on nonautomatic weighing instruments, which had been finalized and circulated to members, be sent for publication in the OIML Bulletin. J The report on load cells be finalized and circulated to members.
-
-J The intercomparison testing of mass standards and master meters commence as soon as possible.
-
-J The OIML be requested to finalize the revision of Document D 1 Law on Metrology.
-
-J Consider ways to involve consumers in Forum activities.
-
-J Support the work of OIML TC 3/SC 5 Conformity Assessment in developing the Mutual Acceptance Arrangements (MAA) on Test Reports.
-
-J Survey action being taken by member economies to ensure compliance of production instruments with type.
-
-J Survey members on the establishment of a Working Group on the application of weighing bulk commodity shipping to replace draft survey.
 
 - Certifiers of private sector verifiers of weighing and measuring equipment; and
 
 - Certification of packers of goods packed by measure.
 
-J Training priority be given to the following areas:
-
-- High capacity weighing;
-
-- High capacity flow measurement;
-
 - Goods packed by measure; and
 
-- Measurement of uncertainty in legal metrology.
-
-J Consideration be given to organizing a seminar/ workshop for training providers in legal metrology 3throughout the region.
-
-J Consideration also be given in the future to organizing training courses on:
+J Training priority be given to the following areas:
 
 - Standards laboratories officers training;
 
@@ -125,3 +107,19 @@ J The APLMF note the development in OIML and WELMEC on revision of requirements 
 J A speaker be invited to address the next Forum meeting on the importance of metrological control
 
 ![](../figures/fig-p045-01.png)
+
+J Seek funding from the APEC SCSC to continue the project after the study tour of Japan.
+
+J APLMF support the OIML revision of its Recommendation on taximeters (R 21). J The report on nonautomatic weighing instruments, which had been finalized and circulated to members, be sent for publication in the OIML Bulletin. J The report on load cells be finalized and circulated to members.
+
+J The intercomparison testing of mass standards and master meters commence as soon as possible.
+
+J The OIML be requested to finalize the revision of Document D 1 Law on Metrology.
+
+J Consider ways to involve consumers in Forum activities.
+
+J Support the work of OIML TC 3/SC 5 Conformity Assessment in developing the Mutual Acceptance Arrangements (MAA) on Test Reports.
+
+J Survey action being taken by member economies to ensure compliance of production instruments with type.
+
+J Survey members on the establishment of a Working Group on the application of weighing bulk commodity shipping to replace draft survey.

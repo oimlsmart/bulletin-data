@@ -28,6 +28,10 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
+Resolutions of the 15th WELMEC Committee Meeting The WELMEC Committee, meeting in Warsaw on 23 and 24 September 1999 Welcomes Slovenia, the new Associate Member;
+
+Approves unanimously the amended Memorandum of Understanding; Instructs the Secretariat to republish the Type Approval Agreement with annexes amended to reflect information provided by Members;
+
 Dr. Bennett opened the 15th WELMEC Committee Meeting by welcoming the Committee as well as Dr.
 
 Skubic from the new WELMEC Associate Member country of Slovenia. Speaking on behalf of GUM, Dr.
@@ -41,6 +45,8 @@ WELMEC has made significant progress and achieved much since its last Meeting. T
 ii) MID - With Ms. Buckley’s departure from the European Commission it was not clear when progress would be made with the MID. WELMEC could most usefully contribute to progress with the technical annexes through WG 8. iii) Notified Bodies - (a) on the issue of coordination, Dr. Bennett had discussed with Ms. Buckley the possibility of the Commission appointing WELMEC to coordinate Notified Bodies for EC verification. However Dr. Bennett indicated that he would be looking to re-open this discussion with DG III.
 
 (b) With regards to EN 45000 series, EA are preparing guidance notes on the application of EN 45004, EN 45011 and EN 45012. Mr. Koch attended all three EA meetings on this matter this year. Dr. Bennett said that the application of standards was of interest to WG 2 and WG 4. From Mr. Koch’s report it was clear that the guidance on EN 45011 was near completion. Dr. Bennett suggested that WELMEC take a closer look at these guides, concentrating on legal metrology for notified bodies carrying out type approval and whether WELMEC ought to produce guides on the EN 45000 series applicable to legal metrology.
+
+Dr. Bennett suggested that WG 4 be the main focus for input from WELMEC into EA discussions and on EA guidance documents on standards. The Committee invited WG 4 to develop a work program and revise its Terms of Reference to incorporate this relationship with EA.
 
 iv) WELMEC Working Groups - Dr. Bennett showed the Committee that there was potentially some overlap in the work carried out by the working groups by citing the examples of WG 2 and WG 4, and of WG 5 and WG 6 on (market surveillance and pre-packages). One such way to avoid duplication of work was good communication, which could be aided by Working Groups having their own pages on the Internet. Dr. Bennett said that it would be possible for Working Groups to have their own secure pages on the WELMEC web site, otherwise Working Group chairmen could create their own web site provided they observed the following criteria:
 
@@ -70,8 +76,6 @@ There was some discussion over WELMEC guides possibly having an input into OIML 
 
 Reports were then given by the various WELMEC Working Groups. On the subject of WG 4, Mr. Lindløv said that WELMEC 3 (Guide for the assessing and operation of Notified Bodies performing conformity assessment according to the Directive 90/384/EEC) was now published. On the issue of uncertainty in legal metrology, Mr. Lindløv suggested that WG 4 ought to establish a sub-group to tackle the matter: Bernard Athané supported such a sub-group, which could represent European views at an international level, thus enabling OIML to progress its work on uncertainties throughout the world.
 
-Dr. Bennett suggested that WG 4 be the main focus for input from WELMEC into EA discussions and on EA guidance documents on standards. The Committee invited WG 4 to develop a work program and revise its Terms of Reference to incorporate this relationship with EA.
-
 Mr. Klenovsky´ informed the Committee that Euromet met in Prague last May, where it approved a change to its MoU and widened its membership. Euromet is in the process of preparing guidance on inter-comparisons and might seek to obtain legal status in future to help in European assistance programs. The next meeting in 2000 is due to take place in Turkey. Mr. Birch spoke on behalf of the APLMF and Mr. Athané on behalf of the OIML.
 
 Mr. Magana said that he would like to discuss the issue of programmes of technical assistance at the next WELMEC Committee meeting. He said that the Commission and CEN were looking to set up a legal entity to manage all the technical assistance programmes and that perhaps WELMEC ought to take stock of the program and possibly set up a database of experts. Mr. Magana said he would try to circulate some proposals for possible actions to the Committee.
@@ -83,10 +87,6 @@ Mr. Lindløv re-confirmed his offer on behalf of the Norwegian Metrology and Acc
 Dr. Bennett thanked Mr. Lindløv for his offer and the Committee accepted the invitation.
 
 The Committee approved the Resolutions (see insert) and Dr. Bennett thanked Dr. Mordzinski, Mrs KlarnerSniadowska and the staff from GUM for organizing the meeting and their kind hospitality; he looked forward to meeting in Oslo next year. K Resolutions of the 15th WELMEC Committee Meeting overleaf E
-
-Resolutions of the 15th WELMEC Committee Meeting The WELMEC Committee, meeting in Warsaw on 23 and 24 September 1999 Welcomes Slovenia, the new Associate Member;
-
-Approves unanimously the amended Memorandum of Understanding; Instructs the Secretariat to republish the Type Approval Agreement with annexes amended to reflect information provided by Members;
 
 Instructs the Chairman to seek ways to improve communication and cooperation with other regional legal metrology groups;
 

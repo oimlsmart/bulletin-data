@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-structure-du-nouveau-bureau-federal-des-poids-et-mesures-par.md
   title_fr: Structure du nouveau Bureau fédéral des Poids et Mesures, par H. KÖNIG
     — Suisse
 - seq: 2
@@ -50,7 +50,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-cinq-annees-de-participation-francaise-aux-travaux-de-l.md
   title_fr: 'Cinq années de participation française aux travaux de l’Organisation
     Internationale de Métrologie Légale : Apports et profits, par F. VIAUD — France'
 - seq: 3
@@ -69,7 +69,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-la-productivite-d-un-service-des-poids-et-mesures-par-e.md
   title_fr: La productivité d'un Service des Poids et Mesures, par E. MENNA — Italie
 - seq: 4
   pubid: OIML Bulletin 1966-03-04
@@ -84,7 +84,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 5
   pubid: OIML Bulletin 1966-03-05
@@ -99,7 +99,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-compte-rendu-de-e-w-all-wright-bureau-international-de.md
   title_fr: Compte rendu de E.W. ALL WRIGHT, Bureau International de Métrologie Légale,
 - seq: 6
   pubid: OIML Bulletin 1966-03-06
@@ -115,7 +115,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-sur-le-developpement-de-la-verification-des-compteurs-d.md
   title_fr: sur le développement de la vérification des compteurs d'énergie électrique
     au Japan.
 - seq: 7
@@ -133,7 +133,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-nouvel-etat-membre-israel.md
   title_fr: 'Nouvel Etat-Membre : ISRAËL'
 - seq: 8
   pubid: OIML Bulletin 1966-03-09
@@ -150,7 +150,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-nouveaux-membres-du-comite-international-de-metrologie.md
   title_fr: Nouveaux Membres du Comité International de Métrologie Légale
 - seq: 9
   pubid: OIML Bulletin 1966-03-10
@@ -168,7 +168,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-accord-sur-les-liaisons-et-la-collaboration-entre-l.md
   title_fr: Accord sur les liaisons et la collaboration entre l'Organisation Internationale
     de Métrologie
 - seq: 10
@@ -184,7 +184,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-legale-et-l-organisation-internationale-de-normalisation.md
   title_fr: Légale et l'Organisation Internationale de Normalisation
 - seq: 11
   pubid: OIML Bulletin 1966-03-12
@@ -201,7 +201,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-nomination-m-m-m-salama-republique-arabe-unie.md
   title_fr: 'Nomination : M. M.M. SALAMA, République Arabe Unie'
 - seq: 12
   pubid: OIML Bulletin 1966-03-13
@@ -218,7 +218,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-mise-a-la-retraite-m-le-directeur-j-w-beunder-pays-bas6.md
   title_fr: 'Mise à la retraite : M. le Directeur J.W. BEUNDER, Pays-Bas6'
 - seq: 13
   pubid: OIML Bulletin 1966-03-14
@@ -236,7 +236,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-soixante-douzieme-conference-annuelle-de-the-institute-of.md
 - seq: 14
   pubid: OIML Bulletin 1966-03-15
   slug: reunion-du-comite-international-de-metrologie-legale-rappel
@@ -252,7 +252,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-reunion-du-comite-international-de-metrologie-legale-rappel.md
   title_fr: Réunion du Comité International de Métrologie Légale (rappel)
 - seq: 15
   pubid: OIML Bulletin 1966-03-17
@@ -269,7 +269,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 16
   pubid: OIML Bulletin 1966-03-18
@@ -286,7 +286,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
 - seq: 17
   pubid: OIML Bulletin 1966-03-19
@@ -303,7 +303,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages:

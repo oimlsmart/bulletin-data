@@ -31,6 +31,10 @@ series_continuation: false
 
 **8th APLMF Meeting, Meeting of the Regional Groups 12–16 November 2001, Auckland (New Zealand), AYAKO TANIGUCHI**
 
+- High-capacity weighing;
+
+- Meeting of the Regional Groups 12–16 November 2001 Auckland (New Zealand) AYAKO TANIGUCHI, APLMF Secretariat
+
 Eighth Meeting of the Asia-Pacific Legal Metrology Forum (APLMF) November 13 to 15, 2001 The Eighth Asia-Pacific Legal Metrology Forum (APLMF) and Working Group (WG) meetings were held in the Hyatt Regency Hotel, Auckland, New Zealand, from November 13 to 15, 2001, hosted by the Ministry of Consumer Affairs, New Zealand. A total of 76 delegates and observers attended the meetings.
 
 Delegates from the following nineteen APLMF economies were present: Australia, Brunei Darussalam, Cambodia, Canada, PR China, Hong Kong China, Indonesia, Japan, Republic of Korea, Laos PDR, Malaysia, New Zealand, Papua New Guinea, Russia, Singapore, Chinese Taipei, Thailand, USA and Vietnam. The following five international and regional organizations attended as observers: the Asia-Pacific Laboratory Accreditation Cooperation (APLAC), the Association of South East Asian Nations (ASEAN) secretariat, the BIML, the Cooperation for Metrology (COOMET), and the Southern African Development Community Cooperation in Legal Metrology (SADCMEL).
@@ -49,6 +53,8 @@ Mr. John Birch, President of the APLMF, reported on the progress of programs and
 
 APLMF Work Program for 2002–2003 The Working Group on Goods Packed by Measure seeks to:
 
+The Working Group on Training seeks to:
+
 - Follow up on the recent survey of APLMF economies seeking to establish the contact for goods packed by measure within each economy.
 
 - Prepare and publish a register of officials who are the contacts in each economy for goods packed by measure.
@@ -65,9 +71,7 @@ RLMO MEETING ACCOUNTS
 
 - 8th APLMF Meeting
 
-- Meeting of the Regional Groups 12–16 November 2001 Auckland (New Zealand) AYAKO TANIGUCHI, APLMF Secretariat
-
-The Working Group on Training seeks to:
+- Goods packed by measure; and
 
 - Conduct the Train-the-Trainer courses for verifying Non-Automatic Weighing Instruments (NAWIs) in Hanoi from April 8 to 13, 2002.
 
@@ -135,33 +139,11 @@ The APLMF Members seek to:
 
 - Exchange information with other regional legal metrology organizations (RLMOs) and attend coordinating meetings with RLMOs.
 
-The new APLMF President and Secretariat members are:
-
-- Dr. Akira Ooiwa, APLMF President, Director, Mechanical Metrology Division, NMIJ AIST.
-
-- Mr. Kazuo Neda, APLMF Executive Secretary, Director, Legal Weighing Metrology Division, NMIJ AIST.
-
-- Ayako Taniguchi, APLMF Secretary, International Metrology Cooperation Office, International Affairs Department, NMIJ AIST.
-
-APLMF Honorary Member APLMF members thanked Mr. John Birch, immediate past President of the APLMF, and Mrs. Loon Khoo, the former Secretary, for their contributions and commitment to the development and work of the APLMF. They also agreed to appoint Mr. Birch an Honorary Member of the APLMF in recognition of his outstanding service as a President from 1994 to 2001.
-
-APLMF Executive Committee Members APLMF Executive Committee members introduced were Canada, Japan (APLMF President and Secretariat), New Zealand (host economy for 2001), Vietnam (host economy for 2002), and Mr. John Birch AM (former APLMF President).
-
-Ninth and Tenth APLMF meetings Mr. Bui Quy Long, delegate from Vietnam, proposed on behalf of the Vietnamese delegation that the APLMF members hold the Ninth APLMF and WG meetings in November 2002 in Ho Chi Minh City. This is in association with the APMP General Assembly and the meeting of the ASEAN Working Group on Legal Metrology.
-
-Dr. Akira Ooiwa, the new APLMF President, also proposed to the members that Japan would like to host the Tenth APLMF and WG meetings in 2003 in Kyoto, Japan, in association with the CIML Meeting.
-
-Meetings of the Regional Groups ASEAN Working Group on Legal Metrology (WGLM) On November 12, 2001, the ASEAN Working Group on Legal Metrology held its first meeting prior to the
-
 - Consider organizing a conference on “The Future of Legal Metrology.”
 
 - Consider organizing training courses in support of international trade on:
 
-- High-capacity weighing;
-
 - High-capacity flow measurements;
-
-- Goods packed by measure; and
 
 - Measurement uncertainty in legal metrology.
 
@@ -190,6 +172,24 @@ Working Group meetings On November 13, 2001, Working Group meetings were held on
 Topic for discussion Ms. Lesley Harwood, advisor on consumer representation, Ministry of Consumer Affairs, New Zealand, was invited to the meeting and spoke on “Consumer involvement in legal metrology.”
 
 Major issues New President and Secretariat for the APLMF APLMF members were informed that effective January 1, 2002, the APLMF Presidency and Secretariat would be transferred from the National Standards Commission (NSC), Australia, to the National Metrology Institute of Japan (NMIJ) in the National Institute of Advanced Industrial Science and Technology (AIST), Japan.
+
+The new APLMF President and Secretariat members are:
+
+- Ayako Taniguchi, APLMF Secretary, International Metrology Cooperation Office, International Affairs Department, NMIJ AIST.
+
+APLMF Honorary Member APLMF members thanked Mr. John Birch, immediate past President of the APLMF, and Mrs. Loon Khoo, the former Secretary, for their contributions and commitment to the development and work of the APLMF. They also agreed to appoint Mr. Birch an Honorary Member of the APLMF in recognition of his outstanding service as a President from 1994 to 2001.
+
+APLMF Executive Committee Members APLMF Executive Committee members introduced were Canada, Japan (APLMF President and Secretariat), New Zealand (host economy for 2001), Vietnam (host economy for 2002), and Mr. John Birch AM (former APLMF President).
+
+Ninth and Tenth APLMF meetings Mr. Bui Quy Long, delegate from Vietnam, proposed on behalf of the Vietnamese delegation that the APLMF members hold the Ninth APLMF and WG meetings in November 2002 in Ho Chi Minh City. This is in association with the APMP General Assembly and the meeting of the ASEAN Working Group on Legal Metrology.
+
+- Dr. Akira Ooiwa, APLMF President, Director, Mechanical Metrology Division, NMIJ AIST.
+
+- Mr. Kazuo Neda, APLMF Executive Secretary, Director, Legal Weighing Metrology Division, NMIJ AIST.
+
+Dr. Akira Ooiwa, the new APLMF President, also proposed to the members that Japan would like to host the Tenth APLMF and WG meetings in 2003 in Kyoto, Japan, in association with the CIML Meeting.
+
+Meetings of the Regional Groups ASEAN Working Group on Legal Metrology (WGLM) On November 12, 2001, the ASEAN Working Group on Legal Metrology held its first meeting prior to the
 
 Eighth APLMF and WG meetings in Auckland, New Zealand. Officials attended from Brunei Darussalum, Cambodia, Indonesia, Lao PDR, Malaysia, Singapore, Thailand, and Vietnam and a representative from the ASEAN secretariat and observers from Australia and New Zealand also attended. They discussed the terms of reference of the Working Group and proposed a work program for consideration at the next ACCSQ meeting in 2002.
 

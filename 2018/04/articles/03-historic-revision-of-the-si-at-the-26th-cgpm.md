@@ -65,25 +65,31 @@ source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---
 
-**REVISED SI**
-
-# Historic Revision of the SI at the 26th CGPM
-
-![](../figures/fig-p019-01.png)
-
 ## Statement from the Director of the BIPM, Dr. Martin J.T. Milton
 
 ### *A historic milestone*
 
 World Metrology Day, held on 20 May 2018, was the first step towards the historic revision of the International System of Units (SI); a change that was eagerly awaited by the entire international metrology community and which represents one of the most significant changes to the SI since its creation.
 
+# Historic Revision of the SI at the 26th CGPM
+
+![](../figures/fig-p019-01.png)
+
 This landmark decision was taken on the final day of the 26th meeting of the General Conference on Weights and Measures (CGPM), which was held at the Palais des Congrès in Versailles from 13 to 16 November 2018, when the BIPM Member States were asked to vote for the adoption of a Resolution that redefined four of the seven base units of the SI.
 
 The revision of the SI also marks the end of the link between the SI and artefacts. The International System of Units (SI), which has been under the responsibility of the International Bureau of Weights and Measures (BIPM) since its adoption by the 11th CGPM in 1960, superseded over the Metric System, which was one of the most important legacies of the French Revolution.
 
+The International System of Units (SI) has its origin back in 1875 with the signing of the international Metre Convention when 17 foundation signatory States formally agreed to accept a common international measurement system. Their motivation was to facilitate international trade, commerce and scientific exchange, and the same remains true today.
+
+![](../figures/fig-p019-02.png)
+
+The International System of Units (SI) is a globally-agreed system of measurements. The SI has seven base units and a number of derived units defined in terms of the base units. The SI units express measurement results for any quantity, like physical size, temperature or time.
+
 Today, the SI is the legal system of units in use in almost all countries around the world. This revision of the SI is the culmination of many years of intensive scientific cooperation between the National Metrology Institutes and the BIPM.
 
 ### *Redefined units*
+
+**REVISED SI**
 
 In November 2018, the definitions of four units (the kilogram, the ampere, the kelvin and the mole) were revised. The definitions of all the units of the revised SI are linked to physical constants, which will guarantee their stability and universality. The kilogram, the last unit to be defined from an artefact (the famous international prototype of the kilogram, sanctioned by the first CGPM in 1889 and kept at the Pavillon de Breteuil), will henceforth be linked to the Planck constant.
 
@@ -91,19 +97,14 @@ The new definitions use ‘the rules of nature to create the rules of measuremen
 
 ## Statement from the President of the CIPM, Dr. B.D. Inglis
 
-The International System of Units (SI) has its origin back in 1875 with the signing of the international Metre Convention when 17 foundation signatory States formally agreed to accept a common international measurement system. Their motivation was to facilitate international trade, commerce and scientific exchange, and the same remains true today.
-
-![](../figures/fig-p019-02.png)
-
-**International Prototype of the Kilogram**
-*Photo courtesy BIPM*
-
-![](../figures/fig-p020-01.png)
-
 **Scientist preparing the BIPM Kibble balance for a measurement**
 *Photo courtesy BIPM*
 
 The Metric System was envisioned to be “for all people for all time”. From its outset it sought to ensure long-term stability by defining the units in terms of internationally agreed “constants of nature” instead of an arbitrary reference. The metre was originally defined as the 10 millionth part of the quadrant of the earth passing through Paris. Other units, needed for trade, commerce and tax, such as area, volume and mass, were defined in terms of the metre. However, the demand for a broader measurement system has grown rapidly, responding to the ever-changing needs in our world. It has been the role of the BIPM and the responsibilities of the CIPM and the CGPM to ensure the worldwide measurement community responds to this. In 1960 an International System of units was agreed and adopted and since that time it has been revised on a number of occasions.
+
+Originally, measurement units were defined by physical objects or properties of materials. For example, the metre was originally defined by a metal bar exactly one metre in length.
+
+![](../figures/fig-p021-01.png)
 
 Now, we find ourselves at a landmark moment in our journey. After many years of research in National Metrology Institutes (NMIs) throughout the world and in the BIPM, it is now possible to define all SI base units in terms of Fundamental Constants and to realize the units in terms of these definitions with sufficient accuracy to justify a major revision of the SI. This decision represents a momentous scientific achievement. It will, for the first time in history, base the whole of the international system of measurement on invariant constants of nature, ensuring its long-term stability and providing universal access to the SI base units. This achievement will be a great tribute to the commitment of resources within the NMIs and the BIPM, the
 
@@ -113,7 +114,11 @@ scientific expertise and dedication within these institutes, and the great spiri
 
 ### What is the SI?
 
-The International System of Units (SI) is a globally-agreed system of measurements. The SI has seven base units and a number of derived units defined in terms of the base units. The SI units express measurement results for any quantity, like physical size, temperature or time.
+### What is the SI redefinition?
+
+The global metrology community anticipated that a revision to the SI units would be agreed in 2018, when the General Conference on Weights and Measures (CGPM) met from 13–16 November.
+
+### What is the proposal for the change?
 
 This International System of Units is necessary to ensure that our everyday units of measurement, whether of a metre or a second, remain comparable and consistent worldwide. Being inaccurate by a fraction of a second might not matter for cooking pasta, but it becomes very important for determining who won the 100 metres at the Olympics or in high-frequency stock market trading.
 
@@ -135,10 +140,10 @@ The name International System of Units, with the abbreviation SI, was given to t
 
 The SI units form a foundation for measurement across the world to ensure consistency and reliability. They are the basis of trading, manufacturing, innovation and scientific discovery around the world.
 
-SI units can provide new opportunities for innovation. Some examples where greater accuracy is supporting better methods and understanding with a positive impact on society include:
-
 - the accurate measurement of temperature: this will support the ability to identify and measure reliably very small changes across large time periods with greater accuracy. Therefore, it will allow for precise monitoring and better predictions for climate change;
 - the accurate administration of drugs: the pharmaceutical industry needs to use a standard for very small amounts of mass in order to make dosages of medication even more appropriate for patients.
+
+SI units can provide new opportunities for innovation. Some examples where greater accuracy is supporting better methods and understanding with a positive impact on society include:
 
 SI units can help us support innovation into the future. As our ability to measure properties improves, the standards we have for measurement will need to keep up. The accuracy of services like the Global Positioning System (GPS) are limited by our ability to use standard units, in this case the second to measure time. We can track our locations effectively because we can establish time using the SI definition of a second, which can be realized by an atomic clock. This advancement was made possible because society had defined the second more accurately well before we had even discovered what it could be used for. The atomic clock was made before computing really took off.
 
@@ -146,16 +151,10 @@ Now, accurate timing is a fundamental part of the industry; without it, the inte
 
 ### How are the units of measurement defined?
 
-Originally, measurement units were defined by physical objects or properties of materials. For example, the metre was originally defined by a metal bar exactly one metre in length.
-
-![](../figures/fig-p021-01.png)
-
 **Silicon sphere**
 *Photo courtesy BIPM*
 
 However, these physical representations can change over time or in different environments, and are no longer accurate enough for today’s research and technological applications. Over the last century, scientists measured natural constants of nature, such as the speed of light in a vacuum and the Planck constant, with increasing accuracy. They discovered that these are more stable than physical objects, and fixed numerical values to the constants. These natural constants do not vary, so are at least one million times more stable.
-
-It has been the aspiration of the measurement community to move to a complete measurement system redefined without physical artefacts. This definition marks the end of the process and an historic moment as the last artefact, the International Prototype of the Kilogram, will be retired and the kilogram defined in terms of Planck’s constant.
 
 ### Why do we need more accurate definitions?
 
@@ -165,25 +164,15 @@ We are at the beginning of the quantum revolution. By defining measurement units
 
 ### Which are the seven base units?
 
-- The kilogram (kg) – the SI base unit of mass
-- The metre (m) – the SI base unit of length
-- The second (s) – the SI base unit of time
-- The ampere (A) – the SI base unit of electric current
-- The kelvin (K) – the SI base unit of thermodynamic temperature
-- The mole (mol) – the SI base unit of amount of substance
-- The candela (cd) – the SI base unit of luminous intensity
-
 Further information on how to use SI units: www.bipm.org/en/measurement-units/base-units.html
-
-### What is the SI redefinition?
-
-The global metrology community anticipated that a revision to the SI units would be agreed in 2018, when the General Conference on Weights and Measures (CGPM) met from 13–16 November.
 
 This decision means a more practical definition of the SI. All of the units will now be expressed in terms of constants that can be observed in the natural world (for example, the speed of light in a vacuum, the Planck constant and the Avogadro constant). Using these unchanging standards as the basis for measurement will mean that the definitions of the units will remain reliable and unchanging into the future.
 
 Information on the constants the SI units: www.bipm.org/en/measurement-units/rev-si/
 
 ### Why do we need this change?
+
+It has been the aspiration of the measurement community to move to a complete measurement system redefined without physical artefacts. This definition marks the end of the process and an historic moment as the last artefact, the International Prototype of the Kilogram, will be retired and the kilogram defined in terms of Planck’s constant.
 
 It has been the aspiration of the measurement community since the Age of Enlightenment to have a universally-accessible system. The use of physical artefacts for this has always been a practical approach, but one that the community wanted to move away from as soon as possible. Physical artefacts can be unstable, as they are vulnerable to both human and environmental damage.
 
@@ -194,11 +183,28 @@ There are two key ways the SI will change to create a more stable and future-pro
 - It will take physical artefacts out of the equation: up to now the kilogram is defined by a physical object equal to the mass of the International Prototype of the Kilogram (IPK), an artefact stored at the International Bureau of Weights and Measures (BIPM) in France. This revision finally removes the need for this last artefact.
 - For the first time, all the definitions will be separate from their realizations: instead of definitions becoming outdated as we find better ways to realize units, definitions will remain constant and future-proof. For example, the ampere is currently defined as “the magnetic force between two wires at a certain distance apart”, which means that it uses the realization of a measurement to define it. However, advancements like the advent of the Josephson and quantum Hall effects, have revealed better ways of realizing the ampere, making the original approach obsolete.
 
+The International Prototype of the Kilogram (IPK) will remain where it is under the same conditions. It is an historic artefact that has been under study for 140 years and will retain a bit of metrological interest even though its mass will no longer define the kilogram.
+
+**International Prototype of the Kilogram**
+*Photo courtesy BIPM*
+
+![](../figures/fig-p020-01.png)
+
+The BIPM is based in Sèvres where it has laboratories that provide metrology services for the Member States. It also carries out coordination and liaison activities and houses the secretariat for the CIPM and its consultative committees. The BIPM’s original purpose was to create and house the international prototypes defining units of what is now known as the SI, and as such it is where the International Prototype of the Kilogram resides.
+
 ### Will the seven units change as part of the Revised SI?
 
 No. The seven base units (second, metre, kilogram, ampere, kelvin, mole and candela) and their corresponding base quantities (time, length, mass, electric current, thermodynamic temperature, amount of substance and luminous intensity) remain unchanged.
 
 ### What is changing with the revision?
+
+- The kilogram (kg) – the SI base unit of mass
+- The metre (m) – the SI base unit of length
+- The second (s) – the SI base unit of time
+- The ampere (A) – the SI base unit of electric current
+- The kelvin (K) – the SI base unit of thermodynamic temperature
+- The mole (mol) – the SI base unit of amount of substance
+- The candela (cd) – the SI base unit of luminous intensity
 
 The kilogram (kg), ampere (A), kelvin (K), and mole (mol) will have new definitions. The new definitions affect four of the base units:
 
@@ -229,8 +235,6 @@ On the surface, it will appear that not much has changed. In the same way that i
 
 These changes will ensure that the SI definitions will stand the test of time, despite advancements in technology, but will continue to remain robust.
 
-Information for users of the SI: www.bipm.org/utils/common/pdf/SI-statement.pdf
-
 ### What and when is World Metrology Day?
 
 The date marks the beginning of a formal international collaboration in metrology in 1875, when the first international measurement treaty, the Metre Convention, was signed by representatives from 17 nations to agree on the coordination of measurement.
@@ -250,10 +254,6 @@ The signing of the Metre Convention in 1875 saw the creation of the Internationa
 The CGPM meets every three to six years. With delegates from all of the 60 member states, this body discusses and chooses to endorse changes to the SI, after taking on board advice from the CIPM.
 
 The CIPM is a committee made up of 18 individuals, each of a different nationality, nominated by the CGPM for their high level of understanding in the field. The CIPM is still to this day responsible for decisions about the SI, with the goal of creating a reliable basis for measurement that can be used now and into the future. The international community now includes 60 Member States, and 42 Associate States and Economies.
-
-The BIPM is based in Sèvres where it has laboratories that provide metrology services for the Member States. It also carries out coordination and liaison activities and houses the secretariat for the CIPM and its consultative committees. The BIPM’s original purpose was to create and house the international prototypes defining units of what is now known as the SI, and as such it is where the International Prototype of the Kilogram resides.
-
-### What is the proposal for the change?
 
 In short, at the 26th meeting of the CGPM, delegates were asked to vote to accept the revision of the SI. A resolution which invited the CIPM to propose a revised SI was put forward in 2011 at the 24th CGPM. The resolution laid out, in detail, a new way of defining the SI based on a set of seven defining constants, drawn from the fundamental constants of physics and other constants of nature. Since the meeting in 2011, the conditions of the resolution have been met and confirmed, and so the proposal can now go ahead.
 
@@ -301,8 +301,6 @@ All those Member States present voted unanimously to revise the SI.
 
 ### What will happen to the IPK after the vote?
 
-The International Prototype of the Kilogram (IPK) will remain where it is under the same conditions. It is an historic artefact that has been under study for 140 years and will retain a bit of metrological interest even though its mass will no longer define the kilogram.
-
 All other nations holding official copies of the kilogram will also keep theirs in the same way, as the use of physical kilogram artefacts will remain an important part of traceability to the new definition of the kilogram for some years to come – until such experiments to realize the kilogram are readily available by other means.
 
 ### When has the International Prototype of the Kilogram (IPK) been used?
@@ -322,6 +320,8 @@ However, from 1889 through 1993, the detected differences in mass between suppos
 ### Will I get my standard of mass calibrated after the change?
 
 After the redefinition of the kilogram, laboratories will continue sending mass standards to their National Metrology Institute (NMI) for calibration or to a secondary calibration laboratory, just as now. However, the traceability path that the NMI will use to link it to the SI kilogram will change and be a realization of the new definition.
+
+Information for users of the SI: www.bipm.org/utils/common/pdf/SI-statement.pdf
 
 Information for users of the SI: www.bipm.org/utils/common/pdf/SI-statement.pdf
 

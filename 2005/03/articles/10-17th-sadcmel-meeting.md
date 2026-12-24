@@ -14,6 +14,10 @@ series_continuation: false
 
 ## Introduction
 
+J OIML Mutual Acceptance Arrangement (MAA);
+
+STUART CARSTENS SABS, SOUTH AFRICA
+
 The SADCMEL meeting was attended by all member states except Zambia who unfortunately could not attend. Representatives from the following international bodies and donor organisations also attended:
 
 J Mr Dunmill (BIML) J Dr Stoll-Malke (PTB) J Mr Kaiser (PTB Consultant) J Dr Otto Loesener (UNIDO) There were also members of the SADC Secretariat and observers from Egypt, Madagascar, Nigeria and the other SADC structures.
@@ -38,8 +42,6 @@ J The SADCMEL harmonised documents on beam and counter scales have been publishe
 
 OIML report Mr Ian Dunmill, BIML Assistant Director, presented an update on important OIML activities. The various issues highlighted are indicated below:
 
-J OIML Mutual Acceptance Arrangement (MAA);
-
 J Permanent Working Group on Developing Countries;
 
 J Expert Reports;
@@ -61,8 +63,6 @@ J TC 1 Sale of goods The SADCMEL document 4 entitled “Tolerances permitted for
 RLMO MEETING 17th SADCMEL Meeting Maputo, Mozambique
 
 ## 3 May 2005
-
-STUART CARSTENS SABS, SOUTH AFRICA
 
 J TC 2 Instruments Mr Zulu, TC 2 chairperson, was tasked at the meeting in Walvis Bay to identify instruments for which there were no international requirements and for which SADCMEL would need to draft requirements. He evaluated various OIML and other national documents dealing with length measures and liquor dispensing measures.
 
@@ -86,9 +86,17 @@ The plan of operation agreed to with the PTB and which contains the capacity bui
 
 - Training on verification/calibration of instruments Courses on presentation skills, on verification of selfindicating weighing instruments, non self-indicating counter scales and beam scales would run back to back for 13 days in Pretoria starting on 27 June 2005. All course costs would be funded by the PTB. Countries sending delegates would need to commit to presenting a similar course in their countries in order to fulfil the success criteria of the PTB/German government funded project.
 
+It was agreed to convert the courses on verification of volume measures to a calibration course with requirements in each of the selected documents being dealt with briefly. This will be arranged in South Africa after consulting with SADCMET. A similar course for calibration of verification standards of length will also be arranged by the regional coordinator, possibly early in 2006.
+
 A course on liquid fuel dispensers is not yet available in the region and it was agreed to determine if DAM (Germany) could provide such a course. If the PTB cannot fund all trainers nominated for this course, selected trainers will attend and present a course locally thereafter.
 
-It was agreed to convert the courses on verification of volume measures to a calibration course with requirements in each of the selected documents being dealt with briefly. This will be arranged in South Africa after consulting with SADCMET. A similar course for calibration of verification standards of length will also be arranged by the regional coordinator, possibly early in 2006.
+Only selected countries had identified the need for training on automatic weighing instruments of which there are four discrete types excluding in-motion weighbridges. A questionnaire will be circulated for members to indicate the types of instruments they had in their countries and nominate trainers. Once training had been completed, a training course using these instruments for practical experience would need to be given to other members. The initial training would most probably be given by DAM.
+
+As storage tank calibration would require the supply of equipment before practical work can be done, the regional coordinator was requested to establish what such equipment would cost. It was reported that equipment for the strapping method was relatively inexpensive but the Democratic Republic of Congo indicated that optical methods are preferred and they were in the process of obtaining the equipment. The regional coordinator would deal with the countries that indicated that they needed this training and if any other country wishes to participate they should contact the regional coordinator.
+
+- Requirement for the sale of goods A course in September 2005 in Mauritius on the two SADCMEL documents dealing with labelling and tolerances on goods was proposed but the general feeling was that it should be extended into a second week to ensure that all participants would receive hands-on practical experience. It was agreed that Mrs Bagha discuss the matter with those involved and report back to the regional coordinator.
+
+- General training It was agreed that courses on the understanding of ISO 17020 and ISO 17025 would be arranged in consultation with SANAS of South Africa.
 
 Tanzania agreed to request the Tanzanian College of Business Education to develop a short course of about a week on general inspection methodology including dealing with the public, investigation of complaints and giving evidence in court.
 
@@ -101,11 +109,3 @@ SADCMEL Project Management Committee ToR Tanzania distributed draft terms of ref
 ## Conclusion
 
 The meeting once again proved to be productive and progress towards achieving the goals of the SADC trade protocol seems to be on track. Some countries are already in the process of adopting the harmonised regional standards into national legislation and others have once again undertaken to do likewise. K Mr Dunmill mentioned that a course on OIML R 111 dealing with masspieces was to be arranged in Sweden. The calibration of masspieces had not been identified as a need in the current project and would only be considered if funds were available.
-
-Only selected countries had identified the need for training on automatic weighing instruments of which there are four discrete types excluding in-motion weighbridges. A questionnaire will be circulated for members to indicate the types of instruments they had in their countries and nominate trainers. Once training had been completed, a training course using these instruments for practical experience would need to be given to other members. The initial training would most probably be given by DAM.
-
-As storage tank calibration would require the supply of equipment before practical work can be done, the regional coordinator was requested to establish what such equipment would cost. It was reported that equipment for the strapping method was relatively inexpensive but the Democratic Republic of Congo indicated that optical methods are preferred and they were in the process of obtaining the equipment. The regional coordinator would deal with the countries that indicated that they needed this training and if any other country wishes to participate they should contact the regional coordinator.
-
-- Requirement for the sale of goods A course in September 2005 in Mauritius on the two SADCMEL documents dealing with labelling and tolerances on goods was proposed but the general feeling was that it should be extended into a second week to ensure that all participants would receive hands-on practical experience. It was agreed that Mrs Bagha discuss the matter with those involved and report back to the regional coordinator.
-
-- General training It was agreed that courses on the understanding of ISO 17020 and ISO 17025 would be arranged in consultation with SANAS of South Africa.

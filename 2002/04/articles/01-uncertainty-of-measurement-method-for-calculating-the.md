@@ -77,8 +77,6 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
-**PAWEL FOTOWICZ,**
-
 ## 1 Introduction
 
 In accordance with the provisions of the European Cooperation for Accreditation, the expanded uncertainty of measurement in calibration should be expressed for a coverage probability of approximately 95 % [1]. In cases where a normal distribution can be attributed to the measurand and the standard uncertainty associated with the output estimate has sufficient reliability, the standard coverage factor k = 2 shall be used. The assumption of normal distribution cannot always be easily confirmed. The standard coverage factor k = 2 can yield an expanded uncertainty corresponding to a coverage probability different to 95 %. The use of approximately the same coverage probability is essential whenever two results of measurement of the same quantity have to be compared, e.g. when evaluating the results of an interlaboratory comparison or assessing compliance with a specification. In these cases, in order to ensure that the value of the expanded uncertainty is quoted corresponding to the same coverage probability as in the normal case, another method has to be employed.

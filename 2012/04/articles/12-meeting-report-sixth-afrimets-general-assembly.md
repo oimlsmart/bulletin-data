@@ -119,8 +119,6 @@ source_pdf: oiml_bulletin_oct_2012.pdf
 series_continuation: false
 ---
 
-**Ian Dunmill New Members, Calendar of OIML meetings**
-
 The Sixth AFRIMETS General Assembly and associated meetings took place from 10–14 September 2012 at the Bénin Marina Hotel in Cotonou, Bénin.
 
 The first day consisted of a number of parallel sessions including workshops on temperature and mass and related quantities, as well as a legal metrology working group, which were open to all delegates and to other stakeholders and invited guests from industry. The AFRIMETS working groups on legal metrology, temperature and mass and related quantities met on the second day of the series of meetings, and there was also a meeting of the AFRIMETS Excom (Executive Committee).

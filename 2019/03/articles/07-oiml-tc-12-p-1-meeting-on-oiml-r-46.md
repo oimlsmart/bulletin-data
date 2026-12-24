@@ -38,13 +38,9 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-**Phillip Mitchell**
-
-The Project Group for OIML TC 12/p 1, Revision of OIML R 46 Electricity meters, met from 22 to 24 May 2019. The meeting was chaired by the Project Group convener, Dr Phillip Mitchell, National Measurement Institute, Australia.
-
 The meeting was hosted by the Finnish Safety and Chemicals Agency, Tukes, in Helsinki, and included a site visit and laboratory tour of VTT Mikes, the National Metrology Institute of Finland.
 
-The Project Group is relatively large and comprises 31 participating (P-) members and 8 observer (O-) members. The meeting was attended by 30 participants representing 16 P-member states, together with Ian Dunmill (BIML contact person for this PG).
+The Project Group for OIML TC 12/p 1, Revision of OIML R 46 Electricity meters, met from 22 to 24 May 2019. The meeting was chaired by the Project Group convener, Dr Phillip Mitchell, National Measurement Institute, Australia.
 
 This was the second meeting of the Project Group.
 
@@ -53,6 +49,8 @@ The group discussed comments received on the second working draft (2WD) of R 46.
 The current draft is titled Electrical energy meters – Alternating current (a.c.) to reflect the scope of the Recommendation which is no longer limited to only active energy (kilowatt hours). The Project Group is considering a number of topics, and during the meeting the original five subgroups were consolidated into the following four subgroups:
 
 Subgroup 1: Quantities and harmonics. This is to review the appropriate measurement quantities that should be included in OIML R 46 including reactive energy, apparent energy, and measurement of the fundamental only versus fundamental with harmonics.
+
+The Project Group is relatively large and comprises 31 participating (P-) members and 8 observer (O-) members. The meeting was attended by 30 participants representing 16 P-member states, together with Ian Dunmill (BIML contact person for this PG).
 
 Subgroup 2: Electric vehicle charging stations. This is to review OIML R 46 to ensure it is relevant and applicable for electric vehicle charging applications. Subgroup 3: Smart street lighting. This is to review OIML R 46 to ensure it is relevant and applicable for individual device metering applications such as smart street lighting.
 

@@ -206,8 +206,6 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-**WOLFHARD GÖGGE and DETLEF SCHEIDT,**
-
 Rhineland-Palatinate, one of the 16 States of the Federal Republic of Germany (surface area about 20 000 km2 - population four million) has about 1 200 truck scales. This means that a large number of initial verifications and (at 3-yearly intervals) subsequent verifications have to be carried out. According to the corresponding European Union recommendations, the initial verification may be carried out by the manufacturer if a recognized quality management system is used, provided that the process is supervised by the Verification Authority.
 
 Market surveillance, i.e. the question of how the truck scales will metrologically function over a long period of time, is carried out by the Verification Authority. One tool is subsequent verification every third year, using standard weights that have been tested by the Authority. However, the verification of truck scales requires the use of weights with large nominal values (between 100 kg and 1 000 kg) and in order to move such heavy weights, auxiliary equipment has to be installed on the truck.

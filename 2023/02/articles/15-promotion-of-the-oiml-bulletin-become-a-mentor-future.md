@@ -81,10 +81,10 @@ CIML Members and Corresponding Member Representatives who would like to be a **�
 
 | Edition | General key topic | Mentor | Proposed article submissions |
 | --- | --- | --- | --- |
-| April 2023 | Feature on Regional Legal Metrology Organisations (RLMOs) + Prepackages / Statistical control | Dr Charles Ehrlich&lt;br&gt;&lt;br&gt;CIML Member USA and RLMO RT Chair | - The checkpoint model for a confident choice of sample size&lt;br&gt;- RLMO Feature: The impact of legal metrology on the economy in the UAE&lt;br&gt;- RLMO Feature: Legal metrology in Bahrain&lt;br&gt;- RLMO Feature: Smart meters: The Brazilian point of view of legal metrology&lt;br&gt;- RLMO Feature: Status of legal metrology in the SIM Region&lt;br&gt;- RLMO Feature: Control on prepackaged goods within the Asia-Pacific Region&lt;br&gt;- Legal aspects of measurement traceability and some national practices in Russia |
-| July 2023 | Renewable energy/energy efficiency | Mr Yizhi Qin&lt;br&gt;&lt;br&gt;CIML Member P.R. China | - E.g. hydrogen measurement, smart meters, electric vehicle supply equipment (EVSE), etc.&lt;br&gt;- RLMO Feature: TC 6 Prepackage control template&lt;br&gt;- Other RLMO Feature reports&lt;br&gt;- Legal aspects of digital transformation in metrology |
-| October 2023 | Legal metrology compliance and enforcement | Mr Bill Loizides&lt;br&gt;&lt;br&gt;CIML Member Australia | - Ways in which legal metrology legislation is enforced in various OIML Member economies, sanctions and other information&lt;br&gt;- Non-compliance in the prepackages field – how to enforce? |
-| Future editions | International, National and Regional Metrology Systems | | - Report on the OTE (July 2023) in Bad Reichenhall (DE)&lt;br&gt;- MID, fit for purpose?&lt;br&gt;- European, American and Asia-Pacific approaches to metrology systems&lt;br&gt;- OIML D 1 and its relevance to national legal metrology legislation; OIML-BIPM joint D 1 project |
+| April 2023 | Feature on Regional Legal Metrology Organisations (RLMOs) + Prepackages / Statistical control | Dr Charles Ehrlich- Legal aspects of measurement traceability and some national practices in Russia |
+| July 2023 | Renewable energy/energy efficiency | Mr Yizhi Qin- Legal aspects of digital transformation in metrology |
+| October 2023 | Legal metrology compliance and enforcement | Mr Bill Loizides- Non-compliance in the prepackages field – how to enforce? |
+| Future editions | International, National and Regional Metrology Systems | | - Report on the OTE (July 2023) in Bad Reichenhall (DE)- OIML D 1 and its relevance to national legal metrology legislation; OIML-BIPM joint D 1 project |
 | Future editions | Intellectual property | | - Role of patents in legal metrology |
 | Future editions | Weighing | | - Evolution of OIML R 76 and R 111. Contributions from CECIP? IWC Hamburg? Specific problems encountered by CEEMS? |
 | Future editions | Seminar in Thailand | | - Seminar: *The future of the OIML in the digital era* |

@@ -63,13 +63,15 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-**Martin Birdseye and Richard Frewin**
-
 ## Introduction
 
-In the UK we control trade measurement, by legal and other means, to protect consumers and encourage fair trade. This is done by control of quantities, for packaged goods and direct sales, and by control of measuring instruments. This paper is about control of measuring instruments and in particular about in-service control of instruments in use for trade. We call this ‘in-service enforcement’ because in essence it is the legal control of fair and legal instruments to ensure fair trade.
-
 Legal control of measuring instruments in the UK includes some medical, environmental and law enforcement applications but by far the most important is control of instruments in use for trade. NWML, a part of the department of Trade and Industry, is responsible for policy and legislation and is involved in product certification for most weighing and measuring instruments. Since April 2006 we also deal with energy measurement, being responsible for gas and electricity meters.
+
+CHINA METROLOGY 2006 Risk-based approach to legal control of measuring instruments - UK professional enforcement practice MARTIN BIRDSEYE AND RICHARD FREWIN, NWML
+
+This is in general the situation that prevails in UK weights and measures inspection. It is risk based, mainly by virtue of personal judgement on deployment of limited resources. It is in some respects enabled by In principle we could use a fixed regular inspection or prescribe a mandatory reverification at a fixed interval. We do not do this. It would not be the most effective use of our limited resources. Resources should be focussed on where they are most needed, but we need methods for doing this. To some extent the system is complaint driven - we respond to complaints from consumers and less often from traders. We also have coordinated programmes in particular sectors of the market and there is some supervision of measuring instrument service contracts. Another important factor is the personal knowledge and responsibility of the inspectors.
+
+In the UK we control trade measurement, by legal and other means, to protect consumers and encourage fair trade. This is done by control of quantities, for packaged goods and direct sales, and by control of measuring instruments. This paper is about control of measuring instruments and in particular about in-service control of instruments in use for trade. We call this ‘in-service enforcement’ because in essence it is the legal control of fair and legal instruments to ensure fair trade.
 
 Control of measuring instruments Control of measuring instruments can be most efficient because it is done by a combination of processes which take account of the manufacture, installation and use of the instruments. Thus we have type approval, verification, market surveillance and in-service inspection. This is the typical set-up in the UK - based on a well established national system and enhanced by modern European practice.
 
@@ -85,7 +87,9 @@ How to watch over many thousands of measuring instruments?
 
 How can we watch over many thousands of measuring instruments in use for trade? We know that many millions of pounds worth of goods are traded on these instruments every day. In the UK it amounts to more than £2 billion every week.
 
-CHINA METROLOGY 2006 Risk-based approach to legal control of measuring instruments - UK professional enforcement practice MARTIN BIRDSEYE AND RICHARD FREWIN, NWML
+All of this activity is backed by a range of sanctions available to the inspectors. The strength of the system is in its flexibility and the opportunities for a proportionate response to problems encountered. Thus we have informal warnings; 28-day notices, within which improvements must be made; cautions, which are a citable record of an admission of guilt; and prosecutions, by which fines may be imposed. Fines may only be imposed through a court of law, but they can be very heavy - £5000 is standard for one offence. Finally there is publicity. Imposition of a fine is nearly always reported in local newspapers, so the public are warned against the dishonest traders and, in lost business, this probably costs them more than the fine. So we have to focus on the real problems and apply the most effective controls. The best tool for this is a formal or informal risk assessment – broadly speaking there is analysis or personal judgement. First we should consider the method of risk analysis, which most simply is done by estimating the probability of various noncompliances, considering the consequences of each type of non-compliance and assessing both together in a ‘risk assessment matrix’.
+
+Risk analysis To judge the probability of non-compliance we can consider historical data, current population, operator incentives, results of market surveillance and we can make some rather empirical measurements. One such programme we called the Snapshot Project because of its broad scope and pragmatic, once only, assessments. The objective was to assess in-service accuracy of various instrument types and look for correlations of accuracy with instrument type, usage, location, business type and inspection regime. All of these factors can give us risk assessment data. The project was centrally funded and directed, and data was gathered in five counties from a balanced selection of around 5000 measuring instruments. The results were not very evolutions
 
 surprising in that most of the intuitive knowledge of inspectors was confirmed and there was some evidence for the critical relationship between inspection rates and overall risk.
 
@@ -97,11 +101,13 @@ Judgement Alongside even the best analysis there must be good judgement and disc
 
 So, to summarise, we can direct resources efficiently by a risk based approach which includes some research and simple analysis and also a good deal of personal discretion and judgement, which of course calls for professional and highly motivated staff.
 
-This is in general the situation that prevails in UK weights and measures inspection. It is risk based, mainly by virtue of personal judgement on deployment of limited resources. It is in some respects enabled by In principle we could use a fixed regular inspection or prescribe a mandatory reverification at a fixed interval. We do not do this. It would not be the most effective use of our limited resources. Resources should be focussed on where they are most needed, but we need methods for doing this. To some extent the system is complaint driven - we respond to complaints from consumers and less often from traders. We also have coordinated programmes in particular sectors of the market and there is some supervision of measuring instrument service contracts. Another important factor is the personal knowledge and responsibility of the inspectors.
+the much broader responsibilities of the inspectors. They are in fact Trading Standards Officers with many other responsibilities, including product safety, food safety, pricing and financial regulation and prevention of under-age sales as well as weights and measures. The effect is to bring them closer to the communities which they serve, able to take action on a range of issues on any one inspection visit. The relatively small size of the weights and measures authorities enhances their multirole, close to the people, capability. However, the system is threatened by the increasing complexity of all the enforcement tasks, calling for greater specialisation, and by economic forces which call for ever greater efficiency. The pursuit of efficiency in any one sector may threaten the viability of the whole system - the outcome may be a number of different systems. That is one reason why we have an interest in other national systems of enforcement and why we should look ahead to see the scope for international cooperation in what is increasingly a global market place.
 
-All of this activity is backed by a range of sanctions available to the inspectors. The strength of the system is in its flexibility and the opportunities for a proportionate response to problems encountered. Thus we have informal warnings; 28-day notices, within which improvements must be made; cautions, which are a citable record of an admission of guilt; and prosecutions, by which fines may be imposed. Fines may only be imposed through a court of law, but they can be very heavy - £5000 is standard for one offence. Finally there is publicity. Imposition of a fine is nearly always reported in local newspapers, so the public are warned against the dishonest traders and, in lost business, this probably costs them more than the fine. So we have to focus on the real problems and apply the most effective controls. The best tool for this is a formal or informal risk assessment – broadly speaking there is analysis or personal judgement. First we should consider the method of risk analysis, which most simply is done by estimating the probability of various noncompliances, considering the consequences of each type of non-compliance and assessing both together in a ‘risk assessment matrix’.
+International cooperation In principle, and in basic functionality, we all have the same needs and problems to solve. Therefore each country is a kind of test laboratory for the systems that they apply. How can we learn from each other and profit by our diversity?
 
-Risk analysis To judge the probability of non-compliance we can consider historical data, current population, operator incentives, results of market surveillance and we can make some rather empirical measurements. One such programme we called the Snapshot Project because of its broad scope and pragmatic, once only, assessments. The objective was to assess in-service accuracy of various instrument types and look for correlations of accuracy with instrument type, usage, location, business type and inspection regime. All of these factors can give us risk assessment data. The project was centrally funded and directed, and data was gathered in five counties from a balanced selection of around 5000 measuring instruments. The results were not very evolutions
+Noncompliance (cost to economy) Inspection rate (cost of control) Fig. 1 Optimisation of inspection regime
+
+![](../figures/fig-p025-01.png)
 
 In so far as we do any formal research we could exchange the results, or at least make them freely available. The next step would be to coordinate research. At a practical level there is already information on certification and market surveillance that could be made available by more open systems.
 
@@ -115,14 +121,6 @@ Another approach to development and cooperation is based around the people we in
 
 - a genuinely portable qualification, allowing mobility of staff and flexibility of employment;
 
-the much broader responsibilities of the inspectors. They are in fact Trading Standards Officers with many other responsibilities, including product safety, food safety, pricing and financial regulation and prevention of under-age sales as well as weights and measures. The effect is to bring them closer to the communities which they serve, able to take action on a range of issues on any one inspection visit. The relatively small size of the weights and measures authorities enhances their multirole, close to the people, capability. However, the system is threatened by the increasing complexity of all the enforcement tasks, calling for greater specialisation, and by economic forces which call for ever greater efficiency. The pursuit of efficiency in any one sector may threaten the viability of the whole system - the outcome may be a number of different systems. That is one reason why we have an interest in other national systems of enforcement and why we should look ahead to see the scope for international cooperation in what is increasingly a global market place.
-
-International cooperation In principle, and in basic functionality, we all have the same needs and problems to solve. Therefore each country is a kind of test laboratory for the systems that they apply. How can we learn from each other and profit by our diversity?
-
-Noncompliance (cost to economy) Inspection rate (cost of control) Fig. 1 Optimisation of inspection regime
-
-![](../figures/fig-p025-01.png)
-
 - an increased incentive (in the UK) for trading standards officers to specialize in metrology;
 
 - a benefit for developing countries by enabling international standards of competence along with the correct professional and social status for enforcement officials.
@@ -131,16 +129,16 @@ The development and implementation of this concept would bring together the whol
 
 A mutual acceptance agreement based on interEur Ing Martin Birdseye C.Eng MIET Martin Birdseye is the Director of Regulation at the UK National Weights and Measures Laboratory.
 
-His work in legal metrology has included type approvals, OIML Recommendations and European legislation. He also has experience in electronics design and systems engineering management in the defence, computing and communications sectors of UK industry.
-
-Richard Frewin DTS, DMS, MTSI Richard Frewin is the NWML Enforcement Team Manager. His responsibilities include assessment of commercial companies for legal metrology work, development of the UK national qualification for legal metrologists, support for local weights and measures authorities and national coordination in this field. He was formerly an inspector of weights and measures. He has experience in trading standards legislation and is currently involved with environmental protection in the UK electronics industry.
-
-About the authors Very likely Likely Possible Unlikely Very unlikely Very high impact NAWI > 5 t Automatic weighing NAWI 30 kg – 5 t High impact NAWI &lt; 30 kg Liquid fuel Low impact Unstamped capacity measures Spirit measuring instruments Weights Capacity serving measures Very low impact Length measures Fig. 2 Risk assessment matrix nationally accredited courses would complete the process and be a major step forward, strengthening legal metrology at all levels.
-
-## Conclusions
-
 So, to conclude and summarise; efficient control of measuring instruments requires risk assessment. We will assess risk by scientific analysis and by intuitive judgment. We will apply a professional approach to both methods, and we will build an international status for the profession.
 
 ![](../figures/fig-p026-01.png)
 
 ![](../figures/fig-p026-02.png)
+
+About the authors Very likely Likely Possible Unlikely Very unlikely Very high impact NAWI > 5 t Automatic weighing NAWI 30 kg – 5 t High impact NAWI &lt; 30 kg Liquid fuel Low impact Unstamped capacity measures Spirit measuring instruments Weights Capacity serving measures Very low impact Length measures Fig. 2 Risk assessment matrix nationally accredited courses would complete the process and be a major step forward, strengthening legal metrology at all levels.
+
+## Conclusions
+
+Richard Frewin DTS, DMS, MTSI Richard Frewin is the NWML Enforcement Team Manager. His responsibilities include assessment of commercial companies for legal metrology work, development of the UK national qualification for legal metrologists, support for local weights and measures authorities and national coordination in this field. He was formerly an inspector of weights and measures. He has experience in trading standards legislation and is currently involved with environmental protection in the UK electronics industry.
+
+His work in legal metrology has included type approvals, OIML Recommendations and European legislation. He also has experience in electronics design and systems engineering management in the defence, computing and communications sectors of UK industry.

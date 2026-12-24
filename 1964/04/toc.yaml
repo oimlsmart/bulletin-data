@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-recommandations-internationales-provisoires.md
   title_fr: RECOMMANDATIONS INTERNATIONALES provisoires
 - seq: 2
   pubid: OIML Bulletin 1964-04-02
@@ -42,7 +42,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-de-a-deuxieme-conference-internationale-de-metrologie-legale.md
   title_fr: de a Deuxième Conférence Internationale de Métrologie Légale — Vienne,
     Autriche — juin 1962
 - seq: 3
@@ -60,7 +60,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-commentaires-sur-ta-recommandation-internationale-provisoire.md
   title_fr: Commentaires sur ta Recommandation Internationale provisoire n° 4 relative
     aux Erreurs maximales tolérées en vérification primitive sur les instruments de
     pesage à indication ou impression discontinue (de la classe de précision moyenne),
@@ -78,7 +78,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-note-sur-l-avant-projef-du-vocabulaire-de-metrologie.md
   title_fr: Note sur l'avant-projef du « Vocabulaire de Métrologie Léaale », parle
     Prof. J. OBALSKI — POLOGNE
 - seq: 5
@@ -95,7 +95,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-l-autriche-la-metrologie-et-les-pays-du-benelux-par-j-lj.md
   title_fr: L'Autriche, la Métrologie et les Pays du Bénélux, par J.LJ. CLAESEN, Métroiogiste
     en Chef,
 - seq: 6
@@ -111,7 +111,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-directeur-du-service-de-la-metrologie-belge.md
   title_fr: Directeur du Service de la Métrologie Belge
 - seq: 7
   pubid: OIML Bulletin 1964-04-07
@@ -127,7 +127,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-equivalence-economique-de-la-precision-par-le-dr-e-menna.md
   title_fr: Équivalence économique de la précision,par le Dr E. MENNA, Chef du Bureau
     des Poids et Mesures de Pavîe, Italie
 - seq: 8
@@ -143,7 +143,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-inde-adoption-du-systeme-metrique-estimation-des-depenses.md
   title_fr: Inde — Adoption du Système Métrique, Estimation des dépenses
 - seq: 9
   pubid: OIML Bulletin 1964-04-09
@@ -159,7 +159,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-qu-est-ce-qu-un-milliard-par-m-jacob-ancien-president-du.md
   title_fr: Qu’est-ce qu’un milliard ,par M. JACOB, ancien Président du Comité international
     de Métrologie Légale .
 - seq: 10
@@ -175,7 +175,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-douzieme-conference-generale-des-poids-et-mesures.md
   title_fr: Douzième Conférence Générale des Poids et Mesures
 - seq: 11
   pubid: OIML Bulletin 1964-04-12
@@ -190,7 +190,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-bureau-international-des-poids-et-mesures.md
   title_fr: Bureau International des Poids et Mesures
 - seq: 12
   pubid: OIML Bulletin 1964-04-13
@@ -206,7 +206,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-reunion-du-comite-international-de-metrologie-legale.md
   title_fr: Réunion du Comité International de Métrologie Légale — Compte rendu sommaire
     ..
 - seq: 13
@@ -222,7 +222,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 14
   pubid: OIML Bulletin 1964-04-15
@@ -237,7 +237,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-les-unites-des-grandeurs-physiques-m-bourdoun-u-r-s-s.md
   title_fr: Les Unités des grandeurs physiques ; M. BOURDOUN — U.R.S.S.
 - seq: 15
   pubid: OIML Bulletin 1964-04-16
@@ -252,7 +252,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-tablas-de-equivalencies-ministerio-de-industries-cuba.md
   title_fr: 'Tablas de Equivalencies : Mînîsterio de Industries — CUBA .'
 - seq: 16
   pubid: OIML Bulletin 1964-04-18
@@ -267,7 +267,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises .
 - seq: 17
   pubid: OIML Bulletin 1964-04-19
@@ -282,7 +282,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-etats-membres-de-organisation-internationale-de-metrologie.md
   title_fr: États-membres de ¡’Organisation Internationale de Métrologie Légale
 - seq: 18
   pubid: OIML Bulletin 1964-04-20
@@ -297,7 +297,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-membres-actuels-du-comite-internationa-de-metrologie-legale.md
   title_fr: Membres actuels du Comité Internationa! de Métrologie Légale
 edge_cases:
   multi_article_pages: []

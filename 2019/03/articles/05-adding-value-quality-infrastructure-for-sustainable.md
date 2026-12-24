@@ -74,9 +74,13 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
-**Ian Dunmill**
-
 The Aid for Trade Global Review 2019 took place from 3–5 July at the WTO under the theme “Supporting economic diversification and empowerment for inclusive, sustainable development through Aid for Trade”.
+
+![](../figures/fig-p017-01.png)
+
+1) enhancing the capacity quality infrastructure institutors;
+
+2) srengthening private sector capacities to comply with market requirements; and
 
 By addressing the supply-side capacity and traderelated infrastructure constraints of developing, and in particular least developed countries, Aid for Trade helps to advance the 2030 Agenda for Sustainable Development. It also aims to make trade more inclusive, and ensure that its benefits are spread further and wider. The focus in 2019 is on how trade can further contribute to economic diversification and empowerment.
 
@@ -96,17 +100,13 @@ She explained that global trade is increasingly embedded within global value cha
 
 Ms. Monica Rubiolo Head of Trade Promotion, SECO Ms Rubiola provided a background to SECO’s past involvement in the development of QI and explained that today, it is widely recognized that it is important to view QI as a system in order to ensure its sustainability, and not only strengthen the supply side, but also create demand for quality services by raising awareness and providing support to the private sector. This systemic approach to quality infrastructure development is demand-driven and based on market needs.
 
+the private sector could not manage this by itself, and national capacities need to be improved in order to assess compliance of cosmetics ingredients, production processes and final products; the international standard for Good Manufacturing Practices (GMP) of cosmetics – ISO 22716 is essential to meet the mandatory requirements of high-end markets such as Europe, Japan, and the USA.
+
+However, in 2015, only five Colombian companies were certified.
+
 She said that SECO and UNIDO have therefore developed a unique and systemic approach which focuses on providing targeted quality infrastructure services along specific value chains. The approach covers governance, quality infrastructure institutions and services, enterprises, and consumers. It includes: SUSTAINABLE DEVELOPMENT Adding Value: Quality Infrastructure for Sustainable Development Session 62, WTO Aid for Trade Global Review 2019 WTO, Geneva, Switzerland
 
 ## 4 July 2019
-
-IAN DUNMILL, BIML
-
-![](../figures/fig-p017-01.png)
-
-1) enhancing the capacity quality infrastructure institutors;
-
-2) srengthening private sector capacities to comply with market requirements; and
 
 3) creating demand for quality.
 
@@ -128,20 +128,6 @@ sometimes they are buying petroleum which has been mixed with rebated fuels such
 
 ![](../figures/fig-p018-01.png)
 
-18 A sound metrology system is part of a modern quality infrastructure system and is essential for the achievement of effective trade, health, safety and environmental protection policies. Therefore, the capacity of a national metrology system has to be built and strengthened in terms of:
-
-traceability to the International System of Units, or SI (scientific metrology);
-
-confidence in testing and measurement results through standardization, accreditation, certification and calibration (industrial metrology); and regulated measurements and measuring instruments (legal metrology).
-
-Many developing economies still lack a robust metrology system to support the protection of their consumers, at the same time as facing new challenges due to the increasing complexity of the measurements involved. To build robust metrology systems to protect consumers, developing countries need to:
-
-strengthen their legislative and institutional environment in support of the national metrology infrastructure;
-
-develop and upgrade their National Metrology Institutions and calibration services so they can be recognized nationally, regionally and internationally; and improve type approval and verification services to serve their local value chains, imports and exports. Initiatives in the development of national metrology services support a number of the UN’s Sustainable Development Goals. Some of these are quite specific and it is easy to see how these relate to the subjects mentioned earlier, but it is easily overlooked that metrology can, over the longer term, make a significant contribution to SDG 1 – No poverty. An effective legal metrology system can help ensure that farmers in poor countries are able to obtain a fair price for what may be a small amount of excess production they have available for sale. At the same time, legal metrology ensures that even the poorest consumers get the correct amount of produce for the little money they have. Over time, this level playing field helps to increase confidence in the market, at the same time as increasing consumer protection, and thus economic development. This in turn helps to reduce poverty, and to create a society in which consumers have confidence in the market at the same time as receiving a high degree of protection.
-
-Another, maybe even less evident example concerns road safety. Many developing economies have poor roads and poor technical control of vehicle safety, as well as lacking adequate checks on overloaded and polluting vehicles, speeding, and consumption of alcohol by drivers. Adding to these problems is the standard volume measures, and has instituted the use of oil analysers and X-ray florescence spectrometers for identifying the purity of petroleum products and lubricants, thus protecting consumers against the supply of substandard products.
-
 3) MBS also achieved international accreditation based on ISO/IEC 17025 for testing laboratories on aflatoxin levels in legumes, cereals, and pulses in October 2018. This accreditation ensures MBS’s capacity to certify foods, and ensures that consumers are protected against consuming substandard raw and processed foods. In particular, consumers are protected against the risk from aflatoxin contamination in foods, which is known to cause serious illness in humans and animals.
 
 Mr Ian Dunmill Assistant Director International Organization of Legal Metrology (OIML) Mr Dunmill reacted to Mr Muyila’s presentation by giving the full picture of how metrology can contribute to consumer protection, and reminded delegates that metrology is fundamental to a huge number of the things which all humans do every day.
@@ -160,6 +146,20 @@ when police make speed or breath alcohol checks.
 
 Everyone relies on the existence of regulations in these areas, and the effective enforcement of those regulations in our societies. These regulations set the levels of accuracy for measuring instruments, which enable an appropriate level of confidence in their measurements, and specify technical requirements to help eliminate fraud. They typically also set maximum levels of harmful substances in food, specify what materials products may or may not be made of to ensure consumer safety – such as water pipes and toys, and specify test requirements for motor vehicles to ensure roadworthiness.
 
+18 A sound metrology system is part of a modern quality infrastructure system and is essential for the achievement of effective trade, health, safety and environmental protection policies. Therefore, the capacity of a national metrology system has to be built and strengthened in terms of:
+
+traceability to the International System of Units, or SI (scientific metrology);
+
+confidence in testing and measurement results through standardization, accreditation, certification and calibration (industrial metrology); and regulated measurements and measuring instruments (legal metrology).
+
+Many developing economies still lack a robust metrology system to support the protection of their consumers, at the same time as facing new challenges due to the increasing complexity of the measurements involved. To build robust metrology systems to protect consumers, developing countries need to:
+
+strengthen their legislative and institutional environment in support of the national metrology infrastructure;
+
+develop and upgrade their National Metrology Institutions and calibration services so they can be recognized nationally, regionally and internationally; and improve type approval and verification services to serve their local value chains, imports and exports. Initiatives in the development of national metrology services support a number of the UN’s Sustainable Development Goals. Some of these are quite specific and it is easy to see how these relate to the subjects mentioned earlier, but it is easily overlooked that metrology can, over the longer term, make a significant contribution to SDG 1 – No poverty. An effective legal metrology system can help ensure that farmers in poor countries are able to obtain a fair price for what may be a small amount of excess production they have available for sale. At the same time, legal metrology ensures that even the poorest consumers get the correct amount of produce for the little money they have. Over time, this level playing field helps to increase confidence in the market, at the same time as increasing consumer protection, and thus economic development. This in turn helps to reduce poverty, and to create a society in which consumers have confidence in the market at the same time as receiving a high degree of protection.
+
+Another, maybe even less evident example concerns road safety. Many developing economies have poor roads and poor technical control of vehicle safety, as well as lacking adequate checks on overloaded and polluting vehicles, speeding, and consumption of alcohol by drivers. Adding to these problems is the standard volume measures, and has instituted the use of oil analysers and X-ray florescence spectrometers for identifying the purity of petroleum products and lubricants, thus protecting consumers against the supply of substandard products.
+
 existence of the informal sector of the economy, which means there are many roadside traders, often involving the young. The cost to society of accidents resulting from this dangerous mix can therefore be very high – one study in Vietnam suggested that road accidents cost their society around 5 % of GDP! A comparatively small investment in a legal metrology system which could check and control vehicle weights, check on the roadworthiness and environmental of vehicles, and check speeding and alcohol consumption would go a very long way to improving consumer safety at the same time as significantly reducing costs to society, and therefore improving economic conditions, and again helping to reduce poverty.
 
 These examples show how everyone is affected by a legal metrology system, and everyone in society can benefit from its development.
@@ -169,10 +169,6 @@ Ms. Martha Janneth Neira Director Laboratorios M&N y cìa Ltda, Colombia Ms Neir
 International cosmetics production and trade are heavily governed by regulations. The cosmetics sector in Colombia faced some challenges before, for example:
 
 most cosmetics producers were unaware of the competitive advantage and economic implications provided by conformity to standards and market requirements, and by quality certifications;
-
-the private sector could not manage this by itself, and national capacities need to be improved in order to assess compliance of cosmetics ingredients, production processes and final products; the international standard for Good Manufacturing Practices (GMP) of cosmetics – ISO 22716 is essential to meet the mandatory requirements of high-end markets such as Europe, Japan, and the USA.
-
-However, in 2015, only five Colombian companies were certified.
 
 Enabling cosmetics exports required a holistic intervention stretching from the producers of natural ingredients and cosmetics, through the laboratories and conformity assessment bodies, to the national institutions who secure international recognition from foreign markets.
 
@@ -208,6 +204,20 @@ four natural extracts complied with the REACH regulations, involving physiochemi
 
 20 Mr Herman Wisse Managing Director Global Sustainable Seafood Initiative (GSSI) Mr Wisse described how sustainability standards foster the supply of sustainable seafood, which was an opportunity to contribute to SDGs and a challenge to make this economically viable.
 
+Mr Sean MacCurtain ISO CASCO Secretary Mr MacCurtain explained the background to how conformity assessment can build trust along value chains, and enable trade from developing countries.
+
+He started by saying that conformity assessment consists of the processes and procedures used to demonstrate conformity to specific requirements by regulatory authorities or clients of a product or service, management system, an organization or personnel.
+
+International trade features standards and technical regulations to protect health, safety and the environment, and compliance with these requirements enables and drives trade, especially in terms of trade in heavilyregulated sectors such as cosmetics exports to developed markets.
+
+As part of a national quality infrastructure system, a reliable conformity assessment system and its services can provide trustable testing and inspection results, to verify and demonstrate compliance to foreign regulatory bodies and clients, and therefore improve trade competitiveness, add value to local value chains and enable exports from developing countries.
+
+The WTO/TBT Agreement also promotes mutual or international recognition of conformity assessment results, to avoid duplicative or multiple testing or inspection and to reduce or remove technical barriers to trade. However, many developing countries still lack capable conformity assessment institutions and services, which prevents their integration into global value chains and limits the benefits they can obtain from international trade.
+
+Therefore, strengthening the capacity of conformity assessment services according to international standards and requirements helps developing countries to ensure consistency worldwide, facilitate mutual recognition or acceptance of conformity assessment results, and build trust and reduce cross-border trade costs.
+
+The ISO CASCO Committee is ready to work with international partners to build internationallyrecognized conformity assessment system for developing countries, to support private sector development, export diversification and economic prosperity, to advance their economic transformation through competitive trade.
+
 As a sustainable development opportunity in support of the SDGs, seafood creates employment and income in aquaculture and fishing, improves living conditions of fisheries communities, and maintains biodiversity in the oceans.
 
 The challenges associated with this are that markets have to value sustainable production through accepting the price premium this entails, since sustainability compliance is costly to proof and maintain. There is also a need for better management of the environmental impact on fisheries (plastics in the oceans) and by fisheries (overuse of antibiotics in aquaculture).
@@ -225,20 +235,6 @@ public and private partnership.
 Mr Bernardo Calzadilla-Sarmiento Director, Department of Trade, Investment and Innovation, UNIDO Mr Calzadilla-Sarmiento concluded the discussions by explaining that UNIDO has been one of the biggest development partners in quality infrastructure for more than 40 years. He said that Quality Infrastructure contributes to prosperity and economic development by stimulating trade competitiveness, industry and innovation. It meets the needs of people by ensuring food security and promoting good health and wellbeing, and also contributes to the protection of the planet through the efficient use and sustainable management of natural resources, stimulating climate action and protecting the biosphere.
 
 He then took the opportunity of this event to launch UNIDO’s new publication Sustainable Development and These results, as well as being positive and strategic for the company’s own growth, have helped to define its identity as a company which is fully committed to quality, global competitiveness and sustainability.
-
-Mr Sean MacCurtain ISO CASCO Secretary Mr MacCurtain explained the background to how conformity assessment can build trust along value chains, and enable trade from developing countries.
-
-He started by saying that conformity assessment consists of the processes and procedures used to demonstrate conformity to specific requirements by regulatory authorities or clients of a product or service, management system, an organization or personnel.
-
-International trade features standards and technical regulations to protect health, safety and the environment, and compliance with these requirements enables and drives trade, especially in terms of trade in heavilyregulated sectors such as cosmetics exports to developed markets.
-
-As part of a national quality infrastructure system, a reliable conformity assessment system and its services can provide trustable testing and inspection results, to verify and demonstrate compliance to foreign regulatory bodies and clients, and therefore improve trade competitiveness, add value to local value chains and enable exports from developing countries.
-
-The WTO/TBT Agreement also promotes mutual or international recognition of conformity assessment results, to avoid duplicative or multiple testing or inspection and to reduce or remove technical barriers to trade. However, many developing countries still lack capable conformity assessment institutions and services, which prevents their integration into global value chains and limits the benefits they can obtain from international trade.
-
-Therefore, strengthening the capacity of conformity assessment services according to international standards and requirements helps developing countries to ensure consistency worldwide, facilitate mutual recognition or acceptance of conformity assessment results, and build trust and reduce cross-border trade costs.
-
-The ISO CASCO Committee is ready to work with international partners to build internationallyrecognized conformity assessment system for developing countries, to support private sector development, export diversification and economic prosperity, to advance their economic transformation through competitive trade.
 
 the Future of Quality Infrastructure, which emphasizes the fundamental enabling function of an appropriate quality infrastructure for the 2030 Agenda for Sustainable Development and its support for each SDG. The new publication outlines future needs, especially in the context of the new industrial revolution and digital economy and builds on previous UNIDO publications including The Role of Standards in the Context of the 2030 Sustainable Development Goals, The Role of Accreditation in the Context of the 2030 Sustainable Development Goals, and The Role of Metrology in the Context of the 2030 Sustainable Development Goals. - The brochure can be obtained from the UNIDO website: https://www.unido.org/sites/default/files/files/2019-07/SDG-QI_BROCHURE_FINAL_0.PDF Brochures on the role of Metrology, Accreditation and Standards in the context of the 2030 Sustainable Development Goals are also available from UNIDO. 1 QUALITY INFRASTRUCTURE FOR SUSTAINABLE DEVELOPMENT
 

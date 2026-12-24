@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-decret-sur-les-unites-de-mesure-et-la.md
   title_fr: Décret sur les unités de mesure et la vérificationdesinstrumentsdemesurage
     — Finlande Instruction pour la vérification des seringues médicales — Autriche
 - seq: 2
@@ -45,7 +45,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-la-flexion-des-etalons-de-longueur-a-bouts-plans.md
   title_fr: La flexion des étalons de longueur à bouts plans parallèles chargés dissymétriquement,
     par M. J. JASNORZEWSKI — BIML
 - seq: 3
@@ -63,7 +63,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-l-organisation-internationale-de-metrologie-legale-installee.md
   title_fr: L’Organisation Internationale de Métrologie Légale installée rue Turgot,
     Paris, par M. M. JACOB — Belgique
 - seq: 4
@@ -79,7 +79,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-l-art-plastique-et-la-metrologie-pays-bas.md
   title_fr: L’art plastique et la métrologie — Pays-Bas
 - seq: 5
   pubid: OIML Bulletin 1965-04-06
@@ -94,7 +94,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-mise-en-application-des-recommandations-internationales.md
   title_fr: Mise en application des Recommandations Internationales provisoires
 - seq: 6
   pubid: OIML Bulletin 1965-04-07
@@ -110,7 +110,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-reunion-du-conseil-de-la-presidence-du-comite.md
   title_fr: Réunion du Conseil de la Présidence du Comité International de Métrologie
     Légale
 - seq: 7
@@ -126,7 +126,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-nouveau-membre-du-comite-international-de-metrologie-legale.md
   title_fr: Nouveau Membre du Comité International de Métrologie Légale
 - seq: 8
   pubid: OIML Bulletin 1965-04-09
@@ -141,7 +141,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-distinction-honorifique.md
 - seq: 9
   pubid: OIML Bulletin 1965-04-10
   slug: bibliographie
@@ -155,7 +155,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 10
   pubid: OIML Bulletin 1965-04-11
@@ -170,7 +170,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-compte-rendu-par-m-jacob-belgique.md
   title_fr: Compte rendu par M. JACOB — Belgique
 - seq: 11
   pubid: OIML Bulletin 1965-04-12
@@ -186,7 +186,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-l-intervention-de-l-etat-dans-le-domaine-de-la-metrologie.md
   title_fr: l’intervention de l’État dans le domaine de la métrologie, par M. F. VIAUD
     — France
 - seq: 12
@@ -202,7 +202,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-thermometrique-et-pyrometrie.md
   title_fr: thermométrique et pyrométrie,
 - seq: 13
   pubid: OIML Bulletin 1965-04-14
@@ -217,7 +217,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 14
   pubid: OIML Bulletin 1965-04-15
@@ -232,7 +232,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
 - seq: 15
   pubid: OIML Bulletin 1965-04-16
@@ -247,7 +247,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages: []

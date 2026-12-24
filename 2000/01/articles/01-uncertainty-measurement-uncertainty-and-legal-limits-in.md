@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-**MIRELLA BUZOIANU**
-
 ## 1 Introduction
 
 Analytical measurements that are used as a basis for legal decisions must be reliable and therefore demand an appropriate statement of the degree of their uncertainty when evaluating the compliance of suspect matrices with maximum acceptable legal limits. Since most of these limits correspond to a low level of concentration, this necessarily leads to the evaluation of the minimum detectable signal, from which the minimum detectable inadmissible concentration can be obtained. To this end, Type 1 and 2 statistical errors must be considered. Also, estimating measurement uncertainty associated with very low levels of concentration very much depends on the correct identification and quantification of the main sources of uncertainty (due to the calibration, instrument, reference materials, etc.). The Guide to the Expression of Uncertainty in Measurement [1] and Quantifying Uncertainty in Analytical Measurement [2] are used as normative references for the evaluation and expression of uncertainty in chemical measurements at all levels of accuracy from basic research and development to routine analysis. But the extent to which measurement uncertainty is taken into account when evaluating the compliance to maximum acceptable legal limits is still a problem under discussion. The experience of the Romanian National Institute of Metrology (INM) in identifying and estimating measurement uncertainty in legal metrology activities concerning the protection of the environment is presented and reviewed; practical examples of measurement uncertainty estimation in spectro(photo)metric determinations (in particular the case of spectrometers used to determine metal pollutants in water) and the consideration of measurement uncertainty for interpretation of regulatory compliance are both discussed. Within the framework outlined above, this paper aims to discuss the practical problems involved in metrological verification of the analytical spectrophotometers according to OIML Recommendations, mainly regarding detection limits and severity.
@@ -72,8 +70,6 @@ Analytical measurements that are used as a basis for legal decisions must be rel
 in legal spectrometric measurements Uniformity of all measurements is the main goal of the legal metrology activities in accordance with the Romanian Law of Metrology and the regulations issued in the field of metrology. Consequently, measurements in trade, in production and testing of pharmaceuticals or in the fields of health, safety and environmental protection are performed in a coherent measurement system within which the consistency of measurements is easily maintained and demonstrated.
 
 Many different types of spectro(photo)meters (starting from the discontinuous wide band absorption photometers to completely automated atomic absorption (AA) spectrometers or inductively coupled plasma (ICP) atomic emission spectrometers) are extensively used to support most of the decisions made on the basis of quantitative chemical results in environmental protection and in public health. Legal metrology principles clearly apply to such measurements and traditional metrological assurance of measurements implies:
-
-- pattern approval of the instrumentation;
 
 - calibration of the equipment;
 
@@ -105,19 +101,29 @@ sensitivity in NML’s and the consequences for analytical measurements Spectrom
 
 Both AA and ICP spectrometric methods used in this field are relative methods of measurement. Therefore, to determine a certain concentration (which can be detected with reasonable uncertainty) or a characteristic concentration, two concentrations are compared via their instrumental random signals. In the case of detection limit tests, the first instrumental signals correspond to the analyte-free (blank) solution, and the second ones to a very low concentration of the specified analyte. Poor precision is obtained at the detection limit due to the significant percentage of the noise. Thus, a higher level of concentration (for instance of one hundred times the detection limit level) is more appropriate for this comparison. To determine detection limits in accordance with the NML’s specifications, spectrometers are tested in a standard configuration and under standard operating conditions as defined in the operator’s manual. Calibration is required. Depending on the manufacturer’s procedure, the functional relationship between signal and concentration is usually obtained by a linear least square regression using up to five reference solutions containing the specified analyte. Four series of ten measurements are performed on the blank solution. The standard deviation of the mean values is determined and then multiplied by three. Note that the definition of the detection limit given in OIML R 100 was adopted in NML 9-02-94. Starting from the definition and the
 
+Standard deviation of the slope:
+
+of the detection limit and characteristic concentration The continuous increase in demand for the number of measurements supporting environmental policy and the continuous decrease in tolerance levels result in a necessary improvement of measurements and specifications. Since a specification such as instrumental detection limit, or characteristic concentration is used as a characterization of an intended function of the spectrometer, it is therefore an integrated part of metrology in the same manner as the definition of the measurand.
+
+Starting from the results presented in Table 2, the estimated overall uncertainty (k = 1) and its components are illustrated in Fig. 2. Note that the first three values presented under each instrument represent the components described above and the fourth value is the estimated relative combined uncertainty. The lowest measurement uncertainty was estimated in the case of the verification of instrument 3 (13.02 %) and the highest for instrument 2 (5.08 %).These results concord with the fact that a precision of 11 % (k = 1) is practically expected for these concentration levels and instrumental conditions of measurements.
+
 general verification procedure, the detection limit is a statistical measure of the smallest concentration of a particular analyte that can be distinguished from the baseline noise signal.
 
 Using the slope (b) information, characteristic concentrations are determined from the equation: Cchar = 0.0044 (1) b and provide useful information on the instrument sensitivity. Although the definition of the characteristic concentration is different from that of the sensitivity given in the VIM [7], for routine activities the second formulation is still widely used for this specification. Some results on initial verification of the above instrument specifications with various different spectrometers used to measure metal pollutants in water are discussed below.
-
-Usually, after installation any pattern approved AA spectrometer model is subject to an initial metrological verification when detection limits, characteristic concentrations, accuracy and short-term repeatability are tested using no more than five analytes. Copper is compulsory in this verification and single element CRM type 13.01, containing (1.000 ± 0.002) mg/L Cu, produced by the INM, is used to prepare the required diluted solution in a range of concentration of (0.5 … 10) mg/L. The spectrometer is calibrated as far as possible according to the calibration procedure agreed in the manufacturer’s instructions.
-
-In a similar way, pattern approved models of ICP spectrometers are subject to initial metrological verification when detection limits, accuracy and short and long term repeatability are tested immediately after calibration. In this case, multi-element CRM’s type 15.02 (containing zinc, manganese, copper, sodium, lithium and potassium), also produced by the INM, in the range of concentration recommended in OIML R 116 [8], are used. The instrumental accuracy is determined as being the difference between the mean of read values (usually rounded to three decimals) of concentration on a standard solution of the specified analyte and the certified value of that solution. For AA spectrometers a limit of 7 % from the certified value is admitted. In the case of ICP spectrometers the uncertainty limits of the CRM’s are considered.
 
 The repeatability error is determined as being the relative standard deviation of 5 measurements performed on the standard solution of the specified analyte. A maximum 3.5 % relative error of repeatability is permitted for the AA spectrometers and 2 % for the ICP spectrometers.
 
 Table 1 shows some results obtained on verification of common spectrometers (SOLAR 939/959, AAS 3/30/5, Baird ICP types) used to measure copper in water. Note that the spectrometers included a system for data acquisition and processing. The instrumental accuracy and repeatability of the flame AA spectrometers (instruments 1-7) were evaluated against a (2.00 ± 0.05) mg/L copper. A multi-element solution containing (10.00 ± 0.20) mg/L was used against the ICP spectrometer (instrument 8). Since the NML requires a detection limit of 0.003 mg/L for copper, instrument 4 (SOLAR 939 type) should be rejected. Also, if a characteristic concentration of copper of 0.03 mg/L is admitted several instruments (1 – AAS 5 Anal. Jena type, 4-6 – SOLAR 939/959 types and 7 – AAS 30 Zeiss Jena type) should also be rejected on initial verification. On the other hand, since the instrumental error of instrument 2 (SOLAR 959 Table 1 Some results on the verification of instrument specifications of spectrometers used to measure metal pollutants in water Detection Characteristic Instrumental Repeatability limit concentration relative error error (cLd), mg/L (c char), mg/L (e), % (R), % Instrument 1 0.0026 0.0318 – 1.00 1.17 Instrument 2 0.0028 0.0297 – 7.50 0.77 Instrument 3 0.0015 0.0290 + 7.00 0.33 Instrument 4 0.0036 0.0420 + 0.50 0.25 Instrument 5 0.0030 0.0429 – 1.00 0.70 Instrument 6 0.0032 0.0432 – 1.00 0.10 Instrument 7 0.0030 0.0432 – 0.50 0.50 Instrument 8 0.0024 - – 1.20 0.87
 
+Usually, after installation any pattern approved AA spectrometer model is subject to an initial metrological verification when detection limits, characteristic concentrations, accuracy and short-term repeatability are tested using no more than five analytes. Copper is compulsory in this verification and single element CRM type 13.01, containing (1.000 ± 0.002) mg/L Cu, produced by the INM, is used to prepare the required diluted solution in a range of concentration of (0.5 … 10) mg/L. The spectrometer is calibrated as far as possible according to the calibration procedure agreed in the manufacturer’s instructions.
+
+In a similar way, pattern approved models of ICP spectrometers are subject to initial metrological verification when detection limits, accuracy and short and long term repeatability are tested immediately after calibration. In this case, multi-element CRM’s type 15.02 (containing zinc, manganese, copper, sodium, lithium and potassium), also produced by the INM, in the range of concentration recommended in OIML R 116 [8], are used. The instrumental accuracy is determined as being the difference between the mean of read values (usually rounded to three decimals) of concentration on a standard solution of the specified analyte and the certified value of that solution. For AA spectrometers a limit of 7 % from the certified value is admitted. In the case of ICP spectrometers the uncertainty limits of the CRM’s are considered.
+
+## 4 Uncertainty of the determination
+
 type) exceeded the limit of 7 % it should be rejected. It is obvious that such decisions have to take into account the instrumental calibration, uncertainties of the standard solutions used, uncertainty of the determination of a particular specification, as well as additional means to optimize instrumental working conditions (such as bandpass, lamp current, burner height, burner alignment, fuel flow, flame type or impact bead adjustment). Note that both detection limit and characteristic concentration values provide useful information about the intrinsic performance of the spectrometers (background precision, signal amplitude, sensitivity, signal to noise ratio, etc.), particularly if measurements include the acquisition of additional data. But in a real analytical measurement process, the lowest amount of an analyte in a natural matrix, which can be detected, may be adversely affected. Also, knowing the expected characteristic concentration allows the operator to predict the absorbance range, which will be observed for a specific concentration range of the analyte of interest. To compare the calibration of AA spectrometers, Table 2 presents information on:
+
+Also, to compare a measured characteristic with a given specification (specification limit) measurement results are used. For instance, the mean result of several series of repeatable measurements on a blank solution and the slope of the calibration line are necessary to determine a specific result on the detection limit.
 
 - the intercept, a, of the regression line;
 
@@ -127,19 +133,13 @@ type) exceeded the limit of 7 % it should be rejected. It is obvious that such d
 
 - the number of standard solutions used for the calibration, N;
 
+According to [1], any measurement result should be associated with a parameter that characterizes the dispersion of the values that could reasonably be attributed to the measurand, i.e. measurement uncertainty. Consequently measurement results performed in tests for pattern approval or for verification as well as calibrations carried out for legal metrology purposes should have an indication of measurement uncertainty, which have to be evaluated starting from:
+
 - the number of replicate measurements, n; and
 
 - the standard deviation of the points about the regression line, s. The formulae described in [5] to obtain the regression line and the associated error estimates, presented in Table 3, were used.
 
 One may note that the values of the slope of the regression line were homogenous enough and the standard deviation of the points about the regression line were dispersed within a range of (0.0002 … 0.0100). It is therefore very important to highlight the role of spectrometer calibration to achieve an appropriate uncertainty of such determination.
-
-## 4 Uncertainty of the determination
-
-of the detection limit and characteristic concentration The continuous increase in demand for the number of measurements supporting environmental policy and the continuous decrease in tolerance levels result in a necessary improvement of measurements and specifications. Since a specification such as instrumental detection limit, or characteristic concentration is used as a characterization of an intended function of the spectrometer, it is therefore an integrated part of metrology in the same manner as the definition of the measurand.
-
-Also, to compare a measured characteristic with a given specification (specification limit) measurement results are used. For instance, the mean result of several series of repeatable measurements on a blank solution and the slope of the calibration line are necessary to determine a specific result on the detection limit.
-
-According to [1], any measurement result should be associated with a parameter that characterizes the dispersion of the values that could reasonably be attributed to the measurand, i.e. measurement uncertainty. Consequently measurement results performed in tests for pattern approval or for verification as well as calibrations carried out for legal metrology purposes should have an indication of measurement uncertainty, which have to be evaluated starting from:
 
 - incomplete knowledge of the true value of CRM’s (measurement standard);
 
@@ -157,8 +157,6 @@ b(c) = (ci – c–) ⋅ (yi – y –) (ci – c–) 2 sa = sb = s 2 s = sc = �
 
 Slope:
 
-Standard deviation of the slope:
-
 Std. deviation of the points about the regression line: Precision of the estimation of a predicted value:
 
 Equation of the regression line:
@@ -175,11 +173,9 @@ During calibration, each input concentration will produce a repartition related 
 
 limit intersects the y-axis (noted with Scrit), the concentration is equal to zero, corresponding to a blank solution. The standard deviation of the blank is given by sa, and the limit of the confidence interval for the intercept, assuming that the instrumental signals follow a Student distribution, is t(P; n-2)sa. Since the detection limit is taken at a certain distance from a, it is the concentration cLd (at the intersection of the horizontal line from Scrit with a lower confidence limit). Near cLd, and quite far away from the center of the regression line, the lower confidence limit may be approximated by the corresponding asymptote (dotted line in Fig. 1) described by the general equation (2):
 
-Y = a + b ⋅ c + 3 ⋅ tp;n-2 ⋅ sb ⋅ (c – c _ ) (2) Thus, we may describe the detection limit in terms of intercept, slope, standard deviation of the intercept and slope respectively, as well as the mean concentration of the regression line, accordingly to equation (3):
-
 (3) From this equation one may note that the uncertainty of determination of the detection limit may be estimated by combining in a square root way the relative standard deviation of the intercept, the standard deviation of the slope and the standard deviation of the certified concentration of the calibration sample corresponding to the center of the regression line. Also, note that in this approach the null hypothesis and Type 1 (α) and Type 2 (β) statistical errors have been considered. Using same approach the uncertainty of determination of the characteristic concentration is estimated by combining in a square root way the relative standard deviation of the slope and the standard deviation of the certified concentration of the calibration sample corresponding to the center of the regression line.
 
-Starting from the results presented in Table 2, the estimated overall uncertainty (k = 1) and its components are illustrated in Fig. 2. Note that the first three values presented under each instrument represent the components described above and the fourth value is the estimated relative combined uncertainty. The lowest measurement uncertainty was estimated in the case of the verification of instrument 3 (13.02 %) and the highest for instrument 2 (5.08 %).These results concord with the fact that a precision of 11 % (k = 1) is practically expected for these concentration levels and instrumental conditions of measurements.
+Y = a + b ⋅ c + 3 ⋅ tp;n-2 ⋅ sb ⋅ (c – c _ ) (2) Thus, we may describe the detection limit in terms of intercept, slope, standard deviation of the intercept and slope respectively, as well as the mean concentration of the regression line, accordingly to equation (3):
 
 ## 5 Evaluation of compliance to legislative limits
 
@@ -214,6 +210,8 @@ This paper has examined a number of problems concerning the uncertainty of deter
 Clearly defined instrument specifications, knowledge of main sources of uncertainty affecting the measurement and adequate application of the Guide [1] requirements are the main targets.
 
 Calibrating spectrometers for routine measurements against suitable CRM’s considerably reduces the risk of the wrong decision being made when rejecting/accepting legal measurement results. K
+
+- pattern approval of the instrumentation;
 
 ## References
 

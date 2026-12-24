@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-**MICHEL TURPAIN**
-
 In line with CECIP’s policy of openness to the world and following the invitation of a Chinese delegation in 2000, this year CECIP’s guest was the President of the United States Scale Manufacturers Association, Mr.
 
 David Castle, which facilitated an exchange of views between the fourteen CECIP Federations representing the following countries:
@@ -56,8 +54,6 @@ Belgium, Czech Republic, Finland, France, Germany, Hungary, Italy, Netherlands, 
 J Mrs. Kvetoslava Steinlova from the Slovak Office of Standards, Metrology and Testing, who gave a speech on The Slovak economy on the way towards the European Union, CECIP, the European Committee of Weighing Instrument Manufacturers, held its 51st General Assembly in Bratislava, Slovak Republic, at the invitation of the young and enthusiastic Slovak Federation, UVV SR, Unia Vyrobcov Vah Slovenskej Republiky. Allemagne 1 325 M. DEM 677 + 3 % 829 M. DEM 477 M. DEM Germany + 14 % + 20 % Belgique Belgium Espagne 18 079 M. ESP 109 – 17 % 6 400 M. ESP 2 713 M. ESP Spain + 35 % – 55 % Finlande 150 M. FIM 25 + 7.1 % 28 M. FIM 66.2 M. FIM Finland + 20 % + 11 % France 1 193 M. FRF 182 – 1.8 % 464 M. FRF 782 M. FRF France – 1 % + 2.9 % Hongrie Hungary Italie 171 850 M. ITL 89 + 4.4 % 39 360 M. ITL 38 050 M. ITL Italy + 4.6 % + 1.7 % Pays Bas Netherlands Pologne Poland Rép. Slovaque Slovak Republic Rép. Tchèque 383 M. CZK 11.3 + 11.6 % 44 M. CZK 291 M. CZK Czech Republic + 51.7 % + 91.4 % Royaume-Uni 121.6 M. GBP 198 – 5 % 86.28 M. GBP 83.5 M. GBP United Kingdom – 8.53 % + 7.44 % Suisse 215.2 M. CHF 71.1 M. CHF Switzerland – 1.6 % + 8.6 % Statistiques, Industrie du Pesage (2000) Weighing Industry Statistics (2000) Pays Country Production HT Monnaie locale Ex VAT local currency HT M.Euro Ex VAT M.Euro Variation /1999 Export Variation/1999 Import Variation/1999 51st General Assembly Bratislava (Slovak Republic)
 
 ## 25 May 2001
-
-MICHEL TURPAIN, Permanent Secretary
 
 ![](../figures/fig-p028-01.png)
 

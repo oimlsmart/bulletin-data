@@ -55,6 +55,8 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
+HEALTH Proposal for improving metrological control in health RAFAEL F. FARIAS, CÉLIO H. M. FRAGA, ANA G. S. SANTOS Legal Metrology Directorate, National Institute of Metrology, Quality and Technology (INMETRO), Brazil 27
+
 ## 1 Introduction
 
 The main activity of the OIML is the development of Recommendations and Documents used in legal metrology. In this context, the OIML is the main standard-developing organization that contributes to the global harmonization of conformity assessment procedures [1].
@@ -77,13 +79,13 @@ The importance of this technology for Health 4.0 lies in the fact that every med
 
 In this sense, the metrological control model currently proposed by the OIML can be an effective tool. As an example, Figure 1 (see next page) shows the data referring to the type approval of sphygmomanometers carried out in Brazil by the National Institute of Metrology, Quality and Technology (INMETRO).
 
+In this sense, examples of the capacity of legal metrology to act as a prevention and control tool were presented. However, given the diversity of types of wearables and the quantity that must be sold, the metrological control needs to be adjusted.
+
 The graph shows that the failure rate over the past three years is approximately 50 %. Observing the causes of non-approval, it appears that the three most frequent ones refer to the clinical investigation report, the indication error, and the lack of electromagnetic compatibility, which are non-conformities that are difficult to detect by the users.
 
-HEALTH Proposal for improving metrological control in health RAFAEL F. FARIAS, CÉLIO H. M. FRAGA, ANA G. S. SANTOS Legal Metrology Directorate, National Institute of Metrology, Quality and Technology (INMETRO), Brazil 27
+Figure 1 - Type approval in sphygmomanometers carried out by INMETRO Figure 2 - Failure rate in verification of the most commercialized sphygmomanometer brands in Brazil
 
-### 3.1 How to control
-
-First, it should be taken into account that Health 4.0 aims to decentralize healthcare, enabling the patient to be monitored and assisted wherever they may be. This means that there will be more measuring instruments in use and distributed, which makes the verification task more time-consuming and costly. To get around this, metrological control must have tools that allow for a more intelligent planning of the execution of activities. In Brazil, the digitalization of metrological control began in 2011 through the Integrated Management System (IMS). This technical and administrative control tool gathers all the relevant information on services provided and instruments under metrological control. The platform is accessed by metrological agents from the states and by administrators. Although it was designed to standardize the processes of the Brazilian Another example concerns verification. Figure 2 shows the failure rate of the four most commercialized sphygmomanometer brands in Brazil. If the verifications were not carried out, these faulty instruments (1 in 14 instruments sold) would have a great impact on society, as many are used by numerous patients in clinics and hospitals.
+![](../figures/fig-p029-01.png)
 
 However, the changes presented by Health 4.0 require that the metrological control be adjusted in order to maintain its effectiveness.
 
@@ -91,15 +93,13 @@ However, the changes presented by Health 4.0 require that the metrological contr
 
 The proposal presented in this article addresses two aspects of metrological control: how to control, and which instruments to control.
 
-Figure 1 - Type approval in sphygmomanometers carried out by INMETRO Figure 2 - Failure rate in verification of the most commercialized sphygmomanometer brands in Brazil
+### 3.1 How to control
 
-![](../figures/fig-p029-01.png)
+First, it should be taken into account that Health 4.0 aims to decentralize healthcare, enabling the patient to be monitored and assisted wherever they may be. This means that there will be more measuring instruments in use and distributed, which makes the verification task more time-consuming and costly. To get around this, metrological control must have tools that allow for a more intelligent planning of the execution of activities. In Brazil, the digitalization of metrological control began in 2011 through the Integrated Management System (IMS). This technical and administrative control tool gathers all the relevant information on services provided and instruments under metrological control. The platform is accessed by metrological agents from the states and by administrators. Although it was designed to standardize the processes of the Brazilian Another example concerns verification. Figure 2 shows the failure rate of the four most commercialized sphygmomanometer brands in Brazil. If the verifications were not carried out, these faulty instruments (1 in 14 instruments sold) would have a great impact on society, as many are used by numerous patients in clinics and hospitals.
 
-The growing demand for initial verification and the reduction in human resources meant that INMETRO had to find alternatives to ensure that all sphygmomanometers were tested before entering the market. Companies were then authorized to declare conformity of their instruments in replacement of the initial verifications. Data from 2016 to 2020 show the quantity of declarations issued by authorized companies (Figure 4).
+Figure 3 - Failure rate of sphygmomanometers at verification by state in Brazil
 
-The number of declarations in 2020 reflects INMETRO’s action in provisionally authorizing companies (data in yellow) since RBMLQ-I had to stop a number of activities due to the COVID-19 pandemic. As a result, the year 2020 had a reduction of only 2−3 % in tests of the total verifications and declarations of conformity compared to the previous year, showing a solid system against external fluctuations.
-
-Stored data are also useful for predictive analytics such as determining the probability that an instrument will not fail over time (Figure 5). One of the next actions to be implemented is the detection of probable false statements made by companies through artificial intelligence, using a binary classification algorithm with machine learning of the data extracted from RBMLQ-I and random manipulation to generate true and false data, respectively.
+![](../figures/fig-p030-01.png)
 
 Network of Legal Metrology and Quality (RBMLQ-I) by supporting managers in strategic decisions [10], this platform can serve for technical data mining and its database can be used for processing in artificial intelligence.
 
@@ -107,9 +107,11 @@ Having a holistic view of the entire metrological control process will allow met
 
 Another example is the percentage of sphygmomanometer failures by state in Brazil that appears in Figure 3. Average deviations can indicate problems with methodologies or traceability being applied, so states that are at the extremes of the pass or fail rate (in yellow) should be evaluated or audited. In addition, Table 1 shows the number of verifications carried out per year in each state, which allows service demand to be forecasted in order to plan training and acquire standards, for example.
 
-Figure 3 - Failure rate of sphygmomanometers at verification by state in Brazil
+The growing demand for initial verification and the reduction in human resources meant that INMETRO had to find alternatives to ensure that all sphygmomanometers were tested before entering the market. Companies were then authorized to declare conformity of their instruments in replacement of the initial verifications. Data from 2016 to 2020 show the quantity of declarations issued by authorized companies (Figure 4).
 
-![](../figures/fig-p030-01.png)
+The number of declarations in 2020 reflects INMETRO’s action in provisionally authorizing companies (data in yellow) since RBMLQ-I had to stop a number of activities due to the COVID-19 pandemic. As a result, the year 2020 had a reduction of only 2−3 % in tests of the total verifications and declarations of conformity compared to the previous year, showing a solid system against external fluctuations.
+
+Stored data are also useful for predictive analytics such as determining the probability that an instrument will not fail over time (Figure 5). One of the next actions to be implemented is the detection of probable false statements made by companies through artificial intelligence, using a binary classification algorithm with machine learning of the data extracted from RBMLQ-I and random manipulation to generate true and false data, respectively.
 
 30 Figure 4 - Quantitative of declarations of conformity issued by authorized companies regarding sphygmomanometers Table 1 - Number of sphygmomanometer verifications carried out in each state in Brazil
 
@@ -125,12 +127,6 @@ In addition, the protocols applied in Primary Health Care (PHC) were revised to 
 
 up to 0.8 ºC can occur if wrongly applied to the arm or leg [14].
 
-Despite their practicality in use, the dissemination of guidelines for the correct operation of these instruments has been necessary, due to the dissemination of erroneous information on social media and the fact that many models are marketed without an instruction manual or with a manual containing non-conformities in relation to clinical validation, laboratory accuracy, and environmental conditions [15]. In addition, a project prepared by INMETRO in partnership with the Oswaldo Cruz Foundation (Fiocruz) intends to establish a correlation between the results of clinical investigation and laboratory calibration in order to obtain standards that make the validation of CIRTs more repeatable and faster.
-
-Continuous measurement sphygmomanometers have emerged as a promising option because they measure blood pressure non-invasively, without occlusion of the artery and instantaneously. This is possible due to the determination of the Pulse Transit Time (PTT), which is the time taken by the heartbeat to travel through the artery and reach the periphery, through pulse decomposition analysis (PDA) corresponding to changes in the volume of a blood vessel located, for example, in a finger and measured by photoplethysmography (PPG). However, the degree of uncertainty in the adjustment parameters determined from PDA models found in the literature is high (about 30 %), which implies the need for many cardiac cycles (about 1 minute) for the estimated blood pressure to have an acceptable uncertainty [16]. On the other hand, a sore throat, and difficulty in breathing, as well as detecting a body temperature greater than 37.8 ºC.
-
-Patients with these symptoms and who have comorbidities, if they also present peripheral oxygen saturation (SpO2) less than 95 % in room air or hypotension, are classified as having a severe flu-like illness and are referred to a referral center of specialized care [13].
-
 Thus, the importance of monitoring capillary blood glucose and blood pressure in the PHC of people with NCDs, as well as body temperature and SpO2 measurements for identifying patients with severe flu-like illness, is evident. Although the OIML has Recommendations for the metrological control of clinical thermometers and sphygmomanometers, clinical infrared thermometers, which have been widely used during the COVID-19 pandemic, as well as continuous measurement sphygmomanometers, glucometers and pulse oximeters, are not addressed. Thus, it is understood that these four instruments should be submitted to metrological control as a priority. However, some obstacles first need to be overcome.
 
 ### 3.3 Issues
@@ -139,21 +135,11 @@ Clinical infrared thermometers (CIRT) capture the energy radiated by an individu
 
 ![](../figures/fig-p032-01.png)
 
-However, these instruments have presented problems related to natural wear or misuse of the cable and sensor, in addition to a deterioration in their accuracy in the face of motion artifacts [16,26]. In addition, the various test devices and simulators available on the market for measuring oximeters do not assess the complex interactions that occur between the oximeter sensor optics and the skin surface and, therefore, can only be used to verify the functionality of the monitors and electrical integrity of sensors.
+Despite their practicality in use, the dissemination of guidelines for the correct operation of these instruments has been necessary, due to the dissemination of erroneous information on social media and the fact that many models are marketed without an instruction manual or with a manual containing non-conformities in relation to clinical validation, laboratory accuracy, and environmental conditions [15]. In addition, a project prepared by INMETRO in partnership with the Oswaldo Cruz Foundation (Fiocruz) intends to establish a correlation between the results of clinical investigation and laboratory calibration in order to obtain standards that make the validation of CIRTs more repeatable and faster.
 
-Accuracy can be assessed by comparison with invasive measurement, in humans, or by comparison with another oximeter that has metrological traceability [27]. In addition to these four types of instruments, heart rate is a physiological parameter that is usually measured in conjunction with oximeters and blood pressure monitors. In the case of oximeters, calibrations can be performed with electrical signal generators applied directly to instrument inputs that use cables to connect the sensors [26]. Thus, the set formed by monitor, cable, sensor, and patient are not evaluated. With regard to wearables, studies indicate that there is no good accuracy of heart rate measurement [28].
+Continuous measurement sphygmomanometers have emerged as a promising option because they measure blood pressure non-invasively, without occlusion of the artery and instantaneously. This is possible due to the determination of the Pulse Transit Time (PTT), which is the time taken by the heartbeat to travel through the artery and reach the periphery, through pulse decomposition analysis (PDA) corresponding to changes in the volume of a blood vessel located, for example, in a finger and measured by photoplethysmography (PPG). However, the degree of uncertainty in the adjustment parameters determined from PDA models found in the literature is high (about 30 %), which implies the need for many cardiac cycles (about 1 minute) for the estimated blood pressure to have an acceptable uncertainty [16]. On the other hand, a sore throat, and difficulty in breathing, as well as detecting a body temperature greater than 37.8 ºC.
 
-## 4 Conclusions
-
-Technological advances in the development of medical devices and the treatment of collected data have enabled the remodeling of healthcare processes in order to streamline and personalize medical treatments.
-
-However, this paradigm shift poses risks to users with regard to the reliability of the instruments used to measure physiological parameters.
-
-In this sense, examples of the capacity of legal metrology to act as a prevention and control tool were presented. However, given the diversity of types of wearables and the quantity that must be sold, the metrological control needs to be adjusted.
-
-In order to control the large number of instruments that are expected to be in use in the coming years, it is proposed that the structure of legal metrology in the field of health be focused on intelligent supervision, through the use of tools that allow planning inspection actions in the field only for those instruments that show evidence in the data analysis. As an example, the system used by INMETRO (IMS) was presented, which presents functionalities that can be explored and improved to contribute to this advance.
-
-As for the diversity of instrument types, it is proposed that metrological control prioritize actions over clinical infrared thermometers, continuous monitoring sphygmomanometers, oximeters and glucometers, as they are closely linked to the treatment of chronic noncommunicable diseases and to primary health care services.
+Patients with these symptoms and who have comorbidities, if they also present peripheral oxygen saturation (SpO2) less than 95 % in room air or hypotension, are classified as having a severe flu-like illness and are referred to a referral center of specialized care [13].
 
 standard that specifies the procedures and requirements for the clinical investigation of this type of instrument is being elaborated in ISO[17].
 
@@ -165,7 +151,23 @@ The pulse oximeter is a small, lightweight monitor that has two light emitters, 
 
 33 2021-who-launches-list-of-priority-medicaldevices-for-management-of-cardiovasculardiseases-and-diabetes. Accessed August 2021.
 
+However, these instruments have presented problems related to natural wear or misuse of the cable and sensor, in addition to a deterioration in their accuracy in the face of motion artifacts [16,26]. In addition, the various test devices and simulators available on the market for measuring oximeters do not assess the complex interactions that occur between the oximeter sensor optics and the skin surface and, therefore, can only be used to verify the functionality of the monitors and electrical integrity of sensors.
+
+Accuracy can be assessed by comparison with invasive measurement, in humans, or by comparison with another oximeter that has metrological traceability [27]. In addition to these four types of instruments, heart rate is a physiological parameter that is usually measured in conjunction with oximeters and blood pressure monitors. In the case of oximeters, calibrations can be performed with electrical signal generators applied directly to instrument inputs that use cables to connect the sensors [26]. Thus, the set formed by monitor, cable, sensor, and patient are not evaluated. With regard to wearables, studies indicate that there is no good accuracy of heart rate measurement [28].
+
+## 4 Conclusions
+
+Technological advances in the development of medical devices and the treatment of collected data have enabled the remodeling of healthcare processes in order to streamline and personalize medical treatments.
+
+However, this paradigm shift poses risks to users with regard to the reliability of the instruments used to measure physiological parameters.
+
+In order to control the large number of instruments that are expected to be in use in the coming years, it is proposed that the structure of legal metrology in the field of health be focused on intelligent supervision, through the use of tools that allow planning inspection actions in the field only for those instruments that show evidence in the data analysis. As an example, the system used by INMETRO (IMS) was presented, which presents functionalities that can be explored and improved to contribute to this advance.
+
+As for the diversity of instrument types, it is proposed that metrological control prioritize actions over clinical infrared thermometers, continuous monitoring sphygmomanometers, oximeters and glucometers, as they are closely linked to the treatment of chronic noncommunicable diseases and to primary health care services.
+
 Available in:
+
+Published online: May 11, 2021.
 
 https://www4.inmetro.gov.br/sites/default/files/med ia/file/Guia%20Inmetro_termometro.pdf. Accessed August 2021.
 
@@ -178,8 +180,6 @@ Available in: https://www.ufrgs.br/lidiadiabetes/2020/10/27/automonitoramento-da
 2020. Available in: http://www.saude.ba.gov.br/wpcontent/uploads/2020/02/Diretrizes-SociedadeBrasileira-de-Diabetes-2019-2020.pdf. Accessed August 2021.
 
 STORM, H; CHAPANDUKA, Z; HAUSS, O; Realworld data from Europe and Africa suggest that accuracy of systems for self-monitoring of blood glucose is frequently impaired by low hematocrit.
-
-Published online: May 11, 2021.
 
 doi:https://doi.org/10.1016/j.diabres.2021.108860.
 

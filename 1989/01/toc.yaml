@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-republique-federale-d-allemagne-mobile-equipment-for-the.md
 - seq: 2
   pubid: OIML Bulletin 1989-01-02
   slug: france-survey-of-methods-used-in-europe-for-the-verification
@@ -42,7 +42,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-france-survey-of-methods-used-in-europe-for-the-verification.md
 - seq: 3
   pubid: OIML Bulletin 1989-01-03
   slug: how-developing-countries-can-benefit-from-oiml-activities
@@ -57,7 +57,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-how-developing-countries-can-benefit-from-oiml-activities.md
 - seq: 4
   pubid: OIML Bulletin 1989-01-04
   slug: travaux-de-i-oiml-work-of-oiml-1988-1989
@@ -71,7 +71,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-travaux-de-i-oiml-work-of-oiml-1988-1989.md
 - seq: 5
   pubid: OIML Bulletin 1989-01-06
   slug: francais
@@ -85,7 +85,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-francais.md
   title_fr: Français
 - seq: 6
   pubid: OIML Bulletin 1989-01-07
@@ -100,7 +100,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-english.md
 - seq: 7
   pubid: OIML Bulletin 1989-01-08
   slug: seminaire-oiml-sur-le-pesage-electronique
@@ -114,7 +114,7 @@ articles:
   series_continuation: false
   bilingual_pair: 8
   source_url: null
-  file: null
+  file: articles/07-seminaire-oiml-sur-le-pesage-electronique.md
   title_fr: Séminaire OIML sur le pesage électronique
 - seq: 8
   pubid: OIML Bulletin 1989-01-09
@@ -129,7 +129,7 @@ articles:
   series_continuation: false
   bilingual_pair: 7
   source_url: null
-  file: null
+  file: articles/08-oiml-seminar-on-electronicweighing.md
 - seq: 9
   pubid: OIML Bulletin 1989-01-10
   slug: quelques-evenements-a-venir-some-coming-events
@@ -143,7 +143,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-quelques-evenements-a-venir-some-coming-events.md
   title_fr: Quelques événements à venir — Some coming events
 - seq: 10
   pubid: OIML Bulletin 1989-01-11
@@ -158,7 +158,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-reunions-oiml.md
   title_fr: Réunions OIML
 - seq: 11
   pubid: OIML Bulletin 1989-01-13
@@ -173,7 +173,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-publications-liste-complete-a-jour.md
   title_fr: 'Publications : Liste complète à jour'
 - seq: 12
   pubid: OIML Bulletin 1989-01-14
@@ -188,7 +188,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 13
   pubid: OIML Bulletin 1989-01-15
@@ -203,7 +203,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 14
   pubid: OIML Bulletin 1989-01-16
@@ -218,7 +218,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-adresses-des-services-des-membres-correspondants.md
   title_fr: Adresses des Services des Membres Correspondants
 edge_cases:
   multi_article_pages: []

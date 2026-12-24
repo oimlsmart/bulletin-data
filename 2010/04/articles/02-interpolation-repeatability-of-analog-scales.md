@@ -29,9 +29,9 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
-**Mahesh Chander Gupta**
-
 ## Abstract
+
+ANALOG - DIGITAL Interpolation repeatability of analog scales MAHESH CHANDER GUPTA Dubai Central Laboratory (DCL), Dubai, UAE
 
 Reading the result of a measurement on an analog scale is not limited to integer points: it is also necessary to consider the fractional parts of the scale division. The accuracy of the measurement is therefore affected by reading the fraction. This paper reviews graduation mark specifications laid down for commonly used analog measures and concludes by suggesting the most appropriate fraction that can safely be adopted to minimize the reading error that may occur due to interpolation of the indicator between scale marks.
 
@@ -51,13 +51,9 @@ Pressure gauges [1,2,3,4];
 
 Force proving devices [5,6,7];
 
+(v) The position of the pointer reading is repeatable. Standard specifications on calibration of pressure gauges by DKD [4] and force proving devices [5,6,7] about how to interpolate the pointer position, are based on these research results. Both point out that:
+
 Linear displacement measuring devices such as dial gauges [8], micrometers [9,10,11], vernier calipers [12,13], line scales, steel/glass scales [14,15,16], tapes [17];
-
-Liquid-in-glass thermometers [18,19,20];
-
-Laboratory glassware such as volumetric glassware [21];
-
-Flasks [21], cylinders [21], pipettes [22] and burettes [23].
 
 From analyzing these specifications, it was found that most of them recommend a line width from 0.10 mm to 0.30 mm and a line interval of 1.0 mm to 2.5 mm. However, in some high precision equipment the width may be as low as 80 µm.
 
@@ -65,11 +61,23 @@ Concepts in analog scale reading In analog scale readings the pointer/indicator 
 
 The error of measurement will depend on the accuracy with which the position of the pointer/ indicator can be identified by the observer. In situations where the pointer/indicator falls on the integer point, the ideal position shall be the middle of the graduation to mark the exact value.
 
-ANALOG - DIGITAL Interpolation repeatability of analog scales MAHESH CHANDER GUPTA Dubai Central Laboratory (DCL), Dubai, UAE
+However, its location is a matter of judgment by the observer. This may be of minor consequence for most measurement types, but is important for instance where the detection of a meniscus is in question (such as pipettes).
+
+In some instruments the indicators are marked with two lines separated by a distance almost equal to the thickness of the scale graduation. To read the value, the scale graduation needs to fall between the two lines of the pointer. Fine adjustment for exact coincidence is realized by a vernier type scale. However, in such cases, the readings are always made at integer points and not in between two lines and optical reticules are used for measuring the finer values.
+
+Nonetheless, in all cases, the accuracy will be subjective, and is determined by correctly locating the position of the pointer/indicator. This estimation is either an absolute or a relative value [24].
+
+For example, attempting to read the graduations of the main scale with a vernier scale or optical reticules or to a graduated scale line or to the space, leads to an ‘absolute’ estimation.
+
+The reading is estimated as the measured value. For example, when the pointer falls a little away from the line marked as ‘2’, one can read the value as ‘2.2’. On the other hand, when the estimate is made in relative terms by interpolation of the indicator position within the interval of adjacent graduations or on the line width, the value is expressed as a fraction of the interval or of the line interval or width. This is because the position of the pointer/indicator is judged with respect to both ends of the line(s) or the width. The two types of interpolation are distinguished as “reading” and “relative”, respectively denoting absolute and fractional value. Discussion on the optimum estimation of an analog scale reading A reasonable estimation of the fraction to which a scale can be read can be worked out from the information provided by researchers and the standard specifications. Research [25–29] conducted to determine the accuracy of interpolating the pointer position between scale marks as a function of spacing between divisions reveals five important points:
+
+(i) the relative error of interpolation decreases as the length of the graduation interval increases, up to approximately 12.5 mm;
+
+(ii) the absolute error of interpolation increases almost as a linear function of the length of the graduation interval;
+
+(iii) the error reduces with an increase in the line width;
 
 (iv) The chances of locating a reading near the middle of the scale lines were highest when graduated at 10 mm intervals;
-
-(v) The position of the pointer reading is repeatable. Standard specifications on calibration of pressure gauges by DKD [4] and force proving devices [5,6,7] about how to interpolate the pointer position, are based on these research results. Both point out that:
 
 i) the thickness of the graduation marks on the scale shall be uniform and the width of the pointer shall be approximately equal to the width of a graduation mark;
 
@@ -89,27 +97,17 @@ The readability of the line scale depends on two factors: the line width and the
 
 As a general rule, the fraction of interpolation as well as of the absolute reading can be formulated as:
 
-However, its location is a matter of judgment by the observer. This may be of minor consequence for most measurement types, but is important for instance where the detection of a meniscus is in question (such as pipettes).
-
-In some instruments the indicators are marked with two lines separated by a distance almost equal to the thickness of the scale graduation. To read the value, the scale graduation needs to fall between the two lines of the pointer. Fine adjustment for exact coincidence is realized by a vernier type scale. However, in such cases, the readings are always made at integer points and not in between two lines and optical reticules are used for measuring the finer values.
-
-Nonetheless, in all cases, the accuracy will be subjective, and is determined by correctly locating the position of the pointer/indicator. This estimation is either an absolute or a relative value [24].
-
-For example, attempting to read the graduations of the main scale with a vernier scale or optical reticules or to a graduated scale line or to the space, leads to an ‘absolute’ estimation.
-
-The reading is estimated as the measured value. For example, when the pointer falls a little away from the line marked as ‘2’, one can read the value as ‘2.2’. On the other hand, when the estimate is made in relative terms by interpolation of the indicator position within the interval of adjacent graduations or on the line width, the value is expressed as a fraction of the interval or of the line interval or width. This is because the position of the pointer/indicator is judged with respect to both ends of the line(s) or the width. The two types of interpolation are distinguished as “reading” and “relative”, respectively denoting absolute and fractional value. Discussion on the optimum estimation of an analog scale reading A reasonable estimation of the fraction to which a scale can be read can be worked out from the information provided by researchers and the standard specifications. Research [25–29] conducted to determine the accuracy of interpolating the pointer position between scale marks as a function of spacing between divisions reveals five important points:
-
-(i) the relative error of interpolation decreases as the length of the graduation interval increases, up to approximately 12.5 mm;
-
-(ii) the absolute error of interpolation increases almost as a linear function of the length of the graduation interval;
-
-(iii) the error reduces with an increase in the line width;
-
 (ii) The interpolation (relative estimate) as well as the reading (absolute estimate) fit best at 1:4, 1:5, 1:2. However, 1:2 is most favorable for an absolute estimate, even if the l /x condition is violated.
 
 (iii) For 1:10, as a general rule, the line spacing should be 10 times the line width.
 
 (iv) The repeatability increases if a magnifier is used because the parallax is reduced.
+
+Liquid-in-glass thermometers [18,19,20];
+
+Laboratory glassware such as volumetric glassware [21];
+
+Flasks [21], cylinders [21], pipettes [22] and burettes [23].
 
 ## References
 

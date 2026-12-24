@@ -28,6 +28,10 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
+CIML Vice-President and Vice-Director of VNIIMS, Mr. L.K. Issaev, gave a presentation on the decisions of the 39th CIML Meeting and 12th International OIML Conference. Together with the Deputy Director of VNIIMS, Mr. V. Skovorodnikov, he also informed delegates about structural changes in the area of legal metrology at national level, with up to now unpredictable consequences for the policy and the future level of consumer protection. The new legislation in Russia as well as in nearly all the other participating countries follows the principle of the New Approach by delegating certain responsibilities such as the declaration of conformity to manufacturers. Mr. Apel gave a presentation on recent developments of the legal metrology system in Germany on the basis of an ongoing revision of the Law on Measurement and Legal Metrology and its corresponding ordinance (by-law); Mr. R. Hahnewald presented concrete results of market surveillance activities of the German Verification offices in the weighing sector. The figures presented underlined the urgent necessity to strengthen particularly working units within the legal metrology system dedicated to performing conformity assessments of measuring instruments as early as possible when put into use and after fixed time intervals (reverifications). Software The coordinator of SC 2.2 Software Requirements and Testing, Mr. M. Shabanov (BelGIM – Belarus) informed delegates about the completed or planned activities of this working group.
+
+RLMO MEETING COOMET TC 2 Legal Metrology 6th Meeting Moscow, 27 – 28 April 2005 HARTMUT APEL Presidential Sector, PTB, Germany
+
 The Regional Organization for European-Asian Cooperation of National Metrological Institutions (COOMET) presently comprises 14 Member Countries and is composed of four Committees, one of which is TC 2 Legal Metrology.
 
 The sixth international meeting of TC 2 was held on 27–28 April 2005 at the All-Russian Scientific Research Institute of Metrology Service (VNIIMS), Moscow.
@@ -46,11 +50,11 @@ For this reason topics related to the European policy of a single market economy
 
 The relevant international ISO Standards and Guides do not sufficiently clarify the ongoing discussions because they open a wide field of sometimes different interpretations.
 
-CIML Vice-President and Vice-Director of VNIIMS, Mr. L.K. Issaev, gave a presentation on the decisions of the 39th CIML Meeting and 12th International OIML Conference. Together with the Deputy Director of VNIIMS, Mr. V. Skovorodnikov, he also informed delegates about structural changes in the area of legal metrology at national level, with up to now unpredictable consequences for the policy and the future level of consumer protection. The new legislation in Russia as well as in nearly all the other participating countries follows the principle of the New Approach by delegating certain responsibilities such as the declaration of conformity to manufacturers. Mr. Apel gave a presentation on recent developments of the legal metrology system in Germany on the basis of an ongoing revision of the Law on Measurement and Legal Metrology and its corresponding ordinance (by-law); Mr. R. Hahnewald presented concrete results of market surveillance activities of the German Verification offices in the weighing sector. The figures presented underlined the urgent necessity to strengthen particularly working units within the legal metrology system dedicated to performing conformity assessments of measuring instruments as early as possible when put into use and after fixed time intervals (reverifications). Software The coordinator of SC 2.2 Software Requirements and Testing, Mr. M. Shabanov (BelGIM – Belarus) informed delegates about the completed or planned activities of this working group.
-
 During the last SC 2.2 meeting in Bratislava in 2004 it was agreed that the following key issues should be dealt with by the participants:
 
-RLMO MEETING COOMET TC 2 Legal Metrology 6th Meeting Moscow, 27 – 28 April 2005 HARTMUT APEL Presidential Sector, PTB, Germany
+However, only BelGIM and VNIIMS were able to elaborate these subjects by developing relevant documents besides the PTB as a legal metrology entity which has been developing software requirements and carrying out software testing for almost two decades. Belarus BelGIM: a national standard exists on “Software for measuring instruments – General requirements”which is at final approval stage. The draft document was reviewed by more than 60 organizations of Belarus. A proposal has been submitted to the national GOSSTANDART for consideration and approval that the software versions of measuring instruments will have to be registered.
+
+![](../figures/fig-p042-01.png)
 
 Russia VNIIMS: The document “General requirements on software of measuring instruments” has the status of a metrological recommendation and is presently under consideration by the authorities.
 
@@ -77,7 +81,3 @@ The Legal Metrology TC agreed on the forthcoming workplan. The items will be pre
 There was a general consensus to meet again in Belarus in 2006. K J Development and implementation of a national standard based on requirements for the software specified in COOMET Recommendation R\LM\10:2004 (WELMEC Guide 7.1) or on an alternative one;
 
 J Studying of the possibility of registration (with corresponding reference in the type approval certificate) of software supplied with an approved type of measuring instruments or developed separately for processing measuring data generated by a measuring instrument; and J Performing practical testing of software and reporting on the results.
-
-However, only BelGIM and VNIIMS were able to elaborate these subjects by developing relevant documents besides the PTB as a legal metrology entity which has been developing software requirements and carrying out software testing for almost two decades. Belarus BelGIM: a national standard exists on “Software for measuring instruments – General requirements”which is at final approval stage. The draft document was reviewed by more than 60 organizations of Belarus. A proposal has been submitted to the national GOSSTANDART for consideration and approval that the software versions of measuring instruments will have to be registered.
-
-![](../figures/fig-p042-01.png)

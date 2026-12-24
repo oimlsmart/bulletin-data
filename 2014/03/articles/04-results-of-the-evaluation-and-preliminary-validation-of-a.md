@@ -193,13 +193,15 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-**Mijndert van der Beek, Peter Lucas, Oswin Kerkhof**
-
 Keywords: LNG, calibration, flow, flowmeter, custody transfer, measurement, uncertainty, accuracy, transport fuel, standard
 
 ## Abstract
 
 Liquefied natural gas (LNG) custody transfer measurements at large terminals have been based on ship tank level gauging for more than 50 years. Flow meter application has mainly been limited to process control in spite of the promise of simplified operations, potentially smaller uncertainties and better control over the measurements for buyers. The reason for this has been the lack of LNG flow calibration standards as well as written standards. In the framework of the EMRP1 “Metrology for LNG” project, Van Swinden Laboratory (VSL) has developed a primary LNG mass flow standard. This standard is so far the only one in the world except for a liquid nitrogen flow standard at the National Institute of Standards and Technology (NIST). The VSL standard is based on weighing and holds a Calibration and Measurement Capability (CMC) of 0.12 % to 0.15 %. This paper discusses the measurement principle, results of the uncertainty validation with LNG and the differences between water and LNG calibration results of four Coriolis mass flow meters. Most of the calibrated meters do not comply with their respective accuracy claims. Recommendations for further improvement of the measurement uncertainty will also be discussed.
+
+flow meters
+
+## 1 European Metrology Research Programme, www.emrponline.eu
 
 ## 1 Introduction
 
@@ -219,8 +221,6 @@ The purpose of the primary cryogenic mass flow calibration standard is to realiz
 
 A schematic picture of the measurement setup of the primary LNG flow standard is displayed in Figure 2. It consists of a 1 m3 storage tank, a cryogenic pump, the flow meter under test and a 0.5 m3 weighing (receiving) tank placed on a mass balance. The principle of operation is as follows: the pump generates a flow of cryogenic liquid that goes through the meter under test LNG Results of the evaluation and preliminary validation of a primary LNG mass flow standard MIJNDERT VAN DER BEEK, PETER LUCAS, OSWIN KERKHOF VSL Dutch Metrology Institute Delft, The Netherlands 20
 
-## 1 European Metrology Research Programme, www.emrponline.eu
-
 21 (MuT) and is collected in the weighing tank. In order to obtain stable conditions at the position of the MuT (temperature, pressure), the flow is initially circulated through the MuT while bypassing the weighing tank.
 
 When the conditions are stable the flow is diverted to the weighing tank using a set of fast switching valves. To remove any remaining gas (bubbles) inside the tubing between the MuT and the receiving tank, a purge cycle is carried out just before zeroing the balance. The calibration starts at the moment that the circulating flow is diverted towards the weighing tank. When the weighing tank is nearly full, the flow is diverted back, which defines the end of the calibration.
@@ -236,6 +236,18 @@ The cryogenic liquid is kept at subcooled conditions to prevent two-phase flows.
 ![](../figures/fig-p022-03.png)
 
 ![](../figures/fig-p022-04.png)
+
+### 2.2 Critical elements
+
+There are a number of elements in the system which will influence the measurement result and uncertainty. The most critical elements are (unsteady) parasitic forces acting on the balance system, displaced vapor correction, line pack volume corrections and time stamping. A qualitative description and measures to minimize the influence of these effects are discussed below. The experimental results quantifying these effects are described in more detail in the results sections.
+
+### 2.2.1 Parasitic forces acting on the mass balance system
+
+As shown in Figure 2, the weighing tank has fixed connections to the external world through the filling line at the bottom and the vapor return line at the top. Since the balance plate and load cells are supported by rubber blocks, there will be a vertical deflection effect of a few tenths of a millimeter when loading the tank. Inherently this will cause forces and torques on the weighing system potentially leading to unpredictable and unsteady effects. These effects are minimized by using flexible tubing and an L-shaped piping configuration (not shown in the schematic picture).
+
+Next, the pressure in the connected tubes acting on the cross-sectional area of the inlet and outlet of the tank also introduces a force. This sets requirements on the stability of the operating pressure throughout the calibration sequence. A pressure control system has been implemented for this purpose. The flexible hose and pressure control system do not, however, completely eliminate variations in the residual force applied to the weighing system. This leads to hysteresis effects in the balance response. A semi-automatic recalibration system has therefore been developed to facilitate frequent recalibration of the weighing system. This allows comparison of the linearity of the balance before and after the calibration.
+
+In Figure 4 a set of balance calibration results related to the scale characteristics as a function of mass reading is depicted. The red colored curves represent deviations at ambient line pressure, the other curves are at p = 3 bar (absolute). The characteristic shapes of the calibration curves seem not to be dependent on the line pressure. The uncertainty bars of the averaged balance
 
 calibration cover a range of 70~110 g (2s) which is merely caused by the parasitic tube forces and inherent hysteresis. The balance reproducibility is about 20 times smaller.
 
@@ -255,23 +267,9 @@ The calibration result is based on the comparison of the collected weight on the
 
 ## 3 Calibration results of four Coriolis mass
 
-flow meters
-
 ### 3.1 General approach
 
 Several 2 inch mass flow meters were calibrated using different media in the period 2009–2013. An overview is given in Table 1. Tests were performed by VSL, National Engineering Laboratory (NEL) and Justervesenet (JV). transportable container with the storage tank placed on top of the roof. The vacuum insulated weighing tank, inside the container, can be seen at the left side of the picture. The pump, piping and flow meters are inside a cold box filled with insulating perlite powder shown at the center of the picture.
-
-### 2.2 Critical elements
-
-There are a number of elements in the system which will influence the measurement result and uncertainty. The most critical elements are (unsteady) parasitic forces acting on the balance system, displaced vapor correction, line pack volume corrections and time stamping. A qualitative description and measures to minimize the influence of these effects are discussed below. The experimental results quantifying these effects are described in more detail in the results sections.
-
-### 2.2.1 Parasitic forces acting on the mass balance system
-
-As shown in Figure 2, the weighing tank has fixed connections to the external world through the filling line at the bottom and the vapor return line at the top. Since the balance plate and load cells are supported by rubber blocks, there will be a vertical deflection effect of a few tenths of a millimeter when loading the tank. Inherently this will cause forces and torques on the weighing system potentially leading to unpredictable and unsteady effects. These effects are minimized by using flexible tubing and an L-shaped piping configuration (not shown in the schematic picture).
-
-Next, the pressure in the connected tubes acting on the cross-sectional area of the inlet and outlet of the tank also introduces a force. This sets requirements on the stability of the operating pressure throughout the calibration sequence. A pressure control system has been implemented for this purpose. The flexible hose and pressure control system do not, however, completely eliminate variations in the residual force applied to the weighing system. This leads to hysteresis effects in the balance response. A semi-automatic recalibration system has therefore been developed to facilitate frequent recalibration of the weighing system. This allows comparison of the linearity of the balance before and after the calibration.
-
-In Figure 4 a set of balance calibration results related to the scale characteristics as a function of mass reading is depicted. The red colored curves represent deviations at ambient line pressure, the other curves are at p = 3 bar (absolute). The characteristic shapes of the calibration curves seem not to be dependent on the line pressure. The uncertainty bars of the averaged balance
 
 23 Meter ID Meter flow range kg/s Claimed accuracy Cryogenic application % Claimed accuracy water % Calibration range water kg/s Calibration range LNG kg/s Calibration range LIN kg/s A 1-24 + 0.35 + 0.1 1-24 1-4.7 (2013) 1-5 (2012) 1-9 NIST (2009) B 1-13 + 0.3 + 0.1 1-13 1-4.7 (2013) --- C 1-24 + 0.35 + 0.1 1-24
 
@@ -283,17 +281,9 @@ In Figure 4 a set of balance calibration results related to the scale characteri
 
 Figure 4 Balance calibration curves and uncertainty bars The main objective of the test program is to evaluate the primary standard and to assess the transfer of a standard factory calibration with water at ambient conditions to operation at cryogenic conditions [2]. For confidentiality reasons, all meters are coded.
 
+The primary standard for LNG mass flow calibrations shows reasonable uncertainties. However, when the standard is used for delivering traceability to facilities operating at higher flow rates (see next section) the following improvements can be considered to ensure CMCs below 0.1 % for the primary standard. This is required to keep enough margins to end up at CMCs smaller than 0.15 % at higher flow rates. The following improvements are currently under discussion:
+
 Although the calibrations were performed at various laboratories with different calibration procedures the following approach has typically been followed. The flow meter zero was set for the current testing conditions (ambient or cryogenic). This was achieved by closing the two valves upstream and downstream of the flow meter for a short time to avoid any liquid boiling. No further change was made to its value during subsequent tests. At cryogenic conditions, the zero value was monitored and recorded before and after each test in order to monitor its shift from the stored value. Note
-
-possible to use larger batches, however the test time would increase and inherently the line pack effect, in most cases, would become larger.
-
-### 3.3 Discussion of results with a liquid nitrogen and
-
-LNG calibration of meter A As with all tested mass flow meters, flow meter A was adjusted to read ‘zero deviation’ when calibrated with water at ambient conditions. The results of the extensive liquefied nitrogen (LIN) calibration for flow meter A is depicted as a function of mass flow rate in Figure 6 with the claimed accuracies indicated as error bars.
-
-In 2009 this meter was also tested at NIST, in Boulder, Colorado. At NIST, the meter was tested in open air (no extra thermal insulation), whereas at VSL, the meter was mounted inside a cold box filled with insulating perlite grit. Most of the tests are carried out using the ‘flying start and stop’ method (purple diamonds), were the MuT was stabilized in a pre-run at approximately the calibration flow rate set point. Data output collection is achieved with a fast counter and accumulated mass is related to the time window between the diverter switch trigger moments.
-
-Some tests were done using the ‘static start and stop method’ (blue squares.) In this case, the MuT is ramped up from zero flow, kept a while at the set point flow and then ramped down to zero again. The results between measurements at VSL and NIST show differences in the order of 0.5 %. As of yet it is not clear what caused this deviation; probable causes are insulation effects, meter that the various procedures for zeroing the meter together with the zero stability may attribute to a small discrepancy for low flow rates (worst case scenario is 0.1 % at 1 kg/s).
 
 Measurements were repeated at each flow rate to assess the repeatability. Tests were typically performed over multiple days.
 
@@ -309,9 +299,15 @@ In Figure 5 the single point uncertainties are plotted against flow rate. At hig
 
 ![](../figures/fig-p025-01.png)
 
-zero deviation line based on water. This could be an indication of a malfunctioning temperature compensation algorithm in the meter processor. The purple bars represent the uncertainty of one measurement point.
+possible to use larger batches, however the test time would increase and inherently the line pack effect, in most cases, would become larger.
 
-The red bars represent the average uncertainty of the data population around a nominal flow rate (root sum square of standard deviation of average and the single point uncertainty of the test facility).
+### 3.3 Discussion of results with a liquid nitrogen and
+
+LNG calibration of meter A As with all tested mass flow meters, flow meter A was adjusted to read ‘zero deviation’ when calibrated with water at ambient conditions. The results of the extensive liquefied nitrogen (LIN) calibration for flow meter A is depicted as a function of mass flow rate in Figure 6 with the claimed accuracies indicated as error bars.
+
+In 2009 this meter was also tested at NIST, in Boulder, Colorado. At NIST, the meter was tested in open air (no extra thermal insulation), whereas at VSL, the meter was mounted inside a cold box filled with insulating perlite grit. Most of the tests are carried out using the ‘flying start and stop’ method (purple diamonds), were the MuT was stabilized in a pre-run at approximately the calibration flow rate set point. Data output collection is achieved with a fast counter and accumulated mass is related to the time window between the diverter switch trigger moments.
+
+Some tests were done using the ‘static start and stop method’ (blue squares.) In this case, the MuT is ramped up from zero flow, kept a while at the set point flow and then ramped down to zero again. The results between measurements at VSL and NIST show differences in the order of 0.5 %. As of yet it is not clear what caused this deviation; probable causes are insulation effects, meter that the various procedures for zeroing the meter together with the zero stability may attribute to a small discrepancy for low flow rates (worst case scenario is 0.1 % at 1 kg/s).
 
 drift or electronic problems or drift of the standard (after the LIN calibrations the VSL standard received various important upgrades). On the other hand, as can be seen in Figure 7, this meter showed a rather large offset at LNG.
 
@@ -321,13 +317,13 @@ In Figure 7 the calibration results with LNG are shown. Although the meter shows
 
 ![](../figures/fig-p026-02.png)
 
-The green dots in Figure 9 represent a test set at which the meter body was accidentally touching one of the cold-box inner walls. It was agreed to re-fix the meter to avoid this possible mechanical unbalance with respect to the desired ‘free vibration modes’ and to recalibrate it. From the different results, it cannot be concluded that the meter was influenced by this effect. Related to the accuracy claim, this meter also performs just on the edge of claimed accuracy. For custody transfer however, the use of this meter would not be acceptable assuming a required maximum permissible error (MPE) of 0.5 %. It appears that 95 % of all results are within ± 0.5 %, however given a CMC of 0.15 % the error limit is ± 0.38 % related to a 5 % accepted risk of false acceptance should be taken into account, see Figure 10.
+zero deviation line based on water. This could be an indication of a malfunctioning temperature compensation algorithm in the meter processor. The purple bars represent the uncertainty of one measurement point.
 
-Without further statistical proof one can determine this safety limit to be ± 0.38 % to ensure compliance with the hypothesis that the meter operates within 0.5 % MPE. The meter should therefore not show a deviation that exceeds ± 0.38 % at each single calibration point.
+The red bars represent the average uncertainty of the data population around a nominal flow rate (root sum square of standard deviation of average and the single point uncertainty of the test facility).
 
-### 3.6 Discussion of results of the LNG calibration of
+Figure 8 Results of LNG calibration of meter B
 
-meter D Finally meter D was tested. Figure 11 shows that the maximum repeatability of the combined meter/facility is 0.1 % and the systematic deviation is very small. These test results will also be used to support the CMC claim of the VSL LNG flow calibration facility.
+![](../figures/fig-p027-01.png)
 
 ### 3.4 Discussion of results of the LNG calibration
 
@@ -343,9 +339,21 @@ Given the claimed CMCs of the primary standard (0.12~0.15 %, see next chapter) a
 
 So the weighing bridge and dynamic start/stop method results show comparable meter deviations.
 
-Figure 8 Results of LNG calibration of meter B
+The green dots in Figure 9 represent a test set at which the meter body was accidentally touching one of the cold-box inner walls. It was agreed to re-fix the meter to avoid this possible mechanical unbalance with respect to the desired ‘free vibration modes’ and to recalibrate it. From the different results, it cannot be concluded that the meter was influenced by this effect. Related to the accuracy claim, this meter also performs just on the edge of claimed accuracy. For custody transfer however, the use of this meter would not be acceptable assuming a required maximum permissible error (MPE) of 0.5 %. It appears that 95 % of all results are within ± 0.5 %, however given a CMC of 0.15 % the error limit is ± 0.38 % related to a 5 % accepted risk of false acceptance should be taken into account, see Figure 10.
 
-![](../figures/fig-p027-01.png)
+Without further statistical proof one can determine this safety limit to be ± 0.38 % to ensure compliance with the hypothesis that the meter operates within 0.5 % MPE. The meter should therefore not show a deviation that exceeds ± 0.38 % at each single calibration point.
+
+### 3.6 Discussion of results of the LNG calibration of
+
+meter D Finally meter D was tested. Figure 11 shows that the maximum repeatability of the combined meter/facility is 0.1 % and the systematic deviation is very small. These test results will also be used to support the CMC claim of the VSL LNG flow calibration facility.
+
+Figure 9 Results of LNG calibration of meter C Figure 10 Pass criterion of meter under test at 5 % risk of false acceptance, MPE = 0.5 %, uncertainty = 0.15 %
+
+![](../figures/fig-p028-01.png)
+
+![](../figures/fig-p028-02.png)
+
+### 4.1 Primary standard
 
 use of a smaller and more flexible LNG connection tube to the weighing tank in order to reduce parasitic forces;
 
@@ -359,23 +367,9 @@ mounting a monitoring Coriolis mass flow meter (CMFM) for enabling Youden plots 
 
 ## 4 Future plans
 
-### 4.1 Primary standard
+Figure 11 Results of LNG calibration of flow meter D
 
-The primary standard for LNG mass flow calibrations shows reasonable uncertainties. However, when the standard is used for delivering traceability to facilities operating at higher flow rates (see next section) the following improvements can be considered to ensure CMCs below 0.1 % for the primary standard. This is required to keep enough margins to end up at CMCs smaller than 0.15 % at higher flow rates. The following improvements are currently under discussion:
-
-Figure 9 Results of LNG calibration of meter C Figure 10 Pass criterion of meter under test at 5 % risk of false acceptance, MPE = 0.5 %, uncertainty = 0.15 %
-
-![](../figures/fig-p028-01.png)
-
-![](../figures/fig-p028-02.png)
-
-## 5 Conclusions
-
-This paper discussed the validation of the primary LNG mass flow standard. The claimed CMCs between 0.12 % and 0.15 % are supported by a bilateral comparison on LNG. This is a fundamental and first step on the roadmap towards sound metrological support for the new as well as the traditional LNG markets.
-
-The validation results show good uncertainty figures for LNG calibrations. The main contributions to the irreproducibility are related to balance hysteresis (nonreversible parasitic forces from the flex-tubing connection), switching valve timing and inclination effect. The uncertainty of the gas vapor metering system is less than 3 % on vapor mass and the impact on reference LNG mass is negligible. The reproducibility of the meters under test and the primary standard itself are assumed to be comparable. This, however, has to be confirmed using e.g. Youden analyses. The potential improvements to reduce the CMC down to 0.1 % or below are realistic and will underpin a target projected CMC better than 0.15 % for a future small scale (10–400 m3/h) test and calibration facility.
-
-The facility in the first place is designed to be operated as a primary standard generating traceable reference values for the near future planned mid-scale calibration facility for LNG meters. However, the facility could also be used for type evaluation of custody transfer LNG meters in the flow range of 0.5 to 4.5 kg/s (4 to 40 m3/h). Related to OIML R 117-1 (subclause 2.4), based on Class 1.5 meter validation, the claimed 0.15 % accuracy of this facility is by far within a 1/5 accuracy ratio requirement for test laboratories.
+![](../figures/fig-p029-01.png)
 
 discriminate between reproducibility attributed to the standard and MuT respectively;
 
@@ -385,9 +379,13 @@ a gas chromatograph and LNG sampler system for better estimates of LNG density d
 
 With the development and validation of the primary standard, the unit of LNG mass flow has been realized. To disseminate the unit and to calibrate LNG flow meters in the range up to 200 m3/h a mid-scale standard is being planned for 2016. This facility, with an option to increase the range up to 400 m3/h, will cover the needs for LNG truck loading (small scale) and ship bunkering (mid-scale) applications. Whereas the primary standard is mass based, the mid-scale standard will be mass and volume based. To this end the system will be integrated with an LNG composition calibration system to measure the composition and to calculate the liquid density. The mid-scale facility will serve two purposes. It will provide direct traceability to the small and mid-scale applications of LNG flow meters. The second goal is to continue the experimental research to support and improve calibration models for LNG flow meters. Such models may allow flow meters to be calibrated with water instead of LNG depending on the required accuracy of the flow meter. Extrapolation of flow meter results in the range between 10 and 200 m3/h (or 400 m3/h) may also serve to predict the performance of large size LNG flow meters for the large scale LNG market.
 
-Figure 11 Results of LNG calibration of flow meter D
+## 5 Conclusions
 
-![](../figures/fig-p029-01.png)
+This paper discussed the validation of the primary LNG mass flow standard. The claimed CMCs between 0.12 % and 0.15 % are supported by a bilateral comparison on LNG. This is a fundamental and first step on the roadmap towards sound metrological support for the new as well as the traditional LNG markets.
+
+The validation results show good uncertainty figures for LNG calibrations. The main contributions to the irreproducibility are related to balance hysteresis (nonreversible parasitic forces from the flex-tubing connection), switching valve timing and inclination effect. The uncertainty of the gas vapor metering system is less than 3 % on vapor mass and the impact on reference LNG mass is negligible. The reproducibility of the meters under test and the primary standard itself are assumed to be comparable. This, however, has to be confirmed using e.g. Youden analyses. The potential improvements to reduce the CMC down to 0.1 % or below are realistic and will underpin a target projected CMC better than 0.15 % for a future small scale (10–400 m3/h) test and calibration facility.
+
+The facility in the first place is designed to be operated as a primary standard generating traceable reference values for the near future planned mid-scale calibration facility for LNG meters. However, the facility could also be used for type evaluation of custody transfer LNG meters in the flow range of 0.5 to 4.5 kg/s (4 to 40 m3/h). Related to OIML R 117-1 (subclause 2.4), based on Class 1.5 meter validation, the claimed 0.15 % accuracy of this facility is by far within a 1/5 accuracy ratio requirement for test laboratories.
 
 ## 7 References
 

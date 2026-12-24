@@ -30,7 +30,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-decade-of-metric-reform-in-india-par-v-b-mai-nk-ar.md
   title_fr: Decade of metric reform in India, par V. B. MAI NK AR
 - seq: 2
   pubid: OIML Bulletin 1967-01-02
@@ -49,7 +49,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-les-unites-electriques-du-systeme-international-d-unites.md
   title_fr: Les unités électriques du Système International d'Unités de Mesures et
     leur application pratique
 - seq: 3
@@ -68,7 +68,7 @@ articles:
   series_continuation: true
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-dans-l-enseignement-suite-et-fin-par-a-thulin.md
   title_fr: dans l’enseignement (suite et fin), par A. THULIN
 - seq: 4
   pubid: OIML Bulletin 1967-01-05
@@ -85,7 +85,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-nouveau-secretariat-rapporteur.md
   title_fr: Nouveau Secrétariat-Rapporteur
 - seq: 5
   pubid: OIML Bulletin 1967-01-06
@@ -102,7 +102,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-reunions-des-secretariats-rapporteurspour-1967.md
   title_fr: Réunions des Secrétariats-Rapporteurspour 1967
 - seq: 6
   pubid: OIML Bulletin 1967-01-07
@@ -119,7 +119,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-reunion-de-l-institut-des-ingenieurs-electriciens-du-royaume.md
   title_fr: Réunion de l’Institut des Ingénieurs Électriciens du Royaume-Uni
 - seq: 7
   pubid: OIML Bulletin 1967-01-08
@@ -134,7 +134,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-bibliographie.md
   title_en: BIBLIOGRAPHIE
 - seq: 8
   pubid: OIML Bulletin 1967-01-09
@@ -151,7 +151,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-compte-rendu-par-m-jacob-belgique.md
   title_fr: Compte rendu par M. JACOB — Belgique
 - seq: 9
   pubid: OIML Bulletin 1967-01-10
@@ -166,7 +166,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-les-chiffres-significatifs-d-un-resultat-de-mesure.md
   title_fr: les chiffres significatifs d'un résultat de mesure
 - seq: 10
   pubid: OIML Bulletin 1967-01-11
@@ -181,7 +181,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-une-solution-nouvelle-pour-le-pesage-en-continu.md
   title_fr: une solution nouvelle pour le pesage en continu
 - seq: 11
   pubid: OIML Bulletin 1967-01-13
@@ -198,7 +198,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 12
   pubid: OIML Bulletin 1967-01-14
@@ -215,7 +215,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
 - seq: 13
   pubid: OIML Bulletin 1967-01-15
@@ -232,7 +232,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages:

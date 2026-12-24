@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-l-introduction-du-systeme-metrique-et-l-organisation-d-un.md
   title_fr: L’introduction du Système Métrique et l’organisation d’un Service de métrologie
     légale dans
 - seq: 2
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-un-pays-non-industrialise.md
   title_fr: un Pays non industrialisé
 - seq: 3
   pubid: OIML Bulletin 1966-01-03
@@ -59,7 +59,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-loi-pour-etablir-les-etalons-des-poids-et-mesures-bases.md
   title_fr: Loi pour établir les étalons des poids et mesures basés sur le Système
     Métrique
 - seq: 4
@@ -75,7 +75,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-nepal.md
   title_en: NEPAL
 - seq: 5
   pubid: OIML Bulletin 1966-01-05
@@ -92,7 +92,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-un-procede-optique-pour-l-etalonnage-des-recipients.md
   title_fr: Un procédé optique pour l’étalonnage des récipients-mesures de stockage
     des liquides, par A.FRIEBES •— Autriche
 - seq: 6
@@ -110,7 +110,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-la-balance-et-le-paratonnerre-de-franklin-un-usage-inattendu.md
   title_fr: La balance et le paratonnerre de Franklin (un usage inattendu d’un instrument
     de pesage), par M.JACOB—Belgique
 - seq: 7
@@ -126,7 +126,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-mise-en-application-des-recommandations-internationales.md
   title_fr: Mise en application des Recommandations Internationales provisoires
 - seq: 8
   pubid: OIML Bulletin 1966-01-09
@@ -141,7 +141,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-nouveaux-membres-du-comite-international-de-metrologie.md
   title_fr: Nouveaux Membres du Comité International de Métrologie Légale
 - seq: 9
   pubid: OIML Bulletin 1966-01-10
@@ -156,7 +156,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-reunions-prevues.md
   title_fr: Réunions prévues
 - seq: 10
   pubid: OIML Bulletin 1966-01-11
@@ -171,7 +171,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-divers.md
 - seq: 11
   pubid: OIML Bulletin 1966-01-13
   slug: etudes-metrologiques-entreprises
@@ -185,7 +185,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-etudes-metrologiques-entreprises.md
   title_fr: Études métrologiques entreprises
 - seq: 12
   pubid: OIML Bulletin 1966-01-14
@@ -200,7 +200,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: États-membres de l’Organisation Internationale de Métrologie Légale
 - seq: 13
   pubid: OIML Bulletin 1966-01-15
@@ -215,7 +215,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages: []

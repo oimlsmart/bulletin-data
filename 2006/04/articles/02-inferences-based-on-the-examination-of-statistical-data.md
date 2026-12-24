@@ -45,17 +45,17 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-**Teuvo Lammi**
-
 ## Summary
 
-Statistical data may consist, for instance, of repeated observations of the value of a certain physical quantity. The number of these observations will be small compared with all the conceivable observations that might have been made under the given conditions. From the observations on hand, sample parameters are evaluated with the aid of which inferences can be drawn about the value of the quantity. An uncertainty is associated with this value.
+STATISTICS Inferences based on the examination of statistical data TEUVO LAMMI, The Finnish Association of Technology for Weighing, Helsinki, Finland
 
-The sample parameters can be given either as a specific value or as an interval. How both forms can be used as a basis for inferences about the value of the quantity and its uncertainty is considered in this paper.
+Statistical data may consist, for instance, of repeated observations of the value of a certain physical quantity. The number of these observations will be small compared with all the conceivable observations that might have been made under the given conditions. From the observations on hand, sample parameters are evaluated with the aid of which inferences can be drawn about the value of the quantity. An uncertainty is associated with this value.
 
 ## 1 Introduction
 
 The data to be dealt with may consist, for example, of 1) repeated observations of the value of a certain physical quantity or 2) results of testing similar discrete units of a lot of an industrial product for the purpose of quality control. In real situations the number of observations in
+
+quality control
 
 1) and 2) is quite small compared with the number of all the conceivable observations that might have been made under the given conditions. The observations on hand are the statistical data. Their treatment results in values which include uncertainties.
 
@@ -73,8 +73,6 @@ interpretations
 
 ### 2.1 Population
 
-In order to discuss the meaning of the statistical data the concepts of population and sample (2.2) are considered. The population comprises all the conceivable observations/results (realizations of the random variable to be inspected) that could be made under the given conditions. If they were actually known, then the values of the population parameters, i.e. the “true” values of the corresponding sample parameters without uncertainties, could be determined and with their aid the population would be fully known. But this rarely occurs because the number of all the conceivable results is usually very large and may even be infinite if a physical quantity is being considered. The data in the population are not statistical.
-
 If a lot comprising a large number of similar discrete units of an industrial product is considered, then the population containing all the conceivable results of testing these units is quite often regarded as indefinitely large. This is an approximation that simplifies the treatment of the values of the units. The treatment is frequently based on the population distribution which is a model. In many applications it is the normal distribution (Note in 4.2 and Section 5) defined within −∞ to + ∞.
 
 ### 2.2 Sample
@@ -83,7 +81,29 @@ If a lot comprising a large number of similar discrete units of an industrial pr
 
 As mentioned above, usually it is not feasible to determine the values of the population parameters. Therefore instead of the whole population, a sample (a small collection of data drawn from the population) is investigated and with its aid inferences about the population are drawn. The data in the sample are statistical.
 
-STATISTICS Inferences based on the examination of statistical data TEUVO LAMMI, The Finnish Association of Technology for Weighing, Helsinki, Finland
+Only samples drawn at random are dealt with here.
+
+This means, e.g. that the selection of an individual result for the sample must not depend on its value or on the discretion of the investigator treating the results.
+
+### 2.2.2 Nature of samples and estimators/estimates
+
+Imagine that several samples are drawn from the same population containing an infinite number of possible results - realizations x1, x2, x3, … of a random variable x. If the values of the sample parameters, say, the arithmetic mean x_ and the standard deviation s, are evaluated for each sample, then their values would vary from one sample to another, i.e. x_ and s are respectively realizations of the random variables x _ and s. The uncertainties of x_ and s can be summarized by suitable distributions induced by the population distribution of the random variable x.
+
+The sample parameters can be given either as a specific value or as an interval. How both forms can be used as a basis for inferences about the value of the quantity and its uncertainty is considered in this paper.
+
+The sample parameters are estimators of the corresponding population parameters, and their numerical values are estimates. The difference between the estimator and the estimate can be described respectively by the formula and the numerical value of the corresponding sample parameter [3].
+
+### 2.3 Final result
+
+### 2.3.1 Point estimates (numerical values)
+
+and a supplement The final result may be, for example, the value of an arithmetic mean, another sample parameter or that of a formula when the appropriate values of the sample parameters are substituted in it. So, the final result obtained from sample parameters/estimates is an estimate, too. If the final results and in general, the estimates are single values, then they are called point estimates.
+
+A point estimate needs to be supplemented, e.g. by a purpose-calculated uncertainty [1], the result of an error analysis or in some cases by explanations such as is given in the examples in 2.4.
+
+### 2.3.2 Interval estimates (numerical values)
+
+The combination of the final result and the uncertainty, e.g., the value of the “final result ± uncertainty” is called an interval estimate. Another type of interval estimate - confidence interval - consists of an interval specified by its upper and lower limits but without giving a single
 
 value, a practical final result, within it. Both types of interval estimates should cover the “true” final result with quite a high “reliability” or confidence level. Note: If a formula of the final result is given and it is for the calculation either of a point or an interval estimate, then the formula is respectively either a point or an interval estimator. Examples of this are given in 4.3.
 
@@ -101,59 +121,11 @@ If this “true” value of the effect of the medicine in the above example is u
 
 ### 2.4.2 Samples of different sizes
 
+In order to discuss the meaning of the statistical data the concepts of population and sample (2.2) are considered. The population comprises all the conceivable observations/results (realizations of the random variable to be inspected) that could be made under the given conditions. If they were actually known, then the values of the population parameters, i.e. the “true” values of the corresponding sample parameters without uncertainties, could be determined and with their aid the population would be fully known. But this rarely occurs because the number of all the conceivable results is usually very large and may even be infinite if a physical quantity is being considered. The data in the population are not statistical.
+
 In order to acquire more exact knowledge of the effect of the sample size, consider the length of a confidence interval (2.3.2).
 
 Frequently, a confidence interval is used to estimate an unknown population parameter. In 4.3.1 the formulae (3), (4) and (5) give the confidence intervals (interval estimators) of the population standard deviation σ of a normal distribution. Their confidence level is 95 %. They are obtained with the aid of the sample standard deviations s (point estimators of σ) from samples of sizes n = 6, 11 and 31.
-
-Only samples drawn at random are dealt with here.
-
-This means, e.g. that the selection of an individual result for the sample must not depend on its value or on the discretion of the investigator treating the results.
-
-### 2.2.2 Nature of samples and estimators/estimates
-
-Imagine that several samples are drawn from the same population containing an infinite number of possible results - realizations x1, x2, x3, … of a random variable x. If the values of the sample parameters, say, the arithmetic mean x_ and the standard deviation s, are evaluated for each sample, then their values would vary from one sample to another, i.e. x_ and s are respectively realizations of the random variables x _ and s. The uncertainties of x_ and s can be summarized by suitable distributions induced by the population distribution of the random variable x.
-
-The sample parameters are estimators of the corresponding population parameters, and their numerical values are estimates. The difference between the estimator and the estimate can be described respectively by the formula and the numerical value of the corresponding sample parameter [3].
-
-### 2.3 Final result
-
-### 2.3.1 Point estimates (numerical values)
-
-and a supplement The final result may be, for example, the value of an arithmetic mean, another sample parameter or that of a formula when the appropriate values of the sample parameters are substituted in it. So, the final result obtained from sample parameters/estimates is an estimate, too. If the final results and in general, the estimates are single values, then they are called point estimates.
-
-A point estimate needs to be supplemented, e.g. by a purpose-calculated uncertainty [1], the result of an error analysis or in some cases by explanations such as is given in the examples in 2.4.
-
-### 2.3.2 Interval estimates (numerical values)
-
-The combination of the final result and the uncertainty, e.g., the value of the “final result ± uncertainty” is called an interval estimate. Another type of interval estimate - confidence interval - consists of an interval specified by its upper and lower limits but without giving a single
-
-gator may need to make some interpretations as actually was done in 2.4.3. The interpretations resulting from human thought cannot be replaced by any formula, calculated or measured value. The following typical example may confirm this.
-
-Example Calculate the mean and the mean error of 1, 2 and 3 (the mean error is the standard deviation divided by √n, in this case n = 3).
-
-Clearly the question is of the population 1, 2 and 3 (not statistical data (2.1)). The population mean is 2 and thus the mean error is zero. Only if the question were of a sample 1, 2 and 3 (statistical data (2.2.1)) drawn from a larger population, the formula s/√n is used and its value likely differs from zero.
-
-## 3 Notes on statistical methods, their nature
-
-and application
-
-### 3.1 An analogy
-
-With the aid of the following analogy an important feature of the results obtained by means of statistical methods can roughly be described. Examples are given in 3.2.4 and 4.5.2.
-
-Analogy Statistical methods can be compared with a street lamp. Leaning against it is easy but it does not shed light very far.
-
-### 3.2 An application of statistical methods to
-
-quality control
-
-### 3.2.1 Example problem
-
-Let us deal with some basics of the statistical quality control in the case where “inspection by variables” [2] is applied. Consider a factory producing commodities for retail stores. Commodities of a certain nominal weight produced during one day constitute the lot to be inspected. Suppose their number is “large” (2.1) and their weights are normally distributed. The aim is 1) that the average of the weights in the lot is equal to or greater than the nominal weight and 2) that only a “small”
-
-proportion of the individual weights in the lot would be below that nominal weight.
-
-Problem The quality of the above lot is to be inspected in accordance with the preceding aims 1) and 2) using a sample drawn from the lot. The weights of the commodities in the sample are determined and treated as follows.
 
 From them, one can see that the larger the sample size the shorter the confidence interval. For example, the length of the confidence interval (3) obtained when the sample size is n = 6 is about 3.4 times that of (5) obtained when the sample size is n = 31. On the other hand, the shorter the interval is the better the information obtained and the more reliable the inferences that can be drawn from it.
 
@@ -176,6 +148,32 @@ The supplement of 2.3.1 should include an explanation of the third variable z be
 ### 2.5 Tasks of the investigator
 
 In order to arrive at the correct inferences the investi-
+
+gator may need to make some interpretations as actually was done in 2.4.3. The interpretations resulting from human thought cannot be replaced by any formula, calculated or measured value. The following typical example may confirm this.
+
+Example Calculate the mean and the mean error of 1, 2 and 3 (the mean error is the standard deviation divided by √n, in this case n = 3).
+
+Clearly the question is of the population 1, 2 and 3 (not statistical data (2.1)). The population mean is 2 and thus the mean error is zero. Only if the question were of a sample 1, 2 and 3 (statistical data (2.2.1)) drawn from a larger population, the formula s/√n is used and its value likely differs from zero.
+
+## 3 Notes on statistical methods, their nature
+
+and application
+
+### 3.1 An analogy
+
+With the aid of the following analogy an important feature of the results obtained by means of statistical methods can roughly be described. Examples are given in 3.2.4 and 4.5.2.
+
+Analogy Statistical methods can be compared with a street lamp. Leaning against it is easy but it does not shed light very far.
+
+### 3.2 An application of statistical methods to
+
+### 3.2.1 Example problem
+
+Let us deal with some basics of the statistical quality control in the case where “inspection by variables” [2] is applied. Consider a factory producing commodities for retail stores. Commodities of a certain nominal weight produced during one day constitute the lot to be inspected. Suppose their number is “large” (2.1) and their weights are normally distributed. The aim is 1) that the average of the weights in the lot is equal to or greater than the nominal weight and 2) that only a “small”
+
+proportion of the individual weights in the lot would be below that nominal weight.
+
+Problem The quality of the above lot is to be inspected in accordance with the preceding aims 1) and 2) using a sample drawn from the lot. The weights of the commodities in the sample are determined and treated as follows.
 
 ### 3.2.4 References to 2.3.1 and 3.1
 

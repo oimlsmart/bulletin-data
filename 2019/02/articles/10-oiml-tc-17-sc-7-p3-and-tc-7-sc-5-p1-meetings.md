@@ -53,12 +53,6 @@ R 126
 LNE, France  
 13–15 February 2019
 
-The project group OIML TC 17/SC 7/p3, *Revision of R 126, “Breath analyzers”*, met from 13–15 February 2019.
-
-The meeting was hosted by the LNE, France and chaired by the co-conveners, Regina Kluess from the PTB and Laetitia Delette from the LNE.
-
-The BIML was represented by Luis Mussio, technical contact for the Project Group.
-
 40 representatives from 16 P-Members and four O-Members participated in the meeting.
 
 Thomas Grenon (Managing Director of LNE), welcomed the participants and outlined the aims for this meeting:
@@ -71,6 +65,12 @@ Luis Mussio made a short presentation of the timeframe and procedure to follow f
 After many very fruitful discussions, only a few points were not resolved. In order to remain on track and be in a position to post a 2 CD for voting during the summer of 2019, online consultations through the PG workspace were carried out in March 2019.
 
 Finally, there was a short presentation by Béatrice Lalère & Fanny Gantois on the EMPIR project16RPT02 “ALCOREF Certified forensic alcohol reference materials”.
+
+The BIML was represented by Luis Mussio, technical contact for the Project Group.
+
+The project group OIML TC 17/SC 7/p3, *Revision of R 126, “Breath analyzers”*, met from 13–15 February 2019.
+
+The project group OIML TC 7/SC 5/p 1, *Revision of R 129, “Multi-dimensional measuring instruments”*, met on 7–8 May 2019.
 
 ### Discussion topics
 
@@ -112,11 +112,11 @@ R 129
 Ottawa, Canada  
 7–8 May 2019
 
-The project group OIML TC 7/SC 5/p 1, *Revision of R 129, “Multi-dimensional measuring instruments”*, met on 7–8 May 2019.
+The aim of the meeting was to review the outstanding comments that had been received on the 3 CD, with a view to developing a response to these comments and then developing a 4 CD for PG vote and comment. Paul Dixon explained the timeframe and procedure to follow for CIML approval.
+
+The meeting was hosted by the LNE, France and chaired by the co-conveners, Regina Kluess from the PTB and Laetitia Delette from the LNE.
 
 The meeting was hosted by Measurement Canada and was chaired by co-conveners Sowmya Ramakrishnan from NMIA and Justin Rae from Measurement Canada. Paul Dixon, technical contact for the project group, represented the BIML. Representatives from six P-Members (Australia, Canada, Germany, Netherlands, South Africa and United States) participated in the meeting.
-
-The aim of the meeting was to review the outstanding comments that had been received on the 3 CD, with a view to developing a response to these comments and then developing a 4 CD for PG vote and comment. Paul Dixon explained the timeframe and procedure to follow for CIML approval.
 
 ### Key discussion topics
 

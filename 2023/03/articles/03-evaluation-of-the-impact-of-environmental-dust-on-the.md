@@ -20,11 +20,13 @@ source_pdf: 2023-03_oiml_bulletin_july_2023_part1.pdf
 series_continuation: false
 ---
 
-## 1 Abstract
-
 The global energy supply is gradually increasing to meet energy needs, and both conventional and renewable energy supplies are needed to meet the demand.
 
+## 1 Abstract
+
 Although the implementation of solar installations is growing faster than all other renewable energy resources, environmental and technical issues are emerging which cause problems and challenges. In this study, the PV optical and thermal performance due to dust accumulation was characterized. The optical performance was tested over a wavelength range of 300–1200 nm, which agrees with the spectral response of a polycrystalline solar cell. The WACOM solar simulator was utilized for both electrical and thermal characterization for 45 minutes and thermal measurements were collected using Pico logger data. It was found that the accumulated soiling influenced the optical and thermal performance of the solar cell.
+
+The optical performance was evaluated at a wavelength of 300–1200 nm, corresponding to the polycrystalline solar cell spectral response. First, understanding of the optical performance of the incorporated base materials is required. This analysis showed the incurring losses before considering the soiled coupons. Three soiled coupons were evaluated and compared with the clean low iron glass coupon to determine the optical performance throughout transmittance, T, R and A as shown in Figure 1. From this figure, it can be clearly seen that:
 
 ## 2 Introduction
 
@@ -38,28 +40,6 @@ Among renewable energy sources that have the potential to supplant fossil fuels 
 
 A Polycrystalline Si solar cell of 1 cm2 manufactured by SUNYIMA was utilized to assess the effect of the soiled coupons optically and thermally. The solar cell was soldered with a metalized electrical tabbing wire employing a solder flux along the busbar of the solar cell. The soldering flux works for oxidization by applying a temperature of 350 °C generated on the soldering tip. Sylgard 184 (silicon resin solution) was used to glue the solar cell on the glass coupons by maxing with a curing agent solution. Glass coupons, which is a low iron, tempered glass of surface area 5 cm × 5 cm was used to collect dust in outdoor SOLAR ENERGY Evaluation of the impact of environmental dust on the optical and thermal performance of a solar cell ENG. OQAB N. ALOTAIBI Thermometry laboratory/National Measurement and Calibration Center (NMCC), Saudi Standards, Metrology and Quality Organization (SASO), Riyadh, Kingdom of Saudi Arabia (o.otaibi@saso.gov.sa) DR MUSSAD MOHAMMED ALZAHRANI Mechanical and Energy Engineering department - Imam Abdulrahman Bin Faisal University (Mmsalzahrani@iau.edu.sa) DR YUSUF N. CHANCHANGI Environment and Sustainability Institute (ESI) - University of Exeter, United Kingdom (y.n.chanchangi@exeter.ac.uk) 17
 
-## 5 Results and discussion
-
-### 5.1 Optical characterization
-
-The optical performance was evaluated at a wavelength of 300–1200 nm, corresponding to the polycrystalline solar cell spectral response. First, understanding of the optical performance of the incorporated base materials is required. This analysis showed the incurring losses before considering the soiled coupons. Three soiled coupons were evaluated and compared with the clean low iron glass coupon to determine the optical performance throughout transmittance, T, R and A as shown in Figure 1. From this figure, it can be clearly seen that:
-
-the clean coupon represents the highest T value of 92 % and the lowest R of 12 %;
-
-Coupon A displayed a T of 77 %, R of 20 %, and A of almost zero value.
-
-On the other hand:
-
-Coupon B exhibited the highest T of 82 %, the lowest R of 18 %, and A of zero value, among other soiled coupons;
-
-Coupon C showed T of 78 %, R of 22 %, and A of zero value.
-
-Throughout this optical characterization, the actual quantity of light that will pass through those coupons was determined, and this helped to correspond the electrical performance with the optical performance of the cell.
-
-### 5.2 Thermal characterisation
-
-Thermal measurements help to understand the accumulation of heat over a prolonged time. The positioning frame creates a gap between the soiled coupon and the solar cell modules. The importance of the gap is to avoid contact where undisturbed soil might be affected and to create the conductive heat transfer effect through the blocked air. Figure 2 shows the thermal characterisation for one solar cell using two thermocouples. One was on the back of the solar cell and the other for the ambient temperature, where a. is for the clean glass coupon, b. for the soiled coupon A, c. for the soiled coupon B, and d. for the soiled coupon C. It is clear from the figure that the temperature measured at the beginning of the experiment for all cases was around 25 °C. The solar cell started to absorb the sunlight and generate current and it can be noticed that the solar cell conditions. This type of glass is optically excellent, with a transmittance percentage of about 90 % over a wavelength range between 200 – 2000 nm and an excellent operating temperature up to 200 °C, which is compatible with the Sylgard 184 operating temperature.
-
 ## 4 Instruments
 
 ### 4.1 Spectrophotometer
@@ -71,6 +51,26 @@ A PerkinElmer LAMBDA 1050+ UV/Vis/NIR spectrophotometer was utilized to measure 
 The PicoLog recorder (TC-08) is a thermocouple device with eight channels of thermocouples to collect data. This device was featured with a live view of collected data, 16 where the software is capable of showing acquired data in a table or line graph.
 
 Figure 1: The optical performance (T, R and A) of clean and soiled coupons A, B, and C
+
+## 5 Results and discussion
+
+### 5.1 Optical characterization
+
+the clean coupon represents the highest T value of 92 % and the lowest R of 12 %;
+
+Coupon A displayed a T of 77 %, R of 20 %, and A of almost zero value.
+
+On the other hand:
+
+Coupon B exhibited the highest T of 82 %, the lowest R of 18 %, and A of zero value, among other soiled coupons;
+
+Throughout this optical characterization, the actual quantity of light that will pass through those coupons was determined, and this helped to correspond the electrical performance with the optical performance of the cell.
+
+### 5.2 Thermal characterisation
+
+Thermal measurements help to understand the accumulation of heat over a prolonged time. The positioning frame creates a gap between the soiled coupon and the solar cell modules. The importance of the gap is to avoid contact where undisturbed soil might be affected and to create the conductive heat transfer effect through the blocked air. Figure 2 shows the thermal characterisation for one solar cell using two thermocouples. One was on the back of the solar cell and the other for the ambient temperature, where a. is for the clean glass coupon, b. for the soiled coupon A, c. for the soiled coupon B, and d. for the soiled coupon C. It is clear from the figure that the temperature measured at the beginning of the experiment for all cases was around 25 °C. The solar cell started to absorb the sunlight and generate current and it can be noticed that the solar cell conditions. This type of glass is optically excellent, with a transmittance percentage of about 90 % over a wavelength range between 200 – 2000 nm and an excellent operating temperature up to 200 °C, which is compatible with the Sylgard 184 operating temperature.
+
+Coupon C showed T of 78 %, R of 22 %, and A of zero value.
 
 ## 7 References
 

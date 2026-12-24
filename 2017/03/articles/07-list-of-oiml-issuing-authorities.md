@@ -86,11 +86,11 @@ course under strapping conditions
 
 course under unstressed condition
 
-### 2.3 Tank bottom course inside diameter variation
+under unstressed condition
 
 ### 2.2.3 Internal diameter of the bottom course
 
-under unstressed condition
+### 2.3 Tank bottom course inside diameter variation
 
 ### 2.4 Criteria for deciding the volume variation
 

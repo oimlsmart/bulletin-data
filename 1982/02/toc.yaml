@@ -29,7 +29,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-bref-compte-rendu-de-la-18e-reunion-du-comite.md
   title_fr: Bref compte rendu de la 18e réunion du Comité International de Métrologie
     Légale
 - seq: 2
@@ -48,7 +48,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-summary-of-the-18th-meeting-of-the-international-committee.md
 - seq: 3
   pubid: OIML Bulletin 1982-02-03
   slug: biml-previsions-des-travaux-des-secretariats-oiml-1982
@@ -62,7 +62,7 @@ articles:
   series_continuation: false
   bilingual_pair: 4
   source_url: null
-  file: null
+  file: articles/03-biml-previsions-des-travaux-des-secretariats-oiml-1982.md
   title_fr: BIML — Prévisions des travaux des Secrétariats OIML - 1982
 - seq: 4
   pubid: OIML Bulletin 1982-02-04
@@ -79,7 +79,7 @@ articles:
   series_continuation: false
   bilingual_pair: 3
   source_url: null
-  file: null
+  file: articles/04-biml-forecast-of-work-of-the-oiml-secretariats-1982.md
 - seq: 5
   pubid: OIML Bulletin 1982-02-05
   slug: reunion-du-conseil-de-developpement-de-l-oiml-18
@@ -95,7 +95,7 @@ articles:
   series_continuation: false
   bilingual_pair: 6
   source_url: null
-  file: null
+  file: articles/05-reunion-du-conseil-de-developpement-de-l-oiml-18.md
   title_fr: Réunion du Conseil de Développement de l’OIML 18
 - seq: 6
   pubid: OIML Bulletin 1982-02-06
@@ -112,7 +112,7 @@ articles:
   series_continuation: false
   bilingual_pair: 5
   source_url: null
-  file: null
+  file: articles/06-meeting-of-the-oiml-development-council.md
   title_en: Meeting of the OIML Development Council
 - seq: 7
   pubid: OIML Bulletin 1982-02-07
@@ -130,7 +130,7 @@ articles:
   series_continuation: false
   bilingual_pair: 8
   source_url: null
-  file: null
+  file: articles/07-unesco-assistance-to-the-developing-countries-in-the-field.md
 - seq: 8
   pubid: OIML Bulletin 1982-02-08
   slug: onudi-unido-activities-in-the-field-of-metrology-in-the
@@ -148,7 +148,7 @@ articles:
   series_continuation: false
   bilingual_pair: 7
   source_url: null
-  file: null
+  file: articles/08-onudi-unido-activities-in-the-field-of-metrology-in-the.md
   title_fr: ONUDI — UNIDO activities in the field of metrology in the developing countries,
     par A.G. EVSTAVIEV
 - seq: 9
@@ -168,7 +168,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-commonwealth-science-council-metrology-for-developing.md
   title_fr: 'COMMONWEALTH SCIENCE COUNCIL •— Metrology for developing countries :
     A CSC approach, par M.N.G.A. KHAN'
 - seq: 10
@@ -188,7 +188,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-imeko-the-contribution-of-imeko-to-the-application-of.md
   title_fr: IMEKO — The contribution of IMEKO to the application of science and technology
     to development, par J. BOZICEVIC
 - seq: 11
@@ -207,7 +207,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-francais-vice-presidence-du-comite-membre-du-comite-nouveaux.md
   title_fr: 'FRANÇAIS : Vice-Présidence du Comité, Membre du Comité, Nouveaux Membres
     Correspondants'
 - seq: 12
@@ -226,7 +226,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-english-vice-presidency-of-the-committee-committee-member.md
 - seq: 13
   pubid: OIML Bulletin 1982-02-14
   slug: reunions
@@ -242,7 +242,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-reunions.md
   title_fr: Réunions
 - seq: 14
   pubid: OIML Bulletin 1982-02-16
@@ -259,7 +259,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-centre-de-documentation-documents-recus-au-cours-du-2e.md
   title_fr: 'Centre de Documentation : Documents reçus au cours du 2e trimestre 1982'
 - seq: 15
   pubid: OIML Bulletin 1982-02-17
@@ -276,7 +276,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-recommandations-internationales-liste-complete-a-jour.md
   title_fr: 'Recommandations Internationales : Liste complète à jour'
 - seq: 16
   pubid: OIML Bulletin 1982-02-18
@@ -293,7 +293,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 17
   pubid: OIML Bulletin 1982-02-19
@@ -310,7 +310,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 edge_cases:
   multi_article_pages: []

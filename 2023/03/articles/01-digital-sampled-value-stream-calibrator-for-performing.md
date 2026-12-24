@@ -40,7 +40,9 @@ series_continuation: false
 
 ## Abstract
 
-The present article describes a digital sampled value (SV) stream calibrator. The instrument is designed to generate signals transmitted according to the IEC 61850-9-2 [2] standard communication protocol in order to perform verification of measuring instruments and commissioning of digital substations (DS). Its principle of operation, scope of application, and the metrological and technical characteristics are described, and a study of the calibrator was carried out and its characteristics determined. The results are relevant for the assessment of the metrological characteristics of digital intelligent measuring devices, metering devices, and for the quality control of the electrical energy used in the power industry.
+VNIIMS, Russian Federation 5
+
+calibrator accuracy class for active and reactive energy: 0.03;
 
 ## 1 Introduction
 
@@ -54,9 +56,19 @@ In addition, there will be the ability for systems to adapt quickly to changing 
 
 Currently, various companies continue to develop and implement various solutions, prototypes of devices, and experimental models. The application of information technology in the electrical power industry is a rapidly developing field, and there are many opportunities for further research and development. The commissioning of DSs as a consequence raises the question of metrological support for SV-stream measurements of electric power quantities. VNIIMS was assigned a VERIFICATION Digital sampled value stream calibrator for performing metrological work at digital substations KISELEV V.V., KUTSOBIN A.A., DUBROVSKAYA T.A.
 
-VNIIMS, Russian Federation 5
+The present article describes a digital sampled value (SV) stream calibrator. The instrument is designed to generate signals transmitted according to the IEC 61850-9-2 [2] standard communication protocol in order to perform verification of measuring instruments and commissioning of digital substations (DS). Its principle of operation, scope of application, and the metrological and technical characteristics are described, and a study of the calibrator was carried out and its characteristics determined. The results are relevant for the assessment of the metrological characteristics of digital intelligent measuring devices, metering devices, and for the quality control of the electrical energy used in the power industry.
 
-calibrator accuracy class for active and reactive energy: 0.03;
+The present article describes a digital SV-stream calibrator, designed to generate signals transmitted according to the [2] protocol in order to perform the verification of measuring instruments and commissioning of DS, developed and manufactured in the Russian Federation. This SV-stream calibrator is designed to generate signals, i.e. electric power quantities transmitted according to the [2] protocol, and is necessary for metrological and commissioning work during the manufacture of measuring instruments for DS and in the process of their operation. This is important for legal metrology.
+
+## 2 Main technical characteristics
+
+For the direct verification, calibration and testing of measuring instruments with a digital input, the digital SV-stream calibrator has the following functions and characteristics:
+
+generation of calibrated values of three main and three backup SV-streams according to the [2] profile and the corporate profile of FGC UES IEC 61850 with different nominal sampling rates of the digital output; generation of SV-streams of calibrated values of the electrical parameters of a three-phase four-wire network;
+
+Table 1: Main metrological characteristics of the SV-stream calibrator
+
+7 Interface module;
 
 generation of calibrated values of active and reactive electric energy of forward and reverse directions and four-quadrant reactive energy;
 
@@ -82,17 +94,13 @@ calibrated values of harmonics and inter-harmonics according to GOST 30804.4.7�
 
 An important requirement for the calibrator was the availability of an automated calibration (verification) mode of measuring instruments with the ability to create a library of streams with various parameters that can be selected later when creating a test scenario. The main metrological characteristics of the SV-stream calibrator are represented in Table 1, and the technical characteristics are represented in Table 2. number of tasks in this field of measurement, among which was the development of a digital SV-stream calibrator.
 
-The present article describes a digital SV-stream calibrator, designed to generate signals transmitted according to the [2] protocol in order to perform the verification of measuring instruments and commissioning of DS, developed and manufactured in the Russian Federation. This SV-stream calibrator is designed to generate signals, i.e. electric power quantities transmitted according to the [2] protocol, and is necessary for metrological and commissioning work during the manufacture of measuring instruments for DS and in the process of their operation. This is important for legal metrology.
+Table 2: Technical characteristics of the SV-stream calibrator Figure 1: Software block diagram
 
-## 2 Main technical characteristics
+![](../figures/fig-p010-01.png)
 
-For the direct verification, calibration and testing of measuring instruments with a digital input, the digital SV-stream calibrator has the following functions and characteristics:
+## 3 Technical implementation of the
 
-generation of calibrated values of three main and three backup SV-streams according to the [2] profile and the corporate profile of FGC UES IEC 61850 with different nominal sampling rates of the digital output; generation of SV-streams of calibrated values of the electrical parameters of a three-phase four-wire network;
-
-Table 1: Main metrological characteristics of the SV-stream calibrator
-
-7 Interface module;
+SV-stream calibrator When creating the calibrator, special software was developed called the “Module for automatic test start and comparison module” based on “MMS”, which consists of three main modules, according to the software block diagram shown in Figure 1:
 
 Manufacturing Message Specification (MMS)-Client;
 
@@ -101,26 +109,6 @@ Comparison module.
 The software sets instantaneous current and voltage values for an external generation module, which generates a data stream according to [2].
 
 There are three possible generation modes: Counter, PQP and Telemechanics.
-
-## 3 Technical implementation of the
-
-SV-stream calibrator When creating the calibrator, special software was developed called the “Module for automatic test start and comparison module” based on “MMS”, which consists of three main modules, according to the software block diagram shown in Figure 1:
-
-Table 2: Technical characteristics of the SV-stream calibrator Figure 1: Software block diagram
-
-![](../figures/fig-p010-01.png)
-
-parameters of the stream and interfaces for which the stream is issued;
-
-signal parameters, depending on the generation mode.
-
-The calibrator itself is an industrial computer with an LCD screen and touch function buttons. The picture of the device is represented in Figure 2. Local control of the digital calibrator is carried out using a virtual keyboard.
-
-The digital calibrator implements an automated calibration (verification) mode of the measuring instruments. To start it, it is possible to create a library of generated signals, with the assignment of current, voltage and power factor parameters for each signal. Also, the calibrator is capable of saving streams with various parameters that can be selected later when generating a signal.
-
-When creating a typical scenario for calibration (verification), it is necessary to select from the library the signals that will be included into the scenario, specifying the duration of the data stream in seconds. When all the calibrations are included in the test program, the device must be selected and automatic playback of the script started.
-
-The calibrator allows tracking of which signal is currently being played in the scenario by counting the remaining playback time. The script itself can be edited and calibrations can be removed from the list. The number of scenarios created is unlimited, allowing the creation of an extensive database of scenarios for the calibration (verification) of measuring instruments. From the tested intelligent device, the software “Module for automatic test start and comparison module” based on “MMS” receives the calculated RMS values of currents, voltages, capacities, and frequencies, as well as the electric energy values according to the IEC 61850-8-1 (MMS) protocol. Based on the data received, the software compares the generated data and the data from the device. When the device is turned on, the software checksum and the license key of the external generation module are checked. Upon successful launch, the interface module is triggered.
 
 The interface module is a user interaction module which is responsible for the control of the generation of: selection of the generation operation mode;
 
@@ -139,6 +127,18 @@ The interface module is capable of representing reference information about the 
 Figure 2: The SV-stream calibrator
 
 ![](../figures/fig-p011-01.png)
+
+parameters of the stream and interfaces for which the stream is issued;
+
+signal parameters, depending on the generation mode.
+
+The calibrator itself is an industrial computer with an LCD screen and touch function buttons. The picture of the device is represented in Figure 2. Local control of the digital calibrator is carried out using a virtual keyboard.
+
+The digital calibrator implements an automated calibration (verification) mode of the measuring instruments. To start it, it is possible to create a library of generated signals, with the assignment of current, voltage and power factor parameters for each signal. Also, the calibrator is capable of saving streams with various parameters that can be selected later when generating a signal.
+
+When creating a typical scenario for calibration (verification), it is necessary to select from the library the signals that will be included into the scenario, specifying the duration of the data stream in seconds. When all the calibrations are included in the test program, the device must be selected and automatic playback of the script started.
+
+The calibrator allows tracking of which signal is currently being played in the scenario by counting the remaining playback time. The script itself can be edited and calibrations can be removed from the list. The number of scenarios created is unlimited, allowing the creation of an extensive database of scenarios for the calibration (verification) of measuring instruments. From the tested intelligent device, the software “Module for automatic test start and comparison module” based on “MMS” receives the calculated RMS values of currents, voltages, capacities, and frequencies, as well as the electric energy values according to the IEC 61850-8-1 (MMS) protocol. Based on the data received, the software compares the generated data and the data from the device. When the device is turned on, the software checksum and the license key of the external generation module are checked. Upon successful launch, the interface module is triggered.
 
 ## 5 Bibliography
 

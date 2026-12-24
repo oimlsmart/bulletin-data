@@ -113,8 +113,6 @@ source_pdf: oiml-bulletin-jan-1998.pdf
 series_continuation: false
 ---
 
-K. BROWN, National Standards Commission, Australia
-
 ## Abstract
 
 Legal metrology refers to measurements performed for legal and trade purposes and includes a wide range of everyday measurements, such as for example petrol deliveries to motor vehicles. Inaccurate readings in instruments used for trade purposes can affect a large proportion of the population and can have significant economic consequences. A high level of accuracy and immunity to external influences such as temperature and electromagnetic interference (for example from mobile phones) is therefore necessary.

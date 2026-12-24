@@ -117,8 +117,6 @@ source_pdf: oiml_bulletin_jan_2011.pdf
 series_continuation: false
 ---
 
-ALAN E. JOHNSTON CIML PRESIDENT
-
 ## Happy New Year!
 
 The start of 2011 provides an opportunity to pause and reflect on the accomplishments of the past year and our priorities for the New Year.
@@ -130,6 +128,8 @@ At the 45th CIML meeting in September 2010, OIML Medals were awarded to Dr. Niko
 At the meeting, Mr. Peter Mason (UK) was elected CIML President and he will take up office at the opening of the 46th CIML meeting. Dr. Grahame Harvey (Australia) was elected first Vice-President and Dr. Roman Schwartz (Germany) was elected second Vice-President.
 
 The Committee also appointed Mr. Stephen Patoray BIML Director. Mr. Patoray recently took up his responsibilities with the BIML.
+
+ALAN E. JOHNSTON CIML PRESIDENT
 
 Also at the meeting, a number of important matters were discussed, resulting in the passage of resolutions related to the organization of a Conformity to Type seminar, revision of OIML D29 (Application of ISO Guide 65 in legal metrology) and the development of a proposal for the structure of technical work, a Technical Management Committee and voting procedures for adoption of OIML publications.
 
@@ -145,10 +145,6 @@ I look forward to the 46th CIML meeting in Prague and wish you a successful, hap
 
 ![](../figures/fig-p004-02.png)
 
-STEPHEN PATORAY BIML DIRECTOR
-
-## Turning the page - A new chapter
-
 I am writing this Editorial during my preliminary visit to the BIML since being appointed Director. It is a very exciting time for me with much to learn and many new challenges. As I begin this new journey, I would like to provide some background on myself and some thoughts to you.
 
 I bring to the OIML over 35 years of experience in the field of measurements. Much of this time has been spent in product development, project management, quality management, association management, standards development, type evaluation and automation design.
@@ -156,6 +152,10 @@ I bring to the OIML over 35 years of experience in the field of measurements. Mu
 I have been involved in ISO 17025 laboratory audits as both technical expert and lead auditor and am a certified quality auditor for ISO 9001. I also was Director of the National Type Evaluation Program (NTEP), which is the certification program for legal-for-trade measuring devices in the United States. Most recently I was an Investigative Agent for an Agency of the US Department of Agriculture. I have experiences in legal metrology from the unique perspectives of industry, standards development, type evaluation, conformity to type and as a regulator.
 
 In simple terms, my primary intention in my new role is to channel this experience into helping to provide solutions to various problems and resolve issues.
+
+STEPHEN PATORAY BIML DIRECTOR
+
+## Turning the page - A new chapter
 
 As I quickly become acquainted with the specific work at the BIML, projects and priorities will be identified. I will rely on the excellent staff at the BIML and the advice and guidance from the CIML President, Vice-Presidents, President Elect to help me in this. I will also rely on you, the Members, to assist me in making sure that the BIML will always be present to support your investment in and commitment to the OIML so that it continues to be of real value.
 
@@ -169,10 +169,6 @@ Until we are next in contact, I would like to take this opportunity to wish you 
 
 ![](../figures/fig-p005-02.png)
 
-ALAN E. JOHNSTON
-
-PRÉSIDENT DU CIML
-
 ## Bonne Année !
 
 Ce début de 2011 nous donne l'occasion d'une pause pour revoir les réalisations de l'année qui s'achève et réfléchir à nos priorités pour celle qui commence.
@@ -184,6 +180,14 @@ Lors de la 45e réunion du CIML en septembre 2010, des médailles de l'OIML ont 
 Au cours de la réunion, un nouveau Président a été élu pour le CIML en la personne de M. Peter Mason (Royaume-Uni), fonction qu'il assumera pour la première fois lors de la 46e réunion du CIML. M. Grahame Harvey, Ph.D., (Australie) a été élu Premier Vice-président et M. Roman Schwartz, Ph.D., (Allemagne), Second Vice-président.
 
 Le Comité a aussi nommé M. Stephen Patoray Directeur du BIML; il est récemment entré en fonction au BIML.
+
+DIRECTEUR DU BIML
+
+Je rédige cet Editorial à l'occasion de ma toute première visite au BIML depuis ma désignation en qualité de Directeur. Cette époque est pour moi très exigeante car j'ai beaucoup à apprendre et je devrai faire face à d'importants nouveaux défis. Maintenant, en commençant cette nouvelle étape je souhaite vous donner quelques informations personnelles et vous faire part de quelques réflexions.
+
+J'apporte quelque 35 années d'expérience dans le domaine de la mesure, dans la mise au point des produits, dans la gestion des projets et de la qualité, l'administration d'associations, la mise au point des normes, l'évaluation de type, et l'automatisation.
+
+PRÉSIDENT DU CIML
 
 En outre, on a discuté d'un certain nombre de sujets importants pour adopter des résolutions portant sur l'organisation d'un séminaire sur la conformité au type, la révision du Document OIML D 29 (Application du Guide ISO 65 à la métrologie légale) et l'élaboration d'une proposition visant l'organisation des travaux techniques, un Comité de Gestion Technique et la procédure de vote pour l'adoption des publications de l'OIML.
 
@@ -198,14 +202,6 @@ J'ai hâte de vous revoir à la 46e réunion du CIML qui aura lieu à Prague et 
 ![](../figures/fig-p006-02.png)
 
 # Tourner la page - Un nouveau chapitre
-
-STEPHEN PATORAY
-
-DIRECTEUR DU BIML
-
-Je rédige cet Editorial à l'occasion de ma toute première visite au BIML depuis ma désignation en qualité de Directeur. Cette époque est pour moi très exigeante car j'ai beaucoup à apprendre et je devrai faire face à d'importants nouveaux défis. Maintenant, en commençant cette nouvelle étape je souhaite vous donner quelques informations personnelles et vous faire part de quelques réflexions.
-
-J'apporte quelque 35 années d'expérience dans le domaine de la mesure, dans la mise au point des produits, dans la gestion des projets et de la qualité, l'administration d'associations, la mise au point des normes, l'évaluation de type, et l'automatisation.
 
 Impliqué dans des audits de laboratoires selon la norme ISO 17025 en tant qu'expert technique comme en tant que premier auditeur, j'ai été certifié auditeur qualité pour la norme ISO 9001. Je fus également Directeur du Programme d'Evaluation de Type National (NTEP), programme de certification des appareils de mesure sous contrôle légal aux Etats-Unis destinés au commerce. Dernièrement, je fus Enquêteur pour une Agence du Département américain de l'Agriculture. Mon expérience en métrologie légale repose sur diverses compétences propres à l'industrie, aux normes, à l'évaluation et à la conformité au type, et en qualité de régulateur.
 

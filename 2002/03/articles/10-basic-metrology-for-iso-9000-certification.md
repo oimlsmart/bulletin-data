@@ -13,8 +13,6 @@ source_pdf: oiml_bulletin_july_2002.pdf
 series_continuation: false
 ---
 
-**G.M.S. DE SILVA, Quantum IT LLC, New Jersey**
-
 Basic Metrology for ISO 9000 Certification G.M.S. DE SILVA Quantum IT LLC, New Jersey, USA Traceable calibration of test and measurement equipment is a requirement of the ISO 9000 series of standards. Basic Metrology for ISO 9000 Certification provides essential information for the growing number of firms registered for ISO 9000.
 
 Dr. G.M.S. de Silva, who has a lifetime of experience in metrology and quality management fields, condenses that knowledge in this valuable and practical workbook. The book provides a basic understanding of the principles of measurement and calibration of measuring instruments falling into the following fields: Length, Angle, Mass, Pressure, Force, Temperature and AC/DC Electrical quantities. Basic concepts and definitions, ISO 9001 requirements and uncertainty determinations are also included.

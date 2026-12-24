@@ -141,8 +141,6 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
-**Osama Melhem,**
-
 ## 1 Introduction
 
 2 Conducting a one-day seminar for PSI staff about the “Impact of legal metrology on the economy and society”. About 15 participants from PSI departments attended and the seminar was highly appreciated: it was proposed to repeat it in the future for PSI top management and stakeholders. The seminar covered the “History of metrology and the Metre Convention”, “the impact of metrology on the economy and society”, “Elements of quality infrastructure (QI)” and the “Jordanian metrology system”. See Figure 2. Figure 2 Seminar at the PSI

@@ -47,19 +47,19 @@ source_pdf: oiml_bulletin_oct_2009.pdf
 series_continuation: false
 ---
 
-**Maria do Ceu Ferreira**
-
 ## Abstract
 
+WINE The role of Portuguese legal metrology in the field of oenology MARIA DO CÉU FERREIRA Portuguese Institute for Quality Table 1 Evolution of total production by geographical region
+
 This paper presents a brief overview of the Portuguese wine and vineyard sectors, focusing on the traceability chain to Portuguese national measurement standards.
+
+The Portuguese wine growing sector is very important for the national economy both by tradition, and also because there are excellent natural and unique conditions; it represents 14 % of total agricultural production.
 
 Brief descriptions are given of the measuring instruments used in legal and applied metrology, and of the quality control of wine production within the framework of Portuguese metrological requirements and European Community Directives.
 
 ## 1 Introduction
 
 Portugal has a long-standing tradition in the export of wines: since the XVI century as an organized activity, but with Roman origins since the 1st century B.C.
-
-The Portuguese wine growing sector is very important for the national economy both by tradition, and also because there are excellent natural and unique conditions; it represents 14 % of total agricultural production.
 
 The trade balance has a positive evolution and table wine represents 65 % of all exports, with a value of 50 % for Porto Wine.
 
@@ -71,7 +71,17 @@ The European Union (EU) absorbs 70 % of these exports, the French and United Kin
 
 The type of wine produced is correlated with each region, mostly from specific grapes selected over the years, and also with the type and production quantity of the vineyards. The Portuguese distribution of wine production is presented in Figure 1 in terms of geographical regions and Table 1 shows the corresponding volume of wine produced between 2000 and 2008, with a forecast for 2009. Wine from the Douro region (the origin of Porto wine) takes first position in terms of volume production. Total production of wine decreased in 2007, with a similar forecast for 2009.
 
-WINE The role of Portuguese legal metrology in the field of oenology MARIA DO CÉU FERREIRA Portuguese Institute for Quality Table 1 Evolution of total production by geographical region
+Figure 1 Portuguese geographical indications (Viniportugal)
+
+![](../figures/fig-p031-01.png)
+
+Concerning the evolution of exports by destination country, Table 2 shows the trade balance from 2000 to October 2008 with a non-linear evolution. There was an increase in the economic balance between 2000 and 2004, and the 2007 exports value shows the best year for the sector.
+
+### 1.2 The culture of grapes
+
+All over the world, grape culture is common practice in the agricultural sector (see Table 3). According to information published by the International Organization of Vine and Wine (OIV), seven EU Member states are included in the top fifteen wine producing countries worldwide, with Portugal taking 10th place. Regarding wine consumption, Portugal takes 11th place, with France holding the top position.
+
+The EU is the leader for the total world wine market, in terms of area (45 %), production (60 %), consumption (60 %) and international trade.
 
 ## 2 Institutional reform of the wine
 
@@ -89,23 +99,7 @@ In the context of commercial transactions and control operations, the laboratori
 
 The European Commission has published a number of regulations that were adopted by national legislation and applied in the field of oenology and wine growing. This legislation covers a broad range of applications such as production control, grape quality, labeling, prepackage conditions, etc.
 
-Concerning the evolution of exports by destination country, Table 2 shows the trade balance from 2000 to October 2008 with a non-linear evolution. There was an increase in the economic balance between 2000 and 2004, and the 2007 exports value shows the best year for the sector.
-
-### 1.2 The culture of grapes
-
-All over the world, grape culture is common practice in the agricultural sector (see Table 3). According to information published by the International Organization of Vine and Wine (OIV), seven EU Member states are included in the top fifteen wine producing countries worldwide, with Portugal taking 10th place. Regarding wine consumption, Portugal takes 11th place, with France holding the top position.
-
-The EU is the leader for the total world wine market, in terms of area (45 %), production (60 %), consumption (60 %) and international trade.
-
-Figure 1 Portuguese geographical indications (Viniportugal)
-
-![](../figures/fig-p031-01.png)
-
-According to the methodology of testing applied (see Table 5) some instruments must be submitted to calibration or verification, according to reference standards and OIML Recommendations. For this type of operation, only refractometers are covered by national legislation. Other measurement devices are covered by the rules of the national accredited body IPAC.
-
-### 4.1 Density hydrometers
-
-Hydrometers are liquid density measuring instruments commonly used in many applications, whose traceability to the SI is provided by the National Metrology In the context of commercial transactions and control operations, EU methods for testing wine allow methodologies to be made uniform in order to ensure accuracy and comparability of information.
+Table 2 Evolution of exports by destination country (€ 1000) Table 3 Culture of grapes (OIV 2002)
 
 Concerning the testing of wines, the EU harmonized the methods in Commission Regulation no. 2676/90 of
 
@@ -121,17 +115,21 @@ With this approach, chemical-physical testing is performed on wine samples, such
 
 The IPQ has the competence to assure the traceability of measurements by calibration and certification services, and metrological control activity.
 
-Table 2 Evolution of exports by destination country (€ 1000) Table 3 Culture of grapes (OIV 2002)
+According to the methodology of testing applied (see Table 5) some instruments must be submitted to calibration or verification, according to reference standards and OIML Recommendations. For this type of operation, only refractometers are covered by national legislation. Other measurement devices are covered by the rules of the national accredited body IPAC.
+
+### 4.1 Density hydrometers
+
+Hydrometers are liquid density measuring instruments commonly used in many applications, whose traceability to the SI is provided by the National Metrology In the context of commercial transactions and control operations, EU methods for testing wine allow methodologies to be made uniform in order to ensure accuracy and comparability of information.
+
+Laboratories. Before using them for the first time, and periodically thereafter, calibration of these devices must be carried out against known and internationally recognized measurement standards. Measurement of liquid density plays a major role in the quality assurance of wine production processes.
+
+Besides other measurement methods (see Table 5), the use of hydrometers is common practice and is employed by the majority of industrial laboratories for density measurements. There are some reasons for this, such as facilities for measuring, price and time. A hydrometer is a measuring instrument with a cylindrical glass configuration that is used to measure the sugar content of wine (or must) among other multiple applications. The instrument is floated in a test tube containing the wine or must (see Figure 2). As the density of the liquid Table 4 Amended of CE nº 2676/90
 
 varies with the sugar content, the flotation of the hydrometer in the wine or must will vary according to the amount of sugar.
 
 The Portuguese laboratories of wine growing companies have several hydrometers that are traceable to IPQ by calibration. The maximum permissible errors at any value on the scale are given in Table 6.
 
 Each of the five main series of hydrometers covers a total range of 600 kg/m3 to 2 000 kg/m3; their dimensions, graduation lines, scale divisions, materials and workmanship shall conform to the requirements given by the various reference standards [5,6]. All of those hydrometer characteristics are verified through calibration, at a reference temperature. IPQ realizes about 150 hydrometer calibrations per year.
-
-Laboratories. Before using them for the first time, and periodically thereafter, calibration of these devices must be carried out against known and internationally recognized measurement standards. Measurement of liquid density plays a major role in the quality assurance of wine production processes.
-
-Besides other measurement methods (see Table 5), the use of hydrometers is common practice and is employed by the majority of industrial laboratories for density measurements. There are some reasons for this, such as facilities for measuring, price and time. A hydrometer is a measuring instrument with a cylindrical glass configuration that is used to measure the sugar content of wine (or must) among other multiple applications. The instrument is floated in a test tube containing the wine or must (see Figure 2). As the density of the liquid Table 4 Amended of CE nº 2676/90
 
 ### 4.2 Alcoholmeters
 
@@ -151,15 +149,15 @@ According to the minimum distance between the centers of adjacent graduation lin
 
 All these alcoholmeter characteristics are verified by calibration, at a reference temperature. IPQ realizes about 60 alcoholmeters per year.
 
+One important application of refractometry in the field of metrology is the measurement of the Table 5 Testing methods performed by IPQ Table 6 Maximum permissible errors for hydrometers Figure 2 Hydrometer
+
+![](../figures/fig-p034-01.png)
+
 ### 4.3 Refractometry
 
 Refractometers are instruments to measure the refractive index using the phenomenon of light refraction.
 
 According to the most common definitions, the refractive index n of a homogeneous substance is the ratio of the speed of light in a vacuum to the speed of light in the substance concerned (see Figure 3).
-
-One important application of refractometry in the field of metrology is the measurement of the Table 5 Testing methods performed by IPQ Table 6 Maximum permissible errors for hydrometers Figure 2 Hydrometer
-
-![](../figures/fig-p034-01.png)
 
 ## 5 Conclusions
 

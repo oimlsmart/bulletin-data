@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-technique.md
   title_en: ■ technique
 - seq: 2
   pubid: OIML Bulletin 1997-02-02
@@ -41,7 +41,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-automatic-control-of-20-kg-and-50-kg-weights-in-large.md
 - seq: 3
   pubid: OIML Bulletin 1997-02-03
   slug: calibration-of-weights-and-surface-roughness
@@ -61,7 +61,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-calibration-of-weights-and-surface-roughness.md
 - seq: 4
   pubid: OIML Bulletin 1997-02-04
   slug: accurate-weighing-in-motion-of-vehicles-at-low-speed
@@ -78,7 +78,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-accurate-weighing-in-motion-of-vehicles-at-low-speed.md
 - seq: 5
   pubid: OIML Bulletin 1997-02-05
   slug: calibration-of-flexible-tapes-to-ppm-accuracy-level
@@ -96,7 +96,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-calibration-of-flexible-tapes-to-ppm-accuracy-level.md
 - seq: 6
   pubid: OIML Bulletin 1997-02-06
   slug: optimum-traceability-type-hierarchies
@@ -112,7 +112,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-optimum-traceability-type-hierarchies.md
 - seq: 7
   pubid: OIML Bulletin 1997-02-07
   slug: evolutions
@@ -126,7 +126,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-evolutions.md
 - seq: 8
   pubid: OIML Bulletin 1997-02-08
   slug: the-development-of-metrology-in-mauritius-k-ramful
@@ -142,7 +142,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-the-development-of-metrology-in-mauritius-k-ramful.md
 - seq: 9
   pubid: OIML Bulletin 1997-02-09
   slug: interamerican-accreditation-cooperation-iaac
@@ -158,7 +158,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-interamerican-accreditation-cooperation-iaac.md
   title_en: InterAmerican Accreditation Cooperation (IAAC)
 - seq: 10
   pubid: OIML Bulletin 1997-02-10
@@ -177,7 +177,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-the-verification-and-test-laboratory-accreditation-system-of.md
 - seq: 11
   pubid: OIML Bulletin 1997-02-11
   slug: the-establishment-of-a-regional-metrology-network-in-south
@@ -193,7 +193,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-the-establishment-of-a-regional-metrology-network-in-south.md
 - seq: 12
   pubid: OIML Bulletin 1997-02-12
   slug: update
@@ -207,7 +207,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-update.md
   title_en: ■ update
 - seq: 13
   pubid: OIML Bulletin 1997-02-13
@@ -227,7 +227,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-report-on-oiml-technical-activities-1996-1997-reports-on.md
 edge_cases:
   multi_article_pages: []
   bilingual_pairs: []

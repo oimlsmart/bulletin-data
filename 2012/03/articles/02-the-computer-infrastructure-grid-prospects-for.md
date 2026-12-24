@@ -93,11 +93,11 @@ source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: false
 ---
 
-**Pavel Neyezhmakov**
-
 ## Abstract
 
 A global computer infrastructure system called the “grid”, created in response to challenges resulting from the increasing complexity of experimental physical assemblies and information systems, is presented in this paper as an optimal IT platform for metrology tasks, i.e. the assurance of metrological traceability (often in geographically remote regions) and measurement data protection in global networks.
+
+prospects for applications in metrology PAVEL NEYEZHMAKOV – PhD, First Deputy General Director of scientific work, National Scientific Center “Institute of Metrology” (Kharkov, Ukraine), Vice-President, COOMET Secretariat (Euro-Asian cooperation of national metrological institutions) SERGIY ZUB – Senior Scientist of the NSC “Institute of Metrology”, Kharkov, Ukraine STANISLAV ZUB – PhD, Doctoral candidate of Taras Shevchenko National University of Kiev, Kiev, Ukraine 5
 
 The emphasis is placed on the use of a new component of the grid, the instrument element (IE), which is intended to ensure secure, remote, joint team work when monitoring and managing instruments and data generated and stored on distributed scientific measuring equipment using conventional grid resources.
 
@@ -121,7 +121,15 @@ There are many implementations of this concept in the USA and in the European Un
 
 Despite the historical roots of the European DataGrid (EDG) project, and then the LHC Computing Grid (LCG), the gLite middleware was developed as a general platform for constructing a distributed computing network [10,11,16]. With financial support from the European Union, the European scientific community DATA SECURITY The computer infrastructure grid:
 
-prospects for applications in metrology PAVEL NEYEZHMAKOV – PhD, First Deputy General Director of scientific work, National Scientific Center “Institute of Metrology” (Kharkov, Ukraine), Vice-President, COOMET Secretariat (Euro-Asian cooperation of national metrological institutions) SERGIY ZUB – Senior Scientist of the NSC “Institute of Metrology”, Kharkov, Ukraine STANISLAV ZUB – PhD, Doctoral candidate of Taras Shevchenko National University of Kiev, Kiev, Ukraine 5
+launched the Enabling Grids for the E-sciencE (EGEE) project within which the gLite middleware was created. Remote control and data acquisition are part of the existing grid concept. However, grid developments are more often focused on the sharing of computational and storage resources. In fact, these resources are much needed for most applications and users.
+
+## 2 Classical grid structure
+
+A classical grid is composed of the following basic structural elements (see Figure 1): a set of computational nodes (PC) with installed Worker Nodes (WNs); a set of Resource Centers (RC) comprising the Computing Element (CE) and the Storage Element (SE); and a set of basic Grid Services (the gLite middleware) with User Interfaces (UI) for access to Grid.
+
+The gLite package is a complete solution for the grid including both the basic low-level programs and a number of high-level services. It accumulates the components of the best projects existing today such as the Condor and Globus, as well as the components developed within the LCG project [16]. The gLite is compatible with such task planners as PBS [10], Condor and LSF, and contains the basic services that facilitate the creation of grid applications for any applied area. The Globus Toolkit developed by American scientists has actually become a world standard. It particularly includes a special HTTP-protocol for the use of the Grid Resource Allocation Management (GRAM); an extended version of the Grid File Transfer Protocol (GridFTP); the Grid Security Infrastructure (GSI); distributed data Figure 1 Grid system flowchart
+
+![](../figures/fig-p007-01.png)
 
 access based on the Lightweight Directory Access Protocol (LDAP); and remote data access via GASS (Globus Access to Secondary Storage) interface.
 
@@ -141,15 +149,23 @@ Logging and Bookkeeping (LB) System tracking task realization processes; and Acc
 
 Thanks to gLite, the geographically distributed set of resources is represented as a single resource for users. The gLite middleware plays the role of a personal computer operating system in the grid.
 
-launched the Enabling Grids for the E-sciencE (EGEE) project within which the gLite middleware was created. Remote control and data acquisition are part of the existing grid concept. However, grid developments are more often focused on the sharing of computational and storage resources. In fact, these resources are much needed for most applications and users.
+Figure 2 Interaction between the Instrument Element (IE) and other grid components Figure 3 Instrument Element (IE) use cases
 
-## 2 Classical grid structure
+![](../figures/fig-p008-01.png)
 
-A classical grid is composed of the following basic structural elements (see Figure 1): a set of computational nodes (PC) with installed Worker Nodes (WNs); a set of Resource Centers (RC) comprising the Computing Element (CE) and the Storage Element (SE); and a set of basic Grid Services (the gLite middleware) with User Interfaces (UI) for access to Grid.
+![](../figures/fig-p008-02.png)
 
-The gLite package is a complete solution for the grid including both the basic low-level programs and a number of high-level services. It accumulates the components of the best projects existing today such as the Condor and Globus, as well as the components developed within the LCG project [16]. The gLite is compatible with such task planners as PBS [10], Condor and LSF, and contains the basic services that facilitate the creation of grid applications for any applied area. The Globus Toolkit developed by American scientists has actually become a world standard. It particularly includes a special HTTP-protocol for the use of the Grid Resource Allocation Management (GRAM); an extended version of the Grid File Transfer Protocol (GridFTP); the Grid Security Infrastructure (GSI); distributed data Figure 1 Grid system flowchart
+Security is at the heart of the grid. Its components are both special secure file transfer protocols such as GSIFTP, Secure RFIO, Gsidcap, and an authorization system which, in turn, is layered and deeply separates the grid resource access rights.
 
-![](../figures/fig-p007-01.png)
+GSIFTP provides the functionality of the FTP protocol, but with the support of the Grid Security Infrastructure (GSI). GSI ensures the security in insecure public data networks by providing such services as authentication, file transfer confidentiality and unified grid logon. GSI uses X.509 digital certificates as user and resource identifiers. This protocol offers fast, safe and efficient file transfer and makes it possible to control file transfer between two storage elements separated from the user (third-party transfers), as well as to transfer data in several parallel flows.
+
+What is new is the use of the Virtual Organization Membership Service (VOMS) which stores information on the affiliation of users to certain groups and virtual organizations and their role within them. User rights can be set depending on user affiliation to a particular virtual organization, group or role (with VOMS).
+
+Thus, the grid security system possesses all known cryptography tools and offers a harmonious authorization and access rights system based on electronic certificates.
+
+## 4 Instrument element
+
+There are more and more cases today where in addition to resource distribution, close interaction between the instruments and the grid users must be ensured. Remote access is often necessary from any grid site.
 
 The Grid Enabled Remote Instrumentation with Distributed Control and Computation (GridCC) project
 
@@ -177,23 +193,25 @@ An IE user can have one of the following roles shown in Figure 3 [17]:
 
 ## 3 Security in the grid
 
-Security is at the heart of the grid. Its components are both special secure file transfer protocols such as GSIFTP, Secure RFIO, Gsidcap, and an authorization system which, in turn, is layered and deeply separates the grid resource access rights.
+Table 1 Nonfunctional requirements Figure 4 Uniform model of instrument control Figure 5 Instrument integration within the grid Figure 5 shows a flowchart describing the instrument integration within the grid [17].
 
-GSIFTP provides the functionality of the FTP protocol, but with the support of the Grid Security Infrastructure (GSI). GSI ensures the security in insecure public data networks by providing such services as authentication, file transfer confidentiality and unified grid logon. GSI uses X.509 digital certificates as user and resource identifiers. This protocol offers fast, safe and efficient file transfer and makes it possible to control file transfer between two storage elements separated from the user (third-party transfers), as well as to transfer data in several parallel flows.
+## 5 The grid and some metrology tasks
 
-What is new is the use of the Virtual Organization Membership Service (VOMS) which stores information on the affiliation of users to certain groups and virtual organizations and their role within them. User rights can be set depending on user affiliation to a particular virtual organization, group or role (with VOMS).
+The IE was developed based on the functional (see above) and technical requirements (see Table 1) [17]. An instrument or a set of instruments can be both very simple and very complex. Therefore, the following instrument categories were introduced when creating an abstract model of the instrument:
 
-Thus, the grid security system possesses all known cryptography tools and offers a harmonious authorization and access rights system based on electronic certificates.
+dummy instrument;
 
-## 4 Instrument element
+smart instrument;
 
-There are more and more cases today where in addition to resource distribution, close interaction between the instruments and the grid users must be ensured. Remote access is often necessary from any grid site.
+smart instrument in an ad hoc network.
 
-Figure 2 Interaction between the Instrument Element (IE) and other grid components Figure 3 Instrument Element (IE) use cases
+Figure 4 shows a uniform model of instrument control [17].
 
-![](../figures/fig-p008-01.png)
+Those areas of metrology where the application of the grid could significantly improve the efficiency of the metrological activity are described below.
 
-![](../figures/fig-p008-02.png)
+![](../figures/fig-p009-01.png)
+
+![](../figures/fig-p009-02.png)
 
 ### 5.1 Commercial transactions with consumers
 
@@ -212,44 +230,6 @@ Thus, the use of the grid and its Instrument Element component automatically sol
 At any moment there may be many observers and administrators, but only one operator which uses (i.e. controls) the instrument.
 
 If the instrument is complex and has independent modules (as is the case for the LHC CMS detector [12,13]) then several operators may each use a separate module.
-
-The IE was developed based on the functional (see above) and technical requirements (see Table 1) [17]. An instrument or a set of instruments can be both very simple and very complex. Therefore, the following instrument categories were introduced when creating an abstract model of the instrument:
-
-dummy instrument;
-
-smart instrument;
-
-smart instrument in an ad hoc network.
-
-Figure 4 shows a uniform model of instrument control [17].
-
-Table 1 Nonfunctional requirements Figure 4 Uniform model of instrument control Figure 5 Instrument integration within the grid Figure 5 shows a flowchart describing the instrument integration within the grid [17].
-
-## 5 The grid and some metrology tasks
-
-Those areas of metrology where the application of the grid could significantly improve the efficiency of the metrological activity are described below.
-
-![](../figures/fig-p009-01.png)
-
-![](../figures/fig-p009-02.png)
-
-9 5.6 “Reference” software One of the main methods to study measuring instrument software is to compare it with “reference” software. However, the term “reference” software is not sufficiently defined. Besides, the comparison can be made based on both the results of code execution and the literal code matching.
-
-In the future, the grid will be able to assign a clear meaning to the “reference” software concept and make the comparison on a new, higher level. In the authors’ opinion, leading metrological organizations could set and complete the task of creating a metrological reference software repository as one of the grid resources, similar to the gLite middleware repositories [10]. In the authors’ opinion, this is the very software to be used in key comparisons of measurement standards.
-
-A relatively small group of highly skilled metrologists, mathematicians, and programmers would be quite sufficient to create a “reference” program resource.
-
-5.7 “Reference” test data Besides the issue in section 5.6 there is also a problem to create a grid resource for “reference” test data [9] or, in a broader meaning, test tasks. Such tasks have been used for many years to test clusters within the computer experiment assurance system at the LHC based on the grid [12–15].
-
-### 5.8 Smart electrical grid
-
-Recently, much attention has been paid to so-called “smart meters” that allow energy savings to be made. It is stated in [7] that one of the major goals of the European Metrology Research Programme (EMRP) is “to develop a metrological measurement infrastructure in Europe to support successful implementation of a Smart Electrical Grid”.
-
-Remark: Within the “Smart Electrical Grid” concept the term “grid” means mains electrical power, which differs from the meaning of “grid” as an information computer network that is discussed in this paper. EMRP specifies the following research areas in Smart Electrical Grid [7]:
-
-“a) Measurement framework for monitoring stability of smart grids via application of reliable and accurate Phasor Measurement units;
-
-b) Traceable on-site energy measurement systems (smart meters) for ensuring fair energy trade;
 
 ### 5.3 Remote comparisons of measurement
 
@@ -272,6 +252,24 @@ Today, LHC is the most complex measuring instrument in the history of our civili
 The authors propose to use the ‘thin client’ concept as another approach to solve measuring tasks with complex software. In other words, instruments should have minimum software integrating them into the grid, and the complex processing of raw data should be performed in the grid environment.
 
 The choice of an approach is up to measuring instrument developers.
+
+9 5.6 “Reference” software One of the main methods to study measuring instrument software is to compare it with “reference” software. However, the term “reference” software is not sufficiently defined. Besides, the comparison can be made based on both the results of code execution and the literal code matching.
+
+In the future, the grid will be able to assign a clear meaning to the “reference” software concept and make the comparison on a new, higher level. In the authors’ opinion, leading metrological organizations could set and complete the task of creating a metrological reference software repository as one of the grid resources, similar to the gLite middleware repositories [10]. In the authors’ opinion, this is the very software to be used in key comparisons of measurement standards.
+
+A relatively small group of highly skilled metrologists, mathematicians, and programmers would be quite sufficient to create a “reference” program resource.
+
+5.7 “Reference” test data Besides the issue in section 5.6 there is also a problem to create a grid resource for “reference” test data [9] or, in a broader meaning, test tasks. Such tasks have been used for many years to test clusters within the computer experiment assurance system at the LHC based on the grid [12–15].
+
+### 5.8 Smart electrical grid
+
+Recently, much attention has been paid to so-called “smart meters” that allow energy savings to be made. It is stated in [7] that one of the major goals of the European Metrology Research Programme (EMRP) is “to develop a metrological measurement infrastructure in Europe to support successful implementation of a Smart Electrical Grid”.
+
+Remark: Within the “Smart Electrical Grid” concept the term “grid” means mains electrical power, which differs from the meaning of “grid” as an information computer network that is discussed in this paper. EMRP specifies the following research areas in Smart Electrical Grid [7]:
+
+“a) Measurement framework for monitoring stability of smart grids via application of reliable and accurate Phasor Measurement units;
+
+b) Traceable on-site energy measurement systems (smart meters) for ensuring fair energy trade;
 
 The available grid concept realization - the gLite middleware - together with the Instrument Element provide a complete set of tools to create applications for solving the above-mentioned problems in this area [20, 21]. Taking into account the conceptuality and integrity of the computing resources management system and the information security system, as well as the genericity of the instrument model (see above) in the IE, the development of grid-independent applications duplicating the solutions for these problems seems inexpedient to the authors, both with regard to time, financial, and manpower costs and to the quality of solving the problems.
 

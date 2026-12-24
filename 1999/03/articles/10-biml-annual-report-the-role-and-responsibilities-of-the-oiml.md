@@ -62,8 +62,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-**Knut Birkeland**
-
 BUREAU I NTERNATIONAL DE MÉTROLOGIE L ÉGALE 11, RUE TURGOT, 75009 PARIS, FRANCE TEL: 33 (0)1 48 78 12 82 OR 33 (0)1 42 85 27 11 FAX: 33 (0)1 42 82 17 27 E-MAIL: biml@oiml.org INTERNET: www.oiml.org Assessment of OIML Activities for 1998
 
 - OIML Member States and Corresponding Members

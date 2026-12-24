@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_jan_2010.pdf
 series_continuation: false
 ---
 
-**Morayo Awosola**
-
 A main driver for developing OIML International Recommendations is their uniform applicability in promoting the global harmonization of legal metrology procedures, and the development of a worldwide technical structure that provides metrological guidelines for the elaboration of national and regional requirements concerning the manufacture and use of measuring instruments for legal metrology applications, such as:
 
 Belt weighers - OIML R 50:1997 Continuous totalizing automatic weighing instruments (belt weighers) Load cells - OIML R 60:2000 Metrological regulation for load cells Petrol pumps - OIML R 117:2007 Measuring systems for liquids other than water In-motion vehicle weighers - OIML R 134:2006 Automatic instruments for weighing road vehicles in motion and measuring axle loads.

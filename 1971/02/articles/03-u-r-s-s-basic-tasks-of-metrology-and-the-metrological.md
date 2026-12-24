@@ -14,8 +14,6 @@ source_pdf: 1971-bulletin-43.pdf
 series_continuation: false
 ---
 
-by Dr Vitale OGREESOV
-
 Member of Committee of Standards, Measures and Measuring Instruments, USSR.
 
 ## INTRODUCTION

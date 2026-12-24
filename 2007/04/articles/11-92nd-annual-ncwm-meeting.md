@@ -28,7 +28,7 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-**Régine Gaucher**
+NCWM 92nd Annual Meeting 8-12 July 2007 Salt Lake City, USA RÉGINE GAUCHER, MAA Project Leader, BIML
 
 The 92nd Annual NCWM Meeting took place in Salt Lake City, USA, from 8-12 July 2007 and brought together government officials and representatives from business, industry, and trade organizations for the purpose of hearing and discussing subjects related to weights and measures technology and administration.
 
@@ -58,15 +58,13 @@ the improvement of the standards development process;
 
 the development of training for testing and calibration laboratories; the implementation of an evaluation of State Laboratories;
 
-NCWM 92nd Annual Meeting 8-12 July 2007 Salt Lake City, USA RÉGINE GAUCHER, MAA Project Leader, BIML
-
-It is responsible for developing requirements and testing procedures. Such work should be considered for the revision of OIML R 81 Dynamic measuring devices and systems for cryogenic liquids. It should also have an impact on the requirements defined in the Draft Recommendation Compressed gaseous fuel measuring systems for vehicles to be submitted for approval by the CIML at its 42nd Meeting.
-
 the improvement of communication;
 
 the supporting of the implementation of the metric system;
 
 the development of the cooperation with Standardization and Accreditation Organizations. NIST also indicated the setting up of a specific technical group to deal with hydrogen measurement.
+
+It is responsible for developing requirements and testing procedures. Such work should be considered for the revision of OIML R 81 Dynamic measuring devices and systems for cryogenic liquids. It should also have an impact on the requirements defined in the Draft Recommendation Compressed gaseous fuel measuring systems for vehicles to be submitted for approval by the CIML at its 42nd Meeting.
 
 The 92nd NCWM Annual Meeting was held at the Snowbird Resort, Salt Lake City, Utah
 

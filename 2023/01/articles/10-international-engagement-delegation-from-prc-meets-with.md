@@ -54,7 +54,6 @@ series_continuation: false
 **21 November 2022**
 **BIML, Paris**
 
-ANTHONY DONNELLAN
 BIML Director
 
 ![](../figures/fig-p032-01.png)

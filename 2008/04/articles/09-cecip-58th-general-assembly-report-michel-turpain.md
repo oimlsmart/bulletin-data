@@ -64,6 +64,10 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
+Fayence, France MICHEL TURPAIN CECIP Permanent Secretary
+
+![](../figures/fig-p051-01.png)
+
 CECIP, the European Committee of Weighing Instruments Manufacturers, held its 58th General Assembly in Fayence near Nice, at the invitation of COFIP, the French Committee of Weighing Industrialists.
 
 The General Assembly took place in a typical Provencal village at the Domaine de Fayence, and brought together the various CECIP Federations.
@@ -86,9 +90,13 @@ President Mr. Antonio Matute Dutch Federation Vice-President Mr. Richard Herbert
 
 ## 2 May 2008
 
-Fayence, France MICHEL TURPAIN CECIP Permanent Secretary
+We express our thanks to the French Federation, to President Guy Mairot, and to all the members of COFIP for their warm welcome. See you next year in Russia! CECIP 58ème Assemblée Générale 2 mai 2008 Fayence, France MICHEL TURPAIN Secrétaire Permanent du CECIP European Committee of Weighing Instruments Manufacturers
 
-![](../figures/fig-p051-01.png)
+![](../figures/fig-p052-01.png)
+
+![](../figures/fig-p052-02.png)
+
+![](../figures/fig-p052-03.png)
 
 Le CECIP, Comité Européen des Constructeurs d’Instruments de Pesage, vient de tenir sa 58ème Assemblée Générale à Fayence près de Nice, à l’invitation du COFIP, Comité Français des Industriels du Pesage.
 
@@ -99,20 +107,6 @@ Mme Corinne Lagauterie du Bureau de la Métrologie, accompagné de M. Alain Rocc
 Puis chaque Fédération du CECIP, venant des pays suivants:
 
 Allemagne République Slovaque Espagne République Tchèque Finlande Roumanie France Royaume-Uni Hongrie Russie Italie Suisse Pays-Bas Ukraine Pologne as a refuge for monks during troubled times over history. The modern monastery, surrounded by luxurious vegetation, is a haven of peace for some thirty monks that run a vineyard that makes delicious wine. It was a very enjoyable sunny day and was appreciated by all the participants.
-
-We express our thanks to the French Federation, to President Guy Mairot, and to all the members of COFIP for their warm welcome. See you next year in Russia! CECIP 58ème Assemblée Générale 2 mai 2008 Fayence, France MICHEL TURPAIN Secrétaire Permanent du CECIP European Committee of Weighing Instruments Manufacturers
-
-![](../figures/fig-p052-01.png)
-
-![](../figures/fig-p052-02.png)
-
-![](../figures/fig-p052-03.png)
-
-Président M. Vincent van der Wel Fédération des Pays-Bas Vice-Président M. Richard Herbert Fédération du Royaume-Uni Vice-Président M. Antonio Matute Fédération d’Espagne Vice-Président M. Daniel Stastny Fédération de la République Tchèque Membre Dr. Günther Maaz Fédération de l’Allemagne Membre M. Roland Nater Fédération de la Suisse Observateur M. Guy Mairot Fédération de la France Secrétaire Permanent M. Michel Turpain Fédération de la France L’assemblée se termina par un dîner de gala au Moulin de Mougins où le Chef Alain LLorca, nous a enchanté avec des plats délicieux aux saveurs de la Provence.
-
-La dernière journée fut consacrée à une visite de l’Ile Saint Honorat près de Cannes. Cette Ile, qui fait partie des Iles de Lerins, a une longue histoire remontant au Vème siècle. Un monastère-donjon exceptionnel servit de refuge aux moines durant les périodes troublées de l’histoire. Le monastère moderne entouré d’une végétation luxuriante est un havre de paix pour une trentaine de moines qui exploite une vigne au vin délicieux. Ce fut une très belle journée ensoleillée et appréciée par les participants.
-
-Merci à la Fédération française, au Président Guy Mairot, et à tous les membres du COFIP pour leur chaleureux accueil. A l’année prochaine en Russie !
 
 nous a présenté la situation de l’industrie du pesage en 2007 dans son pays, résumée dans un tableau récapitulatif détaillant la production d’instruments de pesage en Europe et montrant une hausse de la production par rapport à 2006 dans tous les pays. Ceci nous amène à une hausse moyenne européenne de + 8,2 %.
 
@@ -125,3 +119,9 @@ Puis cette année nous avions l’élection du Bureau du CECIP après trois ans 
 ![](../figures/fig-p053-01.png)
 
 Pays Production Variation Export Import Country Hors taxe Hors taxe 2007 / 2006 Variation/2006 Variation/2006 Monnaie locale Without tax Million Euro Million Euro Local currency Million Euro ALLEMAGNE 855 + 10.0 % 589.6 216.1 GERMANY + 12.4 % + 10.4 % ESPAGNE SPAIN FINLANDE 30 + 6.4 % 2.8 10.6 FINLAND – 70.9 % – 51.7 % FRANCE 161.5 + 6.7 % 64.2 142.9 FRANCE – 2.4 % – 3.5 % HONGRIE HUNGARY ITALIE 134.3 + 1.7 % 21.8 75.4 ITALY PAYS-BAS 167.4 + 12.8 % NETHERLANDS POLOGNE 51.6 + 3.6 % 7.4 18.7 POLAND + 4.0 % + 9.3 % REPUBLIQUE SLOVAQUE SLOVAK REPUBLIC REPUBLIQUE TCHEQUE 17 + 21.0 % 7.7 21.4 CZECH REPUBLIC – 2.4 % + 15.0 % ROUMANIE ROMANIA ROYAUME-UNI 183.4 + 4.5 % 152.2 136.5 UNITED KINGDOM + 8.3 % + 6.4 % FEDERATION RUSSE 95.7 + 16.0 % 9.4 49.7 RUSSIAN FEDERATION + 17.0 % + 29.0 % SUISSE 121.0 51.5 SWITZERLAND + 13.3 % + 28.1 % UKRAINE UKRAINE Statistiques - Industrie du Pesage Results - Weighing Industry Année 2007 Year 2007
+
+Président M. Vincent van der Wel Fédération des Pays-Bas Vice-Président M. Richard Herbert Fédération du Royaume-Uni Vice-Président M. Antonio Matute Fédération d’Espagne Vice-Président M. Daniel Stastny Fédération de la République Tchèque Membre Dr. Günther Maaz Fédération de l’Allemagne Membre M. Roland Nater Fédération de la Suisse Observateur M. Guy Mairot Fédération de la France Secrétaire Permanent M. Michel Turpain Fédération de la France L’assemblée se termina par un dîner de gala au Moulin de Mougins où le Chef Alain LLorca, nous a enchanté avec des plats délicieux aux saveurs de la Provence.
+
+La dernière journée fut consacrée à une visite de l’Ile Saint Honorat près de Cannes. Cette Ile, qui fait partie des Iles de Lerins, a une longue histoire remontant au Vème siècle. Un monastère-donjon exceptionnel servit de refuge aux moines durant les périodes troublées de l’histoire. Le monastère moderne entouré d’une végétation luxuriante est un havre de paix pour une trentaine de moines qui exploite une vigne au vin délicieux. Ce fut une très belle journée ensoleillée et appréciée par les participants.
+
+Merci à la Fédération française, au Président Guy Mairot, et à tous les membres du COFIP pour leur chaleureux accueil. A l’année prochaine en Russie !

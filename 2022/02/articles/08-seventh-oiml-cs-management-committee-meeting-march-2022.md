@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-**Paul Dixon**
-
 ## Introduction
 
 Due to the ongoing situation with the COVID-19 pandemic, the Seventh OIML-CS Management Committee meeting was held as an online meeting on 22–23 March 2022. This built on the experience gained when holding the successful online meetings in 2020 and 2021.

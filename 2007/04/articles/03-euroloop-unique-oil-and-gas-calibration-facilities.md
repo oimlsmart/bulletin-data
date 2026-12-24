@@ -74,11 +74,13 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-**Wim Volmer**
-
 ## 1 Introduction
 
 NMi (Netherlands Measurement institute) is currently building two large calibration and test facilities: one for meters intended for oils and oil products, and one for meters designed for natural gas.
+
+for natural gas Overview of specifications Flow 5 m3/h – 30 000 m3/h at working pressure 5 m3/h – 1 800 000 m3/h at atmospheric conditions Line sizes 50.8 mm – 762 mm (2” - 30”) Absolute pressure 1 bar – 65 bar (freely adjustable) Uncertainty Better than 0.20 %, 0.15 % typical, 0.10 % possible (k = 2) Temperature stability Better than 0.05 °C Pressure stability Better than 5 mbar Number of test runs 5 (simultaneous operation possible for 2 out of 5) Capacity 800 – 1500 calibrations per year R 137-1 / R 117-1 EUROLOOP: Unique oil and gas calibration facilities WIM VOLMER, NMi Certin B.V., The Netherlands
+
+well as positively contributing to the temperature stability.
 
 Both installations are designed for calibrations, type approval testing, initial verifications and tests in accordance with well-known international standards.
 
@@ -98,9 +100,15 @@ for oil and oil products Overview of specifications Flow 10 m3/h – 5000 m3/h L
 
 ## 4 GasCal: Calibration facilities
 
-for natural gas Overview of specifications Flow 5 m3/h – 30 000 m3/h at working pressure 5 m3/h – 1 800 000 m3/h at atmospheric conditions Line sizes 50.8 mm – 762 mm (2” - 30”) Absolute pressure 1 bar – 65 bar (freely adjustable) Uncertainty Better than 0.20 %, 0.15 % typical, 0.10 % possible (k = 2) Temperature stability Better than 0.05 °C Pressure stability Better than 5 mbar Number of test runs 5 (simultaneous operation possible for 2 out of 5) Capacity 800 – 1500 calibrations per year R 137-1 / R 117-1 EUROLOOP: Unique oil and gas calibration facilities WIM VOLMER, NMi Certin B.V., The Netherlands
+## 5 GasCal layout and traceability
 
-well as positively contributing to the temperature stability.
+The basic principle of the GasCal traceability chain is, in itself, well known. However, by clever choice of master meter flow ranges, in combination with a piping arrangement with crossovers, the traceability chain can be radically shortened, thus decreasing the measurement uncertainty. Looking at the schematic layout below, one can observe that various meters can be installed in the small or large test runs, thus enabling the large master meters, the small master meters and potentially a third external reference to be tested in series. In addition, the flow ranges of the master meters have been chosen so that the number of steps required to obtain traceability at higher flowrates is reduced. For example, the largest of the small master meters has a maximum capacity of 2500 m3/h, the large master meters have a maximum flowrate of 6000 m3/h and NMi has several “external standards” for 2000 m3/h. These can all be put in series, well within their normal operating ranges.
+
+Large test runs Small test runs Compressor Outer shell Hole pattern Inlets Piston Prover pipe wall Heat exchanger Flow direction Large masters Small masters The key to achieving low measurement uncertainty is the process stability, specifically pressure and temperature. The installation will be fitted with a twostage cooling system allowing the medium to be cooled to temperatures between 5 °C and 10 °C. The biggest benefit of this design is the temperature stability that can be achieved. Even more important than temperature stability, however, is pressure stability. A key contributor to this aspect is the compressor used for circulating the gas through the system. The combination of a large number of blades, high turndown ratio and sophisticated controls take care of this potential problem, as The pistons will be equipped with several types of sensors for various measurements.
+
+In addition, the piston will also be fitted with an accelerometer, battery checks, wireless communication and its own temperature measurements. The seals are picked for their inherent low friction, while at the same time being capable of sliding over holes in the piping used for the entry of liquid into the prover section.
+
+Another positive factor in shortening the traceability chain is the fact that NMi has a Gas in Oil Piston Prover (GOPP) at its disposal. The GOPP enables NMi to provide traceability via an independent route at any desired pressure.
 
 An additional effect of the choice for a loop system is the fact that the gas composition is constant, thus decreasing the measurement uncertainty on mass measurement in comparison with most other calibration facilities.
 
@@ -110,31 +118,11 @@ The liquid test facilities will be fitted with two 40 metre long bi-directional 
 
 Extensive simulation studies have shown that two inlets and outlets were needed for each of the provers. Furthermore, the hole patterns needed optimization in order to reduce pressure peaks upon piston launch and stop, especially when taking water hammer into account on a prover containing almost 40 t of liquid.
 
-## 5 GasCal layout and traceability
-
-The basic principle of the GasCal traceability chain is, in itself, well known. However, by clever choice of master meter flow ranges, in combination with a piping arrangement with crossovers, the traceability chain can be radically shortened, thus decreasing the measurement uncertainty. Looking at the schematic layout below, one can observe that various meters can be installed in the small or large test runs, thus enabling the large master meters, the small master meters and potentially a third external reference to be tested in series. In addition, the flow ranges of the master meters have been chosen so that the number of steps required to obtain traceability at higher flowrates is reduced. For example, the largest of the small master meters has a maximum capacity of 2500 m3/h, the large master meters have a maximum flowrate of 6000 m3/h and NMi has several “external standards” for 2000 m3/h. These can all be put in series, well within their normal operating ranges.
-
-Another positive factor in shortening the traceability chain is the fact that NMi has a Gas in Oil Piston Prover (GOPP) at its disposal. The GOPP enables NMi to provide traceability via an independent route at any desired pressure.
-
-Large test runs Small test runs Compressor Outer shell Hole pattern Inlets Piston Prover pipe wall Heat exchanger Flow direction Large masters Small masters The key to achieving low measurement uncertainty is the process stability, specifically pressure and temperature. The installation will be fitted with a twostage cooling system allowing the medium to be cooled to temperatures between 5 °C and 10 °C. The biggest benefit of this design is the temperature stability that can be achieved. Even more important than temperature stability, however, is pressure stability. A key contributor to this aspect is the compressor used for circulating the gas through the system. The combination of a large number of blades, high turndown ratio and sophisticated controls take care of this potential problem, as The pistons will be equipped with several types of sensors for various measurements.
-
 To name a few, sensors measuring the distance to the pipe wall will be fitted to the pistons. In doing so, the cross section of the pipe is determined in real time. Knowing the distance between pick-offs, thus the reference volume is calculated. For calibration of the distance sensors, the prover will be fitted with an Invar ring of known proportions in which the piston rests in non-operational mode. As such, these volumetric standards will be derived from the metre, rather than from the kilogram as is more often the case.
 
 ![](../figures/fig-p012-01.png)
 
 ![](../figures/fig-p012-02.png)
-
-In addition, the piston will also be fitted with an accelerometer, battery checks, wireless communication and its own temperature measurements. The seals are picked for their inherent low friction, while at the same time being capable of sliding over holes in the piping used for the entry of liquid into the prover section.
-
-## 7 Schedule
-
-Second quarter 2008: HyCal in operation.
-
-Fourth quarter 2008: GasCal in operation.
-
-## 8 Conclusion
-
-In 2008 the possibilities for testing and calibrating gas and liquid meters will be enhanced by two unique facilities. Applications serviced will include both legal metrological ones as well as process-related applications. In addition, it will house training facilities offering oil and gas related courses. Please visit www.nmi.nl for more information about EuroLoop and the NMi Metrology College (the NMi training program).
 
 the composition of the medium is constant. By determining the relation between the speed of sound and the temperature in one spot, the temperature can be derived from the speed of sound at other spots. An additional advantage of this method is the fact that it measures over a complete cross-section of the pipe, and is thus less likely to determine a temperature at an awkward spot. At this moment NMi is thinking about the position of the sensor pairs, in order to be able to detect potential air or gas bubbles in the liquid.
 
@@ -147,3 +135,13 @@ The pistons will be fitted with four seals. Across the two middle seals a bypass
 ![](../figures/fig-p013-03.png)
 
 ![](../figures/fig-p013-04.png)
+
+## 7 Schedule
+
+Second quarter 2008: HyCal in operation.
+
+Fourth quarter 2008: GasCal in operation.
+
+## 8 Conclusion
+
+In 2008 the possibilities for testing and calibrating gas and liquid meters will be enhanced by two unique facilities. Applications serviced will include both legal metrological ones as well as process-related applications. In addition, it will house training facilities offering oil and gas related courses. Please visit www.nmi.nl for more information about EuroLoop and the NMi Metrology College (the NMi training program).

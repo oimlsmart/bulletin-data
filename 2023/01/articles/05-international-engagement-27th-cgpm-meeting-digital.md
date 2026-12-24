@@ -84,7 +84,7 @@ BIML Director
 
 ![](../figures/fig-p017-01.png)
 
-The 27th CGPM Meeting was held in Versailles (Photo: BIPM)
+A number of parallel meetings were held with delegates to the CGPM to discuss various matters concerning the OIML.
 
 The 27th Conférence Générale des Poids et Mesures (CGPM) Meeting at Versailles, France from 15–18 November 2022 saw the OIML, represented by the BIML Director, Anthony Donnellan, provide a strategic presentation on the future of key matters of relevance to the OIML, which impact the international legal metrology community and how the OIML and the BIPM collaborate.
 
@@ -103,31 +103,36 @@ The presentation provided an overview of a number of strategic areas. These incl
 
 Anthony Donnellan giving his presentation to the CGPM (Photo: BIPM)
 
+Photo: BIPM
+
+![](../figures/fig-p018-02.png)
+
+The 27th CGPM Meeting was held in Versailles (Photo: BIPM)
+
+# 27th CGPM Meeting
+
+**15–18 November 2022**
+**Versailles, France**
+
 The BIML Director’s presentation also enabled him to introduce the CIML President elect, Bobjoseph Mathew (Switzerland) and for him to make some closing remarks to CGPM delegates.
 
 The CGPM audience was interested in the topics covered and the work undertaken by the OIML. This was especially evident regarding the ongoing and strategic work to elevate the profile of metrology as an integral part of the international Quality Infrastructure. This is exemplified by the significant effort extended by the BIML to successfully progress a *World Day of Metrology* with UNESCO to this point, in conjunction with the BIPM, and the strategic work also undertaken by the BIML to better align the Organisation’s activities with the UN Sustainable Development Goals (SDG), and lastly the work with the IO Partnership of the OECD.
 
-A number of parallel meetings were held with delegates to the CGPM to discuss various matters concerning the OIML.
-
 The OIML appreciated the opportunity to be part of the 27th CGPM Meeting, and to share with delegates the vision and progress made by the OIML.
 
 ![](../figures/fig-p018-01.png)
-
-Photo: BIPM
-
-![](../figures/fig-p018-02.png)
 
 27th CGPM Programme: Day 2 listing the presentation by Anthony Donnellan
 
 | Time | Session / Agenda Item | Speaker |
 | --- | --- | --- |
 | 11:00 | Reconvene / Reprise de la séance | |
-| | Report on BIPM Finance&lt;br&gt;Rapport sur les finances du BIPM&lt;br&gt;Questions/Discussion | P. Richard |
-| | Presentation of the BIPM Work Programme for 2024-2027&lt;br&gt;Présentation du programme de travail pour les années 2024 à 2027&lt;br&gt;Questions/Discussion | M. Milton |
-| | Report on liaison activities from the OIML&lt;br&gt;Rapport de l'OIML sur les activités de liaison&lt;br&gt;Questions/Discussion | A. Donnellan (OIML) |
-| | Invited talk - Présentation invitée&lt;br&gt;“Standardization, industrialization, and the UN Sustainable Development Goals”&lt;br&gt;Questions/Discussion | Y. Yasunaga (UNIDO/ONUDI) |
-| | Report on progress towards the recognition by UNESCO of World Metrology Day&lt;br&gt;Rapport sur les progrès effectués concernant la reconnaissance par l'UNESCO de la Journée mondiale de la métrologie&lt;br&gt;Questions/Discussion | To be confirmed, à confirmer |
-| | Introduction to Draft Resolution F (Universal adherence to the Metre Convention)&lt;br&gt;Présentation du Projet de résolution F (Adhésion universelle à la Convention du Mètre)&lt;br&gt;Questions/Discussion | A. Steele&lt;br&gt;A. Samuel (NMIA) |
+| | Report on BIPM FinanceQuestions/Discussion | P. Richard |
+| | Presentation of the BIPM Work Programme for 2024-2027Questions/Discussion | M. Milton |
+| | Report on liaison activities from the OIMLQuestions/Discussion | A. Donnellan (OIML) |
+| | Invited talk - Présentation invitéeQuestions/Discussion | Y. Yasunaga (UNIDO/ONUDI) |
+| | Report on progress towards the recognition by UNESCO of World Metrology DayQuestions/Discussion | To be confirmed, à confirmer |
+| | Introduction to Draft Resolution F (Universal adherence to the Metre Convention)A. Samuel (NMIA) |
 
 ![](../figures/fig-p018-03.png)
 
@@ -147,11 +152,6 @@ The OIML cooperates with the BIPM on many subjects, including:
 Additionally, Joint Task Group meetings have been convened and strategy established.
 
 INTERNATIONAL ENGAGEMENT
-
-# 27th CGPM Meeting
-
-**15–18 November 2022**
-**Versailles, France**
 
 BOBJOSEPH MATHEW AND LUIS MUSSIO
 

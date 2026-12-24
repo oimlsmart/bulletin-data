@@ -174,8 +174,6 @@ source_pdf: oiml_bulletin_july_1999.pdf
 series_continuation: false
 ---
 
-**Kees van Willenswaard**
-
 ## 1 Introduction
 
 NMi B.V. is the sole private enterprise laboratory in The Netherlands that carries out type testing in the field of legal metrology, and has been appointed as a “Notified Body” by the Dutch Government. Many OIML test certificates have been issued by NMi Certin, and the C-TM department (Certin Type Approval Measuring Instruments) has been active in type testing load cells since the late 1960’s. Initially tests were based on national requirements, but since the publication of OIML R 60 Metrological regulation for load cells (1991), this Recommendation has been fully adopted. 95 out of the 173 OIML certificates for load cells have been issued by NMi Certin (as at March 15, 1999).

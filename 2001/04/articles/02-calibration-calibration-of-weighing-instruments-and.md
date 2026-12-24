@@ -45,8 +45,6 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-**TEUVO LAMMI**
-
 ## Summary
 
 In this paper the calibration of weighing instruments and the uncertainty associated with the calibration results are investigated. The main questions dealt with are:

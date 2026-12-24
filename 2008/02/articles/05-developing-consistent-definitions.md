@@ -101,8 +101,6 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-**Carolina Popp**
-
 The original version of this article was written for use within ISO TC 85 Radiation protection (document ISO TC 85 N948).
 
 ## 1 Introduction
@@ -163,31 +161,13 @@ TERMINOLOGY Developing consistent definitions CAROLINA POPP, Terminologist Presi
 
 and the graphical representation of the relations between concepts is called ‘concept diagram’.
 
-Example (Figure 4):
-
-3.7 exposure container shield, in the form of a container, designed to allow the controlled use of gamma radiation and employing a source assembly 3.7.1 exposure head device which locates the sealed source included in the source assembly, in the selected working position, and prevents the source assembly from projecting out of the projection sheath
-
 ### 3.1 Generic relation
-
-A generic relation exists when one ‘unit of knowledge’ is subordinate to another, sharing an identical set of characteristics, but where the subordinate one has at least one additional distinguishing characteristic.
 
 In diagrams, generic relationships are shown as ‘tree’ diagrams (Figure 1).
 
 Example (Figure 2):
 
 3.4 TL dosemeter passive device consisting of one or more TL detectors, which may be mounted in a holder (appropriate for the application), intended to be worn on a person’s body or placed in an environment for the purpose of assessing the appropriate dose equivalent at or near the position where it is placed 3.4.1 extremity dosemeter dosemeter intended to be worn on the finger or limb [hands, feet, forearms (including the elbow), and lower leg (including the patella)] 3.4.2 eye dosemeter dosemeter intended to be worn near the eyes 3.4.3 reusable dosemeter dosemeter intended to be reused, as opposed to one which is discarded after one use
-
-### 3.2 Partitive relation
-
-A partitive relation exists when the superordinate term designates the definition of an object2 as a whole, while the subordinate term relates to a part of that whole. In diagrams, partitive relationships are shown as ‘rake’ diagrams (Figure 3).
-
-Figure 1 Graphical representation of a generic relation Figure 2 Example of generic relationships from ISO 12794:2000
-
-## 2 An ‘object’ can be anything that is perceivable or conceivable. It
-
-may be material (e.g. an engine, a sheet of paper, a diamond), immaterial (e.g. a conversion rate, a project plan) or imagined (e.g. a unicorn).
-
-Figure 3 Graphical representation of a partitive relation 3.4.1 extremity dosemeter 3.4.2 eye dosemeter
 
 ### 3.4 TL dosemeter
 
@@ -201,25 +181,25 @@ Figure 3 Graphical representation of a partitive relation 3.4.1 extremity doseme
 
 ![](../figures/fig-p019-04.png)
 
-2.2 measuring method use of a linear-scale analogue ratemeter for pulserate measurements under specified conditions 2.10 guideline value value which corresponds to scientific, legal or other requirements for which the measuring procedure is intended to assess, for example, as activity, specific activity, surface activity, or dose rate 2.3 decision threshold critical value of a statistical test for the decision between the null hypothesis ρs – ρ0 and the alternative hypothesis ρs &gt; ρ0
+### 3.2 Partitive relation
 
-### 3.4 Mixed relations
+may be material (e.g. an engine, a sheet of paper, a diamond), immaterial (e.g. a conversion rate, a project plan) or imagined (e.g. a unicorn).
 
-As already mentioned, a terminology system typically consists of a mixture of relations (Figure 7). An example taken from the VIM [1] is shown in the Annex. (Note: this example was added to the original article at a later stage, and was not part of the original version).
+Figure 1 Graphical representation of a generic relation Figure 2 Example of generic relationships from ISO 12794:2000
 
-## 4 Definitions and terms
+## 2 An ‘object’ can be anything that is perceivable or conceivable. It
 
-### 4.1 Definitions
+A generic relation exists when one ‘unit of knowledge’ is subordinate to another, sharing an identical set of characteristics, but where the subordinate one has at least one additional distinguishing characteristic.
 
-A definition is a statement that uniquely describes a single ‘unit of knowledge’ and permits its differentiation from other, related ‘units of knowledge’.
+Figure 3 Graphical representation of a partitive relation 3.4.1 extremity dosemeter 3.4.2 eye dosemeter
 
-Listing all the characteristics of the object of the definition (i.e. the ‘unit of knowledge’ we want to define) would make the definition incomprehensible.
+A partitive relation exists when the superordinate term designates the definition of an object2 as a whole, while the subordinate term relates to a part of that whole. In diagrams, partitive relationships are shown as ‘rake’ diagrams (Figure 3).
 
-A definition should be as brief as possible.
+Example (Figure 4):
 
-A definition normally consists of two parts:
+3.7 exposure container shield, in the form of a container, designed to allow the controlled use of gamma radiation and employing a source assembly 3.7.1 exposure head device which locates the sealed source included in the source assembly, in the selected working position, and prevents the source assembly from projecting out of the projection sheath
 
-1 its principal or essential characteristic that is indispensable for understanding the object being defined and which is its position within a system, and 2 the essential distinguishing characteristics (delimiting characteristics) that differentiate the object being defined from related objects.
+2) Express the relationships between definitions, in terms of generic, partitive or associative relationships, in the form of a diagram.
 
 3.7.2 lock mechanical device with a key used to lock or unlock the exposure container 3.7.3 control cable cable or other mechanical means used to project and retract the source assembly out from and into the exposure container by means of remote control
 
@@ -249,6 +229,44 @@ Figure 5 Graphical representation of an associative relation Figure 6 Example of
 
 - appropriateness (adhering to established and familiar patterns of meaning),
 
+2.2 measuring method use of a linear-scale analogue ratemeter for pulserate measurements under specified conditions 2.10 guideline value value which corresponds to scientific, legal or other requirements for which the measuring procedure is intended to assess, for example, as activity, specific activity, surface activity, or dose rate 2.3 decision threshold critical value of a statistical test for the decision between the null hypothesis ρs – ρ0 and the alternative hypothesis ρs &gt; ρ0
+
+### 3.4 Mixed relations
+
+As already mentioned, a terminology system typically consists of a mixture of relations (Figure 7). An example taken from the VIM [1] is shown in the Annex. (Note: this example was added to the original article at a later stage, and was not part of the original version).
+
+## 4 Definitions and terms
+
+### 4.1 Definitions
+
+A definition is a statement that uniquely describes a single ‘unit of knowledge’ and permits its differentiation from other, related ‘units of knowledge’.
+
+Listing all the characteristics of the object of the definition (i.e. the ‘unit of knowledge’ we want to define) would make the definition incomprehensible.
+
+A definition should be as brief as possible.
+
+A definition normally consists of two parts:
+
+1 its principal or essential characteristic that is indispensable for understanding the object being defined and which is its position within a system, and 2 the essential distinguishing characteristics (delimiting characteristics) that differentiate the object being defined from related objects.
+
+When drafting definitions, special care shall be taken to write them down as briefly as possible. Any additional information should be added in a note.
+
+To test the quality of a definition, one should use the principle of substitution, that is to say, to replace in a text the term by the definition without changing the meaning of the text.
+
+### 4.2 Terms
+
+When selecting terms, one should consult reliable publications and specialists and take special care to choose not only appropriate terms but also those that are widely accepted in the users’ circle.
+
+Selected terms should comply with following principles:
+
+- transparency (the ‘obvious’ term for the definition),
+
+- consistency (integrated in a coherent system), Figure 7 Mixed relations
+
+![](../figures/fig-p021-01.png)
+
+Step 4: Draft the definition
+
 - linguistic economy (short, brief),
 
 - accuracy (to the point and unambiguous),
@@ -272,54 +290,6 @@ When having to create a new term, there are several possibilities:
 - use an existing term from another field of knowledge (transdisciplinary borrowing),
 
 - use an existing term from another language (translingual borrowing), with or without translation. Definitions that first indicate the superordinate term and then provide the distinguishing characteristics (so called intensional definitions) are the most advisable because of their clarity.
-
-When drafting definitions, special care shall be taken to write them down as briefly as possible. Any additional information should be added in a note.
-
-To test the quality of a definition, one should use the principle of substitution, that is to say, to replace in a text the term by the definition without changing the meaning of the text.
-
-### 4.2 Terms
-
-When selecting terms, one should consult reliable publications and specialists and take special care to choose not only appropriate terms but also those that are widely accepted in the users’ circle.
-
-Selected terms should comply with following principles:
-
-- transparency (the ‘obvious’ term for the definition),
-
-- consistency (integrated in a coherent system), Figure 7 Mixed relations
-
-![](../figures/fig-p021-01.png)
-
-Step 4: Draft the definition
-
-1) Describe only a single object (‘unit of knowledge’) within a particular definition.
-
-2) Include characteristics describing what the concept is, rather than what it is not.
-
-3) Include a limiting subject field label &lt;… &gt; at the start of a definition, when the term has multiple meanings or is not used in a generic sense.
-
-For example: &lt;radiation protection&gt;.
-
-4) Phrase short sentences and consider only one issue in one sentence. Proceeding in this manner will contribute to improved clarity and make translation into other languages easier.
-
-5) Include only words directly related to characteristics. Avoid such words as ‘means’, ‘is’ or ‘the term is used for’.
-
-6) Begin with the same part of speech in the definition as in the term (e.g. a verb or verbal form when defining a verb, a noun when defining a noun).
-
-7) Use the singular form for the definition, with a lower case starting letter, no initial article and no final full stop.
-
-Step 5: Check and validate
-
-1) Check the internal logic of the definitions.
-
-2) Express the relationships between definitions, in terms of generic, partitive or associative relationships, in the form of a diagram.
-
-3) Use the substitution rule to review the logical relationship of definitions. To achieve this replace specific terms by their definition. If the result shows that the logic is sustained the definitions are sound in this respect.
-
-Reference
-
-[1] International Vocabulary of Metrology - Basic and General Concepts and Associated Terms (VIM).
-
-Third Edition, 2007
 
 ## 5 Definition development process
 
@@ -362,6 +332,34 @@ Step 3: Identify characteristics
 ![](../figures/fig-p022-01.png)
 
 ## ANNEX
+
+1) Describe only a single object (‘unit of knowledge’) within a particular definition.
+
+2) Include characteristics describing what the concept is, rather than what it is not.
+
+3) Include a limiting subject field label &lt;… &gt; at the start of a definition, when the term has multiple meanings or is not used in a generic sense.
+
+For example: &lt;radiation protection&gt;.
+
+4) Phrase short sentences and consider only one issue in one sentence. Proceeding in this manner will contribute to improved clarity and make translation into other languages easier.
+
+5) Include only words directly related to characteristics. Avoid such words as ‘means’, ‘is’ or ‘the term is used for’.
+
+6) Begin with the same part of speech in the definition as in the term (e.g. a verb or verbal form when defining a verb, a noun when defining a noun).
+
+7) Use the singular form for the definition, with a lower case starting letter, no initial article and no final full stop.
+
+Step 5: Check and validate
+
+1) Check the internal logic of the definitions.
+
+3) Use the substitution rule to review the logical relationship of definitions. To achieve this replace specific terms by their definition. If the result shows that the logic is sustained the definitions are sound in this respect.
+
+Reference
+
+[1] International Vocabulary of Metrology - Basic and General Concepts and Associated Terms (VIM).
+
+Third Edition, 2007
 
 Diagram for the term ‘quantity value’ (Taken from the VIM).
 

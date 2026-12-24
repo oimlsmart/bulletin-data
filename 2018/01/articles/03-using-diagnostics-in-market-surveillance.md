@@ -20,9 +20,9 @@ source_pdf: oiml_bulletin_jan_2018.pdf
 series_continuation: false
 ---
 
-**Wim Volmer**
-
 ## Abstract
+
+e v o l u ti o n s
 
 A growing number of measuring instruments are fitted with features that monitor the instrument’s health. In oil and gas metering, these so-called diagnostics can be found in almost all new Coriolis mass flow meters, ultrasonic flow meters, gas chromatographs, etc. With the exception of some, the majority of the diagnostic functions have no direct link with legal metrology.
 
@@ -39,6 +39,18 @@ Below, potential uses of diagnostics information in market surveillance will be 
 In multi-path ultrasonic flow meters for instance, the shape of the flow profile can be checked. When it comes to measurement accuracy, ideally the flow profile is symmetrical and hardly changes over time. Conversely, if it does change (suddenly) it could indicate that the upstream conditions have changed. A possible reason for this could be that something got caught in the upstream flow conditioner. No matter what the exact reason is, it is cause for concern, since measurement accuracy might be compromised.
 
 The operation of Coriolis mass flow meters relies on the vibrational properties of the measurement tube(s). If, for some reason, the measurement tubes become corroded or eroded, the vibrational properties will change. Consequently, also the measurement characteristics of that meter will change. Diagnostics and market surveillance What can the value of diagnostics information be in legal metrology? In the examples given above, clearly measurement accuracy might be affected. However, MARKET SURVEILLANCE Using diagnostics in market surveillance WIM VOLMER Business Development Manager Oil & Gas, NMi Certin, The Netherlands
+
+A common way to sub-divide market surveillance on a measuring instrument is:
+
+conformity check;
+
+functional check;
+
+pass/fail decision.
+
+The conformity check starts by checking the integrity of (mechanical) seals. If these are in proper order, spot checks may be performed on other items, but generally speaking, one would then assume the instrument to be in conformity to type and “touched” only by those allowed to do so. Although slightly depending on a nation’s policy, the main portion of the functional check usually is re-calibrating the instrument, or performing a calibration to check that the instrument is still operating within legal requirements. Lastly, if all is well, the inspection officer will decide to allow the instrument to be used for another (predetermined) period of time. Performing (re-)calibrations on instruments in the field can be challenging. Particularly when looking at the oil and gas industry, options are not only limited, but also complicated. At this moment in time, high-pressure natural gas measurement is a field where on-site calibrations are complex processes and require going off-line. For some industrial liquid metering applications, mobile provers can be applied, but easy is never the first word that comes to mind. In some cases therefore, meters are sent to calibration laboratories and re-installed into their applications upon return.
+
+Happily skipping the debate on which approach is more or less perfect, here is where diagnostics might be considered in legal metrology. Let us assume for starters that “our” market surveillance officer is perfectly knowledgeable about the instrument, its diagnostics and the process it is running in. Let us also assume that the diagnostics too are perfect, meaning they cover any eventuality and are functioning correctly. If that idealised picture is true and the diagnostics say all is well, performing a (re-)calibration would not be necessary in order to obtain confidence in the measurement. Without becoming too philosophical, 100 % perfection does not exist. However, by nature legal metrology is not about 100 % confidence either. One example of the latter is the well-accepted statistical verification of large numbers of instruments in the utility world. Here, there is always a small chance of under-performing individuals slipping through the mazes of the regime. That said, the question arises of confidence levels in relation to diagnostics. Let us make a few more assumptions before continuing:
 
 not every market surveillance officer shares the same level of knowhow;
 
@@ -57,20 +69,6 @@ During the type approval process, test engineers learn quite a lot about the ins
 In short, the above line of thought is reason for suggesting that diagnostic features tested in conjunction with type approval could be used at other stages in the legal metrology regime, including market surveillance. Coming back to the example where the flow profile, as “seen” by the ultrasonic flow meter suddenly changed due to a partial blockage of the upstream flow conditioner, being able to detect changes (instead of just absolute values) significantly adds to the value of diagnostics. Detecting changes requires at least one of two things: either logging relevant parameters over time, or (automatically) detecting changes. One could even foresee a future where such activities occur remotely. Imagine measuring instruments being connected to the internet, enabling users, suppliers and legal metrology authorities to read values from the instrument.
 
 Ultimately, this could allow remote market surveillance. The previous paragraph may have a high “crystal ball” content, but that too would enlarge the confidence what if nothing has changed? This too can be valuable information, especially when considering that we are all striving for measurements to be reliable.
-
-A common way to sub-divide market surveillance on a measuring instrument is:
-
-conformity check;
-
-functional check;
-
-pass/fail decision.
-
-The conformity check starts by checking the integrity of (mechanical) seals. If these are in proper order, spot checks may be performed on other items, but generally speaking, one would then assume the instrument to be in conformity to type and “touched” only by those allowed to do so. Although slightly depending on a nation’s policy, the main portion of the functional check usually is re-calibrating the instrument, or performing a calibration to check that the instrument is still operating within legal requirements. Lastly, if all is well, the inspection officer will decide to allow the instrument to be used for another (predetermined) period of time. Performing (re-)calibrations on instruments in the field can be challenging. Particularly when looking at the oil and gas industry, options are not only limited, but also complicated. At this moment in time, high-pressure natural gas measurement is a field where on-site calibrations are complex processes and require going off-line. For some industrial liquid metering applications, mobile provers can be applied, but easy is never the first word that comes to mind. In some cases therefore, meters are sent to calibration laboratories and re-installed into their applications upon return.
-
-Happily skipping the debate on which approach is more or less perfect, here is where diagnostics might be considered in legal metrology. Let us assume for starters that “our” market surveillance officer is perfectly knowledgeable about the instrument, its diagnostics and the process it is running in. Let us also assume that the diagnostics too are perfect, meaning they cover any eventuality and are functioning correctly. If that idealised picture is true and the diagnostics say all is well, performing a (re-)calibration would not be necessary in order to obtain confidence in the measurement. Without becoming too philosophical, 100 % perfection does not exist. However, by nature legal metrology is not about 100 % confidence either. One example of the latter is the well-accepted statistical verification of large numbers of instruments in the utility world. Here, there is always a small chance of under-performing individuals slipping through the mazes of the regime. That said, the question arises of confidence levels in relation to diagnostics. Let us make a few more assumptions before continuing:
-
-e v o l u ti o n s
 
 testing needed to provide adequate levels of confidence. It is not without reason that multiple parties have been mentioned: users, suppliers and legal metrology authorities (both type approval and market surveillance). Each of these parties has specific knowhow that can contribute to the future use and value of diagnostics. Conversely, this also means there is role for (representatives of) each of those in the discussions on diagnostics and their use. The differences of interest of the various parties involved will obviously have an impact on reaching unanimity.
 

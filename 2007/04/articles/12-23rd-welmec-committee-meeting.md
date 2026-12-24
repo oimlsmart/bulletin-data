@@ -19,8 +19,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-**Gabriele Wessely**
-
 The 23rd WELMEC Committee Meeting, which took place in Sinai, Romania, was opened by the Adviser to the Romanian Minister of Economy and Finances, Mr. Aurelian Boqheanu. The host, Professor Iacobescu, gave a presentation about legal metrology in Romania.
 
 Mr. Freistetter presented the Chairman’s Report including information concerning the comparison documents for the Measuring Instruments Directive (MID); he listed the publications of the previous year and gave an overview of the representation of WELMEC in other organizations.
@@ -57,6 +55,20 @@ Next, reports were given on the WELMEC Working Groups.
 
 RLMO NEWS 23rd WELMEC Committee Meeting Sinaia, Romania 3-4 May 2007 GABRIELE WESSELY, WELMEC Secretary
 
+Working Group 11 Mr. Kramer presented the WG report. Mrs Vukovics asked about the possibility of automatic meter reading, to which Mr. Kramer replied that remote reading was acceptable if it was not used for billing. Mr. Klenovsky asked for a definition of light industry and was informed Working Group 2 The Chairman of WG 2 Mr. Koch delivered his report and stated that it was intended to reduce the number of participants per country and that new TOR and a working program would be discussed during the next meeting of the WG in October. Mr. Freistetter thanked Mike Koch and Richard Hackney for their work in WG 2. The revised version of Guide 2.2 was accepted by the Committee; it was now easier to read and granted more flexibility to manufacturers. Mr. Freistetter reminded the Committee of the need to find a new convenor for WG 2.
+
+Working Group 4 Mr. Lindlov, Convenor of WG 4, reported. He told the Committee that the Guide on Uncertainty in Legal Metrology would soon be ready for e-mail vote.
+
+Working Group 5 Mr. Turner, Co-Convenor of WG 5, presented his report as well as the Draft Guide on Market Surveillance. Guide 5.2 was approved with some minor changes.
+
+Additionally, he presented a proposal for an enforcement seminar in 2008, organized by WG 5. It was agreed that the invitations would go out via the Secretariat and that 70 participants (2 per country) would be sponsored by WELMEC. Mr. Magana requested that the relevant OIML Working Group also be invited.
+
+Working Group 6 The WG 6 report was presented by Mr. Burnett. The web site address for the spreadsheets, as requested during the meeting, is:
+
+http://www.somerset.gov.uk/media/BB6/6F/ CheckWeigherControlsCalc.xls http://www.somerset.gov.uk/media/BB6/79/ QuantityControlsCalc.xls now live on:
+
+http://www.somerset.gov.uk/somerset/ete/ communityprotection/ts/tsbroadcast/business/weights/ Guide 6.0 was approved by the Committee and Guide 6.7 would be sent out for e-mail voting.
+
 Working Group 7 Mr. Schulz gave the report for WG 7.
 
 WG 11 proposed two amendments to Guide 7.2: Mr.
@@ -72,40 +84,6 @@ As for Draft Guide D or H 1 and QM ISO 9001/2000, it was agreed to accept the gu
 Lagauterie for his work and confirmed Eric Devin as the new convenor.
 
 Working Group 10 Ms. van Spronssen gave the report. Mrs Lagauterie asked about the status of the modification of the national type approval, and Ms. van Spronssen replied that a questionnaire was under preparation.
-
-Working Group 11 Mr. Kramer presented the WG report. Mrs Vukovics asked about the possibility of automatic meter reading, to which Mr. Kramer replied that remote reading was acceptable if it was not used for billing. Mr. Klenovsky asked for a definition of light industry and was informed Working Group 2 The Chairman of WG 2 Mr. Koch delivered his report and stated that it was intended to reduce the number of participants per country and that new TOR and a working program would be discussed during the next meeting of the WG in October. Mr. Freistetter thanked Mike Koch and Richard Hackney for their work in WG 2. The revised version of Guide 2.2 was accepted by the Committee; it was now easier to read and granted more flexibility to manufacturers. Mr. Freistetter reminded the Committee of the need to find a new convenor for WG 2.
-
-Working Group 4 Mr. Lindlov, Convenor of WG 4, reported. He told the Committee that the Guide on Uncertainty in Legal Metrology would soon be ready for e-mail vote.
-
-Working Group 5 Mr. Turner, Co-Convenor of WG 5, presented his report as well as the Draft Guide on Market Surveillance. Guide 5.2 was approved with some minor changes.
-
-Additionally, he presented a proposal for an enforcement seminar in 2008, organized by WG 5. It was agreed that the invitations would go out via the Secretariat and that 70 participants (2 per country) would be sponsored by WELMEC. Mr. Magana requested that the relevant OIML Working Group also be invited.
-
-Working Group 6 The WG 6 report was presented by Mr. Burnett. The web site address for the spreadsheets, as requested during the meeting, is:
-
-http://www.somerset.gov.uk/media/BB6/6F/ CheckWeigherControlsCalc.xls http://www.somerset.gov.uk/media/BB6/79/ QuantityControlsCalc.xls now live on:
-
-http://www.somerset.gov.uk/somerset/ete/ communityprotection/ts/tsbroadcast/business/weights/ Guide 6.0 was approved by the Committee and Guide 6.7 would be sent out for e-mail voting.
-
-Mr. Magana presented the OIML report and contributed various suggestions and points of view during this meeting. He especially dwelled on the issue of the correspondence tables published by the European Commission in the Official Journal of the European Union. Further possibilities were discussed concerning ways to make clauses and comparisons easier to understand. 23rd WELMEC Committee Meeting Decisions The Committee:
-
-Approved (with one comment on EMeTAS) the Minutes of the 22nd Committee Meeting in Plovdiv, Bulgaria Accepted the Chairman’s Report for 2006 Approved the report concerning the budget for 2006 Welcomed Bulgaria and Romania who had changed their membership status to WELMEC Full Membership (new issue for WELMEC 1) Took note of the results of the Chairman’s Group Meeting with the Convenors including the proposals to amend the Member Policy Document, the Procedure of WELMEC Activities and the Working Group Instructions (amended versions for the 24th Committee Meeting, 2008) Re-elected Corinne Lagauterie as Vice-Chairperson of WELMEC Took note of the need to elect a Chairperson in 2008 Approved the maintenance of the Type Approval Agreement for another year, in view of the MID’s influence on it and in view of European developments in the field of legal metrology Took note of ongoing work on:
-
-- MID development (Mandate for AWIs, OIML-MID correspondence tables for gas, etc.)
-
-- Simplification (8 Directives to be included in the MID in a proper way)
-
-- Prepackages
-
-- EU New Approach Revision (Framework - Decision)
-
-- Proposal - Regulation on Accreditation and Market Surveillance
-
-- Proposal - Regulation Mutual Recognition in the non-harmonized sector
-
-- Units of measurements
-
-- NAWI and EMC (Mandate to amend EN 45501) by Mr. Kramer and Mr. Schulz that there was no common view and that a flexible approach was considered most appropriate. On the list of topics of WG 11 was the “Same Sign Rule”. The discussion made it clear that there were slight differences between the French and German translations in comparison with the English text.
 
 Nevertheless, all three were legally binding, but this led to misunderstandings. The English version was rather strict with a tolerance of 1 % but less clear, the French version was very clear and the German version was both strict and clear. The “Same Sign Rule” was currently also being discussed at Commission level. An inquiry within WG 11 had not led to any decisive results (11 abstentions, not all EU countries were represented). Mr. Schulz said that the rule only applied for gas meters and should thus be applied less strictly. Mr. Magana commented that the OIML applied even stricter rules and suggested turning to CEN/CENELEC for a solution. The Chairman suggested instructing Mr.
 
@@ -127,11 +105,25 @@ Ad hoc Working Group Information Exchange This report was presented by Mr. Schul
 
 The Committee confirmed Harry Stolz and thanked Rainer Hahnewald for his work.
 
-Approved the Revision of WELMEC Guide 7.2 (e-mail voting on the proposal of WG 11 after consulting WG 7 for comments) Approved WELMEC Guide 8.0 (amendments) Approved WELMEC Guide 8.3 (amendments) Approved WELMEC Guide 8.4 (amendments) Approved WELMEC Guide 8.5 (amendments) Approved WELMEC Guide 8.6 (amendments) Instructed the Chairman of WG 11 to send a questionnaire concerning the “Same sign rule” for gas meters to the WELMEC Secretariat to ask the WELMEC Committee for its opinion. This report will be delivered to the European Commission for further consideration.
+Mr. Magana presented the OIML report and contributed various suggestions and points of view during this meeting. He especially dwelled on the issue of the correspondence tables published by the European Commission in the Official Journal of the European Union. Further possibilities were discussed concerning ways to make clauses and comparisons easier to understand. 23rd WELMEC Committee Meeting Decisions The Committee:
 
-Adopted WELMEC Guide 11.1 (additional functionalities e-mail voting), asking Committee members for comments by the end of June 2007 to the Convenor of WG 11 and amend the Guide as soon as possible Adopted the proposals of the Ad hoc WG and instructed this WG to develop the requirements of the web portal and send them to the WELMEC Secretariat (cost estimates from NWML) Instructed the Ad hoc WG to analyze the WELMEC web site and make proposals for amendments and changes and to send them to the WELMEC Secretariat Approved the funding of the Internal WELMEC Seminar by the end of 2007 in Italy (WELMEC funding hosting costs) Took note and thanked J.F. Magana for his update on OIML activities Took note and thanked K. Katerinov for his update on Coomet Took note and thanked P. Klenovsky´ for his update on Euromet Thanked Romania for hosting the 23rd Committee Meeting Accepted the invitation to hold the 24th WELMEC Committee Meeting in Croatia on 8–9 May 2008 Welcomed the proposal from J.F Magana to give the first draft of the OIML-MID requirements correspondence tables to the WELMEC Chairman for further consideration (beginning with MI 002) Agreed on the amended proposal to simplify the remaining (8) old approach Directives:
+Approved (with one comment on EMeTAS) the Minutes of the 22nd Committee Meeting in Plovdiv, Bulgaria Accepted the Chairman’s Report for 2006 Approved the report concerning the budget for 2006 Welcomed Bulgaria and Romania who had changed their membership status to WELMEC Full Membership (new issue for WELMEC 1) Took note of the results of the Chairman’s Group Meeting with the Convenors including the proposals to amend the Member Policy Document, the Procedure of WELMEC Activities and the Working Group Instructions (amended versions for the 24th Committee Meeting, 2008) Re-elected Corinne Lagauterie as Vice-Chairperson of WELMEC Took note of the need to elect a Chairperson in 2008 Approved the maintenance of the Type Approval Agreement for another year, in view of the MID’s influence on it and in view of European developments in the field of legal metrology Took note of ongoing work on:
 
-- distribution of work to one WELMEC Committee Member
+- MID development (Mandate for AWIs, OIML-MID correspondence tables for gas, etc.)
+
+- Simplification (8 Directives to be included in the MID in a proper way)
+
+- Prepackages
+
+- EU New Approach Revision (Framework - Decision)
+
+- Proposal - Regulation on Accreditation and Market Surveillance
+
+- Proposal - Regulation Mutual Recognition in the non-harmonized sector
+
+- Units of measurements
+
+- NAWI and EMC (Mandate to amend EN 45501) by Mr. Kramer and Mr. Schulz that there was no common view and that a flexible approach was considered most appropriate. On the list of topics of WG 11 was the “Same Sign Rule”. The discussion made it clear that there were slight differences between the French and German translations in comparison with the English text.
 
 - if WELMEC WG is available contact it in this process
 
@@ -142,3 +134,9 @@ Adopted WELMEC Guide 11.1 (additional functionalities e-mail voting), asking Com
 - Sending it to the EC if possible before November 2007 Agreed that any additional functionalities of utility meters should be clearly identified and listed in the MID certificate. They shall not influence the utility meter in accordance with the essential requirements of the MID. They may be assessed in a separate certificate and it should be clearly stated against which requirements they have been examined Instructed WG 11 to make a proposal about the additional functionalities and their coverage by the MID and to present this to the next WELMEC Committee Meeting Agreed to review the terms of references and to set up a program for each Working Group. These will be examined during the 2008 WELMEC Committee Meeting.
 
 Approved all Working Group Reports Approved the Revision of WELMEC Guide 2.2 Approved WELMEC Guide 5.2 (short amendment) Approved the funding of the Enforcement Seminar in 2008 organized by WG 5 Approved the Revision of WELMEC Guide 6.0 Approved WELMEC Guide 6.7 (e-mail voting on corrections only)
+
+Approved the Revision of WELMEC Guide 7.2 (e-mail voting on the proposal of WG 11 after consulting WG 7 for comments) Approved WELMEC Guide 8.0 (amendments) Approved WELMEC Guide 8.3 (amendments) Approved WELMEC Guide 8.4 (amendments) Approved WELMEC Guide 8.5 (amendments) Approved WELMEC Guide 8.6 (amendments) Instructed the Chairman of WG 11 to send a questionnaire concerning the “Same sign rule” for gas meters to the WELMEC Secretariat to ask the WELMEC Committee for its opinion. This report will be delivered to the European Commission for further consideration.
+
+Adopted WELMEC Guide 11.1 (additional functionalities e-mail voting), asking Committee members for comments by the end of June 2007 to the Convenor of WG 11 and amend the Guide as soon as possible Adopted the proposals of the Ad hoc WG and instructed this WG to develop the requirements of the web portal and send them to the WELMEC Secretariat (cost estimates from NWML) Instructed the Ad hoc WG to analyze the WELMEC web site and make proposals for amendments and changes and to send them to the WELMEC Secretariat Approved the funding of the Internal WELMEC Seminar by the end of 2007 in Italy (WELMEC funding hosting costs) Took note and thanked J.F. Magana for his update on OIML activities Took note and thanked K. Katerinov for his update on Coomet Took note and thanked P. Klenovsky´ for his update on Euromet Thanked Romania for hosting the 23rd Committee Meeting Accepted the invitation to hold the 24th WELMEC Committee Meeting in Croatia on 8–9 May 2008 Welcomed the proposal from J.F Magana to give the first draft of the OIML-MID requirements correspondence tables to the WELMEC Chairman for further consideration (beginning with MI 002) Agreed on the amended proposal to simplify the remaining (8) old approach Directives:
+
+- distribution of work to one WELMEC Committee Member

@@ -17,8 +17,6 @@ source_pdf: 1960-bulletin-2.pdf
 series_continuation: false
 ---
 
-Par M. le Professeur Docteur R. VIEWEG
-
 Président de la Physikalisch-Technische Bundesanstalt, Braunschweig et Berlin
 
 Membre du Comité International de Métrologie Légale

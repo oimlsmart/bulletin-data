@@ -202,8 +202,6 @@ series_continuation: false
 
 I n 1997 a Joint Committee for Guides in Metrology (JCGM) was formed, chaired by the Director of the BIPM – the International Bureau of Weights and Measures. The JCGM has two Working Groups: WG1 is focussed on maintenance and support of the GUM (Evaluation of measurement data - Guide to the expression of uncertainty in measurement [1]); WG2 supports the VIM (International vocabulary of metrology
 
-- Basic and general concepts and associated terms [2]). Activities of the WGs include the production of associated guidance documents, necessary revisions and supplemental materials to promote the broad use of the GUM and the VIM.
-
 In 2012, the JGGM member organizations approved JCGM 106:2012 “Evaluation of measurement data – The role of measurement uncertainty in conformity assessment “ [3], which has since been published by the OIML as OIML G 1-106:2012. The new guide assumes that a GUM-compliant measurement has been made and addresses the question of deciding conformance of the measured quantity with a specified requirement, typically defined by a range of permissible values.
 
 Some measurements, including many of those performed by standards laboratories, do not involve conformance decisions. In calibrating a gauge block, for example, the metrologist is interested in a best estimate of the length of the block, with a minimum associated standard uncertainty for a given level of cost and effort. Once the length has been measured and the calibration certificate is complete, the measurement is finished. Other measurements, by contrast, often involve comparison of the measurement result with another result, a standard value, a specified requirement or legal limit, or perhaps a value written in a contract. A digital voltmeter, for example, might be legally required to have an error of indication of no greater than 10 µV when measuring a 10 V reference voltage standard. JCGM 106 provides guidance on how to take measurement uncertainty into account when deciding whether such comparisons are satisfactory – that is, whether the measured property conforms with a specified requirement. It was fashionable at one time, particularly in legal matters, to assert that there was no uncertainty of measurement and that a prescribed limit had already taken into account any concerns of measurement error (as it was then known). Apart from the faulty logic, such an approach does not encourage changes in methods that may lead to a lowering of uncertainty and the approach also raises the risk of costly decision mistakes.
@@ -217,8 +215,6 @@ Comparing a measurement result with a specified limit provides a good example of
 ![](../figures/fig-p015-01.png)
 
 ![](../figures/fig-p015-02.png)
-
-15 0.2 mmol L-1 and assuming a normal distribution for the pdf of the measurement result, the odds that a sample with a measured concentration of 37 mmol L-1, causing the trainer of the horse to be liable to prosecution, actually being legal at 36 mmol L-1 or less, are about 3.5 million to one against. In contrast, a horse with 37 mmol L-1 TCO2 in its blood has a one in two chance of getting away with this transgression (for the actual uncertainty budget and calculations see [5]).
 
 reject this item based on my measurement result”. In the world of product manufacture and process control, the probability of accepting an item when it should have been rejected is known as ‘consumer’s risk’, and the probability of falsely rejecting the item is known as ‘producer’s risk’. Each of these outcomes can be modelled in terms of the measurement result and associated measurement uncertainty, and appropriate acceptance limits can be chosen so as to balance the risks. Methods for calculation of these risks are a central focus of JCGM 106.
 
@@ -236,6 +232,8 @@ The example is therefore one of Figure 1 (b) with Tu = 36 mmol L-1 and Au = 37 m
 
 when, for instance, the indication of a measuring instrument is required to be within maximum permissible errors, with an additional requirement that the error of the verification method is less than one fifth of the maximum permissible error of the instrument being verified.
 
+15 0.2 mmol L-1 and assuming a normal distribution for the pdf of the measurement result, the odds that a sample with a measured concentration of 37 mmol L-1, causing the trainer of the horse to be liable to prosecution, actually being legal at 36 mmol L-1 or less, are about 3.5 million to one against. In contrast, a horse with 37 mmol L-1 TCO2 in its blood has a one in two chance of getting away with this transgression (for the actual uncertainty budget and calculations see [5]).
+
 (a) (c) (b) As a member organization of the JCGM, the OIML publishes JCGM documents as they are completed. These publications may be freely downloaded from the OIML website:
 
 http://www.oiml.org/publications.
@@ -249,6 +247,8 @@ http://www.oiml.org/publications.
 3. BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML. Evaluation of measurement data – The role of measurement uncertainty in conformity assessment, JCGM 106:2012. (Published by the OIML as OIML G 1-106:2012).
 
 4. ISO and IEC. General requirements for the competence of calibration and testing laboratories, ISO/IEC 17025:1999 (currently: ISO/IEC 17025:2005) International Organization for Standardization, Geneva.
+
+- Basic and general concepts and associated terms [2]). Activities of the WGs include the production of associated guidance documents, necessary revisions and supplemental materials to promote the broad use of the GUM and the VIM.
 
 5. D. B. Hibbert, A. Stenhouse, C. Murphy, M. Jarrett, R. Osborne, J. H. Vine, L. Glowacki, C. Russo. Accred. Qual. Assur. 13 (2008).
 

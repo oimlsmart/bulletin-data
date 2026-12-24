@@ -38,13 +38,21 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
-**Richard Goblirsch**
+TC 8/SC 1 MEETING (1/2) Static volume and mass measurement 9–10 March 2006 Vienna, Austria RICHARD GOBLIRSCH, BEV (Austria)
+
+![](../figures/fig-p051-01.png)
+
+TC 8/SC 1 MEETING (2/2) Static volume and mass measurement 11–12 May 2006 Hamburg, Germany RICHARD GOBLIRSCH, BEV (Austria)
+
+![](../figures/fig-p052-01.png)
 
 Following a merger of OIML TC 8/SC 1 Static volume measurement and OIML TC 8/SC 2 Static mass measurement the BEV Metrology Service (Austria) together with the German Co-secretariat Eichdirektion-Nord recently took over the responsibility for the Secretariat of the new TC 8/SC 1 Static volume and mass measurement.
 
 A kick-off meeting was held in Vienna on 9–10 March
 
 2006. Nine participants representing 6 P-Members (Austria, Belgium, Czech Republic, Germany, The Netherlands, USA) and the BIML attended the meeting. The Recommendations concerned were:
+
+After the kick-off meeting in Vienna on 9–10 March 2006, a further meeting of TC 8/SC 1 was held in Hamburg from 11 to 12 May 2006. 17 participants representing 7 P-Members (Austria, China, Czech Republic, Germany, The Netherlands, Sweden, USA) and the O-Member country South Africa and the BIML attended the meeting.
 
 - R 71 (1985) Fixed storage tanks
 
@@ -56,9 +64,9 @@ A kick-off meeting was held in Vienna on 9–10 March
 
 - R 125 (1998) Measuring systems for the mass of liquids in tanks, Test report format
 
-- New proposal Measuring systems for the volume of liquids in fixed storage tanks
-
 - New proposal Hybrid tank measuring systems for determination of volume, density and mass of liquid hydrocarbons in vertical cylindrical fixed storage tanks.
+
+New projects A new OIML Document Parameters and techniques of tank gauging systems will be prepared and is thought to be a helpful step towards a well-organized and efficient review of the scopes of the two proposed new Recommendation projects Measuring systems for the volume of liquids in fixed storage tanks and Hybrid Tank Measuring Systems for determination of volume, density and mass of liquid hydrocarbons in vertical cylindrical fixed storage tanks.
 
 The former two Working Groups (WG2 and WG3) have been confirmed and they should up-date the Recommendations R 71, R 80 and R 85, for all of which a second CD already exists.
 
@@ -70,12 +78,6 @@ After intensive discussions the participants decided to engage in particular in 
 
 A further meeting to discuss the second Committee Drafts of R 71, R 80 and R 85 was already scheduled for 11–12 May 2006 in Hamburg (see opposite).
 
-TC 8/SC 1 MEETING (1/2) Static volume and mass measurement 9–10 March 2006 Vienna, Austria RICHARD GOBLIRSCH, BEV (Austria)
-
-![](../figures/fig-p051-01.png)
-
-After the kick-off meeting in Vienna on 9–10 March 2006, a further meeting of TC 8/SC 1 was held in Hamburg from 11 to 12 May 2006. 17 participants representing 7 P-Members (Austria, China, Czech Republic, Germany, The Netherlands, Sweden, USA) and the O-Member country South Africa and the BIML attended the meeting.
-
 Comments to the 2 CDs of the following Recommendations were discussed:
 
 - R 71 Fixed storage tanks: A 3 CD will be prepared by WG2 after all the accepted comments have been included.
@@ -86,14 +88,10 @@ Comments to the 2 CDs of the following Recommendations were discussed:
 
 Voting by TC 8/SC 1 Members should be completed by November 2006 at the latest, with a DR still possible in 2006.
 
-New projects A new OIML Document Parameters and techniques of tank gauging systems will be prepared and is thought to be a helpful step towards a well-organized and efficient review of the scopes of the two proposed new Recommendation projects Measuring systems for the volume of liquids in fixed storage tanks and Hybrid Tank Measuring Systems for determination of volume, density and mass of liquid hydrocarbons in vertical cylindrical fixed storage tanks.
+- New proposal Measuring systems for the volume of liquids in fixed storage tanks
 
 While the two proposals for new Recommendations have been postponed, the proposal to develop a Document will be submitted to the CIML for approval in
 
 2007. Members of WG2 showed their willingness to continue the work with this project, despite a convenor not yet having been found.
 
 The next meeting will take place at the BEV in Vienna on 8–9 March 2007 (to be confirmed).
-
-TC 8/SC 1 MEETING (2/2) Static volume and mass measurement 11–12 May 2006 Hamburg, Germany RICHARD GOBLIRSCH, BEV (Austria)
-
-![](../figures/fig-p052-01.png)

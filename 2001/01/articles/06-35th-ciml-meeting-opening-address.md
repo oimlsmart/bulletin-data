@@ -221,8 +221,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-**Mr. Gerard Faber, PRESIDENT**
-
 London 2000 My Dear Colleagues, It is my pleasure to welcome you to this, the Thirty-Fifth Meeting of the International Committee of Legal Metrology held in London in conjunction with our Organization’s Eleventh Conference.
 
 My opening address will be very brief since I will be delivering a rather more detailed report on OIML activities this afternoon after the opening of the Conference.

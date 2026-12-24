@@ -299,8 +299,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-**Manfred Kochsiek**
-
 ## 1 Background
 
 What is the motivation behind the trend to transfer legal metrology tasks to the private sector?
@@ -321,8 +319,6 @@ regulated and placed on the market, but public bodies have only limited resource
 
 ## 2 The pace of technological progress is constantly
 
-increasing, e.g. in software development. This calls for a more active involvement of the private sector as the main driver of technological change.
-
 3 Manufacturers and users of measurement instruments increasingly have quality management systems in place which could be integrated into verification tasks to achieve a more effective and cost-efficient declaration of conformity.
 
 ## 4 There is a political trend to concentrate government
@@ -335,13 +331,13 @@ INTERNATIONAL COOPERATION Technical cooperation between India and Germany in the
 
 ![](../figures/fig-p014-02.png)
 
+increasing, e.g. in software development. This calls for a more active involvement of the private sector as the main driver of technological change.
+
 ## 2 Basic concept
 
 On what principles is the “privatization” of verification services built? What could the division of tasks look like? The idea to “privatize” verification services is based on a number of key principles which are widely accepted as cornerstones of international good practice in this field:
 
 ## 1 Principle of subsidiarity
-
-The public sector should refrain from tasks that could also – possibly in an even more efficient way – be carried out by the private sector.
 
 ## 2 Compliance with good regulatory practices
 
@@ -393,6 +389,8 @@ For international recognition, the guidelines of the respective standard-setting
 
 What aims are pursued with the “privatization” of verification services? What kind of challenges is the public sector facing in this regard?
 
+The public sector should refrain from tasks that could also – possibly in an even more efficient way – be carried out by the private sector.
+
 A “privatization” of verification services that takes into account the key principles mentioned, offers the following potential advantages:
 
 Reduction of the government’s burden in legal metrology;
@@ -414,12 +412,6 @@ Involvement of all concerned stakeholders at an early stage, e.g. by information
 ## 2 Private enterprises that are candidates as verification
 
 agents need to be properly evaluated, especially regarding:
-
-Technical competence;
-
-Independence;
-
-Impartiality;
 
 Staff qualification;
 
@@ -464,6 +456,12 @@ approved by the competent (public) verification authorities in collaboration wit
 subject to supervision by the verification authorities according to the requirements stipulated in the legal regulations.
 
 Requirements for being approved as a test center include:
+
+Technical competence;
+
+Independence;
+
+Impartiality;
 
 Technical competence such as appropriate premises and testing facilities;
 

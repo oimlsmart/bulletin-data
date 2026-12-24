@@ -27,7 +27,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-republique-federale-d-allemagne-totalisateurs-discontinus.md
   title_fr: REPUBLIQUE FEDERALE D’ALLEMAGNE — Totalisateurs discontinus, installation
     et vérifi-, par P. WASSER
 - seq: 2
@@ -44,7 +44,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-federal-republic-of-germany-discontinuous-totalizers-their.md
   title_fr: FEDERAL REPUBLIC OF GERMANY — Discontinuous totalizers, their installation
     and testing, par P. WASSER
 - seq: 3
@@ -60,7 +60,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-royaume-uni-testing-of-automatic-rail-weighbridges-par-r.md
   title_fr: ROYAUME-UNI — Testing of automatic rail-weighbridges, par R. ROBINSON
 - seq: 4
   pubid: OIML Bulletin 1985-04-04
@@ -75,7 +75,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-iso-weighing-of-copper-concentrate-par-d-r-r-gowdie-etj.md
   title_fr: ISO — Weighing of copper concentrate, par D.R.R. GOWDIE etJ.vander LINDEN
 - seq: 5
   pubid: OIML Bulletin 1985-04-05
@@ -90,7 +90,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-litterature.md
   title_fr: Littérature
 - seq: 6
   pubid: OIML Bulletin 1985-04-06
@@ -105,7 +105,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-literature.md
   title_en: Literature
 - seq: 7
   pubid: OIML Bulletin 1985-04-08
@@ -120,7 +120,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-reunions.md
   title_fr: Réunions
 - seq: 8
   pubid: OIML Bulletin 1985-04-10
@@ -135,7 +135,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-publications-liste-completea-jour.md
   title_fr: 'Publications : Liste complèteà jour'
 - seq: 9
   pubid: OIML Bulletin 1985-04-11
@@ -150,7 +150,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-etats-membres-de-l-organisation-internationale-de-metrologie.md
   title_fr: Etats membres de l’Organisation Internationale de Métrologie Légale
 - seq: 10
   pubid: OIML Bulletin 1985-04-12
@@ -165,7 +165,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-membres-actuels-du-comite-international-de-metrologie-legale.md
   title_fr: Membres actuels du Comité International de Métrologie Légale
 - seq: 11
   pubid: OIML Bulletin 1985-04-13
@@ -180,7 +180,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-adresses-des-services-des-membres-correspondants.md
   title_fr: Adresses des Services des Membres Correspondants
 edge_cases:
   multi_article_pages: []

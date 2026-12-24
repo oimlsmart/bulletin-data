@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_october_1999.pdf
 series_continuation: false
 ---
 
-**Ernő Gáti**
-
 ## Abstract
 
 In some cases, mathematical statistical checking is the only way to adequately test gambling devices and the two most frequently used methods (i.e. the 3σ method and the χ2 method) are discussed in this paper. Because the χ2 method cannot be used in its classical form for testing lottery-type games, it was necessary to develop it so that it could also be applicable for this purpose. For both roulette and lottery-type games, the second and the third members in the series of the distribution function of the variable χ2 are also determined in order to form an improved test method.

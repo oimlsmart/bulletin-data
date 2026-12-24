@@ -66,9 +66,11 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-**Jie Sun, Xiang Ding**
-
 ## Abstract
+
+HEALTH Influential factors on the calibration accuracy of ventilators JIE SUN, XIANG DING, WENLI LIU Center for Medical Metrology, National Institute of Metrology, P.R. China 5 Figure 1: NIM-HC-03 ventilator tester
+
+![](../figures/fig-p006-01.png)
 
 Ventilators are important life supporting machines and they are widely used in the treatment of COVID-19.
 
@@ -88,9 +90,19 @@ Many factors influence the calibration accuracy of ventilators: the ventilator t
 
 Ventilator testers are used to test the metrological performance of ventilators by manufacturers, hospitals and metrological laboratories. There are a number of commercial options, such as the Fluke VT-PLUS, or the Imtmedical PF-300. The National Institute of Metrology of China has also developed a ventilator tester (NIM-HC-03), which is intended for the calibration of critical care ventilators, emergency and transport ventilators, and non-invasive ventilators, which are traceable to national measurement standards, shown in Figure 1.
 
-HEALTH Influential factors on the calibration accuracy of ventilators JIE SUN, XIANG DING, WENLI LIU Center for Medical Metrology, National Institute of Metrology, P.R. China 5 Figure 1: NIM-HC-03 ventilator tester
+The pressure difference depends on the geometric structure of the restrictor, the value of the gas viscosity, the gas flow rate, and the gas density, while the gas viscosity coefficient and the gas density are determined by the gas type, the environmental temperature, and humidity. Thus, the gas type and the environmental parameters should be set and measured accurately to reduce the error while using a ventilator tester to calibrate the gas flow rate.
 
-![](../figures/fig-p006-01.png)
+Figure 2: Principle of the differential pressure sensor
+
+![](../figures/fig-p007-01.png)
+
+Theoretically, the pressure difference Dp can be calculated as:
+
+(1) where c1 and c2 are constants determined by the geometric structure of the restrictor, η is the gas dynamic viscosity, Q, is the gas flow rate, and r is the gas density.
+
+### 2.2 Influence on the tidal volume
+
+The settings of the gas type and the correction mode have an obvious influence on the measurement result of the flow rate. The tidal volume is derived by integrating or accumulating the flow rate over time. Thus, the result of the tidal volume is also influenced by the gas type and the correction mode.
 
 ### 2.2.1 Correction mode
 
@@ -106,33 +118,13 @@ The results at different modes can be derived from each other:
 
 In order to investigate the influence of different correction modes on the result of the tidal volume, four ventilator testers were used to measure the tidal volume of the same active servo lung (ASL5000) under A differential pressure sensor is usually used to measure the gas flow rate, which is used by the VT PLUS and PF-300 ventilator testers. The gas flow rate is approximately proportional to the pressure difference between the two sides of the restrictor (pore plate) of the sensor over a certain range of flow rate. The gas flow rate value is obtained by measuring the pressure difference at points upstream and downstream of the restrictor while the gas is flowing [5]. The principle is shown in Figure 2.
 
-Theoretically, the pressure difference Dp can be calculated as:
-
-(1) where c1 and c2 are constants determined by the geometric structure of the restrictor, η is the gas dynamic viscosity, Q, is the gas flow rate, and r is the gas density.
-
-The pressure difference depends on the geometric structure of the restrictor, the value of the gas viscosity, the gas flow rate, and the gas density, while the gas viscosity coefficient and the gas density are determined by the gas type, the environmental temperature, and humidity. Thus, the gas type and the environmental parameters should be set and measured accurately to reduce the error while using a ventilator tester to calibrate the gas flow rate.
-
-### 2.2 Influence on the tidal volume
-
-The settings of the gas type and the correction mode have an obvious influence on the measurement result of the flow rate. The tidal volume is derived by integrating or accumulating the flow rate over time. Thus, the result of the tidal volume is also influenced by the gas type and the correction mode.
-
-Figure 2: Principle of the differential pressure sensor
-
-![](../figures/fig-p007-01.png)
-
 conditions of room temperature, standard atmospheric pressure, and dry air. The results are shown in Table 1. The software interface of the ASL5000 is shown in Figure 3 and the device was operated in ATP mode.
 
 It can be observed from Table 1 that the results of the tidal volume obtained by four ventilator testers are strongly dependent on the correction mode. If the Table 1: Results of tidal volume at different correction modes (Unit: mL) Figure 3: Software interface of the ASL5000 at a tidal volume of 500 mL ventilator testers are set to the same mode as the ASL5000, the testers give similar results to the test lung. Otherwise, there is a large error in the measurement of tidal volume and it increases as the tidal volume increases. It is indicated that the correction mode of the ventilator testers should be set to be the same mode as the ventilator under calibration.
 
 ![](../figures/fig-p008-01.png)
 
-### 2.3 The influence on the oxygen concentration
-
-Electrochemical sensors (oxygen batteries) are used to measure the oxygen concentration in ventilator testers. The concentration value is obtained by measuring the electric current generated by the chemical reaction between the electrochemical material in the sensor and the oxygen molecule in the air. Since the reaction is irreversible, the sensitivity of the sensor will continue to decrease as the electrochemical material is consumed in daily use, leading to a larger and larger measurement error in the oxygen concentration. Usually, the life span of the sensors in ventilator testers is 1 year.
-
-A PF-300 ventilator tester was used to measure the standard gases whose oxygen concentration is 21 % and 99 % (volume by volume concentration) in 6 successive months. The results are shown in Table 3.
-
-It can be observed from Table 3 that the measured result of the oxygen concentration obviously decreases with time. It suggests that the sensors should be calibrated with standard gases before they are used to calibrate a ventilator, even within their lifetime. Expired sensors should be replaced with new ones and also calibrated with standard gases before use.
+Table 2: Results of tidal volume vs. different gas type (Unit: mL) Table 3: Measurement results of oxygen concentration
 
 ### 2.2.2 The gas type
 
@@ -142,21 +134,13 @@ In order to investigate the influence of the gas type on the result of the tidal
 
 It can be observed from Table 2 that the gas type has a strong impact on the measurement results. If the gas type is not correctly set in the ventilator testers, there will be a significant error in the result of the tidal volume. The measurement error is related to the density and the viscosity coefficient. It is required that the gas type of ventilator testers should be set according to the real gas type used for the calibration.
 
-Table 2: Results of tidal volume vs. different gas type (Unit: mL) Table 3: Measurement results of oxygen concentration
+### 2.3 The influence on the oxygen concentration
 
-airway resistance R is defined as the pressure generated in per unit flow rate.
+Electrochemical sensors (oxygen batteries) are used to measure the oxygen concentration in ventilator testers. The concentration value is obtained by measuring the electric current generated by the chemical reaction between the electrochemical material in the sensor and the oxygen molecule in the air. Since the reaction is irreversible, the sensitivity of the sensor will continue to decrease as the electrochemical material is consumed in daily use, leading to a larger and larger measurement error in the oxygen concentration. Usually, the life span of the sensors in ventilator testers is 1 year.
 
-The compliance and the elastic resistance are reciprocal. A larger elastic resistance means that the elastic tissue is harder to expand and corresponds to lower compliance, and vice versa.
+A PF-300 ventilator tester was used to measure the standard gases whose oxygen concentration is 21 % and 99 % (volume by volume concentration) in 6 successive months. The results are shown in Table 3.
 
-### 3.2 Influence of the compliance on the tidal
-
-volume
-
-### 3.2.1 Testing conditions
-
-The testing conditions for calibrating the tidal volume of ventilators are recommended in IEC 60601.2.12:2009 Medical Electrical Equipment - Part 2-12: Particular Requirements for the Safety of Lung Ventilators - Critical Care Ventilators [8]. The compliance and the airway resistance should be adjusted according to the requirements listed in Table 4. Vt denotes the tidal volume.
-
-It should be noted that some test lungs do not allow the airway resistance to be adjusted and the compliance, or their specifications cannot meet the requirement for the testing conditions recommended in IEC 60601.2.12:2009.
+It can be observed from Table 3 that the measured result of the oxygen concentration obviously decreases with time. It suggests that the sensors should be calibrated with standard gases before they are used to calibrate a ventilator, even within their lifetime. Expired sensors should be replaced with new ones and also calibrated with standard gases before use.
 
 ## 3 Influence of the test lung
 
@@ -176,25 +160,39 @@ The gas has to overcome the ventilation resistance to enter or exit the pulmonar
 
 ![](../figures/fig-p010-01.png)
 
+airway resistance R is defined as the pressure generated in per unit flow rate.
+
+The compliance and the elastic resistance are reciprocal. A larger elastic resistance means that the elastic tissue is harder to expand and corresponds to lower compliance, and vice versa.
+
+### 3.2 Influence of the compliance on the tidal
+
+volume
+
+### 3.2.1 Testing conditions
+
+The testing conditions for calibrating the tidal volume of ventilators are recommended in IEC 60601.2.12:2009 Medical Electrical Equipment - Part 2-12: Particular Requirements for the Safety of Lung Ventilators - Critical Care Ventilators [8]. The compliance and the airway resistance should be adjusted according to the requirements listed in Table 4. Vt denotes the tidal volume.
+
+It should be noted that some test lungs do not allow the airway resistance to be adjusted and the compliance, or their specifications cannot meet the requirement for the testing conditions recommended in IEC 60601.2.12:2009.
+
+### 3.2.2 Calibration results of the same ventilator at
+
+different compliances A PF-300 ventilator tester was used to calibrate a Fabius plus XL ventilator. A QuickLung was used as the load with adjustable compliance. The ventilator tester, the ventilator, and the test lung were connected in the way shown in Figure 5.
+
+PEEP = 0.2 kPa; FiO2 = 40 %. The ventilator tester was set to work in the BTPS mode, and the gas type was set as Ari/O2-Auto mode. The airway resistance of the test lung was 2 kPa/(L·s-1). The compliance was set to be 100 mL/kPa, 200 mL/kPa, and 500 mL/kPa. The tidal volume of 500 mL was calibrated and the results are shown in Table 7, from which it can be observed that the measurement result of the tidal volume increases with the compliance at the calibration point of 500 mL for all ventilators.
+
 compliance at each calibration point. The larger the tidal volume is, the greater is the impact of the compliance on the result.
 
 ### 3.2.2 Calibration results of different ventilators at
 
 different compliances A PF-300 ventilator tester was used to calibrate three ventilators, with a QuickLung used as the load. The ventilator was set to work in the VCV mode. The respiratory frequency was 20 per minute. I:E = 1:2;
 
-PEEP = 0.2 kPa; FiO2 = 40 %. The ventilator tester was set to work in the BTPS mode, and the gas type was set as Ari/O2-Auto mode. The airway resistance of the test lung was 2 kPa/(L·s-1). The compliance was set to be 100 mL/kPa, 200 mL/kPa, and 500 mL/kPa. The tidal volume of 500 mL was calibrated and the results are shown in Table 7, from which it can be observed that the measurement result of the tidal volume increases with the compliance at the calibration point of 500 mL for all ventilators.
+The ventilator was set to work in the VCV (volumecontrolled ventilation) mode. The respiratory frequency is 20 per minute. I:E = 1:2; PEEP = 0.2 kPa; FiO2 = 40 %. The ventilator tester was set to work in the BTPS mode, and the gas type was set as Ari/O2-Auto mode. The airway resistance of the test lung was 2 kPa/(L·s-1). The compliance was set to 100 mL/kPa, 200 mL/kPa, and 500 mL/kPa. The tidal volumes of 400 mL, 500 mL, and 600 mL were calibrated. The results are shown in Table 5. In order to investigate the stability of the measurement results, the measurement was repeated over 4 successive weeks using the same instruments, methods, and conditions The calibration point of the tidal volume was fixed at 500 mL. The results are shown in Table 6. It can be observed from Table 5 and Table 6 that the measured values of the tidal volume increase with the Figure 5: Connection of the ventilator calibration system Table 5: Results of tidal volume of the same ventilator
+
+![](../figures/fig-p011-01.png)
 
 ## 4 Filter
 
 The filter is used to reduce particles and condensed water. The filter is usually required to be installed between the ventilator and the inlet of the ventilator tester in order to protect internal sensors. As a consumable device, its ventilation performance varies with time and the purity of passing gas flow. Thus, the calibration result of the tidal volume is also influenced by the filter. It is recommended that filters with adequate ventilation performance should be installed in the airway when calibrating ventilators.
-
-### 3.2.2 Calibration results of the same ventilator at
-
-different compliances A PF-300 ventilator tester was used to calibrate a Fabius plus XL ventilator. A QuickLung was used as the load with adjustable compliance. The ventilator tester, the ventilator, and the test lung were connected in the way shown in Figure 5.
-
-The ventilator was set to work in the VCV (volumecontrolled ventilation) mode. The respiratory frequency is 20 per minute. I:E = 1:2; PEEP = 0.2 kPa; FiO2 = 40 %. The ventilator tester was set to work in the BTPS mode, and the gas type was set as Ari/O2-Auto mode. The airway resistance of the test lung was 2 kPa/(L·s-1). The compliance was set to 100 mL/kPa, 200 mL/kPa, and 500 mL/kPa. The tidal volumes of 400 mL, 500 mL, and 600 mL were calibrated. The results are shown in Table 5. In order to investigate the stability of the measurement results, the measurement was repeated over 4 successive weeks using the same instruments, methods, and conditions The calibration point of the tidal volume was fixed at 500 mL. The results are shown in Table 6. It can be observed from Table 5 and Table 6 that the measured values of the tidal volume increase with the Figure 5: Connection of the ventilator calibration system Table 5: Results of tidal volume of the same ventilator
-
-![](../figures/fig-p011-01.png)
 
 11 Ventilators are high risk medical devices and the accuracy of the output parameters is crucial to patients’ life safety. Periodical calibration is a necessary and useful method to ensure their quality within the life span. Considering the high risk level, it is suggested that the OIML may consider drafting a Recommendation or Document to serve as a guideline for quality management of ventilators.
 

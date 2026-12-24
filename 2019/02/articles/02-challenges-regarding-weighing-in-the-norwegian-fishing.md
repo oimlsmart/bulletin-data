@@ -80,7 +80,6 @@ FISH WEIGHING
 
 # Challenges regarding weighing in the Norwegian fishing industry – experience gained and future possibilities
 
-B. SCHULTZ AND R. FIKSDAL, Norwegian Directorate of Fisheries
 H. PILTAN, Norwegian Metrology Service (JV)
 
 ## 1 Introduction
@@ -121,25 +120,21 @@ A weighing system for weighing fish usually consists of:
 
 Weighing instruments and additional control systems can be connected to external computer systems for presentation and storage of weighing data and system status.
 
-Weighing instruments used in the fishing industry are generally mounted in receiving lines with transport systems for feeding the fish to the weighing instrument and for the further transport of weighed fish into the production facilities. Feeding of the fish to the weighing instrument and their transport after weighing are often controlled by external control systems with signals from the weighing instrument.
+In most cases, coupling cabinets, wiring and connections of controls to actuators or other parts of the weighing instrument are not fully described in the type approval certificate. Critical controls, wiring and connections are normally not satisfactorily secured against modification or misuse.
 
-The weighing instruments used in Norway when landing pelagic species for human consumption purposes are, in most cases, belt weighing instruments. When landing fish for industrial purposes, automatic batch weighing instruments (discontinuous totalizer hopper weighers) are used.
+Batch weighing instruments (discontinuous totalizer hopper weighers) used for landing pelagic fish for industrial purposes are usually connected to external control systems (PLCs) which are not covered by the weighing instrument’s type approval certificate. Central weighing functions (e.g. opening/closing of weighing hatch/dampers) can be controlled via this type of PLC system and in some cases remotely accessed from external overall computer control systems. PLC systems are open systems with limited protection against unauthorized changes in software and features. Functions in PLC systems that affect weighing can easily be changed and customized as desired without the need to break any sealing or tracking of changes.
 
 For landing white fish, both non-automatic and automatic weighing instruments are used. Automatic weighing instruments used for white fish can either be batch weighing instruments (discontinuous totalizer hopper weights) or automatic graders (automatic catch-weighing instruments). In addition, the grader has functions for summing up the individual weighing of single fish to calculate the quantity received. A large part of the quantity of fish received from the boat is weighed on non-automatic instruments with manual functions for summing up individual weighing for determining the total landed quantity from each catch.
+
+Automatic weighing instruments can easily be misused in different ways, or functions that influence the weighing can be disabled or bypassed through electrical, hydraulic, pneumatically controlled connections or through connected control systems.
 
 The accuracy and quality of the measurements produced by the weighing instruments used are based on the requirements laid down in the current instrument’s type approval with reference to requirements in the regulations and OIML Recommendations for the specific instrument type (e.g. OIML R 50, R 107.) In order for this quality and accuracy to be achieved, the weighing system must be used correctly and any errors, faults or defects with the systems must be continuously detected and corrected.
 
 Experience from the control authorities shows that the requirements that apply to the various instrument types do not sufficiently ensure that the desired quality and accuracy of the measurement results is achieved when the instrument type is used for landing fish.
 
-Automatic weighing instruments can easily be misused in different ways, or functions that influence the weighing can be disabled or bypassed through electrical, hydraulic, pneumatically controlled connections or through connected control systems.
-
 Belt weigher instruments should have functions that prevent the in-feeding of fish if for various reasons the belt weigher cannot register the quantity or if the zero-setting is incorrect or not performed regularly during use.
 
-Batch weighing instruments (discontinuous totalizer hopper weighers) used for landing pelagic fish for industrial purposes are usually connected to external control systems (PLCs) which are not covered by the weighing instrument’s type approval certificate. Central weighing functions (e.g. opening/closing of weighing hatch/dampers) can be controlled via this type of PLC system and in some cases remotely accessed from external overall computer control systems. PLC systems are open systems with limited protection against unauthorized changes in software and features. Functions in PLC systems that affect weighing can easily be changed and customized as desired without the need to break any sealing or tracking of changes.
-
 Batch weighing instruments used for whitefish are in most cases not connected to PLC systems or overall computer control systems. Critical weight functions (e.g. opening/closing of the weighing container) on these instruments are often controlled by signals from the weighing indicator via adapted controls and coupling cabinets (e.g. electrical or pneumatically controlled connections) to the weighing instrument.
-
-In most cases, coupling cabinets, wiring and connections of controls to actuators or other parts of the weighing instrument are not fully described in the type approval certificate. Critical controls, wiring and connections are normally not satisfactorily secured against modification or misuse.
 
 In a few cases, newer weighing instruments have features and capabilities for storing weighing results and parameter changes in a protected and safe manner.
 
@@ -176,18 +171,6 @@ Some examples of methods of manipulation and incorrect use of weighing instrumen
 
 ![](../figures/fig-p012-01.png)
 
-**Figure 1** Belt weighing instrument - manipulating weighing bridge free movement
-
-![](../figures/fig-p012-02.png)
-
-**Figure 2** Belt weighing instrument - manipulating weighing bridge free movement
-
-![](../figures/fig-p013-01.png)
-
-**Figure 3** Belt weighing instrument. Incorrect use; overload – error on zero – flow of fish too fast
-
-### 3.2 Batch weighing instruments (discontinuous totalizer hopper weights) used for landing pelagic fish for industrial purposes
-
 - Bypass or override the “critical weighing function” from external PLC control systems:
   - Forcing opening of weighing hatch/dampers locally and/or remotely via a PC/tablet
   - “Open” PLC system – control of critical weighing functions can be customized and changed without the possibility for control authorities to see or track changes
@@ -197,12 +180,24 @@ Some examples of methods of manipulation and incorrect use of weighing instrumen
 - Missing the summation function in the type approved certificate and presentation of total weighed quantity:
   - Summary of weighing (batches) is realized in the PLC system or external overall computer control systems. No approved totalizing function or presentation of weighing results
 
-### 3.3 Batch weighing instruments (discontinuous totalizer hopper weights) used for landing whitefish
-
 Bypass or override “critical weighing function” via electrical or pneumatically controlled connections and/or units:
+
+**Figure 2** Belt weighing instrument - manipulating weighing bridge free movement
+
+![](../figures/fig-p013-01.png)
+
+**Figure 1** Belt weighing instrument - manipulating weighing bridge free movement
+
+![](../figures/fig-p012-02.png)
+
+**Figure 3** Belt weighing instrument. Incorrect use; overload – error on zero – flow of fish too fast
+
+### 3.2 Batch weighing instruments (discontinuous totalizer hopper weights) used for landing pelagic fish for industrial purposes
 
 - Forcing opening of weigher hatch/dampers via wiring and connections
 - Electrical cabinets, wiring and connections on actuators are not protected against changes and misuse
+
+### 3.3 Batch weighing instruments (discontinuous totalizer hopper weights) used for landing whitefish
 
 ## 4 Additional requirements
 
@@ -222,9 +217,13 @@ The Directorate of Fisheries has seen the need for improved technical requiremen
 
 requirements that the Directorate considered necessary are also included and described in the national type approval of some of the weighing instruments provided by the Norwegian Metrology Service.
 
+The weighing instruments used in Norway when landing pelagic species for human consumption purposes are, in most cases, belt weighing instruments. When landing fish for industrial purposes, automatic batch weighing instruments (discontinuous totalizer hopper weighers) are used.
+
 ## 5 Future possibilities regarding new requirements in OIML R 50 and R 107
 
 Sealing/securing of legally relevant components and modules in its basic form provides proof that some settings may have changed within the instrument; this is commonly achieved with physical sealing or by form of an electronic counter or checksum.
+
+Weighing instruments used in the fishing industry are generally mounted in receiving lines with transport systems for feeding the fish to the weighing instrument and for the further transport of weighed fish into the production facilities. Feeding of the fish to the weighing instrument and their transport after weighing are often controlled by external control systems with signals from the weighing instrument.
 
 There are some challenges regarding sealing and securing of components for weighing instruments used in the fishing industry, particularly belt weighers (OIML R 50) and discontinuous totalizer hopper weighers (R 107).
 

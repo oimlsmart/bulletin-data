@@ -57,8 +57,6 @@ source_pdf: oiml_bulletin_apr_2011.pdf
 series_continuation: false
 ---
 
-**Surachai Sungzikaw and Warachai Triarun**
-
 ## 1 Introduction
 
 Thailand has rice growing areas covering around 108 000 km2, classified as seasonal (around 92 000 km2) and off-seasonal (around 16 000 km2), which can produce about 30 million metric tonnes per year.
@@ -69,15 +67,11 @@ In general, trading of rough rice is based on weight but in Thailand the buyer w
 
 Generally speaking, if the moisture content of the rough rice does not exceed 15 % based on wet weight or wet basis and the impurities do not exceed 2 % of the product weight, the farmer can receive full payment without weight reduction. But if the moisture content exceeds 15 %, the weight of product is reduced by 15 kg per 1 000 kg for every percent exceeding the set limit (15 %). In this case if the rice moisture meters have a 1 % error, this will cause a loss or gain of about 4 USD per metric tonne. Thus the accuracy of rice moisture measurement contributes to fair trade and to the confidence of stakeholders in rough rice transactions. For these reasons the CBWM (Central Bureau of Weights and Measures) plays an important role and puts considerable effort into setting up the legal metrology control system on rice moisture meters in Thailand.
 
+* The moisture content of the sample in the experiment is approximately 15 %. Table 3: Moisture loss for the ground sample exposed to the air at t = 25 °C ± 1 °C and h = 50 % ± 10 %
+
+moisture content of ≤ 15 % or shall not exceed 0.20 g of moisture per 100 g for a sample with a moisture content > 15 % as specified in ISO 7700-1:1984, evaluated as a type B standard uncertainty with a rectangular distribution equal to: The uncertainty due to the capability of the oven to dry the rice standard uC was considered after drying the maximum number of samples that the oven will accommodate at a temperature of 130 °C ± 3 °C, then heating the same test samples for 2 h and then for a further 1 h. The results did not differ by more than 0.15 g of moisture per 100 g of sample as specified in ISO 712:1998, evaluated as a type B standard uncertainty with a rectangular distribution equal to: The uncertainty due to the moisture loss during the time the rice standard was exposed to the air before weighing uL was considered for the sample that was ground according to the conditions specified in ISO 712:1998, exposed to the air at t = 25 °C ± 1 °C and h = 50 % ± 10 %, in the period of grinding operation less than 20 s as in Table 3, evaluated as a type B standard uncertainty with a rectangular distribution equal to:
+
 MOISTURE MEASUREMENT Rice moisture measurement in Thailand SURACHAI SUNGZIKAW and WARACHAI TRIARUN Central Bureau of Weights and Measures Thailand Table 1: Rice growing area, rough rice production and average unit price of rough rice Table 2: Maximum Permissible Error (MPE)
-
-inspect rice moisture meters to be used in the marketplaces to determine whether their accuracy still complies with the prescribed MPE.
-
-### 2.2 Traceability system
-
-Based on OIML R 59, the rice moisture content is determined by using the air oven method according to ISO 712:1998 Cereals and cereal products - Determination of moisture content - Routine reference method. The reference standard rice moisture meter is calibrated by comparison with the rice standard according to ISO 7700-1:1984 Food products - Checking the performance of moisture meters in use - Part 1: Moisture meters for cereals. The working standard rice moisture meter is calibrated by comparison with the rice standard or reference standard rice moisture meter. Finally, the rice moisture meter is verified or inspected by comparison with the rice standard or working standard rice moisture meter (see Figure 1).
-
-The MPE is the maximum difference between the meter reading and the nominal value of the working standard.
 
 ## 2 Acquisition and development
 
@@ -89,21 +83,15 @@ In 2004 the CBWM issued ministerial regulation no. 2 B.E. 2547 based on OIML R 5
 
 ![](../figures/fig-p007-01.png)
 
-ment of class II with maximum capacity 220 g and resolution 0.1 mg. Spread the sample evenly over the base of the drying can and open the lid before drying in the oven at 130 °C for 2 h, using a fan forced oven which has a temperature stability and uniformity ≤ ± 0.5 °C. After the drying time has elapsed, close the lid in the oven, take the drying can out of the oven, and leave in the desiccators for about 45 min to cool down to laboratory temperature before weighing (m1). Laboratory conditions: t = 25 °C ± 1 °C and h = 50 % ± 10 %. Carry out two determinations on the same sample.
+inspect rice moisture meters to be used in the marketplaces to determine whether their accuracy still complies with the prescribed MPE.
 
-For a sample with a moisture content greater than 15 %, take a sample of slightly greater than 5 g as a test sample and weigh (m2) in the drying can with the lid on. Dry the test sample in the oven at 130 °C for about 10 min and then cool down to laboratory temperature for 2 h before weighing (m3). Proceed in the same way as for the sample with a moisture content less than or equal to 15 %.
+### 2.2 Traceability system
 
-2.3.1.3 Evaluation of the measurement uncertainty of the rice standard The moisture content, w, less than or equal to 15 % is obtained from:
+Based on OIML R 59, the rice moisture content is determined by using the air oven method according to ISO 712:1998 Cereals and cereal products - Determination of moisture content - Routine reference method. The reference standard rice moisture meter is calibrated by comparison with the rice standard according to ISO 7700-1:1984 Food products - Checking the performance of moisture meters in use - Part 1: Moisture meters for cereals. The working standard rice moisture meter is calibrated by comparison with the rice standard or reference standard rice moisture meter. Finally, the rice moisture meter is verified or inspected by comparison with the rice standard or working standard rice moisture meter (see Figure 1).
 
-Then the uncertainty of the moisture content less than or equal to 15 % is to be estimated as:
+ES is the error of the working standard rice moisture meter reading ⎯e is the average error of the working standard rice moisture meter reading from the reference standard rice moisture meter reading MRSij is the working standard moisture meter reading obtained from j–n repeated measurements of the rice standard i–k MRPij is the average of the reference standard rice moisture meter reading obtained from j–n repeated measurements of the rice standard i–k u(⎯e) is the uncertainty due to the variance of the working standard rice moisture meter reading error udS is the uncertainty due to the limited resolution of the working standard rice moisture meter up is the uncertainty of the reference standard rice moisture meter
 
-The moisture content, w, greater than 15 % is obtained from:
-
-Then the uncertainty of the moisture content greater than 15 % is to be estimated as:
-
-where:
-
-w is the moisture content, as a percentage of the mass of the rice standard m0 is the mass of the rice standard m1 is the mass of the rice standard after drying m2 is the mass of the rice standard taken before pre-conditioning
+The MPE is the maximum difference between the meter reading and the nominal value of the working standard.
 
 ### 2.3 Standards
 
@@ -125,27 +113,35 @@ The CBWM has set the standards and classified them into 3 levels of accuracy as 
 
 Finally, the sample is put on a rolling machine until its moisture content is homogeneous and the temperature of the sample is stabilized in the laboratory. 2.3.1.2 Determination of the moisture content of the rice standard using ISO 712 For a sample with a moisture content less than or equal to 15 %, take a sample of 5 g ± 1 g as a test sample. Grind the test sample until the size of the particles obtained is no greater than 1.8 mm, using an electric mill which does not absorb moisture, which does not generate heat, and which is not in contact with the outside air during the grinding process, by very short successive grinding actions.
 
+For a sample with a moisture content greater than 15 %, take a sample of slightly greater than 5 g as a test sample and weigh (m2) in the drying can with the lid on. Dry the test sample in the oven at 130 °C for about 10 min and then cool down to laboratory temperature for 2 h before weighing (m3). Proceed in the same way as for the sample with a moisture content less than or equal to 15 %.
+
 Rapidly pour the ground sample into the drying can and close the lid. Weigh (m0) using a weighing instru-
 
-moisture content of ≤ 15 % or shall not exceed 0.20 g of moisture per 100 g for a sample with a moisture content > 15 % as specified in ISO 7700-1:1984, evaluated as a type B standard uncertainty with a rectangular distribution equal to: The uncertainty due to the capability of the oven to dry the rice standard uC was considered after drying the maximum number of samples that the oven will accommodate at a temperature of 130 °C ± 3 °C, then heating the same test samples for 2 h and then for a further 1 h. The results did not differ by more than 0.15 g of moisture per 100 g of sample as specified in ISO 712:1998, evaluated as a type B standard uncertainty with a rectangular distribution equal to: The uncertainty due to the moisture loss during the time the rice standard was exposed to the air before weighing uL was considered for the sample that was ground according to the conditions specified in ISO 712:1998, exposed to the air at t = 25 °C ± 1 °C and h = 50 % ± 10 %, in the period of grinding operation less than 20 s as in Table 3, evaluated as a type B standard uncertainty with a rectangular distribution equal to:
+ment of class II with maximum capacity 220 g and resolution 0.1 mg. Spread the sample evenly over the base of the drying can and open the lid before drying in the oven at 130 °C for 2 h, using a fan forced oven which has a temperature stability and uniformity ≤ ± 0.5 °C. After the drying time has elapsed, close the lid in the oven, take the drying can out of the oven, and leave in the desiccators for about 45 min to cool down to laboratory temperature before weighing (m1). Laboratory conditions: t = 25 °C ± 1 °C and h = 50 % ± 10 %. Carry out two determinations on the same sample.
+
+2.3.1.3 Evaluation of the measurement uncertainty of the rice standard The moisture content, w, less than or equal to 15 % is obtained from:
+
+The moisture content, w, greater than 15 % is obtained from:
+
+Then the uncertainty of the moisture content less than or equal to 15 % is to be estimated as:
+
+Then the uncertainty of the moisture content greater than 15 % is to be estimated as:
+
+where:
+
+_____ 0.11 √3 = 0.06 mg. The standard uncertainty of weighing the mass of the rice standard was evaluated as being equal to:
+
+m3 is the mass of the pre-conditioned rice standard um0 is the uncertainty due to the weighing mass of the rice standard um1 is the uncertainty due to the weighing mass of the rice standard after drying um2 is the uncertainty due to the weighing mass of the rice standard taken before pre-conditioning um3 is the uncertainty due to the weighing mass of the pre-conditioning rice standard uR is the uncertainty due to the repeatability of the moisture measurement uC is the uncertainty due to the capability of the oven to dry the rice standard uL is the uncertainty due to the moisture loss while the rice standard is exposed to the air before weighing The uncertainty due to the weighing mass um0, um1, um2, um3 was considered from weighing the mass of the rice standard by using a weighing instrument under laboratory conditions as specified in 2.3.1.2. The repeatability of the weighing instrument was determined experimentally from weighing the mass of the rice standard in the drying can, evaluated as a type A standard uncertainty with a normal distribution from the standard deviation of the weighing equal to 0.07 mg. The linearity of the weighing instrument was ± 0.11 mg obtained from the calibration certificate, evaluated as a type B standard uncertainty with a rectangular distribution for weighing the empty drying can and the drying can with the rice standard equal to:
+
+w is the moisture content, as a percentage of the mass of the rice standard m0 is the mass of the rice standard m1 is the mass of the rice standard after drying m2 is the mass of the rice standard taken before pre-conditioning
+
+The uncertainty due to the repeatability of the moisture measurement uR was considered from the limited difference value between two moisture determinations on the same sample, and shall not exceed 0.15 g of moisture per 100 g for a sample with a
 
 ### 2.3.2 Reference standard rice moisture meter
 
 2.3.2.1 Calibration of the reference standard rice moisture meter Adjust the temperature of the rice standards and the reference standard rice moisture meter until stabilized at the laboratory temperature. Simultaneously measure the moisture content of the rice standards and of the reference standard rice moisture meter by the routine reference method.
 
-m3 is the mass of the pre-conditioned rice standard um0 is the uncertainty due to the weighing mass of the rice standard um1 is the uncertainty due to the weighing mass of the rice standard after drying um2 is the uncertainty due to the weighing mass of the rice standard taken before pre-conditioning um3 is the uncertainty due to the weighing mass of the pre-conditioning rice standard uR is the uncertainty due to the repeatability of the moisture measurement uC is the uncertainty due to the capability of the oven to dry the rice standard uL is the uncertainty due to the moisture loss while the rice standard is exposed to the air before weighing The uncertainty due to the weighing mass um0, um1, um2, um3 was considered from weighing the mass of the rice standard by using a weighing instrument under laboratory conditions as specified in 2.3.1.2. The repeatability of the weighing instrument was determined experimentally from weighing the mass of the rice standard in the drying can, evaluated as a type A standard uncertainty with a normal distribution from the standard deviation of the weighing equal to 0.07 mg. The linearity of the weighing instrument was ± 0.11 mg obtained from the calibration certificate, evaluated as a type B standard uncertainty with a rectangular distribution for weighing the empty drying can and the drying can with the rice standard equal to:
-
-_____ 0.11 √3 = 0.06 mg. The standard uncertainty of weighing the mass of the rice standard was evaluated as being equal to:
-
-The uncertainty due to the repeatability of the moisture measurement uR was considered from the limited difference value between two moisture determinations on the same sample, and shall not exceed 0.15 g of moisture per 100 g for a sample with a
-
-* The moisture content of the sample in the experiment is approximately 15 %. Table 3: Moisture loss for the ground sample exposed to the air at t = 25 °C ± 1 °C and h = 50 % ± 10 %
-
-The uncertainty due to the variance of the reference standard rice moisture meter reading error u(⎯e) was considered from the standard deviation of the error of the reference standard rice moisture meter reading using the routine reference method, evaluated as a type A standard uncertainty with a normal distribution. For example, if we use the standard deviation value s = 0.36748 % from the data in Figure 2, the uncertainty will be equal to:
-
-The uncertainty due to the limited resolution of the reference standard rice moisture meter udP was considered from the reading resolution of the meter, d = 0.1 %, evaluated as a type B standard uncertainty with a rectangular distribution equal to:
-
-The uncertainty of the rice standard uw was considered from the expanded uncertainty (coverage factor k = 2) of the moisture measurement of the rice standard by the routine reference method, evaluated as a type B standard uncertainty with a normal distribution equal to:
+EP is the error of the reference standard rice moisture meter reading ⎯e is the average error of the reference standard rice moisture meter reading from the routine reference method MRPij is the reference standard rice moisture meter reading obtained from j–n repeated measurements of the rice standard i–k wi is the moisture value of the rice standard i–k obtained by the routine reference method u(⎯e) is the uncertainty due to the variance of the reference standard rice moisture meter reading error udP is the uncertainty due to the limited resolution of the reference standard rice moisture meter uw is the uncertainty of the rice standard Table 4: Uncertainty budget for determining the moisture content of the rice standard according to ISO 712
 
 2.3.2.2 Evaluation of the measurement uncertainty of the reference standard rice moisture meter The error of the reference standard rice moisture meter reading is obtained from:
 
@@ -153,13 +149,13 @@ Then the uncertainty for the reference rice moisture meter reading is to be esti
 
 where:
 
-EP is the error of the reference standard rice moisture meter reading ⎯e is the average error of the reference standard rice moisture meter reading from the routine reference method MRPij is the reference standard rice moisture meter reading obtained from j–n repeated measurements of the rice standard i–k wi is the moisture value of the rice standard i–k obtained by the routine reference method u(⎯e) is the uncertainty due to the variance of the reference standard rice moisture meter reading error udP is the uncertainty due to the limited resolution of the reference standard rice moisture meter uw is the uncertainty of the rice standard Table 4: Uncertainty budget for determining the moisture content of the rice standard according to ISO 712
+The uncertainty due to the variance of the reference standard rice moisture meter reading error u(⎯e) was considered from the standard deviation of the error of the reference standard rice moisture meter reading using the routine reference method, evaluated as a type A standard uncertainty with a normal distribution. For example, if we use the standard deviation value s = 0.36748 % from the data in Figure 2, the uncertainty will be equal to:
+
+The uncertainty of the rice standard uw was considered from the expanded uncertainty (coverage factor k = 2) of the moisture measurement of the rice standard by the routine reference method, evaluated as a type B standard uncertainty with a normal distribution equal to:
 
 uRP is the uncertainty due to the repeatability of the reference standard rice moisture meter obtained from j–n repeated measurements udP is the uncertainty due to the limited resolution of the reference standard rice moisture meter The uncertainty due to the variance of the working standard rice moisture meter reading error u(⎯e) was considered from the standard deviation of the error of the working standard rice moisture meter reading from the average of the reference standard rice moisture meter reading, evaluated as a type A standard uncertainty with a normal distribution. For example, if the reference and working standard rice moisture meters to be used have the same calibration curve, the standard deviation should therefore not exceed 0.2 %. The uncertainty will be equal to: u(⎯e) = 0.2 % The uncertainty due to the limited resolution of the working standard rice moisture meter udS was considered from the reading resolution of the meter, d = 0.1 %, evaluated as a type B standard uncertainty with a rectangular distribution equal to:
 
-The uncertainty of the reference standard rice moisture meter uP was considered from the expanded uncertainty (coverage factor k = 2) of the reference standard rice moisture meter calibration, evaluated as a type B standard uncertainty with a normal distribution equal to:
-
-The uncertainty due to the repeatability of the reference standard rice moisture meter reading uRP was considered from the maximum standard deviation of the reference standard rice moisture meter reading repeated measurement 10 times the rice standard i–k, assumed to be equal to 0.1 %, evaluated as a type A standard uncertainty with a normal distribution equal to: The uncertainty due to the limited resolution of the reference standard rice moisture meter udP was considered from the reading resolution of the meter, d = 0.1 %, evaluated as a type B standard uncertainty with a rectangular distribution equal to:
+The uncertainty due to the limited resolution of the reference standard rice moisture meter udP was considered from the reading resolution of the meter, d = 0.1 %, evaluated as a type B standard uncertainty with a rectangular distribution equal to:
 
 ### 2.3.3 Working standard rice moisture meter
 
@@ -171,11 +167,13 @@ Then the uncertainty of the working standard rice moisture meter reading is to b
 
 where:
 
-ES is the error of the working standard rice moisture meter reading ⎯e is the average error of the working standard rice moisture meter reading from the reference standard rice moisture meter reading MRSij is the working standard moisture meter reading obtained from j–n repeated measurements of the rice standard i–k MRPij is the average of the reference standard rice moisture meter reading obtained from j–n repeated measurements of the rice standard i–k u(⎯e) is the uncertainty due to the variance of the working standard rice moisture meter reading error udS is the uncertainty due to the limited resolution of the working standard rice moisture meter up is the uncertainty of the reference standard rice moisture meter
+The uncertainty of the reference standard rice moisture meter uP was considered from the expanded uncertainty (coverage factor k = 2) of the reference standard rice moisture meter calibration, evaluated as a type B standard uncertainty with a normal distribution equal to:
 
-transactions can increasingly access rice moisture meters to be verified and inspected by weight and measure officers. Those rice moisture meters that fail in the process of the inspection are prohibited for use until repaired and re-verified (see Figure 4).
+The uncertainty due to the repeatability of the reference standard rice moisture meter reading uRP was considered from the maximum standard deviation of the reference standard rice moisture meter reading repeated measurement 10 times the rice standard i–k, assumed to be equal to 0.1 %, evaluated as a type A standard uncertainty with a normal distribution equal to: The uncertainty due to the limited resolution of the reference standard rice moisture meter udP was considered from the reading resolution of the meter, d = 0.1 %, evaluated as a type B standard uncertainty with a rectangular distribution equal to:
 
 ### 2.4 CBWM collaborates with manufacturers
+
+transactions can increasingly access rice moisture meters to be verified and inspected by weight and measure officers. Those rice moisture meters that fail in the process of the inspection are prohibited for use until repaired and re-verified (see Figure 4).
 
 in developing rice moisture meters CBWM organized a meeting among manufacturers and dealers to inform them about the regulation, and which direction they should follow when developing rice moisture meters in Thailand.
 

@@ -55,13 +55,17 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-**Michel Turpain**
+MICHEL TURPAIN CECIP Permanent Secretary Czech Republic Finland France Germany Hungary Italy Netherlands Poland Romania Russia Slovak Republic Spain Switzerland Ukraine United Kingdom
 
-CECIP, the European Committee of Weighing Instruments Manufacturers, held its 57th General Assembly in London, at the invitation of the United Kingdom Weighing Federation, UKWF.
+![](../figures/fig-p044-01.png)
+
+Le CECIP, Comité Européen des Constructeurs d’Instruments de Pesage, vient de tenir sa 57ème Assemblée Générale à Londres, à l’invitation de la Fédération du Pesage du Royaume-Uni, United Kingdom Weighing Federation, UKWF.
 
 Following a boat trip up the Thames which allowed delegates to discover the city of London and its splendid monuments, the General Assembly took place in the salons of the Guoman Tower Hotel on the banks of the Thames, offering a superb view of Tower Bridge. As every year, a number of guests and members of CECIP gave presentations on a wide range of topics concerning our activity:
 
 Mr. Jeff Llewellyn, NWML Director (National Weights and Measures Laboratory) gave a presentation on the “Evolutions of Weights and Measures Regulations following the implementation of the Measuring Instruments Directive”, Mr. Jeremy Sage, from the company Stringer & Co.
+
+CECIP, the European Committee of Weighing Instruments Manufacturers, held its 57th General Assembly in London, at the invitation of the United Kingdom Weighing Federation, UKWF.
 
 Ltd., presented the “Guide for Members of the United Kingdom Weighing Federation”, Miss Zsuzsanna Dakai, DG Enterprise and Industry, European Commission, presented “Market Surveillance in the European Union”, Mr. John Anthony, Technical Expert at the UKWF, presented “Legal Metrology Certificates in the United Kingdom Weighing Federation”, and M. Denis Turner, Chief Economist at HSBC Bank, presented “Economic Trends”.
 
@@ -79,18 +83,6 @@ President Mr. Antonio Matute Spanish Federation Vice-President Mr. Richard Herbe
 
 ## 18 May 2007
 
-MICHEL TURPAIN CECIP Permanent Secretary Czech Republic Finland France Germany Hungary Italy Netherlands Poland Romania Russia Slovak Republic Spain Switzerland Ukraine United Kingdom
-
-![](../figures/fig-p044-01.png)
-
-Le CECIP, Comité Européen des Constructeurs d’Instruments de Pesage, vient de tenir sa 57ème Assemblée Générale à Londres, à l’invitation de la Fédération du Pesage du Royaume-Uni, United Kingdom Weighing Federation, UKWF.
-
-Après la découverte de la ville de Londres et de ses splendides monuments du pont d’un bateau naviguant sur la Tamise, notre Assemblée Générale s’est tenue dans les salons du Guoman Tower Hotel toujours au bord de la Tamise avec une superbe vue sur Tower Bridge !
-
-Comme tous les ans de nombreux invités et membres du CECIP sont intervenus dans des domaines très variés intéressant notre activité:
-
-M. Jeff Llewellyn, Directeur du NWML, National Weights and Measures Laboratory, nous a présenté les: “Evolutions de la Réglementation des Poids et Mesures suite à la Directive sur les Instruments de Mesure”, M. Jeremy Sage, de la société Stringer & Co. Ltd., nous a présenté le: “Guide des Membres de la Fédération du Pesage du Royaume-Uni”, Mlle Zsuzsanna Dakai, de la Direction Générale Entreprise et Industrie de la Commission Européenne, nous a présenté: “La surveillance du Marché dans l’Union Européenne”, M. John Anthony, Expert Technique de la UKWF, nous a présenté le: “Certificat de Métrologie Légale de la Fédération du Pesage du Royaume-Uni”, et M. Denis Turner, Chef Economiste de la Banque HSBC, nous a présenté les: “Tendances de l’Economie”. Puis chaque Fédération du CECIP, venant des pays suivants:
-
 The General Assembly ended with a Gala Dinner in the superb Cutlers Livery Hall. The Cutlers’ Corporation is one of the oldest corporations in the City of London and received its first Royal Charter from Henry V in 1416.
 
 The last day was devoted to a tour of London, though this time by coach, and included discovering the Globe Theatre where Shakespeare plays are staged. The visits finished off with a traditional pub lunch.
@@ -105,13 +97,11 @@ CECIP 57ème Assemblée Générale Londres, Royaume-Uni 18 mai 2007 MICHEL TURPA
 
 ![](../figures/fig-p045-02.png)
 
-M. Vincent van der Wel de la Fédération des Pays-Bas. La composition du Bureau est maintenant la suivante: Président M. Antonio Matute Fédération de l’Espagne Vice-Président M. Richard Herbert Fédération du Royaume-Uni Vice-Président M. Martin Stoll Fédération de la Suisse Membre Dr. Günther Maaz Fédération de l’Allemagne Membre M. Daniel Stastny Fédération de la République Tchèque Nouvel élu M. Vincent van der Wel Fédération des Pays-Bas Secrétaire Permanent M. Michel Turpain Fédération de la France L’assemblée se termina par un dîner de gala dans le superbe “Cutlers Livery Hall”. La Coorporation des Couteliers est une des plus anciennes des coorporations de la Cité de Londres qui a reçu sa première Charte Royale des mains de Henri V en 1416.
+Après la découverte de la ville de Londres et de ses splendides monuments du pont d’un bateau naviguant sur la Tamise, notre Assemblée Générale s’est tenue dans les salons du Guoman Tower Hotel toujours au bord de la Tamise avec une superbe vue sur Tower Bridge !
 
-La dernière journée fut consacrée à une visite de Londres, mais cette fois-ci en autocar et à la découverte du “Globe Theatre” où se jouent les pièces de Shakespeare. Ces visites se terminèrent par un déjeuner dans un Pub suivant la tradition.
+Comme tous les ans de nombreux invités et membres du CECIP sont intervenus dans des domaines très variés intéressant notre activité:
 
-Merci à nos amis britanniques, au Président Tony Mellor, à Richard Herbert, à Donna Webb et à tous les membres de la Fédération du Royaume-Uni pour leur chaleureux accueil.
-
-A l’année prochaine en France !
+M. Jeff Llewellyn, Directeur du NWML, National Weights and Measures Laboratory, nous a présenté les: “Evolutions de la Réglementation des Poids et Mesures suite à la Directive sur les Instruments de Mesure”, M. Jeremy Sage, de la société Stringer & Co. Ltd., nous a présenté le: “Guide des Membres de la Fédération du Pesage du Royaume-Uni”, Mlle Zsuzsanna Dakai, de la Direction Générale Entreprise et Industrie de la Commission Européenne, nous a présenté: “La surveillance du Marché dans l’Union Européenne”, M. John Anthony, Expert Technique de la UKWF, nous a présenté le: “Certificat de Métrologie Légale de la Fédération du Pesage du Royaume-Uni”, et M. Denis Turner, Chef Economiste de la Banque HSBC, nous a présenté les: “Tendances de l’Economie”. Puis chaque Fédération du CECIP, venant des pays suivants:
 
 nous a présenté la situation de l’industrie du pesage en 2006 dans son pays, résumée dans un tableau récapitulatif détaillant la production d’instruments de pesage en Europe et montrant une hausse de la production par rapport à 2005 dans tous les pays. Ceci nous amène à une hausse moyenne européenne de + 5.7 %.
 
@@ -124,3 +114,11 @@ Puis cette année nous avions une élection partielle du Bureau du CECIP pour re
 ![](../figures/fig-p046-01.png)
 
 Pays Production Variation Export Import Country Hors taxe Hors taxe 2006 / 2005 Variation/2005 Variation/2005 Monnaie locale Without tax Million Euro Million Euro Local currency Million Euro ALLEMAGNE 780 + 4.0 % 524.5 195.8 GERMANY + 9.9 % + 0.2 % ESPAGNE 45.8 + 10.9 % 14.4 14.6 SPAIN FINLANDE 32 + 9.2 % 9.5 11.2 FINLAND + 32.8 % + 6.0 % FRANCE 151.3 + 2.8 % 65.8 148.1 FRANCE – 4.0 % + 3.5 % HONGRIE HUNGARY ITALIE 134.3 + 0.3 % 21.8 70.7 ITALY PAYS-BAS 148.4 + 6.0 % NETHERLANDS POLOGNE 49.9 + 6.8 % 7.1 17.1 POLAND + 4.5 % + 6.8 % REPUBLIQUE SLOVAQUE SLOVAK REPUBLIC REPUBLIQUE TCHEQUE 14 + 10.7 % 3.7 18.7 CZECH REPUBLIC + 6 % + 14 % ROUMANIE ROMANIA ROYAUME-UNI 175.5 + 2.0 % 140.1 128.3 UNITED KINGDOM + 8.6 % – 2.8 % FEDERATION RUSSE 82.5 + 17.5 % 6.7 47.2 RUSSIAN FEDERATION SUISSE 106.8 40.2 SWITZERLAND + 5.6 % + 2.8 % UKRAINE UKRAINE Statistiques - Industrie du Pesage Results - Weighing Industry Année 2006 Year 2006
+
+M. Vincent van der Wel de la Fédération des Pays-Bas. La composition du Bureau est maintenant la suivante: Président M. Antonio Matute Fédération de l’Espagne Vice-Président M. Richard Herbert Fédération du Royaume-Uni Vice-Président M. Martin Stoll Fédération de la Suisse Membre Dr. Günther Maaz Fédération de l’Allemagne Membre M. Daniel Stastny Fédération de la République Tchèque Nouvel élu M. Vincent van der Wel Fédération des Pays-Bas Secrétaire Permanent M. Michel Turpain Fédération de la France L’assemblée se termina par un dîner de gala dans le superbe “Cutlers Livery Hall”. La Coorporation des Couteliers est une des plus anciennes des coorporations de la Cité de Londres qui a reçu sa première Charte Royale des mains de Henri V en 1416.
+
+La dernière journée fut consacrée à une visite de Londres, mais cette fois-ci en autocar et à la découverte du “Globe Theatre” où se jouent les pièces de Shakespeare. Ces visites se terminèrent par un déjeuner dans un Pub suivant la tradition.
+
+Merci à nos amis britanniques, au Président Tony Mellor, à Richard Herbert, à Donna Webb et à tous les membres de la Fédération du Royaume-Uni pour leur chaleureux accueil.
+
+A l’année prochaine en France !

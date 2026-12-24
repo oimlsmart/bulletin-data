@@ -20,8 +20,6 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-**Chris Pulham**
-
 ## 1 Welcome and introduction of the
 
 participants Dr Roman Schwartz, President of the International Committee of Legal Metrology (CIML), welcomed participants to the first meeting of the OIML Digitalisation Task Group (OIML DTG) which was held online on
@@ -102,49 +100,13 @@ Dr Schwartz reiterated that the DTG should analyse all the possible implications
 
 5) Meeting frequency Dr Eichstädt suggested holding a meeting four times per year; there were no objections.
 
+2) Appointment of the DTG Deputy Chairperson There were no comments on this section.
+
 6) Duration of the DTG There were no comments on this section.
 
 Annex 1 - Appointment of the DTG Chairperson and DTG Deputy Chairperson
 
 1) Appointment of the DTG Chairperson Mr Paul Dixon reported that experience in the context of the OIML-CS had been positive; however, the procedure might be too detailed for the DTG. Dr Schwartz suggested adapting it later in the light of experience gained.
-
-50 Create OIML solution(s) for prepackages (e.g. code). Digitalise OIML publications.
-
-Digitalise Reports and Certificates under the OIMLCS. Provide pathways for knowledge and data sharing.
-
-Explore the role of the OIML in coordinating a digital metrology system, or how national or regional systems can be united or connected.
-
-Explore opportunities for blockchain, including for the security and integrity of data.
-
-Articulate and promote the benefits and opportunities
-
-- to support investment.
-
-Collaborate with other stakeholders e.g. BIPM, RLMOs, RMOs, standards bodies.
-
-Provide support for CEEMS members.
-
-## 7 Events of other international and regional
-
-organisations related to “Digital-QI”
-
-### 7.1 Presentation / teaser for the IMEKO TC6
-
-Conference on 19-21 September 2022 The OIML was asked whether it wished to contribute with a special two-hour session on “Legal Metrology in the digital era”. If so, respective topics and presenters would have to be identified soon, for example smart utility meters, sensor networks, weighing systems in networks, testing and certification in the digital era, etc. The deadline is 15 March 2022. It was proposed to identify a first sub-committee of the DTG, including the provisional Steering Committee.
-
-### 7.2 Weighing in the digital era
-
-Dr Schwartz said that an International Conference on Weighing (“Weighing in the digital era”) will take place in April 2023, organised by CECIP and other national Weighing Federations such as the CWIA and the JMIF.
-
-The OIML is also contributing and is represented on the Steering Committee.
-
-## 8 Any other items
-
-### 8.1 Cross reference (link) to the Online Technology
-
-Project of the CEEMS Advisory Group Mr Mason announced that a draft publication will be circulated to the DTG for comments as soon as it is considered mature enough.
-
-2) Appointment of the DTG Deputy Chairperson There were no comments on this section.
 
 3) Procedure for nominating the DTG Chairperson and Deputy Chairperson There were no comments on this section.
 
@@ -187,3 +149,39 @@ Dr Schwartz commented that steps 5 and 6 above could be merged. Concerning the v
 and next steps Mr Loizides said that NMI Australia considers digitalisation of metrology as being critical to improve efficiency, enhance the reliability and security of information, to support distributed measurement systems, and to reduce regulatory burden. He said that NMI Australia are exploring opportunities nationally, but consider international coordination and harmonisation to be a key component. He proposed the following ideas for the DTG’s technical work programme:
 
 Create OIML solution(s) for digitally identifying measuring instruments (e.g. code, digitally connected).
+
+50 Create OIML solution(s) for prepackages (e.g. code). Digitalise OIML publications.
+
+Digitalise Reports and Certificates under the OIMLCS. Provide pathways for knowledge and data sharing.
+
+Explore the role of the OIML in coordinating a digital metrology system, or how national or regional systems can be united or connected.
+
+Explore opportunities for blockchain, including for the security and integrity of data.
+
+Articulate and promote the benefits and opportunities
+
+- to support investment.
+
+Collaborate with other stakeholders e.g. BIPM, RLMOs, RMOs, standards bodies.
+
+Provide support for CEEMS members.
+
+## 7 Events of other international and regional
+
+organisations related to “Digital-QI”
+
+### 7.1 Presentation / teaser for the IMEKO TC6
+
+Conference on 19-21 September 2022 The OIML was asked whether it wished to contribute with a special two-hour session on “Legal Metrology in the digital era”. If so, respective topics and presenters would have to be identified soon, for example smart utility meters, sensor networks, weighing systems in networks, testing and certification in the digital era, etc. The deadline is 15 March 2022. It was proposed to identify a first sub-committee of the DTG, including the provisional Steering Committee.
+
+### 7.2 Weighing in the digital era
+
+Dr Schwartz said that an International Conference on Weighing (“Weighing in the digital era”) will take place in April 2023, organised by CECIP and other national Weighing Federations such as the CWIA and the JMIF.
+
+The OIML is also contributing and is represented on the Steering Committee.
+
+## 8 Any other items
+
+### 8.1 Cross reference (link) to the Online Technology
+
+Project of the CEEMS Advisory Group Mr Mason announced that a draft publication will be circulated to the DTG for comments as soon as it is considered mature enough.

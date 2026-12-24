@@ -29,8 +29,6 @@ source_pdf: oiml_bulletin_apr_2004.pdf
 series_continuation: false
 ---
 
-**Pieter van Breugel**
-
 seminar 2020 When talking about what metrology structures might resemble in the year 2020, we must first imagine how long twenty years actually is to gain a perspective of the timescale involved.
 
 I have studied the Dutch situation in the 1920’s; this may also be the general European situation, though I do not believe it is a worldwide situation because each country has its own individual (and often completely different) background. At that time, society was socalled “class-based” in the sense that individuals lived in small villages where everything was available locally. There were other villages nearby but people did not visit them, preferring their own local facilities.

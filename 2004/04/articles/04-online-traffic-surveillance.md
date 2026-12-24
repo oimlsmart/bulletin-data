@@ -74,8 +74,6 @@ source_pdf: oiml_bulletin_oct_2004.pdf
 series_continuation: false
 ---
 
-**Walter Fasel**
-
 ## Abstract
 
 Today, pictures of road traffic violation are recorded on site onto film or video together with the corresponding measurement data. Future surveillance systems will digitalize these pictures and transmit them together with the measurement data to an evaluation center. How safe are these systems? Is it possible to manipulate the data? In order to ensure the reliable transmission of legally binding measurement values, attention has to be paid to the criteria illustrated in the report.
@@ -102,14 +100,6 @@ ROAD SAFETY Online traffic surveillance WALTER FASEL Head of Traffic Laboratory 
 
 ![](../figures/fig-p018-01.png)
 
-photo (see Fig. 2). Two photographs, which are taken consecutively at a pre-determined interval of time, also unequivocally verify the speed at which the vehicle was moving at the time of the offence.
-
-However, if measurement values (speed) are provisionally stored digitally and combined with timerelated data such as speed limits, the time of day, and digital photographic recordings of the traffic situation stemming from different systems and possibly also from different origins, the case becomes considerably more complex. In cases of traffic light violation, it is a matter of combining this causally related data electronically and transmitting it to an evaluation center [3].
-
-A typical example of this is the documentation of a speeding violation within variable speed limits that are regulated by a traffic control system: the measuring instrument which registers the vehicle’s speed must, at all times, receive information on the correct authorized speed limits, transmitted to it by the traffic control system. This value is stored in the system in digital form. Parallel to this, a digital camera records the traffic situation. These three occurrences - speed of the vehicle, imposed speed limit and traffic situation - belong together time wise and are to be verified in a case of traffic violation (see Fig. 3).
-
-The correct incorporation of different measurements, data and photographic documentation from various locations to form one record can be solved technically, yet it is a costly and complex operation to demonstrate this and make it comprehensible to those involved. An initial attempt is to provide each measurement with a fixed time stamp at the time of registration. The superimposition in of a clock and the authorized speed limit is a confidence-building measure.
-
 ### 2.1 Secure classification of measurement readings
 
 With traffic surveillance, the traffic situation at the time of the violation and the relevant measurement values are causally inter-connected. They therefore have to be documented together in order to be credible. If measurements are recorded in an analogue format, then they immediately have to be recorded on film or video; this guarantees that the measurement readings do really belong to the photographic or video recording.
@@ -120,11 +110,19 @@ When simultaneously monitoring a vehicle jumping a red traffic light and the spe
 
 ![](../figures/fig-p019-02.png)
 
+photo (see Fig. 2). Two photographs, which are taken consecutively at a pre-determined interval of time, also unequivocally verify the speed at which the vehicle was moving at the time of the offence.
+
+However, if measurement values (speed) are provisionally stored digitally and combined with timerelated data such as speed limits, the time of day, and digital photographic recordings of the traffic situation stemming from different systems and possibly also from different origins, the case becomes considerably more complex. In cases of traffic light violation, it is a matter of combining this causally related data electronically and transmitting it to an evaluation center [3].
+
+A typical example of this is the documentation of a speeding violation within variable speed limits that are regulated by a traffic control system: the measuring instrument which registers the vehicle’s speed must, at all times, receive information on the correct authorized speed limits, transmitted to it by the traffic control system. This value is stored in the system in digital form. Parallel to this, a digital camera records the traffic situation. These three occurrences - speed of the vehicle, imposed speed limit and traffic situation - belong together time wise and are to be verified in a case of traffic violation (see Fig. 3).
+
+The correct incorporation of different measurements, data and photographic documentation from various locations to form one record can be solved technically, yet it is a costly and complex operation to demonstrate this and make it comprehensible to those involved. An initial attempt is to provide each measurement with a fixed time stamp at the time of registration. The superimposition in of a clock and the authorized speed limit is a confidence-building measure.
+
 ### 2.3 Intactness/integrity
 
-Data records must be protected against unidentifiable alteration along the path of transmission. In order to ensure this, so-called digital signatures are employed. The digital signature of a data record is a “fingerprint” of the data that includes the sender’s private key. The recipient examines the intactness of the data record by de-coding the enclosed “fingerprint” using the sender’s public key, and comparing this with the new “fingerprint” created on arrival of the data record (see Fig. 4).
-
 ### 2.2 Data compression/data format
+
+Data records must be protected against unidentifiable alteration along the path of transmission. In order to ensure this, so-called digital signatures are employed. The digital signature of a data record is a “fingerprint” of the data that includes the sender’s private key. The recipient examines the intactness of the data record by de-coding the enclosed “fingerprint” using the sender’s public key, and comparing this with the new “fingerprint” created on arrival of the data record (see Fig. 4).
 
 Once a traffic violation has occurred and the data record is complete, it can then be transmitted to another location for evaluation, though if the data record includes high-resolution photographs, this results in large quantities of data, which can cause capacity problems during digital transmission. A solution to this problem lies in the compression of the data.
 
@@ -137,6 +135,18 @@ A further aspect of digital data reports is the data format. Should publicly acc
 ![](../figures/fig-p020-01.png)
 
 ![](../figures/fig-p020-02.png)
+
+The two keys (private and public) are created individually in each separate camera. The private key remains in the camera, and only the public key is transmitted to the place of evaluation. Each measurement system has only one pair of keys. The digital signature enables both the person in the evaluation center and the prosecuting authorities to confirm that the data integrity is guaranteed (see Fig. 5).
+
+### 2.4 Authenticity
+
+Authenticity is an important factor of data transmission. Authenticity means assured identity, assured origin or assured genuineness of data. In data transmission, authenticity is guaranteed by certification of the digital signature. Such a signature is provided with a key certificate emanating from a certification body. When establishing measurements, the authenticity is provided by the on site photographic documentation of the situation details; it is visible to those involved. The person in the evaluation center can therefore unmistakably locate where the data was registered, although electronic access to the sender’s private key is not permitted.
+
+### 2.5 Confidentiality or data coding
+
+Data records should not be readable by unauthorized persons. Data protection is, in terms of confidentiality, not an essential element for the approval authorities, although if (due to an unprotected data transmission path) there is a danger that information may be gained that may stimulate manipulation of the data record, then coding in accordance with a technically recognized and equivalent process is necessary.
+
+From a technical standpoint, symmetrical or asymmetrical coding or even hybrid forms may be chosen. Which coding algorithms one decides upon depends on the size of the data record that is to be processed, and on the level of security of the transmission path which is to be protected. Data protection regulations are effective for procedures in road traffic surveillance.
 
 ### 2.6 Access protection/remote maintenance
 
@@ -153,18 +163,6 @@ In order to guarantee the long-term security of such measurement systems on init
 ### 2.7 Secure storage of legally-binding data records
 
 Data records are to remain available until conclusion of the legal proceedings. In order to protect the integrity of Although a digital signature cannot prevent manipulation of the data record, it enables the recipient to ascertain without doubt whether the transmitted data is intact or not. The digital signature guarantees the integrity of a data record. Furthermore, it is impossible for the recipient to alter the contents of the data record unidentifiably at a later date.
-
-The two keys (private and public) are created individually in each separate camera. The private key remains in the camera, and only the public key is transmitted to the place of evaluation. Each measurement system has only one pair of keys. The digital signature enables both the person in the evaluation center and the prosecuting authorities to confirm that the data integrity is guaranteed (see Fig. 5).
-
-### 2.4 Authenticity
-
-Authenticity is an important factor of data transmission. Authenticity means assured identity, assured origin or assured genuineness of data. In data transmission, authenticity is guaranteed by certification of the digital signature. Such a signature is provided with a key certificate emanating from a certification body. When establishing measurements, the authenticity is provided by the on site photographic documentation of the situation details; it is visible to those involved. The person in the evaluation center can therefore unmistakably locate where the data was registered, although electronic access to the sender’s private key is not permitted.
-
-### 2.5 Confidentiality or data coding
-
-Data records should not be readable by unauthorized persons. Data protection is, in terms of confidentiality, not an essential element for the approval authorities, although if (due to an unprotected data transmission path) there is a danger that information may be gained that may stimulate manipulation of the data record, then coding in accordance with a technically recognized and equivalent process is necessary.
-
-From a technical standpoint, symmetrical or asymmetrical coding or even hybrid forms may be chosen. Which coding algorithms one decides upon depends on the size of the data record that is to be processed, and on the level of security of the transmission path which is to be protected. Data protection regulations are effective for procedures in road traffic surveillance.
 
 ventional measuring systems: the new systems with on site measuring facilities, digital transmission and evaluation, are to be regarded and examined as a single unit. This is essential in order to guarantee that they can function reliably both autonomously and for the required number of years, 24 hours a day. In the future, a driver involved in a case of traffic violation should still be confident that a report filed against him is correct and that, in case of doubt, the facts of the case can be reconstructed. K
 

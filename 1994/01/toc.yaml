@@ -26,7 +26,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/01-technique.md
   title_en: ■ technique
 - seq: 2
   pubid: OIML Bulletin 1994-01-02
@@ -43,7 +43,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/02-electromagnetic-compatibility-emc-tests-based-on-oiml-r-76-j.md
 - seq: 3
   pubid: OIML Bulletin 1994-01-03
   slug: environment-measurement-progress-with-the-coarse-dust
@@ -59,7 +59,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/03-environment-measurement-progress-with-the-coarse-dust.md
 - seq: 4
   pubid: OIML Bulletin 1994-01-04
   slug: influence-of-calibration-on-environmental-measurement-of
@@ -76,7 +76,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/04-influence-of-calibration-on-environmental-measurement-of.md
 - seq: 5
   pubid: OIML Bulletin 1994-01-05
   slug: evolutions
@@ -90,7 +90,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/05-evolutions.md
 - seq: 6
   pubid: OIML Bulletin 1994-01-06
   slug: ciml-meets-in-a-unified-germany-for-the-first-time
@@ -106,7 +106,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/06-ciml-meets-in-a-unified-germany-for-the-first-time.md
 - seq: 7
   pubid: OIML Bulletin 1994-01-07
   slug: the-28th-ciml-meeting-opens-with-a-vision-of-metrology-in
@@ -123,7 +123,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/07-the-28th-ciml-meeting-opens-with-a-vision-of-metrology-in.md
 - seq: 8
   pubid: OIML Bulletin 1994-01-08
   slug: changing-metrology-in-a-changing-world-presidential
@@ -140,7 +140,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/08-changing-metrology-in-a-changing-world-presidential.md
 - seq: 9
   pubid: OIML Bulletin 1994-01-09
   slug: oiml-in-perspective-the-comite-international-de-metrologie
@@ -157,7 +157,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/09-oiml-in-perspective-the-comite-international-de-metrologie.md
   title_fr: 'OIML in perspective: the Comité International de Métrologie Légale The
     first of a series of articles presenting the structures of OIML'
 - seq: 10
@@ -175,7 +175,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/10-germany-actively-pursues-its-cooperation-in-developing.md
   title_fr: Germany actively pursues its cooperation in developing countries - H.
     Fàhnel
 - seq: 11
@@ -194,7 +194,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/11-the-rep-of-korea-contributes-to-international-metrological.md
 - seq: 12
   pubid: OIML Bulletin 1994-01-12
   slug: new-legislation-for-metrology-introduces-changes-in-the
@@ -211,7 +211,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/12-new-legislation-for-metrology-introduces-changes-in-the.md
 - seq: 13
   pubid: OIML Bulletin 1994-01-13
   slug: the-fruits-of-international-cooperation-two-useful
@@ -229,7 +229,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/13-the-fruits-of-international-cooperation-two-useful.md
 - seq: 14
   pubid: OIML Bulletin 1994-01-14
   slug: update
@@ -243,7 +243,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/14-update.md
   title_en: ■ update
 - seq: 15
   pubid: OIML Bulletin 1994-01-15
@@ -260,7 +260,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/15-oiml-activities.md
 - seq: 16
   pubid: OIML Bulletin 1994-01-16
   slug: development-council-meeting
@@ -276,7 +276,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/16-development-council-meeting.md
   title_en: Development Council Meeting
 - seq: 17
   pubid: OIML Bulletin 1994-01-17
@@ -293,7 +293,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/17-biml-activities.md
 - seq: 18
   pubid: OIML Bulletin 1994-01-18
   slug: oiml-technical-committees-and-subcommittees
@@ -309,7 +309,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/18-oiml-technical-committees-and-subcommittees.md
 - seq: 19
   pubid: OIML Bulletin 1994-01-19
   slug: oiml-certificate-system
@@ -326,7 +326,7 @@ articles:
   series_continuation: false
   bilingual_pair: null
   source_url: null
-  file: null
+  file: articles/19-oiml-certificate-system.md
 edge_cases:
   multi_article_pages: []
   bilingual_pairs: []

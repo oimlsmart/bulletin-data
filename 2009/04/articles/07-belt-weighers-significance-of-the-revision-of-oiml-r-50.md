@@ -371,8 +371,6 @@ source_pdf: oiml_bulletin_oct_2009.pdf
 series_continuation: false
 ---
 
-**Karsten Schulz**
-
 Until now belt weighers (continuous totalizing automatic weighing instruments) have been used only for a restricted number of applications due to their limited accuracy.
 
 The forthcoming OIML R 50, the revision of which was launched in 2007 by OIML TC 9/SC 2 Automatic weighing instruments (secretariat Morayo Awosola, National Measurement Office - NMO, UK), however, also aims at introducing a higher accuracy class, which might open new fields of use and thus result in an extended number of belt weighers to be used in the future.
@@ -391,8 +389,6 @@ Since 1997, in addition to microprocessor-based instruments, software-based syst
 
 ## 1 Amendments with regard to EMC
 
-(Electromagnetic Compatibility) EMC nowadays plays a more important part than ever.
-
 The number of sources emitting electromagnetic fields has been increasing for many years now. Not only the number of mobile phones and the corresponding necessary networks but also the number of applications of wireless technology (e.g. computer networks, wireless electronic thermometers) has increased. Liberalization of the radio communication market gave way to a less restricted use of walkie-talkies and the like. In some parts of Europe there has been and still is an intensified discussion on what the disturbance threshold of weighing instruments should be and whether the aspect of fraud and manipulation by means of electromagnetic sources affecting the weighing instruments should be taken into account. Moreover, there is a shortcoming in R 50:1997 with a view to guidance on disturbances and their intensity. All these aspects have led to R 50 being revised with regard to EMC requirements.
 
 The surge test simulates the secondary effects of lightning strikes, yet, was for some reason not included in the 1997 edition of OIML R 50 at all. This did not seem very reasonable to members of TC 9/SC 2 because belt weighers are normally mounted outside buildings and cable length often exceeds 30 m, the latter being a criterion defined by the IEC (International Electrotechnical Commission) as making a surge test indispensable. As a consequence this test has been introduced into OIML R 50 as a completely new test.
@@ -400,6 +396,16 @@ The surge test simulates the secondary effects of lightning strikes, yet, was fo
 The “AC mains short time power reductions” test replaces the “voltage dips and short interruptions” test. For this test the reference is still IEC 61000-4-11 [3] (1000-4-11), however, 1000-4-11 has been developed WEIGHING Belt weighers:
 
 Significance of the revision of OIML R 50 KARSTEN SCHULZ, PTB (Physikalisch-Technische Bundesanstalt), Braunschweig, Germany
+
+Another problem could be the material to be weighed. While the instrument chosen for the in-situ test is conveying and weighing only sand or the like, a belt weigher could also be used for more rough material as rocks and sugar beet acting quite differently on the load receptor and the load cells. However, experience in some countries has shown that belt weighers often lose further (partly new quality of test) and the severity level has been increased. While formerly the amplitude was decreased to 50 % and 100 % for two and one half cycles respectively, it is reduced to 80 %, 70 %, 40 % and 0 % for a time of up to 250 cycles (in extreme cases meaning a complete dropout for 5 seconds). Most electronic weighing instrument indicators would react by a shutdown due to the failure of the supply voltage. Belt weighers, yet, shall be able to stop the conveyor belt, in the event that weighing is no longer possible, a problem that has to be addressed by technical means.
+
+The test on sensitivity to radiated electromagnetic fields has been adapted to OIML R 76:2006 and IEC 61000-4-3 [4]. This means testing at frequencies up to 2000 MHz at a field strength of 10 V/m. The lower range (below 80 MHz, down to 150 kHz) is now covered by a different test in accordance with IEC 61000-4-6 [5] unless it is a battery operated instrument without any I/O ports. For the latter instruments the field test as per IEC 61000-4-3 is performed at frequencies down to 26 MHz.
+
+## 2 Amendments with regard to
+
+software requirements The problem of securing metrologically relevant software against fraud and modification after verification is not mentioned at all in the 1997 edition of OIML R 50. However, software involved in the measuring/totalization process has to be considered as an essential part of a belt weigher. Then, of course, the software shall be identifiable and secured against replacement or modification after verification and sealing of the instrument. Software matters are now addressed within a dedicated chapter entitled “software”, which deals with “software information submitted with software controlled instruments” and with “security of legally relevant software”. Security of software is important due to the fact that the measurement on the belt weigher is normally not repeatable. When, for example, ships are unloaded the material weighed by a belt weigher is fairly distributed over a large territory and cannot be re-collected in case of doubt. The second reason is the large quantities that are weighed and of which the value accumulates, even with cheap material, to a very large amount. For that reason manipulations could be tempting for individuals involved in the weighing process or in the commercial transaction linked to it. In Europe, WELMEC Guide 7.2
+
+[6] on software thus assigns a relatively higher risk class to belt weighers: while other weighing instruments are assigned to risk classes B and C of that Guide, belt weighers are either assigned to risk class C or to risk
 
 class D. This fact shows that European OIML members (of which most are members of WELMEC WG 7) are aware of the higher risk of fraud with belt weighers. Consequently, basic concepts in WELMEC Guide 7.2 found their way into the revision of OIML R 50.
 
@@ -413,15 +419,7 @@ Even more important is the question of whether they do keep their metrological p
 
 A disadvantage of an in-situ test is of course that the specific conditions under which an individual belt weigher works might not be representative. For example the belt weigher might be installed within a large hall, while belt weighers are often used in open-air conditions.
 
-Another problem could be the material to be weighed. While the instrument chosen for the in-situ test is conveying and weighing only sand or the like, a belt weigher could also be used for more rough material as rocks and sugar beet acting quite differently on the load receptor and the load cells. However, experience in some countries has shown that belt weighers often lose further (partly new quality of test) and the severity level has been increased. While formerly the amplitude was decreased to 50 % and 100 % for two and one half cycles respectively, it is reduced to 80 %, 70 %, 40 % and 0 % for a time of up to 250 cycles (in extreme cases meaning a complete dropout for 5 seconds). Most electronic weighing instrument indicators would react by a shutdown due to the failure of the supply voltage. Belt weighers, yet, shall be able to stop the conveyor belt, in the event that weighing is no longer possible, a problem that has to be addressed by technical means.
-
-The test on sensitivity to radiated electromagnetic fields has been adapted to OIML R 76:2006 and IEC 61000-4-3 [4]. This means testing at frequencies up to 2000 MHz at a field strength of 10 V/m. The lower range (below 80 MHz, down to 150 kHz) is now covered by a different test in accordance with IEC 61000-4-6 [5] unless it is a battery operated instrument without any I/O ports. For the latter instruments the field test as per IEC 61000-4-3 is performed at frequencies down to 26 MHz.
-
-## 2 Amendments with regard to
-
-software requirements The problem of securing metrologically relevant software against fraud and modification after verification is not mentioned at all in the 1997 edition of OIML R 50. However, software involved in the measuring/totalization process has to be considered as an essential part of a belt weigher. Then, of course, the software shall be identifiable and secured against replacement or modification after verification and sealing of the instrument. Software matters are now addressed within a dedicated chapter entitled “software”, which deals with “software information submitted with software controlled instruments” and with “security of legally relevant software”. Security of software is important due to the fact that the measurement on the belt weigher is normally not repeatable. When, for example, ships are unloaded the material weighed by a belt weigher is fairly distributed over a large territory and cannot be re-collected in case of doubt. The second reason is the large quantities that are weighed and of which the value accumulates, even with cheap material, to a very large amount. For that reason manipulations could be tempting for individuals involved in the weighing process or in the commercial transaction linked to it. In Europe, WELMEC Guide 7.2
-
-[6] on software thus assigns a relatively higher risk class to belt weighers: while other weighing instruments are assigned to risk classes B and C of that Guide, belt weighers are either assigned to risk class C or to risk
+(Electromagnetic Compatibility) EMC nowadays plays a more important part than ever.
 
 ## References
 
