@@ -82,6 +82,8 @@ a) verification after repair is applicable to any measuring instruments under re
 
 b) mandatory periodic reverification: mandatory verification in periods fixed by legislation.
 
+- verification after repair.
+
 Whereas the first form of subsequent verification is always present when instruments are regulated and has to be dealt with, the situation concerning the second form is more tricky. Various combinations of activities of legal metrological control to tackle effectively the protection of public interest apart from verification after repair are imaginable, currently basically three approaches (models) are used in practice worldwide in trade-related measurements:
 
 1. Mandatory periodic verification of legally controlled measuring instruments charged to their users complemented by actions of metrological supervision (further referred to as the German model) At the same time, all the activities are normally carried out by a single Government body (authority) in any given constituency. The fee to be charged for verification was originally an administrative fee1 being an income of the Government budget;
@@ -105,6 +107,8 @@ provide this guarantee but in the course of development the amount of testing ha
 3. Metrological supervision only (further referred to as the Dutch model) It is a variation of the previous one where a Government authority (but it could be an executive agency or even a Government owned private body) would make a supervision over measuring instruments specified by the regulation (normally W&M) based on its own plan of inspections in the field.
 
 There is no fixed period of time to make an inspection, normally every measuring instrument is inspected once in four or five years. No mandatory periodic verifications are made, verification after repair being licensed to technically competent private bodies. Users are solely responsible for compliance of their instruments with the regulations in place and free to take any measures to achieve that. Such a system was constituted in The Netherlands in the last decade of the last century.
+
+- mandatory periodic verification;
 
 Again, being financially dependant solely on public funding, the stability of this system is questionable under the current circumstances when public funds are under a severe squeeze almost everywhere.
 
@@ -261,10 +265,6 @@ This new definition of CA is absolutely correct and clearly contradicts the defi
 - no assessment whatsoever is made during the process. As a result, calibration is not a CAA. Pure testing labs confined to issuing a test report only and not involved in any decisions should not be a CA activity either - see the definitions: testing, test, testing laboratory (ISO Guide 2, par. 13): “testing is an action of carrying out one or more tests” “test - technical operation that consists of the determination of one or more characteristics of a given product, process or service according to a specified procedure” “testing lab - laboratory that performs tests”
 
 As a matter of course, activities of legal control over measuring instruments as defined in VIML: type approval (VIML 2.6): decision of legal relevance, based on the evaluation report, that the type of measuring instrument complies with the respective statutory requirements and is suitable for use in the regulated area in such a way that it is expected to provide reliable measurement results over a defined period of time. verification of a measuring instrument (VIML 2.13): a procedure (other than type approval) which includes the examination and marking and/or issuing of a verification certificate, that ascertains and confirms that the measuring instrument complies with the statutory requirements. initial verification (VIML 2.15): verification of a measuring instrument which has not been verified previously. subsequent verification (VIML 2.16): any verification of a measuring instrument after a previous verification and including:
-
-- mandatory periodic verification;
-
-- verification after repair.
 
 Note Subsequent verification of a measuring instrument may be carried out before expiry of the period of validity of a previous verification either at the request of the user (owner) or when its verification is declared to be no longer valid. are conformity assessment activities.
 

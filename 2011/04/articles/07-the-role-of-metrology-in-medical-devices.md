@@ -106,6 +106,14 @@ The regulatory framework for medical devices consists of three main Directives:
 
 Directive 90/385/EEC regarding active implantable medical devices;
 
+[21] Council Directive 98/78/EEC of 27 October 1998 concerning in vitro diagnostic medical devices. Official Journal L 33, 7/12/1998
+
+[22] http://www.eucomed.org/ press/~/media/A4261DDBBA854C7F852CA16F7AC3C716.ashx
+
+![](../figures/fig-p028-01.png)
+
+- Issuing Authority Office Fédéral de Métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
+
 These Directives create new responsibilities and technical requirements related to the design and manufacture of instruments prior to their being placed on the market, where each participant (manufacturer, distributer/importer, user, public and government) plays an important role.
 
 Products that fall within the scope of these Directives must meet all the applicable essential requirements and must be CE marked to show that they comply. Such products may then be freely sold throughout the European Economic Area (EEA) without being subject to additional national legislation, except in the field of funding and reimbursement [2].
@@ -262,27 +270,19 @@ The author expresses her thanks to Engº Cartaxo Reis (Director of the Legal Met
 
 [20] Report on the functioning of the medical devices Directive. http://www.bsigroup.com/upload/Standards%20&%20Publications/Healthcare/MDDReport2002.pdf
 
-[21] Council Directive 98/78/EEC of 27 October 1998 concerning in vitro diagnostic medical devices. Official Journal L 33, 7/12/1998
-
-[22] http://www.eucomed.org/ press/~/media/A4261DDBBA854C7F852CA16F7AC3C716.ashx
-
-![](../figures/fig-p028-01.png)
-
-- Issuing Authority Office Fédéral de Métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
-
-For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
-
-The System provides the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report (called “Test Report” in the appropriate OIML Recommendations) indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation.
-
-An OIML Recommendation can automatically be included within the System as soon as all the parts - including the Evaluation Report Format - have been published. Consequently, OIML Issuing Authorities may issue OIML Certificates for the relevant category from the date on which the Evaluation Report Format was published; this date is now given in the column entitled “Uploaded” on the Publications Page. Other information on the System, particularly concerning the rules and conditions for the application, issue, and use of OIML Certificates, may be found in OIML Publication B 3 OIML Certificate System for Measuring Instruments (Edition 2003, ex. P 1) and its Amendment (2006) which may be downloaded from the Publications page.
+u p d a t e OIML CERTIFICATE SYSTEM List of OIML Issuing Authorities The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin. For more details, please refer to our web site: www.oiml.org/certificates. There are no changes since the last issue of the Bulletin. 3 2 O I M L B U L L E T I N V O L U M E L I I • N U M B E R 4 • O C T O B E R 2 0 1 1
 
 The OIML MAA In addition to the Basic System, the OIML has developed a Mutual Acceptance Arrangement (MAA) which is related to OIML Type Evaluations. This Arrangement - and its framework - are defined in OIML B 10-1 (Edition 2004) and its Amendment (2006), and B 10-2 (2004).
 
 The OIML MAA is an additional tool to the OIML Basic Certificate System in particular to increase the existing mutual confidence through the System. It is still a voluntary system but with the following specific aspects:
 
+The System provides the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report (called “Test Report” in the appropriate OIML Recommendations) indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation.
+
 Increase in confidence by setting up an evaluation of the Testing Laboratories involved in type testing;
 
 Assistance to Member States who do not have their own test facilities; Possibility to take into account (in a Declaration of Mutual Confidence, or DoMC) additional national requirements (to those of the relevant OIML Recommendation).
+
+An OIML Recommendation can automatically be included within the System as soon as all the parts - including the Evaluation Report Format - have been published. Consequently, OIML Issuing Authorities may issue OIML Certificates for the relevant category from the date on which the Evaluation Report Format was published; this date is now given in the column entitled “Uploaded” on the Publications Page. Other information on the System, particularly concerning the rules and conditions for the application, issue, and use of OIML Certificates, may be found in OIML Publication B 3 OIML Certificate System for Measuring Instruments (Edition 2003, ex. P 1) and its Amendment (2006) which may be downloaded from the Publications page.
 
 The aim of the MAA is for the participants to accept and utilize MAA Evaluation Reports validated by an OIML MAA Certificate of Conformity. To this end, participants in the MAA are either Issuing Participants or Utilizing Participants.
 
@@ -298,13 +298,27 @@ OIML Systems Basic and MAA Certificates registered 2011.07–2011.09 Information
 
 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters intended for the metering of cold potable water R 49 (2006)
 
+For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
+
 - Issuing Authority / Autorité de délivrance Czech Metrology Institute (CMI), Czech Republic R049/2006-CZ1-2011.01 Magnetic Flow Meter - Type: Transmitter type 8732 and Flow Sensor types 8705 and 8711 Emerson Process Management/ Rosemount Flow Division, 12001 Technology Drive, US-553 44 MN Eden Prairie, United States
 
 - Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R049/2006-FR2-2009.01 Rev. 1 Water meters types 171 A and 171 B Hydrometer GmbH, Industriestrasse 13, DE-91522 Ansbach, Germany R049/2006-FR2-2011.04 Water meters ITRON type FLOSTAR TU1 65, 80, 100 & 150 Itron France, 11, Boulevard Pasteur, FR-67500 Haguenau, France
 
+- Issuing Authority / Autorité de délivrance Czech Metrology Institute (CMI), Czech Republic R085/2008-CZ1-2011.01 Magnetostrictive level gauge - Type: AMT (probe) / MASTER LEVEL AT06907 (console) Assytech S.r.l., Via Val d’Aosta 169, I-23018 Talamona (SO), Italy R085/2008-CZ1-2011.02 Magnetostrictive level gauge - Type: XMT (probe) / MAGLINK32 (console) Start Italiana srl., via Napoli 29A, I-20030 Bovisio Masciago (MB), Italy R085/2008-CZ1-2011.03 Magnetostrictive level gauge - Type: XMT-SI-485 / MAGLINK32 (console) Start Italiana srl., via Napoli 29A, I-20030 Bovisio Masciago (MB), Italy
+
+- Issuing Authority / Autorité de délivrance Slovak Legal Metrology (Banska Bystrica), Slovakia R117/1995-SK1-2011.01 Measurement Transducer (to be used as a part of LPG dispenser) - Type: PRIMA 2 A Mühendislik A.S., Kagithane Cad. N°: 2 Kagithane, 34400 Istanbul, Turkey 31 OIML Certificates, Issuing Authorities, Categories, Recipients:
+
+www.oiml.org
+
 - Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R049/2006-DE1-2007.03 Rev. 4 Water meter intended for the metering of cold potable water - Type: SM100VR, SM150VR Elster Metering Ltd., 130 Camford Way, Sundon Park, Luton LU3 3AN, Bedfordshire, United Kingdom R049/2006-DE1-2011.02 Water meter intended for the metering of cold potable water and hot water - Type: M200, M210, M210 genius Elster messtechnik GmbH, Otto-Hahn Strasse 25, DE-68623 Lampertheim, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic catchweighing instruments Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique R 51 (2006)
 
 - Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R051/2006-DE1-2007.07 Rev. 2 Automatic catchweighing instrument - Type: AB C Mettler-Toledo Garvens GmbH, Kampstr. 7, DE-31180 Giesen, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000)
+
+- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R076/1992-DE1-2007.08 Rev. 2 (MAA) Non-automatic price-computing weighing instrument for direct sales to the public - Type: BC II..
+
+- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R076/2006-DE1-2009.01 Rev. 2 Nonautomatic electromechanical weighing instrument - Type: MSX SARTORIUS Weighing Technology GmbH, Weender Landstrasse 94-108, DE-37075 Gottingen, Germany
+
+INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic level gauges for fixed storage tanks Jaugeurs automatiques pour les réservoirs de stockage fixes R 85 (2008)
 
 - Issuing Authority / Autorité de délivrance Dansk Elektronik, Lys & Akustik (DELTA), Denmark R060/2000-DK3-2011.01 Stainless steel, compression load cell with digital output - Type: TZD Societa Cooperativa Bilanciai s.r.l, Via S. Ferrari, 16, IT-41011 Campogalliano (Modena), Italy
 
@@ -316,31 +330,17 @@ INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters intended for the mete
 
 30 R060/2000-JP1-2010.16 Rev. 1 (MAA) DC002-10T, DC002-20T, DC002-25T, DC002-30T, DC002-40T, Minebea Co. Ltd., 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan R060/2000-JP1-2011.05 (MAA) LCM19K500, LCM19T001, LCM19T1,5, LCM19T002 A&D Company Ltd., 3-23-14 Higashi-Ikebukuro, Toshima-Ku, JP-170-0013 Tokyo, Japan R060/2000-JP1-2011.06 (MAA) DCC-20T, DCC11-24T, DCC11-36T Yamato Scale Co. Ltd., 5-22 Saenba-cho, JP-673-8688 Akashi, Hyogo, Japan R060/2000-JP1-2011.07 (MAA) Beam (shear) load cell - Type: C2T1-1T-M1 Minebea Co. Ltd., 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan R060/2000-JP1-2011.08 (MAA) DC003-10T, DC003-20T, DC003-30T, DC003-40T, KDC003-10T, KDC003-20T, KDC003-30T, KDC003-40T, Minebea Co. Ltd., 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Nonautomatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (1992), R 76-2 (1993)
 
+- Issuing Authority / Autorité de délivrance International Metrology Cooperation Office, National Metrology Institute of Japan (NMIJ) National Institute of Advanced Industrial Science and Technology (AIST), Japan R117/1995-JP1-2011.01 Fuel dispenser for motor vehicles, A series Tokico Technology Ltd., 3-9-27 Tsurumi Chuo, Tsurumi-ku, Yokohama City, Kanagawa, Japan
+
 - Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R076/1992-GB1-2011.01 Rev. 2 (MAA) XT Series, Models XT 100, XT 101, XT 200, XT 300, XT 400, XT 410 and XT 420 non-automatic weighing instruments Avery Berkel, Foundry Lane, Smethwick, West Midlands B66 2LP, United Kingdom R076/1992-GB1-2011.02 (MAA) PDI CAS Corporation, #19, Ganap-Ri, Gwangjuk-Myoun, Yangju-Si, KR-482-841 Kyunggi-Do, Korea (R.)
 
-- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R076/1992-DE1-2007.08 Rev. 2 (MAA) Non-automatic price-computing weighing instrument for direct sales to the public - Type: BC II..
+- Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R076/2006-GB1-2011.01 (MAA) OP-960+ Atrax Group (NZ) Ltd., 390 A Church Street, Penrose, Auckland, New Zealand
+
+- Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R085/2008-GB1-2011.01 AMETEK 7100 PSU Controller and AMETEK Petro-Stik probe Dem. G. Spyrides S.A., 24 Athinon Avenue, GR-10441 Athens, Greece INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Fuel dispensers for motor vehicles Distributeurs de carburant pour véhicules à moteur R 117 (1995) + R 118 (1995)
 
 Bizerba GmbH & Co. KG, Wilhelm-Kraut-Strasse 65, DE-72336 Balingen, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Non-automatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (2006), R 76-2 (2007)
 
 - Issuing Authority / Autorité de délivrance Dansk Elektronik, Lys & Akustik (DELTA), Denmark R076/2006-DK3-2011.06 Non-automatic weighing instrument - Type: FT-11 / FT-11D / FT-12 / FT-13 / FT-15 / FT-15D / FT-16 / FT-16D Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany
-
-- Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R076/2006-GB1-2011.01 (MAA) OP-960+ Atrax Group (NZ) Ltd., 390 A Church Street, Penrose, Auckland, New Zealand
-
-- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R076/2006-DE1-2009.01 Rev. 2 Nonautomatic electromechanical weighing instrument - Type: MSX SARTORIUS Weighing Technology GmbH, Weender Landstrasse 94-108, DE-37075 Gottingen, Germany
-
-INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic level gauges for fixed storage tanks Jaugeurs automatiques pour les réservoirs de stockage fixes R 85 (2008)
-
-- Issuing Authority / Autorité de délivrance Czech Metrology Institute (CMI), Czech Republic R085/2008-CZ1-2011.01 Magnetostrictive level gauge - Type: AMT (probe) / MASTER LEVEL AT06907 (console) Assytech S.r.l., Via Val d’Aosta 169, I-23018 Talamona (SO), Italy R085/2008-CZ1-2011.02 Magnetostrictive level gauge - Type: XMT (probe) / MAGLINK32 (console) Start Italiana srl., via Napoli 29A, I-20030 Bovisio Masciago (MB), Italy R085/2008-CZ1-2011.03 Magnetostrictive level gauge - Type: XMT-SI-485 / MAGLINK32 (console) Start Italiana srl., via Napoli 29A, I-20030 Bovisio Masciago (MB), Italy
-
-- Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R085/2008-GB1-2011.01 AMETEK 7100 PSU Controller and AMETEK Petro-Stik probe Dem. G. Spyrides S.A., 24 Athinon Avenue, GR-10441 Athens, Greece INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Fuel dispensers for motor vehicles Distributeurs de carburant pour véhicules à moteur R 117 (1995) + R 118 (1995)
-
-- Issuing Authority / Autorité de délivrance International Metrology Cooperation Office, National Metrology Institute of Japan (NMIJ) National Institute of Advanced Industrial Science and Technology (AIST), Japan R117/1995-JP1-2011.01 Fuel dispenser for motor vehicles, A series Tokico Technology Ltd., 3-9-27 Tsurumi Chuo, Tsurumi-ku, Yokohama City, Kanagawa, Japan
-
-- Issuing Authority / Autorité de délivrance Slovak Legal Metrology (Banska Bystrica), Slovakia R117/1995-SK1-2011.01 Measurement Transducer (to be used as a part of LPG dispenser) - Type: PRIMA 2 A Mühendislik A.S., Kagithane Cad. N°: 2 Kagithane, 34400 Istanbul, Turkey 31 OIML Certificates, Issuing Authorities, Categories, Recipients:
-
-www.oiml.org
-
-u p d a t e OIML CERTIFICATE SYSTEM List of OIML Issuing Authorities The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin. For more details, please refer to our web site: www.oiml.org/certificates. There are no changes since the last issue of the Bulletin. 3 2 O I M L B U L L E T I N V O L U M E L I I • N U M B E R 4 • O C T O B E R 2 0 1 1
 
 33 A meeting of OIML TC 12 was held in London on 22–24 June 2011, hosted by the NMO (United Kingdom). The purpose of the meeting was to discuss the 5th Committee Draft (5CD) for the revision of OIML R 46 Active electrical energy meters.
 
@@ -366,27 +366,17 @@ There are several definitions related to current used in R 46. In order of decre
 
 However, the requirements in the 5CD set fixed ratios for Imin and Ist relative to Itr . The USA raised concerns over this parameterisation, arguing that ANSI meters may perform within the maximum permissible errors over the entire current range, but would fail against R 46 because of the way the current is parameterised. To resolve this, it was agreed to modify Tables 1 and 2 to firstly remove the fixed ratios, and secondly to parameterise relative to Imax.
 
-## 3 Poly-phase measurement
-
-Following a comment by Austria, it was agreed to remove a sentence stating that for poly-phase meters, the mean flow shall be over the sum of all phases. This is because mean flow may be defined differently where flow is recorded for individual phases or directions of flow.
-
 ## 4 Maximum permissible errors
 
 The maximum permissible errors (mpe) in Table 2 were specified slightly differently over different current ranges. It was proposed to extend the table to explicitly state maximum permissible errors for unity and nonunity power factors separately. This was agreed and values were proposed and agreed upon by all present.
 
+## 3 Poly-phase measurement
+
+Following a comment by Austria, it was agreed to remove a sentence stating that for poly-phase meters, the mean flow shall be over the sum of all phases. This is because mean flow may be defined differently where flow is recorded for individual phases or directions of flow.
+
 ## 5 Disturbances
 
 Some of the limits of error shift for disturbances were given as 1/10 base maximum permissible error. The USA commented that this is difficult to assess in practice particularly for class C and D meters where this MEETING REPORT OIML TC 12 Instruments for measuring electrical quantities 22–24 June 2011 London, United Kingdom DR. PHILLIP MITCHELL, NMI Australia
-
-The software requirements are largely based on OIML D 31, but the section on software updates had not been included. It was suggested by France that these requirements should be added. France produced draft text based on OIML D 31 and it was agreed that the text would be included.
-
-## 8 Testability
-
-It was suggested by France that additional requirements should be added for the wavelength and strength of test pulse outputs to avoid issues that have been encountered in reliably sensing the pulses. France proposed requirements based on IEC 62052.11 (EN 50470-01). The USA also provided draft ANSI requirements. Both were considered, but the IEC requirements were deemed simpler, and so it was agreed to include them.
-
-## 9 Durability
-
-The durability test (based on draft IEC 62059-32-1) was considered by some to be quite onerous (1000 hours) and also not suitable for ANSI meters given their high maximum current values. It was agreed to remove the test procedure and replace it with: “The test procedure for durability shall be taken from either IEC or ANSI standards for durability of electricity meters.”
 
 corresponds to 0.05 % and 0.02 %. Furthermore, an imbalance was recognised by Japan in some tests, where a factor of 1/10 was applied for classes A and B, and 1/2 for classes C & D, because the actual limit was tighter for class B than class C.
 
@@ -402,15 +392,19 @@ There was also agreement with the Canadian suggestion to add requirements for mu
 
 There are several references to authorised personnel, so following a Canadian proposal it was agreed to state that levels of authorised access shall be determined by the national authority.
 
+The software requirements are largely based on OIML D 31, but the section on software updates had not been included. It was suggested by France that these requirements should be added. France produced draft text based on OIML D 31 and it was agreed that the text would be included.
+
+## 8 Testability
+
+It was suggested by France that additional requirements should be added for the wavelength and strength of test pulse outputs to avoid issues that have been encountered in reliably sensing the pulses. France proposed requirements based on IEC 62052.11 (EN 50470-01). The USA also provided draft ANSI requirements. Both were considered, but the IEC requirements were deemed simpler, and so it was agreed to include them.
+
+## 9 Durability
+
+The durability test (based on draft IEC 62059-32-1) was considered by some to be quite onerous (1000 hours) and also not suitable for ANSI meters given their high maximum current values. It was agreed to remove the test procedure and replace it with: “The test procedure for durability shall be taken from either IEC or ANSI standards for durability of electricity meters.”
+
 Participants attending the OIML TC 12 meeting
 
 ![](../figures/fig-p035-01.png)
-
-## 12 Impulse voltage test
-
-For the impulse voltage test, multiple test voltages are specified for different rated systems voltages. A source energy of 10 J is also specified, and it was agreed that this is an important parameter to retain, so a source series impedance is not specified. Given the need for different test setups in each case, it was agreed that reference to IEC 61000-4-5 is not always appropriate and should be removed.
-
-Concluding remarks The Secretariat would like to thank all the participants for the high level of cooperation and technical expertise provided during the meeting. It believes that the text is now essentially complete, although further work may be needed in future to address issues not included in the draft such as the use of modular meters and current and voltage transformers. It is planned to circulate a 6th Committee Draft for voting prior to proceeding to Draft Recommendation status.
 
 ## 10 Validation procedures
 
@@ -420,9 +414,17 @@ Validation procedures based on OIML D 31 have been included in this Committee Dr
 
 An Austrian comment on the verification test for checking the starting current led to discussions about how long to wait to see if the meter has started. Austria provided a formula and test procedure which it was agreed would be added.
 
-36 A meeting of OIML TC 5/SC 1 Environmental conditions took place in Utrecht, the Netherlands, on 27 and 28 June 2011, in conjunction with a meeting of the CIML Presidential Council and the first OIML Seminar on Conformity to Type. The meeting discussed the most important topics from the comments received on the first Committee Draft (1 CD) of the revision of OIML D 11:2004 General requirements for electronic measuring instruments.
+## 12 Impulse voltage test
+
+For the impulse voltage test, multiple test voltages are specified for different rated systems voltages. A source energy of 10 J is also specified, and it was agreed that this is an important parameter to retain, so a source series impedance is not specified. Given the need for different test setups in each case, it was agreed that reference to IEC 61000-4-5 is not always appropriate and should be removed.
+
+Concluding remarks The Secretariat would like to thank all the participants for the high level of cooperation and technical expertise provided during the meeting. It believes that the text is now essentially complete, although further work may be needed in future to address issues not included in the draft such as the use of modular meters and current and voltage transformers. It is planned to circulate a 6th Committee Draft for voting prior to proceeding to Draft Recommendation status.
+
+MEETING REPORT OIML TC 5/SC 1 Environmental conditions 27–28 June 2011 Centraal Museum, Utrecht, The Netherlands GEORGE TEUNISSE, OIML TC 5/SC 1 Secretariat
 
 Revision of OIML D 11 OIML D 11 is a horizontal document, which serves as a tutorial and catalog to support OIML Technical Committees and Subcommittees in selecting the appropriate environmental immunity requirements for measuring instruments and related harmonized test methods simulating environmental influences. Since the publication of the current version in 2004, the world has experienced significant innovations in wireless and wire-bound communication technology. International standards laying down requirements and test methods to prevent mutual incompatibility or interference between instruments have been amended or further developed since then. This is one of the reasons why the CIML approved the revision of OIML D 11:2004 at its meeting in 2008 in Sydney.
+
+36 A meeting of OIML TC 5/SC 1 Environmental conditions took place in Utrecht, the Netherlands, on 27 and 28 June 2011, in conjunction with a meeting of the CIML Presidential Council and the first OIML Seminar on Conformity to Type. The meeting discussed the most important topics from the comments received on the first Committee Draft (1 CD) of the revision of OIML D 11:2004 General requirements for electronic measuring instruments.
 
 Moreover, it was decided at that CIML Meeting to widen the scope of the Document. The new scope covers the requirements and tests concerning the exposure of all kinds of measuring instruments (electronic as well as non-electronic) to environmental quantities.
 
@@ -439,8 +441,6 @@ Today’s mains power supply voltages suffer disturbances caused by analog and d
 In international standardization there is a focus on developing standardized test methods for the simulation of this kind of disturbance. As soon as such methods have sufficiently matured, the appropriate requirements and tests should be included in OIML D 11 because many types of measuring instruments may be affected. This is particularly true for electrical energy meters which have the most direct connection to the mains and therefore need to be immune to such phenomena.
 
 The views of the participants in the TC 5/SC 1 meeting were quite diverse concerning the level of immunity against the influence of electromagnetic fields produced by mobile phones. Dr. Thorsten Schrader (PTB, Germany) presented test results on the susceptibility of on-site weigh bridges and the further approach to this subject in Germany. This served as a good starting point for the discussion, after which a widely supported compromise was reached.
-
-MEETING REPORT OIML TC 5/SC 1 Environmental conditions 27–28 June 2011 Centraal Museum, Utrecht, The Netherlands GEORGE TEUNISSE, OIML TC 5/SC 1 Secretariat
 
 It is the intention of the Secretariat to produce the
 

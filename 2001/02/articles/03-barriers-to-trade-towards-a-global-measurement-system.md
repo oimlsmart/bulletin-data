@@ -175,6 +175,8 @@ It was, therefore, important as a result of the broad experience gained over the
 
 The revision of ISO/IEC Guide 25, which describes the requirements for laboratory competence, was also of significance in this context. The conclusions drawn from the experience gained and the results of extensive discussions were taken into account when ISO/IEC 17025:1999 General requirements for the competence of testing and calibration laboratories was drawn up, a standard jointly issued by the International Organization for Standardization (ISO) and the International Electrotechnical Commission (IEC). CEN and CENELEC, the European standardization organizations, have taken over the exact wording of this fundamental standard in the European Standard EN ISO/IEC 17025:2000 [7]. Any laboratory in the world which meets the requirements of this standard can therefore be regarded as competent to produce results which are well founded from a technical viewpoint.
 
+[7] EN ISO/IEC 17025:2000: General requirements for the competence of testing and calibration laboratories
+
 ## 3 Activities of international organizations
 
 for metrology and accreditation
@@ -212,6 +214,10 @@ The main tasks to which ILAC devoted itself in this context were the following:
 - Laboratory inter-comparisons
 
 - Quality system
+
+- Quality-system
+
+Problems
 
 - Accreditation/self-declaration
 
@@ -283,6 +289,20 @@ system The development of a global measurement system will be the challenge per 
 
 Principles
 
+- Metrological traceability
+
+- Estimation of measurement uncertainty
+
+- Interlaboratory comparisons
+
+## 5 Proof of competence
+
+- No interest for economic political reasons
+
+- Financial reasons for NMI’s issuing authorities Fig. 5 Towards a global measurement system
+
+![](../figures/fig-p015-01.png)
+
 Mutual confidence is to be established by:
 
 - metrological traceability, vertically from the NMI to the customer, and horizontally between NMIs and calibration/testing laboratories at the different levels;
@@ -331,8 +351,6 @@ In this connection it must be kept in mind that:
 
 [6] Mars Climate Orbiter Mishap: Investigation Board. Phase I Report, November 10, 1999
 
-[7] EN ISO/IEC 17025:2000: General requirements for the competence of testing and calibration laboratories
-
 [8] Guide to the Expression of Uncertainty in Measurement (GUM), BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML.
 
 ISO, Geneva, Corrected & reprinted 1995
@@ -342,21 +360,3 @@ ISO, Geneva, Corrected & reprinted 1995
 [10] Mutual acceptance arrangement on OIML type evaluations, 7th draft, October 2000
 
 [11] ILAC Mutual Recognition Arrangement, signed in Washington, DC, USA on 2 November 2000 (see www.ilac.org) Obtain mutual confidence by
-
-- Metrological traceability
-
-- Estimation of measurement uncertainty
-
-- Interlaboratory comparisons
-
-- Quality-system
-
-## 5 Proof of competence
-
-Problems
-
-- No interest for economic political reasons
-
-- Financial reasons for NMI’s issuing authorities Fig. 5 Towards a global measurement system
-
-![](../figures/fig-p015-01.png)

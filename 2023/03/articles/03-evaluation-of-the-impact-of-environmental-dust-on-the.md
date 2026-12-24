@@ -70,7 +70,19 @@ Throughout this optical characterization, the actual quantity of light that will
 
 Thermal measurements help to understand the accumulation of heat over a prolonged time. The positioning frame creates a gap between the soiled coupon and the solar cell modules. The importance of the gap is to avoid contact where undisturbed soil might be affected and to create the conductive heat transfer effect through the blocked air. Figure 2 shows the thermal characterisation for one solar cell using two thermocouples. One was on the back of the solar cell and the other for the ambient temperature, where a. is for the clean glass coupon, b. for the soiled coupon A, c. for the soiled coupon B, and d. for the soiled coupon C. It is clear from the figure that the temperature measured at the beginning of the experiment for all cases was around 25 °C. The solar cell started to absorb the sunlight and generate current and it can be noticed that the solar cell conditions. This type of glass is optically excellent, with a transmittance percentage of about 90 % over a wavelength range between 200 – 2000 nm and an excellent operating temperature up to 200 °C, which is compatible with the Sylgard 184 operating temperature.
 
+Figure 2: Thermal characterisation for one solar cell using two thermocouples
+
+Meanwhile, for soiled coupons b, c and d the cell temperature reached 45 °C after 23, 27 and 28 min respectively. This indicates that dust increases the electrical resistance of the cell and consequently lowers the generated current.
+
+## 6 Conclusion
+
+The impact of dust in the environment on the optical and thermal performance of polycrystalline Si solar cells was investigated, and the actual quantity of light that will pass through soiled coupons was determined.
+
+A spectrophotometer was used to examine three soiled coupons by measuring the transmittance T, A and R.
+
 Coupon C showed T of 78 %, R of 22 %, and A of zero value.
+
+Clearly, the clean coupon represents the highest T value of 92 % and the lowest R of 12 %. Coupon A displayed a T of 77 %, R of 20 %, and an A of almost zero value. On the other hand, coupon B exhibited the highest T of 82 %, the lowest R of 18 %, and an A of zero value, among other soiled coupons. Coupon C showed a T of 78 %, an R of 22 %, and an A of zero value. All the values presented are for the wavelength range between 300 and 1200 nm on average. The thermal measurements are used to comprehend the buildup of heat over an extended period. The observed temperature of clean glass is lower than the temperature of the soiled coupon by 17.2 %, 15.7 %, and 14 % for coupons A, B, and C respectively. This means that the dust adversely affects the current generation of the cell.
 
 ## 7 References
 
@@ -95,15 +107,3 @@ doi:10.1016/j.solener.2019.08.079.
 doi:10.1016/j.rser.2017.0.
 
 temperature (blue line) reached 40 °C after 35 min.
-
-Meanwhile, for soiled coupons b, c and d the cell temperature reached 45 °C after 23, 27 and 28 min respectively. This indicates that dust increases the electrical resistance of the cell and consequently lowers the generated current.
-
-## 6 Conclusion
-
-The impact of dust in the environment on the optical and thermal performance of polycrystalline Si solar cells was investigated, and the actual quantity of light that will pass through soiled coupons was determined.
-
-A spectrophotometer was used to examine three soiled coupons by measuring the transmittance T, A and R.
-
-Clearly, the clean coupon represents the highest T value of 92 % and the lowest R of 12 %. Coupon A displayed a T of 77 %, R of 20 %, and an A of almost zero value. On the other hand, coupon B exhibited the highest T of 82 %, the lowest R of 18 %, and an A of zero value, among other soiled coupons. Coupon C showed a T of 78 %, an R of 22 %, and an A of zero value. All the values presented are for the wavelength range between 300 and 1200 nm on average. The thermal measurements are used to comprehend the buildup of heat over an extended period. The observed temperature of clean glass is lower than the temperature of the soiled coupon by 17.2 %, 15.7 %, and 14 % for coupons A, B, and C respectively. This means that the dust adversely affects the current generation of the cell.
-
-Figure 2: Thermal characterisation for one solar cell using two thermocouples

@@ -76,6 +76,8 @@ The CGPM receives the report of the CIPM on work accomplished; it discusses and 
 
 The International System of Units (SI) brochure [12] is the essential reference for all those who wish to use the SI correctly. It contains the official definitions of the base units of the SI, and all the decisions of the CIPM and CGPM related to the SI, its formalism and use. The brochure is periodically updated after detailed discussion by the CC for Units (CCU).
 
+[12] The International System of Units (SI).
+
 The CIPM MRA is a response to a growing need for an open, transparent and comprehensive scheme to give users reliable quantitative information on the comparability of national metrology services and to provide the technical basis for wider agreements negotiated for international trade, commerce and regulatory affairs.
 
 The CIPM has set up a number of CCs, which bring together the world’s experts in their specified fields as advisers on scientific and technical matters. Among the tasks of these CCs are the detailed considerations of advances in physics that directly influence metrology, the preparation of recommendations for discussion at the CIPM, the identification, planning and execution of key comparisons of national measurement standards, UKRAINE Metrological activities between the TCs of the OIML and other International Organizations OLEH VELYCHKO Director of the Institute of State Enterprise “Ukrmetrteststandard”, Kyiv, Ukraine TETYANA GORDIYENKO Head of Department of State Enterprise “UkrSREC”, Kyiv, Ukraine
@@ -87,6 +89,8 @@ and the provision of advice to the CIPM on the scientific work in the laboratori
 Organizations for Standardization in the field of metrology
 
 The International Organization for Standardization (ISO) is a non-governmental organization and one of the world’s foremost developers of voluntary technical standards. The ISO Central Secretariat manages an international standardization system, prepares, produces and disseminates international standards and standards-related documents. These services include coordination of the standards development program, administration of voting on draft standards, the final editing and publication of standards, and information, communication and public relations [7].
+
+[7] www.iso.org. International Organization for Standardization (ISO)
 
 The Technical Management Board (TMB) is an ISO body which develops standards or guides on all matters concerning the organization, coordination, strategic planning, and programming of the technical work of ISO including the establishment and dissolution of technical committees (TCs), particularly in the field of metrology.
 
@@ -128,43 +132,13 @@ The JCGM has responsibility for the Guide to the Expression of Uncertainty in Me
 
 ## 4 Harmonization of Ukrainian National
 
+[11] OIML V2-200:2007. International vocabulary of metrology - Basic and general concepts and associated terms
+
 Standards with OIML Publications and ISO/IEC Standards and Guides The general structure of OIML publications and the corresponding harmonization of national standards of Ukraine (DSTU OIML) is given in Table 1 [1–5].
 
 Developing and publishing joint international standards and guides are an important element of the activity of international organizations for standardization. International Standard ISO/IEC 17025 “General requirements for the competence of testing and calibration laboratories” and international Guide ISO/IEC Guide 43 “Proficiency testing by interlaboratory comparisons” (two parts), ISO/IEC Guide 2 “Standardization and related activities” establish requirements for quality systems, especially for NMIs, and requirements for the accreditation of independent laboratories, especially calibration laboratories.
 
 The structure of the ISO and IEC standards developed by ISO and IEC TCs, and of the national standards of Ukraine (DSTU ISO or DSTU IEC) in the
-
-## References
-
-[1] www.oiml.org. International Organization of Legal Metrology (OIML)
-
-[2] O. Velychko: Metrological activity in Ukraine.
-
-pp. 36–41
-
-[3] O. Velychko: Harmonization of the legislative acts and normative documents on metrology in Ukraine. OIML Bulletin, Vol. XLI, Number 2, April 2000, pp. 19–24
-
-[4] O. Velychko, T. Gordiyenko: Implementation of the European Directive on Measurement Instruments in Ukraine. OIML Bulletin, Vol. LI, Number 2, April 2010, pp. 23–29
-
-[5] O. Velychko: The optimization of multifunctional national metrological systems. OIML Bulletin, Vol.
-
-LI, Number 3, July 2010, pp. 11–16
-
-[6] www.bipm.org. International Bureau of Weights and Measures (BIPM)
-
-[7] www.iso.org. International Organization for Standardization (ISO)
-
-[8] www.iec.org. International Electrotechnical Commission (IEC)
-
-[9] International Classification for Standards (ICS). Fifth edition, ISO, 2001
-
-[10] OIML G-100:2008. Evaluation of measurement data - Guide to the expression of uncertainty in measurement
-
-[11] OIML V2-200:2007. International vocabulary of metrology - Basic and general concepts and associated terms
-
-[12] The International System of Units (SI).
-
-http://www.bipm.org/en/si/si_brochure/ field of metrology are given in Table 2 [1–8] by ICS code [9]: 01.060 “Quantities and units”; 17 “Metrology and measurement. Physical phenomena”; 25.040.40 “Industrial process measurement and control” and 71.040 “Analytical chemistry”. In total there are 541/174 ISO/IEC (respectively) standards in the field of metrology. DSTU ISO or DSTU IEC standards that were modified are marked as MOD (* in Table 2).
 
 ## 5 Conclusion and summary
 
@@ -174,8 +148,34 @@ The following are the conclusions obtained from the investigation:
 
 (2) Being a member of the OIML, ISO and the IEC enables legal metrology departments and NMIs to regularly receive international Documents, Recommendations and Standards and to use them to harmonize Ukrainian national standards in the field of metrology.
 
+## References
+
+[1] www.oiml.org. International Organization of Legal Metrology (OIML)
+
+[2] O. Velychko: Metrological activity in Ukraine.
+
+pp. 36–41
+
+[4] O. Velychko, T. Gordiyenko: Implementation of the European Directive on Measurement Instruments in Ukraine. OIML Bulletin, Vol. LI, Number 2, April 2010, pp. 23–29
+
+[3] O. Velychko: Harmonization of the legislative acts and normative documents on metrology in Ukraine. OIML Bulletin, Vol. XLI, Number 2, April 2000, pp. 19–24
+
+[5] O. Velychko: The optimization of multifunctional national metrological systems. OIML Bulletin, Vol.
+
+LI, Number 3, July 2010, pp. 11–16
+
+[6] www.bipm.org. International Bureau of Weights and Measures (BIPM)
+
+[8] www.iec.org. International Electrotechnical Commission (IEC)
+
+[9] International Classification for Standards (ICS). Fifth edition, ISO, 2001
+
+http://www.bipm.org/en/si/si_brochure/ field of metrology are given in Table 2 [1–8] by ICS code [9]: 01.060 “Quantities and units”; 17 “Metrology and measurement. Physical phenomena”; 25.040.40 “Industrial process measurement and control” and 71.040 “Analytical chemistry”. In total there are 541/174 ISO/IEC (respectively) standards in the field of metrology. DSTU ISO or DSTU IEC standards that were modified are marked as MOD (* in Table 2).
+
 The Authors Oleh Velychko, Director of Institute of State Enterprise “Ukrmetrteststandard”, Kyiv, Ukraine Tetyana Gordiyenko, Head of Department of State Enterprise “UkrSREC”, Kyiv, Ukraine
 
 ![](../figures/fig-p019-01.png)
 
 ![](../figures/fig-p019-02.png)
+
+[10] OIML G-100:2008. Evaluation of measurement data - Guide to the expression of uncertainty in measurement

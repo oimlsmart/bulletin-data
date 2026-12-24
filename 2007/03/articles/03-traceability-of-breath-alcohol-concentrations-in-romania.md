@@ -238,23 +238,7 @@ C0 Conventional true value of alcohol concentration, mg/L Ci Prepared alcohol co
 
 The differences between the desired and the prepared concentrations are very small; this means that from the theoretical and practical point of view the INM laboratory is prepared to ensure traceability to the existing measuring analyzers of breath alcohol concentration.
 
-## References
-
 1. Guide to the expression of uncertainty in measurement (GUM), first edition, 1995, ISO, BIPM, IEC, IFCC, IUPAC, IUPAP, OIML (published by ISO)
-
-2. Eurachem/CITAC Guide, “Quantifying Uncertainty in Analytical Measurement”, 2nd edition 2000, Published by LGC, UK
-
-3. International Vocabulary of Basic and General Terms in Metrology (VIM), BIPM, IEC, IFCC, ISO, IUPAC, OIML. Published by ISO, Geneva, 2nd ed., 1993
-
-4. OIML R 126: “Evidential breath analyzers”, OIML, 1998
-
-5. DIN VDE 0405, “Determination of Breath Alcohol Concentration”, 1995
-
-6. A. Slemeyer, “A Depletion Compensated Wet Bath Simulator For Calibrating Evidential Breath Alcohol Analyzers”, University of Applied Science of Giessen
-
-7. A. Slemeyer, “Calibrating Gas Generator”, University of Applied Science of Giessen, 1998
-
-8. Johannes Lagois, Jürgen Sohège, “Breath Alcohol testing Dräger Alcotest 7410 Plus RS”, Dräger Review, 2003
 
 ## Conclusion
 
@@ -275,3 +259,19 @@ The results obtained show that the INM standards, prepared according to the Euro
 ![](../figures/fig-p021-01.png)
 
 ![](../figures/fig-p021-02.png)
+
+## References
+
+2. Eurachem/CITAC Guide, “Quantifying Uncertainty in Analytical Measurement”, 2nd edition 2000, Published by LGC, UK
+
+3. International Vocabulary of Basic and General Terms in Metrology (VIM), BIPM, IEC, IFCC, ISO, IUPAC, OIML. Published by ISO, Geneva, 2nd ed., 1993
+
+4. OIML R 126: “Evidential breath analyzers”, OIML, 1998
+
+5. DIN VDE 0405, “Determination of Breath Alcohol Concentration”, 1995
+
+6. A. Slemeyer, “A Depletion Compensated Wet Bath Simulator For Calibrating Evidential Breath Alcohol Analyzers”, University of Applied Science of Giessen
+
+7. A. Slemeyer, “Calibrating Gas Generator”, University of Applied Science of Giessen, 1998
+
+8. Johannes Lagois, Jürgen Sohège, “Breath Alcohol testing Dräger Alcotest 7410 Plus RS”, Dräger Review, 2003

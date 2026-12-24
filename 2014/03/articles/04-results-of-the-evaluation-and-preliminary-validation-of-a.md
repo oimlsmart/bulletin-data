@@ -387,28 +387,6 @@ The validation results show good uncertainty figures for LNG calibrations. The m
 
 The facility in the first place is designed to be operated as a primary standard generating traceable reference values for the near future planned mid-scale calibration facility for LNG meters. However, the facility could also be used for type evaluation of custody transfer LNG meters in the flow range of 0.5 to 4.5 kg/s (4 to 40 m3/h). Related to OIML R 117-1 (subclause 2.4), based on Class 1.5 meter validation, the claimed 0.15 % accuracy of this facility is by far within a 1/5 accuracy ratio requirement for test laboratories.
 
-## 7 References
-
-[1] E.W. Lemon, M.L. Huber, M.O McLinden: NIST Reference Fluid Thermodynamic and Transport Properties. Standard Reference Database 23, vers 9.0, 2010
-
-[2] Peter Lucas, Asaad Kenbar, Tore Mortensen:
-
-Coriolis Flow meters - Calibration approach for cryogenic applications, a report for EMRP ENG-03 Project, 2013
-
-[3] J.L. Scott, M.A. Lewis: Uncertainty Analysis of the NIST Nitrogen Flow Facility, National Institute of Standards and Technology Technical Note 1364;
-
-April 1994
-
-[4] T. Mortensen: Analysis of a method for LNG mass flow metering, Justervesenet at the LNG metrology conference, 17–18 October 2013, Delft
-
-[5] EMRP project website: www.lngmetrology.info
-
-[6] ISO 5167 2009: Measurement of fluid flow by means of pressure differential devices inserted in circular cross-section conduits running full.
-
-International Organization for Standardization, Geneva, Switzerland To contact the Authors:
-
-Mijndert van der Beek, Peter Lucas, Oswin Kerkhof VSL Dutch Metrology Institute Thijsseweg 11 2629 JA Delft The Netherlands MvdBeek@vsl.nl The calibration results of the four different Coriolis meters indicate that three out of four meters did not comply with the manufacturers’ accuracy claim of 0.3 % when these meters were calibrated in advance with water at ambient conditions.
-
 At present, the facility is disconnected and out of operation, in order to be connected to the planned small and mid scale facility at a later time.
 
 VSL has, as a national standards institute, not only a responsibility to metrology as a science but also to the origin of metrology, viz. the need of society for reliable and traceable measurements as a basis for fair trade, quality control and process metering. Development, continuity and stability of reference values are an important element in the function and service of a national metrology institute (NMI) to society.
@@ -434,3 +412,25 @@ Michael Lewis and Daniel Friend from NIST for discussions;
 Various manufacturers for offering their meters.
 
 This research was co-funded by the Dutch Ministry of Economic Affairs and through the European Metrology Research Programme (EMRP) which is jointly funded by the EMRP participating countries within EURAMET and the European Union.
+
+## 7 References
+
+[1] E.W. Lemon, M.L. Huber, M.O McLinden: NIST Reference Fluid Thermodynamic and Transport Properties. Standard Reference Database 23, vers 9.0, 2010
+
+[2] Peter Lucas, Asaad Kenbar, Tore Mortensen:
+
+Coriolis Flow meters - Calibration approach for cryogenic applications, a report for EMRP ENG-03 Project, 2013
+
+[3] J.L. Scott, M.A. Lewis: Uncertainty Analysis of the NIST Nitrogen Flow Facility, National Institute of Standards and Technology Technical Note 1364;
+
+April 1994
+
+[4] T. Mortensen: Analysis of a method for LNG mass flow metering, Justervesenet at the LNG metrology conference, 17–18 October 2013, Delft
+
+[5] EMRP project website: www.lngmetrology.info
+
+[6] ISO 5167 2009: Measurement of fluid flow by means of pressure differential devices inserted in circular cross-section conduits running full.
+
+International Organization for Standardization, Geneva, Switzerland To contact the Authors:
+
+Mijndert van der Beek, Peter Lucas, Oswin Kerkhof VSL Dutch Metrology Institute Thijsseweg 11 2629 JA Delft The Netherlands MvdBeek@vsl.nl The calibration results of the four different Coriolis meters indicate that three out of four meters did not comply with the manufacturers’ accuracy claim of 0.3 % when these meters were calibrated in advance with water at ambient conditions.

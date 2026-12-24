@@ -400,24 +400,6 @@ Fc = 2.773 sB 2 sW 2 V 9.160 23
 
 (28) By substituting that value in equation (23), the measurement process standard deviation can be calculated:
 
-## 1 Description of the method
-
-FUEL DISPENSERS An indirect gravimetric calibration technique for the verification of fuel dispenser narrow neck test measures GIUSEPPE ARDIMENTO, ROSARIO GAUDIOSI, SILVANA IOVIENO & LILIANA SMERALDO Weights and Measures Officers – Camera di Commercio Industria Artigianato e Agricoltura di Napoli MARCO DELL’ISOLA, GIORGIO FICCO, ANDREA FRATTOLILLO Dep. DIMSAT - University of Cassino Number of refuelling stations 590 Average number of fuel 4.1 dispensers per station Overall number of fuel dispensers 2419 existing in the jurisdiction territory Number of fuel dispensers verified 1094 in 2002 Validity period of fuel dispenser 2 years verification according to [1] Number of Weights and Measures Officers in force at the Legal 5 Metrology Authority of Naples Table 1 Automotive refuelling stations data
-
-## References
-
-[1] Decreto Ministeriale 28/03/2000 n. 182. “Regolamento recante modifiche ed integrazioni alla verificazione periodica degli strumenti metrici” – Official Journal of the Italian Republica No. 154/04-07-2000;
-
-[2] NIST Handbook 133. “Uniform Regulation for the Voluntary Registration of Servicepersons and Service Agencies for Commercial Weighing and measuring Devices” – 2000 Edition;
-
-[3] Decreto del Presidente della Repubblica 12/11/1958. n. 1215. “Modificazioni ed aggiunte al regolamento per la fabbricazione dei pesi, delle misure e degli strumenti per pesare e misurare approvato con Regio Decreto 12/06/1902. n. 226” – Official Journal of the Italian Republic No. 22/18-01-1959;
-
-[4] OIML, International Document D 28 “Conventional value of the result of weighing in air” (Revision of R 33), 2004;
-
-[5] European co-operation for Accreditation, “Expression of the Uncertainty in Calibration” – December 1999;
-
-[6] Murray Spiegel, “Statistics” – Mc Graw – Hill Editors;
-
 [7] M. Dell’Isola, A. Frattolillo, G. Ardimento, R.G. Gaudiosi, “Problematiche di verifica dei contatori di volume per liquidi diversi dall’acqua” – Proceedings of the 56th Annual Meeting of the Associazione Termotecnica Italiana” – 2001. (29) or, in absolute values, sp = 1.0 mL From the ANOVA analysis it can be deduced that a better uncertainty estimate for the calibration process is: and thus:
 
 U = 2 ⋅ uc = 4.4 mL
@@ -443,3 +425,21 @@ The authors would like to thank Dr. Giorgio Cignolo, volume calibration speciali
 ![](../figures/fig-p013-08.png)
 
 ![](../figures/fig-p013-09.png)
+
+## References
+
+[1] Decreto Ministeriale 28/03/2000 n. 182. “Regolamento recante modifiche ed integrazioni alla verificazione periodica degli strumenti metrici” – Official Journal of the Italian Republica No. 154/04-07-2000;
+
+[2] NIST Handbook 133. “Uniform Regulation for the Voluntary Registration of Servicepersons and Service Agencies for Commercial Weighing and measuring Devices” – 2000 Edition;
+
+[3] Decreto del Presidente della Repubblica 12/11/1958. n. 1215. “Modificazioni ed aggiunte al regolamento per la fabbricazione dei pesi, delle misure e degli strumenti per pesare e misurare approvato con Regio Decreto 12/06/1902. n. 226” – Official Journal of the Italian Republic No. 22/18-01-1959;
+
+[4] OIML, International Document D 28 “Conventional value of the result of weighing in air” (Revision of R 33), 2004;
+
+[5] European co-operation for Accreditation, “Expression of the Uncertainty in Calibration” – December 1999;
+
+[6] Murray Spiegel, “Statistics” – Mc Graw – Hill Editors;
+
+## 1 Description of the method
+
+FUEL DISPENSERS An indirect gravimetric calibration technique for the verification of fuel dispenser narrow neck test measures GIUSEPPE ARDIMENTO, ROSARIO GAUDIOSI, SILVANA IOVIENO & LILIANA SMERALDO Weights and Measures Officers – Camera di Commercio Industria Artigianato e Agricoltura di Napoli MARCO DELL’ISOLA, GIORGIO FICCO, ANDREA FRATTOLILLO Dep. DIMSAT - University of Cassino Number of refuelling stations 590 Average number of fuel 4.1 dispensers per station Overall number of fuel dispensers 2419 existing in the jurisdiction territory Number of fuel dispensers verified 1094 in 2002 Validity period of fuel dispenser 2 years verification according to [1] Number of Weights and Measures Officers in force at the Legal 5 Metrology Authority of Naples Table 1 Automotive refuelling stations data

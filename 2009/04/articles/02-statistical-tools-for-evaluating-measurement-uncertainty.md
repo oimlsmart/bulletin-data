@@ -74,6 +74,10 @@ source_pdf: oiml_bulletin_oct_2009.pdf
 series_continuation: false
 ---
 
+TEUVO LAMMI
+
+![](../figures/fig-p018-01.png)
+
 ## Summary
 
 In this study particular emphasis is laid on the use of statistical tools when measurement uncertainty is evaluated for a single measured value, an arithmetic mean, or for a sum of values, the individual uncertainties of which are known. The uncertainty evaluated is used to judge the quality of the measurement being investigated.
@@ -568,32 +572,6 @@ Motivation. For a certain f let f/(f + U) assume a ‘large’ value, i.e., U is
 
 According to 7.1 a) a good measurement is arrived at if its error is ≤ f and the corresponding ‘true’ error is likely to be ≤ f. To show the last-mentioned condition, use f/(f + U) (a random function because its variable U is random in its nature (3.2.2)) and the standard deviation sf/(f + U) of f/(f + U). An approximate formula of sf/(f + U) [4] and some example values of sf/(f + U) are given in Table 4 in the case where U assumes values close to its upper limit f, 1/2f or 1/3f in Class 1), 2) or 3) (22) respectively. b) The primary method to evaluate an uncertainty U is to determine the Type A and B variances explained in Section 3 and Notes of 5.1.2. U is then evaluated on the basis of these variances.
 
-Example: The calibration of two weights x1 and x2 of 50 kg is performed and the quality of this calibration is to be judged. Let the uncertainties U of the weights x1 and x2 be 460 mg and 1160 mg respectively and let the errors of x1 and x2 be ≤ f = 2500 mg (cf. 6.3.4; note that the weight x2 is not an OIML weight).
-
-Weight x1:
-
-Weight x2:
-
-f/(f + U) = 2500/(2500 + 460) = 0.84 and according to (22) the question is of Class 3). On the basis of b) the calibration is a good one.
-
-f/(f + U) = 2500/(2500 + 1160) = 0.68 and according to (22) the question is of Class 2). f/(f + U) – 2 sf/(f + U) = 0.68 – 2 × 0.044 = 0.59. Thus on the basis of c) the calibration is an almost good one.
-
-## References
-
-[1] “Guide to the Expression of Uncertainty in Measurement”, BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML. (1995 corrected and reprinted edition) 1992.
-
-[2] Casella, G & Berger, R.L: Statistical Inference, Duxbury Advanced Series. Second Edition, Thomson Learning, 2001.
-
-[3] Lindgren, B.W: Statistical Theory. Second Edition. Macmillan Publishing Co., INC. New York, 1968.
-
-(Variance of a Sum: § 2.3.4).
-
-[4] Hald, A: Statistical Theory with Engineering Applications, Wiley & Sons, Inc. London, 1952, printed by Toppan Company, LTD, Tokyo. (Test of significance of the correlation coefficient: §19.12; significant (partial) correlation coefficient: § 19.13 and § 20.1).
-
-[5] Lammi, T: Inferences based on the examination of statistical data. OIML Bulletin. Volume XLVII.
-
-Number 4 October 2006.
-
 ### 7.4.3 Use of f/(f + U) and f/(f + U) – 2sf/(f + U)
 
 a) On the basis of the value of f/(f + U) in (22) determine the quality class of the measurement.
@@ -612,6 +590,28 @@ c) If for a Class 2) measurement the value of f/(f + U) is &lt; 0.70 or f/(f + U
 
 d) If for a Class 1) measurement the value of f/(f + U) equals approximately the upper limit 0.67 for Class 1), then 0.67 inserted in 20) leads to 0.67 – 2 × 0.05 = 0.57. This 0.57 &gt; 0.5 is regarded as quite a large probability (7.4.1) and the measurement is regarded as an almost good one.
 
-TEUVO LAMMI
+Example: The calibration of two weights x1 and x2 of 50 kg is performed and the quality of this calibration is to be judged. Let the uncertainties U of the weights x1 and x2 be 460 mg and 1160 mg respectively and let the errors of x1 and x2 be ≤ f = 2500 mg (cf. 6.3.4; note that the weight x2 is not an OIML weight).
 
-![](../figures/fig-p018-01.png)
+Weight x1:
+
+Weight x2:
+
+f/(f + U) = 2500/(2500 + 460) = 0.84 and according to (22) the question is of Class 3). On the basis of b) the calibration is a good one.
+
+f/(f + U) = 2500/(2500 + 1160) = 0.68 and according to (22) the question is of Class 2). f/(f + U) – 2 sf/(f + U) = 0.68 – 2 × 0.044 = 0.59. Thus on the basis of c) the calibration is an almost good one.
+
+[1] “Guide to the Expression of Uncertainty in Measurement”, BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML. (1995 corrected and reprinted edition) 1992.
+
+## References
+
+[2] Casella, G & Berger, R.L: Statistical Inference, Duxbury Advanced Series. Second Edition, Thomson Learning, 2001.
+
+[3] Lindgren, B.W: Statistical Theory. Second Edition. Macmillan Publishing Co., INC. New York, 1968.
+
+(Variance of a Sum: § 2.3.4).
+
+[4] Hald, A: Statistical Theory with Engineering Applications, Wiley & Sons, Inc. London, 1952, printed by Toppan Company, LTD, Tokyo. (Test of significance of the correlation coefficient: §19.12; significant (partial) correlation coefficient: § 19.13 and § 20.1).
+
+[5] Lammi, T: Inferences based on the examination of statistical data. OIML Bulletin. Volume XLVII.
+
+Number 4 October 2006.

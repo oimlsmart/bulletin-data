@@ -270,18 +270,6 @@ the third aspect is that comparative tests may be useful for maintaining a once 
 
 The comparative examination of software has one significant advantage compared to other comparative examinations: there is no need for a unit under test to be transported from place to place. Certainly, each participant needs to have one sample instrument with embedded software, but the unit under test is the software so it is permitted to use copies of the instrument without impairing the test results. Consequently, all the participating laboratories may perform the work simultaneously and the duration of the comparison is significantly shorter than, for example, key comparisons. Well prepared documentation is essential for the quality of the examination and particularly for the comparison.
 
-Author details Tanasko Tasic´, METREL d.d.3, Slovenia:
-
-Head of the Testing Laboratory for Measuring and Regulation Equipment (tanasko.tasic@metrel.si) Dieter Richter, PTB, Germany:
-
-Head of the Department for Metrological Information Technology (dieter.richter@ptb.de) Ulrich Grottker, PTB, Germany:
-
-Head of the Working Group for IT in Legal Metrology (ulrich.grottker@ptb.de) Paul Kok, NMi, The Netherlands:
-
-Senior Scientist in the Field of Electronics with special expertise in weighing and traffic measuring instruments (pkok@nmi.nl) Christoph Rahm, Landys+Gyr, Switzerland:
-
-Head of Application Technology Department (christoph.rahm@landisgyr.com) covered a small portion of the Guide. The restriction applies both to the set of requirements and to the risk classes. In particular, more complex IT configurations were not included. It is considered as extremely beneficial to repeat such comparative tests with other measuring instruments in order to increase the coverage of the Guide. In practice, a comparison of software tests is hardly possible since there is no identical software tested by different notified bodies.
-
 ## References
 
 [1] Tanasko Tasic, Ulrich Grottker: An overview of guidance documents for software in metrological applications, Computer, Standards & Interfaces, 28,3, 256-269, 2006.
@@ -296,7 +284,20 @@ Head of Application Technology Department (christoph.rahm@landisgyr.com) covered
 
 [6] ISO/IEC GUIDE 43-1,2: Proficiency testing by interlaboratory comparisons, 1997.
 
+Author details Tanasko Tasic´, METREL d.d.3, Slovenia:
+
+Head of the Testing Laboratory for Measuring and Regulation Equipment (tanasko.tasic@metrel.si) Dieter Richter, PTB, Germany:
+
+Head of the Department for Metrological Information Technology (dieter.richter@ptb.de) Ulrich Grottker, PTB, Germany:
+
+Head of the Working Group for IT in Legal Metrology (ulrich.grottker@ptb.de) Paul Kok, NMi, The Netherlands:
+
+Senior Scientist in the Field of Electronics with special expertise in weighing and traffic measuring instruments (pkok@nmi.nl) Christoph Rahm, Landys+Gyr, Switzerland:
+
+Head of Application Technology Department (christoph.rahm@landisgyr.com) covered a small portion of the Guide. The restriction applies both to the set of requirements and to the risk classes. In particular, more complex IT configurations were not included. It is considered as extremely beneficial to repeat such comparative tests with other measuring instruments in order to increase the coverage of the Guide. In practice, a comparison of software tests is hardly possible since there is no identical software tested by different notified bodies.
+
 ## 3 The work described in this article was performed during the
+
 author’s employment in the Metrology Institute of the Republic of Slovenia (MIRS)
 ![](../figures/fig-p028-01.png)
 ![](../figures/fig-p028-02.png)

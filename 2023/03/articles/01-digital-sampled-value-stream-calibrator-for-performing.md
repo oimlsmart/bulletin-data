@@ -140,12 +140,6 @@ When creating a typical scenario for calibration (verification), it is necessary
 
 The calibrator allows tracking of which signal is currently being played in the scenario by counting the remaining playback time. The script itself can be edited and calibrations can be removed from the list. The number of scenarios created is unlimited, allowing the creation of an extensive database of scenarios for the calibration (verification) of measuring instruments. From the tested intelligent device, the software “Module for automatic test start and comparison module” based on “MMS” receives the calculated RMS values of currents, voltages, capacities, and frequencies, as well as the electric energy values according to the IEC 61850-8-1 (MMS) protocol. Based on the data received, the software compares the generated data and the data from the device. When the device is turned on, the software checksum and the license key of the external generation module are checked. Upon successful launch, the interface module is triggered.
 
-## 5 Bibliography
-
-[1] IEC 61850 Communication Networks and Systems in Substations
-
-[2] IEC 61850-9-2 Communication Networks and Systems in Substations – Part 9-2: Specific Communication Service Mapping (SCSM) – Sampled values over ISO/IEC 8802-3
-
 ## 4 Practical application
 
 For the onsite metrological practical application of the DS equipment, a mobile reference complex was developed and manufactured, shown in Figure 3.
@@ -153,3 +147,9 @@ For the onsite metrological practical application of the DS equipment, a mobile 
 The SV-stream calibrator is installed inside the trailer next to the operator’s workplace and is connected to the IEC 61850 DS bus via a switchboard (Figure 4). First the SV data stream parameters are entered into the calibrator, then a calibrated signal from the script library is sent to the digital measuring instrument under test.
 
 For verification (calibration) of the backup measuring instruments at the DS, it is possible to carry out work both inside the trailer and directly inside the laboratory, since the reference equipment is portable. - Figure 3: Mobile reference complex (external view) Figure 4: Operator’s workplace (interior view)
+
+## 5 Bibliography
+
+[1] IEC 61850 Communication Networks and Systems in Substations
+
+[2] IEC 61850-9-2 Communication Networks and Systems in Substations – Part 9-2: Specific Communication Service Mapping (SCSM) – Sampled values over ISO/IEC 8802-3

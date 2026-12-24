@@ -424,6 +424,18 @@ DE standardized swirl generator according to [3] RK double bend out of plane ung
 
 ![](../figures/fig-p014-02.png)
 
+## 6 Conclusions
+
+Laser optical methods allow studies of flow conditions in pipes as well as inside flowrate measuring devices.
+
+It is possible to define dimensionless parameters characterizing the flow under several metrologically interesting aspects.
+
+It is possible to find acceptance criteria of these parameters providing a “non-disturbed”, i.e. a not significantly changed, behavior of a flowrate measuring device.
+
+## Acknowledgements
+
+The author would like to thank Dr. Ulrich Müller (OPTOLUTION Inc., Switzerland) and Dr. Michael Dues (ILA Inc., Germany) for their continuous, highly competent support during each stage of applying and modifying the LDA unit. Thanks are also expressed to Andreas Hein, Torsten Jahn and Ulrich Jakubczyk for their careful, exact and diligent completion of the comprehensive experimental and technical work. -
+
 ## 7 References
 
 [1] Adunka, F.: Installation effects at water and heat meters. Proc. 2nd Middle-East Conference Bahrain, 2004
@@ -431,6 +443,8 @@ DE standardized swirl generator according to [3] RK double bend out of plane ung
 [2] Wendt, G.: Einfluss des Strömungsprofils auf das Messverhalten von Wasser- und Wärmezählern.
 
 PTB-Bericht PTB-MA-79, 2007, pp. 25-41
+
+PTB-Bericht PTB-MA-79, 2006, pp. 43-74
 
 [3] OIML R 49 (2013) Water meters for cold potable water and hot water.
 
@@ -450,8 +464,6 @@ Baumann, H.: Richtlinie zur strömungstechnischen Validierung von Kalibrier-Prü
 
 [6] Dues, M.; Müller, U.: Messtechnische Erfassung des Strömungsprofils – Kennzahlen zur Charakterisierung der Strömungsbedingungen.
 
-PTB-Bericht PTB-MA-79, 2006, pp. 43-74
-
 [7] Gersten, K.; Herwig, G.: Strömungsmechanik.
 
 Grundlagen der Impuls-, Wärme- und Stoffübertragung aus asymptotischer Sicht.
@@ -467,15 +479,3 @@ Editor: W. Merzkirch, Springer-Verlag Berlin Heidelberg New York, 2005
 [10] European Standard EN 14154: 2005 + A2:2011 Water meters
 
 [11] Directive 2014/32/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of measuring instruments (recast)
-
-## 6 Conclusions
-
-Laser optical methods allow studies of flow conditions in pipes as well as inside flowrate measuring devices.
-
-It is possible to define dimensionless parameters characterizing the flow under several metrologically interesting aspects.
-
-It is possible to find acceptance criteria of these parameters providing a “non-disturbed”, i.e. a not significantly changed, behavior of a flowrate measuring device.
-
-## Acknowledgements
-
-The author would like to thank Dr. Ulrich Müller (OPTOLUTION Inc., Switzerland) and Dr. Michael Dues (ILA Inc., Germany) for their continuous, highly competent support during each stage of applying and modifying the LDA unit. Thanks are also expressed to Andreas Hein, Torsten Jahn and Ulrich Jakubczyk for their careful, exact and diligent completion of the comprehensive experimental and technical work. -

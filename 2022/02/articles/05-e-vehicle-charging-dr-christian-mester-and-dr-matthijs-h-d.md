@@ -116,7 +116,23 @@ Free movement of goods is one of the four freedoms of the EU and its single mark
 
 harmonisation and mutual recognition. Harmonisation is achieved through common requirements, for example set out in a European Directive. Since all requirements across the Union are the same, goods can move freely. Mutual recognition (commonly referred to as the “Cassis de Dijon principle”), in turn, requires all Member States to accept goods lawfully marketed in another Member State and applies only in the absence of harmonisation. In this case, the requirements are not identical, but considered equivalent. A short list of legitimate public interest grounds for exceptions from the principle of mutual recognition is defined in Regulation (EU) 2019/515 [12].
 
+[12] Regulation (EU) 2019/515 of the European Parliament and of the Council of 19 March 2019 on the mutual recognition of goods lawfully marketed in another Member State and repealing Regulation (EC) No 764/2008, OJ L 91, 29.3.2019, p. 1–18
+
+[13] NIST Handbook 130 – Uniform Laws and Regulations in the Areas of Legal Metrology and Fuel Quality as adopted by the 106th National Conference on Weights and Measures 2021 (version 2022)
+
 In the EU, metrology law is the responsibility of the individual Member States. However, the provisions for
+
+Countries may prescribe the use of these instruments, in which case they must adopt the provisions of the MID and deviations are not permitted. This Directive thereby removes barriers to trade on the EU market by defining common requirements. It applies to measuring instruments placed on the market or put into service for the first time.
+
+National regulations for the active electrical energy metering function of EVSE are harmonised under the MID, regardless of whether the EVSE contains a conformity-assessed meter or is conformity assessed as a measuring instrument. Any other legal metrology regulation for EVSE is not harmonised and therefore subject to Regulation (EU) 2019/515.
+
+### 4.2 USA
+
+In the United States, to promote the development of uniform laws, regulations and methods of practice, coordination and collaboration is initiated at the national level. Important considerations in legal metrology include traceability to the International System of Units (SI) and harmonisation with international standards. Commercial measurement standards are published in NIST Handbooks once adopted at the national level. The States adopt handbook requirements in part or entirety and enforce them. Multiple states have also enacted legislation to recognise the fact that the sale of electricity dispensed as a vehicle fuel is not subject to regulation as a utility. The method of sale of electricity, by the kilowatt-hour when sold as a vehicle fuel and other fees related to that sale, were published in NIST Handbook 130 in 2014 [13]. The NIST Handbook 44 EVSE requirements are the basis for type evaluation; the first edition was published in 2016, and the current in 2022 [14]. An EVSE submitted for type evaluation must include documentation of the certification of the system’s design and construction compliance with relevant current electrical safety standards by nationally recognised testing laboratories.
+
+### 4.3 Canada
+
+In Canada, all trade measurements are governed by federal legislation under the Weights and Measures Act and Regulations, and the Electricity and Gas Inspection Act and Regulations. National requirements are developed where internationally recognised standards are either not available or not appropriate for the Canadian marketplace. OIML Recommendations are
 
 adopted as much as possible. For the electricity measurement discipline, only Canadian standards are currently being used. Canada is developing standards for EVSE. Elements of the US Handbook 44 and the OIML Draft Guide are being used to develop the Canadian requirements. It is expected that Canada will adopt OIML Recommendations for EVSE when they are completed.
 
@@ -137,22 +153,6 @@ In the context of the ever increasing urgency of the global energy transition, t
 [5] Directive 2014/32/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of measuring instruments (recast)
 
 [6] M/541: Commission implementing decision of 15.12.2015 on a standardisation request to the European Committee for Standardisation, to the European Committee for Electrotechnical Standardisation and to the European Telecommunicacertain measuring instruments are harmonised by the EU’s Measuring Instruments Directive (MID) [5].
-
-Countries may prescribe the use of these instruments, in which case they must adopt the provisions of the MID and deviations are not permitted. This Directive thereby removes barriers to trade on the EU market by defining common requirements. It applies to measuring instruments placed on the market or put into service for the first time.
-
-National regulations for the active electrical energy metering function of EVSE are harmonised under the MID, regardless of whether the EVSE contains a conformity-assessed meter or is conformity assessed as a measuring instrument. Any other legal metrology regulation for EVSE is not harmonised and therefore subject to Regulation (EU) 2019/515.
-
-### 4.2 USA
-
-In the United States, to promote the development of uniform laws, regulations and methods of practice, coordination and collaboration is initiated at the national level. Important considerations in legal metrology include traceability to the International System of Units (SI) and harmonisation with international standards. Commercial measurement standards are published in NIST Handbooks once adopted at the national level. The States adopt handbook requirements in part or entirety and enforce them. Multiple states have also enacted legislation to recognise the fact that the sale of electricity dispensed as a vehicle fuel is not subject to regulation as a utility. The method of sale of electricity, by the kilowatt-hour when sold as a vehicle fuel and other fees related to that sale, were published in NIST Handbook 130 in 2014 [13]. The NIST Handbook 44 EVSE requirements are the basis for type evaluation; the first edition was published in 2016, and the current in 2022 [14]. An EVSE submitted for type evaluation must include documentation of the certification of the system’s design and construction compliance with relevant current electrical safety standards by nationally recognised testing laboratories.
-
-### 4.3 Canada
-
-In Canada, all trade measurements are governed by federal legislation under the Weights and Measures Act and Regulations, and the Electricity and Gas Inspection Act and Regulations. National requirements are developed where internationally recognised standards are either not available or not appropriate for the Canadian marketplace. OIML Recommendations are
-
-[12] Regulation (EU) 2019/515 of the European Parliament and of the Council of 19 March 2019 on the mutual recognition of goods lawfully marketed in another Member State and repealing Regulation (EC) No 764/2008, OJ L 91, 29.3.2019, p. 1–18
-
-[13] NIST Handbook 130 – Uniform Laws and Regulations in the Areas of Legal Metrology and Fuel Quality as adopted by the 106th National Conference on Weights and Measures 2021 (version 2022)
 
 [14] NIST Handbook 44 – Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices as adopted by the 106th National Conference on Weights and Measures 2021 (version 2022) tions Standards Institute pursuant to Regulation (EU) No 1025/2012 of the European Parliament and of the Council as regards certain measuring instruments
 

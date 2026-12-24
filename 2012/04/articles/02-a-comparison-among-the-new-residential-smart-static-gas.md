@@ -101,9 +101,9 @@ source_pdf: oiml_bulletin_oct_2012.pdf
 series_continuation: false
 ---
 
-## Abstract
-
 This paper presents a comprehensive survey of the new emerging smart static gas measurement technologies that are available on the market today. New generations of thermal mass gas meters and ultrasonic gas meters for residential applications have been studied and calibrated, by means of a traceable and accredited metrological laboratory. The main results of an experimental intercomparison among three different static gas meters are illustrated.
+
+## Abstract
 
 ## 1 Gas metering technologies
 
@@ -255,26 +255,6 @@ read ref ref (%) 100 (6) V -V e= V Figure 5 Experimental results of the calibrat
 
 ![](../figures/fig-p010-03.png)
 
-## 6 References
-
-[1] Okano H., Koyanagi A.: “Strategy of the spread of automatic meter reading for 10 million customers”, 20th World Gas Conference, 1997.
-
-[2] Matter D., Kramer B., Kleiner T., Sabbattini B., Suter T.: “Microelectronic domestic gas meter with new technology“, translation of the article in German published in Technisches Messen, 71, 2004.
-
-[3] Fasoli L.: “A remote reading system for gas and water meters”, 23rd World Gas Conference, Amsterdam, 2006.
-
-[4] Huijzer E.L.: “Infostroom-Automatic reading of the residential gas meter”, 23rd World Gas Conference, Amsterdam, 2006.
-
-[5] James Y., Kwan C., Philip K., Siu S.: “Remotely metering one million customers in concrete jungle”, 23rd World Gas Conference, Amsterdam, 2006.
-
-[6] Kono S., Nagai N., Yuasa K., Fujimoto T., Suzuki M., Fujii Y., Hiroyama T.: “Development of intelligent domestic ultrasonic gas meters”, 23rd World Gas Conference, Amsterdam, 2006.
-
-[7] Kettner T., , Wolff J., Steiner K.: “Remote reading of roller counter displays“ 23rd World Gas Conference, Amsterdam, 2006.
-
-[8] Yasui M., Ishikawa K., Fujiwara J., Ichihashi T.: “Radio-controlled automatic gas meter-reading system”, 23rd World Gas Conference, Amsterdam, 2006.
-
-- * - Please address any correspondence to Giuseppe Rotondo: giuseppe.rotondo@unina.it
-
 ## 5 Conclusions
 
 The new static smart meters tested show a satisfactory comprehensive metrological behavior.
@@ -294,3 +274,23 @@ Low flow sensitivity: ultrasonic smart meters seem able to measure and register 
 The range of ultrasonic flowmeters appears larger (more than three times) than that of thermal mass flowmeters.
 
 It is reasonable to expect that, in the near future, further models of improved static gas meters will appear on the market; in such new implemented meters some of the above limits will probably be overcome.
+
+## 6 References
+
+[1] Okano H., Koyanagi A.: “Strategy of the spread of automatic meter reading for 10 million customers”, 20th World Gas Conference, 1997.
+
+[2] Matter D., Kramer B., Kleiner T., Sabbattini B., Suter T.: “Microelectronic domestic gas meter with new technology“, translation of the article in German published in Technisches Messen, 71, 2004.
+
+[3] Fasoli L.: “A remote reading system for gas and water meters”, 23rd World Gas Conference, Amsterdam, 2006.
+
+[4] Huijzer E.L.: “Infostroom-Automatic reading of the residential gas meter”, 23rd World Gas Conference, Amsterdam, 2006.
+
+[5] James Y., Kwan C., Philip K., Siu S.: “Remotely metering one million customers in concrete jungle”, 23rd World Gas Conference, Amsterdam, 2006.
+
+[6] Kono S., Nagai N., Yuasa K., Fujimoto T., Suzuki M., Fujii Y., Hiroyama T.: “Development of intelligent domestic ultrasonic gas meters”, 23rd World Gas Conference, Amsterdam, 2006.
+
+[7] Kettner T., , Wolff J., Steiner K.: “Remote reading of roller counter displays“ 23rd World Gas Conference, Amsterdam, 2006.
+
+[8] Yasui M., Ishikawa K., Fujiwara J., Ichihashi T.: “Radio-controlled automatic gas meter-reading system”, 23rd World Gas Conference, Amsterdam, 2006.
+
+- * - Please address any correspondence to Giuseppe Rotondo: giuseppe.rotondo@unina.it

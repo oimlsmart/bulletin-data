@@ -74,6 +74,8 @@ e v o l u ti o n s
 
 e v o l u ti o n s
 
+e v o l u ti o n s
+
 measurements in the Russian Federation
 
 federal laws of the Russian Federation directly or indirectly related to metrology;
@@ -228,6 +230,18 @@ metrological community The national Russian Federation standard GET 118- 2013 pa
 
 GOST 31369-2008, ISO 6976:1995 “Natural gas.
 
+Bilateral comparisons of national standards from China and the Russian Federation are currently performed within the framework of COOMET project No. 679/RU/16. By mutual agreement with NIM, critical nozzles with a nominal flowrate from 4.5 to 50 m3/h have been selected as transfer standards. The PTB (Germany) also participates in this work, and after the publication of the comparison results this comparison can be reclassified as a supplementary comparison within COOMET. The experimental part of the work was completed in the summer of 2016.
+
+In 2016 a new project was registered in COOMET – topic No. 680/RU/16 on the performance of comparisons in the gas flowrate range from 20 to 6500 m3/h. We invite all members of the metrological community to consider participating in this comparison.
+
+## 6 Conclusion
+
+This article reflects the general features of metrological support for gas flowrate measurements in the Russian Federation. The established vertical hierarchy of metrological support facilitates effective interaction with metrological institutes from other countries. FGUP VNIIR has received recognition from the international metrological community and the right to use the CIPM MRA logo. The availability of this logo on calibration certificates implies that:
+
+VNIIR has signed the CIPM Mutual Recognition Agreement (as one of the Rosstandart institutes) and has therefore assumed an obligation to follow the regulations, rules and principles of ensuring the uniformity of measurements established by the international metrological community;
+
+VNIIR fulfils these obligations by stating and confirming its measurement capabilities (CMC) published in an open international database managed and continuously updated by the BIPM;
+
 VNIIR is an active participant of international key comparisons of standards allowing the accuracy level of Russian state standards to be determined and confirmed, from which unit sizes are, in turn, transferred to working standards and other measuring instruments using approved measurement chains;
 
 certificates will be accepted and have legal force abroad;
@@ -243,17 +257,3 @@ It does not seem possible to describe all the peculiarities of metrological supp
 http://fundmetrology.ru/default.aspx http://www.gost.ru/wps/portal/ www.eurasiancommission.org Contact information:
 
 Viktor Fafurin, FGUP VNIIR, fafurin.viktor@yandex.ru, Kazan, Russian Federation Ilya Isaev, FGUP VNIIR, ilya.isaev@mail.ru, Kazan, Russian Federation E-mail (corresponding author): office@vniir.org COOMET projects No. 219/Sk-00 and No. 412/UA/07 have been completed. As a result of the comparisons, FGUP VNIIR Calibration and Measurement Capabilities (CMCs) have been registered in the BIPM CMC Database in the gas flowrate range from 0.12 to 800 m3/h, and the institute has received an approval to use the CIPM MRA logo.
-
-Bilateral comparisons of national standards from China and the Russian Federation are currently performed within the framework of COOMET project No. 679/RU/16. By mutual agreement with NIM, critical nozzles with a nominal flowrate from 4.5 to 50 m3/h have been selected as transfer standards. The PTB (Germany) also participates in this work, and after the publication of the comparison results this comparison can be reclassified as a supplementary comparison within COOMET. The experimental part of the work was completed in the summer of 2016.
-
-In 2016 a new project was registered in COOMET – topic No. 680/RU/16 on the performance of comparisons in the gas flowrate range from 20 to 6500 m3/h. We invite all members of the metrological community to consider participating in this comparison.
-
-## 6 Conclusion
-
-This article reflects the general features of metrological support for gas flowrate measurements in the Russian Federation. The established vertical hierarchy of metrological support facilitates effective interaction with metrological institutes from other countries. FGUP VNIIR has received recognition from the international metrological community and the right to use the CIPM MRA logo. The availability of this logo on calibration certificates implies that:
-
-VNIIR has signed the CIPM Mutual Recognition Agreement (as one of the Rosstandart institutes) and has therefore assumed an obligation to follow the regulations, rules and principles of ensuring the uniformity of measurements established by the international metrological community;
-
-VNIIR fulfils these obligations by stating and confirming its measurement capabilities (CMC) published in an open international database managed and continuously updated by the BIPM;
-
-e v o l u ti o n s

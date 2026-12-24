@@ -289,9 +289,15 @@ measured mass concentration of ethanol gas delivered To estimate the uncertainty
 
 The Gas Concentration Laboratory of the National Institute of Metrology has developed procedures to prepare standard solutions of ethanol in water and a system to calibrate EBAs. Based on subsequent measurements performed on four CRMs produced by the Bundesanstalt für Materialforschung und Prüfung (BAM), Germany, it was concluded that the results obtained up to now showed that the measurement standards prepared according to European and International Standards, using the existing expertise and equipment in the Romanian laboratory, meet the necessary required accuracy. Therefore, these standards can be used for the proper dissemination of the unit of mass concentration of alcohol in exhaled breath.
 
-## References
-
 [1] NML 012/05 “Etilometre”
+
+Uncertainty due to the temperature established by the simulator’s thermostat The simulator’s thermostat was set to (34.0 ± 0.1) °C during the experiments. The calculated standard uncertainty (assuming a rectangular distribution for the variation of the thermostat’s temperature) has the value ut = 0.057 7 °C.
+
+Considering equation (1), the combined uncertainty associated with the reported result of the mass concentration of alcohol in the exhaled air is: γair = (0.474 ± 0.017) mg/dm3.
+
+The stated uncertainty is the expanded uncertainty obtained by multiplying the standard combined uncertainty by a coverage factor of k=2, estimated according to the GUM [11] (which was also adopted as a national standard). In this situation the main uncertainty contribution is given by the mass concentration of ethanol in the standard solution. The relative standard uncertainty obtained was rather small, allowing us to conclude that the two-flask bubble train system was appropriate, although the standard solutions need to be refreshed more frequently.
+
+## References
 
 [2] OIML R 126 (1998) “Evidential breath analyzers”, OIML, Paris
 
@@ -307,23 +313,17 @@ The Gas Concentration Laboratory of the National Institute of Metrology has deve
 
 [8] Anghel, M. (2007) OIML Bulletin, Vol. XLVIII, No. 3, pp. 15–20
 
+To evaluate the measurement uncertainty, the spreadsheet calculation method in [12] was used. The Excel application was developed by the author of this paper within the Gas Concentration Group and is used in daily practice. The method was also described in [8].
+
 [9] DIN VDE 0405 (1995) “Determination of Breath Alcohol Concentration”
 
 [10] ISO 8258 (1991) “Shewhart control chart”, ISO, Geneva
 
+## 6 Conclusions
+
 [11] Guide to the Expression of Uncertainty in Measurement (GUM) (1995), BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML, Geneva
 
 [12] Eurachem / CITAC Guide (2nd edition 2000) “Quantifying Uncertainty in Analytical Measurement”, LGC, UK tion. The calculated value of the relative standard uncertainty presented in Table 4 is rather small, which leads to the conclusion that the method used and the results obtained were good.
-
-Uncertainty due to the temperature established by the simulator’s thermostat The simulator’s thermostat was set to (34.0 ± 0.1) °C during the experiments. The calculated standard uncertainty (assuming a rectangular distribution for the variation of the thermostat’s temperature) has the value ut = 0.057 7 °C.
-
-Considering equation (1), the combined uncertainty associated with the reported result of the mass concentration of alcohol in the exhaled air is: γair = (0.474 ± 0.017) mg/dm3.
-
-The stated uncertainty is the expanded uncertainty obtained by multiplying the standard combined uncertainty by a coverage factor of k=2, estimated according to the GUM [11] (which was also adopted as a national standard). In this situation the main uncertainty contribution is given by the mass concentration of ethanol in the standard solution. The relative standard uncertainty obtained was rather small, allowing us to conclude that the two-flask bubble train system was appropriate, although the standard solutions need to be refreshed more frequently.
-
-To evaluate the measurement uncertainty, the spreadsheet calculation method in [12] was used. The Excel application was developed by the author of this paper within the Gas Concentration Group and is used in daily practice. The method was also described in [8].
-
-## 6 Conclusions
 
 Breath alcohol analyzers are widely accepted as legal measurement instruments used for determining the mass concentration of alcohol in exhaled breath.
 
@@ -333,9 +333,13 @@ Mirela Anghel Mirella Buzoianu National Institute of Metrology, Romania
 
 ![](../figures/fig-p022-02.png)
 
+An alternative IQ-Mark scheme WILLEM KOOL, Assistant Director, BIML
+
 Note: This paper reflects the personal views of the author only and may not be taken as the position of the BIML or of OIML TC 6.
 
 OIML TC 6 Prepackaged products is discussing the development of an OIML Certification system for prepackages (provisionally named the IQ-Mark Scheme, where “IQ-Mark” means International Quantity Marking). So far, it has proved impossible to reach consensus on a mutual recognition arrangement in which participating countries (signatories to the agreement) would agree to accept each other’s certificates. This paper outlines a certification system that, in the opinion of the author, may have a better chance of being accepted and implemented in OIML Member countries, primarily because it is a totally voluntary system (much like the OIML Certificate System for Measuring Instruments) which, over time, may develop into a true mutual recognition system.
+
+OIML Certification System for prepackaged products (IQ-Mark Scheme) OIML The certification procedure The certification procedure could be summarized as in Table 1.
 
 ## Introduction
 
@@ -363,9 +367,17 @@ Participants (the bodies issuing certificates) may be national authorities respo
 
 Participation in the system is voluntary. Not only for the packers, who may or may not want to have their quantity control systems certified, but also for authorities and private certification bodies participation would be voluntary. Acceptance of certificates is not mandatory. No authority (market surveillance authorities, customs, and inspection bodies) would be obliged to accept the certificates issued under the system.
 
-It may seem that the latter principle would undermine one of the original objectives of the IQ-Mark Scheme, i.e. to ensure that prepackages covered by a certificate have free access to the markets of participatPREPACKAGES Outline of a voluntary OIML certification system for prepackages:
+In the longer run, some countries (in particular developing countries without an infrastructure for checking prepackages at the border) may make it mandatory for importers to only import prepackages covered by a certificate under the system. It would then serve as an export certification system. One of the main problems at the moment with exports of goods from countries like the USA and the European Union is that product requirements often do not apply to products destined for export and are consequently not enforced. This leads in many instances to products not complying with international standards (such as OIML R 87) being exported to developing countries.
 
-An alternative IQ-Mark scheme WILLEM KOOL, Assistant Director, BIML
+The voluntary system could start up with the participation of only a limited number of bodies issuing certificates in perhaps two or three countries and gradually expand.
+
+What are the basics of a certification system?
+
+Any credible certification system must be based on two types of requirements: product requirements and system requirements. Also, the system should comply with international standards to produce credible results (i.e. acceptable certificates and confidence that the products covered comply with specified requirements).
+
+In the case of an OIML certification system for prepackaged products, the product requirements are to be found in:
+
+OIML R 87:2004 Quantity of product in prepackages, and OIML R 79:1997 Labeling requirements for prepackaged products (currently under revision). OIML R 87 provides the requirements for the quantity of product in prepackages with a constant nominal quantity, produced under a quantity control system based on the average principle: prepackages produced shall contain, on average, at least the nominal
 
 quantity declared. OIML R 87 also provides procedures and tests for sampling batches of prepackages to be applied by authorities in the surveillance of prepackages. OIML R 79 provides requirements for the labeling of prepackages, in particular with respect to the declaration of the quantity of product and the identification of the producer.
 
@@ -379,6 +391,8 @@ ISO/IEC Guide 67 Conformity assessment – Fundamentals of product certification
 
 The proposed voluntary OIML certification system for prepackages would consist of the following elements (corresponding to a “System 3” of ISO/IEC Guide 67): Initial assessment of the packer’s filling process and quantity control system;
 
+It may seem that the latter principle would undermine one of the original objectives of the IQ-Mark Scheme, i.e. to ensure that prepackages covered by a certificate have free access to the markets of participatPREPACKAGES Outline of a voluntary OIML certification system for prepackages:
+
 Sampling requested by the certification body;
 
 Determination of the actual quantity of product in the sampled prepackages (tests) and the correct labeling (assessment);
@@ -389,27 +403,11 @@ Decision by the certification body;
 
 License (authorization for the packer to apply the “IQMark” to prepackages covered by a certificate); Surveillance of the packer by the certification body. ing countries. This would indeed not be achieved automatically by the voluntary system. However, the voluntary system could certainly help to increase confidence in the correctness of the quantity of product in prepackages covered by the system when the system ensures that the packers’ control systems are in compliance with the requirements and are under surveillance of the certification bodies, who themselves have to comply with certain requirements. Eventually this would lead to a substantial reduction in checks carried out by the customs and market surveillance authorities, and reduce the risk for the packer that his prepackages are rejected.
 
-In the longer run, some countries (in particular developing countries without an infrastructure for checking prepackages at the border) may make it mandatory for importers to only import prepackages covered by a certificate under the system. It would then serve as an export certification system. One of the main problems at the moment with exports of goods from countries like the USA and the European Union is that product requirements often do not apply to products destined for export and are consequently not enforced. This leads in many instances to products not complying with international standards (such as OIML R 87) being exported to developing countries.
-
-The voluntary system could start up with the participation of only a limited number of bodies issuing certificates in perhaps two or three countries and gradually expand.
-
-What are the basics of a certification system?
-
-Any credible certification system must be based on two types of requirements: product requirements and system requirements. Also, the system should comply with international standards to produce credible results (i.e. acceptable certificates and confidence that the products covered comply with specified requirements).
-
-In the case of an OIML certification system for prepackaged products, the product requirements are to be found in:
-
-OIML R 87:2004 Quantity of product in prepackages, and OIML R 79:1997 Labeling requirements for prepackaged products (currently under revision). OIML R 87 provides the requirements for the quantity of product in prepackages with a constant nominal quantity, produced under a quantity control system based on the average principle: prepackages produced shall contain, on average, at least the nominal
-
 Figure 1 The elements of the voluntary certification system WTO/TBT ISO / ILAC/IAF R 87 R 79 IQ-Mark Framework & Guidance Documents “Product requirements”
 
 International standardsetting organizations MOUs ISO 17000 International Standards Recommendations Certification systems “System requirements”
 
-OIML Certification System for prepackaged products (IQ-Mark Scheme) OIML The certification procedure The certification procedure could be summarized as in Table 1.
-
 The CIML would be the body that carries the ultimate responsibility for the correct functioning of the certification system. The CIML not only adopts the Recommendations that serve as the product requirements for the prepackages in the scope of the system, but also approves the Documents providing the system requirements (IQ-Mark Scheme Framework Document) and the guidance documents necessary for the correct implementation of the system and interpretation of the requirements.
-
-Also, the CIML would empower individual CIML Members in the countries where participating certification bodies have their legal seat, to perform certain activities relating to the designation of certification bodies. A Management Committee (MC), consisting of the CIML Members of each of the countries where participants or bodies that have applied for participation, are based, would review applications for participation and advise the CIML Member concerned whether an applicant may be designated, or whether a participant may continue to participate in the system after a (periodic) review.
 
 The CIML Member, acting as the representative of the OIML in his or her country, would be the authority to receive applications, make a first assessment of the application, submit the application to the MC and designate the certification body after having obtained a positive advice from the MC. The CIML Member notifies the decision to designate a certification body to the BIML.
 
@@ -417,11 +415,13 @@ The role of the CIML Member in making the first assessment of the application is
 
 ![](../figures/fig-p025-01.png)
 
+Also, the CIML would empower individual CIML Members in the countries where participating certification bodies have their legal seat, to perform certain activities relating to the designation of certification bodies. A Management Committee (MC), consisting of the CIML Members of each of the countries where participants or bodies that have applied for participation, are based, would review applications for participation and advise the CIML Member concerned whether an applicant may be designated, or whether a participant may continue to participate in the system after a (periodic) review.
+
 Step Packer Certification body 1 operates a specific filling process with an associated quantity control system 2 applies for certification and submits supporting documentation 3 initially assesses the packer’s filling process and quantity control system for compliance with system requirements 4 takes sample(s) from the production and performs tests and checks for compliance with product requirements 5 takes a decision, issues and publishes a certificate, licenses the packer to use the IQ-Mark 6 produces prepackages as described in the certificate with the IQ-Mark and places them on the market 7 keeps the packer under surveillance to ensure continued compliance with system and product requirements Table 1 Certification procedure Notes:
 
-To step 1:
-
 “Specific filling process” means that the packer has to identify and document the facilities and equipment used, as well as the type of product and packaging, insofar as this is relevant for the control of the quantity of product in the prepackages. The associated quantity control system operated by the packer has to be such that it meets the requirements in R 87 as concerns the quality levels of the sampling plans employed (specified “producer’s risk” and “consumer’s risk”). To step 2:
+
+To step 1:
 
 The supporting documentation includes, for instance: a description of the filling process facilities, equipment, type of packaging, type of product(s); information about the quantity control system: sampling plans, tests and checks to be performed, control procedures, measuring instruments used, record keeping, etc. To step 3:
 
@@ -437,15 +437,11 @@ Surveillance of the packer by the certification body would include a periodic re
 
 In general, there are two types of bodies that may be interested in participating as a certification body in a voluntary OIML certification system for prepackages: public authorities and private conformity assessment bodies. Legislation in one country may prevent private bodies from acting as a certification body for prepackages, while in another country there would be no public body involved in such activities and only private bodies could participate (see Figure 3). And there may be countries where both types of organizations may participate.
 
-There should not be a limit to the number of participants in a country, unless national legislation does not allow there to be more than one. Basically, the arrangement is a private agreement and certification bodies would be each other’s competitors. Because packers in a country without any certification body may want to obtain certification, designated certification bodies should also be allowed to service customers in other countries.
-
-Registration of certificates and notified certification bodies The BIML would maintain a list of certification bodies that have been designated by the CIML Members (after a positive advice of the MC) and have been notified to the BIML. The details of these notified certification bodies would then be published on the OIML web site where links can be provided to the web sites of these bodies.
-
-In performing his duties within the certificate system, the CIML Member may be seconded, or represented by an appropriate expert.
-
 The BIML maintains a list of the notified certification bodies and makes this list available on its web site. The BIML also acts as the secretariat for the MC.
 
 The certification bodies that want to participate have to provide evidence that they comply with the requirements applicable to them under the certification system. This may be in the form of an accreditation or some kind of peer assessment The designated and notified certification bodies maintain a list of certified packers/prepackages and make this list available on their web site.
+
+There should not be a limit to the number of participants in a country, unless national legislation does not allow there to be more than one. Basically, the arrangement is a private agreement and certification bodies would be each other’s competitors. Because packers in a country without any certification body may want to obtain certification, designated certification bodies should also be allowed to service customers in other countries.
 
 Differences between countries In any country there is a variety of organizations, authorities and private bodies that may have something to do with the legal control of prepackages placed on the market. They may be: market surveillance authorities, customs authorities, health & safety inspectorates, legal metrology regulators, professional associations, private conformity assessment bodies, etc.
 
@@ -453,19 +449,29 @@ The activities, duties and powers of those organizations are generally not the s
 
 ![](../figures/fig-p027-01.png)
 
+Registration of certificates and notified certification bodies The BIML would maintain a list of certification bodies that have been designated by the CIML Members (after a positive advice of the MC) and have been notified to the BIML. The details of these notified certification bodies would then be published on the OIML web site where links can be provided to the web sites of these bodies.
+
+In performing his duties within the certificate system, the CIML Member may be seconded, or represented by an appropriate expert.
+
+The certification bodies would each have to maintain a register of certificates issued and make these certificates available through their respective web sites. There would be no central registration of certificates, as in the case of the OIML Certificate System.
+
 packers that experience the benefits of the system will increase and that, in turn, will increase the number of participating bodies and the acceptance of the certificates.
 
 Some authorities may want to accept only certificates issued by other authorities. The system may, however, over time evolve into, or be complemented by, a system of mutual recognition (like the MAA for some categories of measuring instruments evolved from the OIML Certificate System).
-
-Cost and benefits of the certification system It is much easier to quantify the cost to packers of the kind of certification system that has been presented in this paper, than it is to quantify the benefits. Industry generally will be quick to point out that they are the ones that have to pay (and ultimately the consumer) and initially do not want to know about possible benefits (because they are so hard to quantify).
-
-The certification bodies would each have to maintain a register of certificates issued and make these certificates available through their respective web sites. There would be no central registration of certificates, as in the case of the OIML Certificate System.
 
 In this way, all relevant information would be accessible via the internet to anyone interested.
 
 Acceptance of certificates As mentioned before, national authorities would not be obliged to accept the certificates issued under the system. On the other hand, there will be a lot of countries where authorities may wish to rely on evidence that prepackages placed on their national markets comply with national legislation. If it can be shown that the system produces credible results, confidence in the system will increase. Early on in the implementation stage, there may be only very few participating certification bodies and registered packers/ prepackages. But hopefully, over time, the number of CIML MC BIML CIML Member Country C CIML Member Country B CIML Member Country A Designated Certification bodies Packers Packers Packers Market surveillance Regulator Inspectorates Customs authorities Private certif. bodies Prof. Associations Market surveillance Regulator Inspectorates Customs authorities Private certif. bodies Prof. Associations Market surveillance Regulator Inspectorates Customs authorities Private certif. bodies Prof. Associations Designated Certification bodies Designated Certification bodies Figure 3
 
 ![](../figures/fig-p028-01.png)
+
+Cost and benefits of the certification system It is much easier to quantify the cost to packers of the kind of certification system that has been presented in this paper, than it is to quantify the benefits. Industry generally will be quick to point out that they are the ones that have to pay (and ultimately the consumer) and initially do not want to know about possible benefits (because they are so hard to quantify).
+
+On the other hand there are also packers that realize that the cost of non-conforming product may quickly outweigh the (extra) cost of certification. Also, batches of product waiting at the border to be controlled, the cost of destructive sampling and the risk of rejection could result in substantial cost. To a majority of companies, these are all hidden “cost of non-quality” and do not appear in any cost-benefit analysis.
+
+Many packers, however, may already have implemented quality management systems for other reasons and it should not be difficult (nor very costly) to include certification for “IQ-Mark” prepackages in such already existing systems, in particular when the registrar of that existing system is also a designated certification body under the “IQ-Mark” scheme.
+
+It would also be beneficial to authorities when they can rely on evidence that the quantity of product in prepackages is in compliance with their national legislation. It would make their work more efficient. The cost to the OIML budget for maintaining an “IQMark” scheme as presented above would be limited to the involvement of the BIML in the work of the MC. The workload may be compared to the BIML being a cosecretariat in an OIML Technical Committee. In addition, the BIML would maintain a list of notified certification bodies and publish it on the OIML web site. The cost of this would be marginal.
 
 Future expansions of the system Only prepackages presently in the scope of OIML R 87 are eligible for certification. These are “prepackaged products, labeled in predetermined constant nominal quantities of weight, volume, linear measure, area or count” and for which the average quantity of product equals at least the nominal quantity. Such prepackages are referred to as “prepackages filled under the average system”.
 
@@ -474,9 +480,3 @@ Many countries, however, have legislation that requires prepackages to be filled
 When prepackages filled under the minimum system are included in an OIML Recommendation, they may also be certified under the IQ-Mark scheme. The certification procedure, however, may be somewhat simplified compared to the one described earlier in this paper, depending on the process of filling.
 
 Another possible expansion of the system could be to include certification of single batches of prepackages. The certificate would then be based on a one time assessment of the filling process and a sample taken from the batch produced.
-
-On the other hand there are also packers that realize that the cost of non-conforming product may quickly outweigh the (extra) cost of certification. Also, batches of product waiting at the border to be controlled, the cost of destructive sampling and the risk of rejection could result in substantial cost. To a majority of companies, these are all hidden “cost of non-quality” and do not appear in any cost-benefit analysis.
-
-Many packers, however, may already have implemented quality management systems for other reasons and it should not be difficult (nor very costly) to include certification for “IQ-Mark” prepackages in such already existing systems, in particular when the registrar of that existing system is also a designated certification body under the “IQ-Mark” scheme.
-
-It would also be beneficial to authorities when they can rely on evidence that the quantity of product in prepackages is in compliance with their national legislation. It would make their work more efficient. The cost to the OIML budget for maintaining an “IQMark” scheme as presented above would be limited to the involvement of the BIML in the work of the MC. The workload may be compared to the BIML being a cosecretariat in an OIML Technical Committee. In addition, the BIML would maintain a list of notified certification bodies and publish it on the OIML web site. The cost of this would be marginal.

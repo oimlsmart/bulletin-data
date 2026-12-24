@@ -76,6 +76,14 @@ series_continuation: false
 
 OIML-PTB WEBINAR DIGITAL TRANSFORMATION IN LEGAL METROLOGY
 
+## 7 References
+
+S. Golubev A. Kuzin Federal Agency on Technical Regulating and Metrology (Rosstandart)
+
+![](../figures/fig-p027-01.png)
+
+![](../figures/fig-p027-02.png)
+
 ## 5 MAY 2021
 
 ## 1 Introduction
@@ -196,6 +204,18 @@ manufactures and users of measuring instruments.
 
 The measuring instrument users are not only companies and authorities, but also individuals. This is a very important point, because the key objective of the law on metrology in Russia is, among other things, the protection of citizens. Now, with the help of a mobile application (Fig. 4), if desired anyone can, for example, check the verification of scales in a supermarket, fuel dispensers at gas stations, or the water meter in their house or apartment. Therefore, this project has also had an important social effect.
 
+For example, it is already possible to obtain key data about the traceability of various measuring instruments to national primary standards from existing datasets. This will provide valuable input not only for legal metrology, but also for scientific metrology, and might be one of the keys for a primary standards development strategy.
+
+Also, this data is very important for metrological supervision. Measuring instruments whose verification period has expired and for which no new verifications have been registered can easily be obtained from the platform. Targeted response measures can be applied for the organizations which own these instruments. For accreditation supervision, data about organizations performing a suspiciously large number of metrological tasks is also important. They can also focus on such cases and respond to them.
+
+## 6 Practical results and conclusion
+
+The digital infrastructure in legal metrology has many benefits for all users (legal authorities, manufactures and instrument users):
+
+For the national metrology body, it of course provides the most current data about the technical means used in legal metrology. It is difficult to overestimate the practical significance of these data, or when the array of data will be more or less complete (note: it is necessary to take into account the remark about the data prior to 2020).
+
+All traceability schemes of measuring instruments and verification tools will also be created and made available through the platform.
+
 An environment for risk-oriented metrological supervision, as one of the tasks of Rosstandart, will make the digitization process very efficient.
 
 For the verification authorities, this is an opportunity to work with the results in real time. Accordingly, this allows them to increase their customer focus. The problem of forged or fake documents in metrology also exists. Many authorities are regularly required to prove their innocence related to such fake information, but thanks to the data on the platform, this problem has now been eliminated.
@@ -205,8 +225,6 @@ Another key benefit is that due to human error, the results of the metrological 
 In addition, the system proposes automated tracking of verification periods.
 
 Lastly, users may analyze the market and locate the most appropriate verification authority.
-
-## 7 References
 
 [1] Lebedeva I.O. Changes in legislation and some updates in the verification unit of FGIS ARSHIN, Glavniy metrolog, 2021, No. 1, p.54.
 
@@ -229,21 +247,3 @@ Standards, verification schemes, the FGIS “ARSHIN” and their joint use, Glav
 http://www.consultant.ru/document/cons_doc_LAW_77904/
 
 [9] Internet homepage https://fgis.gost.ru/fundmetrology/registry Sometimes, transformation processes meet strong resistance for execution, but perseverance and commitment to the accepted concept is the key to success. The project described here has produced important results in terms of the data obtained using the platform.
-
-For example, it is already possible to obtain key data about the traceability of various measuring instruments to national primary standards from existing datasets. This will provide valuable input not only for legal metrology, but also for scientific metrology, and might be one of the keys for a primary standards development strategy.
-
-Also, this data is very important for metrological supervision. Measuring instruments whose verification period has expired and for which no new verifications have been registered can easily be obtained from the platform. Targeted response measures can be applied for the organizations which own these instruments. For accreditation supervision, data about organizations performing a suspiciously large number of metrological tasks is also important. They can also focus on such cases and respond to them.
-
-## 6 Practical results and conclusion
-
-The digital infrastructure in legal metrology has many benefits for all users (legal authorities, manufactures and instrument users):
-
-For the national metrology body, it of course provides the most current data about the technical means used in legal metrology. It is difficult to overestimate the practical significance of these data, or when the array of data will be more or less complete (note: it is necessary to take into account the remark about the data prior to 2020).
-
-All traceability schemes of measuring instruments and verification tools will also be created and made available through the platform.
-
-S. Golubev A. Kuzin Federal Agency on Technical Regulating and Metrology (Rosstandart)
-
-![](../figures/fig-p027-01.png)
-
-![](../figures/fig-p027-02.png)

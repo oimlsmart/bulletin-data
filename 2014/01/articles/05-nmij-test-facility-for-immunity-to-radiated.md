@@ -373,6 +373,20 @@ Then, 12 consecutive points starting from the highest value are sought and chose
 
 In Table 2b, the deviations of the field strengths of the 12 points chosen according to the NMIJ method were also within the 6 dB tolerance. A fundamental difference between the NMIJ and IEC methods is the procedure to adjust the forward power. In the IEC method, where the minimum value is referred to, it is highly likely that the field strengths at the points out of the 6 dB tolerance (No. 2, 7 and 8 in Table 2b) are higher than those of the 12. In the NMIJ method, where the maximum value is referred to, the field strengths at the points out of the 6 dB tolerance (No. 3, 9 and 13 in Table 2b) are more likely to be lower than those of the 12. Furthermore, the magnitude of the constant adjustment factor in the NMIJ method (+3.1 dB), which is required to bring the minimum field strength to the target strength, is smaller than that of the IEC method (+4.4 dB).
 
+[5] IEC 61000-4-3 Third edition 2006-2: Testing and measurement techniques - Radiated, radio-frequency, electromagnetic field immunity test Therefore, the probability in which a strong electromagnetic field exceeds the target strength would be irradiated to the EUT, is expected to be small in the NMIJ method. Consequently, a test that meets the requirement of 6 dB tolerance shall be realized without applying an unnecessarily strong electromagnetic field.
+
+## 5 Conclusions
+
+The NMIJ test facility was renovated to accommodate the extended frequency range specified in the Second ed. [2]. In addition, the functions of the test facility were upgraded in order to save the total time required for immunity test.
+
+Following the adjusting method recommended in the Second ed. [2], it was proven that the distribution of the field strength satisfies the requirements in the IEC standards with the antenna radiating both in the horizontal and vertical polarizations. It was also proven that the requirements were satisfied in the extended frequency range over 1 GHz. In addition, the possibility of a new test method that would meet the 6 dB tolerance without applying unnecessarily high electromagnetic field was examined.
+
+As a proposal for the future, it will be necessary to consider a new scheme for measuring the distribution of field strength in anechoic chambers and to review the equivalence of the test conditions in different chambers for the purpose of ensuring the mutual confidence in the test results.
+
+The target of the scheme could be the chambers used by the national/public testing laboratories worldwide, which conduct tests on measuring instruments for conformity assessment procedures including type approvals. This proposal arises from the fact that the characteristics of the electromagnetic field achieved in different anechoic chambers differ slightly due to the differences in their condition and/or structures including inner reflections of the radio wave. These differences are likely to lead to significant inconsistency in the final test results for conformity assessments.
+
+In addition to the performance of the test facility, more practical standardization in practical methods for testing is required. For example, there is a concern that the arrangement of the EUT cable in an immunity test may affect the test result significantly. If we disregard such practical precautions, this would reduce the reproducibility of the test results. To eliminate such potential factors that may affect the test results, the establishment of a uniform test procedure for immunity testing, which specifies practical procedures in detail is necessary. Accordingly, an internationally harmonized approach is required to reduce the inconsistency in the
+
 In Japan, a standard has been developed in order to standardize practical procedures for electromagnetic environment tests to complement international standards such as the IEC standards and OIML D 11. If this standard could fully complement the requirements in international standards, the test results of conformity assessment would be more reliable. We believe that this standard will be a useful tool in support of the international requirements by establishing the practical procedure.
 
 ## Acknowledgements
@@ -396,17 +410,3 @@ Radiated electromagnetic field requirements
 [3] International Document OIML D 11 Edition 2013 General requirements for measuring instruments - Environmental conditions
 
 [4] MIL-STD-285: Military Standard: Attenuation measurements for enclosures, electromagnetic shielding, for electronic test purposes, Method of (1956)
-
-[5] IEC 61000-4-3 Third edition 2006-2: Testing and measurement techniques - Radiated, radio-frequency, electromagnetic field immunity test Therefore, the probability in which a strong electromagnetic field exceeds the target strength would be irradiated to the EUT, is expected to be small in the NMIJ method. Consequently, a test that meets the requirement of 6 dB tolerance shall be realized without applying an unnecessarily strong electromagnetic field.
-
-## 5 Conclusions
-
-The NMIJ test facility was renovated to accommodate the extended frequency range specified in the Second ed. [2]. In addition, the functions of the test facility were upgraded in order to save the total time required for immunity test.
-
-Following the adjusting method recommended in the Second ed. [2], it was proven that the distribution of the field strength satisfies the requirements in the IEC standards with the antenna radiating both in the horizontal and vertical polarizations. It was also proven that the requirements were satisfied in the extended frequency range over 1 GHz. In addition, the possibility of a new test method that would meet the 6 dB tolerance without applying unnecessarily high electromagnetic field was examined.
-
-As a proposal for the future, it will be necessary to consider a new scheme for measuring the distribution of field strength in anechoic chambers and to review the equivalence of the test conditions in different chambers for the purpose of ensuring the mutual confidence in the test results.
-
-The target of the scheme could be the chambers used by the national/public testing laboratories worldwide, which conduct tests on measuring instruments for conformity assessment procedures including type approvals. This proposal arises from the fact that the characteristics of the electromagnetic field achieved in different anechoic chambers differ slightly due to the differences in their condition and/or structures including inner reflections of the radio wave. These differences are likely to lead to significant inconsistency in the final test results for conformity assessments.
-
-In addition to the performance of the test facility, more practical standardization in practical methods for testing is required. For example, there is a concern that the arrangement of the EUT cable in an immunity test may affect the test result significantly. If we disregard such practical precautions, this would reduce the reproducibility of the test results. To eliminate such potential factors that may affect the test results, the establishment of a uniform test procedure for immunity testing, which specifies practical procedures in detail is necessary. Accordingly, an internationally harmonized approach is required to reduce the inconsistency in the

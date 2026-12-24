@@ -241,6 +241,8 @@ Photo 3
 
 The first French type approval certificates for main parts DTMQ/TR, DTMQ/RE and DTMQ/LR or secondary parts were delivered at the end of 2003. Readers interested may consult these certificates on the internet: www.lne.fr.
 
+www.lne.fr
+
 | Secondary part | Reference of the secondary part | Tests on influence factors-Annex A | Tests on disturbances-Annex A | Endurance tests |
 | --- | --- | --- | --- | --- |
 | Terminal in depot | TD | × | × |  |
@@ -372,8 +374,6 @@ LNE ... Laboratoire National de Métrologie et d'Essais
 
 VOC Volatile Organic Compounds
 
-Hard-wired solutions were discussed, but in the end solutions using a smart card to transfer metrological data were recommended in 2000. This norm FD M 87-110 "Petroleum industry - Road tankers for liquid petroleum products" called "Guide d'interopérabilité du dispositif des quantités mesurées (DTQM) par cartes a puces" was published by AFNOR in August 2003; a new version was published in March 2005. In the very near future, the European Committee for Standardization (CEN) should publish a standard developed on the basis of this French document.
-
 ## Bibliography
 
 Circulaire n° 03.00.510.001.1 relative au contrôle métrologique des dispositifs de transfert des quantités mesurées (DTQM), associés à des ensembles de mesurage de chargement en source (www.industrie.gouv.fr/metro).
@@ -381,6 +381,8 @@ Circulaire n° 03.00.510.001.1 relative au contrôle métrologique des dispositi
 European Directive No. 94/63 dated 20 December 1994.
 
 Guide to Metrological Devices For Transferring Measured Quantities (DTMQ) associated to bottom loading measuring systems, WELMEC 10.2, September 2001 (www.welmec.org).
+
+Hard-wired solutions were discussed, but in the end solutions using a smart card to transfer metrological data were recommended in 2000. This norm FD M 87-110 "Petroleum industry - Road tankers for liquid petroleum products" called "Guide d'interopérabilité du dispositif des quantités mesurées (DTQM) par cartes a puces" was published by AFNOR in August 2003; a new version was published in March 2005. In the very near future, the European Committee for Standardization (CEN) should publish a standard developed on the basis of this French document.
 
 Guide d'interopérabilité du dispositif des quantités mesurées (DTQM) par cartes à puces, AFNOR, March 2005 (www.afnor.fr).
 
@@ -404,19 +406,17 @@ Fax +33 (0)1 40 43 37 37
 
 bruno.debord@lne.fr
 
-www.lne.fr
-
 # Annex Details of the functioning of each part of a DTMQ
 
 ## Part DTMQ/LR
 
 DTMQ/LR can include or not the measuring instrument. DTMQ/LR consists in:
 
-- Transferring the liquid from the measuring instrument to the DTMQ/TR in a secured way;
-
 - Reading data from the DTMQ/TR;
 
 - Noting and memorizing data of the loading operation; and
+
+- Noting and memorizing data of the loading operation;
 
 - Transferring metrological data from the DTMQ/LR to the DTMQ/TR.
 
@@ -424,13 +424,17 @@ DTMQ/LR can include or not the measuring instrument. DTMQ/LR consists in:
 
 This part includes all the secondary parts and consists in:
 
-- Reading and securing data from the DTMQ/LR;
+- This part include a measuring system and consists in:
 
-- Noting and memorizing data of the loading operation;
+- Reading and securing data from the DTMQ/LR;
 
 - Affecting data from the DTMQ/LR to the respective compartments of the DTMQ/TR;
 
 - Memorizing and indicating or printing the measurement data;
+
+- Memorizing and indicating or printing the measurement data in the service station; and
+
+- Transferring the liquid from the measuring instrument to the DTMQ/TR in a secured way;
 
 - Transferring the liquid during loading or unloading in a secured way;
 
@@ -446,12 +450,8 @@ This part includes all the secondary parts and consists in:
 
 This part consists in:
 
-- Memorizing and indicating or printing the measurement data in the service station; and
-
-## Part DTMQ/RE
-
 - Checking the secured unloading operation.
 
-- This part include a measuring system and consists in:
+## Part DTMQ/RE
 
 - Transferring the liquid returned to the depot and contained in one of the compartments to another or several other compartment(s) of the same truck in a secured way.

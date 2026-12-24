@@ -206,6 +206,24 @@ If the scale does not have the extra digit then up to 13 change-point weights of
 
 Tests being performed in the controlled laboratory environment are in still air so that little effect of laminar airflow or positive pressure would be seen. Also, the and external audits of the test. The effect of eccentric loading is therefore ignored as a separate issue.
 
+[7] G.W.C. Kaye & T.H. Laby Tables of Physical and Chemical Constants and some Mathematical Functions effect of this at the accuracy levels tested at for Class III instruments would be very small with the little airflow experienced in the test areas. This effect is therefore not considered significant enough to enter an estimate of uncertainty.
+
+### 2.2.12 Variations in gravity ‘g’
+
+The instrument is tested in the same position therefore there is no variation in ‘g’ during the testing period. The effect is therefore disregarded.
+
+### 2.2.13 Effect of air buoyancy
+
+The effects of air buoyancy are included in the uncertainty of the mass calibrations and as testing is performed in the controlled laboratory environment the effect would, from figures obtained from Kaye & Laby [7], be very small compared to other influences. The combination of this would have no effect on the resultant uncertainty budget level. The effect is therefore not included in the uncertainty estimation.
+
+### 2.3 Calculation of the influences
+
+The repeatability results are shown in Table 1 of the Annex, and the uncertainty budget calculations of the influences for the selected weight denominations can be seen in Tables 2 to 5.
+
+![](../figures/fig-p017-01.png)
+
+![](../figures/fig-p017-02.png)
+
 ## 3 Summary and recommendation
 
 The uncertainty of measurement calculated for the weighing performance test on a Class III weighing instrument having 3000 divisions has an expanded uncertainty at a confidence level of approximately 95 % as follows:
@@ -230,24 +248,6 @@ It is therefore recommended that the number of test weights used for the weighin
 
 [6] OIML R 111 Weights of classes E1, E2, F1, F2, M1, M2, M3
 
-[7] G.W.C. Kaye & T.H. Laby Tables of Physical and Chemical Constants and some Mathematical Functions effect of this at the accuracy levels tested at for Class III instruments would be very small with the little airflow experienced in the test areas. This effect is therefore not considered significant enough to enter an estimate of uncertainty.
-
-### 2.2.12 Variations in gravity ‘g’
-
-The instrument is tested in the same position therefore there is no variation in ‘g’ during the testing period. The effect is therefore disregarded.
-
-### 2.2.13 Effect of air buoyancy
-
-The effects of air buoyancy are included in the uncertainty of the mass calibrations and as testing is performed in the controlled laboratory environment the effect would, from figures obtained from Kaye & Laby [7], be very small compared to other influences. The combination of this would have no effect on the resultant uncertainty budget level. The effect is therefore not included in the uncertainty estimation.
-
-### 2.3 Calculation of the influences
-
-The repeatability results are shown in Table 1 of the Annex, and the uncertainty budget calculations of the influences for the selected weight denominations can be seen in Tables 2 to 5.
-
-![](../figures/fig-p017-01.png)
-
-![](../figures/fig-p017-02.png)
-
 ## ANNEX
 
 Test results of a scale with 3 kg Max, scale interval e = 1 g, and 3000 divisions, with high-resolution capability Table 1 - repeatability measurements 10 g 20 g 40 g 100 g 500 g 1 kg 2 kg 3 kg 2 kg 1 kg 500 g 100 g 40 g 20 g 10 g A 10 20 40 100 499.9 1000 1999.9 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 C 10 20 40 100 500 1000 2000 3000 2000 999.9 500 100 40 19.9 10 C 10 20 40 100 500 1000 2000 3000 2000.1 1000.1 500.1 100 40 20.1 10 C 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 99.9 40 20 10 C 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 C 10 20 40 100 500 1000 2000 3000 1999.9 999.9 500 99.9 39.9 20 10 sd 0 0 0 0 0.022 0 0.022 0.044 0.057 0.039 0.022 0.031 0.022 0.032 0 A = test person A B = test person B C = test person C sd = standard deviation AA
@@ -270,6 +270,8 @@ the calibration procedure Firstly, the relationship between these terms based on
 
 The definition of calibration in the VIM is as follows [VIM 6.13]: A set of operations which establish, under specified conditions, the relationship between values indicated by a measuring instrument or measuring system, or values represented by a material measure, and corresponding known values of a measured quantity. Notes
 
+Set of operations required to ensure that measuring equipment conforms to the requirements for its intended use. Notes
+
 1) The result of calibration permits either the assignment of measurand values to the indication, or the determination of corrections with respect to the indications.
 
 2) Calibration may also determine other metrological properties such as the effect of influence quantities.
@@ -283,6 +285,24 @@ Notes
 1) In connection with the management of measuring equipment, verification provides a means for checking that the deviations between the values indicated by a measuring instrument and corresponding known values of a measured quantity are consistently smaller than the maximum permissible error defined in a standard, regulation or specification which is specific to the management of the measuring equipment.
 
 2) The result of verification leads to a decision either to restore to service, perform adjustments, repair, downgrade, or declare obsolete. In all cases, it is TERMINOLOGY The relationship between calibration, verification and metrological confirmation DAI RUNSHENG AND HAN JIANPING AQSIQ, P.R. China
+
+2) The result of verification leads to a decision either to restore to service, perform adjustments, repair, downgrade, or declare obsolete. In all cases, documentation of the verification performed shall be kept on the measuring instrument’s individual record.
+
+3) ISO/IEC Guide 25, 3.8, amended (quoted from ANSI/NCSL Z540-1-1994) Evidence by calibration that specified requirements have been met.
+
+Notes
+
+1) The same applies as in Note 1 to ISO Guide 25 (1990) above.
+
+From these definitions, it can be said that the verification procedure includes the calibration procedure, even though the word “calibration” is not mentioned in the first and second definitions. What is stated in the first note to the second definition actually describes calibration. And from OIML Recommendations, we know that there are three kinds of statutory requirements: metrological, technical and legal management. So, the word “examination” in the first definition also includes calibration. Calibration is a basic and key procedure in verification, and forms the technical basis thereof. From the author’s point of view, it may be better and clearer if the definition of verification was amended as follows: Evidence by calibration and checking of legal requirements that the statutory requirements specified in the relevant regulations have been met. The author believes that the word “examination” is not as clear and accurate as the words “calibration” and “checking of legal requirements”.
+
+## 2 Metrological confirmation strengthens
+
+instrument management in industry Now there is another expression, “metrological confirmation”. The definition of metrological confirmation in FDIS ISO 10012 is as follows:
+
+1) Metrological confirmation generally includes calibration, any necessary adjustment or repair, subsequent recalibration, comparison with the metrological requirements for the intended use of the equipment, as well as any required sealing and labeling. AA
+
+![](../figures/fig-p022-01.png)
 
 2) Metrological confirmation is not achieved until and unless the fitness of the measuring equipment for the intended use has been demonstrated and documented.
 
@@ -298,32 +318,6 @@ As ISO 10012 is widely accepted in industry, metrological confirmation is more a
 
 Calibration, verification and metrological confirmation are the important terms in metrology. Calibration is one of the basic elements and forms the technical basis for verification and metrological confirmation, guaranteeing traceability and measurement results both in legal and industrial metrology. Either in industrial metrology or in legal metrology, it must follow the same principle. For example, in order to guarantee the correctness of the verification result, the uncertainty of verification must be less than one third of the maximum permissible error of the instrument verified. The same applies to the uncertainty of calibration, which must be less than one third of the tolerance of the instrument calibrated if one wishes to achieve a 99.7 % confidence level. Compared with metrological confirmation, verification adds some legal requirements to the instrument in order to protect the interest of customers, safeguard the environment, and increase safety. For example, it is necessary to add some legal requirements such as measures designed to protect against fraud, etc., when a flow meter is used as a gasoline dispenser. On the other hand, it is unnecessary to add this kind of legal requirement for flow meters used in industry. K required that a written trace of the verification performed be kept on the measuring instrument’s individual record.
 
-3) ISO/IEC Guide 25, 3.8, amended (quoted from ANSI/NCSL Z540-1-1994) Evidence by calibration that specified requirements have been met.
-
-Notes
-
-1) The same applies as in Note 1 to ISO Guide 25 (1990) above.
-
-2) The result of verification leads to a decision either to restore to service, perform adjustments, repair, downgrade, or declare obsolete. In all cases, documentation of the verification performed shall be kept on the measuring instrument’s individual record.
-
-From these definitions, it can be said that the verification procedure includes the calibration procedure, even though the word “calibration” is not mentioned in the first and second definitions. What is stated in the first note to the second definition actually describes calibration. And from OIML Recommendations, we know that there are three kinds of statutory requirements: metrological, technical and legal management. So, the word “examination” in the first definition also includes calibration. Calibration is a basic and key procedure in verification, and forms the technical basis thereof. From the author’s point of view, it may be better and clearer if the definition of verification was amended as follows: Evidence by calibration and checking of legal requirements that the statutory requirements specified in the relevant regulations have been met. The author believes that the word “examination” is not as clear and accurate as the words “calibration” and “checking of legal requirements”.
-
-## 2 Metrological confirmation strengthens
-
-instrument management in industry Now there is another expression, “metrological confirmation”. The definition of metrological confirmation in FDIS ISO 10012 is as follows:
-
-Set of operations required to ensure that measuring equipment conforms to the requirements for its intended use. Notes
-
-1) Metrological confirmation generally includes calibration, any necessary adjustment or repair, subsequent recalibration, comparison with the metrological requirements for the intended use of the equipment, as well as any required sealing and labeling. AA
-
-![](../figures/fig-p022-01.png)
-
-[4] General requirements for the competence of calibration and testing laboratories: ISO/IEC Guide 25, 1990.
-
-[5] Handbook for the interpretation and application of ANSI/NCSL Z540-11994: October 1995.
-
-[6] Measurement management system - requirements for measurement processes and measuring equipment: FDIS ISO10012, 2002.
-
 ## References
 
 [1] Calibration and verification: Two procedures having comparable objectives and results. OIML Bulletin, January 2001.
@@ -335,3 +329,9 @@ Set of operations required to ensure that measuring equipment conforms to the re
 Fig. 1
 
 ![](../figures/fig-p023-01.png)
+
+[4] General requirements for the competence of calibration and testing laboratories: ISO/IEC Guide 25, 1990.
+
+[5] Handbook for the interpretation and application of ANSI/NCSL Z540-11994: October 1995.
+
+[6] Measurement management system - requirements for measurement processes and measuring equipment: FDIS ISO10012, 2002.

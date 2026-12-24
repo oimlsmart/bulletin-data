@@ -67,9 +67,15 @@ The circular economy has emerged as a substitute to today’s linear system, whi
 
 Examples of instances where a change from a linear system to a circular industry was economically beneficial include Xerox (selling modular goods as services), Caterpillar (remanufacturing used diesel engines), USM (modular furniture), Adidas (renting shoes) and AB InBev (drinks in returnable glass bottles). It is expected that more industries will develop circular material flow if there is a resulting economic advantage. Metrology can be an enabler of such changes, e.g. by tackling analytical challenges to collect, assess, sort or recycle waste. In general, multi-disciplinary approaches and new measures are necessary to overcome such challenges. In cases where the change is not economically beneficial regulatory measures, such as prohibition, limits or taxations, are necessary. These cases resemble analytical questions already addressed for other legal limits or prohibited goods. In the following paragraph, three examples show where metrology can be an enabler for the change to the circular economy.
 
+assessing the amount content from technological critical elements in electronic waste, the recovery of phosphorous from wastewater, sewage sludge or sewage sludge ash, and the absence of peat in growing media show that metrology is a key enabler for a swift transition from today’s linear system to a circular economy. Both industry as well as regulators are in need of multi-disciplinary metrological solutions to undertake and monitor this transition. Metrological solutions range from advanced analytical methods to certified reference materials. It is expected that more industries will develop circular material flows in the near future, triggered by either economic benefits or regulatory measures. Thus, metrology institutes around the world need to engage with key stakeholders and develop new capabilities to address their needs. -
+
+- 20 2 4
+
 Applied metrological solutions range from advanced analytical methods to certified reference materials, which enable industry to make a swift transition and provide the legislator with the means to monitor and assess regulatory measures.
 
 ## 1 Introduction
+
+- 2 0 2 4 CPI even / odd chain length n-alkanes C31 [%] C33 [%] Hopanoids C27 / C31 C29 [%] Peat samples Peat-free samples principal component 2 (13%) principal component 1 (71%) Figure 4: Principal components of n-alkanes and hopanoids in peat and peat-free growing media. Analysed parameters are:
 
 ## 2 A topic for metrology?
 
@@ -119,6 +125,16 @@ None of the tested parameters in peat samples clearly differs from their values 
 
 Furthermore, we tested the identification of peat by microscopy. In a peat-containing growing media, the tissue of peat-forming plants should be identifiable under a microscope. The most evident peat-markers are sphagnum species [23] as they occur in most peat bogs worldwide. We were able to detect the tissue of sphagnum in most of the peat samples studied. The main issue of this method is, however, that in strongly decomposed peat samples, the sphagnum tissues are no longer identifiable. Therefore, we are testing a new method focusing on the identification of microorganisms. Some microorganisms that are preserved over long periods of time in sediments are specific to peatlands and can therefore be used as a marker for peat.
 
+Hopanoids (total concentration), C31 (relative concentration of C31 n-alkane:
+
+C31/(C23+C29+C31+C33)), CPI (carbon preference index), C33 (C33/(C23+C29+C31+C33)), C29 (C29/(C23+C29+C31+C33)), C27/C31, even/odd chain length n-alkanes (C24+C26+C28+C30+C32+C34+C36)/ (C23+C25+C27+C29+C31+C33).
+
+![](../figures/fig-p010-01.png)
+
+## 4 Summary and conclusions
+
+The three examples described:
+
 ## References
 
 [1] W. R. Stahel, The circular economy, Nature 531
@@ -131,6 +147,30 @@ A Global Snapshot of Solid Waste Management to 2050. Urban Development Series. W
 
 License: Creative Commons Attribution CC BY 3.0 IGO, https://doi.org/10.1596/978-1-4648-1329-0_fm.
 
+https://doi.org/10.1071/ENv17n2_FO.
+
+https://doi.org/10.1016/j.gca.2009.11.012.
+
+https://doi.org/10.1016/j.gca.2017.12.029.
+
+https://doi.org/10.1111/gbi.12389.
+
+[11] Dang, D.H., Filella, M. & Omanovicʹ, D.
+
+https://doi.org/10.1007/s00244-021-00892-6.
+
+https://doi.org/10.3390/en14092697.
+
+[16] A. Spörri, I. O’Connor, L. Hermann, R. Hermann, Technologien zur Phosphor-Rückgewinnung, 2021 (im Auftrag des BAFUs).
+
+[17] J. Xu, P. J. Morris, J. Liu, and J. Holden. (2018). PEATMAP: Refining estimates of global peatland distribution based on a meta-analysis. Catena, 160, 134–140.
+
+https://doi.org/10.1016/j.catena.2017.09.010.
+
+https://doi.org/10.5194/bg-11-6573-2014.
+
+https://doi.org/10.1111/j.1365-2486.2010.02279.x.
+
 [3] WWF, the Ellen MacArthur Foundation and BCG,
 
 2020. The business case for a UN treaty on plastic pollution.
@@ -141,9 +181,9 @@ License: Creative Commons Attribution CC BY 3.0 IGO, https://doi.org/10.1596/978
 
 [6] M. Filella, I. Dror and D. Omanovicʹ, Foreword to the Special Issue on ‘Technology Critical Elements’, Environ. Chem. 2020, 17, 75–76.
 
-https://doi.org/10.1071/ENv17n2_FO.
-
 [7] Ali, S. and Katima, J. 2020. Technology Critical Elements and the GEF, A STAP Advisory Document. Scientific and Technical Advisory Panel to the Global Environment Facility, Washington, D.C.
+
+Technology-Critical Elements: An Emerging and Vital Resource that Requires more In-depth Investigation. Arch Environ Contam Toxicol 81, 517–520 (2021).
 
 [8] V. Forti, C. P. Baldé, R. Kuehr, et G. Bel, “The Global E-waste Monitor 2020: Quantities, flows and the circular economy potential. United Nations University (UNU)/United Nations Institute for Training and Research (UNITAR) – co-hosted SCYCLE Programme, International Telecommunication Union (ITU) & International Solid Waste Association (ISWA)”, Bonn/Geneva/ Rotterdam., 2020. ISBN Digital: 978-92-808-9114-0.
 
@@ -151,21 +191,19 @@ https://doi.org/10.1071/ENv17n2_FO.
 
 [10] J. Willner, A. Fornalczyk, M. Jablonska-Czapla, K. Grygovyc, M. Rachwal, Studies on the Content of Selected Technology Critical Elements (Germanium, Tellurium and Thallium) in Electronic Waste, Materials, 2021, 14, 3722-3737.
 
-## 4 Summary and conclusions
+[12] J. Noireaux, Publishable Summary for 20IND01 MetroCycleEU Metrology for the recycling of Technology Critical Elements to support Europe’s circular economy agenda, 2021.
 
-The three examples described:
+[13] Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions Consultative Communication on the Sustainable Use of Phosphorus, COM(2013) 517 final.
 
-assessing the amount content from technological critical elements in electronic waste, the recovery of phosphorous from wastewater, sewage sludge or sewage sludge ash, and the absence of peat in growing media show that metrology is a key enabler for a swift transition from today’s linear system to a circular economy. Both industry as well as regulators are in need of multi-disciplinary metrological solutions to undertake and monitor this transition. Metrological solutions range from advanced analytical methods to certified reference materials. It is expected that more industries will develop circular material flows in the near future, triggered by either economic benefits or regulatory measures. Thus, metrology institutes around the world need to engage with key stakeholders and develop new capabilities to address their needs. -
+[14] Faktenblatt Phosphorrecyling, Kanton St. Gallen, Phosphorgewinnung aus Abwasser, Juni 2019.
 
-- 20 2 4
+[15] G. Gerner, L. Meyer, R. Wanner, T. Keller, R. Krebs, Sewage Sludge Treatment by Hydrothermal Carbonization: Feasibility Study for Sustainable Nutrient Recovery and Fuel Production, Energies 2021, 14, 2697 -2708.
 
-- 2 0 2 4 CPI even / odd chain length n-alkanes C31 [%] C33 [%] Hopanoids C27 / C31 C29 [%] Peat samples Peat-free samples principal component 2 (13%) principal component 1 (71%) Figure 4: Principal components of n-alkanes and hopanoids in peat and peat-free growing media. Analysed parameters are:
+[18] G. Hugelius, J. Strauss, S. Zubrzycki, J. W. Harden, E. A. G. Schuur, C. L. Ping, L. Schirrmeister, G. Grosse, G. J. Michaelson, C. D. Koven, J. A. O’Donnell, B. Elberling, U. Mishra, P. Camill, Z. Yu, J. Palmtag, and P. Kuhry, P. (2014). Estimated stocks of circumpolar permafrost carbon with quantified uncertainty ranges and identified data gaps.
 
-Hopanoids (total concentration), C31 (relative concentration of C31 n-alkane:
+Biogeosciences, 11(23), 6573–6593.
 
-C31/(C23+C29+C31+C33)), CPI (carbon preference index), C33 (C33/(C23+C29+C31+C33)), C29 (C29/(C23+C29+C31+C33)), C27/C31, even/odd chain length n-alkanes (C24+C26+C28+C30+C32+C34+C36)/ (C23+C25+C27+C29+C31+C33).
-
-![](../figures/fig-p010-01.png)
+[19] S. E. Page, J. O. Rieley, and C. J. Banks (2011). Global and regional importance of the tropical peatland carbon pool. Global Change Biology, 17(2), 798–818.
 
 [20] IPCC. (2022). Climate Change 2022: Impacts, Adaptation and Vulnerability.
 
@@ -181,7 +219,7 @@ deklarierten gartenbaulichen Substraten.
 
 [25] J. Nichols, R. K. Booth, S. T. Jackson, E. G. Pendall, and Y. Huang (2010). Differential hydrogen isotopic ratios of Sphagnum and vascular plant biomarkers in ombrotrophic peatlands as a quantitative proxy for precipitationevaporation balance. Geochimica et Cosmochimica Acta, 74(4), 1407–1416.
 
-https://doi.org/10.1016/j.gca.2009.11.012.
+Geochimica et Cosmochimica Acta, 224, 249–261.
 
 [26] R. D. Pancost, M. Baas, B. van Geel, and J. S. Sinninghe Damste (2002). Biomarkers as proxies for plant inputs to peats: an example from a sub-boreal ombrotrophic bog. In Organic Geochemistry (Vol. 33, pp. 675–690).
 
@@ -189,45 +227,7 @@ www.elsevier.com/locate/orggeochem.
 
 [27] G. N. Inglis, B. D. A. Naafs, B. Y. Zheng, E. L. McClymont, R. P. Evershed, and R. D. Pancost (2018). Distributions of geohopanoids in peat: Implications for the use of hopanoid-based proxies in natural archives.
 
-Geochimica et Cosmochimica Acta, 224, 249–261.
-
-https://doi.org/10.1016/j.gca.2017.12.029.
-
 [28] J. F. van Winden, H. M. Talbot, G. J. Reichart, N. P. McNamara, A. Benthien, and J. S. Sinninghe Damsté, (2020). Influence of temperature on the δ13C values and distribution of methanotrophrelated hopanoids in Sphagnum-dominated peat bogs. Geobiology, 18(4), 497–507.
-
-https://doi.org/10.1111/gbi.12389.
-
-[11] Dang, D.H., Filella, M. & Omanovicʹ, D.
-
-Technology-Critical Elements: An Emerging and Vital Resource that Requires more In-depth Investigation. Arch Environ Contam Toxicol 81, 517–520 (2021).
-
-https://doi.org/10.1007/s00244-021-00892-6.
-
-[12] J. Noireaux, Publishable Summary for 20IND01 MetroCycleEU Metrology for the recycling of Technology Critical Elements to support Europe’s circular economy agenda, 2021.
-
-[13] Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions Consultative Communication on the Sustainable Use of Phosphorus, COM(2013) 517 final.
-
-[14] Faktenblatt Phosphorrecyling, Kanton St. Gallen, Phosphorgewinnung aus Abwasser, Juni 2019.
-
-[15] G. Gerner, L. Meyer, R. Wanner, T. Keller, R. Krebs, Sewage Sludge Treatment by Hydrothermal Carbonization: Feasibility Study for Sustainable Nutrient Recovery and Fuel Production, Energies 2021, 14, 2697 -2708.
-
-https://doi.org/10.3390/en14092697.
-
-[16] A. Spörri, I. O’Connor, L. Hermann, R. Hermann, Technologien zur Phosphor-Rückgewinnung, 2021 (im Auftrag des BAFUs).
-
-[17] J. Xu, P. J. Morris, J. Liu, and J. Holden. (2018). PEATMAP: Refining estimates of global peatland distribution based on a meta-analysis. Catena, 160, 134–140.
-
-https://doi.org/10.1016/j.catena.2017.09.010.
-
-[18] G. Hugelius, J. Strauss, S. Zubrzycki, J. W. Harden, E. A. G. Schuur, C. L. Ping, L. Schirrmeister, G. Grosse, G. J. Michaelson, C. D. Koven, J. A. O’Donnell, B. Elberling, U. Mishra, P. Camill, Z. Yu, J. Palmtag, and P. Kuhry, P. (2014). Estimated stocks of circumpolar permafrost carbon with quantified uncertainty ranges and identified data gaps.
-
-Biogeosciences, 11(23), 6573–6593.
-
-https://doi.org/10.5194/bg-11-6573-2014.
-
-[19] S. E. Page, J. O. Rieley, and C. J. Banks (2011). Global and regional importance of the tropical peatland carbon pool. Global Change Biology, 17(2), 798–818.
-
-https://doi.org/10.1111/j.1365-2486.2010.02279.x.
 
 Correspondence to:
 

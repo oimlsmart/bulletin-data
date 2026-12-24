@@ -474,14 +474,6 @@ MPEs = ks × MPEo (2) MPEt = kt × MPEo (3) ks and kt are the factors which expr
 
 But if one combines “elements” following the “holistic principle” (see Fig. 4, upper section) and “elements” following the “atomistic principle” (see Fig. 4, lower section), only the “holistic principle” applies to the whole “system” consisting of these “elements”. The discussed measuring system on a pipeline for crude oil has to be tested (and verified) as a whole system under the aspect of the “holistic principle”. K
 
-## References
-
-[1] OIML International Recommendation R 117 “Measuring Systems for Liquids other than Water”, Edition 1995
-
-[2] 2nd Committee Draft of revised OIML International Recommendation R 117-1 “Measuring Systems for Liquids other than Water”, dated
-
-[3] Mencke, D., Eberle, J., and Bluschke, H.:
-
 [4] Mencke, D.: “Pattern approval of liquid and gas meters equipped with electronic devices”, Lecture OIML Seminar in Borås, Sweden, September 1981
 
 [5] Mencke, D.: “Elektronische Einrichtungen als Teile von Messgeräten zur Mengenmessung von Fluiden“ (Electronic devices as components of instruments measuring the quantity of fluids), PTB-Report Me40, December 1982
@@ -494,7 +486,16 @@ But if one combines “elements” following the “holistic principle” (see F
 
 [9] “International vocabulary of basic and general terms in metrology” (VIM), second edition, 1993 as instruments to measure temperature, density, pressure, and viscosity (the so-called static measurement), the “atomistic principle” or the “holistic principle” is permissible.
 
+## References
+
+[1] OIML International Recommendation R 117 “Measuring Systems for Liquids other than Water”, Edition 1995
+
+[2] 2nd Committee Draft of revised OIML International Recommendation R 117-1 “Measuring Systems for Liquids other than Water”, dated
+
 ## 2 April 2004
+
+[3] Mencke, D., Eberle, J., and Bluschke, H.:
+
 Contact Information Dr. Detlev Mencke (Formerly PTB Braunschweig) Private address:
 Mierendorffweg 2 D-38116 Braunschweig Germany Phone and fax: +49 531 511 802 E-mail of his successor at the PTB:
 michael.rinker@ptb.de

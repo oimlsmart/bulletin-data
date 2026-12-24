@@ -48,6 +48,10 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
+In order to improve solutions to detect the risks to (or caused by) drivers, metrology should be seriously engaged where the risk factors are correctly identified, such as alcohol and drug consumption and speeding.
+
+The same approach could be adopted for the reduction of risks caused by environmental conditions. In addition, the direct involvement of metrology may prevent or decrease the driver’s errors of judgment, focused on the technology of the on-board computer and automatic cruise control. However, for an efficient enforcement of the binomial metrology/road safety, confidence must be omnipresent, where confidence in this context means the global acceptance of the results. For that, a mutual recognition agreement should be mandatory for the technical aspects and prosecution process, with a global application at the level of the European legal framework.
+
 ## Abstract
 
 What’s the binomial?
@@ -168,6 +172,16 @@ improvement are speeding, drink driving and the use of seatbelts. Regarding drin
 
 transport (school buses) and rehabilitation programs. In Portugal the implementation of interlocks has not had a significant impact on society. These instruments are not covered by national metrological legislation but should rather be submitted to a calibration program in order to provide the traceability of their results to SI units. Furthermore, it covers some advances in road safety technology such as the integration of cameras into the device to identify the person who provided the breath sample.
 
+[11] Rolf Breitstadt: The worker-risk factor and reliability; collection of facts for managers, UnivProf. Dr. Gerold Kauert, 2004. Concerning speed, the European Commission has proposed an action plan and a European Directive for Intelligent Transport Systems (ITS). Intelligent Speed Adaptation (ISA) is an ITS which gives information to the driver about speed, discourages the driver from speeding, or prevents the driver from exceeding the speed limit [6].
+
+Since the human factor is the major risk factor for road safety, the development of new technology will need to ensure appropriate vehicle safety and to make intelligent human/vehicle interfaces.
+
+The European Action Plan suggests a number of targeted measures and a proposal for a Directive laying down the framework for their implementation. The purpose is to ensure better use of the new active safety systems and advanced driver assistance systems with proven benefits in terms of in-vehicle safety for the vehicle occupants and other road users (including vulnerable road users). The Action Plan covers the period 2009–2014 and a mid-term review will take place in 2012–2013.
+
+## 5 Conclusions
+
+As the science of measurement, metrology is present in each of our lives, serving the community as a whole in many ways.
+
 ## References
 
 [1] M.C. Ferreira, O. Pellegrino, A. Furtado, C.M.
@@ -193,20 +207,6 @@ European Transport Safety Council, Brussels.
 [9] http://ec.europa.eu/enterprise/automotive/ consultation/2_3_wheelers/consultation
 
 [10] National plan for road accident prevention, report of the Ministry of Internal Affairs, March 2003.
-
-[11] Rolf Breitstadt: The worker-risk factor and reliability; collection of facts for managers, UnivProf. Dr. Gerold Kauert, 2004. Concerning speed, the European Commission has proposed an action plan and a European Directive for Intelligent Transport Systems (ITS). Intelligent Speed Adaptation (ISA) is an ITS which gives information to the driver about speed, discourages the driver from speeding, or prevents the driver from exceeding the speed limit [6].
-
-Since the human factor is the major risk factor for road safety, the development of new technology will need to ensure appropriate vehicle safety and to make intelligent human/vehicle interfaces.
-
-The European Action Plan suggests a number of targeted measures and a proposal for a Directive laying down the framework for their implementation. The purpose is to ensure better use of the new active safety systems and advanced driver assistance systems with proven benefits in terms of in-vehicle safety for the vehicle occupants and other road users (including vulnerable road users). The Action Plan covers the period 2009–2014 and a mid-term review will take place in 2012–2013.
-
-## 5 Conclusions
-
-As the science of measurement, metrology is present in each of our lives, serving the community as a whole in many ways.
-
-In order to improve solutions to detect the risks to (or caused by) drivers, metrology should be seriously engaged where the risk factors are correctly identified, such as alcohol and drug consumption and speeding.
-
-The same approach could be adopted for the reduction of risks caused by environmental conditions. In addition, the direct involvement of metrology may prevent or decrease the driver’s errors of judgment, focused on the technology of the on-board computer and automatic cruise control. However, for an efficient enforcement of the binomial metrology/road safety, confidence must be omnipresent, where confidence in this context means the global acceptance of the results. For that, a mutual recognition agreement should be mandatory for the technical aspects and prosecution process, with a global application at the level of the European legal framework.
 
 The relevant organizations should put more effort into improving the engagement of metrology in road safety research projects and other joint commissions. That is the binomial which plays a fundamental role in technology optimization and certainly, the future must go in that direction.  Maria do Céu Ferreira António Cruz mcferreira@mail.ipq.pt acruz@mail.ipq.pt Instituto Português da Qualidade Rua António Gião, 2829-513 Caparica, Portugal The Authors This article is also being published in the April 2010 edition of the International Journal of Metrology and Quality Engineering.
 

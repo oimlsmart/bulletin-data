@@ -118,6 +118,8 @@ WOOD MOISTURE Development of an ultrasonic method for measuring the moisture con
 
 The economic value of wood depends both on its quality and on its moisture content, the latter being one of the key quality components especially in trade transactions. To determine the moisture content, many methods can be used - for example the ultrasonic method. This study has proved that moisture can be measured using the ultrasonic method by means of the relation between the velocity of the wave and the moisture content: the greater the moisture content, the slower the velocity. The velocity of the wave in the axial direction is compared with that in the radial and transversal directions.
 
+This study has shown that the velocity of an ultrasonic wave can be used to determine the moisture content of wood; the velocity will decrease linearly with increasing moisture and also depends very much on the type of wood. For equal moisture contents, the velocity of the ultrasonic wave in the sample will give different values and become a large value for wood which has a smaller mass density.
+
 ## Introduction
 
 Wood is one of Indonesia’s natural resources and income sources, and can be found in the Sumatera, Kalimantan, Sulawesi and Papua forest areas. Since the moisture content can significantly affect the value of commercial transactions, calculating this element is of great importance.
@@ -135,6 +137,8 @@ A number of methods for determining the quality of wood have been developed, one
 ## 2 Research method
 
 This study used samples of Alba (Albizzia Falcata Back), Keruing (DipterocarpusSpp), Borneo (Dryobalanops Camphora), and Jati (Tectona Grandis). The sample size of the wood had dimensions 5 cm × 5 cm × 5 cm.
+
+Alba (Albizzia Falcata Back) 2.47 mm/µs Keruing (DipterocarpusSpp) 2.362 mm/µs Borneo (Dryobalanops Camphora) 2.377 mm/µs Jati (Tectona Grandis) 2.440 mm/µs.
 
 Moisture was created by putting the sample in water for a few days, and then heating it up in an oven until it reached a specific moisture content.
 
@@ -164,6 +168,22 @@ Referring to the result of the data analysis, the relationship between the veloc
 
 where:
 
+Fig. 5 Relationship between the ultrasonic velocity and the moisture content in the wood: (i) Alba, (ii) Keruing, (iii) Borneo, (iv) Jati (i) (iii) (ii) (iv) RUSMIN AMIN
+
+![](../figures/fig-p021-01.png)
+
+![](../figures/fig-p021-02.png)
+
+![](../figures/fig-p021-03.png)
+
+![](../figures/fig-p021-04.png)
+
+![](../figures/fig-p021-05.png)
+
+the moisture content is zero), the velocities of the ultrasonic waves are:
+
+## 4 Conclusion
+
 ## 5 References
 
 [1] Amoranto Trisnobudi, Teori Ultrasonik, ITB, 2000
@@ -179,23 +199,3 @@ where:
 [6] John Sankey, Wood Moisture, www.sankey.ws Contact e-mails:
 
 Rusmin Amin rush@bdg.centrin.net.id Amoranto Trisnobudi amoranto@tf.itb.ac.id Deddy Kurniadi kurniadi@tf.itb.ac.id Agus Samsi samsi@tf.itb.ac.id The velocity of the ultrasonic wave in the axial direction has a larger value than the other direction (radial and tangential). For the same value of moisture, the velocities of the ultrasonic wave for each type of wood are different to each other, and the velocity increases when the mass density of the wood decreases. According to the graph, when the wood is dry (i.e.
-
-the moisture content is zero), the velocities of the ultrasonic waves are:
-
-Alba (Albizzia Falcata Back) 2.47 mm/µs Keruing (DipterocarpusSpp) 2.362 mm/µs Borneo (Dryobalanops Camphora) 2.377 mm/µs Jati (Tectona Grandis) 2.440 mm/µs.
-
-## 4 Conclusion
-
-This study has shown that the velocity of an ultrasonic wave can be used to determine the moisture content of wood; the velocity will decrease linearly with increasing moisture and also depends very much on the type of wood. For equal moisture contents, the velocity of the ultrasonic wave in the sample will give different values and become a large value for wood which has a smaller mass density.
-
-Fig. 5 Relationship between the ultrasonic velocity and the moisture content in the wood: (i) Alba, (ii) Keruing, (iii) Borneo, (iv) Jati (i) (iii) (ii) (iv) RUSMIN AMIN
-
-![](../figures/fig-p021-01.png)
-
-![](../figures/fig-p021-02.png)
-
-![](../figures/fig-p021-03.png)
-
-![](../figures/fig-p021-04.png)
-
-![](../figures/fig-p021-05.png)

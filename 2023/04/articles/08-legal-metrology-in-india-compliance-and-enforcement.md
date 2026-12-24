@@ -122,6 +122,14 @@ e v o l u ti o n s
 
 e v o l u ti o n s
 
+e v o l u ti o n s
+
+![](../figures/fig-p041-01.png)
+
+![](../figures/fig-p041-02.png)
+
+![](../figures/fig-p041-03.png)
+
 Legal metrology may have originated from the very first civilizations, but the oldest references are from Egypt relating to building requirements and the periodic calibration of the cubit – but of course legal metrology now has a much wider scope, especially over recent decades. The main objective of a modern legal metrology regime is to protect citizens from the negative consequences of incorrect measurements. All over the world, governments lay down requirements in legislation for measuring instruments, measurement and testing methods, and prepackaged products insofar as they are necessary to achieve these objectives.
 
 It should be quite obvious that legal metrology measures can become major barriers to trade. For example, differences in the requirements for prepackaged products will hinder cross-border trade in prepackaged goods. Countries are therefore urged to harmonise their legal metrology measures with international standards and the global measurement system for global acceptance.
@@ -246,6 +254,26 @@ Compliance and enforcement DR MUKESH KUMAR Deputy Controller Legal Metrology, De
 
 Enforcement actions Inspectors issue non-compliance notices whenever any violations of the Legal Metrology Act are identified during trader inspections. Available enforcement actions include infringement notices with associated fines and referral for potential prosecution to the competent court of law. The average amount of fines associated with infringement notices in 2021–22 and 2022–23 was INR 3211.00 and INR 3080.00 per offence.
 
+Online services for third party measuring instrument manufacturers/dealers/repairers and packer registration Users can apply online for verification of measuring instruments, then a fee is charged online and finally the verification is recorded. The service flow charts may be consulted at www.legalmetrology-up.gov.in (A) Licences and Registrations Issue new licences for manufacturers, dealers and repairers.
+
+Auto renewal of licenses for manufacturers, dealers and repairers.
+
+Registration of manufacturers/packers of packaged commodities.
+
+Intimation of the director’s nomination.
+
+Process flow charts, check lists, procedures and lists of documents required to obtain licences and registrations.
+
+(B) Online verification application and fee submission (C) Verification and re-verification of measuring instruments Verification and reverification of petrol/diesel fuel dispensing pumps, CNG/LPG dispensers, storage tanks, auto Rikshaw/taxi fare meters.
+
+Process flow, check lists and procedures for new verification and reverification.
+
+Online verification certificate.
+
+Best practices followed by the Legal Metrology Department:
+
+Every legal metrology officer is trained with a fourmonth basic training course from the Indian Institute of Legal Metrology, Ranchi, India.
+
 Equipped with laptops and high-speed internet supported by MIS on the Department’s portal.
 
 Regular webinars and refresher courses to upgrade new technology in weighing systems as well as new rules and regulations. Online webinars provide the opportunity to interact with LMOs and LM stakeholders across the world.
@@ -289,31 +317,3 @@ https:www.apmlf.org
 ## 8 The Case of the International Organization of Legal
 
 Metrology (OIML) By Marc Loesewitz EoDB (Ease of Doing Business) Under its EoDB guidelines, the Department of Legal Metrology provides the following online service on a single window system and also on the process of complete digital transformation of legal metrology to overcome barriers to innovation set up by regulations, better coordinate legal processes, and reduce costs and time. The objective is to exploit data-driven possibilities, together with concepts for digital platforms, for the benefit of all stakeholders in legal metrology.
-
-Online services for third party measuring instrument manufacturers/dealers/repairers and packer registration Users can apply online for verification of measuring instruments, then a fee is charged online and finally the verification is recorded. The service flow charts may be consulted at www.legalmetrology-up.gov.in (A) Licences and Registrations Issue new licences for manufacturers, dealers and repairers.
-
-Auto renewal of licenses for manufacturers, dealers and repairers.
-
-Registration of manufacturers/packers of packaged commodities.
-
-Intimation of the director’s nomination.
-
-Process flow charts, check lists, procedures and lists of documents required to obtain licences and registrations.
-
-(B) Online verification application and fee submission (C) Verification and re-verification of measuring instruments Verification and reverification of petrol/diesel fuel dispensing pumps, CNG/LPG dispensers, storage tanks, auto Rikshaw/taxi fare meters.
-
-Process flow, check lists and procedures for new verification and reverification.
-
-Online verification certificate.
-
-Best practices followed by the Legal Metrology Department:
-
-Every legal metrology officer is trained with a fourmonth basic training course from the Indian Institute of Legal Metrology, Ranchi, India.
-
-e v o l u ti o n s
-
-![](../figures/fig-p041-01.png)
-
-![](../figures/fig-p041-02.png)
-
-![](../figures/fig-p041-03.png)

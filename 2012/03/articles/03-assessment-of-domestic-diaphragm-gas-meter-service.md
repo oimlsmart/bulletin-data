@@ -93,6 +93,8 @@ source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: false
 ---
 
+As it is possible to infer from Figure 1, meters with 16 years of service show poor conformity (type C), since the average errors are within the MPE limits but the repeatability is unsatisfactory (s &gt; MPE limits). On the other hand, those gas meters with less than 16 years of service are characterized by a good or satisfactory conformity (type A and B).
+
 ## Abstract
 
 ## 1 Introduction
@@ -197,17 +199,23 @@ A = full conformity: in this case the average error is within the MPE limits and
 
 B = satisfactory conformity: in this case the average error is within the MPE limits, the magnitude of the standard deviation is within the MPE limits (s ≤ MPE) but a vertical segment slightly intersects the PME line;
 
-diaphragm gas meters with 16 years lifetime service (sample size: 215 meters divided into three lots of different meter manufacturers), diaphragm gas meters with 11 years lifetime service (sample size: 270 meters divided into four lots of different meter manufacturers), diaphragm gas meters with 6 years lifetime service (sample size: 169 meters divided into two lots of different meter manufacturers), diaphragm gas meters with 1 year lifetime service (sample size: 243 meters divided into two lots of different meter manufacturers).
+D = non conformity: in this case the average error is out of the MPE limits, and the magnitude of s is less than the MPE limits (s ≤ MPE);
 
-accuracy (in accordance with the fixed Maximum Permissible Errors) and wide turndown (the ratio between the maximum flowrate Qmax and the minimum flowrate Qmin), in the order of 150:1 [5].
+E = full non conformity: in this case the average error is out of the MPE limits and the standard deviation is greater than the MPE limits (s &gt; MPE).
 
-Deterioration of the diaphragm gas meter’s metrological performance during the years of service is due to fatigue, wear, moisture or dirt present in the gas. The Operating Mean Lifetime (or mean service life) of a gas meter for custody transfer application is the time interval during which the meter performs in accordance with the metrological requirements determined by the relevant legislation [5]. The error tolerances for custody transfer applications are called Maximum Permissible Errors (MPE), or Limits of Permissible Errors (LPE), and are defined as follows: “extreme values of an error permitted by specification, regulation, etc. for a given measuring instrument”.
+The calibration results show that at the minimum flowrate (Qmin) the diaphragm gas meters manifest very poor stability and consequently they show a low degree of coherence (high values of the standard deviation s).
 
-2 %% % 1 1 () 1 N k se e E N ¦
+## 5 Discussion and conclusions
 
-## 3 Calibration procedure
+This paper has presented a comprehensive study of the measurement errors encountered in diaphragm gas meters at different time intervals of service.
 
-3 % %, 1 1 3 k k ee ¦ % %, 1 1 N k k Ee N ¦
+A very large number (897) of G4 gas meters with synthetic membrane were calibrated.
+
+The instability effects at the lowest flowrate (Qmin) affect the measurement repeatability.
+
+The conformity of a sample of gas meters can be determined when at the three flowrates in the upper zone (0.2 Qmax, 0.5 Qmax and Qmax) the errors determined are of type A or B (see Figure 5).
+
+Therefore, it is possible to summarize that the Operating Mean Life (OML) for G4 diaphragm gas meters should be comprised between 11 and 16 years (11 &lt; OML &lt; 16). -
 
 ## 6 References
 
@@ -235,25 +243,11 @@ The Authors F. Cascetta Full Professor E-mail: furio.cascetta@unina2.it G. Roton
 
 via Roma 29, Aversa (CE), Italy Tel.: +39 081 5010241 C = poor conformity: in this case the average error is within the MPE limits, but both the vertical segments of the standard deviation intersect and extend beyond the MPE lines (s &gt; MPE);
 
-D = non conformity: in this case the average error is out of the MPE limits, and the magnitude of s is less than the MPE limits (s ≤ MPE);
+diaphragm gas meters with 16 years lifetime service (sample size: 215 meters divided into three lots of different meter manufacturers), diaphragm gas meters with 11 years lifetime service (sample size: 270 meters divided into four lots of different meter manufacturers), diaphragm gas meters with 6 years lifetime service (sample size: 169 meters divided into two lots of different meter manufacturers), diaphragm gas meters with 1 year lifetime service (sample size: 243 meters divided into two lots of different meter manufacturers).
 
-E = full non conformity: in this case the average error is out of the MPE limits and the standard deviation is greater than the MPE limits (s &gt; MPE).
+accuracy (in accordance with the fixed Maximum Permissible Errors) and wide turndown (the ratio between the maximum flowrate Qmax and the minimum flowrate Qmin), in the order of 150:1 [5].
 
-The calibration results show that at the minimum flowrate (Qmin) the diaphragm gas meters manifest very poor stability and consequently they show a low degree of coherence (high values of the standard deviation s).
-
-## 5 Discussion and conclusions
-
-This paper has presented a comprehensive study of the measurement errors encountered in diaphragm gas meters at different time intervals of service.
-
-A very large number (897) of G4 gas meters with synthetic membrane were calibrated.
-
-The instability effects at the lowest flowrate (Qmin) affect the measurement repeatability.
-
-The conformity of a sample of gas meters can be determined when at the three flowrates in the upper zone (0.2 Qmax, 0.5 Qmax and Qmax) the errors determined are of type A or B (see Figure 5).
-
-As it is possible to infer from Figure 1, meters with 16 years of service show poor conformity (type C), since the average errors are within the MPE limits but the repeatability is unsatisfactory (s &gt; MPE limits). On the other hand, those gas meters with less than 16 years of service are characterized by a good or satisfactory conformity (type A and B).
-
-Therefore, it is possible to summarize that the Operating Mean Life (OML) for G4 diaphragm gas meters should be comprised between 11 and 16 years (11 &lt; OML &lt; 16). -
+Deterioration of the diaphragm gas meter’s metrological performance during the years of service is due to fatigue, wear, moisture or dirt present in the gas. The Operating Mean Lifetime (or mean service life) of a gas meter for custody transfer application is the time interval during which the meter performs in accordance with the metrological requirements determined by the relevant legislation [5]. The error tolerances for custody transfer applications are called Maximum Permissible Errors (MPE), or Limits of Permissible Errors (LPE), and are defined as follows: “extreme values of an error permitted by specification, regulation, etc. for a given measuring instrument”.
 
 15 Figure 2 Calibration results of diaphragm gas meters with 11 years lifetime service Figure 1 Calibration results of diaphragm gas meters with 16 years lifetime service
 
@@ -270,3 +264,9 @@ Therefore, it is possible to summarize that the Operating Mean Life (OML) for G4
 17 Figure 5 Conformity assessment classification
 
 ![](../figures/fig-p018-01.png)
+
+2 %% % 1 1 () 1 N k se e E N ¦
+
+## 3 Calibration procedure
+
+3 % %, 1 1 3 k k ee ¦ % %, 1 1 N k k Ee N ¦

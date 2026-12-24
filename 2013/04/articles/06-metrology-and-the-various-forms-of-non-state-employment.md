@@ -47,6 +47,8 @@ The Instituto Uruguayo de Normas Técnicas (UNIT) qualifies measurement and samp
 
 As can be seen, each country’s involvement is different. In the case of metrology, the focus of this article, some use the state or private infrastructure in place while others receive various government bonds (no cash is involved) so that the SMEs can receive and pay for the services offered by the metrological entities. One of COPANT’s metrology-related recommendations was to increase the attention paid by SMEs to measurements as the basis for standardization and quality.
 
+Some use the pound as a unit of measurement; very few use the kilogram. Some said that they were not sure whether their weighing instrument was working correctly. Asked whether they assure the measurement result and whether they know if the result is correct, some replied that they level their weighing instruments by themselves and send them to the workshop if they think they are not working correctly. None could name a Annex A Perception of measurement and its relationship with the relevant activity that prevails among self-employed workers Facts learned from self-employed workers who claim to make measurements
+
 This is very important in Cuba, given the legalization of the private sector, which uses a different language from the state sector regarding metrological assurance and control. Cuba’s private sector is an emerging sector with little previous training or knowledge of standardization, metrology and quality work. For practical purposes, priority must be given to compliance, though still with a flexible approach to our performance, in such a way that we prove our competence and capability to contribute to the quality of the final outcome.
 
 The state sector is still faced with difficulties to correctly manage the quality of measurements of its products and services, so it is hardly surprising that even more problems arise in this field regarding awareness and comprehension of the role of metrology and particularly measurements, in their everyday work.
@@ -141,6 +143,24 @@ type of license The following types of license were selected:
 
 An important finding was the identification of training needs in standardization, metrology and quality topics, and especially metrology, since the previous tables show that, generally speaking, the license holders that we interviewed had no knowledge about the existence of metrological assurance and its relationship with the services that they provide, nor did they know the relevant legislation, all of which makes it impossible for them to assess the impact of their activities or meet their obligations. Add to this the infrastructure’s failure to have access to certain measuring instruments or to the calibration and verification services established for them.
 
+Table 5 Positive answers per type of license and question
+
+## Conclusions
+
+- At international level, the small and medium-sized enterprises are a powerful driving force for a national economy, despite the existence of problems and weaknesses caused mainly by the absence of a strategic vision and poor training of business owners.
+
+- The current legislation on self-employment clearly establishes the kind of activity allowed for this sector (181 different jobs to date) as well as the amount of their contribution to social security and other taxes, but a clear definition is yet to be developed of the quality management criteria applicable to the products and services provided by these self-employed individuals.
+
+- A study of the situation in the Centro Habana municipality using social qualitative methods based on techniques designed to encourage engagement as well as consultations with members of the community taking into account the interviews of the selfemployed workers reveals those issues that received the highest number of positive answers, namely:
+
+implementation of quality techniques in the relevant field;
+
+awareness of customer needs and expectations;
+
+measurement of customer satisfaction.
+
+The main weakness is related to the lack of knowledge about the importance of measurements and their assurance.
+
 - Develop a communication strategy to make the said sector aware of the existing ways to check the measuring instruments that they use in their jobs.
 
 - Organize short workshops and design teaching materials, specifically aimed at those involved in food preparation and sale and to hairdressers and barbers, which include good practices related to the knowledge about and the use of reliable measuring instruments. This is, among others, one of the best ways to fulfill the expected goal of guaranteeing service quality in nonstate forms of employment.
@@ -169,40 +189,20 @@ http://www.monografias.com/trabajos13/mipy/mipy.sh tml
 
 - Rodríguez-Gómez, Gregorio, Javier Gil Flores y Eduardo García Jiménez. (2008). Metodología de la investigación cualitativa. Editorial Ciencias Médicas. La Habana; 2008.
 
-## Conclusions
-
-- At international level, the small and medium-sized enterprises are a powerful driving force for a national economy, despite the existence of problems and weaknesses caused mainly by the absence of a strategic vision and poor training of business owners.
-
-- The current legislation on self-employment clearly establishes the kind of activity allowed for this sector (181 different jobs to date) as well as the amount of their contribution to social security and other taxes, but a clear definition is yet to be developed of the quality management criteria applicable to the products and services provided by these self-employed individuals.
-
-- A study of the situation in the Centro Habana municipality using social qualitative methods based on techniques designed to encourage engagement as well as consultations with members of the community taking into account the interviews of the selfemployed workers reveals those issues that received the highest number of positive answers, namely:
-
-implementation of quality techniques in the relevant field;
-
-awareness of customer needs and expectations;
-
-measurement of customer satisfaction.
-
-The main weakness is related to the lack of knowledge about the importance of measurements and their assurance.
-
-Table 5 Positive answers per type of license and question
+Street vendor of sweets, ice creams, etc.
 
 supplier of this kind of service. They estimate the weight by making comparisons with another product of known value.
 
+They make measurements with a 5 L pitcher and an 8 ounce glass and use a scale to weigh their flour and cooking oil. They measure in pounds. They claim to always obtain the same value; their scale is very good and has never been broken. An ice cream vendor uses a bottle to measure the correct amount. The product he serves is the result of mixing a bottle of water and a bottle and a half of flavored syrup. He measures the regulatory amount of ice cream with an 8-ounce glass (he says it holds 40 grams) filled to the brim. He does not know whether his measurements are correct.
+
 Home delivery of foods and beverages They use the pots of goods sold in the market and fill them to the brim. They use a digital weighing instrument to weigh sliced ham and cheese (by the gram). The owner of the weighing instrument claims that it works correctly but cannot explain how she knows this to be true.
 
+Hairdresser She uses the original jars on which the amount of product is printed. For instance, number of milligrams of hair dye, which can also be expressed in milliliters. After 22 years in this trade, she believes in measuring quantities at a guess.
+
 Snack preparation They use a small jar or a can to measure the sugar, flour and water they use. They rely on experience to establish the right amount they serve. For instance, if they do not use a can and a half (approximately half a pound, after they weighed the product in a nearby grocery) then they have to reduce the amount of product.
+
+Private restaurant owner They hardly have any electronic or mechanic weighing instrument. They all have apportioning devices, cups and spoons, but none use any unit of measurement.
 
 Coffee-shop owner He uses a weighing instrument (up to 30 pounds) to check by himself the products that he buys, which are always sliced. He believes that he assures his measurements and they are right because the weighing instrument is new and there is no need to have it checked (it is adjusted by leveling).
 
 Barber No measurements made.
-
-Street vendor of sweets, ice creams, etc.
-
-They make measurements with a 5 L pitcher and an 8 ounce glass and use a scale to weigh their flour and cooking oil. They measure in pounds. They claim to always obtain the same value; their scale is very good and has never been broken. An ice cream vendor uses a bottle to measure the correct amount. The product he serves is the result of mixing a bottle of water and a bottle and a half of flavored syrup. He measures the regulatory amount of ice cream with an 8-ounce glass (he says it holds 40 grams) filled to the brim. He does not know whether his measurements are correct.
-
-Hairdresser She uses the original jars on which the amount of product is printed. For instance, number of milligrams of hair dye, which can also be expressed in milliliters. After 22 years in this trade, she believes in measuring quantities at a guess.
-
-Private restaurant owner They hardly have any electronic or mechanic weighing instrument. They all have apportioning devices, cups and spoons, but none use any unit of measurement.
-
-Some use the pound as a unit of measurement; very few use the kilogram. Some said that they were not sure whether their weighing instrument was working correctly. Asked whether they assure the measurement result and whether they know if the result is correct, some replied that they level their weighing instruments by themselves and send them to the workshop if they think they are not working correctly. None could name a Annex A Perception of measurement and its relationship with the relevant activity that prevails among self-employed workers Facts learned from self-employed workers who claim to make measurements
