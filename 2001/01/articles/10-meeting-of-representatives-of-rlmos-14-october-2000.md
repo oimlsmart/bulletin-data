@@ -4,7 +4,7 @@ issue: 2001/01
 seq: 10
 title: Meeting of representatives, of RLMOs, 14 October 2000
 authors:
-- SETON BENNETT, Chief Executive
+- Seton Bennett
 lang: en
 kind: article
 era: digital-pdf

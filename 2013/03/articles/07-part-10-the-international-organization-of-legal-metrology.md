@@ -4,7 +4,8 @@ issue: 2013/03
 seq: 7
 title: 'Part 10: The International Organization of Legal Metrology'
 authors:
-- Wolfgang Euler and Heinz Weisser
+- Wolfgang Euler
+- Heinz Weisser
 lang: en
 kind: article
 era: digital-pdf

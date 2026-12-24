@@ -4,7 +4,8 @@ issue: 2000/04
 seq: 2
 title: 'Uncertainty budgets and mpes in refractometry: A project study'
 authors:
-- Daniela Vaz, Isabel Castanheira
+- Daniela Vaz
+- Isabel Castanheira
 lang: en
 section: technique
 kind: article

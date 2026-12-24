@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2003-04-12
 issue: 2003/04
 seq: 12
 title: 'Reports: OIML Workshop Report: MAA'
-authors:
-- Checklists
+authors: []
 lang: en
 kind: article
 era: digital-pdf

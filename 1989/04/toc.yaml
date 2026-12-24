@@ -72,7 +72,7 @@ articles:
   title: UNIDO — Activities of UNIDO in the field of metrology and quality assurance,
     by M.H.A. HA'MDY
   authors:
-  - M.H.A. HAMDY
+  - M.H.A. Hamdy
   lang: en
   section: null
   kind: article
@@ -90,8 +90,8 @@ articles:
   title: EFTA — Intercomparison tests of electronic non-automatic weighing instruments
     according to OIML R 76, by H. KÂLLGREN and R. OH LON
   authors:
-  - H. KÄLLGREN
-  - R. OHLON
+  - H. Källgren
+  - R. Ohlon
   lang: en
   section: null
   kind: article
@@ -109,7 +109,7 @@ articles:
   title: REPUBLIQUE FEDERALE D’ALLEMAGNE — Planning and experience of a regional metrology
     laboratory, by W. GOGGE
   authors:
-  - W. GOGGE
+  - W. Gogge
   lang: en
   section: null
   kind: article
@@ -129,7 +129,7 @@ articles:
   title: REPUBLIQUE DE COREE — In situ direct determination of air density using Pt-lr
     and stainless steel kilogram standards
   authors:
-  - J.Y. DO
+  - J.Y. do
   lang: en
   section: null
   kind: article
@@ -146,7 +146,7 @@ articles:
   slug: etats-unis-d-amerique-the-thermometry-standards-laboratory
   title: ETATS-UNIS D’AMERIQUE — The thermometry standards laboratory, by H.E. SOSTMANN
   authors:
-  - H.E. SOSTMANN
+  - H.E. Sostmann
   lang: fr
   section: null
   kind: article
@@ -166,7 +166,7 @@ articles:
   title: SUISSE — A special weight set for the determination of OIML weight sets and
     its use, by J.-G. ULRICH
   authors:
-  - J.-G. ULRICH
+  - J.-G. Ulrich
   lang: fr
   section: null
   kind: article

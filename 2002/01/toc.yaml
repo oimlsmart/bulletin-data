@@ -18,7 +18,7 @@ articles:
   slug: linear-regression-a-different-means-of-obtaining-a-best
   title: LINEAR REGRESSION A different means of obtaining a best fit line
   authors:
-  - JOSÉ BRENES ANDRÉ
+  - José Brenes André
   lang: en
   section: null
   kind: article
@@ -38,7 +38,7 @@ articles:
   title: FLUID MEASUREMENT Some practical aspects regarding the traceability of systems
     measuring large quantities of fluids
   authors:
-  - ION FLORIAN CRETU
+  - Ion Florian Cretu
   lang: en
   section: null
   kind: article
@@ -76,7 +76,7 @@ articles:
   slug: moscow-2001-development-council-24-september-2001
   title: MOSCOW 2001 Development Council, 24 September 2001
   authors:
-  - REPORT BY CHRIS PULHAM
+  - Chris Pulham
   lang: en
   section: null
   kind: article
@@ -114,7 +114,7 @@ articles:
   slug: 36th-ciml-meeting-opening-address
   title: 36TH CIML MEETING Opening address
   authors:
-  - Mr. V. Hristenko, Deputy Prime Minister of the Government of the Russian Federation,
+  - V. Hristenko
   lang: en
   section: null
   kind: news
@@ -132,8 +132,7 @@ articles:
   pubid: OIML Bulletin 2002-01-07
   slug: 36th-ciml-meeting-opening-address
   title: 36TH CIML MEETING Opening address
-  authors:
-  - Mr. Voronin
+  authors: []
   lang: en
   section: null
   kind: news
@@ -152,7 +151,7 @@ articles:
   slug: 36th-ciml-meeting-opening-address
   title: 36TH CIML MEETING Opening address
   authors:
-  - Gerard J. Faber, President
+  - Gerard J. Faber
   lang: en
   section: null
   kind: news
@@ -171,7 +170,7 @@ articles:
   slug: 36th-ciml-meeting-moscow-25-27-september-2001
   title: 36TH CIML MEETING Moscow, 25–27 September 2001
   authors:
-  - REPORT BY CHRIS PULHAM
+  - Chris Pulham
   lang: en
   section: null
   kind: news
@@ -208,7 +207,7 @@ articles:
   slug: oiml-tc-8-sc-5-meeting-water-meters-brussels-9-october-2001
   title: OIML TC 8/SC 5 Meeting Water Meters, Brussels, 9 October 2001
   authors:
-  - JIM WILLIAMSON
+  - Jim Williamson
   lang: en
   section: null
   kind: article
@@ -228,7 +227,7 @@ articles:
   title: OIML TC 9/SC 2 Meeting, Automatic instruments for weighing road vehicles
     in motion
   authors:
-  - Part B, Teddington, 7–9 November 2001 - PAUL DIXON, NWML
+  - Paul Dixon
   lang: en
   section: null
   kind: article
@@ -248,7 +247,7 @@ articles:
   title: EUROPE International meeting on “New challenges to legal metrology in Europe”,
     Berlin, 7–8 November 2001
   authors:
-  - HARTMUT APEL, PTB, Brauschweig
+  - Hartmut Apel
   lang: en
   section: null
   kind: article
@@ -268,7 +267,7 @@ articles:
   title: AFRICAN REGIONAL WORKSHOP, Checking the net content in prepackages Tunis,
     Tunisia, 29 October – 2 November 2001
   authors:
-  - GHAÏET-EL-MOUNA ANNABI, Ministry of Commerce
+  - Ghaïet-el-Mouna Annabi
   lang: en
   section: null
   kind: article

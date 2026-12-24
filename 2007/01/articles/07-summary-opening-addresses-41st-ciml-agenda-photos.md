@@ -309,7 +309,7 @@ CAPE TOWN 41st CIML Meeting and Associated Events Cape Town, South Africa 11–2
 
 ![](../figures/fig-p026-02.png)
 
-26 cape town 2006 Mr. President of the CIML Alan Johnston, Officials of the OIML, Delegates to the CIML, Distinguished Guests, Ladies and Gentlemen, I bring with me greetings from the Council of the South African Bureau of Standards, the host of this CIML Meeting, and would like to take the opportunity to welcome you all.
+cape town 2006 Mr. President of the CIML Alan Johnston, Officials of the OIML, Delegates to the CIML, Distinguished Guests, Ladies and Gentlemen, I bring with me greetings from the Council of the South African Bureau of Standards, the host of this CIML Meeting, and would like to take the opportunity to welcome you all.
 
 Now, I did not write the rules of geography, but it is an established fact that the world is divided into seven regions: North America, South America, Europe, Africa, Asia, Australia, and then… South Africa - the World in one place! And I trust that as you go about your work, you will experience the World in one place and that you will have time to savor the sights and the very interesting history that Cape Town has to offer.
 
@@ -341,7 +341,7 @@ Opening Address Mr. Martin Kuscus CEO, SABS, South Africa
 
 ![](../figures/fig-p027-01.png)
 
-27 cape town 2006 success in your deliberations and it is with great pride and humility that we host the 41st CIML Meeting.
+cape town 2006 success in your deliberations and it is with great pride and humility that we host the 41st CIML Meeting.
 
 Without any further due, I would like to declare the CIML Meeting open, and trust that you enjoy your stay in our beautiful country, South Africa.
 
@@ -371,7 +371,7 @@ Dr. Katerin Katerinov from Bulgaria, Mr. Mirko Vukovic from Croatia, Prof. Roman
 
 ![](../figures/fig-p028-01.png)
 
-28 cape town 2006 There is one issue which I would like to bring to your attention today. In recent years we have asked JeanFrançois Magana and his staff at the BIML to find ways to accelerate the technical work and the approval of OIML publications. A number of improvements have been made by the Bureau, in particular the use of the OIML web site. For example, we have had the ability to vote online for over a year. Unfortunately, the results of online voting have been disappointing, and in most cases only about 50 % of the CIML Members did vote online. For this reason, the approval of a number of projects had to be postponed to this CIML Meeting, which represented a delay of between six months to one year to obtain the required approval.
+cape town 2006 There is one issue which I would like to bring to your attention today. In recent years we have asked JeanFrançois Magana and his staff at the BIML to find ways to accelerate the technical work and the approval of OIML publications. A number of improvements have been made by the Bureau, in particular the use of the OIML web site. For example, we have had the ability to vote online for over a year. Unfortunately, the results of online voting have been disappointing, and in most cases only about 50 % of the CIML Members did vote online. For this reason, the approval of a number of projects had to be postponed to this CIML Meeting, which represented a delay of between six months to one year to obtain the required approval.
 
 As you know, the success of the OIML depends on your participation and on your commitment and we cannot fulfil our goals if Members do not actively respond. In the near future, technical work will be conducted via the OIML web site and this activity will require your active involvement in these web-based activities so I urge you to vote in a timely manner on all projects that are submitted to you via the OIML web site, and also to ask your experts to actively participate via the site, which will be put at their disposal for technical work. This is necessary to answer the needs of all legal metrology stakeholders in all of our countries.
 
@@ -399,7 +399,7 @@ An interesting Seminar was held this Monday, concentrating on an issue of consid
 
 prepackaging. Stuart Carstens will provide you with a report of this Seminar during the CIML Meeting.
 
-29 cape town 2006 CAPE TOWN 41st CIML Meeting:
+cape town 2006 CAPE TOWN 41st CIML Meeting:
 
 Agenda Opening address Roll-call - Quorum Approval of the agenda
 
@@ -483,19 +483,19 @@ Agenda Opening address Roll-call - Quorum Approval of the agenda
 
 ![](../figures/fig-p030-01.png)
 
-30 cape town 2006 Photos: Samuel Just, BIML The 41st CIML Meeting was attended by over 120 delegates, pictured here in session (Arabella Sheraton Hotel conference room) The magnificent view from the top of Table Mountain, altitude 1085 m above sea level
+cape town 2006 Photos: Samuel Just, BIML The 41st CIML Meeting was attended by over 120 delegates, pictured here in session (Arabella Sheraton Hotel conference room) The magnificent view from the top of Table Mountain, altitude 1085 m above sea level
 
 ![](../figures/fig-p031-01.png)
 
 ![](../figures/fig-p031-02.png)
 
-31 cape town 2006 The tranquil surroundings at the Moyo Restaurant, where the OIML Reception was hosted Table Mountain at dusk, as seen from Cape Town City Center
+cape town 2006 The tranquil surroundings at the Moyo Restaurant, where the OIML Reception was hosted Table Mountain at dusk, as seen from Cape Town City Center
 
 ![](../figures/fig-p032-01.png)
 
 ![](../figures/fig-p032-02.png)
 
-32 cape town 2006 Four OIML Medals were awarded:
+cape town 2006 Four OIML Medals were awarded:
 
 Top left: Manfred Kochsiek; Top right: Eberhard Seiler Bottom left: Martin Birdseye; Bottom right: Attila Szilvássy. A Letter of Appreciation was also given to Mrs Corinne Lagauterie (below)
 
@@ -509,7 +509,7 @@ Top left: Manfred Kochsiek; Top right: Eberhard Seiler Bottom left: Martin Birds
 
 ![](../figures/fig-p033-05.png)
 
-33 cape town 2006 Traditional African dancers accompanied the dinner at Moyo, on the occasion of the OIML Reception Musicians welcomed us at the entrance to the Castle of Good Hope, where SABS hosted an extremely enjoyable and lively dinner
+cape town 2006 Traditional African dancers accompanied the dinner at Moyo, on the occasion of the OIML Reception Musicians welcomed us at the entrance to the Castle of Good Hope, where SABS hosted an extremely enjoyable and lively dinner
 
 ![](../figures/fig-p034-01.png)
 
@@ -563,7 +563,7 @@ CIML Meeting The Minutes of the 40th CIML Meeting were approved without modifica
 
 FORTY-FIRST MEETING of the INTERNATIONAL COMMITTEE of LEGAL METROLOGY Cape Town, 18–20 October 2006 DECISIONS
 
-35 cape town 2006 Working Group on Developing Countries (PWGDC) and expressed its appreciation to Mr. Seiler for his efficient chairmanship.
+cape town 2006 Working Group on Developing Countries (PWGDC) and expressed its appreciation to Mr. Seiler for his efficient chairmanship.
 
 The Committee decided that Mr. Seiler’s proposals should be given due consideration and requested that developing country activities be included in the OIML Strategy Paper and also in the Action Plan.
 
@@ -611,7 +611,7 @@ Carstens on the Packaging Seminar held on Monday 16 October 2006. It requested t
 
 The Committee took note of a report given by Messrs. Seiler and Dunmill on the activities of the Permanent
 
-36 cape town 2006 Post their votes and comments on draft publications within the specified deadlines;
+cape town 2006 Post their votes and comments on draft publications within the specified deadlines;
 
 Encourage the Secretariats of OIML TCs/SCs to regularly check the information published on their respective web pages on the Technical Committees’ database; and Communicate any information updates to the Bureau as and when available.
 
@@ -733,7 +733,7 @@ Project of OIML TC 8/SC 7: Compressed gaseous fuels measuring systems for vehicl
 
 Approved the withdrawal of R 74 Electronic weighing instruments; and Delegated the decisions on the future of R 24 Standard one meter bar for verification officers and R 66 Length measuring instruments to its President (in accordance with Article of XV of the Convention). These decisions would be taken after the BIML had conducted a more extensive inquiry among CIML Members following the 41st CIML Meeting.
 
-38 cape town 2006 Mrs. Gaucher on the implementation of the MAA, and expressed its appreciation for the work carried out and on the signature of the two first Declarations of Mutual Confidence (DoMCs).
+cape town 2006 Mrs. Gaucher on the implementation of the MAA, and expressed its appreciation for the work carried out and on the signature of the two first Declarations of Mutual Confidence (DoMCs).
 
 The Committee approved the following Resolutions:
 
@@ -857,7 +857,7 @@ On the proposal of the CIML President, the Committee appointed Mr. Willem Kool a
 
 BIML Secretary The Committee took note of a report given by the BIML Director concerning an industrial tribunal dispute over the dismissal of a BIML Secretary.
 
-40 cape town 2006 needs, and also pre-packers and consumers should be consulted in order to take account of their needs. It would be the responsibility of each OIML Member to discuss these issues on a national basis with their industry and consumers, and ideally in the future industry would be represented at meetings concerning pre-packaging. TC 6 meetings should therefore be open to pre-packers and their various associations, and also to consumers’ associations in order to have adequate (but concentrated) representation during TC 6’s future work. The issue of minimum quantity versus average quantity required further study in order to ascertain the position of all OIML Members in this regard.
+cape town 2006 needs, and also pre-packers and consumers should be consulted in order to take account of their needs. It would be the responsibility of each OIML Member to discuss these issues on a national basis with their industry and consumers, and ideally in the future industry would be represented at meetings concerning pre-packaging. TC 6 meetings should therefore be open to pre-packers and their various associations, and also to consumers’ associations in order to have adequate (but concentrated) representation during TC 6’s future work. The issue of minimum quantity versus average quantity required further study in order to ascertain the position of all OIML Members in this regard.
 
 The issue of OIML R 96 Measuring container bottles was also raised: it was decided that this Recommendation should also be revised in order to allow easier nondestructive control of bottles - this should be the object of a mutual acceptance process.
 
@@ -879,7 +879,7 @@ Work would begin on an OIML quantity mark for prepackages and should involve in-
 
 ![](../figures/fig-p041-01.png)
 
-41 cape town 2006 the possible roles of Regional bodies, the application of sanctions, and the possible need for a pilot project.
+cape town 2006 the possible roles of Regional bodies, the application of sanctions, and the possible need for a pilot project.
 
 The outcomes of the meeting and recommendations of the Working Group were:
 

@@ -4,7 +4,7 @@ issue: 2009/04
 seq: 12
 title: Information concerning nominations for Developing Country Awards
 authors:
-- 'Eberhard Seiler Call for papers: CAFMET 2010'
+- Eberhard Seiler
 lang: en
 kind: article
 era: digital-pdf

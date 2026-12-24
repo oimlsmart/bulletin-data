@@ -4,7 +4,7 @@ issue: 2008/01
 seq: 25
 title: Meeting of OIML TC 17/SC7
 authors:
-- Report - Estelle Moëns
+- Estelle Moëns
 lang: en
 kind: article
 era: digital-pdf

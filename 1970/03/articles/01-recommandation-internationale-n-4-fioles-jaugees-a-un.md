@@ -5,7 +5,7 @@ seq: 1
 title: 'Recommandation internationale n° 4 : Fioles jaugées (à un trait) en verre,
   « Le développement de la législation Néerlandaise en matière de Métrologie »'
 authors:
-- M. AJ. van MALE
+- M. Aj. van Male
 lang: fr
 kind: article
 era: image

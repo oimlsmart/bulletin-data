@@ -4,8 +4,7 @@ issue: 2023/02
 seq: 4
 title: 'RLMO Feature (GULFMET): OIML Workshop on OIML D 1:2020 and the OIML-CS - Eng.
   Omar S. Kanakrieh'
-authors:
-- SDreal
+authors: []
 lang: en
 section: evolutions
 kind: article

@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2023-02-14
 issue: 2023/02
 seq: 11
 title: OIML Certification System (OIML-CS)
-authors:
-- SDreal
+authors: []
 lang: en
 section: update
 kind: news

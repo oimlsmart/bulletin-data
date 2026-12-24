@@ -4,7 +4,7 @@ issue: 2002/02
 seq: 2
 title: WEIGHING Verification of weighing instruments from a statistical point of view
 authors:
-- TEUVO LAMMI
+- Teuvo Lammi
 lang: en
 kind: article
 era: digital-pdf

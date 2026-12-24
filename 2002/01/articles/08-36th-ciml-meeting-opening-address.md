@@ -4,7 +4,7 @@ issue: 2002/01
 seq: 8
 title: 36TH CIML MEETING Opening address
 authors:
-- Gerard J. Faber, President
+- Gerard J. Faber
 lang: en
 kind: news
 era: digital-pdf

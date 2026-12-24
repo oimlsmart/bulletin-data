@@ -5,7 +5,7 @@ seq: 16
 title: Motorisation des Services de Métrologie légale. — Bureau de Vérification ambulant
   (suite et fin)
 authors:
-- A, RUST
+- A. Rust
 lang: fr
 section: documentation
 kind: news

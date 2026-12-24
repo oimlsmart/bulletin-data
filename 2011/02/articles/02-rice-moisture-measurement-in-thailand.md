@@ -4,7 +4,8 @@ issue: 2011/02
 seq: 2
 title: Rice moisture measurement in Thailand
 authors:
-- Surachai Sungzikaw and Warachai Triarun
+- Surachai Sungzikaw
+- Warachai Triarun
 lang: en
 section: technique
 kind: article

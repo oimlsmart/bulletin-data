@@ -21,7 +21,8 @@ articles:
   slug: verification-of-wheel-and-axle-load-scales
   title: Verification of wheel and axle load scales
   authors:
-  - Dr F, PETIK and G, KOVAC5
+  - F. Petik
+  - G. Kovács
   lang: en
   section: null
   kind: article
@@ -237,7 +238,7 @@ articles:
   slug: france-le-mesurage-des-liquides-chimiques-par-compteurs
   title: France— Le mesurage des liquides chimiques par compteurs
   authors:
-  - M. N, RICHARD
+  - N. Richard
   lang: fr
   section: documentation
   kind: news
@@ -332,7 +333,7 @@ articles:
   slug: principes-de-metrologie
   title: « Principes de Métrologie »
   authors:
-  - G. D. BOURDOUN et B
+  - G.D. Bourdoun
   lang: fr
   section: documentation
   kind: news
@@ -587,7 +588,7 @@ articles:
   slug: mesures-et-incertitudes
   title: Mesures et incertitudes
   authors:
-  - P. GIACOMO
+  - P. Giacomo
   lang: en
   section: documentation
   kind: news

@@ -147,7 +147,7 @@ Given these circumstances, our Mass Laboratory had two options: either to make t
 
 Even if the amended mass difference lies within uncertainty values of the reference mass standards (having a magnitude of one half of the expanded uncertainty given in the calibration certificate), it was considered that it was safer to perform additional comparisons at this level of mass dissemination. In this way, as a first stage, three reference kilogram standards MASS The impact of BIPM amendments on Romanian mass dissemination ADRIANA VÂLCU BRML - National Institute of Metrology, Romania 5
 
-6 determination of the air density the mass comparator is equipped with a “climate station”, Klimet A30.
+determination of the air density the mass comparator is equipped with a “climate station”, Klimet A30.
 
 Temperature, relative humidity and pressure are automatically recorded in the computer during the measurements as per a predefined time interval (for each mass reading). In addition, an instrument for determining the carbon dioxide concentration in air, type Carbocap GMP343 was used. The concentration of carbon dioxide in the laboratory was monitored with a typical reading between 510 to 580 ppm.
 
@@ -201,7 +201,7 @@ Figure 2 First stage of the measurements Figure 3 Second stage of the measuremen
 
 ![](../figures/fig-p008-02.png)
 
-8 The terms from formula (4) are determined according to [4].
+The terms from formula (4) are determined according to [4].
 
 The mass of the check standards was measured and compared to the accepted values using T-test statistics according to [1].
 
@@ -252,8 +252,6 @@ Starting from the amended mass difference of –0.036 mg for 1 kg, the amended m
 - 0.004 mg and 50 g – 0.002 mg can easily be obtained. The results obtained in 2015 during the last calibration at INM are presented in Table 5, compared with the amended values (highlighted in red) which resulted by applying the necessary corrections in the calibration certificates (CC). To compare them, the normalized error En was calculated which takes into account these two mass and uncertainties values.
 
 ![](../figures/fig-p009-01.png)
-
-9
 
 ## Conclusions
 

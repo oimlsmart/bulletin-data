@@ -67,7 +67,9 @@ articles:
   slug: development-of-modularizing-technology-and-its-application
   title: Development of modularizing technology and its application
   authors:
-  - Naoya Shinozaki, Kohei Okamoto, Masaru Ikeshima
+  - Naoya Shinozaki
+  - Kohei Okamoto
+  - Masaru Ikeshima
   lang: en
   section: null
   kind: article
@@ -227,8 +229,7 @@ articles:
   pubid: OIML Bulletin 2015-01-14
   slug: new-members-committee-drafts-received
   title: New Members, Committee Drafts received
-  authors:
-  - the BIML
+  authors: []
   lang: en
   section: update
   kind: news

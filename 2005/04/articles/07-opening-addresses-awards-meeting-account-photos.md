@@ -396,7 +396,7 @@ source_pdf: oiml_bulletin_oct_2005.pdf
 series_continuation: false
 ---
 
-25 lyon 2005 40th CIML Meeting, Lyon, June 2005 Agenda Opening addresses Roll-call - Quorum Approval of the agenda
+lyon 2005 40th CIML Meeting, Lyon, June 2005 Agenda Opening addresses Roll-call - Quorum Approval of the agenda
 
 ## 1 Approval of the minutes of the 39th CIML Meeting
 
@@ -472,7 +472,7 @@ Special celebrations were held to mark the 50th Anniversary of the Organization,
 
 ![](../figures/fig-p026-01.png)
 
-26 lyon 2005 Convention, had discussed the proposal to establish a new international organization for resolving the problems raised by the use of measuring instruments. At that time, verification in a lot of countries was already developed quite well, and differences between national regulations for measuring instruments subject to legal metrology control disturbed free flow of trade with this measuring harmonization. It was only in 1933 that the 8th General Conference on Weights and Measures commissioned the International Committee to establish a Consultative Committee for Practical Metrology. Hereupon the International Conference of Practical and Legal Metrology was convened by the French government. The main output of the discussions was to create a Provisional Committee of Legal Metrology, which should have met for the first time in 1938. Due to the occurrences prior to the Second World War, during the War and after the War, it was only in 1950 that it was able to meet for the first time. The layout of a Convention establishing an International Organization of Legal Metrology was developed and submitted to the diplomatic representatives in Paris in 1952. It would come into force after 23 states had signed in 1955.
+lyon 2005 Convention, had discussed the proposal to establish a new international organization for resolving the problems raised by the use of measuring instruments. At that time, verification in a lot of countries was already developed quite well, and differences between national regulations for measuring instruments subject to legal metrology control disturbed free flow of trade with this measuring harmonization. It was only in 1933 that the 8th General Conference on Weights and Measures commissioned the International Committee to establish a Consultative Committee for Practical Metrology. Hereupon the International Conference of Practical and Legal Metrology was convened by the French government. The main output of the discussions was to create a Provisional Committee of Legal Metrology, which should have met for the first time in 1938. Due to the occurrences prior to the Second World War, during the War and after the War, it was only in 1950 that it was able to meet for the first time. The layout of a Convention establishing an International Organization of Legal Metrology was developed and submitted to the diplomatic representatives in Paris in 1952. It would come into force after 23 states had signed in 1955.
 
 The First International Conference of the International Organization of Legal Metrology was held in 1956.
 
@@ -516,7 +516,7 @@ On Monday we will be celebrating the 50th Anniversary of our Organization. On se
 
 Already before 1913, that is over 90 years ago, the 5th General Conference on Weights and Measures, which is the decision-making body of the Metre
 
-27 lyon 2005 was to make the MAA a useful operational tool for the globalization of legal metrology.
+lyon 2005 was to make the MAA a useful operational tool for the globalization of legal metrology.
 
 Another important point which has started and will be continued in the next year is a review of Technical Committees and Subcommittees and several projects.
 
@@ -534,7 +534,7 @@ This brief outline of the foundation and history of the OIML as well as a 50 yea
 
 ![](../figures/fig-p028-01.png)
 
-28 lyon 2005 I would also like to thank him and his team at this point for the work they have done in organizing this meeting, and also the 50th Anniversary of the OIML and the work that he has done in relation to the International Metrology Congress.
+lyon 2005 I would also like to thank him and his team at this point for the work they have done in organizing this meeting, and also the 50th Anniversary of the OIML and the work that he has done in relation to the International Metrology Congress.
 
 In 1821, John Quincy Adams, who was an American Secretary of State, wrote the following about the importance of metrology:
 
@@ -550,7 +550,7 @@ I would like to begin by thanking Manfred Kochsiek for his dual role over the la
 
 Somebody asked what my priorities were going to be during my term as President: I will get into them very briefly but most of the items that I will be talking about we will be discussing at this meeting. Mr. Kochsiek has already mentioned a number of them, such as the Mutual Acceptance Arrangement; we are looking for ways to expedite the work of the Technical Committees; I would like to work with Mr. Magaña and his team in terms of ensuring that the services provided by the OIML Secretariat are relevant and meet your needs - if they do not meet your needs, then we will have to look at how we can improve. I think he is doing an excellent job and
 
-29 lyon 2005 To mark the outstanding contributions of certain key legal metrology personalities, the CIML nominated one Honorary Member, made four OIML Awards and gave two Letters of Appreciation during the Fiftieth Anniversary celebrations Letters of Appreciation were given to:
+lyon 2005 To mark the outstanding contributions of certain key legal metrology personalities, the CIML nominated one Honorary Member, made four OIML Awards and gave two Letters of Appreciation during the Fiftieth Anniversary celebrations Letters of Appreciation were given to:
 
 B Richard Davis (right) presented by Rainer Köhler Michael Gläser A B POSTHUMOUS AWARD:
 
@@ -572,7 +572,7 @@ Ken Butcher AWARD: A Mitsuru Tanaka (right) presented by Yukinobu Miki
 
 ![](../figures/fig-p030-07.png)
 
-30 lyon 2005 The amount paid by any country depended upon the size of its population (taking the nearest whole million below) and on its economic situation. The Committee had the power to permit a country to drop by one contribution level, and had asked the BIML to draw up a clear and fair rule to govern the situation of such Members. The proposed rule on the subject, circulated previously to Members, stated that a country’s contributory class might be varied if its population or economic situation had changed significantly since the last figures.
+lyon 2005 The amount paid by any country depended upon the size of its population (taking the nearest whole million below) and on its economic situation. The Committee had the power to permit a country to drop by one contribution level, and had asked the BIML to draw up a clear and fair rule to govern the situation of such Members. The proposed rule on the subject, circulated previously to Members, stated that a country’s contributory class might be varied if its population or economic situation had changed significantly since the last figures.
 
 Mr. Magaña invited Members’ comments on this proposal but pointed out that it was generally in accord with existing practice in the OIML, apart from a small number of exceptional cases. The new rule (full details can be found in the Minutes) was adopted by the CIML and the situation of six Member States would, for different reasons, be modified by the new arrangements, though Mr. Johnston suggested that any countries who wished to offer observations on their individual contributions or on those of others should write to him by the end of July and proposed that a postal vote be held once any such comments had been received. Any changes would be applicable from 2007, since every State had a budgetary procedure to go through.
 
@@ -604,7 +604,7 @@ The 12th Conference had instructed the CIML to review annually the situation of 
 
 ![](../figures/fig-p031-01.png)
 
-31 lyon 2005 J Other minor matters, including the entering of advance payments, would be shown differently in the new accounts.
+lyon 2005 J Other minor matters, including the entering of advance payments, would be shown differently in the new accounts.
 
 The overall effect was that the Reserve Fund would be considerably diminished. In recent years, this fund had appeared to be too high, in that it represented more than the cost of one year’s functioning; but in fact it had been overvalued, and therefore would now reflect its true value.
 
@@ -630,7 +630,7 @@ J The OIML Translation Center (consisting of voluntary payments by certain Membe
 
 ![](../figures/fig-p032-01.png)
 
-32 lyon 2005 knowledge and competence. All these actions must go in the direction of building a global metrology system in conjunction with other organizations such as the Metre Convention, ISO, ILAC and the IEC. Also important in the OIML strategy were Developing Countries, whose participation in technical work should be facilitated. The main topics of the Strategy and Action plan were:
+lyon 2005 knowledge and competence. All these actions must go in the direction of building a global metrology system in conjunction with other organizations such as the Metre Convention, ISO, ILAC and the IEC. Also important in the OIML strategy were Developing Countries, whose participation in technical work should be facilitated. The main topics of the Strategy and Action plan were:
 
 J Acceleration of OIML technical work;
 
@@ -680,7 +680,7 @@ The strategy paper began with a general description of the benefits of legal met
 
 ![](../figures/fig-p033-01.png)
 
-33 lyon 2005 because some pages were currently being updated. The BIML would henceforth be in charge of maintaining this site updated.
+lyon 2005 because some pages were currently being updated. The BIML would henceforth be in charge of maintaining this site updated.
 
 ## 6 Liaisons
 
@@ -720,7 +720,7 @@ JCDCMAS had a web site, which at the moment was hosted by the BIPM and which was
 
 ![](../figures/fig-p034-01.png)
 
-34 lyon 2005 was already used on certificates by many NMIs. It was a breakthrough, in that accreditors and regulators knew that they did not need to investigate any further, and that what was claimed on the certificate was correct. There was now also an MRA logo.
+lyon 2005 was already used on certificates by many NMIs. It was a breakthrough, in that accreditors and regulators knew that they did not need to investigate any further, and that what was claimed on the certificate was correct. There was now also an MRA logo.
 
 The BIPM maintained the key comparison database, KCDB, a comprehensive and quantitative database on calibration and measurement capabilities. The CMCs were underpinned by key comparisons, the latter being chosen by the Consultative Committees, and all this information could be found on the KCDB database which contained some 1600 entries.
 
@@ -744,7 +744,7 @@ The Mutual Recognition Arrangement Statement
 
 ![](../figures/fig-p035-01.png)
 
-35 lyon 2005 some 10 and 15 physical meetings took place.
+lyon 2005 some 10 and 15 physical meetings took place.
 
 Over the past two years ISO had adjusted its strategy, policies and organization to the challenges of the 21st century. After broad consultation of the members, a new strategic plan had been adopted; a code of ethics for ISO activities had been developed and published; an action plan for Developing Countries had been adopted since more than 80 % of the members were from Developing Countries; a policy on the global relevance of ISO standards had been adopted and communication on the benefits and importance of standardization had been enhanced.
 
@@ -768,7 +768,7 @@ In this context, since 1946 ISO had developed as one of the leaders for the prod
 
 ![](../figures/fig-p036-01.png)
 
-36 lyon 2005 the globalization of accreditation; with the WTO to improve the participation of Developing Countries in international trade; with ISO to support standardization bodies; and with the OIML and the PTB to support the development of legal metrology.
+lyon 2005 the globalization of accreditation; with the WTO to improve the participation of Developing Countries in international trade; with ISO to support standardization bodies; and with the OIML and the PTB to support the development of legal metrology.
 
 The publication of the OIML Document D 1 would play a key role in the context of cooperation between the OIML, PTB and UNIDO, and these activities had been linked to the OIML Permanent Working Group on Developing Countries to ensure effective and efficient implementation of these technical assistance programs. IMEKO IMEKO had been founded in 1958 in Budapest. Mr. Van Biesen reminded delegates that IMEKO was a non governmental federation with 36 national member organizations comprising representatives of scientific and technical committees concerned with the advancement of measurement technology and instrument engineering, higher education, industry, and users of instruments.
 
@@ -796,7 +796,7 @@ It was in this context that UNIDO was providing vital trade-related technical as
 
 ![](../figures/fig-p037-01.png)
 
-37 lyon 2005 Gulf Standardization Organization The Gulf Standardization Organization was a regional organization which coordinated standardization activities in the Gulf States, which comprised Saudi Arabia, United Arab Emirates, Kuwait, Qatar, Bahrain and Oman. Their organization was new and was the successor to a former organization the Gulf Standards and Metrology Organization. Their task was not just standardization; they were responsible for developing other sectors of the total quality system, which included metrology, conformity assessment and standardization. At this stage they were building a structure for the whole Gulf to set up a metrology system for their region, and the same thing with the other sectors. So they looked forward to receiving help and technical assistance from the OIML.
+lyon 2005 Gulf Standardization Organization The Gulf Standardization Organization was a regional organization which coordinated standardization activities in the Gulf States, which comprised Saudi Arabia, United Arab Emirates, Kuwait, Qatar, Bahrain and Oman. Their organization was new and was the successor to a former organization the Gulf Standards and Metrology Organization. Their task was not just standardization; they were responsible for developing other sectors of the total quality system, which included metrology, conformity assessment and standardization. At this stage they were building a structure for the whole Gulf to set up a metrology system for their region, and the same thing with the other sectors. So they looked forward to receiving help and technical assistance from the OIML.
 
 ### 6.3 Updates by RLMOs
 
@@ -816,7 +816,7 @@ She assured the President that CECIP had always been a staunch supporter of the 
 
 ![](../figures/fig-p038-01.png)
 
-38 lyon 2005 Meeting and currently comprised 14 Member States.
+lyon 2005 Meeting and currently comprised 14 Member States.
 
 The current status of legal metrology within the SADC countries fell into three categories: states with almost no legislation or infrastructure, national legislation concerning regulatory control of simple or basic instruments for mass, volume and length of goods, and thirdly national legislation and regulatory control, inspection, and verification of more sophisticated instruments for mass, volume and length of goods.
 
@@ -846,7 +846,7 @@ SADCMEL, Mr. Carstens SADCMEL had held two meetings since the last CIML
 
 ![](../figures/fig-p039-01.png)
 
-39 lyon 2005 Europe and the OIML’s links with IEC and ISO helped to ensure this communality.
+lyon 2005 Europe and the OIML’s links with IEC and ISO helped to ensure this communality.
 
 On the topic of the MID Mr. Mertens pointed out the common interest with the OIML. According to the wording of this, “presumption of conformity with the official requirements of the Directive can be done either through normative documents or through harmonized European standards”.
 
@@ -912,7 +912,7 @@ Mr. Seiler and a number of other delegates commended the Bureau on all the work 
 
 ![](../figures/fig-p041-01.png)
 
-41 lyon 2005 were experiencing conflicts in their use of terminology and also in some requirements; the Bureau had encouraged them to try to harmonize their respective Documents in order to avoid overlap and inconsistencies; J TC 9/SC 1 Nonautomatic weighing instruments was at an advanced stage in the revision of R 76; it was proposed that the co-secretariat should draw up the final CD and circulate it by the end of October in order that this Recommendation could be approved the following year;
+lyon 2005 were experiencing conflicts in their use of terminology and also in some requirements; the Bureau had encouraged them to try to harmonize their respective Documents in order to avoid overlap and inconsistencies; J TC 9/SC 1 Nonautomatic weighing instruments was at an advanced stage in the revision of R 76; it was proposed that the co-secretariat should draw up the final CD and circulate it by the end of October in order that this Recommendation could be approved the following year;
 
 J The United States was considering relinquishing the TC 10 Secretariat (Instruments for measuring pressure, force and associated quantities); volunteers would soon be sought to over take this TC;
 
@@ -950,7 +950,7 @@ J There was concern that two Subcommittees, TC 8/SC 7 Gas metering and TC 8/SC 8
 
 ![](../figures/fig-p042-01.png)
 
-42 lyon 2005 including password-protected CPR and Assessors pages. The first CPR meeting had been an intensive meeting with a lively exchange of points of view. Firstly, general issues had been discussed on the basis of working papers prepared for the meeting. These had been related to the operating rules of the CPR and of DoMCs. These general rules had of course to be adopted before the examination of the files.
+lyon 2005 including password-protected CPR and Assessors pages. The first CPR meeting had been an intensive meeting with a lively exchange of points of view. Firstly, general issues had been discussed on the basis of working papers prepared for the meeting. These had been related to the operating rules of the CPR and of DoMCs. These general rules had of course to be adopted before the examination of the files.
 
 The first Working Document had been a general document adopted by the CPR and related to operating rules for a DoMC; its aim was to clarify some points of B 10-1, and to propose certain amendments to it. This document would be taken into account by TC 3/SC 5 for the revision of B 10.
 
@@ -988,7 +988,7 @@ Information related to the MAA implementation was available on the MAA part of t
 
 ![](../figures/fig-p043-01.png)
 
-43 lyon 2005 procedural work in this revision so that Secretariats were able to focus on the essential issues, and thus considerably accelerate the work.
+lyon 2005 procedural work in this revision so that Secretariats were able to focus on the essential issues, and thus considerably accelerate the work.
 
 ## 9 Human resource matters
 
@@ -1020,7 +1020,7 @@ There was now a working group comprising a number of countries which had express
 
 ![](../figures/fig-p044-01.png)
 
-44 lyon 2005 China had not yet prepared an invitation because they had not gone through all the procedures. Nevertheless, there would be nothing to stop them hosting a CIML Meeting in 2007. She therewith confirmed China’s invitation to CIML Members to attend the 42nd CIML Meeting in Shanghai. More detailed information and a formal invitation would be sent later.
+lyon 2005 China had not yet prepared an invitation because they had not gone through all the procedures. Nevertheless, there would be nothing to stop them hosting a CIML Meeting in 2007. She therewith confirmed China’s invitation to CIML Members to attend the 42nd CIML Meeting in Shanghai. More detailed information and a formal invitation would be sent later.
 
 Mr. Johnston said that an official decision would not be made that day but expressed his thanks to China.
 

@@ -4,8 +4,7 @@ issue: 2019/02
 seq: 9
 title: 'International Quality Infrastructure (QI) Forum: The Contribution of Quality
   Infrastructure to Sustainable Development'
-authors:
-- Ss
+authors: []
 lang: en
 section: update
 kind: news

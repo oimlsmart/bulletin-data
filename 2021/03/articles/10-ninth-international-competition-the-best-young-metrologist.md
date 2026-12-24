@@ -4,7 +4,8 @@ issue: 2021/03
 seq: 10
 title: 'Ninth International Competition: “The Best Young Metrologist of COOMET 2021”'
 authors:
-- Pavel Neyezhmakov and Yuliya Bunyayeva
+- Pavel Neyezhmakov
+- Yuliya Bunyayeva
 lang: en
 section: update
 kind: news

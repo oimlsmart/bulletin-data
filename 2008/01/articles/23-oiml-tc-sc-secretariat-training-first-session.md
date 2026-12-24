@@ -4,7 +4,7 @@ issue: 2008/01
 seq: 23
 title: OIML TC/SC Secretariat Training (First Session)
 authors:
-- Report - Régine Gaucher
+- Régine Gaucher
 lang: en
 kind: article
 era: digital-pdf

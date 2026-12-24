@@ -4,7 +4,7 @@ issue: 2008/01
 seq: 28
 title: 24th WELMEC Committee Meeting
 authors:
-- Report - Gabriele Wessely
+- Gabriele Wessely
 lang: en
 kind: article
 era: digital-pdf

@@ -4,7 +4,8 @@ issue: 2002/04
 seq: 9
 title: SEMINAR Introduction to Metrology Abidjan, Ivory Coast 4–7 June 2002
 authors:
-- DR. ULRICH DIEKMANN, PTB and IAN DUNMILL
+- Ulrich Diekmann
+- Ian Dunmill
 lang: en
 kind: article
 era: digital-pdf

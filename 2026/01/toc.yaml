@@ -46,8 +46,7 @@ articles:
   pubid: OIML Bulletin 2026-01-03
   slug: '20260102'
   title: 60th CIML Meeting (2025) Summary Report
-  authors:
-  - BIML
+  authors: []
   lang: en
   section: null
   kind: news
@@ -61,8 +60,7 @@ articles:
   pubid: OIML Bulletin 2026-01-04
   slug: '20260103'
   title: 17th International Conference on Legal Metrology (2025) Summary Report
-  authors:
-  - BIML
+  authors: []
   lang: en
   section: null
   kind: article
@@ -153,9 +151,8 @@ articles:
   title: Update from the RLMO Round Table Advancing legal metrology through collaboration
     and innovation
   authors:
-  - Pedro Pérez 1
-  - '2'
-  - Pamela Dagg 3
+  - Pedro Pérez
+  - Pamela Dagg
   lang: en
   section: null
   kind: article
@@ -170,8 +167,8 @@ articles:
   slug: '20260110'
   title: OIML CEEMS Awards 2025
   authors:
-  - Jaco Marneweck1
-  - Bobjoseph Mathew 2
+  - Jaco Marneweck
+  - Bobjoseph Mathew
   lang: en
   section: null
   kind: article
@@ -185,8 +182,7 @@ articles:
   pubid: OIML Bulletin 2026-01-12
   slug: '20260111'
   title: High-priority publications and projects
-  authors:
-  - BIML
+  authors: []
   lang: en
   section: null
   kind: article

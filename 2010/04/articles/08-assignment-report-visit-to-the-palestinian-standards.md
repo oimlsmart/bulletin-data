@@ -4,7 +4,7 @@ issue: 2010/04
 seq: 8
 title: 'Assignment report: Visit to the Palestinian Standards Institution (PSI)'
 authors:
-- Osama Melhem,
+- Osama Melhem
 lang: en
 kind: article
 era: digital-pdf

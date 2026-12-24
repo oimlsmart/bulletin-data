@@ -40,9 +40,8 @@ articles:
   slug: les-materiaux-de-reference-en-france-et-dans-la-communaute
   title: Les Matériaux de Référence en France et dans la Communauté Européenne
   authors:
-  - Mr G. DENEGRE, Secrétaire Générai du Bureau National de Métrologie, France Rohrprüfschleifen
-    oder Eichkolben, par Mr Erich KOGLER, Oberrat Dipl. Ing., Bundesamt für Eich und
-    Vermessungswesen, e Métrologie
+  - G. Denegre
+  - Erich Kogler
   lang: fr
   section: null
   kind: article
@@ -311,7 +310,7 @@ articles:
   slug: calibration-of-glassware-for-precise-measurement-of-small
   title: Calibration of glassware for precise measurement of small volumes
   authors:
-  - Mr D. PROKIC, Federal Bureau of Measurement, Beograd
+  - D. Prokic
   lang: en
   section: documentation
   kind: news
@@ -343,7 +342,7 @@ articles:
   slug: stade-actuel-des-machines-etalons-de-force
   title: Stade actuel des machines étalons de force
   authors:
-  - Mr I’lng, N. FINTINARU
+  - N. Fîntînaru
   lang: fr
   section: informations
   kind: news
@@ -373,7 +372,8 @@ articles:
   slug: the-influence-of-errors-in-a-gauging-system-on-the-final
   title: The influence of errors in a gauging system on the final result
   authors:
-  - W.R., WAFELMAN, Vice-President Marketing, Enraf-Nonius, Delft and A.C. BIJLOO
+  - W.R. Wafelman
+  - A.C. Bijloo
   lang: en
   section: informations
   kind: news
@@ -407,7 +407,7 @@ articles:
   slug: voting-of-international-recommendations
   title: Voting of International Recommendations
   authors:
-  - E.W. ALLWRIGHT
+  - E.W. Allwright
   lang: en
   section: informations
   kind: news
@@ -628,7 +628,7 @@ articles:
   slug: a-propos-de-l-etalonnage-des-tubes-etalons
   title: A propos de l’étalonnage des tubes étalons
   authors:
-  - B. ATHANE
+  - B. Athane
   lang: fr
   section: documentation
   kind: editorial
@@ -673,7 +673,7 @@ articles:
   slug: l-exposition-metrologie-annee-100-au-palais-de-la-decouverte
   title: L’Exposition « Métrologie, Année 100 » au Palais de la Découverte à Paris
   authors:
-  - J. GOUZIL
+  - J. Gouzil
   lang: fr
   section: documentation
   kind: news

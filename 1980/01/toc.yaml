@@ -19,7 +19,7 @@ articles:
   slug: b-i-m-l-a-propos-de-1980-par-s-a-thulin
   title: B.I.M.L. — A propos de 1980, par S .A. THULIN
   authors:
-  - S.A. THULIN
+  - S.A. Thulin
   lang: fr
   section: null
   kind: editorial
@@ -38,7 +38,8 @@ articles:
   title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — Betrachtungen über Fehlergrenzen von
     Wägestücken, par U. POERSCH et L. MÜLLER
   authors:
-  - U. POERSCH et L. MÜLLER
+  - U. Poersch
+  - L. Müller
   lang: fr
   section: null
   kind: article
@@ -76,7 +77,7 @@ articles:
   slug: measurement-assurance-the-future-of-legal-metrology-par-a
   title: Measurement assurance — The future of legal metrology, par A.O. McCOUBREY
   authors:
-  - A.O. McCOUBREY
+  - A.O. McCoubrey
   lang: fr
   section: null
   kind: article
@@ -94,7 +95,7 @@ articles:
   slug: traceability-in-the-u-s-a-an-evolving-concept-par-b-c
   title: 'Traceability in the U.S.A. : An evolving concept, par B.C. BELANGER'
   authors:
-  - B.C. BELANGER
+  - B.C. Belanger
   lang: fr
   section: null
   kind: article
@@ -130,7 +131,7 @@ articles:
   title: GRANDE-BRETAGNE — The measurement of length starting from square one, par
     P.J. CAMPION
   authors:
-  - P.J. CAMPION
+  - P.J. Campion
   lang: fr
   section: null
   kind: article

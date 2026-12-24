@@ -4,7 +4,8 @@ issue: 2001/02
 seq: 2
 title: 'ROAD SAFETY Breath analyzers: Implementation of traceability in Portugal'
 authors:
-- DANIELA VAZ &amp; ISABEL CASTANHEIRA
+- Daniela Vaz
+- Isabel Castanheira
 lang: en
 kind: article
 era: digital-pdf

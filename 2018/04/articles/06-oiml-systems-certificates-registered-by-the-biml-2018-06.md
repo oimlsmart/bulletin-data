@@ -4,7 +4,7 @@ issue: 2018/04
 seq: 6
 title: 'OIML Systems: Certificates registered by the BIML, 2018.06–2018.09'
 authors:
-- DO INMETRO NOS ESTADOS
+- do Inmetro Nos Estados
 lang: en
 section: update
 kind: news

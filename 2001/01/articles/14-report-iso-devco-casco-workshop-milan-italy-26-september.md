@@ -4,7 +4,7 @@ issue: 2001/01
 seq: 14
 title: REPORT ISO DEVCO/CASCO *, workshop Milan, Italy, 26 September 2000
 authors:
-- IAN DUNMILL
+- Ian Dunmill
 lang: en
 kind: article
 era: digital-pdf

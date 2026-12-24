@@ -4,7 +4,7 @@ issue: 1971/03
 seq: 3
 title: Examination of domestic gas meters in the United Kingdom by a sampling system
 authors:
-- G.R. BOREHAM
+- G.R. Boreham
 lang: en
 kind: article
 era: image

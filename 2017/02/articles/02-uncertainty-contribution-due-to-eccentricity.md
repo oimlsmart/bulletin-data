@@ -4,7 +4,8 @@ issue: 2017/02
 seq: 2
 title: Uncertainty contribution due to eccentricity
 authors:
-- Pablo Canalejo Cabrera and Augusto Maury Toledo
+- Pablo Canalejo Cabrera
+- Augusto Maury Toledo
 lang: en
 kind: article
 era: digital-pdf
@@ -117,7 +118,7 @@ CALIBRATION OF WEIGHTS Uncertainty contribution due to eccentricity PABLO CANALE
 
 ![](../figures/fig-p006-01.png)
 
-6 measure the distance between the right edge of R and the right edge of the load receptor along the longitudinal axis, (LA).
+measure the distance between the right edge of R and the right edge of the load receptor along the longitudinal axis, (LA).
 
 The distance d1 can then be estimated by the following equation:
 
@@ -139,7 +140,7 @@ measure the diameter of the cylindrical base of R, (f), measure the longer lengt
 
 ![](../figures/fig-p007-01.png)
 
-7 From simple calculations for the square and rectangular load receptors d’ 2 can be estimated as √2 times lower than d2. For rectangular load receptors d’ 2 can be obtained as a half of the shorter side of the load receptor.
+From simple calculations for the square and rectangular load receptors d’ 2 can be estimated as √2 times lower than d2. For rectangular load receptors d’ 2 can be obtained as a half of the shorter side of the load receptor.
 
 For instance, in a circular load receptor having a diameter of 20 cm, d2 would be the radius = 10 cm and d’ 2 is 10/√2 ≈ 7 cm. Thus, d’ 2 / d2 ≈ 0.7 or d’ 2 ≈ d2 / √2.
 
@@ -183,7 +184,7 @@ Figure 3 Weighing zones for the eccentricity test according to OIML R 76 Figure 
 
 ![](../figures/fig-p008-02.png)
 
-8 eccentric loading effect was evaluated using a 10 kg test load.
+eccentric loading effect was evaluated using a 10 kg test load.
 
 Similar calculations could be made using different definitions for D and d’ 2 as mentioned in 2.2 and 2.3 above.
 

@@ -4,7 +4,7 @@ issue: 2000/04
 seq: 3
 title: European Directive for Measuring Instruments
 authors:
-- A new challenge to industry and to the state - Hartmut Apel
+- Hartmut Apel
 lang: en
 section: evolutions
 kind: article

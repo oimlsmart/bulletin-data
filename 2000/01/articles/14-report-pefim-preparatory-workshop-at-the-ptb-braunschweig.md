@@ -5,7 +5,7 @@ seq: 14
 title: REPORT PEFIM Preparatory Workshop at the PTB, Braunschweig, Germany (14–16
   September 1999)
 authors:
-- Dr. Hans-Dieter Velfe, PTB
+- Hans-Dieter Velfe
 lang: en
 kind: article
 era: digital-pdf

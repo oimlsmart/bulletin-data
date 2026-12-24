@@ -16,8 +16,8 @@ articles:
   slug: '20250200'
   title: Conformity Assessment Editorial
   authors:
-  - Marc Schmidt1
-  - Renée Hansson2
+  - Marc Schmidt
+  - Renée Hansson
   lang: en
   section: null
   kind: editorial
@@ -48,8 +48,8 @@ articles:
   slug: '20250202'
   title: 'Static liquid quantity measurement: More than just a meter'
   authors:
-  - Erik Beumer1
-  - Frank Bakker2
+  - Erik Beumer
+  - Frank Bakker
   lang: en
   section: null
   kind: article
@@ -65,10 +65,9 @@ articles:
   title: 'Colombia''s experience as a utilizer within the OIML-CS framework: A look
     into the legal metrology information system SIMEL'
   authors:
-  - Pedro Pérez 1
-  - '2'
-  - Andrés González 2
-  - Beatriz Sánchez 2
+  - Pedro Pérez
+  - Andrés González
+  - Beatriz Sánchez
   lang: en
   section: null
   kind: article

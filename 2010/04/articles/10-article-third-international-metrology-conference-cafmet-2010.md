@@ -5,7 +5,7 @@ seq: 10
 title: 'Article: Third International Metrology Conference CAFMET 2010 Meeting Report:
   26th WELMEC Committee Meeting'
 authors:
-- Grega Kovacic List of OIML Issuing Authorities
+- Grega Kovacic
 lang: en
 section: update
 kind: news

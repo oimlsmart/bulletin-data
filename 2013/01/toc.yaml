@@ -33,7 +33,8 @@ articles:
   slug: the-proposed-new-si-and-consequences-for-legal-metrology
   title: The proposed new SI and consequences for legal metrology
   authors:
-  - Roman Schwartz, Philippe Richard
+  - Roman Schwartz
+  - Philippe Richard
   lang: en
   section: null
   kind: article
@@ -67,7 +68,8 @@ articles:
   title: 'History of scales - Part 5: Weights in ancient times Part 6: Weights in
     the Modern Age'
   authors:
-  - Wolfgang Euler and Heinz Weisser
+  - Wolfgang Euler
+  - Heinz Weisser
   lang: en
   section: null
   kind: article
@@ -138,7 +140,7 @@ articles:
   title: 'Meeting Report: OIML TC 8/SC 5 - Morayo Awosola Meeting Report: OIML TC
     6 - Willem Kool Meeting Report: OIML TC 18/SC 1'
   authors:
-  - 'Ian Dunmill Meeting Report: OIML TC 8/SC 3 - Ralph Richter'
+  - Ian Dunmill
   lang: en
   section: null
   kind: article

@@ -4,7 +4,7 @@ issue: 2008/01
 seq: 26
 title: CECIP 58th General Assembly
 authors:
-- Report - Michel Turpain
+- Michel Turpain
 lang: en
 kind: article
 era: digital-pdf

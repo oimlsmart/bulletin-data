@@ -123,7 +123,7 @@ dynamic metering principle: moving parts are subject to wear and tear, the volum
 
 Diaphragm gas meters typically show satisfactory GAS METERS Assessment of domestic diaphragm gas meter service lifetime F. CASCETTA AND G. ROTONDO, Second University of Naples, Italy 11
 
-12 geographical region characterized by the same climatic conditions (and also by a homogeneous kind of natural gas supply). In such a geographical area, the population of the user’s installed gas meters was characterized by means of a “user record”, containing the following information:
+geographical region characterized by the same climatic conditions (and also by a homogeneous kind of natural gas supply). In such a geographical area, the population of the user’s installed gas meters was characterized by means of a “user record”, containing the following information:
 
 address of the user, ID number of the meter installed, type of meter (metrological classification, Qmax, pmax, etc.), year of construction/installation, manufacturer (of the meter), type of gas use (only cooking, or both cooking and heating).
 
@@ -145,7 +145,7 @@ The aim of this paper is to analyze the results of a wide and exhaustive campaig
 
 The analysis of the metrological behavior was carried out on G4 domestic diaphragm gas meters installed in a Table 1: Maximum Permissible Errors for custody transfer applications
 
-13 The experimental standard deviation (s) of the mean percentage errors was determined:
+The experimental standard deviation (s) of the mean percentage errors was determined:
 
 (2) Low values of (s) mean that the meters of the sample show a percentage error (e _ %,k) quite close to their mean value (E _ %); on the other hand, high values of (s) signify poor performance among the experimental results performed by the meters.
 
@@ -208,8 +208,6 @@ For each sample of gas meters (for each flowrate value) the mean or average perc
 ) % ( 100 slave master master VV e V
 
 3 % %, 1 1 3 k k ee ¦ % %, 1 1 N k k Ee N ¦
-
-14
 
 ## 6 References
 

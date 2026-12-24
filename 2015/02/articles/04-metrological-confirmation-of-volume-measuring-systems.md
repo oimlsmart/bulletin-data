@@ -5,7 +5,8 @@ seq: 4
 title: Metrological confirmation of volume measuring systems installed at PETROBRAS'
   fuel road tanker loading terminals
 authors:
-- Crhistian Raffaelo Baldo and Erico Vieira Porto
+- Crhistian Raffaelo Baldo
+- Erico Vieira Porto
 lang: en
 section: technique
 kind: article

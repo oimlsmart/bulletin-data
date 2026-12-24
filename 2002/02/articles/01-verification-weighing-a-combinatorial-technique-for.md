@@ -4,7 +4,7 @@ issue: 2002/02
 seq: 1
 title: VERIFICATION/WEIGHING A combinatorial technique for weighbridge verification
 authors:
-- MARK T. CLARKSON
+- Mark T. Clarkson
 lang: en
 kind: article
 era: digital-pdf

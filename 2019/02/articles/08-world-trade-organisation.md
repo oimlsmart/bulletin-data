@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2019-02-11
 issue: 2019/02
 seq: 8
 title: World Trade Organisation
-authors:
-- Committee on Technical Barriers to Trade
+authors: []
 lang: en
 section: update
 kind: news

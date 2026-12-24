@@ -17,8 +17,7 @@ articles:
   pubid: OIML Bulletin 1993-01-01
   slug: clean-air-measurement
   title: CLEAN AIR MEASUREMENT
-  authors:
-  - INTERLAKEN, 28 SEPTEMBER-1 OCTOBER 1992
+  authors: []
   lang: en
   section: null
   kind: article
@@ -35,7 +34,7 @@ articles:
     of exhaust gases from Otto engines and turbidity measuring equipment for Diesel
     engines, by Dr. K. WENDT
   authors:
-  - Dr. K. WENDT
+  - K. Wendt
   lang: en
   section: null
   kind: article
@@ -53,7 +52,7 @@ articles:
   title: ÉTATS-UNIS D'AMÉRIQUE - Measurement traceability vs. legal traceability in
     air quality measurements, by H. L. ROOK
   authors:
-  - H. L. ROOK
+  - H. L. Rook
   lang: fr
   section: null
   kind: article
@@ -73,7 +72,7 @@ articles:
   title: SUÈDE - Environmental charge on nitrogen oxide emissions - the Swedish experience,
     by R. SVEDBERG
   authors:
-  - R. SVEDBERG
+  - R. Svedberg
   lang: fr
   section: null
   kind: article
@@ -93,7 +92,7 @@ articles:
   title: SUÈDE - Continuous monitoring systems for S02 and NQX emission control, by
     Dr. G. NYQUIST
   authors:
-  - Dr. G. NYQUIST
+  - G. Nyquist
   lang: en
   section: null
   kind: article
@@ -111,7 +110,7 @@ articles:
   title: AUTRICHE - A universal standard verification instrument for sphygmomanometers,
     by R. LEWISCH
   authors:
-  - R. LEWISCH
+  - R. Lewisch
   lang: en
   section: null
   kind: article
@@ -127,8 +126,7 @@ articles:
   pubid: OIML Bulletin 1993-01-07
   slug: travaux-de-l-oiml
   title: Travaux de l'OIML
-  authors:
-  - OIML Activities 1992-1993
+  authors: []
   lang: fr
   section: null
   kind: article
@@ -143,8 +141,7 @@ articles:
   pubid: OIML Bulletin 1993-01-08
   slug: reunion-du-conseil-de-la-presidence-de-l-oiml
   title: Réunion du Conseil de la Présidence de l'OIML
-  authors:
-  - OIML Presidential Council Meeting
+  authors: []
   lang: fr
   section: null
   kind: article

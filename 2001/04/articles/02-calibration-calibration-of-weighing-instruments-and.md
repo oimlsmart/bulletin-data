@@ -4,7 +4,7 @@ issue: 2001/04
 seq: 2
 title: CALIBRATION Calibration of weighing instruments and uncertainty of calibration
 authors:
-- TEUVO LAMMI
+- Teuvo Lammi
 lang: en
 kind: article
 era: digital-pdf

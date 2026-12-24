@@ -33,7 +33,10 @@ articles:
   slug: testing-of-weights-part-3
   title: 'Testing of weights: Part 3'
   authors:
-  - Magnetism and convection - T. Myklebust, H. Kâllgren, P. Lau, L. Nielsen
+  - T. Myklebust
+  - H. Kâllgren
+  - P. Lau
+  - L. Nielsen
   lang: en
   section: null
   kind: article
@@ -99,7 +102,9 @@ articles:
   slug: resource-control
   title: Resource control
   authors:
-  - use of belt weighers in the fishing industry - R. Kleppan, E. Koren, T. Myklebust
+  - R. Kleppan
+  - E. Koren
+  - T. Myklebust
   lang: en
   section: null
   kind: article

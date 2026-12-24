@@ -34,7 +34,8 @@ articles:
   title: 'Portable test equipment for residential utility meters - Part 1: Portable
     test equipment using thermo-electric modules (TEM) for residential heat meters'
   authors:
-  - Young-Mun Kweon and Sung-Wook Kim
+  - Young-Mun Kweon
+  - Sung-Wook Kim
   lang: en
   section: null
   kind: article
@@ -68,7 +69,8 @@ articles:
   title: 'History of scales: Part 17: Automatic checkweighers (ACWs) - Automatic catchweighing
     instruments in accordance with OIML R 51. Design, function and application'
   authors:
-  - Wolfgang Euler and Bernd Zinke
+  - Wolfgang Euler
+  - Bernd Zinke
   lang: en
   section: null
   kind: article

@@ -66,7 +66,8 @@ articles:
   slug: history-of-scales-part-11-weighing-loose-bulk-products
   title: 'History of scales - Part 11: Weighing loose bulk products'
   authors:
-  - Wolfgang Euler and Werner Braun
+  - Wolfgang Euler
+  - Werner Braun
   lang: en
   section: evolutions
   kind: article
@@ -87,7 +88,8 @@ articles:
     used for type approval testing of measuring instruments in conformity with international
     requirements
   authors:
-  - Tomoko Fukuzaki, Katsuhiko Harada
+  - Tomoko Fukuzaki
+  - Katsuhiko Harada
   lang: en
   section: evolutions
   kind: article
@@ -176,8 +178,7 @@ articles:
   pubid: OIML Bulletin 2014-01-10
   slug: new-members-committee-drafts-received
   title: New Members, Committee Drafts received
-  authors:
-  - the BIML
+  authors: []
   lang: en
   section: update
   kind: news

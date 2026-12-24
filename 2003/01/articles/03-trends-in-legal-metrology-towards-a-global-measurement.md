@@ -87,7 +87,7 @@ I have made some remarks about the national metrology system; I feel that the jo
 
 ![](../figures/fig-p006-01.png)
 
-7 seminar 2020 The key nations of the past such as the Greeks, Romans, Incas, Chinese and others had all recognized the importance of a uniform metrology system and had consequently implemented it in their empires. The decisive step towards a worldwide uniform system of units was however accomplished in 1875 with the signing of the Meter Convention in Paris by seventeen countries. Its aim was to secure international agreement on and improve the Metric System; this agreement was finally reached in 1960 with the introduction of the International System of Units, the SI. Unfortunately, although most countries have since joined the Meter Convention, the SI is still not yet fully implemented some 125 years after it was instigated.
+seminar 2020 The key nations of the past such as the Greeks, Romans, Incas, Chinese and others had all recognized the importance of a uniform metrology system and had consequently implemented it in their empires. The decisive step towards a worldwide uniform system of units was however accomplished in 1875 with the signing of the Meter Convention in Paris by seventeen countries. Its aim was to secure international agreement on and improve the Metric System; this agreement was finally reached in 1960 with the introduction of the International System of Units, the SI. Unfortunately, although most countries have since joined the Meter Convention, the SI is still not yet fully implemented some 125 years after it was instigated.
 
 The second important step towards a global measurement system - which was far from a uniform system of units - came from the WTO which called upon the governments of its member countries to remove non tariff barriers to trade (TBT Agreement, Technical Barriers to Trade). This indirectly entails the requirement that national technical regulations in the field of metrology should be transparent and comprehensible and that they should not discriminate against any side so that they apply in the same manner to all those directly or indirectly involved in commercial transactions. This can be achieved only if the trade agreements are based on harmonized or, if possible, even on the same standards. These can be applied by the certifying bodies - usually test laboratories - to issue conformity certificates recognized, if possible, by all those having adopted the system. At this stage, it has of course to be mentioned that for nearly fifty years, the OIML has significantly contributed to the worldwide harmonization of requirements and test procedures in the special field of legal metrology. It is now reasonable to consider some definitions and basic elements of what a global measurement system and what legal metrology are.
 
@@ -119,7 +119,7 @@ Trends in legal metrology towards a global measurement system MANFRED KOCHSIEK, 
 
 ![](../figures/fig-p007-02.png)
 
-8 seminar 2020 The ideal situation for a manufacturer would be to achieve worldwide acceptance of a certificate by onestop testing of his product in just one laboratory of his choice.
+seminar 2020 The ideal situation for a manufacturer would be to achieve worldwide acceptance of a certificate by onestop testing of his product in just one laboratory of his choice.
 
 On the global scale, different trends of a politicoeconomical nature are observed in legal metrology:
 

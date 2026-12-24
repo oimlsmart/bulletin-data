@@ -5,8 +5,12 @@ seq: 2
 title: New periodic technical inspection of diesel engines based on particle number
   concentration measurements
 authors:
-- Konstantina Vasilatou, Paul Kok, Sonja Pratzler, Andreas Nowak, Anza Waheed, Pascal
-  Buekenhoudt
+- Konstantina Vasilatou
+- Paul Kok
+- Sonja Pratzler
+- Andreas Nowak
+- Anza Waheed
+- Pascal Buekenhoudt
 lang: en
 section: technique
 kind: article

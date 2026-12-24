@@ -4,7 +4,7 @@ issue: 2010/03
 seq: 7
 title: Meetings of OIML TC 8/SC 5 and the Joint ISO/OIML Working Group
 authors:
-- Morayo Awosola Meeting of OIML TC 6 - Willem Kool
+- Morayo Awosola
 lang: en
 section: update
 kind: news

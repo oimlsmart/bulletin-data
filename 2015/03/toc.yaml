@@ -51,7 +51,8 @@ articles:
   title: Evaluation by the least square method of the geometrical parameters and capacity
     of all tank types by the results of laser scanning
   authors:
-  - Oleksandr Samoylenko and Volodymyr Zaets
+  - Oleksandr Samoylenko
+  - Volodymyr Zaets
   lang: en
   section: technique
   kind: article

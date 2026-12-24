@@ -4,7 +4,7 @@ issue: 1960/01
 seq: 1
 title: L'Organisation Internationale de Métrologie Légale
 authors:
-- M. JACOB
+- M. Jacob
 lang: fr
 kind: article
 era: image

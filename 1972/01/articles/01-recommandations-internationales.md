@@ -14,8 +14,6 @@ series_continuation: false
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
 
-9
-
 2.3. La face d'appui doit être finie par rectification fine.
 
 2.4. La face d'essai ne doit être entachée d'aucune détérioration ni d'aucun défaut susceptible de perturber la mesure des empreintes.
@@ -39,8 +37,6 @@ Devant le sigle HB doit être réservé un espace libre pour un nombre de 3 chif
 Note : une des faces latérales devra comporter un espace libre pour l'apposition du poinçon de vérification.
 
 * par exemple : HB 10/3 000/30 = bille de 10 mm pressée par une force d'essai de 3 000 kgf appliquée pendant 30 secondes.
-
-10
 
 BULLETIN DE L'ORGANISATION INTERNATIONAL DE MÉTHOLOGIE LÉGALE
 
@@ -82,8 +78,6 @@ Dans le cas contraire, cette stabilité est insuffisante.
 
 REGOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
 
-11
-
 # CHAPITRE C
 
 # INSTRUCTIONS SUR L'ETALONNAGE
@@ -118,8 +112,6 @@ elles doivent être exemptes d'ovalisation et la totalité de leur surface doit 
 
 Elles doivent être hautement polies et ne présenter aucune détérioration ni aucun défaut de surface.
 
-12
-
 BULLETIN DE L'ORGANISATION INTERNATIONAL DE MÉTROLOGIE LÉGALE
 
 N° 46
@@ -131,8 +123,6 @@ N° 46
 8.2. Il est recommandé de faire mesurer chaque empreinte par au moins deux observateurs (dont on prend la moyenne des résultats).
 
 RECOMMANDATIONS INTERNATIONALES APPROUVÉES PAR LA 3$ ^{e} $ C.I.M.L.
-
-13
 
 ## CHAPITRE D
 

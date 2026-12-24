@@ -4,7 +4,8 @@ issue: 2010/02
 seq: 6
 title: Public perception of metrology in the Republic of Cuba
 authors:
-- Ysabel Reyes Ponce and Alejandra Regla Hernández Leonard
+- Ysabel Reyes Ponce
+- Alejandra Regla Hernández Leonard
 lang: en
 section: evolutions
 kind: article

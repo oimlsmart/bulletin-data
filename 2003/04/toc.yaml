@@ -64,7 +64,8 @@ articles:
   slug: the-metrology-system-in-chile-present-situation-and-outlook
   title: 'The metrology system in Chile: Present situation and outlook'
   authors:
-  - Hartmut Apel and Ignacio Lira
+  - Hartmut Apel
+  - Ignacio Lira
   lang: en
   section: evolutions
   kind: article
@@ -192,8 +193,7 @@ articles:
   pubid: OIML Bulletin 2003-04-12
   slug: reports-oiml-workshop-report-maa
   title: 'Reports: OIML Workshop Report: MAA'
-  authors:
-  - Checklists
+  authors: []
   lang: en
   section: null
   kind: article

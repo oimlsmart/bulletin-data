@@ -4,7 +4,7 @@ issue: 2016/02
 seq: 2
 title: Conformance assessment of electrical energy meters investigated
 authors:
-- risk analysis - a case study - Helge Karlsson
+- Helge Karlsson
 lang: en
 kind: article
 era: digital-pdf

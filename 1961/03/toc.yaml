@@ -19,7 +19,7 @@ articles:
   title: Problèmes et perspectives de développement du Bureau National des Mesures
     de la République populaire de Pologne
   authors:
-  - W. WOJTYLA, Président du Giowny Urzad Miar
+  - W. Wojtyla
   lang: fr
   section: null
   kind: article
@@ -39,7 +39,8 @@ articles:
   title: Étalon pour la vérification des instruments de mesure du degré d'humidité
     des grains
   authors:
-  - MM. E. MESS et K. H. ACH, du P. T. B.
+  - E. Mess
+  - K. H. Ach
   lang: fr
   section: null
   kind: article

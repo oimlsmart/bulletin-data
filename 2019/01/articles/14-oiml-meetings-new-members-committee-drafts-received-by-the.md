@@ -221,8 +221,6 @@ source_pdf: oiml_bulletin_jan_2019.pdf
 series_continuation: false
 ---
 
-36
-
 - OIML meetings February 2019 OIML TC 17/SC 7/p 3 Revision of R 126 13–15 February 2019 LNE, Paris October 2019 54th CIML Meeting and Associated Events 21–25 October 2019 Bratislava, Slovak Republic
 
 - Committee Drafts Received by the BIML, 2018.11 – 2019.01 Revision of OIML R 16-2: R yyy: Non-invasive automatic sphygmomanometers 1 CD TC 18/SC 1/p 1 CN Revision of OIML R 16-1: R xxx: Non-invasive non-automatic sphygmomanometers 2 CD TC 18/SC 1/p 1 CN Revision of R 117: Dynamic measuring systems for liquids other than water 2 CD TC 8/SC 3/p 4 US New Recommendation: Continuous totalizing automatic weighing instruments of the arched chute type 2 CD TC 9/SC 2/p 9 UK Revision of D 5: Principles for the establishment of hierarchy schemes for measuring instruments 2 CD TC 4/p 2 SK World Metrology Day 2019:

@@ -5,7 +5,7 @@ seq: 1
 title: UNCERTAINTY Uncertainty of the calibrating instrument, confidence in the measurement
   process and the relation between them
 authors:
-- TADEUSZ SKWIRCZYN´SKI
+- Tadeusz Skwirczyn´ski
 lang: en
 kind: article
 era: digital-pdf

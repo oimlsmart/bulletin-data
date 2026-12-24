@@ -19,7 +19,7 @@ articles:
   title: UNCERTAINTY Uncertainty of the calibrating instrument, confidence in the
     measurement process and the relation between them
   authors:
-  - TADEUSZ SKWIRCZYN´SKI
+  - Tadeusz Skwirczyn´ski
   lang: en
   section: null
   kind: article
@@ -39,7 +39,7 @@ articles:
   title: 'WEIGHTS Test procedures for Class E1 weights at the Romanian National Institute
     of Metrology: Calibration of mass standards by subdivision of the kilogram'
   authors:
-  - ADRIANA VÂLCU
+  - Adriana Vâlcu
   lang: en
   section: null
   kind: article
@@ -59,7 +59,7 @@ articles:
   title: MOISTURE MEASUREMENT Near infrared transmittance for measuring the moisture
     content of grains
   authors:
-  - KILIAN CONRADI
+  - Kilian Conradi
   lang: en
   section: null
   kind: article
@@ -79,7 +79,8 @@ articles:
   title: 'ITALIAN HISTORY The decimal units system and San Giovanni Bosco: A singular
     meeting between science and pedagogy'
   authors:
-  - SILVANA IOVIENO and LILIANA SMERALDO
+  - Silvana Iovieno
+  - Liliana Smeraldo
   lang: en
   section: null
   kind: article
@@ -172,7 +173,7 @@ articles:
   title: 'RLMO MEETING COOMET Working Group on Legal Metrology: Second Meeting, Minsk,
     28–30 March 2001'
   authors:
-  - HARTMUT APEL
+  - Hartmut Apel
   lang: en
   section: null
   kind: article
@@ -191,8 +192,7 @@ articles:
   slug: rlmo-meeting-seventeenth-welmec-committee-meeting-malahide
   title: RLMO MEETING, Seventeenth WELMEC Committee Meeting, Malahide, 24–25 May 2001,
     LINDSAY CRAWFORD
-  authors:
-  - WELMEC Secretary
+  authors: []
   lang: en
   section: null
   kind: article
@@ -211,7 +211,7 @@ articles:
   slug: rlmo-info-sadcmel-news
   title: RLMO INFO SADCMEL News
   authors:
-  - BRIAN BEARD
+  - Brian Beard
   lang: en
   section: null
   kind: article

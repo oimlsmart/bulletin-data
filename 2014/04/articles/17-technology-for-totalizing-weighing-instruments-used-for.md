@@ -5,7 +5,8 @@ seq: 17
 title: Technology for totalizing weighing instruments used for receiving and shipping
   loose bulk products
 authors:
-- Wolfgang Euler and Werner Braun
+- Wolfgang Euler
+- Werner Braun
 lang: en
 section: evolutions
 kind: article

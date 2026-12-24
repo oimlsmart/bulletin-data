@@ -18,7 +18,7 @@ articles:
   slug: republique-democratique-allemande-a-suitable
   title: REPUBLIQUE DEMOCRATIQUE ALLEMANDE — A Suitable Classification for Allowable
   authors:
-  - P. KANSY
+  - P. Kansy
   lang: en
   section: null
   kind: article
@@ -36,7 +36,7 @@ articles:
   title: GRANDE-BRETAGNE — Initial Verification of Alcohol Hydrometers in the United
     Kingdom, par P.J. WAGSTAFFE
   authors:
-  - P.J. WAGSTAFFE
+  - P.J. Wagstaffe
   lang: fr
   section: null
   kind: article
@@ -56,7 +56,7 @@ articles:
   title: PAYS-BAS — Le Développement du Service de Métrologie aux Pays-Bas, par A.J,
     van MALE
   authors:
-  - A.J. van MALE
+  - A.J. van Male
   lang: fr
   section: null
   kind: article
@@ -90,8 +90,7 @@ articles:
   pubid: OIML Bulletin 1980-02-06
   slug: membres-du-comite-hongrie
   title: 'Membres du Comité : Hongrie'
-  authors:
-  - Yougoslavie
+  authors: []
   lang: fr
   section: informations
   kind: news
@@ -124,8 +123,7 @@ articles:
   pubid: OIML Bulletin 1980-02-08
   slug: activites-internationales-1meko
   title: 'Activités Internationales : 1MEKO'
-  authors:
-  - INSYMET 80
+  authors: []
   lang: fr
   section: informations
   kind: news

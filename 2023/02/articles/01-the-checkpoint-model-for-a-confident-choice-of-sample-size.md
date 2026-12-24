@@ -4,7 +4,8 @@ issue: 2023/02
 seq: 1
 title: The checkpoint model for a confident choice of sample size
 authors:
-- Manuel Bastuck and Yoshitada Tanaka
+- Manuel Bastuck
+- Yoshitada Tanaka
 lang: en
 section: technique
 kind: article

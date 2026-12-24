@@ -4,7 +4,8 @@ issue: 2006/01
 seq: 2
 title: Basic requirements for legal metrology in Developing economies
 authors:
-- Martin Birdseye and Morayo Awasola
+- Martin Birdseye
+- Morayo Awasola
 lang: en
 section: evolutions
 kind: article

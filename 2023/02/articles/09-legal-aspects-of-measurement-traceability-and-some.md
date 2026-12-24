@@ -4,8 +4,7 @@ issue: 2023/02
 seq: 9
 title: Legal aspects of measurement traceability and some national practices in the
   Russian Federation - L.K. Isaev and A.Yu. Kuzin
-authors:
-- SDreal
+authors: []
 lang: en
 section: evolutions
 kind: article

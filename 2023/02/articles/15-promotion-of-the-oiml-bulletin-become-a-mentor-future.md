@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2023-02-18
 issue: 2023/02
 seq: 15
 title: 'Promotion of the OIML Bulletin: Become a Mentor; Future Bulletin editions'
-authors:
-- SDreal
+authors: []
 lang: en
 section: update
 kind: news

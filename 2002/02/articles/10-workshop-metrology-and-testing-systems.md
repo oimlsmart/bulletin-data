@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2002-02-10
 issue: 2002/02
 seq: 10
 title: WORKSHOP Metrology and testing systems
-authors:
-- Catalysts for economic and social development 4–6 December 2001, Ouagadougou
+authors: []
 lang: en
 kind: article
 era: digital-pdf

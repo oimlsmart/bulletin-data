@@ -4,7 +4,7 @@ issue: 2002/04
 seq: 1
 title: UNCERTAINTY OF MEASUREMENT Method for calculating the coverage factor in calibration
 authors:
-- PAWEL FOTOWICZ,
+- Pawel Fotowicz
 lang: en
 kind: article
 era: digital-pdf

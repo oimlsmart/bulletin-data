@@ -5,7 +5,7 @@ seq: 10
 title: Second Regional Seminar on Legal Metrology for ASEAN and APLMF economies, 5–6
   October 2000, Grand Hotel Taipei, Chinese Taipei
 authors:
-- MRS. LOON KHOO
+- Loon Khoo
 lang: en
 kind: article
 era: digital-pdf

@@ -4,7 +4,7 @@ issue: 2016/03
 seq: 7
 title: 'History of scales: Part 19: Consumer protection and fair competition'
 authors:
-- rules for prepackages - Sigurd Reinhard
+- Sigurd Reinhard
 lang: en
 section: evolutions
 kind: article

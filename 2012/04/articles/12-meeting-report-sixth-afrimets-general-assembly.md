@@ -4,7 +4,7 @@ issue: 2012/04
 seq: 12
 title: 'Meeting Report: Sixth AFRIMETS General Assembly'
 authors:
-- Ian Dunmill New Members, Calendar of OIML meetings
+- Ian Dunmill
 lang: en
 section: update
 kind: news

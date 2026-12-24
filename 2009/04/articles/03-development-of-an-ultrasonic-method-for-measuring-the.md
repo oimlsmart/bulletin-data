@@ -4,7 +4,9 @@ issue: 2009/04
 seq: 3
 title: Development of an ultrasonic method for measuring the moisture content of wood
 authors:
-- Rusmin Amin, Amoranto Trisnobudi, Deddy Kurniadi
+- Rusmin Amin
+- Amoranto Trisnobudi
+- Deddy Kurniadi
 lang: en
 section: technique
 kind: article

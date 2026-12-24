@@ -37,7 +37,9 @@ articles:
   slug: information-technology-in-legal-metrology-activities-in
   title: Information technology in legal metrology activities in Brazil
   authors:
-  - Alexandre Soratto, D.Sc., Bruno A. Rodrigues Filho, D.Sc. and Léssio L. Nunes
+  - Alexandre Soratto
+  - Bruno A. Rodrigues Filho
+  - Léssio L. Nunes
   lang: en
   section: evolutions
   kind: article
@@ -54,7 +56,7 @@ articles:
   slug: historic-revision-of-the-si-at-the-26th-cgpm
   title: Historic Revision of the SI at the 26th CGPM
   authors:
-  - DO INMETRO NOS ESTADOS
+  - do Inmetro Nos Estados
   lang: en
   section: update
   kind: news
@@ -71,7 +73,7 @@ articles:
   slug: 2018-renewal-of-the-iec-oiml-and-the-ilac-iaf-oiml-mous
   title: 2018 Renewal of the IEC/OIML and the ILAC/IAF/OIML MoUs
   authors:
-  - DO INMETRO NOS ESTADOS
+  - do Inmetro Nos Estados
   lang: en
   section: update
   kind: news
@@ -89,7 +91,7 @@ articles:
   title: 2018 Renewal of the Joint BIPM, OIML, ILAC, and ISO Declaration on Metrological
     Traceability
   authors:
-  - DO INMETRO NOS ESTADOS
+  - do Inmetro Nos Estados
   lang: en
   section: update
   kind: news
@@ -106,7 +108,7 @@ articles:
   slug: oiml-systems-certificates-registered-by-the-biml-2018-06
   title: 'OIML Systems: Certificates registered by the BIML, 2018.06–2018.09'
   authors:
-  - DO INMETRO NOS ESTADOS
+  - do Inmetro Nos Estados
   lang: en
   section: update
   kind: news
@@ -124,7 +126,7 @@ articles:
   title: List of OIML Issuing Authorities and scopes / List of Utilizer and Associate
     scopes
   authors:
-  - DO INMETRO NOS ESTADOS
+  - do Inmetro Nos Estados
   lang: en
   section: update
   kind: news
@@ -141,7 +143,7 @@ articles:
   slug: oiml-meetings-new-members-committee-drafts-received-by-the
   title: OIML meetings, New Members, Committee Drafts received by the BIML
   authors:
-  - DO INMETRO NOS ESTADOS
+  - do Inmetro Nos Estados
   lang: en
   section: update
   kind: news

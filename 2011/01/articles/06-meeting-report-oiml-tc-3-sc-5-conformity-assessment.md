@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2011-01-06
 issue: 2011/01
 seq: 6
 title: 'Meeting Report: OIML TC 3/SC 5 Conformity assessment'
-authors:
-- BIML
+authors: []
 lang: en
 section: update
 kind: news

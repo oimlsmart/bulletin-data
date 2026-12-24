@@ -157,8 +157,6 @@ source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: false
 ---
 
-44
-
 - OIML Meetings 47th CIML Meeting, 14th Conference & Associated Events 1–5 October 2012 (Bucharest, Romania) TC 6 (Prepackaged products) 22–26 October 2012 (Tokyo, Japan) TC 8/SC 3 (Dynamic volume and mass measurement - liquids other than water) 13–15 November 2012 (Paris, France) The OIML is pleased to welcome the following new
 
 - Corresponding Member

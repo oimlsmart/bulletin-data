@@ -4,7 +4,9 @@ issue: 2013/04
 seq: 4
 title: Comparison on the verification of fuel dispensers
 authors:
-- E. Batista, A. Almeida, N. Almeida
+- E. Batista
+- A. Almeida
+- N. Almeida
 lang: en
 section: technique
 kind: article

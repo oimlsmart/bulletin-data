@@ -5,7 +5,8 @@ seq: 7
 title: 'History of scales: Part 18: Automatic checkweighers (ACWs) in accordance with
   OIML R 51'
 authors:
-- Wolfgang Euler and Bernd Zinke
+- Wolfgang Euler
+- Bernd Zinke
 lang: en
 section: evolutions
 kind: article

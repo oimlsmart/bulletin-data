@@ -4,7 +4,7 @@ issue: 2024/03
 seq: 5
 title: The Costa Rican Legal Metrology System
 authors:
-- M.Sc. Sandra Marcela Rodríguez Zúñiga
+- Sandra Marcela Rodríguez Zúñiga
 lang: en
 kind: article
 era: fully-digital

@@ -54,7 +54,8 @@ articles:
   slug: how-to-ensure-the-future-quality-of-utility-meters
   title: How to ensure the future quality of utility meters
   authors:
-  - Katy Klauenberg and Clemens Elster
+  - Katy Klauenberg
+  - Clemens Elster
   lang: en
   section: technique
   kind: article
@@ -138,7 +139,7 @@ articles:
   slug: oiml-aplmf-training-course-on-prepackaged-goods
   title: OIML/APLMF Training Course on prepackaged goods
   authors:
-  - GUO Su
+  - Guo Su
   lang: en
   section: update
   kind: news

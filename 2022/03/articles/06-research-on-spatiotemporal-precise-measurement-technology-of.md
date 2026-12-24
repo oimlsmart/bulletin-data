@@ -5,7 +5,9 @@ seq: 6
 title: Research on spatiotemporal precise measurement technology of greenhouse gas
   emissions
 authors:
-- Liang Zhang - Hong Lin, Ge Ren
+- Liang Zhang
+- Hong Lin
+- Ge Ren
 lang: en
 section: technique
 kind: article

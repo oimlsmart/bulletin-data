@@ -5,7 +5,8 @@ seq: 4
 title: 'History of scales: Part 17: Automatic checkweighers (ACWs) - Automatic catchweighing
   instruments in accordance with OIML R 51. Design, function and application'
 authors:
-- Wolfgang Euler and Bernd Zinke
+- Wolfgang Euler
+- Bernd Zinke
 lang: en
 kind: article
 era: digital-pdf

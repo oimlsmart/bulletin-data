@@ -51,7 +51,7 @@ In his presentation Mr. Birch mentioned that the change from mechanical to elect
 
 ENGAGING WITH CONSUMERS Report of the 34th ISO COPOLCO Plenary meeting and workshop 15–17 May 2012 Nadi, Fiji JOHN BIRCH AM, CIML Honorary Member 28
 
-29 international Standard Guideline for the assessment and improvement of energy services to users;
+international Standard Guideline for the assessment and improvement of energy services to users;
 
 Product safety group, which is considering linkages between nanotechnology and sustainable development;
 

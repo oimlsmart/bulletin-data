@@ -3,8 +3,7 @@ pubid: OIML Bulletin 1999-03-01
 issue: 1999/03
 seq: 1
 title: Editorial
-authors:
-- BIML
+authors: []
 lang: en
 section: editorial
 kind: editorial

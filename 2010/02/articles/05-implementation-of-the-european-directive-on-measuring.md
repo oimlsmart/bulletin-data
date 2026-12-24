@@ -4,7 +4,8 @@ issue: 2010/02
 seq: 5
 title: Implementation of the European Directive on Measuring Instruments in Ukraine
 authors:
-- Oleh Velychko and Tetyana Gordiyenko
+- Oleh Velychko
+- Tetyana Gordiyenko
 lang: en
 section: evolutions
 kind: article

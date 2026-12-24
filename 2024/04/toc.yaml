@@ -145,8 +145,7 @@ articles:
   pubid: OIML Bulletin 2024-04-09
   slug: oiml-certification-system
   title: OIML Certification System (OIML-CS)
-  authors:
-  - BIML
+  authors: []
   lang: en
   section: null
   kind: article
@@ -160,8 +159,7 @@ articles:
   pubid: OIML Bulletin 2024-04-10
   slug: promotion-of-the-oiml-bulletin-become-a-mentor
   title: 'Promotion of the OIML Bulletin: Become a Mentor'
-  authors:
-  - BIML
+  authors: []
   lang: en
   section: null
   kind: article
@@ -175,8 +173,7 @@ articles:
   pubid: OIML Bulletin 2024-04-11
   slug: meetings-calendar-cds-announcements
   title: Meetings, Calendar, CDs, announcements
-  authors:
-  - BIML
+  authors: []
   lang: en
   section: null
   kind: news

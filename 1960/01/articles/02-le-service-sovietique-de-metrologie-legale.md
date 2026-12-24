@@ -4,7 +4,7 @@ issue: 1960/01
 seq: 2
 title: Le Service Soviétique de Métrologie Légale
 authors:
-- G.-D. BOURDOÜN
+- G.-D. Bourdoün
 lang: fr
 kind: article
 era: image

@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2022-03-10
 issue: 2022/03
 seq: 8
 title: 72nd CECIP General Assembly
-authors:
-- BIML
+authors: []
 lang: en
 section: update
 kind: news

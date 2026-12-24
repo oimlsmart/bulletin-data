@@ -4,7 +4,7 @@ issue: 2024/03
 seq: 10
 title: 'The importance of metrology:'
 authors:
-- Dr Mukesh Kumar
+- Mukesh Kumar
 lang: en
 kind: article
 era: fully-digital

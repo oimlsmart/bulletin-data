@@ -63,8 +63,7 @@ articles:
   pubid: OIML Bulletin 2012-04-04
   slug: history-of-scales
   title: History of scales
-  authors:
-  - 'Part 3: Weights, scales and weighing through the ages'
+  authors: []
   lang: en
   section: null
   kind: article
@@ -79,7 +78,8 @@ articles:
   slug: part-4-the-evolution-of-weights-scales-and-weighing
   title: 'Part 4: The evolution of weights, scales and weighing'
   authors:
-  - Wolfgang Euler and Heinz Weisser
+  - Wolfgang Euler
+  - Heinz Weisser
   lang: en
   section: null
   kind: article
@@ -195,7 +195,7 @@ articles:
   slug: meeting-report-sixth-afrimets-general-assembly
   title: 'Meeting Report: Sixth AFRIMETS General Assembly'
   authors:
-  - Ian Dunmill New Members, Calendar of OIML meetings
+  - Ian Dunmill
   lang: en
   section: update
   kind: news

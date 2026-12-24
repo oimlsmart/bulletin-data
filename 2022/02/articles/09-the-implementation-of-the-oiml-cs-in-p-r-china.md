@@ -4,7 +4,8 @@ issue: 2022/02
 seq: 9
 title: The implementation of the OIML-CS in P.R. China
 authors:
-- Cai Changqing, Li Xiaomeng
+- Cai Changqing
+- Li Xiaomeng
 lang: en
 section: update
 kind: news

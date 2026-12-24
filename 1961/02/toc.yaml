@@ -19,7 +19,7 @@ articles:
   title: La structure, les problèmes et les méthodes de travail des Bureaux de vérification
     des Poids et Mesures dans la Deutsche Demokratische Republik
   authors:
-  - H. Werner LIERS, Deutsches Amt für Messwesen, Berlin
+  - H. Werner Liers
   lang: fr
   section: null
   kind: article
@@ -68,7 +68,7 @@ articles:
   slug: appareil-de-controle-des-taximetres
   title: Appareil de contrôle des Taximètres
   authors:
-  - F. ROTTER du Bundesamt für Eich und Vermessungswesen
+  - F. Rotter
   lang: fr
   section: null
   kind: article
@@ -87,7 +87,7 @@ articles:
   title: Propagande internationale en faveur du Système Métrique Document sur l’histoire
     de la métrologie légale
   authors:
-  - A. MACHABEY, du Service des Instruments de Mesure
+  - A. Machabey
   lang: fr
   section: null
   kind: article
@@ -121,8 +121,7 @@ articles:
   pubid: OIML Bulletin 1961-02-08
   slug: nouveaux-membres-du-comite-international-de-metrologie
   title: Nouveaux membres du Comité international de Métrologie légale, Allemagne
-  authors:
-  - Suède - Tchécoslovaquie
+  authors: []
   lang: fr
   section: informations
   kind: news

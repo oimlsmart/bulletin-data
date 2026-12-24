@@ -4,7 +4,8 @@ issue: 2017/02
 seq: 4
 title: Metrological support of gas flowrate measurement in the Russian Federation
 authors:
-- Viktor Fafurin and Ilya Isaev
+- Viktor Fafurin
+- Ilya Isaev
 lang: en
 kind: article
 era: digital-pdf

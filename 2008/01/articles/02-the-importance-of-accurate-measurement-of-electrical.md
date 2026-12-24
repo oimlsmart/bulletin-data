@@ -5,7 +5,8 @@ seq: 2
 title: The importance of accurate measurement of electrical energy, and the performance
   of modern electricity meters
 authors:
-- Elvira Buzac and Costin Cepisca
+- Elvira Buzac
+- Costin Cepisca
 lang: en
 kind: article
 era: digital-pdf

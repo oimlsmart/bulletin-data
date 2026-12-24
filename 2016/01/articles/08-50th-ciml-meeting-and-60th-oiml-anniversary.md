@@ -208,7 +208,7 @@ ARCACHON 2015 50th CIML Meeting 60th OIML Anniversary BIML Delegates enjoyed a c
 
 ![](../figures/fig-p021-01.png)
 
-21 c i m l 2 0 1 5 The most important thing about French regulations, which cover 37 categories of measuring instruments and various transactional and legal uses, is that they are based on decrees and orders which largely make reference to the technical requirements developed by the OIML.
+c i m l 2 0 1 5 The most important thing about French regulations, which cover 37 categories of measuring instruments and various transactional and legal uses, is that they are based on decrees and orders which largely make reference to the technical requirements developed by the OIML.
 
 Since the end of the 1990s, the French State has redefined its role and the activity of its services for regulating and monitoring a system which calls on third party bodies to carry out certification and verification duties.
 
@@ -236,7 +236,7 @@ Mr. President, I thank you for having given me the opportunity to make this addr
 
 ![](../figures/fig-p022-01.png)
 
-22 c i m l 2 0 1 5 year, we now have a set of sophisticated tools which are able to support new and much more efficient ways of working.
+c i m l 2 0 1 5 year, we now have a set of sophisticated tools which are able to support new and much more efficient ways of working.
 
 As with the introduction of any new technology, we face a number of challenges in making the most of the new website’s potential for improving the way we conduct our work, most specifically our technical work. The first and most obvious challenge is the challenge that each one of us faces, as individuals, in under - standing what the new systems can do and what we need to do in order for those systems to work properly. A start was made on this last year with the sessions in Auckland, which allowed those attending to understand how the new site ought to be used and this has now been followed up by the first of our proposed series of training sessions aimed specifically at those who act as secretariats and conveners. I am grateful to our colleagues in Germany for acting as guinea pigs for that first training session. I am encouraged by the use which many colleagues are making of features such as updating contact details and registering of electronic votes but it is clear that there is a lot of scope to make better use of the Project Group Workspaces.
 
@@ -254,7 +254,7 @@ The Director will be providing detailed information on the current financial pos
 
 There have not been any personnel changes in the Bureau in the past year, but there have been some health issues for a number of staff. I am pleased to say that none of these were related to their official duties, but it has meant that for significant periods staff have been covering for one or more of their colleagues, which places a strain on the resources of such a small team. I would like to pay tribute to the way in which all concerned have continued to deliver in difficult circumstances. It reflects well on the team morale within the Bureau that they have worked so well to keep the impact of absences to a minimum, and I am also grateful for the support of fellow CIML Members and for the support that they have shown during this period. With the effective completion of the repair and renovation of the Rue Turgot building, attention has naturally turned to the updating of the Organisation’s IT and communication systems. With the introduction of the “Project Group Workspace” functionality earlier this
 
-23 c i m l 2 0 1 5 way to achieve this is for CIML Members themselves to take a close personal interest in the work being carried out in the important project groups.
+c i m l 2 0 1 5 way to achieve this is for CIML Members themselves to take a close personal interest in the work being carried out in the important project groups.
 
 A second major area of work has been the develop - ment of thinking on the OIML’s certificate schemes. This has its origins in the Seminar which was held alongside the 48th CIML Meeting two years ago. Although the issue was originally considered to be how to make the MAA more successful, as work has progressed it has been increasingly clear that it would be better to rethink our approach to both the Basic and MAA schemes. As a consequence of the overlap between the conclusions coming out of the various task groups set up in 2013, the Presidential Council agreed earlier this year that a comprehensive package of recommendations covering the whole operation of both schemes should be submitted to the CIML, including some major structural changes. I am sure that these will also be a subject of lively debate at our meeting. I would like to take this opportunity to thank once again and to express my appreciation of the contribution made by CIML First Vice-President, Dr. Roman Schwartz in leading this work.
 
@@ -270,7 +270,7 @@ In addition to the CEEMS workshop in Chengdu, the conference in St Petersburg, a
 
 Looking forward it seems clear to me that the three main challenges for our Organization over the next few
 
-24 c i m l 2 0 1 5 Netherlands, and Philippe Richard, the CIML Member for Switzerland. Stuart has however been able to join us to help facilitate and lead the work in yesterday’s seminar, so we have the pleasure of his company for one more year and we will take full advantage of that. I also received, late last night, a message from Cees van Mullem wishing us well for the 50th meeting, and expressing his feelings about not being with us. Indeed, I would like to express my thanks to all three of these departing colleagues for the support and wise advice they have offered both myself and my predecessors. I am pleased to say that Magdalena Chuwa, the CIML Member for Tanzania, and Anneke van Spronssen, the new CIML Member for the Netherlands, have both accepted my invitation to join the Presidential Council. Both are already well known for their contributions to our debates and I look forward to being able to draw on their talents even more in the future.
+c i m l 2 0 1 5 Netherlands, and Philippe Richard, the CIML Member for Switzerland. Stuart has however been able to join us to help facilitate and lead the work in yesterday’s seminar, so we have the pleasure of his company for one more year and we will take full advantage of that. I also received, late last night, a message from Cees van Mullem wishing us well for the 50th meeting, and expressing his feelings about not being with us. Indeed, I would like to express my thanks to all three of these departing colleagues for the support and wise advice they have offered both myself and my predecessors. I am pleased to say that Magdalena Chuwa, the CIML Member for Tanzania, and Anneke van Spronssen, the new CIML Member for the Netherlands, have both accepted my invitation to join the Presidential Council. Both are already well known for their contributions to our debates and I look forward to being able to draw on their talents even more in the future.
 
 There are many others, however, beyond those on the Presidential Council and other members of the CIML, who make important contributions to our work.
 
@@ -286,7 +286,7 @@ During the past year we have seen the departure from the CIML of three valued co
 
 ![](../figures/fig-p025-01.png)
 
-25 c i m l 2 0 1 5 OIML Awards 2015 In 2015, OIML Medals were awarded to Mr. Ngo Quy Viet (Vietnam) and to Mr. Cartaxo Reis (Portugal) for their outstanding contributions to international legal metrology. They are pictured below (left and right respectively) receiving their Awards from CIML President Mr. Peter Mason during the Thursday evening OIML Reception at the Château Smith Haut-Laffite. Also during the Reception, Mr. Mason announced that the Seventh OIML Awards for Excellent Contributions in Legal Metrology in Developing Countries went to Mr. Nam Hyuk Lim, Director of Korea Testing Certification (represented by Dr. Choi Mi-Ae - see photo below, left) and to the Metrology Department of the Saint Lucia Bureau of Standards. The right hand photo shows Mr. Anselm Gittens, Head of the Metrology Department, being given the Award during the SIM Seminar in the Dominican Republic.
+c i m l 2 0 1 5 OIML Awards 2015 In 2015, OIML Medals were awarded to Mr. Ngo Quy Viet (Vietnam) and to Mr. Cartaxo Reis (Portugal) for their outstanding contributions to international legal metrology. They are pictured below (left and right respectively) receiving their Awards from CIML President Mr. Peter Mason during the Thursday evening OIML Reception at the Château Smith Haut-Laffite. Also during the Reception, Mr. Mason announced that the Seventh OIML Awards for Excellent Contributions in Legal Metrology in Developing Countries went to Mr. Nam Hyuk Lim, Director of Korea Testing Certification (represented by Dr. Choi Mi-Ae - see photo below, left) and to the Metrology Department of the Saint Lucia Bureau of Standards. The right hand photo shows Mr. Anselm Gittens, Head of the Metrology Department, being given the Award during the SIM Seminar in the Dominican Republic.
 
 ![](../figures/fig-p026-01.png)
 
@@ -296,7 +296,7 @@ During the past year we have seen the departure from the CIML of three valued co
 
 ![](../figures/fig-p026-04.png)
 
-26 c i m l 2 0 1 5 The seminar was attended by almost one hundred delegates from OIML Member States and Corresponding Members. Both developed economies and those with emerging metrology systems were represented.
+c i m l 2 0 1 5 The seminar was attended by almost one hundred delegates from OIML Member States and Corresponding Members. Both developed economies and those with emerging metrology systems were represented.
 
 Speakers from within the OIML and also repres enta - tives from international organizations (ACP EU TBT Programme, BIPM and UNIDO) gave presentations.
 
@@ -350,7 +350,7 @@ Panel discussion Chair: Peter Mason, CIML President
 
 - All speakers
 
-27 c i m l 2 0 1 5 It was also clear that much of the activity on capacity-building took place as part of a wider quality infrastructure agenda – helping this community of countries improve all aspects of their quality infra - structure, of which legal metrology was a part. It was important therefore that the OIML should make sure that what metrology could do was expressed in appropriate terms. The clearest example of this was the need to align what the OIML was doing with matters such as the UN sustainable development goals. Specific proposals in support of capacity building put forward at the Seminar were:
+c i m l 2 0 1 5 It was also clear that much of the activity on capacity-building took place as part of a wider quality infrastructure agenda – helping this community of countries improve all aspects of their quality infra - structure, of which legal metrology was a part. It was important therefore that the OIML should make sure that what metrology could do was expressed in appropriate terms. The clearest example of this was the need to align what the OIML was doing with matters such as the UN sustainable development goals. Specific proposals in support of capacity building put forward at the Seminar were:
 
 to create a database of experts – in the modern world of greater interconnectivity, using internet tools was now easier to do, to provide up to date information and actually give the experts themselves self-service rights, so that they could update their own details. This had been suggested by a number of contributors; to develop the OIML website, which should be seen as a potential source of up to date information in the capacity building area;
 
@@ -368,7 +368,7 @@ Improving “traditional” regulation Discussion concentrated on the contributi
 
 ![](../figures/fig-p028-03.png)
 
-28 c i m l 2 0 1 5 be looked at, some possibly still involving collaboration between the Bureau and an individual Member State, others possibly using external experts?
+c i m l 2 0 1 5 be looked at, some possibly still involving collaboration between the Bureau and an individual Member State, others possibly using external experts?
 
 Beyond work in “traditional” regulation which could take place within the OIML, it was also suggested that countries might look at how market surveillance could be carried out not just nationally but in a coordinated way across borders. Examples were quoted both from the European Union and from parts of Africa. There was a consistent message that a lot of countries did not have the resources to carry out good market surveillance projects on their own, but, coordinated with similar nearby countries it would both be more affordable and yield a better result.
 
@@ -396,7 +396,7 @@ A number of new OIML publications were suggested at the seminar. At least two of
 
 Nevertheless, any new publications would require additional technical work, and therefore resources and funding. As with all technical work, it was necessary to address such questions as who was to be the owner of any of these projects – could these projects be allocated to any existing TCs and SCs or to a new one? And who was going to do the work? On ownership, was a different ownership model required for projects of particular interest to the CEEMS community – perhaps under the leadership of the Advisory Group? And was there a case for a new way of working in conducting the work? There was a well-established model where most OIML technical work was done by Member State conveners, sometimes working together with the Bureau. But if more was to be done in this area, should other models
 
-29 c i m l 2 0 1 5 second, it was emphasized on several occasions that in order to make an impact it was essential to reach beyond the legal metrology community, to touch the policy makers, whose decisions ultimately affected how legal metrology was practiced in each and every Member State in both the developed and the less developed world. This advocacy role should be seen as a core function of the BIPM as well as the OIML;
+c i m l 2 0 1 5 second, it was emphasized on several occasions that in order to make an impact it was essential to reach beyond the legal metrology community, to touch the policy makers, whose decisions ultimately affected how legal metrology was practiced in each and every Member State in both the developed and the less developed world. This advocacy role should be seen as a core function of the BIPM as well as the OIML;
 
 the third theme was the important role that research could play in capacity building, in improving regulation and in generating new ideas.
 

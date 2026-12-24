@@ -91,7 +91,7 @@ rl is the LPG density Vl is the LPG volume amount delivered into the bombola mLP
 
 Thus, the volume delivered in usual environmental conditions is:
 
-7 where the standard uncertainty for the density measurement, according to current technological standards, is supposed to be 0.5 kg/m3 and 530 kg/m3 is the average LPG density.
+where the standard uncertainty for the density measurement, according to current technological standards, is supposed to be 0.5 kg/m3 and 530 kg/m3 is the average LPG density.
 
 ur (W) is the standard relative uncertainty due to the repeatability characteristics of the weighing instrument because the linearity has been supposed to hold by means of the linear weighing equations. We thus accept that repeatability is bound within the 1.5 ⋅ e values for weighing instruments for legal use in trade. The 1.5 ⋅ e values are conservative because the weighing instrument must bear a dead load capacity that counterbalances the bombola weight when empty and thus the weighing range used can be small relative to the subtractive tare effect. We can assume that the most probable field of use of the weighing instrument is near to the mid-point of the second precision interval in a class III instrument with service error. Assuming a rectangular distribution for that error, we can estimate the relative uncertainty value as follows:
 

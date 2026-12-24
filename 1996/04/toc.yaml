@@ -33,8 +33,14 @@ articles:
   slug: software-verification-for-measuring-instruments-a-european
   title: 'Software verification for measuring instruments: a European approach'
   authors:
-  - U. Grottker, R. Hauser, R. Ohl, N. Greif, H. Schrepf, D. Baksteen - T. Erdmann,
-    B. Kramer
+  - U. Grottker
+  - R. Hauser
+  - R. Ohl
+  - N. Greif
+  - H. Schrepf
+  - D. Baksteen
+  - T. Erdmann
+  - B. Kramer
   lang: en
   section: null
   kind: article

@@ -63,7 +63,8 @@ articles:
   title: REPUBLIQUE POPULAIRE DE CHINE / ITALIE — Comparison of hardness measurements
     between China (NIM) and Italy (IMGC)
   authors:
-  - G. BARBATO, S. DESOGUS
+  - G. Barbato
+  - S. Desogus
   lang: en
   section: null
   kind: article
@@ -94,7 +95,9 @@ articles:
   title: FINLANDE — The new primary standards laboratory of the Technical Inspection
     Centre in Helsinki
   authors:
-  - M. KARI, P. KARP, U. LÂHTEENMÀKI
+  - M. Kari
+  - P. Karp
+  - U. Lâhteenmàki
   lang: en
   section: null
   kind: article

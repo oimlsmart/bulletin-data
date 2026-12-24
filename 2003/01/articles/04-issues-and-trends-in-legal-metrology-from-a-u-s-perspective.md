@@ -4,7 +4,8 @@ issue: 2003/01
 seq: 4
 title: Issues and trends in legal metrology from a U.S. perspective
 authors:
-- Charles Ehrlich and Henry Oppermann
+- Charles Ehrlich
+- Henry Oppermann
 lang: en
 kind: article
 era: digital-pdf
@@ -103,7 +104,7 @@ perspective CHARLES EHRLICH, CIML Member HENRY OPPERMANN Weights and Measures Di
 
 ![](../figures/fig-p010-01.png)
 
-11 seminar 2020 technology playing an increasingly important role.
+seminar 2020 technology playing an increasingly important role.
 
 As electronic means of communication become more routinely available in all regions of the world, the time required to develop a standard should be reduced.
 
@@ -117,7 +118,7 @@ Type evaluation There is a clear global desire for market efficiency in type eva
 
 There is also the question of whether it is practical from a global perspective to have type evaluation
 
-12 seminar 2020 Enforcement activities We expect that effective and efficient enforcement programs will remain essential for ensuring compliance with legal metrology regulations. However, the testing that is carried out for enforcement can be very time consuming, so new methods must be developed.
+seminar 2020 Enforcement activities We expect that effective and efficient enforcement programs will remain essential for ensuring compliance with legal metrology regulations. However, the testing that is carried out for enforcement can be very time consuming, so new methods must be developed.
 
 Transportation time alone in getting to field sites can be costly. We see technology and automation playing an important role here. We are likely to see more use of electronics to perform verification and surveillance activities, especially remotely, similar to the digital photography and video examinations that are currently being used in the medical field. A scale industry representative [1] reports that remote reading of instruments and components, such as load cells, already permits efficient monitoring of performance to determine if a device remains within tolerance, without the regulator having to be on site. Railroad companies use the internet to obtain information from scales that are weighing railroad cars. This trend is expected to extend to virtually all electronic measuring instruments in the future.
 
@@ -131,7 +132,7 @@ Confidence is currently obtained primarily through the initial and subsequent ve
 
 Increasing efficiency in regulatory activities applies to prepackaged consumer products as well. Since the marketplace is increasingly global, it is desirable that importers and the regulatory authorities in the destination countries are assured that imported products comply with local product and quantity standards, rather than requiring testing when the product arrives in a country or after it has entered the market. The most logical solution to these problems is to accept products based upon the quality system of the manufacturer, or based on sampling and testing by a thirdparty product certification body. The acceptance or rejection of prepackages then would be based on the credibility of the manufacturer’s quality control system, sampling plans, and frequency of testing. Distribution factors, such as local environment or length of time in storage, can also affect the net contents of prepackages. This issue remains to be resolved, but with reduced resources, the pressure to increase efficiency, and the interest on the part of importers to be assured that their imported products will comply with the applicable requirements, we can expect this to become a global priority.
 
-13 seminar 2020 instruments. The field of legal metrology will continue to expand into quality measurements, even though regulatory resources decrease.
+seminar 2020 instruments. The field of legal metrology will continue to expand into quality measurements, even though regulatory resources decrease.
 
 From a regulatory perspective, the use of surveys or questionnaires to assess the levels of compliance of commodities and measuring instruments across a marketplace will be an essential tool for legal metrology officials to exercise a high level of supervision over a marketplace that is expanding in size, diversity and operation every day. Targeted national surveys, such as the models jointly conducted in the United States by State and Federal agencies on retail prices of products and the net quantity of dairy products, conducted in the 1990s, proved the capabilities these surveys had in allowing their participants to achieve maximum leverage of their resources. The State of California is an experienced leader in conducting marketplace surveys similar to those just mentioned and their efforts and results will likely serve as a model for other States considering developing survey programs in the future. These coordinated surveys were especially useful in:
 

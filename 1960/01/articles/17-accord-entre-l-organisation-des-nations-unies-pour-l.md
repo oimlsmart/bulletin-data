@@ -5,7 +5,7 @@ seq: 17
 title: Accord entre l’Organisation des Nations Unies pour l'Éducation, la Science
   et la Culture, et l'Organisation internationale de Métrologie légale
 authors:
-- M. JACOB (Belgique)
+- M. Jacob
 lang: fr
 section: informations
 kind: news

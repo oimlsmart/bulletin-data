@@ -129,8 +129,7 @@ articles:
   slug: southern-african-development-community-sadc-cooperation-in
   title: 'Southern African Development Community (SADC) - Cooperation in Metrology:
     Overview and progress report for the period October 1996'
-  authors:
-  - November 1997
+  authors: []
   lang: en
   section: evolutions
   kind: article
@@ -316,7 +315,8 @@ articles:
   slug: contributions-to-uncertainty-of-measurement-in-emc-tests
   title: Contributions to uncertainty of measurement in EMC tests using radiated fields
   authors:
-  - T. Schrader, M. Spitzer
+  - T. Schrader
+  - M. Spitzer
   lang: en
   section: null
   kind: article
@@ -360,8 +360,7 @@ articles:
   slug: southern-african-development-community-sadc-cooperation-in
   title: 'Southern African Development Community (SADC) - Cooperation in Metrology:
     Overview and progress report for the period October 1996'
-  authors:
-  - November 1997
+  authors: []
   lang: en
   section: null
   kind: article

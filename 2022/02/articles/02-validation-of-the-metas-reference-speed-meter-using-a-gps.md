@@ -4,7 +4,8 @@ issue: 2022/02
 seq: 2
 title: Validation of the METAS reference speed meter using a GPS-based speed sensor
 authors:
-- Daniel Sprecher, Eric Chatagny
+- Daniel Sprecher
+- Eric Chatagny
 lang: en
 section: technique
 kind: article

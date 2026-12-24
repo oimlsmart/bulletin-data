@@ -5,7 +5,7 @@ seq: 3
 title: 'U.R.S.S. : Basic tasks of Metrology and the metrological Service and the structure
   of the metrological Service in the USSR'
 authors:
-- Dr Vitale QGREESOV, Member of Committee of Standards
+- Vitale Ogreesov
 lang: en
 kind: article
 era: image

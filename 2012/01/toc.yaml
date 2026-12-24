@@ -33,7 +33,8 @@ articles:
   slug: natural-gas-metrology-in-bolivia-and-peru
   title: Natural gas metrology in Bolivia and Peru
   authors:
-  - José Dajes and Juan Carlos Castillo
+  - José Dajes
+  - Juan Carlos Castillo
   lang: en
   section: null
   kind: article
@@ -86,7 +87,8 @@ articles:
   slug: nobomet-a-european-platform-for-notified-bodies-working-in
   title: 'NoBoMet: A European platform for Notified Bodies working in Legal Metrology'
   authors:
-  - Cock Oosterman and Paul Dixon
+  - Cock Oosterman
+  - Paul Dixon
   lang: en
   section: null
   kind: article
@@ -119,8 +121,7 @@ articles:
   pubid: OIML Bulletin 2012-01-07
   slug: opening-speeches-46th-ciml-meeting-agenda-and-resolutions
   title: Opening Speeches - 46th CIML Meeting Agenda and Resolutions
-  authors:
-  - Medals and Awards
+  authors: []
   lang: en
   section: null
   kind: news
@@ -154,7 +155,7 @@ articles:
   slug: conformity-to-type-a-new-oiml-technical-subcommittee-on-ctt
   title: 'Conformity to Type: A new OIML Technical Subcommittee on CTT'
   authors:
-  - 'Willem Kool Meeting Report: OIML TC 8/SC 5 and the'
+  - Willem Kool
   lang: en
   section: update
   kind: news

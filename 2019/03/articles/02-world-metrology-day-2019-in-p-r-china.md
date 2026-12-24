@@ -4,7 +4,7 @@ issue: 2019/03
 seq: 2
 title: World Metrology Day 2019 in P.R. China
 authors:
-- GUO Su
+- Guo Su
 lang: en
 section: update
 kind: news

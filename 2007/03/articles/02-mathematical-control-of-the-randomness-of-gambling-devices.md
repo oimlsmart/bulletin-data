@@ -4,7 +4,7 @@ issue: 2007/03
 seq: 2
 title: Mathematical control of the randomness of gambling devices II
 authors:
-- ErnoGati
+- Erno Gati
 lang: en
 section: technique
 kind: article

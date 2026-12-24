@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2021-01-04
 issue: 2021/01
 seq: 2
 title: Online 55th CIML Meeting
-authors:
-- Summary report
+authors: []
 lang: en
 section: update
 kind: news

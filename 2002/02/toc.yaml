@@ -18,7 +18,7 @@ articles:
   slug: verification-weighing-a-combinatorial-technique-for
   title: VERIFICATION/WEIGHING A combinatorial technique for weighbridge verification
   authors:
-  - MARK T. CLARKSON
+  - Mark T. Clarkson
   lang: en
   section: null
   kind: article
@@ -39,7 +39,7 @@ articles:
   title: WEIGHING Verification of weighing instruments from a statistical point of
     view
   authors:
-  - TEUVO LAMMI
+  - Teuvo Lammi
   lang: en
   section: null
   kind: article
@@ -59,7 +59,8 @@ articles:
   title: UNCERTAINTY Role of measurement uncertainty in deciding conformance in legal
     metrology(*)
   authors:
-  - KLAUS-DIETER SOMMER and MANFRED KOCHSIEK
+  - Klaus-Dieter Sommer
+  - Manfred Kochsiek
   lang: en
   section: null
   kind: article
@@ -151,8 +152,7 @@ articles:
   slug: rlmo-meeting-accounts
   title: RLMO MEETING ACCOUNTS
   authors:
-  - 8th APLMF Meeting, Meeting of the Regional Groups 12–16 November 2001, Auckland
-    (New Zealand), AYAKO TANIGUCHI
+  - Ayako Taniguchi
   lang: en
   section: null
   kind: article
@@ -189,8 +189,7 @@ articles:
   pubid: OIML Bulletin 2002-02-10
   slug: workshop-metrology-and-testing-systems
   title: WORKSHOP Metrology and testing systems
-  authors:
-  - Catalysts for economic and social development 4–6 December 2001, Ouagadougou
+  authors: []
   lang: en
   section: null
   kind: article
@@ -247,7 +246,7 @@ articles:
   title: WORKSHOP REPORT Initiation Workshop for National Metrology Institutes, 13–14
     December 2001, Rotterdam (The Netherlands)
   authors:
-  - ATTILA SZILVÁSSY
+  - Attila Szilvássy
   lang: en
   section: null
   kind: article
@@ -266,7 +265,7 @@ articles:
   slug: meeting-report-presidential-council-25-26-february-2002-biml
   title: MEETING REPORT Presidential Council, 25–26 February 2002 (BIML)
   authors:
-  - JEAN-FRANÇOIS MAGAÑA
+  - Jean-François Magaña
   lang: en
   section: null
   kind: article
@@ -286,7 +285,7 @@ articles:
   title: SEMINAR REPORT WTO/TBT Agreement and Standards Matters for Caribbean Countries,
     19–21 February 2002, Castries, Saint Lucia
   authors:
-  - IAN DUNMILL
+  - Ian Dunmill
   lang: en
   section: null
   kind: article

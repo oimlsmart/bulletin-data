@@ -4,7 +4,7 @@ issue: 2000/03
 seq: 3
 title: TRAINING Accreditation of training in legal metrology
 authors:
-- KERRY MARSTON, Regional Training Coordinator
+- Kerry Marston
 lang: en
 kind: article
 era: digital-pdf

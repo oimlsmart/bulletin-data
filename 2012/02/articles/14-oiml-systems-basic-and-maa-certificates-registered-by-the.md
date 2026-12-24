@@ -61,8 +61,6 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-42
-
 - Issuing Authority Office Fédéral de Métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
 
 For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
@@ -112,8 +110,6 @@ R 60 (2000) Metrological regulation for load cells (applicable to analog and/or 
 - -
 
 ![](../figures/fig-p044-01.png)
-
-44
 
 - Issuing Authority / Autorité de délivrance International Metrology Cooperation Office, National Metrology Institute of Japan (NMIJ) National Institute of Advanced Industrial Science and Technology (AIST), Japan R060/2000-JP1-2011.01 Rev. 1 (MAA) Compression load cell - Type: DCC1-20T, DCC1-24T, DCC1-36T Yamato Scale Co., Ltd., 5-22 Saenba-cho, JP-673-8688 Akashi, Hyogo, Japan R060/2000-JP1-2011.09 (MAA) Compression load cell - Type: HR II-20, HR II-30, HR II-50, HR II-100, HR III-50, HR III-80, IR-20, IR-30 JFE Advantech Co., Ltd, 3-48 Takahata-cho, Nishinomiya, JP-663-8202 Hyogo, Japan R060/2000-JP1-2011.10 (MAA) Compression load cell - Type: CS002-200K, CS002-500K, CS002-1T, CS002-2T, CS002-3T, CS002-5T Minebea Co., Ltd, 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan R060/2000-JP1-2011.10 Rev. 1 (MAA) Compression load cell - Type: CS002-200K, CS002-500K, CS002-1T, CS002-2T, CS002-3T, CS002-5T Minebea Co., Ltd, 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan R060/2000-JP1-2012.01 (MAA) Tension Load Cell - LC1205-K100,LC1205-K200, LC1205-K500 A&D Company Ltd., 3-23-14 Higashi-Ikebukuro, Toshima-Ku, JP-170-0013 Tokyo, Japan
 

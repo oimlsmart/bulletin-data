@@ -5,7 +5,8 @@ seq: 6
 title: 'Announcement: XIV Moscow International Innovation Forum and Exhibition: Accurate
   measurements ‒ the basis of quality and safety'
 authors:
-- S.S. Golubev, A. Yu. Kuzin
+- S.S. Golubev
+- A. Yu. Kuzin
 lang: en
 section: update
 kind: news

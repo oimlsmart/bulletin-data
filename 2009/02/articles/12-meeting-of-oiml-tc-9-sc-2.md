@@ -4,7 +4,7 @@ issue: 2009/02
 seq: 12
 title: Meeting of OIML TC 9/SC 2
 authors:
-- Report - Ian Dunmill
+- Ian Dunmill
 lang: en
 kind: article
 era: digital-pdf

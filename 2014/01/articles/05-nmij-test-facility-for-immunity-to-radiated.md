@@ -6,7 +6,8 @@ title: NMIJ test facility for immunity to radiated electromagnetic interference 
   for type approval testing of measuring instruments in conformity with international
   requirements
 authors:
-- Tomoko Fukuzaki, Katsuhiko Harada
+- Tomoko Fukuzaki
+- Katsuhiko Harada
 lang: en
 section: evolutions
 kind: article

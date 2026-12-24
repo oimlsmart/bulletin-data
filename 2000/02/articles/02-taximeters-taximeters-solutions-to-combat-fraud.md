@@ -4,7 +4,8 @@ issue: 2000/02
 seq: 2
 title: TAXIMETERS Taximeters - solutions to combat fraud
 authors:
-- CLAUDE RICARD and MICHEL LE FAOU
+- Claude Ricard
+- Michel le Faou
 lang: en
 kind: article
 era: digital-pdf

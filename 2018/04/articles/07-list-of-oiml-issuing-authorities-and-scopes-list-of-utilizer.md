@@ -5,7 +5,7 @@ seq: 7
 title: List of OIML Issuing Authorities and scopes / List of Utilizer and Associate
   scopes
 authors:
-- DO INMETRO NOS ESTADOS
+- do Inmetro Nos Estados
 lang: en
 section: update
 kind: news

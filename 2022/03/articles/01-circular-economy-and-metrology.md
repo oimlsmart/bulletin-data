@@ -4,7 +4,8 @@ issue: 2022/03
 seq: 1
 title: Circular economy and metrology
 authors:
-- Gisela Umbricht, Mirjam Utters
+- Gisela Umbricht
+- Mirjam Utters
 lang: en
 section: technique
 kind: article

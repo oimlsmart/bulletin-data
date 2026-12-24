@@ -4,7 +4,7 @@ issue: 2008/01
 seq: 29
 title: 93rd NCWM Annual Meeting
 authors:
-- Report - Régine Gaucher
+- Régine Gaucher
 lang: en
 kind: article
 era: digital-pdf

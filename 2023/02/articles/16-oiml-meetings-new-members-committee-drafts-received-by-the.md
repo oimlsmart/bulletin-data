@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2023-02-19
 issue: 2023/02
 seq: 16
 title: OIML meetings, New Members, Committee Drafts received by the BIML
-authors:
-- SDreal
+authors: []
 lang: en
 section: update
 kind: news

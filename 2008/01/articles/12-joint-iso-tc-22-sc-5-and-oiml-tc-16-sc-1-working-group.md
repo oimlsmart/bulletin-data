@@ -4,7 +4,8 @@ issue: 2008/01
 seq: 12
 title: Joint ISO TC 22/SC 5 and OIML TC 16/SC 1 Working Group Meeting report
 authors:
-- Gep Engler and Régine Gaucher
+- Gep Engler
+- Régine Gaucher
 lang: en
 section: update
 kind: news

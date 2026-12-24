@@ -188,7 +188,7 @@ source_pdf: oiml_bulletin_jan_2013.pdf
 series_continuation: false
 ---
 
-22 b u c h a r e st 2 0 1 2 The following meetings took place at the Radisson Blu Hotel, Bucharest (Romania) from Monday 1 through Friday 5 October 2012:
+b u c h a r e st 2 0 1 2 The following meetings took place at the Radisson Blu Hotel, Bucharest (Romania) from Monday 1 through Friday 5 October 2012:
 
 14th International Conference on Legal Metrology 47th Meeting of the International Committee of Legal Metrology Regional Legal Metrology Organization Round Table BUCHAREST 2012 14th Conference 47th CIML Meeting and Associated Events Bucharest, Romania 1–5 OCTOBER 2012
 
@@ -196,13 +196,13 @@ series_continuation: false
 
 ![](../figures/fig-p023-02.png)
 
-23 b u c h a r e st 2 0 1 2 our compatriot, Professor Constantin St tescu – who represented Romania at the International Conference of Practical Metrology in 1937.
+b u c h a r e st 2 0 1 2 our compatriot, Professor Constantin St tescu – who represented Romania at the International Conference of Practical Metrology in 1937.
 
 Professor St tescu – an outstanding figure in legal metrology on a global level – is considered to be one of the founding fathers of the OIML.
 
 Romania is proud to be ranked among the founding signatories of the Metre Convention and the Convention establishing the International Organization of Legal Metrology – the birth certificate of the OIML. - BUCHAREST 2012 14th Conference:
 
-24 b u c h a r e st 2 0 1 2 We have a good understanding of the role legal metrology plays in the economic development of society in general. I think it is necessary to act more dynamically at national and international levels in order to raise our visibility by promoting more stringent regulation in the field of legal metrology, which will ensure precision and confidence in measurements.
+b u c h a r e st 2 0 1 2 We have a good understanding of the role legal metrology plays in the economic development of society in general. I think it is necessary to act more dynamically at national and international levels in order to raise our visibility by promoting more stringent regulation in the field of legal metrology, which will ensure precision and confidence in measurements.
 
 Moreover, the Romanian Bureau of Legal Metrology now consistently considers measurements within the context of the national legislative framework.
 
@@ -218,7 +218,7 @@ Today the Romanian Bureau of Legal Metrology is responsible for the central publ
 
 ![](../figures/fig-p025-01.png)
 
-25 b u c h a r e st 2 0 1 2 14th Conference Resolutions Resolution no. 1 [Agenda item 2.2] The Conference, Having regard to Article XI of the OIML Convention, Noting Resolution no. 1 of the 44th CIML Meeting and Resolution no. 7 of the 46th CIML Meeting, Considering that French is the official language of the Organization and that, in practice, English is the Organization’s main working language, Resolves:
+b u c h a r e st 2 0 1 2 14th Conference Resolutions Resolution no. 1 [Agenda item 2.2] The Conference, Having regard to Article XI of the OIML Convention, Noting Resolution no. 1 of the 44th CIML Meeting and Resolution no. 7 of the 46th CIML Meeting, Considering that French is the official language of the Organization and that, in practice, English is the Organization’s main working language, Resolves:
 
 (a) Conference invitations, agendas, working documents, minutes and resolutions, Committee resolutions, circulars to Committee Members, CIML President and BIML Director’s reports to the Committee, OIML Recommendations, Documents and Basic Publications, and OIML budgets and financial reports shall be made available in French and in English;
 
@@ -242,7 +242,7 @@ The position of “Facilitator for developing country matters” is dissolved.
 
 14th Conference Agenda
 
-26 b u c h a r e st 2 0 1 2 Resolution no. 3 [Agenda item 4.2] The Conference, Having regard to Article XXVII of the Convention, Noting Resolution no. 6 of the 47th CIML Meeting, Resolves:
+b u c h a r e st 2 0 1 2 Resolution no. 3 [Agenda item 4.2] The Conference, Having regard to Article XXVII of the Convention, Noting Resolution no. 6 of the 47th CIML Meeting, Resolves:
 
 The revision of the OIML Financial Regulations (OIML B 8:2012) is sanctioned.
 
@@ -272,7 +272,7 @@ The classification of Member States according to Article XXVI
 
 (1) of the Convention shall be reviewed in the final year of a financial period in order to determine the respective contributory shares of the Member States for the following financial period. The review shall be according to the method decided by the Committee at its 40th Meeting in 2005. However, any change in the classification of a Member State shall take effect from the second year of the following financial period.
 
-27 b u c h a r e st 2 0 1 2 Resolution no. 11 [Agenda item 10.2] The Conference, Having regard to Article XXX of the Convention, Desiring to clarify Article XXX, second paragraph, of the Convention with respect to the readmission of Member States which have officially been regarded as having resigned, Resolves:
+b u c h a r e st 2 0 1 2 Resolution no. 11 [Agenda item 10.2] The Conference, Having regard to Article XXX of the Convention, Desiring to clarify Article XXX, second paragraph, of the Convention with respect to the readmission of Member States which have officially been regarded as having resigned, Resolves:
 
 (a) A Member State which has officially been regarded as having resigned may be readmitted only after it has settled its unpaid contributions, the amount of which is calculated as the total contribution that the Member State would have had to pay over the last three years immediately prior to the year of readmission according to the classification of that Member State at the time of readmission;
 
@@ -298,7 +298,7 @@ Resolution no. 9 [Agenda item 9] The Conference, Having regard to Article XXIV, 
 
 ![](../figures/fig-p028-01.png)
 
-28 b u c h a r e st 2 0 1 2 Resolution no. 13 [Agenda item 11.1] The Conference, Having regard to Article XV of the Convention, Noting the proposal from the CIML President following the discussions at the 45th CIML Meeting and Resolution no. 11 of the 45th CIML Meeting, Resolves:
+b u c h a r e st 2 0 1 2 Resolution no. 13 [Agenda item 11.1] The Conference, Having regard to Article XV of the Convention, Noting the proposal from the CIML President following the discussions at the 45th CIML Meeting and Resolution no. 11 of the 45th CIML Meeting, Resolves:
 
 In the event of the absence, impediment, cessation of mandate, resignation or death of the first Vice-President, his duties shall be temporarily assumed by the second VicePresident. Resolution no. 14 [Agenda item 11.2] The Conference, Having regard to Article XVII of the Convention, Noting Resolution no. 26 of the 46th CIML Meeting, Considering that the 1968 amendment of the Convention changed the membership of the Committee from twenty experts designated by the Conference to one representative per Member State, Resolves:
 
@@ -316,7 +316,7 @@ Resolution no. 16 The Conference, Having regard to Article XXIX, second paragrap
 
 ![](../figures/fig-p029-03.png)
 
-29 b u c h a r e st 2 0 1 2 Download the 14th Conference and 47th CIML Meeting Resolutions at:
+b u c h a r e st 2 0 1 2 Download the 14th Conference and 47th CIML Meeting Resolutions at:
 
 www.oiml.org/download
 

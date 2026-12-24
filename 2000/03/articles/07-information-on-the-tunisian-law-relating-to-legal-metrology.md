@@ -4,7 +4,7 @@ issue: 2000/03
 seq: 7
 title: Information on the Tunisian Law relating to legal metrology
 authors:
-- GHAÏET-EL-MOUNA ANNABI
+- Ghaïet-el-Mouna Annabi
 lang: en
 kind: article
 era: digital-pdf

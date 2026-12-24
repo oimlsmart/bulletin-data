@@ -4,7 +4,9 @@ issue: 2005/01
 seq: 3
 title: Vehicle for dynamic calibration of a multiple sensor weigh-in-motion system
 authors:
-- Boudewijn Hoogvelt, Nol van Asseldonk, Ronald Henny
+- Boudewijn Hoogvelt
+- Nol van Asseldonk
+- Ronald Henny
 lang: en
 section: evolutions
 kind: article

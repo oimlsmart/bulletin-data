@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2016-03-16
 issue: 2016/03
 seq: 16
 title: 'OIML Systems: Basic and MAA Certificates registered'
-authors:
-- the BIML, 2016.03-2016.05 New CIML Members, OIML meetings
+authors: []
 lang: en
 section: update
 kind: news

@@ -4,7 +4,8 @@ issue: 2002/03
 seq: 1
 title: CONSUMER PROTECTION Surveillance policies on weighing and measuring instruments
 authors:
-- GIUSEPPE ARDIMENTO and EMILIO CLEMENTE
+- Giuseppe Ardimento
+- Emilio Clemente
 lang: en
 kind: article
 era: digital-pdf

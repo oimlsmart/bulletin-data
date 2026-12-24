@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2016-03-15
 issue: 2016/03
 seq: 15
 title: New Era of Cooperation for the global Weighing Industry
-authors:
-- CECIP 66th General Assembly List of OIML Issuing Authorities
+authors: []
 lang: en
 section: update
 kind: news

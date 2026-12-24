@@ -111,7 +111,8 @@ articles:
   slug: part-10-the-international-organization-of-legal-metrology
   title: 'Part 10: The International Organization of Legal Metrology'
   authors:
-  - Wolfgang Euler and Heinz Weisser
+  - Wolfgang Euler
+  - Heinz Weisser
   lang: en
   section: null
   kind: article
@@ -189,8 +190,7 @@ articles:
   pubid: OIML Bulletin 2013-03-12
   slug: new-members-committee-drafts-received
   title: New Members, Committee Drafts received
-  authors:
-  - the BIML
+  authors: []
   lang: en
   section: update
   kind: news

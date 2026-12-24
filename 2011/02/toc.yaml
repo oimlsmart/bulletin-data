@@ -33,7 +33,8 @@ articles:
   slug: rice-moisture-measurement-in-thailand
   title: Rice moisture measurement in Thailand
   authors:
-  - Surachai Sungzikaw and Warachai Triarun
+  - Surachai Sungzikaw
+  - Warachai Triarun
   lang: en
   section: technique
   kind: article
@@ -98,7 +99,8 @@ articles:
   slug: accreditation-and-legal-metrology-in-france
   title: Accreditation and legal metrology in France
   authors:
-  - Gérard Lagauterie and Gilles Pecchioli
+  - Gérard Lagauterie
+  - Gilles Pecchioli
   lang: en
   section: evolutions
   kind: article
@@ -148,7 +150,7 @@ articles:
   slug: meeting-report-afrimets-2011-metrology-school
   title: 'Meeting Report: AFRIMETS 2011 Metrology School'
   authors:
-  - 'Ian Dunmill Meeting Report: SADCMEL - Brian Beard'
+  - Ian Dunmill
   lang: en
   section: update
   kind: news

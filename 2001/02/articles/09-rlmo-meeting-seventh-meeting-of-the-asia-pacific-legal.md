@@ -5,7 +5,7 @@ seq: 9
 title: RLMO MEETING, Seventh meeting of the Asia-Pacific Legal Metrology Forum (APLMF),
   2–4 October 2000, Grand Hotel Taipei, Chinese Taipei
 authors:
-- MRS. LOON KHOO
+- Loon Khoo
 lang: en
 kind: article
 era: digital-pdf

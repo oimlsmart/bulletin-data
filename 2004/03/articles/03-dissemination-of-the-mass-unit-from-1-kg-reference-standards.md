@@ -5,7 +5,8 @@ seq: 3
 title: Dissemination of the mass unit from 1 kg reference standards to weights of
   Class Ej between (1...10) kg
 authors:
-- Adriana Valcu and Constantin Militaru
+- Adriana Valcu
+- Constantin Militaru
 lang: en
 section: technique
 kind: article

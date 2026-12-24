@@ -218,7 +218,7 @@ articles:
   title: 'The fruits of international cooperation: two useful publications for metrologists
     Interview: BIML meets'
   authors:
-  - Dr S. Bennett
+  - S. Bennett
   lang: en
   section: evolutions
   kind: article
@@ -265,9 +265,7 @@ articles:
   pubid: OIML Bulletin 1994-01-16
   slug: development-council-meeting
   title: Development Council Meeting
-  authors:
-  - INTERNATIONAL DE MÉTROLOGIE LÉGALE HOLDS ITS 28TH MEETING IN BERLIN
-  - 4-6 OCTOBER 1993.
+  authors: []
   lang: en
   section: update
   kind: news
@@ -300,8 +298,7 @@ articles:
   pubid: OIML Bulletin 1994-01-18
   slug: oiml-technical-committees-and-subcommittees
   title: OIML Technical Committees and Subcommittees
-  authors:
-  - SubcommitteesPAGE 22
+  authors: []
   lang: en
   section: update
   kind: news

@@ -5,7 +5,7 @@ seq: 8
 title: 'RLMO Feature (APLMF): Control on prepackaged goods within the Asia-Pacific
   Region and challenges faced'
 authors:
-- the local authorities - Rifan Ardianto
+- Rifan Ardianto
 lang: en
 section: evolutions
 kind: article

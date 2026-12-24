@@ -5,7 +5,7 @@ seq: 10
 title: ROAD TRANSPORT, Southeast European Cooperative Initiative (SECI) Regional Road
   Transport Committee, Istanbul (Turkey), 11–12 June 2001
 authors:
-- IAN DUNMILL
+- Ian Dunmill
 lang: en
 kind: article
 era: digital-pdf

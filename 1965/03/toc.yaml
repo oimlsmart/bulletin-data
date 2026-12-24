@@ -18,7 +18,7 @@ articles:
   slug: le-service-finlandais-des-poids-et-mesures-par-m-i-sajaniemi
   title: Le Service Finlandais des Poids et Mesures, par M, i. SAJANIEMI — Finlande
   authors:
-  - M. I. SAJANIEMI (Finlande . . . .)
+  - I. Sajaniemi
   lang: fr
   section: null
   kind: article
@@ -127,8 +127,7 @@ articles:
   pubid: OIML Bulletin 1965-03-08
   slug: un-coup-d-il-sur-l-organisation-internationale-de-metroloqie
   title: Un coup d'œil sur l’Organisation Internationale de Métroloqie Légale
-  authors:
-  - M
+  authors: []
   lang: fr
   section: null
   kind: article

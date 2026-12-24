@@ -19,7 +19,7 @@ articles:
   title: RÉPUBLIQUE DEMOCRATIQUE ALLEMANDE — « Lehrgänge für die Prüfung von Industriellen
     Lüngenmessmitteln », par H. GERSDORF
   authors:
-  - H. GERSDORF
+  - H. Gersdorf
   lang: fr
   section: null
   kind: article
@@ -39,7 +39,7 @@ articles:
   title: GRANDE BRETAGNE — « Uncertainties arising from air buoyancy corrections in
     the gravimetric determination of water volume », par T.J. HAYWARD
   authors:
-  - T.J. HAYWARD
+  - T.J. Hayward
   lang: fr
   section: null
   kind: article
@@ -266,7 +266,7 @@ articles:
   title: RÉPUBLIQUE DÉMOCRATIQUE ALLEMANDE — « Fixation d'objectifs et fonctionnement
     de la métrologie d’Etat en République Démocratique Allemande »
   authors:
-  - H.W. U ERS, Amt für Standardisierung
+  - H.W. Liers
   lang: fr
   section: documentation
   kind: news
@@ -284,7 +284,7 @@ articles:
   title: IRAN — « The activities of the Metrology Centre of the Institute of Standards
     and Industrial Research of Iran (ISIRI) »
   authors:
-  - S.Â. THULIN, Assistant Director
+  - A. Thulin
   lang: en
   section: documentation
   kind: news

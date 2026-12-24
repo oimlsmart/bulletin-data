@@ -5,7 +5,8 @@ seq: 2
 title: 'Portable test equipment for residential utility meters - Part 1: Portable
   test equipment using thermo-electric modules (TEM) for residential heat meters'
 authors:
-- Young-Mun Kweon and Sung-Wook Kim
+- Young-Mun Kweon
+- Sung-Wook Kim
 lang: en
 kind: article
 era: digital-pdf
@@ -172,7 +173,7 @@ HEAT METERS Portable test equipment for residential utility meters Part 1: Porta
 
 ![](../figures/fig-p006-02.png)
 
-6 weight, the portable test equipment is obviously intended to be moved around. Thus, the most critical points in terms of the design are light weight and convenient mobility.
+weight, the portable test equipment is obviously intended to be moved around. Thus, the most critical points in terms of the design are light weight and convenient mobility.
 
 Figure 3 shows the actual appearance of the portable inspection equipment for heat meters, which is optimized through the application of a drawer-type setup to place the flow sensor, the calculator, the temperature generation apparatus, and the test bench in the same case. In this way, it is designed as an integrated piece of equipment, to optimize its mobility using a vehicle.
 
@@ -202,7 +203,7 @@ Unlike heat meter test equipment installed in a laboratory, which has no constra
 
 ![](../figures/fig-p007-02.png)
 
-7 By verifying through the analysis that the temperatures set by the control part can be produced and maintained within 0.5 °C as shown in Figure 5, it has been confirmed that on-site inspection is possible. As the CI (confidence interval) and the PI (prediction interval) are 95 % according to the fitted line plot, the tester inputs the setting values for the operating temperature within 5 °C~90 °C, with the probability of realizing the temperature confirmed to be higher than 95 %.
+By verifying through the analysis that the temperatures set by the control part can be produced and maintained within 0.5 °C as shown in Figure 5, it has been confirmed that on-site inspection is possible. As the CI (confidence interval) and the PI (prediction interval) are 95 % according to the fitted line plot, the tester inputs the setting values for the operating temperature within 5 °C~90 °C, with the probability of realizing the temperature confirmed to be higher than 95 %.
 
 Also, through outlier analysis of any residual plots, normal distribution can be confirmed in the normal probability plot of the residuals, while equal variance in the residuals versus the fitted values is confirmed and a tendency is exhibited in the residuals versus the order of the data.
 

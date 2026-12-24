@@ -20,7 +20,8 @@ articles:
   title: Investigation into the performance of laboratories that carry out verifications
     in legal mass metrology
   authors:
-  - Adriana Vâlcu, Fănel Iacobescu
+  - Adriana Vâlcu
+  - Fănel Iacobescu
   lang: en
   section: technique
   kind: article
@@ -88,7 +89,8 @@ articles:
   slug: coomet-international-competition-the-best-young-metrologist
   title: COOMET International Competition “The Best Young Metrologist”
   authors:
-  - Pavel Neyezhmakov and Yuliya Bunyayeva
+  - Pavel Neyezhmakov
+  - Yuliya Bunyayeva
   lang: en
   section: update
   kind: news

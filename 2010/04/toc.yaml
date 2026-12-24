@@ -66,7 +66,8 @@ articles:
   slug: metrology-and-standardization-infrastructure-components-of-a
   title: 'Metrology and standardization: Infrastructure components of a modern society'
   authors:
-  - Elvira Buzac and Florica Ionescu
+  - Elvira Buzac
+  - Florica Ionescu
   lang: en
   section: evolutions
   kind: article
@@ -139,7 +140,7 @@ articles:
   slug: assignment-report-visit-to-the-palestinian-standards
   title: 'Assignment report: Visit to the Palestinian Standards Institution (PSI)'
   authors:
-  - Osama Melhem,
+  - Osama Melhem
   lang: en
   section: null
   kind: article
@@ -178,7 +179,7 @@ articles:
   title: 'Article: Third International Metrology Conference CAFMET 2010 Meeting Report:
     26th WELMEC Committee Meeting'
   authors:
-  - Grega Kovacic List of OIML Issuing Authorities
+  - Grega Kovacic
   lang: en
   section: update
   kind: news

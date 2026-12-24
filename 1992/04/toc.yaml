@@ -51,8 +51,7 @@ articles:
   pubid: OIML Bulletin 1992-04-03
   slug: clean-air-measurement
   title: Clean air measurement
-  authors:
-  - Interlaken, 28 September -1 October 1992
+  authors: []
   lang: en
   section: null
   kind: article
@@ -67,7 +66,7 @@ articles:
   slug: opening-address-by-o-piller
   title: Opening address by O. PILLER
   authors:
-  - O. PILLER
+  - O. Piller
   lang: en
   section: null
   kind: article
@@ -101,8 +100,8 @@ articles:
   title: International development of standards for air quality, by A. ARONDS and
     K. GREFEN
   authors:
-  - A. ARONDS
-  - K. GREFEN
+  - A. Aronds
+  - K. Grefen
   lang: en
   section: null
   kind: article
@@ -120,7 +119,7 @@ articles:
   title: 'European standards for air quality measurement: actual development, by J-F.
     VICARD'
   authors:
-  - J-F. VICARD
+  - J-F. Vicard
   lang: en
   section: null
   kind: article
@@ -138,8 +137,8 @@ articles:
   title: ETATS-UNIS D'AMERIQUE - New methods for indentifying gross polluting vehicles
     in the U.S.A., by W.B. CLEMMENS and S.E. CHAPPELL
   authors:
-  - W.B. CLEMMENS
-  - S.E. CHAPPELL
+  - W.B. Clemmens
+  - S.E. Chappell
   lang: fr
   section: null
   kind: article
@@ -158,8 +157,7 @@ articles:
   slug: japan-multicomponent-continuous-measurement-of-automotive
   title: JAPAN - Multicomponent continuous measurement of automotive emission using
     FTIR spectrophotometer
-  authors:
-  - M
+  authors: []
   lang: en
   section: null
   kind: article

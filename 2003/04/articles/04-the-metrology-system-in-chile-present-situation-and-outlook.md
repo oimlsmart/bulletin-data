@@ -4,7 +4,8 @@ issue: 2003/04
 seq: 4
 title: 'The metrology system in Chile: Present situation and outlook'
 authors:
-- Hartmut Apel and Ignacio Lira
+- Hartmut Apel
+- Ignacio Lira
 lang: en
 section: evolutions
 kind: article

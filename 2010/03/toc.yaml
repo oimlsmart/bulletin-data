@@ -33,8 +33,9 @@ articles:
   slug: calibration-of-quartz-control-plates
   title: Calibration of quartz control plates
   authors:
-  - high resolution polarimetry - Ana Paula D. Alvarenga, Natacha Cristina E.Pereira,
-    Luiz Vicente G. Tarelho
+  - Ana Paula D. Alvarenga
+  - Natacha Cristina E. Pereira
+  - Luiz Vicente G. Tarelho
   lang: en
   section: null
   kind: article
@@ -114,7 +115,7 @@ articles:
   slug: meetings-of-oiml-tc-8-sc-5-and-the-joint-iso-oiml-working
   title: Meetings of OIML TC 8/SC 5 and the Joint ISO/OIML Working Group
   authors:
-  - Morayo Awosola Meeting of OIML TC 6 - Willem Kool
+  - Morayo Awosola
   lang: en
   section: update
   kind: news
@@ -132,7 +133,7 @@ articles:
   title: 'Cooperation between ILAC and the OIML - Laurent Vinson and Régine Gaucher
     Press release: UNIDO celebrates World Metrology Day 2010 ISO CASCO WG 29 4th meeting'
   authors:
-  - Régine Gaucher SADCMEL 24th Annual Meeting - Katima Temba
+  - Régine Gaucher
   lang: en
   section: update
   kind: news
@@ -165,8 +166,7 @@ articles:
   pubid: OIML Bulletin 2010-03-10
   slug: oiml-systems-basic-and-maa-certificates-registered
   title: 'OIML Systems: Basic and MAA Certificates registered'
-  authors:
-  - the BIML, 2010.03-2010.04 New CIML Members, Calendar of OIML meetings
+  authors: []
   lang: en
   section: update
   kind: news

@@ -4,7 +4,7 @@ issue: 2002/01
 seq: 11
 title: OIML TC 8/SC 5 Meeting Water Meters, Brussels, 9 October 2001
 authors:
-- JIM WILLIAMSON
+- Jim Williamson
 lang: en
 kind: article
 era: digital-pdf

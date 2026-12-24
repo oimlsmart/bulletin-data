@@ -18,8 +18,7 @@ articles:
   slug: nouveau-siege-de-l-organisation-internationale-de-metrologie
   title: Nouveau Siège de l’Organisation Internationale de Métrologie Légale», par
     le Bureau International de Métrologie Légale
-  authors:
-  - le Bureau International de Métrologie Légale
+  authors: []
   lang: fr
   section: null
   kind: article
@@ -91,7 +90,7 @@ articles:
   title: Mesurages internationaux de comparaison de dureté et proposition pour la
     fixation d’une base de référence pour le procédé de mesurage de dureté Rockwell
   authors:
-  - le Dipl.-lng. Karl HORMUTH, Deutsches Amt für Messwesen
+  - Karl Hormuth
   lang: fr
   section: null
   kind: article

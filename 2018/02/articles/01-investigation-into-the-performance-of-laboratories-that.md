@@ -5,7 +5,8 @@ seq: 1
 title: Investigation into the performance of laboratories that carry out verifications
   in legal mass metrology
 authors:
-- Adriana Vâlcu, Fănel Iacobescu
+- Adriana Vâlcu
+- Fănel Iacobescu
 lang: en
 section: technique
 kind: article

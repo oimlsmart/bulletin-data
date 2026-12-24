@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2001-04-03
 issue: 2001/04
 seq: 3
 title: OIML
-authors:
-- OVERVIEW
+authors: []
 lang: en
 kind: article
 era: digital-pdf

@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2012-01-07
 issue: 2012/01
 seq: 7
 title: Opening Speeches - 46th CIML Meeting Agenda and Resolutions
-authors:
-- Medals and Awards
+authors: []
 lang: en
 kind: news
 era: digital-pdf

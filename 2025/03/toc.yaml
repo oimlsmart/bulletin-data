@@ -16,8 +16,8 @@ articles:
   slug: '20250300'
   title: FAIR principles and legal metrology Editorial
   authors:
-  - Sascha Eichstädt 1
-  - Janet R. Miles 2
+  - Sascha Eichstädt
+  - Janet R. Miles
   lang: en
   section: null
   kind: editorial
@@ -33,8 +33,8 @@ articles:
   title: The future of the OIML in the digital era From machine-actionable standards
     and certificates to novel digital services
   authors:
-  - Sascha Eichstädt 1
-  - Yang Ping2
+  - Sascha Eichstädt
+  - Yang Ping
   lang: en
   section: null
   kind: article
@@ -50,13 +50,13 @@ articles:
   title: 'Digital transformation attempts in daily work of OIML-CS: Remote Testing
     Laboratory'
   authors:
-  - YANG Ping1
-  - CAI Changqing1
-  - WANG Jian1
-  - LI Xiaomeng1
-  - ZHONG Ruilin1
-  - WANG Xiaolei1
-  - ZHUO Chengshi2
+  - Yang Ping
+  - Cai Changqing
+  - Wang Jian
+  - LI Xiaomeng
+  - Zhong Ruilin
+  - Wang Xiaolei
+  - Zhuo Chengshi
   lang: en
   section: null
   kind: article
@@ -71,9 +71,9 @@ articles:
   slug: '20250303'
   title: The FAIR principles Valid guidelines for legal metrology?
   authors:
-  - Till Biskup 1
-  - Daniel Lübbert 1
-  - and Giacomo Lanza 2
+  - Till Biskup
+  - Daniel Lübbert
+  - Giacomo Lanza
   lang: en
   section: null
   kind: article
@@ -93,7 +93,7 @@ articles:
   - Frederic de Vaulx
   - Eric Simmon
   - Eswaran Subrahmanian
-  - and Priam Varin
+  - Priam Varin
   lang: en
   section: null
   kind: article
@@ -141,9 +141,9 @@ articles:
   title: Digital transformation in legal metrology Insights from the OIML DTG Survey
     2024
   authors:
-  - Sascha Eichstädt 1
-  - Katya Delak 2
-  - and Catharina Kulka-Peschke 1
+  - Sascha Eichstädt
+  - Katya Delak
+  - Catharina Kulka-Peschke
   lang: en
   section: null
   kind: article

@@ -4,7 +4,8 @@ issue: 2022/02
 seq: 3
 title: Autonomous driving − Overview and challenges
 authors:
-- Stefan Kothe, Sascha Meyne
+- Stefan Kothe
+- Sascha Meyne
 lang: en
 section: technique
 kind: article

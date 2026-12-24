@@ -19,7 +19,7 @@ articles:
   title: FRANCE — Le contrôle des instruments par des procédures d’assurance de la
     qualité, par J.F. MAGANA
   authors:
-  - J.F. MAGANA
+  - J.F. Magana
   lang: fr
   section: null
   kind: article
@@ -39,7 +39,7 @@ articles:
   title: FRANCE — Calibration of volumetric meters for liquefied petroleum gas installed
     on tank trucks, par S. MIRAUCOURT
   authors:
-  - S. MIRAUCOURT
+  - S. Miraucourt
   lang: fr
   section: null
   kind: article
@@ -59,7 +59,8 @@ articles:
   title: FRANCE — Amélioration de la précision des bancs de comptage du pipeline sud-européen,
     par Y. BARRIOL et J.L. CONVERT
   authors:
-  - Y. BARRIOL et J.L. CONVERT
+  - Y. Barriol
+  - J.L. Convert
   lang: fr
   section: null
   kind: article
@@ -79,8 +80,8 @@ articles:
   title: Improvement of the accuracy of the measuring stations of the South European
     pipeline, by Y. BARRIOL and J.L. CONVERT
   authors:
-  - Y. BARRIOL
-  - J.L. CONVERT
+  - Y. Barriol
+  - J.L. Convert
   lang: en
   section: null
   kind: article
@@ -98,7 +99,7 @@ articles:
   title: ROYAUME-UNI — The verification of retail L.P.G. dispensers in the United
     Kingdom
   authors:
-  - C.S. CORNWALL
+  - C.S. Cornwall
   lang: en
   section: null
   kind: article

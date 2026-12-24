@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2022-01-04
 issue: 2022/01
 seq: 1
 title: Online 16th International Conference
-authors:
-- Summary report
+authors: []
 lang: en
 section: update
 kind: news

@@ -5,7 +5,7 @@ seq: 13
 title: WORKSHOP REPORT Initiation Workshop for National Metrology Institutes, 13–14
   December 2001, Rotterdam (The Netherlands)
 authors:
-- ATTILA SZILVÁSSY
+- Attila Szilvássy
 lang: en
 kind: article
 era: digital-pdf

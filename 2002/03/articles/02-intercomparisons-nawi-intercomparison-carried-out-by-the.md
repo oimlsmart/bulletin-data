@@ -4,7 +4,7 @@ issue: 2002/03
 seq: 2
 title: INTERCOMPARISONS NAWI intercomparison carried out by the APLMF
 authors:
-- IAN HOERLEIN
+- Ian Hoerlein
 lang: en
 kind: article
 era: digital-pdf

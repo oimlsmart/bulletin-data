@@ -138,7 +138,7 @@ articles:
   slug: les-capteurs-de-force-et-le-mesurage-des-masses
   title: Les capteurs de force et le mesurage des masses
   authors:
-  - j, GOUZIL
+  - J. Gouzil
   lang: fr
   section: informations
   kind: news
@@ -204,7 +204,8 @@ articles:
   title: REPUBLIQUE FEDERALE d’ALLEMAGNE — Realization and dissemination of the Unit
     of Mass, the KILOGRAM in the Federal Republic of Germany
   authors:
-  - S. GERMAN and M. KOCHSIEK. P.T.B.
+  - S. German
+  - M. Kochsiek
   lang: en
   section: documentation
   kind: news
@@ -269,7 +270,7 @@ articles:
   title: SUISSE — Le problème des distributions non-normales lors des contrôles statistiques
     officiels
   authors:
-  - P. Koch, V-Directeur du Bureau Fédéra! des Poids et Mesures
+  - P. Koch
   lang: fr
   section: documentation
   kind: news

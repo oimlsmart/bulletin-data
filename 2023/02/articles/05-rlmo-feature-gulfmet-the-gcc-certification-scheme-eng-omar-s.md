@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2023-02-07
 issue: 2023/02
 seq: 5
 title: 'RLMO Feature (GULFMET): The GCC Certification Scheme - Eng. Omar S. Kanakrieh'
-authors:
-- SDreal
+authors: []
 lang: en
 section: evolutions
 kind: article

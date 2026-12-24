@@ -4,7 +4,8 @@ issue: 2004/01
 seq: 2
 title: 'Moisture meters: A new certification approach'
 authors:
-- Régine Gaucher and Estelle Saccardi
+- Régine Gaucher
+- Estelle Saccardi
 lang: en
 section: technique
 kind: article

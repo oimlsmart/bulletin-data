@@ -4,7 +4,8 @@ issue: 2018/03
 seq: 3
 title: How to ensure the future quality of utility meters
 authors:
-- Katy Klauenberg and Clemens Elster
+- Katy Klauenberg
+- Clemens Elster
 lang: en
 section: technique
 kind: article

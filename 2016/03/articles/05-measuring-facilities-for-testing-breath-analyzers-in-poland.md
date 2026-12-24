@@ -4,7 +4,10 @@ issue: 2016/03
 seq: 5
 title: Measuring facilities for testing breath analyzers in Poland
 authors:
-- Robert Kordulasmski, Jolanta Wasilewska, Piotr Kolasinski, ElZbieta Lenard
+- Robert Kordulasiński
+- Jolanta Wasilewska
+- Piotr Kolasinski
+- Elżbieta Lenard
 lang: en
 kind: article
 era: digital-pdf

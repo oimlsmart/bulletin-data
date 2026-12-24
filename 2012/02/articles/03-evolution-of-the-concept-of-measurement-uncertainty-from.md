@@ -5,7 +5,8 @@ seq: 3
 title: Evolution of the concept of measurement uncertainty - From errors to probability
   density functions
 authors:
-- Walter Bich and Willem Kool
+- Walter Bich
+- Willem Kool
 lang: en
 kind: article
 era: digital-pdf

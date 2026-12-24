@@ -68,7 +68,9 @@ articles:
   slug: comparison-on-the-verification-of-fuel-dispensers
   title: Comparison on the verification of fuel dispensers
   authors:
-  - E. Batista, A. Almeida, N. Almeida
+  - E. Batista
+  - A. Almeida
+  - N. Almeida
   lang: en
   section: technique
   kind: article
@@ -191,8 +193,7 @@ articles:
   pubid: OIML Bulletin 2013-04-12
   slug: new-members-committee-drafts-received
   title: New Members, Committee Drafts received
-  authors:
-  - the BIML
+  authors: []
   lang: en
   section: update
   kind: news

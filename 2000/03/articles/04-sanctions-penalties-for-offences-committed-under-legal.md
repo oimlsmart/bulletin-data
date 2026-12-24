@@ -5,7 +5,7 @@ seq: 4
 title: SANCTIONS Penalties for offences committed under legal metrology regulations
   in Germany
 authors:
-- FRIEDRICH HOLLINGER
+- Friedrich Hollinger
 lang: en
 kind: article
 era: digital-pdf

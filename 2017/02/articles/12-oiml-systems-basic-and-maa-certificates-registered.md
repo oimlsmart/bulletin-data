@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2017-02-12
 issue: 2017/02
 seq: 12
 title: 'OIML Systems: Basic and MAA Certificates registered'
-authors:
-- the BIML, 2017.01–2017.03 40 OIML meetings
+authors: []
 lang: en
 section: update
 kind: news
@@ -208,8 +207,6 @@ Itron France, 11 Boulevard Pasteur, FR-67500 Haguenau, France INSTRUMENT CATEGOR
 
 ![](../figures/fig-p036-01.png)
 
-36
-
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R060/2000-NL1-2016.11 (MAA) Single point load cell, with strain gauges - Type: 108xA Anyload Transducer Co. Ltd., 6994 Greenwood Street, Unit 102, V5A 1X8 Burnaby, BC, Canada R060/2000-NL1-2016.34 (MAA) Bending beam load cell, with strain gauges - Type: SP4M. . . Hottinger Baldwin Messtechnik GmbH, Im Tiefen See 45, DE-64293 Darmstadt, Germany R060/2000-NL1-2016.35 (MAA) Compression load cell, with strain gauges - Type: CC1, CC1-T Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany R060/2000-NL1-2016.38 Compression load cell, with strain gauges, equipped with electronics - Type: DC 285, CPFN-A, CPFN-B Arpege Master K, 15 rue de Dauphine, Bat 6 CS40216, FR-69808 Saint-Priest Cedex, France R060/2000-NL1-2016.40 (MAA) Bending beam load cell with strain gauges - Type: F3833 Tecsis Shenzhen Sensors Co. Ltd., 102 Block B, Hytera Science and Technology Park, No. 3 Baolong 4th Road, Longgang Dist., 518116 Shenzhen, P.R. China R060/2000-NL1-2016.42 (MAA) Compression load cell, with strain gauges, equipped with electronics - Type: TBDLC Toledo do Brasil Industria de Balancas Ltda., Manoel Cremonesi, 1, Sao Bernardo do Campo, SP 09851-900 Brazil R060/2000-NL1-2016.42 Rev. 1 (MAA) Compression load cell, with strain gauges, equipped with electronics - Type: TBDLC Toledo do Brasil Industria de Balancas Ltda., Manoel Cremonesi, 1, Sao Bernardo do Campo, SP 09851-900 Brazil R060/2000-NL1-2016.45 (MAA) Double ended shear beam load cell, with strain gauges - Type: QSC-A Keli Sensing Technology (Ningbo) Co. Ltd., 199 Changxing Rd., Jiangbei district, Ningbo, P.R. China R060/2000-NL1-2016.46 (MAA) Shear beam load cell, with strain gauges - Type: SBPB-A Keli Sensing Technology (Ningbo) Co. Ltd., 199 Changxing Rd., Jiangbei district, Ningbo, P.R. China R060/2000-NL1-2016.47 (MAA) Compression load cell, with strain gauges - Type: WL506A Acecells Instruments Co. Ltd, 61 Pread Street, Dept 400, London W2 1NS, United Kingdom R060/2000-NL1-2017.02 (MAA) Single point load cell, with strain gauges - Type: M050 or PR57 Minebea Co. Ltd., 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan R060/2000-NL1-2017.03 Rev. 1 (MAA) Compression load cell, with strain gauges - Type: RL5416 Rice Lake Weighing Systems Europe B.V., Weiland 11, NL-6666 MH Heteren, The Netherlands
 
 - Issuing Authority / Autorité de délivrance NMRO Certification Services (NMRO), United Kingdom R060/2000-GB1-2012.07 Rev. 2 (MAA) SB6 stainless steel load cell Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic gravimetric filling instruments Doseuses pondérales à fonctionnement automatique R 61 (2004)
@@ -246,8 +243,6 @@ Ohaus Corporation, 7 Campus Drive, Suite 310, 07054 Parsippany - NJ, United Stat
 
 - Issuing Authority / Autorité de délivrance Russian Research Institute for Metrological Service (VNIIMS) R117/1995-RU1-2017.01 Tatsuno Fuel Dispensing Units Sunny XE Series Suction type and Remote type Tatsuno India Private Limited, B-31 and B-32 MIDC Industrial Area, Taloja, District Raigad, 410208 Maharashtra, India R117/1995-RU1-2017.01 Rev. 1 Tatsuno fuel dispensing units - Type: Sunny XE Series Suction type and Remote type Tatsuno India Private Limited, B-31 and B-32 MIDC Industrial Area, Taloja, District Raigad, 410208 Maharashtra, India
 
-39
-
 - Issuing Authority / Autorité de délivrance State General Administration for Quality Supervision and Inspection and Quarantine (AQSIQ), China R117/1995-CN1-2016.01 Fuel dispenser - Type: JSK-50E1121B, JSK-50E2242B, JSK-50E1121Q, JSK-50E2242Q, Sesai Jialijia (Beijing) Petro Chemical Equipment Co. Ltd., RM C2016 No. 10 Zhong Xing Road, Sci-Tech Park, Changping Distirict, 102206 Beijing, P.R. China
 
 - Issuing Authority / Autorité de délivrance International Metrology Cooperation Office, National Metrology Institute of Japan (NMIJ) National Institute of Advanced Industrial Science and Technology (AIST), Japan R117/1995-JP1-2016.01 Fuel dispenser for motor vehicles, Tatsuno Sunny-GL series Tatsuno Corporation, 3-2-6 Mita, Minato-ku, 108-8520 Tokyo, Japan INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Dynamic measuring systems for liquids other than water Ensembles de mesurage dynamique de liquides autres que l'eau R 117 (2007) + R 118 (1995)
@@ -255,8 +250,6 @@ Ohaus Corporation, 7 Campus Drive, Suite 310, 07054 Parsippany - NJ, United Stat
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R117/2007-NL1-2015.01 Rev. 3 Density sensor (a sensor as a part of a densitometer) - Type: CDM100M; CDM100P Emerson Process Management Micro Motion Inc., 7070 Winchester Circle, CO80301 Boulder, Colorado, United States R117/2007-NL1-2016.05 Measurement transducer - Type: Promass Q 300 DNxxx Endress + Hauser Flowtec AG, Kagenstrasse 7, CH-4153 Reinach BL 1, Switzerland INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Gas meters Compteurs de gaz R 137 (2012)
 
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R137/2012-NL1-2016.10 Thermal mass meter - Type: x485xxx MeteRsit, Viale dell’Industria 31, IT-35129 Padova, Italy R137/2012-NL1-2016.13 Ultrasonic gas meter - Type: UIM-4F Gas Souzan Ind. & Mfg. Co., Industrial Zone, Najafabad, Isfahan, Iran R137/2012-NL1-2016.14 Ultrasonic gas meter - Type: FMU Flow Meter Group B.V., Meniststraat 5c, NL-7091 ZZ Dinxperlo, The Netherlands R137/2012-NL1-2016.17 Diaphragm gas meter - Type: EM-G1.6, EM-G2.5 and EM-64 Elektrometal S.A., ul. Stawowa 71, PL-43-400 Cieszyn, Poland R137/2012-NL1-2016.18 Ultrasonic gas meter - Type: UIM-4F Transus Instruments B.V., Duikerweg 37, NL-3897 LM Zeewolde, The Netherlands R137/2012-NL1-2016.19 Diaphragm gas meter - Type: EM-G1.6, EM-G2.5 and EM-64 Elektrometal S.A., ul. Stawowa 71, PL-43-400 Cieszyn, Poland R137/2012-NL1-2016.19 Rev. 1 Diaphragm gas meter - Type: EM-G1.6, EM-G2.5 and EM-G4 Elektrometal S.A., ul. Stawowa 71, PL-43-400 Cieszyn, Poland
-
-40
 
 - OIML meeting October 2017 52nd CIML Meeting and Associated Events 9–13 October 2017 Carthagena, Colombia The OIML is pleased to welcome the following new
 

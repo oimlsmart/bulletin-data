@@ -18,7 +18,9 @@ articles:
   slug: performance-study-in-fuel-dispensers-in-the-field-of
   title: Performance study in fuel dispensers in the field of volume measurements
   authors:
-  - E. Batista, M. Condeço, A. Almeida
+  - E. Batista
+  - M. Condeço
+  - A. Almeida
   lang: en
   section: technique
   kind: article
@@ -136,8 +138,7 @@ articles:
   pubid: OIML Bulletin 2019-02-11
   slug: world-trade-organisation
   title: World Trade Organisation
-  authors:
-  - Committee on Technical Barriers to Trade
+  authors: []
   lang: en
   section: update
   kind: news
@@ -154,8 +155,7 @@ articles:
   slug: international-quality-infrastructure-qi-forum-the
   title: 'International Quality Infrastructure (QI) Forum: The Contribution of Quality
     Infrastructure to Sustainable Development'
-  authors:
-  - Ss
+  authors: []
   lang: en
   section: update
   kind: news

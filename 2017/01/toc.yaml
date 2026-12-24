@@ -170,7 +170,8 @@ articles:
   slug: iso-casco-wg-44-5th-meeting-revision-of-iso-iec-17025
   title: ISO CASCO WG 44 – 5th meeting (Revision of ISO/IEC 17025)
   authors:
-  - Kai Stoll-Malke and Paul Dixon
+  - Kai Stoll-Malke
+  - Paul Dixon
   lang: en
   section: update
   kind: news

@@ -5,7 +5,7 @@ seq: 12
 title: REPORT ILAC 2000 Technical, Conference and Fourth General Assembly, 30 October–4
   November 2000, Washington D.C
 authors:
-- ATTILA SZILVÁSSY
+- Attila Szilvássy
 lang: en
 kind: article
 era: digital-pdf

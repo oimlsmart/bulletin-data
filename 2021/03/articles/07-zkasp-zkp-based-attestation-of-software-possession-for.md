@@ -4,7 +4,8 @@ issue: 2021/03
 seq: 7
 title: 'ZKASP: ZKP-based attestation of software possession for measuring instruments'
 authors:
-- Luís Brandão, Carlos Galhardo
+- Luís Brandão
+- Carlos Galhardo
 lang: en
 section: technique
 kind: article

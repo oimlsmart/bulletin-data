@@ -4,7 +4,7 @@ issue: 2001/01
 seq: 4
 title: 11TH OIML CONFERENCE, Opening Address
 authors:
-- Dr. Kim Howells (MP)
+- Kim Howells
 lang: en
 kind: article
 era: digital-pdf

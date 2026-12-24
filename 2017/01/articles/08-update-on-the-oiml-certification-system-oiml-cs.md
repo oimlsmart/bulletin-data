@@ -16,8 +16,6 @@ series_continuation: false
 
 **Paul Dixon**
 
-24
-
 ## Introduction
 
 At its 51st meeting in Strasbourg the CIML took an important decision by approving the Framework for a new OIML Certification System (OIML-CS) that will replace the existing OIML Basic Certificate System and the OIML Mutual Acceptance Arrangement (MAA) on

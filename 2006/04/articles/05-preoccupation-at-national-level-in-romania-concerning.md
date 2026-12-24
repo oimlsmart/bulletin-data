@@ -5,7 +5,8 @@ seq: 5
 title: Preoccupation at national level, in Romania, concerning standardization in
   the field of electrical energy
 authors:
-- Fanel Iacobescu, Elvira Buzac
+- Fanel Iacobescu
+- Elvira Buzac
 lang: en
 section: evolutions
 kind: article

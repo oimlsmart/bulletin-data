@@ -5,7 +5,7 @@ seq: 11
 title: SEMINAR REPORT Conclusions of the EuroMediterranean Seminar on metrology serving
   economic and social development, 2000.11.30 – 2000.12.01
 authors:
-- JEAN-FRANÇOIS MAGAÑA
+- Jean-François Magaña
 lang: en
 kind: article
 era: digital-pdf

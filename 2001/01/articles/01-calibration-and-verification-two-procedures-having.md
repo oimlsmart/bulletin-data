@@ -5,7 +5,8 @@ seq: 1
 title: 'Calibration and verification: Two procedures having comparable objectives
   and results'
 authors:
-- KLAUS-DIETER SOMMER, SAMUEL E. CHAPPELL
+- Klaus-Dieter Sommer
+- Samuel E. Chappell
 lang: en
 kind: article
 era: digital-pdf

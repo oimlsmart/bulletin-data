@@ -47,7 +47,10 @@ articles:
   slug: calibration-of-weights-and-surface-roughness
   title: Calibration of weights and surface roughness
   authors:
-  - T. Myklebust, H. Kallgren, P. Lau, L. Nielsen
+  - T. Myklebust
+  - H. Kallgren
+  - P. Lau
+  - L. Nielsen
   lang: en
   section: technique
   kind: article
@@ -81,7 +84,8 @@ articles:
   slug: calibration-of-flexible-tapes-to-ppm-accuracy-level
   title: Calibration of flexible tapes to ppm accuracy level
   authors:
-  - B. Rosenberg, C. S. C. Munteanu
+  - B. Rosenberg
+  - C. S. C. Munteanu
   lang: en
   section: technique
   kind: article
@@ -97,8 +101,7 @@ articles:
   pubid: OIML Bulletin 1997-02-06
   slug: optimum-traceability-type-hierarchies
   title: Optimum traceability type hierarchies
-  authors:
-  - Kisets
+  authors: []
   lang: en
   section: technique
   kind: article
@@ -144,8 +147,7 @@ articles:
   pubid: OIML Bulletin 1997-02-09
   slug: interamerican-accreditation-cooperation-iaac
   title: InterAmerican Accreditation Cooperation (IAAC)
-  authors:
-  - Communiqué
+  authors: []
   lang: en
   section: evolutions
   kind: article

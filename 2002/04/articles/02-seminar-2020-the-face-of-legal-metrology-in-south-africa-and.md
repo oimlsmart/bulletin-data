@@ -5,7 +5,7 @@ seq: 2
 title: SEMINAR 2020 The face of legal metrology in South Africa and its possible influence
   in Africa supporting the New Program for African Development (NEPAD)
 authors:
-- STUART CARSTENS
+- Stuart Carstens
 lang: en
 kind: article
 era: digital-pdf
@@ -112,7 +112,7 @@ series_continuation: false
 
 **STUART CARSTENS**
 
-10 seminar 2020 SEMINAR 2020 The face of legal metrology in South Africa and its possible influence in Africa supporting the New Program for African Development (NEPAD) STUART CARSTENS - Director, Legal Metrology Department, SABS (South Africa)
+seminar 2020 SEMINAR 2020 The face of legal metrology in South Africa and its possible influence in Africa supporting the New Program for African Development (NEPAD) STUART CARSTENS - Director, Legal Metrology Department, SABS (South Africa)
 
 ## 1 Overview and current situation
 
@@ -150,7 +150,7 @@ Inspections Inspection of commodities and measuring instruments is done by the S
 
 ![](../figures/fig-p006-01.png)
 
-11 seminar 2020 Maintenance of legislation The regulator advises the Minister on any changes that need to be made to legislation after it has consulted with all role players. Technical Regulations are developed in the form of National Standards in line with WTO requirements. Technical Committees are in place to adopt OIML Recommendations wherever possible.
+seminar 2020 Maintenance of legislation The regulator advises the Minister on any changes that need to be made to legislation after it has consulted with all role players. Technical Regulations are developed in the form of National Standards in line with WTO requirements. Technical Committees are in place to adopt OIML Recommendations wherever possible.
 
 Matrix 1 gives various administrative processes and the institutions responsible for their implementation, and Figure 2 shows the present administrative processes.
 
@@ -222,7 +222,7 @@ and Metrology (SQAM) Review The SQAM Review commissioned by the Minister of Trad
 
 ![](../figures/fig-p008-01.png)
 
-13 seminar 2020 (ii) A legal metrology framework embodying international practices for control of measurements be established by the proposed Office of Regulatory Reform as part of the general framework of technical regulations. (iii) Responsibility for enforcement of trade metrology be returned to national government, and the function not be devolved to provincial governments until such time as they have the necessary resources to address the responsibilities.
+seminar 2020 (ii) A legal metrology framework embodying international practices for control of measurements be established by the proposed Office of Regulatory Reform as part of the general framework of technical regulations. (iii) Responsibility for enforcement of trade metrology be returned to national government, and the function not be devolved to provincial governments until such time as they have the necessary resources to address the responsibilities.
 
 (iv) A Trade Metrology Unit be established within DTI to take responsibility for coordination of the national system of trade metrology, including overall administration of the Trade Metrology System.
 
@@ -240,7 +240,7 @@ DEPARTMENT OF TRADE AND INDUSTRY (DTI) SA CONSTITUTION TRADE METROLOGY ACT. MEAS
 
 ![](../figures/fig-p009-01.png)
 
-14 seminar 2020 where the OIML Recommendations do not cover particular South African requirements.
+seminar 2020 where the OIML Recommendations do not cover particular South African requirements.
 
 (vii) South Africa must continue to participate in the drafting of OIML Recommendations, including attending the international meetings of committees that are drafting Recommendations of direct relevance to South Africa. These national interest activities be funded.
 
@@ -308,7 +308,7 @@ New techniques require new and expensive test equipment, which may not be econom
 
 The New Program for African Development was developed out of the Millennium Africa Project and is
 
-15 seminar 2020 Transport Legal metrology’s involvement in this area would be to ensure that legislation is in place to control the overloading of vehicles. These technical regulations, which would require weighbridges used for weighing road vehicles to be approved and verified at regular intervals, will ensure the national road network is not damaged due to the overloading of vehicles which is a problem at present. Breath alcohol and speed measurement instruments will also be covered in the proposed regulations. These regulations give confidence in the measurements made, resulting in a reduction in the number of disputes.
+seminar 2020 Transport Legal metrology’s involvement in this area would be to ensure that legislation is in place to control the overloading of vehicles. These technical regulations, which would require weighbridges used for weighing road vehicles to be approved and verified at regular intervals, will ensure the national road network is not damaged due to the overloading of vehicles which is a problem at present. Breath alcohol and speed measurement instruments will also be covered in the proposed regulations. These regulations give confidence in the measurements made, resulting in a reduction in the number of disputes.
 
 Water and sanitation The legal metrology involvement in this area will be the instruments used in the sale of water. Domestic water metering is already regulated within South Africa and we will have to concentrate on the pre-pay systems now being developed which include communal standpipes for rural water supply. We foresee this will become the norm in Africa. A standard for electronic pre-pay systems has already been written and these instruments will be approved and verified.
 
@@ -360,7 +360,7 @@ SADC/Africa developmental goals (NEPAD) There are many areas within the NEPAD ac
 
 Energy Legal metrology needs to become involved in the sale of energy domestically as well as within Africa. Examples of this are the proposed gas pipe line from Mozambique to South Africa and Eskom, the South African electricity supplier’s expansion into Africa to utilize energy sources such as Cahora Bassa hydroelectric scheme in Mozambique and to improve the electricity network in Africa using all available resources.
 
-16 seminar 2020 Manufacturing The manufacturing arena is most probably the most important.
+seminar 2020 Manufacturing The manufacturing arena is most probably the most important.
 
 The aim of NEPAD is to encourage cross border trade, improve competitiveness. Technical regulations need to be in place to ensure that commodities are correctly filled and that measurements are accurate and traceable to National Standards.
 
@@ -414,7 +414,7 @@ The privatisation of the verification of instrument function reduces the financi
 
 It is also envisaged that, with this accreditation process being applied uniformly throughout Africa using a common legal metrology standard against which accreditation takes place e.g. SABS 0378 (adopted as an African Union Standard) or current equivalent, verification officers will operate across borders where economically viable.
 
-17 seminar 2020 Fig. 3 The future administrative processes in South Africa by 2020 Matrix 3 The present and future situations LEGISLATOR:
+seminar 2020 Fig. 3 The future administrative processes in South Africa by 2020 Matrix 3 The present and future situations LEGISLATOR:
 
 CENTRAL GOVERNMENT:
 
@@ -422,7 +422,7 @@ DEPARTMENT OF TRADE AND INDUSTRY (DTI) REGULATOR SOUTH AFRICAN BUREAU OF STANDAR
 
 ![](../figures/fig-p013-01.png)
 
-18 seminar 2020 3.1.3.3 Inspections All inspection bodies such as the SABS and Provincial authorities will be accredited to ISO 17020 or current equivalent, using harmonised legislation in the form of Technical Regulations published as Regional Standards based on OIML Recommendations.
+seminar 2020 3.1.3.3 Inspections All inspection bodies such as the SABS and Provincial authorities will be accredited to ISO 17020 or current equivalent, using harmonised legislation in the form of Technical Regulations published as Regional Standards based on OIML Recommendations.
 
 An early warning system to alert other countries of nonconforming product or instruments, will be in place.
 
@@ -466,7 +466,7 @@ South Africa on SADC and Africa in 2020 The following can be seen as possible ar
 
 - Legal metrology legislative structures put in place in South Africa could be accepted by other African Union member states.
 
-19 seminar 2020 will support the ideals of NEPAD in South Africa and could be applied by all members of the African Union. SADC will have implemented similar structures to ensure harmonisation of legislation as required by the SADC Trade Protocol.
+seminar 2020 will support the ideals of NEPAD in South Africa and could be applied by all members of the African Union. SADC will have implemented similar structures to ensure harmonisation of legislation as required by the SADC Trade Protocol.
 
 ## 5 Conclusion
 

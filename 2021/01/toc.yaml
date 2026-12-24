@@ -18,7 +18,8 @@ articles:
   slug: recent-developments-in-australian-legal-metrology
   title: Recent developments in Australian legal metrology
   authors:
-  - Shane Coombe and Tian Liang
+  - Shane Coombe
+  - Tian Liang
   lang: en
   section: evolutions
   kind: article
@@ -34,8 +35,7 @@ articles:
   pubid: OIML Bulletin 2021-01-04
   slug: online-55th-ciml-meeting
   title: Online 55th CIML Meeting
-  authors:
-  - Summary report
+  authors: []
   lang: en
   section: update
   kind: news

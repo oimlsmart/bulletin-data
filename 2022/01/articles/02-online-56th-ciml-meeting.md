@@ -3,8 +3,7 @@ pubid: OIML Bulletin 2022-01-05
 issue: 2022/01
 seq: 2
 title: Online 56th CIML Meeting
-authors:
-- Summary report
+authors: []
 lang: en
 section: update
 kind: news

@@ -51,7 +51,9 @@ articles:
   title: Development of an ultrasonic method for measuring the moisture content of
     wood
   authors:
-  - Rusmin Amin, Amoranto Trisnobudi, Deddy Kurniadi
+  - Rusmin Amin
+  - Amoranto Trisnobudi
+  - Deddy Kurniadi
   lang: en
   section: technique
   kind: article
@@ -69,7 +71,8 @@ articles:
   title: Evaluation of the influence of the liquid used in the verification of fuel
     dispensers and their standard calibration
   authors:
-  - Nelson Almeida, Elsa Batista
+  - Nelson Almeida
+  - Elsa Batista
   lang: en
   section: technique
   kind: article
@@ -197,7 +200,7 @@ articles:
   slug: information-concerning-nominations-for-developing-country
   title: Information concerning nominations for Developing Country Awards
   authors:
-  - 'Eberhard Seiler Call for papers: CAFMET 2010'
+  - Eberhard Seiler
   lang: en
   section: null
   kind: article
@@ -211,8 +214,7 @@ articles:
   pubid: OIML Bulletin 2009-04-13
   slug: oiml-certificate-system-certificates-registered
   title: 'OIML Certificate System: Certificates registered'
-  authors:
-  - the BIML, 2009.06-2009.08 List of OIML Issuing Authorities
+  authors: []
   lang: en
   section: null
   kind: news

@@ -4,7 +4,9 @@ issue: 2008/02
 seq: 6
 title: Experience gained from a comparative examination of measuring instrument software
 authors:
-- Tanasko Tasic, Dieter Richter, Ulrich Grottker
+- Tanasko Tasic
+- Dieter Richter
+- Ulrich Grottker
 lang: en
 section: evolutions
 kind: article

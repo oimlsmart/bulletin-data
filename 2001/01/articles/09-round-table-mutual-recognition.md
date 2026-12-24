@@ -4,7 +4,7 @@ issue: 2001/01
 seq: 9
 title: ROUND TABLE, Mutual recognition
 authors:
-- ATTILA SZILVÁSSY
+- Attila Szilvássy
 lang: en
 kind: article
 era: digital-pdf

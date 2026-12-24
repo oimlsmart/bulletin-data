@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-30
-
 ## Introduction
 
 With the exception of the United States and Canada, the member countries of the Interamerican Metrology System (SIM) do not actively participate in the work of the OIML.

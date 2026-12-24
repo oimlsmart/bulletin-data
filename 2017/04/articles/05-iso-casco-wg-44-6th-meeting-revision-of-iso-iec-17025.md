@@ -4,7 +4,8 @@ issue: 2017/04
 seq: 5
 title: 'ISO CASCO WG 44 6th Meeting: Revision of ISO/IEC 17025'
 authors:
-- Kai Stoll-Malke and Paul Dixon
+- Kai Stoll-Malke
+- Paul Dixon
 lang: en
 section: update
 kind: news

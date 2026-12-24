@@ -34,7 +34,7 @@ articles:
   title: '57th CIML Meeting: Summary Report, OIML Awards, Report on the RLMO Round
     Table'
   authors:
-  - BIML and Charles Ehrlich
+  - Charles Ehrlich
   lang: en
   section: null
   kind: news
@@ -68,7 +68,7 @@ articles:
   slug: international-engagement-27th-cgpm-meeting
   title: 'International engagement: 27th CGPM Meeting'
   authors:
-  - Report given by the BIML - Anthony Donnellan
+  - Anthony Donnellan
   lang: en
   section: evolutions
   kind: article
@@ -87,7 +87,8 @@ articles:
   title: 'International engagement: 27th CGPM Meeting - Digital transformation and
     the SI; SI prefixes'
   authors:
-  - Bobjoseph Mathew and Luis Mussio
+  - Bobjoseph Mathew
+  - Luis Mussio
   lang: en
   section: evolutions
   kind: article

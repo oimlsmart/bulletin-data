@@ -4,7 +4,7 @@ issue: 2011/02
 seq: 9
 title: 'Meeting Report: AFRIMETS 2011 Metrology School'
 authors:
-- 'Ian Dunmill Meeting Report: SADCMEL - Brian Beard'
+- Ian Dunmill
 lang: en
 section: update
 kind: news

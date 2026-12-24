@@ -77,8 +77,6 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-31
-
 - Issuing Authority Institut fédéral de métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
 
 For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
@@ -148,8 +146,6 @@ Shekel Electronics Scales, Kibbutz Beit Keshet, IL-15247 M.P. Lower Galilee, Isr
 - Issuing Authority / Autorité de délivrance Dansk Elektronik, Lys & Akustik (DELTA), Denmark R076/2006-DK3-2015.06 Non-automatic weighing instrument - Type: LEXUS:
 
 Houston 7T / Houston 22T / Texas 10M / Texas 10M Pole / Texas 20 M / Texas 20M Pole BCI Ingenieria SAS, Carrera 88Z No. 64D-90, Bodega 23, Bogota D.C., Colombia
-
-35
 
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R076/2006-NL1-2015.26 (MAA) Non-automatic weighing instrument - Type: Resuscitaire Radiant Warmer (RW82, RW82-VHA), Resuscitaire Birthing Room Warmer (WBR82).
 

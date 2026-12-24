@@ -4,8 +4,9 @@ issue: 2010/03
 seq: 2
 title: Calibration of quartz control plates
 authors:
-- high resolution polarimetry - Ana Paula D. Alvarenga, Natacha Cristina E.Pereira,
-  Luiz Vicente G. Tarelho
+- Ana Paula D. Alvarenga
+- Natacha Cristina E. Pereira
+- Luiz Vicente G. Tarelho
 lang: en
 kind: article
 era: digital-pdf

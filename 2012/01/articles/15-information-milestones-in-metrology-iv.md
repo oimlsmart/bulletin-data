@@ -45,7 +45,7 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-47 This fourth edition of the Conference includes four complete programs for the markets of Weighing, Oil & Gas, Traffic and Energy. The specific Legal Metrology program is composed of the legal metrology topics of these four markets.
+This fourth edition of the Conference includes four complete programs for the markets of Weighing, Oil & Gas, Traffic and Energy. The specific Legal Metrology program is composed of the legal metrology topics of these four markets.
 
 Milestones in Metrology IV:
 

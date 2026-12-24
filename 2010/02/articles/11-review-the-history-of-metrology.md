@@ -4,7 +4,7 @@ issue: 2010/02
 seq: 11
 title: 'Review: The history of metrology'
 authors:
-- New book published - Hartmut Apel
+- Hartmut Apel
 lang: en
 section: update
 kind: news

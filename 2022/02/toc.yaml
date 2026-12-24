@@ -19,8 +19,14 @@ articles:
   title: Measurement comparison between the national road vehicle speed standards
     of Germany, Austria and Switzerland
   authors:
-  - T. Beckmann, W. Siemann, F. Märtens, R. Wynands, E. Chatagny, S. Farron, D. Sprecher,
-    F. Assi
+  - T. Beckmann
+  - W. Siemann
+  - F. Märtens
+  - R. Wynands
+  - E. Chatagny
+  - S. Farron
+  - D. Sprecher
+  - F. Assi
   lang: en
   section: technique
   kind: article
@@ -37,7 +43,8 @@ articles:
   slug: validation-of-the-metas-reference-speed-meter-using-a-gps
   title: Validation of the METAS reference speed meter using a GPS-based speed sensor
   authors:
-  - Daniel Sprecher, Eric Chatagny
+  - Daniel Sprecher
+  - Eric Chatagny
   lang: en
   section: technique
   kind: article
@@ -54,7 +61,8 @@ articles:
   slug: autonomous-driving-overview-and-challenges
   title: Autonomous driving − Overview and challenges
   authors:
-  - Stefan Kothe, Sascha Meyne
+  - Stefan Kothe
+  - Sascha Meyne
   lang: en
   section: technique
   kind: article
@@ -71,7 +79,8 @@ articles:
   slug: revision-of-oiml-r-126-evidential-breath-analysers
   title: Revision of OIML R 126 Evidential Breath Analysers − Achievements and application
   authors:
-  - Regina Kluess and Laetitia Delette
+  - Regina Kluess
+  - Laetitia Delette
   lang: en
   section: technique
   kind: article
@@ -154,7 +163,8 @@ articles:
   slug: the-implementation-of-the-oiml-cs-in-p-r-china
   title: The implementation of the OIML-CS in P.R. China
   authors:
-  - Cai Changqing, Li Xiaomeng
+  - Cai Changqing
+  - Li Xiaomeng
   lang: en
   section: update
   kind: news

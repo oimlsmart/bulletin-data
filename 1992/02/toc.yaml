@@ -19,8 +19,8 @@ articles:
   title: ALLEMAGNE - Development and tasks of PTB, by H.G. GILLAR and M. KOCHSIEK
     3
   authors:
-  - H.G. GILLAR
-  - M. KOCHSIEK
+  - H.G. Gillar
+  - M. Kochsiek
   lang: en
   section: null
   kind: article
@@ -38,7 +38,7 @@ articles:
   title: CHINE - Development of the capacitance type electronic crane scale, by XU
     PINGJUN
   authors:
-  - XU PINGJUN
+  - Xu Pingjun
   lang: en
   section: null
   kind: article
@@ -56,7 +56,7 @@ articles:
   title: CHINE - A survey of the progress in In-motion rail-weighbridges, by WANG
     JINGLIN
   authors:
-  - WANG JINGLIN
+  - Wang Jinglin
   lang: en
   section: null
   kind: article
@@ -74,8 +74,8 @@ articles:
   title: INDE - Adjustment of standard weights (Ni-Cr alloy) by electrode position
     of rhodium, by M.L. DAS and S.V. GUPTA
   authors:
-  - M.L. DAS
-  - S.V. GUPTA
+  - M.L. das
+  - S.V. Gupta
   lang: en
   section: null
   kind: article
@@ -93,7 +93,7 @@ articles:
   title: WECC - International inter-laboratory comparisons - a tool for gaining mutual
     confidence in calibration and test results, by K. BRINKMANN
   authors:
-  - K. BRINKMANN
+  - K. Brinkmann
   lang: en
   section: null
   kind: article
@@ -110,7 +110,7 @@ articles:
   slug: biml-a-standardized-gravity-formula-by-a-thulin
   title: BIML - A "standardized" gravity formula, by A. THULIN
   authors:
-  - A. THULIN
+  - A. Thulin
   lang: en
   section: null
   kind: article
@@ -127,7 +127,7 @@ articles:
   slug: a-short-history-of-western-european-metrology
   title: A short history of Western European Metrology Organizations, by Paul DEAN
   authors:
-  - Paul DEAN
+  - Paul Dean
   lang: en
   section: null
   kind: article

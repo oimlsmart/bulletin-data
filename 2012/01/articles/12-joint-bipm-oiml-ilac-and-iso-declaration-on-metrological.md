@@ -77,7 +77,6 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
-41
 BUREAU ORGANISATION INTERNATIONAL INTERNATIONAL
 INTERNATIONAL DES INTERNATIONALE DE LABORATORY ORGANIZATION FOR
 POIDS ET MESURES METROLOGIE LEGALE ACCREDITATION STANDARDIZATION
@@ -102,7 +101,6 @@ Metrological Traceability
 
 ![](../figures/fig-p042-04.png)
 
-42
 JOINT BIPM, OIML, ILAC and ISO DECLARATION ON METROLOGICAL TRACEABILITY
 1. Background
 The International Bureau of Weights and Measures (BIPM), the International Organization of Legal Metrology (OIML), the
@@ -152,7 +150,6 @@ recognized standards, usually ISO/IEC 17025 and ISO Guide 34 for the production 
 procedures and provides its Members with guidance with respect to their national legislation, including that measurements
 used for trade and regulatory purposes should be made using standards legally traceable to the SI2. It has developed a world1 http://www.bipm.org/cc/CIPM/Allowed/95/BIPM_ILAC_OIML_300106.pdf 2 In the case that this is not possible, or not yet possible, to other internationally agreed references
 
-43
 wide technical infrastructure that provides its Members with metrological guidelines for the alignment of national
 requirements concerning the manufacture and use of regulated measuring instruments. This infrastructure supports the legal
 traceability of measurements used in regulated activities such as trade, health care, monitoring the environment, etc. OIML

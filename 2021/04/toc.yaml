@@ -18,7 +18,8 @@ articles:
   slug: influential-factors-on-the-calibration-accuracy-of
   title: Influential factors on the calibration accuracy of ventilators
   authors:
-  - Jie Sun, Xiang Ding
+  - Jie Sun
+  - Xiang Ding
   lang: en
   section: technique
   kind: article
@@ -86,7 +87,7 @@ articles:
   title: Determining the measurement uncertainty of hospital and healthcare centre
     weighing systems
   authors:
-  - A study survey in Ruvuma - Henry Geoffrey Maeda
+  - Henry Geoffrey Maeda
   lang: en
   section: technique
   kind: article
@@ -121,7 +122,9 @@ articles:
   title: China’s Good Practices in Legal Metrology in Conformity with International
     Regulations
   authors:
-  - WANG Can1, ZHENG Huaxin, GAO Wei
+  - Wang Can
+  - Zheng Huaxin
+  - Gao Wei
   lang: en
   section: evolutions
   kind: article

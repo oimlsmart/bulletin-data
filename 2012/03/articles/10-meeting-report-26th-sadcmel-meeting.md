@@ -95,8 +95,6 @@ series_continuation: false
 
 **Brian Beard**
 
-30
-
 ## 1 General
 
 The 26th SADCMEL annual meeting was held in Lilongwe, Malawi on 20 March 2012. It was attended by 13 of the 14 member states of the Southern African Development Community (SADC), two associate members and several observers including representatives of the BIML and PTB. The meeting was preceded by a technical committee meeting dealing with requirements for prepackages.

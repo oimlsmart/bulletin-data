@@ -5,7 +5,7 @@ seq: 14
 title: AFRICAN REGIONAL WORKSHOP, Checking the net content in prepackages Tunis, Tunisia,
   29 October – 2 November 2001
 authors:
-- GHAÏET-EL-MOUNA ANNABI, Ministry of Commerce
+- Ghaïet-el-Mouna Annabi
 lang: en
 kind: article
 era: digital-pdf

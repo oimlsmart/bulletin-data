@@ -4,7 +4,8 @@ issue: 2019/03
 seq: 11
 title: OIML-APLMF Seminar on the OIML-CS - P.R. China
 authors:
-- Paul Dixon and Phil Sorrell
+- Paul Dixon
+- Phil Sorrell
 lang: en
 section: update
 kind: news

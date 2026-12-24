@@ -4,7 +4,7 @@ issue: 2001/04
 seq: 7
 title: 51st General Assembly Bratislava (Slovak Republic) 25 May 2001
 authors:
-- MICHEL TURPAIN
+- Michel Turpain
 lang: en
 kind: article
 era: digital-pdf

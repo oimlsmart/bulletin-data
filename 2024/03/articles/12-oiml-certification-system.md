@@ -3,8 +3,7 @@ pubid: 2024-03
 issue: 2024/03
 seq: 12
 title: OIML Certification System (OIML-CS)
-authors:
-- BIML
+authors: []
 lang: en
 kind: article
 era: fully-digital

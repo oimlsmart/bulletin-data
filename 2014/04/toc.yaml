@@ -34,7 +34,8 @@ articles:
   title: The application of “In-Service Testing” of domestic type gas and electricity
     meters in the UK
   authors:
-  - Leighton Burgess and David Moorhouse
+  - Leighton Burgess
+  - David Moorhouse
   lang: en
   section: null
   kind: article
@@ -126,7 +127,8 @@ articles:
   slug: towards-an-electronic-vocabulary-for-legal-metrology
   title: Towards an electronic vocabulary for legal metrology
   authors:
-  - Jerzy Borzyminski and Willem Kool
+  - Jerzy Borzyminski
+  - Willem Kool
   lang: en
   section: null
   kind: article
@@ -142,7 +144,8 @@ articles:
   title: Harmonization of OIML R 49, ISO 4064 and CEN EN 14154 (Water meters) standards
     and its impacts
   authors:
-  - Morayo Awosola and Michael Reader-Harris
+  - Morayo Awosola
+  - Michael Reader-Harris
   lang: en
   section: null
   kind: article
@@ -205,8 +208,7 @@ articles:
   slug: sixth-oiml-award-for-excellent-contributions-from-developing
   title: Sixth OIML Award for Excellent contributions from Developing Countries to
     legal metrology New Members, Committee Drafts received
-  authors:
-  - the BIML
+  authors: []
   lang: en
   section: null
   kind: article
@@ -269,7 +271,8 @@ articles:
   title: Technology for totalizing weighing instruments used for receiving and shipping
     loose bulk products
   authors:
-  - Wolfgang Euler and Werner Braun
+  - Wolfgang Euler
+  - Werner Braun
   lang: en
   section: evolutions
   kind: article
@@ -368,8 +371,7 @@ articles:
   pubid: OIML Bulletin 2014-04-23
   slug: new-members-committee-drafts-received
   title: New Members, Committee Drafts received
-  authors:
-  - the BIML
+  authors: []
   lang: en
   section: update
   kind: news

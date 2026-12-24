@@ -4,7 +4,7 @@ issue: 2001/01
 seq: 16
 title: OIML MEETING REPORT TC 8/SC 5, Paris, 9–10 November 2000
 authors:
-- JIM WILLIAMSON
+- Jim Williamson
 lang: en
 kind: article
 era: digital-pdf

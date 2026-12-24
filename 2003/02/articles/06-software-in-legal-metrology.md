@@ -4,7 +4,8 @@ issue: 2003/02
 seq: 6
 title: Software in legal metrology
 authors:
-- Ulrich Grottker &amp; Roman Schwartz
+- Ulrich Grottker
+- Roman Schwartz
 lang: en
 section: evolutions
 kind: article

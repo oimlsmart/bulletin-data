@@ -4,7 +4,8 @@ issue: 2004/01
 seq: 5
 title: The relationship between calibration, verification and metrological confirmation
 authors:
-- Dai Runsheng and Han Jianping
+- Dai Runsheng
+- Han Jianping
 lang: en
 kind: article
 era: digital-pdf

@@ -5,7 +5,8 @@ seq: 4
 title: Reasons for, concerns about and prospects of the new International System of
   Units (SI)
 authors:
-- Ysabel Reyes-Ponce and Alejandra Regla Hernández-Leonard
+- Ysabel Reyes-Ponce
+- Alejandra Regla Hernández-Leonard
 lang: en
 section: evolutions
 kind: article

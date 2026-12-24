@@ -18,7 +18,8 @@ articles:
   slug: verification-vehicle-for-the-verification-of-truck-scales
   title: VERIFICATION Vehicle for the verification of truck scales
   authors:
-  - WOLFHARD GÖGGE and DETLEF SCHEIDT,
+  - Wolfhard Gögge
+  - Detlef Scheidt
   lang: en
   section: null
   kind: article
@@ -56,7 +57,7 @@ articles:
   slug: training-accreditation-of-training-in-legal-metrology
   title: TRAINING Accreditation of training in legal metrology
   authors:
-  - KERRY MARSTON, Regional Training Coordinator
+  - Kerry Marston
   lang: en
   section: null
   kind: article
@@ -77,7 +78,7 @@ articles:
   title: SANCTIONS Penalties for offences committed under legal metrology regulations
     in Germany
   authors:
-  - FRIEDRICH HOLLINGER
+  - Friedrich Hollinger
   lang: en
   section: null
   kind: article
@@ -97,7 +98,8 @@ articles:
   title: SOFTWARE WELMEC activities towards harmonized software requirements and software
     examination for measuring instruments under legal control
   authors:
-  - ROMAN SCHWARTZ and ULRICH GROTTKER
+  - Roman Schwartz
+  - Ulrich Grottker
   lang: en
   section: null
   kind: article
@@ -117,7 +119,7 @@ articles:
   title: 100 YEARS OF THE VNIIMS, Main Russian State Metrology Service, Scientific
     Center commemorates centenary
   authors:
-  - ALEXANDR ASTASHENKOV, Director of VNIIMS (Gosstandart of Russia)
+  - Alexandr Astashenkov
   lang: en
   section: null
   kind: article
@@ -136,7 +138,7 @@ articles:
   slug: information-on-the-tunisian-law-relating-to-legal-metrology
   title: Information on the Tunisian Law relating to legal metrology
   authors:
-  - GHAÏET-EL-MOUNA ANNABI
+  - Ghaïet-el-Mouna Annabi
   lang: en
   section: null
   kind: article
@@ -155,8 +157,7 @@ articles:
   slug: revision-of-oiml-d-11-1994-status-of-revision-and-comments
   title: REVISION OF OIML D 11 (1994), Status of revision, and comments on changes
     in the numbering of IEC Publications - GEP ENGLER, OIML Contact Person, NMi (Netherlands)
-  authors:
-  - OIML TC 5/SC 1 Secretary
+  authors: []
   lang: en
   section: null
   kind: article

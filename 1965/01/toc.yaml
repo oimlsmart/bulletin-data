@@ -103,7 +103,7 @@ articles:
   slug: les-debuts-de-la-legislation-metrologique-en-pologne
   title: Les débuts de la législation métrologique en Pologne
   authors:
-  - J, JASNORZEWSKI
+  - J. Jasnorzewski
   lang: fr
   section: null
   kind: article
@@ -118,8 +118,7 @@ articles:
   pubid: OIML Bulletin 1965-01-07
   slug: metrologie-et-normalisation
   title: Métrologie et normalisation
-  authors:
-  - M
+  authors: []
   lang: fr
   section: null
   kind: article

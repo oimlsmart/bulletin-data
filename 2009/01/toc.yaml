@@ -52,7 +52,8 @@ articles:
   title: Traceability of the mass concentration of exhaled breath alcohol measurements
     and associated uncertainty evaluation in Romania
   authors:
-  - Mirela Adelaida Anghel and Mirella Buzoianu
+  - Mirela Adelaida Anghel
+  - Mirella Buzoianu
   lang: en
   section: technique
   kind: article
@@ -165,7 +166,7 @@ articles:
   slug: meeting-of-oiml-tc-6
   title: Meeting of OIML TC 6
   authors:
-  - Report - Willem Kool
+  - Willem Kool
   lang: en
   section: update
   kind: news
@@ -183,7 +184,7 @@ articles:
   slug: joint-ilac-iaf-general-assembly
   title: Joint ILAC/IAF General Assembly
   authors:
-  - Report - Régine Gaucher
+  - Régine Gaucher
   lang: en
   section: update
   kind: news
@@ -200,7 +201,7 @@ articles:
   slug: 24th-iso-casco-plenary-meeting
   title: 24th ISO/CASCO Plenary Meeting
   authors:
-  - Report - Régine Gaucher
+  - Régine Gaucher
   lang: en
   section: null
   kind: article

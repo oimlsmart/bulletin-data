@@ -4,7 +4,9 @@ issue: 2018/04
 seq: 2
 title: Information technology in legal metrology activities in Brazil
 authors:
-- Alexandre Soratto, D.Sc., Bruno A. Rodrigues Filho, D.Sc. and Léssio L. Nunes
+- Alexandre Soratto
+- Bruno A. Rodrigues Filho
+- Léssio L. Nunes
 lang: en
 section: evolutions
 kind: article

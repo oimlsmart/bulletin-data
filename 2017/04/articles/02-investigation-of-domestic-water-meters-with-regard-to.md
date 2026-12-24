@@ -5,7 +5,9 @@ seq: 2
 title: Investigation of domestic water meters with regard to their measuring stability
   during installation in communal water supply networks
 authors:
-- Gudrun Wendt, Henning Schonlau, Thilo Oldörp
+- Gudrun Wendt
+- Henning Schonlau
+- Thilo Oldörp
 lang: en
 section: technique
 kind: article

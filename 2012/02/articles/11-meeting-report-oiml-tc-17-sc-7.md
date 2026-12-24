@@ -16,8 +16,6 @@ series_continuation: false
 
 **Luis Mussio**
 
-39
-
 ## Introduction
 
 A meeting of OIML Project Group TC 17/SC 7/p1 was held in Paris on 14 February 2012, attended by a small number of P-members. The main purpose was to explain to those SC members that had voted “no” to the most recent draft of OIML R 126 Evidential breath analyzers why their comments could not be taken into account, and the procedure to be followed in this case. Those attending were France, Ireland, Netherlands and Poland. Although unable to be present in Paris, NMI Australia participated in the meeting through videoconference. Agenda Welcome addresses Introduction of participants General information Adoption of the agenda Introductory remarks by the BIML Discussion and conclusions Background The revision of R 126 has been ongoing since 2003. The timeline for this revision and the different actions taken are as below:

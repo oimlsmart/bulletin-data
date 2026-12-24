@@ -4,7 +4,7 @@ issue: 2002/02
 seq: 14
 title: MEETING REPORT Presidential Council, 25–26 February 2002 (BIML)
 authors:
-- JEAN-FRANÇOIS MAGAÑA
+- Jean-François Magaña
 lang: en
 kind: article
 era: digital-pdf

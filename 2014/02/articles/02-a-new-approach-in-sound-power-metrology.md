@@ -62,7 +62,7 @@ Machinery Directive The Machinery Directive supports the free movement of goods 
 
 Energy Labelling Directive The Energy Labelling Directive establishes a framework for the harmonization of national measures on end-user SOUND POWER A new approach in sound power metrology VOLKER WITTSTOCK PTB, Braunschweig, Germany 9
 
-10 from the mean sound pressure level under the assumption of a free field [4] or of an essentially free field [5], [6];
+from the mean sound pressure level under the assumption of a free field [4] or of an essentially free field [5], [6];
 
 in another approach, the sound pressure level is used to approximate the energy density in a diffuse field [7] or in a nearly diffuse field [8]. Integrating the energy density over the room volume then gives the sound power level;
 
@@ -80,7 +80,7 @@ There are various standardized measurement procedures for the determination of s
 
 ![](../figures/fig-p011-01.png)
 
-11 the mean of about 2 dB between both methods. But it cannot be decided today which of the methods is more appropriate. The results come from a European project [16], [17] where the sound power levels of five machines were each measured by about 8 different teams. It has to be noted here that the machines remained at the same place since they were quite large. So, the outer sound field remained constant during these measurements.
+the mean of about 2 dB between both methods. But it cannot be decided today which of the methods is more appropriate. The results come from a European project [16], [17] where the sound power levels of five machines were each measured by about 8 different teams. It has to be noted here that the machines remained at the same place since they were quite large. So, the outer sound field remained constant during these measurements.
 
 This reduces possible deviations within the results obtained according to one method but also influences the offset between both methods.
 
@@ -115,8 +115,6 @@ The technical implementation will consist of an embedded piston which will be dr
 A further main objective of this JRP is to develop a system for the dissemination of the unit watt. Therefore, the primary source will be installed in existing hemianechoic and reverberation rooms. The vibration velocity and its phase will be measured, which are used to determine the sound power level of the primary source LW,PS by eq. (1). Then, the sound pressure level Lp,PS averaged over an enveloping surface (hemi free field) or over the room volume (diffuse field) will be measured. Finally, the primary source will be substituted by a transfer standard and the sound pressure level Lp,TS induced by this secondary source will be measured with the same measurement equipment and at the same positions as for the primary source. The sound power level of the transfer standard then simply is:
 
 LW,TS = LW,PS + Lp,TS – Lp,PS (2) The Editors of the OIML Bulletin are grateful to the Physikalisch-Technische Bundesanstalt (PTB) which, as employer of the Author and holder of the copyright for this paper, has granted the OIML the non-exclusive, royalty-free licence to publish and make the article publicly available both in the OIML Bulletin and on the OIML website and which has also certified that no other rights have been granted which could conflict with the right hereby granted to the OIML.
-
-13
 
 Establishing traceability for the quantity sound power. Proceedings of Internoise 2013 on CDROM, Innsbruck, September 2013
 

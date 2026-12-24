@@ -5,7 +5,7 @@ seq: 5
 title: 2018 Renewal of the Joint BIPM, OIML, ILAC, and ISO Declaration on Metrological
   Traceability
 authors:
-- DO INMETRO NOS ESTADOS
+- do Inmetro Nos Estados
 lang: en
 section: update
 kind: news

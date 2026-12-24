@@ -34,7 +34,12 @@ articles:
   title: First approach towards a global reference value for natural gas flow measurement
     at high pressure
   authors:
-  - D. Dopheide, B. Mickan, R. Kramer, H.-J. Hotze, M. van der Beek, G. Blom
+  - D. Dopheide
+  - B. Mickan
+  - R. Kramer
+  - H.-J. Hotze
+  - M. van der Beek
+  - G. Blom
   lang: en
   section: null
   kind: article
@@ -138,7 +143,8 @@ articles:
   title: Proficiency testing of laboratories performing verification of measuring
     instruments
   authors:
-  - Edi Kulderknup and Rein Laaneots
+  - Edi Kulderknup
+  - Rein Laaneots
   lang: en
   section: evolutions
   kind: article
@@ -228,7 +234,10 @@ articles:
   slug: ptb-training-courses-for-experts-from-coomet-member
   title: PTB Training courses for experts from COOMET Member Countries
   authors:
-  - Apel, K. Herrmann, W. Sabuga and H-D. Velfe BIPM, OIML
+  - H. Apel
+  - K. Herrmann
+  - W. Sabuga
+  - H.-D. Velfe
   lang: en
   section: update
   kind: news

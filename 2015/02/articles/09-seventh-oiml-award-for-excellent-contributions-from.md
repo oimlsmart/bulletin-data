@@ -4,8 +4,7 @@ issue: 2015/02
 seq: 9
 title: Seventh OIML Award for Excellent Contributions from Developing Countries to
   Legal Metrology New Member, Committee Draft received
-authors:
-- the BIML
+authors: []
 lang: en
 section: update
 kind: news

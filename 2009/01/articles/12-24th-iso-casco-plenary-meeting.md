@@ -4,7 +4,7 @@ issue: 2009/01
 seq: 12
 title: 24th ISO/CASCO Plenary Meeting
 authors:
-- Report - Régine Gaucher
+- Régine Gaucher
 lang: en
 kind: article
 era: digital-pdf

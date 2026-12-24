@@ -35,7 +35,7 @@ articles:
   slug: world-metrology-day-2019-in-p-r-china
   title: World Metrology Day 2019 in P.R. China
   authors:
-  - GUO Su
+  - Guo Su
   lang: en
   section: update
   kind: news
@@ -105,7 +105,8 @@ articles:
   slug: oiml-tc-8-sc-3-p-4-meeting-on-oiml-r-117
   title: OIML TC 8/SC 3/p 4 meeting on OIML R 117
   authors:
-  - Ralph Richter and Luis Mussio
+  - Ralph Richter
+  - Luis Mussio
   lang: en
   section: update
   kind: news
@@ -191,7 +192,8 @@ articles:
   slug: oiml-aplmf-seminar-on-the-oiml-cs-p-r-china
   title: OIML-APLMF Seminar on the OIML-CS - P.R. China
   authors:
-  - Paul Dixon and Phil Sorrell
+  - Paul Dixon
+  - Phil Sorrell
   lang: en
   section: update
   kind: news
@@ -208,7 +210,7 @@ articles:
   slug: iii-international-congress-on-legal-metrology
   title: III International Congress on legal metrology
   authors:
-  - Bogota - Ian Dunmill
+  - Ian Dunmill
   lang: en
   section: update
   kind: news

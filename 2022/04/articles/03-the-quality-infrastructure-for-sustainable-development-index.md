@@ -6,7 +6,8 @@ title: The Quality Infrastructure for Sustainable Development Index – A standa
   tool for measuring and tracking the performance of national QI in achieving the
   SDGs
 authors:
-- William Becker, Juan Pablo Davila Sanchez
+- William Becker
+- Juan Pablo Davila Sanchez
 lang: en
 section: evolutions
 kind: article

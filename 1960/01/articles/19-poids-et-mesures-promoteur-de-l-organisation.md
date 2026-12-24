@@ -5,7 +5,7 @@ seq: 19
 title: Poids et Mesures, promoteur de l'Organisation internationale de Métrologie
   légale
 authors:
-- M. JACOB (Belgique)
+- M. Jacob
 lang: fr
 section: informations
 kind: news

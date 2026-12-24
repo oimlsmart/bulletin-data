@@ -4,8 +4,8 @@ issue: 2024/03
 seq: 1
 title: Editorial
 authors:
-- Dr Mike Nelson
-- Dr Charles D. Ehrlich
+- Mike Nelson
+- Charles D. Ehrlich
 lang: en
 kind: article
 era: fully-digital
