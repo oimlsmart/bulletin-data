@@ -47,6 +47,16 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
+Dr. Igor Kovsˇ e is Senior Advisor in the Legal Metrology Department of MIRS. His work includes national and harmonized legislation procedures for gas and heat meters, measuring systems for liquids other than water and calibration of fixed storage tanks.
+
+![](../figures/fig-p028-01.png)
+
+![](../figures/fig-p028-02.png)
+
+## References
+
+[2] Metrology Act (Law on Metrology) (O. J. of the Republic of Slovenia, no. 1/95)
+
 INFRASTRUCTURES Slovenian experiences in establishing a modern system of legal metrology NATASˇ A MEJAK VUKOVICˇ AND DR. IGOR KOVSˇ E Metrology Institute of the Republic of Slovenia (MIRS) Ljubljana, Slovenia
 
 ## 1 Introduction
@@ -153,33 +163,13 @@ In the event that any irregularities are brought to evidence, the authorized off
 
 The number of irregularities appears to be rather high but the fact that inspection activities are concentrated around a small number of more frequent offenders should be taken into account.
 
+Over the past 18 years, the Slovenian system of legal metrology has gone through very significant develop-
+
 For the training of the designated bodies, MIRS organizes an annual meeting at the end of the year, presenting the main activities and results related to verifications over the past year. The proposed plan of activities for the next year is discussed as well. For each field of verification activities separate meetings or seminars are organized by MIRS or by MIRS and other relevant expert institutions especially in the areas where MIRS only has a coordinating role (and no adequate laboratory facilities).
 
 ## 5 Harmonization in the EU –
 
 NAWI, Welmec and the MID In 1999 Slovenia became an Associate Member of WELMEC (European Cooperation in Legal Metrology) which enabled MIRS to participate in its activities. One of the main objectives of WELMEC is to assist its members in the harmonized implementation and to a certain degree depend on the number of verifications. Figure 1 illustrates the change in the number of verifications since the adoption of the system of designated bodies in 2002.
-
-ments which have resulted in setting up a modern system that is well suited to an EU Member State.
-
-MIRS (then called SMIS) was established after Slovenia became independent, with the inclusion of all available resources in the country in order to build up an adequate (legal) metrology system within the framework of given financial resources. Because of all these requirements and restrictions, a distributed system appeared to be the only viable solution.
-
-The work was organized under MIRS as an umbrella institution responsible for the entire national metrology system. Any institution demonstrating adequate competence - and above all a genuine interest in metrology work - was included. Legal metrology activities in MIRS, either performed within MIRS or distributed, proved to benefit from being accredited. Another important feature is that MIRS also maintains and coordinates the area of national measurement standards, therefore facilitating the calibration requirements for legal metrology as well.
-
-In conclusion, it can be stated that over the last 18 years the Slovenian legal metrology system has undergone a considerable transition from an over-regulated legal metrology system to a modern system in line with EU legislation in terms of metrology related directives, accreditation policy, notification procedures and market surveillance.
-
-In addition, active participation in WELMEC is of utmost importance for the proper implementation and full harmonization of legal metrology directives.
-
-Participation in WELMEC and OIML activities is based on a clear identification and prioritization of national needs.
-
-## References
-
-[1] Ivan Skubic, Natasˇ a Mejak Vukovicˇ : Legal Metrology developments in Slovenia – from transition towards complete EU harmonization, 18th Metrology Symposium 2001, Cavtat, Croatia
-
-[2] Metrology Act (Law on Metrology) (O. J. of the Republic of Slovenia, no. 1/95)
-
-[3] OIML D 1, Elements for a Law on Metrology, edition 2004(E), available for download at http://www.oiml.org/publications/D/D001-e04.pdf
-
-[4] Janko Drnovsˇ ek, Bogdan Topicˇ (1998): Metrology Infrastructure in Slovenia – Establishing and Organization of Adapted Metrological Infrastructure in a Small Country with Important Industrial Production. PTB seminar “The Role of Metrology in Economic and Social Development”, Braunschweig, Germany enforcement of metrology regulations. In this respect, WELMEC offered the needed expertise to MIRS in the process of Slovenia’s accession to the European Union. Through participation in WELMEC, the Slovenian experts were able to take part in joint activities including the preparation of guidelines, technical visits, exchange of information, intercomparisons, etc. which all resulted in the confidence in and acceptance of the Slovenian (legal) metrology system by other WELMEC and EU members. In particular, proficiency testing by laboratory intercomparisons has been conducted intensively in Slovenia, not only in the area of calibration laboratories, but in the legal metrology area as well. In this respect, Slovenia is a good example in the entire region of South East Europe, where it stimulated and conducted a number of laboratory intercomparisons, all related to the implementation of European legislation [8].
 
 In 2004, when Slovenia became an EU Member, MIRS started to operate as a notified body for nonautomatic weighing instruments (NAWI). Since the EU Measuring Instruments Directive (MID) came into full operation, WELMEC has issued several Guides [9] dealing with:
 
@@ -193,11 +183,23 @@ Participation in WELMEC gave MIRS the necessary means to achieve the required ex
 
 ## 6 Conclusion
 
-Over the past 18 years, the Slovenian system of legal metrology has gone through very significant develop-
+ments which have resulted in setting up a modern system that is well suited to an EU Member State.
 
-[8] Janko Drnovsˇ ek: 1st International Symposium RMO 2008, Regional Metrology Organizations “Metrology, testing, and accreditation - breaking the trading barriers”, Dubrovnik - Cavtat, Croatia, November 12-15, 2008. Regional co-operation in proficiency testing. Zagreb; Metrology Consulting, Nov. 12, 2008
+MIRS (then called SMIS) was established after Slovenia became independent, with the inclusion of all available resources in the country in order to build up an adequate (legal) metrology system within the framework of given financial resources. Because of all these requirements and restrictions, a distributed system appeared to be the only viable solution.
 
-[9] WELMEC Guides available for download at http://www.welmec.org/pubs.asp
+The work was organized under MIRS as an umbrella institution responsible for the entire national metrology system. Any institution demonstrating adequate competence - and above all a genuine interest in metrology work - was included. Legal metrology activities in MIRS, either performed within MIRS or distributed, proved to benefit from being accredited. Another important feature is that MIRS also maintains and coordinates the area of national measurement standards, therefore facilitating the calibration requirements for legal metrology as well.
+
+In conclusion, it can be stated that over the last 18 years the Slovenian legal metrology system has undergone a considerable transition from an over-regulated legal metrology system to a modern system in line with EU legislation in terms of metrology related directives, accreditation policy, notification procedures and market surveillance.
+
+In addition, active participation in WELMEC is of utmost importance for the proper implementation and full harmonization of legal metrology directives.
+
+Participation in WELMEC and OIML activities is based on a clear identification and prioritization of national needs.
+
+[1] Ivan Skubic, Natasˇ a Mejak Vukovicˇ : Legal Metrology developments in Slovenia – from transition towards complete EU harmonization, 18th Metrology Symposium 2001, Cavtat, Croatia
+
+[3] OIML D 1, Elements for a Law on Metrology, edition 2004(E), available for download at http://www.oiml.org/publications/D/D001-e04.pdf
+
+[4] Janko Drnovsˇ ek, Bogdan Topicˇ (1998): Metrology Infrastructure in Slovenia – Establishing and Organization of Adapted Metrological Infrastructure in a Small Country with Important Industrial Production. PTB seminar “The Role of Metrology in Economic and Social Development”, Braunschweig, Germany enforcement of metrology regulations. In this respect, WELMEC offered the needed expertise to MIRS in the process of Slovenia’s accession to the European Union. Through participation in WELMEC, the Slovenian experts were able to take part in joint activities including the preparation of guidelines, technical visits, exchange of information, intercomparisons, etc. which all resulted in the confidence in and acceptance of the Slovenian (legal) metrology system by other WELMEC and EU members. In particular, proficiency testing by laboratory intercomparisons has been conducted intensively in Slovenia, not only in the area of calibration laboratories, but in the legal metrology area as well. In this respect, Slovenia is a good example in the entire region of South East Europe, where it stimulated and conducted a number of laboratory intercomparisons, all related to the implementation of European legislation [8].
 
 [5] Rules on the requirements for designation, the designation procedure, the assignments and the method of supervising the designated entities operating in the metrology field (O. J. of the Republic of Slovenia, no. 131/04)
 
@@ -205,8 +207,6 @@ Over the past 18 years, the Slovenian system of legal metrology has gone through
 
 [7] Regulation (EC) No 764/2008 of the European Parliament and of the Council, (O. J. EU, L218/21, 13.8.2008) available for download at http://eurlex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2 008:218:0021:0029:EN:PDF About the Authors Natasˇ a Mejak Vukovicˇ is the Head of the Legal Metrology Department at the Metrology Institute of Slovenia (MIRS). She is also the Chairperson of WELMEC, the European Cooperation in Legal Metrology.
 
-Dr. Igor Kovsˇ e is Senior Advisor in the Legal Metrology Department of MIRS. His work includes national and harmonized legislation procedures for gas and heat meters, measuring systems for liquids other than water and calibration of fixed storage tanks.
+[8] Janko Drnovsˇ ek: 1st International Symposium RMO 2008, Regional Metrology Organizations “Metrology, testing, and accreditation - breaking the trading barriers”, Dubrovnik - Cavtat, Croatia, November 12-15, 2008. Regional co-operation in proficiency testing. Zagreb; Metrology Consulting, Nov. 12, 2008
 
-![](../figures/fig-p028-01.png)
-
-![](../figures/fig-p028-02.png)
+[9] WELMEC Guides available for download at http://www.welmec.org/pubs.asp

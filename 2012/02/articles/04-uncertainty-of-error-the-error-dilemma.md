@@ -68,9 +68,11 @@ CONCEPTS IN METROLOGY Uncertainty of error:
 
 Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y
 
-## Abstract
-
 ‘Measurement error’ 2 has historically been defined in the metrology community as a difference of ‘values’, usually as a difference between a ‘measured value’ and a ‘reference value.’ The reference value is sometimes considered to be a ‘true value’, which is unknowable, and so the ‘measurement error’ is then unknowable.
+
+Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y
+
+## Abstract
 
 However, in some cases the reference value is considered to be a value assigned to a measurement standard (e.g., a ‘conventional value’), which can be known. In this case, ‘measurement error’ is regarded as being knowable and measurable (for example, the ‘error of indication of a measuring system’). The characteristic of being “measurable” requires that there be a corresponding ‘quantity’ that can be measured. When measurement error is considered to be measurable, it must then be regarded as a ‘quantity’ (and not as a ‘quantity value’). Although the concepts of ‘quantity’ and ‘quantity value’ are related, they are distinct concepts, and from a terminological perspective the same term (“error”) cannot be used for both concepts. This paper addresses the dilemma of how best to regard ‘measurement error’ and associated concepts: as quantity values or as quantities. This distinction has important implications when considering the concept of ‘uncertainty of error’, which arises when error is considered to be measurable.
 
@@ -150,6 +152,24 @@ Note that the horizontal axis in Fig. 3 is now changed from that in Figs. 1 and 
 
 Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y ‘true value’ of the error of indication. As for any measurand, a PDF can be constructed giving the probability density that a ‘true value of the error of indication’ (the measurand in this case) lies within an infinitesimal region around a particular possible ‘true value of the error of indication’. Such a PDF is illustrated in Fig. 3, along with the associated standard measurement uncertainty (uEI ). This PDF (PDF3) is obtained by combining (sometimes called convoluting) the two PDFs in Fig. 2 [10]. Note that uEI is the ‘measurement uncertainty’ of the ‘error of indication’, which explicitly demonstrates the interdependence of the concepts ‘measurement uncertainty’ and ‘error’ in a verification scenario. Most notably, when error is treated in this way as a quantity, it makes sense to talk about both its measured value and the measurement uncertainty associated with that measured value. When a measuring instrument is being verified, the ‘error of indication’ is a known ‘measured error’. When this measuring instrument is subsequently used to perform a measurement, the resulting ‘error’ is an unknown ‘measurement error’. This demonstrates the complexity of use of the term “error”.
 
+### 2.2.2 Manufacture of machined parts
+
+(manufacturing error) Another example of “knowable” ‘error’, while clearly not an example of “knowable” ‘measurement error’ (in the sense of a measurement error being the result of an imperfect measurement), found in metrology is the ‘manufacturing error’ associated with a machined part (say, a spacer), which has a thickness that differs from the intended manufactured thickness. In this example, both the thickness of the spacer and the target thickness of the spacer can be envisioned as quantities (having associated quantity values). The ‘difference’ between these two quantities can also be envisioned as a quantity (having an associated quantity value).
+
+If the target thickness value for a manufactured spacer is specified as ℓT, and the measured thickness value of the same spacer is specified as ℓM, then the measured value of the manufacturing error can be calculated as Emanufacturing = ℓM – ℓT. In such a case, since both ℓM and ℓT are “known”, Emanufacturing is also “known”. Also, since there is a measurement uncertainty associated with ℓM, there is a measurement uncertainty associated with Emanufacturing.
+
+In the usage of the term “error” as a quantity in this case, it again makes sense to think of an ‘uncertainty of error’, since the manufacturer will likely want to have some idea of the likelihood that various manufactured parts “fit” with each other, and the measurement uncertainty associated with the measured manufacturing error value will aid in assessing such likelihood. Whether ‘uncertainty of error’ should be considered as a quantity will be left for discussion in another paper.
+
+## 3 Conclusions
+
+The Error Dilemma can be posed as follows:
+
+Even though, historically, measurement error has been defined as a difference of values, and not as a difference of quantities, should it now rather be (re-) defined as a difference of quantities?
+
+What are the advantages? All types of ‘error’ would be treated on the same footing, as being (sometimes “knowable”) quantities, avoiding dual usage of a term for different concepts. In the case of “unknowable”
+
+error, while the quantity value of the error cannot be “measured” (and is assumed to be zero), the measurement uncertainty associated with the measured value of the measurand is also that associated with the measurement error value.
+
 What problems might defining measurement error as a quantity cause? Many texts that describe/ discuss/use measurement error would need to be changed, along with corresponding educational efforts. This is probably the biggest part of the dilemma.
 
 ## 4 Acknowledgements
@@ -179,23 +199,3 @@ Corrected 1987.
 [9] F. Mosteller and D.L. Wallace, “Inference in an authorship problem”, Journal of the American Statistical Association, vol. 58, no. 302, pp. 275–309, June 1963.
 
 [10] C. Ehrlich, R. Dybkaer, and W. Wöger, “Evolution of philosophy and description of measurement (preliminary rationale for VIM3)”, OIML Bulletin, pp. 23–35, April 2007.
-
-### 2.2.2 Manufacture of machined parts
-
-(manufacturing error) Another example of “knowable” ‘error’, while clearly not an example of “knowable” ‘measurement error’ (in the sense of a measurement error being the result of an imperfect measurement), found in metrology is the ‘manufacturing error’ associated with a machined part (say, a spacer), which has a thickness that differs from the intended manufactured thickness. In this example, both the thickness of the spacer and the target thickness of the spacer can be envisioned as quantities (having associated quantity values). The ‘difference’ between these two quantities can also be envisioned as a quantity (having an associated quantity value).
-
-If the target thickness value for a manufactured spacer is specified as ℓT, and the measured thickness value of the same spacer is specified as ℓM, then the measured value of the manufacturing error can be calculated as Emanufacturing = ℓM – ℓT. In such a case, since both ℓM and ℓT are “known”, Emanufacturing is also “known”. Also, since there is a measurement uncertainty associated with ℓM, there is a measurement uncertainty associated with Emanufacturing.
-
-In the usage of the term “error” as a quantity in this case, it again makes sense to think of an ‘uncertainty of error’, since the manufacturer will likely want to have some idea of the likelihood that various manufactured parts “fit” with each other, and the measurement uncertainty associated with the measured manufacturing error value will aid in assessing such likelihood. Whether ‘uncertainty of error’ should be considered as a quantity will be left for discussion in another paper.
-
-## 3 Conclusions
-
-The Error Dilemma can be posed as follows:
-
-Even though, historically, measurement error has been defined as a difference of values, and not as a difference of quantities, should it now rather be (re-) defined as a difference of quantities?
-
-What are the advantages? All types of ‘error’ would be treated on the same footing, as being (sometimes “knowable”) quantities, avoiding dual usage of a term for different concepts. In the case of “unknowable”
-
-error, while the quantity value of the error cannot be “measured” (and is assumed to be zero), the measurement uncertainty associated with the measured value of the measurand is also that associated with the measurement error value.
-
-Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y

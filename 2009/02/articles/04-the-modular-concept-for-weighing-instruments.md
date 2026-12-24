@@ -182,6 +182,18 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
+[15] OIML R 106-1:1997 “Automatic rail-weighbridges. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
+
+[16] OIML R 134-1:2006 “Automatic instruments for weighing road vehicles in motion and measuring axle loads. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
+
+[17] OIML R 50-1:1997 “Continuous totalizing automatic weighing instruments (belt weighers).
+
+Part 1: Metrological and technical requirements - Tests”, OIML, Paris
+
+[11] OIML R 51-1:2006 “Automatic catchweighing instruments. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
+
+The Authors
+
 ## Introduction
 
 weighing instruments (NAWIs) In the following we will refer to the 2006 edition of R 76-1 [5] if not otherwise indicated. This edition allows OIML CERTIFICATION The modular concept for weighing instruments MICHAEL DENZEL, KARSTEN SCHULZ, ROMAN SCHWARTZ, Physikalisch-Technische Bundesanstalt, Germany
@@ -201,6 +213,8 @@ Thus, manufacturers and testing bodies recognized the necessity to find alternat
 What was considered as a module that could be tested separately was laid down in the 1992 edition of R 76 for the first time. That edition distinguished three main modules: the load cell, the electronic indicator, and the connecting elements, where the fractions pi for each module could be chosen in the range 0.3 ... 0.8. In Europe the modular concept required further enhancement soon after the publication of OIML R 76-1:1992 due to rapid technical developments and the increasing use of digital equipment, and because modular certificates were needed for European type approval certificates for NAWIs.
 
 This enhanced modular concept was developed by WELMEC (European Cooperation in Legal Metrology) and was first published in 1997 [3]. In 2003 the OIML Certificate System for Measuring Instruments was extended to include modules and modular testing for all kinds of measuring instruments [4]. The latest edition of R 76-1, published in 2006 [5], takes into account both the technical evolution and the developments in modular testing and certification. Besides more detailed information concerning the definition of modules, the necessary tests for each module, and the conditions under which several modules can be combined to form a NAWI, the 2006 edition of R 76-1 provides an advanced modular concept, now allowing OIML Certificates of conformity to be issued and used for a number of modules such as indicators, data processing devices, weighing modules and digital displays provided that compatibility of modules can finally be established for the complete instrument.
+
+[4] OIML B 3:2003 “OIML Certificate System for Measuring Instruments”
 
 With some delay the modular concept for NAWIs was - step by step - also introduced for automatic weighing instruments (AWIs), starting with the first edition of R 51 in 1996 [6].
 
@@ -260,28 +274,6 @@ As mentioned above, some AWIs can hardly be tested as a whole nor in automatic m
 
 weighing performance under different temperatures;
 
-The authors would like to thank Mrs. Corinne Lagauterie (France) for valuable suggestions and information, especially concerning the history of the modular concept for weighing instruments (chapter 1).
-
-## References
-
-[1] OIML R 76-1:1988 “Non-automatic weighing instruments. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
-
-[2] OIML R 76-1:1992 “Non-automatic weighing instruments. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
-
-[3] WELMEC Guide 2.5, Issue 1 (1997) “Guide for modular approach and testing of PCs and other digital peripheral devices (Non-automatic Weighing Instruments)”; latest edition: Issue 2 (2000), European Cooperation in Legal Metrology
-
-[4] OIML B 3:2003 “OIML Certificate System for Measuring Instruments”
-
-[5] OIML R 76-1:2006 “Non-automatic weighing instruments. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
-
-[6] OIML R 51-1:1996 “Automatic catchweighing instruments. Part 1: Metrological and technical requirements – Tests”, OIML, Paris
-
-[7] OIML R 60:2000 “Metrological regulation for load cells”, OIML, Paris
-
-[8] OIML B 10-1:2004 “Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations”, OIML, Paris
-
-[9] OIML R 76-2:2007 “Non-automatic weighing instruments. Part 2: Test report format”, OIML, Paris
-
 [10] WELMEC Guide 2.4 (2001) “Guide for load cells”, European Cooperation in Legal Metrology stability, drift and check of zero). This leads to theoretical accuracy classes which are based on the error regime as defined in R 51, R 61, R 106, R 107 and R 134.
 
 Thus, in addition to the laboratory tests of modules - using similar procedures as for NAWIs - these instruments must always undergo a practical test of the complete instrument in-situ. The results of the in-situ tests must be added to the test report documenting the laboratory tests. Since the results of the in-situ tests very much depend on the special conditions of the individual site, they are not crucial for fixing the accuracy class as stated in the OIML Certificate. Filling machines tested on site using sticky and adhesive materials (e.g. flour) may produce worse results than machines weighing free-flowing materials, such as plastic granules. A rail weigh-bridge installed within a critical part of a track (poor grounding due to bad track bed, bad sleepers, uneven rails) may be far from attaining the accuracy class stated in the Certificate. But on another site it may (by chance) achieve an even better accuracy class than that obtained under laboratory conditions. Bearing in mind, however, that influence factors such as temperature always affect an instrument on site more than under laboratory conditions, the accuracy class determined during an in-situ test can never be better than that determined in the laboratory.
@@ -296,17 +288,11 @@ For that purpose R 76-1:2006 has been supplemented by several specific Annexes. 
 
 This new “open” modular concept can in principle also be applied to all AWIs that work as “automated
 
-The Authors
+The authors would like to thank Mrs. Corinne Lagauterie (France) for valuable suggestions and information, especially concerning the history of the modular concept for weighing instruments (chapter 1).
 
-[15] OIML R 106-1:1997 “Automatic rail-weighbridges. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
+## References
 
-[16] OIML R 134-1:2006 “Automatic instruments for weighing road vehicles in motion and measuring axle loads. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
-
-[17] OIML R 50-1:1997 “Continuous totalizing automatic weighing instruments (belt weighers).
-
-Part 1: Metrological and technical requirements - Tests”, OIML, Paris
-
-[11] OIML R 51-1:2006 “Automatic catchweighing instruments. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
+[1] OIML R 76-1:1988 “Non-automatic weighing instruments. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
 
 [12] OIML R 61-1:2004 “Automatic gravimetric filling instruments. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
 
@@ -319,6 +305,20 @@ Part 1: Metrological and technical requirements - Tests”, OIML, Paris
 ![](../figures/fig-p017-02.png)
 
 ![](../figures/fig-p017-03.png)
+
+[2] OIML R 76-1:1992 “Non-automatic weighing instruments. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
+
+[3] WELMEC Guide 2.5, Issue 1 (1997) “Guide for modular approach and testing of PCs and other digital peripheral devices (Non-automatic Weighing Instruments)”; latest edition: Issue 2 (2000), European Cooperation in Legal Metrology
+
+[5] OIML R 76-1:2006 “Non-automatic weighing instruments. Part 1: Metrological and technical requirements - Tests”, OIML, Paris
+
+[6] OIML R 51-1:1996 “Automatic catchweighing instruments. Part 1: Metrological and technical requirements – Tests”, OIML, Paris
+
+[7] OIML R 60:2000 “Metrological regulation for load cells”, OIML, Paris
+
+[8] OIML B 10-1:2004 “Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations”, OIML, Paris
+
+[9] OIML R 76-2:2007 “Non-automatic weighing instruments. Part 2: Test report format”, OIML, Paris
 
 Annex: Constructions of weighbridges, load transmitting devices and load cells that are considered generally acceptable according to OIML R 76-1:2006, 3.10.2.1 Table 1: Types of NAWIs, load receptors and load cells considered generally acceptable
 

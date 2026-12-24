@@ -53,6 +53,8 @@ metrological systems In many developed countries, whereas before legal metrology
 
 For the GMS to function effectively, above all harmonization is required at the national level of legislation in the field of metrology on the basis of the relevant documents, Recommendations and standards of the various international organizations involved. One OIML International Document (OIML D1 – Elements for a Law on Metrology [5]) is particularly instrumental in this.
 
+[5] OIML D1:2004: Elements for a Law on Metrology.
+
 ## 2 Metrological activity of international
 
 and regional organizations Measurement provides the foundation for many types of activity, therefore numerous international and regional organizations are engaged in questions of standardization of metrological requirements. They determine the basic concepts and policy of metrological harmonization, and define the relevant harmonization documents. Generally, in many countries there is a trend towards reducing facilities and resources dedicated to metrological activity, therefore close cooperation within the framework of the network of international and regional organizations is of utmost importance.
@@ -153,29 +155,9 @@ The basic features of the MID are the regulation of the application of the techn
 
 An important question is the comparison between the categories of measuring instruments that are regulated by the MID, and those that are applicable within the OIML Certificate System (see Table 4). A comparative analysis shows that certain divergences are acceptable in the categories in the scope of the MID and that of the Certificate System, therefore further harmonization of the approaches is necessary. On the basis of the analysis conducted, it is possible to select the basic constituents of the national normative basis in the field of metrology that would allow the NMS to function effectively. Such a normative document system must comply with the level of organization of the national economy, and its subsystems are selected mainly according to the types of objects of standardization [10, 11].
 
-## References
-
 [1] Kochsiek M., Odin A.: NMIs in present-day metrology.
 
-[2] Kochsiek M., Odin A.: An efficient metrological infrastructure – benefit for industry and society. OIML Bulletin Vol. XXXIX No. 2 April 1998 pp. 26–32.
-
-[3] Kochsiek M., Odin A.: Towards a global measurement system: Contributions of international organizations.
-
-[4] Kochsiek M.: Trends in legal metrology towards a global measurement system. OIML Bulletin Vol. XLIV No. 1 Jan. 2003 pp. 7–9.
-
-[5] OIML D1:2004: Elements for a Law on Metrology.
-
-[6] Velychko O.: Activity of international and regional organization for globalization of the world economy. XVIII IMEKO World Congress, Rio de Janeiro, Brazil 2006 CD 6 p.
-
-[7] Metrology in short. 3rd edition, Denmark, July 2008, ISBN 978-87-988154-5-7.
-
-[8] Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring instruments. Official Journal of the European Union, L 135/1. 30.4.2004.
-
-[9] Velychko O., Gordiyenko T.: Implementation of the European Directive on Measuring Instruments in Ukraine. OIML Bulletin Vol. LI No. 2 April 2010 pp. 23–29.
-
-[10] Velychko O.: Metrological activity in Ukraine. OIML Bulletin Vol. XXXVIII Number 3 July 1997 pp. 36–41.
-
-[11] Velychko O.: Harmonization of the legislative acts and normative documents on metrology in Ukraine. OIML Bulletin Vol. XLI Number 2 April 2000 pp. 19–24.
+Table 5 Main objects for subsystems of standardization systems at international and national levels
 
 Table 5 shows the main objects for subsystems of standardization systems at international and national levels for models A and B.
 
@@ -189,4 +171,22 @@ Below are the conclusions drawn from the investigation.
 
 The key issues raised in this article were reported at International Metrology Conference CAFMET 2010 (“Legal metrology” section), 19–23 April 2010, Cairo, Egypt.
 
-Table 5 Main objects for subsystems of standardization systems at international and national levels
+## References
+
+[2] Kochsiek M., Odin A.: An efficient metrological infrastructure – benefit for industry and society. OIML Bulletin Vol. XXXIX No. 2 April 1998 pp. 26–32.
+
+[3] Kochsiek M., Odin A.: Towards a global measurement system: Contributions of international organizations.
+
+[4] Kochsiek M.: Trends in legal metrology towards a global measurement system. OIML Bulletin Vol. XLIV No. 1 Jan. 2003 pp. 7–9.
+
+[6] Velychko O.: Activity of international and regional organization for globalization of the world economy. XVIII IMEKO World Congress, Rio de Janeiro, Brazil 2006 CD 6 p.
+
+[7] Metrology in short. 3rd edition, Denmark, July 2008, ISBN 978-87-988154-5-7.
+
+[8] Directive 2004/22/EC of the European Parliament and of the Council of 31 March 2004 on measuring instruments. Official Journal of the European Union, L 135/1. 30.4.2004.
+
+[9] Velychko O., Gordiyenko T.: Implementation of the European Directive on Measuring Instruments in Ukraine. OIML Bulletin Vol. LI No. 2 April 2010 pp. 23–29.
+
+[11] Velychko O.: Harmonization of the legislative acts and normative documents on metrology in Ukraine. OIML Bulletin Vol. XLI Number 2 April 2000 pp. 19–24.
+
+[10] Velychko O.: Metrological activity in Ukraine. OIML Bulletin Vol. XXXVIII Number 3 July 1997 pp. 36–41.

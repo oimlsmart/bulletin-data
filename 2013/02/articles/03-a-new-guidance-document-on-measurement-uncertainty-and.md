@@ -246,23 +246,25 @@ http://www.oiml.org/publications.
 
 3. BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML. Evaluation of measurement data – The role of measurement uncertainty in conformity assessment, JCGM 106:2012. (Published by the OIML as OIML G 1-106:2012).
 
-4. ISO and IEC. General requirements for the competence of calibration and testing laboratories, ISO/IEC 17025:1999 (currently: ISO/IEC 17025:2005) International Organization for Standardization, Geneva.
-
-- Basic and general concepts and associated terms [2]). Activities of the WGs include the production of associated guidance documents, necessary revisions and supplemental materials to promote the broad use of the GUM and the VIM.
-
-5. D. B. Hibbert, A. Stenhouse, C. Murphy, M. Jarrett, R. Osborne, J. H. Vine, L. Glowacki, C. Russo. Accred. Qual. Assur. 13 (2008).
-
 ## References
 
 1. BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML. Evaluation of measurement data - Guide to the expression of uncertainty in measurement, JCGM 100:2008. (Published by the OIML as OIML G 1-100:2008).
 
+4. ISO and IEC. General requirements for the competence of calibration and testing laboratories, ISO/IEC 17025:1999 (currently: ISO/IEC 17025:2005) International Organization for Standardization, Geneva.
+
 2. BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML. International vocabulary of metrology – Basic and general concepts and associated terms VIM, JCGM 200:2012. (Published by the OIML as OIML V 2-200:2012).
+
+- Basic and general concepts and associated terms [2]). Activities of the WGs include the production of associated guidance documents, necessary revisions and supplemental materials to promote the broad use of the GUM and the VIM.
+
+5. D. B. Hibbert, A. Stenhouse, C. Murphy, M. Jarrett, R. Osborne, J. H. Vine, L. Glowacki, C. Russo. Accred. Qual. Assur. 13 (2008).
 
 The Authors W. TYLER ESTLER D. BRYNN HIBBERT BIML Note: OIML TC 3/SC 5 Conformity assessment has a project (p2) to develop an OIML Document on the expression of uncertainty in measurement in legal metrology applications. A first committee draft (1CD) had been circulated in 2009, but work on the project was suspended in view of the development of JCGM 106. A second committee draft (2CD) utilizing JCGM 106 is expected this year.
 
 ![](../figures/fig-p017-01.png)
 
 The next two parts of the series “Weights, scales and weighing through the ages”, Parts 7 and 8, deal with load cells and strain-gauge technology (SGT).
+
+HISTORY OF SCALES Part 8: Load cells and measuring with strain gauges ING. WOLFGANG EULER, HENNEF/SIEG, and HEINZ WEISSER, BALINGEN
 
 Following that, electronic weighing technology will be covered.
 
@@ -290,6 +292,18 @@ HISTORY OF SCALES Part 7: The world of load cells in the technology of scales an
 
 ![](../figures/fig-p018-01.png)
 
+## 4 × strain gauges Auxiliary energy
+
+Figure 2: Strain-gauge load cell as a flexible link Bizerba Figure 3: Schematic drawing of the deformation of the load cell metal body 4 strain gauges as a Wheatstone bridge in the unloaded state Analogue signal Digital signal Analogue-digital converter Strain of the strain gauge Compression of the strain gauge
+
+![](../figures/fig-p019-01.png)
+
+![](../figures/fig-p019-02.png)
+
+Technical change in weighing technology Weighing technology, similar to the clock industry, has experienced a large and special structural change in the last few decades. Where lever systems for transformation, transmission and totalization did the work in the past, today we almost exclusively find strain-gauge load cells.
+
+It has to be noted, however, that apart from straingauge load cells, there are also other measuring procedures for force absorption, EMFC (electromagnetic force compensation load cells) and vibrating string technology.
+
 The measuring chain The strains to be measured with strain gauges are usually very small. As a result of this, the changes in resistance are also very low and cannot be measured in a direct way, for instance with an ohmmeter. It is thus necessary to integrate the strain gauge into a measuring chain, whereby an exact determination of the change in resistance of the strain gauge becomes possible.
 
 The first link in the measuring chain is formed by the strain gauges themselves. They change the mechanical “strain” or the “compression” into an electric “change in resistance”.
@@ -304,20 +318,6 @@ The third link in the measuring chain is formed by the display. It transforms th
 
 Instead of the display units, it is also possible to connect up the usual data processing systems and to use the various options they provide.
 
-Technical change in weighing technology Weighing technology, similar to the clock industry, has experienced a large and special structural change in the last few decades. Where lever systems for transformation, transmission and totalization did the work in the past, today we almost exclusively find strain-gauge load cells.
-
-It has to be noted, however, that apart from straingauge load cells, there are also other measuring procedures for force absorption, EMFC (electromagnetic force compensation load cells) and vibrating string technology.
-
-Figure 2: Strain-gauge load cell as a flexible link Bizerba Figure 3: Schematic drawing of the deformation of the load cell metal body 4 strain gauges as a Wheatstone bridge in the unloaded state Analogue signal Digital signal Analogue-digital converter Strain of the strain gauge Compression of the strain gauge
-
-![](../figures/fig-p019-01.png)
-
-![](../figures/fig-p019-02.png)
-
-Figure 4: Analogue/digital conversion Gross weigher (without discharge device) Net weigher (with discharge device) Load cell cable Strain-gauge load cells Figure 5: Comparison of a gross with a net weigher with and without discharge device. Basic set-up of automatic scales with mass measurement in the case of mechanical beam balances (No. 5.3) or in the case of electromechanical scales with strain-gauge load cells (No. 5.4.1). The other numerical terms will be explained at a later point, when the corresponding scales will also be dealt with and described. Strain gauge Wheatstone bridge with
-
-## 4 × strain gauges Auxiliary energy
-
 Amplification A/D converter Analogue display Digital display Electronic weighing module
 
 ![](../figures/fig-p020-01.png)
@@ -326,11 +326,21 @@ Amplification A/D converter Analogue display Digital display Electronic weighing
 
 ![](../figures/fig-p020-03.png)
 
+Figure 4: Analogue/digital conversion Gross weigher (without discharge device) Net weigher (with discharge device) Load cell cable Strain-gauge load cells Figure 5: Comparison of a gross with a net weigher with and without discharge device. Basic set-up of automatic scales with mass measurement in the case of mechanical beam balances (No. 5.3) or in the case of electromechanical scales with strain-gauge load cells (No. 5.4.1). The other numerical terms will be explained at a later point, when the corresponding scales will also be dealt with and described. Strain gauge Wheatstone bridge with
+
 I n August 2001, WELMEC (European Cooperation in Legal Metrology) issued guidelines for the mounting and application of load cells. If the mounting guidelines correspond to the WELMEC requirements, no further drawings of constructions for the mounting of the load cells are necessary. If the internal fittings of the load cells are, however, not in line with the WELMEC guidelines, then corresponding drawings must be created for the individual cases of application. The following information does not comprise all the pages of the Guide (WELMEC 2.4, Issue 2/2001).
 
 In the mounting versions of the following load cell designs, several examples are shown of how straingauge load cells are used and mounted as bending beams (F = force introduction). In Part 5 even a load container for larger filling quantities (a hopper) was depicted. In accordance with WELMEC 2.4, a mounting drawing is no longer necessary for several designs, if they are in line with the WELMEC guidelines.
 
 Looking back at the first steps for measuring with strain-gauge load cells The usual way of determining parts of scales, machines, buildings, vehicles, aircraft, etc. (generally speaking, of components), is based on the strength calculation. The quantity used for evaluating the stress of the material is the mechanical tension which the material is exposed to. A feasible method for the experimental determination of material stress is founded on a discovery that was made as long ago as 1678 by the English scientist Robert Hooke (1635–1703). He found a connection between material stress and the deformation dependent on it. This deformation, also called “expansion”, also appears on the surface of objects and is thus accessible to measurement.
+
+## Acknowledgements
+
+- Hoffmann, K.: Eine Einführung in die Technik des Dehnungsmessstreifens Hottinger Baldwin Messtechnik GmbH, Darmstadt
+
+- Bizerba GmbH & Co. KG, Balingen
+
+- Kochsiek, M.: Handbuch des Wägens
 
 Metallic strain gauges In the second half of the 1930s an effect was remembered that Charles Wheatstone mentioned in his first publication in 1843 which was about the bridge circuit he invented. It is the change in the resistance of an electric conductor through the influence of mechanical stress.
 
@@ -348,27 +358,15 @@ With this series of articles the authors would like to pass on their knowledge a
 
 The authors would apreciate receiving any tips and suggestions, especially from manufacturers of scales and millwrights, based on their experience.
 
-HISTORY OF SCALES Part 8: Load cells and measuring with strain gauges ING. WOLFGANG EULER, HENNEF/SIEG, and HEINZ WEISSER, BALINGEN
-
-## Acknowledgements
-
-- Hoffmann, K.: Eine Einführung in die Technik des Dehnungsmessstreifens Hottinger Baldwin Messtechnik GmbH, Darmstadt
-
-- Bizerba GmbH & Co. KG, Balingen
-
-- Kochsiek, M.: Handbuch des Wägens
-
-Figure 1: Schematic drawings of compression and tension LCs (Source: WELMEC Guide 2.4:2001) Load cell construction and load transmission Basic construction principles for compression and tension load cells (LCs) LC = load cell Compression LCs (co) Half pendulum (“joint”) Multiple ball bearing Ball support Low friction surfaces Low horizontal spring rate, e.g. elastomer Tens. modif. 1 side joint Tension LCs (te) Shown for canister type, also suitable for S-type 1 side joint 2 side joints Further elements for all tension constructions for joints:
-
-- hook,
-
 - rope wire,
 
 - flexure strips Tens. modif. 2 side joints Pendulum (kit) Original pendulum construction Ring type pendulum applications Load transmissions shown for canister type, also possible for S-type and ring type Canister type (co, te) S-type (co, te) Ring type (co) Needs a stiff base plate e.g. PTFE
 
 ![](../figures/fig-p022-01.png)
 
-Figure 2: Load cell construction and load transmission (Source: WELMEC Guide 2.4:2001) Constructions with fixed clamping at the two ends need some elasticity of the supporting construction for minimum displacement and inclination.
+Figure 1: Schematic drawings of compression and tension LCs (Source: WELMEC Guide 2.4:2001) Load cell construction and load transmission Basic construction principles for compression and tension load cells (LCs) LC = load cell Compression LCs (co) Half pendulum (“joint”) Multiple ball bearing Ball support Low friction surfaces Low horizontal spring rate, e.g. elastomer Tens. modif. 1 side joint Tension LCs (te) Shown for canister type, also suitable for S-type 1 side joint 2 side joints Further elements for all tension constructions for joints:
+
+- hook,
 
 Load cell construction and load transmission The load transmission device is independent of the encapsulation, potting or housing and the mounting at the fixed end shown below Beam load cell - Cantilever beam (be) Double bending beam and shear beam load cell 1 ball joint Tension modif. 2 joints 3 ball support & joint Single point load cell (sp) Double ended beam load cell (de) “Joint” 2 half pendulum & e.g. elastomer “Joint” & 2 axis (free in hole) Eyes The single point load cell has no degree of freedom for horizontal displacement or inclination, using more than one load cell in a load receptor uncoupling elements are necessary. The load transmissions 1 to 10 for the beam load cells may be applied.
 
@@ -377,6 +375,8 @@ Maximum platform dimensions may be mentioned in the test certificate or the type
 Extra pendulum Half pendulum & low friction surface Half pendulum & axial displacement Indirect tension Direct tension 3 ball support 1 ball support Half pendulum & low horizontal spring rate, e.g. elastomer LC = load cell
 
 ![](../figures/fig-p023-01.png)
+
+Figure 2: Load cell construction and load transmission (Source: WELMEC Guide 2.4:2001) Constructions with fixed clamping at the two ends need some elasticity of the supporting construction for minimum displacement and inclination.
 
 Ruge’s crucial idea, in which he differed from Simmons, was that of attaching the measuring wire to a foil backing, creating an independent measuring instrument which is easy to handle, and which could be stuck to any surface. It was very thin and light, needed no pressure force and caused practically no reaction, so that measurements also became possible on thin objects. Through the application of electric amplifiers, static and dynamic measurements were also possible.
 

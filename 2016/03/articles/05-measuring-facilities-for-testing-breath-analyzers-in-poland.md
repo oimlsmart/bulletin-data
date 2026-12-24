@@ -99,6 +99,10 @@ evidential devices, testers for preliminary measurements, alcohol interlocks use
 
 All these instruments are widely used in Poland, and indeed all over the world for measuring the mass concentration of ethanol in human breath. Analyzers are most commonly used by the police, military and emergency services, detoxication centers, fire brigades, border guards, security agencies, workplaces, alcohol rehabilitation clinics and hospitals. In Poland, traceability in this field is provided by the Central Office of Measures (GUM). Breath analyzers are calibrated by means of wet and dry ethanol standards according to OIML R 126:2012 [1].
 
+pre-reducing pressure to approx. 2 bar, heating to the chosen temperature, generating an exhalation (with a chosen flow profile). The value of the mass concentration of ethanol (and the interferent if present) in the gas standard under measurement conditions C is calculated according to the formula:
+
+where:
+
 To ensure the technical competence of GUM in the field of breath analyzer calibration by means of wet gas standards, produced in situ from aqueous ethanol standard solutions, GUM participated in the EURAMET 1112 “Ethanol standards” international comparisons in 2011.
 
 ## 2 Measuring facilities for breath analyzer
@@ -159,6 +163,16 @@ testing by means of wet gas ethanol standards The test rig consists of two cylin
 
 13 where:
 
+The calibration gas delivery process consists of:
+
+x – mole fraction of ethanol or interferent in the gas standard, M – ethanol or interferent molar mass, Tn – absolute temperature under standard conditions, equal to 273,15 K, Tp – temperature under measuring conditions (K), Pn – pressure under standard conditions, equal to 1013,25 hPa, Pp – pressure under measuring conditions (hPa), Vn – molar volume of gas under standard conditions, equal to 22,4138 dm3, Zn – gas compressibility factor under standard conditions (dm3), Zp – compressibility factor under measurement conditions.
+
+## Conclusions
+
+The Central Office of Measures has the necessary equipment and the confirmed technical competence for testing breath analyzers. GUM is capable of performing tests and calibrations using two independent methods, i.e. by means of dry and wet ethanol gas standards, Fig. 7: Test rig for testing breath analyzers by means of dry ethanol standards
+
+![](../figures/fig-p016-01.png)
+
 15 to organize national comparisons and to participate in international comparisons. In 2015, ten Polish calibration laboratories (accredited or applying for accreditation) participated in the national comparisons in the field of breath analyzers, conducted by GUM. All measurements were performed by means of wet gas standards using the test rig described above.
 
 The development and improvement of the selfdesigned GUM facilities enables cooperation with other national metrological institutes (NMIs) in the field of breath analyzer testing and calibration. -
@@ -182,17 +196,3 @@ The development and improvement of the selfdesigned GUM facilities enables coope
 The Authors Robert Kordulasi´nski, Former employee of the Density, Viscosity and Spectral Analysis Laboratory Jolanta Wasilewska, Density, Viscosity and Spectral Analysis Laboratory - j.wasilewska@gum.gov.pl Piotr Kolasi´nski, Gas Reference Materials Laboratory - p.kolasinski@gum.gov.pl Elz · bieta Lenard, Density, Viscosity and Spectral Analysis Laboratory, - e.lenard@gum.gov.pl Piotr Janko, Density, Viscosity and Spectral Analysis Laboratory - p.janko@gum.gov.pl Grzegorz Ochman, Gas Reference Materials Laboratory - g.ochman@gum.gov.pl Central Office of Measures, Physical Chemistry Department,
 
 ## 2 Elektoralna str., 00-139 Warszawa, Poland
-
-The calibration gas delivery process consists of:
-
-pre-reducing pressure to approx. 2 bar, heating to the chosen temperature, generating an exhalation (with a chosen flow profile). The value of the mass concentration of ethanol (and the interferent if present) in the gas standard under measurement conditions C is calculated according to the formula:
-
-where:
-
-x – mole fraction of ethanol or interferent in the gas standard, M – ethanol or interferent molar mass, Tn – absolute temperature under standard conditions, equal to 273,15 K, Tp – temperature under measuring conditions (K), Pn – pressure under standard conditions, equal to 1013,25 hPa, Pp – pressure under measuring conditions (hPa), Vn – molar volume of gas under standard conditions, equal to 22,4138 dm3, Zn – gas compressibility factor under standard conditions (dm3), Zp – compressibility factor under measurement conditions.
-
-## Conclusions
-
-The Central Office of Measures has the necessary equipment and the confirmed technical competence for testing breath analyzers. GUM is capable of performing tests and calibrations using two independent methods, i.e. by means of dry and wet ethanol gas standards, Fig. 7: Test rig for testing breath analyzers by means of dry ethanol standards
-
-![](../figures/fig-p016-01.png)

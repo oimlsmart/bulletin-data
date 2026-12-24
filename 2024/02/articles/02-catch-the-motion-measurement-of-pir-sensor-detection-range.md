@@ -92,6 +92,14 @@ In the meantime, METAS has characterized a multitude of motion sensors from diff
 
 large discrepancies between the data provided in the user manual and the actual measurement results. This demonstrates the need for a standardized and independent characterization method so that the lighting designer can compare the different sensors correctly and choose the most efficient solution for each specific
 
+## 6 Outlook
+
+The sensLAB has been characterizing PIR sensors for various manufacturers since 2022. However, there are intentions to upgrade and update this lab. Some ideas are summarized below:
+
+In order to select the most efficient sensor solution, the power consumption and standby power also need to be known. Currently these parameters are not measured in sensLAB. There are intentions to add these measurements into the standard. If this happens, METAS sensLAB plans to implement these measurements in the future.
+
+Further development of light control sensors is moving towards active sensors which send out ultrasound or high-frequency radiation and detect the signal reflected back from surfaces. New concepts will be worked out in future in order to implement the verification of these new sensors in the sensLAB. -
+
 ## 7 References
 
 [1] https://www.admin.ch/gov/de/start/ dokumentation/medienmitteilungen.msg-id92156.html
@@ -101,11 +109,3 @@ large discrepancies between the data provided in the user manual and the actual 
 [3] IEC 63180:2020 Methods of measurement and declaration of the detection range of detectors – Passive infrared detectors for major and minor motion detection, IEC, Genf, 2020
 
 [4] MetInfo Vol.28, No. 1/2021 application. In this context the sensCALC project was put in place. During this project METAS provided actual measurement data which were fed into a web application in order to plan the most efficient sensor placement according to an energy saving calculation. This tool should be a simple way for professional lighting planning specialists to convince small and medium-sized enterprises to invest in sensor technology for light control. In addition, METAS sensLAB often measures sensors which are in the development phase. The repeatable and comparable measurements aid manufacturers to easily determine the weak points of their products and improve them in the next development phase.
-
-## 6 Outlook
-
-The sensLAB has been characterizing PIR sensors for various manufacturers since 2022. However, there are intentions to upgrade and update this lab. Some ideas are summarized below:
-
-In order to select the most efficient sensor solution, the power consumption and standby power also need to be known. Currently these parameters are not measured in sensLAB. There are intentions to add these measurements into the standard. If this happens, METAS sensLAB plans to implement these measurements in the future.
-
-Further development of light control sensors is moving towards active sensors which send out ultrasound or high-frequency radiation and detect the signal reflected back from surfaces. New concepts will be worked out in future in order to implement the verification of these new sensors in the sensLAB. -

@@ -308,6 +308,8 @@ Generally speaking, and all issues considered, the prices of concrete deck scale
 
 ### 2.3 Load cells
 
+Load cells:
+
 These are the sensors that measure the weight on the scale. Modern scales use load cells as integral structural components. In other words, the weighbridge is supported by the load cells themselves. They are typically positioned at the corners of each weighbridge module. There are two predominant geometries for load cell systems: compression type (vertical) and shear beam type (horizontal).
 
 Load cells are the heart of any truck scale. They are the sensors that measure the weight of objects on the scale deck. Most truck scales require 6 – 12 load cells, which must all work together flawlessly to provide accurate weight readings.
@@ -391,6 +393,8 @@ a proposed a truck scale specification;
 This section presents the most important requirements to be considered in the specification development for truck scales to be used in the petroleum industry.
 
 Based on the author’s experience, the GPA standard, reference [4], has been used by the petroleum industry over the past few years because it is the only standard published by an institution belonging to the same sector. Despite it being an old document (1986), the GPA standard still contains relevant technical aspects which should be considered in a truck scale specification. To correct this delay and add metrological confidence for the weighing results, OIML R 76-1 [5] and NIST Handbook 44 [9] should be added to form the desired specification.
+
+OIML R 76:1976 Nonautomatic weighing instruments (NAWI).
 
 The minimum requirements to be considered for a specification are described below.
 
@@ -626,7 +630,13 @@ Again, scale manufacturers should offer to the oil companies specific indicator/
 
 [4] GPA 8186, Measurement of Liquid Hydrocarbon by Truck Scales, 1986.
 
+Non-automatic weighing instruments (NAWI) EN 45501 Specification for metrological aspects of non-automatic weighing instruments:
+
+Non-automatic weighing instruments (NAWI) are tested according to “A”
+
 [5] OIML R 76-1, Non-automatic weighing instruments. Part 1: Metrological and technical requirements – Tests, 2006 (E).
+
+Part 1: Metrological and technical requirements – Tests Part 2: Test report format A NAWI is an instrument that requires the intervention of an operator during the weighing process in order to decide whether the weighing result is acceptable (OIML R 76 T.1.2). The decision as to whether a weighing result is acceptable includes any intelligent action by the operator that affects the result. This may be an action (e.g. printing, taring or zeroing the weighing instrument) or it may also be the adjusting of the load of the product to be weighed and observing the indication at the same time. OIML R 76 and EN 45501 are identical in substance.
 
 [6] OIML R 76-2, Non-automatic weighing instruments. Part 2: Test report format, 2007 (E).
 
@@ -660,21 +670,13 @@ The development from mass weighing (weight standards) to force measurement (stra
 
 In the OIML Bulletin, the development and the design for the application of strain-gauge load cells in weighing technology has been described in detail. The authors would therefore be very pleased if readers of this article would take the time to think about the pros and cons the two entirely different measurement methods have. There are some very big differences.
 
-One essential question is: Are all scales with load cells, bending beams, glued-on resistors and a working range from –10 °C to +40 °C, really realistic and – in the long term – still suitable “scales” in this actual sense? An advantage of load cells (which have become indispensable in many fields of life) is without doubt that their manufacture is more reasonably priced and the weighing performance is considerably higher than before (in certain fields of application this can, however, lead to weighing errors/conversion from mechanical to electronic scales). Nowadays, the consumer often hardly has a realistic chance of following the weighing process HISTORY OF SCALES Part 9: Further details on strain-gauge load cells in the technology of scales and weighing ING. WOLFGANG EULER, HENNEF/SIEG and HEINZ WEISSER, BALINGEN Fig. 1: Mass and force details On the left the weights can be seen (1.1) – shown as weight standards: from the top to the bottom we can see: old German weight (1.2), new uniform EU weight (1.3, the adjustment cavity is at the top), old Finnish weight (1.4, the adjustment cavity is at the front), old Belgian weight (1.5) etc. On the right strain-gauge load cells as bending beams as well as pressure load cells can be seen (2.2). In the case of the bending beams you can see the deformation areas of a piece of metal with ohmic resistors attached as a Wheatstone bridge as well as the bellows as protection, the load cell fastening and the force transmission “F”. Mass (1.1) Old German weight (1.2) Old Finnish weight (1.4) Old Belgian weight (1.5) New uniform EU weight (1.3) Pressure load cell Wheatstone bridge Strain-gauge load cell as a bending beam with bellows (2.2) Force transmission “F”
-
 Deformation area Load cell fastening
 
 ![](../figures/fig-p025-01.png)
 
 researchers of the future – for the protection of consumers all over the world as well as for handling food and other goods in ports – should invent still better, safer as well as more progressive measuring equipment and put it on the market.
 
-Figures 1 and 2 present further illustrations to explain the details and to improve the reader’s understanding. The most important technical data on strain-gauge load cells with bending beams or similar equipment is presented below.
-
-Classification according to OIML R 60:
-
-D 1: nLC = 1000 Emax = 5 kg ... 1 t C 3: nLC = 3000 Emax = 10 kg ... 1t C 4: nLC = 4000 Emax = 20 kg ... 500 kg C 6: nLC = 6000 Emax = 50 kg .. 200 kg Where:
-
-D or C = the accuracy class, Emax = the maximum capacity of the load cell (kg), nLC = the maximum number of verification scale intervals for the load cell, vmin = the smallest verification scale interval of the load cell, compared to in the past. It does not even matter if scales are available for one’s own checking purposes.
+One essential question is: Are all scales with load cells, bending beams, glued-on resistors and a working range from –10 °C to +40 °C, really realistic and – in the long term – still suitable “scales” in this actual sense? An advantage of load cells (which have become indispensable in many fields of life) is without doubt that their manufacture is more reasonably priced and the weighing performance is considerably higher than before (in certain fields of application this can, however, lead to weighing errors/conversion from mechanical to electronic scales). Nowadays, the consumer often hardly has a realistic chance of following the weighing process HISTORY OF SCALES Part 9: Further details on strain-gauge load cells in the technology of scales and weighing ING. WOLFGANG EULER, HENNEF/SIEG and HEINZ WEISSER, BALINGEN Fig. 1: Mass and force details On the left the weights can be seen (1.1) – shown as weight standards: from the top to the bottom we can see: old German weight (1.2), new uniform EU weight (1.3, the adjustment cavity is at the top), old Finnish weight (1.4, the adjustment cavity is at the front), old Belgian weight (1.5) etc. On the right strain-gauge load cells as bending beams as well as pressure load cells can be seen (2.2). In the case of the bending beams you can see the deformation areas of a piece of metal with ohmic resistors attached as a Wheatstone bridge as well as the bellows as protection, the load cell fastening and the force transmission “F”. Mass (1.1) Old German weight (1.2) Old Finnish weight (1.4) Old Belgian weight (1.5) New uniform EU weight (1.3) Pressure load cell Wheatstone bridge Strain-gauge load cell as a bending beam with bellows (2.2) Force transmission “F”
 
 Who still knows and can recognize today that verified scales are integrated under the barcode scanner in a supermarket? In about three seconds – that is how long the weighing and price display cycle at the supermarket checkout takes today (the scales themselves cannot be seen) – not even an expert can see the weight and the price on the display of a weighing instrument that quickly. In the past every non-automatic weighing instrument (NAWI) had to display the weight for at least ten seconds.
 
@@ -684,13 +686,19 @@ Although the author, Wolfgang Euler, has had dealings with weighing scales as we
 
 ![](../figures/fig-p026-01.png)
 
+Figures 1 and 2 present further illustrations to explain the details and to improve the reader’s understanding. The most important technical data on strain-gauge load cells with bending beams or similar equipment is presented below.
+
+Classification according to OIML R 60:
+
+D 1: nLC = 1000 Emax = 5 kg ... 1 t C 3: nLC = 3000 Emax = 10 kg ... 1t C 4: nLC = 4000 Emax = 20 kg ... 500 kg C 6: nLC = 6000 Emax = 50 kg .. 200 kg Where:
+
+D or C = the accuracy class, Emax = the maximum capacity of the load cell (kg), nLC = the maximum number of verification scale intervals for the load cell, vmin = the smallest verification scale interval of the load cell, compared to in the past. It does not even matter if scales are available for one’s own checking purposes.
+
+Not all the technical data is presented here, however, as the various values are almost identical to other similar strain-gauge load cells.
+
 The authors think that – with this article on the history of scales – they have reached a certain conclusion. The next part is “Non-automatic weighing instruments (NAWI)”, in accordance with OIML R 76 (EN 45 501).
 
 After that the following will be discussed:
-
-discontinuous totalizing automatic weighing instruments (totalizing hopper weighers), in accordance with OIML R 107 – receiving/loading scales – bulk, automatic gravimetric filling instruments, in accordance with OIML R 61 – bagging, proportioning weighers for multiple ingredients, automatic catchweighers, in accordance with OIML R 51, and automatic checkweighers with price indication. - Y = the ratio Y = Emax/vmin (resolution of the load cell), Nominal (rated) sensitivity= 2 mV/V, Nominal range of supply voltage: 0.5 V – 12 V, Nominal temperature range: –10 °C to + 40 °C, Limit load: 150 % of Emax, Breaking load: &gt; 300 % of Emax Degree of protection (IP) as per EN 60529 (IEC 529), IP 68, Material: measuring body and bellows stainless steel, Cable inlet gland: stainless steel/viton, Cable sheath: PVC.
-
-Not all the technical data is presented here, however, as the various values are almost identical to other similar strain-gauge load cells.
 
 The Authors of the series “Weights, scales and weighing through the ages”
 
@@ -708,21 +716,15 @@ OIML Certificates of conformity are issued on request and upon examination, by n
 
 For gravimetric determinations, the following OIML publications are relevant:
 
-Load cells:
-
 OIML R 60 Weights:
 
 OIML R 111 Weighing instruments:
 
 OIML R 50 Continuous totalizing automatic weighing instruments (belt weighers) OIML R 51 Automatic catchweighing instruments OIML R 61 Automatic gravimetric filling instruments (AGFI) OIML R 76 Non-automatic weighing instruments (NAWI) (the basis for EN 45501) OIML R 106 Automatic rail-weighbridges OIML R 107 Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers) OIML R 134 Automatic instruments for weighing road vehicles in motion. Total vehicle weighing As soon as a new Recommendation has been elaborated and completed, it is assigned a number by the BIML. In the view of the authors, non-automatic weighing instruments (NAWI) are not only the oldest and most accurate, but also the most important weighing instruments of all times.
 
-OIML R 76:1976 Nonautomatic weighing instruments (NAWI).
-
-Part 1: Metrological and technical requirements – Tests Part 2: Test report format A NAWI is an instrument that requires the intervention of an operator during the weighing process in order to decide whether the weighing result is acceptable (OIML R 76 T.1.2). The decision as to whether a weighing result is acceptable includes any intelligent action by the operator that affects the result. This may be an action (e.g. printing, taring or zeroing the weighing instrument) or it may also be the adjusting of the load of the product to be weighed and observing the indication at the same time. OIML R 76 and EN 45501 are identical in substance.
+discontinuous totalizing automatic weighing instruments (totalizing hopper weighers), in accordance with OIML R 107 – receiving/loading scales – bulk, automatic gravimetric filling instruments, in accordance with OIML R 61 – bagging, proportioning weighers for multiple ingredients, automatic catchweighers, in accordance with OIML R 51, and automatic checkweighers with price indication. - Y = the ratio Y = Emax/vmin (resolution of the load cell), Nominal (rated) sensitivity= 2 mV/V, Nominal range of supply voltage: 0.5 V – 12 V, Nominal temperature range: –10 °C to + 40 °C, Limit load: 150 % of Emax, Breaking load: &gt; 300 % of Emax Degree of protection (IP) as per EN 60529 (IEC 529), IP 68, Material: measuring body and bellows stainless steel, Cable inlet gland: stainless steel/viton, Cable sheath: PVC.
 
 OIML R 76 is based on the former OIML Recommendations No. 3: Metrological Regulations and No. 28, Technical Regulations.
-
-Non-automatic weighing instruments (NAWI) EN 45501 Specification for metrological aspects of non-automatic weighing instruments:
 
 German version EN 45501:1992 Example of standards: BS EN 45501 for NAWI. All quoted technical regulations are compatible with each other.
 
@@ -731,8 +733,6 @@ BS = British Standard, DIN = Deutsches Institut für Normung, EN = European stan
 ![](../figures/fig-p028-01.png)
 
 Directive (MID) 2004/22/EC applies to automatic weighing instruments.
-
-The testing of a weighing instrument submitted for verification includes testing for compliance with the constructional requirements, the Verification Ordinance, and the type-approval certificate. In addition, a variation test as well as a metrological test are carried out in which compliance with the maximum permissible errors on verification is checked.
 
 OIML R 76 – National and international maximum permissible errors on verification for nonautomatic weighing instruments (NAWI) – Testing a weighing instrument submitted for verification The dynamic testing of automatic weighing instruments will be dealt with in detail later when the technique of the relevant weighing instrument is dealt with. Today, in the European Union, the Measuring Instruments Fig. 1: Equal-arm beam balance, around 7000 BC Fig. 3: Bizerba pendulum scales, approved for use in Germany for the first time in 1924 Fig. 2: Counter scales based on the principle of the equal-arm beam balance, around 1670 Fig. 4: Electronic commercial scales equipped with strain-gauge load cells, around 2002 Non-automatic weighing instruments through the ages (NAWI)
 
@@ -744,23 +744,7 @@ OIML R 76 – National and international maximum permissible errors on verificat
 
 ![](../figures/fig-p029-04.png)
 
-Non-automatic weighing instruments (NAWI) are tested according to “A”
-
-For initial verification, automatic weighing instruments are also tested in static operation. Categorically, both authors presume there are two tests. These should be carried out at each verification:
-
-A Static test with weights in non-automatic operation For this purpose, the NAWI must comply with the maximum permissible errors on verification according to OIML R 76, Class III (medium accuracy) or EN 45501 when the load is increased and decreased with weights. B Dynamic test with static weighing operation in automatic operation with product Details are given when the corresponding weighing instruments are explained and described from a functional point of view and with regard to verification. See Table 1 for a practical example.
-
-In the case of automatic weighing instruments (AGFI) used to weigh loose bulk products such as, e.g., flour/cereals, etc., the following example is used, as in the case of NAWI for the determination of the static maximum permissible errors on initial verification.
-
-Fig. 5: “Weights, weighing instruments and weighing in the course of time” – Permanent exhibition on display in Meys Fabrik (kleine Stadthalle) in the town of Hennef a. d. Sieg
-
-- other “non-automatic weighing instruments” shown here: proportional-weight instrument (top left) Alois Quintenz,
-
-1821. The proportional weights principle is such that 1/10 of the load to be weighed is put in the weighing pan in the form of weights. In order to weigh a 1 kg load, one no longer needs a counterweight of 1 kg – as is the case with the equal-arm beam balance – but only a 0.10 kg weight. The proportional-weight instrument depicted here is a masterpiece made by a Polish constructor of scales.
-
-Kazimierz Kacprzak gave the author these scales in Warsaw/Poland when he retired. Kacprzak was an executive at GUM (Glowny Urzad Miar) in Warsaw.
-
-Germany’s oldest letter scales (top right), hand-made true to the 1851 original. Domestic spring scales are depicted just behind the letter scales. Domestic scales are scales with low accuracy for household use only.
+The testing of a weighing instrument submitted for verification includes testing for compliance with the constructional requirements, the Verification Ordinance, and the type-approval certificate. In addition, a variation test as well as a metrological test are carried out in which compliance with the maximum permissible errors on verification is checked.
 
 Fig. 6: Accuracy classes for NAWI Maximum permissible error on initial verification according to OIML R 76 or, respectively, EN 45501 Maximum For loads (m) expressed in verification permissible scale intervals (e) errors on Class I Class II Class III Class IV initial verification ± 0.5 e 0 ≤ m ≤ 50 000 0 ≤ m ≤ 5 000 0 ≤ m ≤ 500 0 ≤ m ≤ 50 ± 1.0 e 50 000 &lt; m ≤ 200 000 5 000 &lt; m ≤ 20 000 500 &lt; m ≤ 2 000 50 &lt; m ≤ 200 ± 1.5 e 200 000 &lt; m 20 000 &lt; m ≤ 100 000 2 000 &lt; m ≤ 10 000 200 &lt; m ≤ 1 000 e = verification scale interval/increment of the weighing instrument m = number of verification scale intervals of the weighing instrument Max. = 52 kg Verification scale interval: 1e = 1d = 0.02 kg Verification scale intervals e = d = 52 kg: 0.02 kg = 2600 n/digits Table 1: Practical example
 
@@ -768,25 +752,25 @@ Fig. 6: Accuracy classes for NAWI Maximum permissible error on initial verificat
 
 ![](../figures/fig-p030-02.png)
 
+For initial verification, automatic weighing instruments are also tested in static operation. Categorically, both authors presume there are two tests. These should be carried out at each verification:
+
+Fig. 5: “Weights, weighing instruments and weighing in the course of time” – Permanent exhibition on display in Meys Fabrik (kleine Stadthalle) in the town of Hennef a. d. Sieg
+
+- other “non-automatic weighing instruments” shown here: proportional-weight instrument (top left) Alois Quintenz,
+
+1821. The proportional weights principle is such that 1/10 of the load to be weighed is put in the weighing pan in the form of weights. In order to weigh a 1 kg load, one no longer needs a counterweight of 1 kg – as is the case with the equal-arm beam balance – but only a 0.10 kg weight. The proportional-weight instrument depicted here is a masterpiece made by a Polish constructor of scales.
+
+A Static test with weights in non-automatic operation For this purpose, the NAWI must comply with the maximum permissible errors on verification according to OIML R 76, Class III (medium accuracy) or EN 45501 when the load is increased and decreased with weights. B Dynamic test with static weighing operation in automatic operation with product Details are given when the corresponding weighing instruments are explained and described from a functional point of view and with regard to verification. See Table 1 for a practical example.
+
+Kazimierz Kacprzak gave the author these scales in Warsaw/Poland when he retired. Kacprzak was an executive at GUM (Glowny Urzad Miar) in Warsaw.
+
+Germany’s oldest letter scales (top right), hand-made true to the 1851 original. Domestic spring scales are depicted just behind the letter scales. Domestic scales are scales with low accuracy for household use only.
+
+In the case of automatic weighing instruments (AGFI) used to weigh loose bulk products such as, e.g., flour/cereals, etc., the following example is used, as in the case of NAWI for the determination of the static maximum permissible errors on initial verification.
+
 8. Load cells basically work like a spring balance. In this example, an HBM Hottinger bending beam of the type Z6FC3 – 100 kg was used. The spring effect of the load cell can be seen clearly. When applying the load, the verification error curve shows very good values, whereas when removing the load, a small return-stroke error (spring effect) of the load cell becomes clearly visible.
 
 In the previous example, the maximum permissible errors on verification are perfectly met. The weighing instrument is therefore considered as “having passed verification”.
-
-The next part deals with automatic weighing instruments. First, OIML R 107:2007 Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers), also called “receiving and shipping weighers”.
-
-Sources
-
-## 1 Haeberle, K. H.: 10000 Jahre Waage
-
-## 2 Organisation Internationale de Métrologie Légale
-
-(OIML) 3 Manfred Kochsiek: Handbuch des Wägens.
-
-## 4 Roman Schwartz, Panagiotis Zervos u.a.:
-
-Wägelexikon
-
-## 5 Wikipedia (the free encyclopedia)
 
 Figure 7 shows the static maximum permissible errors on verification (W & M error limits) as a function of the number of verification scale intervals n, and the actual errors on verification with regard to the relevant load. The static verification error curve was recorded by PBI Cambridge/UK with a bagging weigher BW/SWA test for SpeedAC (Speed: fast, AC: Accuracy/accurate = “SpeedAC”) 7/E55 in order to obtain the OIML R 61 Certificate of conformity. (Paul Dixon (NWML) + Wolfgang Euler).
 
@@ -796,23 +780,35 @@ Description of the maximum permissible errors (mpe) on verification:
 
 1. The scale towards Error+ is +10 g to +10 g.
 
+The next part deals with automatic weighing instruments. First, OIML R 107:2007 Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers), also called “receiving and shipping weighers”.
+
+Sources
+
 2. The scale towards Error– is –10 g to –10 g.
 
 3. Maximum permissible error on verification. Error+ or –10 g. Range up to 500 e × 0.02 g = 10 kg.
 
 4. In this example, the mpe on verification up to 500 e or 10 kg amounts to + or –0.5 e.
 
+## 1 Haeberle, K. H.: 10000 Jahre Waage
+
+## 2 Organisation Internationale de Métrologie Légale
+
 5. From 500 e or 10 kg onwards, the mpe on verification amounts to 2000 e × 0.02 g = 40 kg.
 
+(OIML) 3 Manfred Kochsiek: Handbuch des Wägens.
+
 6. In this case, the mpe on verification from 500 e or 10 kg up to 2000 e × 0.02 g = 40 kg + or –1.0 e.
+
+## 4 Roman Schwartz, Panagiotis Zervos u.a.:
+
+Wägelexikon
 
 7. From 2000 e or 40 kg onwards, the mpe on verification up to 2600 e × 0.02 g = 52 kg + or –1.5 e. from 0 to 500 e × 0.02 kg = 10 kg, maximum permissible error ± 0.5 e = ± 0.01 kg from &gt;500 e to 2000 e × 0.02 kg = 40 kg, maximum permissible error ± 1.0 e = ± 0.02 kg 2000 e, e.g.: 2600 e × 0.02 kg = 52 kg, maximum permissible error ± 1.5 e = ± 0.03 kg Table 2: Maximum permissible error on initial verification for Class III Fig. 7: Static maximum permissible errors on verification (W & M error limits) as a function of the number of verification scale intervals n and the actual errors on verification with regard to the relevant load
 
 ![](../figures/fig-p031-01.png)
 
-“This balance, a worldwide ground-breaking invention, is much too fit and active to only gather dust in a museum! We are celebrating the anniversary of an instrument which is not just devoted to the past and only taking a trip down memory lane. It is still – admittedly with a more contemporary appearance – doing what it used to do in the past, namely weighing bulk products with great accuracy. Today, a piece of technology with 120 years’ market expectation is hardly imaginable as we have become used to short-lived innovations – as in IT. To get a better picture of this duration, which is far longer in the technical sense than in the biological one, it might help to recall the following:
-
-When the Chronos scales were built (back in 1883), the inventor Gottlieb Wilhelm Daimler was just experimenting with combustion engines – he had not yet invented his first automobile. This unique invention of the two great pioneers Carl Reuther and Eduard Reisert 130 years ago put an end to the manual weighing of loose bulk products and rang in the era of automatic weighing machines.” - 130 years of Chronos scales – The world’s first verifiable automatic weighing instrument Carl Reuther and Eduard Reisert, the pioneers from Hennef, invented the “Chronos scales” which became the first weighing instrument in the world which was admitted for verification. It was approved for verification by the “Kaiserliche Normal-AichungsCommission” (Imperial Standard Verification Commission) in Berlin on 12 April 1883. In the same year, a notification was published in the “Deutscher Mühlen-Anzeiger” immediately after the “Kaiserliche Normal-Aichungs-Commission” in Berlin had given its verbal agreement with regard to the approval of the automatic weighing instrument for verification, i.e. even before the official notification was released. This approval meant the first ever legal recognition of an automatic weighing instrument as a standard of value worldwide.
+## 5 Wikipedia (the free encyclopedia)
 
 The name “Chronos” (Greek for “time”) was selected due to the factor of “time” as a name for the balance type
 
@@ -823,3 +819,7 @@ In a short welcoming speech held on the occasion of the 120th anniversary, Prof.
 ![](../figures/fig-p032-01.png)
 
 ![](../figures/fig-p032-02.png)
+
+“This balance, a worldwide ground-breaking invention, is much too fit and active to only gather dust in a museum! We are celebrating the anniversary of an instrument which is not just devoted to the past and only taking a trip down memory lane. It is still – admittedly with a more contemporary appearance – doing what it used to do in the past, namely weighing bulk products with great accuracy. Today, a piece of technology with 120 years’ market expectation is hardly imaginable as we have become used to short-lived innovations – as in IT. To get a better picture of this duration, which is far longer in the technical sense than in the biological one, it might help to recall the following:
+
+When the Chronos scales were built (back in 1883), the inventor Gottlieb Wilhelm Daimler was just experimenting with combustion engines – he had not yet invented his first automobile. This unique invention of the two great pioneers Carl Reuther and Eduard Reisert 130 years ago put an end to the manual weighing of loose bulk products and rang in the era of automatic weighing machines.” - 130 years of Chronos scales – The world’s first verifiable automatic weighing instrument Carl Reuther and Eduard Reisert, the pioneers from Hennef, invented the “Chronos scales” which became the first weighing instrument in the world which was admitted for verification. It was approved for verification by the “Kaiserliche Normal-AichungsCommission” (Imperial Standard Verification Commission) in Berlin on 12 April 1883. In the same year, a notification was published in the “Deutscher Mühlen-Anzeiger” immediately after the “Kaiserliche Normal-Aichungs-Commission” in Berlin had given its verbal agreement with regard to the approval of the automatic weighing instrument for verification, i.e. even before the official notification was released. This approval meant the first ever legal recognition of an automatic weighing instrument as a standard of value worldwide.

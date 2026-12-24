@@ -31,6 +31,10 @@ source_pdf: oiml_bulletin_jan_2018.pdf
 series_continuation: false
 ---
 
+Accurate measurements ‒ the basis of quality and safety 15–17 May, 2018 S.S. GOLUBEV (CIML Member, Russian Federation), A. YU. KUZIN, I.G. ZIMIN, A.B. PUCHKOV
+
+![](../figures/fig-p044-01.png)
+
 43 I n the age of economic globalization, the development of specialization and cooperation as well the demand for high-technology products requires conformity assessment at all stages of their life cycle, and scientific and technological progress requires assurance of measurement uniformity in an individual country or on an international scale.
 
 Almost any physical characteristics can be measured today regardless of the range of their variations.
@@ -47,13 +51,11 @@ The exhibition/congress project of the Ministry of Industry and Trade of the Rus
 
 The experience of organizing the events within the Forum, dedicated to World Metrology Day, and most significantly the evident benefits for economic growth, led to the adoption by the Government of the Russian Federation of special Order No. 541-p, of April 5, 2014, on the annual holding of an international innovative forum and exhibition “Accurate Measurements: the Basis of Quality and Safety” in Moscow’s VDNKh (AllRussia Exhibition Centre). And the first such forum following that order was the 10th Jubilee International Innovative Forum and Exhibition (May 20–22, 2014), ANNOUNCEMENT XIV Moscow International Innovation Forum and Exhibition:
 
-Accurate measurements ‒ the basis of quality and safety 15–17 May, 2018 S.S. GOLUBEV (CIML Member, Russian Federation), A. YU. KUZIN, I.G. ZIMIN, A.B. PUCHKOV
-
-![](../figures/fig-p044-01.png)
-
 held under the motto “Measurements and the Global Energy Challenges” (the mottos for World Metrology Day are traditionally proposed by the OIML and the BIPM and are accompanied by messages from their Directors).
 
 A detailed professional business program of the first All-Russian Congress of Metrologists and Instrument Makers (2016) aimed at sharing information with interested groups, enterprises and organizations (forum and exhibition participants) was developed, based on a survey conducted by the Metrology Department of Rosstandart together with the VNIIMS (All-Russian Scientific and Research Institute for Metrological Service).
+
+April 5, 2014 2 “The Strategy for Assurance of Measurement Uniformity in the Russian Federation until 2025”
 
 In 2016 and 2017 the “Strategy for assurance of measurement uniformity in the Russian Federation until 2025” (approved by the Government Resolution No.737-p dated April 19, 2017) was discussed within the scope of All-Russian Congress of Metrologists and Instrument Makers.
 
@@ -80,7 +82,5 @@ Contact: Alexander Puchkov Phone: +7 (495) 937-4023 E-mail: metrol@expoprom.ru A
 ## References
 
 ## 1 Russian Federation Government Order No. 541-p of
-
-April 5, 2014 2 “The Strategy for Assurance of Measurement Uniformity in the Russian Federation until 2025”
 
 (Government Resolution No. 737-p of April 19, 2017) 3 http://www.metrol.expoprom.ru/en/ Sergey S. Golubev – Deputy Head of the Federal Agency on Technical Regulating and Metrology, Ph.D (Tech.) Aleksandr Yu. Kuzin – Director of FGUP VNIIMS, Prof., D.Sc. (Tech.) Igor G. Zimin – Director General of Weststroiexpo exhibition company, Ph.D. (Economics) Aleksandr B. Puchkov – Director of “Accurate Measurements - the Basis of Quality and Safety” forum and exhibition, Ph.D (Tech.)

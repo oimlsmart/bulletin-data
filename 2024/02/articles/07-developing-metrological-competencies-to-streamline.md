@@ -64,6 +64,8 @@ e v o l u ti o n s [11], are in a position to provide for a gradual transformati
 
 e v o l u ti o n s improved competence of officials and specialists in the field of metrology helps territorial governments, organizations and people to make informed evidencebased decisions that contribute to a more sustainable future.
 
+e v o l u ti o n s
+
 ## 1 Introduction
 
 Cuba’s National Plan for Economic and Social Development until 2030 [3] is focused on the drivers of CUBA Developing metrological competencies to streamline innovation and promote sustainable development in Cuba MSC ALEJANDRA REGLA HERNÁNDEZ LEONARD, National Metrology Research Institute SCD MARÍA LUISA ZAMORA RODRÍGUEZ, Ministry of Science, Technology and Environment SCD YSABEL REYES PONCE, Cuban Academy of Sciences
@@ -124,28 +126,6 @@ Execution of the third improvement of study programs and curriculums of technica
 
 Completion of the R&D project “Improving the culture of metrology in enterprises in the city of Havana”, which paved the way for the University for All course “Metrología para la vida” [Metrology for [9, 10] and standardization, metrology, quality and accreditation (NMC-A) [11, 12] were approved. The latter ratify the existence of the National Metrology Service, known as SENAMET, to which they confer tasks and responsibilities related to the establishment of units of measurement, the development of national standards, the uniformity and reliability of measurements, specialized training in metrology, legal metrological control, metrological assurance, and the training and approval of personnel to practice legal metrology [2]. These legal documents lay down a new feature, namely the establishment of a Metrology Advisory Council and a National Council for Standardization, Metrology, Quality and Accreditation, which advises the government in matters of public policies adjusted to the innovation-oriented governance management model [4] implemented in the country.
 
-The training in metrology of the human resources who carry out measurements or use their results, together with the articulation of all the actors involved to design and implement these processes consistently, can lead to the significant mobilization of science, technology and innovation indicators in the country and help organizations to enhance, recover, motivate and maintain their scientific and technological assets and to strengthen the link between science and economy.
-
-It is recognized that the overall progress of metrology lays the foundation of innovation in the rest of the sectors of the national economic and social life, contributes to improve people’s quality of life, and improves the results of other fields of science and technology. -
-
-## 5 References
-
-[1] Comisión Económica para América Latina y el Caribe (CEPAL). Ciencia, tecnología e innovación para un desarrollo productivo sostenible e inclusivo: lineamientos para el período 2024-2025 (LC/CCITIC.4/3), Santiago, 2024.
-
-[2] Hernández Leonard, AR Capacidad innovadora de la Metrología como componente de la Infraestructura Nacional de Calidad. Journal “Normalización” No. 1/2023 pp. 23:28 ISSN: 2223- 179X
-
-[3] Plan Nacional de Desarrollo Económico y Social hasta 2030 (2019). Available at:
-
-https://www.mep.gob.cu/sites/default/files/Docume ntos/Archivos/FOLLETO%20PNDES%20%20FIN AL%20est%C3%A1%20en%20planificaci%C3%B3 n.pdf Consulted in: May 2024.
-
-[4] Díaz-Canel Bermúdez, MM Sistema de gestión del gobierno basado en ciencia e innovación para el desarrollo sostenible en Cuba (2021). Tesis presentada en opción al grado científico de Doctor en Ciencias Técnicas, Universidad Central “Marta Abreu” de Las Villas, Santa Clara, Cuba.
-
-[5] Zamora Rodríguez, M.L. (2022) Dinámica del potencial humano en el Sistema de Ciencia, Tecnología e Innovación en Cuba. Anales de la Academia de Ciencias de Cuba; 12\(1): e1133.
-
-Available at:
-
-http://www.revistaccuba.cu/index.php/revacc/articl e/view/e1133 life] and a related two-part tabloid and for a likenamed book [13] (National Metrology Research Institute, 2009).
-
 Completion of the R&D project “Metrology textbook for Technical and Professional Education”, which in turn led to the first edition of the book “Fundamentos de Metrología” [Basics of Metrology] (National Metrology Research Institute, 2014).
 
 National Award of the Cuban Academy of Sciences for “Contributions to Metrology, the science of measurements, and to the training of technical and managerial staff and the social dissemination of this knowledge”, National Metrology Research Institute, 2015 Design of the syllabus for the short-term higher education degree course Advanced Technician in Metrology, National Metrology Research Institute & Technological University of Havana “José Antonio Echeverría”, 2022 Completion of the project “Standardization, Metrology, Quality and Accreditation in professional education performance for Technical and Professional Schools in Cuba”, Quality Management and Development Center & National Metrology Research Institute, 2021-2023 Creation of the Department of Quality, Metrology and Standardization of the University of Havana, with a great impact on postgraduate training in metrology, since its Master’s program in Metrology was accredited as Certified in 2023 by the National Accreditation Board (JAN).
@@ -158,52 +138,72 @@ Approval of a new government-funded R&D project for the establishment and implem
 
 The design and implementation of science, technology and innovation policies, together with a country’s measurement capabilities, are key to promote sustainable development. In Cuba, the joint contribution of the Science, Technology and Innovation System, the National Metrology Service and the National Education System to the training of a qualified workforce and the
 
-e v o l u ti o n s
+The training in metrology of the human resources who carry out measurements or use their results, together with the articulation of all the actors involved to design and implement these processes consistently, can lead to the significant mobilization of science, technology and innovation indicators in the country and help organizations to enhance, recover, motivate and maintain their scientific and technological assets and to strengthen the link between science and economy.
 
-[10] Consejo de Ministros de la República de Cuba.
+It is recognized that the overall progress of metrology lays the foundation of innovation in the rest of the sectors of the national economic and social life, contributes to improve people’s quality of life, and improves the results of other fields of science and technology. -
 
-Decreto No. 40/2021 “Reglamento del Decreto-Ley 7 del Sistema de Ciencia, Tecnología e Innovación”. Gaceta Oficial No. 93 Ordinaria, 8 de agosto de 2021. Available at:
+## 5 References
 
-https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-93-ordinaria-de-2021
+[1] Comisión Económica para América Latina y el Caribe (CEPAL). Ciencia, tecnología e innovación para un desarrollo productivo sostenible e inclusivo: lineamientos para el período 2024-2025 (LC/CCITIC.4/3), Santiago, 2024.
 
-[11] Consejo de Estado de la República de Cuba, Decreto-Ley No.8/2020 De Normalización, Metrología, Calidad y Acreditación. Gaceta Oficial Ordinaria No.66, 1ro. de octubre de 2020.
+[2] Hernández Leonard, AR Capacidad innovadora de la Metrología como componente de la Infraestructura Nacional de Calidad. Journal “Normalización” No. 1/2023 pp. 23:28 ISSN: 2223- 179X
+
+[3] Plan Nacional de Desarrollo Económico y Social hasta 2030 (2019). Available at:
 
 Available at:
 
-https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-66-ordinaria-de-2020
+Available at:
 
-[12] Consejo de Ministros de la República de Cuba, Decreto No.16/2020 Reglamento de Normalización, Metrología, Calidad y Acreditación. Gaceta Oficial Ordinaria No.66, 1ro.
+https://www.mep.gob.cu/sites/default/files/Docume ntos/Archivos/FOLLETO%20PNDES%20%20FIN AL%20est%C3%A1%20en%20planificaci%C3%B3 n.pdf Consulted in: May 2024.
 
-de octubre de 2020, Available at:
+[4] Díaz-Canel Bermúdez, MM Sistema de gestión del gobierno basado en ciencia e innovación para el desarrollo sostenible en Cuba (2021). Tesis presentada en opción al grado científico de Doctor en Ciencias Técnicas, Universidad Central “Marta Abreu” de Las Villas, Santa Clara, Cuba.
 
-https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-66-ordinaria-de-2020
+[5] Zamora Rodríguez, M.L. (2022) Dinámica del potencial humano en el Sistema de Ciencia, Tecnología e Innovación en Cuba. Anales de la Academia de Ciencias de Cuba; 12\(1): e1133.
 
-[13] Reyes-Ponce, Y., Hernández-Leonard, AR, Hernández-Ruiz, AD. Metrología para la vida. La Habana: Editorial Científico-Técnica; Edición digital actualizada 2021, ISBN 978-959-05-1236-0 Available at:
-
-https://www.libreriavirtual.cu/libreria/metrologiapara-la-vida
+http://www.revistaccuba.cu/index.php/revacc/articl e/view/e1133 life] and a related two-part tabloid and for a likenamed book [13] (National Metrology Research Institute, 2009).
 
 [6] Consejo de Estado de la República de Cuba.
 
+[10] Consejo de Ministros de la República de Cuba.
+
 Decreto-Ley 350/17 De la capacitación de los trabajadores. Gaceta Oficial No.13 Extraordinaria, 13 de febrero de 2018. Available at:
 
+https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-93-ordinaria-de-2021
+
+https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-66-ordinaria-de-2020
+
+https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-66-ordinaria-de-2020
+
 https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-13-extraordinaria-de-2018
+
+https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-10-ordinaria-de-2020
+
+https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-129-ordinaria-de-2022
+
+https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-93-ordinaria-de-2021
+
+![](../figures/fig-p041-01.png)
 
 [7] Consejo de Ministros de la República de Cuba.
 
 Decreto 364 “De la formación y desarrollo de la fuerza de trabajo calificada”, 8 de octubre de 2019. Gaceta Oficial No. 10 Ordinaria, 6 de febrero de
 
+de octubre de 2020, Available at:
+
 2020. Available at:
 
-https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-10-ordinaria-de-2020
-
 [8] Ministerio de Educación Superior de la República de Cuba. Resolución 115/2022 del “Reglamento organizativo del proceso docente y de dirección del trabajo docente y metodológico para el nivel de educación superior de ciclo corto”, promulgado el 21 de noviembre de 2022. Gaceta Oficial No. 129 Ordinaria, 19 de diciembre de 2022. Available at:
-
-https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-129-ordinaria-de-2022
 
 [9] Consejo de Estado de la República de Cuba.
 
 Decreto-Ley No. 7/2020: “Del Sistema de Ciencia, Tecnología e Innovación”, Gaceta Oficial No. 93 Ordinaria, 8 de agosto de 2021. Available at:
 
-https://www.gacetaoficial.gob.cu/es/gaceta-oficialno-93-ordinaria-de-2021
+Decreto No. 40/2021 “Reglamento del Decreto-Ley 7 del Sistema de Ciencia, Tecnología e Innovación”. Gaceta Oficial No. 93 Ordinaria, 8 de agosto de 2021. Available at:
 
-![](../figures/fig-p041-01.png)
+[11] Consejo de Estado de la República de Cuba, Decreto-Ley No.8/2020 De Normalización, Metrología, Calidad y Acreditación. Gaceta Oficial Ordinaria No.66, 1ro. de octubre de 2020.
+
+[12] Consejo de Ministros de la República de Cuba, Decreto No.16/2020 Reglamento de Normalización, Metrología, Calidad y Acreditación. Gaceta Oficial Ordinaria No.66, 1ro.
+
+[13] Reyes-Ponce, Y., Hernández-Leonard, AR, Hernández-Ruiz, AD. Metrología para la vida. La Habana: Editorial Científico-Técnica; Edición digital actualizada 2021, ISBN 978-959-05-1236-0 Available at:
+
+https://www.libreriavirtual.cu/libreria/metrologiapara-la-vida

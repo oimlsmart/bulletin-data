@@ -148,6 +148,8 @@ source_pdf: oiml_bulletin_oct_2013.pdf
 series_continuation: false
 ---
 
+[8] “Evaluation of measurement data - Guide to the expression of uncertainty in measurement” JCGM 100:2008 (GUM 1995 with minor corrections)
+
 ## Abstract
 
 FUEL DISPENSERS Comparison on the verification of fuel dispensers E. BATISTA, A. ALMEIDA, N. ALMEIDA, C. REIS AND E. FILIPE Instituto Português da Qualidade (IPQ) Caparica, Portugal 19
@@ -182,9 +184,9 @@ The comparison was piloted by IPQ which prepared the protocol, including all the
 
 The fuel dispenser (see Figure 1) used in the comparison was supplied by a national company and had the characteristics listed in Table 1.
 
-## 2 Experimental procedure
-
 The experimental procedure was included in the protocol sent to the participants. The main parts are briefly described below.
+
+## 2 Experimental procedure
 
 *Table 1 Fuel dispenser characteristics*
 
@@ -341,6 +343,18 @@ There is no variation in the carbon fiber volume standards used by IPQ and PE1 a
 | PE5 | 0.02 | 0.02 | 0.02 | 0.02 |
 | PE6 | 0.02 | 0.02 | 0.02 | 0.01 |
 
+## 7 Concluding remarks
+
+For the first time, a national comparison in field of verification of fuel dispensers was organized between six qualified entities for metrological control. The IPQ-NMI piloted this comparison, providing the reference value. Considering that the measurements were performed on-site, on different days and at different times by different entities using volume standards with different characteristics, the results of the comparison can be seen as positive.
+
+Although three participants had unsatisfactory results in the petrol measurements, their En values were very close to 1. Such situations occurred because the participants did not comply with the order of the liquids as described in the protocol, which stated that petrol should be used before diesel. Indeed, a higher volume than the reference value was always obtained if the protocol was not followed.
+
+Interestingly, the volume values measured by the participants had a maximum variation between each other of 0.2 %. This value is smaller than the MPE of the fuel dispensers and indicates a good reproducibility of the whole of the measurements.
+
+The corrected values of the participants for the reference temperature are very similar to the results obtained at the working temperature, for the maximum temperature variation of 4 ºC, during the measurement time.
+
+Concerning the evaluation of the measurement uncertainty, we can verify that, for 5 L with both kinds of fuels, the largest source of uncertainty of all participants was the resolution of the device under test. For 20 L, there was no evidence regarding the largest source of uncertainty and correspondingly the value of the expanded uncertainty was very different among the participants.
+
 ## 8 References
 
 [1] National regulation nº 19/2007, 5 January
@@ -357,20 +371,6 @@ There is no variation in the carbon fiber volume standards used by IPQ and PE1 a
 
 [7] DIRECTIVE 2004/22/EC of the European Parliament and of the Council, of 31 March 2004, on measuring instruments
 
-[8] “Evaluation of measurement data - Guide to the expression of uncertainty in measurement” JCGM 100:2008 (GUM 1995 with minor corrections)
-
 ## Acknowledgments
 
 The authors would like to thank all the entities that participated in this comparison: DRLVT, DREC, DREAL, DREALG, DREN and PETROTEC. -
-
-## 7 Concluding remarks
-
-For the first time, a national comparison in field of verification of fuel dispensers was organized between six qualified entities for metrological control. The IPQ-NMI piloted this comparison, providing the reference value. Considering that the measurements were performed on-site, on different days and at different times by different entities using volume standards with different characteristics, the results of the comparison can be seen as positive.
-
-Although three participants had unsatisfactory results in the petrol measurements, their En values were very close to 1. Such situations occurred because the participants did not comply with the order of the liquids as described in the protocol, which stated that petrol should be used before diesel. Indeed, a higher volume than the reference value was always obtained if the protocol was not followed.
-
-Interestingly, the volume values measured by the participants had a maximum variation between each other of 0.2 %. This value is smaller than the MPE of the fuel dispensers and indicates a good reproducibility of the whole of the measurements.
-
-The corrected values of the participants for the reference temperature are very similar to the results obtained at the working temperature, for the maximum temperature variation of 4 ºC, during the measurement time.
-
-Concerning the evaluation of the measurement uncertainty, we can verify that, for 5 L with both kinds of fuels, the largest source of uncertainty of all participants was the resolution of the device under test. For 20 L, there was no evidence regarding the largest source of uncertainty and correspondingly the value of the expanded uncertainty was very different among the participants.

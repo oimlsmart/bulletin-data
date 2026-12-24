@@ -151,18 +151,6 @@ packers of pre-packages including the prosecution of administrative offences. Th
 
 Moreover, the Bundesrat (Federal Council) has decided that the testing of instruments by private bodies should not be limited to the above mentioned categories of instruments. Extensive discussions have been started about further categories of instruments which might be
 
-23 12th Metrology Congress considerable damage for the consumer or to clear distortions of competition. A corresponding amendment of the legal regulations will include not only all the MID instruments but also other categories of instruments. Verification Authorities and private bodies will in future perform the enforcement of legal metrology. The PTB will continue to realize and disseminate the legal units, carry out tests and conformity assessments including quality systems and render advisory services to the regional authorities and private bodies to ensure federal uniformity.
-
-Market surveillance cannot be regulated and enforced only on the national level. A harmonized approach and a cross-border exchange of information is required to avoid contradiction with the MID and the PTB supports close cooperation both on the national and on the international levels. K
-
-## 7 References
-
-[1] M. Kochsiek, W. Schulz, “Modernization of legal metrology in Germany”, OIML Bulletin Volume XLV (2004) Number 4, pp. 20-24
-
-[2] W. Schulz, “Changes in consumer protection in legal metrology as a result of new technologies”, pp. 11-14
-
-[3] www.welmec.org
-
 [4] www.mid-software.org subject to subsequent verification by private bodies. Regarding technical competence and impartiality, new private bodies shall be independent from development, production and repair of the instruments. So the manufactures are not allowed to perform subsequent verification on their own measuring instruments. The authorities shall remain responsible for recognition and surveillance of these bodies.
 
 Due to the loss of fees hitherto charged for subsequent verification, such a concept cannot, however, be implemented completely in the short term but has to take the different financial situations of the individual federal states into account. So this privatization of technical tasks will be performed in successive steps. The PTB is making efforts to raise the level of the requirements to be met by the private bodies responsible for subsequent verification to that of the notified bodies. This intention aims at an equivalent protection level for both new instruments and instruments already in service.
@@ -174,3 +162,15 @@ The German legal metrology system, including the PTB, the Verification Authoriti
 2005) in conjunction with the OIML Meetings K
 
 ![](../figures/fig-p024-01.png)
+
+23 12th Metrology Congress considerable damage for the consumer or to clear distortions of competition. A corresponding amendment of the legal regulations will include not only all the MID instruments but also other categories of instruments. Verification Authorities and private bodies will in future perform the enforcement of legal metrology. The PTB will continue to realize and disseminate the legal units, carry out tests and conformity assessments including quality systems and render advisory services to the regional authorities and private bodies to ensure federal uniformity.
+
+Market surveillance cannot be regulated and enforced only on the national level. A harmonized approach and a cross-border exchange of information is required to avoid contradiction with the MID and the PTB supports close cooperation both on the national and on the international levels. K
+
+## 7 References
+
+[1] M. Kochsiek, W. Schulz, “Modernization of legal metrology in Germany”, OIML Bulletin Volume XLV (2004) Number 4, pp. 20-24
+
+[2] W. Schulz, “Changes in consumer protection in legal metrology as a result of new technologies”, pp. 11-14
+
+[3] www.welmec.org

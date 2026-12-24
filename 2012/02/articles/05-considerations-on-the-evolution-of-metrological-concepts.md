@@ -65,6 +65,14 @@ Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y Summary: This paper 
 
 Keywords: Common perception of the metrological concepts, non-correlations of Romanian transposition
 
+[9] Preston-Thomas H., The International Temperature Scale of 1990 (ITS-90), Metrologia, 1990, 27, 3-10 The Authors Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y
+
+![](../figures/fig-p024-01.png)
+
+![](../figures/fig-p024-02.png)
+
+![](../figures/fig-p024-03.png)
+
 The concept of ‘measurement’ has evolved and, along with it, the result of this operation (i.e. ‘measurement result’) has acquired new meanings. Thus, the definition “set of operations having as purpose determination of a value of a quantity” in the old VIM2 has evolved into “process of experimentally obtaining one or more quantity values that can reasonably be attributed to a quantity” (VIM3, 2.1); the measurement process is not applicable to qualitative properties (VIM3, 1.30).
 
 CONCEPTS IN METROLOGY Considerations on the evolution of metrological concepts
@@ -163,22 +171,6 @@ The traditional character of using the term “etalonare” stems from the fact 
 
 However, the Romanian version of ISO 15189:2007
 
-Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y resulting in an inaccurate transposition of the original version of VIM3 into Romanian. The possibility therefore exists of confusing or incorrect interpretations of the meaning of the original terms.
-
-Therefore, some requirements concerning calibration ([14], 5.4.6.1) are sometimes no longer applied, which might leads to wrong decisions of competence.
-
-A revision of the Romanian standards [12], [5] is therefore recommended in order to eliminate the abovementioned non-compliances.
-
-For the purpose of this paper, the measurand is considered to have an “essentially unique” true value (VIM3, 2.11, Note 3).
-
-## References
-
-[1] Metrology – in short, Euramet project 1011, Edition a 3-a, 2008
-
-[2] BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML, International vocabulary of basic and general terms in metrology, ISO, Edition a 2-a, 1993 (VIM2)
-
-[3] BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML, Guide to the expression of uncertainty in measurement, ISO, First edition 1993 (GUM1)
-
 [4] JCGM 200:2008, International vocabulary of metrology — Basic and general concepts and associated terms(VIM), Edition a 3-a, Joint Committee for Guides in Metrology- Working Group 2 (JCGM/WG 2), 2008, (VIM3) tation infrastructure to assign different meanings to the term “etalonare” and implicitly therefore to the original term “calibration”. This can happen because in VIM3ro the term “calibrare” does not exist and in VIM2ro - 4.29, the term “calibrare” has a different meaning from the term “etalonare” and therefore a different meaning from the original term “calibration”.
 
 Not abiding by certain international rules (the intention of which is to ensure consistency in the use of certain well-known terms which are already defined and globally well accepted) when transposing standards into Romanian can lead to the incorrect application of those international rules in Romania. Thus, there are some interpretations in the laboratory and accreditation community whereby in certain cases “calibration” is seen as an “adjustment” (VIM3, 3.11), although the “adjustment of a measuring system should not be confused with calibration, which is a prerequisite for adjustment”.
@@ -193,13 +185,17 @@ The use in VIM3ro of the same term “mijloc de ma˘ surare” both for a group 
 
 [10] Documentat‚ia tehnica˘ a etalonului nat‚ional al unita˘t‚ii de ma˘sura˘ kelvin a Temperaturii Kelvin Internat‚ionale T90, INM, 2006
 
-[11] ISO 15189:2007, Medical laboratories – Particular requirements for quality and competence, ISO, 2007
+Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y resulting in an inaccurate transposition of the original version of VIM3 into Romanian. The possibility therefore exists of confusing or incorrect interpretations of the meaning of the original terms.
 
-[12] SR EN ISO 15189:2007, Laboratoare medicale – Cerint‚e particulare pentru calitate s‚i competent‚a˘, ASRO, 2008
+Therefore, some requirements concerning calibration ([14], 5.4.6.1) are sometimes no longer applied, which might leads to wrong decisions of competence.
 
-[13] SR EN ISO 15194:2009, Dispozitive medicale de diagnostic in vitro-Ma˘surarea cantita˘t‚ilor în probe de origine biologica˘-Cerint‚e pentru materialele de referint‚a˘ certificate s‚i pentru cont‚inutul documentat‚iei asociate, ASRO, 2009
+A revision of the Romanian standards [12], [5] is therefore recommended in order to eliminate the abovementioned non-compliances.
 
-[14] SR EN ISO/CEI 17025, Cerint‚e generale pentru competent‚a laboratoarelor de încerca˘ri s‚i etalona˘ri, ASRO, 2005
+## References
+
+[2] BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML, International vocabulary of basic and general terms in metrology, ISO, Edition a 2-a, 1993 (VIM2)
+
+[3] BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML, Guide to the expression of uncertainty in measurement, ISO, First edition 1993 (GUM1)
 
 [5] SR Ghid ISO/CEI 99: 2010; Vocabular internat‚ional de metrologie – Concepte fundamentale s‚i generale s‚i termeni asociat‚i (VIM), ASRO, 2010 (VIM3ro)
 
@@ -209,10 +205,14 @@ The use in VIM3ro of the same term “mijloc de ma˘ surare” both for a group 
 
 [8] SR 13251: 1996; Vocabular internat‚ional de termeni fundamentali s‚i generali în metrologie, IRS, 1996 (VIM2ro)
 
-[9] Preston-Thomas H., The International Temperature Scale of 1990 (ITS-90), Metrologia, 1990, 27, 3-10 The Authors Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y
+[11] ISO 15189:2007, Medical laboratories – Particular requirements for quality and competence, ISO, 2007
 
-![](../figures/fig-p024-01.png)
+[12] SR EN ISO 15189:2007, Laboratoare medicale – Cerint‚e particulare pentru calitate s‚i competent‚a˘, ASRO, 2008
 
-![](../figures/fig-p024-02.png)
+[13] SR EN ISO 15194:2009, Dispozitive medicale de diagnostic in vitro-Ma˘surarea cantita˘t‚ilor în probe de origine biologica˘-Cerint‚e pentru materialele de referint‚a˘ certificate s‚i pentru cont‚inutul documentat‚iei asociate, ASRO, 2009
 
-![](../figures/fig-p024-03.png)
+[14] SR EN ISO/CEI 17025, Cerint‚e generale pentru competent‚a laboratoarelor de încerca˘ri s‚i etalona˘ri, ASRO, 2005
+
+For the purpose of this paper, the measurand is considered to have an “essentially unique” true value (VIM3, 2.11, Note 3).
+
+[1] Metrology – in short, Euramet project 1011, Edition a 3-a, 2008

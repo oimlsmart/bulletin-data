@@ -218,7 +218,11 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
+[4] OIML R 111 Weights of classes E1, E2, F1, F2, M1, M1–2, M2, M2–3 and M3, OIML, 2004
+
 N.K. SINGHANIA, Shanker Wire Products Industries, Deoghar (Jharkhand), India
+
+[2] OIML R 52 Hexagonal weights - Metrological and technical requirements, OIML, 2004
 
 ## 1 The “maund” is a traditional unit of weight in India and
 
@@ -227,24 +231,6 @@ throughout South Asia. During the period of British rule in India it was standar
 ## 2 The “tola” is a weight of British India. The standard tola is equal
 
 to 180 grains (1 grain = 64.779 milligram).
-
-## 5 Conclusions
-
-Changing the adjusting cavity of hexagonal weights (normal commercial weights) from the bottom to the top will create confidence in the accuracy of the weights amongst users.
-
-The dimensional details provided in Figures 2 and 3 will provide uniformity in shape for weights produced by different manufacturers.
-
-The provision of a handle in the cylindrical weights (Figure 4) will make them suitable for lifting by crane, which is essential for such high denominational weights. The I-shaped standard weights are very convenient to handle by crane or forklift, and these weights are now gaining a high degree of popularity in the overseas markets.
-
-## 6 References
-
-[1] Metric Change in India by Dr. Lal C. Verman & Sri Jainath Kaul
-
-[2] OIML R 52 Hexagonal weights - Metrological and technical requirements, OIML, 2004
-
-[3] OIML R 47 Standard weights for testing of high capacity weighing machines, OIML, 1979
-
-[4] OIML R 111 Weights of classes E1, E2, F1, F2, M1, M1–2, M2, M2–3 and M3, OIML, 2004
 
 [5] Standards of W and M (General) Rules 1987 complete visibility of the control mark without any effort while in use;
 
@@ -258,6 +244,8 @@ If necessary, drawings can also be developed for weights in denominations of 5 k
 
 By changing the adjusting cavity from the bottom to the top of the weights, we can create confidence concerning the accuracy of the weights amongst the users.
 
+[3] OIML R 47 Standard weights for testing of high capacity weighing machines, OIML, 1979
+
 ## 3 OIML R 47 Standard weights for testing
 
 of high capacity weighing machines OIML R 47 Standard weights for testing of high capacity weighing machines covers rectangular and cylindrical shaped weights in the denominations 100 kg, 200 kg, 500 kg, 1000 kg, 2000 kg, and 5000 kg.
@@ -269,6 +257,18 @@ The cylindrical weights of R 47 do not have any lifting provision. We have diver
 ## 4 Further suggestions
 
 We have also developed I-shaped weights in denominations of 100 kg to 1000 kg. The shape and dimensional measurements are given in Figure 5. These weights are very convenient for lifting by crane or forklift.
+
+## 5 Conclusions
+
+Changing the adjusting cavity of hexagonal weights (normal commercial weights) from the bottom to the top will create confidence in the accuracy of the weights amongst users.
+
+The dimensional details provided in Figures 2 and 3 will provide uniformity in shape for weights produced by different manufacturers.
+
+The provision of a handle in the cylindrical weights (Figure 4) will make them suitable for lifting by crane, which is essential for such high denominational weights. The I-shaped standard weights are very convenient to handle by crane or forklift, and these weights are now gaining a high degree of popularity in the overseas markets.
+
+## 6 References
+
+[1] Metric Change in India by Dr. Lal C. Verman & Sri Jainath Kaul
 
 To contact the author: swpi@rediffmail.com
 
@@ -297,6 +297,10 @@ To contact the author: swpi@rediffmail.com
 ![](../figures/fig-p018-06.png)
 
 “Metrología 2008”: 7th International Symposium, Havana, 27-29 May 2008
+
+METROLOGY IN CUBA The impacts of metrology Y. REYES PONCE L. ALVAREZ VASALLO A.R. HERNÁNDEZ LEONARD National Metrology Research Institute, Republic of Cuba
+
+![](../figures/fig-p019-02.png)
 
 ## Abstract
 
@@ -328,6 +332,8 @@ Use of national raw materials;
 
 Better quality of products and services;
 
+Better quality of products and services.
+
 Proposal of patents or other forms of industrial property.
 
 Economic More exports;
@@ -337,26 +343,6 @@ Fewer imports;
 Lower production costs;
 
 More efficient products and services;
-
-Better quality of products and services.
-
-METROLOGY IN CUBA The impacts of metrology Y. REYES PONCE L. ALVAREZ VASALLO A.R. HERNÁNDEZ LEONARD National Metrology Research Institute, Republic of Cuba
-
-![](../figures/fig-p019-02.png)
-
-In 2007, the BIPM dedicated World Metrology Day (May 20) to the topic “Measurements in our Environment”, [2] to prove that this science has formed itself into a mainstay of Quality Management Systems and exports and innovation processes worldwide.
-
-The BIPM’s message (see opposite) clearly states that the environment is key to our well-being. Its changes affect us all and are cause for concern, as it is increasingly believed that today’s human activity has adverse effects on it. Therefore, measuring environmental quality is more important than ever, as it helps us watch over its changes and determine its future effects on living organisms and generate reliable data. Below are some clear examples of how to identify metrology’s impact on our life.
-
-Water Water is essential to life on Earth and the condition of its oceans, rivers, glaciers, lakes and other water supply sources. It is essential to make regular measurements in our water sources for the purposes of monitoring:
-
-levels of temperature, pH, salinity and heavy metal content;
-
-levels of nitrates and phosphates as a result of agricultural and industrial activity.
-
-Air Our atmosphere is pivotal to our climate, as it produces the air we breathe, protects the planet from harmful solar radiation and helps control our surrounding temperature. It is vital that we regularly measure air quality to monitor the greenhouse effect in order to: reduce dangerous contaminant emissions from cars and industries;
-
-monitor the evolution of the atmosphere’s ability to protect us from solar radiation.
 
 Social Improved social indicators (education, health, unemployment rate, organization, food provision, culture, sports, others);
 
@@ -386,6 +372,42 @@ Impact of metrology on our lives It is easy to identify the evidence of metrolog
 
 ![](../figures/fig-p020-06.png)
 
+Impact of metrology on Cuba’s daily life At national level there are countless examples to prove metrology’s impact. These are just a few:
+
+In 2007, the BIPM dedicated World Metrology Day (May 20) to the topic “Measurements in our Environment”, [2] to prove that this science has formed itself into a mainstay of Quality Management Systems and exports and innovation processes worldwide.
+
+The BIPM’s message (see opposite) clearly states that the environment is key to our well-being. Its changes affect us all and are cause for concern, as it is increasingly believed that today’s human activity has adverse effects on it. Therefore, measuring environmental quality is more important than ever, as it helps us watch over its changes and determine its future effects on living organisms and generate reliable data. Below are some clear examples of how to identify metrology’s impact on our life.
+
+Water Water is essential to life on Earth and the condition of its oceans, rivers, glaciers, lakes and other water supply sources. It is essential to make regular measurements in our water sources for the purposes of monitoring:
+
+levels of temperature, pH, salinity and heavy metal content;
+
+levels of nitrates and phosphates as a result of agricultural and industrial activity.
+
+Air Our atmosphere is pivotal to our climate, as it produces the air we breathe, protects the planet from harmful solar radiation and helps control our surrounding temperature. It is vital that we regularly measure air quality to monitor the greenhouse effect in order to: reduce dangerous contaminant emissions from cars and industries;
+
+monitor the evolution of the atmosphere’s ability to protect us from solar radiation.
+
+Soil The soil is essential for food production and life on Earth. A healthy soil gives us more and better foods and provides for biological diversity. We must test our soils on a regular basis in order to:
+
+evaluate their texture, moisture, pH and nutritional levels needed to achieve an optimal crop yield;
+
+monitor contaminants originating in pesticides, fertilizers and industrial waste.
+
+Climatic change The climate is the atmosphere’s average status at a given time of the year. It is increasingly accepted that some human activities might affect Earth’s climate and be partially responsible for such phenomena as the thawing of the polar ice caps and the increasing storm activity. It is important that we constantly monitor our climate in order to:
+
+track long-term changes in the weather, ocean temperatures, and the rate of ice melting at the Poles; provide accurate data which governments can use to set and to monitor the short-term and long-term effects of their environmental policies.
+
+Sound Sound is part of daily life but certain sounds, depending on their intensity and duration, can be harmful to the environment and our health. We must regularly monitor noise pollution to:
+
+![](../figures/fig-p021-05.png)
+
+![](../figures/fig-p021-06.png)
+
+![](../figures/fig-p021-07.png)
+
+![](../figures/fig-p021-08.png)
+
 keep it at safe levels; and record acoustic waves to detect likely earthquakes and tsunamis.
 
 Radiation As a natural characteristic of some elements, radioactivity is intentionally produced in nuclear reactors.
@@ -397,8 +419,6 @@ watch over man-induced contamination;
 guarantee the safety and effectiveness of medical devices.
 
 The message finishes with a call to the National Institutes of Metrology around the world to work with a view to making reliable, comparable and safe measurements, so that governments, organizations and entities of any kind have the necessary information to protect health everywhere.
-
-The accuracy of measurements is ensured by their traceability to internationally recognized measurement standards, including Certified Reference Materials, which builds confidence in the results of measurements and any action taken as a result.
 
 A clear example of the importance of measurements and their usefulness to identify the climate’s impacts on life is reported by the Intergovernmental Panel on Climate Change (IPCC) in 2007 [3], where it says the following:
 
@@ -422,37 +442,7 @@ Human health, because of the resurgence of some diseases;
 
 Floods, among others.
 
-Soil The soil is essential for food production and life on Earth. A healthy soil gives us more and better foods and provides for biological diversity. We must test our soils on a regular basis in order to:
-
-evaluate their texture, moisture, pH and nutritional levels needed to achieve an optimal crop yield;
-
-monitor contaminants originating in pesticides, fertilizers and industrial waste.
-
-Climatic change The climate is the atmosphere’s average status at a given time of the year. It is increasingly accepted that some human activities might affect Earth’s climate and be partially responsible for such phenomena as the thawing of the polar ice caps and the increasing storm activity. It is important that we constantly monitor our climate in order to:
-
-track long-term changes in the weather, ocean temperatures, and the rate of ice melting at the Poles; provide accurate data which governments can use to set and to monitor the short-term and long-term effects of their environmental policies.
-
-Sound Sound is part of daily life but certain sounds, depending on their intensity and duration, can be harmful to the environment and our health. We must regularly monitor noise pollution to:
-
-![](../figures/fig-p021-05.png)
-
-![](../figures/fig-p021-06.png)
-
-![](../figures/fig-p021-07.png)
-
-![](../figures/fig-p021-08.png)
-
-A rigorous fuel service in our network of filling stations In Cuba, most filling stations have the latest generation of automatic fuelpumping equipment. Until then, the error of fuel delivery was not greater than 1 %, in line with the current standard. This value has been reviewed, since new equipment has an error of up to 0.5 %. Metrology helped us resolve this problem to avoid fuel losses due to excess delivery. The review allowed us to align the error to the metrological and functional characteristics of the new equipment and guarantee both the accuracy of measurements and a proper fuel delivery rate for the benefit of consumer protection and the reduction of waste. For example, there are around 680 ADC in Havana alone, each with an average daily delivery rate of 2 000 L. Considering an error of 0.5 %, 6 800 L of fuel could be saved every day as a direct result of the increased accuracy of the measurement.
-
-Dependability of the measuring instrument for the weighing of goods The weighing of export and import goods in our ports is usually done using Type III weighbridges of 60 T, with a range of 10 to 40 T for the gross weight of the goods plus the vehicle. For this category and working range, the permissible difference with respect to the nominal weight is in the order of 40 kg in each weighing run, in line with the relevant standard for these instruments. A small 10 000 T ship using an articulated vehicle with a 20 T capacity to load and unload merchandise would require at least 500 trips, with a likely weight difference of 20 T starting from the considered capacity. If we combine these elements into a concrete example, a product worth $600 per ton on a ship with a 10 000 T capacity and a fit-for-use weighing instrument would bring about a difference of $12 000 for each shipment delivered or received.
-
-This example proves metrology’s economic impact on both export and import trade, and there could be greater losses if the weighing instruments are not duly verified by a competent body, as well as on resource management.
-
-We finish with the presentation of the poster issued by the BIPM in 2008 [6] to commemorate World Metrology Day, where we can see how metrology affects sports, of special importance for the Olympic Games in Beijing, China, this year.
-
 Full knowledge of all these issues allows governments to take the necessary actions to mitigate these effects as much as possible.
-
-Impact of metrology on Cuba’s daily life At national level there are countless examples to prove metrology’s impact. These are just a few:
 
 Demonstration of our competitiveness as a National Institute of Metrology This result has associated scientific, technological and economic impacts.
 
@@ -463,6 +453,22 @@ The performance of the laboratories was evaluated according to the scope of each
 The impact of this result on these Institutions becomes evident through the increasing confidence in their work, as befits their status as NIMs of the Republic of Cuba, in their respective fields of work. Concerning the economy, it means sustainable confidence in the services offered and a guarantee of traceability for the quantities and measurements included in their scope.
 
 ![](../figures/fig-p022-02.png)
+
+A rigorous fuel service in our network of filling stations In Cuba, most filling stations have the latest generation of automatic fuelpumping equipment. Until then, the error of fuel delivery was not greater than 1 %, in line with the current standard. This value has been reviewed, since new equipment has an error of up to 0.5 %. Metrology helped us resolve this problem to avoid fuel losses due to excess delivery. The review allowed us to align the error to the metrological and functional characteristics of the new equipment and guarantee both the accuracy of measurements and a proper fuel delivery rate for the benefit of consumer protection and the reduction of waste. For example, there are around 680 ADC in Havana alone, each with an average daily delivery rate of 2 000 L. Considering an error of 0.5 %, 6 800 L of fuel could be saved every day as a direct result of the increased accuracy of the measurement.
+
+The accuracy of measurements is ensured by their traceability to internationally recognized measurement standards, including Certified Reference Materials, which builds confidence in the results of measurements and any action taken as a result.
+
+Dependability of the measuring instrument for the weighing of goods The weighing of export and import goods in our ports is usually done using Type III weighbridges of 60 T, with a range of 10 to 40 T for the gross weight of the goods plus the vehicle. For this category and working range, the permissible difference with respect to the nominal weight is in the order of 40 kg in each weighing run, in line with the relevant standard for these instruments. A small 10 000 T ship using an articulated vehicle with a 20 T capacity to load and unload merchandise would require at least 500 trips, with a likely weight difference of 20 T starting from the considered capacity. If we combine these elements into a concrete example, a product worth $600 per ton on a ship with a 10 000 T capacity and a fit-for-use weighing instrument would bring about a difference of $12 000 for each shipment delivered or received.
+
+This example proves metrology’s economic impact on both export and import trade, and there could be greater losses if the weighing instruments are not duly verified by a competent body, as well as on resource management.
+
+We finish with the presentation of the poster issued by the BIPM in 2008 [6] to commemorate World Metrology Day, where we can see how metrology affects sports, of special importance for the Olympic Games in Beijing, China, this year.
+
+## Acknowledgment
+
+The authors extend their thanks to Dr. C. José I. Franco and Lic. Augusto Maury Toledo, Heads of the Volume and Mass Laboratories, respectively, for their contribution to our paper.
+
+![](../figures/fig-p023-02.png)
 
 ## References
 
@@ -477,9 +483,3 @@ The impact of this result on these Institutions becomes evident through the incr
 [5] NC-ISO 9001, Quality Management Systems – Requirements, 2001
 
 [6] BIPM: Metrology. Measurements in sports. Poster for World Metrology Day, http://www.bipm.org, 2008
-
-## Acknowledgment
-
-The authors extend their thanks to Dr. C. José I. Franco and Lic. Augusto Maury Toledo, Heads of the Volume and Mass Laboratories, respectively, for their contribution to our paper.
-
-![](../figures/fig-p023-02.png)

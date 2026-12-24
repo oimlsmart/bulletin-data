@@ -30,21 +30,27 @@ series_continuation: false
 
 ![](../figures/fig-p022-01.png)
 
+## OIML certificates
+
 ## Introduction
 
 The OIML-CS is a system for issuing, registering and using OIML Certificates and their associated OIML type evaluation reports for types of measuring instruments (including families of measuring instruments, modules, or families of modules), based on the requirements of OIML Recommendations.
 
 The OIML-CS comprises two Schemes: Scheme A and Scheme B. Competence of the OIML Issuing Authorities and their Test Laboratories is demonstrated through self-declaration under Scheme B and accreditation or peer assessment under Scheme A.
 
+The OIML-CS was launched on 1 January 2018 and has replaced the former OIML Basic Certificate System and the OIML Mutual Acceptance Arrangement (MAA).
+
 The aim of the OIML-CS is to facilitate, accelerate and harmonize the work of national and regional bodies that are responsible for type evaluation and approval of measuring instruments subject to legal metrological control. In the same way, instrument manufacturers, who are required to obtain type approval in some countries in which they wish to sell their products, should benefit from the OIML-CS as it will provide evidence that their instrument type complies with the requirements of the relevant OIML Recommendation(s).
 
 It is a voluntary system and OIML Member States and Corresponding Members are free to participate. Participating in the OIML-CS commits, in principle, the signatories to abide by the rules of the OIML-CS that are established in OIML B 18:2018 Framework for the OIML Certification System (OIML-CS). Signatories voluntarily accept and utilize OIML type evaluation and test reports, when associated with an OIML Certificate issued by an OIML Issuing Authority, for type approval or recognition in their national or regional metrological controls.
 
-The OIML-CS was launched on 1 January 2018 and has replaced the former OIML Basic Certificate System and the OIML Mutual Acceptance Arrangement (MAA).
+# OIML Certification System (OIML-CS)
+
+# OIML Certification System (OIML-CS)
+
+# OIML Certification System (OIML-CS)
 
 Further information can be found at: https://www.oiml.org/en/oiml-cs
-
-## OIML certificates
 
 For enquiries regarding the OIML-CS, please contact the OIML-CS Executive Secretary Paul Dixon (executive.secretary@oiml.org).
 
@@ -59,10 +65,6 @@ A summary of the approved OIML Issuing Authorities is published on the next page
 ## OIML-CS Management Committee meeting
 
 The Seventh OIML-CS Management Committee Meeting will be held as an online meeting on 22-23 March 2022.
-
-# OIML Certification System (OIML-CS)
-
-# List of OIML Issuing Authorities and their scopes
 
 The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/oiml-issuing-authorities
 
@@ -80,8 +82,6 @@ Updated: 2022-01-19
 | GB1 | NMO |  |  |  | ■ |  | ■ | ■ | ■ |  |  |  | ■ | ■ |  |  |  |  |  |  | ■ | ■ |  |  |  |  |  |
 | JP1 | NMIJ/AIST |  |  |  |  |  |  | ■ | ■ |  |  |  | ■ | ■ |  |  |  |  | ■ | ■ | ■ |  |  |  |  |  |  |
 | NL1 | NMi Certin B.V. | ■ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-
-# OIML Certification System (OIML-CS)
 
 # List of Utilizers, Associates and their scopes
 
@@ -112,8 +112,6 @@ Updated: 2022-01-19
 | KR | Korea Testing Certification(KTC) |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 | 2 |  |  |  |  |  |  |  |  |
 | LV | LNMC Ltd.Metrology Bureau |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-# OIML Certification System (OIML-CS)
-
 # List of Utilizers, Associates and their scopes (Cont'd)
 
 The list of Utilizer and Associate scopes is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/utilizers-and-associates
@@ -124,3 +122,5 @@ Updated: 2022-01-19
 | --- | --- | --- |
 
 # Promotion of the OIML Bulletin: Become a Mentor
+
+# List of OIML Issuing Authorities and their scopes

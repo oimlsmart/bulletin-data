@@ -50,6 +50,12 @@ Measurements are part of our daily activities and have become so familiar that w
 
 e v o l u ti o n s 4 http://www.bipm.org/fr/measurement-units/ 5 Vedelago S. Isotopes, Mesure et démesure, no. 13, December 1995, p.38
 
+e v o l u ti o n s 8 http://www.air-fund.net 9 http://www.dicen-idf.org/equipe/ 10 http://www.ozon-cooperer.org/medias/webdoc 11 http://culturemath.ens.fr/node/2262 Marie-Ange Cotteret marie-ange.cotteret@metrodiff.org Photo: https://www.panamo.eu/
+
+![](../figures/fig-p020-01.png)
+
+![](../figures/fig-p020-02.png)
+
 The word “metrology” was first coined in 1780. It is the science of measurement and its applications. The term now encompasses scientific, industrial and legal metrologies in their entirety, and has gradually replaced “Weights, Measures and Currencies”, inherited from our Ancestors.
 
 The decimal metric and decimal division measurement systems in France were born at the time of the Declaration of the Rights of Man and of Citizens. The decree of the Convention of the 18th of Germinal year 33 (7 April 1795) stated that metric law had to be implemented in France. From that point on everyone, from the most powerful to the most humble, would use the same measurement system and would have be able to manage their own affairs and avoid metrological traps and fraud.
@@ -84,12 +90,6 @@ This change in perspective reflects a cultural change: social action and persona
 
 ## 6 See the book Terre 2100 and the article by D. Bretelle
 
-Desmazières (2009) 7 M.A. Cotteret “Mesurez-vous ! De la métrologie à l’autonomie” (2008)
-
-## References
-
-Marie-Ange Cotteret is currently a trainer and head of many educational and social projects. She holds a PhD in education. She is President of the Métrodiff Association2, whose goal is to share and disseminate a base culture of measurement understanding. She is a member of the Conseil Scientifique de Alliance pour l’innovation relationnelle AIR Fund8 and is a Research Associate with Laboratoire DICEN9, Paris. Lastly, she is Entrepreneur Associate in the Business and Employment Co-operative Ozon10 and Author of “Mesurez vous ! De la métrologie à l’autonomie”, 200811.
-
 ## Conclusion
 
 Certain traditional metrology procedures are probably transposable to feelings and subjectivity. They allow us to agree on what is a reliable measurement result.
@@ -102,8 +102,8 @@ Finally, measurement sets a path of truth, as understood in the context of “ma
 
 The author wishes to express her thanks to Anne-Marie Breuil, Thierry Gaudin, Marc Himbert, Patricia Loué, Eric Plantard and Bernard Rougié who contributed to the drafting of this paper and through an exchange of viewpoints, and also to António Cruz, Eduarda Filipe, Stephen Glasgow, Olivier Pellegrino et Kimberley Sutherland, translators.
 
-e v o l u ti o n s 8 http://www.air-fund.net 9 http://www.dicen-idf.org/equipe/ 10 http://www.ozon-cooperer.org/medias/webdoc 11 http://culturemath.ens.fr/node/2262 Marie-Ange Cotteret marie-ange.cotteret@metrodiff.org Photo: https://www.panamo.eu/
+## References
 
-![](../figures/fig-p020-01.png)
+Marie-Ange Cotteret is currently a trainer and head of many educational and social projects. She holds a PhD in education. She is President of the Métrodiff Association2, whose goal is to share and disseminate a base culture of measurement understanding. She is a member of the Conseil Scientifique de Alliance pour l’innovation relationnelle AIR Fund8 and is a Research Associate with Laboratoire DICEN9, Paris. Lastly, she is Entrepreneur Associate in the Business and Employment Co-operative Ozon10 and Author of “Mesurez vous ! De la métrologie à l’autonomie”, 200811.
 
-![](../figures/fig-p020-02.png)
+Desmazières (2009) 7 M.A. Cotteret “Mesurez-vous ! De la métrologie à l’autonomie” (2008)

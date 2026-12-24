@@ -61,6 +61,8 @@ quality control
 
 Frequently, the so-called sample parameters, e.g. the well-known arithmetic mean and standard deviation, are used to treat the statistical data. Necessarily uncertainties exist in their values so inferences based on them are made under conditions of partial ignorance.
 
+1) and 2).
+
 Examples of this are given in Sections 3 and 4. Section 2 presents some concepts together with examples of some special inferences.
 
 Section 5 gives notes on the reasons why the probability distribution of observations such as those above can be normal or sometimes non-normal.
@@ -175,30 +177,6 @@ proportion of the individual weights in the lot would be below that nominal weig
 
 Problem The quality of the above lot is to be inspected in accordance with the preceding aims 1) and 2) using a sample drawn from the lot. The weights of the commodities in the sample are determined and treated as follows.
 
-### 3.2.4 References to 2.3.1 and 3.1
-
-The final result of problem 3.2.1 is either acceptance or rejection of the lot. This result is such that the supplement of 2.3.1 could only be the information on the probabilities of the risks in 3.2.3.
-
-The coefficient k for condition (1) can be adopted from tables and standards. If the investigator is used to working with them, then k is easy to obtain and this can be compared with an “easy leaning against the street lamp” in 3.1, otherwise not. Due to the risks one cannot be one hundred per cent sure that the final result (either acceptance or rejection) is fully correct. This could be equivalent to the event that the “street lamp does not shed light very far”.
-
-## 4 What can happen if for practical reasons x_
-
-and s are regarded as deterministic?
-
-### 4.1 Deterministic values and example problems
-
-### 4.1.1 Deterministic values
-
-Consider the arithmetic mean x_ and the standard deviation s obtained from the results in a sample. For practical reasons they are sometimes used as if they were non-stochastic, deterministic, without uncertainties. However, this can very likely be misleading. In the following this is investigated.
-
-### 4.1.2 Problems A) and B) the solutions of which show
-
-consequences of the deterministic interpretation A). As in 3.2.1 the population comprising the results of the units of a lot is investigated with regard to a practical lower limit. Instead of L the lower limit is now the limit L’ below which there is a certain proportion of the results in the population, e.g.
-
-0.025 or 0.10. On the other hand, the proportion equals the probability, e.g. 0.025 that there are results below L’.
-
-Consider L’ for the lot of the commodities in 3.2.1. If L’ ≥ L and if the proportion below L’ equals po in 3.2.2, then the lot should be accepted and L’ ≥ L could be compared with (1). But the problem is to determine L’. This is dealt with in connection with the following problem A) for the case when the proportion/probability below L’ is 0.025.
-
 Determine the arithmetic mean x_ and the standard deviation s of the weights in the sample. From them a difference x_ – ks is determined. The following condition is used:
 
 x _ – ks ≥ L (1) where L is the nominal weight (a practical lower limit of the weights). The coefficient k depends on the sample size n and on two “method” parameters. They are (3.2.2) the proportion p of individual weights below L in the lot/population and a probability P(p; n).
@@ -225,21 +203,29 @@ a) The producer’s risk: a “good” lot (p ≤ po) is rejected. b) The consum
 
 c) Only if n is large enough the probability of the risk is ≤α in a) and ≤β in b).
 
-The ideal solution to Problem B) is 95 % (this equals the area 0.95 under the normal curve between μ± 1.96σ).
+### 3.2.4 References to 2.3.1 and 3.1
 
-### 4.3 Realistic solution for Problem A) obtained
+The final result of problem 3.2.1 is either acceptance or rejection of the lot. This result is such that the supplement of 2.3.1 could only be the information on the probabilities of the risks in 3.2.3.
 
-by means of simplified methods
+The coefficient k for condition (1) can be adopted from tables and standards. If the investigator is used to working with them, then k is easy to obtain and this can be compared with an “easy leaning against the street lamp” in 3.1, otherwise not. Due to the risks one cannot be one hundred per cent sure that the final result (either acceptance or rejection) is fully correct. This could be equivalent to the event that the “street lamp does not shed light very far”.
 
-### 4.3.1 Point and interval estimator of the ideal solution
+## 4 What can happen if for practical reasons x_
 
-L’ = μ – 1.96σ The point estimator is:
+and s are regarded as deterministic?
 
-x _ – 1.96s (2) It is arrived at by replacing the parameters μ and σ of the normal population in L’ = μ – 1.96σ with x_ and s (n = 11) respectively.
+### 4.1 Deterministic values and example problems
 
-In order to obtain the interval estimator a confidence interval of σ (2.4.2) is employed. It is determined by means of s and the Chi squared (χ2) distribution [3]. Some notes on χ2 are given in Note A).
+### 4.1.1 Deterministic values
 
-Note A) χ2 = (n – 1)s2/σ2 and σ2 = (n – 1)s2/χ2 and the confidence interval of σ is obtained from √n–1 s/χP2 ≤ σ ≤ √n–1 s/χP1 (χ2 P is the P-fractile of χ2). Here P1and P2 are selected so that P1 = 0.025 and P2 = 0.975. Thus P2 – P1 = 0.95 = 95 %.
+Consider the arithmetic mean x_ and the standard deviation s obtained from the results in a sample. For practical reasons they are sometimes used as if they were non-stochastic, deterministic, without uncertainties. However, this can very likely be misleading. In the following this is investigated.
+
+### 4.1.2 Problems A) and B) the solutions of which show
+
+consequences of the deterministic interpretation A). As in 3.2.1 the population comprising the results of the units of a lot is investigated with regard to a practical lower limit. Instead of L the lower limit is now the limit L’ below which there is a certain proportion of the results in the population, e.g.
+
+0.025 or 0.10. On the other hand, the proportion equals the probability, e.g. 0.025 that there are results below L’.
+
+Consider L’ for the lot of the commodities in 3.2.1. If L’ ≥ L and if the proportion below L’ equals po in 3.2.2, then the lot should be accepted and L’ ≥ L could be compared with (1). But the problem is to determine L’. This is dealt with in connection with the following problem A) for the case when the proportion/probability below L’ is 0.025.
 
 Problem A) Estimate the above limit L’ (0.025) with the aid of x _ and s obtained from a sample of size n = 11 drawn from a normal population.
 
@@ -263,15 +249,45 @@ Let k assume values from 0.95 to 3.23. The correspondence between k and the area
 
 The ideal solution to Problem A) is L’ = μ – 1.96σ (below it the area of the tail of the normal curve, the probability is 0.025).
 
+The ideal solution to Problem B) is 95 % (this equals the area 0.95 under the normal curve between μ± 1.96σ).
+
+under the normal curve N(μ, σ) between the limits (μ + Δ) ± kσ (k = 2.80 or 1.12). This is applied in 1o) and 2o) below.
+
 Figure 1 The normal curve N(μ, σ) and the limits μ ±kσ. The area under the curve between the limits equals the probability P that the results in the population are within the limits.
 
 Table 1 The correspondence between k of μ ±kσ and the probability P k 0.95 1.12 1.29 1.96 2.37 2.80 3.23 P 0.66 0.74 0.80 0.95 0.98 0.995 0.999 μ – kσμ μ + kσ x→
 
 ![](../figures/fig-p010-01.png)
 
-### 4.3.2 Length of (x
+### 4.3 Realistic solution for Problem A) obtained
+
+by means of simplified methods
+
+### 4.3.1 Point and interval estimator of the ideal solution
+
+L’ = μ – 1.96σ The point estimator is:
+
+In order to obtain the interval estimator a confidence interval of σ (2.4.2) is employed. It is determined by means of s and the Chi squared (χ2) distribution [3]. Some notes on χ2 are given in Note A).
+
+Note A) χ2 = (n – 1)s2/σ2 and σ2 = (n – 1)s2/χ2 and the confidence interval of σ is obtained from √n–1 s/χP2 ≤ σ ≤ √n–1 s/χP1 (χ2 P is the P-fractile of χ2). Here P1and P2 are selected so that P1 = 0.025 and P2 = 0.975. Thus P2 – P1 = 0.95 = 95 %.
+
+Examples of the confidence interval of σ (confidence level P2 – P1 = 95 %) for sample sizes n = 6, 11 and 31 are given below. For each sample n = 6, 11 and 31 drawn from the same normal population a standard deviation s is obtained. With their aid the confidence intervals of σ are as follows:
+
+from 0.62 s to 2.45 s (n = 6 ) (3) from 0.70 s to 1.75 s (n = 11) (4) from 0.80 s to 1.34 s (n = 31) (5) Consider the confidence interval (4) with the limits 0.70s and 1.75s. Rewrite μ – 1.96σ replacing μ with x_ and σ with 0.70s and 1.75s so that x_ – 1.96 × 0.70s = x_ – 1.37s and x_
+
+- 1.96 × 1.75s = x_
+
+- 3.43s are obtained. Use them to form the interval from (x_ – 3.43s) to (x_ – 1.37s) (6) This is an interval estimator for L’ = μ – 1.96σ and a solution for Problem A) although a deficient one. More about this is in the following notes B), C) and D).
 
 _ – 3.43s) to (x _ –1.37s) and the quantitative part Qp At first sight it might be thought that the interval (x _ – 3.43s) to (x_ – 1.37s) (6) indicates the qualities such as inaccuracy, ambiguity or uncertainty of the solution of Problem A). This is due to the length of (6). The quantitative part of the solution - a single value which should sometimes be accessible for further treatment and calculation - can be found only if special steps are taken. For example, the steps can be as follows.
+
+Notes B), C) and D) Note B) explains a reason why the solution (x_ – 3.43s) to (x_ – 1.37s) is deficient. Note C) outlines a method with the aid of which the solution of Problem A) is obtained without simplifications. Therefore, a special distribution is used. Note D) gives an example of the distribution of the combination of x_ and s. It is a special case of the distribution in Note C). Both are induced by the normal population distribution with the (unknown) parameters μ and σ.
+
+A confidence level can also be introduced into (6). In this case it is approximately the same as the confidence level of the confidence interval of σ and thus, it is approximately 95 %.
+
+B) In (x_ – 3.43s) to (x_ – 1.37s) the variations of x_ from one sample to another (2.2.2) are not taken into account. This is the reason why (6) is deficient and the confidence level of (6) is only approximately known. C) Consider the difference between x_ and a parameter (related to μ – 1.96σ) divided by s/√n. It is a random variable the distribution of which is the non-central t-distribution [4]. With its aid a confidence interval of μ – 1.96σ can be determined. The 95 % confidence interval of μ –1.96σ, without giving details of how it is obtained, is from (x_ – 3.67s) to (x_ – 1.18s) (6’) It is the correct solution for problem A). If (6’) is compared with (6), then one can conclude that the mean error s/√n ≈ 0.3s (n = 11) of x_ reduced by 0.1s is possible to use to correct (6) approximately. This is done adding 0.2s to – 1.37s (of (6)) and subtracting 0.2s from – 3.43s. Nevertheless, the uncorrected value of (6) is used in the following discussions. D) Let the random variable be the difference between x_ and the mean μ divided by s/√n. Its distribution is the central t-distribution or Students’ t-distribution [3]. Frequently, it is used to obtain a confidence interval for μ. For example, let x_ ± t s/√n (t is a coefficient of Students’ t-distribution) be the 95 % confidence interval of μ. x _ – ts/√n is the lower limit of the interval in which μ lies. This does not answer the question: which is the estimator of μ – 1.96σ?
+
+### 4.3.2 Length of (x
 
 If n &gt; 3, then the probable value of χ2 (Note A), 4.3.1) or the abscissa of the maximum of the density curve of the χ2 - distribution is n – 3. Use σ2 = (n – 1) s2/χ2 and replace χ2 with n – 3. This leads to σ2 = [(n – 1)/(n – 3)] s2 and σ = √(n – 1)/(n – 3) s. Insert this σ and μ = x_ (which is a rough approximation) in μ – 1.96σ. The quantitative part Qp of (6) can be defined as:
 
@@ -289,49 +305,9 @@ If x_ and s were deterministic (4.1.1), then (2) would equal the ideal solution 
 
 1) The zero confidence level of (2) would mean no “reliability”;
 
-Examples of the confidence interval of σ (confidence level P2 – P1 = 95 %) for sample sizes n = 6, 11 and 31 are given below. For each sample n = 6, 11 and 31 drawn from the same normal population a standard deviation s is obtained. With their aid the confidence intervals of σ are as follows:
-
-from 0.62 s to 2.45 s (n = 6 ) (3) from 0.70 s to 1.75 s (n = 11) (4) from 0.80 s to 1.34 s (n = 31) (5) Consider the confidence interval (4) with the limits 0.70s and 1.75s. Rewrite μ – 1.96σ replacing μ with x_ and σ with 0.70s and 1.75s so that x_ – 1.96 × 0.70s = x_ – 1.37s and x_
-
-- 1.96 × 1.75s = x_
-
-- 3.43s are obtained. Use them to form the interval from (x_ – 3.43s) to (x_ – 1.37s) (6) This is an interval estimator for L’ = μ – 1.96σ and a solution for Problem A) although a deficient one. More about this is in the following notes B), C) and D).
-
-A confidence level can also be introduced into (6). In this case it is approximately the same as the confidence level of the confidence interval of σ and thus, it is approximately 95 %.
-
-Notes B), C) and D) Note B) explains a reason why the solution (x_ – 3.43s) to (x_ – 1.37s) is deficient. Note C) outlines a method with the aid of which the solution of Problem A) is obtained without simplifications. Therefore, a special distribution is used. Note D) gives an example of the distribution of the combination of x_ and s. It is a special case of the distribution in Note C). Both are induced by the normal population distribution with the (unknown) parameters μ and σ.
-
-B) In (x_ – 3.43s) to (x_ – 1.37s) the variations of x_ from one sample to another (2.2.2) are not taken into account. This is the reason why (6) is deficient and the confidence level of (6) is only approximately known. C) Consider the difference between x_ and a parameter (related to μ – 1.96σ) divided by s/√n. It is a random variable the distribution of which is the non-central t-distribution [4]. With its aid a confidence interval of μ – 1.96σ can be determined. The 95 % confidence interval of μ –1.96σ, without giving details of how it is obtained, is from (x_ – 3.67s) to (x_ – 1.18s) (6’) It is the correct solution for problem A). If (6’) is compared with (6), then one can conclude that the mean error s/√n ≈ 0.3s (n = 11) of x_ reduced by 0.1s is possible to use to correct (6) approximately. This is done adding 0.2s to – 1.37s (of (6)) and subtracting 0.2s from – 3.43s. Nevertheless, the uncorrected value of (6) is used in the following discussions. D) Let the random variable be the difference between x_ and the mean μ divided by s/√n. Its distribution is the central t-distribution or Students’ t-distribution [3]. Frequently, it is used to obtain a confidence interval for μ. For example, let x_ ± t s/√n (t is a coefficient of Students’ t-distribution) be the 95 % confidence interval of μ. x _ – ts/√n is the lower limit of the interval in which μ lies. This does not answer the question: which is the estimator of μ – 1.96σ?
-
-So two values PI = 99.5 % and PII = 74 % corresponding respectively to the lower and upper limits of the interval (4), are obtained. PI and PII are confidence levels. Regard the interval between them from 74 % to 99.5 % (8) as the solution of problem B). The “reliability” which can be associated with (8) is approximately the same as the confidence level of the confidence interval of σ (4). Thus, the “reliability” of (8) is approximately 95 %.
-
-### 4.4.3 Errors caused by μ = x_
-
-Let us deal with an error Δ of x_ . With its aid μ of the normal curves in 4.4.1 could be found within x_ ±Δ.
-
-Suppose the error Δ of x_ is the mean error s/√n ≈ 0.3s (n = 11) of x_ (see the end of Note C) in 4.3.1) and also the error caused by the use of μ = x_ . The limits of (8) should be corrected for this error Δ = 0.3s. The corrected limits are 73 % and 99 %. How they are obtained is explained in the Annex.
-
-### 4.4.4 Consequences of deterministic interpretation
-
-If a single confidence level from (8), say, 95 % (the ideal solution of Problem B) in 4.2) were used, then 95 % which can be obtained regarding x_ and s as deterministic (4.1.1) would very likely include errors. They could equal the differences between 95 % and the limits of (8). They are approximately from 4 % to 21 %;
-
-|95 % – 99.5 % |≈ 4 % and |95 % – 74 %| = 21 %.
-
-### 4.5 Conclusions
-
-### 4.5.1 Point and interval estimators for Problem A)
-
-and B) If x_ and s are interpreted deterministic (4.1.1), the solution of Problem A) would be the point estimator x _ – 1.96s (2) and the confidence level of Problem B) would be 95 %. However, these solutions are very likely misleading due to the fact that:
-
-1) The confidence level or the “reliability” which can be associated with x_ – 1.96s and 95 % is zero.
-
-2) The errors including in x_ – 1.96s and 95 % can be considerable according to 4.3.4 and 4.4.4.
-
 2) The estimator (2) would include errors of at least 0.6s to 1.5s (n = 11); that is the absolute values of the differences between 1.95s of (2) and 1.37s and 3.43s of (6);
 
 3) The use of (2) would be misleading due to the facts in
-
-1) and 2).
 
 ### 4.4 Realistic but approximate solution
 
@@ -355,6 +331,46 @@ Consider the normal curve N(μ, σ = 0.70s) and the area PI under this curve bet
 
 Consider the normal curve N(μ, σ = 1.75s) and the area PII under this curve between the limits II) = μ± 1.12σ. Write k = 1.12. On the basis of Table 1 the area PII between these limits is 0.74 = 74 %.
 
+So two values PI = 99.5 % and PII = 74 % corresponding respectively to the lower and upper limits of the interval (4), are obtained. PI and PII are confidence levels. Regard the interval between them from 74 % to 99.5 % (8) as the solution of problem B). The “reliability” which can be associated with (8) is approximately the same as the confidence level of the confidence interval of σ (4). Thus, the “reliability” of (8) is approximately 95 %.
+
+### 4.4.3 Errors caused by μ = x_
+
+Let us deal with an error Δ of x_ . With its aid μ of the normal curves in 4.4.1 could be found within x_ ±Δ.
+
+### 4.4.4 Consequences of deterministic interpretation
+
+If a single confidence level from (8), say, 95 % (the ideal solution of Problem B) in 4.2) were used, then 95 % which can be obtained regarding x_ and s as deterministic (4.1.1) would very likely include errors. They could equal the differences between 95 % and the limits of (8). They are approximately from 4 % to 21 %;
+
+|95 % – 99.5 % |≈ 4 % and |95 % – 74 %| = 21 %.
+
+### 4.5 Conclusions
+
+### 4.5.1 Point and interval estimators for Problem A)
+
+x _ – 1.96s (2) It is arrived at by replacing the parameters μ and σ of the normal population in L’ = μ – 1.96σ with x_ and s (n = 11) respectively.
+
+and B) If x_ and s are interpreted deterministic (4.1.1), the solution of Problem A) would be the point estimator x _ – 1.96s (2) and the confidence level of Problem B) would be 95 %. However, these solutions are very likely misleading due to the fact that:
+
+1) The confidence level or the “reliability” which can be associated with x_ – 1.96s and 95 % is zero.
+
+2) The errors including in x_ – 1.96s and 95 % can be considerable according to 4.3.4 and 4.4.4.
+
+### 4.5.2 References to 2.3.1 and 3.1
+
+An advantage in using an interval estimator is that it includes the supplement of 2.3.1 automatically. A disadvantage is that a practical single value of the solution is not usually available.
+
+The realistic solutions for Problems A) and B) cannot be obtained simply enough. So the “easy leaning against the street lamp” in 3.1 does not characterize the way of obtaining the solutions. However, the final result in the form of an interval estimator which covers the “true” final result with a confidence level &lt; 100 % can be compared with the fact that the street lamp “does not shed light very far”.
+
+## 5 Normality and non-normality
+
+In many applications the population distribution is normal or at least approximately normal. The reason for this is the Central Limit Theorem [3] that states that the distribution of the sum of n independent random variables tends to the normal distribution as n →∞.
+
+Conditions for the validity of the theorem are, e.g. that the variance (the square of the standard deviation) of each variable is small compared with that of the sum. For example, an error of a measured value will very likely have a normal distribution because the error can be regarded as the sum of many “small” independent elementary errors.
+
+Sometimes the normal distribution can be arrived at after some mathematical transformations. For example, although the measured values are not normally distributed their logarithms may be [3]. However, in some cases the normal distribution is not the correct one. Reasons for that can be skewness (a lack of symmetry), kurtosis (a peaked or flat shape of the maximum of the density curve which deviates from that of the normal curve) or heterogeneity (the density curve consists of more than one local maximum).
+
+An example of skew distributed measured values could be as follows. Imagine that the depth of the liquid in a cistern is measured using a measuring tape at the end of which is a conical weight with a nib. The weight is gradually allowed to fall vertically until the nib just makes contact with a plate fixed at the bottom of the cistern. The depth is then read. Usually, the result
+
 cannot be too short because the weight must make contact with the plate. But it may be too long since the weight may be tilting at the moment it contacts the plate so that the measuring tape is out of the vertical. So results that are too long can be observed. But this means that the distribution of the results is skewed, with the density curve of the distribution having a “long” tail to the right but a very “short” tail to the left.
 
 Note The population distribution is a mathematical-statistical model which should give a satisfactory description of how the results are distributed in the population. The distributions of the sample parameters are induced by the population distribution (2.2.2 and Notes B), C) and D) in 4.3.1). So there are more than one reason why the model should be a correct one. The correctness can usually be tested by various known methods.
@@ -375,35 +391,19 @@ Sometimes the correctness of the model is confirmed on the basis of a graphical 
 
 Corrected limits of (8) According to 4.4.3 the error caused by the use of μ =x_ (assumption 2) in 4.4.1) equals the mean error s/√n ≈ 0.3s (n = 11) of x_ . How it influences the limits of
 
+Suppose the error Δ of x_ is the mean error s/√n ≈ 0.3s (n = 11) of x_ (see the end of Note C) in 4.3.1) and also the error caused by the use of μ = x_ . The limits of (8) should be corrected for this error Δ = 0.3s. The corrected limits are 73 % and 99 %. How they are obtained is explained in the Annex.
+
 (8) in 4.4.2 is dealt with as follows.
 
 The error 0.3s is regarded as the displacement Δ = 0.3s of the mean μ of the normal curves N(μ, σ = 0.70s) and N(μ, σ = 1.75s) (4.4.1). As a result of the displacement Δ both μ + Δ and μ – Δ should be used instead of μ in the curves. The areas under the curves A pertinent way to express the solutions is in the form of interval estimators, i.e. the interval (6) or the value in (7) together with its uncertainty for Problem A) and (8) for Problem B).
 
-### 4.5.2 References to 2.3.1 and 3.1
-
-An advantage in using an interval estimator is that it includes the supplement of 2.3.1 automatically. A disadvantage is that a practical single value of the solution is not usually available.
-
-The realistic solutions for Problems A) and B) cannot be obtained simply enough. So the “easy leaning against the street lamp” in 3.1 does not characterize the way of obtaining the solutions. However, the final result in the form of an interval estimator which covers the “true” final result with a confidence level &lt; 100 % can be compared with the fact that the street lamp “does not shed light very far”.
-
-## 5 Normality and non-normality
-
-In many applications the population distribution is normal or at least approximately normal. The reason for this is the Central Limit Theorem [3] that states that the distribution of the sum of n independent random variables tends to the normal distribution as n →∞.
-
-Conditions for the validity of the theorem are, e.g. that the variance (the square of the standard deviation) of each variable is small compared with that of the sum. For example, an error of a measured value will very likely have a normal distribution because the error can be regarded as the sum of many “small” independent elementary errors.
-
-Sometimes the normal distribution can be arrived at after some mathematical transformations. For example, although the measured values are not normally distributed their logarithms may be [3]. However, in some cases the normal distribution is not the correct one. Reasons for that can be skewness (a lack of symmetry), kurtosis (a peaked or flat shape of the maximum of the density curve which deviates from that of the normal curve) or heterogeneity (the density curve consists of more than one local maximum).
-
-An example of skew distributed measured values could be as follows. Imagine that the depth of the liquid in a cistern is measured using a measuring tape at the end of which is a conical weight with a nib. The weight is gradually allowed to fall vertically until the nib just makes contact with a plate fixed at the bottom of the cistern. The depth is then read. Usually, the result
-
-under the normal curve N(μ, σ) between the limits (μ + Δ) ± kσ (k = 2.80 or 1.12). This is applied in 1o) and 2o) below.
+with σ = 0.70s between the limits I) = μ± 2.80σ (4.4.1) and those under the curves with σ = 1.75s between the limits II) = μ± 1.12σ should be determined. Because of the symmetry of the normal curves the areas under the curves with σ = 0.70s between the limits I) are the same irrespective of the mean μ + Δ or μ – Δ. The same is met for the areas under the curves with σ = 1.75s and between the limits II). Thus, it is sufficient to deal e.g. only with μ + Δ and the curves to be dealt with are: a) N(μ + Δ, σ = 0.70s) and b) N(μ + Δ, σ = 1.75s).
 
 1o) Consider the normal curve N(μ, σ = 0.70s) and the limits (μ + Δ) ± kσ (k = 2.80). Because s = σ/0.70 the displacement Δ = 0.3s ≈ 0.43σ. With its aid the limits can be written in the form (μ + 0.43σ) ± 2.80σ or μ – 2.37σ and μ + 3.23σ (2.37 and 3.23, see Table 1). The area under this normal curve between the limits μ – 2.37σ and μ + 3.23σ is 0.9905 ≈ 99 %. This is the upper limit of (8) corrected for Δ = 0.3s.
 
-2o) Consider the normal curve N(μ, σ = 1.75s) and the limits (μ + Δ) ± kσ (k = 2.12). Because s = σ/1.75 the displacement Δ = 0.3s ≈ 0.17σ. With its aid the limits can be written in the form (μ + 0.17σ) ± 1.12σ or μ – 0.95σ and μ + 1.29σ (0.95 and 1.29, see Table 1). The area under this normal curve between the limits μ – 0.95σ and μ + 1.29σ is 0.73 = 73 %. This is the lower limit of (8) corrected for Δ = 0.3s.
-
-with σ = 0.70s between the limits I) = μ± 2.80σ (4.4.1) and those under the curves with σ = 1.75s between the limits II) = μ± 1.12σ should be determined. Because of the symmetry of the normal curves the areas under the curves with σ = 0.70s between the limits I) are the same irrespective of the mean μ + Δ or μ – Δ. The same is met for the areas under the curves with σ = 1.75s and between the limits II). Thus, it is sufficient to deal e.g. only with μ + Δ and the curves to be dealt with are: a) N(μ + Δ, σ = 0.70s) and b) N(μ + Δ, σ = 1.75s).
-
 Write the above limits in the form μ± kσ (k = 2.80 or 1.12). The areas under both the curves a) and b) between the appropriate limits μ± kσ is now denoted by PΔ&gt;0. Part A) in Figure 2 illustrates PΔ&gt;0. If PΔ&gt;0 is determined using the curve a) between the limits with k = 2.80, then an upper limit of PΔ&gt;0 is obtained (it corresponds to PI (Δ = 0) in 4.4.2). If PΔ&gt;0 is determined using the curve b) between the limits with k = 1.12, then the question is of a lower limit of PΔ&gt;0 (it corresponds to PII (Δ = 0) in 4.4.2). They are the corrected limits of (8).
+
+2o) Consider the normal curve N(μ, σ = 1.75s) and the limits (μ + Δ) ± kσ (k = 2.12). Because s = σ/1.75 the displacement Δ = 0.3s ≈ 0.17σ. With its aid the limits can be written in the form (μ + 0.17σ) ± 1.12σ or μ – 0.95σ and μ + 1.29σ (0.95 and 1.29, see Table 1). The area under this normal curve between the limits μ – 0.95σ and μ + 1.29σ is 0.73 = 73 %. This is the lower limit of (8) corrected for Δ = 0.3s.
 
 As will be clear from Part B) in Figure 2 the above area PΔ&gt;0 can also be obtained considering the area Figure 2 Part A). Let the location of the normal curve N(μ, σ) change from μ to μ + Δ. Thus, the normal curve N(μ + Δ, σ) is achieved. The area under this curve between the limits μ± kσ is PΔ&gt;0. Part B). The previous area PΔ&gt;0 can also be obtained under the curve N(μ, σ) between the limits (μ + Δ) ± kσ. Normal curve N(μ, σ) Normal curve N(μ + Δ, σ) μ –kσ (μ + Δ)–kσμ μ + Δμ + kσ (μ + Δ) + kσ
 

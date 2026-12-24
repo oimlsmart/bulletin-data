@@ -164,22 +164,6 @@ In order to guarantee the long-term security of such measurement systems on init
 
 Data records are to remain available until conclusion of the legal proceedings. In order to protect the integrity of Although a digital signature cannot prevent manipulation of the data record, it enables the recipient to ascertain without doubt whether the transmitted data is intact or not. The digital signature guarantees the integrity of a data record. Furthermore, it is impossible for the recipient to alter the contents of the data record unidentifiably at a later date.
 
-ventional measuring systems: the new systems with on site measuring facilities, digital transmission and evaluation, are to be regarded and examined as a single unit. This is essential in order to guarantee that they can function reliably both autonomously and for the required number of years, 24 hours a day. In the future, a driver involved in a case of traffic violation should still be confident that a report filed against him is correct and that, in case of doubt, the facts of the case can be reconstructed. K
-
-## References
-
-[1] Fasel, W. (2002): Verkehrsüberwachung online.
-
-metINFO Vol. 9, No. 3, pp. 13–16.
-
-[2] Kochsiek, M. (2003): Wie entwickelt sich das gesetzliche Messwesen international?, wdm wägen dosieren mischen Vol. 34, No. 3, pp. 19–21.
-
-[3] Richter, D. (2002): Software in der Metrologie – Chancen und Risiken, PTB-Mitteilungen Vol. 112, No. 2, pp. 99–113.
-
-[4] Grottker, U. and Roman Schwartz (2003): Software in Legal Metrology, OIML Bulletin Vol. 44, No. 2, pp. 24–31.
-
-[5] Systeme für die automatische Verkehrskontrolle mit digitaler Bildtechnik; Studie im Auftrtag des Bundesamts für Strassen ASTRA, erarbeitet durch Rapp Ingenieure + Planer, September 2002.
-
 these data records, they are to be stored together with the relevant public key. In cases of proprietary formats, the relevant software is also to be stored. This can lead to a considerable amount of work for the evaluation center.
 
 Work will also increase for legal experts as, unlike previously, not only the relevant film is to be examined, but additional details have to be considered and must be available, such as the public key and usually also the processing software with the access license and password. These disadvantages are considerably compensated for by the elimination of film changing, by the simplified automation of data evaluation and by the opportunity to automatically identify number plates. This facilitates the correct location of the corresponding vehicle owner.
@@ -197,3 +181,19 @@ Road-users still regard automatic speed measurement using digital transmission w
 The work of the verification laboratories will prove more demanding and complex compared to conThe Author Walter Fasel, El. Engineer FH Head of Traffic Laboratory Swiss Federal Office of Metrology and Accreditation (METAS) CH-3003 Bern-Wabern, Switzerland E-mail: walter.fasel@metas.ch Web: www.metas.ch
 
 ![](../figures/fig-p022-01.png)
+
+ventional measuring systems: the new systems with on site measuring facilities, digital transmission and evaluation, are to be regarded and examined as a single unit. This is essential in order to guarantee that they can function reliably both autonomously and for the required number of years, 24 hours a day. In the future, a driver involved in a case of traffic violation should still be confident that a report filed against him is correct and that, in case of doubt, the facts of the case can be reconstructed. K
+
+[1] Fasel, W. (2002): Verkehrsüberwachung online.
+
+## References
+
+metINFO Vol. 9, No. 3, pp. 13–16.
+
+[2] Kochsiek, M. (2003): Wie entwickelt sich das gesetzliche Messwesen international?, wdm wägen dosieren mischen Vol. 34, No. 3, pp. 19–21.
+
+[3] Richter, D. (2002): Software in der Metrologie – Chancen und Risiken, PTB-Mitteilungen Vol. 112, No. 2, pp. 99–113.
+
+[4] Grottker, U. and Roman Schwartz (2003): Software in Legal Metrology, OIML Bulletin Vol. 44, No. 2, pp. 24–31.
+
+[5] Systeme für die automatische Verkehrskontrolle mit digitaler Bildtechnik; Studie im Auftrtag des Bundesamts für Strassen ASTRA, erarbeitet durch Rapp Ingenieure + Planer, September 2002.

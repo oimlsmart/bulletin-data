@@ -312,6 +312,22 @@ etc.;
 
 regulations on prepackages;
 
+offences/fines/penalties;
+
+inspection/supervision/surveillance for placing measuring instruments on the market.
+
+## 7 Summary and required action
+
+During the authors’ assessments, they not only checked and compared the available documents; they also held many discussions with decision makers and metrologists in numerous countries. As an outcome of their benchmark and the various discussions, the following points can be summarized:
+
+many countries, especially from ASEAN and COOMET, have already applied this benchmark to revise their legislation. Some of them have finished that process, others are at the parliamentary stage; to explain to the appropriate decision makers the benefits of metrology and legal metrology for a country, especially in order to ensure fair trade and services, OIML D 1 proved to be very helpful;
+
+for the exchange of goods and services in the globalized world new procedures are required, e.g.:
+
+consideration of conformity assessment procedures instead of type approval and verification; new technical developments such as softwarecontrolled measuring instruments; provisions should be included in legislation;
+
+a positive statement is that OIML D 1 is in line with WTO TBT requirements and mandatory regional e v o l u ti o n s The authors thank the German Federal Ministry for Economic Cooperation and Development for financial supporting the benchmark test.
+
 regulations, e.g. EU directives, ASEAN ATIGA requirements;
 
 it turned out from discussions with developing countries that many OIML Documents and Recommendations are too complicated. This point has already been recognized by OIML activities in favor of CEEMS countries (Countries and Economies with Emerging Metrology Systems) [5];
@@ -340,20 +356,4 @@ enforcements;
 
 fees, financial provisions;
 
-offences/fines/penalties;
-
 transition period;
-
-inspection/supervision/surveillance for placing measuring instruments on the market.
-
-## 7 Summary and required action
-
-During the authors’ assessments, they not only checked and compared the available documents; they also held many discussions with decision makers and metrologists in numerous countries. As an outcome of their benchmark and the various discussions, the following points can be summarized:
-
-many countries, especially from ASEAN and COOMET, have already applied this benchmark to revise their legislation. Some of them have finished that process, others are at the parliamentary stage; to explain to the appropriate decision makers the benefits of metrology and legal metrology for a country, especially in order to ensure fair trade and services, OIML D 1 proved to be very helpful;
-
-for the exchange of goods and services in the globalized world new procedures are required, e.g.:
-
-consideration of conformity assessment procedures instead of type approval and verification; new technical developments such as softwarecontrolled measuring instruments; provisions should be included in legislation;
-
-a positive statement is that OIML D 1 is in line with WTO TBT requirements and mandatory regional e v o l u ti o n s The authors thank the German Federal Ministry for Economic Cooperation and Development for financial supporting the benchmark test.

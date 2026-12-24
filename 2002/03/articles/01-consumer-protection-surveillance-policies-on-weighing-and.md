@@ -108,8 +108,6 @@ In that regulation (articles 10 and 11) criteria on the significance level of st
 
 - Licensed laboratories or organizations must perform at least 500 inspections per year in a given LMA jurisdiction;
 
-- The verifying license must be repealed if the a posteriori control reveals that the licensee improperly accepts or refuses instruments in a proportion greater than 5 %.
-
 ## 4 The probability model
 
 In order to study the statistical significance level of the decision test to be performed, the binomial distribution can be used: in this instance, the population size has to be considered in respect of the sample size; thus, indicating with:
@@ -120,7 +118,9 @@ q = 1 – p the probability of finding an instrument improperly accepted or refu
 
 (Note: p and q are empirically defined as the proportion of properly and improperly accepted or refused instruments in the population subjected to investigation).
 
-The probability of finding exactly r instruments properly accepted or refused in sample of n is:
+Fig. 1 The normal distribution and the confidence level α along with its one way critical z-value ABBBB ABBBB X – µ σ z = α = 0.05 Zc = – 1.645 µ µ = n ⋅ p σ = n ABBBBBB ⋅ p ⋅ q
+
+![](../figures/fig-p002-01.png)
 
 P(r) = ( n r ) ⋅ pr ⋅ qn–r (1) When large samples are involved in the investigation it becomes more convenient to use a normal distribution, since that is the limit to which the binomial distribution tends as n increases.
 
@@ -138,9 +138,13 @@ z = (X – n ⋅ p)/ (npq) (3) where X is the current number of weighing and mea
 
 The statistical decision test is based on the analysis of the z variable as defined in equation (3).
 
+An administrative provision of the LMA limiting or even withdrawing the private organizations or laboratories verifying license should always be based on the analysis of the occurrence of the II Type error in addition to the I Type error one [8].
+
 The decision as to whether the licensee verifying performance can be deemed satisfactory shall be taken by minimizing the I type error ([5 ] and [6]), i.e. the probability of rejecting the hypothesis H0, where H0 denotes the fact that a licensee performs its work well, for example, properly accepting or refusing at least 95 % of the verified instrument population.
 
 Usually for legal purposes the probability of a I Type error (denoted as α) is set to 0.05 as in the French regulation described in paragraph 2.
+
+The probability of finding exactly r instruments properly accepted or refused in sample of n is:
 
 In Figure 1 a typical one-way decision test is shown: in such a type of statistical decision test the critical z-value (zc) is zc = –1.645 for the significance level set to α = 0.05 (see [5 ], Chapter 10 and [6]).
 
@@ -148,13 +152,9 @@ Moreover, in the case of poor licensee performance, further investigations are n
 
 An acceptable criterion to render the decision reliable with respect to the occurrence of II Type error could be the following:
 
-Fig. 1 The normal distribution and the confidence level α along with its one way critical z-value ABBBB ABBBB X – µ σ z = α = 0.05 Zc = – 1.645 µ µ = n ⋅ p σ = n ABBBBBB ⋅ p ⋅ q
-
-![](../figures/fig-p002-01.png)
-
 - The probability (indicated as β) of accepting H0 hypothesis (p = 0.95) when the actual p equals 0.90 must be less than 0.10.
 
-An administrative provision of the LMA limiting or even withdrawing the private organizations or laboratories verifying license should always be based on the analysis of the occurrence of the II Type error in addition to the I Type error one [8].
+- The probability (indicated as β) of accepting H0 hypothesis (p = 0.95) when the actual p equals 0.90 must be less than 0.10.
 
 ## 6 Worked out examples of statistical
 
@@ -174,25 +174,25 @@ In one year it submits to the LMA 1950 “self verification” reports. An a pos
 
 In symbols, N = 1950 n = 150 X = 131 Using the same symbols as in the example 6.1 above, we have µ = n ⋅ p = 142.5 σ = (n⋅p⋅q) = 2.67 XLIM = n ⋅ p – 1.645⋅ (npq) = 142.5 – 1.645⋅2.67 = 138 Since X &lt; XLIM, the acceptance criterion does not hold. But nothing can be said about the performance level delivered by the licensee because only I Type error has been investigated: i.e. only the probability of rejecting hypothesis H0 is below the significance level 0.05. It should be necessary, in order to decide whether the company performance is poor, to investigate the II Type error by using the criterion set out in Paragraph 4:
 
-- The probability (indicated as β) of accepting H0 hypothesis (p = 0.95) when the actual p equals 0.90 must be less than 0.10.
-
 That graphically corresponds to the situation depicted in Figure 2.
 
 In order to reasonably state that the company performances are not satisfactory to the LMA granting the verifying license, the area β (the so-called consumer risk [5]) should be less than or equal to 0.10 Thus, in order to evaluate β let p = 0.90 q = 1 – p = 0.10 ABBBBB ABBBB ABBBB ABBBB ABBBBB ABBBB
+
+- The verifying license must be repealed if the a posteriori control reveals that the licensee improperly accepts or refuses instruments in a proportion greater than 5 %.
+
+p = 0.90 α β x XLIM p = 0.95 Fig. 2 α-confidence level, β-confidence level and the probability density for good performance (p =0.95) and for poor performance (p = 0.90) ABBBBB ABBBBB ABBBBB ABBBBB ABBBBB
+
+![](../figures/fig-p004-01.png)
 
 The corresponding values for µ and σ are µβ = n ⋅ p = 150⋅0.90 = 135 σβ = (n⋅p⋅q) = 3.67 Thus zβ = (XLIM – µβ)/σβ = (138 – 135)/3.67 = 0.82 β = Probability (z ≥ zβ) = 0.21 The criterion set out in paragraph 4 and above is not met; thus the sample should be enlarged to render the decision based on the sample test more reliable.
 
 A further 50 dispensers are then randomly drawn from the population and inspected by the LMA. The results it achieves, considering the whole sample, are n = 200 X = 170 Let p = 0.95 q = 1 – p= 0.05 We then have µ = n ⋅ p = 200 ⋅ 0.95 = 190 σ = (n⋅p⋅q) = 3.08 XLIM = µ – zc ⋅ σ = 190 – 1.645 ⋅ 3.08 = 184 Since X &lt; XLIM the company does not pass the I Type error criterion. In order to establish whether the decision is well-founded that the company performances are not satisfactory, let us analyze the II Type error.
 
-Let p = 0.90 q = 1 – p = 0.10 We have µβ = n ⋅ p = 200 ⋅ 0.90 = 180 σβ = (n⋅p⋅q) = 4.24 Thus, zβ = (XLIM – µβ)/σβ = (184 – 180)/4.24 = 0.94 β = Probability (z ≥ zβ) = 0.17 Also this time the II Type error criterion is not met: thus we need to further increase the sample size in order to achieve the required significance level. A further subsample of 50 dispensers is drawn from the population of licensee verified instruments.
-
 The overall results obtained by the LMA are n = 250 X = 214 Let p = 0.95 q = 1 – p= 0.05 We have then µ = n ⋅ p = 250 ⋅ 0.95 = 237.5 σ = (n⋅p⋅q) = 3.45 XLIM = µ – zc ⋅ σ = 237.5 – 1.645 ⋅ 3.45 = 231 Since X &lt; XLIM the LMA confirms that the company does not pass the I Type error criterion. The analysis of the II Type error yields:
 
+Let p = 0.90 q = 1 – p = 0.10 We have µβ = n ⋅ p = 200 ⋅ 0.90 = 180 σβ = (n⋅p⋅q) = 4.24 Thus, zβ = (XLIM – µβ)/σβ = (184 – 180)/4.24 = 0.94 β = Probability (z ≥ zβ) = 0.17 Also this time the II Type error criterion is not met: thus we need to further increase the sample size in order to achieve the required significance level. A further subsample of 50 dispensers is drawn from the population of licensee verified instruments.
+
 Let p = 0.90 q = 1 – p = 0.10 We have µβ = n ⋅ p = 250 ⋅ 0.90 = 225 σβ = (n⋅p⋅q) = 4.74 Thus, zβ = (XLIM – µβ)/σβ = (231 – 225)/4.74 = 1.27 β = Probability (z ≥ zβ) = 0.10 Based on the results obtained the LMA may reasonably conclude that the servicing performance of the company is not satisfactory and thus the quality assurance system on which the verifying license was granted must be reviewed; meanwhile the LMA will have to limit, suspend or even withdraw the license.
-
-p = 0.90 α β x XLIM p = 0.95 Fig. 2 α-confidence level, β-confidence level and the probability density for good performance (p =0.95) and for poor performance (p = 0.90) ABBBBB ABBBBB ABBBBB ABBBBB ABBBBB
-
-![](../figures/fig-p004-01.png)
 
 ## 7 Acknowledgements
 

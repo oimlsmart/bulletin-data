@@ -221,7 +221,13 @@ The linearity and accuracy measurements can be performed together or independent
 
 Uncertainty of measurement for the weighing instrument The influences of the repeatability and of the rounding error are assumed to be independent of the load applied, while all the other components are proportional to the weight values. The standard uncertainties corresponding to the components that are proportional to the weight values are expressed as relative uncertainties. The combined standard uncertainty uc is based on the parameters described above (which can be grouped to obtain a simplified expression that would better reflect the fact that some of the terms are independent from the applied load, while others are proportional to the weight value) [5]:
 
+The combined standard uncertainty, uc can be calculated as follows:
+
 - When corrections are applied to the error of indication of the weighing instrument, the expression for the combined standard uncertainty uc is:
+
+- When corrections are applied to the error of indication, the expression for the combined standard uncertainty uc is:
+
+(48) When no corrections are applied to the error of indication, the indication error across the partial screen range that is measured EI should be added to uc, in addition to u(EI), as follows:
 
 (23) uTrel from (23) is calculated by replacing the temperature variation during calibration (from (7)) with the actual temperature variation recorded during the use of the balance.
 
@@ -347,39 +353,7 @@ Measurement uncertainty for the weighing instrument To estimate the measurement 
 
 (46) (47) Since an experimental standard deviation cannot be calculated for a single measurement to estimate uA, data obtained from previous repeatability evaluations can be used, thus resulting in a pooled standard deviation. Table 2 Calibration of the screen where:
 
-Other contributions to the measurement uncertainty that have to be taken into account are the influence of the buoyancy correction, the influence of the properties of the product that is weighed (evaporation, hygroscopic behavior, electrostatic charging, etc.).
-
-- Mechanical balances have generally been replaced by electronic balances, which often offer better resolution and are easier to use. The recalibration period for both mechanical and electronic balances can be different for each type, being influenced by such factors as the usage of the load receptor, operator skill and the environment in which the balance is located. As a general guideline the balance should be recalibrated yearly, until the stability of operation is established.
-
-This paper describes the metrological requirements and the measurement methods for calibrating nonautomatic weighing instruments. It also may be a useful guideline for operators working in calibration laboratories accredited in various fields and is also intended to enable metrology laboratories to prove a given expanded uncertainty using suitable procedures. Two examples of calibration methods are given: one for electronic weighing instruments and another for mechanical instruments (two pan balances and single pan balances). The methods described include information regarding the measurement standards used for calibration, environmental conditions, calibration procedures and the estimation of the measurement uncertainty.
-
-## References
-
-[1] International Recommendation OIML R 76-1 “Nonautomatic weighing instruments”, (Edition 1992), Annex A. pp 68-73
-
-[2] International Recommendation OIML R 111 “Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3, M3” (Edition 2004)
-
-[3] “Guide to the expression of uncertainty in measurement” (GUM) (ISO, Geneva, 1995)
-
-[4] International Document OIML D 28 “Conventional value of the result of weighing in air” (Ed. 2004), pp 7-9
-
-[5] Document 2089, Edition 00 – October 2000 “Specific requirements relating to the calibration of nonautomatic weighing instruments”, ch. 8.5 - 8.6, pp 1924
-
-[6] DKD–R-7-1, “Calibration of non-automatic weighing instruments”, issue 98, ch.5
-
-[7] NTM 3-05-77 “Verificarea balant,elor cl. 3, 4 fli 5” ch.5, pp 25-31
-
-[8] EA-10 /18 EA “Guidelines on the calibration of nonautomatic weighing instruments”, (draft) July 2004, ch.4, pp 11 and 2
-
-[9] Randall M. Schoonover: “Air Buoyancy Correction in High-Accuracy Weighing on Analytical Balances”. Anal. Chem. 1981, 53 , 900-902
-
 [10] Weighing-systems.com, Terms and Definitions The standard uncertainty of the reference weight, us is calculated according to (9) from above.
-
-The combined standard uncertainty, uc can be calculated as follows:
-
-- When corrections are applied to the error of indication, the expression for the combined standard uncertainty uc is:
-
-(48) When no corrections are applied to the error of indication, the indication error across the partial screen range that is measured EI should be added to uc, in addition to u(EI), as follows:
 
 (49) The expanded uncertainty for k=2 will be:
 
@@ -395,6 +369,32 @@ This paper has described the metrological requirements for the calibration of no
 
 - When a calibrated instrument is used, the calibration uncertainty stated in the calibration certificate of that instrument has to be taken into account when reporting the measurement uncertainty associated with any measurement results, but it should be remembered that the calibration uncertainty represents only one part of the measurement uncertainty stated in current applications of the laboratory.
 
+Other contributions to the measurement uncertainty that have to be taken into account are the influence of the buoyancy correction, the influence of the properties of the product that is weighed (evaporation, hygroscopic behavior, electrostatic charging, etc.).
+
+- Mechanical balances have generally been replaced by electronic balances, which often offer better resolution and are easier to use. The recalibration period for both mechanical and electronic balances can be different for each type, being influenced by such factors as the usage of the load receptor, operator skill and the environment in which the balance is located. As a general guideline the balance should be recalibrated yearly, until the stability of operation is established.
+
+## References
+
+[5] Document 2089, Edition 00 – October 2000 “Specific requirements relating to the calibration of nonautomatic weighing instruments”, ch. 8.5 - 8.6, pp 1924
+
+[6] DKD–R-7-1, “Calibration of non-automatic weighing instruments”, issue 98, ch.5
+
+[7] NTM 3-05-77 “Verificarea balant,elor cl. 3, 4 fli 5” ch.5, pp 25-31
+
+[8] EA-10 /18 EA “Guidelines on the calibration of nonautomatic weighing instruments”, (draft) July 2004, ch.4, pp 11 and 2
+
+[9] Randall M. Schoonover: “Air Buoyancy Correction in High-Accuracy Weighing on Analytical Balances”. Anal. Chem. 1981, 53 , 900-902
+
 Author contact details Adriana Vâlcu National Institute of Metrology Sos. Vitan Barzesti nr. 11, sect. 4, Bucuresti, Romania adriana.valcu@inm.ro
 
 ![](../figures/fig-p013-01.png)
+
+This paper describes the metrological requirements and the measurement methods for calibrating nonautomatic weighing instruments. It also may be a useful guideline for operators working in calibration laboratories accredited in various fields and is also intended to enable metrology laboratories to prove a given expanded uncertainty using suitable procedures. Two examples of calibration methods are given: one for electronic weighing instruments and another for mechanical instruments (two pan balances and single pan balances). The methods described include information regarding the measurement standards used for calibration, environmental conditions, calibration procedures and the estimation of the measurement uncertainty.
+
+[1] International Recommendation OIML R 76-1 “Nonautomatic weighing instruments”, (Edition 1992), Annex A. pp 68-73
+
+[2] International Recommendation OIML R 111 “Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3, M3” (Edition 2004)
+
+[3] “Guide to the expression of uncertainty in measurement” (GUM) (ISO, Geneva, 1995)
+
+[4] International Document OIML D 28 “Conventional value of the result of weighing in air” (Ed. 2004), pp 7-9

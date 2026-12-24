@@ -64,9 +64,9 @@ weighing test using a load of 2 kg eccentrically placed; weighing tests for tare
 
 a) tare at 2 kg: 0, 0.5 g, 500 g, 1 kg, 2 kg and 4 kg;
 
-b) tare at 4 kg: 0, 0.5 g, 500 g, 1 kg, 1.5 kg and 2 kg. The maximum permissible errors (MPEs) of NAWI for increasing and decreasing loads (expressed in verification scale intervals “e”) are given in Table 1 [1]. VERIFICATION IN ROMANIA Investigation into the performance of laboratories that carry out verifications in legal mass metrology ADRIANA VÂLCU Regional Directorate of Legal Metrology, Bucharest FăNEL IACOBESCU Romanian Bureau of Legal Metrology, Bucharest ROBERTA TODOR Regional Directorate of Legal Metrology, Bucharest STERICă BAICU National Institute of Metrology, Bucharest 5 The content of the paper was presented at the 18th International Metrology Congress which took place in Paris in September 2017
-
 - tare at 2 kg: laboratory No. 5 has a straggler for 0.5 g net load;
+
+b) tare at 4 kg: 0, 0.5 g, 500 g, 1 kg, 1.5 kg and 2 kg. The maximum permissible errors (MPEs) of NAWI for increasing and decreasing loads (expressed in verification scale intervals “e”) are given in Table 1 [1]. VERIFICATION IN ROMANIA Investigation into the performance of laboratories that carry out verifications in legal mass metrology ADRIANA VÂLCU Regional Directorate of Legal Metrology, Bucharest FăNEL IACOBESCU Romanian Bureau of Legal Metrology, Bucharest ROBERTA TODOR Regional Directorate of Legal Metrology, Bucharest STERICă BAICU National Institute of Metrology, Bucharest 5 The content of the paper was presented at the 18th International Metrology Congress which took place in Paris in September 2017
 
 ### 2.3 Participating laboratories
 
@@ -91,6 +91,8 @@ for the weighing test using a tare:
 - tare at 4 kg: laboratory No. 5 has a straggler at 0.5 g net load and an outlier at 500 g net load.
 
 Table 4 Results obtained by each laboratory during the weighing tests for net loads Table 4a Tare at 2 kg Table 4b Tare at 4 kg Table 5 Results obtained by the participants for the eccentricity test Table 6 Results obtained by the participants for the repeatability test
+
+11 Figure 1 “z” score obtained by the participants for the accuracy test Figure 2 “z” score obtained by the participants for the tare test, T = 2 kg Figure 3 “z” score obtained by the participants for the tare test, T = 4 kg Figure 4 “z” score obtained by the participants for the eccentricity test Figure 5 “z” score obtained by the participants for the repeatability test
 
 In the tables containing the results, the stragglers and outliers are identified by either one or two asterisks respectively.
 
@@ -148,7 +150,33 @@ Table 9 presents the “z” score obtained by the participants for the eccentri
 
 Table 10 presents the “z” score obtained by the participants for the repeatability test, for 3000 g and 6000 g loads.
 
+### 5.2 Results for the “z” score in graphical form
+
+Figures 1 to 5 present the results for the “z” score, in graphical form, obtained by the participants for all the tests performed.
+
+### 5.3 Analysis of the results for the “z” score
+
+From Table 7, where the “z” score values of the laboratories for the accuracy test are presented, the following can be observed:
+
+Laboratory No. 5 obtained 4 results with “2 &lt;| z | &lt;3” at the loads of 0.5 g, 500 g, 1 kg and 2 kg;
+
+Laboratory No. 8 obtained one result with “2 &lt;| z | &lt;3” at the load of 6 kg.
+
+From Table 8a, where the “z” score values for the accuracy test using a tare of 2 kg are presented, it can be seen that laboratory No. 5 has a “z” score greater than “2” at 0.5 g load. From Table 8b where the “z” score values for a tare of 4 kg are presented, it can be seen that lab No. 5 has a “z” score greater than “2” at 0.5 g and 500 g loads.
+
 for the accuracy test using a tare of 4 kg, laboratory No. 5 obtained results with questionable performance at 0.5 g and 500 g loads.
+
+From Tables 9 and 10 where the values obtained by the participant laboratories for the “z” score for the eccentricity and repeatability tests are presented, it can be seen that all the results are correct because |z| ≤ 2.
+
+## 6 General comments
+
+The required mass standards for verification of NAWI were not adequately chosen by laboratories No. 3, 8 and 9. In this case, standard weights of class F2 were used for the whole weighing range and the mass corrections from the calibration certificate were not applied.
+
+The use of additional weights has not been adequately performed by laboratory No. 5, considering also the fact that the balance has d&lt;e. For this reason, some results could have been affected by errors.
+
+## 7 Conclusions
+
+This paper has presented the results obtained by nine participating laboratories in a proficiency testing organized for the first time in Romania, in the field of legal mass metrology (verification of Non-Automatic Weighing Instruments, NAWI).
 
 From the analysis of the results obtained in the evaluation, the following resulted:
 
@@ -175,31 +203,3 @@ The authors would like to thank Mr. Christophe DUBOIS and Mr. Jean-Michel POU fr
 [2] ISO 5725-2, Accuracy (trueness and precision) of measurement methods and results - Part 2: Basic method for the determination of repeatability and reproducibility of a standard measurement method (1994)
 
 [3] ISO 13528, Statistical methods for use in proficiency testing by inter-laboratory comparison (2015)
-
-### 5.2 Results for the “z” score in graphical form
-
-Figures 1 to 5 present the results for the “z” score, in graphical form, obtained by the participants for all the tests performed.
-
-### 5.3 Analysis of the results for the “z” score
-
-From Table 7, where the “z” score values of the laboratories for the accuracy test are presented, the following can be observed:
-
-Laboratory No. 5 obtained 4 results with “2 &lt;| z | &lt;3” at the loads of 0.5 g, 500 g, 1 kg and 2 kg;
-
-Laboratory No. 8 obtained one result with “2 &lt;| z | &lt;3” at the load of 6 kg.
-
-From Table 8a, where the “z” score values for the accuracy test using a tare of 2 kg are presented, it can be seen that laboratory No. 5 has a “z” score greater than “2” at 0.5 g load. From Table 8b where the “z” score values for a tare of 4 kg are presented, it can be seen that lab No. 5 has a “z” score greater than “2” at 0.5 g and 500 g loads.
-
-From Tables 9 and 10 where the values obtained by the participant laboratories for the “z” score for the eccentricity and repeatability tests are presented, it can be seen that all the results are correct because |z| ≤ 2.
-
-## 6 General comments
-
-The required mass standards for verification of NAWI were not adequately chosen by laboratories No. 3, 8 and 9. In this case, standard weights of class F2 were used for the whole weighing range and the mass corrections from the calibration certificate were not applied.
-
-The use of additional weights has not been adequately performed by laboratory No. 5, considering also the fact that the balance has d&lt;e. For this reason, some results could have been affected by errors.
-
-## 7 Conclusions
-
-This paper has presented the results obtained by nine participating laboratories in a proficiency testing organized for the first time in Romania, in the field of legal mass metrology (verification of Non-Automatic Weighing Instruments, NAWI).
-
-11 Figure 1 “z” score obtained by the participants for the accuracy test Figure 2 “z” score obtained by the participants for the tare test, T = 2 kg Figure 3 “z” score obtained by the participants for the tare test, T = 4 kg Figure 4 “z” score obtained by the participants for the eccentricity test Figure 5 “z” score obtained by the participants for the repeatability test

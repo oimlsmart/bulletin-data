@@ -373,6 +373,10 @@ series_continuation: false
 
 Until now belt weighers (continuous totalizing automatic weighing instruments) have been used only for a restricted number of applications due to their limited accuracy.
 
+KARSTEN SCHULZ PTB
+
+![](../figures/fig-p038-01.png)
+
 The forthcoming OIML R 50, the revision of which was launched in 2007 by OIML TC 9/SC 2 Automatic weighing instruments (secretariat Morayo Awosola, National Measurement Office - NMO, UK), however, also aims at introducing a higher accuracy class, which might open new fields of use and thus result in an extended number of belt weighers to be used in the future.
 
 If this is the case, they may become more interesting for producers of weighing instruments as well as for users. At the same time there is an adaptation of testing rules to the level of other OIML Recommendations on weighing instruments (especially EMC) and a new approach to consider the durability of the metrological properties.
@@ -419,28 +423,6 @@ Even more important is the question of whether they do keep their metrological p
 
 A disadvantage of an in-situ test is of course that the specific conditions under which an individual belt weigher works might not be representative. For example the belt weigher might be installed within a large hall, while belt weighers are often used in open-air conditions.
 
-(Electromagnetic Compatibility) EMC nowadays plays a more important part than ever.
-
-## References
-
-[1] OIML R 50-1:1997 Continuous totalizing automatic weighing instruments. Part 1: Metrological and technical requirements – Tests. OIML, Paris
-
-[2] OIML R 76-1:2006 Non-automatic weighing instruments. Part 1: Metrological and technical requirements – Tests. OIML, Paris
-
-[3] IEC 61000-4-11 (2004-03) Electromagnetic compatibility (EMC), Part 4-11: Testing and measuring techniques – Voltage dips, short interruptions and voltage variations immunity test.
-
-International Electrotechnical Commission (IEC), Geneva
-
-[4] IEC 61000-4-3 consolidated edition 2.1 (2002-09) with amendment 1 (2002-08) Electromagnetic compatibility (EMC), Part 4: Testing and measuring techniques, Section 3: Radiated, radio-frequency, electromagnetic field immunity test. International Electrotechnical Commission (IEC), Geneva
-
-[5] IEC 61000-4-6 (2001-04) consolidated edition 1.1 (including Amendment 1 and Correction 1) Electromagnetic compatibility (EMC), Part 4-5:
-
-Testing and measuring techniques – Surge immunity test. International Electrotechnical Commission (IEC), Geneva
-
-[6] WELMEC Guide 7.2 (2008) Software Guide (Measuring Instruments Directive 2004/22/EC.
-
-WELMEC (European Cooperation in Legal Metrology) their original metrological properties after a longer period of use, that period being shorter than the normal period for subsequent verification. This, however, means that over a long period of time the user employs an instrument that does not fulfill the necessary accuracy requirements. Considering the large amounts of material weighed by belt weighers, and thus the large amount of money that is involved, there seems to be no alternative to checking the durability of a belt weigher before finally approving it.
-
 As another new concept, the idea of a family of instruments (corresponding to OIML R 76) has been introduced into the draft OIML R 50 revision. A special subgroup developed rules that suited the special conditions for belt weighers; this could be the beginning of a modular approach, which has to date not been considered at all in the context of R 50.
 
 The proposal for a new so-called “empty belt profile device” allows correct totalizations even over fractions of the total belt length. This device determines the load profile of the empty belt, i.e. it determines the load of any part of the belt acting on the load receptor, considering this variable “dead load” when totalizing. An indispensable prerequisite for using this device is the correct determination of the belt position, so the device must be able to discern some kind of “markings” on the belt. This requirement may pose the most significant problem since optical markings could fade due to wear and tear.
@@ -453,9 +435,27 @@ The new OIML Recommendation R 50 will accommodate the most recent developments i
 
 The author wishes to thank Mr. Morayo Awosola, Secretary of OIML TC 9/SC 2, for his excellent work in drawing up the latest draft and listing all members’ comments, and hopes that the article will be an aid to analyzing what future may hold for all the interested parties.
 
-KARSTEN SCHULZ PTB
+## References
 
-![](../figures/fig-p038-01.png)
+[1] OIML R 50-1:1997 Continuous totalizing automatic weighing instruments. Part 1: Metrological and technical requirements – Tests. OIML, Paris
+
+[2] OIML R 76-1:2006 Non-automatic weighing instruments. Part 1: Metrological and technical requirements – Tests. OIML, Paris
+
+[3] IEC 61000-4-11 (2004-03) Electromagnetic compatibility (EMC), Part 4-11: Testing and measuring techniques – Voltage dips, short interruptions and voltage variations immunity test.
+
+[4] IEC 61000-4-3 consolidated edition 2.1 (2002-09) with amendment 1 (2002-08) Electromagnetic compatibility (EMC), Part 4: Testing and measuring techniques, Section 3: Radiated, radio-frequency, electromagnetic field immunity test. International Electrotechnical Commission (IEC), Geneva
+
+International Electrotechnical Commission (IEC), Geneva
+
+[5] IEC 61000-4-6 (2001-04) consolidated edition 1.1 (including Amendment 1 and Correction 1) Electromagnetic compatibility (EMC), Part 4-5:
+
+(Electromagnetic Compatibility) EMC nowadays plays a more important part than ever.
+
+Testing and measuring techniques – Surge immunity test. International Electrotechnical Commission (IEC), Geneva
+
+[6] WELMEC Guide 7.2 (2008) Software Guide (Measuring Instruments Directive 2004/22/EC.
+
+WELMEC (European Cooperation in Legal Metrology) their original metrological properties after a longer period of use, that period being shorter than the normal period for subsequent verification. This, however, means that over a long period of time the user employs an instrument that does not fulfill the necessary accuracy requirements. Considering the large amounts of material weighed by belt weighers, and thus the large amount of money that is involved, there seems to be no alternative to checking the durability of a belt weigher before finally approving it.
 
 The sixth meeting of OIML TC 12 Electricity meters was hosted by the Metrology Institute of the Republic of Slovenia (MIRS) on 8–10 June 2009 in the beautiful location of Bled. Twenty delegates representing twelve P-Members attended, as well as Mr. Jean-François Magaña, BIML Director. The purpose of the meeting was to continue with the important work of developing OIML Recommendation R 46.
 
@@ -485,65 +485,57 @@ TC 12 Electricity meters - Composition P-Members (22) Australia Austria Brazil C
 
 The bright orange fitted carpet on the stands certainly grabbed participants’ attention, but their general impression and first reactions were very positive. As one delegate put it: “It was a glimmer of hope in the current gloomy outlook”.
 
-750 participants had registered to attend the whole event, a 15 % increase over the previous Congress’ attendance, and a further 200 people who had not registered beforehand also visited just the exhibition.
-
-30 % of participants were overseas visitors from 48 different countries - mainly from Europe, but also from North and South America, Africa, the Middle East and Asia.
-
-Once again, the Congress brought together the key actors from the metrological world: 59 % were from the industrial sector:
-
-users of measurement tools from all sectors, analysis laboratories, metrology laboratories or materials manufacturers, 26 % were from major national and international institutions: national laboratories of leading European countries, government officials, accreditation institutions, international organizations, 10 % came from universities or research institutes, and 5 % were from miscellaneous origins (hospitals, training organizations, freelance, press, etc.).
-
-There were many new features this year, including:
-
-Six Round Tables that ran through the full course of the Congress with topical themes notably in the fields of business management, environmental and health issues, and future prospects for wireless equipment, A Prize for the Best Conference Presentation, which was awarded to Mr.
-
-Lübbehüsen of GE Sensing, and a Prize for the Best Conference Poster which was awarded to Mrs. Goyon of the BIPM, Business Sessions providing live discussions in the conference room between service providers/ manufacturers and participants, Lunches in the form of a standing buffet, which facilitated interaction and discussion among participants (although some felt slightly nostalgic and missed the traditional sit-down format!), Thursday’s event was very much appreciated, and exhibitors stayed on until the end and attended the 4.00 pm closing party.
-
-For the first time, we may also have found the right balance in content: the “scientists” said they found the event too “industrial” and on the other hand the “manufacturers” said that it was too “science” oriented! This possibly indicates that the right balance has been struck and in regard to the range of topics discussed, generally participants found that the program was quite exhaustive, varied and “very appealing”, although some topics were missing as is inevitably the case!
-
-The Organizing Committee also faced some tough challenges this year, including maintaining registration fees at their 2007 level, which involved making some difficult organizational decisions. But the Committee showed real management skill, building on the experience of previous events and thus succeeding in making the Congress available to the widest audience, despite prevailing global budgetary restrictions.
-
-The fact that this edition of the International Metrology Congress was held in Paris served to make it even more appealing, and attracted a large international audience – indeed, the event is now held in high esteem by our European partners. This has reinforced prospects and opportunities for future developments both in France and abroad.
-
-The Collège Français de Métrologie, as the main operator, is very aware of the fact that participants’ expectations are ever increasing, and will dedicate the necessary time and effort to study new opportunities.
-
-It expresses its deep gratitude to all the organizations and partners who were present, and for their support of the event:
-
-The Organization Committee members:
-
-Acac, BEA Metrologie, BIPM, Cetiat, Cetim, EA, Euramet, Eurocopter-Group EADS, IMQ, Insa of Lyon, LNE, NPL, OIML and Renault, The Premium Sponsors: Stork Intermes and Hexagon Metrology, The technical Partners: Endress & Hauser and Trescal, The Institutions: the French Ministry for Industry, Economy and Finance, the French Ministry for Culture, and the Ilede-France Region. 14th International Metrology Congress:
-
 A glimmer of hope before the summer!
 
 22–25 June 2009 Paris, France SANDRINE GAZAL Collège Français de Métrologie Press release – 21 July 2009
 
 ![](../figures/fig-p041-01.png)
 
-PRESS INFORMATION: Sandrine Gazal – General Secretary – Collège Français de Métrologie – 429 rue de l’Industrie – CS 70003 – 34078 Montpellier Cedex 3 – France Tel: 33 + (0) 4.67.06.20.36 – Email: info@cfmetrologie.com – Web: www.cfmetrologie.com La moquette des stands était orange certes … mais l’impression générale et les premiers retours reçus sont très positifs : «un rayon de soleil dans le contexte morose actuel» dixit un des participants.
+Lübbehüsen of GE Sensing, and a Prize for the Best Conference Poster which was awarded to Mrs. Goyon of the BIPM, Business Sessions providing live discussions in the conference room between service providers/ manufacturers and participants, Lunches in the form of a standing buffet, which facilitated interaction and discussion among participants (although some felt slightly nostalgic and missed the traditional sit-down format!), Thursday’s event was very much appreciated, and exhibitors stayed on until the end and attended the 4.00 pm closing party.
 
-750 participants inscrits, avec accès complet à toute la manifestation, sont venus, soit 15 % de plus que la manifestation précédente. A ce chiffre s’ajoutent 200 visiteurs extérieurs qui ont fait le tour de l’exposition uniquement.
+The fact that this edition of the International Metrology Congress was held in Paris served to make it even more appealing, and attracted a large international audience – indeed, the event is now held in high esteem by our European partners. This has reinforced prospects and opportunities for future developments both in France and abroad.
 
-pays différents étaient représentés au Congrès, et 30 % des participants sont issus de pays étrangers, européens principalement mais aussi Amérique du Nord et Amérique du Sud, Afrique, Moyen-Orient, Asie.
+750 participants had registered to attend the whole event, a 15 % increase over the previous Congress’ attendance, and a further 200 people who had not registered beforehand also visited just the exhibition.
 
-Le Congrès confirme qu’il rassemble tous les acteurs de ce milieu :
+30 % of participants were overseas visitors from 48 different countries - mainly from Europe, but also from North and South America, Africa, the Middle East and Asia.
 
-59 % sont des industriels : utilisateurs de moyens de mesure dans tout type de secteur, laboratoires d’analyses, laboratoires de métrologie ou fabricants de matériels, … 26 % sont issus des grands organismes nationaux et internationaux : laboratoires nationaux des grands pays européens, ministères, organismes d’accréditation, organisations internationales, … 10 % sont des universitaires ou des chercheurs, et 5 % sont d’origines diverses (hôpitaux, organismes de formation, consultants, presse, ..) Beaucoup de «premières» également pour cette édition, notamment :
+Once again, the Congress brought together the key actors from the metrological world: 59 % were from the industrial sector:
+
+The Collège Français de Métrologie, as the main operator, is very aware of the fact that participants’ expectations are ever increasing, and will dedicate the necessary time and effort to study new opportunities.
+
+It expresses its deep gratitude to all the organizations and partners who were present, and for their support of the event:
+
+users of measurement tools from all sectors, analysis laboratories, metrology laboratories or materials manufacturers, 26 % were from major national and international institutions: national laboratories of leading European countries, government officials, accreditation institutions, international organizations, 10 % came from universities or research institutes, and 5 % were from miscellaneous origins (hospitals, training organizations, freelance, press, etc.).
+
+For the first time, we may also have found the right balance in content: the “scientists” said they found the event too “industrial” and on the other hand the “manufacturers” said that it was too “science” oriented! This possibly indicates that the right balance has been struck and in regard to the range of topics discussed, generally participants found that the program was quite exhaustive, varied and “very appealing”, although some topics were missing as is inevitably the case!
+
+The Organization Committee members:
+
+There were many new features this year, including:
+
+The Organizing Committee also faced some tough challenges this year, including maintaining registration fees at their 2007 level, which involved making some difficult organizational decisions. But the Committee showed real management skill, building on the experience of previous events and thus succeeding in making the Congress available to the widest audience, despite prevailing global budgetary restrictions.
+
+Six Round Tables that ran through the full course of the Congress with topical themes notably in the fields of business management, environmental and health issues, and future prospects for wireless equipment, A Prize for the Best Conference Presentation, which was awarded to Mr.
+
+La manifestation a également cette année fait la preuve d’une grande maturité et d’une vraie force. Il a fallu faire des choix d’organisation difficiles pour maintenir des tarifs d’inscription au niveau de 2007. Et ainsi faciliter la présence du plus grand nombre compte tenu des restrictions que tout le monde ressent depuis plusieurs mois.
 
 Six Tables Rondes sur l’ensemble du Congrès avec des thèmes très actuels dans les domaines du management de l’entreprise, de l’environnement, de la santé ou des perspectives de moyens sans fil, le Prix de la Meilleure Conférence orale pour M. Lübbehüsen de GE Sensing et le Prix de la Meilleure Conférence Poster pour Mme Goyon du BIPM, des Business Sessions qui ont permis des échanges directs en salle de conférence entre prestataires/fabricants et participants, les déjeuners de midi, organisés sous forme de buffet, ont généré plus d’échanges et ont permis de densifier les journées … cependant la comparaison avec l’ancienne formule assise a laissé des nostalgiques !
 
-la journée du jeudi a été très appréciée, les exposants sont aussi restés jusqu’au bout pour profiter de l’apéritif de clôture à partir de 16h.
-
-Pour la première fois aussi, la manifestation semble avoir trouvé sa place :
-
-pour les «scientifiques», elle est trop «industrielle» et pour les «industriels», trop «scientifique» … ce qui signifie peut-être que le mélange n’est pas loin d’être bon. Et même si tous les thèmes possibles n’ont pas été abordés, la programmation complète et variée du Congrès est jugée comme «superbe».
-
-La manifestation a également cette année fait la preuve d’une grande maturité et d’une vraie force. Il a fallu faire des choix d’organisation difficiles pour maintenir des tarifs d’inscription au niveau de 2007. Et ainsi faciliter la présence du plus grand nombre compte tenu des restrictions que tout le monde ressent depuis plusieurs mois.
+pays différents étaient représentés au Congrès, et 30 % des participants sont issus de pays étrangers, européens principalement mais aussi Amérique du Nord et Amérique du Sud, Afrique, Moyen-Orient, Asie.
 
 Aujourd’hui, ce Congrès avec son envergure internationale, encore plus marquée par cette édition à Paris, est très envié par ses partenaires européens. Les perspectives d’évolution et les sollicitations, en France et ailleurs sont nombreuses.
 
 Le Collège Français de Métrologie, porteur de l’événement, est conscient des attentes de chacun et prendra le temps nécessaire aux réflexions indispensables qui s’ouvrent ; il souhaite remercier chaleureusement tous ceux qui étaient présents et l’ensemble des partenaires du Congrès :
 
+Le Congrès confirme qu’il rassemble tous les acteurs de ce milieu :
+
+59 % sont des industriels : utilisateurs de moyens de mesure dans tout type de secteur, laboratoires d’analyses, laboratoires de métrologie ou fabricants de matériels, … 26 % sont issus des grands organismes nationaux et internationaux : laboratoires nationaux des grands pays européens, ministères, organismes d’accréditation, organisations internationales, … 10 % sont des universitaires ou des chercheurs, et 5 % sont d’origines diverses (hôpitaux, organismes de formation, consultants, presse, ..) Beaucoup de «premières» également pour cette édition, notamment :
+
+la journée du jeudi a été très appréciée, les exposants sont aussi restés jusqu’au bout pour profiter de l’apéritif de clôture à partir de 16h.
+
 les membres du Comité d’Organisation :
+
+Acac, BEA Metrologie, BIPM, Cetiat, Cetim, EA, Euramet, Eurocopter-Group EADS, IMQ, Insa of Lyon, LNE, NPL, OIML and Renault, The Premium Sponsors: Stork Intermes and Hexagon Metrology, The technical Partners: Endress & Hauser and Trescal, The Institutions: the French Ministry for Industry, Economy and Finance, the French Ministry for Culture, and the Ilede-France Region. 14th International Metrology Congress:
 
 Acac, BEA Métrologie, BIPM, Cetiat, Cetim, EA, Euramet, Eurocopter-Groupe EADS, IMQ, Insa de Lyon, LNE, NPL, OIML et Renault, les Premium Sponsors : Stork Intermes et Hexagon Metrology, les Partenaires Techniques : Endress & Hauser et Trescal, les soutiens institutionnels : Ministère de l’Industrie, de l’Economie et des Finances, Ministère de la Culture et Région Ile de France.
 
@@ -561,9 +553,13 @@ Le rayon de soleil avant l’été !
 
 ![](../figures/fig-p042-04.png)
 
-## Introduction
+Pour la première fois aussi, la manifestation semble avoir trouvé sa place :
 
-The 25th WELMEC Committee meeting was opened by Ms. Natasˇa Mejak Vukovicˇ (WELMEC Chairperson) who began by thanking Ms. Anneke van Spronssen for hosting the meeting in Rotterdam and for her presentation on legal metrology in The Netherlands.
+pour les «scientifiques», elle est trop «industrielle» et pour les «industriels», trop «scientifique» … ce qui signifie peut-être que le mélange n’est pas loin d’être bon. Et même si tous les thèmes possibles n’ont pas été abordés, la programmation complète et variée du Congrès est jugée comme «superbe».
+
+PRESS INFORMATION: Sandrine Gazal – General Secretary – Collège Français de Métrologie – 429 rue de l’Industrie – CS 70003 – 34078 Montpellier Cedex 3 – France Tel: 33 + (0) 4.67.06.20.36 – Email: info@cfmetrologie.com – Web: www.cfmetrologie.com La moquette des stands était orange certes … mais l’impression générale et les premiers retours reçus sont très positifs : «un rayon de soleil dans le contexte morose actuel» dixit un des participants.
+
+750 participants inscrits, avec accès complet à toute la manifestation, sont venus, soit 15 % de plus que la manifestation précédente. A ce chiffre s’ajoutent 200 visiteurs extérieurs qui ont fait le tour de l’exposition uniquement.
 
 Following the transfer of the WELMEC Secretariat from Vienna (Austria) to Ljubljana (Republic of Slovenia), the Chairperson gave information on the new WELMEC contact details (see below) and then delegates were introduced to Ms. Tanja Balkovec, the new WELMEC Secretary (see photo).
 
@@ -576,6 +572,8 @@ It was decided that the finalized strategy document would be drawn up by a small
 Ms. Vukovicˇ also presented the proposals for MoUs with the EA (European co-operation for Accreditation) and the OIML. After some discussion and several changes to the proposed text it was agreed that the MoU with the EA should be signed by the WELMEC Chairperson at the next EA General Assembly (for further information see: www.welmec.org/news.asp#signing).
 
 The Committee took note of the draft MoU with the OIML and asked Mr. J. F. Magana (BIML Director) to draw up a second draft, taking into account the comments expressed by Committee Members during the discussion.
+
+Took note of the draft MoU with the OIML and asked Mr. J.F. Magana to take into account the comments expressed by Committee Members when drawing up the second draft. Approved the modified MoU with the European co-operation for Accreditation (EA) and authorized the WELMEC Chair to sign this MoU at the next EA General Assembly. Approved the revision of WELMEC Guide 6.3 Issue 2.
 
 The initiative to start drafting the future MoU between WELMEC and EURAMET was also welcomed by the Committee.
 
@@ -603,6 +601,12 @@ Working Group 5 Mr. Turner presented the report and working program. Mr. Björkq
 
 WELMEC 25th WELMEC Committee Meeting Rotterdam, The Netherlands 7–8 May 2009 TANJA BALKOVEC, WELMEC Secretary
 
+Working Group 6 Mr. Burnett presented the report and working program. WELMEC Guide 6.3 Issue 2 and the new Guide 6.9 were accepted with minor editorial changes.
+
+Working Group 7 Mr. Richter, who was confirmed as the Convenor of WG 7, presented the report. Mr. Magana suggested conducting a survey of the training of notified bodies and Mr. Richter agreed to take up this task. The revision of WELMEC Guide 7.2 Issue 4 was approved by the Committee.
+
+Working Group 8 The report was presented by Ms. Lagauterie. The Delegates attending the 25th WELMEC Committee Meeting in Rotterdam, The Netherlands (7–8 May 2009) WELMEC Secretary:
+
 proposal to use Guide 8.8 for module G was approved and the e-mail procedure was agreed for the adoption of the next Correspondence Tables (MI-005, MI-006, MI-010).
 
 Working Group 10 The report was presented by Ms. van Spronssen on behalf of Mr. Wim Volmer.
@@ -611,11 +615,9 @@ Working Group 11 Mr. Kramer presented the report. WELMEC Guide 11.1 Issue 3 was 
 
 Ad hoc Working Group Information Exchange Mr. Ulbig presented the report.
 
-Working Group 6 Mr. Burnett presented the report and working program. WELMEC Guide 6.3 Issue 2 and the new Guide 6.9 were accepted with minor editorial changes.
+## Introduction
 
-Working Group 7 Mr. Richter, who was confirmed as the Convenor of WG 7, presented the report. Mr. Magana suggested conducting a survey of the training of notified bodies and Mr. Richter agreed to take up this task. The revision of WELMEC Guide 7.2 Issue 4 was approved by the Committee.
-
-Working Group 8 The report was presented by Ms. Lagauterie. The Delegates attending the 25th WELMEC Committee Meeting in Rotterdam, The Netherlands (7–8 May 2009) WELMEC Secretary:
+The 25th WELMEC Committee meeting was opened by Ms. Natasˇa Mejak Vukovicˇ (WELMEC Chairperson) who began by thanking Ms. Anneke van Spronssen for hosting the meeting in Rotterdam and for her presentation on legal metrology in The Netherlands.
 
 Ms. Tanja Balkovec New WELMEC Secretariat contact details:
 
@@ -639,8 +641,6 @@ Asked the WELMEC Chairperson to finalize the Procedures for WELMEC and Guideline
 
 MID developments, NAWI and MID alignment on Decision 768/2008/EC, NAWI codification, Simplification process, Directive on Units of Measurement, Directive 71/316/EEC recast, New Internal Market Package, Services Directive, Energy Efficiency Directive (Mandate to CEN/CENELEC/ETSI), Commission Statement to WELMEC on cooperation.
 
-Took note of the draft MoU with the OIML and asked Mr. J.F. Magana to take into account the comments expressed by Committee Members when drawing up the second draft. Approved the modified MoU with the European co-operation for Accreditation (EA) and authorized the WELMEC Chair to sign this MoU at the next EA General Assembly. Approved the revision of WELMEC Guide 6.3 Issue 2.
-
 Agreed on the e-mail procedure for the adoption of the next Correspondence Table (MI-005, MI-006, MI-010).
 
 I SO CASCO Working Group 29 has started the revision of ISO/IEC Guide 65:1996 General requirements for bodies operating product certification systems. The revision will lead to the publication of a new standard ISO/IEC 17065, which will define the requirements for certification bodies certifying products, services and processes.
@@ -660,6 +660,8 @@ LIAISON NEWS ISO CASCO WG 29 29–30 June & 1 July 2009 Geneva, Switzerland RÉG
 ![](../figures/fig-p046-01.png)
 
 I mmediately prior to the fourth R 60/R 76 CPR Meeting held on 19 June 2009 in Bern, the BIML decided to hold a combined R 49/R 60/R 76 CPR Meeting to discuss general issues related to the implementation of the MAA, with the aim of analyzing both the experience gained and the difficulties encountered after four years of implementation, and then proposing suggestions for improvement.
+
+MAA IMPLEMENTATION Combined R 49/R 60/R 76 CPR Meeting R 60/R 76 CPR Meeting 17–19 June 2009 Bern, Switzerland RÉGINE GAUCHER Project Leader, BIML
 
 ## 1 Combined R 49/R 60/R 76 CPR meeting
 
@@ -701,7 +703,11 @@ results of comparisons;
 
 changes in personnel, structures and organization;
 
-MAA IMPLEMENTATION Combined R 49/R 60/R 76 CPR Meeting R 60/R 76 CPR Meeting 17–19 June 2009 Bern, Switzerland RÉGINE GAUCHER Project Leader, BIML
+results of internal audits;
+
+complaints received.
+
+These proposals are based on the procedures applied for the CIPM MRA and will be submitted to the TC 3/SC 5 Secretariat to be considered in the revision of OIML B 10-1.
 
 ## 2 R 60/R 76 CPR meeting
 
@@ -712,14 +718,6 @@ In addition, several other issues were discussed and in particular:
 the revision of the R 60 and R 76 DoMCs specifically to take into account changes in testing capabilities, the means used by Participants to demonstrate their competence, the withdrawal of certain additional national requirements at the request of Participants; the examination of candidacies for new technical and metrological experts for OIML R 76;
 
 the conclusions further to the intermediate documentary assessments of Issuing Participants; postponing the deadline for terminating the renewal of the R 60 and R 76 DoMCs to the end of September 2011 (instead of the end of September 2010 to take into account the delay in the intermediate documentary assessment process). results of management reviews;
-
-results of internal audits;
-
-complaints received.
-
-a review of the accreditation assessment and peer assessment reports of Issuing Participants every five years. Issuing Participants whose testing laboratories are peer assessed will be responsible for organizing their peer assessments every five years under the conditions of OIML B 10-1 and of the MoU between ILAC and the OIML, in particular for the designation of the assessment team. Issuing Participants whose testing laboratories are accredited will be responsible for requiring their National Accreditation Body to include an expert from the ILAC/IAF/OIML List as soon as the relevant scope of the DoMC is included in the assessment. Considering a five year renewal period and the ILAC Guidance, all the testing laboratories will be able to submit at least one accreditation assessment report which includes the relevant scope of the DoMC.
-
-These proposals are based on the procedures applied for the CIPM MRA and will be submitted to the TC 3/SC 5 Secretariat to be considered in the revision of OIML B 10-1.
 
 Download the full meeting report here:
 
@@ -759,9 +757,7 @@ Metrological testing laboratories (notified bodies) (27 %). Proposals The propos
 
 ![](../figures/fig-p050-02.png)
 
-Statement 6 The OIML MAA is an acceptance arrangement for OIML test reports which aims at worldwide acceptance of OIML MAA reports. The current question is if, and under which circumstances, manufacturers’ test results can be used in such OIML reports. The manufacturers were in favor and the testing laboratories were divided. Statement 8 Considering the results of the previous questions about the acceptance of manufacturers’ results in admission examination, it was interesting to see how one can trust the current market. A small majority said that the supervision in their own country was not properly organized. Surprisingly, two out of three regulators said that market surveillance was not properly arranged in their country!
-
-Statement 9 It was even more interesting to turn the question around by asking whether the monitoring in neighboring countries was properly organized. More than 95 % of the authorities said that the organization in neighboring countries was not well organized. This was a dramatic his products. Combined with market surveillance this is considered an alternative to ensure reliable measurements. surveillance, further harmonization of regulations, and the use of manufacturers’ test data in approvals. The proposals also included a review of the quality of the Congress itself. (For more detailed information and the complete set of voting results, please send an e-mail to milestones@nmi.nl).
+a review of the accreditation assessment and peer assessment reports of Issuing Participants every five years. Issuing Participants whose testing laboratories are peer assessed will be responsible for organizing their peer assessments every five years under the conditions of OIML B 10-1 and of the MoU between ILAC and the OIML, in particular for the designation of the assessment team. Issuing Participants whose testing laboratories are accredited will be responsible for requiring their National Accreditation Body to include an expert from the ILAC/IAF/OIML List as soon as the relevant scope of the DoMC is included in the assessment. Considering a five year renewal period and the ILAC Guidance, all the testing laboratories will be able to submit at least one accreditation assessment report which includes the relevant scope of the DoMC.
 
 Voting results Below is a selection of the voting results along with an explanation and interpretation by NMi. The voting results are shown separately for manufacturers, regulators and testing laboratories.
 
@@ -777,6 +773,10 @@ Statement 5 In general, manufacturers would like to have the opportunity to test
 
 ![](../figures/fig-p051-04.png)
 
+Statement 6 The OIML MAA is an acceptance arrangement for OIML test reports which aims at worldwide acceptance of OIML MAA reports. The current question is if, and under which circumstances, manufacturers’ test results can be used in such OIML reports. The manufacturers were in favor and the testing laboratories were divided. Statement 8 Considering the results of the previous questions about the acceptance of manufacturers’ results in admission examination, it was interesting to see how one can trust the current market. A small majority said that the supervision in their own country was not properly organized. Surprisingly, two out of three regulators said that market surveillance was not properly arranged in their country!
+
+Statement 9 It was even more interesting to turn the question around by asking whether the monitoring in neighboring countries was properly organized. More than 95 % of the authorities said that the organization in neighboring countries was not well organized. This was a dramatic his products. Combined with market surveillance this is considered an alternative to ensure reliable measurements. surveillance, further harmonization of regulations, and the use of manufacturers’ test data in approvals. The proposals also included a review of the quality of the Congress itself. (For more detailed information and the complete set of voting results, please send an e-mail to milestones@nmi.nl).
+
 result, but we should take into account that in Europe (most voters were Europeans) market surveillance is currently under discussion. Inspections and re-verifications are not harmonized, resulting in different rules in the various countries.
 
 Final statement - Conclusion For NMi, it is important to know whether the conference was appreciated and whether it filled participants’ expectations. The results show that most participants did appreciate the Congress, and so another Milestones in Metrology Congress will therefore be held in 2012. Congress venue: Former Dutch Genever distillery “Hulstkamp”, in Rotterdam
@@ -789,6 +789,10 @@ Final statement - Conclusion For NMi, it is important to know whether the confer
 
 I t will be my pleasure to attend the 44th International Committee Meeting in Mombasa, and I would be very happy for CIML Members or Representatives from OIML Corresponding Members to contact me there should you wish to discuss legal metrology matters that are of relevance to developing countries with me.
 
+A word from Eberhard Seiler, OIML Facilitator for Developing Country Matters EBERHARD SEILER
+
+![](../figures/fig-p054-01.png)
+
 Despite the busy schedule planned for the OIML Kenya meetings, including one Round Table on Metrological control and a second being organized for Regional Bodies – plus a Seminar on Stakes and priorities of legal metrology for trade in addition to the CIML Meeting itself of course, I am sure that we make time to get together to exchange ideas.
 
 I am also interested in receiving feedback from those of you who have contacted me in the past requesting information so that I can follow progress or help you to resolve any additional issues that may have cropped up in your projects since we discussed them.
@@ -796,10 +800,6 @@ I am also interested in receiving feedback from those of you who have contacted 
 During the Mombasa CIML Meeting the first OIML Award for Excellent Achievements in Legal Metrology will be made and I am pleased to announce that we have received a number of applications which have been evaluated and sent to the CIML President for his decision.
 
 The winner will be announced during a special ceremony in Kenya, and I am sure that this will provide the impetus needed to encourage developing countries to come forward with their ideas and participate in the global promotion of legal metrology. Hopefully, we will receive even more applications next year – so I look forward to seeing you in Mombasa and to discussing these matters with you. OIML AWARD FOR EXCELLENT ACHIEVEMENTS IN LEGAL METROLOGY Preparations for our Mombasa meetings:
-
-A word from Eberhard Seiler, OIML Facilitator for Developing Country Matters EBERHARD SEILER
-
-![](../figures/fig-p054-01.png)
 
 ## Introduction
 
@@ -835,29 +835,25 @@ Call for Papers www.ac-metrology.com Grand Pyramids Hotel Mariottia Pyramids Giz
 
 ![](../figures/fig-p055-02.png)
 
-This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
-
-Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
-
-OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified type(s) Type(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
-
-Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
-
-For each instrument category, certificates are numbered in the order of their issue (renumbered annually).
-
-Pour chaque catégorie d’instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
-
-Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
-
 The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument type complies with the requirements of relevant OIML International Recommendations. Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument types certified. The rules and conditions for the application, issuing and use of OIML Certificates are included in the 2003 edition of OIML B 3 OIML Certificate System for Measuring Instruments.
 
 OIML Certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the type approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures.
 
 Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
 
-Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un type d’instrument satisfait aux exigences des Recommandations OIML applicables.
+This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
-Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs types d’instruments.
+For each instrument category, certificates are numbered in the order of their issue (renumbered annually).
+
+Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
+
+OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified type(s) Type(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
+
+Pour chaque catégorie d’instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
+
+Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
+
+Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
 
 Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication B 3 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de type pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. Système de Certificats OIML:
 
@@ -867,6 +863,10 @@ Certificates registered 2009.06–2009.08 Up to date information (including B 3)
 
 ![](../figures/fig-p056-01.png)
 
+Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un type d’instrument satisfait aux exigences des Recommandations OIML applicables.
+
+Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs types d’instruments.
+
 Issuing Authority / Autorité de délivrance Russian Research Institute for Metrological Service (VNIIMS) R031/1995-RU1-2009.02 Diaphragm gas meter - G1.6, G2.5-1, G2.5-1.2, G4 Durecom Co. Ltd, 540-2, Mongnae-Dong, Danwon-Gu, Ansan City, KR-425-100 Gyeonggi-Do, Korea (R.) Issuing Authority / Autorité de délivrance Office Fédéral de Métrologie METAS, Switzerland R049/2006-CH1-2009.01 Family of electromagnetic flow meters intended for the metering of cold water - Type ISOMAG Hemina SpA, Via Piemonte 1, IT-35044 Montagnana (Pd), Italy R049/2006-CH1-2009.02 Family of electromagnetic flow meters intended for the metering of cold water - Type ISOMAG Isoil Industria SpA, Via F.lli Gracchi 27, IT-20092 Cinisello Balsamo (MI), Italy R049/2006-CH1-2009.03 Family of electromagnetic flow meters intended for the metering of cold water - Type AMFLO MAG Pro AQUAMETRO AG, Ringstrasse 75, CH-4106 Therwil, Switzerland Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R049/2006-FR2-2008.03 Water meter type M-MKE2 - Accuracy class: 2 Hydrometer GmbH, Industriestrasse 13, DE-91522 Ansbach, Germany Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R050/1997-GB1-2009.01 Rev. 1 Milltronics MSI / MMI Siemens Milltronics, 1954 Technology Drive, CA-Peterborough ON K9J 6X7, Canada Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R051/2006-GB1-2009.04 Versa Weigh and VersaGP Checkweighers Thermo Ramsey Italia S.R.L., Strada Rivoltana km 6/7, IT-20090 Rodano (MI), Italy INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic catchweighing instruments Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique R 51 (2006) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters intended for the metering of cold potable water Compteurs d'eau destinés au mesurage de l'eau potable froide R 49 (2006) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Diaphragm gas meters Compteurs de gaz à parois déformables R 31 (1995) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Continuous totalizing automatic weighing instruments Instruments de pesage totalisateurs continus à fonctionnement automatique R 50 (1997)
 
 Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R051/2006-NL1-2009.01 Automatic catchweighing instrument - Type: Libra R../.. P...
@@ -875,11 +875,11 @@ OCME s.r.l., Via del Popolo, IT-43100 Parma, Italy Issuing Authority / Autorité
 
 Mettler-Toledo Inc., 1150 Dearborn Drive, Ohio 43085, Worthington, United States R060/2000-NL1-2009.09 (MAA) R060/2000-NL1-2009.09 (MAA) A tension load cell - Type: WLC...
 
+R060/2000-DE1-2009.14 Strain gauge double bending beam load cell - Type: PC3 Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany R060/2000-DE1-2009.16 Strain gauge shear beam load cell - Type: SQB-SS Keli Electric Manufacturing (Ningbo) Co., Ltd., N° 199 Changxing Road, Jiangbei District, CN-315033 Ningbo, P.R. China R060/2000-DE1-2009.17 Strain gauge double bending beam load cell - Type: UDA Keli Electric Manufacturing (Ningbo) Co., Ltd., N° 199 Changxing Road, Jiangbei District, CN-315033 Ningbo, P.R. China R060/2000-DE1-2009.18 Strain gauge S-Type load cell - Type: ULB Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany R060/2000-DE1-2009.19 Strain gauge double bending beam load cell - Type: SB6 Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany Issuing Authority / Autorité de délivrance DANAK The Danish Accreditation and Metrology Fund, Denmark R060/2000-DK1-2009.01 Compression, strain gauge load cell - Type: CA ESIT Electronik Sistemler Imalat ve Ticaret Ltd Sirketi, Nisantepe Mah. Fabrikalar, Sk. N° 8 Alemdag, Umraniye, TR-34794 Istanbul, Turkey Issuing Authority / Autorité de délivrance Czech Metrology Institute (CMI), Czech Republic R076/1992-CZ1-2009.01 Non-automatic weighing instrument, accuracy class III - Type: EC series CAS Corporation, 19 Ganap-Ri, Gwangjuk-Myoun, Yangju-Si, KR-482-841 Gyeonggi-Do, Korea (R.) Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R076/1992-GB1-2007.09 SW Series non-automatic weighing instruments CAS Corporation, 19 Ganap-Ri, Gwangjuk-Myoun, Yangju-Si, KR-482-841 Gyeonggi-Do, Korea (R.) R076/1992-GB1-2007.09 Rev. 1 SW Series non-automatic weighing instruments CAS Corporation, 19 Ganap-Ri, Gwangjuk-Myoun, Yangju-Si, KR-482-841 Gyeonggi-Do, Korea (R.) R076/1992-GB1-2008.07 Rev. 1 Non-automatic weighing instrument comprising the Torrey PI WI & WI-W Electronic weight indicators connected to a platform incorporating compatible R 60 load cell(s) Fabricantes De Basculas Torrey S.A. De C.V., Ave. Los Andes 605, Col. Coyoacan C.P. 64510 Monterrey, N.L., Mexico, Mexico R076/1992-GB1-2009.01 KS1-XX Lesak-Zeman s.r.o., Vranovska 699/33, CZ-61400 Brno, Czech Republic R076/1992-GB1-2009.06 Non-automatic weighing instrument designated the B1920 ‘Baggage Indicator’, comprising an operator panel (B1920-OP) connected to a load receptor Avery Weigh-Tronix Ltd., Foundry Lane, GB-Smethwick B66 2LP, West Midlands, United Kingdom INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Nonautomatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (1992), R 76-2 (1993)
+
 Vishay-Transducers, 8A Hazoran Street, IL-42506 Netanya, Israel R060/2000-NL1-2009.10 (MAA) R060/2000-NL1-2009.10 (MAA) A compression load cell - Type: CPA and CPA SL Captels S.A., 1 Chemin du Mazet, Z.A.E. des Avants, FR-34270 St-Mathieu de Tréviers, France Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R060/2000-DE1-2009.01 Strain gauge double bending beam load cell - Type: AMI Keli Electric Manufacturing (Ningbo) Co., Ltd., N° 199 Changxing Road, Jiangbei District, CN-315033 Ningbo, P.R. China R060/2000-DE1-2009.02 Strain gauge double bending beam load cell - Type: SB14 Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany R060/2000-DE1-2009.11 Strain gauge shear load cell - Type: FTP Laumas Elettronica S.r.l., Via 1 Maggio 6, IT-43030 Basiicanova Parma, Italy R060/2000-DE1-2009.12 Strain gauge single point load cell - Type: PC2H Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany R060/2000-DE1-2009.13 Strain gauge double bending beam load cell - Type: PC46 Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000)
 
 ![](../figures/fig-p058-01.png)
-
-R060/2000-DE1-2009.14 Strain gauge double bending beam load cell - Type: PC3 Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany R060/2000-DE1-2009.16 Strain gauge shear beam load cell - Type: SQB-SS Keli Electric Manufacturing (Ningbo) Co., Ltd., N° 199 Changxing Road, Jiangbei District, CN-315033 Ningbo, P.R. China R060/2000-DE1-2009.17 Strain gauge double bending beam load cell - Type: UDA Keli Electric Manufacturing (Ningbo) Co., Ltd., N° 199 Changxing Road, Jiangbei District, CN-315033 Ningbo, P.R. China R060/2000-DE1-2009.18 Strain gauge S-Type load cell - Type: ULB Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany R060/2000-DE1-2009.19 Strain gauge double bending beam load cell - Type: SB6 Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany Issuing Authority / Autorité de délivrance DANAK The Danish Accreditation and Metrology Fund, Denmark R060/2000-DK1-2009.01 Compression, strain gauge load cell - Type: CA ESIT Electronik Sistemler Imalat ve Ticaret Ltd Sirketi, Nisantepe Mah. Fabrikalar, Sk. N° 8 Alemdag, Umraniye, TR-34794 Istanbul, Turkey Issuing Authority / Autorité de délivrance Czech Metrology Institute (CMI), Czech Republic R076/1992-CZ1-2009.01 Non-automatic weighing instrument, accuracy class III - Type: EC series CAS Corporation, 19 Ganap-Ri, Gwangjuk-Myoun, Yangju-Si, KR-482-841 Gyeonggi-Do, Korea (R.) Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R076/1992-GB1-2007.09 SW Series non-automatic weighing instruments CAS Corporation, 19 Ganap-Ri, Gwangjuk-Myoun, Yangju-Si, KR-482-841 Gyeonggi-Do, Korea (R.) R076/1992-GB1-2007.09 Rev. 1 SW Series non-automatic weighing instruments CAS Corporation, 19 Ganap-Ri, Gwangjuk-Myoun, Yangju-Si, KR-482-841 Gyeonggi-Do, Korea (R.) R076/1992-GB1-2008.07 Rev. 1 Non-automatic weighing instrument comprising the Torrey PI WI & WI-W Electronic weight indicators connected to a platform incorporating compatible R 60 load cell(s) Fabricantes De Basculas Torrey S.A. De C.V., Ave. Los Andes 605, Col. Coyoacan C.P. 64510 Monterrey, N.L., Mexico, Mexico R076/1992-GB1-2009.01 KS1-XX Lesak-Zeman s.r.o., Vranovska 699/33, CZ-61400 Brno, Czech Republic R076/1992-GB1-2009.06 Non-automatic weighing instrument designated the B1920 ‘Baggage Indicator’, comprising an operator panel (B1920-OP) connected to a load receptor Avery Weigh-Tronix Ltd., Foundry Lane, GB-Smethwick B66 2LP, West Midlands, United Kingdom INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Nonautomatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (1992), R 76-2 (1993)
 
 R076/1992-GB1-2009.07 Non-automatic weighing instrument designated the Magellan 8502 and 8504 scanner scale Datalogic Scanning, Inc., 959 Terry Street, US-Oregon 97402, Eugene, United States R076/1992-GB1-2009.08 Rev. 1 Non-automatic weighing instrument designated the AWB120 Avery Weigh-Tronix Ltd., Foundry Lane, GB-Smethwick B66 2LP, West Midlands, United Kingdom R076/1992-GB1-2009.09 Non-automatic weighing instrument designated the Oxford/Hoyer Elevate Joerns Healthcare Limited, High Street, Wollaston, GB-Stourbridge DY8 4PS, West Midlands, United Kingdom Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R076/1992-NL1-2000.10 Rev. 1 Non-automatic weighing instrument - Type: DS-160 Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome, Ohta-ku, JP-146-8580 Tokyo, Japan R076/1992-NL1-2007.03 Rev. 1 Non-automatic weighing instrument - Type: SM-100.., SM-5100..
 
@@ -901,8 +901,6 @@ OIML Meetings None scheduled at the time of going to press The OIML is pleased t
 
 Mrs. Magdalena Chuwa Corresponding Member Dominican Republic www.oiml.org Stay informed www.metrologyinfo.org Joint BIPM-BIML Web Portal Committee Drafts Received by the BIML, 2009.06 – 2009.08 Road and rail tankers with level gauging.
 
-Metrological controls and tests E 1 CD TC 8/SC 1 AT+DE Bulletin Subscribers:
-
 Did you know that the OIML Bulletin is available online?
 
 If you are a Subscriber and do not yet have a login or password, please contact us:
@@ -913,13 +911,7 @@ Call for papers Technical articles on legal metrology related subjects Features 
 
 OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
 
-The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
-
-- a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
-
-- the paper originals of any relevant photos, illustrations, diagrams, etc.;
-
-- a photograph of the author(s) suitable for publication together with full contact details: name, position, institution, address, telephone, fax and e-mail. Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Papers selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to:
+Metrological controls and tests E 1 CD TC 8/SC 1 AT+DE Bulletin Subscribers:
 
 The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org) Legal metrology in the field of oenology ISSN 0473-2812 OIML BULLETIN VOLUME L • NUMBER 4 OCTOBER 2009 Quarterly Journal Organisation Internationale de Métrologie Légale Feature: Metrology in Jordan and Slovenia Editorial by Eberhard Seiler ISSN 0473-2812 OIML BULLETIN VOLUME L • NUMBER 2 APRIL 2009 Quarterly Journal Organisation Internationale de Métrologie Légale 13th International Conference and 43rd CIML Meeting Sydney, Australia ISSN 0473-2812 OIML BULLETIN VOLUME L • NUMBER 1 JANUARY 2009 Quarterly Journal Organisation Internationale de Métrologie Légale First OIML TC/SC Secretariat Training Session ISSN 0473-2812 OIML BULLETIN VOLUME XLIX • NUMBERS 3-4 JULY-OCTOBER 2008 Quarterly Journal Organisation Internationale de Métrologie Légale
 
@@ -938,3 +930,11 @@ The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulh
 ![](../figures/fig-p066-07.png)
 
 ![](../figures/fig-p066-08.png)
+
+The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
+
+- a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
+
+- the paper originals of any relevant photos, illustrations, diagrams, etc.;
+
+- a photograph of the author(s) suitable for publication together with full contact details: name, position, institution, address, telephone, fax and e-mail. Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Papers selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to:

@@ -107,6 +107,8 @@ The details of the proposed solution are also explained and snapshots of a proto
 
 Figure 1 shows a typical example of conventional nonautomatic weighing instruments. The load cell sends analog signals to the A/D converter, which converts them into digital signals; the latter are processed by the embedded software in the NAWI. For example, the embedded software implements the zero-tracking device, checks stability and calculates weights, which are then displayed or printed. Conventionally the embedded software is stored in ROM. Therefore after the NAWI has been put into service, the embedded software cannot be altered unless somebody exchanges the media on which the embedded software is stored. By physical sealing, a verifier can find evidence of such an exchange.
 
+Nonautomatic weighing instruments, Part 1:
+
 In the near future a typical example of a nonautomatic weighing instrument will be such as in Figure 2. The differences are that:
 
 J the embedded software is stored on re-writeable media, e.g. EEPROM, Flash memory;
@@ -191,24 +193,6 @@ Figure 6 shows the registration page for digital signatures. J Web pages for ver
 
 But as stated in Section 4, in order to do this, the NAWI must have a mechanism which can extract the are legally relevant parts at the type approval stage. Moreover, these inputs are indicated on a display. So, if the program parts were modified, it would be easy to detect this fact.
 
-## References
-
-[1] Housley, R.; Polk, T.: Planning for PKI: Best Practices Guide for Deploying Public Key Infrastructure, John Wiley & Sons, March 2001
-
-[2] WELMEC: Guide for Examining Software (Weighing Instruments). WELMEC 2.3 (Issue 2), 2002 [www.welmec.org]
-
-[3] International Recommendation OIML R 76-1:
-
-Nonautomatic weighing instruments, Part 1:
-
-Metrological and technical requirements - Tests, OIML, Paris, 1992 Other literature
-
-- MID software: MID-Software Guide (Draft version 0.38), August 2003 [www.mid-software.org]
-
-- Schwartz, R.; Grottker, U: Software in Legal Metrology. OIML Bulletin, Volume XLIV, No. 2 (April 2002), pp 24–31 [www.oiml.org/bulletin]
-
-- WELMEC: Software Requirements on the Basis of the Measuring Instruments Directive. WELMEC Guide 7.1 (Issue 1), 1999 [www.welmec.org] Contact details Satoshi Matsuoka AIST, Japan Laboratory for Verification and Semantics National Institute of Advanced Industrial Science and Technology, 3-11-46 Nakoji, Amagasaki Hyogo, 661-0974 Japan E-mail: s-matsuoka@aist.go.jp fingerprints (also called hash codes) from these legally relevant software parts. Figure 7 shows the web page which enables the user to verify these software parts. By pushing a button for verification, a verifier can compare a hash code extracted from the NAWI put into service with the digital signature saved in the type approval authority’s server.
-
 ## 7 Summary
 
 J Introducing new features of network connections and re-writeable media in weighing instruments challenges the way of thinking of traditional type approval.
@@ -220,3 +204,19 @@ J We have implemented a prototype system for integrity check based on our propos
 ## 8 Acknowledgements
 
 The author thanks Yoshiki Kinoshita and Koichi Takahashi (Laboratory for Verification and Semantics) for helpful comments. He also thanks Mitsuru Tanaka, Tsuyoshi Hamakawa, and Takeshi Itoh (NMIJ) for providing useful information on legal metrology. K
+
+## References
+
+[1] Housley, R.; Polk, T.: Planning for PKI: Best Practices Guide for Deploying Public Key Infrastructure, John Wiley & Sons, March 2001
+
+[2] WELMEC: Guide for Examining Software (Weighing Instruments). WELMEC 2.3 (Issue 2), 2002 [www.welmec.org]
+
+[3] International Recommendation OIML R 76-1:
+
+Metrological and technical requirements - Tests, OIML, Paris, 1992 Other literature
+
+- MID software: MID-Software Guide (Draft version 0.38), August 2003 [www.mid-software.org]
+
+- Schwartz, R.; Grottker, U: Software in Legal Metrology. OIML Bulletin, Volume XLIV, No. 2 (April 2002), pp 24–31 [www.oiml.org/bulletin]
+
+- WELMEC: Software Requirements on the Basis of the Measuring Instruments Directive. WELMEC Guide 7.1 (Issue 1), 1999 [www.welmec.org] Contact details Satoshi Matsuoka AIST, Japan Laboratory for Verification and Semantics National Institute of Advanced Industrial Science and Technology, 3-11-46 Nakoji, Amagasaki Hyogo, 661-0974 Japan E-mail: s-matsuoka@aist.go.jp fingerprints (also called hash codes) from these legally relevant software parts. Figure 7 shows the web page which enables the user to verify these software parts. By pushing a button for verification, a verifier can compare a hash code extracted from the NAWI put into service with the digital signature saved in the type approval authority’s server.

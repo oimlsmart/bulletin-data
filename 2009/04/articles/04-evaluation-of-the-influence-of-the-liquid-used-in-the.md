@@ -360,8 +360,6 @@ In the volume calibration of this type of container and in its use in-situ, no d
 
 Thus, both stainless steel and carbon fiber VS are suitable for the verification of fuel dispensers since the specifications for calibration are met.
 
-Author contact details Nelson Almeida, Elsa Batista, Eduarda Filipe Instituto Português da Qualidade (IPQ) Rua António Gião, 2 Caparica, Portugal Tests showed that SSVS are more susceptible to ambient conditions such as high temperature and high humidity.
-
 ## References
 
 [1] E. Batista, E. Filipe, H. Lourenço Metodologias de calibração de recipientes com grande capacidade volumétrica, 1ª Conferencia SPMET, 2005
@@ -383,6 +381,8 @@ Author contact details Nelson Almeida, Elsa Batista, Eduarda Filipe Instituto Po
 [9] OIML G 1-100:2008 Evaluation of measurement data – Guide to the expression of uncertainty in measurement (GUM), JCGM, 2008
 
 [10] E. Batista, A. Sabrosa, M.C. Ferreira, I. Castanheira, A.M.H. van der Veen, Uncertainty calculation in the calibration of volumetric laboratory glassware Metrologia 2000, São Paulo - Brasil Nelson Almeida Elsa Batista Eduarda Filipe
+
+Author contact details Nelson Almeida, Elsa Batista, Eduarda Filipe Instituto Português da Qualidade (IPQ) Rua António Gião, 2 Caparica, Portugal Tests showed that SSVS are more susceptible to ambient conditions such as high temperature and high humidity.
 
 ## Acknowledgments
 

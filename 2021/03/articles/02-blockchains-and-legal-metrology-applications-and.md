@@ -255,22 +255,6 @@ this study faces tough challenges since homomorphic encryption still demands a s
 
 When we consider so many possibilities and opportunities regarding blockchain-based applications in metrology, it is natural to conclude that scientists and metrologists will need a proper environment to experiment with solutions. Aiming to spread this idea, the PTB and INMETRO have worked together on behalf of an inter-NMI blockchain network [23]. Figure 5 describes this proposal as a permissioned blockchain network. The NMIs integrating the network need to provide peers to implement applications of common interest to other participants. The NMIs can also obtained a value of approximately 400 tps [18], [21], [22]. Even so, in practice, these performance rates can be enough to implement tailored applications. We can exemplify this reasoning from the findings of our previous work, where we design a blockchain application to meet the demand of a hypothetical vehicle speed DMS, counting on 1,000 speed meters and a vehicular flow greater than 2 500 vehicles/hour [21].
 
-strengthen the trustworthiness of blockchains and boost digital transformation in legal metrology processes that essentially depend on information immutability, reliability, and decision automation. -
-
-## 7 References
-
-[1] E. V. Dudukalov, V. D. Munister, A. L. Zolkin, S. A. Galanskiy, e S. G. Rudnev, “Metrological support integration in conditions of digital transformation”, J. Phys. Conf. Ser., vol. 1889, no 3, p. 032012, 2021, doi: 10.1088/1742-6596/1889/3/032012.
-
-[2] T. Mustapää, P. Nikander, D. Hutzschenreuter, e R. Viitala, “Metrological challenges in collaborative sensing: Applicability of digital calibration certificates”, Sens. Switz., vol. 20, no 17, p. 1–19, 2020, doi:
-
-10.3390/s20174730.
-
-[3] T. Mustapaa, J. Autiosalo, P. Nikander, J. E. Siegel, e R. Viitala, “Digital Metrology for the Internet of Things”, in GIoTS 2020 - Global Internet of Things Summit, Proceedings, 2020, p. 1–6. doi:
-
-10.1109/GIOTS49054.2020.9119603.
-
-[4] A. Oppermann, S. Eickelberg, e J. Exner, “Toward Digital Transformation of Processes in Legal Metrology for Weighing Instruments”, in Proceedings of the 2020 Federated Conference on Computer Science and Information Systems, FedCSIS 2020, 2020, vol. 21, p. 559–562. doi: 10.15439/2020F77.
-
 participate in the consensus quorum (probably a votingbased alternative: CFT or BFT). We visualize the inter-NMI blockchain network as a smart contract-oriented platform. Thus the participants can write and implement their applications by using smart contracts as a development base. Moreover, the network is decentralized. Each participant can manage their peers independently, adding or removing peers according to their needs.
 
 The inter-NMI network is a great initiative that opens up opportunities for collaboration and contributions worldwide. For more details, please check the work of Moni et al. [23]. If your institution is interested in joining the network, we encourage you to contact us for more details about the project.
@@ -287,35 +271,21 @@ Moreover, blockchains also will require help from legal metrology to manage phys
 
 20 York, USA, 2017, p. 1–2. doi: 10.1145/3152824.3152829.
 
-[20] D. Peters, J. Wetzlich, F. Thiel, e J. Seifert, “Blockchain Applications for Legal Metrology”, in IEEE International Instrumentation and Measurement Technology Conference, Houston, Texas, USA, 2018, p. 6.
+strengthen the trustworthiness of blockchains and boost digital transformation in legal metrology processes that essentially depend on information immutability, reliability, and decision automation. -
 
-[21] W. S. Melo Jr., A. Bessani, N. Neves, A. O. Santin, e L. F. R. C. Carmo, “Using Blockchains to Implement Distributed Measuring Systems”, IEEE Trans. Instrum. Meas., vol. 68, no 5, p. 1503–1512, 2019, doi:
+## 7 References
 
-10.1109/TIM.2019.2898013.
+[1] E. V. Dudukalov, V. D. Munister, A. L. Zolkin, S. A. Galanskiy, e S. G. Rudnev, “Metrological support integration in conditions of digital transformation”, J. Phys. Conf. Ser., vol. 1889, no 3, p. 032012, 2021, doi: 10.1088/1742-6596/1889/3/032012.
 
-[22] W. S. Melo, L. V. Tarelho, B. A. Rodrigues, A. N. Bessani, e L. F. R. C. Carmo, “Field surveillance of fuel dispensers using IoT-based metering and blockchains”, J. Netw.
+[2] T. Mustapää, P. Nikander, D. Hutzschenreuter, e R. Viitala, “Metrological challenges in collaborative sensing: Applicability of digital calibration certificates”, Sens. Switz., vol. 20, no 17, p. 1–19, 2020, doi:
 
-Comput. Appl., vol. 175, no February 2021, p. 102914, 2020, doi: 10.1016/j.jnca.2020.102914.
+10.3390/s20174730.
 
-[23] M. Moni, W. Melo, D. Peters, e R. Machado, “When measurements meet blockchain: On behalf of an internmi network”, Sensors, vol. 21, no 5, p. 1–24, 2021, doi: 10.3390/s21051564.
+[3] T. Mustapaa, J. Autiosalo, P. Nikander, J. E. Siegel, e R. Viitala, “Digital Metrology for the Internet of Things”, in GIoTS 2020 - Global Internet of Things Summit, Proceedings, 2020, p. 1–6. doi:
 
-[24] A. Yurchenko, M. Moni, D. Peters, J. Nordholz, e F. Thiel, “Security for Distributed Smart Meter :
+10.1109/GIOTS49054.2020.9119603.
 
-Blockchain-based Approach , Ensuring Privacy by Functional Encryption”, in Proceedings of the 10th International Conference on Cloud Computing and Services Science - CLOSER, 2020, p. 292–301. doi:
-
-10.5220/0009377702920301.
-
-[25] A. Oppermann, F. G. Toro, F. Thiel, e J.-P. Seifert, “Secure Cloud Computing: Reference Architecture for Measuring Instrument under Legal Control”, Secur. Priv., vol. 1, no 3, p. 1–26, 2018, doi: 10.1002/spy2.18.
-
-[26] B. A. Rodrigues Filho e R. F. Gonçalves, “Measuring the economic impact of metrological frauds in trade metrology using an Input-Output Model”, IFIP Adv. Inf. Commun. Technol., vol. 488, 2016, doi: 10.1007/978-3- 319-51133-7.
-
-[27] K. Mammadzada, M. Iqbal, F. Payman Milani, L. GarcíaBañuelos, e R. Matulevi ius, Blockchain Oracles: A Framework for Blockchain-Based Applications (SLR Protocol and Results). University of Tartu, 2020. doi: 10.15155/re-112.
-
-[28] J. Adler, R. Berryhill, A. Veneris, Z. Poulos, N. Veira, e A. Kastania, “Astraea: A decentralized blockchain oracle”, in 2018 IEEE International Conference on Internet of Things (iThings) and IEEE Green Computing and Communications (GreenCom) and IEEE Cyber, Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData), 2018, p. 1145–1152. [Online]. Disponível em: http://arxiv.org/abs/1808.00528
-
-[29] F. Zhang, E. Cecchetti, K. Croman, A. Juels, e E. Shi, “Town Crier: An authenticated data feed for smart contracts”, in 23rd ACM Conference on Computer and Communications Security, CCS 2016, 2016, p. 270–282. doi: 10.1145/2976749.2978326.
-
-[30] L. Ma, K. Kaneko, S. Sharma, e K. Sakurai, “Reliable decentralized oracle with mechanisms for verification and disputation”, in 7th International Symposium on Computing and Networking Workshops, CANDARW 2019, 2019, p. 346–352. doi: 10.1109/CANDARW.2019.00067.
+[4] A. Oppermann, S. Eickelberg, e J. Exner, “Toward Digital Transformation of Processes in Legal Metrology for Weighing Instruments”, in Proceedings of the 2020 Federated Conference on Computer Science and Information Systems, FedCSIS 2020, 2020, vol. 21, p. 559–562. doi: 10.15439/2020F77.
 
 [5] M. Peterek e B. Montavon, “Prototype for dual digital traceability of metrology data using X.509 and IOTA”, CIRP Ann., vol. 69, no 1, p. 449–452, 2020, doi:
 
@@ -358,3 +328,33 @@ Blockchain-based Approach , Ensuring Privacy by Functional Encryption”, in Pro
 10.1007/978-3-030-39445-5_51.
 
 [19] W. S. Melo Jr., A. Bessani, e L. F. R. C. Carmo, “How Blockchains can help Legal Metrology”, in SERIAL ‘17 Proceedings of the 1st Workshop on Scalable and Resilient Infrastructures for Distributed Ledgers, New York, New
+
+[20] D. Peters, J. Wetzlich, F. Thiel, e J. Seifert, “Blockchain Applications for Legal Metrology”, in IEEE International Instrumentation and Measurement Technology Conference, Houston, Texas, USA, 2018, p. 6.
+
+[21] W. S. Melo Jr., A. Bessani, N. Neves, A. O. Santin, e L. F. R. C. Carmo, “Using Blockchains to Implement Distributed Measuring Systems”, IEEE Trans. Instrum. Meas., vol. 68, no 5, p. 1503–1512, 2019, doi:
+
+10.1109/TIM.2019.2898013.
+
+[22] W. S. Melo, L. V. Tarelho, B. A. Rodrigues, A. N. Bessani, e L. F. R. C. Carmo, “Field surveillance of fuel dispensers using IoT-based metering and blockchains”, J. Netw.
+
+Comput. Appl., vol. 175, no February 2021, p. 102914, 2020, doi: 10.1016/j.jnca.2020.102914.
+
+[23] M. Moni, W. Melo, D. Peters, e R. Machado, “When measurements meet blockchain: On behalf of an internmi network”, Sensors, vol. 21, no 5, p. 1–24, 2021, doi: 10.3390/s21051564.
+
+[24] A. Yurchenko, M. Moni, D. Peters, J. Nordholz, e F. Thiel, “Security for Distributed Smart Meter :
+
+Blockchain-based Approach , Ensuring Privacy by Functional Encryption”, in Proceedings of the 10th International Conference on Cloud Computing and Services Science - CLOSER, 2020, p. 292–301. doi:
+
+10.5220/0009377702920301.
+
+[25] A. Oppermann, F. G. Toro, F. Thiel, e J.-P. Seifert, “Secure Cloud Computing: Reference Architecture for Measuring Instrument under Legal Control”, Secur. Priv., vol. 1, no 3, p. 1–26, 2018, doi: 10.1002/spy2.18.
+
+[26] B. A. Rodrigues Filho e R. F. Gonçalves, “Measuring the economic impact of metrological frauds in trade metrology using an Input-Output Model”, IFIP Adv. Inf. Commun. Technol., vol. 488, 2016, doi: 10.1007/978-3- 319-51133-7.
+
+[27] K. Mammadzada, M. Iqbal, F. Payman Milani, L. GarcíaBañuelos, e R. Matulevi ius, Blockchain Oracles: A Framework for Blockchain-Based Applications (SLR Protocol and Results). University of Tartu, 2020. doi: 10.15155/re-112.
+
+[28] J. Adler, R. Berryhill, A. Veneris, Z. Poulos, N. Veira, e A. Kastania, “Astraea: A decentralized blockchain oracle”, in 2018 IEEE International Conference on Internet of Things (iThings) and IEEE Green Computing and Communications (GreenCom) and IEEE Cyber, Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData), 2018, p. 1145–1152. [Online]. Disponível em: http://arxiv.org/abs/1808.00528
+
+[29] F. Zhang, E. Cecchetti, K. Croman, A. Juels, e E. Shi, “Town Crier: An authenticated data feed for smart contracts”, in 23rd ACM Conference on Computer and Communications Security, CCS 2016, 2016, p. 270–282. doi: 10.1145/2976749.2978326.
+
+[30] L. Ma, K. Kaneko, S. Sharma, e K. Sakurai, “Reliable decentralized oracle with mechanisms for verification and disputation”, in 7th International Symposium on Computing and Networking Workshops, CANDARW 2019, 2019, p. 346–352. doi: 10.1109/CANDARW.2019.00067.

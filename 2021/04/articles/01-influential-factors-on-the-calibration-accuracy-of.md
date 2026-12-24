@@ -82,6 +82,8 @@ Key words: ventilator; ventilator tester; tidal volume; oxygen concentration
 
 A ventilator is a mechanical ventilation machine used to treat respiratory insufficiency or failure in emergency treatment, surgery and rehabilitation [1]. Since the COVID-19 pandemic broke out, ventilators have been widely used in the treatment of severely ill patients. The clinical risk of ventilators is determined by the application scenario, the disease type, the severity level (whether there is autonomous respiration), the ventilation modes (invasive or non-invasive), etc. According to the international standard ISO 14971:2007 Medical devices - Application of risk management to medical devices [2], the risk index of the ventilator can reach 12, indicating a high medical risk. The accuracy of many parameters such as the tidal volume and the oxygen concentration has a strong impact on the therapeutic effect and even life safety [3,4]. Due to the diversity of ventilators and their different application scenario, it is not possible to use the same criterion to evaluate each type. In China, there are calibration guidelines for different types of ventilators. They are calibrated according to guidelines and users’ requirements rather than verified compulsively. It has been a consensus that periodical calibration is necessary to ensure the accuracy of ventilators and reduce the medical risk, especially when they are massively used in the global COVID-19 pandemic.
 
+[2] ISO 14971: 2007 Medical devices - Application of risk management to medical devices[S].
+
 Many factors influence the calibration accuracy of ventilators: the ventilator tester, the test lung, and the filter are all possible error sources. Their influences on the tidal volume and the oxygen concentration are investigated by experiments. Conclusions and suggestions are given to guide the calibration practice of ventilators.
 
 ## 2 Influence of the ventilator tester
@@ -172,6 +174,8 @@ volume
 
 The testing conditions for calibrating the tidal volume of ventilators are recommended in IEC 60601.2.12:2009 Medical Electrical Equipment - Part 2-12: Particular Requirements for the Safety of Lung Ventilators - Critical Care Ventilators [8]. The compliance and the airway resistance should be adjusted according to the requirements listed in Table 4. Vt denotes the tidal volume.
 
+[8] IEC 60601.2.12 Medical Electrical Equipment - Part 2-12: Particular Requirements for the Safety of Lung Ventilators - Critical Care Ventilators[S].
+
 It should be noted that some test lungs do not allow the airway resistance to be adjusted and the compliance, or their specifications cannot meet the requirement for the testing conditions recommended in IEC 60601.2.12:2009.
 
 ### 3.2.2 Calibration results of the same ventilator at
@@ -194,17 +198,7 @@ The ventilator was set to work in the VCV (volumecontrolled ventilation) mode. T
 
 The filter is used to reduce particles and condensed water. The filter is usually required to be installed between the ventilator and the inlet of the ventilator tester in order to protect internal sensors. As a consumable device, its ventilation performance varies with time and the purity of passing gas flow. Thus, the calibration result of the tidal volume is also influenced by the filter. It is recommended that filters with adequate ventilation performance should be installed in the airway when calibrating ventilators.
 
-11 Ventilators are high risk medical devices and the accuracy of the output parameters is crucial to patients’ life safety. Periodical calibration is a necessary and useful method to ensure their quality within the life span. Considering the high risk level, it is suggested that the OIML may consider drafting a Recommendation or Document to serve as a guideline for quality management of ventilators.
-
-## References
-
-[1] Hajed Al-Otaibi, Khalid Ansari, Faraz Farooqi.
-
-Evaluation of mechanical ventilators’ accuracy in clinical settings: A quality control study.[J] Saudi Critical Care Journal, 2019, 3(4): p123-128
-
-[2] ISO 14971: 2007 Medical devices - Application of risk management to medical devices[S].
-
-International Organization for Standardization, 2007
+Table 6: Calibration results of three ventilators at a calibration point of 500 mL Table 7: Results of tidal volume of different ventilators
 
 ## 5 Conclusions
 
@@ -218,15 +212,15 @@ It is necessary to calibrate ventilators periodically to ensure the accuracy of 
 
 4) The filter should be in good condition and have adequate ventilation performance.
 
-Table 6: Calibration results of three ventilators at a calibration point of 500 mL Table 7: Results of tidal volume of different ventilators
+11 Ventilators are high risk medical devices and the accuracy of the output parameters is crucial to patients’ life safety. Periodical calibration is a necessary and useful method to ensure their quality within the life span. Considering the high risk level, it is suggested that the OIML may consider drafting a Recommendation or Document to serve as a guideline for quality management of ventilators.
 
-[6] Hopster Klaus, Bertone Cristina, Driessen Bernd. Evaluation of the effects of gas volume and composition on accuracy of volume measurement by two flow sensors and delivery by a piston-driven large-animal ventilator.[J] American Journal of Veterinary Research, 2019, 80(2): p135-143
+## References
 
-[7] Dale R. Bergren. Modeling rapidly adapting pulmonary stretch receptor activity to step-wise and constant pressure inflation of the lungs.[J] Respiratory Physiology & Neurobiology, 2020, 276
+[1] Hajed Al-Otaibi, Khalid Ansari, Faraz Farooqi.
 
-[8] IEC 60601.2.12 Medical Electrical Equipment - Part 2-12: Particular Requirements for the Safety of Lung Ventilators - Critical Care Ventilators[S].
+Evaluation of mechanical ventilators’ accuracy in clinical settings: A quality control study.[J] Saudi Critical Care Journal, 2019, 3(4): p123-128
 
-International Electrotechnical Commission, 2009.
+International Organization for Standardization, 2007
 
 [3] Leonardo Govoni Raffaele L Dellaca Oscar Peñuelas, et al. Actual performance of mechanical ventilators in ICU: a multicentric quality control study.[J] Medical Devices: Evidence and Research, 2012, 2012: p111-119
 
@@ -235,3 +229,9 @@ International Electrotechnical Commission, 2009.
 p1955-1962
 
 [5] Koichi Igarashi, Kenji Kawashima, Toshiharu Kagawa. Development of simultaneous measurement system for instantaneous density, viscosity and flow rate of gases.[J] Sensors and Actuators A: Physical, 2007, 140(1): p1-7
+
+[6] Hopster Klaus, Bertone Cristina, Driessen Bernd. Evaluation of the effects of gas volume and composition on accuracy of volume measurement by two flow sensors and delivery by a piston-driven large-animal ventilator.[J] American Journal of Veterinary Research, 2019, 80(2): p135-143
+
+[7] Dale R. Bergren. Modeling rapidly adapting pulmonary stretch receptor activity to step-wise and constant pressure inflation of the lungs.[J] Respiratory Physiology & Neurobiology, 2020, 276
+
+International Electrotechnical Commission, 2009.

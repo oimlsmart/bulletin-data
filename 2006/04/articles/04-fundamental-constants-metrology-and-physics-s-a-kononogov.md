@@ -83,13 +83,39 @@ Considering the ageing of the kilogram prototype and also the risk of damage to 
 
 constants and their role in metrology The FPC concept has, to some extent, a conditional nature and is connected with the physical theories accepted now. A physical constant can be named fundamental within the limits of one or other theory (or consistent set of theories) of physical interactions, if it cannot be calculated through other “more fundamental” constants of a given theory [2,20].
 
+one or other “former FPC” and the achieved accuracy of measurements. So, for example, modern astrophysical observations [21] point at possible time variations of the fine structure constant α at a cosmological time scale. As is known, the electromagnetic interaction, whose intensity is characterized by this constant, plays a crucial role in the macroscopic structure of matter and in the great majority of observable phenomena.
+
+Therefore, a possible variability of α should in principle lead to variability of most of the existing standards of physical quantities, including such fundamental ones as the standards of length, mass, time-frequency, etc. However, the variations at present do not exceed a few units of the 17th meaningful digit per year [22], while the present accuracy of measurement of α is of the order of 10-9. Thus there is no reason to expect, in the foreseeable future, any appreciable change in this constant, and hence, there is no necessity to account for these changes in the construction and analysis of standards of units of physical quantities for the needs of terrestrial measurements [23]. There were indications of possible time variations of the electron to proton mass ratio μ =mp/me [24]. Additional careful measurements of this ratio are, however, required.
+
 The question of possible variability of some FPCs is closely related to the problem of testing the validity of existing theories. Really, if a given quantity (e.g. the constant of gravity G or the fine structure constant) depends on the time and position in space, then, quite obviously, this quantity cannot be a fundamental constant, and the theory in which it is considered constant, should be replaced with a new, better one. Apparently, by virtue of this circumstance, the question of FPC variability is now at the center of attention of physicists, both experimenters and theorists. For fundamental metrology, the problem of FPC variability is also of paramount significance since the choice of basic units of measurement and stability of standards are directly connected with the choice of the fundamental physical theory and with the stability of the FPCs used.
+
+[21] J. Webb, et al.: “Further Evidence for Cosmological Evolution of the Fine Structure Constant”, Phys.
+
+Rev. Lett., 2001, Vol. 87, No 9, pp. 091301.1- 091301.4.
+
+Numerous theories with variable speed of light [25] are now being developed. Such theories even began appearing from the beginning of the last century. The extent to which these theories conform to the modern observational and experimental data is a question for further research. It is important here to note that fixing the speed of light in metrology leads to the fact that the “new” meter, defined on the basis of the speed of light, can, strictly speaking, appear to be variable with respect to some hypothetical “absolute” standard of length associated with flat space. Here a question can occur as to the search for and the definition of this new standard, as well as on the comparison of the two standards of length, modern and hypothetical. Anyhow, we can ascertain that fixing the speed of light in metrology with c = 299792458 km/s does not at all solve the problem of temporal and spatial variations of the speed of light (expressed in terms of variations of the length standard) which is so widely discussed in modern physics.
+
+## Conclusion
+
+The application of the recent achievements in physics and modern technologies in metrology has led to a significant revision of the role of the SI as the basic system of physical units and the basic set of standards of physical quantities. A basic direction of development of fundamental metrology is now revealing a foundation of
 
 interrelations between the basic units of measurement and the fundamental constants of physics and the development, on this basis, of standards of units of physical quantities. In this connection, an increasing significance is gained by the development and application of both quantum standards, directly based on fundamental physical constants and allowing reproduction of units of physical quantities with maximum accuracy, and new precision ways of transferring the values of physical quantities. However, due to an accelerated development of science and high technologies, their gap with the SI, pointed out in [6], will increase. Thus, the application of the natural systems of units, based on certain sets of FPCs, will extend in both science and technologies although in the majority of areas of everyday life, the SI still meets the basic demands of manufacturers and consumers.
 
-## References
-
 [1] L.K. Issaev: “The place of metrology in the science system: On postulates”, Measurement Techniques, 1993, Vol. 36, No 8, pp. 853-854.
+
+Trans. Roy. Soc., 2005, Vol. A 363, No 1834, 2177- 2201.
+
+[7] M.I. Kalinin, S.A. Kononogov: “Boltzmann’s Constant, the Energy Meaning of Temperature, and Thermodynamic Irreversibility”, Measurement Techniques, 2005, Vol. 48, No 7, pp. 632-636.
+
+[8] M.J. Duff, L.B. Okun, G. Veneziano: “Trialoge on the Number of Fundamental Constants”, JHEP, 2002, 023.
+
+Phys, 1900, Vol. 1, pp. 69. Reprinted in Max Plank, Physikalische Abhandlungenund Vorträge, Band 1,Friedr. Vieweg. 1958, P560-600, p. 614-667.
+
+[12] S.A. Kononogov, V.V. Khruschev: “Quantum Standard for Units of Length, Time, Mass and Fundamental Physical Constants”, Measurement Techniques, 2005, Vol. 48, No 8, pp. 739-745.
+
+[13] S.N. Bagaev, et al.: “Femtosecond Frequency Combs Stabilized with a He-Ne/CH Laser: Toward a Femtosecond Optical Clock”, Laser Phys., 2001, Vol. 11, No 12, pp. 1270-1282.
+
+## References
 
 [2] S.A. Kononogov, V.N. Melnikov: “The Fundamental Physical Constants, the Gravitational Constant, and the See Space Experiment Project”, Measurement Techniques, 2005, Vol. 48, No 6, pp. 521-531.
 
@@ -101,31 +127,29 @@ interrelations between the basic units of measurement and the fundamental consta
 
 [6] C.J. Borde: “Base units of the SI, fundamental constants and modern quantum physics”, Phil.
 
-Trans. Roy. Soc., 2005, Vol. A 363, No 1834, 2177- 2201.
+[14] M. Niering M., et al.: “Measurement of the Hydrogen 1S-2S Transition Frequency by Phase Coherent Comparison with a Microwave Cesium Fountain Clock”, Phys. Rev. Lett., 2000, Vol. 84, No 24, pp.
 
-[7] M.I. Kalinin, S.A. Kononogov: “Boltzmann’s Constant, the Energy Meaning of Temperature, and Thermodynamic Irreversibility”, Measurement Techniques, 2005, Vol. 48, No 7, pp. 632-636.
+5496-5499.
 
-[8] M.J. Duff, L.B. Okun, G. Veneziano: “Trialoge on the Number of Fundamental Constants”, JHEP, 2002, 023.
+[15] S.A. Diddams, et al.: “An Optical Clock Based on a single Trapped 199Hg+ Ion”, Science, 2001, Vol. 293, No 5531, pp. 825-828.
+
+034502.1-034502.3.
+
+[17] S. Bize, et.al.: “Cold Atom Clocks and Applications”, arXiv:physics/0502117 v1 22 Feb 2005.
+
+[18] I.M. Mills, et al.: “Redefinition of the kilogram: a decision whose time has come”, Metrologia, 2005, V. 42, No1, pp. 71-80.
 
 [9] S.A. Kononogov: “Metrology and fundamental physical constants”, Measurement Techniques, 2006, Vol. 49, No 2, pp. 97-102.
 
-one or other “former FPC” and the achieved accuracy of measurements. So, for example, modern astrophysical observations [21] point at possible time variations of the fine structure constant α at a cosmological time scale. As is known, the electromagnetic interaction, whose intensity is characterized by this constant, plays a crucial role in the macroscopic structure of matter and in the great majority of observable phenomena.
+[19] S.A. Kononogov, M.Yu. Konstantinov, V.V.
 
-Therefore, a possible variability of α should in principle lead to variability of most of the existing standards of physical quantities, including such fundamental ones as the standards of length, mass, time-frequency, etc. However, the variations at present do not exceed a few units of the 17th meaningful digit per year [22], while the present accuracy of measurement of α is of the order of 10-9. Thus there is no reason to expect, in the foreseeable future, any appreciable change in this constant, and hence, there is no necessity to account for these changes in the construction and analysis of standards of units of physical quantities for the needs of terrestrial measurements [23]. There were indications of possible time variations of the electron to proton mass ratio μ =mp/me [24]. Additional careful measurements of this ratio are, however, required.
-
-Numerous theories with variable speed of light [25] are now being developed. Such theories even began appearing from the beginning of the last century. The extent to which these theories conform to the modern observational and experimental data is a question for further research. It is important here to note that fixing the speed of light in metrology leads to the fact that the “new” meter, defined on the basis of the speed of light, can, strictly speaking, appear to be variable with respect to some hypothetical “absolute” standard of length associated with flat space. Here a question can occur as to the search for and the definition of this new standard, as well as on the comparison of the two standards of length, modern and hypothetical. Anyhow, we can ascertain that fixing the speed of light in metrology with c = 299792458 km/s does not at all solve the problem of temporal and spatial variations of the speed of light (expressed in terms of variations of the length standard) which is so widely discussed in modern physics.
-
-## Conclusion
-
-The application of the recent achievements in physics and modern technologies in metrology has led to a significant revision of the role of the SI as the basic system of physical units and the basic set of standards of physical quantities. A basic direction of development of fundamental metrology is now revealing a foundation of
+Khruschev: “About some methods of redefinition of the standard of a mass”, Measurement Techniques, 2006, Vol. 49, No 4, pp. 310-316.
 
 [20] V.N. Melnikov: “Gravity as a Key Problem of the Millenium”, Proc. NASA/JPL Workshop on Fundamental Physics in Microgravity. – NASA Document D-21522, 2001, pp. 4.1-4.17.
 
-[21] J. Webb, et al.: “Further Evidence for Cosmological Evolution of the Fine Structure Constant”, Phys.
-
-Rev. Lett., 2001, Vol. 87, No 9, pp. 091301.1- 091301.4.
-
 [22] M.T. Murphy, et al.: “Further constraints on variation of the fine-structure constant from alkalidoublet QSO absorption lines” Month. Not. R. Astron. Soc., 2001, Vol. 327, Issue 4 (November), pp. 1237-1243.
+
+[16] V.A. Dzuba, V.V. Flambaum: “Atomic Optical Clocks and Search for Variation of the Fine-Structure Constant”, Phys. Rev, 2000, Vol. A61, No 3, pp.
 
 [23] K.A. Bronnikov and S.A. Kononogov: “Possible variations of the fine structure constant α and their metrological significance” gr-qc/0604002. To be published in Metrologia.
 
@@ -136,30 +160,6 @@ Rev. Lett., 2001, Vol. 87, No 9, pp. 091301.1- 091301.4.
 [10] G.J. Stoney: “On the Physical Units of nature”, The philosophical magazine and journal of science, 1881, Vol. 11, Ser. 5, pp. 381-390.
 
 [11] M. Planck: “Über irrevesible Strahlungsvorgänge”, S.-B. Preuss Akad. Wiss, 1899, pp. 440-480; Ann. d.
-
-Phys, 1900, Vol. 1, pp. 69. Reprinted in Max Plank, Physikalische Abhandlungenund Vorträge, Band 1,Friedr. Vieweg. 1958, P560-600, p. 614-667.
-
-[12] S.A. Kononogov, V.V. Khruschev: “Quantum Standard for Units of Length, Time, Mass and Fundamental Physical Constants”, Measurement Techniques, 2005, Vol. 48, No 8, pp. 739-745.
-
-[13] S.N. Bagaev, et al.: “Femtosecond Frequency Combs Stabilized with a He-Ne/CH Laser: Toward a Femtosecond Optical Clock”, Laser Phys., 2001, Vol. 11, No 12, pp. 1270-1282.
-
-[14] M. Niering M., et al.: “Measurement of the Hydrogen 1S-2S Transition Frequency by Phase Coherent Comparison with a Microwave Cesium Fountain Clock”, Phys. Rev. Lett., 2000, Vol. 84, No 24, pp.
-
-5496-5499.
-
-[15] S.A. Diddams, et al.: “An Optical Clock Based on a single Trapped 199Hg+ Ion”, Science, 2001, Vol. 293, No 5531, pp. 825-828.
-
-[16] V.A. Dzuba, V.V. Flambaum: “Atomic Optical Clocks and Search for Variation of the Fine-Structure Constant”, Phys. Rev, 2000, Vol. A61, No 3, pp.
-
-034502.1-034502.3.
-
-[17] S. Bize, et.al.: “Cold Atom Clocks and Applications”, arXiv:physics/0502117 v1 22 Feb 2005.
-
-[18] I.M. Mills, et al.: “Redefinition of the kilogram: a decision whose time has come”, Metrologia, 2005, V. 42, No1, pp. 71-80.
-
-[19] S.A. Kononogov, M.Yu. Konstantinov, V.V.
-
-Khruschev: “About some methods of redefinition of the standard of a mass”, Measurement Techniques, 2006, Vol. 49, No 4, pp. 310-316.
 
 Author contact details Kononogov Sergey Alekseevich Director, The Russian Research Institute for Metrological Service 46, Ozernaya str., Moscow, Russia, 119361 Tel.: (495) 437 5577 Fax: (495) 437 5666 E-mail: kononogov@vniims.ru
 

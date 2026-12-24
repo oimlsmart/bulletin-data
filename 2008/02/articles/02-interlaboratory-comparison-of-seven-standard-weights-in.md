@@ -161,13 +161,19 @@ Graphs 1 to 7 present the differences between participants’ results and the re
 
 - Six participating laboratories (3, 6, 10, 11, 13 and 15) obtained comparable results with that of the LP for all the weights;
 
+(12) differed from the results of the LP;
+
 - For the 1 kg weight, one participating laboratory (7) differed from the result of the LP;
+
+- For the 100 mg weight, one participating laboratory
 
 - For the 500 g weight, one participating laboratory (7) differed from the result of the LP;
 
 - For the 200 g weight, three participating laboratories (5, 7 and 12) differed from the results of the LP;
 
 - For the 10 kg weight, five participating laboratories (2, 7, 8, 12 and 14) differed significantly from the results of the LP;
+
+- For the 100 g weight, five participating laboratories (4, 5, 7, 12, and 14) differed from the results of the LP;
 
 Graph 1 Graph 2 Graph 3 Graph 6 Graph 5 Graph 4
 
@@ -182,6 +188,26 @@ Graph 1 Graph 2 Graph 3 Graph 6 Graph 5 Graph 4
 ![](../figures/fig-p009-05.png)
 
 ![](../figures/fig-p009-06.png)
+
+Graph 7
+
+![](../figures/fig-p010-01.png)
+
+- For the 20 g weight, three participating laboratories (9, 12, and 14) differed from the results of the LP;
+
+- LP asked participants to review their results for confirmation. Five participating laboratories replied, one making a small change to its calculations;
+
+- Eight participating laboratories (2, 5, 8, 9, 10, 11, 12 and 13) took into account the uncertainty due to the eccentricity, even though the scales had a suspended load receptor;
+
+- Three participants took no account in their uncertainty budgets of the contribution due to the difference between the standard and the test. Most laboratories took this into account, minimizing the problem using additional weights;
+
+- Six participants did not take into account the effect of air buoyancy in their uncertainty budgets.
+
+The LP sent out the summary of results in a draft report to all participants with the code number representing the laboratory names to ensure confidentiality. Each laboratory could therefore see all the results, but could not ascertain which results belonged to which laboratory (other than its own results).
+
+## 7 Conclusions
+
+Analyzing the results of the interlaboratory comparison it can be seen that 19 % of the total results contain discrepancies.
 
 Reference value Measurement uncertainty of the LP Result of measurement carried out by a participating laboratory Measurement uncertainty reported by a participating laboratory Four out of the fourteen laboratories have two or more results whose “En” number is larger than one.
 
@@ -201,36 +227,10 @@ After analyzing the results, the following corrective measures are proposed:
 
 - Further qualification of the personnel in calibrating and estimating uncertainty is necessary.
 
-## References
-
 [1] BRML: PML-5-03 “Comparaˇri Interlaboratoare”, 2002
+
+## References
 
 [2] Adriana Vâlcu, George Popa, Stericaˇ Baicu:
 
 “Determinarea masei s¸i evaluarea incertitudiniide maˇsurare pentru maˇsurile etalon”, 2006 Author contact details Adriana Vâlcu (adriana.valcu@inm.ro) George Florian Popa (george.popa@inm.ro) Stericaˇ Baicu (sterica.baicu@inm.ro) National Institute of Metrology Sos. Vitan Barzesti nr. 11, sect. 4, Bucuresti Romania
-
-- For the 100 g weight, five participating laboratories (4, 5, 7, 12, and 14) differed from the results of the LP;
-
-- For the 20 g weight, three participating laboratories (9, 12, and 14) differed from the results of the LP;
-
-- For the 100 mg weight, one participating laboratory
-
-(12) differed from the results of the LP;
-
-- LP asked participants to review their results for confirmation. Five participating laboratories replied, one making a small change to its calculations;
-
-- Eight participating laboratories (2, 5, 8, 9, 10, 11, 12 and 13) took into account the uncertainty due to the eccentricity, even though the scales had a suspended load receptor;
-
-- Three participants took no account in their uncertainty budgets of the contribution due to the difference between the standard and the test. Most laboratories took this into account, minimizing the problem using additional weights;
-
-- Six participants did not take into account the effect of air buoyancy in their uncertainty budgets.
-
-The LP sent out the summary of results in a draft report to all participants with the code number representing the laboratory names to ensure confidentiality. Each laboratory could therefore see all the results, but could not ascertain which results belonged to which laboratory (other than its own results).
-
-## 7 Conclusions
-
-Analyzing the results of the interlaboratory comparison it can be seen that 19 % of the total results contain discrepancies.
-
-Graph 7
-
-![](../figures/fig-p010-01.png)
