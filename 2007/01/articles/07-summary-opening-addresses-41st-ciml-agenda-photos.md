@@ -301,27 +301,15 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
-The economic importance of pre-packages was once again highlighted, and participants noted the need to harmonize the various national regulations in existence and for the mutual acceptance of pre-package certification.
-
-“Conformity to Type”
-
-### 9.3 Appointment of a new BIML Assistant Director
-
-Opening Address Mr. Martin Kuscus CEO, SABS, South Africa
-
-![](../figures/fig-p027-01.png)
-
-cape town 2006 success in your deliberations and it is with great pride and humility that we host the 41st CIML Meeting.
-
-cape town 2006 Mr. President of the CIML Alan Johnston, Officials of the OIML, Delegates to the CIML, Distinguished Guests, Ladies and Gentlemen, I bring with me greetings from the Council of the South African Bureau of Standards, the host of this CIML Meeting, and would like to take the opportunity to welcome you all.
-
-The South African Bureau of Standards (SABS) hosted the following Meetings in the Arabella Sheraton Grand Hotel, Cape Town, from 11 through 20 October 2006: 41st CIML Meeting, OIML TC 6 “Prepackaged products”, Seminar on Prepackaging, OIML Working Group on Conformity to Type, Permanent Working Group on Developing Countries (PWGDC), and SADCMEL.
-
 CAPE TOWN 41st CIML Meeting and Associated Events Cape Town, South Africa 11–20 OCTOBER 2006 25 cape town 2006
 
 ![](../figures/fig-p026-01.png)
 
 ![](../figures/fig-p026-02.png)
+
+cape town 2006 Mr. President of the CIML Alan Johnston, Officials of the OIML, Delegates to the CIML, Distinguished Guests, Ladies and Gentlemen, I bring with me greetings from the Council of the South African Bureau of Standards, the host of this CIML Meeting, and would like to take the opportunity to welcome you all.
+
+The South African Bureau of Standards (SABS) hosted the following Meetings in the Arabella Sheraton Grand Hotel, Cape Town, from 11 through 20 October 2006: 41st CIML Meeting, OIML TC 6 “Prepackaged products”, Seminar on Prepackaging, OIML Working Group on Conformity to Type, Permanent Working Group on Developing Countries (PWGDC), and SADCMEL.
 
 Now, I did not write the rules of geography, but it is an established fact that the world is divided into seven regions: North America, South America, Europe, Africa, Asia, Australia, and then… South Africa - the World in one place! And I trust that as you go about your work, you will experience the World in one place and that you will have time to savor the sights and the very interesting history that Cape Town has to offer.
 
@@ -347,8 +335,6 @@ This led to very fundamental changes in the SQAM environment, and there is now a
 
 We cannot underscore the importance of legal metrology in our country, and the work done by yourselves as the OIML has greatly shaped our thinking and greatly influenced our approach in moving our country forward.
 
-CAPE TOWN 41st CIML Meeting:
-
 I am aware of how important legal metrology is to the economy - not only for our country but for our Region as a whole, as we are now pursuing in Southern Africa what we call SADC (the Southern African Development Community), a free trade block, which our political masters would like to be implemented in 2011.
 
 This needs to be supported by a very strong standards, quality assurance, accreditation and metrology infrastructure. Therefore, I have been informed of the importance of the activities that have taken place since your arrival here, and how the deliberations in the various meetings (as well as those to be made during this prestigious gathering over the next three days) have produced and will continue to contribute to the aims and objectives of the Organization. I wish you every CAPE TOWN 41st CIML Meeting:
@@ -358,6 +344,8 @@ Opening Address Mr. Alan E. Johnston CIML President Good morning Ladies and Gent
 I would first like to thank the South African Government and the South African Bureau of Standards for hosting this CIML Meeting in Cape Town. South Africa is one of our most active and dynamic Members within the OIML thanks to Stuart Carstens, our Vice President, and also to all his staff within SABS.
 
 South Africa is also the leading country in this Region and contributes to the success of the Regional Metrology Cooperation, SADCMEL, whose Members have demonstrated a great interest in legal metrology developments. And, last but not least of course, I have to mention that SABS has done an excellent job in organizing this CIML Meeting in this beautiful city of Cape Town, taking care of the meeting facilities and organizing the accommodation of delegates. Thanks to Stuart and also a special thank to Ronèl Pretorius for these arrangements. It is my pleasure to welcome you all here today to the 41st Meeting of our Committee where we have more than 120 delegates, Observers and Liaison Organizations.
+
+cape town 2006 success in your deliberations and it is with great pride and humility that we host the 41st CIML Meeting.
 
 Without any further due, I would like to declare the CIML Meeting open, and trust that you enjoy your stay in our beautiful country, South Africa.
 
@@ -395,13 +383,7 @@ Cooperation between the OIML, the BIPM and ILAC has made some concrete progress;
 
 An interesting Seminar was held this Monday, concentrating on an issue of considerable importance to the Member States and for international trade:
 
-### 9.3 Appointment of a new Assistant Director
-
 prepackaging. Stuart Carstens will provide you with a report of this Seminar during the CIML Meeting.
-
-cape town 2006 CAPE TOWN 41st CIML Meeting:
-
-Agenda Opening address Roll-call - Quorum Approval of the agenda
 
 cape town 2006 There is one issue which I would like to bring to your attention today. In recent years we have asked JeanFrançois Magana and his staff at the BIML to find ways to accelerate the technical work and the approval of OIML publications. A number of improvements have been made by the Bureau, in particular the use of the OIML web site. For example, we have had the ability to vote online for over a year. Unfortunately, the results of online voting have been disappointing, and in most cases only about 50 % of the CIML Members did vote online. For this reason, the approval of a number of projects had to be postponed to this CIML Meeting, which represented a delay of between six months to one year to obtain the required approval.
 
@@ -412,6 +394,16 @@ I would welcome any ideas from you as to how we can improve our ability to work 
 In conclusion, we have a very busy and interesting agenda for the three-day CIML Meeting and I look forward to your assistance and cooperation to ensure its success.
 
 Thank you very much for your time.
+
+CAPE TOWN 41st CIML Meeting:
+
+cape town 2006 CAPE TOWN 41st CIML Meeting:
+
+Agenda Opening address Roll-call - Quorum Approval of the agenda
+
+## Opening Address
+
+Roll Call - Quorum
 
 ## 1 Approval of the Minutes of the 40th
 
@@ -485,9 +477,11 @@ Thank you very much for your time.
 
 ### 6.3 Updates by RLMOs
 
+### 6.3 Updates by RLMOs
+
 ## 7 BIML activities
 
-### 6.3 Updates by RLMOs
+## 7 BIML activities
 
 ### 7.1 Organization of the Bureau
 
@@ -525,29 +519,13 @@ Thank you very much for your time.
 
 The Working Group on Conformity to Type met on the morning of 14 October 2006 in conjunction with the 41st CIML Meeting in Cape Town and was attended by eleven economies: Australia (2), Canada (2), Cuba, Finland, France, Germany, Japan, New Zealand, South Africa (2), United Kingdom and the United States (2). Three representatives from the Bureau were also present.
 
-## 9 Human resource matters
-
-## 9 Human resource matters
-
-### 9.1 Approval of the procedure for the election
-
 ### 9.1 Approval of the Procedure for the election of the CIML President and Vice-Presidents
 
-of the CIML President and Vice-Presidents The Committee approved the procedure for the election of the CIML President and Vice-Presidents and decided that this procedure shall be applicable for the election of the Second Vice-President under Item 9.2 of the Agenda (see below). It instructed the Bureau to publish it on the OIML web site.
-
-### 9.2 Election of the CIML Second Vice-President
-
-### 9.2 Election of the CIML Second Vice-President
-
-### 9.4 Dispute related to the dismissal of a BIML Secretary
-
-### 9.4 Dispute related to the dismissal of a
-
-## 10 Future meetings
-
-## 10 Future meetings
+### 9.3 Appointment of a new Assistant Director
 
 10.1 42nd CIML Meeting (2007) 10.2 13th Conference and 43rd CIML Meeting (2008)
+
+## 11 Awards
 
 ## 11 Awards
 
@@ -591,23 +569,19 @@ cape town 2006 Traditional African dancers accompanied the dinner at Moyo, on th
 
 34 cape town 2006
 
-The CIML noted the situation of the Democratic People’s Republic of Korea and Zambia concerning the payment of their arrears. These two countries had changed their status to become Corresponding Members since the 40th CIML Meeting.
+## FORTY-FIRST MEETING of the INTERNATIONAL COMMITTEE of LEGAL METROLOGY Cape Town, 18–20 October 2006 DECISIONS
+
+Mr. Martin Kuscus CEO, SABS, South Africa
+
+![](../figures/fig-p027-01.png)
 
 ## 52 Member States out of 59 were present or represented
 
-The CIML also noted the report given by the BIML Director on the implementation of the 40th CIML Meeting’s decision to review Member States’ contributory shares.
-
 at the opening of the 41st CIML Meeting. The quorum (45 Member States) was therefore reached.
-
-CIML Meeting The Minutes of the 40th CIML Meeting were approved without modification.
-
-FORTY-FIRST MEETING of the INTERNATIONAL COMMITTEE of LEGAL METROLOGY Cape Town, 18–20 October 2006 DECISIONS
 
 The Committee also noted the participation of a number of OIML Corresponding Members, Observer Countries, Liaison Institutions and Regional Legal Metrology Organizations, as well as the CIML Immediate Past President, one CIML Honorary Member, and members of SABS and BIML Staff.
 
 Approval of the Agenda The Draft Agenda (Version 2 dated 11 July 2006) was approved with the following modifications:
-
-BIPM/Metre Convention The Committee expressed its appreciation of the draft OIML/Metre Convention joint Action Plan and instructed its President and the BIML Director to continue this cooperation, and to report back at the 42nd CIML Meeting.
 
 New item 4a “Report on the Packaging Seminar”;
 
@@ -617,37 +591,51 @@ New item 8.5 Report of the Working Group on “Conformity to Type”
 
 ### 8.5 Report of the Working Group on
 
+“Conformity to Type”
+
+CIML Meeting The Minutes of the 40th CIML Meeting were approved without modification.
+
+The CIML noted the situation of the Democratic People’s Republic of Korea and Zambia concerning the payment of their arrears. These two countries had changed their status to become Corresponding Members since the 40th CIML Meeting.
+
+The CIML also noted the report given by the BIML Director on the implementation of the 40th CIML Meeting’s decision to review Member States’ contributory shares.
+
+The Committee approved the Auditor’s report for 2005 and requested its President and the BIML Director to submit it to the Thirteenth Conference in 2008.
+
 and 31/12/2005 The Committee took note of information given by the BIML Director concerning the estimation of the assets and liabilities according to the new accountancy system laid down by the new Financial Regulations.
 
 estimates for 2006 The Committee took note of a presentation given by the BIML Director concerning the 2005 financial period and Opening addresses The Committee took note of Opening Addresses delivered by Mr. Martin Kuscus (CEO, SABS, South Africa), and by Mr. Alan E. Johnston (CIML President, Canada).
 
-Roll Call - Quorum
+The Committee took note of a presentation given by the BIML Director concerning liaison activities.
+
+The Committee took note of a presentation given by the BIML Director concerning the organization and activities of the Bureau.
 
 The Committee instructed the Bureau to prepare preliminary figures for the 2009-2012 budget taking account of this endowment. These figures would require discussion at the 42nd CIML Meeting in 2007.
 
-The Committee took note of a report given by Mr.
-
 The Committee took note of a report given by the BIML Director concerning progress made in the study of the OIML Pension Scheme and instructed its President and the BIML Director to continue the study and to compare the OIML Scheme to existing systems in similar organizations, coming back with proposals, if appropriate, at the 42nd CIML Meeting.
 
-The Committee took note of a report given by Messrs. Seiler and Dunmill on the activities of the Permanent
-
-cape town 2006 Post their votes and comments on draft publications within the specified deadlines;
-
 The Committee took note of a report from its President concerning the activities of the Presidential Council since the 40th CIML Meeting.
+
+The Committee approved the Strategy paper and instructed its President to finalize it, taking account of comments received. The Bureau would develop an Action Plan based on it with a view to having it approved at the 42nd CIML Meeting.
 
 4 a (Additional item) Report on the Packaging Seminar The Committee took note of a report given by Mr.
 
 Carstens on the Packaging Seminar held on Monday 16 October 2006. It requested the Bureau to make an inquiry on Member States’ regulatory needs for the quantity in prepackages. A subsequent inquiry would concern packers’ needs for market access.
 
+The Committee took note of a report given by Messrs. Seiler and Dunmill on the activities of the Permanent
+
 cape town 2006 Working Group on Developing Countries (PWGDC) and expressed its appreciation to Mr. Seiler for his efficient chairmanship.
 
 The Committee decided that Mr. Seiler’s proposals should be given due consideration and requested that developing country activities be included in the OIML Strategy Paper and also in the Action Plan.
 
-The Committee decided:
+The Committee took note of a report given by Mr.
 
 Dunmill on the activities of the Joint Committee for the coordination of technical assistance to Developing Countries in Metrology, Accreditation and Standardization (JCDCMAS), the secretariat of which was held by the Bureau in 2005.
 
-The Committee expressed its appreciation that interactive Workgroups for technical work were being made available on the OIML web site and encouraged the Secretariats, P-Members, O-Members and Liaisons of all TCs/SCs to make use of them as soon as available. It approved the Bureau’s proposal that all Committee Drafts be made publicly available on the OIML web site from now on.
+The Committee took note of a presentation given by
+
+39 cape town 2006
+
+BIPM/Metre Convention The Committee expressed its appreciation of the draft OIML/Metre Convention joint Action Plan and instructed its President and the BIML Director to continue this cooperation, and to report back at the 42nd CIML Meeting.
 
 It also appreciated the tangible efforts made by the two Organizations during the past year, notably concerning the new joint information publication describing their respective domains of activity, steps to set up a common web portal and the work engaged on joint thematic leaflets resulting from a series of meetings held between Staff of the two Bureaux.
 
@@ -657,29 +645,23 @@ International Vocabulary of Metrology (VIM) and on the Supplements to the GUM, a
 
 The Committee took note of information given by the following Liaison Organizations concerning their activities, and thanked their representatives:
 
-The Committee took note of information given by Regional Legal Metrology Organizations concerning their activities and thanked their representatives:
-
 WTO Ms. Liu BIPM Mr. Wallard ILAC Mr. Peet IEC Mr. Johnston CECIP Mr. Stoll
+
+The Committee took note of information given by Regional Legal Metrology Organizations concerning their activities and thanked their representatives:
 
 AFRIMETS Mr. Carstens APLMF Mr. Ooiwa COOMET Mr. Issaev SADCMEL Mr. Carstens SIM Mr. Ehrlich WELMEC Mrs. Lagauterie
 
-## 7 BIML activities
-
-The Committee took note of a presentation given by the BIML Director concerning liaison activities.
-
-The Committee took note of a presentation given by the BIML Director concerning the organization and activities of the Bureau.
-
 The Committee took note of a presentation given by Mr. Pulham concerning developments in this area and expressed its appreciation to the Bureau.
-
-The Committee took note of a presentation given by
-
-39 cape town 2006
 
 Noting the significant advances made by the BIML in the use of e-communication during the past year, the Committee urged all CIML Members to use the online facilities provided on the OIML web site, and in particular to:
 
 37 cape town 2006
 
+cape town 2006 Post their votes and comments on draft publications within the specified deadlines;
+
 Encourage the Secretariats of OIML TCs/SCs to regularly check the information published on their respective web pages on the Technical Committees’ database; and Communicate any information updates to the Bureau as and when available.
+
+The Committee expressed its appreciation that interactive Workgroups for technical work were being made available on the OIML web site and encouraged the Secretariats, P-Members, O-Members and Liaisons of all TCs/SCs to make use of them as soon as available. It approved the Bureau’s proposal that all Committee Drafts be made publicly available on the OIML web site from now on.
 
 The Committee took note of a presentation given by Mr. Szilvássy concerning the progress of technical work.
 
@@ -688,8 +670,6 @@ and Documents The Committee approved the following Recommendations: DR 1: R 49-1
 Part 1: Metrological and technical requirements;
 
 Part 1: Metrological and technical requirements – Tests;
-
-Part 1: Metrological and technical requirements – Tests; and DR 11: R 134-1 Automatic instruments for weighing road vehicles in motion and axle-load measuring. Part 1: Metrological and technical requirements – Tests. The CIML noted that account would be taken of US comments concerning terminology and the overall scope of the Recommendation.
 
 DR 2: R 49-2 Water meters intended for the metering of cold potable water and hot water.
 
@@ -700,10 +680,6 @@ DR 3: R 137-1 Gas Meters.
 Part 1: Requirements (new Recommendation);
 
 DR 4: R 116 Inductively coupled plasma atomic emission spectrometers for the measurement of metal pollutants in water;
-
-R 116 Inductively coupled plasma atomic emission spectrometers for measurement of metal pollutants in water;
-
-R 136 Area of leathers.
 
 DR 5: R 82 Gas chromatographic systems for the measuring pollution from pesticides and other toxic substances;
 
@@ -718,6 +694,10 @@ R 65 Force measuring system of uniaxial material testing machines;
 DR 9: R 39 Rockwell hardness machines;
 
 R 39 Rockwell hardness machines;
+
+DR 10: R 51-1 Automatic catchweighing instruments.
+
+Part 1: Metrological and technical requirements – Tests; and DR 11: R 134-1 Automatic instruments for weighing road vehicles in motion and axle-load measuring. Part 1: Metrological and technical requirements – Tests. The CIML noted that account would be taken of US comments concerning terminology and the overall scope of the Recommendation.
 
 and also approved the following Amendments:
 
@@ -738,6 +718,8 @@ The Committee noted that the Secretariats of TC 8/SC 7 Gas metering and TC 8/SC 
 The Committee requested CIML Members to volunteer to assume responsibility for the vacant Secretariat of TC 18/SC 1 Blood pressure instruments.
 
 The Committee requested CIML Members to ensure that any CDs which are circulated by those TC/SCs in which their country is a P-member are commented and/or voted on in order to ensure the timely development of projects.
+
+The Committee decided:
 
 To merge TC 8/SC 3 Dynamic volume measurement (liquids other than water) and TC 8/SC 4 Dynamic mass measurement (liquids other than water) under the Co-Secretariat of Germany and the USA under the title TC 8/SC 3 Dynamic volume and mass measurement (liquids other than water), and to disband TC 8/SC 4;
 
@@ -775,15 +757,19 @@ R 49 Water meters;
 
 R 51 Automatic catchweighing instruments;
 
-DR 10: R 51-1 Automatic catchweighing instruments.
-
 R 82 Gas chromatographs for measuring pollution from pesticides and other toxic substances;
 
 R 83 Gas chromatograph mass spectrometer/data system for analysis of organic pollutants in water;
 
 R 75 Heat meters;
 
+R 116 Inductively coupled plasma atomic emission spectrometers for measurement of metal pollutants in water;
+
+R 136 Area of leathers.
+
 The Committee instructed the Secretariats of TC 8/SC 5 and TC 9/SC 2 to draw up documents on Certificate transformation requirements for R 49 and R 51 (if necessary).
+
+The Committee approved the proposal made by the Bureau, that:
 
 When a revision of a publication is published, the previous version remains available on the OIML web site, but with an indication that this version has been superseded;
 
@@ -793,17 +779,9 @@ When the Certificate System references a revised Recommendation, Certificates ma
 
 cape town 2006 Mrs. Gaucher on the implementation of the MAA, and expressed its appreciation for the work carried out and on the signature of the two first Declarations of Mutual Confidence (DoMCs).
 
-The Committee approved the Auditor’s report for 2005 and requested its President and the BIML Director to submit it to the Thirteenth Conference in 2008.
-
-The Committee approved the Strategy paper and instructed its President to finalize it, taking account of comments received. The Bureau would develop an Action Plan based on it with a view to having it approved at the 42nd CIML Meeting.
-
 The Committee approved the following Resolutions:
 
-The Committee approved the proposal made by the Bureau, that:
-
 MAA Resolution 2006-1:
-
-MAA Resolution 2006-3:
 
 The BIML shall initially bear the costs of peer assessments and subsequently invoice the peer assessed bodies with a lump sum equal to 1500 € per assessor-day.
 
@@ -812,6 +790,8 @@ MAA Resolution 2006-2:
 The end of the transitory period during which an OIML Issuing Authority which participates in the R 60 DoMC and/or the R 76 DoMC as a Utilizing Participant or which did not sign the R 60 DoMC and/or the R 76 DoMC will still be authorized to issue OIML Certificates of Conformity according to OIML B 3 outside the scope of the MAA, is provisionally fixed at 31 December 2008.
 
 This deadline will be reviewed by the CIML at its 43rd Meeting based on a BIML report on operation, experience and feedback from industry.
+
+MAA Resolution 2006-3:
 
 The CIML endorsed the decision of its President to launch the R 49 DoMC despite the fact that for the moment there was only one potential Issuing Participant.
 
@@ -833,17 +813,37 @@ work as proposed during the meeting.
 
 The Committee instructed the Bureau and the TC 3 Secretariat (Metrological control) to review the organization of TC 3’s work, including that of its Subcommittees and the WG on Conformity to type.
 
+## 9 Human resource matters
+
+## 9 Human resource matters
+
+### 9.1 Approval of the procedure for the election
+
+of the CIML President and Vice-Presidents The Committee approved the procedure for the election of the CIML President and Vice-Presidents and decided that this procedure shall be applicable for the election of the Second Vice-President under Item 9.2 of the Agenda (see below). It instructed the Bureau to publish it on the OIML web site.
+
+### 9.2 Election of the CIML Second Vice-President
+
+### 9.2 Election of the CIML Second Vice-President
+
 The Committee elected Mr. Harvey (Australia) as CIML Second Vice-President. He will take over his duties immediately.
+
+### 9.3 Appointment of a new BIML Assistant Director
 
 On the proposal of the CIML President, the Committee appointed Mr. Willem Kool as BIML Assistant Director. This position had become vacant due to the retirement of Mr. Szilvássy in 2007.
 
+### 9.4 Dispute related to the dismissal of a BIML Secretary
+
+### 9.4 Dispute related to the dismissal of a
+
 BIML Secretary The Committee took note of a report given by the BIML Director concerning an industrial tribunal dispute over the dismissal of a BIML Secretary.
+
+## 10 Future meetings
+
+## 10 Future meetings
 
 10.1 42nd CIML Meeting (2007) The Committee took note of a presentation given by the People’s Republic of China about the organization of the 42nd CIML Meeting in Shanghai in October 2007 and thanked the Chinese Government and the Chinese CIML Member for their invitation, which was confirmed as accepted by the Committee.
 
 10.2 43rd CIML Meeting and 13th Conference (2008) The Committee accepted Australia’s invitation to hold the 13th Conference and 43rd CIML Meeting in Sydney, Australia, in 2008.
-
-## 11 Awards
 
 The CIML President, in recognition of their outstanding contribution to legal metrology, awarded OIML Medals to the following individuals:
 
@@ -861,13 +861,15 @@ The CIML President also gave a Letter of Appreciation to Mrs. Corinne Lagauterie
 
 The CIML took note of a presentation given by Dr. Sahin (Turkey) giving information on the organization of a Seminar on the implications of the MID to be held in Istanbul in 2007.
 
-Report by Stuart Carstens, SABS The Seminar on Pre-packaging, which took place on Monday 16 October in conjunction with the 41st CIML Meeting in Cape Town, was attended by 153 delegates, of whom 57 were from South African Industry covering areas such as the wine industry, food manufacturers and retailers.
+## Report by Stuart Carstens, SABS
+
+The Seminar on Pre-packaging, which took place on Monday 16 October in conjunction with the 41st CIML Meeting in Cape Town, was attended by 153 delegates, of whom 57 were from South African Industry covering areas such as the wine industry, food manufacturers and retailers.
 
 Papers were presented by a number of stakeholders, including regulators, from various countries.
 
 Perspectives from industry, from associations (for instance the Worldwide Trade Group, a wine industry association), and also from a number of experts were presented, all of which gave a wide diversity of points of view and stimulated discussions.
 
-The issue of OIML R 96 Measuring container bottles was also raised: it was decided that this Recommendation should also be revised in order to allow easier nondestructive control of bottles - this should be the object of a mutual acceptance process.
+The economic importance of pre-packages was once again highlighted, and participants noted the need to harmonize the various national regulations in existence and for the mutual acceptance of pre-package certification.
 
 The issue of labeling was still a major barrier to trade, and was a subject that was brought up regularly. OIML R 79 Labeling requirements for prepackaged products should be revised with a view to eliminating this problem, preferably in close cooperation with other international organizations such as CODEX and the OIV.
 
@@ -878,6 +880,8 @@ Work would begin on an OIML quantity mark for prepackages and should involve in-
 cape town 2006 the possible roles of Regional bodies, the application of sanctions, and the possible need for a pilot project.
 
 cape town 2006 needs, and also pre-packers and consumers should be consulted in order to take account of their needs. It would be the responsibility of each OIML Member to discuss these issues on a national basis with their industry and consumers, and ideally in the future industry would be represented at meetings concerning pre-packaging. TC 6 meetings should therefore be open to pre-packers and their various associations, and also to consumers’ associations in order to have adequate (but concentrated) representation during TC 6’s future work. The issue of minimum quantity versus average quantity required further study in order to ascertain the position of all OIML Members in this regard.
+
+The issue of OIML R 96 Measuring container bottles was also raised: it was decided that this Recommendation should also be revised in order to allow easier nondestructive control of bottles - this should be the object of a mutual acceptance process.
 
 It was envisaged that the OIML quantity mark scheme would be voluntary: Member States would be able to decide whether they would participate or not, and hence accept the mark or not. Similarly, packers would be able to decide whether they would apply for an OIML mark or not.
 

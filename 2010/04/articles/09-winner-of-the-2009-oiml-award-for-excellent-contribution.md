@@ -4,7 +4,9 @@ issue: 2010/04
 seq: 9
 title: Winner of the 2009 OIML Award for Excellent Contribution to Legal Metrology
   in Developing Countries
-authors: []
+authors:
+- Osama Melhem
+- Jordanian Institution for
 lang: en
 section: update
 kind: news
@@ -182,9 +184,7 @@ The main achievements can be summarized as follows:
 
 1 Conducting a two-day training course in the field of “Calculations of measurement uncertainty” at Al-Najah National University. 63 participants from about 25 accredited laboratories, universities, local industry and governmental institutions attended the course, which dealt with many of the obstacles facing Palestinian testing laboratories in the field of metrology.
 
-The closing ceremony was attended by the PSI Director General, the Vice-President of Al-Najah National University and the President of Nablus Chamber of Commerce. The ceremony was covered by the media and I was awarded a trophy of the University by its Vice-President as an acknowledgment of my efforts in conducting this training course. See Figure 1.
-
-ASSIGNMENT REPORT Visit to the Palestinian Standards Institution (PSI) 3–13 May, 2010 Osama Melhem, Jordanian Institution for Standardization and Metrology Winner of the 2009 OIML Award for Excellent Contribution to Legal Metrology in Developing Countries Figure 1 Training course held at Al-Najah National University
+The closing ceremony was attended by the PSI Director General, the Vice-President of Al-Najah National University and the President of Nablus Chamber of Commerce. The ceremony was covered by the media and I was awarded a trophy of the University by its Vice-President as an acknowledgment of my efforts in conducting this training course. See Figure 1. Standardization and Metrology Winner of the 2009 OIML Award for Excellent Contribution to Legal Metrology in Developing Countries Figure 1 Training course held at Al-Najah National University
 
 ![](../figures/fig-p026-01.png)
 
@@ -224,7 +224,9 @@ Dr. Hazim Shounar, Director General of PSI;
 
 Eng. Jamal Swalha, Director of the National Measurement Directorate; Mr. Jalal Abu Baker, Director of industrial metrology department; Mr. Mohammad Sarhan, Director of legal metrology department; Eng. Ma’moun Sabah, Director of national measurement standards; Eng. Ahmad Al-Jalad, Director of accreditation directorate; Eng. Hidar Hejeh, Director of quality directorate.
 
-Appendix 1 Details of Mr. Osama Melhem’s visit to the Palestinian Standards Institution (PSI) 3–13 May, 2010 Day No. Topic Date 1 2 4 3 5
+## Appendix 1
+
+Details of Mr. Osama Melhem’s visit to the Palestinian Standards Institution (PSI) 3–13 May, 2010 Day No. Topic Date 1 2 4 3 5
 
 ## 3 May
 

@@ -67,7 +67,15 @@ series_continuation: false
 
 The OIML is pleased to welcome the following new
 
+## OIML meeting
+
 ## CIML Members
+
+**October 2018**
+
+**53rd CIML Meeting and Associated Events**
+8–12 October 2018
+Hamburg, Germany
 
 **Canada:**
 Ms. Diane Allan
@@ -77,14 +85,6 @@ Mr. QIN Yizhi
 
 **Thailand:**
 Mr. Boonyarit Kalayanamit
-
-## OIML meeting
-
-**October 2018**
-
-**53rd CIML Meeting and Associated Events**
-8–12 October 2018
-Hamburg, Germany
 
 ## Committee Draft
 
@@ -115,19 +115,6 @@ Liaison Institutions
 Manufacturers’ Associations
 Consumers’ & Users’ Groups, etc.
 
-- Technical articles on legal metrology related subjects
-- Features on metrology in your country
-- Accounts of Seminars, Meetings, Conferences
-- Announcements of forthcoming events, etc.
-
-![](../figures/fig-p046-01.png)
-
-![](../figures/fig-p046-02.png)
-
-![](../figures/fig-p046-03.png)
-
-![](../figures/fig-p046-04.png)
-
 The **OIML Bulletin** is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 
 - a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
@@ -141,3 +128,16 @@ Technical articles selected for publication will be remunerated at the rate of 2
 The Editor, OIML Bulletin
 BIML, 11 Rue Turgot, F-75009 Paris, France
 (chris.pulham@oiml.org)
+
+- Technical articles on legal metrology related subjects
+- Features on metrology in your country
+- Accounts of Seminars, Meetings, Conferences
+- Announcements of forthcoming events, etc.
+
+![](../figures/fig-p046-01.png)
+
+![](../figures/fig-p046-02.png)
+
+![](../figures/fig-p046-03.png)
+
+![](../figures/fig-p046-04.png)

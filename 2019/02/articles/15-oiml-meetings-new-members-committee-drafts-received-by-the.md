@@ -64,7 +64,7 @@ source_pdf: oiml_bulletin_april_2019.pdf
 series_continuation: false
 ---
 
-The OIML is pleased to welcome the following new
+## The OIML is pleased to welcome the following new
 
 ## CIML Members
 
@@ -103,14 +103,14 @@ www.oiml.org/en/publications/bulletin
 
 ## Committee Drafts
 
-Received by the BIML, 2019.02 – 2019.04
-
 | | | | |
 | :--- | :--- | :--- | :--- |
 | Revision of OIML D 2:2007: Legal units of measurement | 1 CD | TC 2/p 1 | AT |
 | Revision of OIML B 6-1 and -2: Directives for OIML technical work | 1 CD | BIML/SC 3/p 2 | BIML |
 
 ![](../figures/fig-p038-01.png)
+
+## Received by the BIML, 2019.02 – 2019.04
 
 # Call for papers
 
@@ -121,11 +121,6 @@ Manufacturers’ Associations
 Consumers’ & Users’ Groups, etc.
 
 ![](../figures/fig-p038-02.png)
-
-- Technical articles on legal metrology related subjects
-- Features on metrology in your country
-- Accounts of Seminars, Meetings, Conferences
-- Announcements of forthcoming events, etc.
 
 The **OIML Bulletin** is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 
@@ -144,3 +139,8 @@ BIML, 11 Rue Turgot, F-75009 Paris, France
 ![](../figures/fig-p038-03.png)
 
 ![](../figures/fig-p038-04.png)
+
+- Technical articles on legal metrology related subjects
+- Features on metrology in your country
+- Accounts of Seminars, Meetings, Conferences
+- Announcements of forthcoming events, etc.

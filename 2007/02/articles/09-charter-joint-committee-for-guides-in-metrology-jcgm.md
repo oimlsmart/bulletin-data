@@ -102,7 +102,9 @@ series_continuation: false
 
 1. The Joint Committee The Joint Committee for Guides in Metrology (hereafter referred to as the Joint Committee) is composed of broadly-based international organizations working in the field of metrology.
 
-2. Terms of reference The Joint Committee’s terms of reference are the following: to develop and maintain, at the international level, guidance documents addressing the general metrological needs of science and technology, and to consider arrangements for their dissemination; in particular, the Joint Committee shall take responsibility for maintaining and updating the International vocabulary of basic and general terms in metrology (VIM) and the Guide to the expression of uncertainty in measurement (GUM) in their two versions (English and French); to promote worldwide adoption and implementation of the results of its work; to provide advice, when requested, on questions related to the implementation of its guidance documents; and to be responsible for the overall monitoring of its work and its associated Working Groups. Charter Joint Committee for ommittee for Guides in uides in Metrology (JCGM)
+## 2. Terms of reference
+
+The Joint Committee’s terms of reference are the following: to develop and maintain, at the international level, guidance documents addressing the general metrological needs of science and technology, and to consider arrangements for their dissemination; in particular, the Joint Committee shall take responsibility for maintaining and updating the International vocabulary of basic and general terms in metrology (VIM) and the Guide to the expression of uncertainty in measurement (GUM) in their two versions (English and French); to promote worldwide adoption and implementation of the results of its work; to provide advice, when requested, on questions related to the implementation of its guidance documents; and to be responsible for the overall monitoring of its work and its associated Working Groups. Charter Joint Committee for ommittee for Guides in uides in Metrology (JCGM)
 
 ![](../figures/fig-p042-01.png)
 
@@ -206,6 +208,10 @@ The Convenor will provide the Joint Committee Secretariat with a report1 for cir
 
 ## 1 Reports can be periodic, but should follow official WG meetings
 
+RLMO NEWS 7th Meeting of COOMET TC 2 “Legal Metrology”
+
+Chis¸inaˇ u, Moldova 4–5 July 2006 HARTMUT APEL, Deputy Chairman of COOMET TC 2 Braunschweig, Germany hartmut.apel@gmx.de RAINER HAHNEWALD, Chairman of COOMET TC 2, Representative of the Metrology and Verification Authority of the Länder Berlin and Brandenburg, Germany rainer.hahnewald@lme.brandenburg.de
+
 The members of COOMET TC 2 Legal Metrology met at the National Institute of Standardization and Metrology (INSM) in Chis¸inaˇ u, Moldova on July 4–5, 2006. A Workshop was held in the same premises on Testing of software for measuring instruments.
 
 The TC 2 Meeting was attended by 20 participants from eight COOMET member countries: Belarus, Germany, Kazakhstan, Lithuania, Moldova, Russia, Slovakia and Ukraine.
@@ -214,7 +220,9 @@ The transposition of the European Measuring Instruments Directive (MID) in all E
 
 The MID is based on the New Approach (NA) and the Global Approach and this topic played a major role throughout the meeting.
 
-New Approach Developments in the EU The concept of the Global Approach and the New Approach was developed in the European Community around 25 years ago. At that time it was generally assumed that a certified quality system (on the basis of the ISO 9000 series and with a focus on the production process) adopted by a manufacturer of measuring instruments would be able to replace verification procedures of authorities with the same level of consumer protection. Therefore manufactures are entitled under certain conditions to issue a declaration of conformity for their instruments having the same meaning and even legal consequences as an initial verification by a verification office. This assumption, though valid for those manufacturers working with a high level of responsibility, did not always materialize in a satisfactory manner.
+## New Approach Developments in the EU
+
+The concept of the Global Approach and the New Approach was developed in the European Community around 25 years ago. At that time it was generally assumed that a certified quality system (on the basis of the ISO 9000 series and with a focus on the production process) adopted by a manufacturer of measuring instruments would be able to replace verification procedures of authorities with the same level of consumer protection. Therefore manufactures are entitled under certain conditions to issue a declaration of conformity for their instruments having the same meaning and even legal consequences as an initial verification by a verification office. This assumption, though valid for those manufacturers working with a high level of responsibility, did not always materialize in a satisfactory manner.
 
 Since more than 1800 EU Notified Bodies carry out conformity assessments in the NA area according to written standards, a wide diversity of applications and interpretations of these standards has been noted since then.
 
@@ -226,35 +234,27 @@ The MID determines only the essential metrological requirements, whereas functio
 
 The goal of COOMET TC 2 is the mutual acceptance (and even recognition) of test results, type approvals and declarations of conformity.
 
-RLMO NEWS 7th Meeting of COOMET TC 2 “Legal Metrology”
+## Revision of harmonized standards in the weighing sector
 
-Chis¸inaˇ u, Moldova 4–5 July 2006 HARTMUT APEL, Deputy Chairman of COOMET TC 2 Braunschweig, Germany hartmut.apel@gmx.de RAINER HAHNEWALD, Chairman of COOMET TC 2, Representative of the Metrology and Verification Authority of the Länder Berlin and Brandenburg, Germany rainer.hahnewald@lme.brandenburg.de
-
-can be downloaded from the WELMEC web site (www.welmec.org → “Guides”). There are still some provisional sections in the Guide as the Working Groups responsible for the various kinds of instruments have not all finished discussions on assigning risk classes to the respective measuring instruments.
-
-One main issue of the meeting was to harmonize examinations by Notified Bodies. All WG7 members stated that they were prepared to apply the Guide with the support of a software specialist who would do this work in parallel with the regular conformity assessment. Another important issue of the WG7 meeting was the intercomparison of software evaluation results. Six Notified Bodies of the Working Group took on the role of the examiners. The object of the evaluation was an electricity meter provided by a manufacturer, including documentation. At the end of the intercomparison the test reports were evaluated by a small WG7 subgroup which will prepare recommendations on how to improve the Guide with the aim of facilitating its application. A separate article on the performance of this intercomparison is expected to be published soon. A report was also given on the status of the OIML 1WD on software requirements, primarily designed to provide a universal basis for other OIML Technical Committees which are developing OIML Recommendations and which want to integrate software requirements. The structure is very similar to that of OIML D 11 for electronic instruments. The main ideas of the Document are in line with WELMEC Guide 7.2.
-
-Results of COOMET Projects The smooth exchange of information on technical and administrative changes in the field of legal metrology in COOMET member countries is one of the most important prerequisites for harmonizing metrological regulations. The findings on test results of measurement devices is an important component for confidence building, and experience gained nationally should be more openly exchanged on a regional level particularly with the introduction of “new” evaluation elements into the legal metrology system such as software testing or compliance with EMC requirements applied to electronic devices operating under user operating conditions. Almost all representatives reported a profound revision of their legal metrology systems, but without always being able to define the status of discussions since these are still ongoing.
-
-The exchange of information among legal metrology authorities is of major importance and has to be carried out according to certain criteria yet to be established and on a permanent basis.
-
-Revision of harmonized standards in the weighing sector The experience gained with the Non-Automatic Weighing Instruments Directive (NAWI) 90/384/EWG, the first Directive in the area of legal metrology on the basis of the NA, has demonstrated that there is an urgent need to determine the functional requirements for all 10 types of instruments covered by the MID. The general and specific essential requirements are not sufficient to cover the functional requirements necessary to come up with a real harmonized approach in the EU. In order to work out these technical requirements, four working groups have been established within WELMEC, which correspond to all the types of instruments covered by the MID. This work is recognized to be of a permanent nature.
+The experience gained with the Non-Automatic Weighing Instruments Directive (NAWI) 90/384/EWG, the first Directive in the area of legal metrology on the basis of the NA, has demonstrated that there is an urgent need to determine the functional requirements for all 10 types of instruments covered by the MID. The general and specific essential requirements are not sufficient to cover the functional requirements necessary to come up with a real harmonized approach in the EU. In order to work out these technical requirements, four working groups have been established within WELMEC, which correspond to all the types of instruments covered by the MID. This work is recognized to be of a permanent nature.
 
 However, the substance of the terms verification, metrological test, and market surveillance are defined and practiced in the EU in a quite different way. One crucial point, still to be resolved, is the common interpretation of the essential technical requirements.
 
 The results were presented of recent tests carried out in Germany on weighing instruments (in particular weighing platforms) which could be influenced under certain conditions by the use of analog working walkytalkies and more recently of mobile phones due to electro-magnetic interference (EMC). One of the reasons for this deficiency is the fact that the EU-mandated written standards are outdated and do not cover the widespread application of modern electronic devices. This information has already been made available to the corresponding WELMEC Working Group but should be brought to the attention of market surveillance bodies in the EU as well (via appropriate networks, still to be established) for all kinds of regional regulated measuring devices. One of the essential preconditions for taking appropriate counter-measures will require commonly accepted updating of the standard and of newly worked out EMC testing procedures within the WELMEC Working Group. This will then have to be reflected in the manufacturer’s “design approval” or the “type approval” carried out by the Notified Body, depending on the type of module the weighing instrument manufacturer chooses for his product.
 
-New developments in software regulations A report was presented on the 11th meeting of WELMEC Working Group 7. Guide 7.2 Software was adopted by the WELMEC Committee in May 2005 and
+## New developments in software regulations
 
-Metrology Institutes responsible for type approval of that kind of device. Measuring the content of moisture in grain is quite common practice in a number of countries, and certain kinds of instruments can be used for measuring the content of protein at the same time. This component is economically even more important in trade than the humidity content.
+A report was presented on the 11th meeting of WELMEC Working Group 7. Guide 7.2 Software was adopted by the WELMEC Committee in May 2005 and
 
-Outlook The COOMET member countries take a great interest in the work of TC 2, the outcome of whose work was reported to the COOMET Committee meeting in Braunschweig, Germany in September 2006.
+can be downloaded from the WELMEC web site (www.welmec.org → “Guides”). There are still some provisional sections in the Guide as the Working Groups responsible for the various kinds of instruments have not all finished discussions on assigning risk classes to the respective measuring instruments.
 
-In future, the exchange of information should also comprise observations on measuring devices with nonconformities, and should be realized via a database comprising classified and general information in relation to specific types of instruments. Possibly a separate project will have to be addressed on this issue which could propose a type of network for mutual information regarding the identification of measuring instruments with critical metrological non-conformities, leading to possible prosecution.
+One main issue of the meeting was to harmonize examinations by Notified Bodies. All WG7 members stated that they were prepared to apply the Guide with the support of a software specialist who would do this work in parallel with the regular conformity assessment. Another important issue of the WG7 meeting was the intercomparison of software evaluation results. Six Notified Bodies of the Working Group took on the role of the examiners. The object of the evaluation was an electricity meter provided by a manufacturer, including documentation. At the end of the intercomparison the test reports were evaluated by a small WG7 subgroup which will prepare recommendations on how to improve the Guide with the aim of facilitating its application. A separate article on the performance of this intercomparison is expected to be published soon. A report was also given on the status of the OIML 1WD on software requirements, primarily designed to provide a universal basis for other OIML Technical Committees which are developing OIML Recommendations and which want to integrate software requirements. The structure is very similar to that of OIML D 11 for electronic instruments. The main ideas of the Document are in line with WELMEC Guide 7.2.
 
-The handling of the control of prepackages is of great interest to the majority of COOMET member countries since this subject is now attracting more attention because of the liberalization of the markets. So it was suggested to establish a new SC on prepackages within the scope of TC 2 dealing with practical control issues as well as with the elaboration of legal requirements and the drafting of by-laws. Closer cooperation between the various NMIs should comprise the area of market surveillance as far as the operating system, financing, findings and follow up measures are concerned.
+## Results of COOMET Projects
 
-The Ukraine representative declared his readiness to investigate whether the 8th COOMET TC 2 Meeting could be held in Lviv, Ukraine, during 2007.
+The smooth exchange of information on technical and administrative changes in the field of legal metrology in COOMET member countries is one of the most important prerequisites for harmonizing metrological regulations. The findings on test results of measurement devices is an important component for confidence building, and experience gained nationally should be more openly exchanged on a regional level particularly with the introduction of “new” evaluation elements into the legal metrology system such as software testing or compliance with EMC requirements applied to electronic devices operating under user operating conditions. Almost all representatives reported a profound revision of their legal metrology systems, but without always being able to define the status of discussions since these are still ongoing.
+
+The exchange of information among legal metrology authorities is of major importance and has to be carried out according to certain criteria yet to be established and on a permanent basis.
 
 A major concern of COOMET countries is the common interpretation and application of general technical specifications. Workshops, training courses and seminars are an efficient tool for keeping up with new international developments in legal metrology.
 
@@ -262,7 +262,9 @@ Four workshops in Russian were organized by the PTB for COOMET member countries.
 
 A further workshop took place in Chis¸inaˇ u, Moldova on 6–7 July 2006 called Testing of software for measuring instruments. General approach and testing procedures according to WELMEC Guide 7.2. The aim of all these projects is the mutual recognition of conformity assessments carried out for type approval and verification. COOMET member countries consider workshops, training courses and seminars to be of vital importance for keeping up with new international developments in legal metrology.
 
-Project work Six different legal metrology projects are currently ongoing to streamline technical regulations in COOMET member countries, the objectives being:
+## Project work
+
+Six different legal metrology projects are currently ongoing to streamline technical regulations in COOMET member countries, the objectives being:
 
 The harmonization of metrological rules and norms;
 
@@ -279,3 +281,15 @@ OIML Document D 1 plays an important role for a number of COOMET member countrie
 Closer cooperation beyond the geographical boundaries of Regional Metrology Organizations could be beneficial for all parties concerned. So, the results of an investigation carried out by the PTB on behalf of the Asia-Pacific Legal Metrology Forum (APLMF) on various instruments for measuring the content of moisture in rice could be of interest to other National
 
 ![](../figures/fig-p048-01.png)
+
+Metrology Institutes responsible for type approval of that kind of device. Measuring the content of moisture in grain is quite common practice in a number of countries, and certain kinds of instruments can be used for measuring the content of protein at the same time. This component is economically even more important in trade than the humidity content.
+
+## Outlook
+
+The COOMET member countries take a great interest in the work of TC 2, the outcome of whose work was reported to the COOMET Committee meeting in Braunschweig, Germany in September 2006.
+
+In future, the exchange of information should also comprise observations on measuring devices with nonconformities, and should be realized via a database comprising classified and general information in relation to specific types of instruments. Possibly a separate project will have to be addressed on this issue which could propose a type of network for mutual information regarding the identification of measuring instruments with critical metrological non-conformities, leading to possible prosecution.
+
+The handling of the control of prepackages is of great interest to the majority of COOMET member countries since this subject is now attracting more attention because of the liberalization of the markets. So it was suggested to establish a new SC on prepackages within the scope of TC 2 dealing with practical control issues as well as with the elaboration of legal requirements and the drafting of by-laws. Closer cooperation between the various NMIs should comprise the area of market surveillance as far as the operating system, financing, findings and follow up measures are concerned.
+
+The Ukraine representative declared his readiness to investigate whether the 8th COOMET TC 2 Meeting could be held in Lviv, Ukraine, during 2007.

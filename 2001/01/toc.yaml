@@ -214,8 +214,9 @@ articles:
   pubid: OIML Bulletin 2001-01-11
   slug: developing-countries-ptb-s-contribution-to-legal-metrology
   title: DEVELOPING COUNTRIES, PTB’s contribution to legal metrology in developing
-    countries - DR. EBERHARD SEILER
-  authors: []
+    countries
+  authors:
+  - Eberhard Seiler
   lang: en
   section: null
   kind: article

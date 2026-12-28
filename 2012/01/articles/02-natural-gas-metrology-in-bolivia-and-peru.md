@@ -280,14 +280,6 @@ This is illustrated taking the following example under the assumption that the e
 
 ![](../figures/fig-p008-02.png)
 
-8 About the Authors José Dajes is Head of the National Metrology Service at INDECOPI - Peru. Juan Carlos Castillo is Executive Director at IBMETRO - Bolivia.
-
-In recognition of their work at their respective National Institutes, Dr. Eberhard Seiler nominated them to receive the 2011 OIML Award for Excellent Achievements in Legal Metrology in Developing Countries.
-
-During the SIM General Assembly in November 2011, the BIML presented special trophies and certificates to José Dajes and Juan Carlos Castillo.
-
-The OIML extends its deep appreciation to the 2011 Award Winners for their excellent work in legal metrology and wishes them every continued success in their future projects.
-
 monthly: 40 000 000 BTU*/day which is equivalent to USD 280 000 000. Considering that 1MM BTU = USD 7.00, if the determination of the calorific value has an error of just ± 0.1 % then:
 
 USD 280 000 000 × 0.001 = USD 280 000/day, USD 280 000 × 30 = USD 8 400 000/month, USD 8 400 000 × 12 = USD 100 800 000/year.
@@ -307,3 +299,11 @@ The fact that two neighboring countries faced the same problems and expressed th
 ![](../figures/fig-p009-02.png)
 
 ![](../figures/fig-p009-03.png)
+
+8 About the Authors José Dajes is Head of the National Metrology Service at INDECOPI - Peru. Juan Carlos Castillo is Executive Director at IBMETRO - Bolivia.
+
+In recognition of their work at their respective National Institutes, Dr. Eberhard Seiler nominated them to receive the 2011 OIML Award for Excellent Achievements in Legal Metrology in Developing Countries.
+
+During the SIM General Assembly in November 2011, the BIML presented special trophies and certificates to José Dajes and Juan Carlos Castillo.
+
+The OIML extends its deep appreciation to the 2011 Award Winners for their excellent work in legal metrology and wishes them every continued success in their future projects.

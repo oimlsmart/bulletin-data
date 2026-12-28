@@ -53,6 +53,10 @@ Lectures On Wednesday morning, Håkan Nilsson (SP Project Leader of Metrology) w
 
 Ian Dunmill (BIML Assistant Director) presented an overview of the OIML; he addressed what legal metrology is, its impact on society, governmental roles in legal metrology, the International Conference and Committee, Presidential Council, role of the BIML, TC’s/SC’s, Development Council and certification - including an update on the number of certificates issued to date. Håkan Källgren (SP) provided a background to the Nordic Task Group, its developments and contributions to the revision of R 111, and explained how the workshop would be arranged. Debbie Ripley, on behalf of the Secretariat, gave a presentation on the Secretariat’s plans for the revision of R 111, and a projected time schedule for finalizing the Recommendation.
 
+* TC 9: “Instruments for measuring mass and density”. TC 9/SC 3: “Weights”
+
+![](../figures/fig-p046-01.png)
+
 Dr. Peter Lau (SP) spoke on density determination:
 
 his presentation centered on the methods conventionally used for measuring the density of artifacts. In addition, he described a newly developed method suitable for larger weights whereby a weight is inserted into a container of known volume, and the container is then filled with a well-defined amount of water.
@@ -61,11 +65,7 @@ An overview of mass calibration was presented by Dr. Lars Nielsen (Dansk Institu
 
 On Thursday, Dr. Michael Gläser (PTB) spoke about uncertainty calculations in mass calibrations including the terminology, the reporting of the results of a measurement and conventional mass as used in R 111. Dr. Leslie Pendrill (SP) addressed magnetic measurements in mass calibrations. His presentation included topics on the sources of magnetic fields such as the mass comparator and the mass standard, the magnetic quantities and the magnetism requirements of R 111. Mr. Ulf Jacobsson (SP) gave the final presentation on Friday: he addressed inverted subdivision, or the multiplication of the kilogram. This is a method used by SP, PTB and others where the weighing design consists of ten sets of a double substitution weighing using seven ABBA series in each set. One advantage of this method is that it offers greater confidence in the results due to increased redundancy of the procedure.
 
-Exercises The participants were divided into four groups, which visited four laboratories to determine calibration parameters and perform tests in magnetism, density and surface roughness on various sets of weights according REPORT Workshop on Weights Borås, Sweden (13–15 October 1999) Debbie Ripley, NIST, USA
-
-* TC 9: “Instruments for measuring mass and density”. TC 9/SC 3: “Weights”
-
-![](../figures/fig-p046-01.png)
+Exercises The participants were divided into four groups, which visited four laboratories to determine calibration parameters and perform tests in magnetism, density and surface roughness on various sets of weights according
 
 to the requirements of the 1st CD of R 111. Each laboratory exercise was conducted and guided by an assigned Leader from SP.
 

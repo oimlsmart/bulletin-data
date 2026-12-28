@@ -46,9 +46,7 @@ source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---
 
-e v o l u ti o n s Figure 2: Separating out Standards and Conformity Assessment. Activities with a metrology component are shaded in green.
-
-![](../figures/fig-p028-01.png)
+## QUALITY INFRASTRUCTURE The place of Legal Metrology in a National Quality Infrastructure
 
 This article is based on a presentation given by the Author to the Conference “Shaping Business Environments for Global Growth and Prosperity” at Lancaster House, London, 11 to 13 October 2016.
 
@@ -66,15 +64,13 @@ Being clear what is meant by Quality is a little more difficult. Originally it s
 
 One good way of making sense of this is to look at the issue from an institutional point of view. After all, Standardisation Bodies, Accreditation Bodies and Metrology Institutes are usually distinct entities. And this is reflected in the structures which are well established at the international level. Moreover, the various forms of conformity assessment – inspection, testing, calibration, certification – are usually easy to distinguish, even if they may sometimes be carried out by the same bodies. Figure 1 provides a good example of what a National Quality Infrastructure landscape looks like when viewed from this institutional perspective. However, even this representation does not provide a clear picture of where metrology fits in. Some-one unfamiliar with the subject may conclude that the role of metrology in this landscape is confined to the activities of the National Metrology Institutes in defining measurement standards and calibration laboratories in providing calibration certificates. Those of us who operate in the world of metrology know there is a lot more to our contribution than that, but how do we bring this out more clearly?
 
-QUALITY INFRASTRUCTURE The place of Legal Metrology in a National Quality Infrastructure PETER MASON, CIML President
+At the conformity assessment stage, we also need to make it clear that metrology, and in particular legal metrology, is involved in testing activities (e.g. testing of measuring instruments), inspection activities (which arguably should include verification for these purposes) and the type approval process (which often relies on certification).
+
+This vertical way of looking at things also provides us with a clearer picture of how the accreditation process operates – essentially it is a means of distinguishing between those conformity assessment bodies which have been shown independently to meet the standards which apply to such activities.
 
 Finally, the model gives us a better understanding of why market surveillance activities are sometimes e v o l u ti o n s Figure 1: National Quality Infrastructure landscape viewed from an institutional perspective. Source: J. Luis Guasch & Colleagues, Quality Systems and Standards for a Competitive Edge, World Bank, 2007. Reproduced with permission.
 
 ![](../figures/fig-p027-01.png)
-
-At the conformity assessment stage, we also need to make it clear that metrology, and in particular legal metrology, is involved in testing activities (e.g. testing of measuring instruments), inspection activities (which arguably should include verification for these purposes) and the type approval process (which often relies on certification).
-
-This vertical way of looking at things also provides us with a clearer picture of how the accreditation process operates – essentially it is a means of distinguishing between those conformity assessment bodies which have been shown independently to meet the standards which apply to such activities.
 
 included in the definition of a National Quality Infrastructure – market surveillance, after all, is essentially the application of inspection and testing to identifying products in the distribution chain which do not conform to legally required standards.
 
@@ -83,6 +79,10 @@ This way of looking at the Quality Infrastructure landscape, especially if it is
 Some of those contributions arise from the historical importance of metrology. The first “standards” were physical measurement standards. Regulation of weights and measures was one of the first areas of consumer protection. Weights and measures inspectors were the forerunners of much of the enforcement community we see today. Metrology provided, in the form of the BIPM, one of the first examples of an Intergovernmental Treaty Organisation.
 
 This historical importance still has practical significance today. In many economies the metrology bodies stand apart from the rest of the standards and conformity assessment machinery. And in the least developed economies, improved metrology is one of the first places policy makers may look to make improvements. This is true of industrial metrology, where testing The way I have found to make sense of this landscape is to go back to a simpler vertical model which separates out Standards (in the widest sense) and Conformity Assessment (see Figure 2). This allows us to see that physical standards, traced back to the SI, and documentary standards, represented both by “voluntary” Standards and mandatory Technical Regulations, are the twin sources of everything in the Quality Infrastructure landscape. But it also makes it clearer where the work of the OIML fits in when we produce, through our Recommendations, documentary standards for measuring instruments.
+
+e v o l u ti o n s Figure 2: Separating out Standards and Conformity Assessment. Activities with a metrology component are shaded in green.
+
+![](../figures/fig-p028-01.png)
 
 In addition, there are some very practical advantages in ensuring metrology plays a prominent role in developing a Quality Infrastructure. As we have seen, there are many points of contact between metrology (and metrologists) and the rest of the Quality Infrastructure. Metrology is not just about physical standards. Legal metrology is heavily dependent on regulation of measuring instruments through written standards and specifications which are developed in a manner very similar to other standards. And then the rest of metrology offers numerous examples of the different types of conformity assessment. Indeed it has often been at the forefront of new and more efficient techniques – type approval, a co-regulation approach to standards, guaranteeing consistency of manufacture through auditing of management systems, use of nonstate bodies to carry out conformity assessment for regulatory purposes. So by starting off with metrology we can gain an insight into many aspects of a Quality Infrastructure.
 

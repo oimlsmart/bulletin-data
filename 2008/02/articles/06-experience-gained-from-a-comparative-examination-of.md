@@ -96,9 +96,7 @@ The validation of software with respect to the developed requirements remains a 
 
 Although WELMEC Guide 7.2 provides much assistance, it still leaves a certain degree of freedom for testers. The freedom consists in the selection of test methods and strategies to be applied, but also in the application of the requirements to new technical solutions. Consequently, there is a latent danger of different interpretations by different software testers; this could lead to different test results and finally to different conclusions on the conformity of the same unit under test.
 
-This concern arose among participants in the MIDSoftware project at the outset during the preparation of the Guide. The idea arose in the WELMEC Working Group “Software” to apply the principle of intercomparison to remove uncertainty about the interpretation from the new Guide. This principle is well known in metrology, but has never before been applied to software. The implementation of the MID was the ideal opportunity for its realization. The main uncertainty which had to be resolved was the concern that WELMEC Guide 7.2 could not be sufficiently clear and straightforward to ensure that testers from different laboratories would come to the same results when SOFTWARE Experience gained from a comparative examination of measuring instrument software TANASKO TASIC´, DIETER RICHTER, ULRICH GROTTKER, PAUL KOK, CHRISTOPH RAHM 1 contract G7RT-CT-2001-05064
-
-Step 1: Selection of the basic configuration (P or U); examining the same software. In other words, a sort of degree of equivalence of software examination results was sought. And it was a challenge to produce results by the time the MID came into force on October 30, 2006. Laboratories from six European national metrology institutes represented in WELMEC Working Group 7 took part in the intercomparison experiment2. The software of an electrical energy meter was selected as the unit under test. The software, together with the meter itself and the documentation, were provided by Landis+Gyr from Switzerland. The experiment was coordinated by the Metrology Institute of the Republic of Slovenia (MIRS).
+This concern arose among participants in the MIDSoftware project at the outset during the preparation of the Guide. The idea arose in the WELMEC Working Group “Software” to apply the principle of intercomparison to remove uncertainty about the interpretation from the new Guide. This principle is well known in metrology, but has never before been applied to software. The implementation of the MID was the ideal opportunity for its realization. The main uncertainty which had to be resolved was the concern that WELMEC Guide 7.2 could not be sufficiently clear and straightforward to ensure that testers from different laboratories would come to the same results when 1 contract G7RT-CT-2001-05064
 
 ## 2 WELMEC Guide 7.2
 
@@ -124,8 +122,6 @@ Each set of these requirements is only applicable if the corresponding function 
 
 Furthermore, risk classes have been introduced. All requirements are differentiated according to risk classes. This means that before a measuring instrument can be assessed, the applicable risk class must be chosen so that the appropriate requirement blocks can be selected. Risk of software in legal metrology is influenced by three factors: risk that the software and the measurement data are accidentally changed or tampered with;
 
-Step 4: Selection of the applicable risk class.
-
 risk that individual instruments are not in conformity with the instrument type approved;
 
 risk that examinations at type approval are not exhaustive enough to reasonably reduce the probability of deviations from requirements. Based on this assessment, risk classes are defined by the combination of risk levels introduced for the relevant aspects: software protection, software conformity and software examination. For more details refer to [3].
@@ -134,13 +130,13 @@ The definitions in WELMEC Guide 7.2 are organized as a structured set of require
 
 The use of the Guide is supported by a recommended procedure, comprising the following steps:
 
-Landis+Gyr MAP110 service software for PC together with the necessary user manual and user authentication data; H 71 0015 0029 en - ZMD100AR - MID Software Figure 1 Modular structure of WELMEC Guide 7.2
-
-![](../figures/fig-p026-01.png)
+Step 1: Selection of the basic configuration (P or U); examining the same software. In other words, a sort of degree of equivalence of software examination results was sought. And it was a challenge to produce results by the time the MID came into force on October 30, 2006. Laboratories from six European national metrology institutes represented in WELMEC Working Group 7 took part in the intercomparison experiment2. The software of an electrical energy meter was selected as the unit under test. The software, together with the meter itself and the documentation, were provided by Landis+Gyr from Switzerland. The experiment was coordinated by the Metrology Institute of the Republic of Slovenia (MIRS).
 
 Step 2: Selection of applicable IT configurations (extensions L, T, S and D);
 
 Step 3: Selection of instrument specific requirements (extension I);
+
+Step 4: Selection of the applicable risk class.
 
 In addition to this procedure, checklists are introduced to further support the work with the Guide. Checklists are a means to ensure that all the requirements within a chapter have been covered by the manufacturer or third party examiner. To support the validation of requirements by independent test authorities, validation recommendations have been developed and associated with the requirements. These recommendations are differentiated according to the risk classes. Furthermore, a set of test methods for the validation has been compiled; this compilation is not part of the requirement guide but an additional supporting means [5].
 
@@ -151,6 +147,10 @@ In addition to this procedure, checklists are introduced to further support the 
 The equipment under test (EUT) was a static Landis+Gyr electrical energy meter with communication interfaces and without download possibility. The assumed risk class was “C”. The EUT documentation was in English and one copy of the EUT package was sent to each participant in the comparison, giving the possibility for all the participants to perform the work simultaneously. Each EUT package contained:
 
 one Landis+Gyr ZMD120AR meter;
+
+Landis+Gyr MAP110 service software for PC together with the necessary user manual and user authentication data; H 71 0015 0029 en - ZMD100AR - MID Software Figure 1 Modular structure of WELMEC Guide 7.2
+
+![](../figures/fig-p026-01.png)
 
 Declaration.pdf;
 

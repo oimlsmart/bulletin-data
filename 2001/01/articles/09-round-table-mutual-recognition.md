@@ -29,7 +29,7 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-London 2000 Program for the week’s meetings Monday 9 October 08:00 – 09:00 Registration, CIML 09:00 – 12:30 CIML Meeting 13:30 – 14:30 Registration, Conference 14:30 – 17:30 Conference, opening and plenary session Tuesday 10 October 09:30 – 11:30 Conference, plenary session 11:30 – 12:30 CIML Meeting 14:30 – 17:30 Conference, plenary session 18:30 – 21:00 OIML Concert and Reception Wednesday 11 October 09:30 – 12:30 Development Council 14:30 – 16:30 Round Table: Mutual recognition 16:30 – 18:00 CIML Meeting Thursday 12 October 08:00 – 09:30 Finance Commission 09:30 – 11:00 Technical work Commission 11:00 – 12:00 CIML Meeting 14:30 – 17:30 Conference, plenary session 18:00 – 19:30 UK Government Reception Friday 13 October 09:00 – 10:30 Conference, plenary session, approval of Decisions and Resolutions, closure 11:00 – 12:00 CIML Meeting 12:00 – 18:00 Technical visit 22 00 00 L NDON L NDON ELEVENTH INTERNATIONAL CONFERENCE OF LEGAL METROLOGY LONDON, UK 9–13 OCTOBER 2000 Delegates attending the Conference
+London 2000 Monday 9 October 08:00 – 09:00 Registration, CIML 09:00 – 12:30 CIML Meeting 13:30 – 14:30 Registration, Conference 14:30 – 17:30 Conference, opening and plenary session Tuesday 10 October 09:30 – 11:30 Conference, plenary session 11:30 – 12:30 CIML Meeting 14:30 – 17:30 Conference, plenary session 18:30 – 21:00 OIML Concert and Reception Wednesday 11 October 09:30 – 12:30 Development Council 14:30 – 16:30 Round Table: Mutual recognition 16:30 – 18:00 CIML Meeting Thursday 12 October 08:00 – 09:30 Finance Commission 09:30 – 11:00 Technical work Commission 11:00 – 12:00 CIML Meeting 14:30 – 17:30 Conference, plenary session 18:00 – 19:30 UK Government Reception Friday 13 October 09:00 – 10:30 Conference, plenary session, approval of Decisions and Resolutions, closure 11:00 – 12:00 CIML Meeting 12:00 – 18:00 Technical visit 22 00 00 L NDON L NDON ELEVENTH INTERNATIONAL CONFERENCE OF LEGAL METROLOGY LONDON, UK 9–13 OCTOBER 2000 Delegates attending the Conference
 
 ![](../figures/fig-p017-01.png)
 
@@ -50,6 +50,8 @@ London 2000 Eleventh Conference Agenda
 ### 1.7 Establishment of the schedule
 
 ### 1.8 Approval of the minutes of the Tenth Conference
+
+22 00 00 L NDON L NDON ELEVENTH INTERNATIONAL CONFERENCE OF LEGAL METROLOGY LONDON, UK 9–13 OCTOBER 2000
 
 1.9 Report on activities, by the President of the International Committee of Legal Metrology
 
@@ -97,24 +99,22 @@ London 2000 Eleventh Conference Agenda
 
 ### 7.2 Guidelines for future activity
 
-8.1 Examination of the management of the budget from 1996 to 1999 and the estimates for 2000
-
-### 8.2 Bureau staff and retirement scheme
-
-8.3 Credits for the financial period 2001–2004 and Member State contributions for this same period
-
-### 10.1 Adoption of decisions and resolutions of the Conference
-
-### 10.2 Date and place of the next Conference
-
-22 00 00 L NDON L NDON ELEVENTH INTERNATIONAL CONFERENCE OF LEGAL METROLOGY LONDON, UK 9–13 OCTOBER 2000
-
 ## 1 ORGANIZATION OF THE MEETING
 
 ## 7 DEVELOPING COUNTRIES
 
 ## 8 ADMINISTRATIVE AND FINANCIAL MATTERS
 
+8.1 Examination of the management of the budget from 1996 to 1999 and the estimates for 2000
+
+### 8.2 Bureau staff and retirement scheme
+
+8.3 Credits for the financial period 2001–2004 and Member State contributions for this same period
+
 ## 9 OTHER BUSINESS
 
 ## 10 CLOSURE
+
+### 10.1 Adoption of decisions and resolutions of the Conference
+
+### 10.2 Date and place of the next Conference

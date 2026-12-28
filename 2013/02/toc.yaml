@@ -31,9 +31,10 @@ articles:
 - seq: 2
   pubid: OIML Bulletin 2013-02-02
   slug: quality-assurance-of-breath-alcohol-measurements-mirela
-  title: Quality assurance of breath alcohol measurements - Mirela-Adelaida Anghel
-    and Prof. Fanel Iacobescu
-  authors: []
+  title: Quality assurance of breath alcohol measurements
+  authors:
+  - Mirela-Adelaida Anghel
+  - Fanel Iacobescu
   lang: en
   section: technique
   kind: article
@@ -49,8 +50,9 @@ articles:
   pubid: OIML Bulletin 2013-02-03
   slug: a-new-guidance-document-on-measurement-uncertainty-and
   title: A new guidance document on measurement uncertainty and conformity assessment
-    - W. Tyler Estler and D. Brynn Hibbert
-  authors: []
+  authors:
+  - W. Tyler Estler
+  - D. Brynn Hibbert
   lang: en
   section: technique
   kind: article
@@ -114,7 +116,10 @@ articles:
   pubid: OIML Bulletin 2013-02-07
   slug: mercosur-mercado-comun-del-sur-qf-katherine-mcconnell
   title: 'MERCOSUR: Mercado Común del Sur QF Katherine McConnell'
-  authors: []
+  authors:
+  - Qf Katherine McConnell
+  - Departamento de Análisis y Laboratorio
+  - Dirección de Metrología Legal
   lang: fr
   section: evolutions
   kind: article
@@ -178,8 +183,7 @@ articles:
 - seq: 11
   pubid: OIML Bulletin 2013-02-11
   slug: oiml-systems-basic-and-maa-certificates-registered-by-the
-  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2012.12-2013.02
-    List of OIML Issuing Authorities'
+  title: OIML Systems Basic and MAA Certificates registered 2012.12–2013.02
   authors: []
   lang: en
   section: update

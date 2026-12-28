@@ -110,13 +110,15 @@ source_pdf: oiml_bulletin_oct_2004.pdf
 series_continuation: false
 ---
 
-Foreword A measuring system on a pipeline for crude oil is a complex system. The measured quantities are very large, the liquid contains different types of hydrocarbons (from light liquefied petroleum gas to heavy bitumen), the measurements cannot be repeated, and the flow cannot easily be interrupted. In addition, nearly all types of measurement signals (analog and digital) and processing devices are used, and testing the measuring instruments is not easy.
+## Foreword
+
+A measuring system on a pipeline for crude oil is a complex system. The measured quantities are very large, the liquid contains different types of hydrocarbons (from light liquefied petroleum gas to heavy bitumen), the measurements cannot be repeated, and the flow cannot easily be interrupted. In addition, nearly all types of measurement signals (analog and digital) and processing devices are used, and testing the measuring instruments is not easy.
 
 On the basis of such a measuring system, the author wishes to present some of his ideas concerning construction and testing, measurement signals and checking facilities, and the holistic and atomistic principles of liquid flow measuring systems.
 
-### 1.1 Types of liquid flow measuring systems
-
 ## 1 Liquid flow measuring system
+
+### 1.1 Types of liquid flow measuring systems
 
 For a long time, in the English language the “system” of a liquid meter together with gas elimination device, filter, pump, and valves, was called a “measuring assembly”, a translation of the French term “ensemble de mesurage”.
 
@@ -124,21 +126,15 @@ During a meeting of the responsible OIML Subcommittee (formerly SP5D/SR1, now TC
 
 According to OIML R 117 “Measuring systems for liquids other than water” [1] there exist many different types of “liquid flow measuring systems”, for instance: J Fuel dispensers intended for refueling motor vehicles;
 
+J Measuring systems for loading trucks;
+
 J Measuring systems on a road tanker;
 
 J Measuring systems on a pipeline for crude oil; and J Measuring systems for loading and unloading ships, etc.
 
-J Measuring systems for loading trucks;
-
-In the existing version R 117 [1] one can find some examples of solutions for the requirements:
-
 OIML R 117 is under revision; a new version will likely be available during 2005. Because some definitions in the existing version dated 1995 are not as clear as desired, the following definitions are taken from the 2nd Committee Draft version of R 117-1 [2] (partial quotations):
 
 T.1.1 The measuring system is a system which comprises a meter for quantities (volume or mass) of liquids and its ancillary devices and additional devices.
-
-## 1 The measuring instrument is working correctly;
-
-all measured values are within the MPE Permissible state
 
 T.1.2 The meter for quantities of liquids is an instrument intended to measure continuously and display the quantity of liquid passing through the measuring device at metering conditions.
 
@@ -158,8 +154,6 @@ J Two measuring devices (parts of turbine meters in parallel);
 
 J One associated measuring device for the temperature; J One associated measuring device for the density;
 
-OIML R 117: APPLICATION Liquid flow measuring systems on pipelines DR. DETLEV MENCKE
-
 J One associated measuring device for the pressure;
 
 and J Two associated measuring devices for the viscosity. In order to minimize the influence of the flow disturbances each turbine measuring device is installed between a straightener and a straight pipe with a length of twelve times the diameter upstream and a straight pipe with a length of five times the diameter downstream of the device. All associated measuring devices are installed in a special controlled bypass downstream of the meters branch.
@@ -171,6 +165,10 @@ The tasks of the electronic calculator are as follows: J Checking of all signals
 J Control of the equilibrium of the flowrates passing through the two turbines;
 
 J Correction of the volume values depending on the flowrate and the viscosity;
+
+J Conversion of the volume at metering conditions to the volume at base conditions (15 ºC) and to the mass Fig. 1 Installation of the pipeline measuring system Upstream branch Downstream branch 12D-pipe Straightener Special bypass with associated measuring devices Turbine A Turbine B 5D-pipe
+
+![](../figures/fig-p007-01.png)
 
 depending on the density and pressure;
 
@@ -186,9 +184,7 @@ J Time since the last setting to zero;
 
 J Name of the customer;
 
-J Conversion of the volume at metering conditions to the volume at base conditions (15 ºC) and to the mass Fig. 1 Installation of the pipeline measuring system Upstream branch Downstream branch 12D-pipe Straightener Special bypass with associated measuring devices Turbine A Turbine B 5D-pipe
-
-![](../figures/fig-p007-01.png)
+Fig. 2 Interior of the compartment with the associated measuring devices Fig. 3 Calculator, indicating device and ancillary devices Measuring device for the measurement of:
 
 Non-resettable registers Printer Electronic calculator Type approval sign and number Indicating device J Pressure J Temperature J Viscosity A J Viscosity B J Density Fig. 4 Structure of the pipeline measuring system
 
@@ -198,7 +194,7 @@ Non-resettable registers Printer Electronic calculator Type approval sign and nu
 
 ![](../figures/fig-p008-03.png)
 
-Fig. 2 Interior of the compartment with the associated measuring devices Fig. 3 Calculator, indicating device and ancillary devices Measuring device for the measurement of:
+J Total volume at 15 ºC;
 
 J Total mass;
 
@@ -227,8 +223,6 @@ Abbrev. Element of the system Technical realization Vol.Se.A — Volume sensor A
 ### 1.3 Testing of the measuring system
 
 The way of testing a measuring system of this size is different from the test procedure of smaller systems. For instance a fuel dispenser intended for the refueling of motor vehicles is usually tested by filling a standard capacity measure of 10 litres using the nozzle of the dispenser, and at the end of the test the indicated volume at the dispenser (dynamic measurement) will be J Total volume at metering conditions;
-
-J Total volume at 15 ºC;
 
 In the case of pipeline measuring systems, OIML R 117 allows the separate verification of the meters used on a control test station. The whole measuring system shall be subjected to a qualitative function check and its installation in situ. From the author’s knowledge the test described here was performed only once and is the sole realistic test of a pipeline measuring system (in the same way as fuel dispensers) on the occasion of a type approval procedure.
 
@@ -264,6 +258,10 @@ checking facilities
 
 measuring instrument In the field of industrial measurements with a measuring instrument and in the field of related data processing, there exist five different states as follows:
 
+## 1 The measuring instrument is working correctly;
+
+all measured values are within the MPE Permissible state
+
 ## 2 The measuring instrument has a complete failure
 
 and does not indicate any value Unwanted, but permissible state *)
@@ -290,6 +288,8 @@ In the common understanding of “reliability” all states except state 1 are n
 
 ### 2.2 Types of measurement signals
 
+The measurement signals between parts of the measuring instruments, related data processing devices and ancillary devices can be divided into the following five groups:
+
 Group A Voltages, currents, resistances Group B Frequencies Group C Times and time intervals Group D Incremental pulses Group E Coded signals Voltage, current, and resistance are generally analog measurement signals; the signal parameter is the amplitude.
 
 In the classification of analog and digital, the frequency has a special (hybrid) position. It is in continuous relationship with the density ρ of the liquid, it is produced as an analog measured signal. It can be checked in an analog way and be determined by means of the inductive reactance ωL. Generally, however, its value is determined by counting the zero passages within a specified time interval; thus it assumes an apparently digital function.
@@ -310,15 +310,9 @@ Signal D is the mostly used form of transmission of pulses in lines between the 
 
 ![](../figures/fig-p011-01.png)
 
-“For the recognition of faults in pulse generation and transmission, a pulse control circuit must be provided after the input part. If two pulses occur in succession in the one channel, without an intermediate pulse in the other channel, then the excess pulse must be detected. It is insignificant in which channel a superfluous pulse occurs, i.e. an excess pulse in one channel should not be made ineffective by an excess pulse in the other channel.”
-
-In 1981 the author presented these requirements, in the meantime on a more general basis, in a lecture [4] held during an OIML Seminar in Borås, Sweden. That seminar for the first time dealt with “electronic devices” as parts of measuring instruments (the outset of OIML Document D 11).
-
 meter and the coupled calculator and indicating device. Each pulse represents a constant increment ∆V of volume. To determine the total volume V, these pulses must be counted during the measuring operation.
 
 Loss of individual pulses during measurement and transmission will lead to an error of the measurement result, which is in a certain relation to the MPE of the liquid meter.
-
-Loss of individual pulses during measurement and transmission will in this case lead to an error of the measurement result which is not in a certain relation to the MPE of the liquid meter; any error is possible (maximum 50 %).
 
 Signal E is the usual type of transmission of digital data between two electrical devices such as calculator and printer. In Fig. 8 the example of the transmission pattern of a simple sequence of binary signals is used (only with the logical states “yes” and “no”, the so-called BCD “binary coded decimal number”):
 
@@ -327,6 +321,8 @@ S - 80 - 40 - 20 - 10 - P - E - S - 8 - 4 - 2 - 1 - P - E with S start bit (alwa
 P parity bit (for odd parity);
 
 E stop bit (always “no”).
+
+Loss of individual pulses during measurement and transmission will in this case lead to an error of the measurement result which is not in a certain relation to the MPE of the liquid meter; any error is possible (maximum 50 %).
 
 ### 2.3 Operational fault perceptibility
 
@@ -352,6 +348,10 @@ Many additional trials and tests were made to simulate the generation of pulses,
 
 The requirements valid in Germany based on the principle of “operational fault perceptibility” were at first laid down in special type approvals given to European manufacturers. After ten years of experience the author published (world-wide for the first time) some of these requirements in the journal “PTBMitteilungen” [3], available also in English and French. The German requirements were later taken over by the responsible authorities of The Netherlands, Belgium, France, Switzerland, and Austria. An important requirement was that for the generation and transmission of pulses, defined as follows: Fig. 9 Recording of pulses from an oval gear meter T Time scale (0 to 1.4 seconds);
 
+“For the recognition of faults in pulse generation and transmission, a pulse control circuit must be provided after the input part. If two pulses occur in succession in the one channel, without an intermediate pulse in the other channel, then the excess pulse must be detected. It is insignificant in which channel a superfluous pulse occurs, i.e. an excess pulse in one channel should not be made ineffective by an excess pulse in the other channel.”
+
+In 1981 the author presented these requirements, in the meantime on a more general basis, in a lecture [4] held during an OIML Seminar in Borås, Sweden. That seminar for the first time dealt with “electronic devices” as parts of measuring instruments (the outset of OIML Document D 11).
+
 Because many people wanted a written version of this lecture, the author collected all relevant information about liquid and gas meters equipped with electronic devices in a special PTB Report [5]. This report included many detailed requirements depending on the type of measurement signal and the distance between the electronic devices.
 
 The measuring system on a pipeline for crude oil, which is used here as a typical example of a complex system, was approved by the PTB in March 1982 with later amendments in 1985, 1992, and 1999. In the type approval certificate, the requirements for the measurement signals were laid down as shown in the following table; they were fully in line with the published requirements [5].
@@ -364,35 +364,41 @@ Measurand Sensor Measurement signal Signal requirement Volume Turbine wheel Coun
 
 ### 2.4 Electronic devices with checking facilities
 
+The above-mentioned “signal requirements” are based on the principle of “operational fault perceptibility”. During the discussions in the responsible OIML Subcommittee about requirements valid for “electronic devices” as parts of liquid measuring systems, these “signal requirements” were the basis of the requirements laid down in the first drafts of OIML R 117.
+
+Because many people did not understand the term “operational fault perceptibility” and its philosophy, another term was introduced in OIML R 117, the “checking facility” as part of the “electronic devices” of the measuring system. This term was connected with the supplements automatic and nonautomatic on the one hand, and permanent and intermittent on the other hand. In the new draft [2], the permanent automatic checking facility is defined as follows:
+
+T.5.1 The checking facility is a facility incorporated in a measuring system which checks for the presence of a necessary device, and which enables incorrectness in the generation, transmission, processing and/or indication of a measurement data to be detected and acted upon.
+
+T.5.2 The automatic checking facility is a checking facility operating without the intervention of an operator.
+
+T.5.3 The permanent automatic checking facility is an automatic checking facility operating during the entire measurement operation.
+
+In the same draft [2] the necessity for checking facilities is laid down in general as follows and in detail in 4.3.2 to 4.3.6 (not cited here):
+
 ### 4.1.1 Electronic measuring systems shall be designed
 
 and manufactured such that their metrological functions are safeguarded and their errors do not exceed the maximum permissible errors as defined in 2.5 under rated operating conditions.
 
-4.3.2.1 When the signals generated by the flow sensor are in the form of pulses, each pulse representing an elementary volume, at least security level B defined by ISO 6551 (Cabled transmission of electric and/or electronic pulsed data) is required.
+In the existing version R 117 [1] one can find some examples of solutions for the requirements:
 
-The above-mentioned “signal requirements” are based on the principle of “operational fault perceptibility”. During the discussions in the responsible OIML Subcommittee about requirements valid for “electronic devices” as parts of liquid measuring systems, these “signal requirements” were the basis of the requirements laid down in the first drafts of OIML R 117.
+4.3.2.1 When the signals generated by the flow sensor are in the form of pulses, each pulse representing an elementary volume, at least security level B defined by ISO 6551 (Cabled transmission of electric and/or electronic pulsed data) is required.
 
 4.3.6 …Examples: four wire transmission for resistive sensors - frequency filters for density meters - control of the driving current for 4–20 mA pressure sensors.
 
-Because many people did not understand the term “operational fault perceptibility” and its philosophy, another term was introduced in OIML R 117, the “checking facility” as part of the “electronic devices” of the measuring system. This term was connected with the supplements automatic and nonautomatic on the one hand, and permanent and intermittent on the other hand. In the new draft [2], the permanent automatic checking facility is defined as follows:
-
 These examples are fully in line with the solutions given by the manufacturer of the discussed measuring system on a pipeline for crude oil (see column “Technical realization” in Fig. 4), and they are again fully in line with the published requirements in the PTB Report [5].
-
-T.5.1 The checking facility is a facility incorporated in a measuring system which checks for the presence of a necessary device, and which enables incorrectness in the generation, transmission, processing and/or indication of a measurement data to be detected and acted upon.
 
 ## 3 Holistic and atomistic principle
 
-T.5.2 The automatic checking facility is a checking facility operating without the intervention of an operator.
-
 of measuring systems
-
-T.5.3 The permanent automatic checking facility is an automatic checking facility operating during the entire measurement operation.
 
 ### 3.1 Roots in Greek philosophy
 
-In the same draft [2] the necessity for checking facilities is laid down in general as follows and in detail in 4.3.2 to 4.3.6 (not cited here):
-
 In ancient Greek philosophy there existed two main points of view concerning “systems of parts”, the “holistic principle” and the “atomistic principle”. Hereby
+
+The “holistic principle” favors the totality, the thinking in overlapping continuities, the integration of diversities, and the unit in the varieties. The word “holistic” derives from the Greek word OLOS and means the whole or entirety. The “holistic principle” was represented by Plato (427–347 B.C.) and later by Plotinus (A.D. 205–270) [6].
+
+The “atomistic principle” favors the priority of the parts, the analysis of the compound, and the reduction to the simplest elements. The word “atomistic” derives from the Greek word ATOMO and means the smallest indivisible unit or quantity. The “atomistic principle” was represented by Empedocles (490–430 B.C.) and Democritus (460–370 B.C.) [6].
 
 These considerations, which are nearly 2500 years old, have their justification until today. And also the famous sentence is still valid, which Aristotle (384–322 B.C.), a student of Plato, defined as “The whole is more than the sum of all its parts”.
 
@@ -406,25 +412,21 @@ In his publication G. Ropohl explains that there exist three different conceptio
 
 The second conception is the “functional conception”, that means that the “system” is regarded as a “black box”, and there is no interest in acquiring knowledge about the technical workings of the inner parts of the system. This conception does not fulfill many requirements valid for liquid measuring systems and will not be used here.
 
-“That means that the whole is the sum of all its parts and the sum of the relationships between the parts”
-
 The third conception is the “hierarchical conception”, that means that the “system” is a part of a “supersystem”, and includes several “sub-systems”. This conception is a more theoretical conception and will not be used, because such a partition does not exist here. In addition to these conceptions G. Ropohl explained in his publication [7] the “holistic axiom of totality and parts” as follows:
 
 “The properties and behaviors of higher levels are not understandable from the sum of the properties and behaviors of their parts so long as they are observed insularly. If we know the ensemble of the parts and the relationships between them, then the properties and behaviors of the higher levels are derivable from those of the parts.”
 
+“That means that the whole is the sum of all its parts and the sum of the relationships between the parts”
+
 (quotations from [7]).
 
 Following the “structural conception” as said before, this measuring system on a pipeline for crude oil consists of several “elements”, each having inputs and outputs, and each standing in relationship to the other. The “elements” are the sensors and transducers of the volume measuring devices and of the associated measuring devices, in addition the electronic calculator, the indicating device, and the printers. The “relationships” are given by the measurement signals between these devices via the so-called interfaces.
-
-The measurement signals between parts of the measuring instruments, related data processing devices and ancillary devices can be divided into the following five groups:
 
 ### 3.3 Holistic principle valid for the measurement of
 
 liquid quantities In the first edition of the VIM [8] the following terms are defined:
 
 J The static measurement is the measurement of a quantity whose value can be considered constant for the duration of the measurement.
-
-As the opposite to the measurement of quantities of liquids, the “atomistic principle” can be used in the case of the measurement of temperature, density, pressure, and viscosity. These values can normally be considered to be constant for the duration of the measurement.
 
 J The dynamic measurement is the determination of the instantaneous value of a quantity and, where appropriate, its variation with time.
 
@@ -433,8 +435,6 @@ Notes (in the VIM): The qualifiers “static” and “dynamic” apply to the m
 Although these definitions are deleted in the second edition of the VIM [9], they are useful for the following interpretation.
 
 Coming back to the question whether the “holistic principle” or the “atomistic principle” should be used, the combination “turbine measuring device - pulser - electronic calculator” is a typical example of the “holistic the Greek word SYSTEMA means originally only “putting together”.
-
-J Displaying measuring instruments (VIM [9] 4.6) or J Recording measuring instruments (VIM 4.7) principle”. The consideration of the measurement signals between these “elements” (interfaces) during a short time interval (“time window”) says nothing about the behavior of the signals over a long period of time. As was shown in 2.3, many trials and tests were made to simulate the generation of pulses, but without success. The trials did not lead to a sufficient possibility of simulation in order to clearly define the “interface” between the output of the pulser and the input of the calculator. When one cannot define this “interface”, the “atomistic principle” is not permissible. That means that only the “holistic principle” is permissible for the generation, transportation and addition of pulses, each pulse representing an elementary volume.
 
 The same “holistic principle” applies, if one uses other types of liquid meters with pulsers, for instance to piston meters or oval gear meters. It also applies in the case when the measurement signal is an electric voltage, current or phase shift, which represents the flowrate passing through the measuring device, for example electromagnetic meters or Coriolis mass flowmeters.
 
@@ -448,17 +448,15 @@ For the time being, OIML R 117 [1] is based on the “holistic principle”. The
 
 If the volume measuring device consists of a meter sensor (part of a turbine meter) and a transducer (pulser), one cannot partition the “overall error” Eo for the whole meter into the error Es created by the sensor and the error Et created by the transducer. In the sense of the “holistic principle” this partition is not permissible. Of course there is one exception from the holistic principle in R 117 saying that one can test the volume meter alone (as a part of the measuring system) using the MPEs of line B in Table 2 [1]. But this is only a preliminary test (first stage of the initial verification) to show that the meter is good enough for future use. The final test (second stage of the initial verification) must be done with the complete measuring system.
 
-The “holistic principle” favors the totality, the thinking in overlapping continuities, the integration of diversities, and the unit in the varieties. The word “holistic” derives from the Greek word OLOS and means the whole or entirety. The “holistic principle” was represented by Plato (427–347 B.C.) and later by Plotinus (A.D. 205–270) [6].
-
 ### 3.4 Atomistic principle valid for the measurement
 
 of temperature, density, etc.
 
+As the opposite to the measurement of quantities of liquids, the “atomistic principle” can be used in the case of the measurement of temperature, density, pressure, and viscosity. These values can normally be considered to be constant for the duration of the measurement.
+
 As stated above, the atomistic principle requires the analysis of the compound. For example, in the case where one has different parts necessary for the temperature measurement (platinum resistance Pt100 as “sensor”, and amplifier, etc. as “transducer”) one may use the atomistic principle, but then one has to lay down the relation between the errors caused by these parts. Because the errors created by the two parts (sensor and transducer) are fully independent from each other, the following square-law equation can be used (instead of a linear equation, which is sometimes in use):
 
 (Eo)2 = (Es )2 + (Et )2 (1) with Eo the “over-all-error”;
-
-The “atomistic principle” favors the priority of the parts, the analysis of the compound, and the reduction to the simplest elements. The word “atomistic” derives from the Greek word ATOMO and means the smallest indivisible unit or quantity. The “atomistic principle” was represented by Empedocles (490–430 B.C.) and Democritus (460–370 B.C.) [6].
 
 Es the error created by the sensor; and Et the error created by the transducer.
 
@@ -470,9 +468,17 @@ If MPEs is the maximum permissible error for Es (as error created by the sensor)
 
 MPEs = ks × MPEo (2) MPEt = kt × MPEo (3) ks and kt are the factors which express the “relationship” between the “elements” sensor and transducer. In analogy to equation 1 the following equation is valid: (ks )2 + (kt )2 = 1 (4) For the time being the proposal in the draft [2] is: ks = 0.8 and kt = 0.6 (5) In the case of the measurement of temperature, density, pressure, and viscosity, as mentioned before, separate tests of the sensors and of the transducers are possible.
 
+J Displaying measuring instruments (VIM [9] 4.6) or J Recording measuring instruments (VIM 4.7) principle”. The consideration of the measurement signals between these “elements” (interfaces) during a short time interval (“time window”) says nothing about the behavior of the signals over a long period of time. As was shown in 2.3, many trials and tests were made to simulate the generation of pulses, but without success. The trials did not lead to a sufficient possibility of simulation in order to clearly define the “interface” between the output of the pulser and the input of the calculator. When one cannot define this “interface”, the “atomistic principle” is not permissible. That means that only the “holistic principle” is permissible for the generation, transportation and addition of pulses, each pulse representing an elementary volume.
+
 “Bauartanforderungen an elektrische Zählwerke und elektrische Zusatzeinrichtungen für Flüssigkeitszähler” (Requirements for the type approval of liquid meters with respect to the electrical registers and electrical ancillary devices), PTB-Mitteilungen, 84th year, volume 1, February 1974
 
 But if one combines “elements” following the “holistic principle” (see Fig. 4, upper section) and “elements” following the “atomistic principle” (see Fig. 4, lower section), only the “holistic principle” applies to the whole “system” consisting of these “elements”. The discussed measuring system on a pipeline for crude oil has to be tested (and verified) as a whole system under the aspect of the “holistic principle”. K
+
+## References
+
+[1] OIML International Recommendation R 117 “Measuring Systems for Liquids other than Water”, Edition 1995
+
+[3] Mencke, D., Eberle, J., and Bluschke, H.:
 
 [4] Mencke, D.: “Pattern approval of liquid and gas meters equipped with electronic devices”, Lecture OIML Seminar in Borås, Sweden, September 1981
 
@@ -486,16 +492,8 @@ But if one combines “elements” following the “holistic principle” (see F
 
 [9] “International vocabulary of basic and general terms in metrology” (VIM), second edition, 1993 as instruments to measure temperature, density, pressure, and viscosity (the so-called static measurement), the “atomistic principle” or the “holistic principle” is permissible.
 
-## References
-
-[1] OIML International Recommendation R 117 “Measuring Systems for Liquids other than Water”, Edition 1995
-
 [2] 2nd Committee Draft of revised OIML International Recommendation R 117-1 “Measuring Systems for Liquids other than Water”, dated
-
 ## 2 April 2004
-
-[3] Mencke, D., Eberle, J., and Bluschke, H.:
-
 Contact Information Dr. Detlev Mencke (Formerly PTB Braunschweig) Private address:
 Mierendorffweg 2 D-38116 Braunschweig Germany Phone and fax: +49 531 511 802 E-mail of his successor at the PTB:
 michael.rinker@ptb.de

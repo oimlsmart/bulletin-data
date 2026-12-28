@@ -125,9 +125,7 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-## Introduction
-
-VOLUME Mobile calibration rig for volumetric testing ROGER KLEPPAN, Formerly Senior Engineer, Justervesenet, Norway Fig. 1 Mobile calibration rig for volumetric testing
+## Introduction Justervesenet, Norway Fig. 1 Mobile calibration rig for volumetric testing
 
 ![](../figures/fig-p001-01.png)
 
@@ -135,11 +133,15 @@ In January 1999 the Norwegian Metrology and Accreditation Service (Justervesenet
 
 The contract was signed in June 1998 and the rig was completed in December of that year, built by the Norwegian company MoPro. The instrumentation and software were installed in May 1999, delivered by Intelligent Control.
 
-Application The maximum capacity of the rig is 3 000 – 3 500 l/min and it is mainly used for verifying flowmeters with dimensions from 75 mm to 150 mm. The rig is manufactured in aluminium and can be used for any liquid that is not aggressive to aluminium, though it is basically used by Justervesenet for petroleum products. However, it is not used on high viscosity products, since these necessitate an extensive cleaning procedure. Most of the meters tested are positive displacement meters, but all kinds of flowmeters can be tested using this rig. In Norway the verification interval for flowmeters is one year. Some customers subcontract calibration work and internal controls out to Justervesenet to complement their internal quality program; primarily concerned are filling racks for tanker trucks, loading racks for boats, tanker trucks and airports.
+## Application
+
+The maximum capacity of the rig is 3 000 – 3 500 l/min and it is mainly used for verifying flowmeters with dimensions from 75 mm to 150 mm. The rig is manufactured in aluminium and can be used for any liquid that is not aggressive to aluminium, though it is basically used by Justervesenet for petroleum products. However, it is not used on high viscosity products, since these necessitate an extensive cleaning procedure. Most of the meters tested are positive displacement meters, but all kinds of flowmeters can be tested using this rig. In Norway the verification interval for flowmeters is one year. Some customers subcontract calibration work and internal controls out to Justervesenet to complement their internal quality program; primarily concerned are filling racks for tanker trucks, loading racks for boats, tanker trucks and airports.
 
 The truck serves about 1 000 flowmeters in the southern part of Norway.
 
-Design and construction The main challenges for the rig are to handle large capacities (typically 3 000 l/min), minimize the time taken per meter and still achieve an acceptable level of accuracy. This means that attention had to be focused on the pipe design, couplings and the global arrangement for returning the liquid with the objective of minimizing pressure loss. If it is possible to circulate the liquid within the rig, then one standard can be emptied whilst another is being filled. If not, the slop tank is used and it is of note that the standards can also be used as slop tanks. Another critical parameter is the total height of the rig, and a compromise had to be reached to ensure that filling racks with a low maximum height could be accessed.
+## Design and construction
+
+The main challenges for the rig are to handle large capacities (typically 3 000 l/min), minimize the time taken per meter and still achieve an acceptable level of accuracy. This means that attention had to be focused on the pipe design, couplings and the global arrangement for returning the liquid with the objective of minimizing pressure loss. If it is possible to circulate the liquid within the rig, then one standard can be emptied whilst another is being filled. If not, the slop tank is used and it is of note that the standards can also be used as slop tanks. Another critical parameter is the total height of the rig, and a compromise had to be reached to ensure that filling racks with a low maximum height could be accessed.
 
 Figure 2 shows the control room at the rear of the truck. From this room the operator can control the rig and access the following functions:
 
@@ -167,7 +169,9 @@ Fig. 2 Control room and pipe fittings Fig. 3 Volume standards
 
 - equipment in case of oil spills.
 
-Standard capacity measures The standard capacity measures (volume standards) are constructed in accordance with the requirements in OIML R 120 Standard capacity measures for testing measuring systems for liquids other than water. Justervesenet possesses four volume standards: 2 × 3000 l (which can be used as 1 × 6000 l), one 1000 l and one 200 l. There is also a 3500 l slop tank. The measures are built from 6 mm thick aluminium and to avoid deformation a number of strengthening rings are incorporated around the measures. The scales of the capacity measures have a range of ± 0.6 % of the nominal volume and the sensitivity is 0.02 % for a 5 mm rise.
+## Standard capacity measures
+
+The standard capacity measures (volume standards) are constructed in accordance with the requirements in OIML R 120 Standard capacity measures for testing measuring systems for liquids other than water. Justervesenet possesses four volume standards: 2 × 3000 l (which can be used as 1 × 6000 l), one 1000 l and one 200 l. There is also a 3500 l slop tank. The measures are built from 6 mm thick aluminium and to avoid deformation a number of strengthening rings are incorporated around the measures. The scales of the capacity measures have a range of ± 0.6 % of the nominal volume and the sensitivity is 0.02 % for a 5 mm rise.
 
 The measures are gravimetrically calibrated and are therefore traceable to the national standard for mass. The overall uncertainty of the rig itself is ± 0.5 l (k = 2) for the 3000 l standard. The uncertainty of the total measurement is also dependent on the repeatability and scale division of the measuring object and the surrounding system such as pumps, valves, hoses, etc. Instrumentation - general For communication between the computer and the sensors a field bus is used, which is a digital communication system. This system is an open system which means that any supplier may be used - in the present case, components from 6 suppliers are used. To handle the calculation Microsoft Excel® is used, and Microsoft Access® is used to manage the history data base.
 
@@ -177,7 +181,9 @@ The instrumentation system can automatically read the temperature, the level or 
 
 Figure 4 shows a small office towards the back of the truck where the computer, printer and other electrical equipment that is not Ex-proof are stored. The room is not defined as an Ex-zone as long as the door is locked. Manuals, data sheets, documentation, historical data on CD-ROM, etc. are also stored in this room.
 
-Instrumentation - reference meter As a supplement to the volume standards, a reference standard flowmeter is installed in the rig (100 mm Smith meter, stainless steel, Qmax = 4000 l/min). The flow can be directed in two ways, either in a loop from the filling rack, through the meter and back to the filling rack, or from the meter to a volume standard. In this way the reference meter can be calibrated on site with the actual liquid. The flow computer has a 5-point flow characteristic for each liquid and the operator can decide the actual placing (in the capacity range) for each point. This means that a special curve can be plotted for each case, illustrating not only the k-factor but also the gap between the points. The reference meter allows for much larger measured quantities and is a good alternative for checking meters used for loading ships, for example, where there are no possibilities of presetting the measured quantity. Instrumentation - level metering The level is measured by means of differential pressure transducers. Differential pressure transducers were chosen since they are very robust, compact, accurate and inexpensive; the drawback, however, is that the density influences the result, since the density varies according to the type of liquid, temperature and from batch to batch. When the operator begins the measuring operation he chooses a liquid from a menu, the computer checks the actual density from a database and calculates the temperature-induced density variations. The transducer is placed just below the scale of the capacity measure, in order to reduce the effect of these density variations. The transducer is a ceramic differential pressure transducer with a range of 0–50 mbar and repeatability &lt; 0.01 %.
+## Instrumentation - reference meter
+
+As a supplement to the volume standards, a reference standard flowmeter is installed in the rig (100 mm Smith meter, stainless steel, Qmax = 4000 l/min). The flow can be directed in two ways, either in a loop from the filling rack, through the meter and back to the filling rack, or from the meter to a volume standard. In this way the reference meter can be calibrated on site with the actual liquid. The flow computer has a 5-point flow characteristic for each liquid and the operator can decide the actual placing (in the capacity range) for each point. This means that a special curve can be plotted for each case, illustrating not only the k-factor but also the gap between the points. The reference meter allows for much larger measured quantities and is a good alternative for checking meters used for loading ships, for example, where there are no possibilities of presetting the measured quantity. Instrumentation - level metering The level is measured by means of differential pressure transducers. Differential pressure transducers were chosen since they are very robust, compact, accurate and inexpensive; the drawback, however, is that the density influences the result, since the density varies according to the type of liquid, temperature and from batch to batch. When the operator begins the measuring operation he chooses a liquid from a menu, the computer checks the actual density from a database and calculates the temperature-induced density variations. The transducer is placed just below the scale of the capacity measure, in order to reduce the effect of these density variations. The transducer is a ceramic differential pressure transducer with a range of 0–50 mbar and repeatability &lt; 0.01 %.
 
 The density for each liquid (15 °C) is stored in a database. Density changes due to the temperature are calculated in accordance with “Petroleum Measurement Tables - 54C”. Corrections for density variations are made using a procedure to compare the calculated volume with the visual reading of the volume standard. Fig. 4 Office for computer, printer, etc.
 
@@ -199,7 +205,9 @@ To avoid flashover inside the standard from the staticcharged liquid, the temper
 
 There are two kinds of overfill protection: firstly an optical sensor that detects if the level becomes too high. This sensor can activate a shut-off valve in the filling rack. There is also an overflow pipe that feeds the liquid to the slop tank. If any liquid is spilt, equipment is on hand to handle such a situation in the truck and the operator is also required to be aware of the emergency routines on the actual site.
 
-Test period During the test period the rig was serviced several times. Typical problems encountered - and fixed - were leakage in the liquid and pneumatic valve systems, and some software bugs. The test period was also used to make some small modifications and to add some other functions. Testing was carried out during ordinary verification. The rig has worked very well and depending on the filling rack, the average time required to check each flowmeter is one to one and a half hours.
+## Test period
+
+During the test period the rig was serviced several times. Typical problems encountered - and fixed - were leakage in the liquid and pneumatic valve systems, and some software bugs. The test period was also used to make some small modifications and to add some other functions. Testing was carried out during ordinary verification. The rig has worked very well and depending on the filling rack, the average time required to check each flowmeter is one to one and a half hours.
 
 ## Conclusion
 

@@ -43,13 +43,13 @@ PROF. PAVEL NEYEZHMAKOV, COOMET Vice-President MRS. YULIYA BUNYAYEVA, National C
 
 ![](../figures/fig-p065-01.png)
 
+The Ninth International Competition “The Best Young Metrologist of COOMET” was held online from 21–22 April 2021.
+
 The history of the competition dates back to 2005, and is open to specialists up to and including the age of 35 who work in the field of scientific and applied metrology at NMIs or other metrology institutions of COOMET Member Countries, independently of their academic degree and position.
 
 In 2013, following the first four successful Competitions, when organising the Fifth Competition it was decided to expand the boundaries by inviting young metrologists from other regional metrology organizations to participate. English was chosen as the Competition language, as it was acceptable to all the participants, and English is also the second working language in COOMET.
 
 Following the results of the Fifth Competition, in which 25 young metrologists from COOMET, EURAMET, AFRIMETS, and APMP took part, it was decided to allow representatives from other RMOs to participate in every second Competition.
-
-The Ninth International Competition “The Best Young Metrologist of COOMET” was held online from 21–22 April 2021.
 
 The Ninth International Competition “The Best Young Metrologist of COOMET 2021” therefore included participants representing other RMOs. Taking into account the COVID-19 situation, it was decided to hold the competition online via the Zoom platform since this platform allows polls and votes (including secret votes) to be held, and it also provides the possibility to organize simultaneous interpretation.
 
@@ -66,8 +66,6 @@ Chairperson of the Scientific Committee – Pavel Neyezhmakov (COOMET, Ukraine);
 Members of the Scientific Committee – Valery Hurevich, Nikolay Zhagora (COOMET, Belarus), Sergey Golubev, Anna Chunovkina (COOMET, Russia), Nino Mikanadze (COOMET, Georgia), Andrey Surzhykov (COOMET, Germany), Chingis Kuanbayev (BIPM), Ian Dunmill (BIML), Mohamed Amer (AFRIMETS, Egypt), Maria Luisa Rastello (EURAMET, Italy), Aigar Vaigu (EURAMET, Estonia), Rodrigo Felix (SIM, Brazil);
 
 Secretary of the Scientific Committee – Ekaterina Kozmina (COOMET, Russia).
-
-COOMET Ninth International Competition: “The Best Young Metrologist of COOMET 2021”
 
 The evaluation of the papers was carried out according to five criteria, grouped into two categories – innovation of the paper (relevance and scientific novelty of the paper (implementation); practical significance of the paper; practical use and implementation of the results of the paper), as well as the quality of its design and presentation.
 

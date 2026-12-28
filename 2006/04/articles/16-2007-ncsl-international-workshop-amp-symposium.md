@@ -2,7 +2,7 @@
 pubid: OIML Bulletin 2006-04-16
 issue: 2006/04
 seq: 16
-title: 2007 NCSL International Workshop &amp; Symposium
+title: 2007 NCSL International Workshop & Symposium
 authors: []
 lang: en
 kind: article
@@ -102,9 +102,7 @@ Present the evolution of metrology, and its implications in industry, research, 
 
 The Congress gathers together over 800 people from 45 different countries and from every circle concerned with measurement:
 
-Metrologists from companies, Metrologists from calibration, analysis and testing laboratories, Manufacturers and users of metrological equipment, Quality managers, Teachers and researchers.
-
-13th International national Metrology Congress - Lille, France Lille, France June 2007 June 2007 www.cfmetr .cfmetrologie.com ologie.com
+Metrologists from companies, Metrologists from calibration, analysis and testing laboratories, Manufacturers and users of metrological equipment, Quality managers, Teachers and researchers. - Lille, France Lille, France June 2007 June 2007 www.cfmetr .cfmetrologie.com ologie.com
 
 ![](../figures/fig-p055-03.png)
 

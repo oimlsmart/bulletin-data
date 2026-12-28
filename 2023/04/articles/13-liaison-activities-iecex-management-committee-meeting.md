@@ -23,6 +23,4 @@ Mr Paul Dixon, BIML Assistant Director, represented the OIML at the IECEx Manage
 
 In support of the renewed MoU the IECEx Management Committee agreed that the JWG should be reactivated. This was supported by the CIML at the recent CIML meeting, where the CIML also agreed that Dr Bobjoseph Mathew will replace Dr Roman Schwartz as one of the OIML representatives on the JWG.
 
-Mr Dixon will work with Mr Chris Agius, IECEx Executive Secretary to progress the activities of the JWG, and to ensure the continued excellent cooperation between the two organisations.
-
-LIAISON ACTIVITIES IECEx Management Committee Meeting PAUL DIXON, BIML Assistant Director L to R: Mr Mark Amos (Business Manager, IECEx Secretariat) and Mr Paul Meanwell (IECEx Chair)
+Mr Dixon will work with Mr Chris Agius, IECEx Executive Secretary to progress the activities of the JWG, and to ensure the continued excellent cooperation between the two organisations. PAUL DIXON, BIML Assistant Director L to R: Mr Mark Amos (Business Manager, IECEx Secretariat) and Mr Paul Meanwell (IECEx Chair)

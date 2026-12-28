@@ -28,33 +28,13 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument patterns certified. OIML certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the pattern approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures. K Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
+www.oiml.org
 
 The System provides the possibility for a manufacturer to obtain an OIML certificate and a test report indicating that a given instrument pattern complies with the requirements of relevant OIML International Recommendations.
 
+Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument patterns certified. OIML certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the pattern approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures. K Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
+
 For each Member State, certificates are numbered in the order of their issue (renumbered annually).
-
-Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
-
-Pour chaque État Membre, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
-
-OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified pattern(s) Modèle(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number if there is more than one in that Member State.
-
-Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance s’il en existe plus d’une dans cet État Membre.
-
-Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
-
-Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de modèle pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:
-
-Certificats enregistrés 2001.11–2002.01 Pour des informations à jour: www.oiml.org OIML Certificate System:
-
-Certificates registered 2001.11–2002.01 For up to date information: www.oiml.org
-
-![](../figures/fig-p033-01.png)
-
-Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un modèle d’instrument satisfait aux exigences des Recommandations OIML applicables.
-
-Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs modèles d’instruments.
 
 E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
@@ -66,4 +46,24 @@ E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute
 
 E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R85/1998-NL1-01.12 Model 873 with antenna F08 (accuracy class 2) Enraf B.V., Röntgenweg 1, 2624 BD Delft, The Netherlands E Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R107/1997-DE-98.01 Rev. 2 Discontinuous totalizing automatic weighing instrument type Dialog 165 (Class 0.2) Weber-Waagenbau u. Wägeelektronik GmbH, Boschstraße 7, D-68753 Waghäusel 1, Germany E Issuing Authority / Autorité de délivrance Danish Agency for Development of Trade and Industry, Division of Metrology, Denmark R107/1997-DK-01.01 Type WI 130 DTI for accuracy class 0.2 GEC Avery Berkel Limited, Foundry Lane, Smethwick, Warley, West Midlands B66 2LP, United Kingdom INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic level gauges for measuring the level of liquid in fixed storage tanks Jaugeurs automatiques pour le mesurage des niveaux de liquide dans les réservoirs de stockage fixes R 85 (1998) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Discontinuous totalizing automatic weighing instruments (Totalizing hopper weighers) Instruments de pesage totalisateurs discontinus à fonctionnement automatique (Peseuses totalisatrices à trémie) R 107 (1997) Updated information on OIML certificates:
 
-www.oiml.org
+Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
+
+Pour chaque État Membre, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
+
+OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified pattern(s) Modèle(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number if there is more than one in that Member State.
+
+Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
+
+Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance s’il en existe plus d’une dans cet État Membre.
+
+## Certificats enregistrés 2001.11–2002.01
+
+Pour des informations à jour: www.oiml.org For up to date information: www.oiml.org
+
+![](../figures/fig-p033-01.png)
+
+Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un modèle d’instrument satisfait aux exigences des Recommandations OIML applicables.
+
+Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs modèles d’instruments.
+
+Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de modèle pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:

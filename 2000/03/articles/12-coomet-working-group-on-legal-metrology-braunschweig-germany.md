@@ -28,11 +28,13 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
-- Legal metrology in COOMET member countries (R. Hahnewald);
+Group on Legal Metrology
 
 Prof. Dr. M. Kochsiek opened the meeting and emphasized that the PTB intends to continue active cooperation with COOMET in the future.
 
 Mr. H. Apel (PTB), WG Convener, emphasized that the items on the agenda would be introduced by short presentations, but that the main emphasis should be placed on discussions and on the exchange of information and expertise. The most important outcomes of the meeting would be recommendations that would form the basis of the Working Group’s future working plan. Main topics of the agenda
+
+- Legal metrology in COOMET member countries (R. Hahnewald);
 
 - Needs for requirements for measuring devices due to software implications (H. Apel);
 
@@ -50,7 +52,7 @@ Mr. H. Apel (PTB), WG Convener, emphasized that the items on the agenda would be
 
 - Quality of measuring instruments - calibration versus verification (Dr. Sommer).
 
-Main recommendations of the Working Group on Legal Metrology
+## Main recommendations of the Working
 
 - To modify the COOMET MoU in order to lay down the organizational structure, tasks and competence of its bodies including issues of financing, decision making, etc.
 
@@ -78,6 +80,4 @@ The results of the WG meeting were reported to the COOMET General meeting, held 
 
 The Belarussian delegation offered to organize the next meeting of the Working Group. K Delegates attending the COOMET Working Group Meeting
 
-![](../figures/fig-p047-01.png)
-
-COOMET Working Group on Legal Metrology Braunschweig, Germany 5–7 April 2000 The meeting of the recently established WG was attended by 19 participants (of whom 5 are CIML Members) from 10 COOMET member countries, plus Mr. Klenovsky´ (Czech Rep.) and Mr. Szilvássy (BIML) as observers.
+![](../figures/fig-p047-01.png) Braunschweig, Germany 5–7 April 2000 The meeting of the recently established WG was attended by 19 participants (of whom 5 are CIML Members) from 10 COOMET member countries, plus Mr. Klenovsky´ (Czech Rep.) and Mr. Szilvássy (BIML) as observers.

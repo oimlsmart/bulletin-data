@@ -39,13 +39,7 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
-16 Imagine you are sitting alone in your car, enjoying your favorite book, while your car smoothly navigates through traffic-filled roads and takes you safely home...
-
-TRAFFIC Autonomous driving − Overview and challenges STEFAN KOTHE, SASCHA MEYNE, ROBERT WYNANDS AND THORSTEN SCHRADER Physikalisch-Technische Bundesanstalt (PTB) Berlin and Braunschweig, Germany*
-
-* ORCID numbers of the authors (https://orcid.org):
-
-Stefan Kothe: 0000-0001-6255-3581 Sascha Meyne: 0000-0002-0347-1663 Robert Wynands: 0000-0002-4518-9703 Thorsten Schrader: 0000-0002-7073-2106
+16 Imagine you are sitting alone in your car, enjoying your favorite book, while your car smoothly navigates through traffic-filled roads and takes you safely home... Berlin and Braunschweig, Germany*
 
 ## 1 Introduction
 
@@ -54,6 +48,10 @@ Considering the current developments in the field of autonomous driving, it is n
 ## 2 The taxonomy and current state
 
 of autonomous driving systems Assisted driving functions such as lane centering (LC) or adaptive cruise control (ACC) have been in use for over two decades. A taxonomy of the different levels of automation was defined by SAE International (formerly the Society of Automotive Engineers, SAE) in their Standard J3016 [1]. It differentiates between Level 0 (no driving automation), Level 1 (driver assistance, e.g., LC and ACC), Level 2 (partial driving automation), Level 3 (conditional driving automation), Level 4 (high driving automation), and Level 5 (full driving automation).
+
+* ORCID numbers of the authors (https://orcid.org):
+
+Stefan Kothe: 0000-0001-6255-3581 Sascha Meyne: 0000-0002-0347-1663 Robert Wynands: 0000-0002-4518-9703 Thorsten Schrader: 0000-0002-7073-2106
 
 Driving automation systems for restricted operational domains are beginning to appear in production vehicles. The first type approval of a Level 3 system was granted to Mercedes-Benz’s Drive-Pilot in 2021 in Germany [2]. The scope of the system is the guidance of the vehicle on a motorway at velocities up to 60 km/h. Earlier that year, the UNECE Working Party 29 (WP.29) Regulation No. 157 - Automated Lane Keeping Systems (ALKS) [3] became effective, providing a harmonized basis for the type approval of such systems.
 

@@ -204,6 +204,12 @@ In line with general intercomparison practice [1], the laboratories were assigne
 
 The artifacts were initially calibrated by LP and then circulated among the participating laboratories in two waves. At the end of each wave, the artifacts were returned to LP for re-calibration, before being sent back out to the participating laboratories in the second wave. The 10 kg, 1 kg, 200 g, and 20 g transfer standard weights were made of stainless steel, the 500 g and 100 g weights were made of drawn brass, and the 100 mg weight was made of nickel silver polygonal sheet.
 
+The density of the weights was provided by LP as follows:
+
+- for the 10 kg, 1 kg, 200 g, and 20 g weights:
+
+7950 kg/m3, U = 140 kg/m3
+
 - for the 500 g and 100 g weights:
 
 8400 kg/m3, U = 170 kg/m3
@@ -216,25 +222,15 @@ The artifacts were initially calibrated by LP and then circulated among the part
 
 The participants carried out the calibrations without redetermining the density of the weights. The following information about the transfer standards was given in advance to the participants:
 
-The density of the weights was provided by LP as follows:
-
-- for the 10 kg, 1 kg, 200 g, and 20 g weights:
-
-7950 kg/m3, U = 140 kg/m3
-
 nominal masses, densities and their uncertainties, and magnetic proprieties. Instructions were also given on how to handle, store and transport the weights. For each laboratory the measurement time was two weeks, and participants were requested to send their results back to LP within two weeks after the end of the measurements. No detailed calibration instructions were given to the laboratories.
 
 ## 4 Reference values
 
 The reference values were determined by the LP at the beginning, middle and end of the interlaboratory comparison.
 
-For the weights of 500 g and 100 g, a large drift was recorded during the comparison, so it was necessary to include this in the calculation. Therefore, in order to arrive at a uniform calculation for all the itinerant weights, it was decided to perform the drift corrections also for the other weights, as shown in Table 3, which also contains the reference values corrected for drift in WEIGHTS The mass measurement and uncertainty evaluation of standard weights ADRIANA VÂLCU, GEORGE FLORIAN POPA, STERICA˘ BAICU NATIONAL INSTITUTE OF METROLOGY, BUCHAREST, ROMANIA
+For the weights of 500 g and 100 g, a large drift was recorded during the comparison, so it was necessary to include this in the calculation. Therefore, in order to arrive at a uniform calculation for all the itinerant weights, it was decided to perform the drift corrections also for the other weights, as shown in Table 3, which also contains the reference values corrected for drift in BUCHAREST, ROMANIA
 
 where:
-
-En = normalized error;
-
-xlab = result of the measurement carried out by the participating laboratory;
 
 accordance with the date in the first column (it was considered as being a linear drift).
 
@@ -264,6 +260,10 @@ All data are reported on the sample as received. The results are presented exact
 
 One tool that is often used in analyzing the results from interlaboratory comparisons is the normalized error En, which takes into account both the result and its uncertainty. The normalized error En is given as:
 
+En = normalized error;
+
+xlab = result of the measurement carried out by the participating laboratory;
+
 xref = comparison reference value of LP;
 
 Uref = measurement uncertainty of LP;
@@ -290,13 +290,13 @@ Six participating laboratories (6, 9, 11, 12, 15, 16) obtained results that are 
 
 For the 10 kg weight, five participating laboratories (5, 7, 10, 14, 17) differ from the results of LP;
 
-For the 100 g weight, three participating laboratories (7, 13, 17) differ from the results of LP;
-
 For the 1 kg weight, three participating laboratories (4, 7, 8) differ from the result of LP;
 
 For the 500 g weight, two participating laboratories (4, 13) differ from the result of LP;
 
 For the 200 g weight, four participating laboratories (3, 13, 14, 17) differ from the results of LP;
+
+For the 100 g weight, three participating laboratories (7, 13, 17) differ from the results of LP;
 
 For the 20 g weight, three participating laboratories (2, 3, 8) differ from the results of LP;
 

@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2019-02-17
 issue: 2019/02
 seq: 14
 title: Second OIML-CS Management Committee meeting
-authors: []
+authors:
+- The Netherlands
 lang: en
 section: update
 kind: news
@@ -28,16 +29,17 @@ source_pdf: oiml_bulletin_april_2019.pdf
 series_continuation: false
 ---
 
-NMi, Delft, The Netherlands
+OIML-CS
+
+# Second OIML-CS Management Committee meeting
+
+## Management Committee
+
 19–21 March 2019
 
 ## Introduction
 
 The Second OIML Certification System (OIML-CS) Management Committee Meeting and associated events took place in March 2019 at the new premises of NMi in Delft, Netherlands.
-
-# Second OIML-CS Management Committee meeting
-
-## Management Committee
 
 ## Review Committee
 
@@ -73,11 +75,7 @@ During the meeting, the MC approved a number of applications from OIML Issuing A
 
 The MC agreed that a conformity (certification) mark should not be implemented as the OIML-CS does not include CTT. However, this will be reviewed should a CTT system be implemented in the OIML-CS in the future. The MC also agreed that it would participate in any new amended review/revision process for OIML Recommendations that are of relevance to the OIML-CS.
 
-OIML-CS
-
 Two new Working Groups were established by the MC; one to make proposals relating to the assessment requirements for OIML Issuing Authorities and Test Laboratories and the other to improve promotion and awareness raising.
-
-Delegates attending the OIML-CS Management Committee meeting
 
 ## Euroloop visit
 
@@ -94,3 +92,5 @@ https://www.oiml.org/en/oiml-cs/general-info
 For enquiries regarding the OIML-CS, please contact the OIML-CS Executive Secretary, Paul Dixon (executive.secretary@oiml.org).
 
 ![](../figures/fig-p036-01.png)
+
+Delegates attending the OIML-CS Management Committee meeting

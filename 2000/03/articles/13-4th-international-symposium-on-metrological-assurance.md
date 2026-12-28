@@ -4,7 +4,8 @@ issue: 2000/03
 seq: 13
 title: 4th International Symposium on Metrological Assurance Metrología 2000, La Habana,
   Cuba 28–30 March 2000
-authors: []
+authors:
+- La Habana
 lang: en
 kind: article
 era: digital-pdf
@@ -28,6 +29,12 @@ figures:
 source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
+
+The opening and closing ceremonies were conducted by Jose Luis Rodriguez Garcia, Vice President of the Minister’s Council and Member of the State Council of the Republic of Cuba, Pedro Miret Prieto, Vice President of the Minister’s Council of the Republic of Cuba, Leonel Amador, Vice Minister of Light Industry, Hector Perez Paez, President of the Chamber of the Republic of Cuba, Lionel Enriquez Rodriguez, President of NC and Martín Antúnez Ramírez, Director of Metrology in NC and CIML Member for Cuba.
+
+There were 27 presentations on topics covering a wide range of scientific and legal metrology, such as: La Habana, Cuba
+
+![](../figures/fig-p048-01.png)
 
 - The law of metrology in Cuba
 
@@ -71,10 +78,4 @@ series_continuation: false
 
 - The development of a mobile laboratory Papers were presented by representatives of all of Cuba’s provinces, these having been selected by the “Forum Ramal de Ciencia y Técnica” which took place in February 2000.
 
-It is hoped that some of these papers can be presented in future editions of the OIML Bulletin. K 4th International Symposium on Metrological Assurance Metrología 2000 La Habana, Cuba 28–30 March 2000 The Fourth International Symposium on Metrological Assurance took place at the Palacio de Convenciones de La Habana in Havana, Cuba from 28 to 30 March 2000. These symposia have been organized approximately every three years since 1990. The event was organized by the Cuban National Bureau of Standards (NC) and was attended by 170 participants, representing 14 countries of the Americas, the Caribbean, Europe and Asia, as well as Mrs. G.E.M Annabi (representing the OIML Development Council) and Ian Dunmill (representing the BIML).
-
-The opening and closing ceremonies were conducted by Jose Luis Rodriguez Garcia, Vice President of the Minister’s Council and Member of the State Council of the Republic of Cuba, Pedro Miret Prieto, Vice President of the Minister’s Council of the Republic of Cuba, Leonel Amador, Vice Minister of Light Industry, Hector Perez Paez, President of the Chamber of the Republic of Cuba, Lionel Enriquez Rodriguez, President of NC and Martín Antúnez Ramírez, Director of Metrology in NC and CIML Member for Cuba.
-
-There were 27 presentations on topics covering a wide range of scientific and legal metrology, such as: La Habana, Cuba
-
-![](../figures/fig-p048-01.png)
+It is hoped that some of these papers can be presented in future editions of the OIML Bulletin. K The Fourth International Symposium on Metrological Assurance took place at the Palacio de Convenciones de La Habana in Havana, Cuba from 28 to 30 March 2000. These symposia have been organized approximately every three years since 1990. The event was organized by the Cuban National Bureau of Standards (NC) and was attended by 170 participants, representing 14 countries of the Americas, the Caribbean, Europe and Asia, as well as Mrs. G.E.M Annabi (representing the OIML Development Council) and Ian Dunmill (representing the BIML).

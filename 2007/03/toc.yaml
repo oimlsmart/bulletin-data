@@ -176,7 +176,10 @@ articles:
   pubid: OIML Bulletin 2007-03-11
   slug: outcome-of-the-2004-berlin-forum-on-developing-countries
   title: Outcome of the 2004 Berlin Forum on Developing Countries
-  authors: []
+  authors:
+  - Eberhard Seiler
+  - Oiml Permanent Working Group
+  - on Developing Countries
   lang: en
   section: update
   kind: news
@@ -226,7 +229,8 @@ articles:
   pubid: OIML Bulletin 2007-03-14
   slug: joint-committee-for-guides-in-metrology-jcgm
   title: Joint Committee for Guides in Metrology (JCGM)
-  authors: []
+  authors:
+  - Willem Kool
   lang: en
   section: update
   kind: news
@@ -270,7 +274,11 @@ articles:
   pubid: OIML Bulletin 2007-03-17
   slug: committee-drafts-received-by-the-biml
   title: Committee Drafts received by the BIML
-  authors: []
+  authors:
+  - Islamic Republic of Iran
+  - Seyed Mohammad Mehdi Taghaddoss
+  - New Zealand
+  - Stephen O'Brien
   lang: en
   section: update
   kind: news

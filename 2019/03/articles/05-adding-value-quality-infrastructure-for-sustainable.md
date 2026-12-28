@@ -74,13 +74,11 @@ source_pdf: oiml_bulletin_july_2019.pdf
 series_continuation: false
 ---
 
+## 4 July 2019
+
 The Aid for Trade Global Review 2019 took place from 3–5 July at the WTO under the theme “Supporting economic diversification and empowerment for inclusive, sustainable development through Aid for Trade”.
 
 ![](../figures/fig-p017-01.png)
-
-1) enhancing the capacity quality infrastructure institutors;
-
-2) srengthening private sector capacities to comply with market requirements; and
 
 By addressing the supply-side capacity and traderelated infrastructure constraints of developing, and in particular least developed countries, Aid for Trade helps to advance the 2030 Agenda for Sustainable Development. It also aims to make trade more inclusive, and ensure that its benefits are spread further and wider. The focus in 2019 is on how trade can further contribute to economic diversification and empowerment.
 
@@ -100,13 +98,11 @@ She explained that global trade is increasingly embedded within global value cha
 
 Ms. Monica Rubiolo Head of Trade Promotion, SECO Ms Rubiola provided a background to SECO’s past involvement in the development of QI and explained that today, it is widely recognized that it is important to view QI as a system in order to ensure its sustainability, and not only strengthen the supply side, but also create demand for quality services by raising awareness and providing support to the private sector. This systemic approach to quality infrastructure development is demand-driven and based on market needs.
 
-the private sector could not manage this by itself, and national capacities need to be improved in order to assess compliance of cosmetics ingredients, production processes and final products; the international standard for Good Manufacturing Practices (GMP) of cosmetics – ISO 22716 is essential to meet the mandatory requirements of high-end markets such as Europe, Japan, and the USA.
-
-However, in 2015, only five Colombian companies were certified.
-
 She said that SECO and UNIDO have therefore developed a unique and systemic approach which focuses on providing targeted quality infrastructure services along specific value chains. The approach covers governance, quality infrastructure institutions and services, enterprises, and consumers. It includes: SUSTAINABLE DEVELOPMENT Adding Value: Quality Infrastructure for Sustainable Development Session 62, WTO Aid for Trade Global Review 2019 WTO, Geneva, Switzerland
 
-## 4 July 2019
+1) enhancing the capacity quality infrastructure institutors;
+
+2) srengthening private sector capacities to comply with market requirements; and
 
 3) creating demand for quality.
 
@@ -170,6 +166,10 @@ International cosmetics production and trade are heavily governed by regulations
 
 most cosmetics producers were unaware of the competitive advantage and economic implications provided by conformity to standards and market requirements, and by quality certifications;
 
+the private sector could not manage this by itself, and national capacities need to be improved in order to assess compliance of cosmetics ingredients, production processes and final products; the international standard for Good Manufacturing Practices (GMP) of cosmetics – ISO 22716 is essential to meet the mandatory requirements of high-end markets such as Europe, Japan, and the USA.
+
+However, in 2015, only five Colombian companies were certified.
+
 Enabling cosmetics exports required a holistic intervention stretching from the producers of natural ingredients and cosmetics, through the laboratories and conformity assessment bodies, to the national institutions who secure international recognition from foreign markets.
 
 The “Safe+” project was implemented from 2015–2018 by UNIDO, funded by SECO, the Colombia Productiva programme and the Colombian Ministry of Trade, Industry and Tourism. This project strengthened the technical capacities of Colombia’s key quality infrastructure institutions in the cosmetics value chain, particular the conformity assessment bodies:
@@ -202,8 +202,6 @@ Good Manufacturing Practices certification according to ISO 22716 was granted;
 
 four natural extracts complied with the REACH regulations, involving physiochemical studies, and efficacy and safety tests.
 
-20 Mr Herman Wisse Managing Director Global Sustainable Seafood Initiative (GSSI) Mr Wisse described how sustainability standards foster the supply of sustainable seafood, which was an opportunity to contribute to SDGs and a challenge to make this economically viable.
-
 Mr Sean MacCurtain ISO CASCO Secretary Mr MacCurtain explained the background to how conformity assessment can build trust along value chains, and enable trade from developing countries.
 
 He started by saying that conformity assessment consists of the processes and procedures used to demonstrate conformity to specific requirements by regulatory authorities or clients of a product or service, management system, an organization or personnel.
@@ -217,6 +215,8 @@ The WTO/TBT Agreement also promotes mutual or international recognition of confo
 Therefore, strengthening the capacity of conformity assessment services according to international standards and requirements helps developing countries to ensure consistency worldwide, facilitate mutual recognition or acceptance of conformity assessment results, and build trust and reduce cross-border trade costs.
 
 The ISO CASCO Committee is ready to work with international partners to build internationallyrecognized conformity assessment system for developing countries, to support private sector development, export diversification and economic prosperity, to advance their economic transformation through competitive trade.
+
+20 Mr Herman Wisse Managing Director Global Sustainable Seafood Initiative (GSSI) Mr Wisse described how sustainability standards foster the supply of sustainable seafood, which was an opportunity to contribute to SDGs and a challenge to make this economically viable.
 
 As a sustainable development opportunity in support of the SDGs, seafood creates employment and income in aquaculture and fishing, improves living conditions of fisheries communities, and maintains biodiversity in the oceans.
 

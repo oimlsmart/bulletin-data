@@ -48,15 +48,15 @@ Mr. Bryden felt that to achieve the optimal oversight process in order to reconc
 
 He welcomed participants to the Workshop, which he hoped would lead to a shared understanding of the Standards and guidance needs to be addressed, and to possible future ISO activities in relation to market surveillance.
 
-possible future ISO publications on good market surveillance practice;
-
 Olivier Peyrat, ISO/CASCO Chair, noted in his opening remarks that the regulatory framework of each country is adapted to the potential risk for consumers and users. As a consequence, the intensity of market surveillance efforts can vary along the supply chain, making overseeing the conformity assessment process more or less severe.
 
 From a conformity assessment point of view, he stressed that it is important to address the variations in requirements amongst regulatory frameworks as well as in business-to-business and business-to-consumer situations. Indeed, the expectations of consumers are different to those of retailers or manufacturers.
 
 He added that the Workshop represented a good opportunity for ISO to bring together all the stakeholders to discuss this important topic. Sean Mac Curtain, ISO/CASCO Secretary, summed up these introductions with some concluding remarks. The ISO/CASCO Workshop on Market Surveillance was attended by more than 110 participants; participation was facilitated by the fact that it was held the day before the CASCO plenary meeting, and this significant number of attendees demonstrated that market surveillance is a topical subject.
 
-The workshop was organized into three sessions which addressed respectively: regulators/ governmental bodies, conformity assessment activities and lastly consumers and industry. The sectors and stakeholders represented by the panelists were very diverse (regulators, regional and international organizations, industry sector organizations, consumer organizations, federations of accreditation and certification bodies). LIAISON ACTIVITIES 24th CASCO Plenary Meeting 29–31 October 2008 Geneva, Switzerland RÉGINE GAUCHER (BIML) Project Leader / OIML Liaison Officer with CASCO With the assistance of Sean Mac Curtain and Stefan Marinkovic (ISO/CASCO)
+The workshop was organized into three sessions which addressed respectively: regulators/ governmental bodies, conformity assessment activities and lastly consumers and industry. The sectors and stakeholders represented by the panelists were very diverse (regulators, regional and international organizations, industry sector organizations, consumer organizations, federations of accreditation and certification bodies). With the assistance of Sean Mac Curtain and Stefan Marinkovic (ISO/CASCO)
+
+identify good market surveillance practices at the national level;
 
 raise awareness and capacity to use the CASCO toolbox in market surveillance activities;
 
@@ -86,6 +86,8 @@ and fruitful round table discussions. Each session was followed by an open discu
 
 how to facilitate rapid sharing of information on market surveillance;
 
+possible future ISO publications on good market surveillance practice;
+
 market surveillance in the area of services;
 
 promotion of existing ISO Standards.
@@ -93,5 +95,3 @@ promotion of existing ISO Standards.
 * More details available on the dedicated Webpage:
 
 http://www.iso.org/iso/livelinkgetfile?llNodeId=189388&llVolId=-2000 The aims of the workshop were to:
-
-identify good market surveillance practices at the national level;

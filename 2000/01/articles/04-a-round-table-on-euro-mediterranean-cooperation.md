@@ -140,8 +140,6 @@ source_pdf: oiml_bulletin_jan_2000.pdf
 series_continuation: false
 ---
 
-A Round Table on Euro-Mediterranean Cooperation
-
 Mr. President of CIML, Mr. Director of BIML, Representatives of OIML Member States, Honorable guests, Ladies and Gentlemen, Allow me first of all to express my pride and happiness in delivering the inaugural speech at this, the 34th CIML meeting, that is this year being held in Tunis. I would like to take this opportunity to express my gratitude to the OIML for having chosen Tunisia to host its meeting.
 
 My thanks equally go to the organizers of this meeting, which undoubtedly constitutes an appropriate opportunity for all those concerned with legal metrology to study issues related to this matter due to their importance for consumers and enterprises alike.
@@ -158,7 +156,7 @@ In addition to clarifying prerequisites of manufacturing, repairing and marketin
 
 In addition to all this a consultative body, the National Council of Legal Metrology, has been set up. It comprises representatives of all the ministries concerned with measuring activities. Its tasks consist essentially in encouraging research in and the promotion of legal metrology, the development of training, a better dissemination of information and encouraging cooperation and the exchange of expertise between national and international organizations.
 
-We have equally consolidated the legal metrology departments by providing them with competent staff, and have set up an integrated training program in addition to creating a technical branch at the National Institute of Applied Sciences and Technology to train technicians in metrology. The first group of students has graduated this year and they will undoubtedly contribute to the success of Welcome Speech by Mr. Mondher Zenaïdi Tunisian Minister of Commerce Tunis 99
+We have equally consolidated the legal metrology departments by providing them with competent staff, and have set up an integrated training program in addition to creating a technical branch at the National Institute of Applied Sciences and Technology to train technicians in metrology. The first group of students has graduated this year and they will undoubtedly contribute to the success of Tunis 99
 
 ![](../figures/fig-p013-01.png)
 
@@ -173,6 +171,10 @@ My warm thanks go to all of you and may your meeting be crowned with success.
 I equally wish all the participants a pleasant and agreeable stay in our country. Thank you for your attention. K Mrs. Annabi and Mr. Faber welcome Mr. Mondher Zenaïdi, Tunisian Minister of Commerce
 
 ![](../figures/fig-p014-01.png)
+
+Thank you for your attention. K
+
+![](../figures/fig-p016-01.png)
 
 Mr. Minister of Commerce, Ladies and Gentlemen, Dear Colleagues, I t is my great pleasure to welcome you to this the 34th Meeting of the International Committee of Legal Metrology and I would like to immediately express my sincere thanks to all those who, here in Tunis, have played a role in the preparations for this Meeting. I am sure that their efforts will be fully recognized and that, at the end of the week, it will be my duty and pleasure to express the deep appreciation of the OIML community for such successful arrangements.
 
@@ -234,9 +236,7 @@ Juntilla has left her legal metrology functions but we have not yet received any
 
 Ladies and Gentlemen, I would like to reiterate my thanks to our Tunisian hosts and to congratulate them for the excellent preparations for our meetings. I also would like to express my wish to all participants that, thanks to their active contribution, this CIML Meeting will be as fruitful as possible for the future of the OIML.
 
-Thank you for your attention. K
-
-![](../figures/fig-p016-01.png)
+A Round Table on Euro-Mediterranean Cooperation
 
 ARound Table on Euro-Mediterranean Cooperation in Legal Metrology was held in Tunisia on Monday 4th October 1999 in conjunction with the OIML Development Council and 34th CIML Meetings. The Round Table was chaired by Mr. Jean-François Magana (France) and Mrs. Ghaïet-El-Mouna Annabi (Tunisia).
 
@@ -276,15 +276,27 @@ The Douai Higher School of Metrology used to train engineers specializing in leg
 
 In concluding the day’s Round Table discussions, Mr. Magana drew up a series of resolutions (see below).
 
-Meeting of Representatives of Regional Legal Metrology Organizations: Tunis, 5 October 1999 Dr. Bennett, Chair of WELMEC, took the opportunity of the Tunis meetings to organize a meeting of representatives of eight RLMO’s: the Conveners of the Euro-Mediterranean Cooperation, SADCMEL, WELMEC, APLMF, IOLMF, SIM, COOMET and COLAMEL attended. It was concluded that in addition to the worldwide role of the OIML, coordination between RLMO’s based on mutual information and sharing of certain resources is definitely of value; further collaboration should therefore be initiated. Dr. Bennett agreed to arrange a further meeting in London in October 2000 to discuss these important issues in more depth. K The participants in the Euro-Mediterranean Legal Metrology Cooperation: 1 Draw the CIML’s attention to the necessity to rapidly revise International Document D 1 Law on Metrology, taking into account both the nature of each country’s administrative set-up and also the use of quality tools such as accreditation and certification of quality systems. 2 Draw the CIML’s attention to the need to update documents related to the means that legal metrology services should have at their disposal. 3 Thank Mr. Wallerus (Germany) and Mr. Boudissa (Algeria) for volunteering to study together the terms of reference and the work program of a working group on training, which would be set up at the next Cooperation meeting. 4 Thank Mr. Laamoumri (Morocco) and Mr. Birdseye (UK) for volunteering to study together questions raised by recognition of pattern approval, especially for countries that do not have an extensive range of approval means, and to present their conclusions, in time for the next Cooperation meeting.
-
 5 Thank Mrs. Dori (Israel) and Mr. Ben Hassine (Tunisia) for volunteering to study, put forward ideas for an action plan and suggest a work program for evaluating needs in technical assistance, in time for the next Cooperation meeting. 6 Thank Mr. Magana (France) for volunteering to study, together with Mrs. Annabi (Tunisia), actions that could be tabled at the next Cooperation meeting on the subject of mutual information.
 
+On the subject of facilitating and improving the work of CIML Members, of the Presidential Council and of the BIML, not forgetting OIML cooperation with RLMO’s, Mr. Issaev felt that the CIML Members’ Guide was a priority and asked whether it could be republished before the deadline that had previously been set of July 2000. Mr. Athané replied that a draft revision had already been drawn up and that he was waiting until the deadline for comments from Presidential Council Members before taking further action: up to now he had only received one written response; he therefore requested Presidential Council members to accelerate their consideration of this document.
+
+Mr. Klenovsky´ (Czech Republic) felt that maybe the OIML web site could serve to reduce the BIML’s work load by rendering communication more efficient. Mr.
+
+Athané replied that this subject would be dealt with in
+
 7 Ask Mrs. Annabi and Mr. Magana to express the wish to those countries that had been unable to attend this meeting that they become involved in Cooperation activities, and send them information relating to the results of this meeting. 8 Ask Mrs. Annabi to ensure that liaisons are created between this Cooperation and other regional cooperations, notably with MENAMET, with a view to jointly resolving problems of traceability. 9 Ask Mrs. Annabi and Mr. Magana to continue to make contacts with development aid organizations (European Commission, African Development Bank, Islamic Development Bank, etc.) with a view to their participation in the next meeting. 10 Agree to organize the next meeting of this Cooperation in conjunction with the OIML 2000 Conference. K
+
+## Meeting of Representatives of Regional Legal Metrology Organizations: Tunis, 5 October 1999
+
+Dr. Bennett, Chair of WELMEC, took the opportunity of the Tunis meetings to organize a meeting of representatives of eight RLMO’s: the Conveners of the Euro-Mediterranean Cooperation, SADCMEL, WELMEC, APLMF, IOLMF, SIM, COOMET and COLAMEL attended. It was concluded that in addition to the worldwide role of the OIML, coordination between RLMO’s based on mutual information and sharing of certain resources is definitely of value; further collaboration should therefore be initiated. Dr. Bennett agreed to arrange a further meeting in London in October 2000 to discuss these important issues in more depth. K The participants in the Euro-Mediterranean Legal Metrology Cooperation: 1 Draw the CIML’s attention to the necessity to rapidly revise International Document D 1 Law on Metrology, taking into account both the nature of each country’s administrative set-up and also the use of quality tools such as accreditation and certification of quality systems. 2 Draw the CIML’s attention to the need to update documents related to the means that legal metrology services should have at their disposal. 3 Thank Mr. Wallerus (Germany) and Mr. Boudissa (Algeria) for volunteering to study together the terms of reference and the work program of a working group on training, which would be set up at the next Cooperation meeting. 4 Thank Mr. Laamoumri (Morocco) and Mr. Birdseye (UK) for volunteering to study together questions raised by recognition of pattern approval, especially for countries that do not have an extensive range of approval means, and to present their conclusions, in time for the next Cooperation meeting.
+
+A OIML Development Council Meeting B Tuesday, 5 October 1999 Tunis 99
 
 The OIML Development Council meeting was opened by Mrs. Ghaïet-El-Mouna Annabi, who had been elected as its Chairperson in 1998 in Seoul. A record thirty-five countries attended the meeting plus five OIML Corresponding Members who attended as Observers, together with six legal metrology organizations, a delegation from the Palestinian Authority and four BIML staff members. This was also the first time that the Development Council meeting was held over one full day.
 
 Since the 1998 Development Council meeting in Seoul, of which the Minutes were published and distributed and a report included in the January 1999 OIML Bulletin, a number of contacts have been made or maintained with international organizations, regional legal metrology bodies and developing countries; OIML representatives participated in meetings of UN/ECE, ISO DEVCO and the WTO TBT Committee and a number of other contacts have additionally been made. In Mrs. Annabi’s letter of December 1998, it had been proposed that a strategy group be created to guide Development Council activities, but this strategy group will not be implemented as in fact the Presidential Council itself is the global OIML strategy group. However, the Chairperson of the Development Council is now a Member of the Presidential Council which will ensure that the cause of developing countries is taken into account at this level.
+
+## 8 Development Council
 
 Amongst the key issues discussed during this meeting it was generally felt that developing countries’ training and financing means were the first issues that should be looked into by the reconstituted Development Council. Also, the application of the OIML Certificate System to developing countries was a priority and it was agreed that as many workshops as possible should be held in developing countries and financial assistance obtained so that delegates from these countries might attend meetings, training sessions and seminars. To this end, cooperation with international funding organizations such as UNIDO, the World Bank, the International Monetary Fund and development banks was of prime importance to ensure that the proposed financing might be accomplished. Raising the profile of legal metrology in industrialized countries is also important in providing development aid to less developed countries.
 
@@ -295,6 +307,20 @@ On the subject of Development Council Working Groups, it was reported that only 
 It was decided that WG 2, which is concerned with OIML cooperation with other organizations and information exchange between international, regional and national organizations on various subjects, would be discontinued. The Russian-managed WG 3 on information and documentation was currently inactive due to Russia’s workload on other matters. Prof. Kochsiek therefore proposed to redefine the various working group structures and goals; the conclusions are summarized in Resolutions 2–5 below.
 
 Under Item 3 reports were given by representatives of Regional Legal Metrology Organizations: APLMF, COOMET, SADCMEL, WELMEC, COLAMEL, SIM and IOLMF.
+
+Under Item 3 Financial matters, the auditor’s report for 1998 was adopted without comment, and Mr. Athané informed participants under Item 3.2, Examination of the financial situation for 1999, that there were no changes in the budget estimations although he noted that Member State contributions are on average now being paid later than they were last year. He recognized that some countries and regions have had certain economic problems over the past few months, but had received confirmation from many of these countries that their contributions would be paid by the end of 1999. The full accounts, together with the 1999 financial table, will be sent out by the beginning of 2000 with relevant explanations. Under Item 3.3, Budget for the year 2000, a document was distributed to Delegates, and this subject gave rise to a number of comments. Certain countries felt that the year 2000 contributions should remain fixed in view of certain national budgetary restrictions. Mr. Faber replied that even if the inflation rate in France was currently very low, we do still have a
+
+![](../figures/fig-p022-01.png)
+
+![](../figures/fig-p022-02.png)
+
+![](../figures/fig-p022-03.png)
+
+Tunis 99 budget to balance. The Organization is facing a future in which it must deal with a number of new work project proposals, an increasing workload and maybe even extra unforeseen costs. The safest way, he felt, to deal with the 2000 budget, was therefore to follow it as it had previously been proposed. He added that if we accept to reduce the 2000 budget and adopt a 0 % increase, the start-off point for budgetary discussions during the Eleventh Conference would be lower, rendering any increase in the budget more difficult to accept.
+
+It was also pointed out that the Bureau and the Organization as a whole does need a strong commitment from governments in order to successfully continue its activities; this includes paying annual contributions. Mr. Magana pointed out that maintaining the budget at a zero growth rate would not necessarily allow for any degree of freedom in taking on additional projects, and the BIML was already hard-pushed to accomplish the actions it had already set out to achieve. Mr. Issaev (Russian Federation) supported the Conference proposal but recommended taking into account the needs of developing countries, who may experience certain difficulties in paying. However, the OIML Convention does not provide for setting two parallel base contributory share calculation procedures, i.e. one for developing countries and one for industrialized countries. The calculation basis for all Member States must be the same. As a conclusion to these discussions, and following a formal vote, the budget was maintained as fixed by the Tenth Conference.
+
+Discussions were held under Item 4 CIML Presidency and Item 5 Director of the Bureau; the decisions taken by the Committee have been communicated to OIML Member States. A Selection Committee was formed to manage the recruitment of the new Director.
 
 Concerning Item 4, the proposals for the 2000–2001 Work Program, the following subjects were deemed as being priority issues:
 
@@ -310,11 +336,11 @@ between the Development Council and the BIML or the possible establishment of fu
 
 metrology: this could be organized by the BIML in conjunction with the revision of Document D 1, possibly by the summer of 2000;
 
-A OIML Development Council Meeting B Tuesday, 5 October 1999 Tunis 99
-
 Tunis 99 4 Validation of training courses, videos and other training material could be checked, for example by the BIML, to ensure that such tools are in line with current OIML requirements and Recommendations. A subject brought up at the 1998 Seoul Meeting was also reiterated, i.e. the drawing up of a list of technical experts who would be able to provide technical assistance notably to developing countries. The final item discussed concerning the forthcoming year’s work program was the possibility of opening a Development Council web site: a proposal was made by Mrs. Annabi to incorporate a sub-site specifically relevant to the Development Council within the existing OIML site. The BIML will work on this project in conjunction with Mrs. Annabi. To conclude the meeting, a number of resolutions were drawn up and adopted; these are listed below:
 
-Resolutions of the OIML Development Council Meeting The OIML Development Council:
+## Resolutions of the
+
+OIML Development Council Meeting The OIML Development Council:
 
 1 took note of a report presented by its Chairperson and by the BIML concerning reactions of Council Members to a letter from Mrs. Annabi and to an inquiry made by the BIML, and requested the BIML to use these reactions in the final drafting of the Council work program for 2000–2001;
 
@@ -344,9 +370,17 @@ decided to hold its next meeting in October 2000 in connection with the Eleventh
 
 requested its Chairperson and the BIML to introduce an item relating to funding on the agenda of future Council meetings. K
 
-Agenda - 34th CIML Meeting Opening addresses – Roll-call - Quorum – Approval of the agenda
+## Agenda - 34th CIML Meeting
+
+Opening addresses – Roll-call - Quorum – Approval of the agenda
 
 ## 1 Approval of the minutes of the 33rd CIML Meeting
+
+The minutes of the 33rd CIML Meeting were approved without comment (Item 1), and under Item 2 Member States and Corresponding Members Mr. Athané informed Delegates that since the last CIML Meeting, no new Member State had joined the Organization; however, three countries were considering changing their status from Corresponding Member to full Member State and one new country (Uzbekistan) was interested in joining the OIML.
+
+Two Corresponding Members had been readmitted during the year. Two or three countries were currently experiencing difficulty in paying their annual contributions, however no action needed to be taken yet; additionally, the situation of countries in a lower contributory class will be examined during the Eleventh Conference in the year 2000.
+
+Concerning Item 2.3 Implementation of the decision made by the Committee at its 33rd Meeting concerning increased participation of Corresponding Members in certain OIML activities the Committee had taken two decisions concerning Corresponding Members: firstly, they would be admitted as observers at CIML Meetings. Five Corresponding Members were indeed present at this 34th Meeting; other Corresponding Members were Delegates attending the 34th CIML Meeting at the Abou Nawas Hotel, Tunis unfortunately experiencing budgetary problems, and it was clear that the OIML can not finance their trips. It was confirmed that all OIML Corresponding Members will be invited to the Eleventh Conference. Secondly, in 1998, OIML Corresponding Members had been invited to participate in the technical work of OIML TC’s and SC’s. Indeed, over the last year, a small number of Corresponding Members did participate in two or three such meetings, notably in the TC 3 meeting held in Paris last June. This gradual increase in participation of Corresponding Members renders the management of increased participation easier.
 
 ## 2 Member States and Corresponding Members
 
@@ -370,9 +404,21 @@ Agenda - 34th CIML Meeting Opening addresses – Roll-call - Quorum – Approval
 
 6 OIML Long-term policy: implementation of the decisions made by the Committee at its 33rd Meeting concerning the output of the Braunschweig International Seminar and of the Birkeland Report
 
-## 7 Report on the activities of the Presidential Council
+A paper was distributed which had been drawn up by the BIML and endorsed by the CIML Presidium concerning Item 6, OIML Long-term policy, and the implementation of the decisions made by the Committee at its 33rd Meeting concerning the output of the Braunschweig International Seminar and of the Birkeland Report.
 
-## 8 Development Council
+Mr. Faber commented that the drawing up of this document was a big step forward for the Organization and it was encouraging to see that its future strategy had been so well identified. He opened the floor to questions and suggestions.
+
+Concerning the first section of this Report, on improving and accelerating the technical activity of OIML TC’s and SC’s and increasing the participation of OIML Members, Mr. Athané pointed out that this should not exclude developing countries; on the contrary, these countries should be encouraged to actively participate in technical activities in the future. Mr. Birch found the document very informative and agreed that the scope of legal metrology should be expanded.
+
+Under point B of the Report, Developing procedures for mutual recognition or equivalents agreements, Sam Chappell (USA) informed participants that a document was being developed on manufacturers’ declarations of conformity of instruments to initial verification requirements of an instrument if a quality system is in place. Seton Bennett (UK) added that there should perhaps be a reference to IAF as well as to ILAC when discussing aspects of legal metrology laboratory accreditation. Mr. Vaucher (Switzerland) agreed that mutual recognition of results and procedures is a very important issue in this chapter of the Report and mentioned the mutual recognition agreement that was due to be signed in Paris at the CGPM in the week following this CIML Meeting.
+
+Under the subject of developing an OIML system for marking prepacked products that meet OIML requirements, an area that concerned the Presidential Council and OIML TC 6, Mr. Faber stressed the importance of this field, a comment that was reiterated by Mr. Gögge (Germany), who thanked the BIML for including this Item, which he and Mr. Birch (Australia) had suggested at the Seoul CIML Meeting.
+
+Mr. Kildal (Norway) reminded Delegates of the EU Directive on prepacked products; he felt that maybe OIML work in this area would be superfluous as EU Directives are in fact legally binding. Sam Chappell replied that a working group meeting was being held on this subject and he would report back to the Committee on the outcome.
+
+Under point C dealing with the importance of legal metrology and identifying the bases of legal metrology amongst other aspects of metrology and related activities, Mr. Birch drew Delegates’ attention to the degree of urgency that should be allocated to reviewing OIML D 1 Law on Metrology and related publications. This comment was brought up on a number of occasions during the week’s meetings and will be treated as a priority by the BIML.
+
+## 7 Report on the activities of the Presidential Council
 
 ### 8.1 Report on the Development Council meeting of October 5, 1999
 
@@ -435,43 +481,3 @@ Agenda - 34th CIML Meeting Opening addresses – Roll-call - Quorum – Approval
 Closure Tunis 99
 
 Tunis 99 A 34th Meeting of the International Committee of Legal Metrology B Wednesday, 6 – Friday, 8 October 1999 34 The CIML held its 34th Meeting at the Abou Nawas Hotel, Tunis, from Wednesday 6th through Friday 8th October 1999. 45 OIML Member States attended (with an additional three who were represented), together with five OIML Corresponding Members, seven institutions in liaison with the OIML, the CIML Immediate Past President and four BIML staff members including its Director.
-
-The minutes of the 33rd CIML Meeting were approved without comment (Item 1), and under Item 2 Member States and Corresponding Members Mr. Athané informed Delegates that since the last CIML Meeting, no new Member State had joined the Organization; however, three countries were considering changing their status from Corresponding Member to full Member State and one new country (Uzbekistan) was interested in joining the OIML.
-
-Two Corresponding Members had been readmitted during the year. Two or three countries were currently experiencing difficulty in paying their annual contributions, however no action needed to be taken yet; additionally, the situation of countries in a lower contributory class will be examined during the Eleventh Conference in the year 2000.
-
-Concerning Item 2.3 Implementation of the decision made by the Committee at its 33rd Meeting concerning increased participation of Corresponding Members in certain OIML activities the Committee had taken two decisions concerning Corresponding Members: firstly, they would be admitted as observers at CIML Meetings. Five Corresponding Members were indeed present at this 34th Meeting; other Corresponding Members were Delegates attending the 34th CIML Meeting at the Abou Nawas Hotel, Tunis unfortunately experiencing budgetary problems, and it was clear that the OIML can not finance their trips. It was confirmed that all OIML Corresponding Members will be invited to the Eleventh Conference. Secondly, in 1998, OIML Corresponding Members had been invited to participate in the technical work of OIML TC’s and SC’s. Indeed, over the last year, a small number of Corresponding Members did participate in two or three such meetings, notably in the TC 3 meeting held in Paris last June. This gradual increase in participation of Corresponding Members renders the management of increased participation easier.
-
-Under Item 3 Financial matters, the auditor’s report for 1998 was adopted without comment, and Mr. Athané informed participants under Item 3.2, Examination of the financial situation for 1999, that there were no changes in the budget estimations although he noted that Member State contributions are on average now being paid later than they were last year. He recognized that some countries and regions have had certain economic problems over the past few months, but had received confirmation from many of these countries that their contributions would be paid by the end of 1999. The full accounts, together with the 1999 financial table, will be sent out by the beginning of 2000 with relevant explanations. Under Item 3.3, Budget for the year 2000, a document was distributed to Delegates, and this subject gave rise to a number of comments. Certain countries felt that the year 2000 contributions should remain fixed in view of certain national budgetary restrictions. Mr. Faber replied that even if the inflation rate in France was currently very low, we do still have a
-
-![](../figures/fig-p022-01.png)
-
-![](../figures/fig-p022-02.png)
-
-![](../figures/fig-p022-03.png)
-
-Tunis 99 budget to balance. The Organization is facing a future in which it must deal with a number of new work project proposals, an increasing workload and maybe even extra unforeseen costs. The safest way, he felt, to deal with the 2000 budget, was therefore to follow it as it had previously been proposed. He added that if we accept to reduce the 2000 budget and adopt a 0 % increase, the start-off point for budgetary discussions during the Eleventh Conference would be lower, rendering any increase in the budget more difficult to accept.
-
-It was also pointed out that the Bureau and the Organization as a whole does need a strong commitment from governments in order to successfully continue its activities; this includes paying annual contributions. Mr. Magana pointed out that maintaining the budget at a zero growth rate would not necessarily allow for any degree of freedom in taking on additional projects, and the BIML was already hard-pushed to accomplish the actions it had already set out to achieve. Mr. Issaev (Russian Federation) supported the Conference proposal but recommended taking into account the needs of developing countries, who may experience certain difficulties in paying. However, the OIML Convention does not provide for setting two parallel base contributory share calculation procedures, i.e. one for developing countries and one for industrialized countries. The calculation basis for all Member States must be the same. As a conclusion to these discussions, and following a formal vote, the budget was maintained as fixed by the Tenth Conference.
-
-Discussions were held under Item 4 CIML Presidency and Item 5 Director of the Bureau; the decisions taken by the Committee have been communicated to OIML Member States. A Selection Committee was formed to manage the recruitment of the new Director.
-
-A paper was distributed which had been drawn up by the BIML and endorsed by the CIML Presidium concerning Item 6, OIML Long-term policy, and the implementation of the decisions made by the Committee at its 33rd Meeting concerning the output of the Braunschweig International Seminar and of the Birkeland Report.
-
-Mr. Faber commented that the drawing up of this document was a big step forward for the Organization and it was encouraging to see that its future strategy had been so well identified. He opened the floor to questions and suggestions.
-
-Concerning the first section of this Report, on improving and accelerating the technical activity of OIML TC’s and SC’s and increasing the participation of OIML Members, Mr. Athané pointed out that this should not exclude developing countries; on the contrary, these countries should be encouraged to actively participate in technical activities in the future. Mr. Birch found the document very informative and agreed that the scope of legal metrology should be expanded.
-
-Under point B of the Report, Developing procedures for mutual recognition or equivalents agreements, Sam Chappell (USA) informed participants that a document was being developed on manufacturers’ declarations of conformity of instruments to initial verification requirements of an instrument if a quality system is in place. Seton Bennett (UK) added that there should perhaps be a reference to IAF as well as to ILAC when discussing aspects of legal metrology laboratory accreditation. Mr. Vaucher (Switzerland) agreed that mutual recognition of results and procedures is a very important issue in this chapter of the Report and mentioned the mutual recognition agreement that was due to be signed in Paris at the CGPM in the week following this CIML Meeting.
-
-Under the subject of developing an OIML system for marking prepacked products that meet OIML requirements, an area that concerned the Presidential Council and OIML TC 6, Mr. Faber stressed the importance of this field, a comment that was reiterated by Mr. Gögge (Germany), who thanked the BIML for including this Item, which he and Mr. Birch (Australia) had suggested at the Seoul CIML Meeting.
-
-Mr. Kildal (Norway) reminded Delegates of the EU Directive on prepacked products; he felt that maybe OIML work in this area would be superfluous as EU Directives are in fact legally binding. Sam Chappell replied that a working group meeting was being held on this subject and he would report back to the Committee on the outcome.
-
-Under point C dealing with the importance of legal metrology and identifying the bases of legal metrology amongst other aspects of metrology and related activities, Mr. Birch drew Delegates’ attention to the degree of urgency that should be allocated to reviewing OIML D 1 Law on Metrology and related publications. This comment was brought up on a number of occasions during the week’s meetings and will be treated as a priority by the BIML.
-
-On the subject of facilitating and improving the work of CIML Members, of the Presidential Council and of the BIML, not forgetting OIML cooperation with RLMO’s, Mr. Issaev felt that the CIML Members’ Guide was a priority and asked whether it could be republished before the deadline that had previously been set of July 2000. Mr. Athané replied that a draft revision had already been drawn up and that he was waiting until the deadline for comments from Presidential Council Members before taking further action: up to now he had only received one written response; he therefore requested Presidential Council members to accelerate their consideration of this document.
-
-Mr. Klenovsky´ (Czech Republic) felt that maybe the OIML web site could serve to reduce the BIML’s work load by rendering communication more efficient. Mr.
-
-Athané replied that this subject would be dealt with in

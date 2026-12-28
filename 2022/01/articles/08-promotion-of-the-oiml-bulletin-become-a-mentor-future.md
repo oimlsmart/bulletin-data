@@ -68,7 +68,7 @@ The Seventh OIML-CS Management Committee Meeting will be held as an online meeti
 
 The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/oiml-issuing-authorities
 
-Updated: 2022-01-19
+## Updated: 2022-01-19
 
 |  |  | R21:2007 | R46:2012 | R49:2006 | R49:2013 | R50:2014 | R51:2006 | R60:2000 | R60:2017 | R61:2004 | R61:2017 | R75:2002 | R76:1992 | R76:2006 | R85:2008 | R99:2008 | R106:2011 | R107:2007 | R117:1995 | R117:2007 | R117:2019 | R126:1998 | R129:2000 | R134:2006 | R137:2012 | R139:2014 | R139:2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

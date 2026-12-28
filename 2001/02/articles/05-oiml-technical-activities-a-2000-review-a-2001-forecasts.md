@@ -28,9 +28,7 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-OIML technical activities A 2000 Review A 2001 Forecasts Activités techniques de l’OIML A Rapport 2000 A Prévisions 2001 WD Working draft (Preparatory stage) Projet de travail (Stade de préparation) CD Committee draft (Committee stage) Projet de comité (Stade de comité) DR/DD/DV Draft Recommendation/Document/Vocabulary (Approval stage) Projet de Recommandation/Document/Vocabulaire (Stade d’approbation) Vote CIML postal vote on the draft Vote postal CIML sur le projet Approval Approval or submission to CIML/Conference for approval Approbation ou présentation pour approbation par CIML/Conférence R/D/V International Recommendation/Document/Vocabulary (Publication stage) For availability: see list of publications Recommandation/Document/Vocabulaire International (Stade de publication) Pour disponibilité: voir liste des publications Postponed Development of project suspended pending completion of relevant document by other international organization(s) Développement du projet suspendu en attendant l’achèvement d’un document correspondant par une (d’)autre(s) organisation(s) internationale(s) KEY TO ABBREVIATIONS USED Les informations données en pages 34–40 sont basées sur les rapports annuels de 2000, fournis par les secrétariats OIML. Les thèmes de travail sont donnés pour chaque comité technique ou sous-comité actif qui a produit et/ou distribué un WD ou un CD pendant 2000, avec l’état d’avancement à la fin de 2000 et les prévisions pour 2001, si approprié.
-
-- Expression of uncertainty in measurement WD 1 CD in legal metrology applications
+OIML TECHNICAL ACTIVITIES 2000 2001 TC 4 Measurement standards and calibration and verification devices
 
 The information given on pages 34–40 is based on 2000 annual reports submitted by OIML secretariats.
 
@@ -38,7 +36,7 @@ Work projects are listed for each active technical committee and subcommittee th
 
 ![](../figures/fig-p029-01.png)
 
-OIML TECHNICAL ACTIVITIES 2000 2001 TC 1 Terminology
+A 2000 Review A 2001 Forecasts Activités techniques de l’OIML A Rapport 2000 A Prévisions 2001 WD Working draft (Preparatory stage) Projet de travail (Stade de préparation) CD Committee draft (Committee stage) Projet de comité (Stade de comité) DR/DD/DV Draft Recommendation/Document/Vocabulary (Approval stage) Projet de Recommandation/Document/Vocabulaire (Stade d’approbation) Vote CIML postal vote on the draft Vote postal CIML sur le projet Approval Approval or submission to CIML/Conference for approval Approbation ou présentation pour approbation par CIML/Conférence R/D/V International Recommendation/Document/Vocabulary (Publication stage) For availability: see list of publications Recommandation/Document/Vocabulaire International (Stade de publication) Pour disponibilité: voir liste des publications Postponed Development of project suspended pending completion of relevant document by other international organization(s) Développement du projet suspendu en attendant l’achèvement d’un document correspondant par une (d’)autre(s) organisation(s) internationale(s) KEY TO ABBREVIATIONS USED Les informations données en pages 34–40 sont basées sur les rapports annuels de 2000, fournis par les secrétariats OIML. Les thèmes de travail sont donnés pour chaque comité technique ou sous-comité actif qui a produit et/ou distribué un WD ou un CD pendant 2000, avec l’état d’avancement à la fin de 2000 et les prévisions pour 2001, si approprié.
 
 - Revision V 1: International Vocabulary of Terms in Legal Metrology (VIML) V - TC 2 Units of measurement
 
@@ -56,13 +54,29 @@ OIML TECHNICAL ACTIVITIES 2000 2001 TC 1 Terminology
 
 - Mutual acceptance agreement on OIML pattern evaluations 7 CD DD
 
+- Expression of uncertainty in measurement WD 1 CD in legal metrology applications
+
+- OIML Certificate System for Measuring Instruments 1 CD 2 CD/DD
+
+- Interpretation document for application of ISO DIS 17025 WD 1 CD in the assessment of laboratories performing pattern evaluation tests
+
 - Interpretation document for application of ISO/IEC Guide 65 WD 1 CD in the assessment of legal metrology certification bodies
 
 - Peer review for assessing the competence of legal metrology WD 1 CD testing laboratories and certifying bodies for pattern evaluation
 
 - Checklists for issuing authorities and testing laboratories - 1 CD carrying out OIML type evaluations
 
-OIML TECHNICAL ACTIVITIES 2000 2001 TC 4 Measurement standards and calibration and verification devices
+## OIML TECHNICAL ACTIVITIES
+
+2000 2001 TC 1 Terminology
+
+OIML TECHNICAL ACTIVITIES 2000 2001 TC 16/SC 1 Air pollution
+
+OIML TECHNICAL ACTIVITIES 2000 2001 TC 18/SC 1 Blood pressure instruments
+
+- Revision R 16: Manometers for instruments for measuring blood DR Approval pressure (sphygmomanometers) (including Test report format) Note: 2 draft Recommendations developed:
+
+R 16-1: Noninvasive mechanical sphygmomanometers R 16-2: Noninvasive automated sphygmomanometers TC 18/SC 4 Bio-electrical measurements
 
 - Revision D 5: Principles for establishment of hierarchy systems for measuring instruments 1 CD 2 CD
 
@@ -90,11 +104,13 @@ R 29: Capacity serving measures;
 
 R 45: Casks and barrels; and R 96: Measuring container bottles E
 
-- Metering systems for gaseous fuel 2 CD 3 CD/DR
+## 2000
 
-2000 2001 TC 8/SC 2 Static mass measurement
+2001 TC 8/SC 2 Static mass measurement
 
 - Annex to R 125: Test report format for evaluation of mass measuring systems for liquids in tanks - WD TC 8/SC 3 Dynamic volume measurement (liquids other than water)
+
+- Annex to R 90: Test report format for the evaluation of 2 CD 3 CD/DR recording electrocardiographs TC 18/SC 5 Measuring instruments for medical laboratories
 
 - Revision R 118: Testing procedures and test report format for pattern 1 CD 2 CD evaluation of fuel dispensers for motor vehicles
 
@@ -109,6 +125,10 @@ R 45: Casks and barrels; and R 96: Measuring container bottles E
 - R 49-3: Test report format WD 1 CD TC 8/SC 6 Measurement of cryogenic liquids
 
 - Annex D to R 81: Test report format R R (Publishing delayed) TC 8/SC 7 Gas metering
+
+- Metering systems for gaseous fuel 2 CD 3 CD/DR
+
+- Compressed gaseous fuel measuring systems for vehicles 2 CD 3 CD/DR TC 8/SC 8 Gas meters
 
 - Combined revision of R 6, R 31 and R 32 - WD TC 9 Instruments for measuring mass and density
 
@@ -136,17 +156,17 @@ R 45: Casks and barrels; and R 96: Measuring container bottles E
 
 - Pressure transducers with uniform output signal 2 CD 3 CD TC 10/SC 2 Pressure gauges with elastic sensing elements
 
-- Force measuring systems of material testing machines (R 65) R - (Revision R 65 combining requirements of R 64)
-
-- Requirements for force measuring instruments for verifying - WD material testing machines OIML TECHNICAL ACTIVITIES E
-
-2000 2001 TC 10/SC 6 Strain gauges
-
 - Pressure transmitters with elastic sensing elements 1 CD 1 CD/2 CD
 
 - Revision R 101: Indicating and recording pressure gauges, vacuum WD 1 CD gauges and pressure vacuum gauges with elastic sensing elements (ordinary instruments)
 
 - Revision R 109: Pressure gauges and vacuum gauges with elastic sensing elements (standard instruments) WD 1 CD TC 10/SC 4 Material testing machines
+
+- Force measuring systems of material testing machines (R 65) R - (Revision R 65 combining requirements of R 64)
+
+- Requirements for force measuring instruments for verifying - WD material testing machines OIML TECHNICAL ACTIVITIES E
+
+2000 2001 TC 10/SC 6 Strain gauges
 
 - Revision R 62: Performance characteristics of metallic resistance - 1 CD strain gauges TC 11 Instruments for measuring temperature and associated quantities
 
@@ -170,11 +190,11 @@ R 45: Casks and barrels; and R 96: Measuring container bottles E
 
 - Alanine (EPR) dosimetry system for measuring ionizing Approval R radiations absorbed dose in materials and products (R 132) OIML TECHNICAL ACTIVITIES
 
-OIML TECHNICAL ACTIVITIES 2000 2001 TC 16/SC 1 Air pollution
-
 - Annex to ISO 3930/OIML R 99: Test report format for the 1 CD 2 CD evaluation of instruments for measuring vehicle exhaust emissions TC 16/SC 2 Water pollution
 
 - Revision R 100: Atomic absorption spectrometers for measuring WD 1 CD metal pollutants in water TC 16/SC 3 Pesticides and other pollutant toxic substances
+
+- Absorption spectrometers for medical laboratories 1 CD 2 CD
 
 - Revision R 82: Gas chromatographs for measuring pollution from 1 CD 2 CD pesticides and other toxic substances TC 16/SC 4 Field measurements of hazardous (toxic) pollutants
 
@@ -195,19 +215,3 @@ OIML TECHNICAL ACTIVITIES 2000 2001 TC 16/SC 1 Air pollution
 - Procedures for calibration of alarms of combustible gases and vapors WD 1 CD TC 18 Medical measuring instruments
 
 - Ergometers for foot crank work (including Test report format) (R 128) R - E
-
-OIML TECHNICAL ACTIVITIES 2000 2001 TC 18/SC 1 Blood pressure instruments
-
-- Revision R 16: Manometers for instruments for measuring blood DR Approval pressure (sphygmomanometers) (including Test report format) Note: 2 draft Recommendations developed:
-
-R 16-1: Noninvasive mechanical sphygmomanometers R 16-2: Noninvasive automated sphygmomanometers TC 18/SC 4 Bio-electrical measurements
-
-- Annex to R 90: Test report format for the evaluation of 2 CD 3 CD/DR recording electrocardiographs TC 18/SC 5 Measuring instruments for medical laboratories
-
-- Absorption spectrometers for medical laboratories 1 CD 2 CD
-
-- OIML Certificate System for Measuring Instruments 1 CD 2 CD/DD
-
-- Interpretation document for application of ISO DIS 17025 WD 1 CD in the assessment of laboratories performing pattern evaluation tests
-
-- Compressed gaseous fuel measuring systems for vehicles 2 CD 3 CD/DR TC 8/SC 8 Gas meters

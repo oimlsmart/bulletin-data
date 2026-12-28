@@ -46,23 +46,9 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-- Measurement of uncertainty in legal metrology.
-
-J Consideration be given to organizing a seminar/ workshop for training providers in legal metrology 3throughout the region.
-
-J Consideration also be given in the future to organizing training courses on:
-
-- High capacity weighing;
-
-- High capacity flow measurement;
-
 The Seventh meeting of the Asia-Pacific Legal Metrology Forum and Working Group meetings were held at the Grand Hotel, Taipei, Chinese Taipei on 2–4 October 2000.
 
 Mr. Ruey-Jong Chen, Vice-Minister for Economic Affairs (Chinese Taipei) officiated at the opening ceremony. He highlighted the achievements of the APLMF, which has provided a forum for measurement authorities in the Asia-Pacific area to exchange their experience in the area of legal measurements, and emphasized the need to unify the system of measurements and the promotion of cooperation between economies.
-
-J A workshop or seminar be run on accreditation and quality certification on legal metrology aimed at highlighting possible issues, in particular those concerning: RLMO MEETING Seventh meeting of the Asia-Pacific Legal Metrology Forum (APLMF) 2–4 October 2000 Grand Hotel Taipei, Chinese Taipei MRS. LOON KHOO, APLMF Secretariat Welcome address by Mr. John Birch AM, APLMF President
-
-![](../figures/fig-p044-01.png)
 
 In his welcome address to delegates, Mr. John Birch AM, President of the APLMF, emphasized the role of legal metrology and the relationship between the government and metrology in the area of measurement for trade in commodities. He highlighted the role of the APLMF in facilitating trade and in developing trust and confidence amongst members through Forum activities and programs.
 
@@ -72,13 +58,23 @@ Fifty delegates and observers from thirteen AsiaPacific economies attended the c
 
 Eberhard Seiler, Head of the Technical Cooperation Department, PTB and Mr. Nigel Jou, CNLA and APLAC.
 
-Working Group meetings As has become normal practice, working group meetings were held in association with the conference. This year working group meetings were held on mutual recognition arrangements, training, utility meters, goods packed by measure, medical measurements, rice moisture measurements, taximeters, and intercomparison calibration and testing. The Forum agreed to a program of work to be carried out over the next few years.
+## Working Group meetings
 
-APLMF Work Program 2000–2001 J The train-the-trainer courses for the pattern approval and verification of nonautomatic weighing instruments be promoted and further workshops be run as requested.
+As has become normal practice, working group meetings were held in association with the conference. This year working group meetings were held on mutual recognition arrangements, training, utility meters, goods packed by measure, medical measurements, rice moisture measurements, taximeters, and intercomparison calibration and testing. The Forum agreed to a program of work to be carried out over the next few years.
+
+- Goods packed by measure; and
+
+## APLMF Work Program 2000–2001
+
+J The train-the-trainer courses for the pattern approval and verification of nonautomatic weighing instruments be promoted and further workshops be run as requested.
 
 J Ensure that areas of inconsistency between economies identified through the results in the intercomparison (e.g. the interpretation of the checklist) be adequately covered in future training courses.
 
 J An APLMF train-the-trainer course for the verification of fuel dispensers and LPG dispensers be completed, trialed and run in China in March 2001.
+
+J A workshop or seminar be run on accreditation and quality certification on legal metrology aimed at highlighting possible issues, in particular those concerning: Welcome address by Mr. John Birch AM, APLMF President
+
+![](../figures/fig-p044-01.png)
 
 Seventh APLMF Meeting and Working Group Meetings Front row, left to right:
 
@@ -88,9 +84,17 @@ Ms. Angela Chang, Chinese Taipei Mr. H. Prawoko, Indonesia Mr. Gunaryo, Indonesi
 
 - Certification of packers of goods packed by measure.
 
-- Goods packed by measure; and
-
 J Training priority be given to the following areas:
+
+- High capacity weighing;
+
+- High capacity flow measurement;
+
+- Measurement of uncertainty in legal metrology.
+
+J Consideration be given to organizing a seminar/ workshop for training providers in legal metrology 3throughout the region.
+
+J Consideration also be given in the future to organizing training courses on:
 
 - Standards laboratories officers training;
 

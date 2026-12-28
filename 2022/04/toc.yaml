@@ -33,8 +33,9 @@ articles:
 - seq: 2
   pubid: OIML Bulletin 2022-04-03
   slug: what-does-it-take-to-start-a-career-in-legal-metrology
-  title: What does it take to start a career in legal metrology? - Cord A. Müller
-  authors: []
+  title: What does it take to start a career in legal metrology?
+  authors:
+  - Cord A. Müller
   lang: en
   section: evolutions
   kind: article

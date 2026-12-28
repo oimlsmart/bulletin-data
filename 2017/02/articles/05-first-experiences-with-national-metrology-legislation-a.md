@@ -16,29 +16,11 @@ source_pdf: oiml_bulletin_april_2017.pdf
 series_continuation: false
 ---
 
-The national metrology infrastructure should comprise:
-
 ## 1 Introduction
-
-weighing instruments;
-
-e v o l u ti o n s
-
-an authority in the government in charge of the national metrology policy, and in charge of coordinating the actions of other departments related to metrological issues;
-
-e v o l u ti o n s
-
-e v o l u ti o n s
-
-e v o l u ti o n s Figure 1
-
-e v o l u ti o n s Figure 2 Figure 3
-
-e v o l u ti o n s Figure 5
 
 traceability of measurement results;
 
-OIML D 1 First experiences with national metrology legislation – a benchmark test to OIML D 1:2012 Considerations for a Law on Metrology MANFRED KOCHSIEK and HANS-DIETER VELFE FORMERLY PTB, Germany
+## OIML D 1 First experiences with national metrology legislation – a benchmark test to OIML D 1:2012 Considerations for a Law on Metrology
 
 On the occasion of the 10th OIML Conference and associated events in 2008 in Sydney, an ad-hoc group consisting of four persons was established under OIML TC 3 Metrological control. Its task was to draft a revision of OIML Document D 1:2004 Elements for a Law on Metrology, taking into account all the recent developments in metrology with a special focus on issues of legal metrology such as globalization, conformity assessment procedures, traceability, market surveillance, etc. Step by step, information and proposals were collected from CIML Members and discussions were held with international and regional organizations.
 
@@ -47,8 +29,6 @@ Inputs were also received from the International Bureau of Weights and Measures 
 A final draft was proposed in 2011 which was approved by the 47th CIML Meeting 2012 in Bucharest. The revised OIML Document D 1 was published in 2012 under the title Considerations for a Law on Metrology [1]. Developed in liaison with the above organizations, the revised D 1 provides advice on the issues to be considered when drawing up national laws related to metrology. The need for this is reinforced by the increasing participation of states in trans-national, regional and international agreements following the globalization of trade and services in which such laws provide the basis for dealing with the appropriate national measurement-based requirements.
 
 The legislation for which this Document provides advice may either be one general law covering all legal aspects of metrology or separate laws, each related to a specific aspect of metrology. Considerations may also be found in other laws or binding regulations, such as a regulation on legal units of measurement, legislation on traceability, on measuring equipment (weights and measures act), etc., or provisions related to metrology and measurements in more general legislation such as a law on consumer protection or conformity assessment. The bodies responsible for drawing up such laws are invited to select the appropriate Elements from this Document (36 Elements are formulated), examine their relevance and, if necessary, adapt them to their needs. It should be noted that in different countries, different terms are in use for binding regulations in legislation, e.g. “by-law”, “circular”, “decision”, “decree”, etc.
-
-legal units of measurement;
 
 ## 2 Structure of OIML D 1
 
@@ -61,8 +41,6 @@ Part 1 Introduction;
 Part 2 Rationale, providing elements which justify the need for setting up legal provisions related to metrology and to metrological infrastructures;
 
 Part 3 Guidelines for setting up structures in metrology and proposed articles for the law;
-
-## 3 Guidelines for setting up structures
 
 Part 4 Proposal for regulations;
 
@@ -130,13 +108,27 @@ international metrological requirements Each nation has its own historical persp
 
 The Technical Barriers to Trade (TBT) Agreement (Article 2.4) [4], implemented within the World Trade Organization (WTO), makes it an obligation for countries to base their national technical regulations on international documentary standards (norms) so as to harmonize national requirements. It also requires signatories to take account of, and participate in, international systems of conformity assessment and mutual recognition agreements (TBT Article 6).
 
-in metrology This section provides guidelines on the issues that should be considered when elaborating a Law on Metrology. These issues may be addressed in a single law covering all aspects, or, when such other legislation already exists, when adapting legislation on accreditation, on conformity assessment or on consumer protection, in which case the Law on Metrology will only include the specific issues that are not covered by this other legislation and will refer to them when necessary. The essential contents of the issues to be considered in the legislation on metrology are summarized in OIML D 1, Part 3, as “Elements” (36 Elements are defined). They should be taken into account not only for the legislation but also for the whole metrology infrastructure. Starting with the definitions, only those terms should be mentioned that provide for a better understanding of the Law on Metrology. Refer to the VIM [2] or the VIML [3] directly for the most up to date definitions of terms included in this Document. It is generally recommended to mention “traceability”, “calibration”, “verification”, “market surveillance”.
+## 3 Guidelines for setting up structures
 
-The following items must be considered in the legislation:
+in metrology This section provides guidelines on the issues that should be considered when elaborating a Law on Metrology. These issues may be addressed in a single law covering all aspects, or, when such other legislation already exists, when adapting legislation on accreditation, on conformity assessment or on consumer protection, in which case the Law on Metrology will only include the specific issues that are not covered by this other legislation and will refer to them when necessary. The essential contents of the issues to be considered in the legislation on metrology are summarized in OIML D 1, Part 3, as “Elements” (36 Elements are defined). They should be taken into account not only for the legislation but also for the whole metrology infrastructure. Starting with the definitions, only those terms should be mentioned that provide for a better understanding of the Law on Metrology. Refer to the VIM [2] or the VIML [3] directly for the most up to date definitions of terms included in this Document. It is generally recommended to mention “traceability”, “calibration”, “verification”, “market surveillance”.
 
 ### 3.1 National metrology policy
 
 The policy for metrology should be a policy of the whole Government, aiming at providing the country with a metrology infrastructure that is able to ensure fair trade, foster economic development and efficiency, ensure the technological and scientific progress of the country, protect health and the environment, and protect citizens and consumers. This policy should be clearly expressed so that all concerned parties can understand its goals and it should commit all the ministries and all the local authorities.
+
+The national metrology infrastructure should comprise:
+
+an authority in the government in charge of the national metrology policy, and in charge of coordinating the actions of other departments related to metrological issues;
+
+e v o l u ti o n s
+
+e v o l u ti o n s
+
+e v o l u ti o n s Figure 1
+
+e v o l u ti o n s Figure 2 Figure 3
+
+e v o l u ti o n s Figure 5
 
 a legal corpus, including the laws and regulations that have provisions related to metrology;
 
@@ -161,8 +153,6 @@ These institutes may have various possible structures: a public institute owning
 a private institute owning and running its own laboratories under the authority of the government, taking into account unfair competition and national security; or a public agency coordinating public or private institutes.
 
 ### 3.2.2 Central Metrology Authority (CMA)
-
-Central Metrology Authority (CMA), National Metrology Institute (NMI), and Local Metrology Authorities (LMA);
 
 All the issues concerning the national metrology policy at the central level (e.g. scientific, industrial and legal) should be managed or coordinated by one single central authority, the Central Metrology Authority (CMA).
 
@@ -208,8 +198,6 @@ law on metrology A law on metrology should take into account other national laws
 
 The government is responsible for protecting its citizens, guaranteeing free trade with fair measurements, and supporting industry and services with a metrological infrastructure.
 
-Generally, the assessment is restricted to the uppermost level of legislation, i.e. to the law on metrology. Some The Elements defined in OIML D 1 [1], Part 3, should be (re)worded taking into consideration the legislative drafting practice of the country, its needs, its culture, etc., whilst maintaining their simplicity and clarity. Based on these Elements, Part 5 of OIML D 1 gives concrete guidance on how a law on metrology should be structured and which are the minimum points which should be included in a law on metrology. An example law comprising 28 Articles is proposed.
-
 ## 6 Benchmark procedure
 
 ### 6.1 Starting phase
@@ -227,6 +215,8 @@ After having performed such examinations for several single countries the author
 The first survey was carried out for the ten ASEAN Member States (Brunei, Cambodia, Indonesia, Lao, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam) in 2014. The eight states of the SAARC region (Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka) followed at the beginning of 2016, and the member countries of COOMET (Armenia, Azerbaijan, Belarus, Bosnia & Herzegovina, Bulgaria, China, Cuba, Germany, Georgia, Korea (DPR), Kazakhstan, Lithuania, Moldova, Romania, Russia, Slovakia, Tajikistan, Turkey, Ukraine, Uzbekistan) expressed an interest in continuing the work with their laws on metrology, although not all of these countries participate in this benchmarking. This was also started in 2016 and should be finished in 2017; so far, results are available for five countries (February 2017).
 
 ### 6.2 Method used
+
+Generally, the assessment is restricted to the uppermost level of legislation, i.e. to the law on metrology. Some The Elements defined in OIML D 1 [1], Part 3, should be (re)worded taking into consideration the legislative drafting practice of the country, its needs, its culture, etc., whilst maintaining their simplicity and clarity. Based on these Elements, Part 5 of OIML D 1 gives concrete guidance on how a law on metrology should be structured and which are the minimum points which should be included in a law on metrology. An example law comprising 28 Articles is proposed.
 
 The authors checked each article of the law against the relevant Element of OIML D 1 as a benchmark (see Fig. 1). Each row of the table is dedicated to an article; each column in the right hand part refers to one of the
 
@@ -286,15 +276,21 @@ confidence-building measures are necessary to resolve this issue. For this, peer
 
 type approval is not carried out in many countries of the regions. In some countries this is not required. How to deal with this point as a priority issue has to be decided very carefully.
 
+The following items must be considered in the legislation:
+
 scope/aim/subject of the law;
 
 national strategy and policy;
 
 organization of the metrological infrastructure;
 
+Central Metrology Authority (CMA), National Metrology Institute (NMI), and Local Metrology Authorities (LMA);
+
 regulated area (legal metrology) and non-regulated area;
 
 calibration/testing service;
+
+legal units of measurement;
 
 conformity assessment of measuring instruments.
 
@@ -303,6 +299,10 @@ Regulation on measurements:
 categories of instruments under legal metrology:
 
 utility meters (electricity, gas, water, heat);
+
+weighing instruments;
+
+e v o l u ti o n s
 
 flow meters (e.g. petrol pumps);
 

@@ -14,32 +14,6 @@ series_continuation: false
 
 22 Moscow 2001
 
-## 2 Web site
-
-“This could be further improved during the year and it is hoped that a Spanish version would also become available. Mr. Dunmill appealed to delegates to assist in keeping the information on experts and training courses up to date.”
-
-The Development Council part of the OIML web site has been completely revised. All nominated metrology experts are now available in a database on the site and can be searched by language spoken, by region or by subject. All training courses notified to the BIML are also now present on the site, again searchable by language, by subject or by country.
-
-Actions:
-
-- The training and experts lists have been transferred to a database system on the web site to make searching for information easier;
-
-- The BIML intends to provide a page of links to training establishments in order to provide more up-to-date information on training courses available;
-
-- The site will be translated into Spanish as soon as possible, in order to make information on the Development Council more widely accessible;
-
-- The BIML will make regular efforts to ensure that the information on experts and training courses is kept up to date.
-
-## 3 Training courses
-
-“The Development Council needs to examine the possibilities for “validation” of training courses.” For the moment, details of the training courses recommended by CIML Members will be placed in a database available through the Development Council web site. It is not considered to be the role of the OIML to “validate” courses, although the use of external accreditation systems would be useful.
-
-## 4 External liaisons and funding
-
-“Mr. Dunmill explained that useful contacts had been made during the last year, but that other points on the work program had needed to be put in place before funding for any specific projects could be sought. It was therefore hoped that these activities could be pursued during the coming year.”
-
-Useful contacts were made last year with the World Bank and with the United Nations Economic Commission for Africa, which need to be followed up this year. OIML Development Council Work Program Report The colored, indented text at the beginning of each section is taken from the proposals given at the last Development Council meeting which took place in London on 11 October 2000.
-
 ## 1 Technical work
 
 “The Development Council should continue to participate actively in the revision of D 1 Law on Metrology and to maintain and increase its interest in certain important Technical Committees and Subcommittees so as to ensure that the interests of developing countries are taken into account. The list which the BIML had prepared of high priority projects could be used to establish priorities for the Development Council.”
@@ -72,7 +46,31 @@ OIML/BIPM/ILAC meeting held at the BIML on 21 February 2001 and a joint working 
 
 - TC 16/SC 3 Pesticides and other toxic pollutant substances.
 
-23 Moscow 2001 It was decided to hold the next meeting of the Development Council in conjunction with the 37th CIML Meeting to be held in France in 2002.
+## 2 Web site
+
+“This could be further improved during the year and it is hoped that a Spanish version would also become available. Mr. Dunmill appealed to delegates to assist in keeping the information on experts and training courses up to date.”
+
+The Development Council part of the OIML web site has been completely revised. All nominated metrology experts are now available in a database on the site and can be searched by language spoken, by region or by subject. All training courses notified to the BIML are also now present on the site, again searchable by language, by subject or by country.
+
+## Actions:
+
+- The training and experts lists have been transferred to a database system on the web site to make searching for information easier;
+
+- The BIML intends to provide a page of links to training establishments in order to provide more up-to-date information on training courses available;
+
+- The site will be translated into Spanish as soon as possible, in order to make information on the Development Council more widely accessible;
+
+- The BIML will make regular efforts to ensure that the information on experts and training courses is kept up to date.
+
+## 3 Training courses
+
+“The Development Council needs to examine the possibilities for “validation” of training courses.” For the moment, details of the training courses recommended by CIML Members will be placed in a database available through the Development Council web site. It is not considered to be the role of the OIML to “validate” courses, although the use of external accreditation systems would be useful.
+
+## 4 External liaisons and funding
+
+“Mr. Dunmill explained that useful contacts had been made during the last year, but that other points on the work program had needed to be put in place before funding for any specific projects could be sought. It was therefore hoped that these activities could be pursued during the coming year.”
+
+Useful contacts were made last year with the World Bank and with the United Nations Economic Commission for Africa, which need to be followed up this year. The colored, indented text at the beginning of each section is taken from the proposals given at the last Development Council meeting which took place in London on 11 October 2000.
 
 In addition, the possibilities for closer cooperation with, for example, ISO DEVCO and the BIPM could be examined. The WTO has also initiated a series of informal meetings on the subject of developing country participation in standard-setting activities. The first meeting, which was held on 23 January 2001, was very useful and could lead to interesting developments, particularly in the area of funding.
 
@@ -109,3 +107,5 @@ Actions:
 - A meeting between the three organizations will be held as soon as possible.
 
 There have also been discussions about another project in certain West African countries, although a proposed initial meeting and presentation of the proposals to the Economic Community of West African States (ECOWAS) in early September had to be cancelled. The BIML will continue to follow developments. K
+
+23 Moscow 2001 It was decided to hold the next meeting of the Development Council in conjunction with the 37th CIML Meeting to be held in France in 2002.

@@ -62,6 +62,10 @@ series_continuation: false
 
 A OIML TC 8/SC 5/WG 2
 
+## A OIML TC 8/SC 5/WG 2 Water meters
+
+The OIML Presidential Council met at the BIML on 21 and 22 February 2000 Le Conseil de la Présidence de l’OIML s’est réuni au BIML les 21 et 22 février 2000 Left to right:
+
 accompanied by a letter from the CIML President underlining the fundamental aspects of this role.
 
 Promotion of legal metrology Certain Council Members were asked to reflect on this matter and begin drawing up one (or more) documents on the economic and social role of legal metrology, its interaction with other branches of metrology, standardization, etc. External liaisons Cooperation between the OIML and various international and regional organizations was discussed and measures destined to improve the situation whenever appropriate were put forward. Special note was paid to:
@@ -98,15 +102,15 @@ Accord sur l’acceptation des évaluations de types Sam Chappell a donné des i
 
 Produits préemballés L’activité du TC 6 a été évoquée, en particulier dans ses études en vue de l’établissement d’une marque internationale garantissant le contenu des emballages. Rôle des Membres du CIML Le troisième projet de révision du Guide à ce sujet a été jugé acceptable et le BIML a été chargé de diffuser largement le texte définitif. Son envoi aux Membres du CIML sera accompagné d’une lettre du Président du CIML soulignant les aspects fondamentaux de ce rôle. Promotion de la métrologie légale Certains Membres du Conseil ont été chargés de réfléchir à ce sujet et de mettre en route l’élaboration d’un ou plusieurs documents sur le rôle économique et social de la métrologie légale, les interactions avec d’autres aspects de la métrologie, la normalisation, etc.
 
-The OIML Presidential Council met at the BIML on 21 and 22 February 2000 Le Conseil de la Présidence de l’OIML s’est réuni au BIML les 21 et 22 février 2000 Left to right:
-
 Gauche à droite:
 
 John Birch Jean-François Magana Sam Chappell Manfred Kochsiek Gerard Faber Bernard Athané Ghaïet-El-Mouna Annabi Seton Bennett Lev Issaev
 
 ![](../figures/fig-p043-02.png)
 
-A OIML TC 8/SC 5/WG 2 Water meters The BIML hosted the meeting of OIML TC 8/SC 5/WG 2 from 8 to 10 February 2000 in Paris. The meeting was attended by 17 delegates representing 7 P-members of TC 8/SC 5, one liaison organization (ISO) and Mr.
+The BIML hosted the meeting of OIML TC 8/SC 5/WG 2 from 8 to 10 February 2000 in Paris. The meeting was attended by 17 delegates representing 7 P-members of TC 8/SC 5, one liaison organization (ISO) and Mr.
+
+Szilvássy (BIML).
 
 Szilvássy (BIML).
 
@@ -118,13 +122,21 @@ The WG 2 intends to present an advanced working draft to OIML TC 8/SC 5 which wi
 
 Mr. J. Williamson, NEL Flow Centre, East Kilbride, UK Tel.: +44 1355 272 089 Fax: +44 1355 272 536 e-mail: jwilliamsn@nel.uk A OIML TC 8/SC 5/WG 2 Compteurs d’eau Le BIML a accueilli la réunion de OIML TC 8/SC 5/ WG 2 du 8 au 10 février 2000 à Paris. Étaient présents 17 délégués représentant 7 membres-P du TC 8/SC 5, une organisation en liaison (ISO) et M.
 
-Szilvássy (BIML).
-
 Le Président du Groupe de travail M. J.
 
 Williamson a fait un rapport sur les résultats de la réunion du WG 2 tenue au NIST (Gaithersburg, USA) en novembre 1999 et le WG a discuté en détail du projet de travail sur les Procédures d’essai pour R 49 Compteurs d’eau produit après cette réunion.
 
 Il fut décidé que la prochaine réunion de OIML TC 8/SC 5/WG 2 se tiendrait du 3 au 5 mai 2000 à
+
+Le WG 2 prévoit de présenter un projet de travail avancé au TC 8/SC 5 de l’OIML qui tiendra sa prochaine réunion en novembre 2000 (date et lieu à confirmer) en vue de produire un premier projet de Comité (CD) d’ici la fin de l’année. K Pour de plus amples informations, contacter:
+
+M. J. Williamson, NEL Flow Centre, East Kilbride, UK Tél.: +44 1355 272 089 Fax: +44 1355 272 536 e-mail: jwilliamsn@nel.uk A OIML TC 8/SC 3 Dynamic volume measurement (liquids other than water) A OIML TC 8/SC 4 Dynamic mass measurement (liquids other than water) The BIML hosted the meetings of TC 8/SC 3, TC 8/SC 3 + SC 4 and TC 8/SC 4 from 14 to 17 February in Paris at the Maison de la Chimie.
+
+Meeting 3: Joint meeting of OIML TC 8/SC 3 + SC 4
+
+Participants: 27 delegates representing 14 P-members, liaison organization (CECOD), Mr. Dunmill and Mr. Szilvássy (BIML) Meeting 1: Revision of OIML R 118 Testing procedures and test report format for pattern evaluation of fuel dispensers for motor vehicles Chairman: Dr. D. Mencke, PTB (Germany) Dr. Mencke first gave an overview of the status of the Measuring Instrument Directive (MID) of the EU, which will cover certain measuring instruments including volume and mass flow meters. OIML R 117 will be the basis for the Normative Documents on volume and mass flow meters.
+
+He then gave a summary of the development of R 118; since it did not cover certification of modules of fuel dispensers for motor vehicles, in 1998 a working group was formed by the Secretariat to expand coverage. The draft was developed over six meetings and was circulated in May 1999 for comments, which were reviewed and responses developed by the WG.
 
 During the meeting, discussions centered on these comments and the responses to them. The results of discussions will be used as a basis for the finalization of a CD on the revision of R 118 by April 2000. This draft Recommendation on Test procedures and test report format for fuel dispensers for motor vehicles will then be sent to the P- and O-members of TC 8/SC 3 and to the CIML for parallel vote and comment. The goal is to obtain CIML approval in October 2000.
 
@@ -143,16 +155,6 @@ Discussion regarding the revision of R 117 centered around the EMC tests and env
 It was also agreed that a letter should be sent to all P- and O-members of TC 8/SC 3 requesting comments for the revision of R 117 and stating that members are welcome to participate in WG 2.
 
 The question to establish a Working Group on test procedures for meters without a pulse was discussed. Since this was not only a problem for SC 3 and 4 but also for SC 5 and SC 7, it was agreed that the Secretariat of TC 8 should be asked to form a WG to solve the problem of how to simulate the measuring signals and how to perform the test of a meter without pulses. It was also agreed that manufacturers should be involved. Copenhague pour continuer le développement des procédures d’essai et du format du rapport d’essai pour OIML R 49.
-
-Le WG 2 prévoit de présenter un projet de travail avancé au TC 8/SC 5 de l’OIML qui tiendra sa prochaine réunion en novembre 2000 (date et lieu à confirmer) en vue de produire un premier projet de Comité (CD) d’ici la fin de l’année. K Pour de plus amples informations, contacter:
-
-M. J. Williamson, NEL Flow Centre, East Kilbride, UK Tél.: +44 1355 272 089 Fax: +44 1355 272 536 e-mail: jwilliamsn@nel.uk A OIML TC 8/SC 3 Dynamic volume measurement (liquids other than water) A OIML TC 8/SC 4 Dynamic mass measurement (liquids other than water) The BIML hosted the meetings of TC 8/SC 3, TC 8/SC 3 + SC 4 and TC 8/SC 4 from 14 to 17 February in Paris at the Maison de la Chimie.
-
-Participants: 27 delegates representing 14 P-members, liaison organization (CECOD), Mr. Dunmill and Mr. Szilvássy (BIML) Meeting 1: Revision of OIML R 118 Testing procedures and test report format for pattern evaluation of fuel dispensers for motor vehicles Chairman: Dr. D. Mencke, PTB (Germany) Dr. Mencke first gave an overview of the status of the Measuring Instrument Directive (MID) of the EU, which will cover certain measuring instruments including volume and mass flow meters. OIML R 117 will be the basis for the Normative Documents on volume and mass flow meters.
-
-He then gave a summary of the development of R 118; since it did not cover certification of modules of fuel dispensers for motor vehicles, in 1998 a working group was formed by the Secretariat to expand coverage. The draft was developed over six meetings and was circulated in May 1999 for comments, which were reviewed and responses developed by the WG.
-
-Meeting 3: Joint meeting of OIML TC 8/SC 3 + SC 4
 
 - Combination of OIML R 105 Direct mass flow measuring systems for quantities of liquids (1993) and R 117 Measuring systems for liquids other than water (1995) Chairperson: Debbie McGann Ripley, NIST (USA) The purpose of this meeting was to discuss the merger of OIML R 105 Direct mass flow measuring systems for quantities of liquids (for which the USA is the Secretariat) with OIML R 117 Measuring systems for liquids other than water (Germany).
 

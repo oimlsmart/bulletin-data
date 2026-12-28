@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2017-04-10
 issue: 2017/04
 seq: 8
-title: Call for candidates – BIML Director
-authors: []
+title: Call for candidates
+authors:
+- Biml Director
 lang: en
 section: update
 kind: news
@@ -42,8 +43,6 @@ Lors de sa 52ème Réunion le 9 octobre 2017, le Comité International de Métro
 
 Des informations sur l’OIML, sur le BIML, et sur le poste de Directeur sont disponibles sur le site OIML à l’adresse suivante :
 
-https://www.oiml.org/fr/structure/biml/ vacances-de-poste Toute candidature doit inclure un CV détaillé, un diplôme certifié, des transcriptions certifiées, deux références et une lettre de motivation personnalisée, et doit être envoyé directement au Président du CIML au plus tard le 1er février 2018. Toute candidature incomplète ne sera pas retenue.
-
-Call for candidates – BIML Director Appel à candidats – Directeur du BIML
+https://www.oiml.org/fr/structure/biml/ vacances-de-poste Toute candidature doit inclure un CV détaillé, un diplôme certifié, des transcriptions certifiées, deux références et une lettre de motivation personnalisée, et doit être envoyé directement au Président du CIML au plus tard le 1er février 2018. Toute candidature incomplète ne sera pas retenue. Appel à candidats – Directeur du BIML
 
 ![](../figures/fig-p038-01.png)

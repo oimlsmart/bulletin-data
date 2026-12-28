@@ -44,7 +44,7 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-REPORT Presidential Council Meeting BIML, 2001.02.19–20 The Presidential Council, the composition of which was significantly modified following the 35th CIML Meeting in October 2000, met at the BIML on Monday 19 and Tuesday 20 February 2001.
+The Presidential Council, the composition of which was significantly modified following the 35th CIML Meeting in October 2000, met at the BIML on Monday 19 and Tuesday 20 February 2001.
 
 ## Introduction
 
@@ -148,9 +148,13 @@ mark - however the two topics should be separated, the IQ-mark being the subject
 
 Meter Convention/ILAC/OIML joint meeting The Presidential Council examined the proposed agenda for this joint meeting (BIML, 21 February 2001) and Council members presented President Faber their views concerning the items to be discussed.
 
-Long-term evolution of metrology and market surveillance Mr. Magaña developed his views concerning the organization - if possible in February 2002 - of a workshop intending to evaluate the possible developments of legal metrology during the next fifteen years. This workshop should closely associate experts from national legal metrology services, representatives of regional legal metrology organizations, manufacturers and users of measuring instruments, consumer associations, etc. One important topic would be market surveillance since there may be a need for metrology to focus less on type evaluation and more on verification and supervision of measuring instruments in use.
+## Long-term evolution of metrology and market surveillance
 
-Inter-relations between the OIML and European bodies This matter was examined in depth. Obviously it is necessary to make sure that the future European Directive on measuring instruments will be such that European countries may continue to fulfill their obligations as OIML Members and WTO members (OIML Recommendations being considered as international standards in the framework of the WTO/TBT Committee activities). It is also appropriate to ensure good technical relations between the OIML and CEN/ CENELEC which may be considered as regional legal metrology standardizing bodies owing to the possibility for the European Commission to mandate them with a view to developing European standards giving presumption of conformity to the metrological requirements in the MID. However this cooperation between the OIML and European bodies shall not be detrimental to the cooperation with other regions and shall not create additional burden or costs to be born by the OIML Member States as a whole. In this connection, the development of “normative documents” based on existing OIML Recommendations to give presumption of conformity to the MID requirements should not be the responsibility of the BIML.
+Mr. Magaña developed his views concerning the organization - if possible in February 2002 - of a workshop intending to evaluate the possible developments of legal metrology during the next fifteen years. This workshop should closely associate experts from national legal metrology services, representatives of regional legal metrology organizations, manufacturers and users of measuring instruments, consumer associations, etc. One important topic would be market surveillance since there may be a need for metrology to focus less on type evaluation and more on verification and supervision of measuring instruments in use.
+
+## Inter-relations between the OIML and European bodies
+
+This matter was examined in depth. Obviously it is necessary to make sure that the future European Directive on measuring instruments will be such that European countries may continue to fulfill their obligations as OIML Members and WTO members (OIML Recommendations being considered as international standards in the framework of the WTO/TBT Committee activities). It is also appropriate to ensure good technical relations between the OIML and CEN/ CENELEC which may be considered as regional legal metrology standardizing bodies owing to the possibility for the European Commission to mandate them with a view to developing European standards giving presumption of conformity to the metrological requirements in the MID. However this cooperation between the OIML and European bodies shall not be detrimental to the cooperation with other regions and shall not create additional burden or costs to be born by the OIML Member States as a whole. In this connection, the development of “normative documents” based on existing OIML Recommendations to give presumption of conformity to the MID requirements should not be the responsibility of the BIML.
 
 ## Conclusion
 

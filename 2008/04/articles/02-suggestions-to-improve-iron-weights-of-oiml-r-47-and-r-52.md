@@ -3,7 +3,9 @@ pubid: OIML Bulletin 2008-04-02
 issue: 2008/04
 seq: 2
 title: Suggestions to improve iron weights of OIML R 47 and R 52 N.K. Singhania
-authors: []
+authors:
+- N.K. Singhania
+- Shanker Wire Products Industries
 lang: en
 section: technique
 kind: article
@@ -221,8 +223,6 @@ series_continuation: false
 
 ## Abstract
 
-WEIGHTS Suggestions to improve iron weights of OIML R 47 and R 52
-
 The author has been engaged exclusively in the design and development of cast iron weights since 1961, and has been following the relevant OIML International Recommendations since 1973. He has noted what he considers to be certain shortfalls in OIML R 47 Standard weights for testing of high capacity weighing machines and R 52 Hexagonal weights - Metrological and technical requirements. In the author’s opinion, while in some cases sufficient design details of weights are not provided in the Recommendation, in other cases the existing design technically exposes the weights to the possibility of alteration of their calibration accuracy without this being properly visible. This can lead to a lack of confidence amongst users.
 
 In this paper the author endeavors to highlight some of these perceived shortfalls, along with his suggestions to improve them with the aim of serving the best interests of society by shifting the adjustment cavity to the top surface instead of the bottom surface, providing a lifting provision for heavy cylindrical weights to facilitate their handling and transportation from one place to another, and also by working out the dimensional parameters of various weights.
@@ -311,7 +311,9 @@ To contact the author: swpi@rediffmail.com
 
 “Metrología 2008”: 7th International Symposium, Havana, 27-29 May 2008
 
-METROLOGY IN CUBA The impacts of metrology Y. REYES PONCE L. ALVAREZ VASALLO A.R. HERNÁNDEZ LEONARD National Metrology Research Institute, Republic of Cuba
+## METROLOGY IN CUBA The impacts of metrology
+
+Y. REYES PONCE L. ALVAREZ VASALLO A.R. HERNÁNDEZ LEONARD National Metrology Research Institute, Republic of Cuba
 
 ![](../figures/fig-p019-01.png)
 
@@ -329,7 +331,9 @@ scientific, technological, economic, social or environmental. Metrology, “the 
 
 In today’s global world, which also affects metrology, the barriers to trade created by developed countries have evolved in a negative way for developing countries, since now they are imposed to a large extent on the basis of technical requirements and a consistent Measurement Management System, and these requirements must be met to achieve international competitiveness. In this case, metrology becomes essential to such countries, as it is pivotal to supporting economic improvement with a view to increasing their performance, international prestige, and living standards.
 
-Development The Programs and Projects System of the Ministry of Science, Technology and the Environment of the Republic of Cuba [1] includes a characterization of the main impact indicators identified in the country, which contributes to their conceptual clarification. Some of these are mentioned below.
+## Development
+
+The Programs and Projects System of the Ministry of Science, Technology and the Environment of the Republic of Cuba [1] includes a characterization of the main impact indicators identified in the country, which contributes to their conceptual clarification. Some of these are mentioned below.
 
 Main impact indicators Scientific Awards and distinctions;
 
@@ -385,7 +389,9 @@ Impact of metrology on our lives It is easy to identify the evidence of metrolog
 
 ![](../figures/fig-p020-03.png)
 
-Impact of metrology on Cuba’s daily life At national level there are countless examples to prove metrology’s impact. These are just a few:
+## Impact of metrology on Cuba’s daily life
+
+At national level there are countless examples to prove metrology’s impact. These are just a few:
 
 In 2007, the BIPM dedicated World Metrology Day (May 20) to the topic “Measurements in our Environment”, [2] to prove that this science has formed itself into a mainstay of Quality Management Systems and exports and innovation processes worldwide.
 

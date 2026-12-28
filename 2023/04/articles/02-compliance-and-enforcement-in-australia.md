@@ -52,10 +52,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part1.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-NMIA’s trade measurement inspectors provide advice and guidance to businesses on better measurement practice, and they enforce legislative requirements. They also undertake targeted audits as part of market surveillance activity to monitor traders’ and licensees’ compliance with their obligations under the legislation. COMPLIANCE Legal metrology compliance and enforcement in Australia KERYNNE BIRCH Manager, Legal Metrology Branch, Programs and Governance National Measurement Institute, Australia (NMIA)
-
 This article describes how legal metrology compliance and enforcement is administered in Australia, with a focus on the benefits of enforceable undertakings as an enforcement tool. It also presents how the National Measurement Institute, Australia (NMIA) is making a once in a generation change to the legislation that administers legal metrology.
 
 ## 1 Introduction
@@ -68,11 +64,7 @@ developing and maintaining national measurement standards;
 
 delivering world-class measurement products and client services; and ensuring that Australian consumers and industry can rely on trusted measurements for fair trade in goods and services.
 
-e v o l u ti o n s PERTH (Malaga) SYDNEY (Lindfield) / Londonderry CANBERRA PORT MELBOURNE BRISBANE (Geebung) HOBART ADELAIDE (Edwardstown) Devonport Bendigo Wollongong Tamworth Lismore Coolum Beach Townsville Keysborough x Newcastle Figure 1: NMIA office locations Image 1: A trade measurement inspector testing a retail weighing instrument used for trade
-
-![](../figures/fig-p011-01.png)
-
-![](../figures/fig-p011-02.png)
+More than $1 trillion worth of goods, services and utilities are estimated to be traded each year in Australia based on measurement. Reliable representations of measurements help consumers and businesses to make informed purchasing decisions, which more broadly, support the efficient operation of the markets.
 
 In planning and undertaking our regulatory responsibilities, NMIA recognises that reducing regulatory burden on industry can lower costs to businesses and facilitate innovation. We also note the importance of ensuring that the regulatory environment strikes the right balance between efficient markets and community expectations.
 
@@ -82,8 +74,6 @@ In planning and undertaking our regulatory responsibilities, NMIA recognises tha
 
 NMIA employs a workforce of highly skilled trade measurement inspectors located in most capital cities in Australia and some regional locations (see Figure 1, page 10). A presence in both metropolitan and regional locations is essential to manage unique risks associated with different locations. Even with an expansive coverage of officers, challenges still exist relating to coverage of some regional and remote areas. This is primarily due to the size of the Australian continent which, for example, is several times the size of Europe. Inspection programmes in regional and remote locations require significant planning to ensure success. Trade measurement inspectors spend up to 18 months undertaking specialised training before being appointed under the National Measurement Act 1960.
 
-The National Measurement Act 1960 regulates measuring instruments used for trade purposes. This framework is consistent with international best practice. Key components of this framework are pattern approval and instrument verification.
-
 Once appointed, their role is to ensure that traders comply with the legislation and adopt correct trading practices by checking that:
 
 measuring instruments (for example, weighing instruments, fuel dispensers and weighbridges) are accurate;
@@ -92,13 +82,23 @@ pre-packaged goods contain the correct amount of product;
 
 trader practices do not disadvantage consumers (i.e. taring practices); and authorised third parties conduct their business in accordance with legislative requirements.
 
+## Abstract
+
+NMIA’s trade measurement inspectors provide advice and guidance to businesses on better measurement practice, and they enforce legislative requirements. They also undertake targeted audits as part of market surveillance activity to monitor traders’ and licensees’ compliance with their obligations under the legislation. Programs and Governance National Measurement Institute, Australia (NMIA)
+
 ### 2.2 Measuring instruments
+
+The National Measurement Act 1960 regulates measuring instruments used for trade purposes. This framework is consistent with international best practice. Key components of this framework are pattern approval and instrument verification.
 
 2.2.a Pattern approval Measuring instruments must be manufactured according to an approved pattern (design). The pattern approval process determines whether a measuring instrument is suitable for its intended uses. It also ensures that the instruments will operate within the prescribed allowable limits of error over a range of environmental and usage conditions.
 
 2.2.b Instrument verification The pattern-approved instrument must be tested by a licensed third-party organisation (service licensee). NMI licenses more than 300 external third party organisations which employ more than 1 200 verifiers. These verifiers on average verify between 85 000 and 110 000 measuring instruments per year.
 
-More than $1 trillion worth of goods, services and utilities are estimated to be traded each year in Australia based on measurement. Reliable representations of measurements help consumers and businesses to make informed purchasing decisions, which more broadly, support the efficient operation of the markets.
+e v o l u ti o n s PERTH (Malaga) SYDNEY (Lindfield) / Londonderry CANBERRA PORT MELBOURNE BRISBANE (Geebung) HOBART ADELAIDE (Edwardstown) Devonport Bendigo Wollongong Tamworth Lismore Coolum Beach Townsville Keysborough x Newcastle Figure 1: NMIA office locations Image 1: A trade measurement inspector testing a retail weighing instrument used for trade
+
+![](../figures/fig-p011-01.png)
+
+![](../figures/fig-p011-02.png)
 
 ## 3 Compliance and enforcement approach
 
@@ -148,8 +148,6 @@ Figure 2 demonstrates the range of compliance options currently available to NMI
 
 3.2.c Enforceable undertakings Enforceable undertakings are an effective tool used to work collaboratively with the organisation, via agreement, to achieve compliance. Enforceable undertakings are given in person to NMIA in connection with e v o l u ti o n s Figure 2: NMIA compliance response commensurate to risk
 
-continue providing a platform for businesses to operate on a level playing field.
-
 a matter relating to compliance under the National Measurement Act 1960. Following identification of noncompliance, NMIA works with the trader on requirements to achieve compliance. Such requirements may include:
 
 ensuring all instruments under control of the trader are tested and verified;
@@ -185,6 +183,8 @@ boost industry investment confidence;
 increase the speed to market for new technologies;
 
 provide enhanced confidence that consumers and business obtain what they pay for; and e v o l u ti o n s Image 2: Use of micro-weights to assess compliance
+
+continue providing a platform for businesses to operate on a level playing field.
 
 The legislative reforms will modernise the approach to compliance and enforcement by expanding the current compliance and enforcement tools. This will better target different degrees of non-compliance.
 

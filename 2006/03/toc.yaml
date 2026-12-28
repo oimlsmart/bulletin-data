@@ -49,8 +49,9 @@ articles:
   pubid: OIML Bulletin 2006-03-03
   slug: measuring-systems-for-the-determination-of-the-mass-of
   title: Measuring systems for the determination of the mass of liquids in storage
-    tanks - W. Kolaczia
-  authors: []
+    tanks
+  authors:
+  - W. Kolaczia
   lang: en
   section: technique
   kind: article
@@ -125,9 +126,10 @@ articles:
 - seq: 8
   pubid: OIML Bulletin 2006-03-08
   slug: conformity-assessment-and-metrology-ysabel-reyes-ponce-and
-  title: Conformity assessment and metrology - Ysabel Reyes Ponce and Alejandra R.
-    Hernández Leonard
-  authors: []
+  title: Conformity assessment and metrology
+  authors:
+  - Ysabel Reyes Ponce
+  - Alejandra R. Hernández Leonard
   lang: en
   section: evolutions
   kind: article

@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2005-02-11
 issue: 2005/02
 seq: 11
 title: OIML TC 8/SC 5 Meeting
-authors: []
+authors:
+- Volume Xlvi • Number
 lang: en
 section: update
 kind: news
@@ -208,29 +209,31 @@ source_pdf: oiml_bulletin_apr_2005.pdf
 series_continuation: false
 ---
 
+BERLIN 2004:
+
+![](../figures/fig-p002-01.png)
+
+![](../figures/fig-p002-02.png)
+
+THE OIML BULLETIN IS THE QUARTERLY JOURNAL OF THE ORGANISATION I NTERNATIONALE DE MÉTROLOGIE L ÉGALE The Organisation Internationale de Métrologie Légale (OIML), established 12 October 1955, is an intergovernmental organization whose principal aim is to harmonize the regulations and metrological controls applied by the national metrology services of its Members.
+
+## 5 Development Council Meeting
+
+EDITOR- IN -CHIEF: Jean-François Magaña EDITOR: Chris Pulham 2005 S UBSCRIPTION RATE 60 € ISSN 0473-2812 PRINTED IN FRANCE GRANDE IMPRIMERIE DE TROYES 130, RUE GÉNÉRAL DE GAULLE 10000 TROYES OIML P RESIDIUM AND P RESIDENTIAL COUNCIL ACTING P RESIDENT Manfred Kochsiek (GERMANY ) P RESIDENT ELECT Alan E. Johnston (CANADA) VICE -P RESIDENT Lev K. Issaev (RUSSIAN F EDERATION) MEMBERS Grahame Harvey (AUSTRALIA) Wang Qinping (C HINA) Mitsuru Tanaka (JAPAN) Stuart Carstens (SOUTH AFRICA) Bruno Vaucher (SWITZERLAND) Ghaïet-El-Mouna Annabi (TUNISIA) Charles D. Ehrlich (UNITED STATES) Jean-François Magaña (DIRECTOR OF BIML) OIML S ECRETARIAT BUREAU I NTERNATIONAL DE MÉTROLOGIE L ÉGALE (BIML)
+
 ISSN 0473-2812 OIML BULLETIN VOLUME XLVI • NUMBER 2 APRIL 2005 Quarterly Journal Twelfth International Conference and 39th CIML Meeting (Berlin 2004) Full Meeting Accounts Organisation Internationale de Métrologie Légale 2005 1955
 
 ![](../figures/fig-p000-01.png)
 
 ![](../figures/fig-p000-02.png)
 
+## 11 RUE TURGOT – 75009 PARIS –FRANCE
+
 T EL: 33 (0)1 4878 1282 FAX: 33 (0)1 4282 1727 INTERNET: www.oiml.org or www.oiml.int BIML T ECHNICAL AGENTS DIRECTOR Jean-François Magaña (jfm@oiml.org) ASSISTANT DIRECTORS Attila Szilvássy (asz@oiml.org) Ian Dunmill (id@oiml.org) EDITOR Chris Pulham (cp@oiml.org) E NGINEERS Régine Gaucher (rg@oiml.org) Jean-Christophe Esmiol (jce@oiml.org) ADMINISTRATOR Philippe Leclercq (phl@oiml.org) OFFICE MANAGER Patricia Saint-Germain (psg@oiml.org) ALBANIA ALGERIA AUSTRALIA AUSTRIA BELARUS BELGIUM BRAZIL BULGARIA CAMEROON CANADA P. REP. OF C HINA CROATIA CUBA C YPRUS CZECH REPUBLIC DENMARK EGYPT ETHIOPIA FINLAND FRANCE GERMANY GREECE HUNGARY INDIA INDONESIA ISLAMIC REPUBLIC OF IRAN IRELAND ISRAEL ITALY JAPAN KAZAKHSTAN KENYA DEM. P. REP. OF KOREA REP. OF KOREA MACEDONIA, T HE FORMER YUGOSLAV REPUBLIC OF MONACO MOROCCO NETHERLANDS NEW Z EALAND NORWAY PAKISTAN POLAND PORTUGAL ROMANIA RUSSIAN F EDERATION SAUDI ARABIA S ERBIA AND MONTENEGRO SLOVAKIA SLOVENIA SOUTH AFRICA SPAIN SRI LANKA SWEDEN SWITZERLAND TANZANIA TUNISIA UNITED KINGDOM UNITED STATES OF AMERICA VIETNAM OIML M EMBER S TATES OIML C ORRESPONDING M EMBERS ARGENTINA BAHRAIN BANGLADESH BARBADOS BENIN BOSNIA AND HERZEGOVINA BOTSWANA BURKINA FASO CAMBODIA COMORES, ISLAMIC F ED. REP. OF COSTA RICA ESTONIA FIJI GABON G HANA GUATEMALA HONG KONG, C HINA ICELAND JORDAN KUWAIT KYRGYZSTAN LATVIA LIBYA LITHUANIA LUXEMBURG MADAGASCAR MALAYSIA MALTA MAURITIUS MEXICO MOLDOVA MONGOLIA MOZAMBIQUE NEPAL NICARAGUA OMAN PANAMA PAPUA NEW GUINEA PARAGUAY P ERU QATAR RWANDA S EYCHELLES SINGAPORE S YRIA C HINESE TAIPEI TAJIKISTAN T HAILAND TRINIDAD AND TOBAGO TURKEY UKRAINE URUGUAY UZBEKISTAN ZAMBIA BULLETIN V OLUME XLVI • NUMBER 2 APRIL 2005
 
 ![](../figures/fig-p001-01.png)
 
-K Berlin 2004
-
-## 5 Development Council Meeting
-
-7 39th CIML Meeting 14 12th International Conference K evolutions
-
-EDITOR- IN -CHIEF: Jean-François Magaña EDITOR: Chris Pulham 2005 S UBSCRIPTION RATE 60 € ISSN 0473-2812 PRINTED IN FRANCE GRANDE IMPRIMERIE DE TROYES 130, RUE GÉNÉRAL DE GAULLE 10000 TROYES OIML P RESIDIUM AND P RESIDENTIAL COUNCIL ACTING P RESIDENT Manfred Kochsiek (GERMANY ) P RESIDENT ELECT Alan E. Johnston (CANADA) VICE -P RESIDENT Lev K. Issaev (RUSSIAN F EDERATION) MEMBERS Grahame Harvey (AUSTRALIA) Wang Qinping (C HINA) Mitsuru Tanaka (JAPAN) Stuart Carstens (SOUTH AFRICA) Bruno Vaucher (SWITZERLAND) Ghaïet-El-Mouna Annabi (TUNISIA) Charles D. Ehrlich (UNITED STATES) Jean-François Magaña (DIRECTOR OF BIML) OIML S ECRETARIAT BUREAU I NTERNATIONAL DE MÉTROLOGIE L ÉGALE (BIML)
-
-## 11 RUE TURGOT – 75009 PARIS –FRANCE
-
-www.oiml.org
-
-BERLIN 2004 OIML Development Council Meeting
+5 Berlin 2004 The OIML Development Council met for the final time in Berlin on 25 October 2004.
 
 ## 27 The Measuring Instruments Directive (MID)
 
@@ -238,49 +241,19 @@ Martin Birdseye
 
 Martin Birdseye
 
-## 32 Le Système de Métrologie Inter-Américan (SIM)
-
 ## 32 The Inter-American Metrology System (SIM)
 
 Dianne Lalla-Rodrigues K update
 
-## 37 OIML Certificate System: Certificates registered by the BIML, 2004.11 – 2005.01
-
 Dianne Lalla-Rodrigues K informations
 
-## 37 Système de Certificats OIML: Certificats enregistrés par le BIML, 2004.11 – 2005.01
-
-## 42 Activités Techniques de l’OIML: Rapport 2004 / Prévisions 2005
+## 37 OIML Certificate System: Certificates registered by the BIML, 2004.11 – 2005.01
 
 ## 7 OIML
 
 OIML technical activities A 2004 Review A 2005 Forecasts Activités techniques de l’OIML A Rapport 2004 A Prévisions 2005 WD Working draft (Preparatory stage) Projet de travail (Stade de préparation) CD Committee draft (Committee stage) Projet de comité (Stade de comité) DR/DD/DV Draft Recommendation/Document/Vocabulary (Approval stage) Projet de Recommandation/Document/Vocabulaire (Stade d’approbation) Vote CIML postal vote on the draft Vote postal CIML sur le projet Approval Approval or submission to CIML/Conference for approval Approbation ou présentation pour approbation par CIML/Conférence R/D/V/B Recommendation/Document/Vocabulary/Basic Publication (Publication stage) For availability: see list of publications Recommandation/Document/Vocabulaire/Publication de Base (Stade de publication) Pour disponibilité: voir liste des publications Postponed Development of project suspended pending completion of relevant document by other international organization(s) Développement du projet suspendu en attendant l’achèvement d’un document correspondant par une (d’)autre(s) organisation(s) internationale(s) KEY TO ABBREVIATIONS USED Les informations données en pages 42–49 sont basées sur les Rapports Annuels de 2004, fournis par les secrétariats OIML. Les thèmes de travail sont donnés pour chaque comité technique ou souscomité actif qui a produit et/ou distribué un WD ou un CD pendant 2004, avec l’état d’avancement à la fin de 2004 et les prévisions pour 2005, si approprié.
 
-OIML TECHNICAL ACTIVITIES 2004 2005 TC 1 Terminology
-
-- Revision of VIM (Draft drawn up by WG2 of the JCGM) OIML New comments Draft to Draft TC 2 Units of measurement
-
-- Amendment* D 2: Legal units of measurement Amendment - *harmonized with resolution of 22nd CGPM (Paris, 1999) Published TC 3 Metrological control
-
-OIML TECHNICAL ACTIVITIES 2004 2005
-
-OIML TECHNICAL ACTIVITIES 2004 2005 TC 8/SC 6 Measurement of cryogenic liquids
-
-OIML TECHNICAL ACTIVITIES 2004 2005 E TC 9/SC 4 Densities
-
-- Hierarchy scheme for density measuring instruments 2 CD 3 CD/DR TC 10/SC 1 Pressure balances
-
-- Pressure transducers with uniform output signal 2 CD 3 CD TC 10/SC 2 Pressure gauges with elastic sensing elements
-
-- Pressure transmitters with elastic sensing elements 1 CD 2 CD
-
-OIML TECHNICAL ACTIVITIES 2004 2005 TC 16/SC 1 Air pollution
-
-OIML TECHNICAL ACTIVITIES 2004 2005 TC 17/SC 5 Viscometry
-
 ## 42 OIML Technical Activities: 2004 Review / 2005 Forecast
-
-## 50 Réunion du TC 8/SC 5
 
 ## 50 OIML TC 8/SC 5 Meeting
 
@@ -292,21 +265,23 @@ OIML TECHNICAL ACTIVITIES 2004 2005 TC 17/SC 5 Viscometry
 
 ## 56 New Members; OIML Meetings; Committee Drafts received by the BIML
 
-BERLIN 2004:
+K Sommaire BULLETIN OIML VOLUME XLVI • NUMÉRO 2 AVRIL 2005
 
-FULL MEETING ACCOUNTS OIML BULLETIN VOLUME XLVI • NUMBER 2 APRIL 2005 K Contents
-
-![](../figures/fig-p002-01.png)
-
-![](../figures/fig-p002-02.png)
-
-K Berlin 2004
+![](../figures/fig-p003-01.png)
 
 ## 5 Réunion du Conseil de Développement
 
 7 39ème Réunion du CIML 14 12ème Conférence Internationale K évolutions
 
 ## 27 La Directive sur les Instruments de Mesure (MID)
+
+## 32 Le Système de Métrologie Inter-Américan (SIM)
+
+## 37 Système de Certificats OIML: Certificats enregistrés par le BIML, 2004.11 – 2005.01
+
+## 42 Activités Techniques de l’OIML: Rapport 2004 / Prévisions 2005
+
+## 50 Réunion du TC 8/SC 5
 
 ## 51 Réunion du Groupe de Travail du TC 3/SC 4
 
@@ -315,10 +290,6 @@ K Berlin 2004
 ## 55 Réunion du Conseil de la Présidence du CIML
 
 ## 56 Nouveaux Membres; Réunions OIML; Projets de Comité reçus par le BIML
-
-K Sommaire BULLETIN OIML VOLUME XLVI • NUMÉRO 2 AVRIL 2005
-
-![](../figures/fig-p003-01.png)
 
 K Editorial JCDCMAS Ameeting of the Joint Committee for the coordination of Technical Assistance to Developing Countries (JCDCMAS) was held on March 11 immediately following the annual OIML - ILAC - Metre Convention meeting. The OIML took over the JCDCMAS Secretariat for the coming year.
 
@@ -334,21 +305,23 @@ Un document de présentation générale a été finalisé par le JCDCMAS et une 
 
 ![](../figures/fig-p004-02.png)
 
-## 5 October 2004
-
-5 Berlin 2004 The OIML Development Council met for the final time in Berlin on 25 October 2004.
+BERLIN 2004 OIML Development Council Meeting
 
 ## 25 October 2004
 
 ![](../figures/fig-p005-01.png)
 
+## 5 October 2004
+
 Mr. Kochsiek drew the Meeting’s attention to the active role played by the PTB in providing training and assistance for Developing Countries, notably the meeting of the Permanent Working Group on Developing Countries (PWGDC, the composition of which had been decided by the President at the previous CIML Meeting) and the Forum which, as Mrs. Annabi remarked, had led to many interesting questions being raised.
 
-J To modernize and improve the work of the Bureau (BIML Staff Regulations revised – OIML Financial Regulations revised – excellent relationships with RLMOs and cooperation with many other Organizations – setting up of the Permanent Working Group
+10 Berlin 2004 Mr. Kochsiek reiterated that the intention was to increase the work with Developing Countries; there would be another meeting of the Permanent Working Group in the course of the current week when it would begin its first real actions.
 
 Mr. Seiler gave a report on the PWGDC meeting held the previous morning; the main points discussed were the activities to be undertaken, namely:
 
 J Preparation of simplified OIML Recommendations for which there was much need;
+
+J Translation into further languages;
 
 J Provision of teaching materials;
 
@@ -357,8 +330,6 @@ J Collecting and providing equipment; and J Setting up an internet platform for 
 It was decided to wait for the outcome of the Forum before structuring the work to be done; in the meantime Mr. Seiler gave a preliminary report, summarized below. The PWGDC had discussed the contributions that each of its Members (who also represented Regions and Regional Metrology and/or Legal Metrology Organizations) could make. One objective was to enable all Regions to benefit from the work done by each other Region, for example sharing teaching materials - possibly aided by the BIML, which would publish information on the OIML web site.
 
 Mr. Dunmill reminded Delegates that at the 2003 Development Council and CIML Meetings it had been decided that the PWGDC would continue the work of the Council, though hopefully more effectively. A smaller group of people would be able to address more practical problems, and react faster. He went on to summarize the history of the Council and reminded those present that a change in its structure required endorsement by the Conference, and then listed a number of decisions which he suggested the Development Council should take during the current meeting.
-
-“The Development Council, considering that the organization of the OIML’s work on Developing Countries can be more effectively handled by the Permanent Working Group, proposes to the CIML that the tasks allocated to the Development Council by a decision of the 6th International Conference of Legal Metrology in 1980 should be henceforth transferred to the Permanent Working Group, and decides that the existing Development Council should therefore cease to exist.”
 
 Firstly, Mr. Dunmill proposed that the Development Council should thank Mr. Seiler and the PTB for the excellent organization of the Forum and related Poster Session (see photo below), which he felt sure all those present had appreciated.
 
@@ -370,6 +341,8 @@ J That the profile of that packet of issues needed to be raised across the world
 
 Mr. Dunmill secondly proposed that the Council should endorse the actions and proposals made by the Permanent Working Group and suggested that the Council approve the following decision:
 
+“The Development Council, considering that the organization of the OIML’s work on Developing Countries can be more effectively handled by the Permanent Working Group, proposes to the CIML that the tasks allocated to the Development Council by a decision of the 6th International Conference of Legal Metrology in 1980 should be henceforth transferred to the Permanent Working Group, and decides that the existing Development Council should therefore cease to exist.”
+
 Mr. Magaña replied that it had been difficult to get on with the work or take any decisions in a hitherto large annual meeting. The PWGDC would perhaps be able to meet more often, and would also be able to communicate by e-mail throughout the year, and with the smaller group it would be easier to make headway with its tasks. More action would be taken to help developing countries and in the future it would be both possible and desirable to organize activities of interest to developing countries, similar to today’s Forum. It would also be possible to offer regional activities. All the above would be set up by the PWGDC and information would The Decisions of the Development Council Meeting may be consulted on the OIML web site and were also published in the January 2005 Bulletin.
 
 6 Berlin 2004 be communicated among OIML Members by the BIML, using the internet, e-mail and information letters. In this way it would be possible to do more work than previously, and more information would be sent to developing countries.
@@ -378,7 +351,9 @@ Mr. Dunmill added that in the early days of the Council there had been more even
 
 Mr. Dunmill then proposed that the Council express its appreciation to Mrs. Annabi for her contribution to the OIML’s work on developing countries during her tenure as Chairperson since 1998, following which the meeting was declared closed. K Mr. Drissi could accept that that this transition to a Working Group was in the interests of efficiency, but asked whether there might not perhaps be some anxiety about how its organization and structure could be verified, since the number of people having access to its information had been reduced.
 
-Mr. Kochsiek welcomed delegates to the 12th Conference, which was attended by a record number of people: more than 250 representatives from over 100 countries. He then introduced Professor Göbel, President of the PTB and Mr. Tacke, State Secretary, Federal Ministry of Economics and Labor, who both delivered opening speeches.
+## BERLIN 2004 39th CIML Meeting 26 & 29 October 2004
+
+![](../figures/fig-p007-01.png)
 
 Regrettably, Mr. Kochsiek continued, one country had had to be struck off the list of Member States, so the number of OIML Member States now stood at 59. He welcomed the eight delegates who had become CIML Members since the Kyoto CIML Meeting and also one new OIML Corresponding Member.
 
@@ -388,25 +363,13 @@ He commented that a very large number of countries had expressed their interest 
 
 He reminded delegates that in June 2005 the OIML would celebrate its 50th Anniversary and that the meetings which had been and would be held were strategic for our Organization. The Conference would be taking key decisions for the future, and this CIML Meeting would have to examine a number of strategic issues:
 
-15 Berlin 2004 J The implementation of the MAA;
-
-J Cooperation with Regional and International Organizations;
-
-J The Permanent Working Group on Developing Countries and developing countries in general, including the writing of technical papers which external experts might produce;
-
 J The implementation of the MAA;
+
+15 Berlin 2004 J The implementation of the MAA;
 
 J The organization set up for addressing Developing Country issues; and J The election of a President and a First VicePresident. Mr. Magaña then took the roll call of participants. It was found that 54 Member States were present or represented out of a total of 59. The Agenda was approved without comment.
 
-BERLIN 2004 39th CIML Meeting 26 & 29 October 2004
-
-![](../figures/fig-p007-01.png)
-
-8 Berlin 2004 J The first priority was to support Members and Corresponding Members, and countries generally.
-
 Under Item 3.1 Adoption of the Auditor’s reports for 2002 and 2003 Mr. Magaña reminded Delegates that the Accountant had made an error in the 2002 accounts and that at the previous year’s CIML it had been decided that these should be reassessed together with the 2003 ones. A new external accountant had now drawn these up and they had been received by Members. Overall the accounts came very close to balancing, and the exceptional expenditure in 2002 and 2003 should not give rise to anxiety over the state of finances in the future. The subject would be discussed in greater depth at the Conference. As there were no comments, it was taken to be the wish of the Committee that these accounts should be presented to Conference.
-
-Magaña reminded delegates that the Permanent Working Group on Developing Countries had met and discussed a number of items for the benefit of Developing Countries; there had been the successful Forum, which was one of the outcomes of the Working Group; and there had been a meeting of the Development Council (see earlier account). The Committee now had to make a decision based on the conclusions of the Development Council; this would subsequently be submitted by the CIML as its proposal to the Conference.
 
 Mr. Magaña explained that the Revision of the Financial Regulations (Item 3.2) had been discussed in the Presidential Council the previous year as Members were not very happy with the way the accounting was shown, because this gave rise to some difficulties in understanding the financial affairs of the OIML. It had therefore been decided that the Financial Regulations should be revised to permit the use of new, modern accountancy schemes. They had to be considered by the On behalf of the German State Weights and Measures Laboratories and the Ministry of Economy and Labor, Mr. Kochsiek welcomed Delegates to Berlin. He opened his opening address on a very sad note - the passing away of CIML Past President Knut Birkeland some weeks previously. Knut would be greatly missed by his friends and colleagues and was highly appreciated both for his eminent qualities as CIML President, and his never-failing interest in OIML activities.
 
@@ -420,8 +383,6 @@ J There would be a change from cash accounting to accrual accounting;
 
 J Debts of Corresponding Members could not previously be put among the assets, but could be recorded under the new system. All assets would have to be re-assessed for inclusion;
 
-It had also been proposed to withdraw Recommendations R 33, Conventional value of the result of weighing in air, which had been converted into a new International Document by the same name and approved for publication by the CIML; and R 62, Performance characteristics of metallic resistance strain gauges.
-
 J It had also been impossible under the old system to record liabilities. The Reserve Fund had had to appear as an asset, which was inappropriate;
 
 J The OIML policy of not using loans for its financing would continue unaltered under the new system;
@@ -434,11 +395,11 @@ Preparations had already begun for the introduction of the new accountancy syste
 
 A number of delegates expressed their approval of the proposed new system, which would certainly be clearer, more transparent and more explicit than the current system. Notably, the introduction of the concept of depreciation of assets, hitherto not accounted for, was appreciated.
 
+Moving on to Item 4 Presidential Council Activities Mr. Kochsiek reminded those present that the Council played a role in advising the CIML President and was as such not a formal part of the Organization, since it was not provided for in the Convention. The Council in itself did not have any decision making powers. Since Kyoto, the Council had held three meetings and membership currently consisted of eight CIML Members.
+
 Mr. Magaña then gave a summary of the year’s BIML activities under Item 5, the main points being:
 
-9 Berlin 2004 questions had been answered including who could participate and how, relationships between the MAA and other international agreements, such as the BIPM’s MRA, possible roles for RLMOs, how manufacturers’ testing laboratories might be incorporated, and overall advantages and disadvantages of participation.
-
-The main points of discussion had concerned:
+8 Berlin 2004 J The first priority was to support Members and Corresponding Members, and countries generally.
 
 A number of meetings, seminars and conferences had been held, attended by BIML staff;
 
@@ -450,8 +411,6 @@ J Support for Technical Committees, including editing;
 
 J Conducting postal ballots;
 
-J Translation into further languages;
-
 J Translation into French of OIML Publications;
 
 J Management of the OIML Certificate System and preparation for the implementation of the MAA; and J New draft of the Financial Regulations.
@@ -462,15 +421,9 @@ Mr. Magaña commented on BIML work in conjunction with the BIPM: present contact
 
 Moving on to Items 6.1 Approval of International Documents and 6.2 Examination of the situation of certain TCs/SCs Mr. Szilvássy explained that over the last two months, ongoing postal votes on various Documents had ended very well, so that only one Document (Revision of D 1, for which only 28 “yes” votes had been received) remained for approval on the present occasion. These postal votes had led to the approval of the revision of D 6 and D 8 and also D 14, and to R 33 being withdrawn and replaced by a new Document.
 
-Moving on to Item 4 Presidential Council Activities Mr. Kochsiek reminded those present that the Council played a role in advising the CIML President and was as such not a formal part of the Organization, since it was not provided for in the Convention. The Council in itself did not have any decision making powers. Since Kyoto, the Council had held three meetings and membership currently consisted of eight CIML Members.
-
 On the subject of the situation of certain TCs and SCs, he announced that on the basis of the agreement between the US and South Africa earlier in 2004, the Presidential Council had agreed to the transfer of the TC 6 Secretariat. Since the new Secretariat had been established in South Africa, work had begun again on various projects; it was now up to the CIML to approve this transfer.
 
-On the subject of the Presidency of the CIML, Mr.
-
 Mr. Szilvássy gave details of the situation of certain TCs/SCs:
-
-J And also UNIDO, WELMEC, CEN, CENELEC, UNECE and the African Economic Committee of the UN.
 
 J The USA had now finished revising R 111 on Weights and also the revision of R 52 and Germany was now ready to take over the Secretariat of TC 9/SC 3;
 
@@ -490,11 +443,11 @@ Mr. Ehrlich said that work on an uncertainty Document was one of TC 3/SC 5’s h
 
 Under item 6.2 Implementation of the MAA Mr.
 
-Mr. Magaña said that the Status of OIML Publications, though listed as a separate point, really came under the heading of the budget since it was proposed that all OIML publications should be available free to all on the web site; however, they would no longer be published on paper. This would allow the OIML to make all its information more readily available and to make the implementation of its Recommendations better known internationally. The budget had been drawn up in the expectation of this being accepted, but there had to be formal approval for it. The proposal met with approval by those present.
-
 Magaña said that an informal workshop on the MAA chaired by Mr. Ehrlich had been held involving no decisions, but presentations and discussions on the MAA and its implementation. It had been decided in Kyoto that the MAA should be adopted and implemented as soon as possible for two OIML Recommendations: R 60 Load cells and R 76 Nonautomatic weighing instruments. A Working Group had met in January and in March the Presidential Council had looked into its proposals. A number of decisions relative to its implementation now had to be taken by the CIML regarding the fees and who should pay them, and other aspects.
 
 Mr. Ehrlich explained that in the Workshop there had been a presentation of OIML B 10-1 and then
+
+9 Berlin 2004 questions had been answered including who could participate and how, relationships between the MAA and other international agreements, such as the BIPM’s MRA, possible roles for RLMOs, how manufacturers’ testing laboratories might be incorporated, and overall advantages and disadvantages of participation.
 
 The major topics discussed were the costs and the impact on the current OIML Certificate System; other issues raised should be taken into account during a revision of the MAA Document which was expected to take place in 2005. This time frame would allow for the MAA to be implemented for a time and for operating issues to be discovered.
 
@@ -512,15 +465,13 @@ J It had already been decided that another Staff Member would be recruited to ma
 
 Mr. Magaña concluded that the relations between the DoMC and the Certificate System meant that the transition period would be planned and agreed on by the Committee, which would adopt the dates of transition case by case. There were also plans to have a logo on the Certificates covered by the DoMC and Certificates previously issued would still be found in the database on J The Secretariat of TC 10/SC 3 Barometers had been relinquished about a year previously and a new country was now being sought to take over responsibility for it;
 
-The Meeting, which would be held in the International Congress Centre in Lyon adjacent to a park, would be held in conjunction with the 12th International Metrology Congress, about which Members had seen information through links on the OIML web site. Lyon was pleasingly situated between two rivers and was one of the oldest French industrial cities; it was an ancient city, the capital of old Gaul; it was the capital of French gastronomy and of Beaujolais wine; in short, Mr.
+Magaña reminded delegates that the Permanent Working Group on Developing Countries had met and discussed a number of items for the benefit of Developing Countries; there had been the successful Forum, which was one of the outcomes of the Working Group; and there had been a meeting of the Development Council (see earlier account). The Committee now had to make a decision based on the conclusions of the Development Council; this would subsequently be submitted by the CIML as its proposal to the Conference.
 
 Mr. Magaña wished to underline to Delegates that the fact that the Development Council was ceasing to exist by no means meant a cessation of the OIML’s work for Developing Countries. Information would circulate even better to Developing Countries under the new system, and fora like the recent one, and seminars, would be organized whenever need arose, either internationally at Committee Meetings, or regionally. Activity was therefore expected to increase rather than decrease.
 
 Mr. Dunmill added that the only details which needed to be clarified in the decisions of this Committee were that the Terms of Reference of the Permanent Working Group had yet to be established by the CIML. It was also important to say that the tasks previously undertaken by the Development Council were merely being carried over to the Permanent Working Group, which would act as an advisory body to the CIML.
 
 ![](../figures/fig-p010-01.png)
-
-10 Berlin 2004 Mr. Kochsiek reiterated that the intention was to increase the work with Developing Countries; there would be another meeting of the Permanent Working Group in the course of the current week when it would begin its first real actions.
 
 Mr. Harvey suggested that one thing that could be done for Developing Countries was to help them to avoid becoming “dumping grounds” for sub-standard instruments, which was happening in Australia.
 
@@ -536,8 +487,6 @@ In his presentation, Mr. Johnston - candidate for the CIML Presidency - noted th
 
 Members’ own governments were asking them to eliminate trade barriers, and consumers were after new technology. This was putting pressure on legal metrology organizations, particularly at a time when most of them were facing resource cut-backs. available to legal metrology organizations. He therefore felt it was important that the OIML should continue its leadership in ensuring that the concerns of countries and of legal metrology organizations were expressed and publicized. Governments were also looking for more private sector involvement in legal metrology, and at the same the OIML web site and remained valid. The new MAA Certificates would be recorded and appear separately. Detailed discussions on the financing of the MAA followed; these are reported in full in the Minutes of the Meeting which are available on the OIML web site (“General Downloads” page) as this account is a condensed report edited specifically for the Bulletin. Moving onto Item 7 Developing Countries, Mr.
 
-In order to put the OIML’s objectives into perspective, the Organization must consider whom they were working with and for. Three distinct audiences could be identified:
-
 Mr. Johnston referred to the MAA, thanking Mr.
 
 Ehrlich for his continued leadership on this project. If elected President, he could guarantee that he would listen carefully to all of Members’ comments and concerns in relation to indirect costs, the distribution of the costs and the complexity of the MAA, with a view to trying to find solutions to them.
@@ -545,6 +494,8 @@ Ehrlich for his continued leadership on this project. If elected President, he c
 Mr. Johnston then moved on to talk about expediting the work of the Technical Committees, an area in which some success had been achieved, but in which it was also necessary to continue to advance. He considered the TCs were the raison d’être of the OIML and would be reviewing them in order to determine whether there were any other solutions or streamlining processes that could be put into place, to try and find a way of helping these Committees achieve their objectives. Mr. Johnston reiterated that he was not being critical of the Committees, which were doing excellent work. Mr. Johnston also felt that the work of establishing liaisons with other standard-setting bodies must continue. Again, in an area of scarce resources it was extremely important to avoid duplication of effort, to find out what other Organizations were doing and learn to adapt and adopt as required.
 
 The OIML also had an excellent long term strategic plan and the Action Plan must be examined on a regular basis.
+
+On the subject of the Presidency of the CIML, Mr.
 
 Johnston was concerned that there had only been one candidate for President. If elected, Mr. Johnston would want to discuss the reasons for this, to determine whether measures could be put into place to encourage more people to come forward in future. He was pleased that there were two candidates for First Vice President. Mr. Johnston had represented Canada as its CIML Member for the last ten years; he had been a member of the Presidential Council since 2001; as President of Measurement Canada, he was responsible for the legal metrology organization of Canada; and he was also a member of the Advisory Council for the Institute of National Measurement Standards of the National Research Council of Canada, which had enabled him to gain some insight into other metrology issues. Mr.
 
@@ -554,13 +505,9 @@ Following this presentation by Mr. Johnston, the two candidates for Vice Preside
 
 11 Berlin 2004 Mr. Kochsiek then proceeded to present four OIML medals and three Letters of Appreciation to metrologists having made an outstanding contribution to legal metrology; Mr. Kochsiek personally had the honor to present the medals and Mr. Issaev the Letters of Appreciation (see photos in the January 2005 Bulletin). The first recipient of the awards was the Immediate Past President, Mr. Faber, who had been elected President of the CIML in 1994. In this position he rendered outstanding services to the organization by spreading awareness of the significance of legal metrology to a growing number of OIML Members - of which, at present, there were 109. By continuous efforts he had succeeded in adapting the structure of the Organization to modern requirements. Under his Chairmanship, a symposium Metrology Activities in Developing Countries had been held, and three seminars organized. Also important was a Round Table discussion on confidence in type approvals for bilateral recognition and the MAA, which had been initiated eight years previously and was now coming to fruition. The OIML Certificate System was prospering too - there were now about 1400 OIML Certificates. The Birkeland Study had provided new impulse for the long term policy of the Organization and contacts with ILAC and the WTO were also formed and deepened. The OIML was now also collaborating in the JCDCMAS and there was full cooperation with the Metre Convention and ILAC; for instance, the work on the revision of the International Document Law on Metrology was now finished. Policy papers, horizontal documents and strategy papers were in the process of preparation. The Birch study “Benefit of Legal Metrology for the Economy and Society” had been presented the previous year, and met with OIML approval.
 
-J In 2002, the seminar in St Jean de Luz, Legal Metrology in 2020; and J In 2003, the Birch Study, Benefit of Legal Metrology for the Economy and Society.
-
 Mr. Faber thanked Members for the medal and gift, saying that he looked back on his OIML career with much pleasure and gratitude and would continue to follow the Organization’s activities from a certain distance for many years to come.
 
 Mr. Kochsiek said that he now had the pleasure of rewarding three other colleagues. The first of these was Mr. Anthony from CECIP, whose involvement in international legal metrology work had been considerable as well as effective and positive, and he had always played a prominent role in representing the Weighing Instrument Federations, both National and European, with the European Commission, WELMEC and the OIML.
-
-Mr. Kochsiek said that the finances of the Organization were well ordered, and there were skilled and dedicated staff in the Bureau. The alterations to the BIML offices would begin in November; this was part of the ongoing project to provide additional space for the expanding activities of the Bureau.
 
 He had also been the Chairman of the Legal Metrology Group of CECIP, the European Confederation of Weighing Instrument Manufacturers for more than ten years, and also secretary of the CECIP Business and Trade Group.
 
@@ -578,23 +525,17 @@ Mr. Kochsiek next invited Mr. Issaev to present OIML Letters of Appreciation to 
 
 Proceeding on to Item 10.2 the Election of the CIML President and First Vice President, Mr.
 
-J The election of a new CIML President and First Vice President;
-
-J Marketing and publicity to attract new Members;
-
-and J Preparations for the 50th OIML Anniversary and the 40th CIML Meeting.
-
 Kochsiek asked Mr. Magaña to remind Members of the procedure for the election. Following the previous year’s meeting the President had decided that a call should be made for candidates to the Presidency of the CIML. The Bureau had sent a letter on behalf of the President to all CIML Members, asking for candidates and setting a deadline. There had initially been two candidates for President, but one had been obliged to withdraw. There were two candidates for the Vice Presidency. Members had received a letter during the summer reminding them of the procedure and naming and giving information on the candidates for both elections. The secret ballot took place and Mr. Kochsiek appointed Honorary Member Mr. Birch and CIML Past President Mr. Faber to count the votes. Mr. Kochsiek announced the result: 49 “yes” votes, 1 “no” and 4 abstentions for the election of CIML President; he congratulated Mr. Johnston on this result and declared him President Elect.
 
 In accepting the post, Mr. Johnston thanked Members for their vote of confidence in him. It was an honor for him to have received so many votes and he felt honored to accept the post. He reminded Members that Mr. Kochsiek had agreed to remain as acting President until the CIML Meeting in Lyon in June 2005, and he looked forward to working with him over the intervening months in order to ensure a seamless transition to his new responsibilities. He had already explained his priorities to Members and would only
-
-13 Berlin 2004 Under Item 13.1 Mr. Kochsiek asked Mr. Magaña to present to Members the draft paper “Procedure for the selection of the BIML Director and Assistant Directors” he had been drawing up.
 
 12 Berlin 2004 mention three of these at the present time: to develop the OIML Long Term Plan and Action Plan; to ensure that the MAA received the care and attention that it deserved in order to assure its success; and to try to slow down when speaking in public, as this was something he found difficult!
 
 Voting then took place for the CIML Vice Presidency. Since the outcome of the votes did not allow a decision to be made according to the rules of the Convention, Mr. Kochsiek was asked to remain as First Vice President until the Meeting in Lyon, at which time another election would be held. In view of the emergency situation, Mr. Kochsiek agreed to do so and hoped that there would be a successful election the following year. Mr. Magaña explained to Delegates that it was customary, following the Conference, for the Committee to pass a Resolution taking note of the decisions of the Conference and expressing its intention to implement them.
 
 Discussion then moved to Item 12.1 on the 40th CIML Meeting in 2005. Mr. Kochsiek reminded Delegates that the date and location for this Meeting had already been agreed. Mr. Lagauterie said that he took pleasure in informing Members that they would be the guests of the French Government in Lyon in June 2005, under the high patronage of the French President. Mr. Lagauterie invited Members to understand from this gesture the high level of support of the French Government for OIML activities and legal metrology.
+
+The Meeting, which would be held in the International Congress Centre in Lyon adjacent to a park, would be held in conjunction with the 12th International Metrology Congress, about which Members had seen information through links on the OIML web site. Lyon was pleasingly situated between two rivers and was one of the oldest French industrial cities; it was an ancient city, the capital of old Gaul; it was the capital of French gastronomy and of Beaujolais wine; in short, Mr.
 
 Magaña was sure that Members would enjoy it.
 
@@ -614,9 +555,7 @@ Under Item 13 Other matters Mr. Kochsiek announced that Israel had offered to ho
 
 ![](../figures/fig-p013-01.png)
 
-14 Berlin 2004 such as the OIML and also provided much technical cooperation support worldwide.
-
-Following the opening speeches the roll of delegates was taken: 54 Member States were present (40 was the minimum necessary for a quorum). Mr.
+13 Berlin 2004 Under Item 13.1 Mr. Kochsiek asked Mr. Magaña to present to Members the draft paper “Procedure for the selection of the BIML Director and Assistant Directors” he had been drawing up.
 
 Mr. Magaña explained that his contract was due to end at the end of 2005 and that of Assistant Director Mr. Szilvássy in 2007. Mr. Magaña proposed that the procedure used for his own selection, which had not previously existed in writing, should be used again. This consisted of: a call for candidates; Selection Committee appointed by CIML meets and makes a proposal; and President puts proposal to CIML.
 
@@ -626,9 +565,23 @@ There being no further comments, Mr. Kochsiek proposed the adoption of this draf
 
 The decisions were adopted and in closing the 39th CIML Meeting Mr. Kochsiek thanked those who had organized the events, participated in the discussions and contributed to their success. K number of CIML Members who would be present. Mr.
 
+K Berlin 2004
+
+7 39th CIML Meeting 14 12th International Conference K evolutions
+
+K Berlin 2004
+
+Mr. Kochsiek welcomed delegates to the 12th Conference, which was attended by a record number of people: more than 250 representatives from over 100 countries. He then introduced Professor Göbel, President of the PTB and Mr. Tacke, State Secretary, Federal Ministry of Economics and Labor, who both delivered opening speeches.
+
 Mr. Tacke welcomed delegates to Berlin and gave an outline of the history of Berlin, a city which had developed impressively since the reunification in 1990. He then explained that the role of the BMWA extended from economic and labor market policies to technology, energy and foreign trade policies, the aim of which was to create favorable conditions for faster growth and a higher level of employment, and to reduce barriers to trade. Germany was also, he continued, preparing to modernize legal metrology with the goal of adequately structuring legal metrology - for example taking into account software-controlled measuring systems. He was aware that legal metrology had a huge impact on the gross national product of a country and affirmed Germany’s support for the activities of the OIML.
 
 Mr. Göbel then welcomed delegates and explained that the PTB was involved in fundamental metrology, metrology for industry, legal metrology and also international metrology: fundamental metrology related to the realization, maintenance and dissemination of the SI units (and the PTB was putting considerable effort into improving the SI units); for industrial metrology, the PTB was cooperating with many of Germany’s companies to assist them in finding metrological solutions; for international metrology, the PTB had established close technical and scientific links to the German Calibration Service (DKD), and commented that few explanations were necessary to explain Germany’s commitment to legal metrology, which had a long-standing tradition. Germany was heavily involved in a number of international metrology organizations BERLIN 2004 12th International Conference of Legal Metrology 26, 28 & 29 October 2004
+
+14 Berlin 2004 such as the OIML and also provided much technical cooperation support worldwide.
+
+Following the opening speeches the roll of delegates was taken: 54 Member States were present (40 was the minimum necessary for a quorum). Mr.
+
+Magaña reminded Members of the voting procedures then Mr. Kochsiek presented Mr. Röhling for approval as Conference Chairman. Mr. Röhling was very familiar with legal metrology, due to his former position as General Director of the Federal Ministry of Economics and Labor. He had been President of the Advisory Board of the PTB and also for several years German Representative in Paris at the OECD. Mrs. Annabi (Tunisia) and Mr. Zhagora (Belarus) were elected as Vice Presidents.
 
 The agenda was accepted and then Mr. Magaña explained the purpose and functions of the Technical and Financial Commissions. These Commissions were open to any Members who wished to attend; the object of the Technical Commission was to examine and review the Technical Documents which the Conference was to approve and the object of the Financial Commission was to examine the reports on the management of the Bureau in the previous four years, the budget proposed for the following four years, and the proposed alterations in the accountancy procedure, preparatory to the Conference votes on all these matters. Mr. Alan Johnston of Canada had been proposed as Chairman of the Financial Commission and Mr. Tanaka from Japan the Technical Commission.
 
@@ -640,19 +593,29 @@ The Minutes of the Eleventh Conference were approved unanimously, following whic
 
 He began by describing the present situation and by indicating some items for comparison with the situation four years previously.
 
+In order to put the OIML’s objectives into perspective, the Organization must consider whom they were working with and for. Three distinct audiences could be identified:
+
 J Firstly, there was the audience from OIML Members themselves, of which there were now 109, comprising 59 Member States and 50 Corresponding Members. More than five new countries were also in discussion with the OIML at present;
 
 J The second audience was from the numerous International and Regional Organizations whose activities were related to those of the OIML. In the context of globalization, the OIML was under the obligation to generate maximum efficiency out of its limited resources, both human and material. Working closely with these Organizations was essential in order to avoid duplication of work and hence resources. Mr. Kochsiek considered that the last four years had been extremely profitable for the OIML. In particular, its capacity as an observer at the WTO, in the Committee on Technical Barriers to Trade, now enabled the OIML to participate in certain activities of that Committee, notably in Seminars and Workshops concerning the implementation of international standards, with a view to eliminating technical barriers to trade. OIML representatives were in contact with their counterparts from the major International Organizations who were active in the fields of the economy, commerce, development and standardization. Mr. Kochsiek also mentioned that work was also progressing with the JCDCMAS, and regional cooperation had now reached a very acceptable level.
 
 J The third audience was the manufacturers and users of measuring instruments, including consumers, since the conditions in which they lived, whether economic, social or environmental, were largely dependent upon measurements. The total number of OIML Certificates was now approaching 1300 and was an extremely positive aspect of OIML activity, having a direct influence on users.
 
+Mr. Kochsiek said that the finances of the Organization were well ordered, and there were skilled and dedicated staff in the Bureau. The alterations to the BIML offices would begin in November; this was part of the ongoing project to provide additional space for the expanding activities of the Bureau.
+
 Concerning the OIML long term policy, Mr. Kochsiek mentioned four events or reports which had had a major influence on OIML policy and work:
 
 J In 1998, the so-called Braunschweig seminar, The Role of Metrology for Economic and Social Development; J Also in 1998, the Birkeland Report, Legal Metrology at the Dawn of the 21st Century;
 
+J In 2002, the seminar in St Jean de Luz, Legal Metrology in 2020; and J In 2003, the Birch Study, Benefit of Legal Metrology for the Economy and Society.
+
 He considered that these four items should be reexamined from time to time in order to reflect upon what should be included in the OIML’s strategy and Action Plan, which would globally be based on:
 
 ![](../figures/fig-p015-01.png)
+
+J Cooperation with Regional and International Organizations;
+
+J The Permanent Working Group on Developing Countries and developing countries in general, including the writing of technical papers which external experts might produce;
 
 J The outcome of the Forum and Poster Sessions;
 
@@ -664,9 +627,13 @@ J The state of implementation of OIML Recommendations, and translations of OIML 
 
 J The OIML web site, which was constantly being developed and expanded, including online facilities for consulting databases (Members, publications, TC/SC data, OIML Certificates, etc.);
 
-In conclusion, the 12th Conference should mark a stepping stone for the Organization. The OIML had received much input from the outside, but still had a role to play in recognizing that legal metrology was essential to improve the quality of trade, and helped the environment and other aspects of human activity.
+J The election of a new CIML President and First Vice President;
 
-J ISO and the IEC (with which the OIML had developed joint standards for certain categories of Mr. Kochsiek continued that his report had shown how the actions of recent years had been in accordance with the Action Plan, an updated version of which would be drawn up as soon as a new President had been elected.
+J Marketing and publicity to attract new Members;
+
+and J Preparations for the 50th OIML Anniversary and the 40th CIML Meeting.
+
+In conclusion, the 12th Conference should mark a stepping stone for the Organization. The OIML had received much input from the outside, but still had a role to play in recognizing that legal metrology was essential to improve the quality of trade, and helped the environment and other aspects of human activity.
 
 Mr. Safarik-Pstrosz suggested that there should be even more cooperation with the Economic Commission for Europe of the United Nations, which had a relevant regulatory body for trade and enterprise development, Working Party 6, since metrology was a part of WP 6’s program, as was market surveillance.
 
@@ -682,29 +649,17 @@ J To develop the OIML Certificate System (extended to allow Certificates to be i
 
 J Promotion of acceptance of measurement results in international trade (MAA/Checklists – TC 3/SC 5 to produce Guides for the application of accreditation standards for pattern evaluation – work on Guides for accreditation of inspecting bodies - Revision OIML R 87 on pre-packages);
 
-- Revision OIML R 99/ISO 3930: Instruments for measuring vehicle Revision of R 99 WD/1 CD exhaust emissions proposed
-
-- Continuous measuring instruments for NOx emissions - WD
-
-- Continuous measuring instruments for SO2 emissions WD 1 CD
-
-- Continuous measuring instruments for CO emissions - WD TC 16/SC 2 Water pollution
-
-- Revision R 100: Atomic absorption spectrometers for measuring 1 CD 2 CD metal pollutants in water
-
 J To promote Legal Metrology in OIML Member States, Corresponding Members and all countries (Birch Study published – numerous Seminars and Workshops organized – Joint Committee for Technical Assistance to Developing Countries set up in 2003, bringing together the OIML, the Metre Convention and Standardization and Accreditation Organizations
 
 - most OIML publications now accessible on the web site – other improvements made to the web site – Expert Reports available on line);
 
-16 Berlin 2004 on Developing Countries – Forum on Developing Countries – plan to publish a new OIML General Brochure, possibly jointly with the Metre Convention). Mr. Magaña reminded Members that this was just a brief summary and referred them to the paper on the subject which had been circulated.
+J To modernize and improve the work of the Bureau (BIML Staff Regulations revised – OIML Financial Regulations revised – excellent relationships with RLMOs and cooperation with many other Organizations – setting up of the Permanent Working Group
 
-Magaña reminded Members of the voting procedures then Mr. Kochsiek presented Mr. Röhling for approval as Conference Chairman. Mr. Röhling was very familiar with legal metrology, due to his former position as General Director of the Federal Ministry of Economics and Labor. He had been President of the Advisory Board of the PTB and also for several years German Representative in Paris at the OECD. Mrs. Annabi (Tunisia) and Mr. Zhagora (Belarus) were elected as Vice Presidents.
+16 Berlin 2004 on Developing Countries – Forum on Developing Countries – plan to publish a new OIML General Brochure, possibly jointly with the Metre Convention). Mr. Magaña reminded Members that this was just a brief summary and referred them to the paper on the subject which had been circulated.
 
 There was a comment that OIML Test Report Formats were only available in PDF format; Mr. Magaña agreed that it would be useful if Word versions could be produced and the BIML would look into the question.
 
 Under the item Guidelines for 2005-2008 Mr.
-
-Under the Item OIML Certification, Mutual Acceptance and/or Recognition Mr. Szilvássy gave a brief history of the System and commented that the use of Recommendations within the System had significantly increased since the 11th Conference and the number of Recommendations applicable within the System had now reached 45. There was a slight difference between categories and the number of Recommendations. For instance, R 117 and R 118 at the moment made up a single category. The Basic Publication for the Certificate System had been revised; the main task now remaining for the Technical Committees and Subcommittees was to include provisions for modules and families of modules in the revised Recommendations.
 
 Magaña said that Members’ suggestions for the future direction in which the OIML should move would be welcomed and noted, and would be taken into consideration when the Action Plan was drawn up. One concern expressed by Mr. Schwitz was that it was becoming difficult for countries to be members of at least two international and two Regional Metrology Organizations. He asked the OIML to consider adopting as an aim in the next four years to try to move closer to other Metrology Organizations.
 
@@ -718,11 +673,15 @@ A General Policy document on contacts between the OIML and other Organizations h
 
 J ILAC and the IAF (which had also worked together with the OIML and the Metre Convention on the Metrology Law);
 
+J ISO and the IEC (with which the OIML had developed joint standards for certain categories of Mr. Kochsiek continued that his report had shown how the actions of recent years had been in accordance with the Action Plan, an updated version of which would be drawn up as soon as a new President had been elected.
+
 J ISO CASCO and ISO DEVCO;
 
 J The WTO Technical Barriers to Trade Committee (where the OIML, as an Organization issuing International Standards, was a permanent Observer at all meetings, and had jointly organized regional seminars to spread information to Developing Countries);
 
 J JCDCMAS (Joint Committee for Coordination of Technical Assistance to Developing Countries, with which the OIML had contacts in relation to Developing Countries with the aim of promoting and demonstrating coherence between the areas of metrology, standardization and accreditation, including a joint information document and a joint presentation);
+
+J And also UNIDO, WELMEC, CEN, CENELEC, UNECE and the African Economic Committee of the UN.
 
 The floor was then handed over to Representatives of Institutions in Liaison with the OIML: a brief summary of these is given below.
 
@@ -735,8 +694,6 @@ The main tasks of ILAC/IAF were to harmonize the practices of their member accre
 Memoranda of Understanding had been signed with EA, the European Accreditation Organization, the EU Commission, EFTA, ISO and the IEC permitting operational collaboration and the exchange of information when problems arose over standards.
 
 ![](../figures/fig-p017-01.png)
-
-18 Berlin 2004 traditional metrology, and which were areas that had tremendous impact upon society and upon the wellbeing of people. In response to a question from Mr. Kildal, he referred to discussions at the BIPM with a view to establishing a Consultative Committee on Materials Measurement, which might potentially have some relationships with the OIML. A meeting had recently been held at the NPL and there was interest in these areas because that field was not properly covered by the existing Consultative Committees. A Working Group would perhaps soon be set up.
 
 17 Berlin 2004 Mr. Pierre concluded by saying that although accreditation was not a universal panacea, nevertheless its use aided recognition of compliance agreements and international exchanges just because it was no longer necessary to repeat tests, calibrations and certification which had already been carried out elsewhere.
 
@@ -755,6 +712,8 @@ He affirmed that this work needed to be done in collaboration with other Organiz
 One of the major developments in the last few years had been the Mutual Recognition Agreement. This was a result of a request from the accrediting bodies, who were asking the Metre Convention how confidence could be placed in the declarations of the National Metrology Institutes. Currently the MRA had resulted in a list of calibration and measurement certificates that was recognized internationally, available on the BIPM web site and called the KCDB (Key Comparison Data Base). Through the MRAs, the CIPM assured confidence in National Metrology Institutes and in the services these offered, and, through the ILAC MRA, the International Community could have confidence in certificates from the accredited laboratories.
 
 Mr. Castelazo continued that the BIPM was moving on to new areas of activity: medicine, food, health and the environment, which had not been included in
+
+18 Berlin 2004 traditional metrology, and which were areas that had tremendous impact upon society and upon the wellbeing of people. In response to a question from Mr. Kildal, he referred to discussions at the BIPM with a view to establishing a Consultative Committee on Materials Measurement, which might potentially have some relationships with the OIML. A meeting had recently been held at the NPL and there was interest in these areas because that field was not properly covered by the existing Consultative Committees. A Working Group would perhaps soon be set up.
 
 WELMEC Mr. Freistetter (WELMEC Chairman) illustrated the position of WELMEC in Europe before May 2004; since ten more countries had joined Europe, the position was now changed, and there were 28 countries within WELMEC, within the European Economic Area, and Bulgaria and Romania were applicant countries on the brink of joining the European Union. This would result in 30 countries forming a single market, which shared a lot of common legal framework. Mutual recognition was a very important part of this. For a common approach in legal metrology it was important for there to be the same directives in legal metrology and a common interpretation all over Europe. The MID was one of the most important Directives for legal metrology in Europe and Members would see that it would soon affect not only Europe but the whole world. The MID text could now be found on the internet in every European Union language; it concerned European trade in measuring instruments, parts of measuring instruments, repair, services and measurement of results, so its main importance was the free movement of goods and services by the use of measuring instruments covered by legal metrology control requirements in Europe. And, as Mr. Freistetter had pointed out before, the measuring of test results for these purposes was also quite important.
 
@@ -818,8 +777,6 @@ No reputable manufacturer would object to a production meets type assessment; at
 
 Mr. Kildal wondered whether Mr. Anthony thought the MID would take care of compliance approval, or whether this would still be lacking.
 
-J Reviewing the work of the technical bodies was an ongoing activity in the Bureau and in the Presidential Council. The revision of the Technical Directives was also an important ongoing project to ensure they corresponded to the requirements of the TBT Committee Code of Good Practice in Standardization; Mr. Anthony replied that in the existing Nonautomatic Weighing Instruments Directive, as known in Europe, there were requirements for market surveillance, and indeed WELMEC had made some attempts at a tentative step down the road to market surveillance. This had not really had a resounding impact on the market. The MID probably offered WELMEC an opportunity to go further and to develop programs. Mr. Anthony would certainly like to see WELMEC do that on a European basis and CECIP would be encouraging them and supporting them to do so. But it needed to be done, not just on a European basis but world wide. The OIML might perhaps learn lessons from the experience that WELMEC had had.
-
 Mr. Anthony assured those present that his remarks were intended to be purely constructive and that CECIP would continue work on OIML matters as enthusiastically as it had before. European Commission Mrs. Höke, from the European Commission, said she was glad that Mr. Freistetter had had already talked about the MID; this showed how fruitful the cooperation was between WELMEC and the Commission.
 
 The two Commission activities of most interest for the OIML were the MID and the role played in it by OIML Recommendations; and the field of prepackaging. The news on prepackaging was very brief: the Commission had on Monday adopted a proposal on nominal quantities and pack sizes of pre-packaged goods. Basically this would deregulate requirements for such sizes, with the exception of very few sectors: wine, spirits, soluble coffee and sugar. So the overall idea was to deregulate pack sizes for the EU, and the exceptions would be maintained for twenty years.
@@ -846,6 +803,10 @@ J Several OIML Technical bodies had increased the number of their meetings, whic
 
 J Certain countries such as Japan and Canada had offered to take over Secretariats if other countries were not able to do so;
 
+J Reviewing the work of the technical bodies was an ongoing activity in the Bureau and in the Presidential Council. The revision of the Technical Directives was also an important ongoing project to ensure they corresponded to the requirements of the TBT Committee Code of Good Practice in Standardization; Mr. Anthony replied that in the existing Nonautomatic Weighing Instruments Directive, as known in Europe, there were requirements for market surveillance, and indeed WELMEC had made some attempts at a tentative step down the road to market surveillance. This had not really had a resounding impact on the market. The MID probably offered WELMEC an opportunity to go further and to develop programs. Mr. Anthony would certainly like to see WELMEC do that on a European basis and CECIP would be encouraging them and supporting them to do so. But it needed to be done, not just on a European basis but world wide. The OIML might perhaps learn lessons from the experience that WELMEC had had.
+
+J Coordination with other liaison Organizations was very important, principally with ISO, the IEC and ILAC.
+
 The Convention stipulated that the implementation of Recommendations was a moral obligation of Member States. In 2000, a list had been published indicating the level of implementation by 39 Member States; this list had been appreciated by the WTO TBT Committee and the UN-ECE Working Party on Technical Harmonization and Standardization Policies. In the current year, a questionnaire had been sent out again, including an additional point on translation of OIML Recommendations and Documents.
 
 As of mid 2004, the BIML now published the results of voting on drafts and other inquiries on the web site. Mr. Kochsiek said that two Secretariats were vacant, as Germany wished to give up TC 12 but was willing to take over TC 9/SC 3 from the United States.
@@ -862,11 +823,11 @@ J The state of progress of the work undertaken;
 
 J Sanctioning of Recommendations (excluding the Test Report Formats, which did not require Conference sanctioning); J Discussion on DR1, Instruments for measuring the area of leathers, which had been approved by CIML postal ballot, resulting in direct submission to the Conference for sanctioning.
 
-- Instruments for measuring the areas of leather (R 136) Approval R To be published TC 7/SC 4 Measuring instruments for road traffic
-
-- Revision R 21: Taximeter systems 1 CD 2 CD/DR
+It had also been proposed to withdraw Recommendations R 33, Conventional value of the result of weighing in air, which had been converted into a new International Document by the same name and approved for publication by the CIML; and R 62, Performance characteristics of metallic resistance strain gauges.
 
 Mr. Magaña mentioned one point which had been discussed: to know how interpretations of Recommendations could be made. For example, for a Mutual Recognition Arrangement, OIML Recommendations had to be interpreted. For such interpretations to be sufficiently substantial, they had to be the work of the responsible Technical Committee.
+
+Under the Item OIML Certification, Mutual Acceptance and/or Recognition Mr. Szilvássy gave a brief history of the System and commented that the use of Recommendations within the System had significantly increased since the 11th Conference and the number of Recommendations applicable within the System had now reached 45. There was a slight difference between categories and the number of Recommendations. For instance, R 117 and R 118 at the moment made up a single category. The Basic Publication for the Certificate System had been revised; the main task now remaining for the Technical Committees and Subcommittees was to include provisions for modules and families of modules in the revised Recommendations.
 
 Since TC 3/SC 5 had been established, the intention had been to continue cooperation and maintain contacts with several International Organizations in the field of conformity assessment, certification and accreditation, such as ILAC, ISO/CASCO, WTO TBT Committee, Working Party 6 of the UN-ECE and others.
 
@@ -876,17 +837,11 @@ Ongoing revisions for utility meters were well in advance. R 49 was being revise
 
 Reporting on inquiries carried out between the two Conferences, Mr. Szilvássy said that more than 800 national type approvals had been issued either directly J A big step had been the updating of the OIML database which now contained complete information on Technical Committees and Subcommittees and on the OIML Certificate System. Soon there would be a forum for several Technical Committees;
 
-J Coordination with other liaison Organizations was very important, principally with ISO, the IEC and ILAC.
-
-J The group discussed what could be achieved and what could be contributed by the members of the Group. Since the Group had no budget of its own, and since the members of the Group came from different regions, each having its own Regional Legal Metrology Organization, it had been decided that an inventory should be made of what had already been based on OIML Certificates or taking these into consideration. Replies from 60 manufacturers indicated altogether more than 100 cases where OIML Certificates had been accepted to replace national type evaluation. Another 8 manufacturers had indicated that Certificates and Test Reports had been taken into consideration in about 100 cases. There was a good level of satisfaction on the part of manufacturers and an increase in the acceptance of Test Reports and Certificates.
-
 Fourteen Member States had indicated their intention to participate in the MAA. Different levels of participation could be accepted, and this was a preliminary indication that the two categories (R 60 and R 76) must be started separately, as previously decided. Mr. Szilvássy concluded by mentioning that the extension of the System to individual certification of measuring instruments would be started as soon as there was some experience with the MAA, in order to avoid problems at the beginning of implementation.
 
 Moving on to the topic of OIML Certification, Mr.
 
 Magaña began by speaking of the Workshop on the Mutual Acceptance Arrangement (MAA), held the previous Sunday. The main question discussed was the relationship between the MAA and the existing Certificate System. It was hoped that in the long term all Certificates would be issued under the Declarations of Mutual Confidence (DoMC) in the MAA system. As soon as the DoMCs had been signed, their signatories would issue all their Certificates under MAA conditions. This would ensure that no body was issuing two different types of Certificate, which it was thought would be confusing. Secondly, once the MAA was well established all Issuing Authorities would have to be signatories to a Declaration of Mutual Confidence and no further Certificates would be issued outside this system. The length of the transition period remained to be decided, which would allow the old system to co-exist for long enough for no problems to arise.
-
-- Mutual acceptance arrangement on OIML type evaluations (B 10-1) B -
 
 All Certificates hitherto registered would remain valid (and available on the web site) and would of course not be annulled. Certificates issued under DoMCs would be separately registered in a way that made it possible to distinguish between both types of Certificate and a logo for Certificates issued under the DoMCs would shortly be defined.
 
@@ -900,7 +855,13 @@ Mr. Ehrlich added that the Workshop had asked for clarification of the existing 
 
 Reporting on the work of the Permanent Working Group on Developing Countries, Mr. Seiler reminded Members that the PWGDC had been set up at the CIML Meeting in Kyoto the previous year. Members of the Group had been appointed by the CIML President and the Group was formally in place by June 2004. It had met for the first time the previous Sunday and comprised nine individuals.
 
+The main points of discussion had concerned:
+
 J The working procedure. It had been decided that the operation of the Group should be kept informal and that e-mail should be the preferred means of exchanging information;
+
+J The group discussed what could be achieved and what could be contributed by the members of the Group. Since the Group had no budget of its own, and since the members of the Group came from different regions, each having its own Regional Legal Metrology Organization, it had been decided that an inventory should be made of what had already been based on OIML Certificates or taking these into consideration. Replies from 60 manufacturers indicated altogether more than 100 cases where OIML Certificates had been accepted to replace national type evaluation. Another 8 manufacturers had indicated that Certificates and Test Reports had been taken into consideration in about 100 cases. There was a good level of satisfaction on the part of manufacturers and an increase in the acceptance of Test Reports and Certificates.
+
+J Further activities would be derived from the outcome of the Forum.
 
 Mr. Seiler told delegates that since so many of them had themselves participated in the Forum Metrology Trade Facilitator – what is needed, what is offered, a brief report was all that was required. Note: An account of the Forum can be found in the January 2005 OIML Bulletin and a complete web site has been published by the BIML, including all the presentations and posters: http://forum.oiml.org.
 
@@ -928,9 +889,9 @@ This compromise proposal would slightly modify the estimates for the budget, but
 
 Many delegates expressed their support for these proposals, and Mr. Magaña hoped that as many Members as possible would become involved in the MAA in order to ensure its success. He confirmed that the Committee would decide case by case, after each DoMC had been signed, about how long to prolong the old system. There was no fixed length of time after which it would finish and the CIML would make such decisions. Mr. Kochsiek remembered similar discussions taking place when the Certificate System had begun. At that time, he had persuaded his colleagues to start within the normal budget, very simply and without unnecessary bureaucracy, and to build confidence. As Members could elaborated by the Regions or by the Members and whether that could be made available for all interested parties. This might concern so-called simplified OIML Recommendations and verification instructions, translations of OIML Recommendations and Documents into other languages such as Spanish, Portuguese, Arabic, etc. and teaching and training materials. This information would then be put on the OIML web site, directly or via links;
 
-J Further activities would be derived from the outcome of the Forum.
-
 There had been differing opinions on how to levy the costs, whether to charge per Certificate or by annual fees. Mr. Kochsiek thought the present proposal was a compromise to deal with this problem. Following all the discussions, he believed that this compromise proposal should be offered later for a Decision.
+
+Mr. Magaña said that the Status of OIML Publications, though listed as a separate point, really came under the heading of the budget since it was proposed that all OIML publications should be available free to all on the web site; however, they would no longer be published on paper. This would allow the OIML to make all its information more readily available and to make the implementation of its Recommendations better known internationally. The budget had been drawn up in the expectation of this being accepted, but there had to be formal approval for it. The proposal met with approval by those present.
 
 At the end of the Conference the roll was taken to
 
@@ -946,15 +907,15 @@ Mr. Kochsiek thanked Mr. Röhling for chairing the Conference so well.
 
 Mr. Magaña thanked all the BIML Staff Members present and Mr. Röhling declared the Twelfth International Conference of Legal Metrology closed. K see, this system had been very successful. Comparing this with the MAA, his feeling had been that most Delegates wished its set-up costs not to be in the normal budget but in an extra budget.
 
+## FIRST CHINA METROLOGY FORUM - 2004 The Measuring Instruments Directive (MID)
+
+MARTIN BIRDSEYE NWML, United Kingdom This article was presented at the 2003 NCSL International Workshop and Symposium and published in the Conference proceedings. The Editors of the kind permission to reprint it (updated version).
+
 The Measuring Instruments Directive (MID) (Directive 2004/22/EC of the European Parliament and of the Council dated 31 March 2004)
 
 ## Abstract
 
 Metrological regulation, mostly by control of measuring instruments, is one of the oldest roles of government, and all Member States of the EU have long-established acts and regulations which have been individually enhanced and expanded in modern times to take account of technical developments. We therefore have a great diversity across the EU as regards the technical approach, scope and control regimes for measuring instruments regulation. It has therefore been a considerable challenge to make a Directive which will pull all these requirements into line to establish a single market in measuring instruments, and incidentally to ensure consistent measurement as required for example, in trade, environmental protection and law enforcement. In meeting this challenge, we have relied heavily on principles known in Europe as New Approach and Global Approach, which enable us to ensure consistent regulation of complex products without restricting technical innovation, and to allow for a practical variety of conformity control methods. The paper explains these legislative techniques as applied to the development of the Measuring Instruments Directive (MID). The scope and unique operational features of the MID will be discussed in some detail, having in mind both manufacturers wishing to sell into or operate in the European market and those of us who are concerned with the global harmonisation of legal metrology. The paper given in 2003 at the NCSLI has been brought up to date for discussion at the First China Metrology Forum – 2004.
-
-THE OIML BULLETIN IS THE QUARTERLY JOURNAL OF THE ORGANISATION I NTERNATIONALE DE MÉTROLOGIE L ÉGALE The Organisation Internationale de Métrologie Légale (OIML), established 12 October 1955, is an intergovernmental organization whose principal aim is to harmonize the regulations and metrological controls applied by the national metrology services of its Members.
-
-FIRST CHINA METROLOGY FORUM - 2004 The Measuring Instruments Directive (MID) MARTIN BIRDSEYE NWML, United Kingdom This article was presented at the 2003 NCSL International Workshop and Symposium and published in the Conference proceedings. The Editors of the kind permission to reprint it (updated version).
 
 ## 1 Introduction
 
@@ -1024,8 +985,6 @@ Articles 1, 2, 3, and 5 deal with the scope and objectives, as explained above.
 
 Article 4 has some important definitions while 6 to 8 cover legal metrological control. Duties are placed on various parties in order to achieve the objectives. Thus the manufacturers must meet the essential requirements and affix the CE mark, Member States must allow free movement of conforming products and take steps against non-conforming products and also decide which accuracy classes may be used in certain applications. Articles 9 to 12 are about assessment of conformity. Manufacturers must decide which conformity procedures they will apply, from the range of options specified in the “modules” (Annexes A to H1), and allowed by the instrument specific annexes MI001 to MI010. The procedure may depend on their provision of documentation to cover design, performance and manufacture as required. Member States must designate bodies to carry out conformity assessment roles and notify them to the Commission and other Member States (hence the term Notified Bodies).
 
-Annexes A to H1 are usually known as the conformity assessment modules. It might be more useful to refer to them (or to the designated combinations of modules) as conformity control procedures, because in essence they control the conformity of products on the market. In accordance with Article 9 the manufacturer may choose which modules are to be applied, from a list in the specific annexes for instrument types. A good deal of thought went in to deciding which modules to allow.
-
 Article 13 directs the Member States to presume conformity with essential requirements when instruments comply with the harmonised standards whose references have been published by the Commission in the Official Journal, and also (in a provision which is rather unique to our field) when they comply with the relevant parts of OIML Recommendations where these
 
 It must be emphasised that the provision to adopt OIML Recommendations as normative documents does not imply that European legal requirements are being determined by OIML Technical Committees. If an existing OIML Recommendation is adopted as a normative document for the MID then that will stand as a European requirement and would not be modified as a matter of course if the OIML Recommendation were to be revised.
@@ -1050,11 +1009,11 @@ The MID is unusual for a New Approach Directive in that it contains about 70 pag
 
 Firstly, this Directive covers a very wide range of products which all need to be individually specified. Secondly, the level of protection afforded to consumers and traders is a matter of policy, i.e. it must be decided and agreed by the Member States. Thus for each are identified as normative documents under Article 16(1)(a). Thus a manufacturer may have three routes to demonstrating compliance - he may invoke either the standard, or the OIML Recommendation, or the essential requirements. We still do not know how extensively the provision for normative documents will be used, but where appropriate it will allow access to markets in Europe on the basis of compliance with what may be existing de-facto global product standards.
 
-J Common requirements will enhance confidence in measurement to the benefit of trade and environmental protection; J It has probably contributed to the evolution of conformity control procedures and given a higher profile to the New Approach, as developed in Europe, in the world as a whole. K Member State the limits of error and the parameters to make their specification meaningful are fundamental to the objectives of long-established national legislation and are now to be harmonised for agreement at European level. To most of the Member States it was not acceptable that fundamental regulatory parameters should be left to be determined at a later date by the standards bodies or, as was proposed at one time, by the Commission and committee procedures. However the essential requirements are limited to basic metrological parameters and are intended wherever possible to be independent of technology.
-
 For the sake of efficient documentation the generally applicable essential requirements are specified in Annex 1 while the rest are specified by instrument specific annexes MI-001 to MI-010. The MI annexes specify essential features, rated operating conditions, limits of error and permissible effects of disturbances.
 
 ## 10 Conformity assessment options
+
+Annexes A to H1 are usually known as the conformity assessment modules. It might be more useful to refer to them (or to the designated combinations of modules) as conformity control procedures, because in essence they control the conformity of products on the market. In accordance with Article 9 the manufacturer may choose which modules are to be applied, from a list in the specific annexes for instrument types. A good deal of thought went in to deciding which modules to allow.
 
 One might expect there to be some cases where Module A, i.e. a simple self-declaration with no third party involvement, would not be acceptable. In the field of measuring instruments it appears to be not acceptable anywhere - Module A is specified in some detail but is not applicable to any of the instruments included in the Directive. However, Module A1, which is the same as Module A but with third party product checks on a sampling basis, is acceptable for material measures, and in this case Module H, which is a declaration of conformity based on full quality assurance, is also acceptable.
 
@@ -1070,7 +1029,7 @@ J It is an example of globally agreed requirements being implemented in regional
 
 J It will remove barriers to trade in measuring instruments within Europe and establish common requirements for the European market;
 
-Dianne Lalla-Rodrigues Director, Antigua and Barbuda Bureau of Standards Redcliffe Street & Corn Alley P.O. Box 1550 St. John’s Antigua (W. I.) Tel.: 462-2424 (local) or (268) 562-4011 Fax: (268) 462-1625 E-mail: dianne.rodrigues@antigua.gov.ag
+J Common requirements will enhance confidence in measurement to the benefit of trade and environmental protection; J It has probably contributed to the evolution of conformity control procedures and given a higher profile to the New Approach, as developed in Europe, in the world as a whole. K Member State the limits of error and the parameters to make their specification meaningful are fundamental to the objectives of long-established national legislation and are now to be harmonised for agreement at European level. To most of the Member States it was not acceptable that fundamental regulatory parameters should be left to be determined at a later date by the standards bodies or, as was proposed at one time, by the Commission and committee procedures. However the essential requirements are limited to basic metrological parameters and are intended wherever possible to be independent of technology.
 
 Overview Although efforts to form a metrological cooperation in the western hemisphere in the 1960’s were thwarted, this did not deter the dedicated metrologists of the region who were given new hope when the fourth meeting of the Inter-American Council for Education, Science and Culture (Consejo Inter-Americano para la Educación, la Ciencia y la Cultura, CIECC), in Mar del Plata, Argentina, in 1972, passed Resolution #174, establishing a regional system for metrology and calibration (Sistema Inter-Americano de Metrología y Calidad, SIMYC).
 
@@ -1108,7 +1067,9 @@ Other training programs include:
 
 Quality Systems, January 2003, Antigua & Barbuda (34 participants, 18 participating countries) Large Mass, March 8 2003, Peru (7 participants, 7 participating countries) Chemical Metrology Seminar, May 6 2003, Jamaica (25 participants, 11 participating countries) Professional Development Committee (PDC) The aim of the PDC is to develop the technical skills among laboratory personnel with respect to metrology and metrology related activities in the Region. In keeping with this mandate this Committee continues to organize and execute training programs especially for developing NMIs. Technical expertise is drawn from amongst members (especially from the NORAMET Region) who give willingly of their time and expertise in order to raise the measurement capabilities, a feat which in the final analysis will benefit the entire Region -the developed as well as the developing nations.
 
-Technical Metrology Committee (TC) The TC coordinates the work undertaken by SIM members to improve their metrological capabilities and promote mutual confidence in measurement activities. This is achieved through inter-comparisons, operational documents, coordination meetings, information exchange (building of databases) and development and implementation of quality systems. The TC Chair is one of the SIM Representatives to the JCRB in order to keep abreast of developments in this arena especially as it relates to the CIPM-MRA, quality systems and measurement capabilities (CMCs). The TC operates through Technical Working Groups (TWG), which are organized in parallel with the “Convention du Mètre” Consultative Committees: nine Fundamental Metrology Working Groups, three Documentation Working Groups and two Legal Metrology Working Groups.
+## Technical Metrology Committee (TC)
+
+The TC coordinates the work undertaken by SIM members to improve their metrological capabilities and promote mutual confidence in measurement activities. This is achieved through inter-comparisons, operational documents, coordination meetings, information exchange (building of databases) and development and implementation of quality systems. The TC Chair is one of the SIM Representatives to the JCRB in order to keep abreast of developments in this arena especially as it relates to the CIPM-MRA, quality systems and measurement capabilities (CMCs). The TC operates through Technical Working Groups (TWG), which are organized in parallel with the “Convention du Mètre” Consultative Committees: nine Fundamental Metrology Working Groups, three Documentation Working Groups and two Legal Metrology Working Groups.
 
 Currently the Technical Committee devotes most of its resources to two tasks:
 
@@ -1116,13 +1077,13 @@ J Activities related to the CIPM-MRA – comparisons, evaluation of CMCs, develo
 
 J Promotion of the capabilities of developing NMIs – supplementary comparisons and pilot studies, collaboration with PDC in human resource development. Quality Systems Working Group (QSWG) & Task Force (QSTF) In 2002 the QSWG was reorganized with the main objectives of providing a means for developing NMIs to
 
-J Determine a strategy for including the MWG chairs in professional development activities as closer coordination is required under SIM in order to achieve harmonized goals as an RMO; and J Solicit additional financial support from other International Organizations.
-
 obtain information on the development and implementation quality systems, providing a forum for discussion on the challenges faced. To this end a number of training activities have taken place: Antigua (January 2003), Peru (March 2003), CENAM (2003). In all instances the more advanced NMIs have provided technical expertise in an effort to assist the less developed NMIs in the development of their quality systems. The earlier programs focused on the elements of a quality system, using ISO 17025 as the basis. The latter, which was held in conjunction with the LMWG, at CENAM in Dec 2003, focused on schooling the participants in drafting quality policies, procedures and the basics of the quality manual.
 
 Recently there has been collaborative effort between APMP and SIM, part of which revolves around the issue of quality systems and the standardization of test procedures for the various technical metrology areas. The first meeting was held in Ottawa 2003, at which the issues affecting the implementation of quality systems were outlined and work began on drafting procedures. The Quality Systems Coordinators agreed to continue training in the area of development and documentation of a system. The second meeting is at present currently ongoing in Malaysia and will build on the work done to date.
 
 Figure 3 Current status of Quality Systems (NMIs with CMCs) Country System Form of review Argentina 17025 Accreditation Brazil 17025 Self Declaration Canada 17025 Accreditation Chile 17025 Accreditation Ecuador 17025 Accreditation Mexico 17025 Self Declaration United States 17025 Self Declaration Uruguay 17025 Accreditation The QSTF was formally established in October 2002, the main purpose being to review the quality systems of those SIM members who are signatories of the MRA and wish to have their CMCs published. The QSTF held its first meeting in September 2002, Ottawa where the “SIM Procedure for Review of the Quality System” was drafted. The second meeting held in Costa Rica in February 2004 begun the process of evaluation of the Quality System of three NMIs: LATU (Uruguay), CENAM (Mexico), and NIST (USA). This work will continue at meetings in Mexico (May 2004) and Venezuela (November 2004). To date only eight members are signatories of the CIPM-MRA. There are also a number Mass, June 9 & 10 2003, Nicaragua (7 participants, 7 participating countries) Temperature, June 9 & 10 2003, Nicaragua (6 participants, 6 participating countries) Metrology for Globalization, October 29 & 29 2003, Chile (80 participants, 20 participating countries) There has been keen interest and active participation by SIM members in these events. The PDC organized awareness seminar, usually held in conjunction with the General Assembly was also very successful. The success of these activities can be attributed to the SIM/OAS Project and the structure of the project. This project is approved on a multi-annual basis, which allows for more latitude and consistency in meeting the regional requests and needs.
+
+J Determine a strategy for including the MWG chairs in professional development activities as closer coordination is required under SIM in order to achieve harmonized goals as an RMO; and J Solicit additional financial support from other International Organizations.
 
 The TC will seek to:
 
@@ -1130,25 +1091,29 @@ J Continue and enhance its activities in the areas of intercomparisons, suppleme
 
 J Seek out projects to help in building infrastructure in developing NMIs;
 
-The Members of SIM are committed to its mission and vision and will continue to pursue all efforts in the areas of Professional Development and Technical Capability, which would enable us to achieve our mission.
-
 J Continue collaborating with other RMOs in the development process; and J Provide more support for the development of quality systems especially among the less developed NMIs.
+
+The Members of SIM are committed to its mission and vision and will continue to pursue all efforts in the areas of Professional Development and Technical Capability, which would enable us to achieve our mission.
 
 Overall the PDC and TC will, under the guidance of the SIM Council and the General Assembly, seek to collaborate on these activities, and wherever necessary include the various technical working group chairs in order to maximize the benefits of all training activities and all technical and financial assistance.
 
 The PDC has determined that it needs to:
 
-SIM will continue in its quest to develop a strong inter-American infrastructure that uses metrology and quality to enhance trade and commerce.
-
-Members will focus on improving their national measurement and standards activities, and then harmonizing these activities with each other and the SIM as a whole. SIM will be one of the issues to be discussed at the Meeting of Ministers of Science and Technology in the Americas being held in Lima, Peru, in November 2004. K of members who are not signatories to the MRA but who are in the process or whose quality systems are already accredited: Peru, Venezuela, Jamaica, and Costa Rica. As a result of and taking into consideration the main objective of SIM, which is to establish a harmonized metrology system in the Americas, the TC agreed that the process of reviewing CMCs and QSs would be open to all Members. The results of those members who are signatories to the MRA will be submitted to the JCRB for publication. It should be noted that all members have used ISO 17025 as the base document.
-
 ## Conclusion
 
 J Intensify sub-regional collaboration in order to more adequately meet the individual professional development needs of members, especially since the interests of the CIPM-MRA signatories do not necessarily coincide with those of the nonsignatories; J Seek additional support for infrastructure development (possibly through respective governments) by using sub-regional seminars to create awareness;
 
+SIM will continue in its quest to develop a strong inter-American infrastructure that uses metrology and quality to enhance trade and commerce.
+
+Members will focus on improving their national measurement and standards activities, and then harmonizing these activities with each other and the SIM as a whole. SIM will be one of the issues to be discussed at the Meeting of Ministers of Science and Technology in the Americas being held in Lima, Peru, in November 2004. K of members who are not signatories to the MRA but who are in the process or whose quality systems are already accredited: Peru, Venezuela, Jamaica, and Costa Rica. As a result of and taking into consideration the main objective of SIM, which is to establish a harmonized metrology system in the Americas, the TC agreed that the process of reviewing CMCs and QSs would be open to all Members. The results of those members who are signatories to the MRA will be submitted to the JCRB for publication. It should be noted that all members have used ISO 17025 as the base document.
+
 J Increase the participation of members in the activities of the Metrology Working Groups (MWG) considering the increasing importance of the role of the WGs;
 
 Contact details:
+
+Dianne Lalla-Rodrigues Director, Antigua and Barbuda Bureau of Standards Redcliffe Street & Corn Alley P.O. Box 1550 St. John’s Antigua (W. I.) Tel.: 462-2424 (local) or (268) 562-4011 Fax: (268) 462-1625 E-mail: dianne.rodrigues@antigua.gov.ag
+
+Certificates registered 2004.11–2005.01 Up to date information (including B 3): www.oiml.org
 
 The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument pattern complies with the requirements of relevant OIML International Recommendations. Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument patterns certified. The rules and conditions for the application, issuing and use of OIML Certificates are included in the 2003 edition of OIML B 3 OIML Certificate System for Measuring Instruments.
 
@@ -1158,21 +1123,23 @@ For each instrument category, certificates are numbered in the order of their is
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
 
-OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified pattern(s) Modèle(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
-
 Pour chaque catégorie d’instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
 
 Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
 
+OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified pattern(s) Modèle(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
+
 Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
 
-Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication B 3 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de modèle pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:
+## Certificats enregistrés 2004.11–2005.01
 
-Certificats enregistrés 2004.11–2005.01 Informations à jour (y compris le B 3): www.oiml.org OIML Certificate System:
+Informations à jour (y compris le B 3): www.oiml.org OIML Certificate System:
 
-Certificates registered 2004.11–2005.01 Up to date information (including B 3): www.oiml.org
+www.oiml.org
 
 Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un modèle d’instrument satisfait aux exigences des Recommandations OIML applicables. Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs modèles d’instruments.
+
+Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication B 3 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de modèle pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:
 
 E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
@@ -1184,19 +1151,37 @@ R060/2000-NL1-2004.18 CB004-xxx-NS and CB004-xxx (Class C) Minebea Co. Ltd., Kur
 
 R076/1992-NL1-2004.40 AW-4600 (Class III) Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome, Ohta-ku, 146-8580 Tokyo, Japan E Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R076/1992-GB1-2004.06 Rev. 1 NCR 7876-2000, NCR 7876-8000, NCR 7876-5000 Scanner/Scale (Class III) NCR Corporation, 2651 Satellite Blvd, 30136, Georgia, Duluth, Georgia, United States R076/1992-GB1-2004.10 E1065 / E1070 (Class III) Avery Weigh-Tronix, Foundry Lane, Smethwick B66 2LP, West Midlands, United Kingdom R076/1992-GB1-2004.11 M? 1xx series (Class III) Avery Weigh-Tronix, Foundry Lane, Smethwick B66 2LP, West Midlands, United Kingdom E Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R076/1992-DE1-2004.01 Rev. 1 SIWAREX FT… (Classes III and IIII) Siemens AG, Östliche Rheinbrücken straße 50, D-76187 Karlsruhe, Germany R076/1992-DE1-2004.05 SIWAREX CS (Classes III and IIII) Siemens AG, Östliche Rheinbrücken straße 50, D-76187 Karlsruhe, Germany E Issuing Authority / Autorité de délivrance Slovak Legal Metrology (Banska Bystrica), Slovakia R076/1992-SK1-2004.01 SDK 3, SDK 5, SDK 15 (Class III) Granit s.r.o., Kamenna 4, 010 01 Zilina, Slovakia E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R129/2000-NL1-2004.02 MS-1000 CE Shinko Denshi Co., Ltd, 3-9-11 Yushima, Bunkyo-ku, 113-0034 Tokyo, Japan R129/2000-NL1-2004.03 DM3500 Accu-Sort Europe GmbH, Ruhlsdorfer Strasse 95, D-14532 Stahnsdorf, Germany E Issuing Authority / Autorité de délivrance Norwegian Metrology Service, Norway R129/2000-NO1-2004.01 Cargoscanner CS5200 Beam family: CS5200.1, CS5200.2 & CS5200.3 (Class A) Cargoscan AS, Grenseveien 65/67, N-0663 Oslo, Norway R 134 (2003): In motion road weighing instruments E Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R134/2003-GB1-2004.01 Supaweigh 3000 and 4000 for accuracy class 1 Central Weighing Ltd, Unit 142, Hartlebury Trading Estate, Kidderminster DY10 4JB, Worcestershire, United Kingdom INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Multi-dimensional measuring instruments Instruments de mesure multidimensionnels R 129 (2000) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic instruments for weighing road vehicles in motion Instruments à fonctionnement automatique pour le pesage des véhicules routiers en mouvement R 134 (2003)
 
+OIML TECHNICAL ACTIVITIES 2004 2005 TC 1 Terminology
+
+OIML TECHNICAL ACTIVITIES 2004 2005
+
+OIML TECHNICAL ACTIVITIES 2004 2005 TC 8/SC 6 Measurement of cryogenic liquids
+
+OIML TECHNICAL ACTIVITIES 2004 2005 E TC 9/SC 4 Densities
+
+OIML TECHNICAL ACTIVITIES 2004 2005 TC 16/SC 1 Air pollution
+
+OIML TECHNICAL ACTIVITIES 2004 2005 TC 17/SC 5 Viscometry
+
 The information given on pages 42–49 is based on 2004 Annual Reports submitted by OIML secretariats.
 
 Work projects are listed for each active technical committee and subcommittee that produced and/or circulated a WD or CD during 2004, together with the state of progress at the end of 2004 and projections for 2005, where appropriate.
 
 ![](../figures/fig-p042-01.png)
 
-- Revision D 9: Principles of metrological supervision Approval D To be published
+- Revision of VIM (Draft drawn up by WG2 of the JCGM) OIML New comments Draft to Draft TC 2 Units of measurement
+
+- Amendment* D 2: Legal units of measurement Amendment - *harmonized with resolution of 22nd CGPM (Paris, 1999) Published TC 3 Metrological control
 
 - Revision D 1: Law on metrology Approval D To be published TC 3/SC 2 Metrological supervision
+
+- Revision D 9: Principles of metrological supervision Approval D To be published
 
 - Revision D 16: Principles of assurance of metrological control WD 1 CD TC 3/SC 4 Application of statistical methods
 
 - Extension of the validity of verification of utility meters 1 CD 2 CD on the basis of sampling inspections TC 3/SC 5 Conformity assessment
+
+- Mutual acceptance arrangement on OIML type evaluations (B 10-1) B -
 
 - Expression of uncertainty in measurement 2 WD 3 WD/1 CD in legal metrology applications
 
@@ -1228,13 +1213,15 @@ Work projects are listed for each active technical committee and subcommittee th
 
 - Revision R 66: Length measuring instruments - Proposal to withdraw R 66 TC 7/SC 3 Measurement of areas
 
+- Instruments for measuring the areas of leather (R 136) Approval R To be published TC 7/SC 4 Measuring instruments for road traffic
+
+- Revision R 21: Taximeter systems 1 CD 2 CD/DR
+
 - Revision R 55: Speedometers, mechanical odometers and - New review chronotachographs for motor vehicles
 
 2004 2005 TC 8 Measurement of quantities of fluids
 
 - Vessels for public use 1 CD 2 CD (Combined revision of:
-
-- Combined revision of R 101 and R 109: Indicating and recording pressure 1 CD 2 CD gauges, vacuum gauges and pressure vacuum gauges with elastic sensing elements (ordinary and standard instruments) TC 10/SC 5 Hardness standardized blocks and hardness testing machines
 
 R 4: Volumetric flasks (one mark) in glass;
 
@@ -1286,17 +1273,25 @@ R 45: Casks and barrels; and R 96: Measuring container bottles) TC 8/SC 1 Static
 
 - Revision R 134-2: Automatic instruments for weighing road vehicles in motion. Part 2: Test Report Format - 1 CD
 
-- Revision R 52: Hexagonal weights, ordinary accuracy class from 100 g to 50 kg R -
-
-- Revision R 111: Weights of classes E1, E2, F1, F2, M1, M1-2,M2, M2-3 and M3 Approval R (CIML postal To be published approval)
-
 - Revision R 51: Automatic catchweighing instruments 4 CD (New) DR/Vote (DR not approved)
 
 - Revision R 106: Automatic rail-weighbridges - 1 CD
 
 - Revision R 107: Discontinuous totalizing automatic weighing instruments - 1 CD TC 9/SC 3 Weights
 
+- Revision R 52: Hexagonal weights, ordinary accuracy class from 100 g to 50 kg R -
+
+- Revision R 111: Weights of classes E1, E2, F1, F2, M1, M1-2,M2, M2-3 and M3 Approval R (CIML postal To be published approval)
+
 - Revision R 33: Conventional value of the result of weighing in air Approval D (Revised R 33 adopted as Document D 28 and R 33 withdrawn) To be published
+
+- Hierarchy scheme for density measuring instruments 2 CD 3 CD/DR TC 10/SC 1 Pressure balances
+
+- Pressure transducers with uniform output signal 2 CD 3 CD TC 10/SC 2 Pressure gauges with elastic sensing elements
+
+- Pressure transmitters with elastic sensing elements 1 CD 2 CD
+
+- Combined revision of R 101 and R 109: Indicating and recording pressure 1 CD 2 CD gauges, vacuum gauges and pressure vacuum gauges with elastic sensing elements (ordinary and standard instruments) TC 10/SC 5 Hardness standardized blocks and hardness testing machines
 
 - Revision R 39: Rockwell hardness testing machines 3 CD DR/Vote TC 11 Instruments for measuring temperature and associated quantities
 
@@ -1313,6 +1308,16 @@ R 45: Casks and barrels; and R 96: Measuring container bottles) TC 8/SC 1 Static
 - Revision R 102: Sound calibrators WD 1 CD
 
 - Amendment to ISO 3930/OIML R 99 Amendment Amendment To be published by ISO
+
+- Revision OIML R 99/ISO 3930: Instruments for measuring vehicle Revision of R 99 WD/1 CD exhaust emissions proposed
+
+- Continuous measuring instruments for NOx emissions - WD
+
+- Continuous measuring instruments for SO2 emissions WD 1 CD
+
+- Continuous measuring instruments for CO emissions - WD TC 16/SC 2 Water pollution
+
+- Revision R 100: Atomic absorption spectrometers for measuring 1 CD 2 CD metal pollutants in water
 
 - Revision R 83: Gas chromatograph/mass spectrometer/data system 1 CD 2 CD for analysis of organic pollutants in water
 

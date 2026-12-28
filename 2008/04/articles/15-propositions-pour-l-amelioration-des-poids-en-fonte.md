@@ -4,7 +4,9 @@ issue: 2008/04
 seq: 15
 title: Propositions pour l'amélioration des poids en fonte définis dans l'OIML R 47
   et l'OIML R 52 N.K. Singhania
-authors: []
+authors:
+- N.K. Singhania
+- Shanker Wire Products Industries
 lang: fr
 section: technique
 kind: article
@@ -218,12 +220,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-[4] OIML R 111 Weights of classes E1, E2, F1, F2, M1, M1–2, M2, M2–3 and M3, OIML, 2004
-
-N.K. SINGHANIA, Shanker Wire Products Industries, Deoghar (Jharkhand), India
-
-[2] OIML R 52 Hexagonal weights - Metrological and technical requirements, OIML, 2004
-
 ## 1 The “maund” is a traditional unit of weight in India and
 
 throughout South Asia. During the period of British rule in India it was standardized at about 82.286 pounds or 37.3242 kilograms. The maund is divided into 40 seers.
@@ -268,210 +264,6 @@ The provision of a handle in the cylindrical weights (Figure 4) will make them s
 
 ## 6 References
 
-[1] Metric Change in India by Dr. Lal C. Verman & Sri Jainath Kaul
-
-To contact the author: swpi@rediffmail.com
-
-![](../figures/fig-p013-02.png)
-
-![](../figures/fig-p014-04.png)
-
-![](../figures/fig-p014-05.png)
-
-![](../figures/fig-p014-06.png)
-
-![](../figures/fig-p015-03.png)
-
-![](../figures/fig-p015-04.png)
-
-![](../figures/fig-p016-02.png)
-
-![](../figures/fig-p017-03.png)
-
-![](../figures/fig-p017-04.png)
-
-![](../figures/fig-p018-04.png)
-
-![](../figures/fig-p018-05.png)
-
-![](../figures/fig-p018-06.png)
-
-“Metrología 2008”: 7th International Symposium, Havana, 27-29 May 2008
-
-METROLOGY IN CUBA The impacts of metrology Y. REYES PONCE L. ALVAREZ VASALLO A.R. HERNÁNDEZ LEONARD National Metrology Research Institute, Republic of Cuba
-
-![](../figures/fig-p019-02.png)
-
-## Abstract
-
-The impact of metrology is evidenced, in general, by examples of its contribution to the knowledge and control of diverse aspects of life and, in particular, by specific daily examples of cases where the results contribute to the reduction of expenses and costs in various economic sectors and to the sustainability of the qualify of life.
-
-## Introduction
-
-Science, from the Latin scientia, from scire, “to know”, is a term used in its broadest sense in reference to systematized knowledge in any field and the search for objectively verifiable knowledge in pure as much as in applied science.
-
-The results of science produce very concrete benefits, called impacts, which are made known through usually quantifiable indicators of different types:
-
-scientific, technological, economic, social or environmental. Metrology, “the Science of the Measurement”, is present in almost every activity of life, hence its direct impact, when it takes place in a reliable, comparable and safe way, on a country’s economic, political and social development, so much so that the said development is often measured on the basis of the degree of development in metrology.
-
-In today’s global world, which also affects metrology, the barriers to trade created by developed countries have evolved in a negative way for developing countries, since now they are imposed to a large extent on the basis of technical requirements and a consistent Measurement Management System, and these requirements must be met to achieve international competitiveness. In this case, metrology becomes essential to such countries, as it is pivotal to supporting economic improvement with a view to increasing their performance, international prestige, and living standards.
-
-Development The Programs and Projects System of the Ministry of Science, Technology and the Environment of the Republic of Cuba [1] includes a characterization of the main impact indicators identified in the country, which contributes to their conceptual clarification. Some of these are mentioned below.
-
-Main impact indicators Scientific Awards and distinctions;
-
-Publications;
-
-Recognition by the scientific community.
-
-Technological Increased yield;
-
-Positive organizational changes;
-
-Use of national raw materials;
-
-Better quality of products and services;
-
-Better quality of products and services.
-
-Proposal of patents or other forms of industrial property.
-
-Economic More exports;
-
-Fewer imports;
-
-Lower production costs;
-
-More efficient products and services;
-
-Social Improved social indicators (education, health, unemployment rate, organization, food provision, culture, sports, others);
-
-Improved political agendas and better definition, development, implementation and assessment of policies;
-
-Improved socializing cycle at various educational levels, as well as in the family, social organizations, communities, workplaces and the media.
-
-Environmental Lower soil degradation indexes;
-
-Sustainable management of ecosystems;
-
-Less pollution;
-
-Water reuse;
-
-Lower emissions;
-
-More effective weather forecasts.
-
-In this context, measurement allows the behavior and characteristics of phenomena, events, activities and processes to be specified by providing valid scientific evidence to know and control this process and quantify its impact.
-
-Impact of metrology on our lives It is easy to identify the evidence of metrology’s impact on our lives. A single, comprehensive example will suffice to understand the role of measurements in many applications to achieve a better quality of life and for decision-making in the development of projects, including environmental ones.
-
-![](../figures/fig-p020-04.png)
-
-![](../figures/fig-p020-05.png)
-
-![](../figures/fig-p020-06.png)
-
-Impact of metrology on Cuba’s daily life At national level there are countless examples to prove metrology’s impact. These are just a few:
-
-In 2007, the BIPM dedicated World Metrology Day (May 20) to the topic “Measurements in our Environment”, [2] to prove that this science has formed itself into a mainstay of Quality Management Systems and exports and innovation processes worldwide.
-
-The BIPM’s message (see opposite) clearly states that the environment is key to our well-being. Its changes affect us all and are cause for concern, as it is increasingly believed that today’s human activity has adverse effects on it. Therefore, measuring environmental quality is more important than ever, as it helps us watch over its changes and determine its future effects on living organisms and generate reliable data. Below are some clear examples of how to identify metrology’s impact on our life.
-
-Water Water is essential to life on Earth and the condition of its oceans, rivers, glaciers, lakes and other water supply sources. It is essential to make regular measurements in our water sources for the purposes of monitoring:
-
-levels of temperature, pH, salinity and heavy metal content;
-
-levels of nitrates and phosphates as a result of agricultural and industrial activity.
-
-Air Our atmosphere is pivotal to our climate, as it produces the air we breathe, protects the planet from harmful solar radiation and helps control our surrounding temperature. It is vital that we regularly measure air quality to monitor the greenhouse effect in order to: reduce dangerous contaminant emissions from cars and industries;
-
-monitor the evolution of the atmosphere’s ability to protect us from solar radiation.
-
-Soil The soil is essential for food production and life on Earth. A healthy soil gives us more and better foods and provides for biological diversity. We must test our soils on a regular basis in order to:
-
-evaluate their texture, moisture, pH and nutritional levels needed to achieve an optimal crop yield;
-
-monitor contaminants originating in pesticides, fertilizers and industrial waste.
-
-Climatic change The climate is the atmosphere’s average status at a given time of the year. It is increasingly accepted that some human activities might affect Earth’s climate and be partially responsible for such phenomena as the thawing of the polar ice caps and the increasing storm activity. It is important that we constantly monitor our climate in order to:
-
-track long-term changes in the weather, ocean temperatures, and the rate of ice melting at the Poles; provide accurate data which governments can use to set and to monitor the short-term and long-term effects of their environmental policies.
-
-Sound Sound is part of daily life but certain sounds, depending on their intensity and duration, can be harmful to the environment and our health. We must regularly monitor noise pollution to:
-
-![](../figures/fig-p021-05.png)
-
-![](../figures/fig-p021-06.png)
-
-![](../figures/fig-p021-07.png)
-
-![](../figures/fig-p021-08.png)
-
-keep it at safe levels; and record acoustic waves to detect likely earthquakes and tsunamis.
-
-Radiation As a natural characteristic of some elements, radioactivity is intentionally produced in nuclear reactors.
-
-Certain radiations have medical applications. We must regularly monitor radiation levels to:
-
-watch over man-induced contamination;
-
-guarantee the safety and effectiveness of medical devices.
-
-The message finishes with a call to the National Institutes of Metrology around the world to work with a view to making reliable, comparable and safe measurements, so that governments, organizations and entities of any kind have the necessary information to protect health everywhere.
-
-A clear example of the importance of measurements and their usefulness to identify the climate’s impacts on life is reported by the Intergovernmental Panel on Climate Change (IPCC) in 2007 [3], where it says the following:
-
-Air and sea temperatures have increased in the range from 1.1 ºC to 6.4 ºC;
-
-Sea level has risen from 18 cm to 59 cm;
-
-Sea temperature has increased up to a depth of at least 3 000 m;
-
-Measurements reveal that between 1970 and 2004 the GGEs have increased by 70 %.
-
-All this will result in adverse effects on:
-
-Crops;
-
-Human settlements;
-
-Biological diversity, mainly on coastal ecosystems;
-
-Human health, because of the resurgence of some diseases;
-
-Floods, among others.
-
-Full knowledge of all these issues allows governments to take the necessary actions to mitigate these effects as much as possible.
-
-Demonstration of our competitiveness as a National Institute of Metrology This result has associated scientific, technological and economic impacts.
-
-In late 2007, the National Metrology Research Center (INIMET), the Isotopes Center (CENTIS), the National Institute of Investigations in Metrology (INIMET), the Center of Isotopes (CENTIS) and the Center for Radiation Protection and Hygiene (CPHR) underwent a peer evaluation by international experts from COOMET in order to prove our competitiveness, as the NIM of the Republic of Cuba, in their respective fields. INIMET’s performance was evaluated for the process of calibration/verification of measuring instruments in several physical quantities, on the basis of the fulfillment of technical requirements laid down in the Cuban standard NC-ISO/IEC 17025:2006 [4], with the institution operating to a Quality Management System according to NC-ISO 9001:2001 [5].
-
-The performance of the laboratories was evaluated according to the scope of each type of measurement, their calibration and measurement capabilities with their associated uncertainties, the traceability of their standards, and the evidence of their performance according to the records of the Quality Management System.
-
-The impact of this result on these Institutions becomes evident through the increasing confidence in their work, as befits their status as NIMs of the Republic of Cuba, in their respective fields of work. Concerning the economy, it means sustainable confidence in the services offered and a guarantee of traceability for the quantities and measurements included in their scope.
-
-![](../figures/fig-p022-02.png)
-
-A rigorous fuel service in our network of filling stations In Cuba, most filling stations have the latest generation of automatic fuelpumping equipment. Until then, the error of fuel delivery was not greater than 1 %, in line with the current standard. This value has been reviewed, since new equipment has an error of up to 0.5 %. Metrology helped us resolve this problem to avoid fuel losses due to excess delivery. The review allowed us to align the error to the metrological and functional characteristics of the new equipment and guarantee both the accuracy of measurements and a proper fuel delivery rate for the benefit of consumer protection and the reduction of waste. For example, there are around 680 ADC in Havana alone, each with an average daily delivery rate of 2 000 L. Considering an error of 0.5 %, 6 800 L of fuel could be saved every day as a direct result of the increased accuracy of the measurement.
-
-The accuracy of measurements is ensured by their traceability to internationally recognized measurement standards, including Certified Reference Materials, which builds confidence in the results of measurements and any action taken as a result.
-
-Dependability of the measuring instrument for the weighing of goods The weighing of export and import goods in our ports is usually done using Type III weighbridges of 60 T, with a range of 10 to 40 T for the gross weight of the goods plus the vehicle. For this category and working range, the permissible difference with respect to the nominal weight is in the order of 40 kg in each weighing run, in line with the relevant standard for these instruments. A small 10 000 T ship using an articulated vehicle with a 20 T capacity to load and unload merchandise would require at least 500 trips, with a likely weight difference of 20 T starting from the considered capacity. If we combine these elements into a concrete example, a product worth $600 per ton on a ship with a 10 000 T capacity and a fit-for-use weighing instrument would bring about a difference of $12 000 for each shipment delivered or received.
-
-This example proves metrology’s economic impact on both export and import trade, and there could be greater losses if the weighing instruments are not duly verified by a competent body, as well as on resource management.
-
-We finish with the presentation of the poster issued by the BIPM in 2008 [6] to commemorate World Metrology Day, where we can see how metrology affects sports, of special importance for the Olympic Games in Beijing, China, this year.
-
-## Acknowledgment
-
-The authors extend their thanks to Dr. C. José I. Franco and Lic. Augusto Maury Toledo, Heads of the Volume and Mass Laboratories, respectively, for their contribution to our paper.
-
-![](../figures/fig-p023-02.png)
-
-## References
-
 [1] CITMA: Sistema de Programas y Proyectos. Manual de Procedimientos para la Gestión de Programas y Proyectos. Procedimiento No. 02 (Proyecto), La Habana, Cuba, febrero 2008
 
 [2] BIPM: Metrology. Measurements in our Environment. Poster for World Metrology Day. http://www.bipm.org, 2007
@@ -483,3 +275,108 @@ The authors extend their thanks to Dr. C. José I. Franco and Lic. Augusto Maury
 [5] NC-ISO 9001, Quality Management Systems – Requirements, 2001
 
 [6] BIPM: Metrology. Measurements in sports. Poster for World Metrology Day, http://www.bipm.org, 2008
+
+To contact the author: swpi@rediffmail.com
+![](../figures/fig-p013-02.png)
+![](../figures/fig-p014-04.png)
+![](../figures/fig-p014-05.png)
+![](../figures/fig-p014-06.png)
+![](../figures/fig-p015-03.png)
+![](../figures/fig-p015-04.png)
+![](../figures/fig-p016-02.png)
+![](../figures/fig-p017-03.png)
+![](../figures/fig-p017-04.png)
+![](../figures/fig-p018-04.png)
+![](../figures/fig-p018-05.png)
+![](../figures/fig-p018-06.png)
+“Metrología 2008”: 7th International Symposium, Havana, 27-29 May 2008
+## METROLOGY IN CUBA The impacts of metrology
+Y. REYES PONCE L. ALVAREZ VASALLO A.R. HERNÁNDEZ LEONARD National Metrology Research Institute, Republic of Cuba
+![](../figures/fig-p019-02.png)
+## Abstract
+The impact of metrology is evidenced, in general, by examples of its contribution to the knowledge and control of diverse aspects of life and, in particular, by specific daily examples of cases where the results contribute to the reduction of expenses and costs in various economic sectors and to the sustainability of the qualify of life.
+## Introduction
+Science, from the Latin scientia, from scire, “to know”, is a term used in its broadest sense in reference to systematized knowledge in any field and the search for objectively verifiable knowledge in pure as much as in applied science.
+The results of science produce very concrete benefits, called impacts, which are made known through usually quantifiable indicators of different types:
+scientific, technological, economic, social or environmental. Metrology, “the Science of the Measurement”, is present in almost every activity of life, hence its direct impact, when it takes place in a reliable, comparable and safe way, on a country’s economic, political and social development, so much so that the said development is often measured on the basis of the degree of development in metrology.
+In today’s global world, which also affects metrology, the barriers to trade created by developed countries have evolved in a negative way for developing countries, since now they are imposed to a large extent on the basis of technical requirements and a consistent Measurement Management System, and these requirements must be met to achieve international competitiveness. In this case, metrology becomes essential to such countries, as it is pivotal to supporting economic improvement with a view to increasing their performance, international prestige, and living standards.
+## Development
+The Programs and Projects System of the Ministry of Science, Technology and the Environment of the Republic of Cuba [1] includes a characterization of the main impact indicators identified in the country, which contributes to their conceptual clarification. Some of these are mentioned below.
+Main impact indicators Scientific Awards and distinctions;
+Publications;
+Recognition by the scientific community.
+Technological Increased yield;
+Positive organizational changes;
+Use of national raw materials;
+Better quality of products and services;
+Better quality of products and services.
+Proposal of patents or other forms of industrial property.
+Economic More exports;
+Fewer imports;
+Lower production costs;
+More efficient products and services;
+Social Improved social indicators (education, health, unemployment rate, organization, food provision, culture, sports, others);
+Improved political agendas and better definition, development, implementation and assessment of policies;
+Improved socializing cycle at various educational levels, as well as in the family, social organizations, communities, workplaces and the media.
+Environmental Lower soil degradation indexes;
+Sustainable management of ecosystems;
+Less pollution;
+Water reuse;
+Lower emissions;
+More effective weather forecasts.
+In this context, measurement allows the behavior and characteristics of phenomena, events, activities and processes to be specified by providing valid scientific evidence to know and control this process and quantify its impact.
+Impact of metrology on our lives It is easy to identify the evidence of metrology’s impact on our lives. A single, comprehensive example will suffice to understand the role of measurements in many applications to achieve a better quality of life and for decision-making in the development of projects, including environmental ones.
+![](../figures/fig-p020-04.png)
+![](../figures/fig-p020-05.png)
+![](../figures/fig-p020-06.png)
+## Impact of metrology on Cuba’s daily life
+At national level there are countless examples to prove metrology’s impact. These are just a few:
+In 2007, the BIPM dedicated World Metrology Day (May 20) to the topic “Measurements in our Environment”, [2] to prove that this science has formed itself into a mainstay of Quality Management Systems and exports and innovation processes worldwide.
+The BIPM’s message (see opposite) clearly states that the environment is key to our well-being. Its changes affect us all and are cause for concern, as it is increasingly believed that today’s human activity has adverse effects on it. Therefore, measuring environmental quality is more important than ever, as it helps us watch over its changes and determine its future effects on living organisms and generate reliable data. Below are some clear examples of how to identify metrology’s impact on our life.
+Water Water is essential to life on Earth and the condition of its oceans, rivers, glaciers, lakes and other water supply sources. It is essential to make regular measurements in our water sources for the purposes of monitoring:
+levels of temperature, pH, salinity and heavy metal content;
+levels of nitrates and phosphates as a result of agricultural and industrial activity.
+Air Our atmosphere is pivotal to our climate, as it produces the air we breathe, protects the planet from harmful solar radiation and helps control our surrounding temperature. It is vital that we regularly measure air quality to monitor the greenhouse effect in order to: reduce dangerous contaminant emissions from cars and industries;
+monitor the evolution of the atmosphere’s ability to protect us from solar radiation.
+Soil The soil is essential for food production and life on Earth. A healthy soil gives us more and better foods and provides for biological diversity. We must test our soils on a regular basis in order to:
+evaluate their texture, moisture, pH and nutritional levels needed to achieve an optimal crop yield;
+monitor contaminants originating in pesticides, fertilizers and industrial waste.
+Climatic change The climate is the atmosphere’s average status at a given time of the year. It is increasingly accepted that some human activities might affect Earth’s climate and be partially responsible for such phenomena as the thawing of the polar ice caps and the increasing storm activity. It is important that we constantly monitor our climate in order to:
+track long-term changes in the weather, ocean temperatures, and the rate of ice melting at the Poles; provide accurate data which governments can use to set and to monitor the short-term and long-term effects of their environmental policies.
+Sound Sound is part of daily life but certain sounds, depending on their intensity and duration, can be harmful to the environment and our health. We must regularly monitor noise pollution to:
+![](../figures/fig-p021-05.png)
+![](../figures/fig-p021-06.png)
+![](../figures/fig-p021-07.png)
+![](../figures/fig-p021-08.png)
+keep it at safe levels; and record acoustic waves to detect likely earthquakes and tsunamis.
+Radiation As a natural characteristic of some elements, radioactivity is intentionally produced in nuclear reactors.
+Certain radiations have medical applications. We must regularly monitor radiation levels to:
+watch over man-induced contamination;
+guarantee the safety and effectiveness of medical devices.
+The message finishes with a call to the National Institutes of Metrology around the world to work with a view to making reliable, comparable and safe measurements, so that governments, organizations and entities of any kind have the necessary information to protect health everywhere.
+A clear example of the importance of measurements and their usefulness to identify the climate’s impacts on life is reported by the Intergovernmental Panel on Climate Change (IPCC) in 2007 [3], where it says the following:
+Air and sea temperatures have increased in the range from 1.1 ºC to 6.4 ºC;
+Sea level has risen from 18 cm to 59 cm;
+Sea temperature has increased up to a depth of at least 3 000 m;
+Measurements reveal that between 1970 and 2004 the GGEs have increased by 70 %.
+All this will result in adverse effects on:
+Crops;
+Human settlements;
+Biological diversity, mainly on coastal ecosystems;
+Human health, because of the resurgence of some diseases;
+Floods, among others.
+Full knowledge of all these issues allows governments to take the necessary actions to mitigate these effects as much as possible.
+Demonstration of our competitiveness as a National Institute of Metrology This result has associated scientific, technological and economic impacts.
+In late 2007, the National Metrology Research Center (INIMET), the Isotopes Center (CENTIS), the National Institute of Investigations in Metrology (INIMET), the Center of Isotopes (CENTIS) and the Center for Radiation Protection and Hygiene (CPHR) underwent a peer evaluation by international experts from COOMET in order to prove our competitiveness, as the NIM of the Republic of Cuba, in their respective fields. INIMET’s performance was evaluated for the process of calibration/verification of measuring instruments in several physical quantities, on the basis of the fulfillment of technical requirements laid down in the Cuban standard NC-ISO/IEC 17025:2006 [4], with the institution operating to a Quality Management System according to NC-ISO 9001:2001 [5].
+The performance of the laboratories was evaluated according to the scope of each type of measurement, their calibration and measurement capabilities with their associated uncertainties, the traceability of their standards, and the evidence of their performance according to the records of the Quality Management System.
+The impact of this result on these Institutions becomes evident through the increasing confidence in their work, as befits their status as NIMs of the Republic of Cuba, in their respective fields of work. Concerning the economy, it means sustainable confidence in the services offered and a guarantee of traceability for the quantities and measurements included in their scope.
+![](../figures/fig-p022-02.png)
+A rigorous fuel service in our network of filling stations In Cuba, most filling stations have the latest generation of automatic fuelpumping equipment. Until then, the error of fuel delivery was not greater than 1 %, in line with the current standard. This value has been reviewed, since new equipment has an error of up to 0.5 %. Metrology helped us resolve this problem to avoid fuel losses due to excess delivery. The review allowed us to align the error to the metrological and functional characteristics of the new equipment and guarantee both the accuracy of measurements and a proper fuel delivery rate for the benefit of consumer protection and the reduction of waste. For example, there are around 680 ADC in Havana alone, each with an average daily delivery rate of 2 000 L. Considering an error of 0.5 %, 6 800 L of fuel could be saved every day as a direct result of the increased accuracy of the measurement.
+The accuracy of measurements is ensured by their traceability to internationally recognized measurement standards, including Certified Reference Materials, which builds confidence in the results of measurements and any action taken as a result.
+Dependability of the measuring instrument for the weighing of goods The weighing of export and import goods in our ports is usually done using Type III weighbridges of 60 T, with a range of 10 to 40 T for the gross weight of the goods plus the vehicle. For this category and working range, the permissible difference with respect to the nominal weight is in the order of 40 kg in each weighing run, in line with the relevant standard for these instruments. A small 10 000 T ship using an articulated vehicle with a 20 T capacity to load and unload merchandise would require at least 500 trips, with a likely weight difference of 20 T starting from the considered capacity. If we combine these elements into a concrete example, a product worth $600 per ton on a ship with a 10 000 T capacity and a fit-for-use weighing instrument would bring about a difference of $12 000 for each shipment delivered or received.
+This example proves metrology’s economic impact on both export and import trade, and there could be greater losses if the weighing instruments are not duly verified by a competent body, as well as on resource management.
+We finish with the presentation of the poster issued by the BIPM in 2008 [6] to commemorate World Metrology Day, where we can see how metrology affects sports, of special importance for the Olympic Games in Beijing, China, this year.
+## Acknowledgment
+The authors extend their thanks to Dr. C. José I. Franco and Lic. Augusto Maury Toledo, Heads of the Volume and Mass Laboratories, respectively, for their contribution to our paper.
+![](../figures/fig-p023-02.png)
+## References

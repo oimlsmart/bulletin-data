@@ -57,8 +57,6 @@ In this context and under the framework of metrology within the Portuguese healt
 
 Metrology in health is relatively new and many potential topics exist. Based on this approach, it has been observed that the meaning of calibration and metrology are not known by many users of medical instruments. In addition, the testing, measurement and calibration of bio-medical instruments are becoming increasingly significant, and accuracy in diagnosis and effectiveness of treatment are required. Until now, the traceability of medical measuring instruments has not been addressed by the health organizations in a systematic manner. Therefore, the metrology community needs a strong partnership with clinical experts and with the health-related industry.
 
-Metrology in health is relatively new and many potential topics exist. In considering this opportunity as a challenge, the Portuguese Task Group for Health Metrology has achieved a strong collaboration with clinical experts and health-related professionals. In this way the impact of metrology in health has been demonstrated, not only to improve the accuracy and comparability of measurements but also to assess the benefits of clinical decisions.
-
 Considering the key role of best metrological practices in healthcare facilities, the ad-hoc HMTG Working Group consists of engineers, chemists, nurses, physicists, pharmacists and other technical experts from several official organizations.
 
 Public hospitals, institutions from the Portuguese Ministry of Health and other top level stakeholders are members of the HMTG, and they are also active on other technical committees which ensures a better flow of information.
@@ -105,6 +103,8 @@ On the one hand, the work developed jointly by the HMTG and by the EMPIR 15SIP03
 On the other hand, the engagement in new practices for health professionals also brings new inputs for the currently available standards dealing with metrological traceability of infusion technologies and accessories, e.g. ISO 7886-2 [10], IEC 60601-2-24 [11] and further insights into OIML Recommendations.
 
 ## 4 Conclusions
+
+Metrology in health is relatively new and many potential topics exist. In considering this opportunity as a challenge, the Portuguese Task Group for Health Metrology has achieved a strong collaboration with clinical experts and health-related professionals. In this way the impact of metrology in health has been demonstrated, not only to improve the accuracy and comparability of measurements but also to assess the benefits of clinical decisions.
 
 The joint work of the HMTG represents a bridge for the realization and further development of scientific and technical cooperation among universities, metrology institutions, health organizations, hospitals and manufactures. Considering that the main participants are from the Portuguese Ministry of Health, the authors believe that in the near future a vast experience on how to assure the metrological traceability of infusion technologies with the best possible practice could be generated. Therefore, the authors recommend the possibility of using this approach for other different types of medical measuring instruments and strongly believe in making further efforts to improve new scientific and technical joint working groups in the framework of EMPIR or other research projects.
 

@@ -130,8 +130,7 @@ articles:
 - seq: 8
   pubid: OIML Bulletin 2010-03-08
   slug: cooperation-between-ilac-and-the-oiml-laurent-vinson-and
-  title: 'Cooperation between ILAC and the OIML - Laurent Vinson and Régine Gaucher
-    Press release: UNIDO celebrates World Metrology Day 2010 ISO CASCO WG 29 4th meeting'
+  title: LIAISON ACTIVITIES Cooperation between ILAC and the OIML
   authors:
   - Régine Gaucher
   lang: en
@@ -148,9 +147,10 @@ articles:
 - seq: 9
   pubid: OIML Bulletin 2010-03-09
   slug: seminar-on-metrology-and-conformity-assessment-natasa
-  title: Seminar on metrology and conformity assessment - Natasa Mejak-Vukovic and
-    Leslie Pendrill List of OIML Issuing Authorities
-  authors: []
+  title: Seminar on metrology and conformity assessment
+  authors:
+  - Natasa Mejak-Vukovic
+  - Leslie Pendrill
   lang: en
   section: update
   kind: news

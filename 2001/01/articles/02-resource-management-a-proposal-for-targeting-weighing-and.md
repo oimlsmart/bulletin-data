@@ -159,9 +159,7 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-## Introduction
-
-RESOURCE MANAGEMENT A proposal for targeting weighing and measuring devices to optimize local metrology authorities’ resources GIUSEPPE ARDIMENTO ROSARIO GIOVANNI GAUDIOSI SILVANA IOVIENO Weights & Measures Officers, Camera di Commercio Industria ed Artigianato di Napoli, Ufficio Metrico, Naples, Italy
+## Introduction resources GIUSEPPE ARDIMENTO ROSARIO GIOVANNI GAUDIOSI SILVANA IOVIENO Weights & Measures Officers, Camera di Commercio Industria ed Artigianato di Napoli, Ufficio Metrico, Naples, Italy
 
 This paper describes the attempt, on the basis of the imminent changes in the Italian provisions concerning the periodic inspection of weighing and measuring devices, to introduce a continuous monitoring system of devices located in the Legal Metrological Authorities’ (LMA) jurisdictions.
 
@@ -185,7 +183,9 @@ J office automation; and J technological support.
 
 The experimental Targeting Plan is presently restricted to two typical types of weighing and measuring devices subject to legal metrology control: J small and medium capacity nonautomatic weighing instruments (NAWI); and J vehicle fuel dispensers.
 
-Definitions For a better understanding of what follows, some basic definitions are given:
+## Definitions
+
+For a better understanding of what follows, some basic definitions are given:
 
 Compliance:
 
@@ -249,7 +249,9 @@ Training would be supplemented with formal courses lasting at least ten days a y
 
 On the job training is no substitute for formal training, but it does complement and reinforce formal training. “Train the trainer” courses will be needed which allow know-how to be spread among the inspectors.
 
-Promotion programs and media contacts The promotion programs will be directed at improving voluntary compliance of users through industry training and raising consumer awareness by a variety of educational initiatives:
+## Promotion programs and media contacts
+
+The promotion programs will be directed at improving voluntary compliance of users through industry training and raising consumer awareness by a variety of educational initiatives:
 
 J lectures promoting the programs to businesses;
 
@@ -261,9 +263,11 @@ J educational competitions for which a prize is awarded to the best ideas in the
 
 J creation of web pages; and J instigation of toll-free phone numbers for consumer complaints.
 
-Office computerization To ensure efficient progress it is absolutely necessary to set up a database of users so that every element that could contribute to making the administrative action more effective can be easily identified. Examples of forms that could serve as database records are given in Annex 3.
+## Office computerization
 
-Annex 3
+To ensure efficient progress it is absolutely necessary to set up a database of users so that every element that could contribute to making the administrative action more effective can be easily identified. Examples of forms that could serve as database records are given in Annex 3.
+
+## Annex 3
 
 The use of data processing media will help particularly in implementing targeted inspections: the reports will identify which users have to be inspected on the basis of the last inspection date and based on compliance history.
 
@@ -273,13 +277,17 @@ This plan should then provide for a section dedicated to the traceability of wor
 
 For an efficient implementation of such targeting strategies, it could be opportune to develop an “ad hoc” database so as to render inspection easier in the device field as well as the preservation of data concerning the inspection [4].
 
-Technological facilities The use of new technologies, applied to the inspections, results in noticeable advantages both in the field of job safety and in the effectiveness and efficiency of inspectors.
+## Technological facilities
+
+The use of new technologies, applied to the inspections, results in noticeable advantages both in the field of job safety and in the effectiveness and efficiency of inspectors.
 
 The most obvious advantage stemming from the utilization of new technologies is related to the reduction in the time required to carry out inspections, which has a beneficial effect on the costs that the sellers pass on to consumers.
 
 It would be sensible to utilize a fleet of motor vehicles to perform verifications, but such a fleet would have to be equipped with working standards to optimize the verification activity.
 
-Authors’ comments The principles explained should be taken as being subjective and open to suggestions for changes in line with the actual conditions in which each individual metrological service works.
+## Authors’ comments
+
+The principles explained should be taken as being subjective and open to suggestions for changes in line with the actual conditions in which each individual metrological service works.
 
 It is a subjective management choice to implement a policy in order to achieve best results in the field; of particular importance is the division of non- compliance into classes showing defects defined as “fatal” and those defined as “tolerable”.
 
@@ -313,7 +321,9 @@ b C no no After repair and periodic verification for b Category After periodic v
 
 ![](../figures/fig-p012-05.png)
 
-After-repair verification targeting procedure With regard to after-repair verification, an inspection of the devices for which a repair was needed is carried out. Apart from the users’ conformance history, steps V and E shall be carried out in succession; in the case of a positive result in both these steps, a user shall remain in the original category (see the decisional chart), but in the case of a negative result for one or more of the two steps, the user shall be deemed to be non-conforming. Human resources allocation The time elapsed between two successive inspections (“T”) is linked to the user’s device compliance history: “b” and “B” Category users shall be inspected at the normal inspection frequency, conversely “C” Category users shall be inspected at the increased frequency. In order to better allocate the human resources available within several jurisdictions, when an afterrepair inspection is needed in the time period between
+## After-repair verification targeting procedure
+
+With regard to after-repair verification, an inspection of the devices for which a repair was needed is carried out. Apart from the users’ conformance history, steps V and E shall be carried out in succession; in the case of a positive result in both these steps, a user shall remain in the original category (see the decisional chart), but in the case of a negative result for one or more of the two steps, the user shall be deemed to be non-conforming. Human resources allocation The time elapsed between two successive inspections (“T”) is linked to the user’s device compliance history: “b” and “B” Category users shall be inspected at the normal inspection frequency, conversely “C” Category users shall be inspected at the increased frequency. In order to better allocate the human resources available within several jurisdictions, when an afterrepair inspection is needed in the time period between
 
 ### 0.5 T and T, an overall inspection shall be carried out as
 
@@ -333,7 +343,9 @@ To perform the statistical analysis a working hypothesis has been considered as 
 
 Moreover, on the remaining points of the operative curve (OC) which describes the sampling plan, the standard deviation is deemed to be constant. The reasoning behind this assumption is that usually the error spread depends on the kind of devices to be verified and thus the variance around the average error is generally known; conversely, the average error does depend on calibration operations which are being performed on the device population to be inspected. The situation is as defined in Fig. 1.
 
-Weighing devices sampling plan For weighing device populations having more than 10 items, a sample of 10 from the whole population is drawn.
+## Weighing devices sampling plan
+
+For weighing device populations having more than 10 items, a sample of 10 from the whole population is drawn.
 
 Fig. 1
 
@@ -341,7 +353,9 @@ Fig. 1
 
 The mean variable value xm has to meet the acceptance criterion xm ≥ – 0.224 and the OC relating to this criterion is set out below:
 
-Fuel dispensers sampling plan With regard to fuel dispenser populations of more than 5 items, a sample of 5 from the whole population is drawn.
+## Fuel dispensers sampling plan
+
+With regard to fuel dispenser populations of more than 5 items, a sample of 5 from the whole population is drawn.
 
 The average relative error value xm (expressed per thousand) has to meet the acceptance criterion xm ≥ – 0.63 (per thousand).
 

@@ -77,6 +77,13 @@ The OIML is pleased to welcome the following new
 - **Republic of North Macedonia:**  
   Mr Avdul Selam Selami
 
+## Committee Drafts
+
+| Document | Stage | TC/SC | Secretariat | Date |
+| --- | --- | --- | --- | --- |
+| Revision of R 91:1990: Radar equipment for the measurement of the speed of vehicles | 1 CD | TC 7/SC 4/p3 | USA | 2023-04-04 |
+| Revision of OIML R 49:2013: Water meters intended for the metering of cold potable water and hot water - Parts 1, 2, 3 and 4 | 2 CD | TC 8/SC 5/p5 | UK | 2023-03-27 |
+
 ## OIML meetings
 
 **3-7 July 2023**  
@@ -87,14 +94,7 @@ The OIML is pleased to welcome the following new
 **58th CIML Meeting**  
 *Chiang Mai, Thailand*
 
-## Committee Drafts
-
 **Received by the BIML, 2023.02 – 2023.04**
-
-| Document | Stage | TC/SC | Secretariat | Date |
-| --- | --- | --- | --- | --- |
-| Revision of R 91:1990: Radar equipment for the measurement of the speed of vehicles | 1 CD | TC 7/SC 4/p3 | USA | 2023-04-04 |
-| Revision of OIML R 49:2013: Water meters intended for the metering of cold potable water and hot water - Parts 1, 2, 3 and 4 | 2 CD | TC 8/SC 5/p5 | UK | 2023-03-27 |
 
 **www.worldmetrologyday.org**  
 World Metrology Day Website
@@ -117,11 +117,6 @@ World Metrology Day Website
 - **Manufacturers’ Associations**
 - **Consumers’ & Users’ Groups, etc.**
 
-- Technical articles on legal metrology related subjects
-- Features on metrology in your country
-- Accounts of Seminars, Meetings, Conferences
-- Announcements of forthcoming events, etc.
-
 The **OIML Bulletin** is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 
 - a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
@@ -143,3 +138,8 @@ BIML, 11 Rue Turgot, F-75009 Paris, France
 ![](../figures/fig-p067-03.png)
 
 ![](../figures/fig-p067-04.png)
+
+- Technical articles on legal metrology related subjects
+- Features on metrology in your country
+- Accounts of Seminars, Meetings, Conferences
+- Announcements of forthcoming events, etc.

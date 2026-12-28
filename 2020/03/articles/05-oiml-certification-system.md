@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_july_2020.pdf
 series_continuation: false
 ---
 
-27 OIML Certification System (OIML-CS)
-
 ## Introduction
 
 The OIML-CS is a system for issuing, registering and using OIML Certificates and their associated OIML type evaluation reports for types of measuring instruments (including families of measuring instruments, modules, or families of modules), based on the requirements of OIML Recommendations.
@@ -62,6 +60,8 @@ meetings is provided on page 26.
 
 ![](../figures/fig-p028-01.png)
 
+27 OIML Certification System (OIML-CS)
+
 ## List of OIML Issuing Authorities and their scopes
 
 The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/oiml-issuing-authorities.
@@ -89,7 +89,42 @@ The list of Utilizer and Associate scopes is published in each issue of the OIML
 
 *Updated: 2020-07-23*
 
-Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B · **4** = Scheme A, B and MAA · **5** = Scheme B only
+*Updated: 2020-07-23*
+
+| Code | Utilizer / Associate | R 102:1992 | R 104:1993 | R 106:2011 | R 107:2007 | R 110:1994 | R 117:1995 | R 117:2007 | R 117:2019 | R 122:1996 | R 126:1998 | R 128:2000 | R 129:2000 | R 133:2002 | R 134:2006 | R 136:2004 | R 137:2012 | R 139:2014 | R 139:2018 | R 143:2009 | R 144:2013 | R 145:2015 | R 146:2016 |
+| --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| AU | National Measurement Institute, Australia (NMIA) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| BE | Federal Public Service Economy |  |  | 3 | 3 |  |  | 3 |  |  |  |  | 3 |  |  |  | 3 | 3 |  |  |  |  |  |
+| CA | Measurement Canada |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| CH | Federal Institute of Metrology (METAS) |  |  | 1 | 1 |  |  |  |  |  | 1 |  | 1 |  | 1 |  | 1 |  |  |  |  |  |  |
+| CN | State Administration for Market Regulation (SAMR) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| CO | Superintendencia de Industria y Comercio (SIC) |  |  | 3 | 3 |  | 3 | 3 |  |  | 3 |  | 3 |  | 3 |  | 3 | 3 |  |  |  |  |  |
+| CU | Oficina Nacional de Normalizacion (NC) | 3 | 3 | 3 | 3 | 3 |  | 3 |  | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
+| CZ | Czech Metrology Institute (CMI) |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| DE | Physikalisch-Technische Bundesanstalt (PTB) |  |  | 1 | 3 |  |  | 3 |  |  |  |  | 3 |  | 1 | 5 | 3 |  |  |  |  |  |  |
+| DK | FORCE Certification A/S |  |  | 1 | 1 |  |  |  |  |  |  |  | 1 |  | 3 |  |  |  |  |  |  |  |  |
+| FR | Laboratoire National de Métrologie et d’Essais (LNE) |  |  | 1 | 1 |  |  | 1 |  |  | 1 |  | 1 |  | 1 |  | 1 | 1 |  |  |  |  |  |
+| GB | NMO Certification |  |  | 3 | 3 |  | 3 | 3 |  |  |  |  | 3 |  | 3 |  |  |  |  |  |  |  |  |
+| IN | Legal Metrology Division, Department of Consumer Af airs |  |  | 1 | 3 |  |  | 3 |  |  |  |  | 3 |  | 1 |  | 3 | 3 |  |  |  |  |  |
+| JP | NMIJ/AIST |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| KE | Weights and Measures Department |  |  | 3 |  |  | 3 | 3 |  |  | 3 |  |  |  | 3 | 3 | 3 | 3 | 3 |  |  |  |  |
+| KH | National Metrology Centre (NMC) |  |  | 3 | 3 |  | 3 | 3 |  |  | 3 |  | 3 |  | 3 |  | 3 | 3 |  |  |  |  |  |
+| KI | Ministry of Commerce, Industry and Cooperatives |  |  | 5 |  | 5 | 1 | 1 |  |  |  |  |  | 5 | 5 |  | 5 | 5 | 5 |  |  |  |  |
+| KR | Korea Testing Certification (KTC) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| LV | LNMC Ltd. Metrology Bureau |  |  |  |  |  |  |  |  |  | 3 |  |  |  | 3 |  |  |  |  |  |  |  |  |
+| NA | Namibian Standards Institution |  |  | 3 | 3 |  | 3 | 3 |  |  | 3 |  | 3 |  | 3 |  |  |  |  |  |  |  |  |
+| NL | NMi Certin B.V. |  |  | 3 | 3 |  | 3 | 3 | 1 |  | 3 |  | 3 |  | 3 |  | 3 | 3 | 3 |  |  |  |  |
+| NZ | Trading Standards (Ministry of Business, Innovation and Employment) (MBIE) |  |  | 3 | 3 |  | 3 | 3 |  |  |  |  | 3 |  | 3 |  |  |  |  |  |  |  |  |
+| RU | VNI MS |  |  |  |  |  | 3 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| RW | Rwanda Standards Board | 3 | 3 | 3 |  | 3 | 3 | 3 |  | 3 | 3 |  | 3 | 3 | 3 |  | 3 |  |  | 3 | 3 |  | 3 |
+| SA | SASO (Saudi Standards, Metrology and Quality Organization) |  |  |  |  |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| SE | RISE Research Institutes of Sweden AB |  |  |  |  |  | 3 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| SK | Slovak Legal Metrology (SLM) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| TN | National Agency of Metrology (ANM) |  |  | 3 | 3 |  | 3 | 3 |  |  | 3 |  | 3 |  | 3 |  | 3 | 3 |  |  |  |  |  |
+| UG | Uganda National Bureau of Sandards |  |  |  |  |  | 1 | 1 | 3 |  |  |  |  |  | 3 |  | 3 |  |  |  |  |  |  |
+| US | National Conference on Weights and Measures (NCWM) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ZA | NRCS: Legal Metrology |  |  |  | 3 | 3 |  | 3 | 3 |  | 3 |  | 3 |  | 3 |  | 3 | 3 |  |  |  |  |  |
+| ZM | Zambia Metrology Agency | 3 |  |  | 3 | 3 |  | 3 | 3 |  | 3 |  | 3 |  | 3 |  | 3 | 3 |  |  |  |  |  |
 
 | Code | Utilizer / Associate | R 16:2002 | R 21:2007 | R 35:2007 | R 46:2012 | R 49:2006 | R 49:2013 | R 50:2014 | R 51:2006 | R 58:1998 | R 59:2016 | R 60:2000 | R 60:2017 | R 61:2004 | R 61:2017 | R 75:2002 | R 76:1992 | R 76:2006 | R 81:1998 | R 85:2008 | R 88:1998 | R 93:1999 | R 99:2008 |
 | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -128,41 +163,6 @@ Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B
 
 ## List of Utilizers, Associates and their scopes (Cont’d)
 
-*Updated: 2020-07-23*
-
 Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B · **4** = Scheme A, B and MAA · **5** = Scheme B only
 
-| Code | Utilizer / Associate | R 102:1992 | R 104:1993 | R 106:2011 | R 107:2007 | R 110:1994 | R 117:1995 | R 117:2007 | R 117:2019 | R 122:1996 | R 126:1998 | R 128:2000 | R 129:2000 | R 133:2002 | R 134:2006 | R 136:2004 | R 137:2012 | R 139:2014 | R 139:2018 | R 143:2009 | R 144:2013 | R 145:2015 | R 146:2016 |
-| --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| AU | National Measurement Institute, Australia (NMIA) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| BE | Federal Public Service Economy |  |  | 3 | 3 |  |  | 3 |  |  |  |  | 3 |  |  |  | 3 | 3 |  |  |  |  |  |
-| CA | Measurement Canada |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| CH | Federal Institute of Metrology (METAS) |  |  | 1 | 1 |  |  |  |  |  | 1 |  | 1 |  | 1 |  | 1 |  |  |  |  |  |  |
-| CN | State Administration for Market Regulation (SAMR) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| CO | Superintendencia de Industria y Comercio (SIC) |  |  | 3 | 3 |  | 3 | 3 |  |  | 3 |  | 3 |  | 3 |  | 3 | 3 |  |  |  |  |  |
-| CU | Oficina Nacional de Normalizacion (NC) | 3 | 3 | 3 | 3 | 3 |  | 3 |  | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
-| CZ | Czech Metrology Institute (CMI) |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
-| DE | Physikalisch-Technische Bundesanstalt (PTB) |  |  | 1 | 3 |  |  | 3 |  |  |  |  | 3 |  | 1 | 5 | 3 |  |  |  |  |  |  |
-| DK | FORCE Certification A/S |  |  | 1 | 1 |  |  |  |  |  |  |  | 1 |  | 3 |  |  |  |  |  |  |  |  |
-| FR | Laboratoire National de Métrologie et d’Essais (LNE) |  |  | 1 | 1 |  |  | 1 |  |  | 1 |  | 1 |  | 1 |  | 1 | 1 |  |  |  |  |  |
-| GB | NMO Certification |  |  | 3 | 3 |  | 3 | 3 |  |  |  |  | 3 |  | 3 |  |  |  |  |  |  |  |  |
-| IN | Legal Metrology Division, Department of Consumer Af airs |  |  | 1 | 3 |  |  | 3 |  |  |  |  | 3 |  | 1 |  | 3 | 3 |  |  |  |  |  |
-| JP | NMIJ/AIST |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| KE | Weights and Measures Department |  |  | 3 |  |  | 3 | 3 |  |  | 3 |  |  |  | 3 | 3 | 3 | 3 | 3 |  |  |  |  |
-| KH | National Metrology Centre (NMC) |  |  | 3 | 3 |  | 3 | 3 |  |  | 3 |  | 3 |  | 3 |  | 3 | 3 |  |  |  |  |  |
-| KI | Ministry of Commerce, Industry and Cooperatives |  |  | 5 |  | 5 | 1 | 1 |  |  |  |  |  | 5 | 5 |  | 5 | 5 | 5 |  |  |  |  |
-| KR | Korea Testing Certification (KTC) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LV | LNMC Ltd. Metrology Bureau |  |  |  |  |  |  |  |  |  | 3 |  |  |  | 3 |  |  |  |  |  |  |  |  |
-| NA | Namibian Standards Institution |  |  | 3 | 3 |  | 3 | 3 |  |  | 3 |  | 3 |  | 3 |  |  |  |  |  |  |  |  |
-| NL | NMi Certin B.V. |  |  | 3 | 3 |  | 3 | 3 | 1 |  | 3 |  | 3 |  | 3 |  | 3 | 3 | 3 |  |  |  |  |
-| NZ | Trading Standards (Ministry of Business, Innovation and Employment) (MBIE) |  |  | 3 | 3 |  | 3 | 3 |  |  |  |  | 3 |  | 3 |  |  |  |  |  |  |  |  |
-| RU | VNI MS |  |  |  |  |  | 3 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| RW | Rwanda Standards Board | 3 | 3 | 3 |  | 3 | 3 | 3 |  | 3 | 3 |  | 3 | 3 | 3 |  | 3 |  |  | 3 | 3 |  | 3 |
-| SA | SASO (Saudi Standards, Metrology and Quality Organization) |  |  |  |  |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| SE | RISE Research Institutes of Sweden AB |  |  |  |  |  | 3 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| SK | Slovak Legal Metrology (SLM) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| TN | National Agency of Metrology (ANM) |  |  | 3 | 3 |  | 3 | 3 |  |  | 3 |  | 3 |  | 3 |  | 3 | 3 |  |  |  |  |  |
-| UG | Uganda National Bureau of Sandards |  |  |  |  |  | 1 | 1 | 3 |  |  |  |  |  | 3 |  | 3 |  |  |  |  |  |  |
-| US | National Conference on Weights and Measures (NCWM) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ZA | NRCS: Legal Metrology |  |  |  | 3 | 3 |  | 3 | 3 |  | 3 |  | 3 |  | 3 |  | 3 | 3 |  |  |  |  |  |
-| ZM | Zambia Metrology Agency | 3 |  |  | 3 | 3 |  | 3 | 3 |  | 3 |  | 3 |  | 3 |  | 3 | 3 |  |  |  |  |  |
+Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B · **4** = Scheme A, B and MAA · **5** = Scheme B only

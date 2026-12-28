@@ -49,10 +49,6 @@ series_continuation: false
 
 24 seminar 2020
 
-- It is a practice of some OIML Issuing Authorities to outsource some components of pattern approval testing to third parties, including instrument manufacturers. This practice compounds the problems of uniformity of interpretation and methodology, and raises significant questions of confidence in the capabilities of the third party and the independence of test data. At the present time, the NSC does not accept third party data under its mutual recognition arrangements. The design of the Australian pattern compliance program All pattern approval examinations include tests of an instrument’s performance under different influence factors, particularly temperature, humidity, voltage, and electromagnetic radiation. These aspects of performance cannot readily be assessed under normal operating conditions, and problems may go undetected during trade use. The NSC has implemented a systematic pattern compliance testing program to address this issue. The steps in this process were as follows:
-
-Consistent with a global approach to pattern approval, we see the opportunity for a global approach to pattern compliance testing. We propose, for the consideration of Members, that participants in each Mutual Acceptance Arrangement establish a cooperative pattern compliance program for the instruments which are covered under the MAA. A coordinated program of sampling and testing of instruments, and the sharing of results, would provide an effective global surveillance program at a very small cost to individual Member States.
-
 ## 1 The changing political and
 
 economic climate The manufacture of legal measuring instruments is becoming concentrated in highly industrialised countries, and increasingly controlled by multinational companies who are supplying the world market. Despite the fact that our client base has ‘globalised’ we (legal metrology authorities) still operate within our own strict national or ‘economic community’ boundaries, and impose our own legal and administrative requirements. National pattern approval requirements represent a significant regulatory barrier to international trade. In small markets like Australia, they impose significant costs on manufacturers and reduce market competition and product choice. The net result is an increase in consumer prices and slow adoption of new products and technologies.
@@ -66,6 +62,8 @@ In essence, our proposal is that the OIML needs to make the transition from a �
 The key elements of a global system would be:
 
 - Mutual acceptance arrangements for type approval test reports based on OIML Recommendations;
+
+- Pattern approval testing by a small number of specialised laboratories, located in major manufacturing countries and regional centres;
 
 - A coordinated international pattern compliance program.
 
@@ -81,9 +79,7 @@ Rationalisation of pattern approval facilities The introduction of mutual accept
 
 - Maintenance of a high level of competence and quality systems within specialised laboratories;
 
-- Ability of specialist laboratories to invest in new equipment and keep pace with new technologies.
-
-SEMINAR 2020 Pattern approval and pattern compliance in an age of globalisation – The Australian approach JUDITH BENNETT - Executive Director, NSC (Australia) and ADRIAN CASTER - NSC, Australia
+- Ability of specialist laboratories to invest in new equipment and keep pace with new technologies. JUDITH BENNETT - Executive Director, NSC (Australia) and ADRIAN CASTER - NSC, Australia
 
 ![](../figures/fig-p020-01.png)
 
@@ -95,11 +91,11 @@ seminar 2020 However, there will be some critical issues to be addressed, in par
 
 - A ‘safety net’ will be required, in the form of an international pattern compliance program. An international pattern compliance program For some time, there has been a recognition amongst CIML Members that there is a strong focus of resources on pattern approval testing, but very little focus on ensuring that production instruments conform to type. This leaves the whole system vulnerable to the selection of so-called “gold plated” instruments by manufacturers seeking pattern approval, who often openly acknowledge that they have difficulty in consistently achieving the standard in their production plants. This practice is perpetuated in an environment in which there is little market surveillance on the part of legal metrology authorities. With the implementation of mutual acceptance arrangements, it will become even more important for Member States to ensure that the instruments released onto their markets comply with the appropriate pattern approval standards.
 
-- Pattern approval testing by a small number of specialised laboratories, located in major manufacturing countries and regional centres;
-
 It is apparent that many countries are not in a position to carry out national pattern compliance programs, as such programs are essentially in the public interest and must be funded by government. With the decrease in global industry revenue from pattern approval testing, under an OIML MAA, many national governments will face a critical decision: to pay the full cost of maintaining testing facilities and operating an effective national market surveillance program, or to close their laboratories and to trust in manufacturer declarations that production instruments consistently comply with the approved pattern.
 
 The National Standards Commission has chosen the former option, with the support of the Australian government, because we have a legal responsibility to ensure pattern compliance, and because we believe in the deterrent value of a random surveillance program. However, this is an expensive option. On an international scale, a multiplicity of national compliance programs would be a very inefficient approach - given that many laboratories would be testing the same population of instruments.
+
+Consistent with a global approach to pattern approval, we see the opportunity for a global approach to pattern compliance testing. We propose, for the consideration of Members, that participants in each Mutual Acceptance Arrangement establish a cooperative pattern compliance program for the instruments which are covered under the MAA. A coordinated program of sampling and testing of instruments, and the sharing of results, would provide an effective global surveillance program at a very small cost to individual Member States.
 
 Of equal importance would be the opportunity for participants to develop joint policies and take collective action against non-compliant manufacturers. The risk of losing global market approval would be a major incentive for manufacturers to deliver compliant products to all markets at all times.
 
@@ -131,11 +127,13 @@ Early experiences with mutual recognition arrangements In the early stages of pr
 
 - There are some differences in methods of testing and the design of testing equipment between laboratories. In some cases these can lead to differences in test results and performance evaluations. This is an area which warrants further investigation.
 
-seminar 2020 However, some significant issues have already emerged.
+- It is a practice of some OIML Issuing Authorities to outsource some components of pattern approval testing to third parties, including instrument manufacturers. This practice compounds the problems of uniformity of interpretation and methodology, and raises significant questions of confidence in the capabilities of the third party and the independence of test data. At the present time, the NSC does not accept third party data under its mutual recognition arrangements. The design of the Australian pattern compliance program All pattern approval examinations include tests of an instrument’s performance under different influence factors, particularly temperature, humidity, voltage, and electromagnetic radiation. These aspects of performance cannot readily be assessed under normal operating conditions, and problems may go undetected during trade use. The NSC has implemented a systematic pattern compliance testing program to address this issue. The steps in this process were as follows:
 
 - A complete listing was made of all instruments with a current Australian pattern approval, indicating all models included on each approval certificate.
 
 - It was decided that each instrument would be subjected to each of the ‘influence factor’ tests over a 5-year period. The program commenced with temperature testing, as this was considered to be the most critical.
+
+- A pattern compliance database was designed. This allows for a planned testing schedule to be entered for each instrument, and for the progressive recording and analysis of test results.
 
 - Two non-compliance categories were defined, to assist in interpreting and reporting the findings of the program:
 
@@ -147,6 +145,8 @@ seminar 2020 However, some significant issues have already emerged.
 
 Early experiences with the pattern compliance program The program is in its very early stages, and has so far been limited to nonautomatic weighing instruments.
 
+seminar 2020 However, some significant issues have already emerged.
+
 - Australia does not have many manufacturers of weighing instruments, so the majority of instruments are imported via local agents. In some cases the local agents have been cooperative, but in some cases we have had to wait for overseas manufacturers to supply a ‘suitable’ instrument, as stocks are not always held in Australia. This leaves the process open to selection of a ‘gold plated’ instrument, which defeats the purpose of the program.
 
 - Although this initial program is voluntary, we would expect to take action against non-compliant manufacturers after the trial period. As the majority of instruments are distributed through agents, it will be very difficult to have any impact on instruments already sold into the marketplace, so that any rectification will only apply to new instruments.
@@ -154,8 +154,6 @@ Early experiences with the pattern compliance program The program is in its very
 Unilateral withdrawal of approvals in Australia could prove controversial, and would have limited impact on manufacturers, unless supported by other OIML Members. We are not aware of any simple mechanism for sharing information or taking collective action.
 
 - The results of 27 tests scheduled for stage 1 of the program are shown in Figure 2. In summary:
-
-25 (Ind) Nothing supplied 26 × 27 (Ind) × Fig. 2 Results of 27 tests scheduled for stage 1 of the program
 
 - 9 instruments complied with the test requirements;
 
@@ -179,13 +177,11 @@ Mutual Acceptance Arrangements will be the first important step in this process.
 
 We have proposed, for the consideration by the OIML, that a pattern compliance program be introduced as part of each MAA, to provide an effective market surveillance function for the global marketplace, on a cost-sharing basis. Early Australian experience with pattern compliance testing suggests that such a program is necessary. K Instrument N° Pass Fail Comments
 
-- A pattern compliance database was designed. This allows for a planned testing schedule to be entered for each instrument, and for the progressive recording and analysis of test results.
-
 ## 1 × − Major Failed -10, TEOZ all Temps
 
-## 2 × − Minor Failed 40
-
 3 × 4 ×
+
+## 2 × − Minor Failed 40
 
 ## 5 × − Minor Failed TEOZ 20 - 40
 
@@ -220,3 +216,5 @@ We have proposed, for the consideration by the OIML, that a pattern compliance p
 21 (LC) Nothing supplied 22 (LC) × − Minor Failed -10, +5 23 (Ind) ×
 
 ## 24 × − Minor Failed 40 and Vmin
+
+25 (Ind) Nothing supplied 26 × 27 (Ind) × Fig. 2 Results of 27 tests scheduled for stage 1 of the program

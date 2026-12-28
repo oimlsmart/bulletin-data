@@ -29,9 +29,13 @@ source_pdf: oiml_bulletin_jan_2010.pdf
 series_continuation: false
 ---
 
-Background At the Seminar in Saint Jean de Luz in 2002 a presentation was made on “Legal metrology in Africa in the year 2020”. One of the areas addressed was the need to form at least four regional bodies in Africa to deal with the harmonisation process of legal metrology technical regulations. After seeing the presentation on the OIML web site Mr. Martin Kaiser, PTB, suggested that there was indeed a need for an over arching body on which regional bodies would be represented. In conjunction with the National Measurement Institute of South Africa (NMISA), through Dr. Musarurwa (who at the time was responsible for Regional affairs and who had established a contact with the NEPAD secretariat) Mr. Kaiser presented his idea to the secretariat and the project was given the green light.
+## Background
 
-Rationale There is an increased understanding of the importance of metrology to the economy and to society as a whole. Accurate measurement forms the backbone of technical regulations, written standards and legal metrology, thus the pre-requisite for free and fair trade between nations and citizens inside the country. In every institute, company or other commercial organization, concepts such as safety, security, efficiency, reliability and precision are of paramount importance in designing systems, which provide guarantees of product quality. Accurate and widely accepted measurements are important in ensuring that market transactions can take place and that consumers can feel confident that the goods they buy are of the quantity and quality they require. Importantly for Africa, accurate and internationally accepted measurements allow market access for food and commodity exports.
+At the Seminar in Saint Jean de Luz in 2002 a presentation was made on “Legal metrology in Africa in the year 2020”. One of the areas addressed was the need to form at least four regional bodies in Africa to deal with the harmonisation process of legal metrology technical regulations. After seeing the presentation on the OIML web site Mr. Martin Kaiser, PTB, suggested that there was indeed a need for an over arching body on which regional bodies would be represented. In conjunction with the National Measurement Institute of South Africa (NMISA), through Dr. Musarurwa (who at the time was responsible for Regional affairs and who had established a contact with the NEPAD secretariat) Mr. Kaiser presented his idea to the secretariat and the project was given the green light.
+
+## Rationale
+
+There is an increased understanding of the importance of metrology to the economy and to society as a whole. Accurate measurement forms the backbone of technical regulations, written standards and legal metrology, thus the pre-requisite for free and fair trade between nations and citizens inside the country. In every institute, company or other commercial organization, concepts such as safety, security, efficiency, reliability and precision are of paramount importance in designing systems, which provide guarantees of product quality. Accurate and widely accepted measurements are important in ensuring that market transactions can take place and that consumers can feel confident that the goods they buy are of the quantity and quality they require. Importantly for Africa, accurate and internationally accepted measurements allow market access for food and commodity exports.
 
 Technological innovation depends on accurate measurements. New ideas and products can often only be implemented if accurate measurement systems are in place. At a social level, protection of the environment requires that pollutants are accurately monitored.
 
@@ -41,9 +45,11 @@ Unfortunately, the measurement systems in Africa at present do not fulfil the re
 
 As a response, the sub-regions and nations of Africa came together to establish an intra-Africa Metrology System, AFRIMETS, with as main goal to harmonise accurate measurement in Africa, establish new measurement facilities and gain international acceptance for all measurements critical to export, environmental monitoring and sanitary and phyto-sanitary issues.
 
-Initial meeting To harmonize metrology activities in Africa, an intraAfrica metrology system (AFRIMETS) was established, based on the Inter American Metrology System (SIM).
+## Initial meeting
 
-The initiative is supported by the New Partnership for Africa’s Development (NEPAD), the Physikalish Technische Bundesanstalt (PTB), the national metrology institute of Germany, the National Metrology Institute of RLMO NEWS AFRIMETS (Intra–Africa Metrology System) STUART CARSTENS Senior Manager Legal Metrology National Regulator for Compulsory Specifications Legal Metrology Department (NRCS) South Africa
+To harmonize metrology activities in Africa, an intraAfrica metrology system (AFRIMETS) was established, based on the Inter American Metrology System (SIM).
+
+The initiative is supported by the New Partnership for Africa’s Development (NEPAD), the Physikalish Technische Bundesanstalt (PTB), the national metrology institute of Germany, the National Metrology Institute of South Africa
 
 ![](../figures/fig-p006-01.png)
 
@@ -57,7 +63,9 @@ General Assembly:
 
 It was decided that AFRIMETS was to represent metrology with the two branches (namely scientific and legal) as equal partners.
 
-Overall objective The overall aim of AFRIMETS is to promote metrology and related activities in Africa with the view of facilitating intra-African and international trade (especially to overcome technical, sanitary and phytosanitary barriers to trade) and to ensure safety, health, consumer and environmental protection.
+## Overall objective
+
+The overall aim of AFRIMETS is to promote metrology and related activities in Africa with the view of facilitating intra-African and international trade (especially to overcome technical, sanitary and phytosanitary barriers to trade) and to ensure safety, health, consumer and environmental protection.
 
 The objective will be achieved by (but not limited to) the following:
 
@@ -139,7 +147,9 @@ establish a culture of continued learning.
 
 In this regard, the Members intend to collaborate to promote the coordination of metrological activities and services in order to achieve greater harmony of measurement and testing within Africa and build mutual confidence in measurement between members and trading partners. To achieve the strategic objectives of the organization a comprehensive list of specific objectives was written into the MOU and are listed below.
 
-Specific objectives The specific objectives of AFRIMETS identified at the meeting are to:
+## Specific objectives
+
+The specific objectives of AFRIMETS identified at the meeting are to:
 
 assist in the development and/or strengthening of the metrology infrastructure in each country/sub-region on the continent;
 
@@ -203,7 +213,9 @@ One should note that only one category of membership is allowed.
 
 If a member wishes to withdraw, or is suspended or there is a cessation of membership it shall be in accordance with the Rules of Procedure which shall be agreed upon by all stakeholders.
 
-Rights and responsibilities of members As indicated above there are different types of membership, however it is the wish to have all members as Principal members. To achieve this, each level of membership has certain rights and responsibilities. The Principal members have the most rights and responsibility with the others having pro rata reduced rights and responsibilities. For example, Principal members may attend the GA, have two votes, and may be elected to office whereas Ordinary members may attend the GA but only have one vote and may not be elected to office but may serve on AFRIMETS
+## Rights and responsibilities of members
+
+As indicated above there are different types of membership, however it is the wish to have all members as Principal members. To achieve this, each level of membership has certain rights and responsibilities. The Principal members have the most rights and responsibility with the others having pro rata reduced rights and responsibilities. For example, Principal members may attend the GA, have two votes, and may be elected to office whereas Ordinary members may attend the GA but only have one vote and may not be elected to office but may serve on AFRIMETS
 
 committees. Associate members may only attend the GA but have no vote and may participate in AFRIMETS committees; Observer members may attend the GA, have no vote, and cannot serve on committee structures. The above is an example of the differences and all rights and responsibilities are included in the MoU.
 

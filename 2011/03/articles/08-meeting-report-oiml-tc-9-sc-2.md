@@ -53,6 +53,12 @@ previous TC 9/SC 2 R 50 meeting The minutes of the TC 9/SC 2 R 50 meeting held o
 
 ## 1 Add new accuracy class 0.2 (SC 2 Secretariat). Done
 
+(SC 2 Secretariat). Done
+
+Secretariat). Done
+
+Secretariat). Done
+
 ## 2 Reword the terminology and description for ‘Empty
 
 Belt Profile Correction Device’ (Australia). Done
@@ -75,11 +81,7 @@ Done
 
 ## 6 Replace ‘Air cushion conveyor’ with ‘other devices’
 
-(SC 2 Secretariat). Done
-
 ## 7 Delete ‘Totalisation Hold Back Devices’ (SC 2
-
-Secretariat). Done
 
 ## 8 Amend ‘Minimum value of the totalised load’ to
 
@@ -111,8 +113,6 @@ Work ongoing
 
 ## 17 Check 3.2 and 3.3 and combine for simplicity. (SC 2
 
-Secretariat). Done
-
 ## 4 Matters arising
 
 ## 1 The R 50-2 Test Report Format was not dealt with due
@@ -123,9 +123,33 @@ to the lengthy agenda.
 
 meeting by e-mail and they were also distributed at the meeting.
 
-MEETING REPORT OIML TC 9/SC 2 Automatic weighing instruments 18–19 April 2011 NMO, United Kingdom MORAYO AWOSOLA, NMO, United Kingdom
+## 3 Morayo Awosola mentioned that the report
+
+“Durability requirements for belt weighers” produced in April 2009 by the working group set up at the 2009 R 50 meeting was available and distributed with the documents for the meeting.
+
+## 4 There were two presentations from Chinese beltweigher manufacturers:
+
+The first presentation, given by Mr. Min Wang from Nanjing Sanai Industrial Automation Pty Ltd., was entitled “Laboratory Beltweigher Tests”. A copy of the presentation is available on the TC 9/SC 2 WorkGroups web site: http://workgroups.oiml.org/tcsc/tc-9/tc-9-sc-2/ r-50-tc9sc2-meeting-april-18-19 Topics covered in the presentation included:
 
 http://workgroups.oiml.org/tcsc/tc-9/tc-9-sc-2/ r-50-tc9sc2-meeting-april-18-19 or on request from the Secretariat:
+
+Consideration of environmental aspects of beltweigher installation and testing is important. The report “Durability requirements for belt weighers” produced by the working group at the last R 50 meeting indicates in-situ tests are supported by the international beltweigher testing community.
+
+The China beltweigher test centre had developed a 1 million dollar beltweigher durability testing facility, and work was ongoing to build a more extensive 3 million dollar facility. Nowadays most beltweighers can be easily tested by performing lab tests in which an evaluation of influence factors is first carried out and the EUT is exposed to the amplified factors.
+
+A comparison is then made between the lab tests and the in-situ tests and a high degree of correlation is shown.
+
+The second presentation by Mr. Ran Li, of Saimo Technology Co., Ltd. was entitled “A durability testing method for beltweighers” and explained a technique called the “Overland standard material technique”
+
+which uses a hopper scale installed between two beltweighers to obtain and weigh only a small amount of material to calibrate the beltweigher effectively.
+
+Handouts were also distributed during this presentation.
+
+## 6 Discussion of TC 9/SC 2 comments
+
+on the 3 CD of R 50-1 Morayo Awosola mentioned that the comments received on the 3 CD of R 50-1 were highlighted in order of importance. The meeting addressed a large number of ‘urgent’ comments, with durability forming the main topic of the discussion. The full minutes are available on the TC 9/SC 2 WorkGroups web site: Particpants attending the TC 9/SC 2 meeting at NMO, Teddington, UK
+
+![](../figures/fig-p032-01.png)
 
 morayo.awosola@nmo.gov.uk.
 
@@ -146,29 +170,3 @@ beltweighers, Australia proposed that test runs be performed using the worst cas
 A working group consisting of Ian Burrell (Aus), Chris Davies (Aus), and Paul Chase (USA) will further develop language for possible inclusion in the 4 CD. Draft language will be provided to Morayo Awosola within 2 months.
 
 The 4 CD of OIML R 50-1 incorporating the decisions of the meeting and addressing all TC 9/SC 2 comments on the 3 CD will be issued for TC 9/SC 2 consultation later in 2011.
-
-## 3 Morayo Awosola mentioned that the report
-
-“Durability requirements for belt weighers” produced in April 2009 by the working group set up at the 2009 R 50 meeting was available and distributed with the documents for the meeting.
-
-## 4 There were two presentations from Chinese beltweigher manufacturers:
-
-The first presentation, given by Mr. Min Wang from Nanjing Sanai Industrial Automation Pty Ltd., was entitled “Laboratory Beltweigher Tests”. A copy of the presentation is available on the TC 9/SC 2 WorkGroups web site: http://workgroups.oiml.org/tcsc/tc-9/tc-9-sc-2/ r-50-tc9sc2-meeting-april-18-19 Topics covered in the presentation included:
-
-Consideration of environmental aspects of beltweigher installation and testing is important. The report “Durability requirements for belt weighers” produced by the working group at the last R 50 meeting indicates in-situ tests are supported by the international beltweigher testing community.
-
-The China beltweigher test centre had developed a 1 million dollar beltweigher durability testing facility, and work was ongoing to build a more extensive 3 million dollar facility. Nowadays most beltweighers can be easily tested by performing lab tests in which an evaluation of influence factors is first carried out and the EUT is exposed to the amplified factors.
-
-A comparison is then made between the lab tests and the in-situ tests and a high degree of correlation is shown.
-
-The second presentation by Mr. Ran Li, of Saimo Technology Co., Ltd. was entitled “A durability testing method for beltweighers” and explained a technique called the “Overland standard material technique”
-
-which uses a hopper scale installed between two beltweighers to obtain and weigh only a small amount of material to calibrate the beltweigher effectively.
-
-Handouts were also distributed during this presentation.
-
-## 6 Discussion of TC 9/SC 2 comments
-
-on the 3 CD of R 50-1 Morayo Awosola mentioned that the comments received on the 3 CD of R 50-1 were highlighted in order of importance. The meeting addressed a large number of ‘urgent’ comments, with durability forming the main topic of the discussion. The full minutes are available on the TC 9/SC 2 WorkGroups web site: Particpants attending the TC 9/SC 2 meeting at NMO, Teddington, UK
-
-![](../figures/fig-p032-01.png)

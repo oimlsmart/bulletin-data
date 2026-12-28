@@ -2,8 +2,7 @@
 pubid: OIML Bulletin 2004-02-11
 issue: 2004/02
 seq: 11
-title: 'OIML Certificate System: Certificates registered by the BIML, 2003.11 - 2004.01
-  36OIML Technical Activities: 2003 Review / 2004 Forecasts'
+title: 'OIML Certificate System: Certificates registered 2003.11–2004.01'
 authors: []
 lang: en
 section: update
@@ -29,31 +28,33 @@ source_pdf: oiml_bulletin_apr_2004.pdf
 series_continuation: false
 ---
 
+www.oiml.org
+
+- OIML Certificate System for Measuring Instruments P 1 -
+
 The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument pattern complies with the requirements of relevant OIML International Recommendations. Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument patterns certified. The rules and conditions for the application, issuing and use of OIML Certificates are included in the 2003 edition of OIML P 1 OIML Certificate System for Measuring Instruments.
 
 OIML Certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the pattern approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures. K Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
-
-- OIML Certificate System for Measuring Instruments P 1 -
 
 For each Member State, certificates are numbered in the order of their issue (renumbered annually).
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
 
-OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified pattern(s) Modèle(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
-
 Pour chaque État Membre, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
 
 Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
 
+OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified pattern(s) Modèle(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
+
 Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
 
-Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication P 1 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de modèle pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:
+## Certificats enregistrés 2003.11–2004.01
 
-Certificats enregistrés 2003.11–2004.01 Informations à jour (y compris le P1): www.oiml.org OIML Certificate System:
-
-Certificates registered 2003.11–2004.01 Up to date information (including P1): www.oiml.org
+Informations à jour (y compris le P1): www.oiml.org Up to date information (including P1): www.oiml.org
 
 Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un modèle d’instrument satisfait aux exigences des Recommandations OIML applicables. Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs modèles d’instruments.
+
+Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication P 1 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de modèle pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:
 
 E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
@@ -63,9 +64,17 @@ E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute
 
 E Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R076/1992-DE1-2003.07 AL… (Class I) Mettler-Toledo A.G., Im Langacher, CH-8606 Greifensee, Switzerland E Issuing Authority / Autorité de délivrance The Danish Accreditation and Metrology Fund (DANAK), Denmark R076/1992-DK1-2003.04 M2200 (Classes III and IIII) Marel hf, Hofdabakka 9, IS-112 Reykjavik, Iceland E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R129/2000-NL1-2003.02 Rev. 1 VMS 520 SICK AG., Nimburger Strasse 11, D-79276 Reute, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Multi-dimensional measuring instruments Instruments de mesure multidimensionnels R 129 (2000) Updated information on OIML certificates:
 
-www.oiml.org
+OIML TECHNICAL ACTIVITIES 2003 2004 TC 2 Units of measurement
 
-OIML technical activities A 2003 Review A 2004 Forecasts Activités techniques de l’OIML A Rapport 2003 A Prévisions 2004 WD Working draft (Preparatory stage) Projet de travail (Stade de préparation) CD Committee draft (Committee stage) Projet de comité (Stade de comité) DR/DD/DV Draft Recommendation/Document/Vocabulary (Approval stage) Projet de Recommandation/Document/Vocabulaire (Stade d’approbation) Vote CIML postal vote on the draft Vote postal CIML sur le projet Approval Approval or submission to CIML/Conference for approval Approbation ou présentation pour approbation par CIML/Conférence R/D/V International Recommendation/Document/Vocabulary (Publication stage) For availability: see list of publications Recommandation/Document/Vocabulaire International (Stade de publication) Pour disponibilité: voir liste des publications Postponed Development of project suspended pending completion of relevant document by other international organization(s) Développement du projet suspendu en attendant l’achèvement d’un document correspondant par une (d’)autre(s) organisation(s) internationale(s) KEY TO ABBREVIATIONS USED Les informations données en pages 37–43 sont basées sur les rapports annuels de 2003, fournis par les secrétariats OIML. Les thèmes de travail sont donnés pour chaque comité technique ou sous-comité actif qui a produit et/ou distribué un WD ou un CD pendant 2003, avec l’état d’avancement à la fin de 2003 et les prévisions pour 2004, si approprié.
+OIML TECHNICAL ACTIVITIES 2003 2004 TC 16/SC 1 Air pollution
+
+OIML TECHNICAL ACTIVITIES 2003 2004 TC 5/SC 1 Electronic instruments
+
+OIML TECHNICAL ACTIVITIES 2003 2004 TC 8/SC 8 Gas meters
+
+OIML TECHNICAL ACTIVITIES 2003 2004 E TC 10/SC 2 Pressure gauges with elastic sensing elements
+
+OIML TECHNICAL ACTIVITIES 2003 2004 TC 17/SC 5 Viscometry
 
 The information given on pages 37–43 is based on 2003 annual reports submitted by OIML secretariats.
 
@@ -73,7 +82,7 @@ Work projects are listed for each active technical committee and subcommittee th
 
 ![](../figures/fig-p036-01.png)
 
-OIML TECHNICAL ACTIVITIES 2003 2004 TC 2 Units of measurement
+A 2003 Review A 2004 Forecasts Activités techniques de l’OIML A Rapport 2003 A Prévisions 2004 WD Working draft (Preparatory stage) Projet de travail (Stade de préparation) CD Committee draft (Committee stage) Projet de comité (Stade de comité) DR/DD/DV Draft Recommendation/Document/Vocabulary (Approval stage) Projet de Recommandation/Document/Vocabulaire (Stade d’approbation) Vote CIML postal vote on the draft Vote postal CIML sur le projet Approval Approval or submission to CIML/Conference for approval Approbation ou présentation pour approbation par CIML/Conférence R/D/V International Recommendation/Document/Vocabulary (Publication stage) For availability: see list of publications Recommandation/Document/Vocabulaire International (Stade de publication) Pour disponibilité: voir liste des publications Postponed Development of project suspended pending completion of relevant document by other international organization(s) Développement du projet suspendu en attendant l’achèvement d’un document correspondant par une (d’)autre(s) organisation(s) internationale(s) KEY TO ABBREVIATIONS USED Les informations données en pages 37–43 sont basées sur les rapports annuels de 2003, fournis par les secrétariats OIML. Les thèmes de travail sont donnés pour chaque comité technique ou sous-comité actif qui a produit et/ou distribué un WD ou un CD pendant 2003, avec l’état d’avancement à la fin de 2003 et les prévisions pour 2004, si approprié.
 
 - Amendment* D 2: Legal units of measurement Approval Amendment *harmonized with resolution of 22nd CGPM (Paris, 1999) To be published TC 3 Metrological control
 
@@ -91,6 +100,8 @@ OIML TECHNICAL ACTIVITIES 2003 2004 TC 2 Units of measurement
 
 - Checklists for Issuing Authorities and testing laboratories Approval To be published carrying out OIML type evaluations
 
+- Interpretation document on application of ISO/IEC 17025 for assessment (WD) 2 WD/1 CD of laboratories performing type evaluations
+
 - Interpretation document on application of ISO/IEC Guide 65 for assessment (WD) 2 WD/1 CD of legal metrology certification bodies TC 4 Measurement standards and calibration and verification devices
 
 - Principles for the selection and expression of metrological characteristics WD 1 CD of standards and devices used for calibration and verification
@@ -101,17 +112,7 @@ OIML TECHNICAL ACTIVITIES 2003 2004 TC 2 Units of measurement
 
 - Revision D 10: Guidelines for the determination of calibration DD Vote/Approval intervals of measuring equipment (Revision developed by ILAC) E
 
-- Interpretation document on application of ISO/IEC 17025 for assessment (WD) 2 WD/1 CD of laboratories performing type evaluations
-
-- Revision R 102: Sound calibrators WD 2 WD/1 CD
-
-OIML TECHNICAL ACTIVITIES 2003 2004 TC 16/SC 1 Air pollution
-
-- Measuring instruments used for protein determination in grains WD 2 WD/1 CD TC 18 Medical instruments
-
-- Ophtalmic instruments: Impression and applanation tonometers - WD TC 18/SC 2 Medical thermometers
-
-OIML TECHNICAL ACTIVITIES 2003 2004 TC 5/SC 1 Electronic instruments
+## OIML technical activities
 
 - Revision D 11: General requirements for electronic DD Vote/Approval measuring instruments TC 5/SC 2 Software
 
@@ -133,13 +134,13 @@ OIML TECHNICAL ACTIVITIES 2003 2004 TC 5/SC 1 Electronic instruments
 
 R 4: Volumetric flasks (one mark) in glass;
 
-- Combined revision of R 101: Indicating and recording pressure gauges, 1 CD 2 CD vacuum gauges and pressure vacuum gauges with elastic sensing elements (ordinary instruments) and R 109: Pressure gauges and vacuum gauges with elastic sensing elements (standard instruments) TC 10/SC 5 Hardness standardized blocks and hardness testing machines
-
 R 29: Capacity serving measures;
 
 R 45: Casks and barrels; and R 96: Measuring container bottles)
 
-2003 2004 TC 8/SC 1 Static volume measurement
+## 2003
+
+2004 TC 8/SC 1 Static volume measurement
 
 - Revision R 71: Fixed storage tanks WD 1 CD
 
@@ -169,11 +170,9 @@ R 45: Casks and barrels; and R 96: Measuring container bottles)
 
 - Annex D to R 81: Test report format - R To be published TC 8/SC 7 Gas metering
 
-- Compressed gaseous fuel measuring systems for vehicles 3 CD 4 CD/DR OIML TECHNICAL ACTIVITIES E
-
 - Metering systems for gaseous fuel 2 CD/ 3 CD/DR
 
-OIML TECHNICAL ACTIVITIES 2003 2004 TC 8/SC 8 Gas meters
+- Compressed gaseous fuel measuring systems for vehicles 3 CD 4 CD/DR OIML TECHNICAL ACTIVITIES E
 
 - Combined revision of R 6, R 31 and R 32 WD 1 CD TC 9 Instruments for measuring mass and density
 
@@ -181,15 +180,15 @@ OIML TECHNICAL ACTIVITIES 2003 2004 TC 8/SC 8 Gas meters
 
 - Revision R 76: Nonautomatic weighing instruments WD 1 CD TC 9/SC 2 Automatic weighing instruments
 
+- R 134: Automatic instruments for weighing road vehicles in motion Part A - Total vehicle weighing R -
+
 - Automatic instruments for weighing road vehicles in motion. 4 CD 5 CD/DR Total load and axle weighing. Part 1: Metrological and technical requirements. Tests
+
+- R 134: Part A - Annex C: Test report format Approval R To be published
 
 - Revision R 51: Automatic catchweighing instruments 3 CD DR/Vote
 
 - Revision R 61: Automatic gravimetric filling instruments Approval R To be published TC 9/SC 3 Weights
-
-- R 134: Automatic instruments for weighing road vehicles in motion Part A - Total vehicle weighing R -
-
-- R 134: Part A - Annex C: Test report format Approval R To be published
 
 - Revision R 111: Weights of accuracy classes E1, E2, F1, F2, M1, M2, M3 DR Approval (including requirements of R 47: Standard weights for testing (CIML postal high capacity weighing machines) approval)
 
@@ -201,9 +200,9 @@ OIML TECHNICAL ACTIVITIES 2003 2004 TC 8/SC 8 Gas meters
 
 - Pressure transducers with uniform output signal 2 CD 3 CD
 
-OIML TECHNICAL ACTIVITIES 2003 2004 E TC 10/SC 2 Pressure gauges with elastic sensing elements
-
 - Pressure transmitters with elastic sensing elements 1 CD 2 CD
+
+- Combined revision of R 101: Indicating and recording pressure gauges, 1 CD 2 CD vacuum gauges and pressure vacuum gauges with elastic sensing elements (ordinary instruments) and R 109: Pressure gauges and vacuum gauges with elastic sensing elements (standard instruments) TC 10/SC 5 Hardness standardized blocks and hardness testing machines
 
 - Revision R 39: Rockwell hardness testing machines 2 CD 3 CD TC 11 Instruments for measuring temperature and associated quantities
 
@@ -218,6 +217,8 @@ OIML TECHNICAL ACTIVITIES 2003 2004 E TC 10/SC 2 Pressure gauges with elastic se
 - Procedures for control of main parameters and characteristics of WD 1 CD thermovision instruments TC 12 Instruments for measuring electrical quantities
 
 - Revision R 46: Active electrical energy meters for direct WD 1 CD connection of class 2 TC 13 Measuring instruments for acoustics and vibration
+
+- Revision R 102: Sound calibrators WD 2 WD/1 CD
 
 - Amendment to ISO 3930/OIML R 99 Approval Amendment (by ISO & OIML) To be published
 
@@ -249,8 +250,6 @@ OIML TECHNICAL ACTIVITIES 2003 2004 E TC 10/SC 2 Pressure gauges with elastic se
 
 - Methods of measurement of the conductivity of electrolytic solutions WD 1 CD (Project combined with the revision of R 68)
 
-OIML TECHNICAL ACTIVITIES 2003 2004 TC 17/SC 5 Viscometry
-
 - Reference standard liquids (newtonian viscosity standard for the 1 CD 2 CD calibration and verification of viscometers) TC 17/SC 6 Gas analysis
 
 - Procedures for calibration of mine methanometers WD 1 CD
@@ -258,6 +257,10 @@ OIML TECHNICAL ACTIVITIES 2003 2004 TC 17/SC 5 Viscometry
 - Procedures for calibration of alarms of combustible gases and vapors WD 1 CD TC 17/SC 7 Breath testers
 
 - Revision R 126: Evidential breath analyzers WD 1 CD TC 17/SC 8 Instruments for quality analysis of agricultural products (New SC established in 2002)
+
+- Measuring instruments used for protein determination in grains WD 2 WD/1 CD TC 18 Medical instruments
+
+- Ophtalmic instruments: Impression and applanation tonometers - WD TC 18/SC 2 Medical thermometers
 
 - Revision R 7: Clinical thermometers, mercury-in-glass with 1 CD - maximum device (Revision R 7 proposed to be stopped. New project on clinical infrared thermometers will be proposed instead) TC 18/SC 4 Bio-electrical measurements
 

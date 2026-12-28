@@ -81,7 +81,7 @@ https://www.oiml.org/en/structure/ceems/oiml-training-centers/otc-seminar-on-the
 
 *The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/oiml-issuing-authorities*
 
-Updated: 2019-03-25
+## Updated: 2019-03-25
 
 | | | R 21:2007 | R 46:2012 | R 49:2006 | R 49:2013 | R 50:2014 | R 51:2006 | R 60:2000 | R 60:2017 | R 61:2004 | R 61:2017 | R 75:2002 | R 76:1992 | R 76:2006 | R 85:2008 | R 99:2008 | R 106:2011 | R 107:2007 | R 117:1995 | R 117:2007 | R 126:1998 | R 129:2000 | R 134:2006 | R 137:2012 | R 139:2014 | R 139:2018 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -106,7 +106,7 @@ Updated: 2019-03-25
 
 *The list of Utilizer and Associate scopes is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/utilizers-and-associates*
 
-Updated: 2019-04-17
+## Updated: 2019-04-17
 
 **1 = Scheme A only**
 **2 = Scheme A and MAA**

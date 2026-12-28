@@ -245,8 +245,6 @@ source_pdf: oiml_bulletin_oct_2012.pdf
 series_continuation: true
 ---
 
-HISTORY OF SCALES Part 3: Weights, scales and weighing through the ages ING. WOLFGANG EULER, Hennef/Sieg and HEINZ WEISSER, Balingen
-
 ![](../figures/fig-p012-01.png)
 
 ![](../figures/fig-p012-02.png)
@@ -269,6 +267,8 @@ The brilliant leadership of Hahn, together with the active assistance provided b
 
 This principle of Hahn’s pendulum scales was used 161 years later in the first German pendulum scale with sliding reference weights, which was manufactured by Bizerba in Balingen/Zollernalbkreis in 1924.
 
+In 1866 Bizer became involved in the ongoing history of weighing scale development. This was the year in which he established a workshop in Ebingen to manufacture and repair scales. In 1868 he moved the workshop to Balingen. In this section we highlight the main milestones from this simple engineering workshop for scales to the modern, high-tech company of today.
+
 After setting up his company Bizer concentrated mainly on producing counter scales of the Roberval Balance type. During this period he gained considerable experience in non-self-indicating scales. These are scales which require the operator to manipulate weights or poises during the weighing process. In 1871 Andreas Bizer was appointed a master calibrator in conjunction with the introduction of the metric system of weights and measures.
 
 Of course Bizer was aware of the invention of the pendulum scales by Hahn in 1763. This was the beginning of an unprecedented development of a small scale-maker. The pendulum scales were the cornerstone and the catalyst for Bizerba’s success.
@@ -276,6 +276,8 @@ Of course Bizer was aware of the invention of the pendulum scales by Hahn in 176
 The middle photograph shows Prof. Wilhelm Kraut with the original of Hahn’s pendulum balance scales, the principle of which was incorporated into the world famous pendulum scales first produced by Bizerba in 1924.
 
 Philipp Matthäus Hahn Born 25.11.1739 – Died 02.05.1790 Philip Gottfried Schaudt Born 11.10.1739 – Died 21.06.1809 Fig. 2 Center-beam balance Prof. Wilhelm Kraut (Sen.) Born 09.05.1875 – Died 26.09.1957 Andreas Bizer Born 07.09.1839 – Died 07.12.1914 Note:
+
+The roll-out of the first off-center beam counter scales in Germany Figure 4 shows the historic development of the first offcenter beam balances, which were produced successfully for many years. In 1924 the prototype of the offcenter beam balance with variable reference weights was built with a wooden casing. In the same year these Bizerba scales were given component-type approval for verification for the first time in Germany. The scale at the back is an early mass production model. On the left is the highly successful model of the off-center beam balance with sliding poise developed in 1954 (see below). By 1928 Bizerba had become the largest manufacturer of weighing scales in Germany. Andreas Bizer: The pioneer of the early years and the great expansion!
 
 “Bizerba” originates from “Bizer” and “Balingen”
 
@@ -288,10 +290,6 @@ Philipp Matthäus Hahn Born 25.11.1739 – Died 02.05.1790 Philip Gottfried Scha
 ![](../figures/fig-p013-04.png)
 
 ![](../figures/fig-p013-05.png)
-
-The roll-out of the first off-center beam counter scales in Germany Figure 4 shows the historic development of the first offcenter beam balances, which were produced successfully for many years. In 1924 the prototype of the offcenter beam balance with variable reference weights was built with a wooden casing. In the same year these Bizerba scales were given component-type approval for verification for the first time in Germany. The scale at the back is an early mass production model. On the left is the highly successful model of the off-center beam balance with sliding poise developed in 1954 (see below). By 1928 Bizerba had become the largest manufacturer of weighing scales in Germany. Andreas Bizer: The pioneer of the early years and the great expansion!
-
-In 1866 Bizer became involved in the ongoing history of weighing scale development. This was the year in which he established a workshop in Ebingen to manufacture and repair scales. In 1868 he moved the workshop to Balingen. In this section we highlight the main milestones from this simple engineering workshop for scales to the modern, high-tech company of today.
 
 Fig. 3 Hahn’s pendulum scale with 3 weighing points and an incremental scale. First invented in 1763 by Philipp Matthäus Hahn Fig. 4 The first family of Bizerba off-center beam balances Fig. 5 Principle of the off-center beam balance with variable reference weights Fig. 6a Pendulum scales with variable weights and price indicating scale Weight display Price display Display (direct) Optional entry of basic price per kg Fig. 6b Double pendulum scales with optical price Fig. 6c Optical price scales in operation Three different points to hang the item to be weighed The beam is angled at the fulcrum Item to be weighed Indicator Counterbalance
 
@@ -319,15 +317,17 @@ Progress does not consist of destroying the past, but of preserving its essence,
 
 To which we could add: “The future has a past!” This is particularly important because scales regulate and control the flow of money and goods, as they did thousands of years ago. They must therefore permanently be kept up to date with the latest technology. Without scales it would be impossible to organize an orderly economy, even in our computer-driven age. Scales are also a guarantee for consumer protection everywhere in the world. And ultimately we are all consumers.
 
-About the authors Wolfgang Euler is an engineer, adviser and consultant for international statutory measuring and calibration as well as for scales technology, and was the former chairman for automatic scales in the European metrology association CECIP and Group Legal Metrology Manager for Chronos in Hennef. He worked 48 years for this company world-wide in the fields of design, service, training & legal metrology. Wolfgang Euler has been in close contact with the technical development of Bizerba GmbH & Co. KG for over 10 years and has kindly declared himself willing to write this series for our Bizerba News. Mr. Heinz Weisser is an electronics technician. He has been working at BIZERBA headquarters for over 40 years, including nearly 20 years in technical education and training during which he has been head of product training and project manager in the field of industrial weighing and data technology.
+## About the authors
+
+Wolfgang Euler is an engineer, adviser and consultant for international statutory measuring and calibration as well as for scales technology, and was the former chairman for automatic scales in the European metrology association CECIP and Group Legal Metrology Manager for Chronos in Hennef. He worked 48 years for this company world-wide in the fields of design, service, training & legal metrology. Wolfgang Euler has been in close contact with the technical development of Bizerba GmbH & Co. KG for over 10 years and has kindly declared himself willing to write this series for our Bizerba News. Mr. Heinz Weisser is an electronics technician. He has been working at BIZERBA headquarters for over 40 years, including nearly 20 years in technical education and training during which he has been head of product training and project manager in the field of industrial weighing and data technology.
 
 ![](../figures/fig-p015-01.png)
 
-Part 4: The evolution of weights, scales and weighing The first automatic scales New developments in the 1880’s concerned not only the Bizerba scales, but also the Chronos scales, which originated some 400 km north of Balingen in Hennef an der Sieg (Cologne/Bonn region). Weighing history was being written here as well, as the first automatic weighing scales were soon to be manufactured following intensive research and development work.
+## Part 4: The evolution of weights, scales and weighing
+
+The first automatic scales New developments in the 1880’s concerned not only the Bizerba scales, but also the Chronos scales, which originated some 400 km north of Balingen in Hennef an der Sieg (Cologne/Bonn region). Weighing history was being written here as well, as the first automatic weighing scales were soon to be manufactured following intensive research and development work.
 
 The real trailblazers were Carl Reuther and Eduard Reisert Eduard Reisert attended professional training schools in Aschaffenburg and Würzburg. In 1866 he found employment as a young engineer in Augsburg. From there Reisert moved on to Cologne. In 1876 he founded the company Munnem & Reisert with the manufacturer Munnem from Cologne. Reisert was fascinated by the idea of using the forces of nature to do work, so he applied the gravity that pulled on the item to be weighed as a source of power to fill and empty a weighing container shaped like a drum. The groundbreaking idea of an automatic flow measurement device for loose and bulk goods was born.
-
-Eduard Reisert.
 
 In 1877 Reisert manufactured a measuring device similar to a weighing scale known as No. 66 under the name of Munnem & Reisert in Cologne.
 
@@ -338,6 +338,8 @@ Reuther had run an engineering workshop from 1859–1869 and later founded a fac
 automatic version. The products he offered for sale were of a very high quality, which soon secured his commercial success. But where did Carl Reuther acquire the knowledge he would have needed?
 
 After qualifying as a metalworker in Bonn, Reuther travelled as a journeyman through Germany, Belgium and France. In particular during his time working in Liège in Belgium he gained a vast amount of professional know-how. At that time mechanical engineering was in its heyday in Liège and so for the mechanic and engineer from Hennef there was a great deal to learn. Reuther was also particularly skilled and knowledgeable in mathematics and physics.
+
+Eduard Reisert.
 
 Born 17.08.1834 in Hennef – Died 09.02.1902 (ibid) Tandem center beam balance Compensation beam Reuther’s knowledge of weighing scales and Reisert’s know-how relating to the forces of gravity acting on bulk goods led them to establish the machine factory C. Reuther & Reisert on 1 July 1881 in Hennef, the predecessor of the Chronos factory. This was the birthplace and the continuation of the brilliant evolution of automatic weighing scales.
 
@@ -355,9 +357,9 @@ Born 16.02.1847 in Alzenau/ Lower Franconia – Died 20.01.1914 in Cologne Compa
 
 Exactly 128 years ago Reuther and Reisert invented the Chronos scales, the first calibratable automatic weighing scales in the world. This pioneering act put an end to a 10 000 year old tradition of weighing by hand – the era of automatic weighing had begun.
 
-In principle, the Chronos weighing scale is a center beam balance. However, a “normal” center beam balance could not be used, as neither the large hoppers for the produce nor the large pans to hold the weights could be attached to it. This spurred the development of the heart of the Chronos weighing scale, the tandem beam balance. Setting the Chronos scale for various types of goods with different flow densities and flow properties was not a problem and could be done easily. The Chronos weighing scale from Hennef an der Sieg was approved for calibration as a measuring device on 12 April 1883 in Berlin.
-
 Approved for calibration as a measuring device with the seal of the “Imperial Standard Calibration Commission” on 12 April 1883 in Berlin, the invention of the Chronos scales revolutionized weighing and measuring worldwide. It is particularly remarkable that the Chronos scales functioned fully automatically according to the principle of the center beam balance which had been known for millennia (and which was formerly used as the company logo), for both fast and fine flows and including an after-flow regulator by using the earth’s gravity. This meant that the Chronos scales required no own energy input to carry out the precise weighing process.
+
+In principle, the Chronos weighing scale is a center beam balance. However, a “normal” center beam balance could not be used, as neither the large hoppers for the produce nor the large pans to hold the weights could be attached to it. This spurred the development of the heart of the Chronos weighing scale, the tandem beam balance. Setting the Chronos scale for various types of goods with different flow densities and flow properties was not a problem and could be done easily. The Chronos weighing scale from Hennef an der Sieg was approved for calibration as a measuring device on 12 April 1883 in Berlin.
 
 has been known as the Carl Reuther Berufskolleg since 2 February 2010.
 

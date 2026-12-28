@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2008-04-05
 issue: 2008/04
 seq: 5
-title: Accreditation formally recognized - Daniel Pierre, COFRAC
-authors: []
+title: Accreditation formally recognized
+authors:
+- Daniel Pierre
 lang: en
 section: update
 kind: news
@@ -34,5 +35,3 @@ The European regulation also confirms the peer evaluation system set up by the E
 Effectively, since its creation in 1994, the basis of Cofrac has been to uphold the recommendations provided at that time by the European Commission, that is to say it has always remained an independent and impartial, transparent and open national body (through the active participation of all interested parties), covering at the same time the voluntary and mandatory domains.
 
 Since its creation, Cofrac has become well-known and successful, but its official recognition as a unique national accreditation body was not possible until its status of public accreditation service was acknowledged. Consequently, the recognition of Cofrac as an accreditation body (but not as the national accreditation body) is still today ensured through a renewable agreement between the state and Cofrac, signed by six ministries. This status can now change, and a draft law has been drawn up in this respect; Cofrac can certainly be happy with this progress at European level which will perhaps also permit us to promote our concept of accreditation at the worldwide level.
-
-COFRAC Accreditation formally recognized

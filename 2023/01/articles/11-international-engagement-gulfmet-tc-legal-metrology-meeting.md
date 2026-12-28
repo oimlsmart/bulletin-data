@@ -31,6 +31,10 @@ series_continuation: false
 
 **INTERNATIONAL ENGAGEMENT**
 
+# GULFMET TC Legal Metrology Meeting
+
+### GULFMET TC Legal Metrology
+
 BIML Assistant Director
 
 ### Introduction
@@ -39,19 +43,11 @@ GULFMET is a Regional Metrology Organisation (RMO) established under the auspice
 
 GULFMET assumes a coordinating role for legal metrology in order to facilitate intra-regional and international trade, to ensure consumer protection, to safeguard health and the environment, and to maintain contacts with the OIML.
 
-# GULFMET TC Legal Metrology Meeting
-
-### GULFMET TC Legal Metrology
-
 As part of its organisational structure GULFMET has a number of Technical Committees, with each one having responsibility for a different aspect of metrology. One of these Technical Committees is the Technical Committee Legal Metrology, sometimes also referred to as “TC Legal”.
 
 \* States of the Cooperation Council for the Arab States of the Gulf (GCC)
 
 TC Legal Metrology was established in 2020 and the OIML is represented by Mr Paul Dixon, BIML Assistant Director. Mr Dixon participated in the Seventh TC Legal Metrology Meeting which was held online on 22 November 2022, and he provided an update on OIML activities including feedback from the 57th CIML Meeting.
-
-The OIML is grateful to GULFMET for being given the opportunity to participate in GULFMET TC Legal Metrology meetings which provide an excellent opportunity to support GULFMET with their legal metrology requirements and to provide GULFMET with regular updates on OIML activities.
-
-![](../figures/fig-p033-01.png)
 
 **22 November 2022**
 **Online**
@@ -61,3 +57,7 @@ At the meeting there was an update on the latest developments regarding the revi
 ### Future activities
 
 Following the discussion on training needs, an outcome from the Seventh TC Legal Metrology meeting was the agreement for the OIML to run a Workshop on the OIML Certification System and OIML D 1 *National metrology systems – Developing the institutional and legislative framework* for GULFMET in February 2023.
+
+The OIML is grateful to GULFMET for being given the opportunity to participate in GULFMET TC Legal Metrology meetings which provide an excellent opportunity to support GULFMET with their legal metrology requirements and to provide GULFMET with regular updates on OIML activities.
+
+![](../figures/fig-p033-01.png)

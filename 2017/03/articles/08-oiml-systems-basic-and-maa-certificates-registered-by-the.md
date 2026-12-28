@@ -109,7 +109,9 @@ SEE PAGES 32-37 OIML BULLETIN VOLUME LVIII • NUMBER 3 JULY 2017
 
 ![](../figures/fig-p003-02.png)
 
-- Editorial OIML technical work I n recent years, the OIML has made extensive efforts to improve the procedures used in its technical work. This has meant significant changes to the Directives for OIML technical work (OIML B 6), resulting in revisions in 2012,
+## - Editorial
+
+OIML technical work I n recent years, the OIML has made extensive efforts to improve the procedures used in its technical work. This has meant significant changes to the Directives for OIML technical work (OIML B 6), resulting in revisions in 2012,
 
 2013. A further revision, based on the experience gained over the last three years of operation, will be proposed for approval by the CIML in October this year.
 
@@ -323,7 +325,9 @@ Being able to control the quantity of product in prepackages is important in ord
 
 Traditionally, such controls are performed by using a single step sampling scheme or a double sampling plan according the EU legislation (Directive 76/211/EEC). About the Authors Hans-Peter Vaterlaus hans-peter.vaterlaus@metas.ch hpvat@bluewin.ch Federal Institute of Metrology METAS, Lindenweg 50, 3003 Bern-Wabern, Switzerland Tsuyoshi Matsumoto Hideyuki Tanaka ty-matsumoto@aist.go.jp tanaka-hideyuk@aist.go.jp National Metrology Institute of Japan (NMIJ), AIST 1-1-1 Umezono, Tsukuba, Ibaraki 305-8563, Japan
 
-INFRASTRUCTURES Measuring the benefits of legal metrology to place it in the National Quality Infrastructure BRUNO AMADO RODRIGUES FILHO, D. SC.
+## INFRASTRUCTURES Measuring the benefits of legal metrology to place it in the National Quality Infrastructure
+
+BRUNO AMADO RODRIGUES FILHO, D. SC.
 
 National Institute of Metrology, Quality and Technology – INMETRO, Brazil
 

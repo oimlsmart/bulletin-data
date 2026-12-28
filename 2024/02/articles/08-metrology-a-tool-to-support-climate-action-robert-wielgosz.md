@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2024-02-08
 issue: 2024/02
 seq: 8
-title: 'Metrology: a tool to support climate action Robert Wielgosz, Anna Cypionka'
-authors: []
+title: 'COP 28 UAE Metrology: a tool to support climate action'
+authors:
+- Anna Cypionka
 lang: en
 section: evolutions
 kind: article
@@ -29,7 +30,7 @@ Participation in COP gave the BIPM delegation the opportunity to highlight the i
 
 The delegation also participated actively in Earth Information Day, held on 2 December 2023. This event, organized by the World Meteorological Organization (WMO), served as a global gathering of climate scientists. Metrology’s contribution to improving measurements in climate science emerged as a prominent theme during the event.
 
-Opportunities to further engage and support scientific bodies within the UNFCCC and COP, notably through the Intergovernmental Panel on Climate Change (IPCC), the Subsidiary Body for Scientific and Technological Advice (SBSTA) have been identified and are being pursued by the CIPM Sectoral Task Group, which is also encouraging National Metrology Institutes to become active in their national delegations to COP. The first stakeholder meeting of the CIPM Task Group on Climate Change and Environment will take place on 16–18 September 2024, and will focus on progress in addressing recommendations and new COP 28 UAE Metrology: a tool to support climate action DR ANNA CYPIONKA Director, International Liaison and Communication Department DR ROBERT WIELGOSZ Director, Chemistry Department Bureau International des Poids et mesures (BIPM)
+Opportunities to further engage and support scientific bodies within the UNFCCC and COP, notably through the Intergovernmental Panel on Climate Change (IPCC), the Subsidiary Body for Scientific and Technological Advice (SBSTA) have been identified and are being pursued by the CIPM Sectoral Task Group, which is also encouraging National Metrology Institutes to become active in their national delegations to COP. The first stakeholder meeting of the CIPM Task Group on Climate Change and Environment will take place on 16–18 September 2024, and will focus on progress in addressing recommendations and new Director, International Liaison and Communication Department DR ROBERT WIELGOSZ Director, Chemistry Department Bureau International des Poids et mesures (BIPM)
 
 e v o l u ti o n s emissions based on accurate measurements and analyses’. The call for abstracts is open until 31 May 2024 and further information can be found at https://bipm-cenv2024.org/.
 

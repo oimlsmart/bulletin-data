@@ -77,6 +77,8 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
+## JOINT BIPM, OIML, ILAC and ISO DECLARATION ON METROLOGICAL TRACEABILITY
+
 BUREAU ORGANISATION INTERNATIONAL INTERNATIONAL
 INTERNATIONAL DES INTERNATIONALE DE LABORATORY ORGANIZATION FOR
 POIDS ET MESURES METROLOGIE LEGALE ACCREDITATION STANDARDIZATION
@@ -101,7 +103,6 @@ Metrological Traceability
 
 ![](../figures/fig-p042-04.png)
 
-JOINT BIPM, OIML, ILAC and ISO DECLARATION ON METROLOGICAL TRACEABILITY
 1. Background
 The International Bureau of Weights and Measures (BIPM), the International Organization of Legal Metrology (OIML), the
 International Laboratory Accreditation Cooperation (ILAC) and the International Organization for Standardization (ISO) are four

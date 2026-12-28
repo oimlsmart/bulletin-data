@@ -34,8 +34,6 @@ seminar 2020 This presentation relates to what will doubtless be new territory f
 
 Let us first briefly consider the relationship between metrology and the activity of society’s economic players (individuals, industry, associations), who each have their own strategies. Metrology plays an important role, since measurement results allow evaluation. Then the players predict, and play according to their predictions. The results of their actions will be applied again to the measurements which become optimized, and this sequence continues for as long as the players continue to play in the economy.
 
-The activity of non-profitable organizations must be based on impartial evaluation. Rigid application and high dependability should be taken care of by legal metrology, while flexible and cost-oriented dependability should be taken care of by voluntary certification. As for the contractor of new metrology, a global metrology system should be the ultimate contractor.
-
 It is true that metrology is one of the most important techno-infrastructures for the intellectual activity of the economy, and broadens the individual activity of the players.
 
 The increase in benefit for the economy, measured by the increase in GNP for example, is limited when the players play independently. But once they are all tuned in to the techno-infrastructure together, their roles take on similar directions and total economic productivity increases.
@@ -52,7 +50,7 @@ A player, in this case an industry, needed its own cooperating industry to suppl
 
 Above all, the national metrology system will play the basic and key role in the program, and then the players must enjoy free choice as far as the dependability, cost and delivery time are concerned. Now let us consider the main subject pertaining to the relationship between new technologies and legal metrology in 2020.
 
-The basic idea is the following: society in 2020 will still have both an existing economy and also R&D for advanced technology, which is “fuelled” by the economy. These will yield products, such as new tools and instruments both for accelerating development and for Measuring instrument technology and customers and contractors of legal metrology in the mid 21st century MITSURU TANAKA Deputy Director, NMIJ, Japan CIML Member (Japan)
+The basic idea is the following: society in 2020 will still have both an existing economy and also R&D for advanced technology, which is “fuelled” by the economy. These will yield products, such as new tools and instruments both for accelerating development and for
 
 ![](../figures/fig-p030-01.png)
 
@@ -93,6 +91,8 @@ seminar 2020 J Simulation technology will improve both the precision and speed o
 If two players are involved in a transaction, they may wish to evaluate each others’ products. However, it is difficult for each to evaluate the other alone and the assistance of a consultant might be sought so a transaction occurs between each player and their consultant. This continues until dependability is guaranteed by the authority.
 
 These new recursive certification structures will lead to new certification business, and measurement results must be certified.
+
+The activity of non-profitable organizations must be based on impartial evaluation. Rigid application and high dependability should be taken care of by legal metrology, while flexible and cost-oriented dependability should be taken care of by voluntary certification. As for the contractor of new metrology, a global metrology system should be the ultimate contractor.
 
 However, private organizations should be counted among these, if impartiality is guaranteed by new R&D. And the role of the government as a coordinator of legal metrology players is very important.
 

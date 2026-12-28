@@ -20,21 +20,7 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part1.pdf
 series_continuation: false
 ---
 
-## Abstract
-
 e v o l u ti o n s
-
-e v o l u ti o n s understand and meet legal metrology standards effectively. Additionally, ongoing training programs ensure stakeholders stay updated with evolving regulations and emerging technologies, reinforcing the commitment to transparency and consumer protection in the marketplace. SASO recognizes the importance of education and capacity-building in promoting legal metrology standards and requirements. To achieve this, SASO regularly conducts workshops and training programs to educate various stakeholders, including manufacturers, importers, retailers, and regulatory authorities.
-
-e v o l u ti o n s instruments, which is crucial for commercial transactions. By combining the efforts of SASO and Taqyees, Saudi Arabia is actively working to educate and empower stakeholders in the measuring industry, thereby contributing to a more transparent, reliable, and compliant marketplace.
-
-e v o l u ti o n s Regulatory bodies play a pivotal role in overseeing these standards. Manufacturers, importers, and measuring device users are responsible for ensuring compliance with a complex framework of rules and specifications. To achieve this compliance, various processes are employed such as type approval, initial verifications, and periodic verification. Type approval is a pivotal stage wherein manufacturers must meticulously demonstrate that their measuring instruments meet the stringent accuracy and quality standards stipulated by the regulatory authorities. This rigorous assessment ensures that only devices that meet the exacting criteria are permitted entry into the market.
-
-e v o l u ti o n s Enforcement actions can take various forms, including imposing fines on non-compliant entities, confiscating measuring devices that fail to meet standards, revoking licenses or permits, and even pursuing legal action against those who persistently violate legal metrology regulations. This multifaceted approach ensures that compliance remains a paramount concern for all stakeholders in the marketplace.
-
-e v o l u ti o n s In an era where trust and reliability are paramount in the global marketplace, Saudi Arabia’s dedication to rigorous legal metrology standards and regulations is a beacon of transparency. The accurate measurement of goods and services, supported by robust regulations, instils confidence in buyers and sellers and bolsters the nation’s credibility on the international stage. Through steadfast compliance, Saudi Arabia cultivates an environment where business transactions are conducted with integrity and fairness, ensuring consumers receive what they pay for. Businesses compete on a level playing field. By proactively engaging with this information and detailed guidance on legal metrology practices, standards, and regulations, we can collectively contribute to the continued growth of a transparent, accountable, and reliable marketplace in Saudi Arabia and beyond. As exemplified by the Taqyees Program and SASO’s efforts, legal metrology stands as an enduring pillar supporting the Kingdom’s economic progress and global engagement. -
-
-ENFORCEMENT Legal metrology in Saudi Arabia: Taqyees Program and compliance enforcement NAWAF ALSHAMMARI Legal Metrology Program, SASO, Kingdom of Saudi Arabia
 
 Legal metrology is a cornerstone in ensuring equitable trade practices and safeguarding public safety, spanning various sectors. This article thoroughly explores the legal metrology landscape in the Kingdom of Saudi Arabia, with a particular focus on the transformative “Taqyees” Program, a key initiative integrated into the National Transformation Program 2020.
 
@@ -46,11 +32,11 @@ This article also aims to shed light on the multifaceted aspects of legal metrol
 
 Legal metrology encompasses regulations and standards that govern measurements and measuring instruments, ensuring their accuracy, fairness, and consumer protection in commercial transactions. In Saudi Arabia, the Taqyees Program is a significant initiative under the National Transformation Program 2020, administered by the Saudi Standards, Metrology, and Quality Organization (SASO). It aims to promote faire trade by focusing on verifying the correctness of measuring instruments such as fuel dispensers, non-automatic weighing instruments, electricity meters, and water meters.
 
-The Taqyees Program, also known as the “Legal Metrology Program”, is one of the initiatives of SASO which aims to ensure that legal measuring instruments conform to a set of standard specifications to ensure the correctness of the amounts of product sold by conducting technical checks and field verification. It stands as the vanguard of legal metrology in Saudi Arabia, addressing various aspects of daily life such as commerce, economics, industry, environment, and health, by ensuring accurate measurements.
-
 ### 1.1 Overview of the Taqyees “Legal Metrology
 
 Program”
+
+The Taqyees Program, also known as the “Legal Metrology Program”, is one of the initiatives of SASO which aims to ensure that legal measuring instruments conform to a set of standard specifications to ensure the correctness of the amounts of product sold by conducting technical checks and field verification. It stands as the vanguard of legal metrology in Saudi Arabia, addressing various aspects of daily life such as commerce, economics, industry, environment, and health, by ensuring accurate measurements.
 
 ### 1.2 Legal metrology framework in Saudi Arabia
 
@@ -84,6 +70,10 @@ tion, and periodic verification. These efforts aim to ensure compliance with Sau
 
 Awareness and training programs are pivotal in cultivating a culture of compliance with legal metrology standards among manufacturers, traders, and regulators. These programs serve as a bridge to ensure that all stakeholders possess the requisite knowledge and skills to navigate the complex landscape of measurement regulations. Awareness initiatives offer comprehensive guidance on compliance requirements and verification procedures. They empower individuals and organizations to Figure 4: Field verifications conducted by the Taqyees Program to verify the accuracy of measuring instruments Number of measuring instruments verified since the beginning of the Taqyees Program Figure 3: Services offered by the Taqyees Program
 
+## Abstract
+
+e v o l u ti o n s understand and meet legal metrology standards effectively. Additionally, ongoing training programs ensure stakeholders stay updated with evolving regulations and emerging technologies, reinforcing the commitment to transparency and consumer protection in the marketplace. SASO recognizes the importance of education and capacity-building in promoting legal metrology standards and requirements. To achieve this, SASO regularly conducts workshops and training programs to educate various stakeholders, including manufacturers, importers, retailers, and regulatory authorities.
+
 By enhancing stakeholders’ understanding of legal metrology, SASO creates a more transparent and equitable marketplace in Saudi Arabia. These workshops and training programs are instrumental in fostering a culture of compliance and quality in the measuring industry within the Kingdom.
 
 ### 2.2 Taqyees workshops
@@ -92,7 +82,7 @@ Taqyees has also played a significant role in promoting compliance with legal me
 
 Taqyees has also organized 12 workshops for business owners who are under the obligation to acquire an acceptable label. They achieve this by submitting an annual request for the periodic verification of the measuring instruments they employ. This practice ensures the accuracy and precision of their measuring Figure 6: Some publications launched by the Taqyees Program to raise awareness of consumers, manufacturers and importers Figure 5: Process for approving measuring instruments to enter the Kingdom’s markets
 
-Legal metrology fosters consumer trust by ensuring that measuring instruments are accurate and reliable, promoting fair and equitable transactions. It empowers consumers by preventing fraudulent practices and deceptive pricing, ultimately contributing to a more transparent marketplace.
+e v o l u ti o n s instruments, which is crucial for commercial transactions. By combining the efforts of SASO and Taqyees, Saudi Arabia is actively working to educate and empower stakeholders in the measuring industry, thereby contributing to a more transparent, reliable, and compliant marketplace.
 
 ### 2.3 Advertising and awareness campaigns
 
@@ -112,21 +102,27 @@ Legal metrology compliance and enforcement are essential components of maintaini
 
 Compliance assessment is a fundamental aspect of legal metrology, serving as the cornerstone for maintaining the integrity of measurement standards and regulations. Figure 7: Steps for submitting a consumer complaint and field visits for verification
 
+e v o l u ti o n s Regulatory bodies play a pivotal role in overseeing these standards. Manufacturers, importers, and measuring device users are responsible for ensuring compliance with a complex framework of rules and specifications. To achieve this compliance, various processes are employed such as type approval, initial verifications, and periodic verification. Type approval is a pivotal stage wherein manufacturers must meticulously demonstrate that their measuring instruments meet the stringent accuracy and quality standards stipulated by the regulatory authorities. This rigorous assessment ensures that only devices that meet the exacting criteria are permitted entry into the market.
+
 ### 3.2 Consumer protection
 
 In trade, legal metrology is intricately linked to protecting consumers’ rights and interests. At its core, it guarantees that consumers receive accurate quantities of goods or services during commercial transactions. Price transparency and fair trade are also integral to consumer protection within the legal metrology framework.
 
+Legal metrology fosters consumer trust by ensuring that measuring instruments are accurate and reliable, promoting fair and equitable transactions. It empowers consumers by preventing fraudulent practices and deceptive pricing, ultimately contributing to a more transparent marketplace.
+
 At its core, Saudi Arabia’s legal metrology regulations are designed to protect consumers. By ensuring the accuracy of measurements during purchases, these regulations empower consumers to make informed decisions and trust the fairness of trade transactions. Consumers can have confidence that the products they purchase meet the highest standards of quality and accuracy. This commitment to consumer protection is a central pillar of SASO’s mission, reflecting the organization’s dedication to fostering a marketplace where consumers’ interests are prioritized and upheld. To safeguard consumers, several communication channels have been established to enable them to report any instances of encountering a measuring instrument during a commercial transaction that lacks a valid and informative content are disseminated to ensure that individuals are well-informed about their rights and the standards they can expect when engaging in commercial transactions.
 
-Figure 9: Verification flowchart “Case 2”: In Case 2, Taqyees focuses on measuring instruments that are being used with expired verification marks, utilizing instruments with rejection marks, or removing metrology marks without SASO permission. In response to these violations, the action taken involves confiscating the measuring instruments and escalating the violation to the court, which can result in fines.
+Figure 8: Verification flowchart “Case 1”: In Case 1, when a measuring instrument has not been verified previously, it undergoes the sequence as shown.
 
-This enforcement framework underscores SASO’s commitment to maintaining the integrity of legal metrology in Saudi Arabia. It is a deterrent, discouraging businesses from flouting regulations while safeguarding consumers from potential harm or deception. acceptable verification label or does not function accurately. Upon receiving a consumer’s report, Taqyees initiates a field visit and conducts an immediate verification process to ensure that the measuring instrument possesses a valid verification label and that it operates accurately.
+Figure 9: Verification flowchart “Case 2”: In Case 2, Taqyees focuses on measuring instruments that are being used with expired verification marks, utilizing instruments with rejection marks, or removing metrology marks without SASO permission. In response to these violations, the action taken involves confiscating the measuring instruments and escalating the violation to the court, which can result in fines.
 
 ### 3.3 Enforcement actions
 
 In the event of violations of legal metrology regulations, regulatory authorities have the power to initiate enforcement actions. These actions are pivotal in maintaining the efficacy of the legal metrology system and deterring potential wrongdoers.
 
-Figure 8: Verification flowchart “Case 1”: In Case 1, when a measuring instrument has not been verified previously, it undergoes the sequence as shown.
+e v o l u ti o n s Enforcement actions can take various forms, including imposing fines on non-compliant entities, confiscating measuring devices that fail to meet standards, revoking licenses or permits, and even pursuing legal action against those who persistently violate legal metrology regulations. This multifaceted approach ensures that compliance remains a paramount concern for all stakeholders in the marketplace.
+
+This enforcement framework underscores SASO’s commitment to maintaining the integrity of legal metrology in Saudi Arabia. It is a deterrent, discouraging businesses from flouting regulations while safeguarding consumers from potential harm or deception. acceptable verification label or does not function accurately. Upon receiving a consumer’s report, Taqyees initiates a field visit and conducts an immediate verification process to ensure that the measuring instrument possesses a valid verification label and that it operates accurately.
 
 ### 3.4 Enforcement framework
 
@@ -137,3 +133,5 @@ In terms of the enforcement framework, there are two cases to consider, which ar
 ## 4 Conclusions
 
 Legal metrology plays a pivotal role in preserving the integrity of commercial transactions, fostering equitable competition, and safeguarding public welfare. This cornerstone of modern commerce is exemplified in Saudi Arabia through the Taqyees Program and the unwavering regulatory endeavors of the Saudi Standards, Metrology and Quality Organization (SASO). These initiatives stand as a testament to the Kingdom’s commitment to accuracy, consumer protection, and the facilitation of international trade.
+
+e v o l u ti o n s In an era where trust and reliability are paramount in the global marketplace, Saudi Arabia’s dedication to rigorous legal metrology standards and regulations is a beacon of transparency. The accurate measurement of goods and services, supported by robust regulations, instils confidence in buyers and sellers and bolsters the nation’s credibility on the international stage. Through steadfast compliance, Saudi Arabia cultivates an environment where business transactions are conducted with integrity and fairness, ensuring consumers receive what they pay for. Businesses compete on a level playing field. By proactively engaging with this information and detailed guidance on legal metrology practices, standards, and regulations, we can collectively contribute to the continued growth of a transparent, accountable, and reliable marketplace in Saudi Arabia and beyond. As exemplified by the Taqyees Program and SASO’s efforts, legal metrology stands as an enduring pillar supporting the Kingdom’s economic progress and global engagement. -

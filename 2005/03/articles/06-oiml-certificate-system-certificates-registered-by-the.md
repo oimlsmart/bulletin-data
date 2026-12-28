@@ -2,8 +2,7 @@
 pubid: OIML Bulletin 2005-03-06
 issue: 2005/03
 seq: 6
-title: 'OIML Certificate System: Certificates registered by the BIML, 2005.02 - 2005.04
-  Assessment of OIML Activities, 2004'
+title: 'OIML Certificate System: Certificates registered 2005.02–2005.04'
 authors: []
 lang: en
 section: update
@@ -16,8 +15,6 @@ series_continuation: false
 
 www.oiml.org
 
-Assessment of OIML Activities 2004 Contents
-
 The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument type complies with the requirements of relevant OIML International Recommendations. Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument types certified. The rules and conditions for the application, issuing and use of OIML Certificates are included in the 2003 edition of OIML B 3 OIML Certificate System for Measuring Instruments.
 
 OIML Certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the type approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures. K Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
@@ -26,23 +23,23 @@ For each instrument category, certificates are numbered in the order of their is
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
 
-OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified type(s) Type(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
-
 Pour chaque catégorie d’instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
 
 Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
 
+OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified type(s) Type(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
+
 Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
 
-Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication B 3 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de type pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:
+## Certificats enregistrés 2005.02–2005.04
 
-Certificats enregistrés 2005.02–2005.04 Informations à jour (y compris le B 3): www.oiml.org OIML Certificate System:
-
-Certificates registered 2005.02–2005.04 Up to date information (including B 3): www.oiml.org
+Informations à jour (y compris le B 3): www.oiml.org Up to date information (including B 3): www.oiml.org
 
 Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un type d’instrument satisfait aux exigences des Recommandations OIML applicables.
 
 Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs types d’instruments.
+
+Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication B 3 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de type pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:
 
 E Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
@@ -64,33 +61,13 @@ R076/1992-DE1-2005.02 Non-Automatic weighing Instrument with or without lever sy
 
 ## 2 New and revised OIML Recommendations, Documents and other Publications issued
 
-Meetings and degree of participation of OIML Members TC 12 (WG) 29-31 March 2004 Copenhagen 16 P-Members present out of 24 + three O-Members TC 3/ SC 4 15-16 September 2004 Braunschweig 6 P-Members present out of 13 TC 8/SC 8 11 October 2004 Dordrecht 9 P-Members present out of 21 + two O-Members TC 8/SC 5 5 October 2004 Paris 11 P-Members present out of 23 TC 17/SC 8 (WG) 25-26 May 2004 Sydney 4 P-Members present out of 10 TC 17/SC 1 20-21 September 2004 Paris 5 P-Members present out of 14
-
 3 OIML Technical Committees and Subcommittees: Meetings and degree of participation of OIML Members
 
-## 4 Liaisons with other international and regional bodies
-
-## 4 Liaisons with other international and regional bodies
+Meetings and degree of participation of OIML Members TC 12 (WG) 29-31 March 2004 Copenhagen 16 P-Members present out of 24 + three O-Members TC 3/ SC 4 15-16 September 2004 Braunschweig 6 P-Members present out of 13 TC 8/SC 8 11 October 2004 Dordrecht 9 P-Members present out of 21 + two O-Members TC 8/SC 5 5 October 2004 Paris 11 P-Members present out of 23 TC 17/SC 8 (WG) 25-26 May 2004 Sydney 4 P-Members present out of 10 TC 17/SC 1 20-21 September 2004 Paris 5 P-Members present out of 14
 
 ## 5 Degree of implementation of OIML Recommendations by OIML Members
 
 ## 6 Categories of measuring instruments covered by the OIML Certificate System
-
-## 8 Degree of acceptance of OIML Certificates by OIML Members
-
-## 9 Distribution of the OIML Bulletin and revenue from sales of OIML Publications
-
-## 11 Activities in support of development
-
-2 1 Assessment of OIML Activities 2004 OIML Member States and Corresponding Members Member States: 59 (– 1) Corresponding Members: 50 (+ 1) Total: 109 (=) New and revised OIML Recommendations and Documents issued New Recommendations issued: 2 R 134-2, R 135 Revised Recommendations issued: 5 R 48, R 49-2 & R 49-3, R 52, R 61-1 & R 61-2, R 87 Revised Documents issued: 3 D 8, D 11, D 14 Revised and new Basic Publications issued: 1 B 7, B 8, B 10-1 & B 10-2, B 11, B 12 Other Publications issued: 2 E 3, E 4 2001 2002 2003 2004 Total number of Recommendations: 114 115 116 116 Total number of Documents: 27 27 27 27 Total number of Vocabularies: 3 3 3 3 Total number of Basic Publications: - - - 12 Total number of other publications: 17 17 19 19 Note : In 2004 all OIML Publications other than R’s and D’s were reclassified OIML Technical Committees and Subcommittees:
-
-BIML representatives participated in the following meetings in 2004: CIPM - ILAC - OIML March BIPM Annual Joint Meeting JCDCMAS March Geneva Joint Committee Meeting WTO TBT Committee March & November Geneva Seminar & Committee Meeting SADCMEL April Mauritius Committee Meeting COOMET May Varna Committee Meeting WELMEC May Bratislava Committee Meeting EMLMF June Malta Committee Meeting + Legal Metrology Seminar PTB Workshop June Ouagadougou West Africa Workshop China Metrology Forum July Boao First Metrology Forum NCSLI July Salt Lake City Annual Metrology Conference ISO DEVCO September Geneva Annual Meeting ISO CASCO November Amsterdam Annual Meeting UN-ECE WG6 November Geneva Annual Meeting In addition, the CIML President, Vice-President and certain CIML Members represented the OIML at meetings of: APLMF - EMLMF - EUROMET - ILAC - ISO - SIM - WELMEC Concerning the various technical activities of ISO, IEC, CEN, CENELEC and the European Commission, OIML experts participated in meetings and/or reports were given for the following fields:
-
-J Water meters J Electricity meters J Acoustic measurements J Vehicle exhaust gases J Petroleum products Degree of implementation of OIML Recommendations by OIML Members An inquiry on the implementation of OIML Recommendations was carried out in 2000. In comparison with the previous inquiries (in 1992 and 1996) there was a significant increase in the number of countries implementing individual Recommendations and in the degree of their implementation by individual OIML Members. Based on the inquiry, on additional information and on corrections received from Member States in 2001, the highest performing OIML Recommendations in 2001 were: R 76, R 35, R 111, R 50, R 31, R 117 and R 51.
-
-A new inquiry on the implementation of OIML Recommendations by Member States and Corresponding Members was carried out in
-
-2004. Unfortunately, replies were only received from 28 Member States which is insufficient to be able to compare results of the degree of implementation of the Recommendations.
 
 ## 7 Cumulative number of registered OIML Certificates (as at the end of 2004)
 
@@ -104,9 +81,9 @@ Category: Nonautomatic weighing instruments (R 76) — 615 ≈ 46.2 % Load cells
 
 * The figure for 2001 has been converted into Euros ** In November 2004 all OIML Publications were made free of charge
 
-Connections to and development of the OIML web site (www.oiml.org) J 2002: 251 736 pages viewed J 2003: 380 868 pages viewed J 2004: 550 165 pages viewed Note: All figures are per year Activities in support of development Main activities:
+## 8 Degree of acceptance of OIML Certificates by OIML Members
 
-J Forum: Metrology – Trade facilitator? (24 October 2004, Berlin) with 150 participants and associated poster session presenting around 60 posters of metrology needs and offers of assistance; J OIML Development Council Meeting (25 October 2004, Berlin) with 67 participants; J OIML Permanent Working Group on Developing Countries (PWGDC) – meetings held:
+## 9 Distribution of the OIML Bulletin and revenue from sales of OIML Publications
 
 ## 10 Connections to and development of the OIML web site
 
@@ -117,3 +94,25 @@ J Forum: Metrology – Trade facilitator? (24 October 2004, Berlin) with 150 par
 - 27 October 2004, Berlin – finalization of 2004/5 work program;. J Participation in the Joint Committee on coordination of assistance to Developing Countries in Metrology, Accreditation and Standardization (JCDCMAS) meeting 26 March 2004, Geneva; J Contacts with international organizations (WTO TBT Committee, ISO DEVCO, UNIDO, etc.), and regional metrology and legal metrology organizations; J Contacts with the bodies in a number of countries which provide assistance to developing countries (PTB Germany, NWML UK, SdM France, etc.);
 
 J Ongoing participation in a PTB/UNIDO/OIML project in West Africa concerning the development of metrology in the region and participation in a planning workshop held from 15-18 June 2004, Ouagadougou 10 BIML, June 2005
+
+Connections to and development of the OIML web site (www.oiml.org) J 2002: 251 736 pages viewed J 2003: 380 868 pages viewed J 2004: 550 165 pages viewed Note: All figures are per year Activities in support of development Main activities:
+
+J Forum: Metrology – Trade facilitator? (24 October 2004, Berlin) with 150 participants and associated poster session presenting around 60 posters of metrology needs and offers of assistance; J OIML Development Council Meeting (25 October 2004, Berlin) with 67 participants; J OIML Permanent Working Group on Developing Countries (PWGDC) – meetings held:
+
+## 11 Activities in support of development
+
+Assessment of OIML Activities 2004 Contents
+
+2 1 Assessment of OIML Activities 2004 OIML Member States and Corresponding Members Member States: 59 (– 1) Corresponding Members: 50 (+ 1) Total: 109 (=) New and revised OIML Recommendations and Documents issued New Recommendations issued: 2 R 134-2, R 135 Revised Recommendations issued: 5 R 48, R 49-2 & R 49-3, R 52, R 61-1 & R 61-2, R 87 Revised Documents issued: 3 D 8, D 11, D 14 Revised and new Basic Publications issued: 1 B 7, B 8, B 10-1 & B 10-2, B 11, B 12 Other Publications issued: 2 E 3, E 4 2001 2002 2003 2004 Total number of Recommendations: 114 115 116 116 Total number of Documents: 27 27 27 27 Total number of Vocabularies: 3 3 3 3 Total number of Basic Publications: - - - 12 Total number of other publications: 17 17 19 19 Note : In 2004 all OIML Publications other than R’s and D’s were reclassified OIML Technical Committees and Subcommittees:
+
+## 4 Liaisons with other international and regional bodies
+
+## 4 Liaisons with other international and regional bodies
+
+BIML representatives participated in the following meetings in 2004: CIPM - ILAC - OIML March BIPM Annual Joint Meeting JCDCMAS March Geneva Joint Committee Meeting WTO TBT Committee March & November Geneva Seminar & Committee Meeting SADCMEL April Mauritius Committee Meeting COOMET May Varna Committee Meeting WELMEC May Bratislava Committee Meeting EMLMF June Malta Committee Meeting + Legal Metrology Seminar PTB Workshop June Ouagadougou West Africa Workshop China Metrology Forum July Boao First Metrology Forum NCSLI July Salt Lake City Annual Metrology Conference ISO DEVCO September Geneva Annual Meeting ISO CASCO November Amsterdam Annual Meeting UN-ECE WG6 November Geneva Annual Meeting In addition, the CIML President, Vice-President and certain CIML Members represented the OIML at meetings of: APLMF - EMLMF - EUROMET - ILAC - ISO - SIM - WELMEC Concerning the various technical activities of ISO, IEC, CEN, CENELEC and the European Commission, OIML experts participated in meetings and/or reports were given for the following fields:
+
+J Water meters J Electricity meters J Acoustic measurements J Vehicle exhaust gases J Petroleum products Degree of implementation of OIML Recommendations by OIML Members An inquiry on the implementation of OIML Recommendations was carried out in 2000. In comparison with the previous inquiries (in 1992 and 1996) there was a significant increase in the number of countries implementing individual Recommendations and in the degree of their implementation by individual OIML Members. Based on the inquiry, on additional information and on corrections received from Member States in 2001, the highest performing OIML Recommendations in 2001 were: R 76, R 35, R 111, R 50, R 31, R 117 and R 51.
+
+A new inquiry on the implementation of OIML Recommendations by Member States and Corresponding Members was carried out in
+
+2004. Unfortunately, replies were only received from 28 Member States which is insufficient to be able to compare results of the degree of implementation of the Recommendations.

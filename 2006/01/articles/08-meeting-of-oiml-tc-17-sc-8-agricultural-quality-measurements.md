@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2006-01-08
 issue: 2006/01
 seq: 8
 title: 'Meeting of OIML TC 17/SC 8: Agricultural quality measurements ,Grahame Harvey'
-authors: []
+authors:
+- Grahame Harvey
 lang: en
 section: null
 kind: article
@@ -20,7 +21,6 @@ series_continuation: false
 ---
 
 **Berlin, Germany — 27–28 June 2005**  
-**Grahame Harvey**, TC 17/SC 8 Secretariat, NSC, Australia
 
 The second meeting of OIML TC 17/SC 8 was hosted by the PTB in Berlin on 27 and 28 June 2005 following the 12th International Metrology Congress and 40th CIML Meeting. The first project of this Subcommittee is the development of an OIML Recommendation on grain protein measuring instruments.
 

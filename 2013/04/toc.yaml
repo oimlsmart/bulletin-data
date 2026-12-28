@@ -50,8 +50,10 @@ articles:
   pubid: OIML Bulletin 2013-04-03
   slug: variation-in-the-mass-concentration-of-alcohol-due-to-the
   title: Variation in the mass concentration of alcohol due to the temperature of
-    exhaled breath - Mirela-Adelaida Anghel and Prof. Fanel Iacobescu
-  authors: []
+    exhaled breath
+  authors:
+  - Mirela-Adelaida Anghel
+  - Fanel Iacobescu
   lang: en
   section: technique
   kind: article
@@ -100,7 +102,8 @@ articles:
   pubid: OIML Bulletin 2013-04-06
   slug: metrology-and-the-various-forms-of-non-state-employment
   title: Metrology and the various forms of non-state employment
-  authors: []
+  authors:
+  - C. Ysabel Reyes Ponce
   lang: en
   section: evolutions
   kind: article
@@ -145,7 +148,10 @@ articles:
   pubid: OIML Bulletin 2013-04-09
   slug: meeting-reports-tc-17-sc-1-and-tc-17-sc-8
   title: 'Meeting reports: TC 17/SC 1 and TC 17/SC 8'
-  authors: []
+  authors:
+  - Diane Lee
+  - Grahame Harvey
+  - National Measurement Institute
   lang: en
   section: update
   kind: news

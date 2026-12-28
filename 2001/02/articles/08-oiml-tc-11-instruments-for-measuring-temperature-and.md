@@ -14,8 +14,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-- verification and re-verification;
-
 Recommendation. A similar questionnaire distributed to European countries was evaluated by the PTB.
 
 Amongst other topics, participants felt that the following points should be included in the document:
@@ -23,6 +21,8 @@ Amongst other topics, participants felt that the following points should be incl
 - testing levels;
 
 - full tests and sample tests;
+
+- verification and re-verification;
 
 - time of validity of verification;
 
@@ -34,13 +34,13 @@ The delegation from Sweden showed interest in developing the questionnaire and i
 
 * http://europa.eu.int/eur-lex/en/com/pdf/2000/com2000_0566en01.pdf ** http://www.industrie.gouv.fr/metro/wg8/subgroups/mi03.htm
 
-- OIML R 75-2 Pattern approval and initial verification tests
-
 The document to be discussed was the newly drawn up 2nd Committee Draft of the revision of OIML R 75 Heat meters, in which the great majority of comments received from The Netherlands, Poland, The United Kingdom and Japan have been integrated.
 
 One result is that the second draft of R 75 has been split up into three separate documents:
 
 - OIML R 75-1 General requirements
+
+- OIML R 75-2 Pattern approval and initial verification tests
 
 - OIML R 75-3 Test report format (to be developed later) It was of utmost importance to keep the contents of the existing European standard EN 1434 and of the revision of R 75 as closely related as possible, including the numbering of clauses and subclauses in each part of the text. This aim has largely been achieved, with the exception of those clauses and subclauses of R 75-2 that concern the initial verification tests: this results from the consolidation of parts 4 and 5 of EN 1434 into only one draft of R 75-2.
 

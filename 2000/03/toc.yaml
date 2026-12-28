@@ -37,8 +37,9 @@ articles:
   pubid: OIML Bulletin 2000-03-02
   slug: nawi-a-strain-load-methodology-for-fast-verification-of
   title: NAWI A strain-load methodology for fast verification of medium capacity nonautomatic
-    weighing instruments - DOTT. ING. GIUSEPPE ARDIMENTO
-  authors: []
+    weighing instruments
+  authors:
+  - Dott. Ing. Giuseppe Ardimento
   lang: en
   section: null
   kind: article
@@ -156,8 +157,10 @@ articles:
   pubid: OIML Bulletin 2000-03-08
   slug: revision-of-oiml-d-11-1994-status-of-revision-and-comments
   title: REVISION OF OIML D 11 (1994), Status of revision, and comments on changes
-    in the numbering of IEC Publications - GEP ENGLER, OIML Contact Person, NMi (Netherlands)
-  authors: []
+    in the numbering of IEC Publications
+  authors:
+  - Gep Engler
+  - Oiml Contact Person
   lang: en
   section: null
   kind: article
@@ -249,7 +252,8 @@ articles:
   slug: 4th-international-symposium-on-metrological-assurance
   title: 4th International Symposium on Metrological Assurance Metrología 2000, La
     Habana, Cuba 28–30 March 2000
-  authors: []
+  authors:
+  - La Habana
   lang: en
   section: null
   kind: article

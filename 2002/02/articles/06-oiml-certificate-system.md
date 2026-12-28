@@ -12,7 +12,9 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-OIML TECHNICAL ACTIVITIES 2001 2002 TC 2 Units of measurement
+OIML TECHNICAL ACTIVITIES 2001 2002 TC 15/SC 2 Measuring instruments for ionizing radiations used in industrial processing
+
+2001 2002 TC 2 Units of measurement
 
 - Amendment* D 2: Legal units of measurement WD 1 CD *(harmonized with resolution of 22nd CGPM (Paris, 1999) TC 3 Metrological control
 
@@ -40,7 +42,19 @@ OIML TECHNICAL ACTIVITIES 2001 2002 TC 2 Units of measurement
 
 - Revision D 6 + D 8: Measurement standards. 2 CD DD/Vote Requirements and documentation
 
+## OIML TECHNICAL ACTIVITIES
+
 OIML TECHNICAL ACTIVITIES 2001 2002
+
+OIML TECHNICAL ACTIVITIES 2001 2002 TC 17/SC 5 Viscometry
+
+- Reference standard liquids (newtonian viscosity standard for the WD 1 CD calibration and verification of viscometers) TC 17/SC 6 Gas analysis
+
+- Procedures for calibration of mine methanometers WD 1 CD
+
+- Procedures for calibration of alarms of combustible gases and vapors WD 1 CD TC 18/SC 1 Blood pressure instruments
+
+- Revision R 16: Manometers for instruments for measuring blood Approval R pressure (sphygmomanometers) (including Test report format) Note: 2 draft Recommendations developed and approved: R 16-1: Noninvasive mechanical sphygmomanometers R 16-2: Noninvasive automated sphygmomanometers TC 18/SC 2 Medical thermometers
 
 - Revision D 10: Guidelines for the determination of calibration DD DD/Vote intervals of measuring equipment (Developed by ILAC)
 
@@ -66,9 +80,17 @@ R 29: Capacity serving measures;
 
 R 45: Casks and barrels; and R 96: Measuring container bottles) E
 
-2001 2002 TC 8/SC 2 Static mass measurement
+## 2001
+
+2002 TC 8/SC 2 Static mass measurement
 
 - Annex to R 125: Test report format for evaluation of mass measuring systems for liquids in tanks WD TC 8/SC 3 Dynamic volume measurement (liquids other than water)
+
+- Annex to R 90: Test report format for the evaluation of 3 CD (BIML proposes recording electrocardiographs to revise R 90)
+
+- Digital electrocardiographs and electrocardioscopes WD 1 CD TC 18/SC 5 Measuring instruments for medical laboratories
+
+- Light absorption spectrometers for medical laboratories 2 CD 3 CD/DR
 
 - Revision R 86: Drum meters for alcohol and their supplementary devices WD
 
@@ -93,6 +115,8 @@ R 45: Casks and barrels; and R 96: Measuring container bottles) E
 - Combined revision of R 6, R 31 and R 32 WD 1 CD TC 9 Instruments for measuring mass and density
 
 - Revision R 74: Electronic weighing instruments 1 CD 2 CD (Depending on progress of revision D 11) OIML TECHNICAL ACTIVITIES
+
+- Revision R 7: Clinical thermometers, mercury-in-glass with WD 1 CD maximum device TC 18/SC 4 Bio-electrical measurements
 
 2001 2002 TC 9/SC 1 Nonautomatic weighing instruments
 
@@ -148,8 +172,6 @@ R 45: Casks and barrels; and R 96: Measuring container bottles) E
 
 - Revision R 58 and R 88 Waiting for Waiting for IEC progress IEC progress OIML TECHNICAL ACTIVITIES
 
-OIML TECHNICAL ACTIVITIES 2001 2002 TC 15/SC 2 Measuring instruments for ionizing radiations used in industrial processing
-
 - Polymethylmethacrylate (PMMA) dosimetry system for measuring R - ionizing radiations absorbed dose in materials and products (R 131)
 
 - Alanine (EPR) dosimetry system for measuring ionizing R - radiations absorbed dose in materials and products (R 132) TC 16/SC 1 Air pollution
@@ -179,21 +201,3 @@ OIML TECHNICAL ACTIVITIES 2001 2002 TC 15/SC 2 Measuring instruments for ionizin
 - Revision R 68: Calibration method for conductivity cells WD 1 CD
 
 - Methods of measurement of the conductivity of electrolytic solutions WD 1 CD E
-
-OIML TECHNICAL ACTIVITIES 2001 2002 TC 17/SC 5 Viscometry
-
-- Reference standard liquids (newtonian viscosity standard for the WD 1 CD calibration and verification of viscometers) TC 17/SC 6 Gas analysis
-
-- Procedures for calibration of mine methanometers WD 1 CD
-
-- Procedures for calibration of alarms of combustible gases and vapors WD 1 CD TC 18/SC 1 Blood pressure instruments
-
-- Revision R 16: Manometers for instruments for measuring blood Approval R pressure (sphygmomanometers) (including Test report format) Note: 2 draft Recommendations developed and approved: R 16-1: Noninvasive mechanical sphygmomanometers R 16-2: Noninvasive automated sphygmomanometers TC 18/SC 2 Medical thermometers
-
-- Revision R 7: Clinical thermometers, mercury-in-glass with WD 1 CD maximum device TC 18/SC 4 Bio-electrical measurements
-
-- Annex to R 90: Test report format for the evaluation of 3 CD (BIML proposes recording electrocardiographs to revise R 90)
-
-- Digital electrocardiographs and electrocardioscopes WD 1 CD TC 18/SC 5 Measuring instruments for medical laboratories
-
-- Light absorption spectrometers for medical laboratories 2 CD 3 CD/DR

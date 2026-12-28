@@ -93,21 +93,19 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---
 
-27 Issuing Authority Institut fédéral de métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
-
-OIML Systems Basic and MAA Certificates registered 2015.06–2015.08 Information: www.oiml.org section “OIML Systems”
+27 Issuing Authority Institut fédéral de métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH” Information: www.oiml.org section “OIML Systems”
 
 ![](../figures/fig-p028-01.png)
 
 ![](../figures/fig-p028-02.png)
 
-The OIML MAA is an additional tool to the OIML Basic Certificate System in particular to increase the existing mutual confidence through the System. It is still a voluntary system but with the following specific aspects:
-
 The System provides the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report (called “Test Report” in the appropriate OIML Recommendations) indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation.
 
-increase in confidence by setting up an evaluation of the Testing Laboratories involved in type testing, assistance to Member States who do not have their own test facilities, possibility to take into account (in a Declaration of Mutual Confidence, or DoMC) additional national requirements (to those of the relevant OIML Recommendation).
-
 An OIML Recommendation can automatically be included within the System as soon as all the parts - including the Evaluation Report Format - have been published. Consequently, OIML Issuing Authorities may issue OIML Certificates for the relevant category from the date on which the Evaluation Report Format was published; this date is now given in the column entitled “Uploaded” on the Publications Page. Other information on the System, particularly concerning the rules and conditions for the application, issue, and use of OIML Certificates, may be found in OIML Publication B 3 OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments (Edition 2011) which may be downloaded from the Publications page of the OIML web site. The OIML MAA In addition to the Basic System, the OIML has developed a Mutual Acceptance Arrangement (MAA) which is related to OIML Type Evaluations. This Arrangement - and its framework - are defined in OIML B 10 (Edition 2011) Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations.
+
+The OIML MAA is an additional tool to the OIML Basic Certificate System in particular to increase the existing mutual confidence through the System. It is still a voluntary system but with the following specific aspects:
+
+increase in confidence by setting up an evaluation of the Testing Laboratories involved in type testing, assistance to Member States who do not have their own test facilities, possibility to take into account (in a Declaration of Mutual Confidence, or DoMC) additional national requirements (to those of the relevant OIML Recommendation).
 
 The aim of the MAA is for the participants to accept and utilize MAA Evaluation Reports validated by an OIML MAA Certificate of Conformity. To this end, participants in the MAA are either Issuing Participants or Utilizing Participants.
 
@@ -124,6 +122,24 @@ For each instrument category, certificates are numbered in the order of their is
 - Type: MTK-AM-8, MTK, MTK-AM, MTK-N, MTK-I, MTK-5, MTK-8, MTK-S Zenner International GmbH & Co. KG, Römerstadt 4, DE-66121 Saarbrücken, Germany R049/2006-DE1-2012.02 Rev. 1 Water meter intended for the metering of cold potable water. Multijet meter with mechanical register - Type: MTK, MTK-S Zenner International GmbH & Co. KG, Römerstadt 4, DE-66121 Saarbrücken, Germany R049/2006-DE1-2012.06 Rev. 1 Water meter intended for the metering of cold potable water and hot water. Multijet meter with mechanical indicating device - Type: MTK-S1 Zenner International GmbH & Co. KG, Römerstadt 4, DE-66121 Saarbrücken, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters for cold potable water and hot water Compteurs d’eau potable froide et d’eau chaude R 49 (2013) Issuing Authority / Autorité de délivrance Czech Metrology Institute (CMI), Czech Republic R049/2013-CZ1-2015.01 Water meter - Type: 208W-. . .
 
 Spire Metering Technology, 15 Craig Road, MA 01720 Acton, Massachusetts, United States R049/2013-CZ1-2015.03 Water meter - Type: MJ-SDC PLUS Ningbo Water Meter Co. Ltd., 355 Hongxing Road, Jiangbei District, CN-315032 Ningbo, P.R. China
+
+INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic instruments for weighing road vehicles in motion and measuring axle loads Instruments à fonctionnement automatique pour le pesage des véhicules routiers en mouvement et le mesurage des charges à l'essieu R 134 (2006) Issuing Authority / Autorité de délivrance Dansk Elektronik, Lys & Akustik (DELTA), Denmark R134/2006-DK3-2015.01 Automatic instrument for weighing road vehicles in motion
+
+- Type: AR-WIM VaaaN Infra Pvt. Ltd., Villa-8, Block-II, Eros Garden, Charmwood Village, Surajkund Road, Delhi NCR - 121 009 Faridabad, India INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Gas meters Compteurs de gaz R 137 (2012) Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R137/2012-FR2-2015.01 Diaphragm gas meter ITRON – Type: Gallus/CQ3000 Itron France, 1 rue Chretien de Troyes, FR-51061 Reims, France Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R137/2012-NL1-2014.03 Rev. 1 Turbine gas meter - Type: FMT-L, FMT-S, FMT-Lx and FMT-Dc Flow Meter Group B.V., Meniststraat 5c, NL-7091 ZZ Dinxperlo, The Netherlands R137/2012-NL1-2015.01 Rev. 1 Rotary piston gas meter - Type: FMR and FMR-Dual Flow Meter Group B.V., Meniststraat 5c, NL-7091 ZZ Dinxperlo, The Netherlands R137/2012-NL1-2015.04 Turbine gas meter - Type: MTM Metreg Technologies GmbH, Trankeweg 9, DE-15517 Furstenwalde, Germany R137/2012-NL1-2015.05 Rotary displacement gas meter - Type: GFO-RM GFO Europe B.V., Magnesiumstraat 14, NL-6031 RV, Nederweert, The Netherlands 33
+
+Database of all OIML Certificates:
+
+www.oiml.org/en/certificates/registered-certificates The OIML is pleased to welcome the following new CIML Members Bulgaria:
+
+Mr. Ilchev Paun Russian Federation:
+
+Dr. Sergey Golubev South Africa:
+
+Mr. Nnditsheni Thomas Madzivhe Zambia:
+
+Ms. Himba Cheelo
+
+![](../figures/fig-p034-01.png)
 
 29 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic catchweighing instruments Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique R 51 (2006) Issuing Authority / Autorité de délivrance NMRO Certification Services (NMRO), United Kingdom R051/2006-GB1-2008.01 Rev. 0 CW3 Checkweigher Loma Systems Group and ITW Group, Southwood, Farnborough GU14 0NY, United Kingdom R051/2006-GB1-2012.01 Rev. 2 Type: LI-700E/CWL-700E Digi Europe Ltd., Digi House, Rookwood Way, Haverhill CB9 8DG, United Kingdom R051/2006-GB1-2014.04 Rev. 1 Type: DACS-G-S015 and DACS-G-S060 Series Ishida Europe Ltd., 11 Kettles Wood Drive, Woodgate Business Park, Birmingham B32 3DB, United Kingdom Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R051/2006-DE1-2015.01 Automatic catchweighing instrument - Type: HC . . ./ EC . . . OCS Checkweighers GmbH, Max-Planck-Str. 7, DE-74523 Schwäbisch Hall, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000) Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R060/2000-NL1-2014.24 Rev. 1 (MAA) Compression load cell with strain gauges - Type: RC3, TC3-TS Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany R060/2000-NL1-2015.07 (MAA) Single point load cell, with strain gauges - Type: 651HSxx, 651KSxx, 651TS, 651JS Anyload Transducer Co. Ltd., 6994 Greenwood Street, Unit 102, Burnaby, BC V5A 1X8, Canada R060/2000-NL1-2015.09 (MAA) Tension load cell, with strain gauges - Type:
 
@@ -152,21 +168,3 @@ Moisture analyzer Mettler-Toledo Instrument (Shanghai) Co. Ltd., 589 GuiPing Roa
 The term “verification” was not used according to the definition either of the International Vocabulary of Terms in Legal Metrology (VIML), published by the OIML, or according to the definition of the International Vocabulary of Metrology – Basic and General Concepts and Associated Terms (VIM), published by the BIPM.
 
 The term “verification” was used in the sense of “volume meter calibration check”, within the maintenance program of fuel-loading terminals, and not in the sense of OIML R 117-1:2007, which is the responsibility of the national authority of metrology.
-
-INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic instruments for weighing road vehicles in motion and measuring axle loads Instruments à fonctionnement automatique pour le pesage des véhicules routiers en mouvement et le mesurage des charges à l'essieu R 134 (2006) Issuing Authority / Autorité de délivrance Dansk Elektronik, Lys & Akustik (DELTA), Denmark R134/2006-DK3-2015.01 Automatic instrument for weighing road vehicles in motion
-
-- Type: AR-WIM VaaaN Infra Pvt. Ltd., Villa-8, Block-II, Eros Garden, Charmwood Village, Surajkund Road, Delhi NCR - 121 009 Faridabad, India INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Gas meters Compteurs de gaz R 137 (2012) Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R137/2012-FR2-2015.01 Diaphragm gas meter ITRON – Type: Gallus/CQ3000 Itron France, 1 rue Chretien de Troyes, FR-51061 Reims, France Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R137/2012-NL1-2014.03 Rev. 1 Turbine gas meter - Type: FMT-L, FMT-S, FMT-Lx and FMT-Dc Flow Meter Group B.V., Meniststraat 5c, NL-7091 ZZ Dinxperlo, The Netherlands R137/2012-NL1-2015.01 Rev. 1 Rotary piston gas meter - Type: FMR and FMR-Dual Flow Meter Group B.V., Meniststraat 5c, NL-7091 ZZ Dinxperlo, The Netherlands R137/2012-NL1-2015.04 Turbine gas meter - Type: MTM Metreg Technologies GmbH, Trankeweg 9, DE-15517 Furstenwalde, Germany R137/2012-NL1-2015.05 Rotary displacement gas meter - Type: GFO-RM GFO Europe B.V., Magnesiumstraat 14, NL-6031 RV, Nederweert, The Netherlands 33
-
-Database of all OIML Certificates:
-
-www.oiml.org/en/certificates/registered-certificates The OIML is pleased to welcome the following new CIML Members Bulgaria:
-
-Mr. Ilchev Paun Russian Federation:
-
-Dr. Sergey Golubev South Africa:
-
-Mr. Nnditsheni Thomas Madzivhe Zambia:
-
-Ms. Himba Cheelo
-
-![](../figures/fig-p034-01.png)

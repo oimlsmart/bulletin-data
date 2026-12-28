@@ -57,6 +57,6 @@ The principal elements of this reform are:
 
 4) The sense of responsibility of authorized bodies: Laboratories and enterprises (public or private) that have the skill, know-how and appropriate equipment to exercise a legal metrology activity.
 
-5) The institution of a National Legal Metrology Council: Institution of a consultative nature, grouping together representatives of the various ministerial departments that are concerned by measurement or measurement-related activities (teaching of metrology, training, etc.). K TUNISIE – TUNISIA Note d’information sur la loi tunisienne relative à la métrologie légale Information on the Tunisian Law relating to legal metrology GHAÏET-EL-MOUNA ANNABI, Directeur de la Qualité et de la Protection du Consommateur, Ministère du Commerce, Tunis
+5) The institution of a National Legal Metrology Council: Institution of a consultative nature, grouping together representatives of the various ministerial departments that are concerned by measurement or measurement-related activities (teaching of metrology, training, etc.). K
 
 ![](../figures/fig-p030-01.png)

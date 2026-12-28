@@ -3,7 +3,9 @@ pubid: OIML Bulletin 2024-02-05
 issue: 2024/02
 seq: 5
 title: The crucial role of metrology for a sustainable future
-authors: []
+authors:
+- Khaled M. Ahmed
+- Kingdom of Saudi Arabia
 lang: en
 section: evolutions
 kind: article
@@ -81,13 +83,13 @@ e v o l u ti o n s
 
 ## 1 Metrology: The science of measurement
 
-Metrology is a global practice that ensures measurement equipment accuracy, uniformity, and traceability. It provides a benchmark for precision and credibility, creating a traceable calibration chain that connects a measuring instrument’s accuracy to the SI Units.
-
-Accuracy is the degree of agreement between a measured value and the actual value, and metrology reduces errors and deviations by using traceable reference standards. Reproducibility is achieved through standardized processes, trustworthy equipment, and adherence to accepted principles. Metrology promotes collaboration, allows meaningful comparisons, and ensures accurate measurements in various applications, including industry, healthcare, and research.
-
 The main goal of metrology is to ensure accuracy in measurements. Although cracking the mysteries of the atmosphere may seem more glamourous, metrology is just as intriguing and essential to day-to-day life. Metrology provides us with a common understanding of measurement units and is used all across the world to preserve the accuracy of the readings produced by measurement equipment. To ensure the precision of the measurements we rely on every day, from the moment we wake up until the time we go to bed, metrology is used subtly in the background. It is necessary for a wide range of sectors, including industry, scientific research, engineering, and healthcare. Metrology ensures that measurements accurately reflect the quantities under evaluation by employing a range of methods, tools, and standards.
 
 ## 2 A reliable foundation
+
+Metrology is a global practice that ensures measurement equipment accuracy, uniformity, and traceability. It provides a benchmark for precision and credibility, creating a traceable calibration chain that connects a measuring instrument’s accuracy to the SI Units.
+
+Accuracy is the degree of agreement between a measured value and the actual value, and metrology reduces errors and deviations by using traceable reference standards. Reproducibility is achieved through standardized processes, trustworthy equipment, and adherence to accepted principles. Metrology promotes collaboration, allows meaningful comparisons, and ensures accurate measurements in various applications, including industry, healthcare, and research.
 
 ## 3 How metrology impacts society and our
 
@@ -98,6 +100,8 @@ Calibration specialists use metrology to ensure accurate, traceable results.
 Metrology in pharmaceuticals Metrology is crucial in healthcare for pharmaceutical R&D, manufacturing, quality assurance, and innovative medical practices. It ensures precise doses, potency, purity, and correct labeling of active substances, ensuring patient safety and efficacy. Metrology guides pharmaceutical production procedures, ensuring accurate formulation and therapeutic effects. Ensuring fair trade and consumer protection Metrology is crucial in trade and industry for consumer protection and fair transactions. It ensures accurate measuring devices, protecting customers from overcharging and overselling. Regulatory agencies set standards for the calibration of measuring equipment, such as weighing scales and power meters, to maintain legitimacy and transparency. Metrology also helps to detect and prevent tampering with measurements, prevent dishonest practices, and foster confidence in the economy. It also promotes fair competition for businesses by ensuring that competitors follow the same laws and regulations, promoting transaction integrity and a robust market environment for both companies and customers.
 
 Enhancing quality control and quality assurance Metrology is crucial for industrial businesses to ensure accurate measurements, maintain uniformity throughout the production process, and meet legal and regulatory requirements. Instruments such as optical inspection systems and coordinate measuring machines (CMMs) help producers monitor every aspect of production, schedule maintenance, and confirm equipment functioning. Metrology also provides statistical data and analysis, assisting quality assurance and enabling manufacturers to track processes and make improvements. It enhances manufacturing preciTHE FUTURE The crucial role of metrology for a sustainable future KHALED M. AHMED, PHD SASO, Kingdom of Saudi Arabia
+
+## 4 Metrology’s role in contributing to the UN
 
 Sustainable Development Goals (SDGs) The UN Sustainable Development Goals (SDGs) aim to end poverty, protect the environment, and ensure peace and prosperity by 2030. Metrology is crucial for preserving the environment, promoting economic growth, and ensuring dignity. It is a key component of a high-quality infrastructure system, fostering economic development through factors such as metrology, standardization, accreditation, conformity assessment, and market surveillance. Effective implementation promotes social welfare, trade facilitation, and sustainable development. Figure 1 presents the theme of World Metrology Day 2024, which is linked with the crucial role of metrology in maintaining a sustainable future for the earth.
 
@@ -117,15 +121,13 @@ No poverty The legal metrology system aims to ensure a level playing field for a
 
 Industry, and innovation Metrology is crucial for quality control in industrial processes, ensuring product dependability, safety sion, reduces waste, improves operational efficiency, and helps manufacturers embrace excellence and minimize errors.
 
-## 4 Metrology’s role in contributing to the UN
+Climate-related action Accurate measurement is necessary to identify smallscale long-term patterns from data that may vary significantly over very short times, which is necessary to understand climate change. Using a range of methods, millions of measurements are made every day across the globe, encompassing over 50 important climatic variables. Measurement stability over time is guaranteed by making measurements completely traceable to SI units, which ensures consistency in data that is essential for interpretation and merging.
+
+New measurement challenges are brought about by the development of technology such as carbon capture and storage, carbon trading, and emissions monitoring. Communities and cities that are sustainable Metrology supports urban planning by providing accurate measurements for the development of infrastructure, such as building construction or transportation networks. It ensures that safety rules are followed while making the most use of the resources at hand, ensuring accurate measurement for safe construction.
 
 Conscientious production and consumption Metrology contributes to the promotion of sustainable consumption patterns by enabling accurate monitoring e v o l u ti o n s Figure 2: Metrology: a key enabler for realizing the Sustainable Development Goals (Source: BIPM website)
 
 ![](../figures/fig-p032-01.png)
-
-Climate-related action Accurate measurement is necessary to identify smallscale long-term patterns from data that may vary significantly over very short times, which is necessary to understand climate change. Using a range of methods, millions of measurements are made every day across the globe, encompassing over 50 important climatic variables. Measurement stability over time is guaranteed by making measurements completely traceable to SI units, which ensures consistency in data that is essential for interpretation and merging.
-
-New measurement challenges are brought about by the development of technology such as carbon capture and storage, carbon trading, and emissions monitoring. Communities and cities that are sustainable Metrology supports urban planning by providing accurate measurements for the development of infrastructure, such as building construction or transportation networks. It ensures that safety rules are followed while making the most use of the resources at hand, ensuring accurate measurement for safe construction.
 
 of resource utilization across production processes. It promotes trash reduction, recycling programs, and the production of ecologically friendly products.
 
@@ -138,8 +140,6 @@ Figure 2 shows the role of metrology in realizing the SDGs.
 ## 6 Metrology for sustainable hydrogen
 
 energy applications Hydrogen has been promoted as a clean fuel alternative that contributes to energy and climate goals, enhances air quality, and lowers noise levels. However, hydrogen fuel cells can degrade quickly in the presence of impurities, even at very low concentrations. The EU passed the 2014 Directive on the Deployment of Alternative Fuels Infrastructure in an effort to promote the use of cars that run on hydrogen. Hydrogen refueling stations are required to comply with the International Organization for Standardization (ISO) regulations, and resource efficiency. It advances technology by advancing measurement science studies. A country’s ability to manufacture and trade approved items is key to economic growth. Instrument alignment with reference standards and measurement traceability are essential for maintaining control and product quality. Metrological methodologies enable process improvement, quality control, and new product invention, meeting legal criteria, documentation standards, and consumer and industrial quality standards.
-
-Most scientific and technical fields depend on measurement. The study of metrology encompasses all aspects of measurement. The use of metrology to the UN SDGs is highly advantageous. Metrology promotes economic growth, environmental preservation, social well-being, and the goal of sustainable development by ensuring accurate measurements in a range of domains. - standard ISO 14687-2:2012, which concerns fuel purity for proton exchange membrane (PEM) fuel cells in road cars. To obtain the extremely low detection limits of the standard, however, confirmed measuring techniques along with a modification were needed, as the original standard was too broad to keep up with fuel cell performance developments. These techniques also required the range of hydrogen storage strategies in use to be taken into account, as well as the practical constraints posed by unstable or reactive contaminants. There was also a need for precise techniques to calculate the mass of hydrogen absorbed by storage tanks.
 
 Hydrogen quality specifications were developed considering the possibility that impurities might be found in the three main ways to produce hydrogen and assessing the possibility that they could damage fuel cells. Both ISO 14687 and ISO 19880-8, whose 2019 update was influenced by the risk assessment, were developed using the outputs. Additionally, the impacts of NH3, HCl, and C4Cl 4F6 pollutants on the long-term performance of PEM fuel cells were examined.
 
@@ -156,6 +156,8 @@ Energy: As the Kingdom’s population increases and its energy needs rise, Saudi
 Environment: The Kingdom has launched the Saudi Green Initiative, which aims to protect Saudi Arabia’s invaluable ecosystem. R&D activities provide new methods for environmental monitoring, weather, climate, and severe event prediction, as well as for protecting and restoring marine and coastal ecosystems. Some of the ongoing projects include developing algae farming for the production of chemical synthesis and animal feed, developing state-of-the-art gas sensing technologies for air pollution, recycling CO2 using natural solutions, and researching and forecasting the circulation and climate of the Saudi marginal seas using modeling techniques.
 
 ## 8 Conclusion
+
+Most scientific and technical fields depend on measurement. The study of metrology encompasses all aspects of measurement. The use of metrology to the UN SDGs is highly advantageous. Metrology promotes economic growth, environmental preservation, social well-being, and the goal of sustainable development by ensuring accurate measurements in a range of domains. - standard ISO 14687-2:2012, which concerns fuel purity for proton exchange membrane (PEM) fuel cells in road cars. To obtain the extremely low detection limits of the standard, however, confirmed measuring techniques along with a modification were needed, as the original standard was too broad to keep up with fuel cell performance developments. These techniques also required the range of hydrogen storage strategies in use to be taken into account, as well as the practical constraints posed by unstable or reactive contaminants. There was also a need for precise techniques to calculate the mass of hydrogen absorbed by storage tanks.
 
 ## 9 References
 

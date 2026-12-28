@@ -130,7 +130,7 @@ January 2022
 
 www.oiml.org
 
-Enjoy the new look!
+## Enjoy the new look!
 
 Improved navigation More readable Responsive Restructured Secure Upgraded components
 

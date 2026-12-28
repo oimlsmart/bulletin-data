@@ -84,23 +84,21 @@ series_continuation: false
 
 electrical energy
 
-## 1 Introduction
-
-For example, the European standard EN 50160:1999, describing the commodity “electrical energy” for voltages up to 35 kV and the parameters defining the quality of the electrical energy (the values of the voltage and of the frequency, flicker, power breaks, over-voltages, etc.) needs to be revised and is in fact now under revision by CENELEC.
-
 This paper depicts the ongoing activities both at European level and worldwide regarding standardization in the field of electrical energy measurement. It also considers the metrological aspects of electrical energy at the national level, since these aspects are considered to be part of the public domain activities and, therefore, subject to mandatory state metrological control. The contribution of the Romanian Standardization Association and of ASRO TC 164 concerning the harmonization of the specific Romanian standards with the appropriate international and European standards and norms is also reviewed.
 
+## 1 Introduction
+
 The importance of the accurate measurement of electrical energy used by small energy consumers (households and small businesses) has increased in recent years as a result of new legislation aiming at providing consumer protection in this field.
+
+Measuring electrical energy represents one of the activities involved in commercial transactions, the accuracy and correctness of the measurement being therefore of interest to all the parties involved:
+
+producers, importers, transporters, distributors and consumers.
 
 The measuring instruments and installations used to measure electrical energy in the public domain fall under the regulated area and, in order to avoid incorrect measurements and to protect the consumer, they are subject to mandatory state metrological control.
 
 The manufacturers of measuring instruments in Romania (such as AEM and Luxten Lighting from Timisoara or Electromagnetica from Bucharest) are interested in providing quality products that meet the requirements of international standards (especially European ones) in order to comply with the requirements of the European Union.
 
 ## 2 Standardization in measuring
-
-Measuring electrical energy represents one of the activities involved in commercial transactions, the accuracy and correctness of the measurement being therefore of interest to all the parties involved:
-
-producers, importers, transporters, distributors and consumers.
 
 ### 2.1 Standardization in measuring electrical energy
 
@@ -112,7 +110,7 @@ The current increase and diversification of the producers of electrical energy a
 
 The liberalization and globalization of the international electrical energy market calls for a unification of geographically scattered electrical energy systems, to facilitate an optimum management of the production, transport and distribution thereof, based on a realistic estimation and prediction of consumption.
 
-At the same time, there is increasing consumer awareness regarding the importance of maintaining the appropriate level of quality of the power sold to them. As a result, the quality of the electrical energy has become STANDARDIZATION Preoccupation at national level, in Romania, concerning standardization in the field of electrical energy FANEL IACOBESCU Romanian Bureau of Legal Metrology ELVIRA BUZAC Romanian Bureau of Legal Metrology FLORICA IONESCU Romanian Standards Association CEPISCA COSTIN Politechnica University Bucharest
+At the same time, there is increasing consumer awareness regarding the importance of maintaining the appropriate level of quality of the power sold to them. As a result, the quality of the electrical energy has become FLORICA IONESCU Romanian Standards Association CEPISCA COSTIN Politechnica University Bucharest
 
 an issue requiring mutual understanding and widely accepted solutions.
 
@@ -121,6 +119,8 @@ The increasing number of consumers calls for new ways to measure the amount of e
 Under these circumstances standardization has to permanently maintain the focus on all these developments and trends in order to facilitate the harmonization of the way these problems are perceived, understood and solved with the needs of the market for this commodity. Hence, the need for coordinated international and national standardization in this field. This is why, for instance, for the European Committee for Electrotechnical Standardization (CENELEC) and especially for its specialized Technical Committees, standardization in this field is a permanent issue on their agenda.
 
 This evolution of the market calls for a different approach in standardization for the measurement of electrical energy, with a special emphasis on the measurement of the parameters defining the quality of the energy.
+
+For example, the European standard EN 50160:1999, describing the commodity “electrical energy” for voltages up to 35 kV and the parameters defining the quality of the electrical energy (the values of the voltage and of the frequency, flicker, power breaks, over-voltages, etc.) needs to be revised and is in fact now under revision by CENELEC.
 
 One effect of the globalization of this market is the tendency for the producers and transporters of electrical energy to refer to standards issued by international standardization bodies rather than to those issued by the national standardization bodies.
 

@@ -18,7 +18,7 @@ In her report to the General Assembly, Mrs. Collins (Chair) gave a summary of ac
 
 An important item on the agenda was the ILAC Multilateral Recognition Arrangement. Four supporting documents had been developed and it was decided that following the positive postal ballot on the documents, applications for membership of the ILAC Arrangement could be accepted immediately. The GA encouraged EA and APLAC to apply to be signatories to the Arrangement since the mutual evaluation conducted by them had been accepted by the GA.
 
-Reports from ILAC Committees
+## Reports from ILAC Committees
 
 - Accreditation Policy Committee (which deals with the approach of accreditation bodies to the assessment and accreditation of laboratories, the establishment of agreements between accreditation bodies and related policy areas) has developed the above-mentioned documents for the MRA and prepared a work program including continuation of the liaison with IAF, consideration of the legal aspects of ILAC work and development of further documents and guides.
 
@@ -28,7 +28,7 @@ Reports from ILAC Committees
 
 - Public Affairs Committee (which is involved in the publication of ILAC documents, newsletters and other information) reported on significant developments of the ILAC web site, wide-ranging distribution of information on ILAC and plans for development of an inter-linked series of databases on accredited facilities and accreditation bodies.
 
-Reports from other international organizations in liaison with ILAC
+## Reports from other international organizations in liaison with ILAC
 
 - The IAF representative gave an outline of recent activities, including intensification of cooperation with ILAC. It was stressed that both bodies are interested in harmonized and globally consistent conformity assessment and that will be the first area of cooperation.
 
@@ -36,4 +36,4 @@ Reports from other international organizations in liaison with ILAC
 
 - On behalf of the BIPM Mr. Kaarls gave a report on the recent CGPM session and the signing of the agreement on Mutual recognition of national measurement standards and calibration certificates issued by national metrology institutes. Representatives of the Convention du Mètre, ILAC and the OIML will meet at the BIPM in February 2000 to discuss matters of common interest and to identify possible joint actions.
 
-The next ILAC General Assembly together with a 3-day Technical Conference will be held in Washington, DC from 29 October to 3 November 2000. K REPORT Third ILAC General Assembly Rio de Janeiro (19–20 October 1999) http://www.ilac.org
+The next ILAC General Assembly together with a 3-day Technical Conference will be held in Washington, DC from 29 October to 3 November 2000. K http://www.ilac.org

@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2021-04-05
 issue: 2021/04
 seq: 4
-title: Proposal for improving Metrological Control in health - Rafael F. Farias
-authors: []
+title: Proposal for improving Metrological Control in health
+authors:
+- Rafael F. Farias
 lang: en
 section: technique
 kind: article
@@ -55,7 +56,7 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-HEALTH Proposal for improving metrological control in health RAFAEL F. FARIAS, CÉLIO H. M. FRAGA, ANA G. S. SANTOS Legal Metrology Directorate, National Institute of Metrology, Quality and Technology (INMETRO), Brazil 27
+National Institute of Metrology, Quality and Technology (INMETRO), Brazil 27
 
 ## 1 Introduction
 
@@ -78,8 +79,6 @@ This behavior is expected to grow, including the companies themselves buying acc
 The importance of this technology for Health 4.0 lies in the fact that every medical analysis and decision is based on the values measured by wearables. Therefore, the measurement error of this equipment can have a direct impact on health treatments and, consequently, it is necessary to ensure that it is maintained at acceptable levels.
 
 In this sense, the metrological control model currently proposed by the OIML can be an effective tool. As an example, Figure 1 (see next page) shows the data referring to the type approval of sphygmomanometers carried out in Brazil by the National Institute of Metrology, Quality and Technology (INMETRO).
-
-In this sense, examples of the capacity of legal metrology to act as a prevention and control tool were presented. However, given the diversity of types of wearables and the quantity that must be sold, the metrological control needs to be adjusted.
 
 The graph shows that the failure rate over the past three years is approximately 50 %. Observing the causes of non-approval, it appears that the three most frequent ones refer to the clinical investigation report, the indication error, and the lack of electromagnetic compatibility, which are non-conformities that are difficult to detect by the users.
 
@@ -125,7 +124,7 @@ In addition, the protocols applied in Primary Health Care (PHC) were revised to 
 
 ![](../figures/fig-p031-01.png)
 
-up to 0.8 ºC can occur if wrongly applied to the arm or leg [14].
+Patients with these symptoms and who have comorbidities, if they also present peripheral oxygen saturation (SpO2) less than 95 % in room air or hypotension, are classified as having a severe flu-like illness and are referred to a referral center of specialized care [13].
 
 Thus, the importance of monitoring capillary blood glucose and blood pressure in the PHC of people with NCDs, as well as body temperature and SpO2 measurements for identifying patients with severe flu-like illness, is evident. Although the OIML has Recommendations for the metrological control of clinical thermometers and sphygmomanometers, clinical infrared thermometers, which have been widely used during the COVID-19 pandemic, as well as continuous measurement sphygmomanometers, glucometers and pulse oximeters, are not addressed. Thus, it is understood that these four instruments should be submitted to metrological control as a priority. However, some obstacles first need to be overcome.
 
@@ -135,11 +134,11 @@ Clinical infrared thermometers (CIRT) capture the energy radiated by an individu
 
 ![](../figures/fig-p032-01.png)
 
+up to 0.8 ºC can occur if wrongly applied to the arm or leg [14].
+
 Despite their practicality in use, the dissemination of guidelines for the correct operation of these instruments has been necessary, due to the dissemination of erroneous information on social media and the fact that many models are marketed without an instruction manual or with a manual containing non-conformities in relation to clinical validation, laboratory accuracy, and environmental conditions [15]. In addition, a project prepared by INMETRO in partnership with the Oswaldo Cruz Foundation (Fiocruz) intends to establish a correlation between the results of clinical investigation and laboratory calibration in order to obtain standards that make the validation of CIRTs more repeatable and faster.
 
 Continuous measurement sphygmomanometers have emerged as a promising option because they measure blood pressure non-invasively, without occlusion of the artery and instantaneously. This is possible due to the determination of the Pulse Transit Time (PTT), which is the time taken by the heartbeat to travel through the artery and reach the periphery, through pulse decomposition analysis (PDA) corresponding to changes in the volume of a blood vessel located, for example, in a finger and measured by photoplethysmography (PPG). However, the degree of uncertainty in the adjustment parameters determined from PDA models found in the literature is high (about 30 %), which implies the need for many cardiac cycles (about 1 minute) for the estimated blood pressure to have an acceptable uncertainty [16]. On the other hand, a sore throat, and difficulty in breathing, as well as detecting a body temperature greater than 37.8 ºC.
-
-Patients with these symptoms and who have comorbidities, if they also present peripheral oxygen saturation (SpO2) less than 95 % in room air or hypotension, are classified as having a severe flu-like illness and are referred to a referral center of specialized care [13].
 
 standard that specifies the procedures and requirements for the clinical investigation of this type of instrument is being elaborated in ISO[17].
 
@@ -161,13 +160,13 @@ Technological advances in the development of medical devices and the treatment o
 
 However, this paradigm shift poses risks to users with regard to the reliability of the instruments used to measure physiological parameters.
 
+In this sense, examples of the capacity of legal metrology to act as a prevention and control tool were presented. However, given the diversity of types of wearables and the quantity that must be sold, the metrological control needs to be adjusted.
+
 In order to control the large number of instruments that are expected to be in use in the coming years, it is proposed that the structure of legal metrology in the field of health be focused on intelligent supervision, through the use of tools that allow planning inspection actions in the field only for those instruments that show evidence in the data analysis. As an example, the system used by INMETRO (IMS) was presented, which presents functionalities that can be explored and improved to contribute to this advance.
 
 As for the diversity of instrument types, it is proposed that metrological control prioritize actions over clinical infrared thermometers, continuous monitoring sphygmomanometers, oximeters and glucometers, as they are closely linked to the treatment of chronic noncommunicable diseases and to primary health care services.
 
 Available in:
-
-Published online: May 11, 2021.
 
 https://www4.inmetro.gov.br/sites/default/files/med ia/file/Guia%20Inmetro_termometro.pdf. Accessed August 2021.
 
@@ -180,6 +179,8 @@ Available in: https://www.ufrgs.br/lidiadiabetes/2020/10/27/automonitoramento-da
 2020. Available in: http://www.saude.ba.gov.br/wpcontent/uploads/2020/02/Diretrizes-SociedadeBrasileira-de-Diabetes-2019-2020.pdf. Accessed August 2021.
 
 STORM, H; CHAPANDUKA, Z; HAUSS, O; Realworld data from Europe and Africa suggest that accuracy of systems for self-monitoring of blood glucose is frequently impaired by low hematocrit.
+
+Published online: May 11, 2021.
 
 doi:https://doi.org/10.1016/j.diabres.2021.108860.
 

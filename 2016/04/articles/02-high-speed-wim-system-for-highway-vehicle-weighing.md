@@ -107,7 +107,7 @@ a flexible pavement consists of a surface layer constructed of flexible ingredie
 
 Each of these pavement types has specific failure mechanisms and each failure mechanism is caused by specific factors. Examples of such failure mechanisms include fatigue damage and roughness of rigid and flexible pavements, and rutting of flexible pavements. These failure mechanisms are caused by heavy vehicle loads, climate change, material properties, and inadequate layer thicknesses [1]. Among these factors, heavy vehicle loads are the major cause of damage. The size and configuration of vehicle loads together with the environment have a significant effect on induced tensile stresses within flexible pavements [3]. Heavy vehicle loads subject the pavement to high stress, which causes damage. However, not all trucks have the same damaging effects; the damage to the road depends on the speed of the vehicle, wheel loads, number and location of axles, load distributions, type of suspension, number of wheels, tire types, inflation pressure and other factors [2].
 
-A correct estimation of truck-induced damage is important for regulators since the fees and penalties applied to truck operators for using the roads are related to the damage caused to the roads. Regulators need to attribute costs to vehicle operators in accordance with VEHICLE WEIGHING High speed WIM system for highway vehicle weighing MORTEZA POOYAN Towzin Electric Company (TEC), Tehran, Iran 5
+A correct estimation of truck-induced damage is important for regulators since the fees and penalties applied to truck operators for using the roads are related to the damage caused to the roads. Regulators need to attribute costs to vehicle operators in accordance with 5
 
 truck-induced damage. Correct evaluation of truck damage also helps highway engineers to optimize road design and maintenance activities [4].
 
@@ -153,11 +153,9 @@ designed to comply with ASTM E1318 requirements [11].
 
 methods The very high sampling rate (2.5 mega samples per second) of this system provides more than enough data even for 240 km/h vehicle speed. Data for each platform at every single second is:
 
-2.5 × 106 × 24 bit = 6 Mbit/s (mega bit data per second). For four platforms simultaneously:
-
 vehicle speed;
 
-date and time of pass; and it also provides detailed data to produce a full array of reports for record keeping and data analysis.
+2.5 × 106 × 24 bit = 6 Mbit/s (mega bit data per second). For four platforms simultaneously:
 
 ## 4 × 6 = 24 Mbit/sec
 
@@ -175,11 +173,7 @@ One sample data from TEC-WIM system for a fiveaxle heavy vehicle (1-2-2) is show
 
 ![](../figures/fig-p008-05.png)
 
-8 Then we use B-spline curve fitting for polynomial estimation (see Figure 5).
-
 Figure 4: Sample data from the TEC-WIM system for a five-axle heavy vehicle Figure 2: The WIM technology is composed of two platforms Figure 3: Sample data from a two-axle vehicle requires little maintenance; servicing is fast and easy. Its structure is designed in a uniform block that can be serviced from the roadside with hand tools;
-
-Weight = Residue × Const where Const is a constant (axle weight/signal voltage, in kg/mV) proportionality coefficient for the WIM system. To overcome this deficiency, an enhanced empirical mode decomposition algorithm was proposed for processing complex signals. A technique was developed to obtain the extreme points of raw data from the WIM system by introducing the linear extrapolation into the EMD. HHT is useful to analyze nonstationary signals, and EMD is the core of HHT, which directly affects the final analysis; however, there are some problems (such as end effect, envelope fitting) that need to be solved in EMD.
 
 The main idea of empirical mode decomposition is an iterative sifting process that decomposes a given signal into a set of intrinsic mode functions (IMFs), which are simple oscillatory functions with varying amplitude and frequency and hence have the following properties:
 
@@ -199,7 +193,7 @@ The residue r(t) = x(t) − c(t) is then treated as the new data subject of the 
 
 ![](../figures/fig-p009-01.png)
 
-FHWA/IN/JHRP-93–5. Purdue University, West Lafayette, Indiana, USA.
+8 Then we use B-spline curve fitting for polynomial estimation (see Figure 5).
 
 ## 4 Cubic spline curve fitting on data
 
@@ -208,6 +202,8 @@ When a vehicle travels on a WIM system, the force its tires exert on the ground 
 (4) where t is the sampling time, w is the static axle weight, n is the number of dynamic forces, and Ai , f i , and φi are the amplitude, frequency and initial phase of the i-th dynamic force.
 
 The estimation of the static axle weight can be calculated from:
+
+Weight = Residue × Const where Const is a constant (axle weight/signal voltage, in kg/mV) proportionality coefficient for the WIM system. To overcome this deficiency, an enhanced empirical mode decomposition algorithm was proposed for processing complex signals. A technique was developed to obtain the extreme points of raw data from the WIM system by introducing the linear extrapolation into the EMD. HHT is useful to analyze nonstationary signals, and EMD is the core of HHT, which directly affects the final analysis; however, there are some problems (such as end effect, envelope fitting) that need to be solved in EMD.
 
 ## 5 TEC-WIM software output
 
@@ -221,11 +217,15 @@ ESAL;
 
 axle distances;
 
+date and time of pass; and it also provides detailed data to produce a full array of reports for record keeping and data analysis.
+
 Measured weights can be compared to legal limits for enforcement purposes, as well as generating tickets on site.
 
 ## 6 Discussion and conclusion
 
 The results have shown that the dynamic impact load of wheels can be used to estimate the static weight of vehicles very accurately. In this system there is no need to stop vehicles and disrupt the flow of traffic. Adaptive signal processing is used to eliminate high frequency noises and environment noises. Then accurate weight values are extracted from the raw data. This system showed that the average error for gross vehicle weight was less than 3 % tested on most sites. -
+
+FHWA/IN/JHRP-93–5. Purdue University, West Lafayette, Indiana, USA.
 
 country=&alpha=&its_solutions_id=&per_page=3
 

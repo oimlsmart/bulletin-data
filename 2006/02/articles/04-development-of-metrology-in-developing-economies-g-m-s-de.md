@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2006-02-04
 issue: 2006/02
 seq: 4
-title: Development of metrology in developing economies - G.M.S de Silva
-authors: []
+title: Development of metrology in developing economies
+authors:
+- G.M.S de Silva
 lang: en
 kind: article
 era: digital-pdf
@@ -76,12 +77,6 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-INFRASTRUCTURES Development of metrology in developing economies G.M.S DE SILVA UNIDO International Consultant
-
-For international trade, it is very important that products are tested using internationally accepted procedures. Many export transactions ultimately hinge on guaranteeing the quality of the goods to be supplied. Obtaining international recognition of the tests carried out in local laboratories having a traceable measurement capability thus becomes critical to ensure the success of the country’s export trade.
-
 The experience of the author as a metrologist and UNIDO consultant in a number of developing countries is summarized in this paper, and guidelines for the design of laboratory buildings, identification of equipment, training of personnel and setting up of a quality system are given.
 
 ## Introduction
@@ -92,7 +87,13 @@ Measurements are continually needed during research and development, for quality
 
 Globalization, and related trade liberalization, is now viewed by developing countries as an opportunity to expand their industrial base and stimulate growth by exports. However, one of the major problems faced by developing countries is their inability to conform to developed country market requirements which take the form of numerous technical regulations imposed through mandatory national regulations and, to some extent, international standards.
 
-The metrology infrastructure The National Metrology Laboratory A national measurement system is instituted and coordinated by a National Metrology Laboratory, which is responsible for the maintenance of the national measurement standards, for providing high level calibration facilities and for the development of measurement technology. It is usually placed in the public sector in order to provide the necessary technical credibility and commercial neutrality of its services. In addition to the national laboratory, other laboratories (private or government) are also required to undertake testing and calibration. Each country has to develop a metrological system best suited to its needs taking into consideration its size, population and geography and the level of sophistication of its industry. Two models used in a majority of developing countries are shown in Figures 1(a) and 1(b).
+## Abstract UNIDO International Consultant
+
+For international trade, it is very important that products are tested using internationally accepted procedures. Many export transactions ultimately hinge on guaranteeing the quality of the goods to be supplied. Obtaining international recognition of the tests carried out in local laboratories having a traceable measurement capability thus becomes critical to ensure the success of the country’s export trade.
+
+## The metrology infrastructure
+
+The National Metrology Laboratory A national measurement system is instituted and coordinated by a National Metrology Laboratory, which is responsible for the maintenance of the national measurement standards, for providing high level calibration facilities and for the development of measurement technology. It is usually placed in the public sector in order to provide the necessary technical credibility and commercial neutrality of its services. In addition to the national laboratory, other laboratories (private or government) are also required to undertake testing and calibration. Each country has to develop a metrological system best suited to its needs taking into consideration its size, population and geography and the level of sophistication of its industry. Two models used in a majority of developing countries are shown in Figures 1(a) and 1(b).
 
 The structure shown in Figure 1(a) is more common in most developing countries. In this structure, standardization and metrology activities are carried out by two different organizations. The national standards body (NSB) is responsible for standardization work while the National Metrology Institute (NMI) is responsible for the maintenance of national measurement standards. In some countries, the NMI also carries out industrial and legal metrology work. In others, the NMI restricts itself to scientific metrology work, mainly maintenance of national primary and secondary standards and the provision of calibration services to the legal metrology service and industrial metrology laboratories.
 
@@ -100,7 +101,9 @@ Several developing countries have adopted the model shown in Figure 1(b) where s
 
 In a growing number of countries, measurements concerning human health, safety and certain industrial measurements are included within the category of legal metrology. Regulation of electricity, water, gas and taxi meters also falls within the ambit of legal metrology. Industrial metrology Industrial metrology is mainly concerned with the measurement of length, mass volume, temperature, pressure, voltage, current and a host of other physical and chemical parameters needed for industrial production and process control. This is ensured by regular and traceable calibration of the test and measurement equipment used in the production process.
 
-Establishment of metrology laboratories Needs assessment One of the most important things to do before setting up an industrial metrology service is to ascertain the calibration and measurement requirements of the country. This can be done by conducting a survey among a sample of industrial and commercial establishments using a questionnaire. The survey is done by post or email as well as by visiting a number of important enterprises. It is necessary to collect data on the range, accuracy and the quantity of equipment available in the enterprises.
+## Establishment of metrology laboratories
+
+Needs assessment One of the most important things to do before setting up an industrial metrology service is to ascertain the calibration and measurement requirements of the country. This can be done by conducting a survey among a sample of industrial and commercial establishments using a questionnaire. The survey is done by post or email as well as by visiting a number of important enterprises. It is necessary to collect data on the range, accuracy and the quantity of equipment available in the enterprises.
 
 Identification of equipment After doing the metrology survey a fair idea of the calibration facilities required in the country can be formed. In most developing economies the facilities required basically fall into a handful of measurement fields namely dimension, mass, temperature, pressure, force and electrical quantities. The measurement standards and other equipment required in a industrial
 
@@ -122,9 +125,9 @@ The insulation of the measurement area from any exterior surfaces that may have 
 
 The use of a central air conditioner with individual servo-mechanical damper control in each room is a very effective method to achieve tight control of temperature and can be used when several adjacent laboratories have to be temperature controlled and kept at the same mean Legal metrology Legal metrology is responsible for the legal/regulatory control of weights and measures by law [1] with a view to ensuring fair and correct measurement in commercial transactions. In most developing countries mass (weight), length and volume measurements and control of pre-packages are of prime importance.
 
-- 40 °C to + 630 °C Fluidized alumina bath, + 50 °C to + 700 °C Working standard platinum resistance Thermocouple furnace up to + 1100 °C thermometer, – 40 °C to + 630 °C Resistance bridge, suitable for four terminal resistance measurements Standard thermocouples, Type R or Type S 6 1/2 digit digital multimeter Thermocouple wire, Types K, J and others Pressure Working standard dead weight pressure tester Source of compressed nitrogen gas (hydraulic & pneumatic) (capacity depends on the maximum capacity of the pressure gauges used in the country) Force Proving rings or secondary standard load cells Force comparator (capacity depends on the (capacity depends on the capacity of material maximum capacity of the proving rings/load testing machines available in the country) cells that are to be compared) Volume Vessels up to 20 l and pipettes Precision balance up to 30 kg capacity Electrical DC voltage standard Resistance bridge AC/DC multifunction calibrator Resistance bath AC/DC transfer standard Kelvin varley divider Reference divider Resistance standards Capacitance standards High voltage source High voltage divider up to 100 kV, AC/DC Laboratory Temperature Admissible temperature Maximum air variation, °C velocity, m/s Dimensional metrology 20 °C (or 23 °C) ± 0.5 0.2 Mass 23 °C ± 0.5 0.2 Thermometry 23 °C ± 2 0.2 Pressure and force 23 °C ± 2 0.2 Electrical 23 °C ± 1 0.2 Electrical energy 23 °C ± 1 0.2 Table 1 Measurement standards for a basic industrial metrology laboratory Table 2 Environmental conditions of metrology laboratories
-
 Field Standards Other equipment Dimensional Set of gauge blocks, grade 1 Surface table Length comparator Profilometer Optical projection microscope Mass One kilogram standard, class E1 Comparator balances up to 10 kg capacity Class E2 and F1 weights up to 20 kg Class F2 and M1 weights up to 20 kg Temperature Triple point of water cell Oil bath, – 40 °C to + 250 °C Standard platinum resistance thermometer, Salt bath + 50 °C to + 500 °C or
+
+- 40 °C to + 630 °C Fluidized alumina bath, + 50 °C to + 700 °C Working standard platinum resistance Thermocouple furnace up to + 1100 °C thermometer, – 40 °C to + 630 °C Resistance bridge, suitable for four terminal resistance measurements Standard thermocouples, Type R or Type S 6 1/2 digit digital multimeter Thermocouple wire, Types K, J and others Pressure Working standard dead weight pressure tester Source of compressed nitrogen gas (hydraulic & pneumatic) (capacity depends on the maximum capacity of the pressure gauges used in the country) Force Proving rings or secondary standard load cells Force comparator (capacity depends on the (capacity depends on the capacity of material maximum capacity of the proving rings/load testing machines available in the country) cells that are to be compared) Volume Vessels up to 20 l and pipettes Precision balance up to 30 kg capacity Electrical DC voltage standard Resistance bridge AC/DC multifunction calibrator Resistance bath AC/DC transfer standard Kelvin varley divider Reference divider Resistance standards Capacitance standards High voltage source High voltage divider up to 100 kV, AC/DC Laboratory Temperature Admissible temperature Maximum air variation, °C velocity, m/s Dimensional metrology 20 °C (or 23 °C) ± 0.5 0.2 Mass 23 °C ± 0.5 0.2 Thermometry 23 °C ± 2 0.2 Pressure and force 23 °C ± 2 0.2 Electrical 23 °C ± 1 0.2 Electrical energy 23 °C ± 1 0.2 Table 1 Measurement standards for a basic industrial metrology laboratory Table 2 Environmental conditions of metrology laboratories
 
 temperature. However, when the volume of the activities related to very high accuracy is limited it is better to provide independent laboratory air conditioners with high accuracy temperature control.
 
@@ -174,13 +177,13 @@ them both within and outside of the laboratory.
 
 4 Maintenance of uninterrupted international traceability of its reference standards. 5 Continuous maintenance of laboratory equipment, accommodation and the environment at optimum levels.
 
-Facilities manual The facilities manual contains information on the building, equipment and environmental conditions of the laboratory.
-
 National Standards Industrial Reference Standards Legal Metrology Reference/Working Standards Test and Measurement Equipment Weights and Measures BIPM National Measurement Institute or Designated National Laboratory Industrial Calibration Laboratories Legal Metrology laboratory Uncertainty increases down the traceability chain Figure 3 Traceability chain End Users Definition of the SI Unit International Standards Procedures manual The procedures manual contains a collection of instructions to be followed in order to execute the policies given in the quality manual. These are written in simple easily understood language. An important aspect of the procedures manual is to identify the persons responsible for carrying out the procedures.
 
-Safety manual A collection of safety procedures as applicable to the laboratory is given in the safety manual. K
-
 Methods manual The methods used in calibrations or measurements are given in the methods manual. A method should be written for each type of calibration carried out in the laboratory. The methods manual may also contain work instructions.
+
+Facilities manual The facilities manual contains information on the building, equipment and environmental conditions of the laboratory.
+
+Safety manual A collection of safety procedures as applicable to the laboratory is given in the safety manual. K
 
 ## References
 

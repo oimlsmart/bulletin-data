@@ -22,25 +22,7 @@ source_pdf: oiml_bulletin_july_2004.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-(2) – (1) – (1*) = y9
-
-(5) – (2) – (2*) – (1) = y3
-
-(5) – (2) – (2*) – (1*) = y4
-
-(2) – (2*) + (1) – (1*) = y5 (2.2)
-
-(2) – (2*) + (1) – (1*) = y6
-
-(2) – (2*) – (1) + (1*) = y7
-
-(2) – (2*) – (1) + (1*) = y8
-
 The realization, maintenance and dissemination of the SI base unit the kilogram is one of the tasks of the INM Mass Laboratory and is carried out by means of reference standards which are traceable to the International Kilogram Prototype through the mass of the National Prototype No.2.
-
-Weights of Class E1 are used as reference standards at the Regional Romanian Calibration Laboratories. For this reason, their calibration provides the technical basis for metrological verification and conformity assessment, thus ensuring the traceability and comparability of measurement results both in legal and industrial metrology in our country.
 
 This paper describes the dissemination of the mass unit from 1 kg reference standards to weights of Class E1 between (1...10) kg and deals with the new link of standards (using the Romanowski model), by means of which the mass scale of the INM is achieved, in the abovementioned range. The mass standards, equipment used for the comparisons, calculations, results and the associated uncertainties for all the weights involved are also described.
 
@@ -66,17 +48,31 @@ y = the corrected indication ∆m = the difference in balance readings calculate
 
 The observations are of the same accuracy (for all mass comparisons only one comparator was used in the calibration). One weighing series comprises six weighing cycles.
 
-A CC10000 U-L comparator has been available since March 2002; this is the only comparator that has been used for all comparisons and consequently the observations are of the same accuracy.
-
 The system of equations, which is an orthogonal one (i.e. the covariances are equal to zero), is as follows:
 
 (10) = M
 
 - (10) + (5) + (2) + (2*) + (1) = y1
 
+(5) – (2) – (2*) – (1) = y3
+
+(5) – (2) – (2*) – (1*) = y4
+
 - (10) + (5) + (2) + (2*) + (1*) = y2
 
-(2) – (1) – (1*) = y10 (2*) – (1) – (1*) = y11 (2*) – (1) – (1*) = y12 MASS STANDARDS Dissemination of the mass unit from 1 kg reference standards to weights of Class E1 between (1...10) kg ENG. ADRIANA VÂLCU BRML (National Institute of Metrology), Romania PROF. DR. ENG. CONSTANTIN MILITARU University “Politehnica” of Bucharest, Romania
+(2) – (2*) + (1) – (1*) = y5 (2.2)
+
+(2) – (2*) + (1) – (1*) = y6
+
+(2) – (2*) – (1) + (1*) = y7
+
+(2) – (2*) – (1) + (1*) = y8
+
+## Abstract
+
+(2) – (1) – (1*) = y9
+
+(2) – (1) – (1*) = y10 (2*) – (1) – (1*) = y11 (2*) – (1) – (1*) = y12 BRML (National Institute of Metrology), Romania PROF. DR. ENG. CONSTANTIN MILITARU University “Politehnica” of Bucharest, Romania
 
 To convert the natural system into an orthogonal one, the following sentence has been taken into account: “an orthogonal system of equation of condition can be formed only if the defining weight that is included in the system has the largest mass” [5]. For this reason, the preliminary equation of the definition is introduced into the system (eq. 2.2).
 
@@ -111,6 +107,8 @@ The best estimate of β, 〈β〉 for an over-determined system of equations “
 ### 3.1 Equipment, standards and results
 
 ### 3.1.1 Equipment
+
+A CC10000 U-L comparator has been available since March 2002; this is the only comparator that has been used for all comparisons and consequently the observations are of the same accuracy.
 
 Comparison weighings are carried out completely automatically and measurement data are gathered, evaluated and recorded.
 
@@ -152,6 +150,8 @@ s = 0.0289 mg The variance - covariance matrix for 〈β〉 is given by: Vβ = s
 
 The standard deviation (uncertainty of type A) of a particular unknown weight is:
 
+### 4.2 Type B uncertainty
+
 The components of type B uncertainties are as below.
 
 ### 4.2.1 Uncertainty associated with the reference standard
@@ -170,10 +170,6 @@ buoyancy corrections ub 2 (βj) = (Vj – hj Vr )2 ⋅ u2 ρa + (ρa – ρo)2 (
 
 Vj ,Vr = the volume of the test weight and the reference standard, respectively uA(βj) = s = mg (4.6) Mr Mj δhCg ucg µg µg Σ 10 10 16.1 + 50.6 0.006 5 Σ 5 19.4 – 30.5 0.002 2 + 1 2 + 1 0 0 0.000 2 Σ 2 8.9 – 5.6 0.002
 
-## 5 Uncertainty budget
-
-∆Is = the change in the indication of the balance due to the weight sensitivity u(∆Is ) = the uncertainty of ∆Is ∆mc = the average mass difference between the test weight and the reference weight.
-
 uρa = the uncertainty for the air density ρo 1.2 kg⋅m-3 = the reference air density u2 Vj, u2 Vr = the uncertainty of the volume of the test weight and the reference standard, respectively.
 
 ub (βj) = mg (4.11)
@@ -188,17 +184,17 @@ m = the nominal value of the weight γ = the gravitational gradient: γ = 3.086 
 
 The uncertainty in the height of the center of gravity is less than 2 mm. An error of 2 mm in the height leads to a systematic error in the mass which is not significant in the context of the kilogram uncertainty budget.
 
-This uncertainty component is not significant in the context of the kilogram uncertainty budget.
-
 ### 4.2.4 Uncertainty due to the display resolution
 
 of a digital balance For a digital balance with scale interval d = 0.01 mg, the uncertainty due to the resolution is [1]:
 
-### 4.2 Type B uncertainty
-
 ### 4.2.5 Uncertainty due to the sensitivity of the balance
 
 If the balance is calibrated with a sensitivity weight (or weights) of mass, ms , and of standard uncertainty, u(ms), the uncertainty contribution due to sensitivity is: us 2 =∆mc 2 ⋅ [ums 2 /ms 2 + u2 (∆Is )/ ∆Is 2] (4.14) where:
+
+∆Is = the change in the indication of the balance due to the weight sensitivity u(∆Is ) = the uncertainty of ∆Is ∆mc = the average mass difference between the test weight and the reference weight.
+
+This uncertainty component is not significant in the context of the kilogram uncertainty budget.
 
 ### 4.3 Combined standard uncertainty
 
@@ -212,11 +208,15 @@ uc(βj) = mg (4.16)
 
 The expanded uncertainty U (with k=2) of the conventional mass of the weights βj is as follows [8]: U = k uc(βj) = 2 ⋅ = mg (4.17)
 
+## 5 Uncertainty budget
+
 The table on page 19 shows the results obtained from the least squares analysis of the weighing data and their associated uncertainties. It also lists the contribution due to the uncertainty in the value of the standard, in the buoyancy correction, the centre of gravity and in the balance.
 
 ## 6 Implications for legal metrology
 
 Calibration of weights of Class E1 ensures traceability between the National Mass Standard and weights of Class E2 and lower, up to weights of Class M1 and M2. According to ISO 9000 and ISO/IEC 17025, “traceability of measuring and test equipment to the realization of SI units must be guaranteed by an unbroken chain of comparison measurements to allow the necessary statements about their metrological quality”.
+
+Weights of Class E1 are used as reference standards at the Regional Romanian Calibration Laboratories. For this reason, their calibration provides the technical basis for metrological verification and conformity assessment, thus ensuring the traceability and comparability of measurement results both in legal and industrial metrology in our country.
 
 Confidence in measurement results is therefore achieved by establishing a traceability route to the SI Unit and by indicating the uncertainty of the measurement results, leading to appropriate, recognized and reliable measurements to protect both people and the environment.
 

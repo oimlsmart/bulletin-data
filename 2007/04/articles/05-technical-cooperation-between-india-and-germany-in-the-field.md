@@ -319,25 +319,25 @@ regulated and placed on the market, but public bodies have only limited resource
 
 ## 2 The pace of technological progress is constantly
 
+increasing, e.g. in software development. This calls for a more active involvement of the private sector as the main driver of technological change.
+
 3 Manufacturers and users of measurement instruments increasingly have quality management systems in place which could be integrated into verification tasks to achieve a more effective and cost-efficient declaration of conformity.
 
 ## 4 There is a political trend to concentrate government
 
-activities on public core functions and to encourage the private sector to take over (potentially) commercially viable activities. However, the increasing involvement of the private sector does not mean that legal metrology becomes a purely private business. On the contrary: The necessity to have a national legal metrology system under the authority and responsibility of the government is not put into question!
-
-INTERNATIONAL COOPERATION Technical cooperation between India and Germany in the field of legal metrology MANFRED KOCHSIEK, Former PTB Vice-President Transfer of metrological verification tasks to the private sector – Concepts, objectives & practices prevailing in the European Union
+activities on public core functions and to encourage the private sector to take over (potentially) commercially viable activities. However, the increasing involvement of the private sector does not mean that legal metrology becomes a purely private business. On the contrary: The necessity to have a national legal metrology system under the authority and responsibility of the government is not put into question! Transfer of metrological verification tasks to the private sector – Concepts, objectives & practices prevailing in the European Union
 
 ![](../figures/fig-p014-01.png)
 
 ![](../figures/fig-p014-02.png)
-
-increasing, e.g. in software development. This calls for a more active involvement of the private sector as the main driver of technological change.
 
 ## 2 Basic concept
 
 On what principles is the “privatization” of verification services built? What could the division of tasks look like? The idea to “privatize” verification services is based on a number of key principles which are widely accepted as cornerstones of international good practice in this field:
 
 ## 1 Principle of subsidiarity
+
+The public sector should refrain from tasks that could also – possibly in an even more efficient way – be carried out by the private sector.
 
 ## 2 Compliance with good regulatory practices
 
@@ -389,8 +389,6 @@ For international recognition, the guidelines of the respective standard-setting
 
 What aims are pursued with the “privatization” of verification services? What kind of challenges is the public sector facing in this regard?
 
-The public sector should refrain from tasks that could also – possibly in an even more efficient way – be carried out by the private sector.
-
 A “privatization” of verification services that takes into account the key principles mentioned, offers the following potential advantages:
 
 Reduction of the government’s burden in legal metrology;
@@ -412,6 +410,12 @@ Involvement of all concerned stakeholders at an early stage, e.g. by information
 ## 2 Private enterprises that are candidates as verification
 
 agents need to be properly evaluated, especially regarding:
+
+Technical competence;
+
+Independence;
+
+Impartiality;
 
 Staff qualification;
 
@@ -456,12 +460,6 @@ approved by the competent (public) verification authorities in collaboration wit
 subject to supervision by the verification authorities according to the requirements stipulated in the legal regulations.
 
 Requirements for being approved as a test center include:
-
-Technical competence;
-
-Independence;
-
-Impartiality;
 
 Technical competence such as appropriate premises and testing facilities;
 
@@ -553,7 +551,9 @@ In the case of Germany, a corresponding national law is currently under preparat
 
 ![](../figures/fig-p019-03.png)
 
-5. Lessons learned and recommendations What experiences have been gained with the privatization of verification tasks in the EU / Germany?
+## 5. Lessons learned and recommendations
+
+What experiences have been gained with the privatization of verification tasks in the EU / Germany?
 
 100 years of experience in Germany with the state approved test centers with more than 20 million verifications per year have brought about positive results:
 

@@ -94,8 +94,6 @@ CIML Members and Corresponding Member Representatives who
 would like to be a “Mentor” for a specific edition / key topic, or
 who would like to suggest that a new key topic be added to the list,
 are asked to contact the BIML (chris.pulham@oiml.org).
-Promotion of the OIML Bulletin:
-Become a Mentor
 OIML
 BULLETIN VOLUME LXII • NUMBER 4
 OCTOBER 2021

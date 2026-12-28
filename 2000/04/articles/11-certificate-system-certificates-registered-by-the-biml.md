@@ -28,13 +28,11 @@ source_pdf: oiml_bulletin_october_2000.pdf
 series_continuation: false
 ---
 
-Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument patterns certified. OIML certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the pattern approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures.
-
 The System provides the possibility for a manufacturer to obtain an OIML certificate and a test report indicating that a given instrument pattern complies with the requirements of relevant OIML International Recommendations.
 
-For each Member State, certificates are numbered in the order of their issue (renumbered annually).
+Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument patterns certified. OIML certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the pattern approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures.
 
-- Issuing Authority / Autorité de délivrance Sous-direction de la Métrologie, France R51/1996-FR1-00.01 Modèle BINWEIGH BL 01 (Class Y(a)) Société PME FRANCE, Z.A. du Champ du Caillou, 10, rue de Gally, 78450 Chavenay, France
+For each Member State, certificates are numbered in the order of their issue (renumbered annually).
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
 
@@ -46,19 +44,21 @@ Year of issue Année de délivrance The OIML Certificate System for Measuring In
 
 Le code (ISO) indicatif de l'État Membre ayant délivré le certificat.
 
-Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
+## Certificats enregistrés 2000.05–2000.07
 
-Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de modèle pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. Système de Certificats OIML:
-
-Certificats enregistrés 2000.05–2000.07 Pour des informations à jour: www.oiml.org OIML Certificate System:
-
-Certificates registered 2000.05–2000.07 For up to date information: www.oiml.org
+Pour des informations à jour: www.oiml.org For up to date information: www.oiml.org
 
 ![](../figures/fig-p034-01.png)
+
+Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
 
 Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un modèle d’instrument satisfait aux exigences des Recommandations OIML applicables.
 
 Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs modèles d’instruments.
+
+Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de modèle pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. Système de Certificats OIML:
+
+- Issuing Authority / Autorité de délivrance Sous-direction de la Métrologie, France R51/1996-FR1-00.01 Modèle BINWEIGH BL 01 (Class Y(a)) Société PME FRANCE, Z.A. du Champ du Caillou, 10, rue de Gally, 78450 Chavenay, France
 
 - Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom R51/1996-GB1-00.01 APEX ACW... (Class X(1)) Ward Bekker Systems Ltd, Combi House, Spring Lane Industrial Estate, Malvern, Worcestershire WR14 1AJ, United Kingdom
 
@@ -80,14 +80,14 @@ Les certificats sont délivrés par les États Membres de l’OIML, qui ont éta
 
 - Issuing Authority / Autorité de délivrance Service de la Métrologie, Ministère des Affaires Économiques NGIII, Belgium R60/1991-BE-99.02 Cellule de pesée à jauges de contrainte Sensy type 5510 (Classe C) Sensy S.A., ZI Jumet - Allée centrale, B-6040 Jumet, Belgium
 
-- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R61/1996 - NL - 00.01 Type MP ... (Class X(1)) Atoma GmbH, Traunreuter Straße 2-4, D-84478 Waldkraiburg, Germany This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
-
 - Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R60/1991-DE-00.02 Strain gauge compression load cell type RTN .. (Classes C3 to C5) Hottinger Baldwin Messtechnic Wägetechnik GmbH, Im Tiefen See 45, D-64293 Darmstadt, Germany
+
+- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R61/1996 - NL - 00.01 Type MP ... (Class X(1)) Atoma GmbH, Traunreuter Straße 2-4, D-84478 Waldkraiburg, Germany This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
 - Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R61/1996-DE-00.01 Type MEAF-BAG (Accuracy class Ref (0.2)) Bühler AG, 9240 Uzwil, Switzerland
 
-- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R76/1992-DE-98.04 Rev. 2 Nonautomatic electromechanical weighing instrument, types: BD BH 110 (Class I), DT BH 210 (Class II) and DS BH 310, DT BH 310 (Class III) Sartorius A.G., Postfach 32 43, D-37070 Göttingen, Germany R76/1992-DE-00.01 Types 320 XB and 320 XT (Classes I and II) Precisa Instruments A.G., Moosmattstraße 32, CH 8953 Dietikon, Switzerland
-
 - Issuing Authority / Autorité de délivrance Swedish National Testing and Research Institute AB, Sweden R61/1996-SE-99.01 Type BF-PA-PP 100-1500 W (Class Ref(0,5)) Korsnäs Strömsnäs AB, SE-287 81 Strömsnäsbruk, Sweden R61/1996-SE-99.02 Type BF-PA-PP 100-1500 S (Class Ref(0,5)) Korsnäs Strömsnäs AB, SE-287 81 Strömsnäsbruk, Sweden INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic gravimetric filling instruments Doseuses pondérales à fonctionnement automatique R 61 (1996)
+
+- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R76/1992-DE-98.04 Rev. 2 Nonautomatic electromechanical weighing instrument, types: BD BH 110 (Class I), DT BH 210 (Class II) and DS BH 310, DT BH 310 (Class III) Sartorius A.G., Postfach 32 43, D-37070 Göttingen, Germany R76/1992-DE-00.01 Types 320 XB and 320 XT (Classes I and II) Precisa Instruments A.G., Moosmattstraße 32, CH 8953 Dietikon, Switzerland
 
 - Issuing Authority / Autorité de délivrance Centro Español de Metrologia, Spain R76/1992-ES-00.01 Type “SMALLY” (Class III) OMEGA BILANCE S.p.A., Cs. Sempione 111 Gallarate (Va), Italy R76/1992-ES-00.02 Type “C-i02” (Class III) DIBAL S.A., c/ Astintze Kalea, 24, Poligono Industrial Neinver, 48016 Derio (Bilbao-Vizcaya), Spain

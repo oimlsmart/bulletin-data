@@ -61,11 +61,11 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
-SEMINAR 2020 Progress and our genius for compromise MARTIN BIRDSEYE Director, International, NWML, United Kingdom
+Director, International, NWML, United Kingdom
 
 ![](../figures/fig-p016-01.png)
 
-seminar 2020 at the level of sovereign states. The notion of equality among Member States is very important to us. For various reasons it is acceptable, some would say essential, to have equality in this forum, even when there are manifestly huge differences in the economic, demographic and geographical size of the Member States. Where there could be a problem however, is the situation where some of the sovereign Member States find themselves constitutionally linked, so that while retaining their separate votes they might be effectively bound to one policy by common legislative measures.
+- A long-term view; and
 
 seminar 2020 Metrological regulation is done largely by the control of measuring instruments and so it is concerned with the precise disciplines of metrology and engineering. In the development work of the OIML we also find a quite different discipline that depends on judgement and a long-term view of progress rather than a precise solution. In the global harmonisation of legal metrology there are compromises to be made. The acceptable solution is not always the best solution, but it is necessary to find the approach that will meet people’s needs and aspirations. It is then possible to move forward, to make some progress.
 
@@ -97,6 +97,8 @@ Deficiencies in the process may arise not of course from human failings but from
 
 - Cabalistic working groups;
 
+- Apparently “unequal” votes;
+
 - Asynchronous progress;
 
 - Failures in implementation.
@@ -109,9 +111,9 @@ The term “asynchronous progress” refers to the fact that national and region
 
 However, votes appear to be “unequal” if we suspect, for example, that one country, one policy one vote, is effected as: one region, one policy, 14 votes. Our North American friends will recognise this phenomenon, and Europeans colleagues should recognise it. As an intergovernmental organisation, the OIML necessarily works
 
-You will of course know that I am talking of the natural concern that other industrialised economies have about the development of the MID in Europe. There may in fact be no real problem here, but it is an issue of fairness and common sense that could threaten our common cause if it is not explained or resolved.
+seminar 2020 at the level of sovereign states. The notion of equality among Member States is very important to us. For various reasons it is acceptable, some would say essential, to have equality in this forum, even when there are manifestly huge differences in the economic, demographic and geographical size of the Member States. Where there could be a problem however, is the situation where some of the sovereign Member States find themselves constitutionally linked, so that while retaining their separate votes they might be effectively bound to one policy by common legislative measures.
 
-- Common sense;
+You will of course know that I am talking of the natural concern that other industrialised economies have about the development of the MID in Europe. There may in fact be no real problem here, but it is an issue of fairness and common sense that could threaten our common cause if it is not explained or resolved.
 
 I feel bold enough to raise this issue because, firstly I think that there is some obligation on the Europeans to consider an issue about Europe that concerns their international colleagues, and secondly I see that in practice there are many remedial factors in the situation and we find that the outcome is not as we may have perceived it to be. Thirdly it raises so many other points about how we work that it serves as an agenda for a discussion of the constitutional and procedural strengths of the OIML and a long-term approach to progress.
 
@@ -121,11 +123,11 @@ That leaves us broadly with three other angles to consider: legal, logical and p
 
 Logically, the “unequal votes” problem should only be a real problem if there are practical circumstances where Member States of the EU would be legally constrained by a European Directive to a point of view that is against their own national priorities. If this is not the case then they can make their own policy along with any other Member State. So the question is: could a Member State support a Recommendation that is inconsistent with an existing Directive?
 
-- Apparently “unequal” votes;
-
 seminar 2020 Logically the answer is Yes; because we are talking of a Recommendation, to which there is, according to Article 8 of the Convention, a moral obligation for implementation where possible. That gives exactly the flexibility we need. Note that in practice it is a flexibility over time; it turns the problem of asynchronous development into an advantage. If national and regional legislation must logically follow the OIML Recommendations then, by the nature of development, there will be differences and scope for improvement at each stage.
 
 In the case of the MID, the relevant OIML Recommendations were, quite rightly, the starting point for the specific instrument requirements, but the regulatory procedures have been developed and the performance requirements refined to some extent. This was necessary, where for example, performance requirements were not yet adequately defined by OIML Recommendations. Europeans will not be inhibited from contributing to further improvements developed in the forum of the OIML, which, in turn could eventually be incorporated into European legislation. (Incidentally, in some cases this can be done by a committee procedure and Commission Directives, avoiding the need for negotiating amendments to the main Directive.) So, by simple logic in application of the most basic principles of the OIML Convention, we can see that “unequal votes” are probably not a real threat to anyone; and, moreover, we have other, more powerful and practical ways of dealing with this kind of problem:
+
+- Common sense;
 
 - Mutual respect;
 
@@ -136,8 +138,6 @@ In the case of the MID, the relevant OIML Recommendations were, quite rightly, t
 - Engineering solutions;
 
 - Scientific facts;
-
-- A long-term view; and
 
 - Common objectives.
 
@@ -165,6 +165,8 @@ Ultimately, the OIML will need to go on working in three areas:
 
 and
 
+- To respond to the continued evolution and rationalisation of government.
+
 Perhaps in this era of globalisation we are at the peak of activity and by 2020 the workload will be declining or almost done. It seems likely that on a scale related to achievement of objectives, we can predict a natural growth curve which will be something like the curve shown in Fig. 1 and the corresponding workload could then be represented by the differential of the curve in Fig. 2.
 
 So there is a broad peak of activity while all the main global objectives are achieved and this is followed by a lower workrate corresponding to ongoing maintenance Fig. 1 Predicted natural growth curve Fig. 2 Predicted natural growth curve and corresponding workload and responding to changes. This is the simplest curve and even so it is not easy to quantify, but it is nevertheless useful in understanding what is likely to happen. We should think hard about the overall timescale and where we are now, on this curve.
@@ -180,5 +182,3 @@ I think there is still a long way to go, but in the meantime we should have:
 ![](../figures/fig-p019-01.png)
 
 ![](../figures/fig-p019-02.png)
-
-- To respond to the continued evolution and rationalisation of government.

@@ -48,8 +48,7 @@ articles:
 - seq: 3
   pubid: OIML Bulletin 2011-03-03
   slug: accreditation-et-metrologie-legale-english-translation
-  title: Accréditation et métrologie légale (English translation published in the
-    April 2011 Bulletin)
+  title: ACCREDITATION Accréditation et métrologie légale
   authors:
   - Gérard Lagauterie
   - Gilles Pecchioli
@@ -100,8 +99,7 @@ articles:
 - seq: 6
   pubid: OIML Bulletin 2011-03-06
   slug: oiml-systems-basic-and-maa-certificates-registered-by-the
-  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2011.03-2011.06
-    BIML: Meet the Team'
+  title: OIML Systems Basic and MAA Certificates registered 2011.03–2011.06
   authors: []
   lang: en
   section: update
@@ -117,7 +115,7 @@ articles:
 - seq: 7
   pubid: OIML Bulletin 2011-03-07
   slug: jacques-bourgeois-retires-after-33-years-at-the-biml
-  title: Jacques Bourgeois retires after 33 years at the BIML
+  title: 'BIML: Meet the Team'
   authors: []
   lang: en
   section: update

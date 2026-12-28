@@ -177,15 +177,23 @@ series_continuation: true
 
 Temple of Nemesis on the Acropolis, the monument dedicated to the gods above Athens. From Greece, weights came to Rome, where they formed the basis of the Romans’ own weighing and measurement systems.
 
-was carried out by the pensores (weighers) and the aediles (Roman police officers) by order of the praefectus urbis (urban prefect). Note: libra (Latin) stands for scales/balance, pound: originally libra = stated mass.
-
-The Germanic peoples, in turn, adopted the Roman measurement system. This standardization of weights and measures was necessary through the growth of trade in the Mediterranean and the expansion of the Roman Empire.
-
 The Roman system of weights and measures, which was also holy, can be traced back to the Roman king Servius Tullius (578–534 BC). He created the Servian pound, the libra. The pound (Latin pondus, weight) is part of the Anglo-American measuring system (abbreviation lb – Latin libra – in the USA often used in the plural as lbs). Standard weights and standard measuring instruments were kept in the Capitol in a special building, the Ponderarium, in the Temple of Juno Moneta. The primary standard of the Romans, the mensura, was stored in the Temple of Jupiter and was thus also known as the Capitolina. The supervision of weights and measures Fig. 4: Weights, weighing instruments and weighing in the course of time – Permanent exhibition on display in Meys Fabrik (kleine Stadthalle) in the town of Hennef a. d. Sieg Roman pottery weight (found at Cologne/Rhine). All the other weights are national state weights from Europe dating from before the production of weights in the EU in accordance with OIML R 111-1:2004 Equal-armed beam balance for trade, weighing coins and diamonds
 
 ![](../figures/fig-p018-01.png)
 
+was carried out by the pensores (weighers) and the aediles (Roman police officers) by order of the praefectus urbis (urban prefect). Note: libra (Latin) stands for scales/balance, pound: originally libra = stated mass.
+
+The Germanic peoples, in turn, adopted the Roman measurement system. This standardization of weights and measures was necessary through the growth of trade in the Mediterranean and the expansion of the Roman Empire.
+
 The dried seed of the carob tree (Ceratonia siliqua) from the Mediterranean also provided the name of the unit of weight the carat. In the Middle Ages one carat corresponded to the weight of three grains of barley or four grains of wheat. The metric carat was introduced in 1875 following the Metre Convention. 1 metric carat = 200 mg = 0.2 g (1 carob seed = 1 carat = 200 mg).
+
+## HISTORY OF SCALES Part 6: Weights in the Modern Age
+
+ING. WOLFGANG EULER, Hennef/Sieg and HEINZ WEISSER, Balingen Standard — International System of Units Name of unit — kilogram Symbol of unit — kg Measurand described — Mass Symbol of measurand — m Dimension symbol — M In SI units — SI base unit In CGS units — 1 kg = 103 g Named after — Greek “Chilioi” = thousand and “Gramma” = letter Table 1: The SI unit “kilogram”
+
+![](../figures/fig-p019-01.png)
+
+![](../figures/fig-p019-02.png)
 
 Until 2004, the different countries of the world, especially the Member States of the European Union, had weight standards that differed with regard to their design. Each country had the sovereign right to test and verify its own weight standards, i.e. in numerous European countries, each country tested the accuracy of its own weights itself. This was an expensive practice but had the considerable advantage of ensuring better consumer protection in Europe, since due to the different standards in the various countries, exchanged goods were tested several times in different countries that used their own national weights.
 
@@ -232,12 +240,6 @@ As mentioned at the beginning of this article, the weights are, thus, not only a
 The quality and accuracy of the testing equipment “weights” are the absolute prerequisite for accurate balances!
 
 Part 7 in this series will focus on load cells and strain gauge technology: how they were invented and how they work. After that, the universe of “electronic weighing technologies” will be explored.
-
-HISTORY OF SCALES Part 6: Weights in the Modern Age ING. WOLFGANG EULER, Hennef/Sieg and HEINZ WEISSER, Balingen Standard — International System of Units Name of unit — kilogram Symbol of unit — kg Measurand described — Mass Symbol of measurand — m Dimension symbol — M In SI units — SI base unit In CGS units — 1 kg = 103 g Named after — Greek “Chilioi” = thousand and “Gramma” = letter Table 1: The SI unit “kilogram”
-
-![](../figures/fig-p019-01.png)
-
-![](../figures/fig-p019-02.png)
 
 ## References
 

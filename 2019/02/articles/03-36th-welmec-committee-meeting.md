@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2019-02-06
 issue: 2019/02
 seq: 3
 title: 36th WELMEC Committee meeting
-authors: []
+authors:
+- Czech Republic
 lang: en
 section: update
 kind: news
@@ -32,7 +33,6 @@ series_continuation: false
 
 # 36th WELMEC Committee meeting
 
-Brno, Czech Republic  
 10–12 April 2019
 
 The WELMEC Committee held its 36th meeting in Brno, Czech Republic from 10 to 12 April 2019.

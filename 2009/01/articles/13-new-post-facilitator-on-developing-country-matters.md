@@ -47,10 +47,6 @@ Since I am not necessarily already familiar with the specific issues you may hav
 
 As an example of this kind of work I refer to the OIML web site. If you look at the section “Developing Countries” you will find under “Translations” lists of OIML Publications which have been translated into Arabic and Portuguese. This will facilitate their use by countries using these languages. More generally proposals, examples and ideas of how legal metrology activities can best be carried out, and how awareness can be raised, will be communicated with the aim of stimulating activities. This approach aims to increase the involvement of the relevant legal metrology services and their representatives through personal contacts via e-mail and the OIML web site. You are invited to take part in this process.
 
-I am honored to have been assigned this role, and look forward to working with you.
-
-DEVELOPING COUNTRIES The new post “Facilitator on Developing Country Matters”
-
-EBERHARD SEILER Developing Countries will be featured in the April 2009 OIML Bulletin Eberhard Seiler
+I am honored to have been assigned this role, and look forward to working with you. Developing Countries will be featured in the April 2009 OIML Bulletin Eberhard Seiler
 
 ![](../figures/fig-p071-01.png)

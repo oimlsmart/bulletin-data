@@ -53,6 +53,10 @@ A close interdependence between science and technical developments prompted the 
 
 The perfection of measurement techniques became increasingly necessary as a consequence of the development of society, and in view of these changes standardization is also a component of the infrastructure which makes it possible for industry to conquer new segments of the market since the standards cover an important portion of market demands. At present, standards are no longer of a mandatory nature, and the introduction of the concept of voluntary application (such as by governmental bodies or by commercial companies) represents a major step in the approach to this issue in different fields of activity.
 
+Participation in the technical committees of standardization bodies allows those involved in this activity to keep up to date with news from the standardized field and with the tendencies in the respective fields.
+
+Key objectives of the Romanian Standards Association (ASRO) for 2008–2010 include:
+
 1. Promoting national consistency with the European standards;
 
 2. Ensuring a commercial approach to national, European and international standards, together with an efficient marketing strategy;
@@ -109,6 +113,8 @@ The national legislation and the regulation activity are simplified and accelera
 
 Electrical power arrives on the market as a product from a manufacturer to the carrier and from the distributor to the consumer. It must be measured, both from a qualitative and a quantitative point of view.
 
+The quality of the electrical power may be appreciated according to:
+
 the level of the voltage deviations with respect to the nominal voltage;
 
 the level of the frequency deviations with respect to the nominal frequency;
@@ -117,11 +123,11 @@ the symmetry degree of the tri-phase system of voltages and currents;
 
 the purity of the voltage and current curves, which are intended to be of a sinusoidal form.
 
+The quantity of electrical power may be determined through systems which have the following functions:
+
 measurement of the analogical (voltages, currents) and digital (state of the commutation and protection apparatus) data concerning problem zones of the electrical energy system where deforming conditions occur;
 
 digital processing of data, counting with a view to determining the energy parameters, the performance indexes concerning the quality of the electrical power; stocking, administrating and displaying the various by standardization as a tool for supporting European policies and to simplify national legislation;
-
-The quality of the electrical power may be appreciated according to:
 
 permanent monitoring of the energy parameters;
 
@@ -149,6 +155,10 @@ In this area there are a total of 31 Romanian standards in force at this time, w
 
 The most recent Romanian standards adopted in the field of electrical energy measurement and load control are European standards:
 
+EN 50470-1:2006 – Electricity metering equipment (a.c.) – Part 1 – General requirements, tests and test conditions – Metering equipment (class indexes A, B and C);
+
+EN 50470-2:2006 – Electricity metering equipment
+
 EN 50470-3:2006 – Electricity metering equipment (a.c.) – Part 3 – Particular requirements – Static meters for active energy (class indexes A, B and C), which completes specialized publications on electricity.
 
 These European Standards were prepared under a mandate given to CENELEC by the European Commission and the European Free Trade Association and the scope of the standard covers:
@@ -163,17 +173,15 @@ Certificates of conformity to the MID Directive are valid throughout Europe, mak
 
 ## 3 Objectives of the technical committees of
 
-standardization in the electricity field ASRO as a national standardization body has reorganized its activity by alignment to the European and international standardization bodies CEN, CENELEC, ETSI, IEC and ISO.
+## standardization in the electricity field
+
+ASRO as a national standardization body has reorganized its activity by alignment to the European and international standardization bodies CEN, CENELEC, ETSI, IEC and ISO.
 
 Both nationally and at European level, standardization activity is carried out within technical committees since from the outset it was felt that the national interest would be in accordance with European and internaperiods of consumption and events that create deviations in quality of the electrical power used;
 
 Figure 1 Development of a European standard and the role of the National standards body Federations NGOs Industry National Standards Bodies European and International Bodies European Commission and EFTA Secretariat Developing a European standard and the role of the National standards body Proposal for new theme Technical committee (Committee members and observers) review proposals ACCEPTED Working Group (Appointed experts) Draft standard (prEN) Affiliates Councillors (EC & EFTA) Members (NSB & Asociates) Public wide Public inquiry The National Technical Committee Voting weight (National Standards bodies) ACCEPTED STANDARD (EN) National Standards Bodies Adoption, publication and distribution to national level Users 3 years
 
 ![](../figures/fig-p012-01.png)
-
-Participation in the technical committees of standardization bodies allows those involved in this activity to keep up to date with news from the standardized field and with the tendencies in the respective fields.
-
-Key objectives of the Romanian Standards Association (ASRO) for 2008–2010 include:
 
 ## 4 Conclusions
 
@@ -185,13 +193,7 @@ By ensuring correct, permanent and timely information, producers of goods and se
 
 Becoming members of ASRO CT 164, interested parties may also become involved in the standardization activity of IEC/CENELEC TC 13.
 
-EN 50470-2:2006 – Electricity metering equipment
-
-EN 50470-1:2006 – Electricity metering equipment (a.c.) – Part 1 – General requirements, tests and test conditions – Metering equipment (class indexes A, B and C);
-
 (a.c.) – Part 2 – Particular requirements – Electromechanical meters for active energy (class indexes A and B);
-
-The quantity of electrical power may be determined through systems which have the following functions:
 
 ## Bibliography
 

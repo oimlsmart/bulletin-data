@@ -49,8 +49,9 @@ articles:
   pubid: OIML Bulletin 2015-01-03
   slug: analysis-of-weigh-in-motion-tank-vehicles-transporting
   title: Analysis of weigh-in-motion tank vehicles transporting liquid cargo on highways
-    - Luciano Bruno Faruolo and Fernando Augusto de Noronha Castro Pinto
-  authors: []
+  authors:
+  - Luciano Bruno Faruolo
+  - Fernando Augusto de Noronha Castro Pinto
   lang: en
   section: technique
   kind: article
@@ -197,7 +198,8 @@ articles:
   pubid: OIML Bulletin 2015-01-12
   slug: new-memorandum-of-understanding-mou-with-ilac-iaf
   title: New Memorandum of Understanding (MoU) with ILAC/IAF
-  authors: []
+  authors:
+  - Willem Kool
   lang: en
   section: update
   kind: news
@@ -213,7 +215,9 @@ articles:
   pubid: OIML Bulletin 2015-01-13
   slug: afrimets-legal-metrology-school
   title: AFRIMETS Legal Metrology School
-  authors: []
+  authors:
+  - Sonila Likskendaj
+  - Ian Dunmill
   lang: en
   section: update
   kind: news

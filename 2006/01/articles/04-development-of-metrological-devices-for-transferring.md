@@ -95,35 +95,6 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
-Table 1
-
-| Part | Secondary part | Reference of the secondary part | Description of the secondary part | Localization |
-| --- | --- | --- | --- | --- |
-| DTMQ/LR | Terminal in depot | TD | Electronic device composed of a smart card reader and connected to the measuring system | On the loading site in the refinery |
-| Coupling device on loading pipe | C | Standard loading pipe equipped with sensors for the data of connection/disconnection to the truck during the loading operation | At the extremity of the loading arm on the loading site in the refinery |  |
-| DTMQ/TR | Terminal onto the truck | TC | Electronic device composed of a smart card reader installed on the truck. The card is associated with the TC | On board the truck |
-| Loading pipe on the truck | A | Standard loading pipe conforms to the norm NF EN 13083 equipped with: | Onto each outlet of each compartment of the truck |  |
-|  |  | • Sensors for the data of connection/disconnection of the loading pipe to the truck during the loading operation, |  |  |
-|  |  | • (DSA) a means of prevent-the unauthorized, accidental or fraudulent liquid withdrawal from the pipe on the truck (A) |  |  |
-| Means of securing liquid withdrawal from the outlets of the truck | DSA | Means of securing the unauthorized, accidental or fraudulent liquid withdrawal from the pipe on the truck (A) | Equip each fixture on the truck (A) |  |
-| Means of securing the inspection lids or upper ports of the truck | DSOS | Equip each inspection lid or upper port of the truck to avoid fraud from the top | On the top of each compartment |  |
-| Automatic foot valve | OIS | To order the closing or opening of each compartment during the unloading operation for DTMQ | At the bottom of each compartment |  |
-| DTMQ/TR or DTMQ/RE | Sensor for detecting emptiness for DTMQ/TR or DTMQ/RE | DTV | Ensure detection of the emptiness of the compartment | Close to the automatic foot valve |
-| DTMQ/RE | Terminal for return | TRE | Electronic device composed of a smart card reader and connected to the measuring system | At the refinery |
-|  | Measuring system(s) in association with a pump | MS | Measuring system(s) for liquids other than water | At the refinery |
-
-![](../figures/fig-p028-01.png)
-
-Figure 1
-
-Table 2
-
-In the case of secondary parts of DTMQ/TR which are already type approved (A,TC, DSOS, etc.), these procedures for initial verification can be partly reduced depending on what has been described for the initial verification procedure of the secondary part. Compatibility between the secondary parts has to be checked.
-
-In the case of the secondary parts of the DTMQ/LR which are already type approved (TD, C), these procedures for initial verification can be partly reduced depending on what has been described for the initial verification procedure of the secondary part. Compatibility between the secondary parts has to be checked.
-
-WELMEC ... European Cooperation in Legal Metrology
-
 Laboratoire National de Métrologie
 
 et d'Essais (LNE), France
@@ -138,23 +109,21 @@ In refineries during loading operations from the measuring systems to the transp
 
 In service stations during unloading operations from the truck to the service station tanks, additional equipment was needed to transfer petroleum vapors from the top of the tank back to the truck's tank.
 
+- Equipment on the transportation vehicle itself needed to be adapted:
+
 - The opening of the inspection lids on each compartment of the truck was prohibited;
 
 - Required presence of a vapor collector.
 
 In the service station before the unloading operation takes place, the transaction used to be based on the manual measurement of the level of petroleum contained in each compartment of the truck by a manual operation using an instrument called a manual gauging system. This manual operation required each inspection lid of the truck to be opened in order to measure the quantity of petroleum delivered which caused the evaporation of petrol, but this procedure is now prohibited by the Directive. As a result of applying this requirement of the Directive, manual gauging systems may no longer be used and therefore other solutions had to be found either without opening each inspection lid (such as an endoscope, magnetic gauge or other measuring system on each truck), or securing the transportation of the quantity previously measured in the refinery on its journey from the refinery to the service station without again having to measure the quantities in the service station, combined with securing the various pieces of electronic equipment on the truck.
 
-- Equipment on the transportation vehicle itself needed to be adapted:
-
-A: Loading pipe on the truck
-
 And thus was born the concept of "DTMQ". This paper aims to present specifically how DTMQ was developed in France.
 
 In 1996, a working group managed by the French Legal Metrology Authority (Sous-direction de la Métrologie, recently renamed Bureau de la Métrologie) in association with all those involved in the French petroleum industry such as petroleum producers, petroleum equipment producers and truck producers for the transportation of petrol, together established a document defining the possible solution, as below.
 
-Transferring the quantities of petroleum (volume) measured from the measuring system(s) in the refinery to one or any compartments of the truck;
+## Loading procedure:
 
-In the refinery or the depot, the bottom loading of the measured quantity of petroleum from the measuring system into the compartments of the truck;
+Transferring the quantities of petroleum (volume) measured from the measuring system(s) in the refinery to one or any compartments of the truck;
 
 Using a communication interface to transfer the metrological data of the quantities measured from the measuring system to a memory device installed on the truck.
 
@@ -164,19 +133,17 @@ Securing the transportation of the quantities using a mechanical and/or electron
 
 Unloading procedure:
 
-## Loading procedure:
-
 Transferring the quantity measured from the truck to the service station in a secured way.
 
 In 1998, M100 (a French Committee for Standardization of the Bureau de Normalisation du Pétrole, BNPé), in association with AFNOR (Association Française de
 
 Normalisation), the Sous-Direction de la Métrologie and all those involved in the French petroleum industry decided to write a standard defining the means to ensure adequate and accurate communication of this measurement information from the measuring system in the refinery to the truck, and from the truck to the service station.
 
+Hard-wired solutions were discussed, but in the end solutions using a smart card to transfer metrological data were recommended in 2000. This norm FD M 87-110 "Petroleum industry - Road tankers for liquid petroleum products" called "Guide d'interopérabilité du dispositif des quantités mesurées (DTQM) par cartes a puces" was published by AFNOR in August 2003; a new version was published in March 2005. In the very near future, the European Committee for Standardization (CEN) should publish a standard developed on the basis of this French document.
+
+Guide d'interopérabilité du dispositif des quantités mesurées (DTQM) par cartes à puces, AFNOR, March 2005 (www.afnor.fr).
+
 In 2002, WELMEC published the "Guide to Metrological Devices For Transferring Measured Quantities (DTMQ) associated to bottom loading measuring systems" using all the work done since 1996 defining the essential requirements and the use of the smart card as a technical means of communication. This Guide also presents requirements for unattended delivery and for securing returns from the service station to the refinery in the event of refused or incomplete deliveries.
-
-iii) Part 3, located in the depot, called "part for the return: DTMQ/RE" (RE for Return) and used only to transfer the quantity returned from the service station to the depot in the event of refused or incomplete deliveries; and
-
-iv) Part 4, located in the service station, called "part in the service station: DTMQ/SS" (SS for Service Station) used for unattended deliveries.
 
 Photo 1
 
@@ -185,6 +152,8 @@ In October 2003, the French legal metrology authorities translated the requireme
 ## 2 What exactly is DTMQ?
 
 The main objective of DTMQ is not to measure, but rather to ensure the secure transfer of the metrological data and the quantity of liquid. DTMQ is to be used in conjunction with a measuring system located in the depot (loading location). The functions of DTMQ are the following:
+
+In the refinery or the depot, the bottom loading of the measured quantity of petroleum from the measuring system into the compartments of the truck;
 
 The secure transfer of liquid by mechanical or electronic sealing devices from the depot to the unloading location (in principle the service station);
 
@@ -202,6 +171,10 @@ i) Part 1, located in the depot, called "part in the depot: DTMQ/LR" (LR for Loa
 
 ii) Part 2, located on the truck, called "part on the truck: DTMQ/TR" (TR for Truck);
 
+iii) Part 3, located in the depot, called "part for the return: DTMQ/RE" (RE for Return) and used only to transfer the quantity returned from the service station to the depot in the event of refused or incomplete deliveries; and
+
+iv) Part 4, located in the service station, called "part in the service station: DTMQ/SS" (SS for Service Station) used for unattended deliveries.
+
 For more details please refer to the Annex (at the end of this paper) which gives the detailed functions of each part of DTMQ. A DTMQ can be composed of:
 
 One DTMQ/LR (see photo 1);
@@ -214,11 +187,17 @@ If necessary, one DTMQ/SS.
 
 These main parts were also divided into "secondary parts" (See Table 1 on page 26).
 
+Table 1
+
 The French legal metrology authority and the other parties decided that each main part (composed of all the secondary parts described above) or secondary parts as described above could be French type approved.
 
 A flowchart is given in Figure 1 (page 27).
 
+Figure 1
+
 ## 3 Legal requirements in France and in Europe
+
+Table 2
 
 Table 2 shows the official documents to be applied in France and in Europe concerning the various legal requirements in force.
 
@@ -241,7 +220,22 @@ Photo 3
 
 The first French type approval certificates for main parts DTMQ/TR, DTMQ/RE and DTMQ/LR or secondary parts were delivered at the end of 2003. Readers interested may consult these certificates on the internet: www.lne.fr.
 
-www.lne.fr
+| Part | Secondary part | Reference of the secondary part | Description of the secondary part | Localization |
+| --- | --- | --- | --- | --- |
+| DTMQ/LR | Terminal in depot | TD | Electronic device composed of a smart card reader and connected to the measuring system | On the loading site in the refinery |
+| Coupling device on loading pipe | C | Standard loading pipe equipped with sensors for the data of connection/disconnection to the truck during the loading operation | At the extremity of the loading arm on the loading site in the refinery |  |
+| DTMQ/TR | Terminal onto the truck | TC | Electronic device composed of a smart card reader installed on the truck. The card is associated with the TC | On board the truck |
+| Loading pipe on the truck | A | Standard loading pipe conforms to the norm NF EN 13083 equipped with: | Onto each outlet of each compartment of the truck |  |
+|  |  | • Sensors for the data of connection/disconnection of the loading pipe to the truck during the loading operation, |  |  |
+|  |  | • (DSA) a means of prevent-the unauthorized, accidental or fraudulent liquid withdrawal from the pipe on the truck (A) |  |  |
+| Means of securing liquid withdrawal from the outlets of the truck | DSA | Means of securing the unauthorized, accidental or fraudulent liquid withdrawal from the pipe on the truck (A) | Equip each fixture on the truck (A) |  |
+| Means of securing the inspection lids or upper ports of the truck | DSOS | Equip each inspection lid or upper port of the truck to avoid fraud from the top | On the top of each compartment |  |
+| Automatic foot valve | OIS | To order the closing or opening of each compartment during the unloading operation for DTMQ | At the bottom of each compartment |  |
+| DTMQ/TR or DTMQ/RE | Sensor for detecting emptiness for DTMQ/TR or DTMQ/RE | DTV | Ensure detection of the emptiness of the compartment | Close to the automatic foot valve |
+| DTMQ/RE | Terminal for return | TRE | Electronic device composed of a smart card reader and connected to the measuring system | At the refinery |
+|  | Measuring system(s) in association with a pump | MS | Measuring system(s) for liquids other than water | At the refinery |
+
+![](../figures/fig-p028-01.png)
 
 | Secondary part | Reference of the secondary part | Tests on influence factors-Annex A | Tests on disturbances-Annex A | Endurance tests |
 | --- | --- | --- | --- | --- |
@@ -255,19 +249,21 @@ www.lne.fr
 | Sensor for detecting emptiness for DTMQ/TR or DTMQ/RE | DTV | × | × |  |
 | Terminal for return | TRE | × | × |  |
 
+TS: Service station terminal Prn: Printer, if necessary
+
+TRE: Terminal for return MS: Measuring system
+
 ## C: Coupling device on loading pipe
 
 TC: Terminal onto the truck
 
 DSOS: Device for securing the upper inspection lids
 
-TRE: Terminal for return MS: Measuring system
-
-TS: Service station terminal Prn: Printer, if necessary
-
 TD: Terminal in depot
 
 DTV: Device for detecting the emptiness
+
+A: Loading pipe on the truck
 
 DSA: Device for securing the truck adaptors
 
@@ -290,8 +286,6 @@ If necessary, endurance tests were applied only for secondary parts, especially 
 Details of these tests and other criteria can be found in Table 3.
 
 One practical particularity was encountered for DTMQ/LR: the question of the transmission of metrological data between the measuring systems in the depot and the DTMQ/LR. For industrial reasons, DTMQ/LR aims to be connected to an existing measuring system in the depot whose calculator outlet (in the case of electronic measuring systems) or mechanical indicating device outlet (in the case of mechanical measuring systems) is usually not type approved. Under these conditions, how can one ensure accurate transmission of metrological data between the measuring system and the DTMQ/LR?
-
-## For DTMQ/LR:
 
 Case of a mechanical measuring system: a pulser has to be installed into the mechanical system of the mechanical indicating device to acquire electronic data to be exploited by the TD of the DTMQ/LR. This pulser should be tested for influence factors and disturbances in association with the TD and fixed in the type approval certificate of the DTMQ/LR.
 
@@ -320,13 +314,21 @@ The procedure for initial verification was described in the type approval certif
 
 For DTMQ/TR, the initial verification procedure was defined as follows:
 
+The procedure is realized on the main DTMQ/TR installed on the truck (See Table 4).
+
+In the case of secondary parts of DTMQ/TR which are already type approved (A,TC, DSOS, etc.), these procedures for initial verification can be partly reduced depending on what has been described for the initial verification procedure of the secondary part. Compatibility between the secondary parts has to be checked.
+
+## For DTMQ/LR:
+
 The initial verification procedure for DTMQ/LR uses a DTMQ/TR which has already been approved, or an
 
 equivalent and appropriate means of testing which has been validated by the type approval body.
 
 The initial verification procedure for DTMQ/LR consists in:
 
-The procedure is realized on the main DTMQ/TR installed on the truck (See Table 4).
+Examination of conformity, especially conformity with the respective types and the software version;
+
+Examination of conformity, especially conformity with the respective types and the software version;
 
 - Examination of the installation and configuration;
 
@@ -334,13 +336,11 @@ The procedure is realized on the main DTMQ/TR installed on the truck (See Table 
 
 - Loading test checking the correct transfer of the liquid and data and general correct functioning of the DTMQ/LR.
 
+In the case of the secondary parts of the DTMQ/LR which are already type approved (TD, C), these procedures for initial verification can be partly reduced depending on what has been described for the initial verification procedure of the secondary part. Compatibility between the secondary parts has to be checked.
+
 ## For DTMQ/SS and DTMQ/RE:
 
 The initial verification procedure consists in:
-
-Examination of conformity, especially conformity with the respective types and the software version;
-
-Examination of conformity, especially conformity with the respective types and the software version;
 
 - All functional tests to check the correct functioning of the part;
 
@@ -374,6 +374,8 @@ LNE ... Laboratoire National de Métrologie et d'Essais
 
 VOC Volatile Organic Compounds
 
+WELMEC ... European Cooperation in Legal Metrology
+
 ## Bibliography
 
 Circulaire n° 03.00.510.001.1 relative au contrôle métrologique des dispositifs de transfert des quantités mesurées (DTQM), associés à des ensembles de mesurage de chargement en source (www.industrie.gouv.fr/metro).
@@ -382,10 +384,6 @@ European Directive No. 94/63 dated 20 December 1994.
 
 Guide to Metrological Devices For Transferring Measured Quantities (DTMQ) associated to bottom loading measuring systems, WELMEC 10.2, September 2001 (www.welmec.org).
 
-Hard-wired solutions were discussed, but in the end solutions using a smart card to transfer metrological data were recommended in 2000. This norm FD M 87-110 "Petroleum industry - Road tankers for liquid petroleum products" called "Guide d'interopérabilité du dispositif des quantités mesurées (DTQM) par cartes a puces" was published by AFNOR in August 2003; a new version was published in March 2005. In the very near future, the European Committee for Standardization (CEN) should publish a standard developed on the basis of this French document.
-
-Guide d'interopérabilité du dispositif des quantités mesurées (DTQM) par cartes à puces, AFNOR, March 2005 (www.afnor.fr).
-
 ## Acknowledgement
 
 The Author of this paper wishes to express his special thanks to the companies concerned for permission to publish their photos.
@@ -393,8 +391,6 @@ The Author of this paper wishes to express his special thanks to the companies c
 Contact information
 
 ![](../figures/fig-p031-01.png)
-
-## Bruno Debord
 
 Manager, "Petroleum and Gas" Certification of Measuring Instruments Division Direction for Development and Certification Laboratoire National de Métrologie et d'Essais
 
@@ -406,11 +402,15 @@ Fax +33 (0)1 40 43 37 37
 
 bruno.debord@lne.fr
 
+www.lne.fr
+
 # Annex Details of the functioning of each part of a DTMQ
 
 ## Part DTMQ/LR
 
 DTMQ/LR can include or not the measuring instrument. DTMQ/LR consists in:
+
+- Transferring the liquid from the measuring instrument to the DTMQ/TR in a secured way;
 
 - Reading data from the DTMQ/TR;
 
@@ -424,17 +424,11 @@ DTMQ/LR can include or not the measuring instrument. DTMQ/LR consists in:
 
 This part includes all the secondary parts and consists in:
 
-- This part include a measuring system and consists in:
-
 - Reading and securing data from the DTMQ/LR;
 
 - Affecting data from the DTMQ/LR to the respective compartments of the DTMQ/TR;
 
 - Memorizing and indicating or printing the measurement data;
-
-- Memorizing and indicating or printing the measurement data in the service station; and
-
-- Transferring the liquid from the measuring instrument to the DTMQ/TR in a secured way;
 
 - Transferring the liquid during loading or unloading in a secured way;
 
@@ -450,8 +444,12 @@ This part includes all the secondary parts and consists in:
 
 This part consists in:
 
+- Memorizing and indicating or printing the measurement data in the service station; and
+
 - Checking the secured unloading operation.
 
 ## Part DTMQ/RE
+
+- This part include a measuring system and consists in:
 
 - Transferring the liquid returned to the depot and contained in one of the compartments to another or several other compartment(s) of the same truck in a secured way.

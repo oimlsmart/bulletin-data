@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2005-04-14
 issue: 2005/04
 seq: 14
-title: Pattern compliance - or conformity to type
-authors: []
+title: Pattern compliance
+authors:
+- or conformity to type
 lang: en
 section: update
 kind: news
@@ -33,4 +34,4 @@ As part of the incentive for manufacturers to cooperate it was agreed that there
 
 With the major failures, manufacturers voluntarily withdrew their product from the market until the causes of the failures had been determined and rectified.
 
-This program has demonstrated that there is a need for pattern compliance testing after approvals have been granted and this will become more important as the OIML MAA has the effect of significantly reducing the amount of independent testing that instrument prototypes may be subjected to as part of the type approval process. K TYPE APPROVAL Pattern compliance – or conformity to type ADRIAN CASTER Manager, Pattern Approval Laboratory National Measurement Institute (Australia)
+This program has demonstrated that there is a need for pattern compliance testing after approvals have been granted and this will become more important as the OIML MAA has the effect of significantly reducing the amount of independent testing that instrument prototypes may be subjected to as part of the type approval process. K

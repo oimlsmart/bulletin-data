@@ -54,5 +54,3 @@ On the basis of the preliminary discussions during the meeting, a first Working 
 The next meeting could be planned in October 2010 to review the comments received on the first Working Draft.
 
 Comments from the OIML on the ISO/IEC drafts In the same way as for the ISO/IEC CD 17065, once it is available the draft will be posted on the relevant OIML TC/SC workgroups to allow OIML TC/SC Members to provide the BIML with comments which will serve as inputs to the comments sent to ISO/CASCO as OIML comments.
-
-LIAISON NEWS ISO/CASCO WG 32 First meeting 1–3 February 2010 Geneva (Switzerland) RÉGINE GAUCHER, BIML

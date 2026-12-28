@@ -48,8 +48,4 @@ J Reference methods will not be covered by the Recommendation.
 
 J A new version of the Recommendation will be drafted by a Working Group comprising experts from China, France, Germany, Poland and the USA.
 
-J The USA (NIST) will prepare a new version of the first draft revision of R 59.
-
-OIML MEETING OIML TC 17/SC 1 “Humidity”
-
-Berlin, 22 June 2001 BIML
+J The USA (NIST) will prepare a new version of the first draft revision of R 59. BIML

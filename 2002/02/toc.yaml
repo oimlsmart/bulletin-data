@@ -78,8 +78,9 @@ articles:
   pubid: OIML Bulletin 2002-02-04
   slug: cuba-regulations-for-the-metrological-control-of-measuring
   title: CUBA Regulations for the metrological control of measuring instruments in
-    the Republic of Cuba - DR. YSABEL REYES PONCE
-  authors: []
+    the Republic of Cuba
+  authors:
+  - Ysabel Reyes Ponce
   lang: en
   section: null
   kind: article

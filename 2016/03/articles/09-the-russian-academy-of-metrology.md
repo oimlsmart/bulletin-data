@@ -65,15 +65,11 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: false
 ---
 
-e v o l u ti o n s support and the level of integration into the international system of metrology. Russia currently holds second place across the world in terms of the volume of calibration and measurement capability.
-
 The Russian Academy of Metrology is Russia’s, and perhaps the world’s largest association of leading scientists and experts in the field of ensuring the uniformity of measurements, dedicated to advancing science and technology, modernizing the economy and improving the quality of goods and services.
 
 The Academy was established in May 1992 at the initiative of the leading Russian metrologists at the time. Currently, the Academy is constituted by eight regional offices and eight Coordinating Scientific Councils, incorporating about 1,000 specialists from 75 regions of Russia and some foreign countries.
 
 At the recent plenary meeting of the All-Russian Convention of Metrologists and the Instrument-Making Industry Professionals (see page 30) I was able to provide a detailed description of the activities of the Academy.
-
-Activities of the Academy include researching the impact of metrology on the development of Russia’s economy, assessing the measuring needs of industry and optimizing the reference standards collection of Russia. Considerable attention is paid to improving the system of professional training in the field of ensuring measurement uniformity.
 
 The main tasks of the Academy are focused on:
 
@@ -83,9 +79,11 @@ At the same time the Russian Academy of Metrology actively contributes to:
 
 improving the professional skills of experts in the field of measuring technologies and metrology, enhancing the qualification and measurement culture of measuring instrument users, promoting the theoretical, practical and social importance of measuring technologies and metrology, and protecting the intellectual property of the Academy members.
 
+Activities of the Academy include researching the impact of metrology on the development of Russia’s economy, assessing the measuring needs of industry and optimizing the reference standards collection of Russia. Considerable attention is paid to improving the system of professional training in the field of ensuring measurement uniformity.
+
 At the same time, the Academy actively contributes to organizing events on the popularization of metrology such as scientific and practical conferences, seminars and symposia.
 
-Among the largest projects implemented by the Academy in recent years is the publication of the Metrological Encyclopedia, the elaboration of the RUSSIAN FEDERATION The Russian Academy of Metrology PROF. DR. VLADIMIR OKREPILOV President of the Russian Academy of Metrology, General Director of the State Centre “Test - St. Petersburg”, Full Member of the Russian Academy of Sciences Structure of the Russian Academy of Metrology
+Among the largest projects implemented by the Academy in recent years is the publication of the Metrological Encyclopedia, the elaboration of the “Test - St. Petersburg”, Full Member of the Russian Academy of Sciences Structure of the Russian Academy of Metrology
 
 ![](../figures/fig-p025-01.png)
 
@@ -93,13 +91,15 @@ Federal Target Program “Reference Standards of Russia” and the fundamental l
 
 The Academy has actively participated in organizing various scientific and practical all-Russia and international conferences such as the “Metrological Provision of the National Economy of Russia”, “International and National Aspects of Environmental Monitoring” and “Metrological Provision of the Economy in Current Conditions”. The latter was held in September 2015, and was dedicated to the 90th anniversary of the Federal Agency on Technical Regulating and Metrology (Rosstandart) and the 115th anniversary of the State Centre “Test-St.Petersburg”. Conference participants were welcomed by the Governor of St. Petersburg Mr. Georgiy Poltavchenko. Among the participants and speakers were the Head of Rosstandart Mr. Alexey Abramov, the Head of the Federal Accreditation Service of Russia (RusAccreditation) Mr. Savva Shipov, leading experts of the Russian metrology institutes, members of the Russian Academy of Metrology, representatives of the state legislative and executive authorities, public associations of entrepreneurs and consumers, industry professionals and students of the higher education institutions.
 
-The Academy has also played an important role in organizing various events dedicated to the 180th anniversary of D.I. Mendeleyev, including the meeting of the Scientific and Technical Council of the State Centre “Test-St. Petersburg”, the meeting of the Board of Directors of the State Centre for standardization and Metrology of the North-West Federal District of Russia, meetings of the Presidium of the Russian Academy of Metrology and the International Scientific and Practical Conference “D.I. Mendeleyev - the founder of the State Metrological Service of Russia”.
-
 Among the main speakers of the Conference were Mr. Peter Mason, President of the International Committee of Legal Metrology (CIML), and Dr. Barry Inglis, President of the International Committee for Weights and Measures (CIPM). Both were awarded the highest recognition of the Russian Academy of Metrology – D.I. Mendeleev Grand Gold Medal.
 
 During his visit to the Conference in St. Petersburg Mr. Peter Mason also visited the Academy to meet with me and the Vice-Presidents of the Academy Dr. Lev Issaev and Dr. Nikolai Khanov. We discussed the activities of the Academy and the national metrological institutions of Russia and the UK, as well as the overall global situation in the field.
 
-Metrological Encyclopedia The Metrological Encyclopedia is a unique edition that covers the history and the current state of domestic metrology.
+The Academy has also played an important role in organizing various events dedicated to the 180th anniversary of D.I. Mendeleyev, including the meeting of the Scientific and Technical Council of the State Centre “Test-St. Petersburg”, the meeting of the Board of Directors of the State Centre for standardization and Metrology of the North-West Federal District of Russia, meetings of the Presidium of the Russian Academy of Metrology and the International Scientific and Practical Conference “D.I. Mendeleyev - the founder of the State Metrological Service of Russia”.
+
+## Metrological Encyclopedia
+
+The Metrological Encyclopedia is a unique edition that covers the history and the current state of domestic metrology.
 
 The first volume contains thematic articles on the history and the present state of metrology, focusing on the theoretical, fundamental and applied issues of science, as well as legal, technical and organizational bases of metrological activities.
 
@@ -122,6 +122,8 @@ This analysis of documents allowed the current situation in the field of measure
 ![](../figures/fig-p027-01.png)
 
 ![](../figures/fig-p027-02.png)
+
+e v o l u ti o n s support and the level of integration into the international system of metrology. Russia currently holds second place across the world in terms of the volume of calibration and measurement capability.
 
 It should be emphasized that the existence of a direct correlation between the state of affairs in the sphere of metrology and basic economic development indicators of a country has been proved.
 

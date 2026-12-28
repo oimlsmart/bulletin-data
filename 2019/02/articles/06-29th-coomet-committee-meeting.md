@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2019-02-09
 issue: 2019/02
 seq: 6
 title: 29th COOMET Committee meeting
-authors: []
+authors:
+- Czech Republic
 lang: en
 section: update
 kind: news

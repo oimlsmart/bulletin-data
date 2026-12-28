@@ -56,8 +56,10 @@ articles:
   pubid: OIML Bulletin 2002-03-03
   slug: definitions-in-prepackaging-consistent-definitions-in
   title: DEFINITIONS IN PREPACKAGING Consistent definitions in prepackaging and their
-    relationship - DR. W. FRANKVOORT and J.M. ROMMERTS
-  authors: []
+    relationship
+  authors:
+  - W. Frankvoort
+  - J.M. Rommerts
   lang: en
   section: null
   kind: article
@@ -152,7 +154,8 @@ articles:
   slug: joint-meeting-cooperation-with-the-metre-convention-ilac-and
   title: JOINT MEETING Cooperation with the Metre Convention, ILAC and other International
     Organizations
-  authors: []
+  authors:
+  - Biml Report
   lang: en
   section: null
   kind: article

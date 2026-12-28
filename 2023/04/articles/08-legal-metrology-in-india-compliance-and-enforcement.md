@@ -130,7 +130,13 @@ e v o l u ti o n s
 
 ![](../figures/fig-p041-03.png)
 
+COMPLIANCE Legal metrology in India:
+
+Compliance and enforcement DR MUKESH KUMAR Deputy Controller Legal Metrology, Department of Legal Metrology Government of Uttar Pradesh, India
+
 Legal metrology may have originated from the very first civilizations, but the oldest references are from Egypt relating to building requirements and the periodic calibration of the cubit – but of course legal metrology now has a much wider scope, especially over recent decades. The main objective of a modern legal metrology regime is to protect citizens from the negative consequences of incorrect measurements. All over the world, governments lay down requirements in legislation for measuring instruments, measurement and testing methods, and prepackaged products insofar as they are necessary to achieve these objectives.
+
+Legal metrology is the technical regulation side of metrology. Whereas scientific and industrial metrology provides society with accurate and trustworthy measurements over a broad spectrum, legal metrology is specifically concerned with the accuracy of measurements where these have an influence on the transparency of economic transactions, health and safety, and law enforcement. Thus, preventive as well as repressive measures are applied. Preventive measures include type/pattern/model approval of measuring equipment before it may be manufactured and used. It includes the calibration and verification of such instruments before they are put into operation, as well as their recalibration and reverification after a specified period whereas repressive measures include market surveillance to reveal any illegal usage of measuring instruments or non-compliance with prepackaged product requirements. Those who use measuring instruments covered by legal metrology regulations are not metrological experts, and hence the authorities must take responsibility for the credibility of such measurements. Therefore, measuring instruments that fall under the scope of legal metrology should, under working conditions and throughout the whole period of use, guarantee that measurement results are correct and within specified permissible errors. Such measuring instruments are type-approved to ensure their fitness for purpose.
 
 It should be quite obvious that legal metrology measures can become major barriers to trade. For example, differences in the requirements for prepackaged products will hinder cross-border trade in prepackaged goods. Countries are therefore urged to harmonise their legal metrology measures with international standards and the global measurement system for global acceptance.
 
@@ -145,8 +151,6 @@ The scope of metrology is very broad and can be termed “Cradle to Grave” sin
 The application of metrology underpins quality in manufactured goods and processes through accurate and reliable measurement. Metrology plays a key role in the adoption of scientific and technological innovations, the design and efficient manufacture of products that comply with the needs of the marketplace, and the detection and avoidance of non-conformities.
 
 It provides fundamental support for health and safety testing, environmental monitoring, and food processing. It also provides the basis for fair trading in a domestic economy and international trading in the global market place. Legal metrology has a particular role to play when there is a societal need to protect both the buyer and seller in a commercial exchange of a commodity or a service provided, or where measurements are used to apply a sanction, and virtually all countries provide such protections through their legal systems.
-
-COMPLIANCE Legal metrology in India:
 
 Law and legal requirements interact with metrology in two different ways and this is reflected in the definition of legal metrology included in the International Vocabulary of Terms in Legal Metrology (VIML) [2] which describes legal metrology as the practice and the process of applying regulatory structure and enforcement to metrology. “Legal metrology” is taken to comprise all the activities for which legal requirements are prescribed on measurement. It thus includes prescribed units of measurement, requirements on the use of measuring instruments or systems and methods of measurement, and activities performed by or on behalf of governmental authorities, in order to ensure an appropriate level of confidence in measurement results in the national regulatory environment.
 
@@ -188,6 +192,8 @@ Specifications for weighing and measuring instruments are prescribed in the Lega
 
 ‘Pre-packaged commodity’ is defined under the Act as ‘a commodity which without the purchaser being present is placed in a package of whatever nature, whether sealed or not, so that the product contained therein has a pre-determined quantity’.
 
+As per the Legal Metrology (Packaged Commodities) Rules, 2011 certain mandatory declarations have to be made on every package to enforce and implement OIML R 79 and R 87.
+
 Besides the above, the Government has made it mandatory to pack 19 commodities in the prescribed sizes in the interest of the consumer.
 
 3. Legal Metrology (Approval of Models) Rules, 2011:
@@ -216,13 +222,9 @@ The Indian Institute of Legal Metrology, Ranchi is the training institute which 
 
 The Government Approved Test Centre (GATC) Rules are framed for the approval of GATCs established by private individuals for the verification of certain weights and measures, in addition to verification carried out by the State Government Officers.
 
-Legal metrology is the technical regulation side of metrology. Whereas scientific and industrial metrology provides society with accurate and trustworthy measurements over a broad spectrum, legal metrology is specifically concerned with the accuracy of measurements where these have an influence on the transparency of economic transactions, health and safety, and law enforcement. Thus, preventive as well as repressive measures are applied. Preventive measures include type/pattern/model approval of measuring equipment before it may be manufactured and used. It includes the calibration and verification of such instruments before they are put into operation, as well as their recalibration and reverification after a specified period whereas repressive measures include market surveillance to reveal any illegal usage of measuring instruments or non-compliance with prepackaged product requirements. Those who use measuring instruments covered by legal metrology regulations are not metrological experts, and hence the authorities must take responsibility for the credibility of such measurements. Therefore, measuring instruments that fall under the scope of legal metrology should, under working conditions and throughout the whole period of use, guarantee that measurement results are correct and within specified permissible errors. Such measuring instruments are type-approved to ensure their fitness for purpose.
-
 The work performed by the legal metrology authorities is therefore vital for the public interest. The Directorate of Legal Metrology is a statutory authority with powers and responsibilities prescribed under the Legal Metrology Act, 2009 relating to inter-state trade and commerce of weights and measures including prepackaged commodities. It is also responsible for establishing standards of legal metrology and maintaining traceability of standards relating to legal metrology. Its primary responsibilities are regulation, enforcement and research, regulation and enforcement functions to undertake technical field inspections, searches, seizures, registration of offices and launching prosecutions.
 
 The enforcement of legal metrology laws is carried out by the 28 State Governments and eight Union Territories through Controllers of Legal Metrology and other Legal Metrology Officers as per the provisions of the Legal Metrology Act.
-
-As per the Legal Metrology (Packaged Commodities) Rules, 2011 certain mandatory declarations have to be made on every package to enforce and implement OIML R 79 and R 87.
 
 Non-compliance can take many forms:
 
@@ -249,8 +251,6 @@ and other retail business outlets etc., using weights and measures.
 In the period 2022–23, 640 253 traders were inspected. If any violations of the Act & Rules are found, actions were taken against the offender as par the Legal Metrology Act. This action concerns not only traditional business market transactions but also involves ensuring strict compliance with the Legal Metrology Act on e-commerce market platforms as well direct selling business models.
 
 In its mission to enforce strict compliance with Uttar Pradesh’s legal metrology enforcement rule, 2011, the Department carried out verifications of 3 461 537 and 3 281 118 measuring instrument inspections in the periods 2021–22 and 2022–23 respectively. Regular inspections and verifications of measuring instruments, including electronic weighing instruments, not only encouraged the uniform standard use of weights and measures but also protected the interests of consumer transactions. These actions are carried out in compliance with the respective OIML Recommendations. Effective enforcement is carried out to ensure compliance with the Legal Metrology (Prepackaged Commodity) Rules, 2011 in accordance with OIML R 87 for prepacked commodities, which ensures the correct mandatory declaration is present on every packet as well as the quantity declared. Following OIML R 79 to monitor the net content becomes more transparent and easier with respect to the relevant MPEs. Ensuring compliance and enforcement of prepacked commodities significantly reduces violations of the appropriate legislation, resulting in correct and lawful mandatory declarations as well as accurate prepackage quantities. Effective control mechanisms for service licensing include manufacturers, and dealers and repairers of measuring instruments. They are responsible for manufacturing measuring instruments as per the type approval granted by the Government of India, the sale and repair (cleaning, adjusting and repairing in the presence of the legal metrology officers performing the verification and stamping) of measuring instruments under License issued by the Controller of Legal Metrology of the respective state.
-
-Compliance and enforcement DR MUKESH KUMAR Deputy Controller Legal Metrology, Department of Legal Metrology Government of Uttar Pradesh, India
 
 Enforcement actions Inspectors issue non-compliance notices whenever any violations of the Legal Metrology Act are identified during trader inspections. Available enforcement actions include infringement notices with associated fines and referral for potential prosecution to the competent court of law. The average amount of fines associated with infringement notices in 2021–22 and 2022–23 was INR 3211.00 and INR 3080.00 per offence.
 

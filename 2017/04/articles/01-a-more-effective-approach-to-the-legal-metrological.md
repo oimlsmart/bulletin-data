@@ -3,8 +3,9 @@ pubid: OIML Bulletin 2017-04-02
 issue: 2017/04
 seq: 1
 title: A more effective approach to the legal metrological control of sphygmomanometers
-  - Célio H. M. Fraga and Rafael F. Farias
-authors: []
+authors:
+- Célio H. M. Fraga
+- Rafael F. Farias
 lang: en
 section: technique
 kind: article
@@ -89,10 +90,6 @@ The process to evaluate a new type of sphygmomanometer consists of submitting th
 
 At this point, we note that R 16 does not present a reason for these maximum permissible measurement error values. There is also no information on the relationship between the two types of errors or how they affect the hypertension diagnosis. In the authors’ opinion, this lack of information makes it difficult to revise R 16 in line with the real needs of society.
 
-At this point the first advantage of this proposal can be noted: the direct and clear linking of legal metrological control with the needs of society. Once the international medical community changes the values in Table 1, the maximum permissible measurement error should also be changed. As a consequence, the medical community, which is the main user of the measurement results of a sphygmomanometer, becomes an important player in the elaboration or revision of the Recommendation. With this in mind, the rest of the Recommendation should present the steps to determine the values of U and Bmax.
-
-maximum permissible measurement error, because the random components have low values, which corroborates the reputation that this type of sphygmomanometer has when it presents good reproducibility and, therefore, be the most suitable for use in the diagnosis of hypertension [3].
-
 In addition, submitting samples for “pass/fail” tests may result in a chain reaction in the sphygmomanometer measurement error. For example, suppose that for a given reference pressure, a particular instrument has an error of 3 mmHg according to A.2 of R 16-2 and an error of 3 mmHg according to A.12, it would be approved but the measurement error would reach a total of 6 mmHg.
 
 ## 3 New approach to OIML R 16
@@ -116,6 +113,8 @@ However, in legal metrology it cannot be guaranteed that instrument owners will 
 (1) In conformity assessment, it is considered reasonable that the safety margin has a value less than or equal to 30 % of the span of the tolerance interval. In Table 1, the maximum permissible value for w would be 30 % of the class having the smallest interval [4].
 
 That is, the maximum permissible error for the legal metrological control of sphygmomanometers would be equal to 2.7 mmHg, since it corresponds to 30 % of the difference between the maximum and minimum values of diastolic pressure of the prehypertension class of Table 1.
+
+At this point the first advantage of this proposal can be noted: the direct and clear linking of legal metrological control with the needs of society. Once the international medical community changes the values in Table 1, the maximum permissible measurement error should also be changed. As a consequence, the medical community, which is the main user of the measurement results of a sphygmomanometer, becomes an important player in the elaboration or revision of the Recommendation. With this in mind, the rest of the Recommendation should present the steps to determine the values of U and Bmax.
 
 ### 3.1 Determination of U
 
@@ -153,8 +152,6 @@ Figure 2: Block diagram of the experiment to determinate the relationship betwee
 
 (5) Thus, the data from the test records of 10 sphygmomanometer models that were type approved by Inmetro were used to calculate equation 5 (with n = 2), generating the results presented in Table 2. The models identified by P1 to P7 refer to models with the cuff applied to the wrist and the models identified by A1 to A4 refer to those with the cuff applied to the arm. The table does not display the P3 data because it was not possible to determine its BAM value. Through the failure of this model it was possible to conclude that it did not perform the zero adjustment when it was switched on, but only in the manometer mode, which indicates that the current procedure should be changed in order to evaluate the zero adjustment before blood pressure measurement. Also with regard to the zero adjustment, it was observed that the A1 model presented a –3 mmHg error over the entire measurement range, which permissible error. Thus, at the end of the evaluation each approved model would have an estimated maximum error, allowing them to be specified by class, as is currently the case for industrial manometers. For example, approved sphygmomanometer models with a maximum error lower than 2 mmHg would be assessed as class B and those with a maximum error less than 1 mmHg, class A.
 
-This paper presents a new approach to OIML Recommendation R 16 with the objective of making a clear and direct link between its requirements and the use of sphygmomanometers in the diagnosis and treatment of hypertension. The evaluation of the current technology used in this type of instrument indicates that this proposal requires the implementation of improvements in the models but does not establish unreachable requirements. - suggests that the transducer is nonlinear in the region close to zero (Figure 3). Since the measuring instrument performs the zero adjustment when it is switched on, there is no point in its measuring interval starting at values greater than zero and be non-linear between zero and this value, resulting in the introduction of a systematic error throughout the range. This problem can be corrected by requiring manufacturers to always start the measuring interval at 0 mmHg.
-
 Figure 3: Pressure line indicated by the sphygmomanometer (Pied) versus the pressure indicated by the pressure standard (Pref ) with non-linearity in the region close to zero.
 
 Since the sphygmomanometer provides the value of two quantities (systolic and diastolic pressure), it is necessary to apply equation 5 for each one separately. Thus, BSys and BDia refer only to the systematic component of equation 5, USys and UDia refer to the aleatory component and ESys and EDia refer to the sum of the two components, in the module.
@@ -165,7 +162,11 @@ Thus, the measurement error would comply with the Table 2: Implementation of the
 
 ![](../figures/fig-p009-01.png)
 
+maximum permissible measurement error, because the random components have low values, which corroborates the reputation that this type of sphygmomanometer has when it presents good reproducibility and, therefore, be the most suitable for use in the diagnosis of hypertension [3].
+
 ## 5 Conclusion
+
+This paper presents a new approach to OIML Recommendation R 16 with the objective of making a clear and direct link between its requirements and the use of sphygmomanometers in the diagnosis and treatment of hypertension. The evaluation of the current technology used in this type of instrument indicates that this proposal requires the implementation of improvements in the models but does not establish unreachable requirements. - suggests that the transducer is nonlinear in the region close to zero (Figure 3). Since the measuring instrument performs the zero adjustment when it is switched on, there is no point in its measuring interval starting at values greater than zero and be non-linear between zero and this value, resulting in the introduction of a systematic error throughout the range. This problem can be corrected by requiring manufacturers to always start the measuring interval at 0 mmHg.
 
 ## 7 The Authors
 

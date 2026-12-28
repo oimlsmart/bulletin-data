@@ -3,7 +3,9 @@ pubid: OIML Bulletin 2024-02-04
 issue: 2024/02
 seq: 4
 title: Accelerating climate action with ISO standards
-authors: []
+authors:
+- Sergio Mujica
+- Iso Secretary-General
 lang: en
 section: evolutions
 kind: article
@@ -21,15 +23,15 @@ series_continuation: false
 
 ISO and the OIML have forged a decades-long partnership that has profoundly influenced precision and fairness across industries. Today, the two organizations are strengthening this collaboration with a new MoU. On this year’s World Metrology Day, ISO and the OIML stand shoulder to shoulder in working to ensure a sustainable future for all. From trade facilitation to consumer protection, their joint efforts ripple across continents. Here, the ISO SecretaryGeneral, Sergio Mujica, delves deeper into ISO’s vision, illuminating its groundbreaking climate commitment and the power of standards to bring about tangible, lasting change.
 
-Sustainability challenges We live in turbulent times. Our world currently faces a number of huge, interconnected challenges, with food shortages, the energy crisis and the effects of global warming causing widespread chaos and suffering. The most vulnerable and unprepared communities are often disproportionately affected.
+## Sustainability challenges
+
+We live in turbulent times. Our world currently faces a number of huge, interconnected challenges, with food shortages, the energy crisis and the effects of global warming causing widespread chaos and suffering. The most vulnerable and unprepared communities are often disproportionately affected.
 
 To mark this year’s World Metrology Day, on 20 May, ISO joins its partners the OIML in focusing on sustainability. Issues such as renewable energy, biodiversity loss and pollution profoundly affect us all. When it comes to establishing a sustainable global economy and environment, it is crucial to have accurate measurements, standardized measurement procedures and a baseline against which to compare figures. In addition, we must be able to trust any resulting data. International standards offer a clear and practical way for individuals, organizations and governments to implement sustainable practices and help build this trust. They are the measure against which all data can be compared.
 
-e v o l u ti o n s Sergio Mujica spoke on a panel at the AI House during Davos 2024
+## ISO standards and sustainable development
 
-Their wide-spread uptake helps ensure that countries e v o l u ti o n s
-
-ISO standards and sustainable development Through its members, ISO brings together experts to share knowledge and develop voluntary, consensusbased, market-relevant international standards that support innovation and provide solutions to global challenges.
+Through its members, ISO brings together experts to share knowledge and develop voluntary, consensusbased, market-relevant international standards that support innovation and provide solutions to global challenges.
 
 By supporting our members to actively participate in international standardization and promote the uptake of ISO standards, ISO is helping to meet the United Nations Sustainable Development Goals (SDGs).
 
@@ -39,11 +41,15 @@ Standards are recognized as an important policy tool by the World Trade Organiza
 
 Secondly, ISO standards promote social sustainability by helping countries and communities to improve the health and well-being of their citizens. They cover all aspects of social welfare, from healthcare systems and related products to social inclusion and accessibility. They can also ensure that medical data is both accurate and reliable.
 
-Finally, ISO standards promote environmental sustainability by helping businesses and countries to manage their environmental impact. They cover aspects such as implementing environmental management ISO AND SUSTAINABILITY Accelerating climate action with ISO standards SERGIO MUJICA, ISO Secretary-General Sergio Mujica speaking at the ISO Annual Meeting 2023 in Brisbane, Australia
+Finally, ISO standards promote environmental sustainability by helping businesses and countries to manage their environmental impact. They cover aspects such as implementing environmental management Sergio Mujica speaking at the ISO Annual Meeting 2023 in Brisbane, Australia
+
+e v o l u ti o n s Sergio Mujica spoke on a panel at the AI House during Davos 2024
 
 Standards can also specify, monitor and assess mitigation strategies to counter the effects of climate change.
 
-ISO’s climate commitment Climate change is the single largest threat facing humanity and the planet. We are on course to miss our target of making deep cuts to greenhouse gas (GHG) emissions by 2030 in order to avoid a global temperature rise of more than 1.5 degrees Celsius. According to the Intergovernmental Panel on Climate Change (IPCC), the effects of this increase will be unavoidable multiple climate hazards.
+## ISO’s climate commitment
+
+Climate change is the single largest threat facing humanity and the planet. We are on course to miss our target of making deep cuts to greenhouse gas (GHG) emissions by 2030 in order to avoid a global temperature rise of more than 1.5 degrees Celsius. According to the Intergovernmental Panel on Climate Change (IPCC), the effects of this increase will be unavoidable multiple climate hazards.
 
 Without urgent and drastic changes to the way we live and work, at every level of society, the world faces climate calamity.
 
@@ -94,6 +100,8 @@ In November, ISO will once again be actively participating at the UN Climate Cha
 Our very existence as a species is at stake. This calls for urgent and meaningful collaboration towards common goals.
 
 International standards establish a solid foundation for global climate action, setting international benchmarks to enhance the impact of any initiatives.
+
+Their wide-spread uptake helps ensure that countries e v o l u ti o n s
 
 worldwide share a common language for addressing climate change and tracking its progress.
 

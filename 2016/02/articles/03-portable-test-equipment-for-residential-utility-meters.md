@@ -84,12 +84,6 @@ source_pdf: oiml_bulletin_april_2016.pdf
 series_continuation: true
 ---
 
-HEAT METERS Portable test equipment for residential utility meters Part 2: Portable test equipment for residential gas meters DUG-KI LEE, Daedeok Hi-tech, Republic of Korea YOUNG-MUN KWEON and SEUNG-JIN KIM, Metrology Industry Division, Korea Testing Certification (KTC), Republic of Korea 21 Figure 1: Procedure to resolve bill complaints Figure 2: Portable gas meter test equipment components User Repairer Administrator Inspector
-
-![](../figures/fig-p022-01.png)
-
-![](../figures/fig-p022-02.png)
-
 ## 1 General
 
 Gas meters are measuring tools connecting gas providers to their consumers, and are considered to be fair only when their measured tolerances fall within an allowed range. The OIML has established R 31 to provide general requirements, type approval testing and verification requirements for gas meters.
@@ -102,6 +96,12 @@ In general, when abnormalities occur in a residential gas meter, the status of t
 
 To summarize, when a user identifies an abnormality in the performance of a gas meter and requests a performance evaluation from the managing agency, the latter will have the gas meter separated from the piping by a repairman, and the meter is then sent to an inspection agency. The gas meter then undergoes a process of measurement performance evaluation conducted at the inspection agency over a given period, following which the results are reported to the user.
 
+21 Figure 1: Procedure to resolve bill complaints Figure 2: Portable gas meter test equipment components User Repairer Administrator Inspector
+
+![](../figures/fig-p022-01.png)
+
+![](../figures/fig-p022-02.png)
+
 In such cases and depending on the administrative procedures, significant time and cost may be incurred. To reduce these inconveniences, an inspection device capable of carrying out on-site inspection of gas meters has been developed to address the problems that used to occur in the past, as well as to reduce distrust in gas meter related commercial transactions.
 
 ## 2 Application technique
@@ -110,15 +110,15 @@ The components of the portable test equipment for gas meters include: an air com
 
 The test equipment is divided into two different types: the sonic nozzle type and the rotary type depending on the reference flow meters. Tables 1 and 2 show the specifications of each type.
 
-The sonic nozzle type uses sonic nozzles to measure flow, while rotary type utilizes rotary meters to measure flow.
-
-The sonic nozzle type has a better flow rate range and is more accurate than the rotary type. Both types have a test bench that can examine three pieces of gas meters at the same time. They are both provided in different sizes of G1.6, G2.5, and G4.0, while offering testing for both left-handed and right-handed types. Although portability is important since they are not used in a laboratory, given the substantial sizes and weights of most gas meters and their compo nents, such as com - pressors, filters, and dryers, con venience and accuracy are prioritized over porta bility.
-
 Table 2: Specifications of rotary type portable gas meter test equipment Table 1: Specifications of sonic nozzle type portable gas meter test equipment Figure 3: Display of portable gas meter test equipment Figure 4: Portable gas meter test equipment
 
 ![](../figures/fig-p023-01.png)
 
 ![](../figures/fig-p023-02.png)
+
+The sonic nozzle type uses sonic nozzles to measure flow, while rotary type utilizes rotary meters to measure flow.
+
+The sonic nozzle type has a better flow rate range and is more accurate than the rotary type. Both types have a test bench that can examine three pieces of gas meters at the same time. They are both provided in different sizes of G1.6, G2.5, and G4.0, while offering testing for both left-handed and right-handed types. Although portability is important since they are not used in a laboratory, given the substantial sizes and weights of most gas meters and their compo nents, such as com - pressors, filters, and dryers, con venience and accuracy are prioritized over porta bility.
 
 Figure 4 shows the whole test unit, which can be divided into a reference flow meter, a test bench, and a workbench on which the two previous apparatus can be placed for work. Figures 5 and 6 are the reference flow meters of the sonic nozzle and rotary types. The reference meter calculates reference flow rates based on temperature and pressure given from the reference flow meter, while the gas meter calculates its flow rates using temperature, pressure, and pulse from the test bench. The deviation values are calculated by comparing the two sets of information. Gas meters produce one pulse output per cycle and come in three different types:
 

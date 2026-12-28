@@ -21,21 +21,11 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-A proposal of the model to be included in the R 51 revision was uploaded to the OIML R 51 workspace and the November 2023 TC 9/SC 2/p 10 meeting agreed to include the proposal in an OIML R 51 annex as an option to the status quo.
-
-TC 9/SC 2/p 10 set up a subgroup for this activity under the leadership of a statistics expert to look at various statistical models with the aim of developing a new test method that reduces the average number of test weighings from 60 to 30 without compromising on confidence. Presentations on this model given by the expert at the TC 9/SC 2/p 10 meetings indicated that the model will require no change to the current evaluation procedure, needs only half the resources, and the main risk for consumers and users is that a non-conforming instrument is used for products being released onto the market. It was shown that the risk increase for a reduction from 60 to 30 test weighings compared to the old method is around 0.1 percent points. The main risk for manufacturers is that a conforming instrument must be reworked. The proposed model was published in the April 2023 OIML Bulletin.
-
-TC 9/SC 2/p 10 agreed to the subgroup’s proposal to define “stability criteria” requirements for type examination in the next OIML R 51 Working Draft.
-
-TC 9/SC 2/p 10 discussed the requirements for a physical display and it was generally accepted that in principle, every OIML R 51 automatic weighing instrument needs a good and easy-to-read primary indication. An indication is needed for the purpose of setting up the instrument, and for metrological control, so that a measurement result is available during verification, reverification, or inspection, and during this the software identification, and the contents of the audit trail can be obtained and checked. This is necessary to verify conformity to type.
-
 ## 1 Introduction
 
 The fifth online meeting of the OIML Project Group TC 9/SC 2/p10 “Revision of OIML R 51:2006 Automatic catchweighing instruments” took place in November
 
 2023. This was a four-day meeting with 31 participants representing 19 countries, liaisons, and manufacturers. The meeting addressed the Project Group comments received on the OIML R 51 Working Drafts, and in addition reviewed the work of the various subgroups (SGs) that were tasked with investigating technical issues relating to specific OIML R 51 requirements. The BIML provided Zoom online support.
-
-The work of the subgroup is still ongoing and will also look at instruments such as wheel loaders and provide answers to open questions regarding the testing of these types of instruments.
 
 ## 2 What is an automatic catchweighing
 
@@ -83,11 +73,17 @@ Five meetings were held online, with Zoom support provided by the BIML. The date
 
 ### 6.1 Minimum number of consecutive test
 
+TC 9/SC 2/p 10 set up a subgroup for this activity under the leadership of a statistics expert to look at various statistical models with the aim of developing a new test method that reduces the average number of test weighings from 60 to 30 without compromising on confidence. Presentations on this model given by the expert at the TC 9/SC 2/p 10 meetings indicated that the model will require no change to the current evaluation procedure, needs only half the resources, and the main risk for consumers and users is that a non-conforming instrument is used for products being released onto the market. It was shown that the risk increase for a reduction from 60 to 30 test weighings compared to the old method is around 0.1 percent points. The main risk for manufacturers is that a conforming instrument must be reworked. The proposed model was published in the April 2023 OIML Bulletin.
+
 The expert also explained that while the model was validated in different ways, some are still ongoing, and there is potential for a research project to conduct such an investigation. The results could be used in the next revision of R 51.
+
+A proposal of the model to be included in the R 51 revision was uploaded to the OIML R 51 workspace and the November 2023 TC 9/SC 2/p 10 meeting agreed to include the proposal in an OIML R 51 annex as an option to the status quo.
 
 ### 6.2 Tests at initial verification, type approval
 
 and inspection TC 9/SC 2/p 10 discussed the OIML R 51 metrological and performance test requirements at initial verification, type approval and inspection. It was decided that a subgroup was needed to provide a list of the tests and requirements specific to initial verification, type approval and inspection for OIML R 51 instruments.
+
+The work of the subgroup is still ongoing and will also look at instruments such as wheel loaders and provide answers to open questions regarding the testing of these types of instruments.
 
 ### 6.3 Stable equilibrium requirements for
 
@@ -95,21 +91,23 @@ R 51 instruments Stable equilibrium is defined in R 51-1 as the “condition of 
 
 A subgroup for this activity identified that the OIML R 51 requirements for stable equilibrium do not cover all automatic static weighing modes of OIML R 51 instruments, including the Start Stop Mode with a constant fixed dwell time. The subgroup suggested that an additional requirement of “stability criteria” is needed as was previously used in the OIML R 51:1996 edition.
 
+TC 9/SC 2/p 10 agreed to the subgroup’s proposal to define “stability criteria” requirements for type examination in the next OIML R 51 Working Draft.
+
 ### 6.4 Physical display: What application/type of
 
 indication is useful and required?
 
-Some TC 9/SC 2/p 10 members believed that the sorting device defined in R 51 is interpreted differently by manufacturers and by some approval authorities. Some interpret the “sorting device” as a logical function (allocation) into sub-groups and the result of which can be, for example, a count value or a signal output, and others, including approval authorities from the European Union, interpret the “sorting device” as a mandatory physical sorting device, an integral part of the checkweigher, which must operate fully automatically and which is the responsibility of the manufacturer of the weighing instrument. This obliges the manufacturer to assess the sorting device on the production line, especially when placing the checkweigher on the market. Potential legal disputes can arise when a sorting device not manufactured or approved by the manufacturer of the weighing instrument is used by the user of the weighing instrument.
+TC 9/SC 2/p 10 discussed the requirements for a physical display and it was generally accepted that in principle, every OIML R 51 automatic weighing instrument needs a good and easy-to-read primary indication. An indication is needed for the purpose of setting up the instrument, and for metrological control, so that a measurement result is available during verification, reverification, or inspection, and during this the software identification, and the contents of the audit trail can be obtained and checked. This is necessary to verify conformity to type.
 
 Some TC 9/SC 2/p 10 members agreed that it is not necessary to display the measurement result during normal operation of checkweighers, weight labellers and weight price labellers, as the weight value is marked on
-
-verification by functional testing of the software and metrological functions;
 
 the package for checkweighers, weight labellers and weight price labellers. They also believe that the indication can be displayed or printed, with the possibility for the measurement result to additionally be provided in alternative forms, such as touching, provided they are not confusing or misleading.
 
 The work of the subgroup established to investigate the requirements for display and indication of measurement results is still ongoing, with the aim of ensuring that a new definition of display types will not add additional requirements or add exceptions to the requirements.
 
 ### 6.5 Sorting devices
+
+Some TC 9/SC 2/p 10 members believed that the sorting device defined in R 51 is interpreted differently by manufacturers and by some approval authorities. Some interpret the “sorting device” as a logical function (allocation) into sub-groups and the result of which can be, for example, a count value or a signal output, and others, including approval authorities from the European Union, interpret the “sorting device” as a mandatory physical sorting device, an integral part of the checkweigher, which must operate fully automatically and which is the responsibility of the manufacturer of the weighing instrument. This obliges the manufacturer to assess the sorting device on the production line, especially when placing the checkweigher on the market. Potential legal disputes can arise when a sorting device not manufactured or approved by the manufacturer of the weighing instrument is used by the user of the weighing instrument.
 
 It is the view of some TC 9/SC 2/p 10 members that test requirements for a physical sorting device should be specified in R 51 to ensure that:
 
@@ -132,6 +130,8 @@ c) a physical separation of the produced prepackages.
 A software subgroup was set up to examine the software requirements and evaluation in OIML R 51. The subgroup work is still ongoing and had met several times and reviewed various software publications such as the VIML International vocabulary of terms in legal metrology, VIM International Vocabulary of Metrology, WELMEC Guide 7.2 Software Guide Version 2022, and OIML D 31 General requirements for software-controlled measuring instruments. The subgroup held discussions on:
 
 analysis of the documentation and evaluation of the design (subject to legal control);
+
+verification by functional testing of the software and metrological functions;
 
 protection of software by an audit trail of any intervention;
 

@@ -64,7 +64,7 @@ Dr. Kochsiek then recommended the following actions to be taken by the ASEAN Mem
 
 i. Considering improvements of relevant law provisions at national level;
 
-ii. Consideration of conformity assessment procedures, e.g. type approval. A procedure should be developed regarding how to deal with the problem ASEAN Legal metrology well prepared for the ASEAN Economic Community MANFRED KOCHSIEK, CIML Past President and PTB Consultant HANS-DIETER VELFE, PTB Consultant ASEAN Workshop participants
+ii. Consideration of conformity assessment procedures, e.g. type approval. A procedure should be developed regarding how to deal with the problem ASEAN Workshop participants
 
 ![](../figures/fig-p037-01.png)
 

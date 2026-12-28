@@ -56,10 +56,6 @@ However, metrology regulations are continuously challenged by rapidly evolving t
 
 In China, the metrological technical regulations in environmental monitoring have changed significantly over the past 30 years. The focus of environmental monitoring has changed from point source pollution to non-point source pollution, from local pollution emission to regional pollutant migration, and from a manual method to an automatic method. Accordingly, the calibration requirements have changed from “beaker or pipette” into an online calibration instrument.
 
-The OIML’s International Recommendations and the BIPM’s international comparisons significantly contribute to the mutual recognition of measurement results among different countries. Those works are important references in the endeavor to build a worldwide recognized traceability system, especially in developing countries. In emerging areas such as greenhouse gas observation, the OIML’s International Recommendations will contribute to data consistency across countries. The National Institute of Metrology and the China National Environmental Monitoring Centre have worked together on legal technical regulations and scientific metrology research, such as organizing the metrological technical committee of environmental monitoring regulations, establishing the standards for O3, PM2.5 and volatile organic compounds measurements, etc. Further strengthening of the cooperation between metrology and environment monitoring would better provide scientific support and counseling for reducing pollution and carbon emissions in the future. -
-
-metrology and environmental monitoring in China
-
 Keywords: Legal metrology, environmental monitoring, deep integration, reducing pollution and carbon emissions
 
 ## 2 Introduction
@@ -70,9 +66,11 @@ Quantitative analysis of environmental pollutants is difficult due to their spat
 
 Therefore, a well established traceability system should be built and the equivalence of local metrology regulations with the OIML’s International Recommendations should be promoted to ensure the comparability of environmental monitoring data all over the world.
 
-Besides, the scope of metrology has extended to measurement data management, not merely the calibration standard management role that it had in the past. The function and tasks of legal metrology have expanded from domestic environmental monitoring data comparability to international mutual recognition. To support the transformation of legal metrology, the NIM and the CNEMC worked together on scientific metrology research and legal technical regulations, both of which will provide scientific evidence and counseling for reducing pollution and carbon emissions in China. ENVIRONMENT Deep integration of metrology into environment monitoring for reducing pollution and carbon emissions in China ZHE BI, XIAO XU, HONGHONG WANG NIM, P.R. China 25
+Besides, the scope of metrology has extended to measurement data management, not merely the calibration standard management role that it had in the past. The function and tasks of legal metrology have expanded from domestic environmental monitoring data comparability to international mutual recognition. To support the transformation of legal metrology, the NIM and the CNEMC worked together on scientific metrology research and legal technical regulations, both of which will provide scientific evidence and counseling for reducing pollution and carbon emissions in China. 25
 
 ## 3 Three stages of the cooperation between
+
+metrology and environmental monitoring in China
 
 ### 3.1 Stage 1: Before the 1990s, manual
 
@@ -102,8 +100,6 @@ Significant progress in dust and PM10 control has also been achieved. For emissi
 
 Emerging pollutants have created an urgent need for new metrological standards. The pollution of fine particulate matter (PM2.5) reached a peak level in 2013 and attracted serious concerns from society. In cooperation with China’s environmental protection standards on PM2.5 monitoring, NIM as the initiator led the joint working groups to establish the national gravimetric sampling method standard for particulate matters and the calibration specification of PM2.5 monitors. In addition, NIM has developed the reference materials for the performance evaluation of the PM2.5/PM10 separators and has established the metrological standard of PM2.5 mass concentration. In response to the particle number requirements in emissions limits of vehicles, NIM has developed a particle number calibration system based on a standard
 
-NIM has developed the ozone primary standard (SRP41), which has successfully participated in the
-
 Faraday cup aerosol electrometer (FCAE) and the calibration facilities for condensation particle counters (CPC) and optical particle counters (OPC). After 2018, while the density of PM2.5 decreased, O3 emerged as a significant photochemical pollutant. As a response, the national environmental monitoring network launched the monitoring for volatile organic compounds (VOCs) with high photochemical reactivity. NIM therefore developed several primary reference materials for VOC mixtures, such as 42 components (Methods TO-14A for the determination of toxic organic compounds in ambient air) and 57 components (critical ozone precursors). NIM has also participated in many VOCs international comparisons, so as to provide international equivalents for China’s environmental monitoring data.
 
 ## 4 Current achievements and trends
@@ -116,6 +112,8 @@ Committee of Ecological and Environmental Regulatory In China, metrological tech
 
 ### 4.2 Establishment of the ozone traceability system
 
+NIM has developed the ozone primary standard (SRP41), which has successfully participated in the
+
 Figure 1: Ozone measurement standard and traceability system
 
 ![](../figures/fig-p028-01.png)
@@ -124,9 +122,9 @@ Figure 1: Ozone measurement standard and traceability system
 
 ### 4.3 Establishment of the traceability system
 
-Thus the accuracy, consistency, and authority of the PM2.5 mass concentration results in the national monitoring network were guaranteed.
-
 of particulate matters The traceability system of particulate matter consists of two parts: mass concentration and particle number concentration. NIM has established a measurement standard for public service as the national primary standard on PM2.5 mass concentration, including the calibration facility and reference materials for PM2.5 separators, gravimetric measurement standard and the calibration facility for mass concentration monitors, which covers the whole steps of sampling and measurement. See Figure 2. The traceability system of separator and mass concentration in the environmental monitoring division has been established collaboratively with CNEMC based on NIM’s measurement standard.
+
+Thus the accuracy, consistency, and authority of the PM2.5 mass concentration results in the national monitoring network were guaranteed.
 
 ### 4.4 Study on the effect of humidity on real
 
@@ -149,6 +147,8 @@ For real ambient air, the measurement results show that rapid humidity fluctuati
 emissions control The World Meteorological Organization has made active moves in transnational observation cooperation and government suggestions. But there is still a lot of work to be carried out on the effectiveness of the evaluation For particle number concentration, NIM participated in the CCQM K150 and P189 comparisons to validate the measurement capabilities on FCAE and CPC, and the CMC is now accepted and published in the BIPM KCDB. On this basis, NIM established the measurement standards for CPC and OPC, and cooperated with the Vehicle Emission Control Center (VECC) of the Ministry of Ecology and Environment of China on the performance assessment and calibration of particle number analyzers, to fulfill the legal requirements of CHINA VI limits.
 
 ## 5 Conclusion
+
+The OIML’s International Recommendations and the BIPM’s international comparisons significantly contribute to the mutual recognition of measurement results among different countries. Those works are important references in the endeavor to build a worldwide recognized traceability system, especially in developing countries. In emerging areas such as greenhouse gas observation, the OIML’s International Recommendations will contribute to data consistency across countries. The National Institute of Metrology and the China National Environmental Monitoring Centre have worked together on legal technical regulations and scientific metrology research, such as organizing the metrological technical committee of environmental monitoring regulations, establishing the standards for O3, PM2.5 and volatile organic compounds measurements, etc. Further strengthening of the cooperation between metrology and environment monitoring would better provide scientific support and counseling for reducing pollution and carbon emissions in the future. -
 
 ## 6 References
 

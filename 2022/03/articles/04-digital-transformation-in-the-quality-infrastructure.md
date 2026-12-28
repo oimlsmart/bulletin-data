@@ -55,7 +55,7 @@ Another fundamental aspect of Digital Transformation is the increasing use of in
 
 These and further examples of the consequences and outcomes of digital transformation can be found in almost all areas today. In the health sector, the use of artificial intelligence is becoming a standard approach because of its performance and flexibility. Sustainable use of resources in industry and logistics is also made possible by digital technologies such as distributed ledger (blockchain) and cloud infrastructures to securely share data and information. Monitoring of climate change is based on large-scale sensor networks with machine learning for data analysis.
 
-With the increasing integration of digital technologies into industry and society, new requirements and expectations arise for the quality infrastructure in general and for metrology in particular, see Figure 1. It is expected by customers of metrological services that these are offered in modern digital ways. That is, communication should be digital-first with platform interfaces and digital certificates instead of paper-driven processes and printed reports. The information in these platforms and contained in the digital reports should be machinereadable, i.e., read and processed by software. The information about a product should be made available DIGITAL TRANSFORMATION Digital Transformation in the Quality Infrastructure - Challenges and Opportunities SASCHA EICHSTÄDT Physikalisch-Technische Bundesanstalt (PTB), Germany OIML Digitalisation Task Group 21 Figure 1: Mutual requirements and opportunities in the interplay of metrology and digital transformation
+With the increasing integration of digital technologies into industry and society, new requirements and expectations arise for the quality infrastructure in general and for metrology in particular, see Figure 1. It is expected by customers of metrological services that these are offered in modern digital ways. That is, communication should be digital-first with platform interfaces and digital certificates instead of paper-driven processes and printed reports. The information in these platforms and contained in the digital reports should be machinereadable, i.e., read and processed by software. The information about a product should be made available Germany OIML Digitalisation Task Group 21 Figure 1: Mutual requirements and opportunities in the interplay of metrology and digital transformation
 
 ![](../figures/fig-p022-01.png)
 
@@ -73,13 +73,17 @@ These challenges cannot be solved by the bodies of the scientific and quality in
 
 Therefore, several international bodies of the scientific and quality infrastructure recently signed the “Joint Statement of Intent” (JSI) (see https://www.oiml.org/en/ about/joint-declarations). This statement formulates the willingness to cooperate and coordinate in the wider digital transformation, starting with joint work on the development, implementation, and promotion of an SI Digital Framework, which was originally developed by the CIPM. The newly founded OIML Digitalisation Task Group (DTG) is the place at the OIML where this Statement is translated into concrete recommendations and actions for OIML. The DTG is also the group within the OIML which will actively seek to collaborate with other institutions of the international QI.
 
-German initiative “QI-Digital”
+## German initiative “QI-Digital”
 
 The JSI is based on the idea that different bodies of the international scientific and Quality Infrastructure need to collaborate to ensure a successful and effective implementation of their services and aims in the digital era. The realisation of the JSI will require concrete collaborations and joint projects in which different bodies and institutions work on a joint solution, services, and technology.
 
 This was the intention of the “QI-Digital” initiative which was started in 2021 by five major institutes of the German quality infrastructure [3]. In QI-Digital the German national metrology institute, PTB, is collaborating with its sister institute the Federal Institute for Materials Research and Testing, BAM, the German standardisation body DIN / DKE as well as with the German accreditation body DAkkS. The main idea of the initiative is to further develop the quality infrastructure, its processes, and services such that it can efficiently and effectively address and make use of digital technologies. The fundamental basis of a digital quality infrastructure is the “structural foundation”, which contains the digital technologies required for the digital transformation of the QI, see Figure 2. This includes the definition of common data and metadata standards, a cloud infrastructure for digitalisation of processes and communication, as well as machine-readable standards. In some areas it may turn out that the regulations must also be adapted to enable the use of digital technologies, and for an effective treatment of products and services in the digital era.
 
 The requirements for the quality infrastructure in the digital era can be understood by considering the lifecycle of a product, see Figure 3. In each step, the digital information associated with the product must be updated and potentially amended. That is, the digital product information (e.g., as a digital product pass) contains the most relevant QI-related data for the end users, manufacturers, authorities, and regulators. For instance, the product information may contain the relevant certificate information, documentation, log files and references to other data sources. At the end of the product lifecycle this information can also be used for an effective recycling of the material.
+
+Machine-readable, smart standards and certificates can be directly integrated into such a digital product Figure 3: Product lifecycle – from development to recycling. In each part of its lifecycle, the product’s digital information must be updated and amended
+
+![](../figures/fig-p024-01.png)
 
 information system. For instance, the certificate of conformity can be provided, and its relevant information can be read by a software and integrated into other IT platforms, e.g. a computer system managed by the user. The standards which were used for the conformity assessment can also be referenced not only by name, but with a machine-readable reference to the corresponding part of the standard. A piece of software can thus assess the adherence of the product to standards and regulation automatically. All this could be combined using a QI cloud infrastructure which in turn would enable streamlining existing processes in the QI [4]. The challenge of digital transformation in the QI The JSI is the expression and mutual agreement of the international bodies of the scientific and quality infrastructure to collaborate, and it is thus the first important step. However, the realization of a digitally interconnected QI also requires:
 
@@ -91,9 +95,13 @@ application of digital twins for the assessment of products and services;
 
 continuous quality and conformity assessment for an effective handling of software updates and artificial intelligence; and digital interfaces to the platforms and data bases.
 
-Machine-readable, smart standards and certificates can be directly integrated into such a digital product Figure 3: Product lifecycle – from development to recycling. In each part of its lifecycle, the product’s digital information must be updated and amended
+This is a huge challenge and can only be achieved in a joint effort of the QI bodies – nationally and internationally. For instance in standardization, developments towards machine-actionable, i.e. smart standards have already been started [5]. When Guides, Recommendations and other documents are digitally transformed in the legal metrology community, these developments need to be taken into account to ensure interoperability. In the longer term, these and other digital developments will lead to a document-free quality infrastructure with several new possibilities for products and services [6]. The role of the OIML DTG The OIML Digitalisation Task Group (DTG) had its kickoff meeting in March 2022 [7]. From the start, the DTG members very actively discussed and planned its tasks and priorities. The DTG’s work will realize the JSI by translating it to the core OIML activities: OIML Publications, the OIML-CS1, and CEEMS2. Therefore, the DTG will seek input and collaboration opportunities within the OIML and establish interconnections with other QI bodies and activities, such as in regional organization (e.g. CECIP) and other international groups (e.g. ISO/IEC). In its activities, the DTG closely collaborates with and is supported by the BIML.
 
-![](../figures/fig-p024-01.png)
+The first activities of the DTG will be in supporting the CEEMS Advisory Group (CEEMS AG) “Online Technologies” in the preparation of a guidance document, and in initiating the sharing of knowledge and experience with TCs/SCs regarding machine-readable documents and making OIML Publications “smart”.
+
+## 1 OIML Certification System
+
+## 2 Countries and Economies with Emerging Metrology Systems
 
 ## References
 
@@ -116,11 +124,3 @@ In DeGruyter Series of Measurement, vol.
 “Metrological infrastructure”, in press.
 
 [7] BIML, Inaugural meeting of the OIML Digitalisation Task Group, OIML Bulletin, April 2022.
-
-This is a huge challenge and can only be achieved in a joint effort of the QI bodies – nationally and internationally. For instance in standardization, developments towards machine-actionable, i.e. smart standards have already been started [5]. When Guides, Recommendations and other documents are digitally transformed in the legal metrology community, these developments need to be taken into account to ensure interoperability. In the longer term, these and other digital developments will lead to a document-free quality infrastructure with several new possibilities for products and services [6]. The role of the OIML DTG The OIML Digitalisation Task Group (DTG) had its kickoff meeting in March 2022 [7]. From the start, the DTG members very actively discussed and planned its tasks and priorities. The DTG’s work will realize the JSI by translating it to the core OIML activities: OIML Publications, the OIML-CS1, and CEEMS2. Therefore, the DTG will seek input and collaboration opportunities within the OIML and establish interconnections with other QI bodies and activities, such as in regional organization (e.g. CECIP) and other international groups (e.g. ISO/IEC). In its activities, the DTG closely collaborates with and is supported by the BIML.
-
-The first activities of the DTG will be in supporting the CEEMS Advisory Group (CEEMS AG) “Online Technologies” in the preparation of a guidance document, and in initiating the sharing of knowledge and experience with TCs/SCs regarding machine-readable documents and making OIML Publications “smart”.
-
-## 1 OIML Certification System
-
-## 2 Countries and Economies with Emerging Metrology Systems

@@ -3,7 +3,10 @@ pubid: OIML Bulletin 2009-02-06
 issue: 2009/02
 seq: 6
 title: 'Jordanian Metrology System: Reality and aspirations. Osama Melhem'
-authors: []
+authors:
+- Osama Melhem
+- Director of the Metrology Department
+- Jordan Institution for Standards
 lang: en
 section: evolutions
 kind: article
@@ -190,10 +193,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-The Metrology department consists of five divisions, as shown in Figure 5, namely: Prepackage Division, Taximeter Division, Fuel and Volume Division, Mass and Balances Division and Length-Temperature-Pressure Division. Responsibility for the control of other legally controlled measuring instruments is assigned directly to the most competent metrologist. For example: water and electricity meters are under the responsibility of the head of the Length-Temperature-Pressure Division. Gas meters are under the responsibility of the head of the Fuel and Volume Division.
-
-the Metrology Department (MD) monitors, controls and develops the whole metrology system. Besides that, MD coordinates with JISM’s branch offices in the other two districts of Jordan to ensure the harmonized implementation of the system. The organizational structure and the main objectives of MD are discussed in section 5, the Jordan National Metrology Institute (JNMI), which maintains the national measurement standards, ensures their traceability to international and primary standards and also provides the calibration services to testing, calibration and verification laboratories. Tasks and responsibilities of JNMI are discussed in section 11, to ensure compliance with international obligations, JISM is a member of the following regional and international metrology organizations:
-
 ## 1 Abstract
 
 This article discusses the organizational structure of the Jordanian Metrology System (JMS), as an example of a developing country facing many challenges; limited resources, a small number of industries, limited metrology knowledge and limited testing, calibration and verification equipment. JMS is a self-sustaining system that generates the necessary financial resources from the services it provides to society. The money generated from the mandatory and voluntary services is used to run and to develop the metrology system. The key issue behind the success of the JMS was the sincere exerted efforts by all parties working in the field of metrology, taking into account the future needs of society and international commitments. The JMS legislative structure, and the tasks and responsibilities of each component are also discussed.
@@ -212,17 +211,9 @@ Although the Islamic empire has made much progress in all aspects of life includ
 
 and Metrology (JISM) The Jordan Institution for Standards and Metrology (JISM) is an administratively and financially independent institution. JISM was established in 1995 (Law 15/1994) to replace its predecessor “The Jordan Directorate for Standards”, founded in 1972. Standards and Metrology Law No. 22 (2000) declares JISM as the sole authority in Jordan for all matters relating to standards, metrology and the Jordanian Quality Mark. Figure 2 shows JISM ‘s new building in Amman.
 
-JISM’s logo, shown in Figure 3, consists of two black lines representing the path of the products from the INFRASTRUCTURES Jordanian Metrology System: Reality and aspirations OSAMA MELHEM Director of the Metrology Department, Jordan Institution for Standards and Metrology, Jordan Figure 1 Map of Jordan (Source: World Fact Book 2008)
+JISM’s logo, shown in Figure 3, consists of two black lines representing the path of the products from the Jordan Figure 1 Map of Jordan (Source: World Fact Book 2008)
 
 ![](../figures/fig-p029-01.png)
-
-producer to the consumer. The role of JISM is to ensure that only safe and good quality products (represented by the green circle), enter the market. Bad quality and dangerous products (represented by the red and irregular shapes) are totally prohibited.
-
-JISM is connected directly to the prime minister’s office and is managed by a Board of Directors chaired by the Minister of Trade and Industry. JISM has a number of technical departments: Standardization Department, Metrology Department, Precious Metal Department, Certification Department, Market Surveillance Department and the Accreditation Unit. To fulfill international obligations and to be able to sign the ILAC MRA, the Accreditation unit will be separated from JISM in the near future.
-
-According to article 4 of JISM law No. 22 (2000), JISM’s objectives are to:
-
-maintain a national system for standardization and metrology based upon internationally recognized practices, keep up with scientific developments in the fields of standards, metrology, conformity assessment and laboratory accreditation activities, protect the health and safety and the environment for all citizens by ensuring that products are in compliance with the technical regulations adopted by the Institution, ensure the quality of local products through the adoption of suitable Jordanian Standards, which enable such products to compete in local and international markets and, hence, support the national economy.
 
 Figure 2 JISM’s new building in Amman Figure 3 JISM logo
 
@@ -231,6 +222,14 @@ Figure 2 JISM’s new building in Amman Figure 3 JISM logo
 ![](../figures/fig-p030-02.png)
 
 ![](../figures/fig-p030-03.png)
+
+producer to the consumer. The role of JISM is to ensure that only safe and good quality products (represented by the green circle), enter the market. Bad quality and dangerous products (represented by the red and irregular shapes) are totally prohibited.
+
+JISM is connected directly to the prime minister’s office and is managed by a Board of Directors chaired by the Minister of Trade and Industry. JISM has a number of technical departments: Standardization Department, Metrology Department, Precious Metal Department, Certification Department, Market Surveillance Department and the Accreditation Unit. To fulfill international obligations and to be able to sign the ILAC MRA, the Accreditation unit will be separated from JISM in the near future.
+
+According to article 4 of JISM law No. 22 (2000), JISM’s objectives are to:
+
+maintain a national system for standardization and metrology based upon internationally recognized practices, keep up with scientific developments in the fields of standards, metrology, conformity assessment and laboratory accreditation activities, protect the health and safety and the environment for all citizens by ensuring that products are in compliance with the technical regulations adopted by the Institution, ensure the quality of local products through the adoption of suitable Jordanian Standards, which enable such products to compete in local and international markets and, hence, support the national economy.
 
 To achieve the above objectives with respect to metrology, JISM shall undertake the following functions and powers:
 
@@ -242,13 +241,21 @@ Metrology System (JSM) The Jordanian Metrology System is the technical and organ
 
 JMS’s structure is shown in Figure 4 and consists of the following main components, taking into account international developments and the national resources of Jordan:
 
+the Metrology Department (MD) monitors, controls and develops the whole metrology system. Besides that, MD coordinates with JISM’s branch offices in the other two districts of Jordan to ensure the harmonized implementation of the system. The organizational structure and the main objectives of MD are discussed in section 5, the Jordan National Metrology Institute (JNMI), which maintains the national measurement standards, ensures their traceability to international and primary standards and also provides the calibration services to testing, calibration and verification laboratories. Tasks and responsibilities of JNMI are discussed in section 11, to ensure compliance with international obligations, JISM is a member of the following regional and international metrology organizations:
+
 Corresponding Member of the OIML, Full Member of the Euro Mediterranean Legal Metrology Forum (EMLMF) since 2006. In November 2008, the secretariat of EMLMF was moved from France to Jordan, Associated Member of the Asia Pacific Metrology Program (APMP) since 2006, it is expected that JNMI will sign the CIPM-MRA as an Associated Member of the General Conference on Weights and Measures (CGPM) soon, participation of all parties concerned with metrology is ensured through the national metrology board, working groups and the steering committee of the JNMI, the Jordanian Accreditation System (JAS) aims to ensure the competency and integrity of the metrology system.
 
 ## 5 Metrology Department
 
 The need for legal metrology originates from the need to ensure fair trade. The main objective of legal metrology is to protect citizens from the consequences of false measurements in official and commercial transactions, labor environments, health and safety.
 
+The Metrology department consists of five divisions, as shown in Figure 5, namely: Prepackage Division, Taximeter Division, Fuel and Volume Division, Mass and Balances Division and Length-Temperature-Pressure Division. Responsibility for the control of other legally controlled measuring instruments is assigned directly to the most competent metrologist. For example: water and electricity meters are under the responsibility of the head of the Length-Temperature-Pressure Division. Gas meters are under the responsibility of the head of the Fuel and Volume Division.
+
 Fuel and Volume Division:
+
+Mass and Balances Division:
+
+Length-Temperature-Pressure Division:
 
 Each division is in charge of all the tasks related to the measuring instrument for which it is responsible. For example: the Taxi Meter Division is in charge of type approval for all new instruments, initial verification, periodical verification, unannounced verification, approval of workshops working in the installation and repair of taxi meters, conducting training and awareness seminars. Figure 6 shows the general verification chart of all types of measuring instruments.
 
@@ -267,8 +274,6 @@ e follow up on the activities of the regional and international organizations in
 ## 6 Resources available at the
 
 Metrology Department To achieve its objective, the Metrology Department has the following basic infrastructure and resources:
-
-Mass and Balances Division:
 
 a 3 employees including the Head of Division, b 1 set of weights, class E2, 1 mg – 20 kg, as reference standards, c 2 sets of weights, class F1, 1 mg – 20 kg, as working standards to verify class II scales, d reference standard mass, 500 kg, F2, e set of working standard weights, class M1, 1 mg – 5 kg, to verify class III scales, Figure 6 Verification cycle of measuring instruments Figure 7 Vehicle and telescopic crane provided with 20 T of dead weight for the verification of weighbridges
 
@@ -303,8 +308,6 @@ Department The work carried out by the Metrology Department during the period 20
 ## 8 Ongoing projects
 
 JISM is working now on establishing a centralized office to verify taxi meters, road fuel tankers, volume measures, LPG road tankers and heavy weights for the middle district, with an estimated budget of 3 million Euro. The engineering model of this office is shown in Figure 11.
-
-Length-Temperature-Pressure Division:
 
 To improve the services provided by the medical laboratories in Jordan, JISM cooperated with the PTB to run a 3-year project funded by Germany with the cooperation of the Ministry of Health, the Royal Medical Center, the Jordan National Metrology Institute and the Figure 10 Mobile working volume standards 1, 2, 5, 10, 20, 50, 100, 200 L for verifying fuel dispensers Table 1 The work load of the Metrology Department during the period 2005–2008
 
@@ -354,11 +357,11 @@ Keep and maintain the related national standards, and keep them traceable to int
 
 The Steering Committee was created to represent all concerned parties from the public and private sectors. The Steering Committee consists of the following members:
 
+JISM Director General – Chairman, Director of the Metrology Department in JISM, two representatives from RSS, one representative from the Royal Jordanian Air Force (RJAF), one representative from the Higher Counsel for Science and Technology (HCST), one representative from the Chamber of Industry, one representative from the Chamber of Commerce.
+
 The tasks of the Steering Committee may be summarized as follows:
 
 Monitor the tasks and activities of the JNMI, approve the regulations of the JNMI, approve the strategy and the public policy of the JNMI, decide which regional and international institutions JNMI should join, approve the fees paid by customers, approve national standards, approve the JNMI budget, approve the staff responsible directly for keeping the national standards, seek funds for the JNMI, sign regional and international agreements in the area of metrology (e.g. Meter Convention) by the steering committee chairman (JISM Director General).
-
-JISM Director General – Chairman, Director of the Metrology Department in JISM, two representatives from RSS, one representative from the Royal Jordanian Air Force (RJAF), one representative from the Higher Counsel for Science and Technology (HCST), one representative from the Chamber of Industry, one representative from the Chamber of Commerce.
 
 For the time being JNMI maintains 14 national standards in the fields of pressure, mass, length, temperature, humidity, frequency and time, DC voltage, AC voltage, DC current, AC current, resistance, electrical capacitance, electrical inductance and force. Table 3 summarizes the ranges and the traceability of the national measurement standards.
 

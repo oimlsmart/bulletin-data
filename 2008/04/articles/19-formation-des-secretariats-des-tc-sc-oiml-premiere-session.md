@@ -2,9 +2,9 @@
 pubid: OIML Bulletin 2008-04-19
 issue: 2008/04
 seq: 19
-title: Formation des Secrétariats des TC/SC OIML (Première Session) – Rapport – Régine
-  Gaucher
-authors: []
+title: Formation des Secrétariats des TC/SC OIML (Première Session) – Rapport
+authors:
+- Régine Gaucher
 lang: fr
 section: informations
 kind: news
@@ -115,7 +115,9 @@ Twenty participants from among the 49 OIML TC/SC Secretariats attended the first
 
 A further session should be organized in 2009 to train the remaining Secretariats, following which additional sessions should be organized every three years to train newly appointed TC/SC Secretariats and conveners of Working Groups and to maintain the level of competence of those experts who have already been trained. Depending on the location of participants, the venue could be adapted, in particular to reduce travel costs.
 
-Goals and program The main goals of the TC/SC Secretariat Training are the following:
+## Goals and program
+
+The main goals of the TC/SC Secretariat Training are the following:
 
 Reminder of OIML technical work and associated procedures (notably the Directives);
 
@@ -133,9 +135,9 @@ One main issue worth highlighting is that practical exercises were included duri
 
 One of the groups was requested to develop sections related to the requirements on maximum permissible errors and measurement uncertainties. Another was instructed to develop the relevant technical requirements, including software requirements. The last two groups had to draw up requirements related to influence factors and disturbances.
 
-To facilitate this practical work, a Draft Recommendation Format was developed. This practical element was considered by the participants to be very OIML TC/SC TRAINING OIML TC/SC Secretariat Training – First session 8–11 April 2008 Ecole des Mines de Douai, France RÉGINE GAUCHER – BIML TC/SC Secretariat Training Manager OIML TC 5/SC 3 Co-Secretariat BIML Contact for certain TCs/SCs MAA Project Leader
+To facilitate this practical work, a Draft Recommendation Format was developed. This practical element was considered by the participants to be very OIML TC 5/SC 3 Co-Secretariat BIML Contact for certain TCs/SCs MAA Project Leader
 
-Training Session Program
+## Training Session Program
 
 ## 1 Introduction and reminder of the goal of the training session
 
@@ -253,11 +255,15 @@ The Draft Recommendation Format is very helpful, in particular to guide Secretar
 
 Practical exercises and working in small groups are efficient methods and should be maintained in future sessions; and useful and instructive; they suggested that more time could be devoted to the exercises (see the summary of the Seminar Satisfaction Inquiry, below). The Draft Recommendation Format was considered as being very appropriate, and participants recommended making it available to all the TC/SC Secretariats.
 
-Further developments Taking the above feedback from participants into consideration, it has been decided to maintain these Delegates were priviledged to be given a guided tour of the Bellfroy and Town Hall. Quentin Leriche, a bell-ringing scholar, gave us an enthusiastic and highly professional demonstration of the Douai “Carillon”.
+## Further developments
+
+Taking the above feedback from participants into consideration, it has been decided to maintain these Delegates were priviledged to be given a guided tour of the Bellfroy and Town Hall. Quentin Leriche, a bell-ringing scholar, gave us an enthusiastic and highly professional demonstration of the Douai “Carillon”.
 
 ![](../figures/fig-p038-02.png)
 
-Feedback from participants At the end of the Training Seminar, each participant was requested to fill in a Seminar Satisfaction Inquiry which focused on various aspects:
+## Feedback from participants
+
+At the end of the Training Seminar, each participant was requested to fill in a Seminar Satisfaction Inquiry which focused on various aspects:
 
 Proposals for associated actions:
 
@@ -279,7 +285,9 @@ Development of training material for TC/SC Secretariats, in particular to assist
 
 Organization of specific training on software for experts involved in OIML technical work.
 
-Concluding remarks We can conclude that this Training Seminar has fulfilled participants’ expectations and that the BIML should clearly continue with this activity.
+## Concluding remarks
+
+We can conclude that this Training Seminar has fulfilled participants’ expectations and that the BIML should clearly continue with this activity.
 
 ![](../figures/fig-p039-03.png)
 

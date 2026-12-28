@@ -80,9 +80,9 @@ articles:
 - seq: 5
   pubid: OIML Bulletin 2011-02-05
   slug: legal-metrology-in-the-inter-american-metrology-system-sim
-  title: Legal metrology in the Inter-American Metrology System (SIM) - Marcos J.
-    H. Senna
-  authors: []
+  title: Legal metrology in the Inter-American Metrology System (SIM)
+  authors:
+  - Marcos J. H. Senna
   lang: en
   section: evolutions
   kind: article
@@ -131,8 +131,7 @@ articles:
 - seq: 8
   pubid: OIML Bulletin 2011-02-08
   slug: oiml-systems-basic-and-maa-certificates-registered-by-the
-  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2010.11-2011.02
-    List of OIML Issuing Authorities'
+  title: OIML Systems Basic and MAA Certificates registered 2010.11–2011.02
   authors: []
   lang: en
   section: update
@@ -165,10 +164,10 @@ articles:
 - seq: 10
   pubid: OIML Bulletin 2011-02-10
   slug: 2011-oiml-award-for-excellent-contribution-to-legal
-  title: 2011 OIML Award for Excellent contribution to legal metrology in a developing
-    country Key points discussed during the March 2011 Presidential Council meeting
-    2011 World Metrology Day (20 May)
-  authors: []
+  title: DEVELOPING COUNTRIES Third OIML Award for Excellent contributions from Developing
+    Countries to legal metrology
+  authors:
+  - Ian Dunmill
   lang: en
   section: null
   kind: article

@@ -61,6 +61,12 @@ source_pdf: oiml_bulletin_jan_2003.pdf
 series_continuation: false
 ---
 
+Not all member countries have adopted OIML R 76-1 and the course objective was to give an overview of requirements with the emphasis on those pertaining to verification. Practical demonstrations on the verification of analogue and digital weighing instruments, including a 60 t road vehicle scale, were carried out.
+
+The course was funded by the PTB of Germany who also provided a consultant to assist with a needs analysis of equipment requirements. The aim of this exercise was to provide basic equipment for least developed countries to start a verification activity and, where possible, to assist others to upgrade infrastructure to be able to test according to OIML R 76-1 requirements. Participants generally agreed that their knowledge of OIML R 76-1 had greatly improved but that more practical experience was required on their return home in order to reach full competence to verify instruments. K SADCMEL News
+
+![](../figures/fig-p057-01.png)
+
 LEGAL METROLOGY TRAINING COURSE 23rd June - 9th July 2003 - Teddington, UK Our knowledge and experience is your advantage...
 
 NWML is an international centre of excellence in legal metrology. It is responsible for maintaining confidence in measurement in the UK by ensuring accurate fair and legal measures. Our course is designed for officers of national metrology services who wish to benefit from the UK’s expertise in the theory and practical application of Legal Metrology. The course is led by Mr Chris Rosenberg, NWML’s Director of Metrology & Quality who has over 30 years’ experience in this field. The course covers:
@@ -77,31 +83,19 @@ NWML is an international centre of excellence in legal metrology. It is responsi
 
 - Laboratory accreditation
 
+- Laboratory accreditation
+
 - Calibration of standards
 
 - Study visits to enforcement authorities & manufacturers of measuring instruments COURSE FEE: £3,000 for delegates UK Government subsidy available for some participants www.nwml.gov.uk For further information or to reserve a place contact Catherine Hill Tel: +44(0)20 8943 7274 Fax: +44(0)20 8943 7270 SETTING THE STANDARDS IN LEGAL METROLOGY As part of the SADCMEL initiative to harmonise technical regulations and assist with capacity building in the region, a training course on the verification of non-automatic self-indicating weighing instruments was presented to participants from 12 member countries from 19 to 23 August 2002. The course was held at the South African Bureau of Standards in Pretoria.
 
-Not all member countries have adopted OIML R 76-1 and the course objective was to give an overview of requirements with the emphasis on those pertaining to verification. Practical demonstrations on the verification of analogue and digital weighing instruments, including a 60 t road vehicle scale, were carried out.
+## SOUTH YORKSHIRE INTERNATIONAL WEIGHING CONFERENCE 2003 17–18 June 2003
 
-The course was funded by the PTB of Germany who also provided a consultant to assist with a needs analysis of equipment requirements. The aim of this exercise was to provide basic equipment for least developed countries to start a verification activity and, where possible, to assist others to upgrade infrastructure to be able to test according to OIML R 76-1 requirements. Participants generally agreed that their knowledge of OIML R 76-1 had greatly improved but that more practical experience was required on their return home in order to reach full competence to verify instruments. K SADCMEL News
-
-![](../figures/fig-p057-01.png)
-
-SOUTH YORKSHIRE INTERNATIONAL WEIGHING CONFERENCE 2003 17–18 June 2003 SOUTH YORKSHIRE TRADING STANDARDS UNIT PROGRAMME:
-
-Papers on:
-
-- Laboratory accreditation
-
-- Redefinition of the kilogram
-
-- All you need to know about magnetic properties of weights
-
-- Latest developments in weights and weighing
-
-- Balance specifications and their use The conference will include Speakers from Industry, Manufacturers, Calibration Laboratories and Government including UK, German and Singapore National Laboratories An opportunity to interface with leading experts from around the world and to learn more about every aspect of weighing...
+SOUTH YORKSHIRE TRADING STANDARDS UNIT PROGRAMME:
 
 For details or booking form contact Jenny Bashforth: E-mail: Jenny@sytsu.co.uk Tel: +44 (0) 114 246 3491 RESERVATIONS NOW OPEN Sponsored by Mettler-Toledo Ltd – National Physical Laboratory – Sartorius Ltd Tuesday 17 June 2003 10.30 – 12.00 The redefinition of the kilogram – what, when, why and how Stuart Davidson - National Physical Laboratory Techniques for the use of automated weight handlers in mass dissemination Lee Shih Mean and Lim Gin Yen, National Measurement Center (Singapore) Matthew House, Measurement Technology Laboratories (USA) 13.00 – 14.20 Metrology assurance in a regional jurisdiction Emil Hazarian – Los Angeles County Department of Agricultural Commissioner/Weights and Measures (USA) Laboratory Accreditation David A Dikken – Measurement Technology Laboratories (USA) 14.35 – 15.45 NPL Weighing and Density Club – Open Session
+
+- Redefinition of the kilogram
 
 ### 16.15 Visit to the Calibration Laboratories of SYTSU
 
@@ -110,3 +104,11 @@ For details or booking form contact Jenny Bashforth: E-mail: Jenny@sytsu.co.uk T
 ![](../figures/fig-p058-01.png)
 
 ![](../figures/fig-p058-02.png)
+
+## Papers on:
+
+- All you need to know about magnetic properties of weights
+
+- Latest developments in weights and weighing
+
+- Balance specifications and their use The conference will include Speakers from Industry, Manufacturers, Calibration Laboratories and Government including UK, German and Singapore National Laboratories An opportunity to interface with leading experts from around the world and to learn more about every aspect of weighing...

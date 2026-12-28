@@ -47,9 +47,9 @@ series_continuation: false
 
 ![](../figures/fig-p048-01.png)
 
-# Third Middle East Metrology Conference and Exhibition
+#
 
-29-31 May 2006
+## 29-31 May 2006
 
 Bahrain International Exhibition Centre Kingdom of Bahrain
 
@@ -75,11 +75,11 @@ Bahrain Convention & Exhibition Bureau, P. O. Box 11644 Manama, Kingdom of Bahra
 
 The OIML is pleased to welcome the following new
 
-CIML Member
+## CIML Member
 
 Tunisia:
 
-Mr. Mohamed Laouini
+## Mr. Mohamed Laouini
 
 ## OIML Meetings
 
@@ -97,7 +97,7 @@ October 2006 - Sheraton Hotel, Cape Town, South Africa (Date to be confirmed)
 
 www.oiml.org
 
-Stay informed
+## Stay informed
 
 ## Committee Drafts
 

@@ -239,11 +239,11 @@ The second group of sensors is positioned on the highway in sets of four, separa
 
 The data processing system is composed of a hardware device that allows the signal generated from the wires to be fed to a software control module which processes and presents the results and which applies primarily to the evaluation and verification of speedometers used to control the speed of vehicles in traffic and to calibrate other systems for the measurement of speed and acceleration used in the assessment of speedometers.
 
-Operating principle The system calculates the speed of a vehicle that crosses two lines situated at a known distance dp. When the vehicle passes both barriers the system records the signals and measures the time between them (wire 1 signal vs. wire 2 signal) to obtain the measurement of the vehicle’s speed (see Figure 2b).
+## Operating principle
 
-Since there are four wires per lane we can obtain up to six partial speed readings, with the weighted geometric mean as a result of all of them - see Figure 3. Although we can obtain a maximum of six speed readings per lane, the system allows the user to activate or deactivate the sensors whenever he chooses to, and a certain area, lane or both lanes can be measured simultaneously.
+The system calculates the speed of a vehicle that crosses two lines situated at a known distance dp. When the vehicle passes both barriers the system records the signals and measures the time between them (wire 1 signal vs. wire 2 signal) to obtain the measurement of the vehicle’s speed (see Figure 2b).
 
-SPEED MEASUREMENT A complete and accurate system for the measurement of speed and acceleration based on piezoelectric wires and applied to road traffic AGUSTíN FALCÓN LÓPEZ CEM, Madrid, Spain 14 Fig. 1 Wires arrangement Speedometer Base piezoelectric system
+Since there are four wires per lane we can obtain up to six partial speed readings, with the weighted geometric mean as a result of all of them - see Figure 3. Although we can obtain a maximum of six speed readings per lane, the system allows the user to activate or deactivate the sensors whenever he chooses to, and a certain area, lane or both lanes can be measured simultaneously. CEM, Madrid, Spain 14 Fig. 1 Wires arrangement Speedometer Base piezoelectric system
 
 ![](../figures/fig-p015-01.png)
 
@@ -275,7 +275,9 @@ Fig. 4 Desktop application
 
 ![](../figures/fig-p017-01.png)
 
-Estimation of measurement uncertainty It has been determined that the most significant sources of error come from the measurement of the distance between the wires, dx; the different waveform in the signals received, and the error due to the sampling instant of the signal that may cause the peak of the cross correlation to be displaced by a time of Ts = 1/f s , where f s is the sampling frequency in the acquisition of the analogical signals from the wires.
+## Estimation of measurement uncertainty
+
+It has been determined that the most significant sources of error come from the measurement of the distance between the wires, dx; the different waveform in the signals received, and the error due to the sampling instant of the signal that may cause the peak of the cross correlation to be displaced by a time of Ts = 1/f s , where f s is the sampling frequency in the acquisition of the analogical signals from the wires.
 
 Therefore, the sources that contribute to the uncertainty can be summarized as: a) Uncertainties associated with the determination of the distance between sensors:
 
@@ -283,11 +285,11 @@ Therefore, the sources that contribute to the uncertainty can be summarized as: 
 
 - component due to the deviation between distance calibrations, considering a triangular distribution;
 
-- component due to the sampling instant, considering a rectangular distribution.
-
 - component due to the variation in the distance due to temperature, considering a rectangular distribution. b) Uncertainties associated with the time measurement:
 
 - component due to the waveform considering a rectangular distribution;
+
+- component due to the sampling instant, considering a rectangular distribution.
 
 Therefore, two components of time measurement uncertainty have been considered: one due to the differences in the waveform of the signals received and another due to the sampling instant of the signal. The environmental influences are not considered since they affect both wires equally; the offset and non-linearity parameters are not considered either since they do not affect the signal form, they only slightly affect the response amplitude and this does not influence the time calculation.
 
@@ -297,19 +299,13 @@ The following charts and figures show an estimation of the uncertainty consideri
 
 minimum distance between wires, d = 4 m calibration uncertainty = 0.003 m deviation between calibrations = 0.005 m error due to temperature variation = 0.01 m Sampling frequency of the signals fs = 100 kHz Error due to the signal waveform = 40 μs Error due to the sampling instant = 20 μs When processing the previous data and applying the Guide to the Expression of Uncertainty in Measurement, GUM, we have an approximate representation of the measurement, which is indicated in Chart 1.
 
-used in traffic control, an application (CRONOS) has been developed with the aim of speeding up, automating and integrating the assessment controls between the different speedometers.
-
-The CRONOS application collects time and speed data in real time, which is captured by the speedometer to be assessed. It compares them directly with our piezos reference system, automatically showing the assessment errors and issuing the corresponding report. All the detections captured by the PISYS system are accompanied by a photographic record to analyze the road conditions at that time.
-
-The recorded data is stored together with the picture and can be recovered at any time for repeatability, traceability and evidence of the test purposes.
-
 the GPS system VBOX 3i by Racelogic Ltd., equipped with an inertial measurement unit, is the other system installed in the vehicle, which also instantaneously measures its path and speed.
-
-All the equipment and infrastructure needed for this project is located at a service area of the DGT (Spanish Validation tests and results For the validation of the PISYS system presented here, several speed tests have been carried out and their readings compared with those obtained by our vehicle speed measuring system, equipped with two independent speed measuring systems: the Correvit LFII optical system is one of the systems installed in the vehicle which instantaneously measures the path and speed of the vehicle, as well as other parameters;
 
 Both the above systems, used by CEM, complement and validate each other. They are appropriately calibrated and synchronized and make up an effective tool for determining distances and speeds, contributing to conformity assessment of instruments subject to legal control, which require the determination of these magnitudes. The results obtained showed an excellent rate of compatibility.
 
-Integration and automation Considering that one of the aims of these installations is the assessment and verification of the speedometers Fig. 5 Diagram of the CRONOS System Chart 1 Approximate representation of the measurement Uncertainty (km/h) (%) Absolute uncertainty HORCAJO Relative uncertainty Speed (km/h)
+## Integration and automation
+
+Considering that one of the aims of these installations is the assessment and verification of the speedometers Fig. 5 Diagram of the CRONOS System Chart 1 Approximate representation of the measurement Uncertainty (km/h) (%) Absolute uncertainty HORCAJO Relative uncertainty Speed (km/h)
 
 ![](../figures/fig-p018-01.png)
 
@@ -346,3 +342,11 @@ they are prepared for the equipment and for reducing the risk to personnel;
 they have built-in surveillance and security systems. - Fig. 10 CEM’s facilities in Horcajo de la Sierra (Madrid), for speed measurements Rest area Control building Piezoelectrics exit Central piezoelectrics Speedometer cabin Piezoelectrics entrance
 
 ![](../figures/fig-p020-01.png)
+
+used in traffic control, an application (CRONOS) has been developed with the aim of speeding up, automating and integrating the assessment controls between the different speedometers.
+
+The CRONOS application collects time and speed data in real time, which is captured by the speedometer to be assessed. It compares them directly with our piezos reference system, automatically showing the assessment errors and issuing the corresponding report. All the detections captured by the PISYS system are accompanied by a photographic record to analyze the road conditions at that time.
+
+The recorded data is stored together with the picture and can be recovered at any time for repeatability, traceability and evidence of the test purposes.
+
+All the equipment and infrastructure needed for this project is located at a service area of the DGT (Spanish Validation tests and results For the validation of the PISYS system presented here, several speed tests have been carried out and their readings compared with those obtained by our vehicle speed measuring system, equipped with two independent speed measuring systems: the Correvit LFII optical system is one of the systems installed in the vehicle which instantaneously measures the path and speed of the vehicle, as well as other parameters;

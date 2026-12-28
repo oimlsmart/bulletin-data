@@ -95,6 +95,38 @@ series_continuation: false
 
 Dr. Kim Howells MP, welcoming Delegates in his opening speech London 2000 Dr. Faber, Ladies and Gentlemen, I am delighted to welcome you to London - to the Queen Elizabeth II Conference Centre - and to the 11th International Conference of Legal Metrology.
 
+## 3 Financial matters
+
+## 4 Presidential Council activities
+
+## 5 BIML activities
+
+## 6 Technical activities
+
+## 7 Eleventh International Conference
+
+of Legal Metrology: Agenda and program
+
+## 8 CIML Presidency
+
+## 9 Director of the BIML
+
+## 10 Eleventh International Conference
+
+of Legal Metrology: Examination of the decisions made by the Conference
+
+## 11 Future meetings
+
+11.1 36th CIML Meeting (2001) 11.2 37th CIML Meeting (2002)
+
+## 12 Adoption of decisions
+
+Closure Cleopatra’s Needle Big Ben
+
+![](../figures/fig-p028-01.png)
+
+![](../figures/fig-p028-02.png)
+
 Since taking up my current ministerial responsibilities, I have become increasingly aware how important measurement is in nearly all aspects of our lives. The Olympic Games, which finished last week in Sydney, highlighted over and over again how important, and how precious, a few thousandths of a second or a fraction of a centimetre can be. The measurements with which OIML, and therefore this Conference, are concerned are of far greater significance, because they affect all our lives in so many ways. Fair trade, personal health and safety, and the protection of the environment all depend on our ability to measure accurately and on our confidence in the results.
 
 In this country, as in so many others, the Government has a long record of taking the necessary steps to guarantee the integrity of measurement. In 1215, King John’s Magna Carta included an instruction that there should be consistent standards for the measurement of grain, beer, and cloth throughout the country and from the thirteenth century onwards there were frequent Acts of Parliament to improve and develop the regulation of measurement. In the twenty-first century this development is still continuing, reflecting new technologies and a growing awareness of the contribution quality systems and accreditation can make to the reliability of products and the accuracy of measurements. Today it is not only the measurement of food and drink which is of interest to consumers and governments. Recent events in Europe have drawn attention to the measurement of vehicle fuels, where high prices increase consumer concern and provide greater incentive for fraud. Outside the area of trade, medical diagnosis and treatment, for instance, depend on reliable
@@ -118,6 +150,12 @@ Gerard Faber then presented his Report on Activities since the last Conference, 
 Mr. Faber specified that the OIML does not just operate within a “closed circuit”, but rather externalizes its work and seeks to increase its connections and hence its audience. Since the Tenth Conference, the number of OIML Members (its “internal audience”) had steadily increased from 96 to a current 105, comprising 57 Member States and 48 Corresponding Members. This progression was regarded as globally satisfactory.
 
 The “external audience” from the numerous international and regional organizations whose activities are related to those of the OIML was also of importance, pursued Mr. Faber. In the context of globalization it is London 2000
+
+He affirmed that cooperation between the OIML and certain of these organizations was also progressing bilaterally, in particular ISO and the IEC with whom joint projects are being developed; efforts towards increased cooperation were deployed with the Metre Convention, after it had come to light that at present a merger was not possible: this led, for example, to the joint organization by the BIPM, the OIML, IMEKO and the PTB of an important Seminar on the Economic and Social Role of Metrology in 1998.
+
+At the same as we are experiencing cooperation at the worldwide level, said Mr. Faber, we have also experienced (and continue to experience) increasing and extremely promising cooperation at the regional level. At present, many parts of the globe are covered by regional legal metrology organizations (RLMO’s) and the CIML’s policy concerning this is clear: to encourage appropriate development of regional cooperation by observing RLMO activities and by informing them of the corresponding OIML activities, by ensuring that these regional activities are not in conflict with or do not duplicate international activities, by ensuring that regional needs that may be satisfied at international level are quickly and appropriately satisfied, and, finally, by enabling RLMO’s to become acquainted amongst London 2000 Tower Bridge
+
+![](../figures/fig-p021-01.png)
 
 themselves and establish the contacts which they deem appropriate.
 
@@ -149,12 +187,6 @@ Two decisive elements had helped to determine and finalize the objectives laid d
 
 Numerous thoughts and discussions also developed within the Committee and its Presidential Council, which - together with the BIML - drew up a list of actions aimed at progressively satisfying the needs which were encountered, specific persons or organizations being designated to carry out these actions according to a fixed calendar. The resulting document is the 1999–2002 Action Plan, distributed in April 1999; by and large, Mr. Faber commented that the majority of the essential that the various international and regional organizations carrying out similar activities closely cooperate and consult each other in order to avoid duplication of work and discrepancies. From this point of view, Mr. Faber felt that the last four years had been extremely profitable for the OIML.
 
-He affirmed that cooperation between the OIML and certain of these organizations was also progressing bilaterally, in particular ISO and the IEC with whom joint projects are being developed; efforts towards increased cooperation were deployed with the Metre Convention, after it had come to light that at present a merger was not possible: this led, for example, to the joint organization by the BIPM, the OIML, IMEKO and the PTB of an important Seminar on the Economic and Social Role of Metrology in 1998.
-
-At the same as we are experiencing cooperation at the worldwide level, said Mr. Faber, we have also experienced (and continue to experience) increasing and extremely promising cooperation at the regional level. At present, many parts of the globe are covered by regional legal metrology organizations (RLMO’s) and the CIML’s policy concerning this is clear: to encourage appropriate development of regional cooperation by observing RLMO activities and by informing them of the corresponding OIML activities, by ensuring that these regional activities are not in conflict with or do not duplicate international activities, by ensuring that regional needs that may be satisfied at international level are quickly and appropriately satisfied, and, finally, by enabling RLMO’s to become acquainted amongst London 2000 Tower Bridge
-
-![](../figures/fig-p021-01.png)
-
 London 2000 scheduled objectives are being carried out in an appropriate manner, though it was sometimes hard to find enough time to accomplish everything that should be done.
 
 Among the actions which Mr. Faber considered as being top priority for the OIML is the establishment of a Mutual Recognition Agreement concerning the testing of measuring instruments covered by OIML Recommendations. This topic would be the subject of a Round Table, to be held on the Wednesday afternoon.
@@ -175,6 +207,26 @@ This concluded Mr. Faber’s Report on Activities since the 10th Conference.
 
 ## 2 Member States and
 
+## 7 Developing Countries
+
+## 8 Administrative and Financial Matters
+
+## 9 Other Business
+
+## 10 Closure
+
+## 0 Appointment of an Honorary Member
+
+## 1 Approval of the minutes of the 34th CIML Meeting
+
+## 2 Member States and Corresponding Members
+
+Situation of certain Members
+
+Adoption of the Auditor’s report for 1999
+
+Examination of the situation of certain TC’s/SC’s, if appropriate
+
 Corresponding Members The total number of OIML Members had significantly increased since the Tenth Conference, although a number of Corresponding Members had been delisted for not having paid their subscriptions for over three years. Some Corresponding Members were also envisaging joining as Member States, as they wished to participate more actively in OIML activities, and a number of new countries or economies were expected to join as Corresponding Members in the not too distant future.
 
 However, it was pointed out that two or three Corresponding Members would probably have to be delisted by the end of 2000 for not having paid their subscriptions for over three years; it was also noted that the situation of two Member States would be examined by the Finance Commission, which would then report to the Conference under Item 8.1; in fact to reaffirm the Organization’s commitment to helping its Members to face up to their obligations, and not defeat the object of the exercise it was decided not to strike these two Members off the list, provided that their 2000 and subsequent contributions were paid on time. There was general consensus that this decision was the best solution until these countries could pay the remainder of their outstanding dues.
@@ -186,6 +238,16 @@ Most of the information concerning the actions carried out since the Tenth Confe
 ## 4 Liaisons with International and
 
 Regional Institutions A report on liaisons was presented by Mr. Athané, and a written report was distributed to participants; following individual presentations by representatives of a number of institutions, the floor was opened for discussion. The OIML currently enjoys cooperation - to varying degrees - with over a hundred other institutions, ranging from frequent contacts (for example ISO) to more
+
+Below are brief summaries of the presentations made by representatives of international and regional organizations, including summaries of the current situation in cases where a representative was unable to attend the Conference.
+
+BIPM Although a merger is currently not possible, it was nevertheless decided by both the BIPM and the OIML to continue to study areas in which cooperation could be mutually beneficial, for example in coordinating aid to developing countries which develop their own national metrology systems, as well as the development of texts that could serve as the basis for national metrology laws. The two Organizations meet annually, and ILAC is also now invited to attend.
+
+ISO and IEC Cooperation is developing satisfactorily and the OIML is participating more and more actively in ISO DEVCO and CASCO work. Other joint projects are outlined above, and both Organizations agree that continuing to work closely together can cut down on wasted time and resources, by avoiding duplication of work and pooling experts’ knowledge.
+
+JCGM The Joint Committee for Guides in Metrology, comprising BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML, has to date published two publications: the VIM and the GUM. Meetings on these Guides are scheduled to take place at the BIPM in November 2000 with a view to their revision.
+
+WTO The BIML regularly attends the World Trade Organization TBT Committee meetings and a regional (Mediterranean) seminar on metrology is soon to be organized by Mr. Magana at the WTO’s request and will include BIML participation. It is envisaged that the CIPM President will hold a conference on scientific metrology on that occasion.
 
 UNIDO Cooperation between UNIDO, the PTB and the OIML in favor of certain least developed African countries is underway.
 
@@ -200,16 +262,6 @@ IMEKO Cooperation is good in all fields of common interest and should also soon 
 CECIP Mr. Anthony addressed the OIML, stressing how important it was to build up a certain level of confidence between OIML Members; he was surprised to see that OIML certificates are not always accepted by all the Member States. He urged the OIML to involve manufacturers more actively in its activities, and stressed CECIP’s desire to maintain the current high level of cooperation with the OIML.
 
 CECOD Mr. Wim Klein, who was presented with an OIML award for his outstanding contribution to OIML work, addressed Delegates on behalf of CECOD. This was the first time that a CECOD spokesperson was present at an OIML Conference, despite previous close cooperation over Recommendations R 117/R 118. Work was ongoing to ensure that these Recommendations were updated in line with the MID requirements, which would probably take about 2-3 years. He affirmed his satisfaction in working in cooperation with the OIML and looked forward to continued close collaboration. RLMO’s Regional Legal Metrology Organizations are developing and, as indicated by Mr. Faber in his Report on Activities, the OIML is closely following these developments which it encourages, whilst still endeavoring to ensure that these activities at international and regional levels are accomplished without there being any contradiction London 2000 occasional work (for example the WHO). The degree of cooperation was regarded as generally satisfactory, and one prime example of the success of such work is the recently published joint ISO-OIML publication on Vehicle Exhaust Emissions. The OIML would also soon be in a position to accept IEC Standards as OIML Recommendations, especially in the field of acoustics: a future sound level meters Standard is likely to replace the existing OIML R 58 and R 88.
-
-Below are brief summaries of the presentations made by representatives of international and regional organizations, including summaries of the current situation in cases where a representative was unable to attend the Conference.
-
-BIPM Although a merger is currently not possible, it was nevertheless decided by both the BIPM and the OIML to continue to study areas in which cooperation could be mutually beneficial, for example in coordinating aid to developing countries which develop their own national metrology systems, as well as the development of texts that could serve as the basis for national metrology laws. The two Organizations meet annually, and ILAC is also now invited to attend.
-
-ISO and IEC Cooperation is developing satisfactorily and the OIML is participating more and more actively in ISO DEVCO and CASCO work. Other joint projects are outlined above, and both Organizations agree that continuing to work closely together can cut down on wasted time and resources, by avoiding duplication of work and pooling experts’ knowledge.
-
-JCGM The Joint Committee for Guides in Metrology, comprising BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML, has to date published two publications: the VIM and the GUM. Meetings on these Guides are scheduled to take place at the BIPM in November 2000 with a view to their revision.
-
-WTO The BIML regularly attends the World Trade Organization TBT Committee meetings and a regional (Mediterranean) seminar on metrology is soon to be organized by Mr. Magana at the WTO’s request and will include BIML participation. It is envisaged that the CIPM President will hold a conference on scientific metrology on that occasion.
 
 between them, nor any overlap in scope. OIML/RLMO cooperation is at the same time satisfying, useful and very promising for the future (see the CIML President’s Report on Activities).
 
@@ -351,11 +403,7 @@ In concluding, it was therefore proposed that consideration be given by all inte
 
 Prof. Kochsiek concluded this Item by mentioning that the Round Table on Mutual Recognition would doubtless provide more ideas for the further development of the System.
 
-## 7 Developing Countries
-
 Mrs. Annabi chaired the Development Council meeting together with Ian Dunmill; a full account is published separately.
-
-## 8 Administrative and Financial Matters
 
 Mr. Birch led discussions on this item. As already reported in paragraph 2 of this report, the question of whether or not two particular Member States should be struck off the list for not having paid their subscriptions for over three years was debated at some length, as was the issue of whether the monies paid in 2000 should be set against their arrears or against this year’s contributions; the latter solution was chosen and the Conference adopted a resolution not to strike them off, assuming that future years’ dues were paid on time.
 
@@ -369,58 +417,10 @@ Mr. Athané also suggested that in the not too distant future, BIML salaries sho
 
 The actual contributory shares and other details are set out in full in the Decisions of the Conference, and in the official Minutes.
 
-## 9 Other Business
-
 Awards were presented by Mr. Faber to Mr. W. Klein (Tokheim) and to Prof. Dr. C. Volkmann (PTB) (received by Prof. Kochsiek on his behalf) for their outstanding contribution to OIML technical work, and this gesture was unanimously approved by the audience.
-
-## 10 Closure
 
 The decisions and resolutions were adopted and it was decided to wait for two years before deciding where to hold the Twelfth Conference; if no invitation was forthcoming, the BIML would organize the Conference in France. K London 2000
 
 London 2000 35TH CIML MEETING Report CHRIS PULHAM Agenda Opening address Roll-call - Quorum Approval of the agenda
 
-## 0 Appointment of an Honorary Member
-
 of the Committee
-
-## 1 Approval of the minutes of the 34th CIML Meeting
-
-## 2 Member States and Corresponding Members
-
-Situation of certain Members
-
-## 3 Financial matters
-
-Adoption of the Auditor’s report for 1999
-
-## 4 Presidential Council activities
-
-## 5 BIML activities
-
-## 6 Technical activities
-
-Examination of the situation of certain TC’s/SC’s, if appropriate
-
-## 7 Eleventh International Conference
-
-of Legal Metrology: Agenda and program
-
-## 8 CIML Presidency
-
-## 9 Director of the BIML
-
-## 10 Eleventh International Conference
-
-of Legal Metrology: Examination of the decisions made by the Conference
-
-## 11 Future meetings
-
-11.1 36th CIML Meeting (2001) 11.2 37th CIML Meeting (2002)
-
-## 12 Adoption of decisions
-
-Closure Cleopatra’s Needle Big Ben
-
-![](../figures/fig-p028-01.png)
-
-![](../figures/fig-p028-02.png)

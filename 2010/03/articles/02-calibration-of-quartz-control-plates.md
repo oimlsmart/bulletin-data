@@ -57,14 +57,6 @@ source_pdf: oiml_bulletin_jul_2010.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-The polarimetric method for measuring polarization rotation angles of optically active substances is well known, and is summarized in [2]. In a simple polarimeter, a beam of light crosses two polarizers where its intensity is monitored by a detector. The first polarizer is fixed and selects the incoming polarization plane; the other, mounted on a graduated circle, is rotated by 90º and consequently no light reaches the detector. On the graduated circle this is the reference point. The second step is to introduce the sample in the light pathway between both polarizers. The detector will POLARIMETRY AT INMETRO Calibration of quartz control plates by high resolution polarimetry ANA PAULA D. ALVARENGA, DR.
-
-NATACHA CRISTINA E.PEREIRA LUIZ VICENTE G. TARELHO, DR.
-
-RICARDO. S. FRANÇA, MSC.
-
 HAKIMA BELAIDI, DR.
 
 Instituto Nacional de Metrologia, Normalização e Qualidade Industrial, Duque de Caxias, Brazil This paper was first published in Produto & Produção
@@ -87,9 +79,17 @@ Recently the remaining imported parts of the equipment arrived and assembly of t
 
 ## 3 Methods and experimental setup
 
+## Abstract
+
+The polarimetric method for measuring polarization rotation angles of optically active substances is well known, and is summarized in [2]. In a simple polarimeter, a beam of light crosses two polarizers where its intensity is monitored by a detector. The first polarizer is fixed and selects the incoming polarization plane; the other, mounted on a graduated circle, is rotated by 90º and consequently no light reaches the detector. On the graduated circle this is the reference point. The second step is to introduce the sample in the light pathway between both polarizers. The detector will
+
 indicate an increase in the signal, indicating that the polarization plane of the light was rotated. The third step is to restore the condition of minimum intensity as it was before (the null condition), which is done by rotating the second polarizer away from the reference point until the signal in the detector drops again to a minimum. The actual restoration angle read in the graduated circle corresponds to the rotation angle of the radiation polarization plane caused by the sampled substance.
 
 This polarization rotation angle is temperature and wavelength dependent as seen in Bunnagel et al. (1966) [5], Zander et al. (1974) [6], and Emmerich et al. (1998) [7], and for crystalline substances the alignment of their optical axis and the radiation beam direction plays an important role as well. A high resolution polarimeter thus must obey the ICUMSA and OIML specifications SPS-1 and R 14 for their construction and operation; for a primary instrument, the requirements are much more stringent, in order to keep the uncertainty as low as possible.
+
+The new polarimeter under construction, shown in Figure 1, utilizes the 633 nm radiation of a stabilized He-Ne laser, to comply with the requirement of well known incident wavelength. High quality optical elements are employed such as a Faraday isolator to cut back reflections into the laser tube, and calcite GlanTaylor polarizers with a high extinction ratio. An automatic programmable robust rotation stage is used to mount the analyzer with an optical encoder with 36000 lines, two reading heads and an interpolation card for a very precise angle reading. An automatic programmable linear stage is used for the positioning of the quartz plate in and out of the laser beam. There are two thermalization chambers with a circulating water bath for mounting the quartz plates which are under construction; meanwhile the plates are held in a sample holder inside a small foam cup with a high resolution temperature sensor attached, and all the linear stage is inside a metallic insulated box, where the sample holder Figure 1 The new polarimeter under construction. Main components from right to left: stabilized He-Ne laser, analyzer in a rotator, insulated box covering the linear stage, autocollimator, Faraday modulator, polarizer, photodetector
+
+![](../figures/fig-p007-01.png)
 
 slides in and out of the laser beam. A second temperature sensor (air model) is located above the metallic box to register the room temperature.
 
@@ -98,12 +98,6 @@ A very important step is the exact alignment of the whole system and of the quar
 Inmetro has seven quartz plate standards of very high quality bought from Bernhard Halle GmbH, Germany. These standards were characterized and calibrated using the PTB high resolution polarimeter in 2005, and are being measured in our developing setups. In our setup all instruments are programmed using LabView and the main program reads and registers the temperature, the angular position from the encoder, and the radiation intensity from the detection system.
 
 The procedure starts with mounting the quartz plate in a sample holder attached to a positioning platform (covered by a foam “cup”) mounted over the motorized sliding table, that is covered by the insulated box. An autocollimator is used to align the plate exactly. The temperature sensor is positioned inside the “cup” as close as possible to the plate. After being covered with the box, the whole system is set to thermalize overnight. Figure 1 shows the actual setup. From right to left: the laser beam crosses the optical isolator, a quarter waveplate, the rotating polarizer, the quartz plate under measurement, the Faraday modulator, the fixed polarizer, and the photodetector.
-
-The new polarimeter under construction, shown in Figure 1, utilizes the 633 nm radiation of a stabilized He-Ne laser, to comply with the requirement of well known incident wavelength. High quality optical elements are employed such as a Faraday isolator to cut back reflections into the laser tube, and calcite GlanTaylor polarizers with a high extinction ratio. An automatic programmable robust rotation stage is used to mount the analyzer with an optical encoder with 36000 lines, two reading heads and an interpolation card for a very precise angle reading. An automatic programmable linear stage is used for the positioning of the quartz plate in and out of the laser beam. There are two thermalization chambers with a circulating water bath for mounting the quartz plates which are under construction; meanwhile the plates are held in a sample holder inside a small foam cup with a high resolution temperature sensor attached, and all the linear stage is inside a metallic insulated box, where the sample holder Figure 1 The new polarimeter under construction. Main components from right to left: stabilized He-Ne laser, analyzer in a rotator, insulated box covering the linear stage, autocollimator, Faraday modulator, polarizer, photodetector
-
-![](../figures/fig-p007-01.png)
-
-- (29.749 ± 0.0005)° and – (29.7488 ± 0.0004)°, which shows a very good repeatability of the measurements in these two series comprising 32 repetitions.
 
 The resulting acquired points near the null region are fitted by a straight line, and the crossing Y = 0 point determines the angular position. The other method directly measures the output of the photodetector with a multimeter. The resulting points acquired near the region of minimum intensity are fitted to a second order polynomial, and the minimum point is calculated from the fitting parameters. This last method is already being used here by an earlier prototype built with a manual polarizer rotator and detailed in [4], and the results are shown in Table 1.
 
@@ -116,8 +110,6 @@ The new automatic equipment permits several repetitions of the measurements in t
 ## 4 Results and discussion
 
 The results of the measurement of four quartz plates obtained with the prototype are shown in Table 1. The Table 1 Polarization angular rotation and uncertainties of the quartz plates measured in the Prototype and calibrated at the PTB Plate Number PTB (U k=2) Prototype (U k=2) IP880 –(29.749±0.001)° –(29.750±0.003)° IP882 –(29.749±0.001)° –(29.752±0.004)° IP883 –(29.747±0.001)° –(29.749±0.002)° IP886 (29.817±0.001)° (29.814±0.008)°
-
-The results of the measurements presented in Table 2 are depicted in Figure 4; the same scale is used in the four graphs to compare the uncertainties. The red triangles are the calibration values measured at the PTB in their high resolution polarimeter, declared uncertainty is U, k = 2. The blue dots and blue diamonds are the levorotatory and dextrorotatory plate measurements performed at the first assembling of the new polarimeter set up at Diop/Laint. The uncertainty is k = 2.
 
 first column shows the identification, the second column shows the PTB calibration values obtained for the three levorotatory plates (negative sign) and one dextrorotatory plate; the third column shows the prototype results, each being the average of several repetitions. The presented expanded uncertainty has a coverage factor of k = 2. These results agree with those of the PTB to one tenth of a degree: they are close but not good enough for a primary calibration service, where uncertainties to the order of ± 0.001° are desirable. The setup with the new equipment is being tested with both acquisition modes: the modulation and the direct reading. In both, a series starts with the plate in front of the laser beam, the analyzer is rotated with a larger speed until it reaches a previously assigned angular position, then it slowly advances through a region around 1° at the minimum in order to have points read at an average step of (0.0026 ± 0.0003)°. Next, it scans the angular region 180° apart, and while continuously turning, repeats two more scans and pauses while the linear stage moves the quartz plate away from the laser beam. The analyzer now advances to the next minimum intensity region corresponding to the two crossed polarizers (whose minimum is the angular reference position); it continuously turns until four scans are acquired. The rotation stage pauses again and the quartz plate is positioned in front of the laser beam. This is repeated four times, in order to have 16 scans for the quartz plate and 16 scans for the reference. The minimum (or null) angular position is determined from the fittings of parabolas (straight lines) to the region slowly scanned. The quartz plate angular rotation is obtained by the difference from the averaged four scans of the reference and each plate angular position. The angular rotation of the plate should be determined at 20 °C and thus a correction formula (1) is used where the measured temperature during each slow scan is averaged. The resulting 16 repetitions are then averaged to give one series result.
 
@@ -149,6 +141,8 @@ From each series of 16 measurements, an average value and the corresponding stan
 
 Table 2 shows the values of the averaged measurements of the seven standard quartz plates that had already being calibrated at the PTB. The uncertainty 16 repetitions of our measured polarization angular rotation is: (29.803 ± 0.008)°, where the declared uncertainty U corresponds to a coverage factor k = 2. This result is worse than that obtained by the earlier prototype, as seen in Table 1. The main drawback is the correct choice of the modulation parameters, a compromise between excitation frequency and amplification power, which demanded the acquisition of a new, more powerful amplifier to feed the Faraday modulator, still undergoing testing. At this point we are still improving the modulation parameters.
 
+is U, k = 2. The negative signal corresponds to the levorotatory quartz plates, by convention. Comparing the values measured for the earlier prototype, in Table 1, with our values measured for the new setup, one can see that there is a great improvement in the precision and exactitude.
+
 Comparing our measurements with the calibrated values at the PTB, one can see a very good agreement for IP880, IP884 and IP 885, even though the uncertainty in IP884 is greater than expected.
 
 Plates IP881 and IP886 present a mean value and a deviation that are still considered as being in good agreement.
@@ -163,9 +157,11 @@ ambient factors, the data analysis, but could not find any reason to exclude it 
 
 IP883 presents a very small uncertainty, derived from the weighted average of two series, one measured on one day, and the other on the following day. Their mean individual values and standard deviation (k = 1) are
 
+- (29.749 ± 0.0005)° and – (29.7488 ± 0.0004)°, which shows a very good repeatability of the measurements in these two series comprising 32 repetitions.
+
 The uncertainty calculated just as the standard deviation of the average of these values, without weighting, leads to a larger value of ± 0.0002°, which becomes closer to the PTB’s when making k = 2, thus resulting in ± 0.0008°. The results are presented with the small number in order to be consistent in the comparisons. Reproducibility measurements are underway, and those figures may change.
 
-is U, k = 2. The negative signal corresponds to the levorotatory quartz plates, by convention. Comparing the values measured for the earlier prototype, in Table 1, with our values measured for the new setup, one can see that there is a great improvement in the precision and exactitude.
+The results of the measurements presented in Table 2 are depicted in Figure 4; the same scale is used in the four graphs to compare the uncertainties. The red triangles are the calibration values measured at the PTB in their high resolution polarimeter, declared uncertainty is U, k = 2. The blue dots and blue diamonds are the levorotatory and dextrorotatory plate measurements performed at the first assembling of the new polarimeter set up at Diop/Laint. The uncertainty is k = 2.
 
 ## 5 Conclusions
 

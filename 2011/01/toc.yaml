@@ -37,8 +37,11 @@ articles:
   pubid: OIML Bulletin 2011-01-02
   slug: the-challenge-for-legal-metrology-of-operating-systems
   title: The challenge for legal metrology of operating systems embedded in measuring
-    instruments - F. Thiel, U. Grottker, and D. Richter
-  authors: []
+    instruments
+  authors:
+  - F. Thiel
+  - U. Grottker
+  - D. Richter
   lang: en
   section: null
   kind: article
@@ -144,7 +147,8 @@ articles:
   slug: meeting-report-ilac-iaf-general-assemblies-signature-of
   title: 'Meeting Report: ILAC/IAF General Assemblies; Signature of the revisedMoU-Willem
     Kool'
-  authors: []
+  authors:
+  - Willem Kool
   lang: en
   section: update
   kind: news

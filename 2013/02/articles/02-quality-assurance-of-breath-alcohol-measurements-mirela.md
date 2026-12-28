@@ -2,9 +2,10 @@
 pubid: OIML Bulletin 2013-02-02
 issue: 2013/02
 seq: 2
-title: Quality assurance of breath alcohol measurements - Mirela-Adelaida Anghel and
-  Prof. Fanel Iacobescu
-authors: []
+title: Quality assurance of breath alcohol measurements
+authors:
+- Mirela-Adelaida Anghel
+- Fanel Iacobescu
 lang: en
 section: technique
 kind: article
@@ -56,19 +57,19 @@ source_pdf: oiml_bulletin_apr_2013.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-BREATH ALCOHOL Quality assurance of breath alcohol measurements MIRELA-ADELAIDA ANGHEL AND PROF. FANEL IACOBESCU, Romanian Bureau of Legal Metrology 5
+## Abstract MIRELA-ADELAIDA ANGHEL AND PROF. FANEL IACOBESCU, Romanian Bureau of Legal Metrology 5
 
 The Romanian National Institute of Metrology (INM) has started to develop efficient measures to detect drivers under the influence of alcohol. The aim of the project is to ensure accurate results and to assure traceability of the mass concentration of alcohol in exhaled breath.
+
+This paper describes the comparison between measurements performed:
+
+in the LNE laboratory* using the LNE-CRM, LNEsimulator system and INM-breath alcohol analyzer, in the INM laboratory using the LNE-CRM**, INMsimulator system and INM-breath alcohol analyzer, and in the INM laboratory using the INM-CRM, INMsimulator system and the INM breath alcohol analyzer.
 
 In addition, the paper describes the complete system used for testing the performance of breath alcohol analyzers and the method applied to prepare and certify the standard solutions. The expanded uncertainty for the complete simulator system was calculated taking into consideration all those input quantities that make a noticeable contribution to the final uncertainty.
 
 ## Introduction
 
 The expanded uncertainty for the complete simulator system was calculated taking into account the evaluation of all the uncertainties presented above. Table 1 Measurement units used to express breath / blood alcohol concentration
-
-Taking into consideration all the data presented in Tables 6–9 it is obvious that the mass concentrations of alcohol prepared by the LNE have a better stability than those prepared by the INM.
 
 Romania, as a member state of the European Union, must develop efficient anti drink-driving measures according to the European Road Safety Charter, which is the largest policy document covering all 27 European Union member states.
 
@@ -80,17 +81,13 @@ Over the years, statistics have proved that there is an exponential relationship
 
 According to the most recent reported statistics, the Romanian Police have greatly reduced the level of alcohol abuse in road traffic accidents. In its attempts to decrease the risk of serious accidents, to detect dangerous driving behavior and to prevent road fatalities, the Romanian Police has been involved in the implementation of various enforcement programs and in this respect, at national level, it works hand in hand with the National Institute of Metrology and with Dräger Romania.
 
-This paper describes the comparison between measurements performed:
-
 This paper describes the comparison of the results of tests performed within the LNE and INM laboratories and the measurement system developed within the INM both to measure the mass concentration of alcohol in exhaled breath and to assure traceability of the measurement results [4] of [1]. The complete system used to test the breath alcohol analyzers’ and/or breath alcohol test devices consists of the AlcoCal simulator system based on the depletion compensation principle [9], devices used to prepare different sets of standard solutions such as high purity ethanol, a mass balance for weighing the mass of ethanol, volumetric flasks, and a high performance IR&EC breath alcohol analyzer with a traceable calibration certificate.
-
-C: Breath alcohol analyzer, Alcotest 9510: The mass concentration of ethanol gas delivered by the simulator system was measured against the calibrated breath alcohol analyzer, Alcotest 9510, manufactured by Dräger Safety AG & Co KGaA, Germany, according to the test report issued by the LNE on 19.01.2012 (see Figure 1). Seven standard solutions were prepared by the INM using the preparation system described above. These mass concentrations of alcohol are presented in Table 5. 4th step The uncertainty budget was calculated for a number of 20 measurements against the Alcotest 9510 breath alcohol analyzer using the ALCOCAL system simulator and a standard solution of ethanol in distilled water having a mass concentration of (1.025 ± 0.162) g/L equivalent to a mass concentration of alcohol in simulated breath of 0.398 4 mg/L.
 
 For each component of the INM measurement system the associated uncertainty budget was calculated, e.g.:
 
-the uncertainty budget due to the AlcoCal simulator system; and the uncertainty budget of the breath alcohol analyzer, calculated taking into consideration all the input quantities which make a noticeable contribution to the final uncertainty.
-
 the uncertainty budget of the mass concentration of alcohol in distilled water;
+
+the uncertainty budget due to the AlcoCal simulator system; and the uncertainty budget of the breath alcohol analyzer, calculated taking into consideration all the input quantities which make a noticeable contribution to the final uncertainty.
 
 The evaluation of the uncertainty budgets of the mass alcohol solution in distilled water took into consideration the following components:
 
@@ -109,8 +106,6 @@ The uncertainty budget due to the AlcoCal simulator system was calculated based 
 The input quantities which contributed to the evaluation of the uncertainty budget of the breath alcohol analyzer were the uncertainty due to the repeatability, the uncertainty due to the limited resolution of the device, and the uncertainty due to the linearity.
 
 6 Overview of traceability in Romania – comparison of the mass concentrations of alcohol Traceability of breath alcohol concentration is not a new field in Romania. About 2500 breath alcohol analyzers and breath alcohol test devices (manufacturer Dräger) are currently in use; the Ministry of the Interior (Police Department) purchased these instruments several years ago following a European project to equip East European police departments. Since then, the traceability of measurements performed using such instruments has become a priority in order to ensure accurate measurements and their acceptance in court. Measurements made at different times or in different places are directly related to a common reference.
-
-gair =0.38866 ⋅ geth (2) Table 2 Negative effects at the levels of mass concentration Table 3 CRM prepared and used by the LNE 2nd step Applying the concept of traceability to breath alcohol measurements is not easy, but traceability has to provide qualitative results using analytical techniques used in
 
 Applying the concept of traceability to breath alcohol measurements is not easy, but traceability has to provide qualitative results using analytical techniques used in calibration laboratories. Specialists from the National Institute of Metrology have started [5] to prepare the basis necessary to transmit the specific unit of measurement, mg/L, from high level standards (reference materials) to the working level measurements.
 
@@ -134,7 +129,13 @@ B = 0.065 83 [1 / °C];
 
 Note that equation (1) is also referred to as Dubowski’s formula [7]. In the case where t is equal to 34.00 °C, equation (1) becomes:
 
+gair =0.38866 ⋅ geth (2) Table 2 Negative effects at the levels of mass concentration Table 3 CRM prepared and used by the LNE 2nd step Applying the concept of traceability to breath alcohol measurements is not easy, but traceability has to provide qualitative results using analytical techniques used in
+
 7 Experimental system For dissemination purposes several stages have been broken down step by step, as follows:
+
+1st step The breath alcohol analyzer Alcotest 9510 was calibrated by the LNE at the LNE laboratory using the LNE simulator system and the CRM prepared and certified by the LNE. The CRM prepared and used by the LNE is presented in Table 3.
+
+M060126/01-07) were used – they are presented in Table 4.
 
 3rd step The simulator system used by the INM to prepare and certify mass concentration standards of alcohol used in exhaled breath measurements consists of three main functional blocks:
 
@@ -142,15 +143,11 @@ A: Preparation system: the preparation system is used to generate the standard s
 
 erature being measured at a heated part of a capillary tube. Due to this principle the mass flow rate is independent of the air temperature and pressure. To prevent the inflow behavior of the mass flow controller from affecting the volume delivered, the flow rate upstream of the gas exposure process is regulated by a throttle valve set to the same dynamic pressure. Air leaving the mass flow controller passes first through the outer then through the inner of two incident vessels containing ethanol-in-water solutions and there is enriched with water and ethanol vapor according to the current fluid temperature and the associated vapor pressure. To improve the quality of measurement, a calibrated mass flow controller F-201AV-ABD-33-V was used, manufactured by Bronkhorst, according to the calibration certificate from 09.08.2011.
 
+C: Breath alcohol analyzer, Alcotest 9510: The mass concentration of ethanol gas delivered by the simulator system was measured against the calibrated breath alcohol analyzer, Alcotest 9510, manufactured by Dräger Safety AG & Co KGaA, Germany, according to the test report issued by the LNE on 19.01.2012 (see Figure 1). Seven standard solutions were prepared by the INM using the preparation system described above. These mass concentrations of alcohol are presented in Table 5. 4th step The uncertainty budget was calculated for a number of 20 measurements against the Alcotest 9510 breath alcohol analyzer using the ALCOCAL system simulator and a standard solution of ethanol in distilled water having a mass concentration of (1.025 ± 0.162) g/L equivalent to a mass concentration of alcohol in simulated breath of 0.398 4 mg/L.
+
 The indicated values were: 0.401; 0.401; 0.400; 0.401; 0.400; 0.400; 0.400; 0.400; 0.401; 0.400; 0.400; 0.400; 0.400; 0.398; 0.399; 0.400; 0.399; 0.400; 0.399; 0.399. calibration laboratories. In this regard a set of 7 standard solutions prepared by the LNE were used to calibrate the breath alcohol analyzer Alcotest 9510, using the ALCOCAL simulator system purchased by the INM. In order to draw the calibration curve using the INM simulator system, the following CRM (prepared by the LNE according to calibration certificates nos.
 
-M060126/01-07) were used – they are presented in Table 4.
-
-1st step The breath alcohol analyzer Alcotest 9510 was calibrated by the LNE at the LNE laboratory using the LNE simulator system and the CRM prepared and certified by the LNE. The CRM prepared and used by the LNE is presented in Table 3.
-
 9 Results and discussions 1st step The calibration curve, using the LNE simulator system and the LNE standard solutions, was drawn in the LNE laboratory using the data presented in Table 6.
-
-in the LNE laboratory* using the LNE-CRM, LNEsimulator system and INM-breath alcohol analyzer, in the INM laboratory using the LNE-CRM**, INMsimulator system and INM-breath alcohol analyzer, and in the INM laboratory using the INM-CRM, INMsimulator system and the INM breath alcohol analyzer.
 
 Table 6 LNE data using the LNE standard solutions Figure 2 The calibration curve using LNE standard solutions and LNE simulator system Table 7 INM data using the LNE standard solutions Figure 1 The calibration system used within the INM 2nd step The calibration curve using the INM simulator system and the LNE standard solutions in the INM laboratory is presented in Figure 3. The data used for drawing the calibration curve is presented in Table 7.
 
@@ -166,7 +163,9 @@ Figure 3 Calibration curve using LNE standard solutions and INM simulator system
 
 3rd step The calibration curve using the INM simulator system and the INM standard solutions, in the INM laboratory. INM prepared a set of 7 solutions, mixtures of ethanol in distilled water, with the same mass concentrations of alcohol in simulated breath as those purchased from LNE. The data obtained is presented in Table 8. An example of the uncertainty budget using a mass concentration of alcohol 0.398 4 mg/L is described, calculated and presented in Table 12.
 
-Recovery of the solutions In order to calculate the recovery of the solutions, 7 standard solutions prepared by the LNE were used.
+## Recovery of the solutions
+
+In order to calculate the recovery of the solutions, 7 standard solutions prepared by the LNE were used.
 
 The simulated mass concentrations of alcohol from breath exhaled were delivered by the simulator system presented above and, for every mass concentration, 10 measurements were made by the breath alcohol analyzer Alcotest 9510.
 
@@ -186,11 +185,27 @@ The zeta score and the trueness test - En numbers (expanded uncertainties of the
 
 The recoveries of the mass concentrations of alcohol were calculated but these values were not taken into account in the following stages.
 
+Taking into consideration all the data presented in Tables 6–9 it is obvious that the mass concentrations of alcohol prepared by the LNE have a better stability than those prepared by the INM.
+
 The ALCOCAL simulator system used by the INM offers a very good stability of the temperature and, in this regard, a very good stability of mass concentrations of alcohol delivered.
 
 Using the ALCOCAL simulator system is a very good way to reduce the standard uncertainty of mass concentration of alcohol in simulated breath.
 
 12 Table 12 An example of the uncertainty budget for mass concentration of alcohol from breath exhaled
+
+Note 2: Breath alcohol analyzer “zero function”
+
+uncertainty is not taken into account because the breath alcohol analyzer carries out an automatic adjustment of the zero value before and after each measurement.
+
+Note 3: Due to the fact that the breath alcohol analyzer requests for analysis a sample of 1.2 L of air and it does NOT take into account more than the last cm3 (which represents the required volume for analysis and corresponds to the alveolar air as demonstrated by several research studies), it is NOT necessary to take the uncertainty due to the plateau into account.
+
+Note 4: The uncertainties due to the recoveries of the standard solutions have not been taken into consideration at this stage.
+
+## Acknowledgment
+
+Special thanks for technical support and collaboration provided by Dräger specialists.
+
+The author is grateful to Mr. Pieter van Breugel and Mr. Paul Kok (NMi, The Netherlands) who reviewed this article. - Table 11 Zeta score and trueness test - En numbers
 
 ## References
 
@@ -215,17 +230,3 @@ Using the ALCOCAL simulator system is a very good way to reduce the standard unc
 [10] Eurachem “Selection, Use and Interpretation of Proficiency Testing (PT) Schemes, 2nd edition 2011
 
 [11] Dräger Safety, “Road Traffic”, October 4th, 2003 Note 1: The uncertainty due to the deviation (bias) was not taken into account because the mean of the indicated values did not exceed the limits of the interval. In the event that these limits are exceeded, it shall take a rectangular distribution into consideration.
-
-Note 2: Breath alcohol analyzer “zero function”
-
-uncertainty is not taken into account because the breath alcohol analyzer carries out an automatic adjustment of the zero value before and after each measurement.
-
-Note 3: Due to the fact that the breath alcohol analyzer requests for analysis a sample of 1.2 L of air and it does NOT take into account more than the last cm3 (which represents the required volume for analysis and corresponds to the alveolar air as demonstrated by several research studies), it is NOT necessary to take the uncertainty due to the plateau into account.
-
-Note 4: The uncertainties due to the recoveries of the standard solutions have not been taken into consideration at this stage.
-
-## Acknowledgment
-
-Special thanks for technical support and collaboration provided by Dräger specialists.
-
-The author is grateful to Mr. Pieter van Breugel and Mr. Paul Kok (NMi, The Netherlands) who reviewed this article. - Table 11 Zeta score and trueness test - En numbers

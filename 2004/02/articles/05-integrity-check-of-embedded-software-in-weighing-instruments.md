@@ -99,15 +99,11 @@ J to confirm software separation;
 
 J to use web-based technologies; and J to use digital signatures and Public Key Infrastructure (PKI) [1].
 
-web-based technologies The implementation of our proposal employs web-based technologies; Internet browsers such as Internet Explorer are used as far as possible. However, for security reasons, not all should be done by web-based technologies. For example, there is a security risk in using such technologies to extract a fingerprint from legally relevant software, because a third person between the client and the server may be able to intercept the legally relevant software. Therefore, the extraction should be done by local host itself. Since we use web-based technologies, persons using these services may be anonymous. However, in legal metrology, authentication and identification are very important. In order to identify the participants clearly, we use PKI.
-
 The details of the proposed solution are also explained and snapshots of a prototype system based on the solution developed are shown.
 
 ## 2 NAWI up to now and in the future
 
 Figure 1 shows a typical example of conventional nonautomatic weighing instruments. The load cell sends analog signals to the A/D converter, which converts them into digital signals; the latter are processed by the embedded software in the NAWI. For example, the embedded software implements the zero-tracking device, checks stability and calculates weights, which are then displayed or printed. Conventionally the embedded software is stored in ROM. Therefore after the NAWI has been put into service, the embedded software cannot be altered unless somebody exchanges the media on which the embedded software is stored. By physical sealing, a verifier can find evidence of such an exchange.
-
-Nonautomatic weighing instruments, Part 1:
 
 In the near future a typical example of a nonautomatic weighing instrument will be such as in Figure 2. The differences are that:
 
@@ -119,11 +115,7 @@ If a NAWI has both these two features, then it can have a software download mech
 
 ## 3 The problem and our solution
 
-As stated in the Introduction, the software download mechanism causes a new problem with regard to type approval in legal metrology. The problem is also discussed in WELMEC Guide 2.3 [2]. The most important idea in [2] is that of software separation which makes a distinction in the embedded software between the legally relevant parts and the non-legally relevant parts. The legally relevant parts must be determined at type approval stage, but the non-legally relevant parts may change after the NAWI has been put into service. We also follow the idea of software separation and one of our contributions is a proposal for defining what the legally relevant parts are; the proposal is given in Section 5. Software separation is necessary in order to reconcile the software download mechanism with type approval. However, software separation itself is not sufficient for the reconciliation. It is necessary to have a method to confirm whether the legally relevant software parts of a NAWI put into service are the same as those stipulated at type approval stage. In [2], it is claimed that the NAWI itself should have the confirmation mechanism, for example, by storing the checksums of the legally relevant software in the NAWI. But if a NAWI has only re-writeable media, the checksums themselves can SOFTWARE Integrity check of embedded software in weighing instruments via the Internet SATOSHI MATSUOKA, AIST, Japan
-
-J periodically, the legally relevant software parts of a NAWI put into service should be verified by comparing their fingerprints with the saved fingerprints at type approval stage.
-
-At type approval stage, the following should be done: J the manufacturer and the type approval authority discuss which are the legally relevant software parts of the NAWI type, then which legally relevant functions should have been defined. In the next section, we discuss this matter. The type approval authority must confirm the software separation of the embedded software of the NAWI type. J the manufacturer registers the digital signatures of the legally relevant software parts on a server belonging to the type approval authority. After type approval, NAWIs of the approved NAWI type will be put into service. To these NAWIs the following should be done periodically: J the verifier should be able to extract the fingerprints of the legally relevant software parts of a NAWI to be verified. Of course, the NAWI must incorporate such a mechanism. But open sources that generate fingerprints (for example, MD5) are readily available. Moreover, the sizes of these programs are relatively small (for example, the size of an executable code for the original MD5 source code is about 18 Kb).
+As stated in the Introduction, the software download mechanism causes a new problem with regard to type approval in legal metrology. The problem is also discussed in WELMEC Guide 2.3 [2]. The most important idea in [2] is that of software separation which makes a distinction in the embedded software between the legally relevant parts and the non-legally relevant parts. The legally relevant parts must be determined at type approval stage, but the non-legally relevant parts may change after the NAWI has been put into service. We also follow the idea of software separation and one of our contributions is a proposal for defining what the legally relevant parts are; the proposal is given in Section 5. Software separation is necessary in order to reconcile the software download mechanism with type approval. However, software separation itself is not sufficient for the reconciliation. It is necessary to have a method to confirm whether the legally relevant software parts of a NAWI put into service are the same as those stipulated at type approval stage. In [2], it is claimed that the NAWI itself should have the confirmation mechanism, for example, by storing the checksums of the legally relevant software in the NAWI. But if a NAWI has only re-writeable media, the checksums themselves can
 
 Figure 1 Figure 2 Figure 3
 
@@ -135,6 +127,8 @@ Figure 1 Figure 2 Figure 3
 
 J the checksums or fingerprints of the legally relevant software parts should be saved by a type approval authority at type approval stage;
 
+J periodically, the legally relevant software parts of a NAWI put into service should be verified by comparing their fingerprints with the saved fingerprints at type approval stage.
+
 The advantages of our proposal are as follows:
 
 J there is no need for additional hardware: merely codes of several 10 Kb for generating fingerprints are added to the embedded software; and J it is secure for legally relevant software, because the saved codes on an authority’s server are fingerprints, not real programs and the codes extracted from NAWIs put into service are also fingerprints. It is impossible to recover the real programs from these fingerprints.
@@ -142,6 +136,8 @@ J there is no need for additional hardware: merely codes of several 10 Kb for ge
 In the next section, an implementation of our proposal which uses web-based technologies and PKI [1] is explained.
 
 ## 4 Integrity check using PKI and
+
+web-based technologies The implementation of our proposal employs web-based technologies; Internet browsers such as Internet Explorer are used as far as possible. However, for security reasons, not all should be done by web-based technologies. For example, there is a security risk in using such technologies to extract a fingerprint from legally relevant software, because a third person between the client and the server may be able to intercept the legally relevant software. Therefore, the extraction should be done by local host itself. Since we use web-based technologies, persons using these services may be anonymous. However, in legal metrology, authentication and identification are very important. In order to identify the participants clearly, we use PKI.
 
 The technical background to PKI is public key cryptography. At first, a user of PKI must create a pair consisting of a private key and a public key for himself (see Figure 3). The private key must be kept secret but the public key can be open to anyone. However, there is a problem in that if the public key is distributed publicly, then the public key owner’s identification may be “leaked”, because a malicious attacker may pose as the owner by using another public key. In order to avoid such an incident, PKI requires certification authority (CA) as an indispensable element. The owner of a public key requests a certificate for the public key to a CA. If the CA confirms the identity of the owner, then the CA issues the certificate (see Figure 4).
 
@@ -160,6 +156,8 @@ Figure 4 Figure 5
 ![](../figures/fig-p016-01.png)
 
 ![](../figures/fig-p016-02.png)
+
+At type approval stage, the following should be done: J the manufacturer and the type approval authority discuss which are the legally relevant software parts of the NAWI type, then which legally relevant functions should have been defined. In the next section, we discuss this matter. The type approval authority must confirm the software separation of the embedded software of the NAWI type. J the manufacturer registers the digital signatures of the legally relevant software parts on a server belonging to the type approval authority. After type approval, NAWIs of the approved NAWI type will be put into service. To these NAWIs the following should be done periodically: J the verifier should be able to extract the fingerprints of the legally relevant software parts of a NAWI to be verified. Of course, the NAWI must incorporate such a mechanism. But open sources that generate fingerprints (for example, MD5) are readily available. Moreover, the sizes of these programs are relatively small (for example, the size of an executable code for the original MD5 source code is about 18 Kb).
 
 J the verifier should compare the fingerprints generated with the digital signatures stored on the server of the type approval authority. In our implementation this is done by a web-based application. This is secure because the transmitted data via the network only contains fingerprints, not the actual programs themselves.
 
@@ -204,6 +202,8 @@ J We have implemented a prototype system for integrity check based on our propos
 ## 8 Acknowledgements
 
 The author thanks Yoshiki Kinoshita and Koichi Takahashi (Laboratory for Verification and Semantics) for helpful comments. He also thanks Mitsuru Tanaka, Tsuyoshi Hamakawa, and Takeshi Itoh (NMIJ) for providing useful information on legal metrology. K
+
+Nonautomatic weighing instruments, Part 1:
 
 ## References
 

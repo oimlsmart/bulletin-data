@@ -48,9 +48,7 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-UTILITY METERS The application of “In-Service Testing”
-
-of domestic type gas and electricity meters in the UK LEIGHTON BURGESS AND DAVID MOORHOUSE, National Measurement Office, UK I n-Service Testing (IST) is a statistical sampling scheme administered by the National Measurement Office (NMO) developed to enable energy suppliers, who have the legal responsibility to demonstrate that populations of gas and electricity meters approved under the European Measuring Instruments Directive continue to conform to legal requirements.
+I n-Service Testing (IST) is a statistical sampling scheme administered by the National Measurement Office (NMO) developed to enable energy suppliers, who have the legal responsibility to demonstrate that populations of gas and electricity meters approved under the European Measuring Instruments Directive continue to conform to legal requirements.
 
 ## Introduction
 
@@ -64,7 +62,9 @@ Expert groups The IMAG set up the IST and post-MID expert group (IST1), to devel
 
 A further expert group (IST3) was then established to consider the costs of the IST scheme and possible governance arrangements. The findings of this group were published in the IST3 report in 2009. IMAG and NMO then published a joint consultation on the governance options and it was agreed that NMO would assume responsibility for governance of the IST scheme. This has developed into the current expert group (IST4) to implement the IST scheme, which is chaired by NMO. This group has approved the official IST handbook (current version as available on the NMO website is v2.2), which details the methodology, tests employed and any other information of use for the meter submitters and the IST test stations. This group is open to all interested parties including energy suppliers, trade organisations and meter manufacturers.
 
-Scope of IST With the testing methodology agreed upon, IST is a national sampling scheme for gas and electricity meters based on ISO 3951:1989 Sampling procedures and charts for inspection by variables for percent nonconforming. The IST scheme currently only covers domestic type meters approved under the MID. Domestic type meters are defined as those with a maximum capacity of 6m3/hour (gas) and whole current, single phase meters (electricity).
+## Scope of IST
+
+With the testing methodology agreed upon, IST is a national sampling scheme for gas and electricity meters based on ISO 3951:1989 Sampling procedures and charts for inspection by variables for percent nonconforming. The IST scheme currently only covers domestic type meters approved under the MID. Domestic type meters are defined as those with a maximum capacity of 6m3/hour (gas) and whole current, single phase meters (electricity).
 
 Sampling by attributes had been used for other similar national sampling schemes previously as the statistical method of determination, but sampling by variables captures more data during the testing process, thereby reducing the number of meters required for sampling. This results in a cost reduction to industry in removing meters and ultimately prevents those costs being passed onto the consumer and also reduces the possible inconvenience to consumers in having their 5
 
@@ -74,7 +74,11 @@ meters removed. Table 1 shows the sample size required compared to the populatio
 
 NMO contacts energy suppliers on an annual basis to request information about the meters in their portfolios, including manufacturer, model number, year of installation, and population size. NMO then collates this information to obtain a list of meter samples required for in-service testing. The sample sizes are allocated in proportion to the overall population size as detailed in the IST handbook (see Table 1). Energy suppliers are requested to submit the required number of samples to approved IST test stations for laboratory testing. Finally, NMO collates the test results and assesses the performance of individual meter populations using the agreed assessment criteria. IST will take place at regular intervals throughout the anticipated lifespan of a gas or electricity meter, with gas meters being sampled at three-year intervals and electricity meters first sampled after eight years and then at fiveyear intervals. Meters may continue in-service for as long as they conform to the regulations, while meters that no longer conform will need to be removed from service. IST therefore forms an important part of consumer protection by ensuring that only meters that operate within the prescribed MPEs are used for consumer billing.
 
-Assessment of results In determining the acceptability of the meters, the accuracy is checked at the following flow rates and load points for gas and electricity meters respectively, under the applicable MPEs, which are given in the tables below.
+## Assessment of results
+
+In determining the acceptability of the meters, the accuracy is checked at the following flow rates and load points for gas and electricity meters respectively, under the applicable MPEs, which are given in the tables below.
+
+For gas meters, the limits of error for test purposes are shown in Table 2, where Qmax is the maximum rated flow rate of a gas meter.
 
 ### 0.2 Qmax ± 3.0 % ± 1.0 %
 
@@ -110,8 +114,6 @@ The decision of the IST4 group to use an AQL of 2.5 was governed by a number of 
 
 Asset management In detailing the IST assessment process the overall accuracy of the meters is the primary concern in the IST Table 4 Values of k corresponding to the sample size for an AQL of 2.5 k
 
-For gas meters, the limits of error for test purposes are shown in Table 2, where Qmax is the maximum rated flow rate of a gas meter.
-
 AQL Sample size 50 75 100 150 200 Target 2.50 1.61 1.65 1.67 1.70 1.70 7 analysis, but as part of the overall asset management functions of IST, supplementary tests are also included. For gas meters these include testing of PUG (passing of unregistered gas), Gas Tightness (external leakage) and Advances under No Load (for ultrasonic E6 meters only). For electricity meters we include a Register Advance and No Load Condition test. Failure of these tests will result in the meter not undergoing the accuracy tests, but a record is made in the reporting details so potential manufacturing issues, etc. may be investigated. A further check involves assessing the state of any corrosion/rust on gas meter cases and recording the severity of this by following a scale within the IST handbook.
 
 Annex 3 – Drawing of Samples & Test Requirements in the IST handbook v2.2 details potential issues affecting gas and electricity meters submitted for sample testing which should be recorded for possible further investigation, and those issues such as physical damage and fraud attempts that may be discarded as a one off issue. Current situation The IST scheme is still in its infancy and is subject to further development as the various stakeholders participate in the removal and testing of MID meters. According to the agreed schedule and timetables, two of the largest energy suppliers operating within the UK submitted 50 domestic type gas meters manufactured in 2010 for sample testing last year. The results of this M10 testing have only just been received because of delays in the testing process although NMO shall shortly be commencing our analysis of this data and will be discussing the results with the main stakeholders affected.
@@ -123,6 +125,22 @@ energy suppliers, that cover the majority of consumers in the UK, have all agree
 Later this year NMO will also be asking the major energy suppliers to provide details of all M12 marked domestic type gas meters within their portfolios which they supply gas through. From this we will determine the number of samples required for testing in 2015.
 
 Electricity meters are first sampled eight years after manufacture and we will also begin to request Where:
+
+Finally, as part of the governance procedures administered by NMO and to ensure we have confidence in all test results, we will continue with the auditing and approval of official IST test stations. As laid out in the IST handbook, only those meter test stations audited and appointed by us can test meters under the IST scheme. This will entail the annual audit of those already appointed as test stations and will hopefully include a number of other industry parties who have expressed an interest in being appointed, ensuring a busy year for those members of the Utilities Regulation team at NMO who have the responsibility for overseeing IST.
+
+## Future applications
+
+NMO is now considering how the IST methodology may be extended to meters approved under UK national legislation.
+
+Since the implementation of IST in 2010, NMO has been working with the Big 6 electricity suppliers to consider how the IST sampling process could be used as a mechanism to extend the certification life of electricity meters approved under UK national legislation.
+
+Certification is a legal requirement for the majority of electricity meters and used for domestic billing and it ensures meter populations are maintained in proper order for correctly registering the quantities of electricity consumed. Certification lives are listed in Schedule 4 of The Meters (Certification) Regulations (SI 1998/1566) which is published on the NMO website.
+
+IST can assist suppliers to manage their meter portfolios during the transition to “smart meters”. With Leighton Burgess David Moorhouse NMO NMO
+
+![](../figures/fig-p009-01.png)
+
+![](../figures/fig-p009-02.png)
 
 the UK Government mandated roll-out of smart meters to commence in 2015 and due to finish in 2020, many suppliers are reluctant to replace old meters with new “dumb” meters which may only have a few years of operating life. Extending IST to include legacy meters will enable suppliers to maximise asset life by avoiding unnecessary meter replacements, thereby reducing costs and any inconvenience to consumers.
 
@@ -139,17 +157,3 @@ Industry Metering Advisory Group IST1 & IST2. In Service Testing Report, v2.6 20
 Industry Metering Advisory Group IST3. In Service Testing Governance Arrangements, v0.6 2009.
 
 ISO. Sampling procedures and charts for inspection by variables for percent nonconforming, ISO 3951:1989 BSI. Electricity metering equipment (a.c.) - Part 3: Particular requirements — Static meters for active energy (class indexes A, B and C), BS EN 50470-3:2006 information on MID electricity meters manufactured in 2006 and 2007. This will be more to evaluate the situation within the UK as we do not anticipate any meter types made available in large numbers in what were the early stages of the MID implementation.
-
-Finally, as part of the governance procedures administered by NMO and to ensure we have confidence in all test results, we will continue with the auditing and approval of official IST test stations. As laid out in the IST handbook, only those meter test stations audited and appointed by us can test meters under the IST scheme. This will entail the annual audit of those already appointed as test stations and will hopefully include a number of other industry parties who have expressed an interest in being appointed, ensuring a busy year for those members of the Utilities Regulation team at NMO who have the responsibility for overseeing IST.
-
-Future applications NMO is now considering how the IST methodology may be extended to meters approved under UK national legislation.
-
-Since the implementation of IST in 2010, NMO has been working with the Big 6 electricity suppliers to consider how the IST sampling process could be used as a mechanism to extend the certification life of electricity meters approved under UK national legislation.
-
-Certification is a legal requirement for the majority of electricity meters and used for domestic billing and it ensures meter populations are maintained in proper order for correctly registering the quantities of electricity consumed. Certification lives are listed in Schedule 4 of The Meters (Certification) Regulations (SI 1998/1566) which is published on the NMO website.
-
-IST can assist suppliers to manage their meter portfolios during the transition to “smart meters”. With Leighton Burgess David Moorhouse NMO NMO
-
-![](../figures/fig-p009-01.png)
-
-![](../figures/fig-p009-02.png)

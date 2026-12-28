@@ -58,16 +58,6 @@ source_pdf: oiml_bulletin_jan_2018.pdf
 series_continuation: false
 ---
 
-## Introduction
-
-e v o l u ti o n s Figure 4: Relationship between the base units and the fundamental constants. Source: www.ptb.de
-
-![](../figures/fig-p028-01.png)
-
-e v o l u ti o n s Name of unit Current definition [5, 6] Proposed definition [4] metre The metre is the length of the path travelled by light in vacuum during a time interval of 1/299 792 458 of a second.
-
-e v o l u ti o n s
-
 One of the most important expressions in metrology is: Q = {Q}[Q] This equation indicates that the value of a quantity Q is generally expressed as the product of a number {Q} multiplied by a unit of measurement [Q].
 
 In essence, the unit is just a particular value of the relevant quantity, taken as a reference. Therefore, in order to establish a system of units we need to establish first of all a system of quantities and a set of equations that define their interrelationships.
@@ -78,9 +68,7 @@ The International System of Units is not static; on the contrary, it evolves acc
 
 The units of measurement must be selected in such a way that they are available to everyone, constant in time and space, and easy to realize with great accuracy. The text of the definitions of units of measurement has included several variants, shown in Figure 2.
 
-As a rule, the definition of a unit of measurement shows how it can be physically realized in practice, known as ‘mise en pratique’. It is carefully drafted, in such a way that it is unique and provides a sound technical basis with a view to measuring with maximum accuracy and reproducibility. However, the realization of the unit of measurement is a procedure through which we can use the definition to establish the value {Q} and associated uncertainty of a Q quantity of the same type as the [Q] unit.
-
-NEW SI Reasons for, concerns about and prospects of the new International System of Units (SI) YSABEL REYES-PONCE AND ALEJANDRA REGLA HERNÁNDEZ-LEONARD, Cuba Figure 1: Evolution of the systems of units of measurement Figure 2: Different approaches to the definition of units of measurement
+As a rule, the definition of a unit of measurement shows how it can be physically realized in practice, known as ‘mise en pratique’. It is carefully drafted, in such a way that it is unique and provides a sound technical basis with a view to measuring with maximum accuracy and reproducibility. However, the realization of the unit of measurement is a procedure through which we can use the definition to establish the value {Q} and associated uncertainty of a Q quantity of the same type as the [Q] unit. HERNÁNDEZ-LEONARD, Cuba Figure 1: Evolution of the systems of units of measurement Figure 2: Different approaches to the definition of units of measurement
 
 ![](../figures/fig-p026-01.png)
 
@@ -88,7 +76,9 @@ NEW SI Reasons for, concerns about and prospects of the new International System
 
 This article concerning scientific dissemination intends to inform all those interested about the CGPM’s efforts to develop the new SI and the reasons behind the promotion of the use of its seven base fundamental constants, as well as about the reply of the International Bureau of Weights and Measures (BIPM) to some of the most frequent questions asked by users regarding the new SI meaning and applicability and its impact on their daily life.
 
-Development Both the evolution of the definitions of SI units and the selection of the fundamental constants that we can use are a logical outcome of mankind’s scientific and technological development.
+## Development
+
+Both the evolution of the definitions of SI units and the selection of the fundamental constants that we can use are a logical outcome of mankind’s scientific and technological development.
 
 The three main characteristics of the SI according to the proposed changes are:
 
@@ -97,6 +87,12 @@ a) Seven fundamental or natural constants, the accurate numerical values of whic
 b) Formal definitions of the seven SI base units and their symbols;
 
 c) Twenty-two SI coherent derived units with special names and symbols, related to each other as described above on the basis of the current SI system. In Figure 3, the inner circle shows the fundamental constants selected for the new SI, namely:
+
+the ground state hyperfine splitting frequency of the 133Cs atom, DvCs, the speed of light in vacuum, c, the Planck constant, h, the elementary charge, e, the Boltzmann constant,k, the Avogadro number, NA the luminous efficacy Kcd of monochromatic radiation of frequency 540 × 1012 Hz e v o l u ti o n s Figure 3: SI base units and associated fundamental constants. Source: www.bipm.org
+
+![](../figures/fig-p027-01.png)
+
+candela The candela is the luminous intensity, in a given direction, of a source that emits monochromatic radiation of frequency 540×1012 Hz and that has a radiant intensity in that direction of 683 watt per steradian.
 
 Figure 4 shows the relationship between the fundamental constants and the SI base units [3].
 
@@ -108,6 +104,12 @@ Values assigned to fundamental constants do not have an uncertainty associated w
 
 The kilogram is the only base unit of the current SI system that is still defined by a material artifact; the international prototype of the mass quantity, kept at the BIPM in Sèvres, France, is a platinum-iridium cylinder with a mass of 1 kg manufactured more than 125 years ago. Despite the existence of six official copies and another two prototypes for special applications, it is the only international standard kept in a single location, which poses the danger of damage or loss. In fact, it already shows signs of deterioration in time, and various experiments have confirmed not only IPK’s mass loss, but also the existence of major differences between the IPK and its official copies and special prototypes [7]. On the other hand, other base units such as the ampere and the mole depend on the value of the kilogram, and this unit’s association with the Planck constant will also have influence on the kelvin. These are all important reasons that a new definition was in order for the base unit In practice, despite the fact that the current definitions provide several ways to realize the units, the experimental possibilities are restrained by the specific conditions established by the definition itself, and in the end the accuracy of realization depends above all else on the accuracy of reproduction of the said conditions. The CGPM considers that the redefinition of SI units, scheduled for 2018, is an important step in bringing the practical realization of units closer to their associated fundamental constants and that this is a significant event to all countries in general and to the metrological community in particular [2].
 
+## Introduction
+
+e v o l u ti o n s Figure 4: Relationship between the base units and the fundamental constants. Source: www.ptb.de
+
+![](../figures/fig-p028-01.png)
+
 kilogram, which in turn has influence on the redefinition of the ampere, the mole and the kelvin. In the case of the mole, the metre and the candela, the proposed change would provide a single form of drafting of all the definitions for the base units.
 
 BIPM activity The decisions that will be made about the redefinition of units of measurement and the reorganization of the SI system stem from the efforts of working groups established within the CGPM, which have long been in charge of clarifying the major conceptual aspects to be taken into account for the creation of the new SI and coordinating the action plans of the National Metrology Institutes (NMI) and other entities responsible for experimental work. These groups also analyzed the practical obstacles to be overcome, the choices to be considered in order to make proposals, and the evaluation of common positions.
@@ -116,9 +118,7 @@ A draft resolution has been prepared that will be submitted to the 26th CGPM for
 
 As a result of its activity, the BIPM will present the following proposed redefinitions of the SI to the CGPM: The International System of Units, SI, is that in which: the transition frequency between two hyperfine levels of the ground state of the caesium 133 atom, nCs, is 9 192 631 770 Hz;
 
-the ground state hyperfine splitting frequency of the 133Cs atom, DvCs, the speed of light in vacuum, c, the Planck constant, h, the elementary charge, e, the Boltzmann constant,k, the Avogadro number, NA the luminous efficacy Kcd of monochromatic radiation of frequency 540 × 1012 Hz e v o l u ti o n s Figure 3: SI base units and associated fundamental constants. Source: www.bipm.org
-
-![](../figures/fig-p027-01.png)
+second The second is the duration of 9 192 631 770 periods of the radiation corresponding to the transition between the two hyperfine levels of the ground state of the caesium 133 atom."
 
 the speed of light in vacuum, c, is 299 792 458 m/s; the Planck constant, h, is 6,626 070 040 ×10−34 J s; the elementary charge, e, is 1,602 176 620 8 ×10−19 C; the Boltzmann constant, k, is 1,380 648 52 ×10−23 J/K; the Avogadro constant, NA, is 6,022 140 857 ×1023 mol -1;
 
@@ -126,7 +126,9 @@ the luminous efficacy of monochromatic radiation of frequency 540 ×1012 hertz, 
 
 Another important line of work at the BIPM is related to training, promotion of the change, and scientific-technical popularization.
 
-Concerns about the new SI The announcement of the new SI system has caused various concerns. For most of the member countries of the Metre Convention, the implementation of the current system has involved a great deal of effort in terms of training, modification of their technical infrastructure and realization of the units of measurement.
+## Concerns about the new SI
+
+The announcement of the new SI system has caused various concerns. For most of the member countries of the Metre Convention, the implementation of the current system has involved a great deal of effort in terms of training, modification of their technical infrastructure and realization of the units of measurement.
 
 The upcoming change is so radical that many scientists and users of measurement results are quite worried. The BIPM’s working groups and its Consultative Committee for Units (CCU) have registered and answered a high number of questions, including:
 
@@ -140,17 +142,17 @@ Will the seven base units change under the new SI?
 
 Table 1: Evolution of the definitions of units of measurements toward the new SI
 
-realizing the unit of measurement and maintaining the corresponding standard;
+e v o l u ti o n s Name of unit Current definition [5, 6] Proposed definition [4] metre The metre is the length of the path travelled by light in vacuum during a time interval of 1/299 792 458 of a second.
+
+e v o l u ti o n s
 
 (17th CGPM, 1983, Resolution 1) The metre, symbol m, is the SI unit of length. It is defined by taking the fixed numerical value of the speed of light in vacuum to be exactly equal to 299 792 458 when expressed in the unit m·s−1 .
-
-It is defined by taking the fixed numerical value of the Planck constant to be exactly equal to 6,626 070 040 × 10−34 when expressed in the unit kg· s −1 ·m2 kg, which is equal to J⋅s.
-
-second The second is the duration of 9 192 631 770 periods of the radiation corresponding to the transition between the two hyperfine levels of the ground state of the caesium 133 atom."
 
 kilogram The kilogram is the unit of mass; it is equal to the mass of the international prototype of the kilogram (IPK).
 
 (3rd CGPM, 1901) The kilogram, symbol kg, is the SI unit of mass.
+
+It is defined by taking the fixed numerical value of the Planck constant to be exactly equal to 6,626 070 040 × 10−34 when expressed in the unit kg· s −1 ·m2 kg, which is equal to J⋅s.
 
 (13th CGPM, 1968, Resolution 1) The second, symbol s, is the SI unit of time. It is defined by taking the fixed numerical value of the caesium frequency ΔνCs, the unperturbed groundstate hyperfine transition frequency of the caesium 133 atom, to be exactly equal to 9 192 631 770 when expressed in the unit s −1 , which is equal to Hz.
 
@@ -169,8 +171,6 @@ kelvin The kelvin is the fraction 1/273,16 of the thermodynamic temperature of t
 2. When the mole is used, the elementary entities must be specified and may be atoms, molecules, ions, electrons, other particles, or specified groups of such particles."
 
 (14th CGPM, 1971, Resolution 3) CR, 78) The mole, symbol mol, is the SI unit of amount of substance of a specified elementary entity, which may be an atom, molecule, ion, electron, any other particle or a specified group of such particles. It is defined by taking the fixed numerical value of the Avogadro constant to be exactly equal to 6,022 140 857×1023 when expressed in the unit mol −1 .
-
-candela The candela is the luminous intensity, in a given direction, of a source that emits monochromatic radiation of frequency 540×1012 Hz and that has a radiant intensity in that direction of 683 watt per steradian.
 
 (16th CGPM, 1979, Resolution 3) The candela, symbol cd, is the SI unit of luminous intensity in any given direction. It is defined by taking the fixed numerical value of the luminous efficacy of monochromatic radiation of frequency 540×1012 Hz to be exactly equal to 683 when expressed in the unit s 3 ·m−2 ·kg−1 ·cd·sr, or cd·sr·W−1 , which is equal to lm·W−1 .
 
@@ -196,15 +196,21 @@ Prospects In any country, the implementation of a unit of measurement entails:
 
 recognizing the definition approved by the CGPM for that unit;
 
+realizing the unit of measurement and maintaining the corresponding standard;
+
 undertaking its dissemination.
 
 The responsibility for all these activities must fall on the NMI with a view to making reliable, safe and comparable measurements wherever they are needed.
 
-At international level In order to promote the new SI, the BIPM is planning to assist its member countries with the identification and development of important tools, taking into account the characteristics of the different users. The BIPM holds, among others, the scientific secretariat in the meetings of the CCU and the Active Groups engaged in the discussion of possible changes to the SI, as well as in the meetings of the International Committee for Weights and Measures (CIPM) and the CGPM. Consequently, the BIPM is closely related to the stages of discussion about the said changes.
+## At international level
+
+In order to promote the new SI, the BIPM is planning to assist its member countries with the identification and development of important tools, taking into account the characteristics of the different users. The BIPM holds, among others, the scientific secretariat in the meetings of the CCU and the Active Groups engaged in the discussion of possible changes to the SI, as well as in the meetings of the International Committee for Weights and Measures (CIPM) and the CGPM. Consequently, the BIPM is closely related to the stages of discussion about the said changes.
 
 The main existing source of information is the BIPM’s website. Efforts are now underway so that the 9th edition of the SI Brochure and a set of instructions are published as soon as the new SI is adopted, so that these and other documents will contribute to the best possible understanding of the definitions of units together with a description of the units of measurement based on the primary methods. To this end, one of the BIPM’s current experimental tasks involves three important projects related to the possible redefinition of the kilogram, not to mention other projects undertaken by several NMIs linked to the realization of the units and the dissemination of knowledge about this topic [8, 9, 10, 11, 12].
 
-At national level As far as Cuba is concerned, the redefinition of the units of measurement, scheduled for the year 2018, should help mobilize the innovative capacity of the whole Cuban metrological system, from the NMI to the calibration laboratories in industries, service organizations and research centers.
+## At national level
+
+As far as Cuba is concerned, the redefinition of the units of measurement, scheduled for the year 2018, should help mobilize the innovative capacity of the whole Cuban metrological system, from the NMI to the calibration laboratories in industries, service organizations and research centers.
 
 Cuban scientific metrologists are faced with great challenges, some of which are already being dealt with. For instance, the National Metrology Institute has set in motion a number of projects to establish standards of the units of measurement using primary methods in the physical quantities temperature and liquid density;
 

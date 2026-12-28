@@ -117,8 +117,9 @@ articles:
 - seq: 7
   pubid: OIML Bulletin 2008-02-07
   slug: it-issues-in-legal-metrology-j-f-magana
-  title: IT issues in legal metrology - J.F. Magana
-  authors: []
+  title: IT issues in legal metrology
+  authors:
+  - J.F. Magana
   lang: en
   section: evolutions
   kind: article

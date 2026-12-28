@@ -29,10 +29,6 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-- Review of the 2011 accounts and discussion of the draft 2013–2016 budget
-
-MEETING Presidential Council Paris, 5–6 March 2012 40 Left to right: - Mr. Stephen Patoray, BIML Director
-
 - Dr. Philippe Richard, Switzerland
 
 - Dr. Yukinobu Miki, Japan
@@ -58,6 +54,8 @@ MEETING Presidential Council Paris, 5–6 March 2012 40 Left to right: - Mr. Ste
 ![](../figures/fig-p041-01.png)
 
 - Review of the schedule and agendas for the 14th OIML Conference and 47th CIML Meeting
+
+- Review of the 2011 accounts and discussion of the draft 2013–2016 budget 40 Left to right: - Mr. Stephen Patoray, BIML Director
 
 - Review of plans for infrastructure upgrades at the BIML
 

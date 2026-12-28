@@ -65,7 +65,9 @@ articles:
   slug: economic-and-social-benefits-of-legal-metrology-summary
   title: Economic and Social Benefits of Legal Metrology Summary Report and Conclusions
     ,John Birch
-  authors: []
+  authors:
+  - John Birch
+  - Ciml Honorary Member
   lang: en
   section: evolutions
   kind: article
@@ -179,8 +181,7 @@ articles:
 - seq: 11
   pubid: OIML Bulletin 2004-02-11
   slug: oiml-certificate-system-certificates-registered-by-the
-  title: 'OIML Certificate System: Certificates registered by the BIML, 2003.11 -
-    2004.01 36OIML Technical Activities: 2003 Review / 2004 Forecasts'
+  title: 'OIML Certificate System: Certificates registered 2003.11–2004.01'
   authors: []
   lang: en
   section: update

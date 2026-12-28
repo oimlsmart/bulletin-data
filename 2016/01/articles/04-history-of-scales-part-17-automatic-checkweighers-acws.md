@@ -161,7 +161,9 @@ series_continuation: true
 
 ## Introduction
 
-HISTORY OF SCALES Part 17: Automatic checkweighers (ACWs) – Automatic catchweighing instruments in accordance with OIML R 51 Design, function and application WOLFGANG EULER, Hennef/Sieg (Region Cologne/Bonn) BERND ZINKE, Wipotec Wiege- und Positioniersysteme GmbH, Kaiserslautern, Germany Figure 1 Automatic checkweigher type HC-A made by OCS Checkweighers GmbH
+## HISTORY OF SCALES Part 17: Automatic checkweighers (ACWs) – Automatic catchweighing instruments in accordance with OIML R 51 Design, function and application
+
+WOLFGANG EULER, Hennef/Sieg (Region Cologne/Bonn) BERND ZINKE, Wipotec Wiege- und Positioniersysteme GmbH, Kaiserslautern, Germany Figure 1 Automatic checkweigher type HC-A made by OCS Checkweighers GmbH
 
 ![](../figures/fig-p011-01.png)
 

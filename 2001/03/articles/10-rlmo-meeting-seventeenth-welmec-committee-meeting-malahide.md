@@ -4,7 +4,8 @@ issue: 2001/03
 seq: 10
 title: RLMO MEETING, Seventeenth WELMEC Committee Meeting, Malahide, 24–25 May 2001,
   LINDSAY CRAWFORD
-authors: []
+authors:
+- Lindsay Crawford
 lang: en
 kind: article
 era: digital-pdf
@@ -45,7 +46,7 @@ Finally, Dr. Bennett informed the Committee that this would be his last meeting 
 
 The WELMEC Committee discussed the election of a new Chairman, and agreed to continue the process of identifying potential candidates for the Chair with the objective of holding a postal ballot in September.
 
-The next WELMEC Committee meeting will be held in Madrid, in May 2002, at the kind invitation of Mr. Robles, of the Centro Español de Metrología. K RLMO MEETING Seventeenth WELMEC Committee Meeting Malahide, 24–25 May 2001 LINDSAY CRAWFORD, WELMEC Secretary
+The next WELMEC Committee meeting will be held in Madrid, in May 2002, at the kind invitation of Mr. Robles, of the Centro Español de Metrología. K
 
 WELMEC European cooperation in legal metrology The WELMEC Committee, meeting in Malahide on 24 – 25 May 2001:
 

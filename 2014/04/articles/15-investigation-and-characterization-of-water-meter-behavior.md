@@ -226,7 +226,7 @@ measurements in pipes As a result of the successful cooperation between the Phys
 
 The LDA technique as a contactless optical method measures the local velocity of a flowing fluid with high temporal and spatial resolution. In the present case, the individual measuring positions inside the pipe can be freely selected in advance and in any order. A special laser beam-backtracking software program calculates and activates the necessary traveling of the LDA unit, taking into account all changes in the laser beam due to refractive effects at the transit surfaces from air to glass and water. Figure 1 shows the experimental setup with a standard window chamber adapted to a straight pipe. In the lower right corner, the head of the traversable LDA unit is seen.
 
-The window chamber enables optical access to the pipe section under investigation. Its special design and modular structure (Figure 2) offer a high degree of variability to ensure an optimum adaptation to the respective measuring situation. The outer connecting flanges, the inner glass tube and its adapter can be flexibly configured so that they provide an exact fitting to the surrounding pipe work. That way, additional WATER METERS Investigation and characterization of water meter behavior under different flow conditions GUDRUN WENDT, Physikalisch-Technische Bundesanstalt (PTB), Braunschweig, Germany 5
+The window chamber enables optical access to the pipe section under investigation. Its special design and modular structure (Figure 2) offer a high degree of variability to ensure an optimum adaptation to the respective measuring situation. The outer connecting flanges, the inner glass tube and its adapter can be flexibly configured so that they provide an exact fitting to the surrounding pipe work. That way, additional Bundesanstalt (PTB), Braunschweig, Germany 5
 
 Figure 1 Experimental setup of a pipe configuration with window chamber and traversable LDA unit Figure 2 Construction details of the window chamber Figure 3 Measuring grid for a circular pipe cross section with a diameter of d = 15 mm
 
@@ -235,8 +235,6 @@ Figure 1 Experimental setup of a pipe configuration with window chamber and trav
 ![](../figures/fig-p007-02.png)
 
 ![](../figures/fig-p007-03.png)
-
-## 3 Measuring programs and
 
 influences of the window chamber on the flow under test are minimized. The main body is water filled. The critical transit of the laser beams from air to glass and water takes place on the surface of a plane-parallel glass plate. This, altogether, essentially reduces possible refraction effects and guarantees the proper operation of the laser beam-backtracking system.
 
@@ -251,6 +249,8 @@ The measurement of all three components of each velocity vector requires three d
 After completing all the measurements, the data of each measuring point are merged and prepared for further interpretation and evaluation. The related software provides several options to present the measured values, for example, in the form of:
 
 spatial diagrams of the axial velocity distribution in m/s or normalized to the mean volumetric velocity wvol = QV/(π·r2) – see Figure 4 for an undisturbed turbulent flow after a long straight pipe, diagrams of the tangential velocity distribution, where the lengths of the arrows are normalized to the mean volumetric (axial) velocity; the colors represent the corresponding swirl angles – see Figure 5 for a swirl-afflicted flow behind a swirl generator, diagrams of the degree of turbulence in percent – see Figure 6 for an undisturbed flow, and single velocity profiles and degrees of turbulence along each diameter of the measuring grid – see Figure 7 for an asymmetric flow behind a swirl generator.
+
+## 3 Measuring programs and
 
 experimental goals Using the LDA techniques described above, velocity distributions in liquid flows were determined for a wide field of conditions, for instance:
 
@@ -278,17 +278,15 @@ A detailed description of the definition and interpretation of the following par
 
 ![](../figures/fig-p008-03.png)
 
-The measuring grid was also changed: six circles of 72 measuring points each are arranged inside the ring gap (see Figure 11), the width of which amounts to 6 mm in the present case of water meters for nominal pipe diameters of 15 mm. So, altogether, each velocity distribution to be measured consists of 432 single measuring points.
-
 in %. (2) Figure 7 Normalized velocity profiles along the 10 diameters of the measuring grid (black line = their average) compared with the theoretical velocity profile of a fully developed turbulent flow (green line); pipe diameter d = 15 mm, distance between swirl generator and measuring section l = 5 d, flowrate Qv = 600 L/h
 
 ![](../figures/fig-p009-01.png)
 
 ### 4.1 Profile factor Kp
 
-(1) where wm is the velocity at the pipe centre r/R=0 w is the local velocity at r/R index s stands in relation to the ideal (“standard”) profile.
-
 The profile factor Kp compares the shape of the profile measured Kp,meas with the ideal profile Kp,s of a fully developed laminar or turbulent flow:
+
+(1) where wm is the velocity at the pipe centre r/R=0 w is the local velocity at r/R index s stands in relation to the ideal (“standard”) profile.
 
 The profile factor provides information on the flatness (Kp &lt; 1) or peakedness (Kp &gt; 1) of the profile. In the case of a fully developed flow, the profile factor takes the value 1. The ideal (“standard”) profiles were the HAGEN-POISEUILLE profile for laminar flows, and the GERSTEN & HERWIG profile [7,8] for turbulent flows.
 
@@ -333,6 +331,8 @@ as the water meter, had to be adapted to the new measuring situation. The cartri
 ### 5.2 Adaptation of the LDA system
 
 In addition to the modifications of the water meter, the window chamber as well as the software of the LDA system had to be adapted. Now the upper cover of the window chamber has to hold a special flange which diverts the flow from the outer ring gap into the inner water meter outlet. Thus, the third measuring position that requires changes in the construction of the chamber is lacking. The new solution (see Figure 10) allows optical access to the measuring area merely by moving the LDA unit in the horizontal plane from window to window and by rotating it around its own axis.
+
+The measuring grid was also changed: six circles of 72 measuring points each are arranged inside the ring gap (see Figure 11), the width of which amounts to 6 mm in the present case of water meters for nominal pipe diameters of 15 mm. So, altogether, each velocity distribution to be measured consists of 432 single measuring points.
 
 Figure 9 Modification of the multi-jet cartridge water meter to provide optical access to the area of interest inside the meter.
 

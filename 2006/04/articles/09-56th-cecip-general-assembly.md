@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2006-04-09
 issue: 2006/04
 seq: 9
 title: 56th CECIP General Assembly
-authors: []
+authors:
+- Pauline Huijzer
 lang: en
 kind: article
 era: digital-pdf
@@ -156,7 +157,7 @@ source_pdf: oiml_bulletin_oct_2006.pdf
 series_continuation: false
 ---
 
-REPORT Milestones in Metrology Groningen, The Netherlands 14–17 May 2006 PAULINE HUIJZER Marketing & Communication NMi Certin B.V.
+Marketing & Communication NMi Certin B.V.
 
 ![](../figures/fig-p027-01.png)
 
@@ -166,7 +167,23 @@ Twice as many participants attended the 2006 event compared to 2003, representin
 
 On Sunday Milestones opened with a welcome reception in the Academy building of the City of Groningen. Delegates were able to become acquainted prior to the congress and had the opportunity to meet counterparts from all over the world.
 
-The Congress On Monday the congress was opened with a spectacular laser show in which all the topics of the three congress days were presented. Key-note speeches were given: Mr. Hideki Nahara of Ishida (Japan) expressed the point of view of manufacturers, one of whose concerns was that OIML Recommendations should be reasonable and practical (i.e. clean, definitive and unambiguous). Certain allowances should, he felt, be allowed for additional national requirements as the main objective was to avoid possible misinterpretations of OIML Recommendations. Manufacturers were ready to work for the OIML to achieve this aim. Mr. Alan Johnston (CIML President) agreed with this standpoint and went on to speak about the MAA which included a new Forum in which manufacturers were welcome to express their points of view. He went on to explain in detail the advantages of the MAA and how it would help the OIML to enable manufacturers to access a truly global market. The OIML’s objective was to involve manufacturers more in the decision process concerning OIML requirements in the future, and though not yet complete, inroads had already been made.
+## The Congress
+
+On Monday the congress was opened with a spectacular laser show in which all the topics of the three congress days were presented. Key-note speeches were given: Mr. Hideki Nahara of Ishida (Japan) expressed the point of view of manufacturers, one of whose concerns was that OIML Recommendations should be reasonable and practical (i.e. clean, definitive and unambiguous). Certain allowances should, he felt, be allowed for additional national requirements as the main objective was to avoid possible misinterpretations of OIML Recommendations. Manufacturers were ready to work for the OIML to achieve this aim. Mr. Alan Johnston (CIML President) agreed with this standpoint and went on to speak about the MAA which included a new Forum in which manufacturers were welcome to express their points of view. He went on to explain in detail the advantages of the MAA and how it would help the OIML to enable manufacturers to access a truly global market. The OIML’s objective was to involve manufacturers more in the decision process concerning OIML requirements in the future, and though not yet complete, inroads had already been made.
+
+For the OIML, the MAA is one tool which can be used to increase technical cooperation between Member States; Secretariats of the Technical Committees and Subcommittees should be informed of the technical conclusions of the CPRs and of the difficulties encountered in the recognition of the Evaluation Reports issued under the various DoMCs; and The MAA is also definitely an advantage for the Type Approval Bodies of those countries which do not have test facilities.
+
+![](../figures/fig-p039-02.png)
+
+Conclusions, reactions and the DoMC signature The main concern expressed by the representatives of States on the OIML MAA (and in particular on the status of becoming a Utilizing Participant) was that it could lead to a reduction in competence due to the fact that they no longer examine the measuring instrument and no longer perform any tests.
+
+The BIML indicated that recognizing an Evaluation Report did not mean that the recognizing Authority did not examine any specimens of the instrument type.
+
+A visual inspection could still be necessary in each country, in particular when specific software was required to operate the instrument according to a defined procedure.
+
+The BIML added that if a country was not happy with some of the test results or if it considered that the testing procedure had not been correctly implemented, then the tests may be performed again. In such a case, it was important to clearly explain the reasons for such a decision to the manufacturer and also to inform the BIML. These elements would be extremely important for the continuation of the MAA.
+
+Finally, as CIML President Alan Johnston (Measurement Canada, Canada) and Pieter van Breugel (NMi, The Netherlands) were in attendance at the meeting, the BIML took the opportunity to start the official process of the signature of the R 60 and R 76 DoMCs. Canada, The Netherlands and the United States signed their registration forms during this meeting. The OIML MAA establishes an evaluation of Testing Laboratories to increase confidence in test results; It helps Members who do not have their own test facilities by becoming Utilizing Participants; and It takes into account the additional national requirements of the participants in a DoMC in order to facilitate the recognition of test results for issuing national Type Approvals.
 
 Mr. Don Onwiler (NCWM Chairman) gave a presentation on the organization of legal metrology in the USA, stressing that even though model regulations are developed by NCWM, their adoption by the various states is voluntary. He noted that participation by industry in standards development has proven to be of value in the United States. Mr. Onwiler emphasized that the NCWM recognizes the benefits of harmonization of international standards in this global market.
 
@@ -190,9 +207,15 @@ Manufacturers’ experience in test recognition, The benefits of the DoMCs for m
 
 With a panel discussion on the Monday and a Meet the expert meeting on the Tuesday, the topics were perfectly summarized and concluded each day.
 
-The evenings Both evenings during the congress were well spent with a dine-around on the Monday, during which guests had the opportunity to visit the City of Groningen; several guides took everyone on a tour around the city during which interesting historical places were pointed out and some historic facts of the city were shared. The starter, main course and desert were served in different restaurants, hence the term “dine-around” – an original idea greatly appreciated by the delegates! On the Tuesday there was an informal dinner during which guests were treated to a variety of dishes and music from all over the globe.
+## The evenings
 
-The future Congress Chairman and NMi director Jan Ridder said that he was already looking towards 2009, when the third edition of this congress would possibly take place at another location somewhere in the Netherlands possibly in conjunction with the WELMEC Plenary Meeting on the occasion of the Twentieth Anniversary of the current form of NMi.
+Both evenings during the congress were well spent with a dine-around on the Monday, during which guests had the opportunity to visit the City of Groningen; several guides took everyone on a tour around the city during which interesting historical places were pointed out and some historic facts of the city were shared. The starter, main course and desert were served in different restaurants, hence the term “dine-around” – an original idea greatly appreciated by the delegates! On the Tuesday there was an informal dinner during which guests were treated to a variety of dishes and music from all over the globe.
+
+## The future
+
+Congress Chairman and NMi director Jan Ridder said that he was already looking towards 2009, when the third edition of this congress would possibly take place at another location somewhere in the Netherlands possibly in conjunction with the WELMEC Plenary Meeting on the occasion of the Twentieth Anniversary of the current form of NMi.
+
+## 26 May 2006
 
 MICHEL TURPAIN CECIP Permanent Secretary Czech Republic Finland France Germany Hungary Italy Netherlands Poland Romania Russia Slovak Republic Spain Switzerland Ukraine United Kingdom
 
@@ -210,17 +233,17 @@ the activity report of the Legal Metrology Group, which is continuing with its t
 
 Since 1993, this report has been presented by Mr.
 
-Next year an election would have to be held for the position of Vice-Chairperson, and Mrs. Lagauterie declared that she was willing to continue in this role. Nevertheless, there would be a call for candidates during the preparation phase for the 23rd Committee Meeting. The next topic was the WELMEC Type Approval Agreement (TAA). Mr. Freistetter reminded the Committee that most instruments covered by the TAA and by OIML International Recommendations were covered by the MID, which would enter into force on 30 October 2006.
+John Anthony, President of this Group, who is stepping down and handing over responsibility to Mr. Martin Stoll, the new President of the Legal Metrology Group, the activity report of the Bureau, which takes care of the day-to-day management of the Committee and of its development by passing on experience acquired to the younger Federations of those countries that come knocking at the European Union’s door (as was the case for Bulgaria which was invited again this year), by making contacts with the Federations of weighing instrument manufacturers around the world, and by bringing on board new CECIP Members, such as Poland, Romania and Russia in 2003.
 
 This year a partial CECIP Bureau election took place to replace Mrs. Caroline Obrecht, Vice-President, who CECIP 56th General Assembly Varèse, Italy
-
-## 26 May 2006
 
 President Mr. Antonio Matute Spanish Federation Vice-President Mr. Richard Herbert United Kingdom Federation Vice-President Dr. Fabio Martignoni Italian Federation Vice-President Mr. Martin Stoll Swiss Federation Member Dr. Günther Maaz German Federation Member Mr. Daniel Stastny Czech Republic Federation Permanent Secretary Mr. Michel Turpain French Federation The General Assembly ended with a Gala Dinner in the superb Grand Palace Hotel in Varèse during which CECIP medals were awarded to:
 
 Prof. Dr. Manfred Kochsiek for his extensive activity in the field of legal metrology and for his numerous presentations during the CECIP General Assemblies over the last twenty years, all of which were very much appreciated; we wish him a long and happy retirement, Mrs. Caroline Obrecht for her efficient work carried out for the CECIP Bureau, for the numerous times she has stood in as President since her election in 2000 as Vice-President and whose excellent work and friendly attitude we are rewarding, and Mr. John Anthony for his key role as President of the Legal Metrology Group since 1993 - Mr. Anthony was also always ready to listen during his efficient representation of CECIP at OIML, European Commission or WELMEC meetings. The following day was devoted to a visit to the Varèse Sacro Monte and its Holy Walk, which were together listed among the Unesco World Heritage Sites in 2003. At the summit, the Santa Maria Sanctuary is particularly beautiful and rich. The little town that surrounds the sanctuary has managed to maintain its medieval aspect and the path down the Holy Walk, lined by 14 chapels, offers magnificent views over the surrounding lakes. We express our sincere thanks to our Italian friends, to President Luciano Macchi, to Dr. Fabio Martignoni, to Mr. Maurizio Curioni, to Mr. Abramo Monari, and to all the members of the Italian Federation for their warm welcome. See you next year in the United Kingdom!
 
-CECIP 56ème Assemblée Générale Varèse, Italie 26 mai 2006 MICHEL TURPAIN Secrétaire Permanent du CECIP
+## CECIP 56ème Assemblée Générale Varèse, Italie 26 mai 2006
+
+MICHEL TURPAIN Secrétaire Permanent du CECIP
 
 ![](../figures/fig-p030-02.png)
 
@@ -240,8 +263,6 @@ Les importations sont en hausse en Allemagne, en France, en Hongrie, en Italie, 
 
 La partie statutaire s’est déroulée l’après-midi avec le programme habituel suivant:
 
-John Anthony, President of this Group, who is stepping down and handing over responsibility to Mr. Martin Stoll, the new President of the Legal Metrology Group, the activity report of the Bureau, which takes care of the day-to-day management of the Committee and of its development by passing on experience acquired to the younger Federations of those countries that come knocking at the European Union’s door (as was the case for Bulgaria which was invited again this year), by making contacts with the Federations of weighing instrument manufacturers around the world, and by bringing on board new CECIP Members, such as Poland, Romania and Russia in 2003.
-
 le rapport d’activité du Groupe Métrologie Légale qui poursuit sa tâche de propositions et d’examens des publications de l’OIML (en particulier la révision des Recommandations touchant les instruments de pesage à fonctionnement automatique qui accompagneront la Directive sur les Instruments de Mesure (MID) lors de sa mise en application le 30 octobre 2006), des documents du WELMEC, European Cooperation in Legal Metrology, (en particulier les Guides d’harmonisation). Ce rapport était présenté depuis 1993 par M. John Anthony, Président de ce Groupe qui laisse sa place à M. Martin Stoll, nouveau Président du Groupe Métrologie Légale, le rapport d’activité du Bureau qui assure la gestion quotidienne du Comité et son développement, en apportant notre expérience aux jeunes Fédérations des pays qui frappent à la porte de l’Union Européenne, comme la Bulgarie de nouveau invitée cette année, en prenant contact avec les Fédérations de constructeurs d’instruments de pesage à travers le monde, amenant de nouveaux membres au CECIP, comme la Pologne, la Roumanie et la Russie en 2003.
 
 Puis cette année nous avions une élection partielle du Bureau du CECIP pour remplacer Mme Caroline Allemagne Espagne Finlande France Hongrie Italie Pays-Bas Pologne République Slovaque République Tchèque Roumanie Royaume-Uni Russie Suisse Ukraine
@@ -258,11 +279,15 @@ The 22nd WELMEC Committee Meeting, which took place in Plovdiv (Bulgaria) on 4�
 
 Mrs. Lagauterie, WELMEC Vice-Chairperson, gave a short presentation about the WELMEC Workshop held on 17 November 2005 in Paris which had been attended by approximately 100 participants and for which the presentations were now available on the WELMEC web site. She commented that in 2006 there would be no seminars or workshops, though WG 5 was planning on holding a law enforcement seminar in 2008 which would be organized by the UK.
 
+As far as WELMEC membership policy was concerned, it was agreed that the “acquis communautaire” should be mentioned as such in the requirements to become an Associate Member, and that corresponding organizations’ access to information concerning WELMEC should be extended.
+
 Croatia had applied for membership prior to the Committee Meeting, and Mr. Vukovic from the Croatian State Office for Metrology had thus been invited to give a presentation of legal metrology in his country. Croatia had signed an agreement with the EC and since June 2004 has been a Candidate Country; Croatia was welcomed as Associate Member following the presentation. The following documents were discussed during the meeting and it was decided that they would be accepted by e-mail consultation and voting after revision:
 
 Procedures for WELMEC Activities 2006;
 
 Working Group Instructions 2006; and Member Policy Document 2006.
+
+Next year an election would have to be held for the position of Vice-Chairperson, and Mrs. Lagauterie declared that she was willing to continue in this role. Nevertheless, there would be a call for candidates during the preparation phase for the 23rd Committee Meeting. The next topic was the WELMEC Type Approval Agreement (TAA). Mr. Freistetter reminded the Committee that most instruments covered by the TAA and by OIML International Recommendations were covered by the MID, which would enter into force on 30 October 2006.
 
 Mr. Magana gave some information about changes in the OIML Certificate System (OIML B 3 is being revised) and explained that the Mutual Acceptance Arrangement might be a way to support both the acceptance of test results in fields covered by the MID and the recognition in non EU-harmonized fields. He explained that in the ongoing revisions of B 3 and B 10 (MAA) there would not be many changes, and that this would be done gradually over several years.
 
@@ -273,8 +298,6 @@ Next on the agenda was the European Commission.
 Mr. Hanekuyk explained about the procedure for the OIML Reference Tables, the drafts of which had been passed to the Commission at the end of May. The Commission Working Group on Measuring Instruments and the Measuring Instruments Committee would then discuss them and hopefully endorse them for application within the scope of the MID. After that, links to the WELMEC web site would be established for them and additional WELMEC guidance documents would be presented to the Commission Working Group (Software, NAWI).
 
 The designation of Notified Bodies would be simplified and Mr. Hanekuyk presented a paper requesting information about contact persons at each notifying authority. Mr. Hanekuyk informed the Committee about the possibility to log into the nando-is database (European database for notified bodies - http://ec.europa.eu/enterprise/nando-is) and promised further information in due course.
-
-As far as WELMEC membership policy was concerned, it was agreed that the “acquis communautaire” should be mentioned as such in the requirements to become an Associate Member, and that corresponding organizations’ access to information concerning WELMEC should be extended.
 
 As far as MID was concerned there would be a transition period of ten years during which there would be several requests for updating existing type approvals (both national and the EC-old approach). The MID would “freeze” the state of the art of measuring instruments (national and EC-old approach) by October
 
@@ -294,19 +317,17 @@ The Directive on Pre-packages was under revision.
 
 The British Presidency already had the challenge to produce an amended and accepted version, and now the Austrian Presidency was trying to reduce various kinds of package sizes. Afterwards there would be a common position taken by the Council and the Commission and maybe the Finnish Presidency would finalize this Directive.
 
-WELMEC Working Group Reports Working Group 2 Directive implementation WELMEC Guide 3.1 (now Guide 2.7 Directive 90/384/EEC
+## WELMEC Working Group Reports
 
-- Setting up a small WG to prepare the simplified version needed by the EC (C. Lagauterie, Lindlov, Commission Services) Accepted all the corresponding tables except MI 005 (e-mail procedure on the latest version provided by WG 10) Approved all Working Group Reports Approved WELMEC Guide 3.1 (now Guide 2.7 Directive 90/384/EEC - Explanation and Interpretation) with two small amendments Approved WELMEC Guide 4.2 Elements for deciding the appropriate level of confidence in regulated measurements Recommended that for the short term, market surveillance information should be managed by WG 5 Approved WELMEC Guide 6.8 Guidance for the
-
-![](../figures/fig-p036-02.png)
+Working Group 2 Directive implementation WELMEC Guide 3.1 (now Guide 2.7 Directive 90/384/EEC
 
 ## Introduction
 
 - Explanation and Interpretation) was approved (after discussion) with two small amendments as well as a request for a mandate letter for amending EN 45 501. Working Group 4 General aspects of legal metrology Mr. Lindlov, Chairman of WG 4, reported that concerning Guide 4.2 Elements for deciding the appropriate level
 
-Guide 4.2 was approved. Additionally, Mr. Lindlov stated that there were different explanations in OIML publications and in standards on “uncertainty”, and this should be harmonized either by the OIML or by WG 4 (if possible).
-
 of confidence in regulated measurements there had been a survey among the member states as to whether they prescribed different accuracy classes and if so why. It turned out that there were differences from country to country; the document had been circulated in 2005 and could now be published (after approval) and should be updated after the MID enters into force.
+
+Guide 4.2 was approved. Additionally, Mr. Lindlov stated that there were different explanations in OIML publications and in standards on “uncertainty”, and this should be harmonized either by the OIML or by WG 4 (if possible).
 
 Working Group 5 Metrological supervision Mr. Ian Turner from LACORS was elected as coconvenor and confirmed by the Committee. The Committee thanked Mrs. Lawrence for her work. Mr.
 
@@ -326,9 +347,9 @@ WELMEC Guide 6.8 Guidance for the verification of drained weight, drained washed
 
 verification of drained weight, drained washed weight and deglazed weight and extent of filling of rigid food containers Approved WELMEC Guide 8.1 Terms and definitions in MID and their relation to terms defined in other international metrologically relevant documents with an amendment concerning sub assemblies Agreed to an e-mail procedure for WELMEC Guide 8.2 as soon as possible Invited Members of WELMEC to take into consideration, as much as possible, useful drafts under preparation in WG 8 when they are close to reaching consensus (to facilitate the common approach in the implementation of the MID) Agreed to have an e-mail procedure for the guide concerning Marking of Fuel Dispensers Recommended the ad hoc Working Group to obtain information from the BIML database system Recommended the ad hoc Working Group to examine the cost of the various systems, the content, functionality and access possibilities Took into account the proposal from Mr. Klenovsky´ to explore possibilities to run a database for the needs of information exchange for Certificates Thanked Mr. J.F. Magana for his update on OIML activities Took note of the report of EMeTAS Thanked Bulgaria for hosting the 22nd Committee Meeting Accepted the invitation to hold the 23rd Committee Meeting in Romania on 3–4 May 2007 Accepted the invitation to hold the 24th Committee Meeting in Croatia in 2008 (date to be confirmed) Approved the plan to maintain the Type Approval Agreement for another year, realizing the MID influence on it, and asked the Chairman to review/evaluate the need for the TAA and present a report during the 23rd Committee Meeting Took note that the presentations given at the WELMEC Workshop (Paris, November 2005) would be made available on the WELMEC web site Took note of the EC’s intention to ask about the future use of the remaining Old Approach Directives in legal metrology Took note of the information given by the EC concerning the addition of existing type approvals (no technical amendments) Adopted the procedure for the use of the reference tables concerning MID-OIML requirements:
 
-- Accepting the existing tables as WELMEC Guidance Documents (done)
+## Working Group 7 Software
 
-Working Group 7 Software Mr. Schulz gave a report for WG 7 and informed the Committee that Mr. Dieter Richter was standing for As for the Old Approach Directives, one had to consider that seven instrument-related Directives and also the Directive concerning alcohol tables were possibly still in use. After a short discussion the Commission representative agreed to send out an inquiry to those EU-Member States in which these Directives are still in use.
+Mr. Schulz gave a report for WG 7 and informed the Committee that Mr. Dieter Richter was standing for As for the Old Approach Directives, one had to consider that seven instrument-related Directives and also the Directive concerning alcohol tables were possibly still in use. After a short discussion the Commission representative agreed to send out an inquiry to those EU-Member States in which these Directives are still in use.
 
 Schwartz for his work.
 
@@ -341,6 +362,10 @@ Birdseye, since the UK had prepared the draft of the text and the comments and d
 Working Group 10 Measuring equipment for liquids other than water Mrs. van Spronssen gave a report and added information from the recent meeting. The cross-references table was finalized and the Guide Marking of Fuel Dispensers was ready for e-mail vote. The Guide Test Procedures for Electronic Conversion Devices was, however, not yet ready.
 
 Working Group 11 Utility meters Mr. Schulz presented the WG report. WG 11 had to consider the technical issues involved for water, electricity, gas and heat utility meters.
+
+## Ad-hoc Working Group for Information Exchange
+
+This report was presented by Mr. Schulz. The main question was which kind of solution was best for the various kinds of information required by the MID.
 
 Existing data bases could be used but were not really set up to cater for the special needs of legal metrology. Mr. Magana suggested that WELMEC should establish its own server, since subcontracting was not very advisable in his OIML experience. He would be willing to present the OIML solution, but did not have
 
@@ -362,17 +387,25 @@ Main Decisions The 22nd Committee Meeting:
 
 Approved the Minutes of the 21st Committee Meeting held in Edinburgh Accepted the Chairman’s Report for 2005 Approved the Report concerning the Budget for 2005 Agreed to amend the proposed Member Policy Document 2006 and send it out for e-mail confirmation Welcomed Croatia as an Associate Member (new issue WELMEC 1 - 2006) Approved an e-mail consultation and voting for Procedures for WELMEC Activities 2006 and Working Group Instructions 2006 after taking into account the discussions held during the Committee Meeting Took note of the Meeting of the Chairman’s Group with the Convenors of the Working Groups Took note of the need for the election of a ViceChairperson in 2007 election as Convenor. The Committee thanked Mr.
 
-Ad-hoc Working Group for Information Exchange This report was presented by Mr. Schulz. The main question was which kind of solution was best for the various kinds of information required by the MID.
+- Accepting the existing tables as WELMEC Guidance Documents (done)
 
-NCWM NEWS MAA Presentation at the 91st Annual Meeting of the NCWM 9–13 July 2006 Chicago, United States RÉGINE GAUCHER MAA Project Leader, BIML
+- Setting up a small WG to prepare the simplified version needed by the EC (C. Lagauterie, Lindlov, Commission Services) Accepted all the corresponding tables except MI 005 (e-mail procedure on the latest version provided by WG 10) Approved all Working Group Reports Approved WELMEC Guide 3.1 (now Guide 2.7 Directive 90/384/EEC - Explanation and Interpretation) with two small amendments Approved WELMEC Guide 4.2 Elements for deciding the appropriate level of confidence in regulated measurements Recommended that for the short term, market surveillance information should be managed by WG 5 Approved WELMEC Guide 6.8 Guidance for the
+
+![](../figures/fig-p036-02.png)
+
+## NCWM NEWS MAA Presentation at the 91st Annual Meeting of the NCWM 9–13 July 2006 Chicago, United States
+
+RÉGINE GAUCHER MAA Project Leader, BIML
 
 During the second meeting of the Committee on Participation Review (CPR), the United States representative indicated that his country intended to participate in the R 60 Declaration of Mutual Confidence (DoMC) as a Utilizing Participant with additional national requirements.
-
-The National Conference on Weights and Measures (NCWM) The NCWM is a standards development organization for regulatory weights and measures agencies in the States, counties and cities of the United States. It comprises 2184 Members, of which:
 
 Taking into consideration the organization of legal metrology in the United States where a private volunteer organization, the National Conference on Weights and Measures (NCWM) develops model legal metrology standards and administers the National Type Evaluation Program (NTEP) and each State is responsible for adopting standards and regulating legal metrology within their respective borders, the BIML was invited to present the OIML Mutual Acceptance Arrangement (MAA) during the 91st NCWM Meeting.
 
 The meeting was also a good opportunity for the BIML to broaden its knowledge of the Type Approval Process and of legal metrology legislation in the United States and to meet local responsible Type Approval bodies.
+
+## The National Conference on Weights and
+
+Measures (NCWM) The NCWM is a standards development organization for regulatory weights and measures agencies in the States, counties and cities of the United States. It comprises 2184 Members, of which:
 
 39 % are representatives from industry, called Associated Members;
 
@@ -412,9 +445,13 @@ Committee Work sessions, during which each NCWM Committee finalizes its recommen
 
 A General Voting session during which each NCWM Committee presents its recommendations, which are at the same time submitted for approval to the representatives of the States and delegates.
 
-Presentation of the OIML Mutual Acceptance Arrangement (MAA) The OIML MAA was mentioned in the Report of the NCWM Board of Directors. Therefore, the BIML presenThe United States, Canada and The Netherlands sign their registration forms for the OIML R 60 and R 76 DoMCs
+## Presentation of the OIML Mutual Acceptance
+
+Arrangement (MAA) The OIML MAA was mentioned in the Report of the NCWM Board of Directors. Therefore, the BIML presenThe United States, Canada and The Netherlands sign their registration forms for the OIML R 60 and R 76 DoMCs
 
 ![](../figures/fig-p038-02.png)
+
+The OIML MAA offers manufacturers a one-stop testing process which is certainly an important issue and which serves to provide more accurate information at the beginning of the Type Approval process;
 
 tation was given during the Open Hearings session following the presentation of the Report of the Board of Directors.
 
@@ -435,19 +472,3 @@ There is no guarantee that OIML Evaluation Reports will be taken into account fo
 The BIML presentation detailed some of the solutions to these concerns which are provided by the OIML MAA and which represent significant improvements: Representatives of the States and delegates vote on the recommendations of the NCWM Committees for amending the relevant NCWM Publications.
 
 Lastly, the advantages for the different interested parties were presented:
-
-The OIML MAA offers manufacturers a one-stop testing process which is certainly an important issue and which serves to provide more accurate information at the beginning of the Type Approval process;
-
-For the OIML, the MAA is one tool which can be used to increase technical cooperation between Member States; Secretariats of the Technical Committees and Subcommittees should be informed of the technical conclusions of the CPRs and of the difficulties encountered in the recognition of the Evaluation Reports issued under the various DoMCs; and The MAA is also definitely an advantage for the Type Approval Bodies of those countries which do not have test facilities.
-
-![](../figures/fig-p039-02.png)
-
-Conclusions, reactions and the DoMC signature The main concern expressed by the representatives of States on the OIML MAA (and in particular on the status of becoming a Utilizing Participant) was that it could lead to a reduction in competence due to the fact that they no longer examine the measuring instrument and no longer perform any tests.
-
-The BIML indicated that recognizing an Evaluation Report did not mean that the recognizing Authority did not examine any specimens of the instrument type.
-
-A visual inspection could still be necessary in each country, in particular when specific software was required to operate the instrument according to a defined procedure.
-
-The BIML added that if a country was not happy with some of the test results or if it considered that the testing procedure had not been correctly implemented, then the tests may be performed again. In such a case, it was important to clearly explain the reasons for such a decision to the manufacturer and also to inform the BIML. These elements would be extremely important for the continuation of the MAA.
-
-Finally, as CIML President Alan Johnston (Measurement Canada, Canada) and Pieter van Breugel (NMi, The Netherlands) were in attendance at the meeting, the BIML took the opportunity to start the official process of the signature of the R 60 and R 76 DoMCs. Canada, The Netherlands and the United States signed their registration forms during this meeting. The OIML MAA establishes an evaluation of Testing Laboratories to increase confidence in test results; It helps Members who do not have their own test facilities by becoming Utilizing Participants; and It takes into account the additional national requirements of the participants in a DoMC in order to facilitate the recognition of test results for issuing national Type Approvals.

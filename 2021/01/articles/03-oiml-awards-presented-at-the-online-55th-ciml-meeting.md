@@ -43,7 +43,7 @@ series_continuation: false
 
 - The Directorate of Metrology under the Ministry of Trade of the Republic of Indonesia, represented by:
 
-16 OIML Awards presented at the Online 55th CIML Meeting At its Online 55th Meeting, the Committee made the following awards:
+At its Online 55th Meeting, the Committee made the following awards:
 
 An OIML Medal, for his contribution to the work of the OIML, to:
 

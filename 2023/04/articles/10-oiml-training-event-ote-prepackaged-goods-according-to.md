@@ -26,9 +26,7 @@ The topic of prepacked goods was chosen due to the demand from different regions
 
 R 79:2015 Labelling requirements for prepackages, and R 87:2016 Quantity of product in prepackages The training event was attended by 19 participants, from 17 economies, and was mainly aimed at those from Countries and Economies with Emerging Metrology Systems (CEEMS). Most participants were self-funded, but five were funded by the PTB (Germany) and three by the United Nations Industrial Development Organisation (UNIDO). The two lecturers for the course were also from CEEMS economies – Mr Jaco Marneweck (South Africa) led the sessions on R 79, and Mr Pedro Pérez Vargas (Colombia) covered those on R 87. Both are pictured below during the training session.
 
-The programme of the OTE was as shown in the table on the next page. Over the four days, there was a mixture of classroom sessions and practical sessions. The classroom sessions were all presented in a way that enabled a high degree of interaction between the lecturers and the participants, which was highly appreciated by all.
-
-OIML TRAINING EVENT (OTE) Prepackaged goods according to OIML R 79 and OIML R 87 IAN DUNMILL, BIML Assistant Director
+The programme of the OTE was as shown in the table on the next page. Over the four days, there was a mixture of classroom sessions and practical sessions. The classroom sessions were all presented in a way that enabled a high degree of interaction between the lecturers and the participants, which was highly appreciated by all. IAN DUNMILL, BIML Assistant Director
 
 5 0 O I M L B U L L E T I N V O L U M E L X I V • N U M B E R 4 • O C T O B E R 2 0 2 3 u p d a t e OIML Training Event Prepackaged goods according to OIML R 79 and OIML R 87 3 to 7 July 2023, DAM in Bad Reichenhall (Bavaria), Germany Training programme Monday
 

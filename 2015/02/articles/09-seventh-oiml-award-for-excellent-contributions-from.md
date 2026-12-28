@@ -110,21 +110,13 @@ source_pdf: oiml_bulletin_april_2015.pdf
 series_continuation: false
 ---
 
-**the BIML**
-
 39 ANNOUNCING THE Seventh OIML Award for Excellent contributions from Developing Countries to legal metrology Background Many developing countries suffer from a lack of resources for the operation of a sound legal metrology system. Although these resources cannot be provided by the OIML, the Organization supports initiatives for the development of legal metrology. To highlight the importance of metrology activities in developing countries, and to provide an incentive for their improvement, in 2009 the OIML established an Award for “Excellent contributions from developing countries to legal metrology”.
-
-This Award is intended to raise the awareness of, and create a more favorable environment for legal metrology and to promote the work of the OIML. The Award intends: “to acknowledge and honor new and outstanding activities achieved by individuals, national services or regional legal metrology organizations contributing significantly to legal metrology objectives on national or regional levels.”
 
 How can candidates be proposed?
 
-Nominations may be made by any individuals or organizations concerned with legal metrology, including the individual or organization seeking the Award.
-
-Nominations should be sent to Ian Dunmill at the BIML and must contain facts, documents and arguments explaining why the candidate deserves the Award. The closing date is 1 July 2015.
-
-Selection procedure The BIML will prepare a list of candidates highlighting the importance of the achievements, and will rank the applications. The Award winner will be selected by the CIML President and announced at the 50th CIML Meeting in October 2015.
-
 Selection criteria The criteria which will be used to assess the candidates’ contribution or achievement will include:
+
+Nominations may be made by any individuals or organizations concerned with legal metrology, including the individual or organization seeking the Award.
 
 its significance and importance;
 
@@ -132,11 +124,19 @@ its novelty;
 
 its attractiveness and adaptability for other legal metrology services.
 
+Nominations should be sent to Ian Dunmill at the BIML and must contain facts, documents and arguments explaining why the candidate deserves the Award. The closing date is 1 July 2015.
+
+**the BIML**
+
 The OIML Award The Award will consist of:
 
 a Certificate of Appreciation signed by the CIML President;
 
+This Award is intended to raise the awareness of, and create a more favorable environment for legal metrology and to promote the work of the OIML. The Award intends: “to acknowledge and honor new and outstanding activities achieved by individuals, national services or regional legal metrology organizations contributing significantly to legal metrology objectives on national or regional levels.”
+
 a token of appreciation, such as an invitation to make a presentation of the Award-winning achievement at the next CIML Meeting or OIML Conference at the OIML’s expense;
+
+Selection procedure The BIML will prepare a list of candidates highlighting the importance of the achievements, and will rank the applications. The Award winner will be selected by the CIML President and announced at the 50th CIML Meeting in October 2015.
 
 an engraved glass award trophy.
 
@@ -146,27 +146,33 @@ Ian Dunmill BIML Assistant Director ian.dunmill@oiml.org Past Awards 2014 - Serb
 
 ![](../figures/fig-p040-01.png)
 
-- OIML meetings June 2015 TC 17/SC 7/p 3 Evidential breath analyzers (R 126)
-
-## 30 June - 1 July, Verispect / VSL, Delft, The Netherlands
-
-October 2015 50th CIML Meeting Week of 19 October 2015, Arcachon, France The OIML is pleased to welcome the following new
-
 - CIML Member
 
 - Switzerland:
 
 Mr. Gregor Dudle
 
-- Committee Draft Received by the BIML, 2015.01 – 2015.02 New Document: General requirements for the E 2 CD TC 8/SC 7/p 4 NL programme of reference material certification Bulletin online:
+## - Committee Draft
+
+## - OIML meetings
+
+June 2015 TC 17/SC 7/p 3 Evidential breath analyzers (R 126)
+
+## 30 June - 1 July, Verispect / VSL, Delft, The Netherlands
+
+October 2015 50th CIML Meeting Week of 19 October 2015, Arcachon, France The OIML is pleased to welcome the following new
+
+Received by the BIML, 2015.01 – 2015.02 New Document: General requirements for the E 2 CD TC 8/SC 7/p 4 NL programme of reference material certification Bulletin online:
 
 Download the OIML Bulletin free of charge oiml.org/en/publications/bulletin The 50th CIML Meeting and Associated Events will take place in Arcachon, France in the week commencing 19 October 2015 Website online soon
 
 ![](../figures/fig-p041-01.png)
 
-Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
+## OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
 
-OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+World Metrology Day 2014:
+
+Measurements and Light ISSN 0473-2812 OIML BULLETIN VOLUME LVI • NUMBER 1 JANUARY 2015 Quarterly Journal Organisation Internationale de Métrologie Légale The CIML meets in Auckland, New Zealand for its 49th meeting ISSN 0473-2812 OIML BULLETIN VOLUME LV • NUMBER 4 OCTOBER 2014 Quarterly Journal Organisation Internationale de Métrologie Légale Investigation and characterization of water meter behavior under different flow conditions ISSN 0473-2812 OIML BULLETIN VOLUME LV • NUMBER 2/3 APRIL/JULY 2014 Quarterly Journal Organisation Internationale de Métrologie Légale Measurements and the 2014 global energy challenge Metrology World Metrology Day
 
 The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 
@@ -180,11 +186,7 @@ Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Technical
 
 The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org) OIML BULLETIN VOLUME LVI • NUMBER 2 APRIL 2015 Quarterly Journal Organisation Internationale de Métrologie Légale World Metrology Day 2015:
 
-Measurements and Light ISSN 0473-2812 OIML BULLETIN VOLUME LVI • NUMBER 1 JANUARY 2015 Quarterly Journal Organisation Internationale de Métrologie Légale The CIML meets in Auckland, New Zealand for its 49th meeting ISSN 0473-2812 OIML BULLETIN VOLUME LV • NUMBER 4 OCTOBER 2014 Quarterly Journal Organisation Internationale de Métrologie Légale Investigation and characterization of water meter behavior under different flow conditions ISSN 0473-2812 OIML BULLETIN VOLUME LV • NUMBER 2/3 APRIL/JULY 2014 Quarterly Journal Organisation Internationale de Métrologie Légale Measurements and the 2014 global energy challenge Metrology World Metrology Day
-
-## 20 May www.worldmetrologyday.org
-
-World Metrology Day 2014:
+Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
 
 Measurements and the global energy challenge ISSN 0473-2812
 
@@ -203,3 +205,5 @@ Measurements and the global energy challenge ISSN 0473-2812
 ![](../figures/fig-p042-07.png)
 
 ![](../figures/fig-p042-08.png)
+
+## 20 May www.worldmetrologyday.org

@@ -2,9 +2,10 @@
 pubid: OIML Bulletin 2001-04-04
 issue: 2001/04
 seq: 4
-title: The history of the International Organization of Legal Metrology - BERNARD
-  ATHANÉ, Director of the International Bureau of Legal Metrology, 1974–2001
-authors: []
+title: OIML - OVERVIEW The history of the International Organization of Legal Metrology
+authors:
+- Bernard Athané
+- Bureau of Legal Metrology
 lang: en
 kind: article
 era: digital-pdf
@@ -14,8 +15,6 @@ series_continuation: false
 ---
 
 ## 1 The gestation period, up to 1956
-
-It is not possible to retrace the history of the OIML without mentioning the names of those who contributed significantly to its establishment and first steps. This is however a difficult task owing to the risk of forgetting specific persons whose names do not explicitly appear in the archives of the OIML although they may have positively influenced - sometimes just at the national level - the existence of the OIML.
 
 Despite the fact that the International Organization of Legal Metrology is relatively young (it is not yet 50 years old), in fact discussions concerning its establishment started at the dawn of the 20th century. When the Meter Convention was signed in 1875, participants in the founding Conference referred to National Weights and Measures Offices, which were in fact legal metrology bodies since at that time National Measurement Institutes did not yet exist. It was the opinion of these participants that the harmonization of national measurement standards for the kilogram and the meter would be sufficient to eliminate barriers to trade resulting from divergences in measurement results, but in fact it was quickly realized that this harmonization was far from sufficient. Divergences in measurement results exist not only when primary standards are different, but also when the traceability schemes between primary standards and measuring instruments are different or when the accuracy requirements for measuring instruments and verification procedures are not harmonized. This is why the participants in several General Conferences of Weights and Measures (CGPM) discussed, during the first decades of the 20th century, the possibility of enlarging BIPM responsibilities to cover practical and legal metrology aspects, these being mainly matters of calibration and verification of measuring instruments. Following decisions made by the CGPM and by the CIPM (International Committee of Weights and Measures) in 1933 and 1935, a first International Conference on Practical Metrology was convened by the French Government in July 1937, in the context of the Paris Exhibition. This Conference, which was attended by representatives from forty countries, was intended to establish a Permanent International Consultative Committee for Practical Metrology acting as an advisory body to the CGPM. Very quickly however, it was decided that the objectives of the Conference should cover “legal metrology” and the main output of three days of discussions was to create a Provisional Committee of Legal Metrology aimed at preparing the establishment of a permanent international body for legal metrology. The Provisional Committee should have met in Berlin in
 
@@ -27,6 +26,8 @@ J in 1956, the First International Conference of Legal Metrology, held in Paris.
 
 ## 2 The OIML Founder Fathers
 
+It is not possible to retrace the history of the OIML without mentioning the names of those who contributed significantly to its establishment and first steps. This is however a difficult task owing to the risk of forgetting specific persons whose names do not explicitly appear in the archives of the OIML although they may have positively influenced - sometimes just at the national level - the existence of the OIML.
+
 To diminish this risk, the names given below are extracted from the addresses delivered at the First OIML International Conference and the attendance list of this Conference.
 
 Amongst the participants in the 1937 Conference on Practical Metrology, those who were able to contribute to further steps were mainly Messrs.:
@@ -34,8 +35,6 @@ Amongst the participants in the 1937 Conference on Practical Metrology, those wh
 Kösters (Germany) Jacob (Belgium) Nielsen (Denmark) Viaud and Costamagna (France) Rauszer (Poland) Statescu (Rumania) Volet (Switzerland) Chatelain (USSR) Kargacin (Yugoslavia) and Perard (Director of the BIPM).
 
 The Provisional Committee also benefited from the experience of Messrs. Stulla-Götz (Austria), Dolimier (France), Idema (The Netherlands) and Zalutsky (USSR).
-
-OIML - OVERVIEW The history of the International Organization of Legal Metrology BERNARD ATHANÉ, Director of the International Bureau of Legal Metrology, 1974–2001
 
 Most of these names were referred to in various addresses delivered on the occasion of the First OIML Conference. Special emphasis was put on the role of Messrs. Jacob, who chaired the International Committee of Legal Metrology (CIML), and Costamagna, who had acted as Secretary of the 1937 Conference, of the Provisional Committee, of the First Conference and of the CIML, before being appointed Director of the International Bureau of Legal Metrology (BIML).
 
@@ -81,6 +80,8 @@ In order to solve certain conflicts with other international scientific, technic
 
 At the end of the second twelve-year period in the life of the OIML, i.e. at the time of its Sixth Conference (Washington D.C., 1980) the OIML included 46 Member States (two countries, Canada and the People’s Republic of China, attending this Conference as observers before joining the OIML as Member States) and 18 Corresponding Members. It had established liaisons with more than 50 international and regional bodies and had issued over 60 publications.
 
+At the end of September 2001, a new Director took over the responsibility of leading the BIML in such a way that the OIML will be able to follow the new directions defined by its Members, in order to contribute to better satisfying the needs of our society. K
+
 ## 5 The globalization, deregulation and
 
 regionalization period, 1980–2000 During this period several economic, social and political aspects of our world deeply influenced the life of the OIML. The first symptoms appeared at the beginning of the eighties to become more and more obvious during the nineties. The so-called “globalization” of our world resulted in the obligation for international and regional bodies to increasingly coordinate their activities and carry out their tasks, bearing in mind what is done within other spheres. Much of this coordination is now conducted under the umbrella of the WTO, and especially its TBT Committee which gives the opportunity to ten or so international standard-setting organizations (including ISO, IEC, OIML, etc.) to explain their respective roles and demonstrate to WTO Members that the existing cooperation is effective. In parallel the OIML has developed a closer cooperation with the BIPM (a merger of the two intergovernmental metrology organizations being impossible for the time being) and with ILAC.
@@ -101,11 +102,11 @@ J as already mentioned, the participation in the organization, in cooperation wi
 
 J a drastic revision of the OIML technical work program in order to focus on those work items which are considered as priority topics by a number of OIML Members or the study of which is requested by another international or regional body;
 
+J a restructuring of OIML technical bodies (Technical Committees and Subcommittees) with new work methods (inspired from ISO/IEC rules) in order to introduce better efficiency, rapidity and flexibility in the work;
+
 J a new layout for OIML Recommendations to be developed in terms of performance requirements and supplemented by test procedures and a format to report test results;
 
 J the definition of new responsibilities for the Presidential Council, to better advise the CIML President and Vice-Presidents;
-
-J a restructuring of OIML technical bodies (Technical Committees and Subcommittees) with new work methods (inspired from ISO/IEC rules) in order to introduce better efficiency, rapidity and flexibility in the work;
 
 J a restructuring of the OIML Development Council;
 
@@ -126,5 +127,3 @@ As at mid 2001, the OIML has 57 Member States, 51 Corresponding Members, liaison
 The division of the life of an international body such as the OIML into well-identified periods of time is of course artificial - or at least subjective. There are
 
 however signals which show that the OIML could now enter a new period of its life with, beyond the necessary continuity, new developments in its role and its activities.
-
-At the end of September 2001, a new Director took over the responsibility of leading the BIML in such a way that the OIML will be able to follow the new directions defined by its Members, in order to contribute to better satisfying the needs of our society. K

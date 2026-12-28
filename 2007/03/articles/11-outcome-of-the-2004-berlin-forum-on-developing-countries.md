@@ -3,7 +3,10 @@ pubid: OIML Bulletin 2007-03-11
 issue: 2007/03
 seq: 11
 title: Outcome of the 2004 Berlin Forum on Developing Countries
-authors: []
+authors:
+- Eberhard Seiler
+- Oiml Permanent Working Group
+- on Developing Countries
 lang: en
 section: update
 kind: news
@@ -28,6 +31,8 @@ source_pdf: oiml_bulletin_jul_2007.pdf
 series_continuation: false
 ---
 
+FORUM: METROLOGY - TRADE FACILITATOR?
+
 ## 1 Introduction
 
 From time to time equipment is replaced, even though it still functions correctly; indeed, this happened with measurement standards used by certain German Verification Authorities. During the Forum entitled Metrology - Trade Facilitator held in Berlin in conjunction with the 2004 OIML Conference and CIML Meeting, such used equipment was offered during the poster exhibition What is offered, what is needed.
@@ -39,8 +44,6 @@ The feedback to the German Verification Authorities about this high demand, and 
 ## 2 Equipment donated and recipient countries
 
 The list of second hand equipment shipped to selected countries is given below:
-
-Second hand equipment used again EBERHARD SEILER Chairman, OIML Permanent Working Group on Developing Countries (PWGDC)
 
 6 scales 20 sets of weights (1 kg to 10 kg) 300 pieces of 50 kg weights 10 testing devices for petrol pumps 11 volume standards (2 to 200 L) 2 oval gear meters for water 2 dip tapes (20 m) The equipment was shipped to the following countries:
 
@@ -55,8 +58,6 @@ One of the questions on the application for equipment was:
 “Would you agree to deliver a report on verification activities carried out with the equipment indicating the number of verifications (e.g. per month) and the results (positive, if the tolerable error limits are respected, negative, if not). Note: This information will be needed as feedback to the donors and the OIML.”
 
 Only those applicants who were willing to deliver such a report were selected; later on they were asked to provide the information as promised. Eleven out of sixteen countries sent back an answer. Most confirmed that the equipment would be used for legal metrology purposes. Only a few answers contained information about the number of verifications carried out and the results. Nevertheless, there is evidence that the equipment donated through this action broadened the verification possibilities and activities of the various legal metrology services concerned. The 50 kg weights in particular opened up the possibility to extend the mass capability up to 1000 kg in many countries. As a consequence, high capacity weighing instruments could be verified.
-
-FORUM: METROLOGY - TRADE FACILITATOR?
 
 A high degree of interest was shown in the equipment for verifying petrol pumps. For many countries the donation offered the first and only possibility to carry out such checks.
 

@@ -99,17 +99,17 @@ evidential devices, testers for preliminary measurements, alcohol interlocks use
 
 All these instruments are widely used in Poland, and indeed all over the world for measuring the mass concentration of ethanol in human breath. Analyzers are most commonly used by the police, military and emergency services, detoxication centers, fire brigades, border guards, security agencies, workplaces, alcohol rehabilitation clinics and hospitals. In Poland, traceability in this field is provided by the Central Office of Measures (GUM). Breath analyzers are calibrated by means of wet and dry ethanol standards according to OIML R 126:2012 [1].
 
-pre-reducing pressure to approx. 2 bar, heating to the chosen temperature, generating an exhalation (with a chosen flow profile). The value of the mass concentration of ethanol (and the interferent if present) in the gas standard under measurement conditions C is calculated according to the formula:
-
-where:
-
 To ensure the technical competence of GUM in the field of breath analyzer calibration by means of wet gas standards, produced in situ from aqueous ethanol standard solutions, GUM participated in the EURAMET 1112 “Ethanol standards” international comparisons in 2011.
 
 ## 2 Measuring facilities for breath analyzer
 
-met – ethanol mass, m’ et – result of ethanol weighing in air, mw – water mass, m’ w – result of water weighing in air, wet – mass fraction of ethanol in reagent grade ethanol, ret – density of ethanol (calculated according to [2]), ra – density of air (calculated according to [3]), rw – density of water (calculated according to [4]). The system generating wet ethanol standards consists of eight individual units – measurement channels. Each unit consists of three simulators connected in series. The vessels filled with ethanol aqueous solution of well known ethanol mass fraction w are maintained at the constant temperature of 34 °C. Air flowing through a vessel is saturated with water and ethanol vapors. The ethanol mass concentration value in the gas standard Cet(g) in equilibrium with the liquid phase obeys Henry’s law and may be quantitatively described by the Dubowski formula [1]:
+testing by means of wet gas ethanol standards The test rig consists of two cylinders with gas mixtures, an air compressor, an artificial lung, a mass flow controller, and a system generating test gases – wet ethanol standards with different mass concentrations. ROBERT KORDULASIŃSKI, JOLANTA WASILEWSKA, PIOTR KOLASIŃSKI, ELżBIETA LENARD, PIOTR JANKO and GRZEGORZ OCHMAN Physical Chemistry Department, Central Office of Measures, Poland 12 Fig. 1: Scheme of the test rig for testing breath analyzers by means of wet ethanol standards Fig. 2: Test rig for testing breath analyzers by means of wet gas ethanol standards
 
-where:
+![](../figures/fig-p013-01.png)
+
+![](../figures/fig-p013-02.png)
+
+13 where:
 
 rt s is the density of the solution at temperature t (calculated according to [2]).
 
@@ -121,19 +121,17 @@ The system for simulating an exhalation, the “artificial lung”, allows diffe
 
 standards preparation Ethanol aqueous standard solutions are prepared gravimetrically. Ethanol of verified purity wet is weighed in a closed glass vial to avoid evaporation and to reduce the effect of ethanol hygroscopicity. An appropriate mass of distilled water, necessary to obtain the required mass fraction of ethanol, is weighed in an HDPE canister. The whole process is controlled by a computer program for data acquisition (from two balances and a thermo-hygro-barometer) and calculations. The vial with ethanol is placed in the canister with water in such a way as to enable it to be opened inside the tightly closed canister, thus the loss of ethanol due to its volatility is eliminated. The mass fraction of ethanol w in the resulting solution is calculated from the formula: Fig 3: Stand for preparing aqueous ethanol standard solutions
 
+met – ethanol mass, m’ et – result of ethanol weighing in air, mw – water mass, m’ w – result of water weighing in air, wet – mass fraction of ethanol in reagent grade ethanol, ret – density of ethanol (calculated according to [2]), ra – density of air (calculated according to [3]), rw – density of water (calculated according to [4]). The system generating wet ethanol standards consists of eight individual units – measurement channels. Each unit consists of three simulators connected in series. The vessels filled with ethanol aqueous solution of well known ethanol mass fraction w are maintained at the constant temperature of 34 °C. Air flowing through a vessel is saturated with water and ethanol vapors. The ethanol mass concentration value in the gas standard Cet(g) in equilibrium with the liquid phase obeys Henry’s law and may be quantitatively described by the Dubowski formula [1]:
+
+where:
+
+met – ethanol mass, Met – ethanol molar mass, mN2 – nitrogen mass, M N2 – nitrogen molar mass.
+
 ## 4 Measuring facilities for testing
 
 breath analyzers by means of dry ethanol standards The Dubowski formula includes empirically determined factors, therefore GUM designed, built and started operating two measuring facilities to apply alternative methods of dry gas standards: for gas standard preparation and for breath analyzer testing.
 
 The test rig consists of nine cylinders with test gases, one of them with pure nitrogen, pressure and temperature sensors, valve manifold, mass flow controller, by-pass system and computer control system.
-
-One of the gas mixtures prepared on the new stand, of mass concentration (0.400 ± 0.004) mg/L, was validated at the NPL in 2014. The amount of ethanol Fig. 4: Scheme of the stand for preparing ethanol in nitrogen mixtures (dry ethanol standards) Fig 5: Stand for preparing ethanol in nitrogen mixtures (dry ethanol standards) Fig. 6: Scheme of the test rig for testing breath analyzers by means of dry ethanol standards
-
-![](../figures/fig-p015-01.png)
-
-![](../figures/fig-p015-02.png)
-
-![](../figures/fig-p015-03.png)
 
 ## 5 Facilities for dry ethanol
 
@@ -145,7 +143,13 @@ The ethanol mole fraction in the gas standard is given by equation [7]:
 
 where:
 
-met – ethanol mass, Met – ethanol molar mass, mN2 – nitrogen mass, M N2 – nitrogen molar mass.
+One of the gas mixtures prepared on the new stand, of mass concentration (0.400 ± 0.004) mg/L, was validated at the NPL in 2014. The amount of ethanol Fig. 4: Scheme of the stand for preparing ethanol in nitrogen mixtures (dry ethanol standards) Fig 5: Stand for preparing ethanol in nitrogen mixtures (dry ethanol standards) Fig. 6: Scheme of the test rig for testing breath analyzers by means of dry ethanol standards
+
+![](../figures/fig-p015-01.png)
+
+![](../figures/fig-p015-02.png)
+
+![](../figures/fig-p015-03.png)
 
 determined by the NPL was equal to (0.398 ± 0.004) mg/L.
 
@@ -155,15 +159,11 @@ Therefore, three-component mixtures (nitrogen, ethanol and an interferent) are n
 
 The ethanol and interferent mole fractions in 3-component gas mixtures are given by the equations: The filled cylinders are placed in the test rig for breath analyzer testing by means of dry ethanol standards.
 
-testing by means of wet gas ethanol standards The test rig consists of two cylinders with gas mixtures, an air compressor, an artificial lung, a mass flow controller, and a system generating test gases – wet ethanol standards with different mass concentrations. OIML R 126 Measuring facilities for testing breath analyzers in Poland ROBERT KORDULASIŃSKI, JOLANTA WASILEWSKA, PIOTR KOLASIŃSKI, ELżBIETA LENARD, PIOTR JANKO and GRZEGORZ OCHMAN Physical Chemistry Department, Central Office of Measures, Poland 12 Fig. 1: Scheme of the test rig for testing breath analyzers by means of wet ethanol standards Fig. 2: Test rig for testing breath analyzers by means of wet gas ethanol standards
-
-![](../figures/fig-p013-01.png)
-
-![](../figures/fig-p013-02.png)
-
-13 where:
-
 The calibration gas delivery process consists of:
+
+pre-reducing pressure to approx. 2 bar, heating to the chosen temperature, generating an exhalation (with a chosen flow profile). The value of the mass concentration of ethanol (and the interferent if present) in the gas standard under measurement conditions C is calculated according to the formula:
+
+where:
 
 x – mole fraction of ethanol or interferent in the gas standard, M – ethanol or interferent molar mass, Tn – absolute temperature under standard conditions, equal to 273,15 K, Tp – temperature under measuring conditions (K), Pn – pressure under standard conditions, equal to 1013,25 hPa, Pp – pressure under measuring conditions (hPa), Vn – molar volume of gas under standard conditions, equal to 22,4138 dm3, Zn – gas compressibility factor under standard conditions (dm3), Zp – compressibility factor under measurement conditions.
 
@@ -193,6 +193,8 @@ The development and improvement of the selfdesigned GUM facilities enables coope
 
 [7] I. van Andel, A.M.H. van der Veen, and E.T. Zalewska. A Robot for Weighing Syringes Used in Reference Gas Mixture Preparation. Metrologia 49, no. 4 (2012): 446–454.
 
-The Authors Robert Kordulasi´nski, Former employee of the Density, Viscosity and Spectral Analysis Laboratory Jolanta Wasilewska, Density, Viscosity and Spectral Analysis Laboratory - j.wasilewska@gum.gov.pl Piotr Kolasi´nski, Gas Reference Materials Laboratory - p.kolasinski@gum.gov.pl Elz · bieta Lenard, Density, Viscosity and Spectral Analysis Laboratory, - e.lenard@gum.gov.pl Piotr Janko, Density, Viscosity and Spectral Analysis Laboratory - p.janko@gum.gov.pl Grzegorz Ochman, Gas Reference Materials Laboratory - g.ochman@gum.gov.pl Central Office of Measures, Physical Chemistry Department,
+## The Authors
+
+Robert Kordulasi´nski, Former employee of the Density, Viscosity and Spectral Analysis Laboratory Jolanta Wasilewska, Density, Viscosity and Spectral Analysis Laboratory - j.wasilewska@gum.gov.pl Piotr Kolasi´nski, Gas Reference Materials Laboratory - p.kolasinski@gum.gov.pl Elz · bieta Lenard, Density, Viscosity and Spectral Analysis Laboratory, - e.lenard@gum.gov.pl Piotr Janko, Density, Viscosity and Spectral Analysis Laboratory - p.janko@gum.gov.pl Grzegorz Ochman, Gas Reference Materials Laboratory - g.ochman@gum.gov.pl Central Office of Measures, Physical Chemistry Department,
 
 ## 2 Elektoralna str., 00-139 Warszawa, Poland

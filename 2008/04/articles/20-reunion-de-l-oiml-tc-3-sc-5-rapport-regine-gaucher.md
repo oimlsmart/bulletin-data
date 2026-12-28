@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2008-04-20
 issue: 2008/04
 seq: 20
-title: Réunion de l'OIML TC 3/SC 5 – Rapport – Régine Gaucher
-authors: []
+title: Réunion de l'OIML TC 3/SC 5 – Rapport
+authors:
+- Régine Gaucher
 lang: fr
 section: informations
 kind: news
@@ -46,16 +47,6 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-RÉGINE GAUCHER OIML TC 3/SC 5 Co-secretariat, BIML
-
-Additional (or other) requirements should be identified for the implementation of the MAA. Those requirements should be defined in the revision of OIML B 10. In fact the MAA should be considered as enhancing the OIML Certificate System.
-
-OIML Type Evaluation Type evaluation conducted on the basis of the relevant OIML Recommendation.
-
-## 4 Revision of OIML B 10-1 and B 10-2
-
-OIML Issuing Authority Certifying body or person in an OIML Member State, designated by its CIML Member, that issues OIML Basic Certificates of Conformity and OIML Basic Type Evaluation Reports according to the rules of the OIML Basic Certificate System.
-
 ## 3 Revision of OIML B 3
 
 Declaration of Mutual Confidence on the basis of ISO/IEC Guide 65 Several participants recalled that the MAA concerned test results and not evaluation conclusions. They suggested that no additional requirement to those
@@ -71,6 +62,8 @@ The conclusions reached on Items 19 and 20 contributed to the final wording of t
 OIML Issuing Authority Further to the preliminary discussions, it was concluded that:
 
 OIML B 3 should define the general requirements for the implementation of the OIML Certificate System;
+
+Additional (or other) requirements should be identified for the implementation of the MAA. Those requirements should be defined in the revision of OIML B 10. In fact the MAA should be considered as enhancing the OIML Certificate System.
 
 An introduction should be included at the beginning of both documents to clarify this philosophy, and it was decided to refer to OIML Certificates either as OIML Basic Certificates (when issued under the OIML Basic Certificate System) or OIML MAA Certificates (when issued under the OIML MAA). It was additionally suggested to add flowcharts in the Publications to highlight the procedure in the case of the OIML Basic Certificate System and the differences in the case of the MAA.
 
@@ -88,6 +81,8 @@ It was agreed to extensively revise the entire “Terminology” section in part
 
 Examples:
 
+OIML Type Evaluation Type evaluation conducted on the basis of the relevant OIML Recommendation.
+
 OIML Basic Certificate System Voluntary system for issuing and using OIML Basic Type Evaluation Reports and associated OIML Basic Certificates of Conformity and for registering OIML Basic Certificates of Conformity.
 
 OIML Basic Certificate of Conformity Document issued under the rules of the OIML Basic Certificate System by the OIML Issuing Authority providing confidence that the identified type of measuring instrument or module is in conformity with the requirements of the relevant Recommendation.
@@ -97,6 +92,8 @@ Note: If the additional rules defined in OIML B 10 are also met, the Certificate
 OIML Basic Type Evaluation Report Report, issued by the OIML Issuing Authority, that assesses the conformity of the type of measuring instrument or module to all the requirements in the relevant OIML Recommendation.
 
 Test Report Report issued by a Testing Laboratory that includes results of tests and examinations carried out on the basis of the relevant OIML Recommendation during OIML Type Evaluation on identified sample(s) of a given type of measuring instrument or module.
+
+OIML Issuing Authority Certifying body or person in an OIML Member State, designated by its CIML Member, that issues OIML Basic Certificates of Conformity and OIML Basic Type Evaluation Reports according to the rules of the OIML Basic Certificate System.
 
 ### 3.3 Test Report and OIML Basic Evaluation Report
 
@@ -122,11 +119,11 @@ Concerning the period of validity of OIML Certificates, participants decided to 
 
 Discussions on the revision of OIML B 3 also covered the transition period during which it might be possible to apply for Certificates based either on the revised OIML Recommendation or on the previous edition (after the publication date of a revised Recommendation). It was pointed out by participants that the “publication date” of an OIML Recommendation was neither defined nor recorded. Only the edition is available and recorded on the OIML web site. It was suggested that the “publication date” should be the date on which the OIML Recommendation is made available on the OIML web site. It was felt that the BIML should make this information available on the Publications page of the site.
 
-The date on which an OIML MAA Certificate can be issued is specified in the corresponding DoMC. Resolution 2008/02 As soon as the three parts of an OIML Recommendation are published, the relevant OIML Recommendation is automatically included in the OIML Basic Certificate System. The BIML will publish the appropriate information on the web site.
-
 It was also pointed out that countries might decide to keep their national regulation on the basis of a previous edition. Consequently, a transition period could be detrimental to them.
 
 Therefore, participants agreed that a transition period might not be appropriate and suggested submitting two Resolutions to the CIML for approval at its 43rd CIML Meeting in October 2008 in order to improve the operating rules of the System and not delay the applicability of the Certificate System to new or revised OIML Recommendations. See accompanying Resolutions 2008/01 and 2008/02.
+
+## 4 Revision of OIML B 10-1 and B 10-2
 
 ### 4.1 Evaluation of Issuing Participants in a
 
@@ -142,21 +139,21 @@ In addition, the OIML has reinforced its cooperation with ILAC in order to incre
 
 Consequently, it was suggested to withdraw the checklists and to request Testing Laboratories to use ISO/IEC 17025 and the appropriate OIML Documents D XX (to be published after the 43rd CIML Meeting if approved) above to conduct and record the results of assessments.
 
+The proposal to delete OIML B 10-2 was accepted.
+
+In addition, participants agreed on the principle to develop an “assessment material set” in particular to assist assessors responsible for evaluating Testing Laboratories. Such an assessment material set would be developed independently of the OIML B 10 revision and could include:
+
 Assessment formats which would compile the text of the Standards (ISO/IEC Guide 65 and ISO/IEC 17025) and the text of the two OIML Documents related to the application of these Standards to legal metrology; An assessment report format;
 
 An assessment agenda format;
 
 General guidance on the use of these various formats; etc.
 
-P-Members voted “yes”. Consequently, the two OIML Draft Documents have been drawn up and posted on the OIML web site for preliminary CIML online ballot. It is expected that they will be approved at the 43rd CIML Meeting.
-
 The fact was highlighted that some of these formats and guidance documents had already been developed to start the MAA implementation (assessment report format, assessment agenda format, OIML MAA 03 The peer assessment process, OIML MAA 04 Guidelines for filling in the Peer Assessment Report, OIML MAA 05 Memo for Peer Assessment closure session) and could be appropriately revised taking into account experience and be included in such an “assessment material set”.
 
 ### 4.3 Operating rules of CPRs and DoMCs
 
 Participants concluded that:
-
-Participants concluded that the revision of OIML B 10-1 should keep the alternative. In addition, they suggested requesting the Issuing Participant to be responsible for the organization of the peer assessment and specifying this requirement in the revised Publication. This process should be easier since lists of lead assessors and technical and metrological experts were drawn up and are available on the OIML web site.
 
 It was not necessary to set up a horizontal CPR;
 
@@ -169,6 +166,8 @@ The rules defined in section 5 of OIML MAA 01 should be maintained for CPR decis
 ### 4.4 Keeping the alternative means for evaluating
 
 the conformity of Testing Laboratories to ISO/IEC 17025 (i.e. accreditation and peer assessment) Participants agreed that the evaluation of the competence of Testing Laboratories through accreditation should be encouraged. Nevertheless, the alternative to use peer assessment should be kept.
+
+Participants concluded that the revision of OIML B 10-1 should keep the alternative. In addition, they suggested requesting the Issuing Participant to be responsible for the organization of the peer assessment and specifying this requirement in the revised Publication. This process should be easier since lists of lead assessors and technical and metrological experts were drawn up and are available on the OIML web site.
 
 ### 4.5 Modification of an OIML Certificate (issued
 
@@ -185,6 +184,8 @@ manufacturers within a DoMC After intensive discussions, participants decided th
 for categories under a DoMC Participants concluded that as soon as a category was covered by a DoMC, any new Issuing Authority to be appointed for the relevant category should apply to be an Issuing Participant in the DoMC.
 
 ## 5 TC 3/SC 5 project p4 and project p5
+
+P-Members voted “yes”. Consequently, the two OIML Draft Documents have been drawn up and posted on the OIML web site for preliminary CIML online ballot. It is expected that they will be approved at the 43rd CIML Meeting.
 
 ## 6 OIML TC 3/SC 5 project p2: uncertainties
 
@@ -236,13 +237,17 @@ The next steps for the revision of OIML B 3 and OIML B 10-1 were presented. OIML
 
 They would be drawn up on the basis of the conclusions of the meeting and on the basis of the decisions of the CIML on the four Resolutions that TC 3/SC 5 suggested submitting for CIML approval.
 
-Resolutions 2008/01 and 2008/02 Resolution 2008/01 A Draft OIML Publication (e.g. FDR, FDD, FDB) approved by the CIML shall be available on the OIML web site immediately after the CIML approval, for reference purposes and in order for manufacturers and OIML Issuing Authorities to begin preparing for issuing Certificates in the future. However, since the Draft could be changed before Publication, it is not permitted to issue an OIML Basic Certificate based on the Draft.
+## Resolutions 2008/01 and 2008/02
+
+Resolution 2008/01 A Draft OIML Publication (e.g. FDR, FDD, FDB) approved by the CIML shall be available on the OIML web site immediately after the CIML approval, for reference purposes and in order for manufacturers and OIML Issuing Authorities to begin preparing for issuing Certificates in the future. However, since the Draft could be changed before Publication, it is not permitted to issue an OIML Basic Certificate based on the Draft.
 
 The official date on which an OIML Basic Certificate can be issued is the date on which the OIML Publication appears on the OIML web site. This date shall be recorded in the table of Publications available on the OIML web site. See note 2 below for the OIML MAA.
 
 Note 1:
 
 FDR: Final Draft Recommendation FDD: Final Draft Document FDB: Final Draft Basic Publication Note 2:
+
+The date on which an OIML MAA Certificate can be issued is specified in the corresponding DoMC. Resolution 2008/02 As soon as the three parts of an OIML Recommendation are published, the relevant OIML Recommendation is automatically included in the OIML Basic Certificate System. The BIML will publish the appropriate information on the web site.
 
 If a new version of the OIML Recommendation is published, the earlier version is maintained in the OIML Basic Certificate System or in the relevant OIML DoMC, together with the new version. A comparison document between the two versions, drawn up by the appropriate TC/SC Secretariat, is no longer required.
 
@@ -252,14 +257,12 @@ The last part of the Resolution suggests withdrawing the requirement defined in 
 
 ![](../figures/fig-p047-02.png)
 
-Resolutions 2008/03 and 2008/04 Resolution 2008/03 When an applicant requests a revision (see the Note below) of an OIML Basic Certificate based on the same version of the OIML Recommendation, which has been subsequently covered by the MAA, the revised OIML Basic Certificate may be issued by the original OIML Issuing Authority even it is not an Issuing Participant in the relevant DoMC, or by an Issuing Participant in the DoMC. If a new Certificate is applied for, based on the new version of the OIML Recommendation, then an OIML Basic Certificate cannot be issued anymore. Rather, an OIML MAA Certificate shall be issued. Therefore the application can only be made to an Issuing Participant in the relevant DoMC. Note:
+## Resolutions 2008/03 and 2008/04
+
+Resolution 2008/03 When an applicant requests a revision (see the Note below) of an OIML Basic Certificate based on the same version of the OIML Recommendation, which has been subsequently covered by the MAA, the revised OIML Basic Certificate may be issued by the original OIML Issuing Authority even it is not an Issuing Participant in the relevant DoMC, or by an Issuing Participant in the DoMC. If a new Certificate is applied for, based on the new version of the OIML Recommendation, then an OIML Basic Certificate cannot be issued anymore. Rather, an OIML MAA Certificate shall be issued. Therefore the application can only be made to an Issuing Participant in the relevant DoMC. Note:
 
 A Certificate is considered to be a ‘revision’ when the basis for issuing the revised Certificate is the same edition of the Recommendation as was used when issuing the original Certificate. A Certificate is considered to be ‘new’ when the Certificate is issued on the basis of the new version of the Recommendation, even if some results of tests conducted when issuing the original Certificate are still valid and used for issuing the new Certificate. Resolution 2008/04 The OIML Basic Certificate System and the OIML MAA are maintained in parallel for categories under the MAA until the CIML decides to stop the implementation of the OIML Basic Certificate System. The proposal to stop the OIML Basic Certificate System for a particular category shall be examined, as appropriate, by the CIML independently for each category covered by the MAA. It is anticipated that a two-year period (after the CIML decision) would be allowed before stopping the OIML Basic Certificate System for the relevant category. Discussions on the acceptance of manufacturers’ test results are still ongoing within OIML TC 3/SC 5. For the time being, Issuing Participants shall not issue OIML MAA Certificates in the event that results of tests outside the scope of the DoMCs are taken into account (e.g. test results from manufacturers) in the Evaluation Reports. In this case an OIML Basic Certificate may still be issued. Note:
 
 Proponents of acceptance of manufacturers’ test results will provide an explanation on conditions (in particular to guarantee that the acceptance of manufacturers’ test data can be done in a fair manner for all manufacturers) which could be requested to include manufacturers’ test results in the implementation of the MAA and an example, to be submitted for CPR examination at the next CPR Meeting (possibly a combined R 60 CPR/R 76 CPR/R 49 CPR Meeting).
 
 ![](../figures/fig-p048-02.png)
-
-The proposal to delete OIML B 10-2 was accepted.
-
-In addition, participants agreed on the principle to develop an “assessment material set” in particular to assist assessors responsible for evaluating Testing Laboratories. Such an assessment material set would be developed independently of the OIML B 10 revision and could include:

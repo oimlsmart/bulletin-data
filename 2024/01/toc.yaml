@@ -19,7 +19,8 @@ articles:
   pubid: OIML Bulletin 2024-01-01
   slug: 58th-ciml-meeting-summary-report-english-and-french
   title: 58th CIML Meeting Summary Report (English and French)
-  authors: []
+  authors:
+  - Bureau International de Métrologie Légale
   lang: en
   section: null
   kind: news

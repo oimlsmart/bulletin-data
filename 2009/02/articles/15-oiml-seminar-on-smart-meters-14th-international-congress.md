@@ -35,6 +35,10 @@ Business cases underpinning the decisions to roll-out smart meters take account 
 
 The authorities are trying to deal with these developments by implementing regulations that take into account the additional functionalities offered by such new technologies. In many countries, utility meters are traditionally under legal metrological control. The OIML has published Recommendations for water meters, heat meters, gas meters and electricity meters that serve as international standards (model regulations) for national legislation. The OIML has developed a horizontal document on “General requirements for software controlled measuring instruments” (OIML D 31:2008).
 
+The BIML is organizing a Seminar to bring together all those involved in the legal metrological aspects of smart metering: manufacturers, users (utility companies and consumers), national and regional authorities, and conformity assessment bodies, plus of course the Secretariats of the relevant OIML Technical Committees and Subcommittees.
+
+The purpose of the Seminar is to take note of recent developments in smart metering (technologies and regulations, experience and lessons learned) and to investigate the impact on the international harmonization of legal metrological requirements for utility meters.
+
 As well as offering a very diversified series of presentations, the aim of the Seminar is also to produce:
 
 draft terms and definitions relevant to smart meters and smart metering, for use in legal metrology;
@@ -42,10 +46,6 @@ draft terms and definitions relevant to smart meters and smart metering, for use
 a list of additional functionalities that should be subject to harmonized legal requirements;
 
 suggestions for the inclusion of new requirements in existing or new OIML publications; and a draft action plan for the relevant OIML Technical Committees and Subcommittees.
-
-The BIML is organizing a Seminar to bring together all those involved in the legal metrological aspects of smart metering: manufacturers, users (utility companies and consumers), national and regional authorities, and conformity assessment bodies, plus of course the Secretariats of the relevant OIML Technical Committees and Subcommittees.
-
-The purpose of the Seminar is to take note of recent developments in smart metering (technologies and regulations, experience and lessons learned) and to investigate the impact on the international harmonization of legal metrological requirements for utility meters.
 
 The BIML has set up a dedicated web site on which participants will find details of the Seminar program, registration information and background information prior to the Seminar. Presentations given and the results of discussions will also be published on the site after the Seminar has taken place.
 
@@ -57,8 +57,6 @@ www.metrologie2009.com/index_en.php info@cfmetrologie.com 14EME CONGRES INTERNAT
 
 ![](../figures/fig-p059-01.png)
 Le Programme est en ligne !
-
-Et s’il était temps de penser différemment pendant la crise ? Et si l’outil de mesure constituait pour les décideurs une des solutions en terme de gain de qualité, de temps et de coûts ?
 
 Messtechnik … Information et programme complet :
 
@@ -73,6 +71,8 @@ In addition to the 180 conferences and the technical visits to companies, six in
 What is at stake for metrology in the health field, Metrology and the reduction of greenhouse effect gas emissions, Metrology and industrial performance, Industrial temperatures and new materials, Accreditation, economic and strategic issues, Wireless measurements in the industrial environment. Two leading companies are major sponsors of the event: Stork Intermes – provider of calibration and materials testing services and Hexagon Metrology – world leader in high performance products and instruments.
 
 The trade exhibition, which will show the latest technical advances with about 90 exhibitors, is already 60 % booked up. Among the exhibitors are Alicona Imaging, E+E elektronik, Endress & Hauser, Isotech, Krohne, Mettler Toledo, Nikon, Renishaw, Sartorius, Testo Industrials Service,
+
+Et s’il était temps de penser différemment pendant la crise ? Et si l’outil de mesure constituait pour les décideurs une des solutions en terme de gain de qualité, de temps et de coûts ?
 
 C’est cet indispensable débat qui est ouvert à l’occasion de ce Congrès, plus que jamais le lieu pour progresser : un carrefour d’échanges entre des professionnels confrontés à la maîtrise de la mesure en entreprise ou laboratoire, des constructeurs et utilisateurs d’appareils de mesures, des responsables qualité, des managers et décideurs, des enseignants.
 

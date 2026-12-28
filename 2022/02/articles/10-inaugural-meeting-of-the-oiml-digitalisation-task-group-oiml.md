@@ -62,8 +62,6 @@ Dr Schwartz said he was glad that the CIML approved the proposal to set up an OI
 
 Dr Schwartz handed the floor to Dr Sascha Eichstädt, who gave a short technical introduction and overview of the challenges and opportunities entitled Digital Transformation in the Quality Infrastructure – Challenges and opportunities.
 
-OIML DTG Inaugural meeting of the OIML Digitalisation Task Group (OIML DTG) CHRIS PULHAM, BIML
-
 ## 3 Current status and planned signature
 
 of the Joint Statement of Intent (JSI) Mr Anthony Donnellan, BIML Director, briefly introduced the JSI and explained the current status and the planned signing procedure.
@@ -100,13 +98,13 @@ Dr Schwartz reiterated that the DTG should analyse all the possible implications
 
 5) Meeting frequency Dr Eichstädt suggested holding a meeting four times per year; there were no objections.
 
-2) Appointment of the DTG Deputy Chairperson There were no comments on this section.
-
 6) Duration of the DTG There were no comments on this section.
 
 Annex 1 - Appointment of the DTG Chairperson and DTG Deputy Chairperson
 
 1) Appointment of the DTG Chairperson Mr Paul Dixon reported that experience in the context of the OIML-CS had been positive; however, the procedure might be too detailed for the DTG. Dr Schwartz suggested adapting it later in the light of experience gained.
+
+2) Appointment of the DTG Deputy Chairperson There were no comments on this section.
 
 3) Procedure for nominating the DTG Chairperson and Deputy Chairperson There were no comments on this section.
 
@@ -146,7 +144,9 @@ Dr Schwartz commented that steps 5 and 6 above could be merged. Concerning the v
 
 ## 6 Discussion of proposals for future projects
 
-and next steps Mr Loizides said that NMI Australia considers digitalisation of metrology as being critical to improve efficiency, enhance the reliability and security of information, to support distributed measurement systems, and to reduce regulatory burden. He said that NMI Australia are exploring opportunities nationally, but consider international coordination and harmonisation to be a key component. He proposed the following ideas for the DTG’s technical work programme:
+## and next steps
+
+Mr Loizides said that NMI Australia considers digitalisation of metrology as being critical to improve efficiency, enhance the reliability and security of information, to support distributed measurement systems, and to reduce regulatory burden. He said that NMI Australia are exploring opportunities nationally, but consider international coordination and harmonisation to be a key component. He proposed the following ideas for the DTG’s technical work programme:
 
 Create OIML solution(s) for digitally identifying measuring instruments (e.g. code, digitally connected).
 
@@ -184,4 +184,6 @@ The OIML is also contributing and is represented on the Steering Committee.
 
 ### 8.1 Cross reference (link) to the Online Technology
 
-Project of the CEEMS Advisory Group Mr Mason announced that a draft publication will be circulated to the DTG for comments as soon as it is considered mature enough.
+## Project of the CEEMS Advisory Group
+
+Mr Mason announced that a draft publication will be circulated to the DTG for comments as soon as it is considered mature enough.

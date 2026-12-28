@@ -32,21 +32,17 @@ series_continuation: false
 
 ## Abstract
 
-The Netherlands
-
-FACILITATING TRADE Views from a notified body towards global acceptance PIETER VAN BREUGEL Director, NMi Certin B.V.
-
 Global acceptance is one of the most important topics in legal metrology to facilitate global trade. This paper presents the views of a leading Notified Body in Europe on global acceptance. What needs to be organized and by whom? Which problems arise today? Will the future be able to offer a system of one stop testing for manufacturers, resulting in approvals that are valid all around the world?
 
 ## Introduction
 
 The globalization of the economy forces us to also develop our legal metrology system in the direction of a global system. Today, however, this is absolutely not the case. Although most countries signed the Technical Barriers to Trade Treaty of the World Trade Organization (WTO TBT Treaty), there are still technical barriers for manufacturers when they intend to export to the global market. The main question today is: “Do we want to solve this problem, and how?” As a leading testing and certification institute, Notified Body and OIML Issuing Authority, NMi is in close contact with both manufacturers and regulators around the globe. In this paper, I will explain my views in relation to a real global acceptance of type approval tests for measuring and weighing instruments.
 
-Who is responsible for global acceptance?
+## Who is responsible for global acceptance?
 
 In my opinion, manufacturers should focus on their main business, namely to design and produce instruments. All unnecessary barriers for gaining approvals should be taken away by governments together with metrology institutes. In principle, it is the task of governments to facilitate global trade: they signed for it as a member of the WTO. As a testing and certification laboratory, we are willing to offer support. To put it briefly, governments set up the rules and conditions for the acceptance of test reports and the testing laboratories follow these rules. At NMi, we test the products and absolutely do not waste any time on discussing the regulations. We must not overestimate our role. In most countries, the national government is responsible for issuing the type approvals. Getting test reports accepted is possible in most countries, but the final decision is taken by the national authority. In the EU, one laboratory can issue type approvals that are accepted in all the other EU countries. Such exceptions are the result of a general political decision, and metrology has little influence on this. Let us focus on the common situation: a manufacturer needs to test his product once, but he wants approvals for several countries without testing again. How can we accomplish this?
 
-What are the reasons for non acceptance?
+## What are the reasons for non acceptance?
 
 Most manufacturers have had bad experiences in getting their products approved, even if all the tests have been performed successfully. To understand how to achieve global acceptance, we first need to know why test reports are rejected. The reasons are:
 
@@ -88,7 +84,9 @@ Experiences so far NMi has several bilateral agreements and non formalized proce
 
 The 27 EU countries and the 3 EFTA countries form a single market and a single approval is sufficient. In Europe, acceptance of test reports between countries is no longer an issue for measuring instruments covered by the MID and NAWI Directives.
 
-The future In the short term, acceptance is expected to improve day by day. However, the next huge step is to harmonize the legal systems. This process will take decennia and therefore NMi is working on global acceptance of test reports. In a relatively short time, we have achieved a reasonable worldwide acceptance of test reports.
+## The future
+
+In the short term, acceptance is expected to improve day by day. However, the next huge step is to harmonize the legal systems. This process will take decennia and therefore NMi is working on global acceptance of test reports. In a relatively short time, we have achieved a reasonable worldwide acceptance of test reports.
 
 The next step could be the development of the OIML MAA. In the first phase, we can try to harmonize all existing bilateral agreements on acceptance. In the Basic philosophy in acceptance To organize global acceptance of type approval tests, we first need to define what kind of documents have to be accepted. This would seem to be obvious, but in fact it is not. At NMi, we limit the acceptance documents to test data and relevant documentation of the test sample.
 

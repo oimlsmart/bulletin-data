@@ -104,11 +104,9 @@ b) necessitates placing groups of weights on the balance pans (this can cause pr
 
 To apply the calibration by the subdivision method on the automatic comparator, a set of disc weights (reference standards) was used. These weights constitute both support plates and check standards.
 
-The main objective in the search for better designs was to find a calibration scheme which can be performed considering the following factors: the WEIGHTS Improvement of the calibration process for class E1 weights using an adaptive subdivision method* ADRIANA VÂLCU, National Institute of Metrology - Mass Laboratory INM, Bucharest, Romania 5
+The main objective in the search for better designs was to find a calibration scheme which can be performed considering the following factors: the National Institute of Metrology - Mass Laboratory INM, Bucharest, Romania 5
 
 automatic comparator, the diameter of the disc weights (so that a group of OIML weights can be placed over) and the efficiency of the design matrix.
-
-The design matrix “X” and the vector of observations “Y “ are transformed (to render them of equal variance) in U and W respectively, as follows [4]:
 
 This article is divided into 6 sections as follows:
 
@@ -178,8 +176,6 @@ Table II lists the mass comparisons possible for the 1 kg to 100 g decade, takin
 
 (4) (5) Table IV The calculation of efficiency for the design (2, 1, 1, 2, 0, 1, 1, 0,1, 1, 2, 1) Table III The calculation of efficiency for the design (2, 1, 1, 2, 1, 1, 1, 1, 0, 1, 1, 1)
 
-9 B. Type B uncertainty The components of type B uncertainties [1,9] are:
-
 Finally, the design (2, 1, 1, 2, 1, 1, 1, 1, 0, 1, 1, 1) was
 
 chosen, having 13 equations of condition, since the value for the efficiency was greater, namely 1.04.
@@ -210,8 +206,6 @@ Fig. 4 The combination of the weights from the 4th determination Table II Possib
 
 ![](../figures/fig-p008-01.png)
 
-U = G -1/2 ⋅ X and W = G -1/2 ⋅ Y (7) The observations vector Y has a diagonal variance - covariance matrix G:
-
 G = diag (ur 2, s1 2, s2 2,… sn-1
 
 2) (2) where ur 2 is the square of the uncertainty of the reference standard, named Ni81, and sj 2 (j= 1, . . . n- 1) is the variance of the j-th comparison.
@@ -221,10 +215,6 @@ If G’ is the same as G without the first row and column, the matrix G ’ -1/2
 By denoting with J a(n-1) ⋅ (k-1) a sub-design matrix that would be used if the same mass comparisons are carried out, without the use of a reference mass, the matrix K can be defined:
 
 K = G ’ -1/2 ⋅ J (3) Calculating KT, which is a transpose of K, one can determine the inverse (KT ⋅ K) -1:
-
-The diagonal elements of (KT ⋅ K) -1 represent the type A variance of the unknown weight. From here, the type A standard uncertainty can be obtained:
-
-(8) (13) (9) (10) (11) (15) (12)
 
 If vi are the diagonal elements of (KT · K)-1 corresponding to the i -th mass, σm is the largest of the σi, then the efficiency of the design, represented by the matrix X is defined as [4]:
 
@@ -250,13 +240,13 @@ y = Δm + (ρa - ρo) ⋅ (V1 – V2) (6) where:
 
 ρo is 1.2 kg ⋅ m-3 the reference air density;
 
-ρa is the air density at the time of the weighing;
-
 ρa is air density at the time of the weighing;
 
-uρa is the uncertainty for the air density determined at the time of the weighing, calculated according to the CIPM formula;
-
 V1,V2 are the volumes of the weights (or the total volume of each group of weights) involved in the measurement. To estimate the unknown masses of the weights, the least square method was used [4, 5, 6].
+
+The design matrix “X” and the vector of observations “Y “ are transformed (to render them of equal variance) in U and W respectively, as follows [4]:
+
+U = G -1/2 ⋅ X and W = G -1/2 ⋅ Y (7) The observations vector Y has a diagonal variance - covariance matrix G:
 
 The estimates bj (conventional mass) and their variance-covariance matrix Vbj are calculated as follows: The diagonal elements Vjj , of the Vbj represent the variance of the weights (which includes the type A variance combined with the variance associated to reference standard).
 
@@ -265,6 +255,12 @@ The estimates bj (conventional mass) and their variance-covariance matrix Vbj ar
 A. Uncertainty of the weighing process, uA The variance V j can also be expressed as [4]:
 
 Vbj = hhT· σr 2 + R with:
+
+The diagonal elements of (KT ⋅ K) -1 represent the type A variance of the unknown weight. From here, the type A standard uncertainty can be obtained:
+
+(8) (13) (9) (10) (11) (15) (12)
+
+9 B. Type B uncertainty The components of type B uncertainties [1,9] are:
 
 1) The uncertainty associated with the reference standard, ur, for each weight is given by [1]:
 
@@ -282,29 +278,31 @@ ub 2 (bj) = (Vj
 
 - 2(ρa- ρo) (ρa1-ρo)]u2 Vr hj (14) where:
 
-The uncertainty associated with the air buoyancy corrections, ub, calculated for each weight is:
-
-Δmc is the average mass difference between the test weight and the reference weight.
-
 Vj ,Vr is the volume of the test weight and the reference standard, respectively;
+
+ρa is the air density at the time of the weighing;
+
+uρa is the uncertainty for the air density determined at the time of the weighing, calculated according to the CIPM formula;
 
 ρo = 1.2 kg ⋅ m-3 is the reference air density;
 
 u2 Vj , u2 Vr is the uncertainty of the volume of the test weight and one of the reference standards, respectively; ρa1 is the air density determined from the previous calibration of the standard.
 
+The uncertainty associated with the air buoyancy corrections, ub, calculated for each weight is:
+
 3) Uncertainty due to the sensitivity of the balance When the balance is calibrated with a sensitivity weight (or weights) of mass, ms , and standard uncertainty, u(ms) , the uncertainty contribution due to sensitivity is [1]: us 2 =Δmc
 
-## 2 × [ums
-
 2/ms 2+u2 (ΔIs) / ΔIs 2] (16) where:
+
+## 2 × [ums
 
 ΔIs is the change in the indication of the balance due to the sensitivity weight;
 
 u(ΔIs ) is the uncertainty of ΔIs;
 
-Usually, the term in brackets is taken from the calibration certificate of the mass comparator.
+Δmc is the average mass difference between the test weight and the reference weight.
 
-Ucertif is the expanded uncertainty from the calibration certificate of the disc weight.
+Usually, the term in brackets is taken from the calibration certificate of the mass comparator.
 
 The uncertainty associated with the sensitivity of the balance is calculated, giving:
 
@@ -331,6 +329,8 @@ where:
 δcertif is the mass error of the disc weight from the calibration certificate;
 
 Usubdiv is the expanded uncertainty of the disc weight obtained in the subdivision method;
+
+Ucertif is the expanded uncertainty from the calibration certificate of the disc weight.
 
 Using this formula, the measurement and the reported uncertainty are acceptable if the value of En, is between –1 and +1.
 

@@ -28,7 +28,7 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-The Ministry of Commerce & Industry - Directorate of Standards and Consumer Protection - is organizing the First Middle East Metrology Conference and Exhibition from 6th to 8th May 2002 at the Gulf International Convention Centre, Gulf Hotel, Bahrain. The First Middle East Metrology Conference and Exhibition The event will be held under the patronage of HE Ali Bin Saleh Al Saleh and the Conference Chairman is Mr. Ahmed Isa Bubshait, Assistant Undersecretary for Standards & Consumer Protection, Ministry of Commerce & Industry.
+The Ministry of Commerce & Industry - Directorate of Standards and Consumer Protection - is organizing from 6th to 8th May 2002 at the Gulf International Convention Centre, Gulf Hotel, Bahrain. The First Middle East Metrology Conference and Exhibition The event will be held under the patronage of HE Ali Bin Saleh Al Saleh and the Conference Chairman is Mr. Ahmed Isa Bubshait, Assistant Undersecretary for Standards & Consumer Protection, Ministry of Commerce & Industry.
 
 The Ministry of Commerce & Industry has decided to organize this event because there is a crucial need to provide up-to-date information on international metrology and standardization of measurements to the ME commerce, industry and science in preparation for an anticipated strong wave of industrial development in the coming years in the entire Middle East region.
 
@@ -42,9 +42,9 @@ The main objective of the First Middle East Metrology Conference & Exhibition is
 
 Metrology is the uniform methodology for measurements in natural science and provides the universally accepted norms and standardized rules and regulations for measurement in industry, science, technology and trade.
 
-During the exhibition, about 30 exhibitors are anticipated to provide a window on the latest laboratory measurement and testing equipment as well as services such as equipment calibration, product and process certification, technical assistance and general metrology information. This highly specialized conference and exhibition must be seen as a valuable investment into future corporate and national development and will therefore be sponsored by the local and regional industry and by the Ministry of Commerce and Industry.
-
 In simple terms, the manufacturing and trading in goods needs exact and uniform measurements in respect of quantity and quality of raw materials, components, ingredients and production processes which must be universally accepted as the norms and standards for the global exchange of goods and services and form the fundamental basis for equal and fair trade and easy exchange of information and technology.
+
+During the exhibition, about 30 exhibitors are anticipated to provide a window on the latest laboratory measurement and testing equipment as well as services such as equipment calibration, product and process certification, technical assistance and general metrology information. This highly specialized conference and exhibition must be seen as a valuable investment into future corporate and national development and will therefore be sponsored by the local and regional industry and by the Ministry of Commerce and Industry.
 
 Easy access and a modern business infrastructure provide the right environment for this event to promote Bahrain as the information and services center for the Metrology in Middle East.
 

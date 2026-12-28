@@ -38,9 +38,9 @@ source_pdf: oiml_bulletin_july_2022.pdf
 series_continuation: false
 ---
 
-49 Countries and Economies with Emerging Metrology Systems (CEEMS) 2 0 2 2 O I M L C E E M S AWA R D Background Many countries and economies with emerging metrology systems suffer from a lack of resources for the operation of a sound legal metrology system. Although these resources cannot be provided by the OIML, the Organisation supports initiatives for the development of legal metrology. To highlight the importance of metrology activities in CEEMS, and to provide an incentive for their improvement, in 2009 the OIML established an Award for “Excellent achievements in legal metrology in Developing Countries”.
-
 The BIML will prepare a list of candidates highlighting the importance of the achievements. The Award winner will be selected by the CIML President and announced at the 57th CIML Meeting in October 2022. The Award The Award will consist of:
+
+49 O I M L C E E M S AWA R D Background Many countries and economies with emerging metrology systems suffer from a lack of resources for the operation of a sound legal metrology system. Although these resources cannot be provided by the OIML, the Organisation supports initiatives for the development of legal metrology. To highlight the importance of metrology activities in CEEMS, and to provide an incentive for their improvement, in 2009 the OIML established an Award for “Excellent achievements in legal metrology in Developing Countries”.
 
 a Certificate of Appreciation signed by the CIML President; a token of appreciation, such as an invitation to make a presentation of the Award-winning achievement at the next CIML Meeting or OIML Conference at the OIML’s expense;
 

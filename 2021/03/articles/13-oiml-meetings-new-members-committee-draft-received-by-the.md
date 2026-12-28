@@ -100,7 +100,9 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-- OIML meetings
+## - Committee Draft
+
+## - OIML meetings
 
 ## 28 September 2021
 
@@ -112,21 +114,19 @@ RLMO Round Table meeting 18-22 October 2021 16th International Conference on Leg
 
 - Ukraine - Spain:
 
-Mr. Jose Angel Robles Carbonell
+## Mr. Jose Angel Robles Carbonell
 
-- Thailand:
+## - Thailand:
 
-Mr. Wattanasak Sur-iam
+## Mr. Wattanasak Sur-iam
 
-- Committee Draft Received by the BIML, 2021.02 – 2021.04 Revision of OIML D 5: Principles for the establishment of 4 CD TC 4/p2 SK 2021-06-15 hierarchy schemes for measuring instruments Bulletin online Download the OIML Bulletin free of charge www.oiml.org/en/publications/bulletin www.worldmetrologyday.org World Metrology Day Website The OIML is pleased to welcome the following new
+Received by the BIML, 2021.02 – 2021.04 Revision of OIML D 5: Principles for the establishment of 4 CD TC 4/p2 SK 2021-06-15 hierarchy schemes for measuring instruments Bulletin online Download the OIML Bulletin free of charge www.oiml.org/en/publications/bulletin www.worldmetrologyday.org World Metrology Day Website The OIML is pleased to welcome the following new
 
 - Member State: - CIML Members
 
 ![](../figures/fig-p072-01.png)
 
-Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
-
-OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+## OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
 
 The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 
@@ -155,3 +155,5 @@ The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulh
 ![](../figures/fig-p073-07.png)
 
 ![](../figures/fig-p073-08.png)
+
+Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.

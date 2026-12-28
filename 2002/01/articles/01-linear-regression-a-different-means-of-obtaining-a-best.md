@@ -49,7 +49,9 @@ The best fit line is a common tool in metrological analysis, fundamentally durin
 
 If ∆ = (y – mx – b) is considered as a deformation of a spring of constant unity, it would play the role of a force acting in an externally fixed predefined direction, the y direction in this case. Then the two conditions Σ∆ = 0 and Σ x ∆ = 0 are recognized as the translational and the rotational conditions for a body to be in equilibrium. Based on these ideas the author has built a mechanical device that shows these analogies, which act as an analogue computer.
 
-Derivation of Least Normal Squares (LNS) This method can also be applied to deduce the best fit line obtained by the LNS method, and eventually expanded to deduce the structural line, which includes the other best fit methods as special cases.
+## Derivation of Least Normal Squares (LNS)
+
+This method can also be applied to deduce the best fit line obtained by the LNS method, and eventually expanded to deduce the structural line, which includes the other best fit methods as special cases.
 
 To do that let us start by making the translation u = x – X and v = y – Y where (X,Y) are the coordinates of the centroid. Because of the translational equilibrium condition the best fit line in the (u,v) plane has to pass through the origin, and hence passes through the centroid Y = mX + b.
 
@@ -57,9 +59,7 @@ Using Fig. 1 in the special case ϕ + β = π/2 we can deduce, by simple geometr
 
 The translational equilibrium condition gives, as expected:
 
-This is another way of saying that the intercept in the (u,v) plane is the origin. The rotational equilibrium condition gives Σ (u sinϕ – v cosϕ) (v sinϕ + u cosϕ) = 0 in turn, from which one easily finds:
-
-LINEAR REGRESSION A different means of obtaining a best fit line JOSÉ BRENES ANDRÉ, Escuela de Fı´sica, University of Costa Rica Figure 1
+This is another way of saying that the intercept in the (u,v) plane is the origin. The rotational equilibrium condition gives Σ (u sinϕ – v cosϕ) (v sinϕ + u cosϕ) = 0 in turn, from which one easily finds: Figure 1
 
 ![](../figures/fig-p001-01.png)
 
@@ -83,7 +83,9 @@ where tanϕ is the required slope.
 
 At this point it may be interesting to look back at the OLS case. Let us start with the relationship tanϕ = Σ v2 / Σ uv = r σy / σx and use it to calculate: which is a quadratic that needs to be solved for tan ϕ. Not surprisingly the root with the plus sign reproduces r σy / σx, but that for the minus sign gives – σx / rσy , which is the slope of the best fit if we take the y axis as having null uncertainty.
 
-Statistics behind equation (4) Although this is a more friendly looking formula one still has the problem of how λ (or ω for that matter) relates to the statistical part of the problem. To overcome this objection one can, following and using Kendall´s notation and numbering [1], start with: ξi = xi + δi ηi = yi + εi (29.12) yi = αo + α1 xi (29.13) (a) E(ξ) = µ (b) E(η) = αo + α1 µ (29.19) (c) sξ 2 = σδ 2 + σx 2 (d) sη 2 = σε 2 + α1 2 σx 2 (e) α1 σx 2 = sξη Kendall, using maximum likelihood arguments and restricting σ2 to be non-negative, obtained the set of six inequalities (29.20), from which he finds (29.21):
+## Statistics behind equation (4)
+
+Although this is a more friendly looking formula one still has the problem of how λ (or ω for that matter) relates to the statistical part of the problem. To overcome this objection one can, following and using Kendall´s notation and numbering [1], start with: ξi = xi + δi ηi = yi + εi (29.12) yi = αo + α1 xi (29.13) (a) E(ξ) = µ (b) E(η) = αo + α1 µ (29.19) (c) sξ 2 = σδ 2 + σx 2 (d) sη 2 = σε 2 + α1 2 σx 2 (e) α1 σx 2 = sξη Kendall, using maximum likelihood arguments and restricting σ2 to be non-negative, obtained the set of six inequalities (29.20), from which he finds (29.21):
 
 (sη 2 – σε 2 ) = α1 sξη α1 (sξ 2 – σδ
 
@@ -109,7 +111,9 @@ Several special cases are reproduced if one uses geometry to find the value of �
 
 It is worth noting that Lindley writes: “In many applications it will be known that the two errors (in x and y) are about the same order of magnitude. This might imply that λ lies between k-1 and k for suitable k, when quite strong results about the posterior distribution of θ can be made by the methods of Section 4”, which seems to be in the line of ω, which in turn is related to λ.
 
-Comparison of both methods The author has applied both methods to several sets of points, and compared the results predicted by each of them. Although he grants from the start that the sets used are very unlikely to appear in any real measurement, the two methods do not have any in-built supposition that prevent us from applying them to such point distribution.
+## Comparison of both methods
+
+The author has applied both methods to several sets of points, and compared the results predicted by each of them. Although he grants from the start that the sets used are very unlikely to appear in any real measurement, the two methods do not have any in-built supposition that prevent us from applying them to such point distribution.
 
 Four distributions will be studied, composed of the following points:
 
@@ -125,7 +129,9 @@ For the four corners of a square (Case C) the ordinary method gives a null slope
 
 If the square is deformed to a rectangle with its larger side on the horizontal (not shown), both methods give a null slope, as expected. But if its larger side is vertical (Case D) this difference is not accounted for by the ordinary method (m = 0 again) as it is by the LNS (ϕ = π/2).
 
-Conclusion and proposal Due to the fact that the structural equation seems to give more reasonable results than the OLS method commonly used, the author would like to propose that the LNS method be considered as an alternative method to carry out line fitting. To further support this claim, he would like to draw attention to the odd situation that occurs when the OLS is used: mainly, that two different results for the slope are obtained when the OLS method is used (see for example [7]), which can be avoided if the LNS method is used from the start, for it intrinsically allows for inversion.
+## Conclusion and proposal
+
+Due to the fact that the structural equation seems to give more reasonable results than the OLS method commonly used, the author would like to propose that the LNS method be considered as an alternative method to carry out line fitting. To further support this claim, he would like to draw attention to the odd situation that occurs when the OLS is used: mainly, that two different results for the slope are obtained when the OLS method is used (see for example [7]), which can be avoided if the LNS method is used from the start, for it intrinsically allows for inversion.
 
 Although there exists some contradiction between studies done by Lakshminarayanan and Gunst [8] who suggest that some 200r data points are required to obtain slope values within 1 % (r = number of times every point is replicated), and Robertson [5] who writes “We see from these results that for sensible parameter values n does not need to be large to make the first-order approximations good enough for practical purposes”, the fact is that today it is very common to take the data points digitally with the help of a given (and probably not very expensive) interface with a PC. Hence the number of data points may not now be a problem even in small laboratories in developing countries. K
 

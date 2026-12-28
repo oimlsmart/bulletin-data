@@ -58,6 +58,6 @@ The subjects (which are identical for all three workshops) dealt with are:
 
 - the need for strategy planning.
 
-The topics which attracted most attention and which were most intensively discussed were Traceability, Measurement uncertainty and Quality management. In the lecture on Strategy planning the audience was especially interested in the economic aspects of metrology, both due to its impact on the development of the national economy and as a chance for employers to provide the necessary services to society. K REPORT PEFIM Preparatory Workshop at the PTB, Braunschweig, Germany (14–16 September 1999) Dr. Hans-Dieter Velfe, PTB, Germany
+The topics which attracted most attention and which were most intensively discussed were Traceability, Measurement uncertainty and Quality management. In the lecture on Strategy planning the audience was especially interested in the economic aspects of metrology, both due to its impact on the development of the national economy and as a chance for employers to provide the necessary services to society. K
 
 ![](../figures/fig-p057-01.png)

@@ -145,12 +145,6 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-**the BIML, 2016.06–2016.08 40 New CIML Members, OIML meetings**
-
-- Issuing Authority Institut fédéral de métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
-
-For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
-
 The System provides the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report (called “Test Report” in the appropriate OIML Recommendations) indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation.
 
 An OIML Recommendation can automatically be included within the System as soon as all the parts - including the Evaluation Report Format - have been published. Consequently, OIML Issuing Authorities may issue OIML Certificates for the relevant category from the date on which the Evaluation Report Format was published; this date is now given in the column entitled “Uploaded” on the Publications Page. Other information on the System, particularly concerning the rules and conditions for the application, issue, and use of OIML Certificates, may be found in OIML Publication B 3 OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments (Edition 2011) which may be downloaded from the Publications page of the OIML web site. The OIML MAA In addition to the Basic System, the OIML has developed a Mutual Acceptance Arrangement (MAA) which is related to OIML Type Evaluations. This Arrangement - and its framework - are defined in OIML B 10 (Edition 2011) Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations.
@@ -163,13 +157,15 @@ The aim of the MAA is for the participants to accept and utilize MAA Evaluation 
 
 For manufacturers, it avoids duplication of tests for type approval in different countries.
 
-Participants (Issuing and Utilizing) declare their participation by signing a Declaration of Mutual Confidence (Signed DoMCs).
-
-OIML Systems Basic and MAA Certificates registered 2016.06–2016.08 Information: www.oiml.org section “OIML Systems”
+Participants (Issuing and Utilizing) declare their participation by signing a Declaration of Mutual Confidence (Signed DoMCs). Information: www.oiml.org section “OIML Systems”
 
 ![](../figures/fig-p034-01.png)
 
 ![](../figures/fig-p034-02.png)
+
+For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
+
+- Issuing Authority Institut fédéral de métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
 
 34 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Taximeters Taximètres R 21 (2007)
 
@@ -177,11 +173,11 @@ OIML Systems Basic and MAA Certificates registered 2016.06–2016.08 Information
 
 - Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R049/2006-FR2-2014.03 Rev. 2 Water meter ITRON - Type: NEVOS / VCI Itron France, 9 rue Ampère, FR-71031 Macon, France
 
+- Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R049/2013-FR2-2014.03 Rev. 2 Water meter ITRON - Type: NEVOS / VCI Itron France, 9 rue Ampère, FR-71031 Macon, France R049/2013-FR2-2015.01 Rev. 1 Water meter ITRON - Type: WOLTEX (WE) Itron France, 11, Boulevard Pasteur, FR-67500 Haguenau, France
+
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R049/2006-NL1-2012.01 Rev. 8 Water meter - Type: WATERFLUX 3070 Krohne Altometer, Kerkeplaat 12, NL-3313 LC Dordrecht, Netherlands R049/2006-NL1-2012.01 Rev. 9 Water meter - Type: WATERFLUX 3070 Krohne Altometer, Kerkeplaat 12, NL-3313 LC Dordrecht, Netherlands R049/2006-NL1-2013.01 Rev. 7 Water meter intended for metering of cold potable water, model “OPTIFLUX x300C; OPTIFLUX x000F + IFC300y”, class 1 and 2 Krohne Altometer, Kerkeplaat 12, NL-3313 LC Dordrecht, Netherlands INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters for cold potable water and hot water Compteurs d’eau potable froide et d’eau chaude R 49 (2013)
 
 - Issuing Authority / Autorité de délivrance Czech Metrology Institute (CMI), Czech Republic R049/2013-CZ1-2016.01 Water meter - Type: MUT2200EL/MC608A Euromag International S.r.l., Via Torino 3, IT-35035 Mestrino (PD), Italy R049/2013-CZ1-2016.02 Water meter - Type: ISOFLO Itron France, 11, Boulevard Pasteur, FR-67500 Haguenau, France R049/2013-CZ1-2016.03 Water meter - Type: MAGB1 Arkon Flow Systems, s.r.o., Berkova 534/92, CZ-612 00 Brno, Czech Republic
-
-- Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R049/2013-FR2-2014.03 Rev. 2 Water meter ITRON - Type: NEVOS / VCI Itron France, 9 rue Ampère, FR-71031 Macon, France R049/2013-FR2-2015.01 Rev. 1 Water meter ITRON - Type: WOLTEX (WE) Itron France, 11, Boulevard Pasteur, FR-67500 Haguenau, France
 
 35 R049/2013-FR2-2015.02 Water meter ITRON - Type: P290+ Itron France, 11, Boulevard Pasteur, FR-67500 Haguenau, France R049/2013-FR2-2016.03 Water meter ITRON - Type: X 61 Itron France, 9 rue Ampère, FR-71031 Macon, France
 
@@ -213,11 +209,11 @@ Mettler-Toledo (Changzhou) Precision Instruments Ltd., 5, Middle HuaShan Road, X
 
 - Issuing Authority / Autorité de délivrance Institut fédéral de métrologie METAS, Switzerland R076/2006-CH1-2016.01 (MAA) Non-automatic analytical precision weighing instrument - Type: ME. . . T Mettler-Toledo GmbH, Im Langacher 44, CH-8606 Greifensee, Switzerland R076/2006-CH1-2016.01 Rev. 1 (MAA) Non-automatic analytical precision weighing instrument Mettler-Toledo AG, Im Langacher 44, CH-8606 Greifensee, Switzerland R076/2006-CH1-2016.02 (MAA) Non-automatic weighing instrument - Type: XPR. . .
 
+Mettler-Toledo GmbH, Im Langacher 44, CH-8606 Greifensee, Switzerland R076/2006-NL1-2016.24 (MAA) Indicator - Type: AD-4401A A&D Instruments Ltd., 24 Blacklands Way, Abingdon Business Park, Abingdon OX14 1DY, United Kingdom R076/2006-NL1-2016.27 (MAA) Non-automatic weighing instrument - Type bCom Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road, ChangZhou XinBei District, CN-213125 Jiangsu, P.R. China R076/2006-NL1-2016.34 (MAA) Non-automatic weighing instrument - Type: bPlus Mettler-Toledo GmbH, Im Langacher 44, CH-8606 Greifensee, Switzerland R076/2006-NL1-2016.35 (MAA) Analog data processing device (ADPD) - Type: PAD-400xA Hottinger Baldwin Messtechnik GmbH, Im Tiefen See 45, DE-64293 Darmstadt, Germany R076/2006-NL1-2016.36 (MAA) Non-automatic weighing instrument - Type: Hill-Rom 900 series hospital beds Hill-Rom S.A.S., ZI de Talhouet, FR-56330 Pluvigner, France R076/2006-NL1-2016.37 (MAA) Non-automatic weighing instrument - Type: RU-series Ohaus Corporation, 7, Campus Drive, Suite 310, 07054 Parsippany - NJ, United States R076/2006-NL1-2016.39 (MAA) Non-automatic weighing instrument - Type: SM-5600 Teraoka Weigh-System PTE Ltd., 4 Leng Kee Road, #05-03/04/05 & 11, SIS Building, SG-159088 Singapore R076/2006-NL1-2016.41 (MAA) Non-automatic weighing instrument - Type: PFD series Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road, ChangZhou XinBei District, CN-213125 Jiangsu, P.R. China R076/2006-NL1-2016.43 (MAA) Indicator - Type: IND570 Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road, ChangZhou XinBei District, CN-213125 Jiangsu, P.R. China R076/2006-NL1-2016.44 (MAA) Non-automatic weighing instrument - Type: DPS-560 Teraoka Seiko Co. Ltd., 13-12 Kugahara, 5-Chome, Ohta-ku, JP-146-8580 Tokyo, Japan
+
 Mettler-Toledo AG, Im Langacher 44, CH-8606 Greifensee, Switzerland
 
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R076/2006-NL1-2016.10 (MAA) Non-automatic weighing instrument - Type: FreshBase or FB . . .
-
-Mettler-Toledo GmbH, Im Langacher 44, CH-8606 Greifensee, Switzerland R076/2006-NL1-2016.24 (MAA) Indicator - Type: AD-4401A A&D Instruments Ltd., 24 Blacklands Way, Abingdon Business Park, Abingdon OX14 1DY, United Kingdom R076/2006-NL1-2016.27 (MAA) Non-automatic weighing instrument - Type bCom Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road, ChangZhou XinBei District, CN-213125 Jiangsu, P.R. China R076/2006-NL1-2016.34 (MAA) Non-automatic weighing instrument - Type: bPlus Mettler-Toledo GmbH, Im Langacher 44, CH-8606 Greifensee, Switzerland R076/2006-NL1-2016.35 (MAA) Analog data processing device (ADPD) - Type: PAD-400xA Hottinger Baldwin Messtechnik GmbH, Im Tiefen See 45, DE-64293 Darmstadt, Germany R076/2006-NL1-2016.36 (MAA) Non-automatic weighing instrument - Type: Hill-Rom 900 series hospital beds Hill-Rom S.A.S., ZI de Talhouet, FR-56330 Pluvigner, France R076/2006-NL1-2016.37 (MAA) Non-automatic weighing instrument - Type: RU-series Ohaus Corporation, 7, Campus Drive, Suite 310, 07054 Parsippany - NJ, United States R076/2006-NL1-2016.39 (MAA) Non-automatic weighing instrument - Type: SM-5600 Teraoka Weigh-System PTE Ltd., 4 Leng Kee Road, #05-03/04/05 & 11, SIS Building, SG-159088 Singapore R076/2006-NL1-2016.41 (MAA) Non-automatic weighing instrument - Type: PFD series Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road, ChangZhou XinBei District, CN-213125 Jiangsu, P.R. China R076/2006-NL1-2016.43 (MAA) Indicator - Type: IND570 Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road, ChangZhou XinBei District, CN-213125 Jiangsu, P.R. China R076/2006-NL1-2016.44 (MAA) Non-automatic weighing instrument - Type: DPS-560 Teraoka Seiko Co. Ltd., 13-12 Kugahara, 5-Chome, Ohta-ku, JP-146-8580 Tokyo, Japan
 
 - Issuing Authority / Autorité de délivrance NMRO Certification Services (NMRO), United Kingdom R076/2006-GB1-2015.06 Rev. 1 (MAA) Checkmaster and Linemaster V Ian Fellows Ltd., 3D/E Centurion Way, Crusader Park, Warminster BA12 8BT, United Kingdom R076/2006-GB1-2015.09 (MAA) Type: MS-xxxx Series Charder Electronic Co. Ltd., No. 103, Guozhong Road, Dali Dist, 412 Taichung, Chinese Taipei R076/2006-GB1-2016.01 (MAA) Type: MATAS PB Kemek Engineering, Mokslininku str, 62, Vilnius, LT-08412 Lithuania R076/2006-GB1-2016.03 (MAA) Type: ZM510-SD4 Avery Weigh-Tronix, Foundry Lane, Smethwick B66 2LP, United Kingdom R076/2006-GB1-2016.04 (MAA) Type: MS-6110 Charder Electronic Co. Ltd., No. 103, Guozhong Road, Dali Dist, 412 Taichung, Chinese Taipei R076/2006-GB1-2016.07 Rev. 1 Type: Xti or XTs family of instruments Avery Berkel, Foundry Lane, Smethwick B66 2LP, United Kingdom
 
@@ -249,15 +245,13 @@ www.oiml.org/en/certificates/registered-certificates
 
 ![](../figures/fig-p040-01.png)
 
-- OIML meeting October 2016 15th International Conference, 51st CIML Meeting and associated events Week of 17 October 2016 Strasbourg, France The OIML is pleased to welcome the following new
-
-- Corresponding Member readmissions
+## - Corresponding Member readmissions
 
 - Sudan
 
 - Syrian Arab Republic
 
-- CIML Members
+## - CIML Members
 
 - Australia:
 
@@ -269,19 +263,25 @@ Mr. Hans Arne Frøystein
 
 - Poland:
 
-Mr. Maciej Dobieszewski
+## Mr. Maciej Dobieszewski
 
 - Spain:
 
 Mr. Jose Manuel Bernabe Sanchez www.oiml.org Stay informed
 
-- Committee Draft Received by the BIML, 2016.06 – 2016.08 Revision of OIML R 61 Automatic gravimetric filling instruments 5 CD TC 9/SC 2/p 8 UK 2016-07-01 Bulletin online Download the OIML Bulletin free of charge oiml.org/en/publications/bulletin www.metrologyinfo.org Joint BIPM-BIML Web Portal www.worldmetrologyday.org World Metrology Day Website
+## - Committee Draft
+
+## - OIML meeting
+
+October 2016 15th International Conference, 51st CIML Meeting and associated events Week of 17 October 2016 Strasbourg, France The OIML is pleased to welcome the following new
+
+Received by the BIML, 2016.06 – 2016.08 Revision of OIML R 61 Automatic gravimetric filling instruments 5 CD TC 9/SC 2/p 8 UK 2016-07-01 Bulletin online Download the OIML Bulletin free of charge oiml.org/en/publications/bulletin www.metrologyinfo.org Joint BIPM-BIML Web Portal www.worldmetrologyday.org World Metrology Day Website
 
 ![](../figures/fig-p041-01.png)
 
-Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
+**the BIML, 2016.06–2016.08 40 New CIML Members, OIML meetings**
 
-OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+## OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
 
 The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 
@@ -294,6 +294,8 @@ The OIML Bulletin is a forum for the publication of technical papers and diverse
 Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Technical articles selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to:
 
 The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org) OIML BULLETIN VOLUME LVII • NUMBER 4 OCTOBER 2016 Quarterly Journal Organisation Internationale de Métrologie Légale Mr. Zhi Shuping, Minister of AQSIQ and Mr. Stephen Patoray, BIML Director open the first OIML Pilot Training Center in P.R. China ISSN 0473-2812 OIML BULLETIN VOLUME LVII • NUMBER 3 JULY 2016 Quarterly Journal Organisation Internationale de Métrologie Légale COOMET celebrates its 25th Anniversary ISSN 0473-2812 OIML BULLETIN VOLUME LVII • NUMBER 2 APRIL 2016 Quarterly Journal Organisation Internationale de Métrologie Légale 0HWURORJ\ 0HDVXUHPHQWVLQDG\QDPLFZRUOG :RUOG0HWURORJ\'D\ 0D\ World Metrology Day 2016:
+
+Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
 
 Measurements in a dynamic world ISSN 0473-2812 OIML BULLETIN VOLUME LVII • NUMBER 1 JANUARY 2016 Quarterly Journal Organisation Internationale de Métrologie Légale 60th Anniversary of the OIML CIML meets in Arcachon for its 50th meeting ISSN 0473-2812
 

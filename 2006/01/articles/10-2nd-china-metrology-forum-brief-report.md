@@ -3,7 +3,10 @@ pubid: OIML Bulletin 2006-01-10
 issue: 2006/01
 seq: 10
 title: '2nd China Metrology Forum: Brief report'
-authors: []
+authors:
+- edited from a report in the
+- China Inspection
+- Quarantine Times
 lang: en
 kind: article
 era: digital-pdf
@@ -13,8 +16,6 @@ series_continuation: false
 ---
 
 9-10 July 2005 Kunming, China
-
-Adapted and edited from a report in the CHINA INSPECTION AND QUARANTINE TIMES 12 JULY 2005,
 
 ORIGINAL ARTICLE BY JU XUAN
 

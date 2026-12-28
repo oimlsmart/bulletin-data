@@ -110,7 +110,7 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
-seminar 2020 SEMINAR 2020 The face of legal metrology in South Africa and its possible influence in Africa supporting the New Program for African Development (NEPAD) STUART CARSTENS - Director, Legal Metrology Department, SABS (South Africa)
+seminar 2020 STUART CARSTENS - Director, Legal Metrology Department, SABS (South Africa)
 
 ## 1 Overview and current situation
 
@@ -142,7 +142,9 @@ Legal metrology obtains its mandate through the SA Constitution, Trade Metrology
 
 ### 1.1.2 Administrative processes
 
-Type Approval The Type Approval Issuing Authority is the SABS. Type approval testing is also conducted by the SABS in its ISO 17025 accredited test laboratory but test results from competent laboratories are accepted.
+## Type Approval
+
+The Type Approval Issuing Authority is the SABS. Type approval testing is also conducted by the SABS in its ISO 17025 accredited test laboratory but test results from competent laboratories are accepted.
 
 - Type approval testing and issuing of approval certificates.
 
@@ -174,9 +176,13 @@ South Africa is also actively involved in the acceptance of OIML Recommendations
 
 The co-operation will ensure harmonised technical regulations and effective implementation to give effect to the NEPAD aims.
 
-Training The functional training is presently done in house as there is no institution that offers a course in legal metrology due to the small numbers being recruited at present. We are currently looking at having courses registered with the South African Qualification Authority. The entrance level for verification officers and inspectors is Grade 12 with maths and science and for Type Approval Officers, a National Diploma.
+## Training
 
-SABS Regulator Private verification SABS regional SABS calibration Private laboratories offices ISO 17020 laboratories calibration accredited to & 17025 ISO 17025 laboratories ISO 17025 ISO 17025 Type approval × Verification ×× Inspection × Calibration of verification ×× standards International/ Regional × liaison Training ×× × Policy Legislation Technical Regulator Sanctions requirements Conformity assessment Administrative procedures Technical regulation Product / processes Impact assessment Fig. 1 The legislative framework used in South Africa Matrix 1 The various administrative processes
+The functional training is presently done in house as there is no institution that offers a course in legal metrology due to the small numbers being recruited at present. We are currently looking at having courses registered with the South African Qualification Authority. The entrance level for verification officers and inspectors is Grade 12 with maths and science and for Type Approval Officers, a National Diploma.
+
+## SABS
+
+Regulator Private verification SABS regional SABS calibration Private laboratories offices ISO 17020 laboratories calibration accredited to & 17025 ISO 17025 laboratories ISO 17025 ISO 17025 Type approval × Verification ×× Inspection × Calibration of verification ×× standards International/ Regional × liaison Training ×× × Policy Legislation Technical Regulator Sanctions requirements Conformity assessment Administrative procedures Technical regulation Product / processes Impact assessment Fig. 1 The legislative framework used in South Africa Matrix 1 The various administrative processes
 
 ![](../figures/fig-p007-01.png)
 
@@ -262,7 +268,7 @@ seminar 2020 where the OIML Recommendations do not cover particular South Africa
 
 ### 2.2 SADC Protocol on Trade
 
-Objectives
+## Objectives
 
 - To further liberalise intra-regional trade in goods and services.
 

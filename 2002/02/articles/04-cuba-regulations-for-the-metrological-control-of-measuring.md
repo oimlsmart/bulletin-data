@@ -3,8 +3,9 @@ pubid: OIML Bulletin 2002-02-04
 issue: 2002/02
 seq: 4
 title: CUBA Regulations for the metrological control of measuring instruments in the
-  Republic of Cuba - DR. YSABEL REYES PONCE
-authors: []
+  Republic of Cuba
+authors:
+- Ysabel Reyes Ponce
 lang: en
 kind: article
 era: digital-pdf
@@ -13,9 +14,7 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
-For the moment, pattern approval and supervision of use (metrological supervision) will be dealt with. Pattern approval Pattern approval is regulated in Cuba according to the provisions laid down in:
-
-In the case of medical science, the list given in Annex 2 includes measuring instruments the legal nature of which refers to measuring the characteristics of human beings and animals, therapy uses, instruments used in chemical, biological and biochemical analyses, identification of biological and chemical substances and species, and definition of contents, concentrations, etc.
+## Metrological control
 
 This paper was presented at the 13th International Fair of Medical Techniques “Health For All” held in Havana, Cuba, on April 23–27, 2001.
 
@@ -55,13 +54,15 @@ Testing also provides information about:
 
 - The facilities for the maintenance and repair activities, among others.
 
-The main objective is clearly to ensure the highest possible level of product quality and to this end the OIML, with its 107 Members (among which Cuba, one of the founders) attempts to guarantee a proper credibility level concerning test results and thus facilitate international harmonization of regulations and metrological controls applied by national metrology services, promote international cooperation and contribute to the elimination of technical barriers to trade. A significant role is played therein by OIML D 19 CUBA Regulations for the metrological control of measuring instruments in the Republic of Cuba DR. YSABEL REYES PONCE Head of INIMET Testing Laboratory National Metrology Research Institute National Bureau of Standards, Cuba
+The main objective is clearly to ensure the highest possible level of product quality and to this end the OIML, with its 107 Members (among which Cuba, one of the founders) attempts to guarantee a proper credibility level concerning test results and thus facilitate international harmonization of regulations and metrological controls applied by national metrology services, promote international cooperation and contribute to the elimination of technical barriers to trade. A significant role is played therein by OIML D 19
+
+- Pattern approval;
 
 Decree-Law 183 on Metrology, which came into force in Cuba as of July 2, 1998, contains two chapters directly linked to our object of study:
 
 Chapter VI: On metrological control; and Chapter VII: On the manufacture, repair and sale of measuring instruments.
 
-Metrological control Metrological control addresses measuring instruments and methods as well as the conditions under which the results are obtained, expressed and used. Measuring instruments in use or to be used in specified regulatory measurements are subject to metrological control, including:
+Metrological control addresses measuring instruments and methods as well as the conditions under which the results are obtained, expressed and used. Measuring instruments in use or to be used in specified regulatory measurements are subject to metrological control, including:
 
 - Standard instruments used in the verification and calibration of measuring instruments;
 
@@ -81,11 +82,17 @@ Metrological control Metrological control addresses measuring instruments and me
 
 Only those measuring instruments that have been submitted to metrological control with satisfactory results can be used.
 
+Any measuring instrument submitted to metrological control that fails to meet the regulatory requirements will be declared unfit for use or sale until it does. If the instrument cannot be conditioned to meet the requirements of this Decree-Law, its provisions will be withdrawn or confiscated, as applicable.
+
 The metrological control of measuring instruments is a group of activities comprising:
 
 - Initial and subsequent verification; and
 
 - Supervision of use.
+
+For the moment, pattern approval and supervision of use (metrological supervision) will be dealt with. Pattern approval Pattern approval is regulated in Cuba according to the provisions laid down in:
+
+- NC OIML D 19 (1994) Pattern Evaluation and Approval, and
 
 - Joint Resolution 1-95 of the Ministry of Economics and Planning and the Ministry of Foreign Trade on Procedure for Measuring Instrument Pattern Evaluation and Approval, published in the Official Gazette of the Republic of Cuba, June 28, 1995.
 
@@ -95,17 +102,17 @@ The Normative Document NC OIML D 19 is a general document that contains:
 
 - Definitions;
 
-- NC OIML D 19 (1994) Pattern Evaluation and Approval, and
-
 - Instruments submitted for pattern approval;
 
 - Procedures for pattern approval;
 
-- Pattern approval;
-
 - Pattern evaluation plan and examination; and
 
 - Pattern approval decision.
+
+The procedure for measuring instrument pattern evaluation and approval is laid down in a separate document with a view to the nationwide implementation of NC OIML D 19, and it contains:
+
+- Evaluation and approval bodies;
 
 - Responsibilities for pattern approval;
 
@@ -115,6 +122,8 @@ The Normative Document NC OIML D 19 is a general document that contains:
 
 - Annex 2: List of measuring instruments submitted for pattern approval.
 
+In the case of medical science, the list given in Annex 2 includes measuring instruments the legal nature of which refers to measuring the characteristics of human beings and animals, therapy uses, instruments used in chemical, biological and biochemical analyses, identification of biological and chemical substances and species, and definition of contents, concentrations, etc.
+
 This document is mandatory for all state and private entities operating in the country in the development, production, importation, marketing and use of measuring instruments comprised within their scope. Likewise, it is mandatory for state and private investment entities that import into the country any measuring instruments covered by this procedure. The procedure establishes that:
 
 - Assessment bodies and testing laboratories must meet the requirements laid down in NC ISO 9002 on “Quality management and assurance” and NC ISO/IEC 17025 on “General requirements for the competence of testing and calibration laboratories”.
@@ -123,11 +132,15 @@ This document is mandatory for all state and private entities operating in the c
 
 National Bureau of Standards may be used provided they meet the above-mentioned requirements.
 
-The procedure for measuring instrument pattern evaluation and approval is laid down in a separate document with a view to the nationwide implementation of NC OIML D 19, and it contains:
+- The pattern approval body is the National Bureau of Standards, which has put the National Metrology Research Institute in charge of approving, registering and issuing the certificates.
 
-- Evaluation and approval bodies;
+- The approval body can accept pattern approvals issued by any other country(ies) as long as there are bilateral or regional agreements signed to this end. It can also accept pattern approvals emanating from other competent bodies, after a case-by-case discussion with the applicant.
 
-Metrological supervision State inspectors carry out metrological supervision on:
+- Measuring instruments imported before both NC OIML D 19 (1994) and the Procedure for Measuring Instrument Pattern Evaluation and Approval came into effect, and put into use in places of strategic economic importance or where a very stringent safety level is required, must remain under the metrological control of the National Bureau of Standards, and their importation is prohibited until they are evaluated and approved. So far the OIML Technical Committee for Medical Instruments (TC 18), together with other TCs, have issued twelve International Recommendations which are very useful for the evaluation of various types of medical measuring instruments, among which electrocardiographs, electroencephalographs, sphygmomanometers, audiometry equipment, dosimeters, ergometers and clinical thermometers.
+
+## Metrological supervision
+
+State inspectors carry out metrological supervision on:
 
 - Production, testing, calibration and verification of measuring instruments;
 
@@ -138,8 +151,6 @@ Metrological supervision State inspectors carry out metrological supervision on:
 - Production, control and sale of prepacked and prepackaged products; and
 
 - Importation of measuring instruments and prepacked and prepackaged products. Manufacture, repair and sale of measuring instruments Decree-Law 183 on Metrology establishes, among others, the following provisions:
-
-Any measuring instrument submitted to metrological control that fails to meet the regulatory requirements will be declared unfit for use or sale until it does. If the instrument cannot be conditioned to meet the requirements of this Decree-Law, its provisions will be withdrawn or confiscated, as applicable.
 
 - Any measuring instrument importer shall provide, as applicable and together with the final user and other relevant parties, the necessary means for the assembling, use, maintenance and repair of the instruments. It also points out that:
 
@@ -164,9 +175,3 @@ Finally, as additional information on the level of performance of Cuban metrolog
 - Blood pressure monitor; and
 
 - Bone density measurer. K METROLOGY 2002 8–10 May 2002 - Havana (Cuba) On May 8 to 10 2002, Havana (Cuba) will host the international meeting METROLOGY 2002 For more information, please visit www.oiml.org
-
-- The pattern approval body is the National Bureau of Standards, which has put the National Metrology Research Institute in charge of approving, registering and issuing the certificates.
-
-- The approval body can accept pattern approvals issued by any other country(ies) as long as there are bilateral or regional agreements signed to this end. It can also accept pattern approvals emanating from other competent bodies, after a case-by-case discussion with the applicant.
-
-- Measuring instruments imported before both NC OIML D 19 (1994) and the Procedure for Measuring Instrument Pattern Evaluation and Approval came into effect, and put into use in places of strategic economic importance or where a very stringent safety level is required, must remain under the metrological control of the National Bureau of Standards, and their importation is prohibited until they are evaluated and approved. So far the OIML Technical Committee for Medical Instruments (TC 18), together with other TCs, have issued twelve International Recommendations which are very useful for the evaluation of various types of medical measuring instruments, among which electrocardiographs, electroencephalographs, sphygmomanometers, audiometry equipment, dosimeters, ergometers and clinical thermometers.

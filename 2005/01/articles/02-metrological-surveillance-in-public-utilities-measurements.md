@@ -74,13 +74,15 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-Foreword The International Vocabulary of Terms in Legal Metrology defines metrological surveillance as a “control exercised in respect of the manufacture, import, installation, use, maintenance and repair of measuring instruments, performed in order to check that they are used correctly as regards the observance of metrology laws and regulations” [1]. On first reading this definition appears contradictory: how can one obtain information on the correct use of a measuring instrument by exercising controls over its manufacturer or importer? In fact though, the definition becomes clear when metrological surveillance is perceived as an overall activity performed after measuring instruments have been placed on the market, including both market surveillance and surveillance of instruments in service. There is a distinction between the two components: since the aim of market surveillance is to be sure that manufacturers and importers have only placed instruments on the market which meet legal requirements, in service surveillance is essentially targeted at the user, who is responsible for the suitability of the instrument to the process, its installation and maintenance, data acquisition, processing and use in transactions involving the public [2] [3].
+## Foreword
 
-Market surveillance is performed in order to check that instruments intended for regulated use have been placed on the market and put into service on the basis of appropriate conformity assessment procedures and appropriate markings. For instruments not intended for regulated use, only the correctness of markings is checked. It is not the intention of this paper to go into market surveillance in depth, though in service surveillance of some instruments used in the field of public utilities will be detailed here. In this particular field, in service surveillance consists essentially in checking that:
+The International Vocabulary of Terms in Legal Metrology defines metrological surveillance as a “control exercised in respect of the manufacture, import, installation, use, maintenance and repair of measuring instruments, performed in order to check that they are used correctly as regards the observance of metrology laws and regulations” [1]. On first reading this definition appears contradictory: how can one obtain information on the correct use of a measuring instrument by exercising controls over its manufacturer or importer? In fact though, the definition becomes clear when metrological surveillance is perceived as an overall activity performed after measuring instruments have been placed on the market, including both market surveillance and surveillance of instruments in service. There is a distinction between the two components: since the aim of market surveillance is to be sure that manufacturers and importers have only placed instruments on the market which meet legal requirements, in service surveillance is essentially targeted at the user, who is responsible for the suitability of the instrument to the process, its installation and maintenance, data acquisition, processing and use in transactions involving the public [2] [3].
 
 However, sometimes feedback to the manufacturer or importer is necessary, for instance when the measuring instrument is not suitable for its intended use (taking normal operating conditions into account).
 
 Despite the distinction between the two kinds of activities, there is a smooth passage from market surveillance to surveillance in service. Although the Measuring Instruments Directive 2004/22/EC (MID) [4] deals only with market surveillance, it does also contain some prescriptions that can be extended to in service surveillance. For instance, in all the four Annexes specific to instruments destined for public utilities measurements (MI-001, MI-002, MI-003 and MI-004), there is a requirement that obliges the distributor or the installer of a meter to determine the range of operating conditions (flow rate, temperature, pressure, current, etc.), “so that the meter is appropriate for the accurate measurement of consumption that is foreseen or foreseeable”.
+
+Market surveillance is performed in order to check that instruments intended for regulated use have been placed on the market and put into service on the basis of appropriate conformity assessment procedures and appropriate markings. For instruments not intended for regulated use, only the correctness of markings is checked. It is not the intention of this paper to go into market surveillance in depth, though in service surveillance of some instruments used in the field of public utilities will be detailed here. In this particular field, in service surveillance consists essentially in checking that:
 
 K The instrument was properly chosen according to:
 
@@ -102,7 +104,7 @@ K The customer can check the relation between the measurement results and the pr
 
 K The instrument was subjected to legal metrological controls and is properly marked.
 
-Free movement of measuring instruments in the global market will dramatically reduce the activities of legal metrology services in the stages before placing on the market and putting into use [4]. Generally speaking in those countries that import measuring instruments, the workload relating to type evaluations and initial verifications will substantially decrease. On the other hand the increase in utilities costs and new developments in measuring technologies (most of which are software-based) will lead to the temptation for the user to manipulate the instruments - or at least the measurement results. These factors create new responsibilities SURVEILLANCE Metrological surveillance in public utilities measurements PAUL DÂRVARIU Romanian Bureau of Legal Metrology (BRML)
+Free movement of measuring instruments in the global market will dramatically reduce the activities of legal metrology services in the stages before placing on the market and putting into use [4]. Generally speaking in those countries that import measuring instruments, the workload relating to type evaluations and initial verifications will substantially decrease. On the other hand the increase in utilities costs and new developments in measuring technologies (most of which are software-based) will lead to the temptation for the user to manipulate the instruments - or at least the measurement results. These factors create new responsibilities
 
 This paper presents some possible implications of a legal metrology service within the scope of surveillance of measuring instruments used for certain public utilities such as water, gas and heat. The following examples attempt to demonstrate that although there is not necessarily any fraudulent intention in a commercial transaction and the manufacturer’s instructions are fully met, simply neglecting basic metrological principles can sometimes cause major conflicts between parties.
 
@@ -116,7 +118,9 @@ if all the apartments had been equipped with individual meters, the difference b
 
 Fig. 1 Water balance in a block of apartments Conclusions: In this case, the individual water meters cannot be used as custody transfer meters, but their measurement results can be used as inputs into a cost allocation system. From a metrological point of view, that approach has significant consequences: although these instruments are normal water meters, they should not be subjected to mandatory legal control, because of their particular use. Consequently, the meters could be checked as and when required on site using portable equipment. On the other hand, some national regulations have been proposed in order to recommend fair methods for water costs allocation.
 
-2 “Uncle Frost” and legal metrology Facts: Many instruments from a large batch of a particular type of imported gas meters failed, only a few months after their putting into use. The failures ranged from measuring errors outside the permissible range to outright blocking of the mechanism.
+## 2 “Uncle Frost” and legal metrology
+
+Facts: Many instruments from a large batch of a particular type of imported gas meters failed, only a few months after their putting into use. The failures ranged from measuring errors outside the permissible range to outright blocking of the mechanism.
 
 Actions and findings: 65 gas meters were sampled from the total batch of 37.500 installed meters. The sampled meters were uninstalled from the pipes and taken to the for legal metrology services, but since surveillance can only be partly performed within the scope of subsequent verifications, they must concentrate on other activities. The future of legal metrology will be characterized by a shift from a metrology system based on preventive measures to a rather repressive system, but supported by more advanced technical competence and by efficient cooperation with manufacturers, importers and installers [2] [5] [6] [7].
 
@@ -124,7 +128,9 @@ laboratory, where they were verified. The verification results (shown in Figure 
 
 Fig. 2 Verification results of a sample from a batch of gas meters Conclusions: From the point of view of ambient temperature and gas composition, the type of gas meter was not suitable. Since for security reasons the precise installation location cannot usually be changed, the only proposed measure was to ban the use of the whole batch of instruments.
 
-3 “Wet” breathing Facts: A large number of big heat meters installed in thermal substations failed very soon after their putting into use. In fact, their electronic circuits became damaged, although the instruments were apparently installed and used according to the manufacturer’s instructions.
+## 3 “Wet” breathing
+
+Facts: A large number of big heat meters installed in thermal substations failed very soon after their putting into use. In fact, their electronic circuits became damaged, although the instruments were apparently installed and used according to the manufacturer’s instructions.
 
 Actions and findings: Since drops of water were found inside the waterproof cases of the electronic circuits, three meters were subjected to complete climatic tests. Although all three instruments successfully passed the tests, poor waterproofing was still assumed to be the problem. Checking the working conditions, the inspectors found that the thermal substation operators usually pumped only cold water into the heating Meters with E&gt;mpe 37 % Blocked meters 2 % Higher pressure loss 6 % Meters with E&lt;mpe 55 %
 
@@ -138,8 +144,6 @@ Facts: The housing associations of 6 blocks of apartments fed from a thermal sub
 
 Actions and findings: The surveillance over five years of almost 6000 heat meters led to some interesting conclusions concerning the operating conditions inside the blocks’ basements. The first conclusion is that the poor conditions at the place of installation usually reduce the measurement accuracy and sometimes jeopardize the integrity of the meters. For example, the filling of the installations through the return pipe, the poor quality of the hot water as well as the negligence in repairing broken pipes, caused a build-up of solids in the flow meters, eventually blocking them. Generally speaking, the older buildings were not ready to “receive” heat-metering systems. Moreover, the working conditions in the basements (high levels of humidity and temperature, floods, rodents, insects, etc.) were not appropriate for the correct operation of such accurate instruments. All these negative factors increased the measurement uncertainties, making both the maintenance and metrological surveillance too laborious and expensive.
 
-Actions and findings: The accuracy of warm water metering was also monitored. Figure 3 shows the method used for metering warm water in Bucharest.
-
 The surveillance action finally established that although in both primary and secondary heating circuits there were similar metering solutions, the accuracy in the secondary circuit was substantially worse.
 
 A heat meter consists of a flow sensor (in principle, a hot water meter with a pulse generator), a pair of temperature sensors to measure the difference between temperatures at the inlet and the outlet of the energyconveying liquid and a calculator, which solves the equation:
@@ -151,8 +155,6 @@ In order to evaluate the measurement uncertainties in the above-mentioned heat d
 ![](../figures/fig-p008-01.png)
 
 ![](../figures/fig-p008-02.png)
-
-much poorer operating conditions and the 2-year regulated interval between two successive metrological verifications, one can estimate the average level of the systematic error given by “under-measurement” at – 1 %. Deposits of solids in meters can cause blockages during certain time periods, depending on the quality of the meter surveillance. In the case of common surveillance, considering the sometimes difficult access to locked or flooded basements, the value of (– 2 ± 1)% is a reasonable statistical average. These two additional sources are less effective in the primary circuits where the heat-conveying liquid is of high quality, the circuits are carefully monitored and breakdowns are more carefully dealt with.
 
 measurement uncertainties in that particular case, most of the conclusions could be extrapolated to the whole heat distribution system in Bucharest or even in the whole country.
 
@@ -176,6 +178,8 @@ K Ambient temperatures in the two installation places. Fig. 5 Comparison between
 
 ![](../figures/fig-p009-01.png)
 
+much poorer operating conditions and the 2-year regulated interval between two successive metrological verifications, one can estimate the average level of the systematic error given by “under-measurement” at – 1 %. Deposits of solids in meters can cause blockages during certain time periods, depending on the quality of the meter surveillance. In the case of common surveillance, considering the sometimes difficult access to locked or flooded basements, the value of (– 2 ± 1)% is a reasonable statistical average. These two additional sources are less effective in the primary circuits where the heat-conveying liquid is of high quality, the circuits are carefully monitored and breakdowns are more carefully dealt with.
+
 c) Calculator errors Operating conditions in the blocks’ basements (humidity, heat, floods, rodents, insects, etc.) are not normal operating conditions for accurate electronic instruments. These conditions cause additional errors to the calculators, especially those used for secondary circuits.
 
 d) Combined uncertainty in heat measurement Table 1 (see next page) shows the measurement uncertainties of similar heat meters installed in primary and secondary heating circuits. The results in the last row were obtained simply by using the equation of MPEs applicable to complete heat meters, according to the MID (requirement 3 in Annex MI-004) [4]. It clearly follows that the same heat meter has a much poorer accuracy when it is installed in the secondary circuit. Conclusions: Using similar heat meters in both primary and secondary heating circuits, a much larger uncertainty range in heat measurement in blocks of apartments is estimated. Since the most important uncertainty source is the temperature difference measurement, the simplest solution seems to be the improvement of installation and operating conditions for temperature sensors. Unfortunately, this action sometimes becomes impossible because of the age of certain buildings and many influence factors, which are usually unpredictable.
@@ -183,6 +187,8 @@ d) Combined uncertainty in heat measurement Table 1 (see next page) shows the me
 ## 5 Returning to the heat balance
 
 Facts: During the above-mentioned surveillance action, a bad energy balance in the warm water distribution was found, although no substantial warm water losses were Practice has demonstrated that many errors in temperature difference occur at the installation place in the secondary circuit. Both the different installation features of each temperature sensor and different operating conditions give rise to potential sources of errors. They consist in the difference in:
+
+Actions and findings: The accuracy of warm water metering was also monitored. Figure 3 shows the method used for metering warm water in Bucharest.
 
 The meter consists in a typical heat meter that measures both the volume of consumed water and the heat consumed to produce that volume of warm water.
 

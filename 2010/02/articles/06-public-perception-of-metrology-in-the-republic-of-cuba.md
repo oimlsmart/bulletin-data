@@ -75,12 +75,6 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-INFRASTRUCTURES Public perception of metrology in the Republic of Cuba DR. YSABEL REYES PONCE MSC. ALEJANDRA REGLA HERNÁNDEZ LEONARD National Metrology Research Institute (INIMET), Republic of Cuba
-
-The following methods were used to develop the manual:
-
 In this paper, the results of research on Cuban society’s current perception of metrology are presented, based on case studies conducted in seven companies in Havana. It is demonstrated that there is a real potential to have a positive impact on the Cuban people’s knowledge of this topic by means of well-designed actions aimed directly at meeting their previously identified training needs. The methods used and the results of this research work contribute to studies currently being undertaken in Cuba about society’s scientific culture and the public perception of science and technology.
 
 ## Introduction
@@ -105,9 +99,15 @@ The results of the work allowed, on the one hand, the population sample’s perc
 
 Given their significance, we list below the benefits derived from our study.
 
-Instruction manual to make a metrological diagnosis [2] As a first step in our research we made a diagnosis of the situation in the target enterprises. To this end a number of reliable tools were created that provided information about the existing levels of metrological culture and consumer protection. We used these tools to develop a scientific-technical methodological and organizational document called “Instruction manual for the diagnosis of metrological performance” that we registered with CENDA (Cuba’s Copyright Center). This manual also made it possible to have all the elements we needed to design actions for improvement in these enterprises using the knowledge about the status of the existing organizational culture regarding metrology.
+## Instruction manual to make a metrological diagnosis [2]
+
+As a first step in our research we made a diagnosis of the situation in the target enterprises. To this end a number of reliable tools were created that provided information about the existing levels of metrological culture and consumer protection. We used these tools to develop a scientific-technical methodological and organizational document called “Instruction manual for the diagnosis of metrological performance” that we registered with CENDA (Cuba’s Copyright Center). This manual also made it possible to have all the elements we needed to design actions for improvement in these enterprises using the knowledge about the status of the existing organizational culture regarding metrology.
 
 ![](../figures/fig-p032-01.png)
+
+## Abstract
+
+The following methods were used to develop the manual:
 
 interviews with key staff in charge of the functions included in the scope of the diagnosis and surveys among managers and technicians to assess their level of awareness of the studied topics and general knowledge about the organization and to identify the prevailing opinion about these subjects;
 
@@ -125,7 +125,9 @@ type I, to evaluate their knowledge about these topics; type II, to request info
 
 Types II and III questions provided the most widespread opinions about the required performance established in the reference documents or by the organization. Thus we found out what the surveyed staff thought about metrology, its importance in the production or service process, and the operation of the organization. The purpose of this information was to correct any deviation.
 
-Statistical and functional validation of the survey In order to make sure our survey provided reliable, homogeneous information, we made a statistical validation using Cronbach’s alpha, a very common psychometric coefficient to measure survey reliability (Oviedo and Campos-Arias (2005) [3]). Thus we evaluated an index of internal consistency with values ranging from 0 to 1. Most authors agreed that a value between 0.70 and 0.90 shows a correct degree of internal consistency.
+## Statistical and functional validation of the survey
+
+In order to make sure our survey provided reliable, homogeneous information, we made a statistical validation using Cronbach’s alpha, a very common psychometric coefficient to measure survey reliability (Oviedo and Campos-Arias (2005) [3]). Thus we evaluated an index of internal consistency with values ranging from 0 to 1. Most authors agreed that a value between 0.70 and 0.90 shows a correct degree of internal consistency.
 
 The assessment of all items in Type I questions gave us a Cronbach’s alpha value of 0.78, which meets the reliability requirement of the test.
 
@@ -171,7 +173,7 @@ volume measurements; and consumer protection.
 
 Professionals with experience in both metrology and consumer protection were involved in the process, and the most current documents and bibliography were used.
 
-Revised reprint of the information booklet “International System of Units (SI)”
+## Revised reprint of the information booklet “International System of Units (SI)”
 
 This booklet was updated to the eighth edition in 2006 of Le Système International d’Unités, published by the International Bureau of Weights and Measures (BIPM) and the new ISO 1000 and ISO 80000 standards. All the definitions of the basic units and the rules for writing symbols and quantities were revised and updated with the help of the Metrology Division of the National Bureau of Standards.
 
@@ -181,31 +183,17 @@ This booklet was updated to the eighth edition in 2006 of Le Système Internatio
 
 Designed to be used in Cuban schools at all levels of education, the booklet is also useful to professionals and citizens in general, as it includes the SI and other units legally applied in Cuba and related information. It was launched at the 7th International Symposium “Metrology 2008”, held in Havana.
 
-Training actions in the target organizations Eight training workshops were organized for 252 specialists from the organizations which benefited from our research and other interested enterprises. We also trained their board members in subjects like metrology and consumer protection, and upgraded the staff’s level of metrological culture through exchanges organized during the fieldwork.
+## Training actions in the target organizations
 
-Introduction of a new course and redesign of another as part of INIMET’s training service program as of 2009 Our experience in workshop organization made it possible to extend our training by redesigning a course on metrological assurance introduced in INIMET’s qualification program and provided to specialists from our economy with good results. In reply to requests from several organizations, a new course was added to teach how to use the instruction manual to carry out a metrological diagnosis, also with good results.
+Eight training workshops were organized for 252 specialists from the organizations which benefited from our research and other interested enterprises. We also trained their board members in subjects like metrology and consumer protection, and upgraded the staff’s level of metrological culture through exchanges organized during the fieldwork.
 
-Course, tabloid and book “Metrología para la Vida¨ (Metrology for Life)© for the scientific dissemination of metrology The course Metrology for Life, offered through the TV program Universidad para Todos (Open University) in one-hour, nationwide broadcasts for 16 weeks, together with a two-part 32-page tabloid and a book with the qualification and skills to increase the level of metrological management in their organization and identify any strength, weakness, opportunity and threat in order to plan for improvement.
+## Introduction of a new course and redesign of another as part of INIMET’s training service program as of 2009
 
-occurred in the mindset of managers and trainees, allow us to assert that it is possible to make a positive difference in society’s knowledge about the above topics by implementing well-designed actions directly aimed at fulfilling previously identified training needs.
+Our experience in workshop organization made it possible to extend our training by redesigning a course on metrological assurance introduced in INIMET’s qualification program and provided to specialists from our economy with good results. In reply to requests from several organizations, a new course was added to teach how to use the instruction manual to carry out a metrological diagnosis, also with good results.
 
-The methods we used in our research and technological innovation project “Increasing metrological culture in organizations in the province City of Havana” stand as a major contribution to studies currently underway in Cuba about people’s perception of science and technology and our society’s scientific culture.
+## Course, tabloid and book “Metrología para la
 
-## Acknowledgment
-
-The authors extend their thanks to Jesús Bran Suárez for his contribution to the English version of this paper.
-
-## Bibliography
-
-[1] Polino C., Fazio M.E., Vaccarezza L. (2003) Medir la percepción pública de la ciencia en los países iberoamericanos. Aproximación a problemas conceptuales http://www.oei.es/revistactsi/numero5/ articulo1.htm (consultado 2009-08-19)
-
-[2] Reyes P.Y., Hernández L.A.R., Hernández A.A.M., Valdés P.N., Hernández A.M., Hernández R.A.D., López V.S. (2007). Manual de Instrucción para la ejecución del Diagnóstico Metrológico.
-
-http://www.inimet.cubaindustria.cu
-
-[3] Oviedo C.H., Campos-Arias, A. (2005).
-
-Aproximación al uso del coeficiente Alfa de Cronbach. Rev. Col. Psiqui Vol. XXXIV No. 4 pp. 527–580 same title, have been an important resource to disseminate this science and improve the Cuban people’s metrological culture. This course was very popular and extremely useful to bring metrology to the fore, as it took this science to every home and allowed the population to become acquainted with the basic tools to carry out proper measurements. Sold at a very reasonable price at newspaper stands across the country, the tabloid includes part of the content found in the book, namely:
+Vida¨ (Metrology for Life)© for the scientific dissemination of metrology The course Metrology for Life, offered through the TV program Universidad para Todos (Open University) in one-hour, nationwide broadcasts for 16 weeks, together with a two-part 32-page tabloid and a book with the qualification and skills to increase the level of metrological management in their organization and identify any strength, weakness, opportunity and threat in order to plan for improvement.
 
 an overview of metrology;
 
@@ -232,3 +220,23 @@ The tools employed to make a metrological diagnosis were designed from self-cont
 ![](../figures/fig-p035-02.png)
 
 ![](../figures/fig-p035-03.png)
+
+occurred in the mindset of managers and trainees, allow us to assert that it is possible to make a positive difference in society’s knowledge about the above topics by implementing well-designed actions directly aimed at fulfilling previously identified training needs.
+
+The methods we used in our research and technological innovation project “Increasing metrological culture in organizations in the province City of Havana” stand as a major contribution to studies currently underway in Cuba about people’s perception of science and technology and our society’s scientific culture.
+
+## Acknowledgment
+
+The authors extend their thanks to Jesús Bran Suárez for his contribution to the English version of this paper.
+
+## Bibliography
+
+[1] Polino C., Fazio M.E., Vaccarezza L. (2003) Medir la percepción pública de la ciencia en los países iberoamericanos. Aproximación a problemas conceptuales http://www.oei.es/revistactsi/numero5/ articulo1.htm (consultado 2009-08-19)
+
+[2] Reyes P.Y., Hernández L.A.R., Hernández A.A.M., Valdés P.N., Hernández A.M., Hernández R.A.D., López V.S. (2007). Manual de Instrucción para la ejecución del Diagnóstico Metrológico.
+
+http://www.inimet.cubaindustria.cu
+
+[3] Oviedo C.H., Campos-Arias, A. (2005).
+
+Aproximación al uso del coeficiente Alfa de Cronbach. Rev. Col. Psiqui Vol. XXXIV No. 4 pp. 527–580 same title, have been an important resource to disseminate this science and improve the Cuban people’s metrological culture. This course was very popular and extremely useful to bring metrology to the fore, as it took this science to every home and allowed the population to become acquainted with the basic tools to carry out proper measurements. Sold at a very reasonable price at newspaper stands across the country, the tabloid includes part of the content found in the book, namely:

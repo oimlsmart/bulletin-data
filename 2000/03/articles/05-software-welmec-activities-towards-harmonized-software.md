@@ -111,6 +111,12 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
+## 30 Sept –1 Oct 1999
+
+Revised lecture given at the OIML Seminar on Software
+
+![](../figures/fig-p018-01.png)
+
 ## 1 WELMEC - A short introduction
 
 In 1990 fifteen EU countries and three countries in the European Free Trade Association (EFTA) signed a Memorandum of Understanding (MoU) which formally established WELMEC as the (Western) European Legal Metrology Cooperation. The MoU is of an exclusively recommendatory nature, i.e. WELMEC is a free cooperation which seeks to reach agreement on a range of issues of mutual interest and wide importance [1]. Since 1995, five countries from central Europe have joined WELMEC as Associate Members.
@@ -139,13 +145,7 @@ Example 1 The metrological performance of measuring instruments is increasingly 
 
 Consequence: The software that processes the raw data on their way to the digital output, including the calibration and configuration parameters, must be protected against unauthorized access.
 
-Example 2 Measuring instruments nowadays offer a great variety of different and complex functions. Menus, e.g. in graphic displays, offer the user a mixture of legally relevant functions and functions outside the scope of legal metrology. SOFTWARE WELMEC activities towards harmonized software requirements and software examination for measuring instruments under legal control ROMAN SCHWARTZ and ULRICH GROTTKER, Physikalisch-Technische Bundesanstalt (PTB), Braunschweig, Germany SEMINAR ON SOFTWARE Paris,
-
-## 30 Sept –1 Oct 1999
-
-Revised lecture given at the OIML Seminar on Software
-
-![](../figures/fig-p018-01.png)
+Example 2 Measuring instruments nowadays offer a great variety of different and complex functions. Menus, e.g. in graphic displays, offer the user a mixture of legally relevant functions and functions outside the scope of legal metrology. SOFTWARE Paris,
 
 Consequence: The software of complex measuring instruments should be designed in such a way that the legally relevant functions are separated from the other functions so that only the legally relevant program part needs to be protected.
 
@@ -249,13 +249,13 @@ The guide contains 11 essential software requirements that are directly derived 
 
 - Testability “The functionality of the instrument shall be testable.” Fig. 1 One example of legally relevant subroutines realizing legally relevant functions, and other program parts being separated. Here the legally relevant parts of a program system are realized as subroutines (above the dividing line). Additionally there are subroutines that are not legally relevant (below the line). The arrows show which subroutine is called by another (tip of the arrow) and which subroutine is calling. Instead of subroutines, the components of the program code can also be formed by complete executable programs that call each other via the operating system. Legally relevant program parts Other program parts Subroutine A Function:
 
-“Read raw value from sensor”
-
 Subroutine B Function:
 
-“Adjust value”
-
 Subroutine C Function:
+
+“Read raw value from sensor”
+
+“Adjust value”
 
 “Display value”
 
@@ -301,6 +301,10 @@ Table 1 contains a proposal for the assignment of levels to the different catego
 
 The differentiation of the risk of fraud will be based on the subjective assessment of respective experts rather than on objective criteria. Possible criteria are given in [6, 7].
 
+MID Annexes:
+
+MI-001 Water meters MI-002 Gas meters MI-003 Active electrical energy meters and measurement transformers MI-004 Heat meters MI-005 Measuring systems for the continuous and dynamic measurement of quantities of liquids other than water MI-006 Automatic weighing instruments MI-007 Taximeters [MI-008 Material measures, no software, not relevant here] MI-009 Dimensional measuring instruments MI-010 Evidential breath analyzers MI-011 Exhaust gas analyzers Table 1 Proposal for the assignment of levels, as defined in 5.3, for different categories of measuring instruments MID Risk Software Software Degree of Category Annex of protection examination software fraud level level conformity Supply to customer MI-001, MI-002, middle middle middle middle by mains MI-003, MI-004 high high middle middle Commercial MI-005, MI-006, middle middle middle low transactions/services MI-007, MI-009 high high middle middle Evidential MI-010 - measurement high high high Environment, safety, health MI-011 middle middle middle low
+
 ### 5.5 Technical features of measuring
 
 instruments and systems When working out detailed software requirements for software controlled measuring instruments it is necessary to take into account not only the levels as defined above, but also certain technical features, i.e. possible hardware configurations and software features. These can be observed and classified objectively. WELMEC guide 7.1 proposes 25 “cases” for classifying measuring instruments and systems into 5 basic hardware configurations and 20 basic software features which are presented in 5.5.1 to 5.5.8.
@@ -326,10 +330,6 @@ The user interface (shell) consists of input media (e.g. keyboard, mouse) and ou
 (f) User shell always in operating mode subject to legal control.
 
 (g) User shell can be switched from operating mode subject to control to operating mode not subject to control and vice versa. The user may, for instance, stop the measuring program, start a text processor and then start the measuring program again.
-
-MID Annexes:
-
-MI-001 Water meters MI-002 Gas meters MI-003 Active electrical energy meters and measurement transformers MI-004 Heat meters MI-005 Measuring systems for the continuous and dynamic measurement of quantities of liquids other than water MI-006 Automatic weighing instruments MI-007 Taximeters [MI-008 Material measures, no software, not relevant here] MI-009 Dimensional measuring instruments MI-010 Evidential breath analyzers MI-011 Exhaust gas analyzers Table 1 Proposal for the assignment of levels, as defined in 5.3, for different categories of measuring instruments MID Risk Software Software Degree of Category Annex of protection examination software fraud level level conformity Supply to customer MI-001, MI-002, middle middle middle middle by mains MI-003, MI-004 high high middle middle Commercial MI-005, MI-006, middle middle middle low transactions/services MI-007, MI-009 high high middle middle Evidential MI-010 - measurement high high high Environment, safety, health MI-011 middle middle middle low
 
 (h) Free user shell with operating modes subject to control and operating modes not subject to control in parallel. There is, for instance, one window in a Windows operating system that represents the user interface subject to control.
 
@@ -431,15 +431,15 @@ According to 5.5, this leads to the following classification:
 
 Complete sets of detailed, specific software requirements for each level can be found in WELMEC 7.1.
 
+Complete sets of detailed, specific software requirements for each level can be found in WELMEC 7.1. Fig. 3 Example B: Computer-based, modular, complex measuring system Analog circuits Microcontroller Interface Sensor module 1 Analog circuits Microcontroller Interface Sensor module 2 Display Keyboard Mouse 1.2 kg Personal computer and its component parts (See 5.6.2)
+
+![](../figures/fig-p025-01.png)
+
 ### 5.6.2 Example B: Computer-based, modular, complex
 
 measuring system This is a typical computer-based multifunctional device used in an open network (see Fig. 3). Such measuring systems can, for instance, be found in applications such as automatic rail-weighbridges, dimensional measuring instruments often in combination with weighing systems or point-of-sale (POS) devices.
 
 The technical features and the respective classification of this example can be found in WELMEC 7.1. An example of a detailed software requirement for the subject “Software protection of transmitted data” and for the chosen software protection level “middle” is: “The legally relevant transmitted data must be protected against intentional changes with simple common software tools (text editors). This can be realized e.g. by an electronic signature or by encryption. The security level depends on the algorithm and key length of the signature (or encryption). An acceptable solution for the protection level middle would be e.g. the CRC algorithm with a key/signature length of 2 bytes for each data set with one measurement value.”
-
-Complete sets of detailed, specific software requirements for each level can be found in WELMEC 7.1. Fig. 3 Example B: Computer-based, modular, complex measuring system Analog circuits Microcontroller Interface Sensor module 1 Analog circuits Microcontroller Interface Sensor module 2 Display Keyboard Mouse 1.2 kg Personal computer and its component parts (See 5.6.2)
-
-![](../figures/fig-p025-01.png)
 
 ## 6 Summary and outlook
 

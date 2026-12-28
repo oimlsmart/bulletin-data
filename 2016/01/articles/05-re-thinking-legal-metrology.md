@@ -14,12 +14,6 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-“there is a societal need to protect both the buyer and the seller in a commercial exchange or service…”
-
-EXPLORING BOUNDARIES Re-thinking Legal Metrology PETER MASON CIML President This article is taken from a speech given on 24 September 2015 to the IV International Scientific and Practical Conference organized by the Russian Academy of Metrology in St. Petersburg.
-
-Some will simply state that Legal metrology complements scientific and industrial metrology and supports the practical application of measurements within the community.
-
 14 I t is widely accepted that the resources available to virtually all legal metrology authorities across the world are under significant pressure. One of the features of this pressure is that many of us are required to explain to policy-makers elsewhere in our govern - ments the economic value of the work carried out under the heading of “Legal Metrology”. Very often, however, it is first necessary to consider how we should understand this subject of legal metrology in such discussions. It is widely accepted that metrology can be conven - iently separated into one of three branches – scientific metrology, industrial metrology and legal metrology. But are we clear where those boundaries lie, and indeed does it matter?
 
 I think it does matter for two reasons. First, so many of our institutional structures are built around these distinctions. Second, metrology is hard enough for nonmetrologists to get to grips with. In the English-speaking world our first task is to explain it isn’t about the weather! Or at least, not usually. When we start trying to explain the differences between the various branches, we lose the interest of all but the most curious. And this is important because the fact is that all of us – scientific, industrial and legal metrologists – are dependent on Governments to finance vital parts of the infrastructure on which we rely.
@@ -38,6 +32,10 @@ setting up legal requirements, control / conformity assessment of regulated prod
 
 The VIML definition requires us to look in turn at the definition of “metrology”, which is given as follows: “Metrology is the science of measurement and its application Metrology includes all theoretical and practical aspects of measurement…”
 
+The OIML’s own website explains legal metrology rather more briefly:
+
+“Legal metrology is the application of legal requirements to measurements and measuring instruments”
+
 Both these definitions seem pretty clear – but I personally have a bit of a problem with both approaches. This is illustrated by that bullet in Note 2 of the VIML definition which talks about providing the necessary infrastructure for the traceability of regulated measurements and measuring instruments to SI or national standards.
 
 More generally, it is clear that the key words here are regulatory structure and enforcement, but both these definitions are expressed in terms of applying regulation, legal requirements, etc. to metrology, while most legal metrologists, I believe, actually think in terms of applying metrology – the science of measurement – to regulation.
@@ -54,11 +52,33 @@ Traditionally those standards were established by law, or at the very least some
 
 There will be those who ask why, in the 21st Century, this should be necessary, when normally no one likes to pass more laws if they can avoid it. Indeed, scientific metrology and industrial metrology do not now depend to the same extent on the legal basis for any given standard. The answer given in D 1 is that:
 
+“there is a societal need to protect both the buyer and the seller in a commercial exchange or service…” This article is taken from a speech given on 24 September 2015 to the IV International Scientific and Practical Conference organized by the Russian Academy of Metrology in St. Petersburg.
+
 An interesting point to note here is that this definition is two sided, not only consumer based.
 
 The observation I would make is that a society’s needs will reflect the levels of sophistication and knowledge in that society. The extent to which, for instance, buyers and sellers are naturally in a position of equality which does not require the intervention of the state – except perhaps to provide courts where they can resolve differences.
 
 But at the same time, a more complex society may require more complex rules – and it may take time to establish equality of understanding in these areas.
+
+But at the technical level we are inevitably concerned with what are essentially delivery questions – what is and is not acceptable, which of the available sanctions should be applied? And it is here that the technical expertise of the legal metrology community is so important.
+
+The third scope question concerns what we might call the “hard law/soft law debate”. In many parts of the world, Governments are being urged to change the way they regulate. Sometimes it is called Deregulation, sometimes Better Regulation, sometimes Alternatives to Regulation. And already we can see there is not always a clear distinction between improvements in measure - ment standards or practices attributable to actions by legal metrology authorities and those which are purely voluntary. For instance, improvements might be introduced in order to avoid formal legal metrology requirements; voluntary agreements might be negotiated with legal metrology authorities; or some sectors may choose to adopt OIML standards even when there is no legal obligation to do so. My answer to this is
+
+that the purpose of legal metrology is to ensure adequate measurements where they influence the transparency and quality of economic transactions, or where the impact of measurement accuracy is so important for the quality of life (e.g. health and safety), that Governments are prepared to regulate in that area. If for whatever reason the standards of measurement practice are good enough, there is no need to regulate. And even if there is thought to be a problem, it may be dealt with by voluntary means promoted by Governments of the kind mentioned above. So we have another circular defini - tion, but one which I think is helpful – legal metrology can cover anything that legal metrology authorities take an interest in!
+
+Viewing legal metrology in these terms makes it much easier to see how legal metrology can contribute to a wide range of objectives which Governments set out to achieve:
+
+reducing technical barriers to trade;
+
+improving health;
+
+reducing deaths and injuries;
+
+collecting government revenue;
+
+and not least, fair treatment for consumers.
+
+This in itself may be sufficient for presenting a qualitative appreciation of the value of legal metrology. However, for anyone involved in measurement, it is not satisfactory simply to identify qualitative benefits such as these. We naturally want to measure the benefits. But that is a huge topic and one which should be left for another article. - prior authorisation such as type approval, conformity to type controls, market surveillance in the distribution chain, verification when an instrument is put into use and the inspection regime to be used when it is in service?
 
 Moreover, as D 1 also points out:
 
@@ -71,6 +91,8 @@ But you will note that we are now talking about things which are some way from w
 The second activity mentioned in D 1 – enforcement of the law – need not detain us long here, as a law means nothing if it is not enforced. This is clearly the field of regulation.
 
 The third activity mentioned in D 1 – providing traceability for measurements – is the area I find most problematic.
+
+Some will simply state that Legal metrology complements scientific and industrial metrology and supports the practical application of measurements within the community.
 
 However, this is an area in which there is more scope for a variety of approaches. Often for scientific or industrial purposes it is sufficient that as part of a national quality infrastructure there is traceability, through laboratories which are subject to processes such as accreditation to prove that they are traceable back to the SI units, with the necessary levels of accuracy for the purposes for which they are being used. The situation in the case of legal metrology, however, is different. The UK, like many other jurisdictions I am sure, specifies that for enforcement in the traditional field of weights and measures there will only be one route of traceability considered by the courts – one which operates through local enforcement agencies, back to my own organisation’s secondary standards and then back to the UK’s NMI, the National Physical Laboratory, which holds the UK national standards.
 
@@ -121,27 +143,3 @@ The second scope question is a structural one. What is the relationship between 
 Similarly, there are important policy questions regarding the “tool-box” that is available, for instance when regulating instruments – what is the best mix of The basic problem is that the relationships – and in some cases even the very existence of some of those bodies – vary hugely from one country to another. I have yet to find two countries that have identical systems. Those systems change from time to time and there is not even a consistent pattern to the direction of those changes.
 
 And no less important are the policy questions of what sanctions should be used when a rule is broken and who should carry out the inspections and apply the sanctions – public officials organised in a national service, local officials, approved contractors or conformity assessment bodies, volunteers, etc.?
-
-But at the technical level we are inevitably concerned with what are essentially delivery questions – what is and is not acceptable, which of the available sanctions should be applied? And it is here that the technical expertise of the legal metrology community is so important.
-
-The third scope question concerns what we might call the “hard law/soft law debate”. In many parts of the world, Governments are being urged to change the way they regulate. Sometimes it is called Deregulation, sometimes Better Regulation, sometimes Alternatives to Regulation. And already we can see there is not always a clear distinction between improvements in measure - ment standards or practices attributable to actions by legal metrology authorities and those which are purely voluntary. For instance, improvements might be introduced in order to avoid formal legal metrology requirements; voluntary agreements might be negotiated with legal metrology authorities; or some sectors may choose to adopt OIML standards even when there is no legal obligation to do so. My answer to this is
-
-that the purpose of legal metrology is to ensure adequate measurements where they influence the transparency and quality of economic transactions, or where the impact of measurement accuracy is so important for the quality of life (e.g. health and safety), that Governments are prepared to regulate in that area. If for whatever reason the standards of measurement practice are good enough, there is no need to regulate. And even if there is thought to be a problem, it may be dealt with by voluntary means promoted by Governments of the kind mentioned above. So we have another circular defini - tion, but one which I think is helpful – legal metrology can cover anything that legal metrology authorities take an interest in!
-
-Viewing legal metrology in these terms makes it much easier to see how legal metrology can contribute to a wide range of objectives which Governments set out to achieve:
-
-reducing technical barriers to trade;
-
-improving health;
-
-reducing deaths and injuries;
-
-collecting government revenue;
-
-and not least, fair treatment for consumers.
-
-This in itself may be sufficient for presenting a qualitative appreciation of the value of legal metrology. However, for anyone involved in measurement, it is not satisfactory simply to identify qualitative benefits such as these. We naturally want to measure the benefits. But that is a huge topic and one which should be left for another article. - prior authorisation such as type approval, conformity to type controls, market surveillance in the distribution chain, verification when an instrument is put into use and the inspection regime to be used when it is in service?
-
-The OIML’s own website explains legal metrology rather more briefly:
-
-“Legal metrology is the application of legal requirements to measurements and measuring instruments”

@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2013-04-06
 issue: 2013/04
 seq: 6
 title: Metrology and the various forms of non-state employment
-authors: []
+authors:
+- C. Ysabel Reyes Ponce
 lang: en
 section: evolutions
 kind: article
@@ -31,11 +32,11 @@ The policy in our country is to develop SMEs in the form of cooperatives, small 
 
 This policy is laid down in the “Economic and Social Guidelines of the Party and the Revolution”, adopted by the 6th Congress of the Communist Party of Cuba. The policy has led to an increase in self employment in high demand fields such as the preparation and sale of food, transportation, manufacture and sale of household goods, hairdressing, etc.
 
-This article focusses on the role of metrology in the development of Cuba’s private sector and, more specifically, on the outcomes related to metrology of a survey on the knowledge about the quality, standardization and metrology issues of the self employed economic actors in Cuba. The survey was part of the project “Tools to facilitate quality management in self-employment in Cuba”.
+This article focusses on the role of metrology in the development of Cuba’s private sector and, more specifically, on the outcomes related to metrology of a survey on the knowledge about the quality, standardization and metrology issues of the self employed economic actors in Cuba. The survey was part of the project “Tools to facilitate quality management in self-employment in Cuba”. AUTHOR: DR. C. YSABEL REYES PONCE1 CO-AUTHORS: MSS. RITA CATALINA SOSA VERA2, MSC. HILDA MARÍA SUÁREZ PALOU2 CONTRIBUTORS: MSC. KEIKO UYEMA SHUKO2, MSC. YARELYS MACÍAS QUEROL2, LIC. WALFRIDO LÓPEZ RODRÍGUEZ2 1 Instituto Nacional de Investigaciones en Metrología (INIMET), Consulado No. 206 e/ Animas y Trocadero, Centro Habana, La Habana, Cuba, CP 10200. Tel.: 864 3360 - ysabel@inimet.cu 2 Centro de Gestión y Desarrollo de la Calidad (CGDC), Reina No. 412 e/ Gervasio y Escobar, Centro Habana, La Habana, Cuba, CP 10200
 
-METROLOGY IN CUBA Metrology and the various forms of non-state employment AUTHOR: DR. C. YSABEL REYES PONCE1 CO-AUTHORS: MSS. RITA CATALINA SOSA VERA2, MSC. HILDA MARÍA SUÁREZ PALOU2 CONTRIBUTORS: MSC. KEIKO UYEMA SHUKO2, MSC. YARELYS MACÍAS QUEROL2, LIC. WALFRIDO LÓPEZ RODRÍGUEZ2 1 Instituto Nacional de Investigaciones en Metrología (INIMET), Consulado No. 206 e/ Animas y Trocadero, Centro Habana, La Habana, Cuba, CP 10200. Tel.: 864 3360 - ysabel@inimet.cu 2 Centro de Gestión y Desarrollo de la Calidad (CGDC), Reina No. 412 e/ Gervasio y Escobar, Centro Habana, La Habana, Cuba, CP 10200
+## Development
 
-Development In October 2012, Havana hosted a workshop on the importance of standardization and metrology for the quality of products and services, to ensure consumer protection and customer satisfaction and to be competitive in domestic and foreign markets. The workshop was sponsored by the Pan American Standards Commission (COPANT) and Cuba’s National Bureau of Standards (NC) and was attended by representatives from 17 countries.
+In October 2012, Havana hosted a workshop on the importance of standardization and metrology for the quality of products and services, to ensure consumer protection and customer satisfaction and to be competitive in domestic and foreign markets. The workshop was sponsored by the Pan American Standards Commission (COPANT) and Cuba’s National Bureau of Standards (NC) and was attended by representatives from 17 countries.
 
 Some of the presentations concerned national experiences in the field of metrology. Bolivia’s SNMAC (Standardization, Metrology, Accreditation and Certification System) reported on its involvement in measurement quality assurance through a chemical and food laboratory, as well as measuring and verification equipment, to provide the SMEs with quality control related technical assistance.
 
@@ -47,8 +48,6 @@ The Instituto Uruguayo de Normas Técnicas (UNIT) qualifies measurement and samp
 
 As can be seen, each country’s involvement is different. In the case of metrology, the focus of this article, some use the state or private infrastructure in place while others receive various government bonds (no cash is involved) so that the SMEs can receive and pay for the services offered by the metrological entities. One of COPANT’s metrology-related recommendations was to increase the attention paid by SMEs to measurements as the basis for standardization and quality.
 
-Some use the pound as a unit of measurement; very few use the kilogram. Some said that they were not sure whether their weighing instrument was working correctly. Asked whether they assure the measurement result and whether they know if the result is correct, some replied that they level their weighing instruments by themselves and send them to the workshop if they think they are not working correctly. None could name a Annex A Perception of measurement and its relationship with the relevant activity that prevails among self-employed workers Facts learned from self-employed workers who claim to make measurements
-
 This is very important in Cuba, given the legalization of the private sector, which uses a different language from the state sector regarding metrological assurance and control. Cuba’s private sector is an emerging sector with little previous training or knowledge of standardization, metrology and quality work. For practical purposes, priority must be given to compliance, though still with a flexible approach to our performance, in such a way that we prove our competence and capability to contribute to the quality of the final outcome.
 
 The state sector is still faced with difficulties to correctly manage the quality of measurements of its products and services, so it is hardly surprising that even more problems arise in this field regarding awareness and comprehension of the role of metrology and particularly measurements, in their everyday work.
@@ -57,19 +56,25 @@ With a view to supporting this important goal, the CGDC (Quality Management and 
 
 In the early stages of this project a survey was conducted into the level of knowledge of quality, standardization and metrology topics among self employed economic actors. The municipality of Centro Habana was chosen for this study because it is among those with the highest number of licenses granted (357,663 self-employed workers at the end of 2011).
 
-of license;
+## Materials and methods
 
-Materials and methods The conceptual and statistical design of this study included:
+The conceptual and statistical design of this study included:
 
 ## 1 Sample size (n), in general and according to the
 
 ## 1 Sample size (n), in general and according to the type
+
+of license;
 
 ## 2 Selection of individual values (xi
 
 ## 2 Selection of individual values (xi
 
 );
+
+## 3 Organization of groups and subgroups to carry out
+
+interviews;
 
 ## 4 Establishment of the best route to follow;
 
@@ -79,7 +84,7 @@ Materials and methods The conceptual and statistical design of this study includ
 
 6 Processing and analysis of the gathered data.
 
-## 6 Processing and analysis of the data gathered
+type of license The following types of license were selected:
 
 - Retail home or street vendor of foods and nonalcoholic beverages;
 
@@ -101,10 +106,6 @@ The assumptions are for a 0.95 probability and a typical error (Se) of 0.01; 0.0
 
 Table 1 Sample selected for the interviews of selected license holders
 
-## 3 Organization of groups and subgroups to carry out
-
-interviews;
-
 ## 3 Organization of groups and subgroups to be
 
 interviewed and
@@ -117,17 +118,17 @@ This distribution stems from the technique known as an Affinity diagram. A total
 
 Table 2 Location-based distribution of the interviewed selfemployed workers Table 3 Metrology-related questions for the interviews Table 4 Number of positive answers per type of license
 
-Recommendations
-
-- Define metrology-related requirements to be gradually met by the non-state sector engaged in the activities covered by this study.
-
 ## 5 Data collection
 
 A questionnaire covering standardization, metrology and quality activities was designed for the interviews. See the metrology-related questions in Table 3.
 
+## 6 Processing and analysis of the data gathered
+
 Once the scheduled interviews are conducted and the information collected, the data gathered are processed in terms of the number of positive answers per type of license (in numbers and percentage).
 
-Results Table 4 shows the positive answers to the questions on metrology.
+## Results
+
+Table 4 shows the positive answers to the questions on metrology.
 
 The questions were worded as simply as possible for the sake of understanding and to avoid frightening the interviewees by the use of academic terms or expressions about metrology. However, despite our efforts, the questions were not always properly understood, nor were the actions to guarantee a correct measurement intended to achieve quality products and services.
 
@@ -138,8 +139,6 @@ Annex A provides information about what we learned from the interviews regarding
 Their views are valid scientific evidence of their lack of information and knowledge about metrology.
 
 Table 5 shows general information about the prevailing trend of the answers per type of license and question.
-
-type of license The following types of license were selected:
 
 An important finding was the identification of training needs in standardization, metrology and quality topics, and especially metrology, since the previous tables show that, generally speaking, the license holders that we interviewed had no knowledge about the existence of metrological assurance and its relationship with the services that they provide, nor did they know the relevant legislation, all of which makes it impossible for them to assess the impact of their activities or meet their obligations. Add to this the infrastructure’s failure to have access to certain measuring instruments or to the calibration and verification services established for them.
 
@@ -161,9 +160,15 @@ measurement of customer satisfaction.
 
 The main weakness is related to the lack of knowledge about the importance of measurements and their assurance.
 
+## Recommendations
+
+- Define metrology-related requirements to be gradually met by the non-state sector engaged in the activities covered by this study.
+
 - Develop a communication strategy to make the said sector aware of the existing ways to check the measuring instruments that they use in their jobs.
 
 - Organize short workshops and design teaching materials, specifically aimed at those involved in food preparation and sale and to hairdressers and barbers, which include good practices related to the knowledge about and the use of reliable measuring instruments. This is, among others, one of the best ways to fulfill the expected goal of guaranteeing service quality in nonstate forms of employment.
+
+Some use the pound as a unit of measurement; very few use the kilogram. Some said that they were not sure whether their weighing instrument was working correctly. Asked whether they assure the measurement result and whether they know if the result is correct, some replied that they level their weighing instruments by themselves and send them to the workshop if they think they are not working correctly. None could name a Annex A Perception of measurement and its relationship with the relevant activity that prevails among self-employed workers Facts learned from self-employed workers who claim to make measurements
 
 ## Bibliography
 

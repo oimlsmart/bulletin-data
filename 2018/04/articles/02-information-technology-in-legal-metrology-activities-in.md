@@ -71,6 +71,8 @@ source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---
 
+INFORMATION MANAGEMENT
+
 ALEXANDRE SORATTO, D.Sc.,
 BRUNO A. RODRIGUES FILHO, D.Sc. and
 LÉSSIO L. NUNES, M.Sc
@@ -80,10 +82,6 @@ National Institute of Metrology, Quality and Technology - INMETRO, Brazil
 ## Abstract
 
 Over the past ten years the National Institute of Metrology, Quality and Technology in Brazil, INMETRO, has taken an information management approach, investing in innovative solutions to manage its legal metrology activities.
-
-The National Institute of Metrology, Quality and Technology, INMETRO, is the Brazilian national metrology institute (NMI), which aims to promote balance in the marketplace via regulations and conformity assessment.
-
-INFORMATION MANAGEMENT
 
 The initiatives include the implementation of a diversity of information systems covering the legal metrology activities conducted by the delegated bodies as well as the notified bodies. These systems are responsible for the control of technical activities, resource application and surveillance of private bodies that are active in legal metrology.
 
@@ -95,11 +93,11 @@ The information management approach has allowed the standardization of technical
 
 ## 1 Introduction
 
+The National Institute of Metrology, Quality and Technology, INMETRO, is the Brazilian national metrology institute (NMI), which aims to promote balance in the marketplace via regulations and conformity assessment.
+
 In order to promote the legal control of measuring instruments and surveillance across the country, the NMI delegates the operational activities to 26 regional bodies, as shown in Figure 1, which operate the necessary infrastructure required for legal metrology activities. The delegated bodies are known as the Brazilian Network of Legal Metrology and Quality, or RBMLQ-I [1].
 
 One of the main difficulties is the management of all the information produced by the delegated infrastructure, in order to promote standardization of the services in legal metrology. Among the main difficulties faced by INMETRO, it is important to highlight:
-
-One of the greatest demands in verification is for chronotachographs, which, according to national legislation, must be used in vehicles weighing more than 4 536 kg as well as in transportation vehicles carrying more than 10 passengers. An estimation shows that there are around 5 million chronotachographs in use in Brazil [2].
 
 - accessing the results of tests and services;
 - planning and execution of services;
@@ -122,9 +120,9 @@ Investments over the last decade in the information technology (IT) infrastructu
 
 comprises not only a computational system but also human, administrative and organizational aspects. This paper presents the main IT systems developed to support legal metrology activities.
 
-The Integrated Management System (SGI) is a robust IT system developed to support all the legal metrology activities conducted by the delegated bodies, ranging from inventory to the results of the verification tests. The information regarding metrological tests and surveillance conducted in the field by the metrologists is inserted in the system using a data collector and a software interface developed by INMETRO according to the national regulation, which is based on OIML Recommendations, as shown in Figure 2.
-
 ### 2.1 Integrated management system (SGI)
+
+The Integrated Management System (SGI) is a robust IT system developed to support all the legal metrology activities conducted by the delegated bodies, ranging from inventory to the results of the verification tests. The information regarding metrological tests and surveillance conducted in the field by the metrologists is inserted in the system using a data collector and a software interface developed by INMETRO according to the national regulation, which is based on OIML Recommendations, as shown in Figure 2.
 
 The data collector contains all the necessary information regarding the instruments as well as an intuitive information flow to the metrologist to conduct the tests.
 
@@ -202,6 +200,8 @@ INMETRO has been using SIMCS to:
 - examine the metrological control in Brazil.
 
 ### 2.5 Development of the Chronotachograph Portal
+
+One of the greatest demands in verification is for chronotachographs, which, according to national legislation, must be used in vehicles weighing more than 4 536 kg as well as in transportation vehicles carrying more than 10 passengers. An estimation shows that there are around 5 million chronotachographs in use in Brazil [2].
 
 The verification tests are conducted by more than 518 notified bodies. So, in order to maintain the information regarding all the process, INMETRO created the Chronotachograph Portal (see Figure 6), used by the notified bodies to provide information on all the tests and administrative information.
 **Figure 6** Access to the Chronotachograph Portal cronotacografo.rbmlq.gov.br

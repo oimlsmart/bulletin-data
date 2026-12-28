@@ -40,7 +40,9 @@ This Congress is the international platform for a meeting between manufacturers,
 
 - MID and global market access We also want to follow up the themes of the previous event, as they are still developing: How does the MID (Measurement Instruments Directive) operate? What is the approach and result on Market Surveillance organized by the EU Member States? How does “Module H” operate? And where are we regarding the new OIML Mutual Acceptance Arrangement?
 
-Contact information NMi, privatized in May 1989, will celebrate its 20th anniversary in 2009. During the Congress, special events will be organized to mark the celebrations.
+## Contact information
+
+NMi, privatized in May 1989, will celebrate its 20th anniversary in 2009. During the Congress, special events will be organized to mark the celebrations.
 
 For further information about Milestones in Metrology, please contact:
 

@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2008-04-09
 issue: 2008/04
 seq: 9
-title: CECIP 58th General Assembly - Report - Michel Turpain
-authors: []
+title: CECIP 58th General Assembly - Report
+authors:
+- Michel Turpain
 lang: en
 section: update
 kind: news
@@ -64,7 +65,7 @@ source_pdf: oiml_bulletin_jul_oct_2008.pdf
 series_continuation: false
 ---
 
-Fayence, France MICHEL TURPAIN CECIP Permanent Secretary
+## 2 May 2008
 
 ![](../figures/fig-p051-01.png)
 
@@ -87,8 +88,6 @@ the activity report of the Bureau, which takes care of the day-to-day management
 This year, after three years under the presidency of Mr. Antonio Matute, to whom we express our thanks for his work, the CECIP Bureau was elected: its composition is now as follows:
 
 President Mr. Antonio Matute Dutch Federation Vice-President Mr. Richard Herbert United Kingdom Federation Vice-President Mr. Antonio Matute Spanish Federation Vice-President Mr. Daniel Stastny Czech Republic Federation Member Dr. Günther Maaz German Federation Member Mr. Roland Nater Swiss Federation Observer Mr. Guy Mairot French Federation Permanent Secretary Mr. Michel Turpain French Federation The Assembly ended with a gala dinner at the Moulin de Mougins, where the Chef Alain LLorca delighted us with delicious dishes with a distinct flavor of Provence. On the last day, a visit was conducted to the Ile Saint Honorat near Cannes. This Island, which forms part of the Lerins Islands, has a long history dating back to the V century. An exceptional monastery-dungeon was used CECIP 58th General Assembly
-
-## 2 May 2008
 
 We express our thanks to the French Federation, to President Guy Mairot, and to all the members of COFIP for their warm welcome. See you next year in Russia! CECIP 58ème Assemblée Générale 2 mai 2008 Fayence, France MICHEL TURPAIN Secrétaire Permanent du CECIP European Committee of Weighing Instruments Manufacturers
 

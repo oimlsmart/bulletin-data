@@ -81,7 +81,9 @@ articles:
   pubid: OIML Bulletin 2003-04-05
   slug: measurement-support-services-alfred-menyhard
   title: Measurement support services, Alfréd Menyhârd
-  authors: []
+  authors:
+  - Alfréd Menyhárd
+  - Mta-Mmsz Ltd
   lang: fr
   section: evolutions
   kind: article

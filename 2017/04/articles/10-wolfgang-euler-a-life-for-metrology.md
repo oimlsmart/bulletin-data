@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2017-04-12
 issue: 2017/04
 seq: 10
 title: Wolfgang Euler – A Life for Metrology
-authors: []
+authors:
+- Bernd Zinke
 lang: en
 section: update
 kind: news
@@ -55,9 +56,7 @@ Together with a group of co-authors of companies and authorities, Wolfgang Euler
 
 And so it is not surprising that the family memorial is decorated by a beautiful two-armed bar scales.
 
-Dear Wolfgang, we will talk about you for a long time and you will always have a place amongst us, just as you had during your life.
-
-WOLFGANG EULER In Remembrance of Wolfgang Euler - A Life for Metrology BERND ZINKE, Friend and Colleague Wolfgang Euler recently worked closely with Mühle+Mischfutter and with the OIML to co-author a fascinating series of articles published in the OIML Bulletin entitled “The History of Scales”. He will be greatly missed and the OIML extends our deepest sympathy to his family and friends.
+Dear Wolfgang, we will talk about you for a long time and you will always have a place amongst us, just as you had during your life. Wolfgang Euler recently worked closely with Mühle+Mischfutter and with the OIML to co-author a fascinating series of articles published in the OIML Bulletin entitled “The History of Scales”. He will be greatly missed and the OIML extends our deepest sympathy to his family and friends.
 
 ![](../figures/fig-p040-01.png)
 

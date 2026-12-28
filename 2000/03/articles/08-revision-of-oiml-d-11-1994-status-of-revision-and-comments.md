@@ -3,8 +3,10 @@ pubid: OIML Bulletin 2000-03-08
 issue: 2000/03
 seq: 8
 title: REVISION OF OIML D 11 (1994), Status of revision, and comments on changes in
-  the numbering of IEC Publications - GEP ENGLER, OIML Contact Person, NMi (Netherlands)
-authors: []
+  the numbering of IEC Publications
+authors:
+- Gep Engler
+- Oiml Contact Person
 lang: en
 kind: article
 era: digital-pdf
@@ -45,6 +47,18 @@ source_pdf: oiml_bulletin_july_2000.pdf
 series_continuation: false
 ---
 
+Description of the environment - Electromagnetic environment for lowfrequency conducted disturbances and signalling in public power supply systems IEC/TR3 61000-2-1 (1990-05) Electromagnetic compatibility (EMC) Part 2: Environment Section 1: Description of the environment - Electromagnetic environment for low-frequency conducted disturbances and signalling in public power supply systems Has the status of a technical report, and gives information on the various types of disturbances that can be expected on public power supply systems. The following disturbance phenomena are considered: harmonics - inter-harmonics - voltage fluctuations - voltage dips and short supply interruptions - voltage unbalance - mains signalling - power frequency variation - d.c. components.
+
+## REVISION OF OIML D 11 (1994) Status of revision, and comments on changes in the numbering of IEC Publications
+
+GEP ENGLER, OIML Contact Person, NMi (Netherlands) - OIML TC 5/SC 1 Secretary OIML D 11 (1994) is under revision. The tables on the following pages give the updated IEC Publication references Organisation Internationale de Métrologie Légale INTERNATIONAL DOCUMENT General requirements for electronic measuring instruments Exigences générales pour les instruments de mesure électroniques OIML D 11 Edition 1994 (E) Note: By the time this article is published, the proposals for revision will have been distributed to the P- and O-Members of OIML TC 5/SC 1, as well as to Liaison Organizations.
+
+![](../figures/fig-p031-01.png)
+
+![](../figures/fig-p031-02.png)
+
+V OLUME XLI • N UMBER 3 • J ULY 2000 Remarks and Ref. IEC Publication, Current Short description of the contents actual in D 11 as it appears in the present IEC Publication of the current IEC Publication situation (1994) 1994 edition of D 11 (April 2000) IEC 68-1 (no year mentioned) Appendix B IEC 60068-1 (1988-06) IEC 60068-1-am1 (1992-04) Environmental testing Part 1: General and guidance Enumerates a series of environmental tests and appropriate severities, and prescribes various atmospheric conditions for measurements for the ability of specimens to perform under normal conditions of transportation, storage and operational use.
+
 **OIML TC 5/SC 1 Secretary**
 
 OIML International Document D 11 (1994) General requirements for electronic measuring instruments is an important guide for all those who draft OIML Recommendations for electronic instruments or measuring instruments with electronic devices, and facilitates appropriate referencing to international standards, in particular IEC Publications.
@@ -69,14 +83,6 @@ As from 1997 all new IEC publications and parts, as well as new editions, revisi
 
 Besides these changes in the numbers, many IEC Publications have also been revised since the current version (1994) of D 11 was originally drafted. The table on the following pages gives an overview of the actual situation, compared to the “Notes and Bibliography” on pages 30–31 of D 11, sorted by Reference number [...]. For completeness, ISO 7637 has also been included.
 
-REVISION OF OIML D 11 (1994) Status of revision, and comments on changes in the numbering of IEC Publications GEP ENGLER, OIML Contact Person, NMi (Netherlands) - OIML TC 5/SC 1 Secretary OIML D 11 (1994) is under revision. The tables on the following pages give the updated IEC Publication references Organisation Internationale de Métrologie Légale INTERNATIONAL DOCUMENT General requirements for electronic measuring instruments Exigences générales pour les instruments de mesure électroniques OIML D 11 Edition 1994 (E) Note: By the time this article is published, the proposals for revision will have been distributed to the P- and O-Members of OIML TC 5/SC 1, as well as to Liaison Organizations.
-
-![](../figures/fig-p031-01.png)
-
-![](../figures/fig-p031-02.png)
-
-V OLUME XLI • N UMBER 3 • J ULY 2000 Remarks and Ref. IEC Publication, Current Short description of the contents actual in D 11 as it appears in the present IEC Publication of the current IEC Publication situation (1994) 1994 edition of D 11 (April 2000) IEC 68-1 (no year mentioned) Appendix B IEC 60068-1 (1988-06) IEC 60068-1-am1 (1992-04) Environmental testing Part 1: General and guidance Enumerates a series of environmental tests and appropriate severities, and prescribes various atmospheric conditions for measurements for the ability of specimens to perform under normal conditions of transportation, storage and operational use.
-
 V OLUME XLI • N UMBER 3 • J ULY 2000 Remarks and Ref. IEC Publication, Current Short description of the contents actual in D 11 as it appears in the present IEC Publication of the current IEC Publication situation (1994) 1994 edition of D 11 (April 2000) IEC 68-2-2 (1974) Basic environmental testing procedures, Part 2: Tests, Test Bd: Dry heat for heatdissipating specimen with gradual change of temperature IEC 60068-2-2 (1974-01) IEC 60068-2-2-am1 (1993-02) IEC 60068-2-2-am2 (1994-05) Environmental testing Part 2: Tests. Test B: Dry heat Contains Test Ba: Dry heat for non-heat-dissipating specimen with sudden change of temperature; Test Bb: Dry heat for non-heat-dissipating specimen with gradual change of temperature; Test Bc: Dry heat for heat-dissipating specimen with sudden change of temperature; Test Bd: Dry heat for heatdissipating specimen with gradual change of temperature. The 1987 reprint includes IEC No. 62-2-2A.
 
 Test Cb: Damp heat, steady state, primarily for equipment IEC 60068-2-56 (1988-12) Environmental testing Part 2: Tests Test Cb: Damp heat, steady state, primarily for equipment Determines the suitability of electrotechnical products, principally equipment, for use and storage under conditions of high humidity.
@@ -87,21 +93,19 @@ Test Cb: Damp heat, steady state, primarily for equipment IEC 60068-2-56 (1988-1
 
 V OLUME XLI • N UMBER 3 • J ULY 2000 Remarks and Ref. IEC Publication, Current Short description of the contents actual in D 11 as it appears in the present IEC Publication of the current IEC Publication situation (1994) 1994 edition of D 11 (April 2000) IEC 68-2-30 (1980) Basic environmental testing procedures, Part 2: Tests, Test Db and guidance:
 
-Damp heat, cyclic (12 + 12 hour cycle), test variant 1 IEC 60068-2-30 (1980-01) IEC 60068-2-30-am1 (1985-01) Environmental testing Part 2: Tests Test Db and guidance: Damp heat, cyclic (12 + 12-hour cycle) Amendment No. 1 replaces the third paragraph of Clause 8, Recovery Determines the suitability of components, equipment and other articles for use and/or storage under conditions of high humidity when combined with cyclic temperature changes.
-
-[7] (*) (1) IEC 68-2-6 (1982) + Amendments 1 and 2 (1985) Basic environmental testing procedures, Part 2: Tests, Test Fc and guidance:
-
-Vibration (sinusoidal) IEC 60068-2-6 (1995-03) IEC 60068-2-6 corr.1 (1995-03) Environmental testing - Part 2:
-
-Tests - Test Fc: Vibration (sinusoidal) Gives a method of test which provides a standard procedure to determine the ability of components, equipment and other articles to withstand specified severities of sinusoidal vibration. Has the status of a basic safety publication in accordance with IEC Guide 104.
-
-IEC 60068-2-64 (1993) IEC 60068-2-64 Corr.1 (1993-10) Environmental testing Part 2: Test methods Test Fh: Vibration, broad-band random (digital control) and guidance Determines the ability to withstand specified severities of broad-band random vibration. Applies to specimens which may be subjected to vibration of a stochastic nature by transportation or operational environments, for example in aircraft, space vehicles and land vehicles. Has the status of a basic safety publication in accordance with IEC Guide 104.
-
 [8] [8] (1) (*) Only the number has been changed (1) Situation in April 2000: No work in progress (2) Situation in April 2000: Work in progress. For details refer to http://www.iec.ch This list is based on the index of IEC Publications on the Internet (as published in April 2000): http://www.iec.ch
 
 Remarks and Ref. IEC Publication, Current Short description of the contents actual in D 11 as it appears in the present IEC Publication of the current IEC Publication situation (1994) 1994 edition of D 11 (April 2000) IEC 1000-2-1 Electromagnetic compatibility (EMC) - Part 2: Environment - Section 1:
 
-Description of the environment - Electromagnetic environment for lowfrequency conducted disturbances and signalling in public power supply systems IEC/TR3 61000-2-1 (1990-05) Electromagnetic compatibility (EMC) Part 2: Environment Section 1: Description of the environment - Electromagnetic environment for low-frequency conducted disturbances and signalling in public power supply systems Has the status of a technical report, and gives information on the various types of disturbances that can be expected on public power supply systems. The following disturbance phenomena are considered: harmonics - inter-harmonics - voltage fluctuations - voltage dips and short supply interruptions - voltage unbalance - mains signalling - power frequency variation - d.c. components.
+IEC 60068-2-64 (1993) IEC 60068-2-64 Corr.1 (1993-10) Environmental testing Part 2: Test methods Test Fh: Vibration, broad-band random (digital control) and guidance Determines the ability to withstand specified severities of broad-band random vibration. Applies to specimens which may be subjected to vibration of a stochastic nature by transportation or operational environments, for example in aircraft, space vehicles and land vehicles. Has the status of a basic safety publication in accordance with IEC Guide 104.
+
+[7] (*) (1) IEC 68-2-6 (1982) + Amendments 1 and 2 (1985) Basic environmental testing procedures, Part 2: Tests, Test Fc and guidance:
+
+Tests - Test Fc: Vibration (sinusoidal) Gives a method of test which provides a standard procedure to determine the ability of components, equipment and other articles to withstand specified severities of sinusoidal vibration. Has the status of a basic safety publication in accordance with IEC Guide 104.
+
+Vibration (sinusoidal) IEC 60068-2-6 (1995-03) IEC 60068-2-6 corr.1 (1995-03) Environmental testing - Part 2:
+
+Damp heat, cyclic (12 + 12 hour cycle), test variant 1 IEC 60068-2-30 (1980-01) IEC 60068-2-30-am1 (1985-01) Environmental testing Part 2: Tests Test Db and guidance: Damp heat, cyclic (12 + 12-hour cycle) Amendment No. 1 replaces the third paragraph of Clause 8, Recovery Determines the suitability of components, equipment and other articles for use and/or storage under conditions of high humidity when combined with cyclic temperature changes.
 
 [11] (*) (1) IEC 1000-2-2 Electromagnetic compatibility (EMC) - Part 2: Environment - Section 2:
 
@@ -115,15 +119,17 @@ Considers immunity tests for electric and/or electronic equipment (apparatus and
 
 [13] (2) (*) Only the number has been changed (1) Situation in April 2000: No work in progress (2) Situation in April 2000: Work in progress. For details refer to http://www.iec.ch This list is based on the index of IEC Publications on the Internet (as published in April 2000): http://www.iec.ch
 
-V OLUME XLI • N UMBER 3 • J ULY 2000 Remarks and Ref. IEC Publication, Current Short description of the contents actual in D 11 as it appears in the present IEC Publication of the current IEC Publication situation (1994) 1994 edition of D 11 (April 2000) IEC 801-2 (1991) Electromagnetic compatibility for industrial-process measurement and control equipment, Part 2: Electrostatic discharge requirements Withdrawn in 1997 Replaced by IEC 61000-4-2 (1995-01) IEC 61000-4-2 -am1 (1998-01) Basic EMC Publication Electromagnetic compatibility (EMC) Part 4: Testing and measurement techniques Section 2: Electrostatic discharge immunity test This publication is based on IEC 60801-2 (second edition: 1991). It relates to the immunity requirements and test methods for electrical and electronic equipment subjected to static electricity discharges, from operators directly, and to adjacent objects. It additionally defines ranges of test levels which relate to different environmental and installation conditions and establishes test procedures. The object of this standard is to establish a common and reproducible basis for evaluating the performance of electrical and electronic equipment when subjected to electrostatic discharges. In addition, it includes electrostatic discharges which may occur from personnel to objects near vital equipment.
-
 Not published Present standard IEC 61000-4-6 (1996-04) IEC 61000-4-6 Corr.1 (1996-10) Electromagnetic compatibility (EMC) Part 4: Testing and measurement techniques Section 6: Immunity to conducted disturbances, induced by radiofrequency fields Relates to the conducted immunity requirements of electrical and electronic equipment to electromagnetic disturbances coming from intended radiofrequency (RF) transmitters in the frequency range 9 kHz up to 80 MHz. Equipment not having at least one conducting cable (such as mains supply, signal line or earth connection), which can couple the equipment to the disturbing RF fields is excluded. This standard does not intend to specify the tests to be applied to particular apparatus or systems. Its main aim is to give a general basic reference to all concerned product committees of the IEC. The product committees (or users and manufacturers of equipment) remain responsible for the appropriate choice of the test and the severity level to be applied to their equipment.
 
 [16] (2) (*) Only the number has been changed (1) Situation in April 2000: No work in progress (2) Situation in April 2000: Work in progress. For details refer to http://www.iec.ch This list is based on the index of IEC Publications on the Internet (as published in April 2000): http://www.iec.ch
 
 V OLUME XLI • N UMBER 3 • J ULY 2000 Remarks and Ref. ISO Publication, ISO Publication, Short description of the contents actual in D 11 as it appears in the present including full title of the ISO Publication situation (1994) 1994 edition of D 11 (April 2000) ISO 7637-0 (1990) ISO 7637-1 (1990) ISO 7637-2 (1990) Road vehicles - electrical disturbance by conducting and coupling ISO 7637-0 (1990) Road vehicles - electrical disturbance by conducting and coupling Part 0: Definitions and general Defines basic terms used in the various parts for electrical disturbance by conduction and coupling. Gives also general information relating to the whole International Standard and common to all parts. Clauses A.5 B.6.3 In revision:
 
+V OLUME XLI • N UMBER 3 • J ULY 2000 Remarks and Ref. IEC Publication, Current Short description of the contents actual in D 11 as it appears in the present IEC Publication of the current IEC Publication situation (1994) 1994 edition of D 11 (April 2000) IEC 801-2 (1991) Electromagnetic compatibility for industrial-process measurement and control equipment, Part 2: Electrostatic discharge requirements Withdrawn in 1997 Replaced by IEC 61000-4-2 (1995-01) IEC 61000-4-2 -am1 (1998-01) Basic EMC Publication Electromagnetic compatibility (EMC) Part 4: Testing and measurement techniques Section 2: Electrostatic discharge immunity test This publication is based on IEC 60801-2 (second edition: 1991). It relates to the immunity requirements and test methods for electrical and electronic equipment subjected to static electricity discharges, from operators directly, and to adjacent objects. It additionally defines ranges of test levels which relate to different environmental and installation conditions and establishes test procedures. The object of this standard is to establish a common and reproducible basis for evaluating the performance of electrical and electronic equipment when subjected to electrostatic discharges. In addition, it includes electrostatic discharges which may occur from personnel to objects near vital equipment.
+
 ISO/CD 7637-1 ISO 7637-1 (1990) Road vehicles - electrical disturbance by conducting and coupling. Part 1:
+
+Combined in ISO/CD 7637-2
 
 Passenger cars and light commercial vehicles with nominal 12 V supply voltage - Electrical transient conduction along supply lines only Specifies test methods and procedures to ensure the compatibility to conducted electrical transients of equipment installed on passenger cars and light commercial vehicles fitted with a 12 V electrical system. It describes bench tests for both the injection and measurement of transients.
 
@@ -132,8 +138,6 @@ ISO 7637-2 (1990) Road vehicles - electrical disturbance by conducting and coupl
 It describes bench tests for both the injection and measurement of transients.
 
 In revision:
-
-Combined in ISO/CD 7637-2
 
 ## References
 

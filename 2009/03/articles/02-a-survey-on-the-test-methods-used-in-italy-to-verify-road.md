@@ -227,27 +227,21 @@ source_pdf: oiml_bulletin_jul_2009.pdf
 series_continuation: false
 ---
 
-## Introduction
-
-ROAD TANKERS A survey on the test methods used in Italy to verify road tankers GIUSEPPE ARDIMENTO Former Head, Local Metrology Unit of the Camera di Commercio di Napoli;
-
-Officer in charge of the Facility Manteinance, Supply and Project Management Unit of the Camera di Commercio di Napoli General requirements Clause description Italian Regulation (DPR 58/2003) OIML R 80 Remarks Tank classification Annex 1.1 2.1.1 In Italy only classification by nominal values in S.I.
+In Italy, a recently adopted regulation [1] provides for the simplification of the legal procedures intended to establish conformity to the essential metrological requirements for road tankers.
 
 Although the relevant OIML Recommendation [2] provides for the type approval, initial and periodic verification of road tankers, currently the Italian legal provisions in force allow for the curtailment of the conformity assessment procedure by eliminating the obligation for manufacturers to submit to the Central Metrology Authority (Ministero dello Sviluppo Economico – Direzione Generale per l’Armonizzazione del Mercato e la Tutela dei Consumatori – Ufficio D3: Strumenti di Misura) prototype designs in order to have the type approval procedure carried out.
 
 This simplification process caused the devolution to the local Metrology Authorities (Uffici Metrici delle Camere di Commercio) of the task to perform certain tests in order to assess the conformity to the essential metrological requirements laid down by the new regulation.
 
-The essential requirements The essential requirements are derived substantially from the relevant OIML Recommendation [2]. They are listed in an Annex to the Regulation; below and on the following pages are cross-reference tables between the clauses of the Italian Regulation and those of the relevant OIML Recommendation.
+## The essential requirements
 
-[7] OIML R 76-2, Non-automatic weighing instruments. Part 2: Test report format, OIML, 2007
+The essential requirements are derived substantially from the relevant OIML Recommendation [2]. They are listed in an Annex to the Regulation; below and on the following pages are cross-reference tables between the clauses of the Italian Regulation and those of the relevant OIML Recommendation.
+
+## Introduction Supply and Project Management Unit of the Camera di Commercio di Napoli General requirements Clause description Italian Regulation (DPR 58/2003) OIML R 80 Remarks Tank classification Annex 1.1 2.1.1 In Italy only classification by nominal values in S.I.
 
 units is allowed Tank mounting methods Annex 1.2 2.1.1.1 In Italy verification is only allowed with tanks mounted on the vehicle Tank system description Annex 1.3 From 2.1.2 to 2.1.3 Ancillary installations Annex 1.4 2.1.3.2 Tank full draining Annex 1.5 2.1.3.1 Discharge devices Annex 1.6 2.1.3.3 Access ancillary devices Annex 1.7 2.1.3.4 Technical and metrological characteristics Clause description Italian Regulation (DPR 58/2003) OIML R 80 Remarks Tank stability Annex 2.1 4.1.1.4 Air entrapment Annex 2.2 4.1.1.5 Remaining water volumes after delivery Annex 2.3 4.1.1.5 Tank compartment integrity after test Annex 2.4 4.1.1.7 In Italy a sound method to preserve the integrity of tank compartments after test (sealed grid or equivalent) is required
 
-In Italy, a recently adopted regulation [1] provides for the simplification of the legal procedures intended to establish conformity to the essential metrological requirements for road tankers.
-
-In the case of bottom-loading tankers, use is made of the master method described below. The method is derived from that described in the relevant document of the French Metrology Service [3] and the main operations in the verification process are the following: From equation (5) we have:
-
-(6) Since equations (6) holds, the relative error can be written as:
+(5) Verification of road tankers by means of top loading transfer methods – An uncertainty analysis In the case of top loading tanks, the usual method for verifying them is generally the volume transfer method via the top loading dome from calibrated test measures to the tank under test.
 
 Due to the environmental conditions in which the verification is usually carried out (typically outdoor use of tap water), it is not possible to perform any kind of control over the temperatures of the test liquid at the relevant place in the test circuit, nor to accurately measure them in order to make corrections.
 
@@ -259,21 +253,13 @@ It is possible to relate the volumes VT15 and Vp15 to the actual volumes at the 
 
 (2) Dome and level gauging device Clause description Italian Regulation (DPR 58/2003) OIML R 80 Remarks Level gauging device 3.1 4.1.2.3 Level gauging device scale marks 3.2 4.1.2.6 In the Italian Regulation, no size for the values of scale marks are prescribed, as the corresponding values depend on the dome sensitivity characteristics Minimum sensitivity characteristics 3.3 4.1.2.4 The dome as a measuring zone 3.4 4.1.2.1 4.1.2.2 Transverse section of the shell and the dome 3.5 4.1.2.1 4.1.2.2 Ancillary gauge readout devices 3.6 4.1.2.6
 
-[9] OIML R 49-2, Water meters intended for the metering of cold potable water and hot water.
-
 By substituting equations (2) in equation (1) we have:
 
 (3) In equation (3), amongst other things, the simplification =1 has been made because the difference between VT and Vp is negligible when evaluating the expansion terms. The relevant OIML Recommendation [2] sets up, for the evaluation of the relative error in verification, the two following constraints:
 
 (4) These two constraints are such that the verification uncertainty is bound to an upper value whose magnitude is in the order of 0.1 %. Let the following equalities be:
 
-(5) Verification of road tankers by means of top loading transfer methods – An uncertainty analysis In the case of top loading tanks, the usual method for verifying them is generally the volume transfer method via the top loading dome from calibrated test measures to the tank under test.
-
-Relative standard uncertainty:
-
-Relative expanded uncertainty:
-
-Verification of bottom-loading road tankers by means of a master meter method – An uncertainty analysis In the case of bottom-loading of road tankers, it is impractical to use the top loading transfer method for the verification, because the tank domes are sealed from the initial calibration and conceived in such a way that their removal is difficult. In some instances, the volume indicating gauge is physically joined to the dome, thus, even in the case of dome removal, the verification process can not be carried out without introducing supplementary uncertainty sources due to the test liquid detection after the dome replacement (imperfect dome replacement introducing a level detection error when reading the gauge); moreover this process is very expensive in terms of time and work needed for its correct implementation.
+(6) Since equations (6) holds, the relative error can be written as:
 
 (7) Defining the following:
 
@@ -283,6 +269,16 @@ Equation (7) becomes:
 
 (8) The sensitivity coefficients as well as the standard uncertainties are resumed in the table below, along with the statistical hypothesis for each “type B” uncertainty evaluation [4].
 
+Relative standard uncertainty:
+
+Relative expanded uncertainty:
+
+## Verification of bottom-loading road tankers by means of a master meter method – An uncertainty analysis
+
+In the case of bottom-loading of road tankers, it is impractical to use the top loading transfer method for the verification, because the tank domes are sealed from the initial calibration and conceived in such a way that their removal is difficult. In some instances, the volume indicating gauge is physically joined to the dome, thus, even in the case of dome removal, the verification process can not be carried out without introducing supplementary uncertainty sources due to the test liquid detection after the dome replacement (imperfect dome replacement introducing a level detection error when reading the gauge); moreover this process is very expensive in terms of time and work needed for its correct implementation.
+
+In the case of bottom-loading tankers, use is made of the master method described below. The method is derived from that described in the relevant document of the French Metrology Service [3] and the main operations in the verification process are the following: From equation (5) we have:
+
 Input measured value xi Sensitivity coefficient Input standard uncertainty u(xi) Statistical distribution Standard uncertainty ui (xi) B.1 Volume reading on the tank gauge (Tank gauge resolution) VT (dT = volume interval on the tank gauge) VT 1 uV() T = dT 23 rectangu1ar dT 2VT 3 = 10-3 23 = 2.89 10-4 (*) B.2 Prover accuracy Vp Vp 1 uV() p = emt 3 = 5 10-4 3 Vrectangu1ar 5 10-4 3 = 2.89 10-4 B.3 Temperature difference t=tT-tp 0.00020 3.6 10 - - -5 = = u() t = tmax 3 = 2 3 rectangu1ar 1.89  10-4 B.4 Difference between operating temperature and reference temperature =10-5 °C-1 u(t)= 10 3 rectangu1ar 5.77  10-5 (*) Note: Usually the ratio is not greater than 10-3 (e.g. dT = division gauge = 1 L, VT = nominal tank value = 1 000 L)
 
 Discharge devices Clause argument Italian Regulation (DPR 58/2003) OIML R 80 Remarks Devices efficiency and location 4.1 4.1.3 Tank inlet and outlet 4.2 4.1.3.1 The Italian Regulation does not provide for tanks of special construction with separate drain pipe conceived in order to collect and drain out water and impurities Discharge pipe 4.3 4.1.3.2 The Italian Regulation only prescribes that the discharge pipe must be as short as possible. The OIML Recommendation sets up the minimum slope (2°) toward the stop valve such that it assures the correct emptying of the tank. (This requirement is taken by Italian manufacturers as a Best Construction Practice) Supplementary safety stop valves 4.4 4..5 4.1.3.3 According to the Italian Regulation, if tanks are equipped with supplementary stop valves, they must not influence, when actuated, the volume values read on the scale gauge. Furthermore they shall have in the highest point a sight glass to allow ascertaining of the complete filling of the pipe from the stop valve to the tank foot valve Independent discharge pipes 4.6 4.1.3.4 The Italian Regulation does not allow for discharge manifold at all Discharge valve identification number and valve opening recognition 4.7 The Italian Regulation provides for the tank number to be unambiguously put on the corresponding discharge valve
@@ -291,19 +287,19 @@ Maximum permissible errors and identification plate Clause argument Italian Regu
 
 new master method calibration in order to ascertain whether a drift for the MF is present.
 
-1. Master meter calibration The Meter Factor (MF) is given by the expression:
+## 1. Master meter calibration
+
+The Meter Factor (MF) is given by the expression:
 
 (9) where:
+
+Vp is the volume reading on the prover gauge β is the prover expansion coefficient tp and t0 are respectively the temperature in the prover and the reference temperature of the traceable prover Vm is the indicated volume by the Master Meter The error E (at the reference temperature – set to 15 °C) which can be attributed to the tank under test is: (10) In order to make an uncertainty estimate, equation 10, by neglecting the expansion factors, can be rewritten as follows:
 
 - 0.2 % in initial verification (calibration) of the nominal value;
 
 - 0.5 % in in-service (subsequent) verification other than calibration after repair (including errors of calibration, liquid level determination, etc.) Tank identification number and plate 6.1 4.1.7 Subsequent verification sticker 6.4 According to the Italian Regulation a 50 mm  50 mm area must be left on the identification plate to permit the application of subsequent verification stickers Input quantity Uncertainty sources VT - resolution of the volume gauge of the tank under test MF - master meter repeatability (during master meter calibration)
 
-Vp is the volume reading on the prover gauge β is the prover expansion coefficient tp and t0 are respectively the temperature in the prover and the reference temperature of the traceable prover Vm is the indicated volume by the Master Meter The error E (at the reference temperature – set to 15 °C) which can be attributed to the tank under test is: (10) In order to make an uncertainty estimate, equation 10, by neglecting the expansion factors, can be rewritten as follows:
-
 (10’) From equation 10’ it can be seen that the verification error uncertainty basically depends on the input uncertainty sources given in the table below.
-
-(14) As can be seen from equation 14, the expanded uncertainty depends on the meter performances (repeatability relative standard uncertainty:
 
 - prover calibration uncertainty
 
@@ -315,8 +311,6 @@ Vp is the volume reading on the prover gauge β is the prover expansion coeffici
 
 From equation 10’, the standard uncertainty of the error E can be obtained from the following:
 
-## 1 The uncertainty quoted in this paper is the expanded
-
 (11) By means of equation 11, the uncertainty budget can be written [4] as in the table at the top of this page. According to the table, equation (11) can be rewritten as:
 
 (12) From the Meter Factor definition in equation (9), assuming the temperature correction factor equal to unity, and taking in account possible drifts in the meter factor, the following can be written:
@@ -326,6 +320,8 @@ From equation 10’, the standard uncertainty of the error E can be obtained fro
 The error standard uncertainty can be written as:
 
 Considering Vp as being almost equal to Vm, the relative expanded uncertainty can be written as follows:
+
+(14) As can be seen from equation 14, the expanded uncertainty depends on the meter performances (repeatability relative standard uncertainty:
 
 and drift relative standard uncertainty):
 
@@ -381,8 +377,6 @@ Besides trading, mass measurement is also widely used in other areas such as man
 
 Weights are classified according to OIML R 111-1:2004 [1]. Each class is associated with different magnitudes of measurement uncertainty. To calibrate balances of a particular range but with different scale divisions, weights of different classes may be needed. In this regard, the balance owner is usually puzzled by the selection of a suitable class of weights to calibrate the balance.
 
-In this regard, for balance calibration, the total measurement uncertainty of the standard weight/ weights2 should not be greater than the scale division of the balance under calibration, since generally the measurement uncertainty of using the balance will not be better than its scale division. To take this matter MASS MEASUREMENT Guideline for selecting a suitable class of weights for balance calibration T.K. CHAN, The Government of the Hong Kong Special Administrative Region Standards and Calibration Laboratory (SCL)
-
 Consequently, the question regarding the choice of a suitable class of weights for a particular balance is frequently posed to our Laboratory, which has attempted to develop a guideline to assist users in different industries to select a suitable class of weights to calibrate their balances.
 
 ## 2 Criteria for the guideline
@@ -395,7 +389,9 @@ The rule of thumb for selecting a measurement standard to perform an instrument 
 
 For the first case, the measurement uncertainty of the standard used should be much smaller than the maximum permissible error of the instrument under test. For the latter case, the measurement uncertainty of the measurement standard should be much smaller than the perceived accuracy of using the instrument under calibration.
 
-For the first case, three class F1 weights with nominal values 5 kg, 1 kg and 100 g will be used to calibrate the balance at its maximum capacity at 6.1 kg; the sum of the measurement uncertainties of these three weights will be 10.1 mg (25 mg/3 + 5 mg/3 + 0.5 mg/3) which is about 10 % of the balance scale division. For the second case, three class F2 weights of 1 kg, 500 g and 100 g will be used to calibrate the balance at its maximum capacity at 1.6 kg; the sum of the measurement uncertainties of these three weights will be 8.5 mg (16 mg/3 + 8 mg/3 + 1.6 mg/3), which is less than 10 % of the balance scale division.
+In this regard, for balance calibration, the total measurement uncertainty of the standard weight/ weights2 should not be greater than the scale division of the balance under calibration, since generally the measurement uncertainty of using the balance will not be better than its scale division. To take this matter MASS MEASUREMENT Guideline for selecting a suitable class of weights for balance calibration T.K. CHAN, The Government of the Hong Kong Special Administrative Region Standards and Calibration Laboratory (SCL)
+
+## 1 The uncertainty quoted in this paper is the expanded
 
 measurement uncertainty at 95 % confidence level.
 
@@ -408,8 +404,6 @@ The reasons are mainly twofold:
 The first is due to financial constraints, since the cost of a standard usually increases exponentially with increased accuracy of the standard. A standard slightly less than the designated standard may entail a much lower cost and it makes economical sense to use the less accurate standard instead. Moreover, it may not be affordable to own the designated standard.
 
 Secondly it may be due to technical limitations that a standard having an uncertainty ten times less than the accuracy of the instrument under calibration is not available in the market or does not exist. Hence sometimes a compromise has to be made; for example, some publications for balance calibration set a lower requirement that the balance scale division should be more than two times the measurement uncertainty of the standard. In this paper, the basis is that the balance scale division should be about five to seven times the measurement uncertainty of the standard weight/weights, or the measurement uncertainty of the weight/weights is about 14–20 % of the balance scale division.
-
-Has to be performance based;
 
 ## 4 Development of the guideline
 
@@ -431,6 +425,8 @@ With reference to the above, the following guideline can be formulated:
 
 (ii) For a balance with 1.6 kg capacity and 0.1 g scale division, n = 16 000. With reference to the guideline, class F2 weights will be used to calibrate this balance.
 
+For the first case, three class F1 weights with nominal values 5 kg, 1 kg and 100 g will be used to calibrate the balance at its maximum capacity at 6.1 kg; the sum of the measurement uncertainties of these three weights will be 10.1 mg (25 mg/3 + 5 mg/3 + 0.5 mg/3) which is about 10 % of the balance scale division. For the second case, three class F2 weights of 1 kg, 500 g and 100 g will be used to calibrate the balance at its maximum capacity at 1.6 kg; the sum of the measurement uncertainties of these three weights will be 8.5 mg (16 mg/3 + 8 mg/3 + 1.6 mg/3), which is less than 10 % of the balance scale division.
+
 ## 5 Conclusion
 
 A concise, easily memorized and user-friendly guideline for selecting a suitable class of weights for balance calibration has been developed.
@@ -445,11 +441,11 @@ Anyway, one of the purposes of this guideline is to provide food for thought. In
 
 [1] OIML International Recommendation R 111-1:2004 Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3, Part 1: Metrological and technical requirements
 
-[15] OIML R 51-1, Automatic catchweighing instruments. Part 1: Metrological and technical requirements - Tests, OIML, 2006
-
 [2] UKAS LAB 14, Edition 2006 - Calibration of Weighing Machines The following two examples are presented to show how to put the above guideline into use:
 
-OIML TECHNICAL WORK OIML TC/SC Secretariat Training Second session 5-8 May 2009 Douai, France RÉGINE GAUCHER PROJECT LEADER, BIML
+## OIML TECHNICAL WORK OIML TC/SC Secretariat Training Second session 5-8 May 2009 Douai, France
+
+RÉGINE GAUCHER PROJECT LEADER, BIML
 
 ![](../figures/fig-p016-01.png)
 
@@ -462,8 +458,6 @@ RÉGINE GAUCHER, Project Leader, BIML
 On the basis of Resolution no. 23 of the 43rd CIML Meeting, the BIML organized the second session of the Training Seminar for the Secretariats of OIML Technical Committees and Subcommittees over a four-day period in May 2009.
 
 Because of its proximity to Paris and CDG Airport, the accommodation and meeting room facilities, and also the very reasonable organization costs, the second session was again this year held at the Ecole des Mines in Douai, Northern France. Thirteen participants attended, meaning that in total, 26 OIML TC/SC Secretariats out of 54 have now been trained. Two coordinators of OIML technical work in their countries also attended and two countries have already anticipated the participation of future Secretariats. This is definitely a key point in increasing the efficiency of the OIML technical work.
-
-Efficiency of the work in small groups for practical exercises;
 
 As envisaged when the initial proposal was submitted to the Presidential Council, these Training Seminars will be organized on a periodic basis; every three years seems to be appropriate. Consequently, the next session will likely be scheduled for 2011 and it is expected that the next session will also serve as a maintenance session to present the revision of the Directives for the OIML Technical Work.
 
@@ -517,6 +511,8 @@ The results of this inquiry are summarized in the graphs.
 
 In addition to this inquiry, the following additional comments from participants are of note:
 
+Efficiency of the work in small groups for practical exercises;
+
 Ideal opportunity for TC/SC Secretariats to meet each other and to exchange information, which allows teaching and sharing of experience to be combined;
 
 Development of a dedicated item in the Training Seminar for Secretariats to practice on the TC/SC Workgroups web sites;
@@ -528,8 +524,6 @@ Organization of Technical Training Sessions based on OIML Recommendations as soo
 OIML Recommendation Format to be made official as soon as possible;
 
 Organization of a specific Training Seminar on D 31; and Suggestion to have the training courses available on the OIML web site on video.
-
-the OIML web site under the MAA section (www.oiml.org/maa).
 
 ## 4 Next step
 
@@ -551,12 +545,6 @@ Training duration Well adapted Too long Too short Summary of the feedback receiv
 
 ![](../figures/fig-p019-01.png)
 
-Do you think that some sections should be withdrawn?
-
-Could training contribute to improving OIML technical work?
-
-Yes No No idea Very satisfied Satisfied Neutral Unsatisfied Very satisfied Satisfied Neutral Unsatisfied Is the training necessary for TC/SC Secretariats?
-
 14 12 10 8 6 4 2 0 12 10 8 6 4 2 0 14 12 10 8 6 4 2 0 Issues presented Practical exercises Use of OIML Recommendation Time schedule Format Speakers Organization of the training Accommodation Food Training support Meeting room Do you think that some sections should be extended?
 
 Should training be extended to experts of OIML TCs/SCs?
@@ -567,15 +555,19 @@ Should training be extended to experts of OIML TCs/SCs?
 
 ![](../figures/fig-p020-03.png)
 
-Minimum principle The current scope of OIML R 87 covers prepackages filled to the so called “average principle”, which means that a production lot of prepackages on average contains at least the nominal quantity1. However, there are still countries that require prepackages to be filled according to the so called “minimum principle”, which means that each prepackage contains at least the nominal quantity. TC/SC NEWS OIML TC 6 Meeting 17–20 March 2009 National Regulator for Compulsory Specifications, Pretoria, South-Africa WILLEM KOOL, Assistant Director, BIML
+Do you think that some sections should be withdrawn?
+
+Could training contribute to improving OIML technical work?
+
+Yes No No idea Very satisfied Satisfied Neutral Unsatisfied Very satisfied Satisfied Neutral Unsatisfied Is the training necessary for TC/SC Secretariats?
 
 Ameeting of OIML TC 6 Prepackaged products was hosted by the Legal Metrology Department of the NRCS, the South African National Regulator for Compulsory Specifications, formerly part of SABS, the South African Bureau of Standards.
 
 Stuart Carstens, Head of NRCS’ Legal Metrology Department, CIML Member for South Africa and, as such, responsible for OIML TC 6, chaired the meeting. There were 18 participants representing 9 P-Members of TC 6 and the BIML. The main items on the agenda were: the OIML Certification System for Prepackages (IQ-mark system), requirements for the “minimum principle”, the revision of OIML R 79 Labeling requirements for prepackaged products, and the requirements for MCBs (measuring container bottles).
 
-Measuring container bottles The meeting decided to establish an ad-hoc group to investigate and report on the apparent incompatibility of the maximum permissible errors for MCBs (measuring container bottles) and those for prepackaged products in R 87.
+## OIML Certification System for Prepackages (IQ-mark system)
 
-OIML Certification System for Prepackages (IQ-mark system) The meeting agreed on the principles of the Certification System. The scope of the system covers:
+The meeting agreed on the principles of the Certification System. The scope of the system covers:
 
 prepackages in compliance with OIML R 87 Quantity of product in prepackages and R 79 Labeling requirements for prepackaged products, prepackages belonging to a category of product for which recognized procedures are available in OIML normative publications for carrying out tests to determine compliance with OIML R 87 requirements.
 
@@ -589,7 +581,11 @@ The designation of a certification body is notified to the BIML for registration
 
 The Secretariat of TC 6 will now prepare a next draft for the “Framework for a certification system for prepackages” which will be circulated by the end of July 2009 as the First Committee Draft (1CD) to CIML Members, OIML Corresponding Members and Liaison Organizations for comment.
 
-“It is the opinion of the participants in this seminar that metrological control extends to the point where the consumer can verify that the measurement results used for billing are consistent with the reading of the meter.”
+## Minimum principle
+
+The current scope of OIML R 87 covers prepackages filled to the so called “average principle”, which means that a production lot of prepackages on average contains at least the nominal quantity1. However, there are still countries that require prepackages to be filled according to the so called “minimum principle”, which means that each prepackage contains at least the nominal quantity. TC/SC NEWS OIML TC 6 Meeting 17–20 March 2009 National Regulator for Compulsory Specifications, Pretoria, South-Africa WILLEM KOOL, Assistant Director, BIML
+
+## 1 The ‘nominal quantity’ is the quantity of product in a prepackage
 
 declared on the label by the packer (OIML R 87:2004, 2.8).
 
@@ -603,15 +599,19 @@ The meeting noted that in some instances there is an overlap between OIML R 79 a
 
 As a general rule, OIML R 79 should only contain requirements for labeling and presentation of information that relates to the nominal quantity of prepackages and to the enforcement of the requirements on the quantity of product in the prepackage.
 
+## Measuring container bottles
+
+The meeting decided to establish an ad-hoc group to investigate and report on the apparent incompatibility of the maximum permissible errors for MCBs (measuring container bottles) and those for prepackaged products in R 87.
+
 The ad-hoc group, led by South Africa, will formulate a work plan and report at the next TC 6 meeting.
 
-Drained weight In order for the OIML Certification System for prepackages to work properly, there has to be consensus on the
+## Drained weight
+
+In order for the OIML Certification System for prepackages to work properly, there has to be consensus on the
 
 ![](../figures/fig-p022-01.png)
 
 procedures for determining the quantity of product in a prepackage. OIML R 87:2004 contains informative annexes outlining a general examination procedure, a tare procedure, a procedure for the quantity of product packed in a liquid medium (“drained weight”) and procedures to determine the actual quantity of frozen products.
-
-## 1 The ‘nominal quantity’ is the quantity of product in a prepackage
 
 The meeting felt that these procedures should be the subject of a separate normative document and requested the Secretariat to initiate a new work item for TC 6, to be approved by the CIML.
 
@@ -625,10 +625,6 @@ The meeting was chaired by Dr. Michael ReaderHarris, chairman of OIML TC 8/SC 5 
 
 Participants in the meeting discussed the working draft documents developed by the JWG and the wider consultation comments on the documents received for: Water meters intended for the metering of cold potable water and hot water - Part 1: Metrological and technical requirements, and Water meters intended for the metering of cold potable water and hot water - Part 2: Test methods.
 
-[8] OIML R 49-1, Water meters intended for the metering of cold potable water and hot water.
-
-[10] OIML R 49-3, Water meters intended for the metering of cold potable water and hot water.
-
 During the discussions three crucial topics were raised for future considerations in the harmonization work:
 
 Requirements for irrigation meters;
@@ -641,13 +637,15 @@ Proposals for improvements to the standards were agreed with the aim of submitti
 
 In addition to the JWG meeting, separate meetings of OIML TC 8/SC 5, ISO TC 23/SC 8 and CEN TC 92 committees were held.
 
-The JWG meeting discussed irrigation water meter standards and explored possibilities of working with ISO TC 23/SC 8 Irrigation and drainage equipment and systems. It was agreed to invite a representative from ISO TC 23/SC 8 to give a presentation on irrigation water meter standards to the JWG. There was also a presentation from Mr. Adriano Fernandes de Oliveira of Acatris/Itron, Brazil on Proposal for local solutions: Profile consumption and endurance test.
-
 The OIML TC 8/SC 5 meeting, chaired by the SC 5 Secretariat Mr. Morayo Awosola, agreed to work with ISO TC 30/SC 7 on the development and maintenance of jointly developed documents which will, in the future, be maintained in parallel by the OIML TC 8/SC 5 and ISO TC 30/SC 7 Subcommittees.
 
 The revision of OIML D 7 The evaluation of flow standards and facilities used for testing water meters was discussed during the OIML TC 8/SC 5 meeting. It was agreed that the OIML TC 8/SC 5 Secretariat will request a formal vote from TC 8/SC 5 P-Members on whether to revise, confirm, or withdraw OIML D 7. The request for a formal vote will be accompanied by an investigative report on OIML D 7 from James Welsh (OIML D 7 revision chairman).
 
+The JWG meeting discussed irrigation water meter standards and explored possibilities of working with ISO TC 23/SC 8 Irrigation and drainage equipment and systems. It was agreed to invite a representative from ISO TC 23/SC 8 to give a presentation on irrigation water meter standards to the JWG. There was also a presentation from Mr. Adriano Fernandes de Oliveira of Acatris/Itron, Brazil on Proposal for local solutions: Profile consumption and endurance test.
+
 During the CEN/TC 92 meeting, a presentation was given by Mrs. Gudrun Wendt from the PTB, Germany on Practical experience based on LDA flow profile measurements to verify ideal liquid flow conditions. There was also a presentation from Mr. Grabel van der Burg, The Netherlands, on the Smart meter coordination group focusing on Mandate No. M441 from the EU Commission to CEN, CENELEC and ETSI for the development of an open architecture for utility meters involving communication protocols enabling interoperability. The main requirements of this Mandate are:
+
+Has to be performance based;
 
 Enable remote meter reading;
 
@@ -655,7 +653,9 @@ Advanced information and management of information services; No conflict with th
 
 OIML TC 8/SC 5 decided to hold the next meeting in conjunction with the next joint ISO/CEN/OIML water meter meeting in the week 19–23 April, 2010 in Paris. TC/SC NEWS OIML TC 8/SC 5 ISO/TC 30/SC 7 CEN/TC 92 Joint ISO/OIML Working Group Meeting 12–15 May 2009 Ottawa, Canada MORAYO AWOSOLA, TC 8/SC 5 Secretariat
 
-Background of the ISO/TC 30/SC 7, OIML TC 8/SC 5, CEN/TC 92 Joint Working Group Four years ago three sets of water meter standards with very similar technical requirements were published: ISO 4064:2005 - Measurement of water flow in fully charged closed conduits - Meters for cold potable water and hot water;
+## Background of the ISO/TC 30/SC 7, OIML TC 8/SC 5, CEN/TC 92 Joint Working Group
+
+Four years ago three sets of water meter standards with very similar technical requirements were published: ISO 4064:2005 - Measurement of water flow in fully charged closed conduits - Meters for cold potable water and hot water;
 
 OIML R 49:2006 - Water meters intended for the metering of cold potable water and hot water; EN 14154:2007 - Water meters.
 
@@ -668,8 +668,6 @@ MORAYO AWOSOLA, TC 8/SC 5 Secretariat NMO, United Kingdom
 ## Introduction
 
 An OIML seminar on smart meters was organized to bring together relevant stakeholders in the legal metrological aspects of smart metering: manufacturers, users (utilities and consumers), authorities (regulators, inspectorates), and conformity assessment bodies, together with the Secretariats of the relevant OIML Technical Committees and Subcommittees.
-
-suggestions for the inclusion of new requirements in existing or new OIML publications; and a draft action plan for the relevant OIML Technical Committees and Subcommittees.
 
 The seminar was hosted by the Croatian State Office for Metrology, and its purpose was to take note of recent developments in smart metering (technologies and regulations, experiences and lessons learned) and to investigate the impact on the international harmonization of legal requirements for utility meters. Fifty experts from 23 countries participated, representing national authorities, the European Commission, industry, standardization bodies, OIML Technical Committees and Subcommittees, and the BIML.
 
@@ -687,7 +685,13 @@ draft terms and definitions relevant to smart meters and smart metering, for use
 
 a list of additional functionalities that should be subject to harmonized legal requirements;
 
-Round Tables On Thursday, 4 June 2009 from 14.00 to 17.30 a first Round Table was held, chaired and moderated by Mr.
+suggestions for the inclusion of new requirements in existing or new OIML publications; and a draft action plan for the relevant OIML Technical Committees and Subcommittees.
+
+The participants in the Seminar were given background information prior to the event (documents and links on a web site specially published for the occasion); the conclusions and presentations have also been published and a selection of these will be adapted into articles for the OIML Bulletin.
+
+## Round Tables
+
+On Thursday, 4 June 2009 from 14.00 to 17.30 a first Round Table was held, chaired and moderated by Mr.
 
 Samuel Just (BIML) and entitled Definitions for ‘smart meter’, ‘smart metering’, ‘additional functionalities’, etc. The discussion started by reviewing some ‘additional’ functions, and by considering under which conditions these would be subject to legal metrological control, for instance those in the table at the top of page 26.
 
@@ -709,9 +713,17 @@ Dr. Jos van der Grinten, NMi, the Netherlands Smart Metrology: The way to test s
 
 ![](../figures/fig-p026-01.png)
 
+- if used for billing, and
+
+- if used for billing, or
+
+- if used for billing, or
+
 - if it has influence on the metrological characteristics of the meter, or -when the customer cannot verify himself in situ Remote index reading - One way (secured) communication system YES:
 
-- if used for billing, and
+- when the customer cannot verify himself in situ Tariff register (& changes) Ripple control receiver (for electricity meters) YES:
+
+- when the customer cannot verify himself in situ Two way (secured) communication system
 
 Demand metering
 
@@ -731,13 +743,9 @@ to verify that any function or device that is connected to the meter or metering
 
 The second bullet point above is crucial for deciding which devices and functions are considered part of the meter or metering system and should, therefore, be subject to legal metrological control. Other functions and devices that are connected to the meter or metering system, such as those that repeat the measurement results, would not be under legal metrological control. As a result of the discussions the participants agreed on the following ‘resolution’:
 
-The participants in the Seminar were given background information prior to the event (documents and links on a web site specially published for the occasion); the conclusions and presentations have also been published and a selection of these will be adapted into articles for the OIML Bulletin.
+“It is the opinion of the participants in this seminar that metrological control extends to the point where the consumer can verify that the measurement results used for billing are consistent with the reading of the meter.”
 
-- when the customer cannot verify himself in situ Tariff register (& changes) Ripple control receiver (for electricity meters) YES:
-
-- if used for billing, or
-
-- when the customer cannot verify himself in situ Two way (secured) communication system
+- if it has influence on the metrological characteristics of the meter, or
 
 A second Round Table was held on Friday, 5 June from 09.00 to 12.30, chaired and moderated by Mr.
 
@@ -753,9 +761,7 @@ The BIML undertook to set up such an ad-hoc working group, draft the terms of re
 
 Additional functionalities Device Functionality under legal metrological control Time interval measurement Clock YES:
 
-- if used for billing, or
-
-- if it has influence on the metrological characteristics of the meter, or
+LIAISON ACTIVITIES ASEAN Seminar on the development of MRAs/MAAs in legal metrology Bali, Indonesia
 
 ## 24 March 2009
 
@@ -769,7 +775,9 @@ the ASEAN Political-Security Community (APSC);
 
 the ASEAN Economic Community (AEC); and the ASEAN Socio-Cultural Community (ASCC).
 
-Legal metrology in ASEAN The Seminar was organized together with the 11th Meeting of the ASEAN Consultative Commitee for Standard and Quality Working Group on Legal Metrology (ACCSQ WG3).
+## Legal metrology in ASEAN
+
+The Seminar was organized together with the 11th Meeting of the ASEAN Consultative Commitee for Standard and Quality Working Group on Legal Metrology (ACCSQ WG3).
 
 The issue of mutual recognition in the region was highlighted by stakeholders in individual countries and in the ASEAN region who would be able to provide competitive products which would fulfill the needs of the global market.
 
@@ -791,9 +799,9 @@ Participants showed great interest in the presentation on the OIML MAA and raise
 
 Additional information was given by the BIML Representative in particular concerning mechanisms used to maintain the OIML Systems.
 
-the OIML Certificate System and the Mutual Acceptance Arrangement: The OIML Certificate System for Measuring Instruments was introduced in 1991 and aims to facilitate administration procedures by reducing costs associated with the international trade of measuring instruments requiring type approval. This System gives the possibility for manufacturers to obtain OIML certification for a type of measuring instrument which is deemed to meet the requirements of the relevant OIML International Recommendation(s).
-
 Several countries suggested that considering the current economic context and the price of petroleum products, the OIML Certificate System and the MAA should be extended to flow computers and liquid meters. Information was given on progress of work in OIML TC 8/SC 3 and in particular the development of OIML R 117-2 and R 117-3. The possibility was also brought up of issuing OIML Certificates (either Basic or MAA) for parts of a global measuring system; this would be addressed by the OIML.
+
+the OIML Certificate System and the Mutual Acceptance Arrangement: The OIML Certificate System for Measuring Instruments was introduced in 1991 and aims to facilitate administration procedures by reducing costs associated with the international trade of measuring instruments requiring type approval. This System gives the possibility for manufacturers to obtain OIML certification for a type of measuring instrument which is deemed to meet the requirements of the relevant OIML International Recommendation(s).
 
 A number of countries indicated great interest in prepackage issues and raised questions about the OIML’s position concerning the use of the minimum quantity or the mean value; work within OIML TC 6 was briefly
 
@@ -805,7 +813,11 @@ Lao PDR mentioned the fact that it was not very easy to find or even attend appr
 
 Considering the high level of interest shown by ASEAN and their new developments, it was agreed to invite ASEAN to be represented at the next OIML workshop on regional organizations having activities in the field of legal metrology. Such an invitation could also provide an opportunity to those countries that are not OIML Members to promote their development in the field of legal metrology.
 
-LIAISON ACTIVITIES ASEAN Seminar on the development of MRAs/MAAs in legal metrology Bali, Indonesia
+## Subagyo
+
+Director General of Directorate General of Domestic Trade, Ministry of Trade, Republic of Indonesia
+
+![](../figures/fig-p030-01.png)
 
 I would first like to express my deep gratitude to you for your participation, and for gathering here to develop your knowledge of the principles of mutual recognition agreements (MRAs) and mutual acceptance arrangements (MAAs) in legal metrology. I want you to know that I fully support this event and I hope that we will be able to arrange a similar event in the future; the principle of mutual recognition agreements and arrangements in legal metrology is a relatively new area that is not yet completely understood by legal metrology stakeholders both nationally and in the ASEAN Region, and hence it is very important.
 
@@ -819,10 +831,6 @@ This Seminar can hopefully provide comprehensive information about how the OIML 
 
 It can also hopefully provide information for legal metrology stakeholders in ASEAN member states as to how MAA and MRA schemes work, and how the principle of mutual acceptance for measuring instruWELCOME ADDRESS Subagyo Director General of Directorate General of Domestic Trade Ministry of Trade, Republic of Indonesia Honorable guests, Ladies and Gentlemen, It is a pleasure and an honor for me to open this Seminar on the Development of MRAs/MAAs in Legal Metrology, hosted by the Directorate of Metrology, Ministry of Trade.
 
-Subagyo Director General of Directorate General of Domestic Trade, Ministry of Trade, Republic of Indonesia
-
-![](../figures/fig-p030-01.png)
-
 ments can be applied globally especially in the ASEAN Region. Of course this scheme might support the ASEAN vision to become the ASEAN Economic Community, where one of the expected goals is the free flow of goods. This is described in the ASEAN Trade in Good Agreement (ATIGA) document.
 
 And for the domestic industrial sector, it is expected that this Seminar may be used as a reference to develop and improve the quality of domestic products (especially measuring instruments) so that they become more competitive in the global market.
@@ -835,7 +843,9 @@ Finally, I would like to thank Mrs. Régine Gaucher from the International Burea
 
 Thank you for participating in the Seminar, and may I wish you every success.
 
-OIML SYSTEMS The OIML Mutual Acceptance Arrangement (MAA) RÉGINE GAUCHER, Project Leader, BIML This presentation was given at Milestones III in Rotterdam (May 2009), and also at the 14th International Metrology Congress in Paris (June 2009)
+## OIML SYSTEMS The OIML Mutual Acceptance Arrangement (MAA)
+
+RÉGINE GAUCHER, Project Leader, BIML This presentation was given at Milestones III in Rotterdam (May 2009), and also at the 14th International Metrology Congress in Paris (June 2009)
 
 ![](../figures/fig-p032-01.png)
 
@@ -857,7 +867,9 @@ It should be considered as a complementary tool to the OIML Certificate System [
 
 The OIML Certificate System is a voluntary system, the objective of which is to facilitate, accelerate and harmonize the work of the various national and regional legal metrology bodies. Its efficiency no longer needs to be proved, as some 2000 Certificates have been issued since 1991 for about 500 manufacturers and importers. In a context of internationalization and globalization of trade, since the outset the OIML has strived to reinforce confidence in the System, and to allow specific national or regional aspects to be taken into account in cases where the regulations are not fully aligned with the requirements of the relevant OIML Recommendations. An MAA Certificate and its associated evaluation report therefore offer added value compared to a socalled Basic Certificate and report. They can be identified by the special MAA logo on the first page.
 
-Obtaining an MAA Certificate For which categories of measuring instrument?
+## Obtaining an MAA Certificate
+
+For which categories of measuring instrument?
 
 Following the publication in 2004 of OIML B 10 [3] [4] governing the setting up of the MAA, the OIML decided to launch the MAA for the two categories of measuring instruments which had hitherto generated the highest number of Certificates.
 
@@ -865,17 +877,19 @@ It was therefore in 2006 that the first two Declarations of Mutual Confidence (D
 
 A third DoMC was signed in 2007 concerning water meters, based on the requirements and tests in OIML Recommendation R 49 [8] [9] [10].
 
-Whom to contact?
+## Whom to contact?
 
 MAA Certificates may be issued by Issuing Participants, identified as such in the respective Declarations of Mutual Confidence.
 
 These participants are OIML Issuing Authorities which have been designated by the Member of the International Committee of Legal Metrology (CIML) in their country. Thus, an Issuing Participant is an Issuing Authority in one of the 58 OIML Member States.
 
-Who are the Issuing Participants?
+## Who are the Issuing Participants?
 
 Issuing Participants are therefore considered as certification bodies, and the ongoing revision of OIML B 3 [1] will recommend that their competency be demonstrated at the time of their designation on the basis, for example, of the requirements of ISO/IEC Guide 65 [11].
 
 Furthermore, when these participants directly carry out evaluation tests on measuring instruments in the context of the MAA – and/or their subcontractors when some or all of the tests are carried out by third-party laboratories – they are evaluated on the basis of the requirements of the ISO/IEC 17025 Standard and on the basis of OIML Document D 30 [13], which specifies the scope of application of this Standard to testing laboratories in the field of legal metrology.
+
+The competence of testing laboratories and the degree to which they conform to the provisions of the Standard can be demonstrated as follows:
 
 either by an accreditation issued by a national accreditation body which is a signatory to the ILAC Mutual Recognition Agreement (Interlaboratory Accreditation Cooperation), or by peer assessments organized by the OIML in cooperation with ILAC and the national or regional accreditation bodies.
 
@@ -887,29 +901,33 @@ a technical evaluator whose competency is recognized by the OIML.
 
 The evaluation reports, regardless of whichever of the two methods above was used to compile them, are examined by an OIML Committee on Participation Review (called a CPR) which follows the progress of the Declarations of Mutual Confidence. One CPR is established per DoMC and comprises one member per country that participates in the DoMC. It also comprises representatives of the OIML Technical Committee(s) in charge of the field concerned, and additionally representatives from the BIML.
 
-Utilizing Participants Utilizing Participants are mainly national metrology bodies that commit, by signing a Declaration of Mutual Confidence, to taking into account the evaluation reports – notably the test results – established by the Issuing Participants of a DoMC.
+## Utilizing Participants
+
+Utilizing Participants are mainly national metrology bodies that commit, by signing a Declaration of Mutual Confidence, to taking into account the evaluation reports – notably the test results – established by the Issuing Participants of a DoMC.
 
 As indicated above, this system is designed to help those countries that do not have their own test equipment. Utilizing Participants are, therefore, national legal metrology bodies in OIML Member States or Corresponding Members. It is also appropriate to recall that the MAA remains a voluntary system in two ways: countries have the choice as to whether they participate or not in a Declaration of Mutual Confidence but as signatories, they also maintain a critical eye over the evaluation reports they use and reserve the right to not accept certain results. Additional tests OIML Recommendations are model regulations that OIML Member States commit to implementing at the time when they sign the Headquarters Agreement.
 
 However, due to historical reasons behind national legislation and due to the way in which national legal metrology has evolved, today certain national regulations are not always in line with the respective OIML requirements.
 
-This section also contains much general information concerning the setting up of the MAA, and all the up to date documentation.
-
-Three years after the launch of the MAA, in the light of the experience to date it would appear that some adjustments are necessary. It has therefore been decided to revise the OIML Publications relative to the Certificate System and the MAA.
-
 Therefore, to ensure an optimal service to industry, the OIML provides the possibility to those countries that participate in a Declaration of Mutual Confidence to request that certain national tests be taken into account in addition to those specified in the Recommendation. These tests are the object of detailed procedures and are examined by the CPR, which decides whether or not to include them in the scope of application of the Declaration of Mutual Confidence.
 
 In this way, manufacturers and importers of measuring instruments are directly made aware of those countries that require additional tests, and also of those DoMC Issuing Participants that are able to carry them out.
 
-Availability of information The Declarations of Mutual Confidence are registered and published by the BIML, and are available online on Partial OIML test report no. 1 Partial OIML test report no. 3 Partial OIML test report no. 2 Issuing Participant in a DoMC Complete Evaluation Report OIML Evaluation Report OIML Certificate Additional test reports Subcontracting testing laboratory no. 1 Subcontracting testing laboratory no. 2 Subcontracting testing laboratory no. 3
+## Availability of information
+
+The Declarations of Mutual Confidence are registered and published by the BIML, and are available online on Partial OIML test report no. 1 Partial OIML test report no. 3 Partial OIML test report no. 2 Issuing Participant in a DoMC Complete Evaluation Report OIML Evaluation Report OIML Certificate Additional test reports Subcontracting testing laboratory no. 1 Subcontracting testing laboratory no. 2 Subcontracting testing laboratory no. 3
 
 ![](../figures/fig-p034-01.png)
+
+the OIML web site under the MAA section (www.oiml.org/maa).
+
+This section also contains much general information concerning the setting up of the MAA, and all the up to date documentation.
+
+Three years after the launch of the MAA, in the light of the experience to date it would appear that some adjustments are necessary. It has therefore been decided to revise the OIML Publications relative to the Certificate System and the MAA.
 
 ## Conclusion
 
 This revision has already begun and will also be an opportunity to discuss taking into account the results of tests carried out by manufacturers when issuing MAA evaluation reports and MAA Certificates. Indeed, for the time being the system is based exclusively on tests carried out by third party laboratories. However, in many countries (especially in Europe) the European Directive on Measuring Instruments [14] provides for the possibility, under specific conditions, for notified bodies to take into account test results supplied by the manufacturer.
-
-[16] OIML R 51-2, Automatic catchweighing instruments. Part 2: Test report format, OIML, 2006 There is no doubt that this process, which does not exist in a number of countries (in certain cases for regulatory reasons) will be at the core of the debate on the revision of the MAA publication.
 
 This question is in fact crucial for certain categories of measuring instruments which necessitate specific and bulky test equipment, which often only the manufacturer may possess. Criteria must therefore be defined and discussed in order to guarantee the impartiality of the staff in charge of testing in the manufacturer’s company and the confidence in their independent judgment concerning the test results.
 
@@ -918,8 +936,6 @@ In the meantime and until these discussions reach the necessary conclusions, the
 ![](../figures/fig-p035-01.png)
 
 ![](../figures/fig-p035-02.png)
-
-[6] OIML R 76-1, Non-automatic weighing instruments. Part 1: Metrological and technical requirements - Tests, OIML, 2006
 
 ## References
 
@@ -931,15 +947,25 @@ In the meantime and until these discussions reach the necessary conclusions, the
 
 [4] Amendment to OIML B 10-1, Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations (MAA), OIML, 2006
 
+[5] OIML R 60, Metrological regulation for load cells, OIML, 2000
+
+[6] OIML R 76-1, Non-automatic weighing instruments. Part 1: Metrological and technical requirements - Tests, OIML, 2006
+
+[7] OIML R 76-2, Non-automatic weighing instruments. Part 2: Test report format, OIML, 2007
+
+[8] OIML R 49-1, Water meters intended for the metering of cold potable water and hot water.
+
 Part 1: Metrological and technical requirements, OIML, 2006
 
+[9] OIML R 49-2, Water meters intended for the metering of cold potable water and hot water.
+
 Part 2: Test methods, OIML, 2006
+
+[10] OIML R 49-3, Water meters intended for the metering of cold potable water and hot water.
 
 Part 3: Test report format, OIML, 2006
 
 [11] ISO/IEC Guide 65, General requirements for bodies operating product certification systems, ISO, 1996
-
-The competence of testing laboratories and the degree to which they conform to the provisions of the Standard can be demonstrated as follows:
 
 [12] ISO/IEC 17025, General requirements for the competence of testing and calibration laboratories, ISO, 2005
 
@@ -947,4 +973,6 @@ The competence of testing laboratories and the degree to which they conform to t
 
 [14] Directive 2004/22/EC of 31 March 2004 on measuring instruments, Official Journal of the European Union, 30 April 2004
 
-[5] OIML R 60, Metrological regulation for load cells, OIML, 2000
+[15] OIML R 51-1, Automatic catchweighing instruments. Part 1: Metrological and technical requirements - Tests, OIML, 2006
+
+[16] OIML R 51-2, Automatic catchweighing instruments. Part 2: Test report format, OIML, 2006 There is no doubt that this process, which does not exist in a number of countries (in certain cases for regulatory reasons) will be at the core of the debate on the revision of the MAA publication.

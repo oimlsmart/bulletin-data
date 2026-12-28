@@ -268,17 +268,13 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-The Committee noted that two additional Corresponding Members (United Arab Emirates and Sudan) had joined the OIML.
-
-The Administration of Quality Supervision, Inspection and Quarantine (AQSIQ) hosted the following Meetings in the Grand Ballroom at the Okura Garden Hotel, Shanghai, from 22 through 26 October 2007:
-
-42nd CIML Meeting, Seminar on OIML D 1 “Law on Metrology”, OIML Working Group on Conformity to Type, and RLMOs Workshop.
-
 SHANGHAI 42nd CIML Meeting and Associated Events Shanghai, P.R. China 22–26 OCTOBER 2007 23 Shanghai 2007
 
 ![](../figures/fig-p024-01.png)
 
 ![](../figures/fig-p024-02.png)
+
+42nd CIML Meeting, Seminar on OIML D 1 “Law on Metrology”, OIML Working Group on Conformity to Type, and RLMOs Workshop.
 
 24 Shanghai 2007 Ladies and Gentlemen, Dear Members and Guests, The 42nd CIML Meeting is being held here in Shanghai, China, in this most beautiful season. On behalf of the AQSIQ, I would like to offer my congratulations and extend my warmest welcome to all delegates from OIML Member States, Corresponding Members and other Organizations present here this week.
 
@@ -287,6 +283,8 @@ Three days ago, the 17th National Congress of the Communist Party of China was c
 On this occasion the convening of the 42nd CIML Meeting in Shanghai is of great significance for China, as well as for the world, as deliberations will be centered around legal metrology which has an important influence on worldwide social and economic development. Discussions will include coordination of international legal metrology efforts, removal of trade barriers and the promotion of exchange and cooperation. Taking this opportunity I would like to make three main points.
 
 1 - The critical role of legal metrology Firstly, the Chinese Government attaches great importance to the critical role that legal metrology plays in economic and social development.
+
+Metrology is an important technical foundation for economic, scientific and social development, which relate closely not only to people’s lives, but also to international economic, trade, scientific and technological cooperation. Legal metrology also plays an important role in maintaining economic and social order.
 
 China has a long history of legal metrology. As early as the Shang and Zhou Dynasty 3,000 years ago, there existed weights and measures in China with the development of agricultural, handicraft and construction businesses. When Emperor Qin Shihuang united China in 200 B.C., the decree of uniform units of weights and measures was issued, thus effectively facilitating commodity exchanges. I believe this is also a significant event in the world history of legal metrology.
 
@@ -298,15 +296,9 @@ The Chinese Government attaches great importance to product quality and safety. 
 
 - Firstly, China is endeavoring to implement the “Strategy of Prevailing by Quality” and the “Metrological Service Project” in order to guide and help enterprises to establish and perfect measurement testing systems;
 
-Metrology is an important technical foundation for economic, scientific and social development, which relate closely not only to people’s lives, but also to international economic, trade, scientific and technological cooperation. Legal metrology also plays an important role in maintaining economic and social order.
-
 - Secondly, the Chinese Government is engaged in building an energy-conservative and environmentfriendly society by carrying out energy and resource measurement projects, advocating energy conservation, reducing emissions and developing an ecological society;
 
-SHANGHAI 42nd CIML Meeting:
-
-Opening Address Minister Li Chuanqing
-
-25 Shanghai 2007 protection, health and safety, and to technological advancements in international trade.
+- Thirdly, the Government is striving to build an innovative country by undertaking projects on scientific metrology, speeding up and perfecting the completion of traceability systems, and providing a reliable measurement technology platform for self innovation; and
 
 - Fourthly, the Government aims to build a socially harmonious society by deploying the project of “Metrology for the People’s Livelihood”, intensifying legal metrology work to guarantee the fundamental benefits for individuals.
 
@@ -320,6 +312,8 @@ Over the past two decades, China has been pursuing the promotion of internationa
 
 By harmonizing the technical regulations of legal metrology and participating in the OIML Mutual Acceptance Arrangement, the metrological technology institutions of China have improved their position in the measurement testing market. Cooperation with other OIML Members has helped Chinese industry to gain a competitive edge in international trade, and has contributed to better product quality, environment
 
+25 Shanghai 2007 protection, health and safety, and to technological advancements in international trade.
+
 Currently, the international context is undergoing profound and complex changes with further trends towards worldwide multi-polarization and economic globalization. As science and technology progress day by day, regional cooperation is booming and interdependence among countries is deepening; legal metrology development in China is facing unprecedented opportunities and challenges. China wishes to strengthen cooperation with other OIML Members on the basis of reciprocity, seeking common ground while respecting differences, so as to deepen mutual understanding, expand consensus, harmonize actions and play a more practical and more active role in perfecting international trade systems and rules, harmonizing international Recommendations and regulations and thus facilitating international trade. 3 - Joint efforts of OIML Members My third main point is that cooperative efforts are requested on the part of OIML Members to ensure the efficient development of legal metrology in the world. Advancing the development of legal metrology worldwide requires greater international cooperation. The Chinese Government is willing to vigorously take part in OIML activities to contribute to legal metrology harmonization among Members. It wishes to obtain help from the OIML and strengthen communication with other Members - it hopes, by participating in the annual CIML Meeting, to better promote cooperation and hence contribute to the economic, social and scientific advancement of Members.
 
 As joint efforts of Members are required in order to make progress in legal metrology in the world, in concluding I would like to make the following three suggestions:
@@ -330,19 +324,9 @@ As joint efforts of Members are required in order to make progress in legal metr
 
 - Thirdly, China agrees with the reform led by the OIML, and hopes that the OIML will come up with a practical and effective reform plan so that more Members will use OIML International Recommendations.
 
-- Thirdly, the Government is striving to build an innovative country by undertaking projects on scientific metrology, speeding up and perfecting the completion of traceability systems, and providing a reliable measurement technology platform for self innovation; and
-
 26 Shanghai 2007 Ladies and Gentlemen, Shanghai is one of the most dynamic cities in China and is the window and frontier of reform and opening up in China. I believe, during your stay in Shanghai, that you will be impressed by the great achievements that China has made in economic construction, social development, scientific advancement as well as metrology development. I hope and trust that the legal metrology authorities of our Members will, by participating in this 42nd CIML Meeting, further deepen mutual understanding and push cooperation and friendship to new limits.
 
 I wish the CIML Meeting great success, and I wish a prosperous future to the OIML and legal metrology development worldwide.
-
-Thank you.
-
-SHANGHAI 42nd CIML Meeting:
-
-Opening addresses The Committee took note of opening addresses given by Mr. Li Chuanqing, Minister, Mr. Zhou Taitong, Deputy Mayor and Mr. Alan E. Johnston, CIML President.
-
-Roll-call – Quorum
 
 Opening Address Mr. Alan E. Johnston CIML President Good morning Ladies and Gentlemen and welcome to Shanghai.
 
@@ -390,10 +374,6 @@ Of course, improving the CIML Meetings is an ongoing issue and we remain open to
 
 ![](../figures/fig-p028-01.png)
 
-28 Shanghai 2007 SHANGHAI 42nd CIML Meeting:
-
-Agenda Opening address Roll-call - Quorum Approval of the agenda
-
 27 Shanghai 2007 Now to a short review of the last year since the 41st Committee Meeting in Cape Town. I would like to mention a number of key issues on which I expect constructive discussions to take place:
 
 Financial issues, including the main points on which the Bureau will base the 2009-2012 draft budget for the Conference next year;
@@ -414,7 +394,17 @@ And of course item 8, Technical Work, in which a number of publications and deci
 
 In conclusion, we once again have a very busy and interesting agenda for this three-day CIML Meeting and I look forward to your assistance and cooperation to ensure its success.
 
+Thank you.
+
 Thank you very much for your time.
+
+SHANGHAI 42nd CIML Meeting:
+
+28 Shanghai 2007 SHANGHAI 42nd CIML Meeting:
+
+Agenda Opening address Roll-call - Quorum Approval of the agenda
+
+Roll-call – Quorum
 
 ## 1 Approval of the minutes of the 41st
 
@@ -490,13 +480,11 @@ at 01/01/2007 and
 
 ### 6.1 Presentation by the Bureau on liaison activities
 
-and joint actions The Committee took note of a report given by the BIML Director on Liaison activities with other
-
-32 Shanghai 2007
-
 ### 6.2 Updates by Liaison Organizations + short update
 
 ### 6.2 Updates by Liaison Organizations
+
+### 6.3 Report on the RLMO Workshop and on the Conformity to Type Working Group
 
 ### 6.4 MID Tables
 
@@ -526,11 +514,11 @@ and joint actions The Committee took note of a report given by the BIML Director
 
 ### 8.3 MAA
 
-### 8.4 Nature of OIML Publications and the Guide for CIML Members
-
 ### 8.3 MAA
 
-- G 17 Guide for CIML Members.
+### 8.4 Nature of OIML Publications and the Guide for CIML Members
+
+### 8.4 Nature of OIML Publications and the Guide
 
 ### 8.5 Progress on the revision of the Directives
 
@@ -550,13 +538,13 @@ and joint actions The Committee took note of a report given by the BIML Director
 
 ## 10 Future meetings
 
+## 10 Future meetings
+
 10.1 13th Conference and 43rd CIML Meeting (2008) 10.2 44th CIML Meeting (2009)
 
 ## 11 Decisions and Resolutions
 
-## 10 Future meetings
-
-10.1 13th Conference and 43rd CIML Meeting (2008) The Committee thanked Australia for presenting the venue at which the 13th Conference and 43rd CIML Meeting will be held in Sydney in 2008.
+## 12 Awards
 
 ## 12 Awards
 
@@ -574,15 +562,9 @@ and joint actions The Committee took note of a report given by the BIML Director
 
 30 Shanghai 2007
 
-## 12 Awards
+## FORTY-SECOND MEETING of the INTERNATIONAL COMMITTEE of LEGAL METROLOGY Shanghai, 24–26 October 2007 DECISIONS
 
-FORTY-SECOND MEETING of the INTERNATIONAL COMMITTEE of LEGAL METROLOGY Shanghai, 24–26 October 2007 DECISIONS
-
-31 Shanghai 2007 Organizations and instructed the CIML President to sign the extension of the existing ILAC-OIML MoU to also include the IAF.
-
-The Committee took note of an oral report presented by the CIML President.
-
-The Committee took note of presentations given by Mr. Dunmill and Dr. Seiler and instructed the Bureau to prepare, with Dr. Seiler, a procedure to identify and reward exemplary actions carried out by Developing Countries for the progress of legal metrology. This procedure will be submitted to the CIML for approval.
+Opening addresses The Committee took note of opening addresses given by Mr. Li Chuanqing, Minister, Mr. Zhou Taitong, Deputy Mayor and Mr. Alan E. Johnston, CIML President.
 
 ## 48 Member States out of 59 were present or
 
@@ -590,43 +572,49 @@ represented at the opening of the 42nd CIML Meeting. The quorum (45 Member State
 
 The Committee also noted the participation of a number of OIML Corresponding Members, one Observer Country, Liaison Institutions and Regional Legal Metrology Organizations, as well as the CIML Immediate Past President, CIML Honorary Members, and members of AQSIQ Staff and BIML Staff.
 
-The Committee took note of the report given by the BIML Director.
+Approval of the agenda The Committee approved the Draft Agenda with the addition of a report on the Conformity to Type Working Group under Item 6.3.
+
+CIML Meeting The Committee approved the minutes of the 41st CIML Meeting without modification.
+
+The Committee noted that two additional Corresponding Members (United Arab Emirates and Sudan) had joined the OIML.
+
+The Administration of Quality Supervision, Inspection and Quarantine (AQSIQ) hosted the following Meetings in the Grand Ballroom at the Okura Garden Hotel, Shanghai, from 22 through 26 October 2007:
 
 The Committee approved the Auditor’s report for 2006 and requested its President and the BIML Director to submit it to the Thirteenth Conference in 2008.
 
-The Committee approved the orientations proposed by the Director of the Bureau and instructed him to prepare a draft revision of the OIML Staff Regulations based on these orientations, to be submitted to the CIML for approval at its 43rd Meeting.
-
-The Committee approved:
-
-Approval of the agenda The Committee approved the Draft Agenda with the addition of a report on the Conformity to Type Working Group under Item 6.3.
-
-Conformity to Type Working Group The Committee took note of a report given by the BIML Director on the RLMO Round Table, noted that presentations given by RLMOs were posted on the OIML web site and agreed to set up a working group on funding resources, chaired by Mr.
-
-Carstens.
+The Committee took note of the report given by the BIML Director.
 
 The Committee approved the orientations presented by the Bureau and instructed the Director to prepare a draft budget on these lines, taking account of the comments expressed and of comments that Member States are invited to send to the Bureau no later than 31 December 2007.
 
-CIML Meeting The Committee approved the minutes of the 41st CIML Meeting without modification.
+The Committee approved the orientations proposed by the Director of the Bureau and instructed him to prepare a draft revision of the OIML Staff Regulations based on these orientations, to be submitted to the CIML for approval at its 43rd Meeting.
+
+The Committee took note of an oral report presented by the CIML President.
 
 ### 4.2 Long Term Strategy and
 
 The Committee examined the Action Plan and instructed the CIML President to finalize and approve it on its behalf, taking account of the comments made at this Meeting and of any further comments that could be sent in by CIML Members no later than 31 December 2007.
 
-The Committee took note of a report given by the BIML Director on the CTT WG and instructed the BIML to draw up draft terms of reference for a study on conformity to type.
-
-The Committee took note of a report given by the BIML Director.
+The Committee took note of presentations given by Mr. Dunmill and Dr. Seiler and instructed the Bureau to prepare, with Dr. Seiler, a procedure to identify and reward exemplary actions carried out by Developing Countries for the progress of legal metrology. This procedure will be submitted to the CIML for approval.
 
 The Committee took note of a report on the Seminar held on Tuesday 23 and expressed its thanks to Dr. Seiler for organizing and chairing it.
 
-The Committee took note of a report given by Ms.
+and joint actions The Committee took note of a report given by the BIML Director on Liaison activities with other
 
-The Committee took note of a report given by Mr.
+32 Shanghai 2007
+
+The Committee took note of a report given by the BIML Director on the CTT WG and instructed the BIML to draw up draft terms of reference for a study on conformity to type.
+
+31 Shanghai 2007 Organizations and instructed the CIML President to sign the extension of the existing ILAC-OIML MoU to also include the IAF.
 
 The Committee asked the CIML President to monitor and update, if necessary, the joint working programs with the BIPM, ILAC and IAF.
 
-### 6.3 Report on the RLMO Workshop and on the Conformity to Type Working Group
+The Committee took note of a presentation given by Mr. Stoll, CECIP.
 
 ### 6.3 Report on the RLMO Round Table and
+
+Conformity to Type Working Group The Committee took note of a report given by the BIML Director on the RLMO Round Table, noted that presentations given by RLMOs were posted on the OIML web site and agreed to set up a working group on funding resources, chaired by Mr.
+
+Carstens.
 
 The Committee instructed the Bureau to:
 
@@ -634,13 +622,23 @@ The Committee instructed the Bureau to:
 
 - set up a web based forum to facilitate exchange of information between RLMOs.
 
+The Committee took note of a report given by the BIML Director.
+
+The Committee took note of a report given by Ms.
+
+The Committee took note of a report given by Mr.
+
 These ToR will be submitted to the CIML President for approval.
+
+The Committee took note of a presentation given by the BIML Director and instructed the Bureau to continue its cooperation with WELMEC on this issue, and requested the European participants of the appropriate TCs/SCs, to draw up the first draft tables of correspondence with the MID requirements as soon as a Recommendation reaches DR status.
+
+The Committee took note of a presentation given by Mr. Pulham, notably concerning the advancement of joint BIPM-OIML projects, developments in the interactive parts of the web site, and future developments envisaged in this domain. The Committee reiterated its request to CIML Members to make extensive and timely use of the online facilities for voting and commenting on drafts, and updating information.
 
 and Documents The Committee approved the following Publications:
 
-- DR 1 Combined Revision of R 4, R 29, R 45 and R 96 Vessels for commercial transactions;
+The Committee approved:
 
-- the proposal to submit the Draft Amendment to DR 1 Combined Revision of R 4, R 29, R 45 and R 96 Vessels for commercial transactions to direct CIML online approval;
+- DR 1 Combined Revision of R 4, R 29, R 45 and R 96 Vessels for commercial transactions;
 
 - DR 2 Combined Revision of R 117, R 105 & R 86 Dynamic measuring systems for liquids other than water;
 
@@ -652,9 +650,9 @@ and Documents The Committee approved the following Publications:
 
 - DR 6 Revision R 107-1 Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers). Part 1:
 
-- DR 7 Revision R 35 Material measures of length for general use. Part 1: Metrological and technical requirements;
-
 Metrological and technical requirements – Tests;
+
+- DR 7 Revision R 35 Material measures of length for general use. Part 1: Metrological and technical requirements;
 
 - DR 8 Revision R 107-2 Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers). Part 2: Test report format;
 
@@ -690,6 +688,8 @@ Metrological and technical requirements – Tests;
 
 - the proposal to re-confirm R 24 Standard one metre bar for verification officers;
 
+- the proposal to submit the Draft Amendment to DR 1 Combined Revision of R 4, R 29, R 45 and R 96 Vessels for commercial transactions to direct CIML online approval;
+
 - the proposal to revise DR 3 New OIML Draft Recommendation Compressed gaseous fuel measuring systems for vehicles as a new work item in (the new) TC 8/SC 7.
 
 Gaucher on the progress of the MAA implementation.
@@ -702,15 +702,9 @@ The Committee instructed TC 3/SC 5 to take account of comments expressed during 
 
 for CIML Members The Committee took note of a presentation given by Mr. Kool concerning the two Guides:
 
-The Committee took note of a presentation given by Mr. Stoll, CECIP.
-
-The Committee took note of a presentation given by the BIML Director and instructed the Bureau to continue its cooperation with WELMEC on this issue, and requested the European participants of the appropriate TCs/SCs, to draw up the first draft tables of correspondence with the MID requirements as soon as a Recommendation reaches DR status.
-
-The Committee took note of a presentation given by Mr. Pulham, notably concerning the advancement of joint BIPM-OIML projects, developments in the interactive parts of the web site, and future developments envisaged in this domain. The Committee reiterated its request to CIML Members to make extensive and timely use of the online facilities for voting and commenting on drafts, and updating information.
-
-### 8.4 Nature of OIML Publications and the Guide
-
 - G 16 Guide on the categories of OIML Publications and their adoption procedures;
+
+- G 17 Guide for CIML Members.
 
 Dunmill on the progress in the revision of the Directives for Technical Work.
 
@@ -722,13 +716,17 @@ It noted that this affair had now been settled and that there no longer existed 
 
 The Committee instructed the Bureau to undertake a review of the legal aspects of the BIML Staff Regulations with the assistance of a competent legal counsel.
 
+10.1 13th Conference and 43rd CIML Meeting (2008) The Committee thanked Australia for presenting the venue at which the 13th Conference and 43rd CIML Meeting will be held in Sydney in 2008.
+
 10.2 44th CIML Meeting (2009) The Committee thanked Kenya for its invitation to hold the 44th CIML Meeting in 2009, and accepted.
 
 The Committee made Awards to the following individuals in recognition of their outstanding contribution to legal metrology:
 
+34 Shanghai 2007 SHANGHAI Awards and Letters of Appreciation The Committee made Awards to the following individuals in recognition of their outstanding contribution to legal metrology:
+
 - Mr. Romain Eggermont (Belgium);
 
-34 Shanghai 2007 SHANGHAI Awards and Letters of Appreciation The Committee made Awards to the following individuals in recognition of their outstanding contribution to legal metrology:
+- Mr. Romain Eggermont, represented by Mr. Frans Deleu (Belgium);
 
 - Mr. Gerard Lagauterie (France);
 
@@ -746,6 +744,10 @@ The Committee made Awards to the following individuals in recognition of their o
 
 - Mr. Bruno Vaucher (Switzerland).
 
+It also gave Letters of Appreciation to:
+
+It also gave Letters of Appreciation to:
+
 - Mr. Peter Brandes (Germany);
 
 - Mr. Peter Brandes (Germany);
@@ -755,12 +757,6 @@ The Committee made Awards to the following individuals in recognition of their o
 - Mr. Charles Ehrlich (United States); and
 
 - Mr. Mikhalchenko Vassily Nikolaevich (Kazakhstan).
-
-- Mr. Romain Eggermont, represented by Mr. Frans Deleu (Belgium);
-
-It also gave Letters of Appreciation to:
-
-It also gave Letters of Appreciation to:
 
 - Mr. Mikhalchenko Vassily Nikolaevich (Kazakhstan). The Presidential Council also met in Shanghai:
 

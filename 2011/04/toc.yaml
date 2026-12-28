@@ -49,9 +49,13 @@ articles:
 - seq: 3
   pubid: OIML Bulletin 2011-04-03
   slug: areas-of-leather-measured-for-the-first-time-according-to
-  title: Areas of leather measured for the first time according to OIML R 136 - Rudolf
-    Mascherek, Ingo Lohse, Frank Püschel, Michael Krystek, and Jürgen Hirsch
-  authors: []
+  title: Areas of leather measured for the first time according to OIML R 136
+  authors:
+  - Rudolf Mascherek
+  - Ingo Lohse
+  - Frank Püschel
+  - Michael Krystek
+  - Jürgen Hirsch
   lang: en
   section: technique
   kind: article
@@ -67,7 +71,9 @@ articles:
   pubid: OIML Bulletin 2011-04-04
   slug: metrological-traceability-and-uncertainty-of-measurement
   title: 'Metrological traceability and uncertainty of measurement:'
-  authors: []
+  authors:
+  - Elvira Buzac
+  - Romanian Bureau of Legal Metrology
   lang: en
   section: technique
   kind: article
@@ -238,7 +244,8 @@ articles:
   pubid: OIML Bulletin 2011-04-15
   slug: report-27th-welmec-committee-meeting
   title: 'Report: 27th WELMEC Committee Meeting'
-  authors: []
+  authors:
+  - Grega Kovačič
   lang: en
   section: update
   kind: news

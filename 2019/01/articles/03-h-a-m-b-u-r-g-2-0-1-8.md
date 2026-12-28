@@ -3,7 +3,12 @@ pubid: OIML Bulletin 2019-01-03
 issue: 2019/01
 seq: 3
 title: h a m b u r g 2 0 1 8
-authors: []
+authors:
+- K.A. Bronnikov
+- V.D. Ivashchuk
+- L.K. Isaev
+- M.I. Kalinin
+- V.V. Khruschov
 lang: en
 section: evolutions
 kind: article
@@ -14,8 +19,6 @@ series_continuation: false
 ---
 
 ## Abstract
-
-REVISED SI Fixed values of fundamental constants as a base for new definitions of the SI units K.A. BRONNIKOV, V.D. IVASHCHUK, L.K. ISAEV, M.I. KALININ and V.V. KHRUSCHOV
 
 The new definitions of four of the seven base units of the SI (kilogram, mole, ampere and kelvin) based on fixed values of the defining constants (DCs) were adopted at the 26th General Conference on Weights and Measures on 16 November 2018. These definitions and various alternative options for choosing the DCs for such a revision of the SI are considered in this paper. The peculiarities of the new definitions of the kilogram, mole, ampere and kelvin are analyzed.
 
@@ -53,11 +56,13 @@ In addition to the basic set (h, NA, e, k), five possible versions of the Revise
 
 KJ = 2e/h, RK = h/e2 (1) already used as practical quantum electromagnetic standards. Implementation of system B would solve the current problem of electric metrology, namely, the existence of contractual units 1990 KJ-90 and RK-90. We note that in the method of determining the mass using a Kibble balance, the constants KJ and RK play an important role since this method requires precise measurements using the quantum Hall effect and the Josephson effect. In the Revised SI according to system B, the electric constant ε0 and the magnetic constant μ0, satisfying the relations ε0 μ0 = 1/c2, α = e2/(2 ε0 hc), (2) are not constants. New definitions of the SI units according to system B introduce additional correction factors for ε0, μ0 and Mu. Indeed, consider the wellknown relation NA h = Ar (e) Mu c α2/(2 R∞), (3) where the molar mass constant Mu = NA mu coincides in the current SI with Mu0 = 1 g/mol (mu = m(12C)/12 is the atomic mass constant), Ar (e) is the relative atomic mass The mole, symbol mol, is the SI unit of amount of substance. One mole contains exactly 6.022 140 76 × 1023 elementary entities. This number is the fixed numerical value of the Avogadro constant, NA, when expressed in the unit mol–1 and is called the Avogadro number.
 
-The Authors K. A. Bronnikov a,b, V. D. Ivashchuk a,b, L. K. Isaev a, M. I. Kalinin a, and V. V. Khruschov a,c a VNIIMS, Ozyornaya ul. 46, Moscow 119361, Russia b Institute of Gravitation and Cosmology, Peoples’ Friendship University of Russia (RUDN University), ul. Miklukho-Maklaya 6, Moscow 117198, Russia c National Research Centre “Kurchatov Institute”, Ak. Kurchatov Square 1, Moscow 123182, Russia of the electron, R∞ is the Rydberg constant, α is the fine structure constant, c is the speed of light in vacuum. Due to Eq. (3), the molar mass constant Mu in the Revised SI is a physical quantity to be determined experimentally. After redefining the SI units, its value will be Mu = 1,000000000 × 10-3 kg mol-1 with a relative standard uncertainty ur = 7,0 × 10-10.
-
 ## 4 Conclusions
 
 In the preceding version of the SI, the definitions of the kilogram, ampere, mole and kelvin were based on fixed values of the mass of the International prototype of the kilogram (IPK) m(K), the magnetic constant μ0, the triple point of water Ttpw, and the molar mass of the main isotope of carbon 12C, M(12C). In the Revised SI, the definitions of these units are based on fixed values of four defining constants h, e, k, NA. The advantages of this set of DCs is above all a translation of the fixed values of the Josephson and von Klitzing constants KJ =2e/h and RK =h/e2 to the category of permanent SI values, which is important for accurate electromagnetic measurements. In addition, the definitions of the kilogram and the mole become independent from each other, the mole is defined only by a numerical value of the Avogadro constant. However, this variant of overriding the base SI units has a shortcoming: rejection of fixed values of the molar mass constant Mu, the electric constant ε0, and the magnetic constant μ0. We can note that version C of the SI revision, with the “atomic kilogram” is free from this shortcoming [16].
+
+## The Authors
+
+K. A. Bronnikov a,b, V. D. Ivashchuk a,b, L. K. Isaev a, M. I. Kalinin a, and V. V. Khruschov a,c a VNIIMS, Ozyornaya ul. 46, Moscow 119361, Russia b Institute of Gravitation and Cosmology, Peoples’ Friendship University of Russia (RUDN University), ul. Miklukho-Maklaya 6, Moscow 117198, Russia c National Research Centre “Kurchatov Institute”, Ak. Kurchatov Square 1, Moscow 123182, Russia of the electron, R∞ is the Rydberg constant, α is the fine structure constant, c is the speed of light in vacuum. Due to Eq. (3), the molar mass constant Mu in the Revised SI is a physical quantity to be determined experimentally. After redefining the SI units, its value will be Mu = 1,000000000 × 10-3 kg mol-1 with a relative standard uncertainty ur = 7,0 × 10-10.
 
 ## References
 

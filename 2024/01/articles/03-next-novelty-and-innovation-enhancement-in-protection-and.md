@@ -20,6 +20,8 @@ source_pdf: oiml_bulletin_jan_2024_p1a.pdf
 series_continuation: false
 ---
 
+The following new projects were approved by the CIML:
+
 Revision of OIML D 31:2023 General requirements for software-controlled measuring instruments;
 
 New Recommendation DC electricity metering.
@@ -32,10 +34,8 @@ The Chairperson of the OIML Digitalisation Task Group (DTG), Dr Sascha Eichstäd
 
 Concerning OIML activities on e-Learning and other online training, the Committee requested the BIML, in consultation with the DTG, the CEEMS AG, the OIML-CS MC, and the RLMO RT, to draft an e-Learning concept which should take into account OIML G 23:2022 Guide to the use of online technology for conducting CEEMS activities in a post-COVID world and the outcomes of the OIML seminars held in 2019 and in association with the 58th CIML Meeting.
 
-The 58th CIML Meeting Resolutions, documents, and presentations are available on the OIML website at https://www.oiml.org/en/structure/ciml/sites. - Revision of OIML D 31:2019 General requirements for software-controlled measuring instruments (as amended in 2020).
-
-The following new projects were approved by the CIML:
-
 In addition to Dr Schwartz, an OIML medal was awarded to Mrs Mairead Buckley for her contribution to the work of the OIML. Letters of Appreciation were presented to Dr Marko Esche, Mr Han Jianping, Dr Rainer Kramer, and Mr Mannie Panesar for their contributions to the work of the OIML.
 
 Lastly, two tentative invitations were presented to the Committee to host the 59th CIML Meeting in 2024. The CIML Members for Japan and P.R. China were invited to confirm their intentions to the BIML by the end of November 2023. If two eligible invitations are received, an online vote will take place to decide which offer to accept.
+
+The 58th CIML Meeting Resolutions, documents, and presentations are available on the OIML website at https://www.oiml.org/en/structure/ciml/sites. - Revision of OIML D 31:2019 General requirements for software-controlled measuring instruments (as amended in 2020).

@@ -2,9 +2,10 @@
 pubid: OIML Bulletin 2014-01-02
 issue: 2014/01
 seq: 2
-title: Conformity assessment using Monte Carlo methods - Jos G.M. van der Grinten
-  and Alex M. van der Spek
-authors: []
+title: Conformity assessment using Monte Carlo methods
+authors:
+- Jos G.M. van der Grinten
+- Alex M. van der Spek
 lang: en
 kind: article
 era: digital-pdf
@@ -189,7 +190,7 @@ source_pdf: oiml_bulletin_jan_2014.pdf
 series_continuation: false
 ---
 
-CONFORMITY ASSESSMENT Conformity assessment using Monte Carlo methods JOS G.M. VAN DER GRINTEN, NMi EuroLoop and ALEX M. VAN DER SPEK, ZDOOR B.V., The Netherlands
+## Monte Carlo method
 
 ## Abstract
 
@@ -200,8 +201,6 @@ Conformity assessment is the activity to determine whether specified requirement
 The new point in this paper is that Monte Carlo methods can be applied directly to perform the conformity assessment. The reason is that the Monte Carlo process generates the cumulative distribution, whereby the (legal) tolerances can be compared directly. The advantage of this process is that the type of distribution does not need to be known and the (worst case) assumption of the distribution being Gaussian can be avoided. Consequently, for a Monte Carlo method the difference between tolerances and acceptance criteria is slightly smaller than for analytical methods.
 
 The new point in this paper is that Monte Carlo methods can be applied directly to perform the conformity assessment. The reason is that the Monte Carlo process generates the cumulative distribution, with which the (legal) tolerances can be compared directly. The advantage of this process is that the type of distribution does not have to be known and the (worst case) Verifications using Monte Carlo The calibration model was implemented in the Monte Carlo Simulator. Table I (see page 10) shows the input variables and their associated standard uncertainties. The uncertainties listed in the column sigma are the root sum square of the uncertainties from the traceability and the process conditions. For a rectangular distribution the lower and upper limits are given in columns a and b. The column on the right hand side of Table I gives the uncertainty contribution of each input quantity to the uncertainty of the output estimate. The root sum square of all these uncertainties is equal to the overall uncertainty shown in Figure 7. The cells are colored: the higher the uncertainty contribution the darker the color. The most important uncertainty source is the traceability of the reference meters, which is fairly common in gas flow metrology.
-
-This process is repeated for each trial k = 1..M. The result is a bin with M values of y. The values yk are sorted in ascending order, which gives the cumulative distribution function (CDF-Y). The probability density negative sign and a fluid flow leaving V obtains a positive sign.
 
 A test of the Monte Carlo method applied to a calibration of a high-pressure gas meter meeting the maximum permissible errors of the European Measuring Instruments Directive (MID) demonstrates the applicability of the method in practice.
 
@@ -217,13 +216,11 @@ At this point the new Monte Carlo Method offers an interesting opportunity. At t
 
 NMi has developed a Monte Carlo software tool in which this additional feature was implemented. This tool was used to apply the Monte Carlo method on the example of the verification of a high-pressure gas meter that has to meet the mpe of the European Measuring Instruments Directive (MID) [8], [9].
 
-Monte Carlo software tool Thanks to the fact that PCs and laptops have become more and more powerful, Monte Carlo methods have become easily accessible for metrologists. The Monte Carlo software tool developed at NMi was initially an experiment to see whether the method would be feasible in daily metrology practice.
+## Calibration model
 
-Calibration model The calibration of volume flow gas meters with high pressure natural gas is based on the integral formulation of the mass conservation law applied to a fixed volume V with surface F. The increase in mass per unit time in V equals the mass flow through the surface F (1) in which v is the fluid velocity vector and n a normal vector of length 1 perpendicular to the surface F pointing outside of V. (v · n) is the dot product of v and n, which means that a fluid flow entering V obtains a 5 This paper was presented by the Authors at the Flomeko 2013 Conference, September 2013, Paris, France. The Editors of the their kind permission to reprint it.
+The calibration of volume flow gas meters with high pressure natural gas is based on the integral formulation of the mass conservation law applied to a fixed volume V with surface F. The increase in mass per unit time in V equals the mass flow through the surface F (1) in which v is the fluid velocity vector and n a normal vector of length 1 perpendicular to the surface F pointing outside of V. (v · n) is the dot product of v and n, which means that a fluid flow entering V obtains a 5 This paper was presented by the Authors at the Flomeko 2013 Conference, September 2013, Paris, France. The Editors of the their kind permission to reprint it.
 
 6 calibration time interval τV.
-
-Successive substitution of equations (3–6) in equation (2) leads to (7) from which the deviation em can be solved:
 
 For the calibration V is the volume between the master meters and the meter under test (MuT). The fluid enters V via the master meters and leaves V via the MuT. Both masters and MuT measure gas in volume units.
 
@@ -237,13 +234,17 @@ The flow rate Q is computed from an integer number of pulses N collected during 
 
 ![](../figures/fig-p007-01.png)
 
+Successive substitution of equations (3–6) in equation (2) leads to (7) from which the deviation em can be solved:
+
 (8) Statistical testing All statistical tests start with the formulation of a null hypothesis H0, which in our example is that the gas meter will meet the MID mpe. If the measurand with its associated uncertainty is well within the mpe, H0 will be accepted. This corresponds to the green points in Figure 1. If the measurand equals the tolerance, there is an equal probability that the measurand will and will not meet the mpe. In that case a decision cannot be made. This corresponds to the blue points.
 
 If the null hypothesis H0 cannot be accepted it will be possible to test an alternative hypothesis H1, which states that the measurand is outside the tolerances. If the red points are observed, H1 will be accepted. If the blue points are found, hypothesis H1has to be rejected. Figure 1 shows that there is a region (blue points) in which both H0 and H1 cannot be accepted.
 
 H0 is typical for conformity assessment where we need to show that meters are conforming. The alternative hypothesis H1 is typical to inspections where the inspector looks for non-conforming products or the police enforcing the speed limit. A more elaborate discussion on this topic can be found in [3] and [4]. For the case of our gas meter we will only test H0.
 
-Monte Carlo method The Monte Carlo process is schematically depicted in Figure 2. The output quantity Y is a function of a vector X of N input quantities Xj , each with its specific probability density function (PDF-j). Now M trials are chosen, e.g. 100 000. Input estimates xj,k are generated for j = 1..N and the output estimate y = f(xj ) is calculated.
+The Monte Carlo process is schematically depicted in Figure 2. The output quantity Y is a function of a vector X of N input quantities Xj , each with its specific probability density function (PDF-j). Now M trials are chosen, e.g. 100 000. Input estimates xj,k are generated for j = 1..N and the output estimate y = f(xj ) is calculated.
+
+This process is repeated for each trial k = 1..M. The result is a bin with M values of y. The values yk are sorted in ascending order, which gives the cumulative distribution function (CDF-Y). The probability density negative sign and a fluid flow leaving V obtains a positive sign.
 
 function of (PDF-Y) is obtained by differentiation of the CDF-Y.
 
@@ -252,6 +253,20 @@ The estimate of Y is y
 - the average of all yk. The associated standard uncertainty is the experimental standard deviation of all yk.
 
 In the next step the 95 % coverage interval will be obtained. Figure 3 shows the sorted output estimates. For any value yq the probability that the value Y will be smaller than the qth estimate of y is P(Y ≤ yq) = q/M. For q = 0 P(Y ≤ yq) and for = MP(Y ≤ yq) = 1. An interval covering 95 % of the output estimates is [yq, yq+0.95M]. This corresponds to the blue cells in Figure 3. The index q can now be chosen such that the interval is symmetric around y –. It is also possible to choose q such that the Figure 1 Conforming (green) and non-conforming (red) measurands. The purple points are not conforming and not non-conforming.
+
+length of the interval [yq, yq+0.95M] around y
+
+- is minimal, which may result in a non-symmetrical uncertainty interval.
+
+In general the coverage interval between yq and yk is P(yq ≤ Y ≤ yk) = (q – k)/M.
+
+## Statistical tests using Monte Carlo
+
+Now the coverage interval has been established it is a straightforward procedure to compare the coverage interval with a series of preset tolerances. This is schematically shown in Figure 4. In the upper and middle rows the coverage interval is within the tolerances and the null hypothesis H0 is accepted. In the lower row the lower tolerance is in the coverage interval and H0 is rejected.
+
+Based on the acceptance of H0 the decision is made that the meter complies with the mpe requirements. The use of a 95 % coverage interval means that this decision is made with a confidence level of at least 95 %. By changing the length of the coverage interval the confidence level of the decision changes accordingly. In the same way the alternative hypothesis H1 can be tested, i.e. the tolerances are exceeded. This process is schematically shown in Figure 5. If the 95 % coverage interval entirely exceeds the upper tolerance (tol+), H1 is accepted. If not H1 is rejected.
+
+For quality control purposes we created the possibility of testing using additional criteria at the same time.
 
 Figure 3 Output estimates yk, k=1..M in ascending order. The blue cells represent the 95 % coverage interval. Figure 2 Schematic representation of the Monte Carlo process Figure 4: Tolerances (red lines) and coverage intervals around y (blue cells) while testing the null hypothesis H0. In the upper and middle rows the coverage interval is within the tolerances and H0 is accepted. In the lower row the lower tolerance is in the coverage interval and H0 is rejected.
 
@@ -263,21 +278,9 @@ Figure 3 Output estimates yk, k=1..M in ascending order. The blue cells represen
 
 ![](../figures/fig-p008-04.png)
 
-length of the interval [yq, yq+0.95M] around y
-
-- is minimal, which may result in a non-symmetrical uncertainty interval.
-
-In general the coverage interval between yq and yk is P(yq ≤ Y ≤ yk) = (q – k)/M.
-
-Statistical tests using Monte Carlo Now the coverage interval has been established it is a straightforward procedure to compare the coverage interval with a series of preset tolerances. This is schematically shown in Figure 4. In the upper and middle rows the coverage interval is within the tolerances and the null hypothesis H0 is accepted. In the lower row the lower tolerance is in the coverage interval and H0 is rejected.
-
-Based on the acceptance of H0 the decision is made that the meter complies with the mpe requirements. The use of a 95 % coverage interval means that this decision is made with a confidence level of at least 95 %. By changing the length of the coverage interval the confidence level of the decision changes accordingly. In the same way the alternative hypothesis H1 can be tested, i.e. the tolerances are exceeded. This process is schematically shown in Figure 5. If the 95 % coverage interval entirely exceeds the upper tolerance (tol+), H1 is accepted. If not H1 is rejected.
-
-For quality control purposes we created the possibility of testing using additional criteria at the same time.
+Figure 5: Tolerances (red lines) and coverage intervals around y
 
 - (blue cells) while testing the alternative hypothesis H1. In the upper and middle rows the coverage interval is within the tolerances and H1 is accepted. In the lower row the lower tolerance is in the coverage interval and H1 is rejected.
-
-Figure 5: Tolerances (red lines) and coverage intervals around y
 
 Figure 6: Statistical test with additional criteria crit- and crit+. In the above figure the result y meets both the tolerances tol- and tol+ and the additional criteria crit- and crit+ with 95 % confidence.
 
@@ -285,9 +288,15 @@ Figure 6: Statistical test with additional criteria crit- and crit+. In the abov
 
 ![](../figures/fig-p009-02.png)
 
-8 Validation Software validation is imperative when developing software tools. The validation of the Monte Carlo simulator was performed by using a series of reference cases:
+## Monte Carlo software tool
+
+Thanks to the fact that PCs and laptops have become more and more powerful, Monte Carlo methods have become easily accessible for metrologists. The Monte Carlo software tool developed at NMi was initially an experiment to see whether the method would be feasible in daily metrology practice.
 
 The design choices for the Monte Carlo Method (MCM) software were, from the outset, heavily biased towards the user. It was thought to be essential that the MCM could be used by metrological workers with varying skill levels. In effect widespread use of the MCM was deemed more important than speed, security or implementation details of varying nature. This has led us to develop the MCM tool entirely within Microsoft Excel.
+
+A user can run a Monte Carlo simulation without having to program a single line of code. This is enabled by a feature in VBA (Visual Basic for Applications) not commonly found in other programming languages. VBA allows code to modify itself at runtime. In this case a Set command runs a small piece of dedicated code that replaces the previous code line holding the old model formula with the new model formula.
+
+8 Validation Software validation is imperative when developing software tools. The validation of the Monte Carlo simulator was performed by using a series of reference cases:
 
 10 examples of Monte Carlo analysis discussed in the GUM supplement [6]. These resulted in uncertainty values that were in mutual agreement within 1 %.
 
@@ -296,8 +305,6 @@ Cases that have been analyzed analytically. These are the master meter method fo
 The last part was a comparison with NPL [13].
 
 Despite entirely different Monte Carlo implementations, different random number generators and different seeding (i.e. the base number for the random number generator), uncertainty results were comparable within 0.5 %.
-
-A user can run a Monte Carlo simulation without having to program a single line of code. This is enabled by a feature in VBA (Visual Basic for Applications) not commonly found in other programming languages. VBA allows code to modify itself at runtime. In this case a Set command runs a small piece of dedicated code that replaces the previous code line holding the old model formula with the new model formula.
 
 Figure 7 shows the dashboard of the Monte Carlo Simulator. The green cells are input to the simulator, the purple cells are the output results. The left red box contains the output estimate and the associated standard uncertainty, so the deviation of the meter under test em= –0.18 %. The expanded uncertainty is twice the standard uncertainty, i.e. 0.29 %. The top right hand box contains in the green cells the criteria (±0.25 %) and tolerances (±1 %). The purple cells give the associated values of the CDF. For the lower criterion 30.46 % of the generated output values is less than –0.25 %. The area between the lower and the upper Figure 7: Dashboard of the Monte Carlo Simulator. The left red box contains the output estimate and the associated standard uncertainty. The top right hand box contains in the green cells the criteria and tolerances, the purple cells give the associated values of the CDF. The lower right hand box gives the result of the test based on the stated confidence level.
 

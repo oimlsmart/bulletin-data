@@ -37,4 +37,4 @@ It had been the intention to send drafts of R 49-2 and R 49-3 to the members of 
 
 - R 49-3, which can be approved by postal vote, would follow closely behind.
 
-At the invitation of Mr. R. Eggermont, the next meeting of OIML TC 8/SC 5 is to be held on 9–10 October 2001 in Brussels at the Ministère des Affaires Économiques, Boulevard Albert II, 116, B-1000 Brussels, Belgium. K OIML MEETING REPORT TC 8/SC 5 Paris, 9–10 November 2000 JIM WILLIAMSON, NEL, UK (TC 8/SC 5 Secretary)
+At the invitation of Mr. R. Eggermont, the next meeting of OIML TC 8/SC 5 is to be held on 9–10 October 2001 in Brussels at the Ministère des Affaires Économiques, Boulevard Albert II, 116, B-1000 Brussels, Belgium. K

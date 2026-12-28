@@ -93,6 +93,10 @@ series_continuation: false
 
 www.worldmetrologyday.org Metrology World Metrology Day
 
+## 20 May
+
+## 20 May
+
 .org y y © 2013 BIPM-OIML
 
 ![](../figures/fig-p031-01.png)
@@ -107,21 +111,19 @@ www.worldmetrologyday.org Metrology World Metrology Day
 
 ![](../figures/fig-p031-06.png)
 
+## Measurements in daily life
+
+Metrology Measurements in daily lif easurements in daily life World M www.worldmetrologyday.or ld Metrology Day
+
 31 Measurements in daily life Release:
 
 May 20 is World Metrology Day, commemorating the anniversary of the signing of the Metre Convention in 1875. This treaty provides the basis for a coherent measurement system worldwide. The theme chosen for 2013 is Measurements in daily life. In the course of a typical day it is surprising how often measurements come into play, whether (among many possible examples) checking the time, purchasing food or produce, filling up a vehicle with fuel, or undergoing a blood pressure check. These, and countless other activities in daily life, require measurements of one sort or another. Yet accurate measurements are taken for granted nowadays. Not surprisingly, most people are unaware that in the background there is a worldwide community specializing in metrology, the science of measurements, making sure it all works. Everybody depends on this community doing its job, and doing it well. Across the world, national metrology institutes continually advance measurement science by developing and validating new measurement techniques at whatever level of sophistication is needed. They also participate in comparisons coordinated by the Bureau International des Poids et Mesures (BIPM) to ensure the reliability of measurement results worldwide.
-
-Measurements in daily life Metrology Measurements in daily lif easurements in daily life World M www.worldmetrologyday.or ld Metrology Day
 
 Many measuring instruments are controlled by law or are subject to regulatory control, for example the scales used to weigh goods in a shop, instruments to measure environmental pollution, or meters used to bill energy. The International Organization of Legal Metrology (OIML) develops international Recommendations, the aim of which is to align and harmonize requirements for these types of instruments worldwide. World Metrology Day recognizes and celebrates the contribution of all the people that work in intergovernmental and national organizations throughout the year on behalf of all. Further information, including a message from the Directors, posters, and a list of events, is available at www.worldmetrologyday.org Contact: wmd@worldmetrologyday.org Notes for Editors:
 
 World Metrology Day is an annual event during which more than 80 countries celebrate the impact of measurement on our daily lives.
 
 This date was chosen in recognition of the signing of the Metre Convention on 20 May 1875, the beginning of formal international collaboration in metrology. Each year World Metrology Day is organized and celebrated jointly by the International Bureau of Weights and Measures (BIPM) and the International Organization of Legal Metrology (OIML) with the participation of the national organizations responsible for metrology.
-
-## 20 May
-
-## 20 May
 
 The international metrology community which works to ensure that accurate measurements can be made across the world endeavors to raise awareness each World Metrology Day through a poster campaign and web site. Previous themes have included topics such as measurements for safety, for innovation, and measurements in sport, the environment, medicine and trade.
 

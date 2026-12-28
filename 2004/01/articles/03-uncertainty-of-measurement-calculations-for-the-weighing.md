@@ -58,15 +58,7 @@ source_pdf: oiml_bulletin_jan_2004.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-The complexity of tests may in some cases preclude a rigorous evaluation of uncertainty. In such cases, at least a list of the potential contributors to uncertainty can be made and include reasonable estimates of the magnitude of each component uncertainty. One of the most important aspects of uncertainty evaluation is the need for a detailed understanding of the measurement process and hence all potential sources of the measurement uncertainty. The identification of uncertainty sources begins by examining the measurement process in detail. There is a lot of thinking time during the early stages of uncertainty formulation. All aspects of the test have to be considered and any potential sources of uncertainty identified. A clear grasp of the exact reason for the test and what it is trying to prove is required at this stage so usually there are factors which are not important for the test result and so can be ignored.
-
 This paper describes NWML’s approach to measurement uncertainty evaluation in the weighing performance test carried out during type approval of nonautomatic weighing instruments under OIML R 76 [1]. The results show that although the maximum permissible errors (mpe) for these instruments are generally sufficient to cater for the uncertainties encountered during the testing, care must be taken to ensure that the test methods do not introduce excessive errors during the evaluation of the instrument.
-
-## Introduction
-
-“The uncertainty of test results has to be handled in a uniform way. In accord with the general view and tradition in legal metrology, the ‘shared risk concept’ will generally be applied. This means that provided the uncertainty of the test system is small compared to the limits of error for instruments under test, uncertainty is not considered when using the test result for the conformity assessment procedure. In this way there will be an equally shared risk that a test result for an instrument on the borderline of the tolerances will be inside or outside these limits.”
 
 Within Europe, laboratories carrying out EC type examination of nonautomatic weighing instruments must meet the requirements of WELMEC Guide No. 4.1 [2]. One of the requirements of the Guide is: ‘In view of the importance of test results at the type examination stage the uncertainty of the system used in EC-type examination shall not be greater than 1/5 of the maximum permissible error.’ Additionally, it is NWML’s policy to carry out type approval testing of nonautomatic weighing instruments in compliance with ISO/IEC 17025 [3]. This standard also has a requirement that uncertainties are evaluated. The general approach to evaluating and expressing uncertainty is based on the recommendations produced by the International Committee for Weights and Measures or Comité International des Poids et Measures (CIPM). This is described in the Guide to the Expression of Uncertainty in Measurement (GUM) [4].
 
@@ -86,7 +78,15 @@ Basic to all science and engineering is that the making of measurements and the 
 
 ### 1.3 Reporting and evaluation of uncertainty
 
+## Abstract
+
+The complexity of tests may in some cases preclude a rigorous evaluation of uncertainty. In such cases, at least a list of the potential contributors to uncertainty can be made and include reasonable estimates of the magnitude of each component uncertainty. One of the most important aspects of uncertainty evaluation is the need for a detailed understanding of the measurement process and hence all potential sources of the measurement uncertainty. The identification of uncertainty sources begins by examining the measurement process in detail. There is a lot of thinking time during the early stages of uncertainty formulation. All aspects of the test have to be considered and any potential sources of uncertainty identified. A clear grasp of the exact reason for the test and what it is trying to prove is required at this stage so usually there are factors which are not important for the test result and so can be ignored.
+
 ### 1.4 Sources of uncertainty
+
+The measurement procedure must be studied in detail and then an initial list of factors having an influence on the test result noted down. Each aspect which influences the test will then be considered individually in more detail and then the contribution type is decided upon. Typical contributions would be:
+
+J Environmental conditions;
 
 J Equipment calibration and acceptability factors;
 
@@ -116,6 +116,10 @@ Once all the contributions and sensitivity coefficients have been established an
 
 of an instrument - the shared risk concept In the field of legal metrology, measurement results, maximum permissible errors, and pass/fail criteria must be unambiguous so that they are not subject to challenge in a court of law. The shared risk concept is thus applied. This is defined in WELMEC Guide 4.1 as follows:
 
+## Introduction
+
+“The uncertainty of test results has to be handled in a uniform way. In accord with the general view and tradition in legal metrology, the ‘shared risk concept’ will generally be applied. This means that provided the uncertainty of the test system is small compared to the limits of error for instruments under test, uncertainty is not considered when using the test result for the conformity assessment procedure. In this way there will be an equally shared risk that a test result for an instrument on the borderline of the tolerances will be inside or outside these limits.”
+
 ## 2 Example uncertainty budget calculation -
 
 R 76 Weighing Performance Test
@@ -127,10 +131,6 @@ This uncertainty evaluation covers the weighing performance test (A.4.4.1) under
 A scale with 3 kg Max, scale interval e = 1 g, and 3000 divisions, with high-resolution capability has been used for random effect experiments. The “e” of this scale has also been used to enter all other uncertainties involved in this test. Most weighing instruments now have highresolution capabilities, but if this is not available, change point weights of 0.1 e are used.
 
 R 76 requires that errors are evaluated “under normal test conditions”, that is: “errors shall be determined under normal test conditions. When the effect of one factor is being evaluated, all other factors are to be held relatively constant, at a value close to normal.” It should be noted that contributions obtained experimentally using a weighing machine, e.g. the repeatability standard deviation, may include a factor due to a change in instrument performance in addition to the variations due to the measurement procedure and the test person.
-
-The measurement procedure must be studied in detail and then an initial list of factors having an influence on the test result noted down. Each aspect which influences the test will then be considered individually in more detail and then the contribution type is decided upon. Typical contributions would be:
-
-J Environmental conditions;
 
 Uncertainties have been evaluated at four points in the weighing range (the mpe changes as one moves up the weighing range):
 
@@ -206,8 +206,6 @@ If the scale does not have the extra digit then up to 13 change-point weights of
 
 Tests being performed in the controlled laboratory environment are in still air so that little effect of laminar airflow or positive pressure would be seen. Also, the and external audits of the test. The effect of eccentric loading is therefore ignored as a separate issue.
 
-[7] G.W.C. Kaye & T.H. Laby Tables of Physical and Chemical Constants and some Mathematical Functions effect of this at the accuracy levels tested at for Class III instruments would be very small with the little airflow experienced in the test areas. This effect is therefore not considered significant enough to enter an estimate of uncertainty.
-
 ### 2.2.12 Variations in gravity ‘g’
 
 The instrument is tested in the same position therefore there is no variation in ‘g’ during the testing period. The effect is therefore disregarded.
@@ -248,9 +246,13 @@ It is therefore recommended that the number of test weights used for the weighin
 
 [6] OIML R 111 Weights of classes E1, E2, F1, F2, M1, M2, M3
 
+[7] G.W.C. Kaye & T.H. Laby Tables of Physical and Chemical Constants and some Mathematical Functions effect of this at the accuracy levels tested at for Class III instruments would be very small with the little airflow experienced in the test areas. This effect is therefore not considered significant enough to enter an estimate of uncertainty.
+
 ## ANNEX
 
-Test results of a scale with 3 kg Max, scale interval e = 1 g, and 3000 divisions, with high-resolution capability Table 1 - repeatability measurements 10 g 20 g 40 g 100 g 500 g 1 kg 2 kg 3 kg 2 kg 1 kg 500 g 100 g 40 g 20 g 10 g A 10 20 40 100 499.9 1000 1999.9 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 C 10 20 40 100 500 1000 2000 3000 2000 999.9 500 100 40 19.9 10 C 10 20 40 100 500 1000 2000 3000 2000.1 1000.1 500.1 100 40 20.1 10 C 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 99.9 40 20 10 C 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 C 10 20 40 100 500 1000 2000 3000 1999.9 999.9 500 99.9 39.9 20 10 sd 0 0 0 0 0.022 0 0.022 0.044 0.057 0.039 0.022 0.031 0.022 0.032 0 A = test person A B = test person B C = test person C sd = standard deviation AA
+## Test results of a scale with 3 kg Max, scale interval e = 1 g, and 3000 divisions, with high-resolution capability
+
+Table 1 - repeatability measurements 10 g 20 g 40 g 100 g 500 g 1 kg 2 kg 3 kg 2 kg 1 kg 500 g 100 g 40 g 20 g 10 g A 10 20 40 100 499.9 1000 1999.9 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 2000 1000 500 100 40 20 10 A 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 B 10 20 40 100 500 1000 2000 2999.9 2000 1000 500 100 40 20 10 C 10 20 40 100 500 1000 2000 3000 2000 999.9 500 100 40 19.9 10 C 10 20 40 100 500 1000 2000 3000 2000.1 1000.1 500.1 100 40 20.1 10 C 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 99.9 40 20 10 C 10 20 40 100 500 1000 2000 3000 1999.9 1000 500 100 40 20 10 C 10 20 40 100 500 1000 2000 3000 1999.9 999.9 500 99.9 39.9 20 10 sd 0 0 0 0 0.022 0 0.022 0.044 0.057 0.039 0.022 0.031 0.022 0.032 0 A = test person A B = test person B C = test person C sd = standard deviation AA
 
 Table 2 - Uncertainty calculation at 10 e Root sum of squares (RSS) = 0.041 g Coverage factor k = 2 Uncertainty at approximately 95 % = 0.082 g = 0.082 e Table 3 - Uncertainty calculation at 500 e RSS = 0.049 g Coverage factor k = 2 Uncertainty at approximately 95 % = 0.097 g = 0.097 e
 
@@ -269,8 +271,6 @@ This article follows on from the paper published in the January 2001 OIML Bullet
 the calibration procedure Firstly, the relationship between these terms based on their definitions will be discussed.
 
 The definition of calibration in the VIM is as follows [VIM 6.13]: A set of operations which establish, under specified conditions, the relationship between values indicated by a measuring instrument or measuring system, or values represented by a material measure, and corresponding known values of a measured quantity. Notes
-
-Set of operations required to ensure that measuring equipment conforms to the requirements for its intended use. Notes
 
 1) The result of calibration permits either the assignment of measurand values to the indication, or the determination of corrections with respect to the indications.
 
@@ -299,6 +299,8 @@ From these definitions, it can be said that the verification procedure includes 
 ## 2 Metrological confirmation strengthens
 
 instrument management in industry Now there is another expression, “metrological confirmation”. The definition of metrological confirmation in FDIS ISO 10012 is as follows:
+
+Set of operations required to ensure that measuring equipment conforms to the requirements for its intended use. Notes
 
 1) Metrological confirmation generally includes calibration, any necessary adjustment or repair, subsequent recalibration, comparison with the metrological requirements for the intended use of the equipment, as well as any required sealing and labeling. AA
 

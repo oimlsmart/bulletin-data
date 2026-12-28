@@ -45,6 +45,8 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
+This paper describes the metrological requirements and the measurement methods for calibrating nonautomatic weighing instruments. It also may be a useful guideline for operators working in calibration laboratories accredited in various fields and is also intended to enable metrology laboratories to prove a given expanded uncertainty using suitable procedures. Two examples of calibration methods are given: one for electronic weighing instruments and another for mechanical instruments (two pan balances and single pan balances). The methods described include information regarding the measurement standards used for calibration, environmental conditions, calibration procedures and the estimation of the measurement uncertainty.
+
 ## Abstract
 
 Keywords: electronic weighing instrument, mechanical weighing instrument, multiple ranges, multi-interval instrument.
@@ -64,8 +66,6 @@ A. Calibration of electronic balances Before calibration, an electronic weighing
 - ensuring that electrically powered instruments have been switched on for a period of a least one hour (preferably overnight) and have reached room temperature;
 
 - ensuring that the pan of the weighing instrument is clean and in good condition;
-
-- the weighing instrument was adjusted before measurement,
 
 - pre-loading the weighing instruments several times to near maximum capacity;
 
@@ -87,13 +87,7 @@ Estimating the expanded uncertainty is based on:
 
 - hysteresis.
 
-1. Repeatability At least ten repeated measurements must be performed. This test should be done at or near the nominal maximum capacity of the weighing instrument or using the largest load generally weighed in applications. In the case of a zero deviation between the weighings, the instrument shall be reset to zero, without determining the error of the zero indication [1]. The uncertainty due to repeatability of the weighing process, uw, is given by the standard deviation s of several weighing results NAWI Calibration of non-automatic weighing instruments ADRIANA VÂLCU, National Institute of Metrology, Romania
-
-In the case of single pan, direct reading analytical balances, the following tests and calculations should be carried out: repeatability, calibration of the screen and calibration of built-in weights.
-
-- the uncertainty due to the inequality of the two arm lengths:
-
-(37) (37’) where: u2 w is the variance of the repeatability;
+1. Repeatability At least ten repeated measurements must be performed. This test should be done at or near the nominal maximum capacity of the weighing instrument or using the largest load generally weighed in applications. In the case of a zero deviation between the weighings, the instrument shall be reset to zero, without determining the error of the zero indication [1]. The uncertainty due to repeatability of the weighing process, uw, is given by the standard deviation s of several weighing results
 
 obtained for the same load under the same conditions. For multiple range instruments, this test shall be carried out for each range used, thus for n measurements:
 
@@ -110,8 +104,6 @@ obtained for the same load under the same conditions. For multiple range instrum
 (5) where: d1 is the smallest scale interval;
 
 di is the scale interval of the appropriate partial range.
-
-d is the scale interval.
 
 3. Eccentricity It is preferable to use large weights instead of several small weights. The load L shall be applied on the pan in the positions indicated in Fig. 1 in a sequence of center, front, left, back, right, or equivalent.
 
@@ -161,6 +153,8 @@ used for a particular load, the accuracy of the scale around this load should be
 
 - When:
 
+- the weighing instrument was adjusted before measurement,
+
 - the density of weights is close to 8000 kg/m3, and
 
 - the air density is close to 1,2 kg/m3, the indication error, EI is obtained from the difference between the instrument reading I - upon application of a load L - and the value of this load (conventional mass value or nominal value).
@@ -176,10 +170,6 @@ If the difference is δx, the standard uncertainty due to hysteresis, is given b
 (13) The uncertainty uEI should be calculated for each value of the load used.
 
 From (13), the relative standard uncertainty can be calculated as:
-
-From (20), the relative standard uncertainty can be calculated as:
-
-(21) and the largest uncertainty u (EI) rel max is taken into account.
 
 (14) and the largest uncertainty u(EI) rel max is taken into account for further calculations. The indication error is not the same when the weighing instruments are calibrated using standard weights under different conditions. In this case, the error of indication is: (8) or, when two or more weights are used, (8’) where: δi is the maximum permissible error of the “i” applied weights.
 
@@ -213,6 +203,10 @@ The expression of uncertainty associated with the indication error (when the buo
 
 (20) The uncertainty u(EI) should be calculated for each value of the load used.
 
+From (20), the relative standard uncertainty can be calculated as:
+
+(21) and the largest uncertainty u (EI) rel max is taken into account.
+
 ### 6.2 Linearity
 
 Linearity is defined as “the deviation from the theoretically straight-lined linear slope of two interdependent values. For weighing instruments this means the positive or negative deviation of the readout from the actual load, when the zero point and the span have been correctly adjusted” [10].
@@ -221,13 +215,7 @@ The linearity and accuracy measurements can be performed together or independent
 
 Uncertainty of measurement for the weighing instrument The influences of the repeatability and of the rounding error are assumed to be independent of the load applied, while all the other components are proportional to the weight values. The standard uncertainties corresponding to the components that are proportional to the weight values are expressed as relative uncertainties. The combined standard uncertainty uc is based on the parameters described above (which can be grouped to obtain a simplified expression that would better reflect the fact that some of the terms are independent from the applied load, while others are proportional to the weight value) [5]:
 
-The combined standard uncertainty, uc can be calculated as follows:
-
 - When corrections are applied to the error of indication of the weighing instrument, the expression for the combined standard uncertainty uc is:
-
-- When corrections are applied to the error of indication, the expression for the combined standard uncertainty uc is:
-
-(48) When no corrections are applied to the error of indication, the indication error across the partial screen range that is measured EI should be added to uc, in addition to u(EI), as follows:
 
 (23) uTrel from (23) is calculated by replacing the temperature variation during calibration (from (7)) with the actual temperature variation recorded during the use of the balance.
 
@@ -273,17 +261,17 @@ dmax = msw2 / |P8 – P7| (29)
 
 ## 3 Determining repeatability while the balance is not
 
-where: P0i are the equilibrium positions while the balance is not loaded;
-
-P0i med are the mean of equilibrium positions while the balance is not loaded; Δi are the differences between equilibrium positions of the balance when it is not loaded and when it is loaded with maximum capacity;
-
-Δi med is the mean of the Δi differences.
-
 Poi med are the average equilibrium positions (rest points) while the balance is not loaded.
 
 loaded and loaded with maximum capacity (by determining the experimental standard deviations):
 
 (30)
+
+where: P0i are the equilibrium positions while the balance is not loaded;
+
+P0i med are the mean of equilibrium positions while the balance is not loaded; Δi are the differences between equilibrium positions of the balance when it is not loaded and when it is loaded with maximum capacity;
+
+Δi med is the mean of the Δi differences.
 
 ## 4 Determining errors due to the fact that the two arms
 
@@ -295,6 +283,8 @@ of the balance are not equal in length (this test is not applicable to balances 
 
 (P4 – P3) or (P8 – P7) is the change in the indication of the balance (due to the sensitivity weights) with the uncertainties u(P4 – P3) or u(P8 – P7), respectively;
 
+d is the scale interval.
+
 From (33) and (34), the relative standard uncertainty can be calculated as:
 
 us rel = us (min, max) / L (35) and the largest uncertainty us rel max takes into account:
@@ -303,11 +293,17 @@ us rel = us (min, max) / L (35) and the largest uncertainty us rel max takes int
 
 u2 w = s2 = R2 (36)
 
+- the uncertainty due to the inequality of the two arm lengths:
+
+(37) (37’) where: u2 w is the variance of the repeatability;
+
 u2 r is the variance of limited resolution.
 
 The resolution is equal to 1/10 or 2/10 of the scale interval d, the standard uncertainty being calculated as: (38) Then, the combined standard uncertainty uc can be calculated as follows:
 
 (39) The expanded uncertainty is reporting by multiplying uc with the coverage factor k=2. (40) B2. Single pan balances Displays on these balances tend to be of the optical variety, the sensitivity of the balance being usually adjusted by a skilled person.
+
+In the case of single pan, direct reading analytical balances, the following tests and calculations should be carried out: repeatability, calibration of the screen and calibration of built-in weights.
 
 1. Repeatability: this test should be done at or near the nominal maximum capacity of the weighing instrument or using the largest load generally weighed in applications. Repeatability is determined in the same way as was described in section B1 (30).
 
@@ -353,7 +349,11 @@ Measurement uncertainty for the weighing instrument To estimate the measurement 
 
 (46) (47) Since an experimental standard deviation cannot be calculated for a single measurement to estimate uA, data obtained from previous repeatability evaluations can be used, thus resulting in a pooled standard deviation. Table 2 Calibration of the screen where:
 
-[10] Weighing-systems.com, Terms and Definitions The standard uncertainty of the reference weight, us is calculated according to (9) from above.
+The combined standard uncertainty, uc can be calculated as follows:
+
+- When corrections are applied to the error of indication, the expression for the combined standard uncertainty uc is:
+
+(48) When no corrections are applied to the error of indication, the indication error across the partial screen range that is measured EI should be added to uc, in addition to u(EI), as follows:
 
 (49) The expanded uncertainty for k=2 will be:
 
@@ -375,6 +375,14 @@ Other contributions to the measurement uncertainty that have to be taken into ac
 
 ## References
 
+[1] International Recommendation OIML R 76-1 “Nonautomatic weighing instruments”, (Edition 1992), Annex A. pp 68-73
+
+[2] International Recommendation OIML R 111 “Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3, M3” (Edition 2004)
+
+[3] “Guide to the expression of uncertainty in measurement” (GUM) (ISO, Geneva, 1995)
+
+[4] International Document OIML D 28 “Conventional value of the result of weighing in air” (Ed. 2004), pp 7-9
+
 [5] Document 2089, Edition 00 – October 2000 “Specific requirements relating to the calibration of nonautomatic weighing instruments”, ch. 8.5 - 8.6, pp 1924
 
 [6] DKD–R-7-1, “Calibration of non-automatic weighing instruments”, issue 98, ch.5
@@ -385,16 +393,8 @@ Other contributions to the measurement uncertainty that have to be taken into ac
 
 [9] Randall M. Schoonover: “Air Buoyancy Correction in High-Accuracy Weighing on Analytical Balances”. Anal. Chem. 1981, 53 , 900-902
 
-Author contact details Adriana Vâlcu National Institute of Metrology Sos. Vitan Barzesti nr. 11, sect. 4, Bucuresti, Romania adriana.valcu@inm.ro
+[10] Weighing-systems.com, Terms and Definitions The standard uncertainty of the reference weight, us is calculated according to (9) from above.
 
+## Author contact details
+Adriana Vâlcu National Institute of Metrology Sos. Vitan Barzesti nr. 11, sect. 4, Bucuresti, Romania adriana.valcu@inm.ro
 ![](../figures/fig-p013-01.png)
-
-This paper describes the metrological requirements and the measurement methods for calibrating nonautomatic weighing instruments. It also may be a useful guideline for operators working in calibration laboratories accredited in various fields and is also intended to enable metrology laboratories to prove a given expanded uncertainty using suitable procedures. Two examples of calibration methods are given: one for electronic weighing instruments and another for mechanical instruments (two pan balances and single pan balances). The methods described include information regarding the measurement standards used for calibration, environmental conditions, calibration procedures and the estimation of the measurement uncertainty.
-
-[1] International Recommendation OIML R 76-1 “Nonautomatic weighing instruments”, (Edition 1992), Annex A. pp 68-73
-
-[2] International Recommendation OIML R 111 “Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3, M3” (Edition 2004)
-
-[3] “Guide to the expression of uncertainty in measurement” (GUM) (ISO, Geneva, 1995)
-
-[4] International Document OIML D 28 “Conventional value of the result of weighing in air” (Ed. 2004), pp 7-9

@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2008-04-08
 issue: 2008/04
 seq: 8
-title: Meeting of OIML TC 17/SC 7 - Report - Estelle Moëns
-authors: []
+title: Meeting of OIML TC 17/SC 7 - Report
+authors:
+- Estelle Moëns
 lang: fr
 section: update
 kind: news
@@ -56,8 +57,6 @@ Considering these conclusions, participants agreed that an additional Committee 
 A fifth Committee Draft (5 CD) will be drawn up on the basis of the meeting discussions and the abovementioned additional inputs from the participants. This
 
 ## 5 CD should be circulated for comments among
-
-TC/SC MEETING Meeting of OIML TC 17/SC 7 17–18 June 2008 LNE, Paris, France
 
 TC 17/SC 7 Members by December 2008, and the agenda for the 2009 meeting will be drawn up on the basis of the comments received on this 5 CD.
 

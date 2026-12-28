@@ -4,7 +4,10 @@ issue: 2024/02
 seq: 2
 title: 'Catch the motion: measurement of PIR sensor detection range in the sensLAB
   at METAS Sumita Pommerol, Florian Stuker'
-authors: []
+authors:
+- Sumita Pommerol*
+- Florian Stuker
+- Federal Institute of Metrology Metas
 lang: en
 section: technique
 kind: article
@@ -20,9 +23,7 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-## 5 Conclusion
+PIR SENSORS Catch the motion:
 
 measurement of PIR sensor detection range in the sensLAB at METAS SUMITA POMMEROL*, FLORIAN STUKER Federal Institute of Metrology METAS, Bern, Switzerland 12
 
@@ -47,8 +48,6 @@ Currently, a variety of different manufacturers worldwide produce PIR sensors fo
 Unfortunately, the performance of presence and motion sensors are hardly comparable with each other, as every manufacturer uses different measurement methods since there is no standardized industry procedure [4].
 
 Therefore, a standardized measurement procedure is needed to characterize these motion detectors and provide planning professionals with the correct data to reach an energy-optimized lighting solution. Manufacturers in the field of motion and presence detectors have worked together and developed sensNORM [2], a measurement procedure for PIR sensors that guarantees reliable and comparable planning data for building and lighting planners. The measurement procedures described in the sensNORM document were then used as a basis to for the development of the international standard IEC 63180 in 2020 [3].
-
-PIR SENSORS Catch the motion:
 
 2 sensLAB sensLAB, the first manufacturer-independent laboratory capable of testing according to sensNORM and IEC 63180, was built and inaugurated at the Swiss Federal Institute of Metrology METAS in 2020 (Figure 2). Dummies mounted on linear drives are used to determine the tangential and radial ranges. These dummies simulate a human body and are equipped with heating elements that keep the head, body and legs at a constant temperature (Figure 3). According to the standard, the head temperature shall be 14±1 °C and body and leg temperature 7±1 °C above the ambient room temperature. The temperature of the test laboratory is kept at 21.2±0.2 °C and the dummy temperatures are set to:
 
@@ -82,11 +81,15 @@ The sensLAB at METAS offers both options to characterize the sensors according t
 
 ## 4 Measurement example and data processing
 
-probability of no trigger is less than 15 %. Figure 8 shows the measurement and the fit of a tangential measurement. The circular fit radius is 15.5 m. Figure 9 shows the minor motion measurement on a grid. The green points indicate a detection. Here the circular fit radius is 6.0 m.
-
 The measurement data are approximated with an idealized geometric shape, for example a circle or a square. The parameters for the shape (radius, length) are determined in such a way that a maximum of 15 % of the measurement may have no detection. Figure 7 shows some data of a radial measurement in green. The circular fit in blue indicates a radius of 4.2 m. This means that at a distance of 4.2 m from the sensor the Figure 5: Top view of test configuration for radial (1), tangential (2) and minor motion (3) detection. Source:[4] Figure 6: Test arm movement 1 to 3 according to sensNORM. Source:[3]
 
+probability of no trigger is less than 15 %. Figure 8 shows the measurement and the fit of a tangential measurement. The circular fit radius is 15.5 m. Figure 9 shows the minor motion measurement on a grid. The green points indicate a detection. Here the circular fit radius is 6.0 m.
+
 The sensor manufacturer will use these parameters for the specification sheets, or provide them to the lighting planner who will use these fitted shapes in the design software to efficiently choose and arrange the detectors.
+
+## Abstract
+
+## 5 Conclusion
 
 In the meantime, METAS has characterized a multitude of motion sensors from different manufacturers and the measurement results show that sometimes there are Figure 7: Radial measurement data with circular fit Figure 8: Tangential measurement data with circular fit Figure 9: Minor motion measurement data with circular fit
 

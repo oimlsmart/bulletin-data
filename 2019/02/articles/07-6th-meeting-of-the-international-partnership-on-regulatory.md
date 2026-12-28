@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2019-02-10
 issue: 2019/02
 seq: 7
 title: 6th Meeting of the International Partnership on Regulatory Cooperation
-authors: []
+authors:
+- New York
 lang: en
 section: update
 kind: news
@@ -55,7 +56,6 @@ source_pdf: oiml_bulletin_april_2019.pdf
 series_continuation: false
 ---
 
-New York, USA  
 10 April 2019
 
 # Sixth meeting of the Partnership of international organisations for effective international rulemaking
@@ -103,10 +103,12 @@ The OIML’s work with the OECD IO Partnership continues the work of previous CI
 
 ![](../figures/fig-p022-01.png)
 
-Delegates attending the IO Partnership meeting in New York  
+## Delegates attending the IO Partnership meeting in New York
+
 Photo © Nina Wurtzel
 
-Year of establishment of 65 IOs connected to the IO Partnership  
+## Year of establishment of 65 IOs connected to the IO Partnership
+
 Source: Brochure *The Contribution of International Organisations to a Rule-Based International System*
 
 ![](../figures/fig-p022-02.png)

@@ -83,11 +83,9 @@ The meetings were convened to discuss the revision and harmonisation of Parts 1 
 
 The JWG discussed and accepted the majority of the comments received from the last ISO and OIML second Committee Drafts (2 CD) consultation exercise. The concerns of OIML members France, Denmark and Japan who had rejected the 2 CD were partially accepted. However, agreement was not reached on one of the French comments as it proved difficult to find the right text to implement the Measuring Instruments Directive (MID) requirement “The meter shall not exploit the MPE or systematically favour any party”. It was decided that a further consultation of the wider ISO/OIML committee members was necessary to move forward on this requirement.
 
-Although the harmonised 2 CD drafts had achieved majority technical committee approval at ISO/TC30/SC 7, OIML TC 8/SC 5 and CEN/TC 92 to proceed to the ISO Final Draft International Standard (FDIS) and OIML Draft Recommendation stage, it became clear that many of the changes agreed at the meeting were technical in nature. The JWG decided that in view of the substantial technical changes made to the harmonised 2 CD drafts since the last ISO/CEN/OIML technical votes it would be more appropriate to return the harmonised drafts back to technical committee voting stage as a 3 CD to give committee members an opportunity to review the JWG decisions and review the MEETING REPORT OIML TC 8/SC 5 Water meters and the Joint ISO/CEN/OIML Working Group 8–10 November 2011 NIST, Gaithersburg, Maryland, USA MORAYO AWOSOLA, OIML TC 8/SC 5 Secretariat, NMO, United Kingdom Dr. Michael Reader-Harris, OIML TC 8/SC 5 Chairman and JWG Convenor National Engineering Laboratory, United Kingdom
+Although the harmonised 2 CD drafts had achieved majority technical committee approval at ISO/TC30/SC 7, OIML TC 8/SC 5 and CEN/TC 92 to proceed to the ISO Final Draft International Standard (FDIS) and OIML Draft Recommendation stage, it became clear that many of the changes agreed at the meeting were technical in nature. The JWG decided that in view of the substantial technical changes made to the harmonised 2 CD drafts since the last ISO/CEN/OIML technical votes it would be more appropriate to return the harmonised drafts back to technical committee voting stage as a 3 CD to give committee members an opportunity to review the JWG decisions and review the OIML TC 8/SC 5 Secretariat, NMO, United Kingdom Dr. Michael Reader-Harris, OIML TC 8/SC 5 Chairman and JWG Convenor National Engineering Laboratory, United Kingdom
 
 ## 1 Water meters intended for the metering of cold potable water
-
-and hot water.
 
 Part 1: Metrological and technical requirements Part 2: Test methods Part 3: Test Report Format Part 4: Non-metrological requirements not covered in Part 1 Part 5: Installation requirements
 
@@ -103,11 +101,11 @@ It was also agreed at the meeting that the TC 8/SC 5 Secretariat would approach 
 
 The current timetable is to issue the 3 CD drafts early in 2012 and for the drafts to be processed and ready for submission to the 2012 CIML Meeting.
 
-e) Drafts to be edited to remove the potential for inconsistency between “type approval” and “initial verification”.
-
 OIML TC 8/SC 5 supported the JWG decisions, including the following:
 
 a) Change document title to Water meters for cold potable water and hot water.
+
+and hot water.
 
 b) Scope of document in Clause 1.2 amended to suit both OIML Recommendations and ISO standards.
 
@@ -117,7 +115,7 @@ d) The word ‘endurance’ to be replaced with “durability” throughout the 
 
 ![](../figures/fig-p030-01.png)
 
-30 Revision of OIML R 60 This meeting of OIML TC 9 Instruments for measuring mass and density was hosted by the PhysikalischTechnische Bundesanstalt (PTB) and was held in the newly constructed conference center, the Kohlrausch Building located at the PTB’s Braunschweig facilities. It was convened by TC 9 Secretariat John Barton (USA) and was attended by representatives from ten Member States/liaisons.
+e) Drafts to be edited to remove the potential for inconsistency between “type approval” and “initial verification”.
 
 f) TC 8/SC 5 Secretariat to review the drafts for consistency with the VIML and OIML D 11.
 
@@ -125,11 +123,15 @@ BIML Director Stephen Patoray gave an update of BIML activities that might have 
 
 He mentioned that the revision of the OIML B 6 Directives for Technical Work had been finalised and was about to be published. He explained that changes in the Directives included the amendment of the TC/SC voting system which now requires a majority of the votes cast rather than a majority of the total TC/SC members as previously required. This means that non-voters and abstentions will be excluded from the final vote count. Mr. Patoray supported the JWG decision to submit the drafts as a 3 CD for TC/SC voting because of the technical changes and inconsistencies indentified in the 2 CD.
 
-TC 8/SC 5 meeting resolutions OIML TC 8/SC 5 agreed to reissue the 2 CD Parts 1, 2 and 3 as a 3 CD in view of the technical changes made to the 2 CD at the JWG meeting.
+## TC 8/SC 5 meeting resolutions
+
+OIML TC 8/SC 5 agreed to reissue the 2 CD Parts 1, 2 and 3 as a 3 CD in view of the technical changes made to the 2 CD at the JWG meeting.
 
 The BIML and ISO editors are to be approached to liaise regarding the final structure and format of the harmonised drafts.
 
 OIML TC 8/SC 5 expresses its thanks to NIST, Ralph Richter and the US water meter manufacturers for their support in making the meeting a successful event. -
+
+30 Revision of OIML R 60 This meeting of OIML TC 9 Instruments for measuring mass and density was hosted by the PhysikalischTechnische Bundesanstalt (PTB) and was held in the newly constructed conference center, the Kohlrausch Building located at the PTB’s Braunschweig facilities. It was convened by TC 9 Secretariat John Barton (USA) and was attended by representatives from ten Member States/liaisons.
 
 This meeting was convened primarily to allow OIML TC 9 members to consider the appropriate limits for the scope of the next draft (1 CD) of OIML R 60 Metrological regulation for load cells.
 

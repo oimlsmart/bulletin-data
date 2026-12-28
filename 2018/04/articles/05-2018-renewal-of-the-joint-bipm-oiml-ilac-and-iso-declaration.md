@@ -39,7 +39,7 @@ source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---
 
-## 2018 Renewal of the Joint BIPM, OIML, ILAC and ISO Declaration on Metrological Traceability
+##
 
 ![](../figures/fig-p028-01.png)
 
@@ -145,5 +145,6 @@ ISO publishes a range of standards that apply to manufacture and testing of vari
 
 **Signing the renewal of the Joint BIPM, OIML, ILAC and ISO Declaration on Metrological Traceability**
 
-Seated, left to right: Sergio Mujica, ISO Secretary General - Merih Malmqvist Nilsson, ILAC Chair
+## Seated, left to right: Sergio Mujica, ISO Secretary General - Merih Malmqvist Nilsson, ILAC Chair
+
 Standing, left to right: Stephen Patoray, BIML Director - Martin Milton, BIPM Director

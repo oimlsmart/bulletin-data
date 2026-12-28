@@ -2,9 +2,9 @@
 pubid: OIML Bulletin 2023-02-06
 issue: 2023/02
 seq: 4
-title: 'RLMO Feature (GULFMET): OIML Workshop on OIML D 1:2020 and the OIML-CS - Eng.
-  Omar S. Kanakrieh'
-authors: []
+title: 'RLMO Feature (GULFMET): OIML Workshop on OIML D 1:2020 and the OIML-CS'
+authors:
+- Eng. Omar S. Kanakrieh
 lang: en
 section: evolutions
 kind: article
@@ -42,7 +42,6 @@ series_continuation: false
 
 # OIML Workshop on OIML D 1:2020 *National metrology systems – Developing the institutional and legislative framework* and the OIML Certification System (OIML-CS)
 
-ENG. OMAR S. KANAKRIEH  
 Head of Metrology  
 Gulf Standardization Organization, Saudi Arabia
 

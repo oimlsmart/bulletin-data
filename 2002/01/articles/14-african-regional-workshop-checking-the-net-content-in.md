@@ -14,6 +14,10 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
+## 29 October – 2 November 2001
+
+GHAÏET-EL-MOUNA ANNABI Ministry of Commerce, Tunis Workshop program Official welcome Presentation of the Workshop concept Introduction of participants and lecturers Legal metrology in Tunisia Motives of introduction of regulations regarding prepackages; Prepackages as part of the legal system; Infrastructure of legal metrology in Tunisia; Enforcement bases (checks, fees, punishment of offences).
+
 AWorkshop entitled Checking the net content in prepackages was held in Tunis from 29 October to 2 November 2001, jointly organized by the Tunisian Ministry of Commerce - Sous-Direction de la Métrologie Légale - and the PTB. The main objectives of this Workshop were:
 
 - To allow certain African French-speaking countries to benefit from similar workshops organized by the German Academy of Metrology (DAM - Munich) and dealing with legal metrology activities;
@@ -27,10 +31,6 @@ Lectures on measurement principles, measurement and statistical methods, types o
 The teaching staff was composed of specialists from the Ministry of Commerce who were ready to discuss problems the participants may face in their respective countries. Manufacturers of NAWIs also presented their software for prepackage controls.
 
 Twenty participants were selected from Benin, Burkina Faso, Republic of Djibouti, Morocco, Algeria and Tunisia, all these countries already having legal requirements for prepackages or starting work in this field. The participants felt that the knowledge gained at the Workshop would be useful for upgrading the quantity and the quality of prepackage controls in their respective countries. K AFRICAN REGIONAL WORKSHOP Checking the net content in prepackages Tunis, Tunisia
-
-## 29 October – 2 November 2001
-
-GHAÏET-EL-MOUNA ANNABI Ministry of Commerce, Tunis Workshop program Official welcome Presentation of the Workshop concept Introduction of participants and lecturers Legal metrology in Tunisia Motives of introduction of regulations regarding prepackages; Prepackages as part of the legal system; Infrastructure of legal metrology in Tunisia; Enforcement bases (checks, fees, punishment of offences).
 
 Basic statistics Statistical distributions; Mean value; Standard deviation; Confidence interval; Basic requirements for statistical tests. Prepackages Bases, definitions; Legal bases in Tunisia; OIML Recommendations.
 
@@ -48,7 +48,9 @@ Periodic controls by manufacturer Obligation to keep records; Suitable measuring
 
 Tasks and activities of the OIML Development Council Evaluation and official farewell
 
-Thirty-Sixth Meeting of the International Committee of Legal Metrology Item 7.2: BIML Activities (October 2000 – September 2001) Below is a summary of BIML activities since the last CIML Meeting; this report was distributed in Moscow. Subject Activities Follow-up of the Eleventh Conference - Editing and distribution of the Decisions and Resolutions (combined booklet and of the 35th CIML Meeting for the Conference and CIML Meeting)
+## Thirty-Sixth Meeting of the International Committee of Legal Metrology
+
+Item 7.2: BIML Activities (October 2000 – September 2001) Below is a summary of BIML activities since the last CIML Meeting; this report was distributed in Moscow. Subject Activities Follow-up of the Eleventh Conference - Editing and distribution of the Decisions and Resolutions (combined booklet and of the 35th CIML Meeting for the Conference and CIML Meeting)
 
 - Editing and distribution of the Minutes (separate booklets for the Conference and for the CIML Meeting)
 

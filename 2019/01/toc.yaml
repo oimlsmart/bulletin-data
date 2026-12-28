@@ -58,7 +58,12 @@ articles:
   pubid: OIML Bulletin 2019-01-03
   slug: h-a-m-b-u-r-g-2-0-1-8
   title: h a m b u r g 2 0 1 8
-  authors: []
+  authors:
+  - K.A. Bronnikov
+  - V.D. Ivashchuk
+  - L.K. Isaev
+  - M.I. Kalinin
+  - V.V. Khruschov
   lang: en
   section: evolutions
   kind: article
@@ -222,7 +227,8 @@ articles:
   pubid: OIML Bulletin 2019-01-13
   slug: oiml-systems-certificates-registered-by-the-biml-2018-10
   title: 'OIML Systems: Certificates registered by the BIML, 2018.10–2018.12'
-  authors: []
+  authors:
+  - The Oiml Certification System
   lang: en
   section: update
   kind: news

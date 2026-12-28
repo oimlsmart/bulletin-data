@@ -4,7 +4,11 @@ issue: 2024/02
 seq: 7
 title: Developing metrological competencies to streamline innovation and promote sustainable
   development in Cuba
-authors: []
+authors:
+- Msc Alejandra Regla Hernández Leonard
+- National Metrology Research Institute
+- Scd María Luisa Zamora Rodríguez
+- Ministry of Science
 lang: en
 section: evolutions
 kind: article
@@ -56,21 +60,9 @@ source_pdf: oiml_bulletin_april_2024.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-e v o l u ti o n s In the last sixty years, Cuban scientific policy has taken three main directions:
-
-e v o l u ti o n s [11], are in a position to provide for a gradual transformation of the National Metrology Service into a National Metrology System. The System will be based on the adequate management of measurements and the metrological assurance of every economic activity in the country and engaging all economic actors, universities and science, technology and innovation entities in an organized structure in which the former would contribute the necessary funds and the latter highly qualified specialists.
-
-e v o l u ti o n s improved competence of officials and specialists in the field of metrology helps territorial governments, organizations and people to make informed evidencebased decisions that contribute to a more sustainable future.
-
-e v o l u ti o n s
+The Cuban experience in the establishment and implementation of public policies and legal norms on standardization, metrology, quality and accreditation, including the formation and upgrading of potential human competencies in these fields and complement a governance management system built on science and innovation to guarantee decision-making based on data derived from safe, reliable and comparable measurements of various aspects of sustainability and to meet the Sustainable Development Goals, is presented. Keywords: Science, innovation, metrology, sustainable development, sustainability
 
 ## 1 Introduction
-
-Cuba’s National Plan for Economic and Social Development until 2030 [3] is focused on the drivers of CUBA Developing metrological competencies to streamline innovation and promote sustainable development in Cuba MSC ALEJANDRA REGLA HERNÁNDEZ LEONARD, National Metrology Research Institute SCD MARÍA LUISA ZAMORA RODRÍGUEZ, Ministry of Science, Technology and Environment SCD YSABEL REYES PONCE, Cuban Academy of Sciences
-
-The Cuban experience in the establishment and implementation of public policies and legal norms on standardization, metrology, quality and accreditation, including the formation and upgrading of potential human competencies in these fields and complement a governance management system built on science and innovation to guarantee decision-making based on data derived from safe, reliable and comparable measurements of various aspects of sustainability and to meet the Sustainable Development Goals, is presented. Keywords: Science, innovation, metrology, sustainable development, sustainability
 
 According to data provided this year by the Economic Commission for Latin America and the Caribbean (ECLAC) [1], most of the expenditure on science, technology and innovation programs and policies in the countries of the region of the Americas is assumed by the States. This expenditure is executed essentially by higher education institutions and certain research centers, unlike common practice in most developed countries, where companies are the main entities that finance and manage research and development expenses.
 
@@ -82,9 +74,13 @@ First of all, however, it is essential to make a greater effort to upgrade the m
 
 ## 2 A look at the Cuban situation
 
+Cuba’s National Plan for Economic and Social Development until 2030 [3] is focused on the drivers of SCD YSABEL REYES PONCE, Cuban Academy of Sciences
+
 Fig. 1: Location of metrology in the National Quality Infrastructure [2]
 
 ![](../figures/fig-p038-01.png)
+
+The following have been identified as strategic sectors [4]:
 
 In industry: Pharmaceutical and life sciences industry, medical device industry and advanced manufacturing.
 
@@ -93,6 +89,10 @@ In services: Export of modern and other services enabled by information and comm
 And as main sustainability driving areas: Energy transition, renewable energies, electromobility, circular economy, bio-economy, sustainable agriculture, genetic resources, agricultural food security, sustainable water management, and sustainable tourism.
 
 All these sectors and strategic areas are highly dependent on exact measurements that are traceable to the SI, which is why the specialists in these fields become the focus of attention in plans to improve human competence in metrology.
+
+## Abstract
+
+e v o l u ti o n s In the last sixty years, Cuban scientific policy has taken three main directions:
 
 1) developing its own human resources;
 
@@ -106,8 +106,6 @@ Researchers, technologists and other workers in the science, technology and inno
 
 In a short period of time between 2017 and 2022, legal regulations were approved on the training of workers, the formation and development of a qualified workforce, the organization of the teaching process, and the coordination of educational and methodological work for the short-term level of higher education [6–8]. In 2020, the legal regulations underpinning public policies on science, technology and innovation (CTI) economic growth and a sustainable and inclusive transformation of production (Fig. 2). These core themes highlight the main dimensions that shape society’s economic, political, social and environmental landscape and guarantee an integral and systemic approach to the national development strategy.
 
-The following have been identified as strategic sectors [4]:
-
 Key goals of the ten CTI policies approved by the Government are the promotion of the country’s scientific and technological potential, the connection between science and the national economy, and the steps to integrate all actors involved in the system and to strengthen their impact [5].
 
 ## 3 A guarantee of sustainability
@@ -117,6 +115,8 @@ The Metrology Advisory Council and the National Council for Standardization, Met
 ![](../figures/fig-p039-01.png)
 
 ![](../figures/fig-p039-02.png)
+
+e v o l u ti o n s [11], are in a position to provide for a gradual transformation of the National Metrology Service into a National Metrology System. The System will be based on the adequate management of measurements and the metrological assurance of every economic activity in the country and engaging all economic actors, universities and science, technology and innovation entities in an organized structure in which the former would contribute the necessary funds and the latter highly qualified specialists.
 
 This system must provide for the harmonious, rational and sustainable use of the resources available in the country, lower costs, and more competitive goods and services in domestic and foreign markets. These are the reasons why both bodies pay special attention to both the training of a qualified workforce and the increased competence of officials and specialists in the field of NMC-A.
 
@@ -137,6 +137,10 @@ Approval of a new government-funded R&D project for the establishment and implem
 ## 4 Conclusions
 
 The design and implementation of science, technology and innovation policies, together with a country’s measurement capabilities, are key to promote sustainable development. In Cuba, the joint contribution of the Science, Technology and Innovation System, the National Metrology Service and the National Education System to the training of a qualified workforce and the
+
+e v o l u ti o n s improved competence of officials and specialists in the field of metrology helps territorial governments, organizations and people to make informed evidencebased decisions that contribute to a more sustainable future.
+
+e v o l u ti o n s
 
 The training in metrology of the human resources who carry out measurements or use their results, together with the articulation of all the actors involved to design and implement these processes consistently, can lead to the significant mobilization of science, technology and innovation indicators in the country and help organizations to enhance, recover, motivate and maintain their scientific and technological assets and to strengthen the link between science and economy.
 

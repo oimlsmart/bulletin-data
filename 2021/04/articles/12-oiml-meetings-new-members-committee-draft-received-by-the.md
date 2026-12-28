@@ -100,33 +100,37 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-- OIML meeting 18-22 October 2021 16th International Conference on Legal Metrology and 56th CIML Meeting
+## - Russian Federation:
 
-- Finland:
+## - Finland:
 
 Ms. Sari Hemminki
 
-- Morocco:
+Mr. Evgeny Lazarenko
+
+## - South Africa:
+
+## - Morocco:
 
 Mrs. Fadwa Maliki
 
-- Romania:
+Mr. Trevor Tshepo Modiba
+
+## - Romania:
 
 Mrs. Roberta Todor
 
-- Russian Federation:
-
-Mr. Evgeny Lazarenko
-
-- South Africa:
-
-Mr. Trevor Tshepo Modiba
-
-- Tanzania:
+## - Tanzania:
 
 Ms. Stella Rwehabula Kahwa
 
-- Committee Draft Received by the BIML, 2021.07 – 2021.10 General requirements for software-controlled measuring instruments 1 CD TC 5/SC 2/p4 DE 2021-10-08 The OIML is pleased to welcome the following new
+## - Committee Draft
+
+## - OIML meeting
+
+18-22 October 2021 16th International Conference on Legal Metrology and 56th CIML Meeting
+
+Received by the BIML, 2021.07 – 2021.10 General requirements for software-controlled measuring instruments 1 CD TC 5/SC 2/p4 DE 2021-10-08 The OIML is pleased to welcome the following new
 
 - CIML Members John Barton It is with great sadness that the U.S. National Institute of Standards and Technology’s (NIST) Office of Weights and Measures (OWM) shares news of the death of staff member Mr. John Barton, a valued and dedicated member of the NIST OWM staff and well-respected expert in static and dynamic weighing systems.
 
@@ -134,9 +138,7 @@ OIML Members will remember John for his participation in a number of OIML projec
 
 ![](../figures/fig-p056-01.png)
 
-Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
-
-OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+## OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
 
 The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 
@@ -165,3 +167,5 @@ The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulh
 ![](../figures/fig-p057-07.png)
 
 ![](../figures/fig-p057-08.png)
+
+Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.

@@ -72,7 +72,7 @@ series_continuation: false
 
 ![](../figures/fig-p003-01.png)
 
-Bonne année 2022 !
+## Bonne année 2022 !
 
 Janvier est le moment traditionnel de réfléchir aux réalisations de l'année écoulée et d'envisager nos priorités pour la nouvelle année. Je suis heureux de pouvoir affirmer qu'en dépit de la pandémie en cours, 2021 a été une fois de plus une année très productive pour l'OIML, avec de nombreux événements clés organisés en ligne, notamment la 16ème Conférence Internationale de Métrologie Légale, qui a été couronnée de succès en octobre 2021, et qui était la première fois dans l'histoire de l'OIML que la Conférence était organisée en ligne. Les 52 résolutions prises lors de la 56ème Réunion du CIML et de la 16ème Conférence démontrent que notre Organisation est pleinement opérationnelle en cette période difficile, et elles constituent une base solide pour une approche optimiste non seulement pour 2022, mais aussi pour la prochaine période budgétaire de quatre ans.
 

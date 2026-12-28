@@ -89,6 +89,11 @@ Mr. Stephen Patoray, BIML Director, Mr. Qin Yizhi, Vice Minister of the SAMR, an
 **Mr. Stephen Patoray**
 BIML Director
 
+**Mr. Qin Yizhi**
+Vice Minister of the SAMR
+
+![](../figures/fig-p039-03.png)
+
 **Mr. Li Bin**
 Vice Chairman of the People's Government of Guangxi Zhuang Autonomous Region
 
@@ -103,11 +108,6 @@ On the last day of the training, Mr. Pu Changcheng issued a certificate to every
 Following on from the three successful events already held in P.R. China, this fourth OPTC training course is yet another important international metrology activity. As emphasized by Mr. Patoray, the OIML has always attached great importance to helping Counties
 
 ![](../figures/fig-p039-01.png)
-
-**Mr. Qin Yizhi**
-Vice Minister of the SAMR
-
-![](../figures/fig-p039-03.png)
 
 and Economies with Emerging Metrology System (CEEMS). In recent years, at the suggestion of Mr. Pu Changcheng the OIML has continuously enriched and innovated both the form and the scope of its activities to assist the CEEMS community, and has also made a great contribution through the establishment of the OIML AG and OPTC.
 

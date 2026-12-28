@@ -3,7 +3,9 @@ pubid: OIML Bulletin 2005-03-07
 issue: 2005/03
 seq: 7
 title: The implementation of the OIML Mutual Acceptance Arrangement
-authors: []
+authors:
+- Régine Gaucher
+- Maa Project Leader
 lang: en
 section: update
 kind: news
@@ -21,7 +23,9 @@ The aim of the OIML MAA is to develop a voluntary system for mutual confidence a
 
 J The applicable metrological and technical requirements; J The applicable detailed test and examination procedures; and J The OIML Test Report Format.
 
-Implementation The implementation of the MAA began in January 2005 and currently covers measuring instruments related to OIML R 60 (Load cells) and OIML R 76 (Nonautomatic weighing instruments) - fields in which a large number of OIML Certificates of Conformity are issued.
+## Implementation
+
+The implementation of the MAA began in January 2005 and currently covers measuring instruments related to OIML R 60 (Load cells) and OIML R 76 (Nonautomatic weighing instruments) - fields in which a large number of OIML Certificates of Conformity are issued.
 
 The conclusion of the implementation of the MAA for the first category of measuring instruments will lead to the signature of a Declaration of Mutual Confidence (DoMC) which will be signed by all the participants who have to declare whether they are participating either as Issuing Participants or as Utilizing Participants.
 
@@ -37,7 +41,7 @@ Application files for participation are received by the BIML and studied by the 
 
 The CPR is composed of one representative from each participating country (Issuing Participants and Utilizing Participants). CIML Members of participating countries designate their representative in the CPR and the BIML holds the CPR Secretariat. One CPR is normally established per DoMC.
 
-Subcontracting Testing Laboratories (of an Issuing Authority) which perform type evaluation examinations and/or testing, and which are not accredited for those type evaluation tests and examinations as specified by the identified clauses of the applicable OIML Recommendations, shall be assessed by peer assessments MAA REPORT The implementation of the OIML MAA RÉGINE GAUCHER MAA Project Leader BIML
+Subcontracting Testing Laboratories (of an Issuing Authority) which perform type evaluation examinations and/or testing, and which are not accredited for those type evaluation tests and examinations as specified by the identified clauses of the applicable OIML Recommendations, shall be assessed by peer assessments BIML
 
 performed by a team of experts. The team shall be composed of at least:
 

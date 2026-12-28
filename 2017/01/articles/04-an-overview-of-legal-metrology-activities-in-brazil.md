@@ -2,9 +2,10 @@
 pubid: OIML Bulletin 2017-01-04
 issue: 2017/01
 seq: 4
-title: An overview of legal metrology activities in Brazil - Rodrigues Filho B.A.
-  and Soratto A.N
-authors: []
+title: An overview of legal metrology activities in Brazil
+authors:
+- Rodrigues Filho B.A
+- Soratto A.N
 lang: en
 kind: article
 era: digital-pdf
@@ -13,29 +14,19 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-## 1 Introduction
-
-INFRASTRUCTURES An overview of legal metrology activities in Brazil RODRIGUES FILHO B.A. and SORATTO A.N.
-
 INMETRO, BRAZIL
 
 Several developments, such as information technology tools, new processes and fast technological evolution, have changed the activities conducted under the legal metrology umbrella in order to bring symmetry and fair competition to the market as well as incorporating sustainable and renewable practices.
 
 One of the main aspects of research and development relies on sharing information and data in order to allow international comparisons, which enables the correlation of process results among countries. OIML International Recommendations are an important instrument in achieving harmonization. However, the literature regarding the results of these standardized processes is sparse, and countries consequently have no tools to measure the maturity level of their processes regarding legal metrology activities. This article shares the results regarding the Brazilian metrology activities, such as verifications, inspections, non-conformities, as well as giving a brief overview regarding the Brazilian legal metrology system, and the most recent developments, in order to enable international comparisons and discussions.
 
+## Abstract
+
+## 1 Introduction
+
 Commerce is recognized as being one of the most ancient activities attributed to humanity and a range of historical evidence demonstrates its importance to the development of societies (Birch, 2003). Similarly to commerce, weights and measures (since weighing devices date back about ten thousand years) (Euler,
 
 2015) were initially introduced for food control in commerce (Birch, 2004). In modern society this metrological control has expanded from trade to the environment, health, consumer protection and significant areas that impact society. Regulations are applied to imperfect markets in order to control the asymmetries among the parts, for example fair trade between buyers sellers in commerce, and legal metrology is the process that embraces the application of statutory regulation and enforcement activities in order to control weights and measures (VIML, 2013), bringing conformity to society.
-
-e v o l u ti o n s can be only conducted by public agents according to Brazil’s legislation. The WMI forms the Brazilian Network of Legal Metrology and Quality (Rede Brasileira de Metrologia Legal e Qualidade - INMETRO, RBMLQ-I, in Portuguese), and some delegated bodies are also divided into regional branches in order to cover the region more effectively. Despite this delegation, the Institute is still responsible for regulation, planning and control regarding legal metrology activities, surveillance, type approval and research. INMETRO also has two branches that belong to the RBMLQ-I.
-
-e v o l u ti o n s
-
-e v o l u ti o n s certificates, status of verifications, and other information, as an instrument of transparence (Rodrigues Filho; Soratto; Gonçalves, 2015).
-
-e v o l u ti o n s Kochsiek, M. Thailand: Progress in legal metrology.
 
 Although there is growing literature about legal metrology, researchers generally do not publish national results regarding their legal metrology activities.
 
@@ -61,6 +52,10 @@ The National Institute of Metrology, Quality and Technology (INMETRO) is the Nat
 
 So, in order to conduct its legal metrology activities, INMETRO delegates verification and inspection activities to public bodies known as Weights and Measurements Institutes (WMI), since these activities Figure 1 Legal metrology infrastructure in Brazil 1 Vehicles that integrate INMETRO’s property. Eventually more vehicles can be leased in order to meet the demand. 2 RBMLQ-I uses private bodies test reports to conduct verifications for chronotachographs.
 
+e v o l u ti o n s can be only conducted by public agents according to Brazil’s legislation. The WMI forms the Brazilian Network of Legal Metrology and Quality (Rede Brasileira de Metrologia Legal e Qualidade - INMETRO, RBMLQ-I, in Portuguese), and some delegated bodies are also divided into regional branches in order to cover the region more effectively. Despite this delegation, the Institute is still responsible for regulation, planning and control regarding legal metrology activities, surveillance, type approval and research. INMETRO also has two branches that belong to the RBMLQ-I.
+
+e v o l u ti o n s
+
 INMETRO also authorizes manufactures and importers to conduct self-verification for utility meters, chronotachographs and sphygmomanometers. The RBMLQ-I is also responsible for authorizing repairers of measuring instruments. Regardless of the repairs, after repair verifications are also conducted in order to comply with national legislation.
 
 In 2015, the Brazilian infrastructure regarding metrological verifications and inspections comprised 2,562 metrologists, 561 vehicles and 57 trucks in order to cater for national demand. Figure 1 summarizes the national infrastructure and also gives an overview regarding the country’s geography.
@@ -75,8 +70,6 @@ According to the IMS, 18,467,356 initial verifications, 3,274,116 periodic and 3
 
 Inspections are also a relevant activity conducted by the RBMLQ-I and aim to identify fraud and misuse of measuring instruments in the field. They can also be
 
-Moreover, an online platform (Platform of INMETRO on the States – PSIE) has been introduced as an interface of the Institute to society, providing Table 3 Inspections and surveillances conducted by Brazilian Metrology and Quality Network in 2015
-
 ## 1 Quality surveillance in order to authorize repairers;
 
 2 Surveillance of the repaired instruments in the field checking if the repairers fulfill all regulatory and procedural requirements for repairs (this may be conducted during after-repairs tests);
@@ -89,17 +82,21 @@ Brazil similarly to 3.
 
 understood as a complementary level to ensure confidence in the market in a similar way to field surveillance. Table 3 shows the inspections and surveillances conducted in the main group of measuring instruments in 2015.
 
-Additionally, the Institute has developed a system called SIMCS to support the planning and execution of metrological verifications in Brazil. SIMCS provides the Coverage Ratio of metrological verification services of each of the INMETRO delegated bodies, in several types of economic activities (Soratto et al., 2014). The system has provided information regarding measuring instruments under legal control as well as regions of the country requesting more intensive legal metrology actions.
-
 ## 4 Research and developments
 
 Research and development carried out by INMETRO regarding legal metrology has mainly focused on enhancements of processes and fraud control.
 
 The information technology tools have also been extensively explored in order to provide intelligence and optimization to legal metrology activities.
 
-In the last five years, INMETRO has also invested heavily in technological tools to avoid metrological fraud, especially electronic tools (Leitão; Vasconcellos; Brandão, 2014). The Institute has dedicated an entire division to creating countermeasures to difficulties encountered in implementing these counter-fraud devices such as training, equipment, software requirements, etc. Recently, the Institute has conducted a project in order to measure the economic impact of legal metrology activities due to an Input-Output Model, aggregating all the interconnections of the economy and allowing deviations in products that affect interdependent sectors (and consequently the economy) to be evaluated (Rodrigues Filho; Gonçalves, 2016).
-
 An Integrated Management System (IMS) has been introduced in order to organize all the information gathered from the delegated bodies in the states providing real time information regarding measurement activities, instrument deviations as well as prepackage tests in the market, and supporting decision makings (Pohlmann Filho et al., 2014). The implementation of the system also enables data mining and a knowledge management approach.
+
+Moreover, an online platform (Platform of INMETRO on the States – PSIE) has been introduced as an interface of the Institute to society, providing Table 3 Inspections and surveillances conducted by Brazilian Metrology and Quality Network in 2015
+
+e v o l u ti o n s certificates, status of verifications, and other information, as an instrument of transparence (Rodrigues Filho; Soratto; Gonçalves, 2015).
+
+Additionally, the Institute has developed a system called SIMCS to support the planning and execution of metrological verifications in Brazil. SIMCS provides the Coverage Ratio of metrological verification services of each of the INMETRO delegated bodies, in several types of economic activities (Soratto et al., 2014). The system has provided information regarding measuring instruments under legal control as well as regions of the country requesting more intensive legal metrology actions.
+
+In the last five years, INMETRO has also invested heavily in technological tools to avoid metrological fraud, especially electronic tools (Leitão; Vasconcellos; Brandão, 2014). The Institute has dedicated an entire division to creating countermeasures to difficulties encountered in implementing these counter-fraud devices such as training, equipment, software requirements, etc. Recently, the Institute has conducted a project in order to measure the economic impact of legal metrology activities due to an Input-Output Model, aggregating all the interconnections of the economy and allowing deviations in products that affect interdependent sectors (and consequently the economy) to be evaluated (Rodrigues Filho; Gonçalves, 2016).
 
 ## 5 Conclusions
 
@@ -108,6 +105,8 @@ Brazil is a continental country with several distinct regions, from densely popu
 In order to face these difficulties, INMETRO has invested intensively, in the last years, in information and communication technology tools and they have showed some improvements to the Brazilian legal metrology system.
 
 The investigation of the economic distortion indicator also follows the state of the art in the field, providing a strong indicator to improve regulations and surveillance activities as well as improving measurements on the main products of the country that contribute to the Brazilian international trade balance. Finally, we hope to encourage other National Metrology Institutes to publish their results in order to provide data and information on international comparisons among countries. These comparisons can provide indicators for self-analysis regarding their national metrology system and its maturity, allowing the improvement of their processes and activities in the legal metrology field, and thus contributing to harmonization at an international level.
+
+e v o l u ti o n s Kochsiek, M. Thailand: Progress in legal metrology.
 
 Kochsiek , M.; Schulz, W. Modernization of legal metrology in Germany. OIML Bulletin, vol. XLV, no. 4, p. 27–31, Oct. 2004.
 

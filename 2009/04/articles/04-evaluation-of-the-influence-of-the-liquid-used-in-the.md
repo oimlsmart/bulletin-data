@@ -186,7 +186,9 @@ As the gravimetric method is based on the density of the liquid, the knowledge o
 
 Furthermore, due to their different physico-chemical proprieties, the liquids were expected to influence the final results given by the volumetric and the gravimetric models. In particular, the evaporation rates and the residual volume of the liquid in the VS depend on the interaction with their environment. Hence, tests consisting in determining the residual volume at different drainage periods and the evaporation at different liquid temperatures were also performed in this study.
 
-Volume standards Stainless steel standard volume test measures In Portugal, the VS used in the verification of fuel dispensers are typically the “line” or “necked” type made from stainless steel. These instruments comprise an acrylic window set in a brass frame fixed to the neck of FUEL DISPENSERS Evaluation of the influence of the liquid used in the verification of fuel dispensers and their standard calibration N. ALMEIDA, E. BATISTA, E. FILIPE Instituto Português da Qualidade (IPQ)
+## Volume standards
+
+Stainless steel standard volume test measures In Portugal, the VS used in the verification of fuel dispensers are typically the “line” or “necked” type made from stainless steel. These instruments comprise an acrylic window set in a brass frame fixed to the neck of
 
 Stainless steel standard volume test measures the extrapolated density values with the published ones
 
@@ -226,11 +228,15 @@ A level adjustment screw on the H-frame of each suspended CFVS.
 
 Liquid discharge through valves in the base of the main vessel.
 
-Liquids used in the measurements The normal calibration liquid used to perform the measurements is distilled water, with conductivity lower than 5 μS/cm or tap water with controlled measurement density, because it is the main fluid used in laboratory calibrations. Indeed, OIML R 120 mostly refers to water as liquid for the tests of the VS [2].
+## Liquids used in the measurements
+
+The normal calibration liquid used to perform the measurements is distilled water, with conductivity lower than 5 μS/cm or tap water with controlled measurement density, because it is the main fluid used in laboratory calibrations. Indeed, OIML R 120 mostly refers to water as liquid for the tests of the VS [2].
 
 This study considered other liquids such as hydrocarbon fuels, because they are used on site in the petrol station verifications. The liquids used were petrol and diesel.
 
-Experimental methods The VS can be calibrated using two different main methods. The volumetric method is the faster, the easiest and the lowest cost method to use. The model of this method follows the equation [5]:
+## Experimental methods
+
+The VS can be calibrated using two different main methods. The volumetric method is the faster, the easiest and the lowest cost method to use. The model of this method follows the equation [5]:
 
 (1) where:
 
@@ -244,7 +250,9 @@ V20 is the volume, at a temperature of 20 ºC, IL is the result of the weighting
 
 Therefore, it can be seen that the densities of the liquids used are needed within this model.
 
-Determination of the density of petrol and diesel Prior to conducting the gravimetric calibration, it was necessary to determine the density of the calibration liquid. According to OIML R 120 the liquid to be used for calibration shall be distilled water with density obtained using the appropriated formulae, in the range 0 °C to 40 ºC [7]. As we decided that the VS should also be calibrated using petrol and diesel it was necessary to confirm experimentally the density of these fuels at different temperatures because in the available published works [8], densities are only provided for the reference temperature 15 ºC which was considered insufficient for the purposes of the desired calculations.
+## Determination of the density of petrol and diesel
+
+Prior to conducting the gravimetric calibration, it was necessary to determine the density of the calibration liquid. According to OIML R 120 the liquid to be used for calibration shall be distilled water with density obtained using the appropriated formulae, in the range 0 °C to 40 ºC [7]. As we decided that the VS should also be calibrated using petrol and diesel it was necessary to confirm experimentally the density of these fuels at different temperatures because in the available published works [8], densities are only provided for the reference temperature 15 ºC which was considered insufficient for the purposes of the desired calculations.
 
 The densities were therefore determined for petrol and diesel at three different temperatures (19 ºC, 20 ºC and 21 ºC) using a vibrating tube digital densimeter with a resolution of 0.001 gL-1, at the IPQ Properties of Liquids Laboratory. The variation of the density with the temperature for each liquid was then determined by linear regression (together with the corresponding uncertainty).
 
@@ -260,7 +268,9 @@ Hence, considering the displayed results, it can be concluded that the published
 
 Figures 3 and 4 still confirm that the petrol has a smaller density value than the diesel one. On the other hand, it can be seen that the petrol absolute thermal variation is greater than that of the diesel. This observation is coherent with the corresponding higher volatility value of the petrol.
 
-Experimental results The volume of each VS under calibration can be estimated from equations (1) and (2). The use of different liquids also allows the estimation, through Fluid Average Uncertainty Uncertainty value (L) (L) (%) Water 4.999 0.002 0.04 Petrol 5.002 0.008 0.16 Diesel 4.999 0.003 0.06 Fluid Average Uncertainty Uncertainty value (L) (L) (%) Water 20.005 0.006 0.03 Petrol 20.014 0.034 0.17 Diesel 20.007 0.009 0.05 VS Average Uncertainty Uncertainty value (L) (L) (%)
+## Experimental results
+
+The volume of each VS under calibration can be estimated from equations (1) and (2). The use of different liquids also allows the estimation, through Fluid Average Uncertainty Uncertainty value (L) (L) (%) Water 4.999 0.002 0.04 Petrol 5.002 0.008 0.16 Diesel 4.999 0.003 0.06 Fluid Average Uncertainty Uncertainty value (L) (L) (%) Water 20.005 0.006 0.03 Petrol 20.014 0.034 0.17 Diesel 20.007 0.009 0.05 VS Average Uncertainty Uncertainty value (L) (L) (%)
 
 equation (2). For each method, the combined standard uncertainty is calculated, following the “Guide to the Expression of the Uncertainty in Measurement” (GUM) [9]. All the tests of the study were performed at the (20.0 ± 0.5) ºC temperature. This section displays the experimental results obtained for different VS, different calibration liquids and different methods of calibration. Calibration of VS with different calibration liquids and methods The results of the calibrations of the two VS, with 5 L and 20 L capacities, using the different liquids, i.e. water, diesel and petrol, for the gravimetric method are summarized in Table 2 and Table 3 and the results from the volumetric method are displayed in Table 4. The absolute and relative expanded uncertainties are also presented, for a k = 2 coverage interval, the detailed uncertainty analysis is described in previously published work [10, 5].
 
@@ -280,7 +290,9 @@ Contrary to the SSVM, with the CFVM the average values for calibration using pet
 
 The uncertainties for the calibration of the CFVM, both for the 5 L and 20 L capacities, are lower than for the calibration the SSVM. This is due mainly to the corresponding resolution of the scales. The calibration of any standard displays a higher uncertainty value for petrol than for other liquids. This is due to the characteristics of the liquid and the corresponding density uncertainty.
 
-Determination of residual volume at different drainage periods When used for conducting tests, 5 L and 20 L VS are typically drained for a period of 30 s, after full discharge is completed. In order to ascertain the effect of using different drainage times, tests were performed with duration 15 s, 30 s, and 60 s, in this order, using water, diesel and petrol at 20 ºC. The following Figures display the residual volumes with respect to the drainage periods.
+## Determination of residual volume at different drainage periods
+
+When used for conducting tests, 5 L and 20 L VS are typically drained for a period of 30 s, after full discharge is completed. In order to ascertain the effect of using different drainage times, tests were performed with duration 15 s, 30 s, and 60 s, in this order, using water, diesel and petrol at 20 ºC. The following Figures display the residual volumes with respect to the drainage periods.
 
 Figure 5 Residual volumes of the 5 L capacity SSVS
 
@@ -302,7 +314,9 @@ Two main observations can be made from Table 8.
 
 First, the residual volumes of the CFVS are greater than those of the SSVS. This is due to an accumulation of fluid in the valves. This is also explained by the lack of evaporation associated with this kind of VS. The second observation is that the residual volume when using diesel is always greater than when using petrol. This is due to the different physico-chemical properties of the fuels.
 
-Evaporation tests at different temperatures As the influence of the physico-chemical properties of the fluids was clearly evidenced, it turned out to be For the SSVS, it can be observed that the residual volume is a decreasing function of the drainage time. As expected, the functions depend on the liquid. This is due to different values of viscosity and the surface tension of each liquid. The diesel has a viscosity higher than the water therefore the residual volume will be higher than the water. The petrol, as it has a lower viscosity and a higher evaporation, gives a lower value of residual volume. This suggests that the drainage time should be adjusted according to the viscosity and volatility of the test liquid.
+## Evaporation tests at different temperatures
+
+As the influence of the physico-chemical properties of the fluids was clearly evidenced, it turned out to be For the SSVS, it can be observed that the residual volume is a decreasing function of the drainage time. As expected, the functions depend on the liquid. This is due to different values of viscosity and the surface tension of each liquid. The diesel has a viscosity higher than the water therefore the residual volume will be higher than the water. The petrol, as it has a lower viscosity and a higher evaporation, gives a lower value of residual volume. This suggests that the drainage time should be adjusted according to the viscosity and volatility of the test liquid.
 
 Table 8 Difference between the residual volume using water and the fuels (L), with a 30 s drainage time Figure 6 Residual volumes of the 20 L capacity SSVS Figure 7 Residual volume of the 5 L capacity CFVS Figure 8 Residual volume of the 20 L capacity CFVS
 
@@ -382,7 +396,9 @@ Thus, both stainless steel and carbon fiber VS are suitable for the verification
 
 [10] E. Batista, A. Sabrosa, M.C. Ferreira, I. Castanheira, A.M.H. van der Veen, Uncertainty calculation in the calibration of volumetric laboratory glassware Metrologia 2000, São Paulo - Brasil Nelson Almeida Elsa Batista Eduarda Filipe
 
-Author contact details Nelson Almeida, Elsa Batista, Eduarda Filipe Instituto Português da Qualidade (IPQ) Rua António Gião, 2 Caparica, Portugal Tests showed that SSVS are more susceptible to ambient conditions such as high temperature and high humidity.
+## Author contact details
+
+Nelson Almeida, Elsa Batista, Eduarda Filipe Instituto Português da Qualidade (IPQ) Rua António Gião, 2 Caparica, Portugal Tests showed that SSVS are more susceptible to ambient conditions such as high temperature and high humidity.
 
 ## Acknowledgments
 

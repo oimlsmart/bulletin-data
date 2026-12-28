@@ -48,7 +48,9 @@ The TC-Quality System discussed the applications from six SADC NMIs for the appr
 
 The Executive Committee (EXCO) discussed the Sustainability Plan, approved new Ordinary Members (The Gambia and Liberia) and endorsed the EXCO members until July 2017. An open session of the GA followed on Wednesday that was attended by Prof. Dr. Hazem Monsour, Assistant Minister of Higher Education & Scientific Research.
 
-Resolutions The AFRIMETS GA Resolutions below are of particular interest.
+## Resolutions
+
+The AFRIMETS GA Resolutions below are of particular interest.
 
 Resolution 8/2016 The AFRIMETS GA confirms the following EXCOM members for 2016–2017 and resolves that they will serve until the next GA in July 2017:
 
@@ -57,8 +59,6 @@ Chair: Mr Dennis Moturi from EAMET Vice-Chairs: Mr Wondwosen Fisseha from NEWMET
 The following individuals as SRMO representatives:
 
 Scientific Legal CEMACMET: Mr Aristide Gabin Nguedeu Dr Silla Semballa EAMET: Mr Eric Karamuzi Mr John-Paul Musimami MAGMET: Mr Dyane Salah Mr Samir Drissi NEWMET: Dr Mohamed Amer Mr Paul Date SADCMET/MEL: Mr Donald Masuku Mr Jaco Marneweck SOAMET: Mr KY Oumarou Mr Salifou Issoufou Resolution 9/2016 The AFRIMETS GA acknowledges the election of Chairs and Vice-Chairs by its TCs and reconfirms its decision that Chairs of the scientific TCs must be from NMI members or at least observers of the relevant CC or CCWG, and decides that Chairs elected by a TC that do not fulfil this condition will be Vice-Chairs until the NMI obtains at least the status of observer of the relevant CC or CC-WG.
-
-AFRIMETS AFRIMETS General Assembly and associated meetings 25–28 July 2016 Giza, Egypt WYNAND LOUW, AFRIMETS Secretariat
 
 ![](../figures/fig-p031-01.png)
 

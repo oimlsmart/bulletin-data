@@ -189,7 +189,9 @@ Legal Metrology (OIML) is an intergovernmental organization under an Internation
 
 mutual information in legal metrology, harmonization of legal metrology regulations, development of mutual confidence and recognitions in this field and support to the development of legal metrology; in particular, in Developing Countries.
 
-OIML Recommendations (model technical regulations) and Documents or Guides (informative documents) are international standards as defined in the WTO TBT Agreement, and are best practice in many industrial and other sectors. They require evidence of traceability to the measurement standards of the SI.
+## OIML
+
+Recommendations (model technical regulations) and Documents or Guides (informative documents) are international standards as defined in the WTO TBT Agreement, and are best practice in many industrial and other sectors. They require evidence of traceability to the measurement standards of the SI.
 
 The OIML has set up a voluntary System of Certificates of Conformity for measuring instruments with regard to the OIML Recommendations and is implementing a Mutual Acceptance Arrangement (MAA) within which Declarations of Mutual Confidence (DoMCs) will be signed for different categories of measuring instruments.
 

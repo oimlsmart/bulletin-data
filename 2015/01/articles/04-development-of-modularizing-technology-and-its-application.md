@@ -239,11 +239,9 @@ series_continuation: false
 
 Keywords:
 
-PERFORMANCE OF “TUNING FORK” LOAD CELLS Development of modularizing technology and its application NAOYA SHINOZAKI, KOHEI OKAMOTO, MASARU IKESHIMA, KOZO TERUNUMA, KAZUFUMI NAITO, Shinko Denshi Co. Ltd.
+load cell
 
 Double ended tuning fork sensor, tuning fork scale, tuning fork load cell, OIML R 76 [1], OIML R 60 [2], load cell [1,2], module1, digital load cell, legal metrology
-
-load cell
 
 ## 1 Abstract
 
@@ -283,6 +281,8 @@ In light of the above, it is planned to apply for OIML certificates of conformit
 
 ### 3.1 Principle and structure of DETF sensor
 
+The basic principle of a DETF sensor is that it utilizes a physical phenomenon where the resonant frequency (f) of a double ended tuning fork resonator changes as tension (T) changes.
+
 Practically, the tension (T) and the resonant frequency (f) of a vibrating wire are represented by formula (1), so that the tension (T) can be determined by measuring the frequency (f).
 
 (1) l = String length r = Density Figure 1 DETF sensor unit (Assembly type) Figure 2 DETF sensor unit (Mono-block type) Photo 1 Outline of a DETF sensor unit (with integrated lever)
@@ -299,8 +299,6 @@ Figure 3 DETF resonator Figure 4 Relation between force (F) and frequency (f)
 
 ![](../figures/fig-p023-02.png)
 
-fork scale Recent electronic weighing instruments are classified into the categories of force balance, electrical resistance and resonant sensors according to their mass-detecting functions. Figure 6 shows a relation between maximum capacities and scale intervals (e) that pertain to each category of electric weighing instruments. Electrical resistance sensors are used to measure greater masses, whereas force balance sensors are for smaller masses. Figure 3 shows a diagram of a double-ended tuning fork resonator whose shape resembles two common tuning forks joined at each end.
-
 One of the DETF resonator’s distinguishing characteristics is its stable vibration at a high value of Q, due to the fact that opposite reactions and moments mutually cancel each other out by two vibrating beams moving symmetrically, resulting in a confinement of the oscillation energy. Also, flexures attached to both ends of the vibrating beams mitigate unfavorable effects that might be caused by a state of the assembly or from the outside.
 
 Two piezo-ceramic elements (exciting and sensing), attached to the lower ends of the vibrating beams and connected to an amplifier, cause continuous vibrations. The relation between the frequency (f) and the force (F) is described in formula (2) while the characteristic curve is presented in Figure 4 [4].
@@ -316,6 +314,8 @@ Generally, a constant-modulus alloy is widely used in spring scales as well as h
 A DETF sensor is cut out from a constant-modulus alloy plate with a wire electrical discharged machine with a precision of 10 mm (see Photo 2).
 
 ### 3.2 Design and development of the tuning
+
+fork scale Recent electronic weighing instruments are classified into the categories of force balance, electrical resistance and resonant sensors according to their mass-detecting functions. Figure 6 shows a relation between maximum capacities and scale intervals (e) that pertain to each category of electric weighing instruments. Electrical resistance sensors are used to measure greater masses, whereas force balance sensors are for smaller masses. Figure 3 shows a diagram of a double-ended tuning fork resonator whose shape resembles two common tuning forks joined at each end.
 
 fewer breakdowns are expected thanks to their simple structure (using fewer components), compared to scales with force balance sensors;
 
@@ -401,13 +401,9 @@ Figures 12 to 15 show the determined errors of the load cell. Figure 11 shows ke
 
 at every temperature. Temperature effects on span, linearity and hysteresis, whose characteristics depend on temperature changes, varied at a negligible level on the basis of the standards.
 
-Figure 16 and Table 4 show the results of creep and minimum dead load output return (DR), respectively.
-
-Currently, 15 organizations are registered as issuing authorities regarding OIML R 60:2000. Among them, seven organizations, including Germany and Japan, are appointed as issuing authorities for OIML MAA Figure 16 Creep Table 4 Minimum dead load output return (DR) Table 3 Repeatability error Table 5 Temperature effect on DR
-
-![](../figures/fig-p027-01.png)
-
 Table 3 shows the repeatability errors determined in the test. It was also confirmed that each maximum error was below one third of the maximum permissible error (MPE) at each test temperature. The maximum errors did not vary by temperature or load. In this test, large errors were found while testing with a load of 70 kg at 40 °C and with a load of 10 kg at a temperature returned to 20 °C, respectively. A cause of the errors could be a condition under which the deadweights swung along with the loading jig that was blown by the air in the chamber. The errors would be smaller if the swing could be suppressed.
+
+Figure 16 and Table 4 show the results of creep and minimum dead load output return (DR), respectively.
 
 The maximum rates of creep change at each temperature tend to be greater according to the temperature rise. Likewise, differences in DRs and in 30 - 20 minute creeps became greater as the test temperatures were increased. However, the maximum change rates of both test items at each test temperature were confirmed to be below the MPEs. The increasing creep rate at a higher temperature can be attributed to the metal form of the DETF sensor unit, especially the Roberval mechanism with an integrated lever, whose characteristic of creep is affected by high temperature.
 
@@ -419,9 +415,11 @@ Therefore, the above results prove the tuning fork load cell’s conformity to t
 
 The authors introduced the basic principles and modularizing technology of a DETF sensor as well as examples of its application.
 
-The basic principle of a DETF sensor is that it utilizes a physical phenomenon where the resonant frequency (f) of a double ended tuning fork resonator changes as tension (T) changes.
-
 The test results proved that the performance of the tuning fork load cell conformed to Accuracy Class B 50 in OIML R 60:2000, whose requirements are difficult to achieve for conventional SG load cells. It is planned to apply for OIML MAA certificates of conformity for tuning fork load cells.
+
+Currently, 15 organizations are registered as issuing authorities regarding OIML R 60:2000. Among them, seven organizations, including Germany and Japan, are appointed as issuing authorities for OIML MAA Figure 16 Creep Table 4 Minimum dead load output return (DR) Table 3 Repeatability error Table 5 Temperature effect on DR
+
+![](../figures/fig-p027-01.png)
 
 ## 5 Acknowledgments
 

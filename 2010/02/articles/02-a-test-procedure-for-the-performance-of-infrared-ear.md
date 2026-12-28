@@ -2,9 +2,10 @@
 pubid: OIML Bulletin 2010-02-02
 issue: 2010/02
 seq: 2
-title: A test procedure for the performance of infrared ear thermometers - T. Fukuzaki
-  and K. Neda
-authors: []
+title: A test procedure for the performance of infrared ear thermometers
+authors:
+- T. Fukuzaki
+- K. Neda
 lang: en
 section: technique
 kind: article
@@ -220,7 +221,7 @@ series_continuation: false
 
 ## Abstract
 
-The production quantity of clinical thermometers in Japan from 1995 to 2007 is illustrated chronologically in THERMOMETERS A test procedure for the performance of infrared ear thermometers T. FUKUZAKI AND K. NEDA, National Metrology Institute of Japan / AIST, Tsukuba, Japan
+The production quantity of clinical thermometers in Japan from 1995 to 2007 is illustrated chronologically in Tsukuba, Japan
 
 The development of infrared (IR) ear thermometers started in the 1990s. Since around 1997 these instruments have been widely used not only in medical institutes but also in the home because they are quick and safe to operate and do not create a risk for the environment since mercury and glass are not used.
 

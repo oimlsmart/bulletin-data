@@ -17,7 +17,9 @@ articles:
   pubid: OIML Bulletin 2003-01-01
   slug: seminar-2020
   title: seminar 2020
-  authors: []
+  authors:
+  - Gerard Faber
+  - Ciml President
   lang: en
   section: null
   kind: article
@@ -156,9 +158,7 @@ articles:
 - seq: 9
   pubid: OIML Bulletin 2003-01-09
   slug: meeting-of-the-oiml-development-council-amp-report-of-the
-  title: Meeting of the OIML Development Council &amp; Report of the Task Group meeting
-    37th Meeting of the International Committee of Legal Metrology Report on BIML
-    activities, 2001.10 - 2002.09
+  title: SAINT-JEAN 2002 37th CIML Meeting 1–4 October 2002
   authors: []
   lang: en
   section: null
@@ -191,8 +191,7 @@ articles:
 - seq: 11
   pubid: OIML Bulletin 2003-01-11
   slug: oiml-certificate-system-certificates-registered-by-the
-  title: 'OIML Certificate System: Certificates registered by the BIML, 2002.08 -
-    2002.10 Reports: OIML TC 12 meeting'
+  title: 'OIML Certificate System: Certificates registered 2002.08–2002.10'
   authors: []
   lang: en
   section: null

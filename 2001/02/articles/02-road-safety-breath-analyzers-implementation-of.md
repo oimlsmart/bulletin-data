@@ -30,12 +30,6 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-## Summary
-
-In order to carry out reliable and reproducible calibrations and metrological operations, standard operations procedures have to be approved by legal authorities. For this purpose, two types of calibration devices have ROAD SAFETY Breath analyzers:
-
-Implementation of traceability in Portugal DANIELA VAZ &ISABEL CASTANHEIRA Instituto Portugues da Qualidade, Portugal HELENA FINO UNINOVA, Portugal ADRIAAN M.H. VAN DER VEEN Nederlands Meetinstituut, The Netherlands
-
 Alcohol breath analysis is used in most countries to enforce driving under the influence of alcohol (DUI) legislation. The accuracy of the “breath test” is critical to ensure the successful prosecution of DUI cases in court
 
 - this accuracy in turn directly depends on that of the calibration source used to verify the breath analyzers, and ethanol in nitrogen gas mixtures are prepared and certified for this purpose. These reference materials should be traceable to SI units in order to establish test reliability: this ensures that the results obtained during calibration/verification as well as those from breath analysis are accepted as evidence.
@@ -52,9 +46,15 @@ A portable device containing an electrochemical cell that responds to ethanol ca
 
 The EBA adopted must be submitted to metrological control. Measuring instruments used for evidential purposes must pass pattern approval and each instrument must be submitted to initial and subsequent annual verification. Currently, the metrological requirements for analyzer performance are based on OIML specifications [1]. All evidential models approved by IPQ use the principles of IR absorption and Lambert-Beer law for quantitative analysis. The instruments measure the absorption of IR radiation at 9.4–9.5 µm, which is associated with O–H bond stretch and bending vibrations, in order to avoid interference from acetone and hydrocarbons, which can occur in poorly treated insulin dependent diabetes or during ketoacidosis. Based on the scientific work of Jones [2], the EBA must be operated at 34 °C, and the instrument uses thermostats to measure the breath temperature and to harmonize inter- and intra-individual variations. The measurements could be affected by the volume of breath discarded before sampling; to avoid this, the instruments incorporate a flow meter to monitor the breathing.
 
+## Summary
+
+In order to carry out reliable and reproducible calibrations and metrological operations, standard operations procedures have to be approved by legal authorities. For this purpose, two types of calibration devices have UNINOVA, Portugal ADRIAAN M.H. VAN DER VEEN Nederlands Meetinstituut, The Netherlands
+
 been accepted: wet simulators and compressed gaseous ethanol standards in nitrogen or air. The calibrations must be traceable to the appropriate SI units.
 
 The approved wet simulator is based on the principle reported by Dubowski [3], which employs a mixture of liquid ethanol and water maintained at a constant and outlet temperature of 34 °C. The gas phase concentration is predicted from the aqueous concentration based on Henry’s Law, when ambient air is bubbled at constant flow. Critical points in the use of the wet simulator are the outlet gas concentration caused by depletion, liquid temperature maintenance, absence of monitoring concentration and lack of traceability evidence on outlet gas.
+
+Compressed gas standards are mixtures of ethanol vapor in nitrogen or air in a pressurized cylinder. Working standards can be certified and made directly traceable to primary gravimetrically prepared standards. The stability and the homogeneity of the mixtures should be tested prior to use.
 
 Dry standards do not have a long history and some controversy is described in the literature. The criticism is that dry gas could not resemble human breath due to the lack of moisture content. Recent work by Dubowski
 
@@ -68,7 +68,9 @@ Dry standards do not have a long history and some controversy is described in th
 
 4) comparison of the results obtained during several subsequent verifications.
 
-Certification of working standards The validation of the composition attributed to the calibration gas mixtures can be achieved by comparison with appropriate reference gas mixtures. For this purpose, PRMs from the Nederlands Meetinstituut (NMi) have been used. These PRMs are prepared by gravimetric methods and directly linked to international standards of mass, pressure, temperature and amount of substance, which ensures traceability to international standards.
+## Certification of working standards
+
+The validation of the composition attributed to the calibration gas mixtures can be achieved by comparison with appropriate reference gas mixtures. For this purpose, PRMs from the Nederlands Meetinstituut (NMi) have been used. These PRMs are prepared by gravimetric methods and directly linked to international standards of mass, pressure, temperature and amount of substance, which ensures traceability to international standards.
 
 The composition of the ethanol in nitrogen working standards is verified by non-dispersive infrared spectroscopy (NDIR) in order to confirm the value of the preparations. The analysis is carried out by comparing the mixture to be certified with a set of PRMs of known composition and uncertainty.
 
@@ -96,13 +98,15 @@ The results have been fitted using a quadratic function of type [6]:
 
 x = G(Y) = b0 + b1y + b2y2 (1) Cylinder Composition U µmol/mol µmol/mol Standard 1 114.1 0.9 Standard 2 223.7 1.6 Standard 3 391.3 2.8 Standard 4 512.2 3.5 Standard 5 810.0 5.0 Table 1 PRMs used for calibration Cylinder Nominal Result Sc 5800447 217 212.3 Sc 5800445 381 382.2 Sc 5800344 516 514.2 Table 2 Results from verification (in µmol/mol)
 
-The results of the fit of run #1 are shown in Fig. 1 (see next page). The results of the second and third runs are very similar and the results from the verification of the three mixtures prepared are given in Table 2.
+## Uncertainty evaluation
 
-The maximum permissible errors accepted by Portuguese legislation, for instance for periodical verification, for each of the three gas mixtures are 0.032 mg/L in absolute error for the concentration in cylinder Sc 5800447 and 8 % in relative error for the concentrations in cylinders Sc 5800445 and Sc 5800344. As can readily be seen, the confidence interval provided by the expanded uncertainty is much smaller than the range of tolerance of the breath analyzers, as it should be!
+The results of the fit of run #1 are shown in Fig. 1 (see next page). The results of the second and third runs are very similar and the results from the verification of the three mixtures prepared are given in Table 2.
 
 The evaluation of the main sources of uncertainty from the verification process leads to an unequivocal confidence interval for the composition of the mixtures. The main sources of uncertainty are those associated with the repeatability of the response, and the quality of the fit. The results of the uncertainty evaluation are shown in Table 3.
 
-Reliability of the instruments on site The quality control of the instruments on site must be guaranteed in order to avoid the risk of inaccurate results. The metrological features are more or less rigorous and include accuracy, linearity, hysteresis and short-term drift. Under reference conditions five concentrations are used within the range 0–800 ppm. In this case, reference gas mixtures with an uncertainty better than 1 % should be used. In the subsequent verification, the working standards with alcohol concentrations of 0, 220, 440, 660, and 800 ppm (µmol/mol) are applied for verifying linearity. For accuracy, 220 ppm and 660 ppm mixtures are used. At least 10 measurements of each gas mixture are used for repeatability. The memory effect and short-term drift are checked with the same concentration gases.
+## Reliability of the instruments on site
+
+The quality control of the instruments on site must be guaranteed in order to avoid the risk of inaccurate results. The metrological features are more or less rigorous and include accuracy, linearity, hysteresis and short-term drift. Under reference conditions five concentrations are used within the range 0–800 ppm. In this case, reference gas mixtures with an uncertainty better than 1 % should be used. In the subsequent verification, the working standards with alcohol concentrations of 0, 220, 440, 660, and 800 ppm (µmol/mol) are applied for verifying linearity. For accuracy, 220 ppm and 660 ppm mixtures are used. At least 10 measurements of each gas mixture are used for repeatability. The memory effect and short-term drift are checked with the same concentration gases.
 
 The compositions and the expanded uncertainties of the three mixtures are tabulated in Table 4. In order to relate the composition of the gas mixtures to the commonly used unit for expressing alcohol levels in blood (mg/L), the formula used in [2] for this conversion is:
 
@@ -116,29 +120,29 @@ MEtOH = the molar mass of ethanol;
 
 MN2 = the molar mass of nitrogen gas; and ρ N2 = its density at 1 bar and 34 °C.
 
+The maximum permissible errors accepted by Portuguese legislation, for instance for periodical verification, for each of the three gas mixtures are 0.032 mg/L in absolute error for the concentration in cylinder Sc 5800447 and 8 % in relative error for the concentrations in cylinders Sc 5800445 and Sc 5800344. As can readily be seen, the confidence interval provided by the expanded uncertainty is much smaller than the range of tolerance of the breath analyzers, as it should be!
+
+Although the uncertainty concept as used in the “Guide to the expression of uncertainty in measurement”
+
 (GUM) [7] is not mentioned in OIML R 126 [1], it was cEtOH = 1 000 (2) xEtOH MEtOH MN2 ρ N2 Uncertainty from the analysis function Cylinder Run #1 Run #2 Run #3 sr uc U Sc 5800447 0.50 0.50 0.50 0.20 0.89 1.8 Sc 5800445 0.88 0.89 0.87 0.31 1.56 3.1 Sc 5800344 0.98 0.99 1.010 0.29 1.75 3.5 Table 3 Uncertainty evaluation of the verification (in µmol/mol) xEtOH U cEtOH U Certified Range of Cylinder (ppm, (ppm, (mg/L) (mg/L) value tolerance mol/mol) mol/mol) X ± u(x) Sc 5800447 212.3 1.8 0.383 0.003 [0.379; 0.386] [0.352; 0.413] Sc 5800445 382.2 3.1 0.689 0.006 [0.683; 0.694] [0.634; 0.744] Sc 5800344 514.2 3.5 0.927 0.006 [0.920; 0.933] [0.853; 1.001] Table 4 Composition of gas mixtures, expressed in blood alcohol units and range of tolerance
 
 Fig. 1 Fitting results of run #1 0 1000 2000 3000 4000 5000 6000 Response (a.u.) 0.9 0.8 0.7 0.6 0.5 0.4 0.3 0.2 0.1 0.0 Certification of ethanol in nitrogen Mole fraction EtOH (µmol/mol) y = (1.03707 × 10–9 ) x2 + (1.35948 × 10-4) x + 1.93080 × 10-3 R2 = 9.99999 × 10–1 Table 5 Uncertainty evaluation of an on-site tester Standard Sensitivity Contribution Variable Estimate uncertainty coefficient to standard Xi xi Uncertainty Distribution u(xi ) ci uncertainty ui (y) Test 0.376 8.7 × 10-5 Normal 8.7 × 10-5 1 8.7 × 10-5 CRM 0 0.004 Normal 0.0023 1 0.0023 Instrument 0 0.004 Rectangular 0.0025 1 0.0025 Result 0.376 0.007
 
 ![](../figures/fig-p008-01.png)
 
-## Conclusions
-
-The contributions from instrument’s scale resolution and zero-setting are based on the manufacturer’s specifications and a rectangular distribution is assumed. They are entered as “instrument” in Table 5. In Table 6 the measurement uncertainty at different concentrations is presented for a typical breath analyzer; these results can be regarded as representative of more than 400 instruments. Comparison of the results obtained over several subsequent verifications Using the same standard operational procedure during four years, all the devices were tested and the results were stored and compared in order to verify that no long-term drift can be observed. Table 7 shows the results.
-
 decided to apply it just as an evaluation so that the instrument should not be rejected based on the uncertainty results. The measurement uncertainty resulting from the legal procedure was evaluated in accordance with the methodology described in the GUM, the Eurachem Guide [8] and the methodology described by ISO/TC158 [6] working groups. The expanded uncertainty U was obtained when a coverage factor k = 2 was applied. A typical excerpt of the uncertainty evaluation is shown in Table 5.
 
 Hysteresis is assessed separately. Linearity of the device is checked by means of linear regression. The contribution from the working standard is ascertained from the uncertainty marked on the certificate.
 
-Compressed gas standards are mixtures of ethanol vapor in nitrogen or air in a pressurized cylinder. Working standards can be certified and made directly traceable to primary gravimetrically prepared standards. The stability and the homogeneity of the mixtures should be tested prior to use.
+## Conclusions
+
+The contributions from instrument’s scale resolution and zero-setting are based on the manufacturer’s specifications and a rectangular distribution is assumed. They are entered as “instrument” in Table 5. In Table 6 the measurement uncertainty at different concentrations is presented for a typical breath analyzer; these results can be regarded as representative of more than 400 instruments. Comparison of the results obtained over several subsequent verifications Using the same standard operational procedure during four years, all the devices were tested and the results were stored and compared in order to verify that no long-term drift can be observed. Table 7 shows the results.
 
 The methodology presented allows for transparency and validation of the methods used in legal verification. These concepts allow laboratory quality assurance and quality control to be improved without spending extra time, and is a set of tools that ensures the reliability of the measurements and provides the jurisdiction with clear evidence of reliability.
 
 This traceability is provided through an unbroken chain of calibrations linking measurements made in one laboratory with measurements made in other places at different times. The link to other countries is established through IPQ’s working standards, which are made traceable to international PRMs.
 
 Another important consideration is the appreciation of the results for setting up compliance limits using the GUM uncertainty concept. K
-
-Uncertainty evaluation Although the uncertainty concept as used in the “Guide to the expression of uncertainty in measurement”
 
 ## Bibliography
 

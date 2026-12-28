@@ -30,6 +30,8 @@ source_pdf: oiml_bulletin_jul_2011.pdf
 series_continuation: false
 ---
 
+![](../figures/fig-p010-01.png)
+
 Foreword For millennia, weighing was a matter of mass comparison by means of mechanical instruments such as equal arm beam scales. While these instruments gradually grew more and more sophisticated (steelyard balance, decimal balance, Roberval balance, etc.) they were still mechanical instruments without any electronics. Electronics were introduced when, for example, double beam inclination balances were no longer equipped with optical scales having weight figures which were optically enlarged and projected onto a frosted glass pane. Instead, the instruments had digitally encoded optical scales which used a simple electronic logic to show the weight by means of Nixie tubes.
 
 Still the determination of mass in most instruments was performed without using electronics, especially with those instruments that employed the principle of mass comparison. The situation became different with the invention of new technologies such as electromagnetic (or electro-dynamic) force compensation and strain gauge load cells. These instruments no longer performed a mass comparison. Instead, they measured the force acting on a system that either measured a current necessary to produce the magnetic force to compensate for the force of the load, or determined the change of a voltage from a Wheatstone bridge glued on a metal body, as employed with strain gauge load cells. These instruments needed some kind of analogue to digital converter, that is, electronic circuitry that converts analogue current or analogue voltage signals to digital signals. Moreover, additional electronic circuitries had to process the raw digital data to show it on an electronic display (e.g. seven segments display).
@@ -44,7 +46,7 @@ Thus, early European Directives on non-automatic weighing instruments (73/360EEC
 
 ## 2 First steps towards legal relevant software
 
-on open platforms Early PC systems used for weighing purposes under legal control (subject to verification), for instance, SOFTWARE Software in weighing instruments – Impacts of the European Directive on Measuring Instruments (MID) KARSTEN SCHULZ Head of “Dynamic Weighing” Working Group, PTB, Germany
+on open platforms Early PC systems used for weighing purposes under legal control (subject to verification), for instance, PTB, Germany
 
 New ways of treating software subject to legal control had to be found. The first new approach was made by working group 2 (WG 2) of WELMEC (European Cooperation in Legal Metrology) in 1994, based on “software requirements for freely programmable, PC-based modules or peripheral devices which are linked to, or form part of, non-automatic weighing instruments subject to legal control” (introduction to WELMEC Guide 2.3 [5]). A sub-group of WG 2 then drew up a guide (Guide 2.3) named “Guide for examining software (non-automatic weighing instruments)”. The guide contained the following essential requirements:
 
@@ -58,6 +60,8 @@ was also tested and certified on the basis of the first edition of WELMEC Guide 
 
 ## 3 Loading software onto non-automatic
 
+weighing instruments The second edition (2002) of WELMEC Guide 2.3 was supplemented by an annex dealing with the problem of software downloading (exchanging / replacing) on nonautomatic weighing instruments. This annex acknowledged that “new data storage technologies (e.g. EEPROM, Flash Memory) and new concepts of instruments (open platforms, such as PCs) admit an exchange of software via communication interfaces without interfering in hardware”. New software, of course, could also lead to different metrological properties because it determines how the instrument works, even if adjustment parameters had not been altered. So the annex required that “suitable conditions have to be established under which a download by the manufacturer could be performed on an instrument in service, as long as the metrological characteristics remain unchanged and the declaration of conformity [i.e. the verification] is still valid”. To accomplish that, the following requirements were considered as being essential:
+
 it shall be guaranteed by appropriate technical means that no software other than that approved for the respective instrument can be loaded;
 
 it shall be possible for the weighing instrument itself to check the authenticity and integrity of the loaded software by appropriate technical means at every download procedure;
@@ -68,9 +72,9 @@ it shall be guaranteed by technical means that software can only be loaded with 
 
 ## 4 Considerations on automatic weighing
 
-weighing instruments The second edition (2002) of WELMEC Guide 2.3 was supplemented by an annex dealing with the problem of software downloading (exchanging / replacing) on nonautomatic weighing instruments. This annex acknowledged that “new data storage technologies (e.g. EEPROM, Flash Memory) and new concepts of instruments (open platforms, such as PCs) admit an exchange of software via communication interfaces without interfering in hardware”. New software, of course, could also lead to different metrological properties because it determines how the instrument works, even if adjustment parameters had not been altered. So the annex required that “suitable conditions have to be established under which a download by the manufacturer could be performed on an instrument in service, as long as the metrological characteristics remain unchanged and the declaration of conformity [i.e. the verification] is still valid”. To accomplish that, the following requirements were considered as being essential:
-
 instruments The ideas mentioned above were taken up in the requirements of the “Measurements Instruments showed the weight on the monitor. The monitor thus became subject to legal control and therefore the contents of the monitor image had to be kept under surveillance in order that weighing results emanating from the weighing instrument (separate from the PC but using the PC as a display device) could not be overwritten or covered by other programs running on the PC. Hence, the first concepts used special surveillance controllers to which the normal video controller (EGA standard) also fed its data. The surveillance controller also presented data from the weighing instrument and reserved a certain area of the monitor for the weighing instrument while the rest could be used for standard PC programs. Other concepts used the PC’s habit of first checking at start up what executable software there was on cards in the slots of the PC (BIOS functionality). The software that polled the weight values from the weighing instrument connected to a PC interface started as the first program. This software had exclusive access to the interface the weighing instrument was connected to. If terminated, the program blocked access to the interface to which the weighing instrument was connected. In addition to that, an LED on the front of the PC lit up to indicate that the system was not in an operating mode subject to legal control. This principle could only be used on single task operating systems such as IBM-DOS or MS-DOS. Nowadays, multi-task operating systems such as Windows, UNIX, LINUX and MacOS prevent such solutions from being realized.
+
+Directive” 2004/22/EC – “MID” – (which also deals with automatic weighing instruments) and which contains the following paragraphs in Annex I:
 
 “8.3. Software that is critical for metrological characteristics shall be identified as such and shall be secured.
 
@@ -108,13 +112,13 @@ Risk class B requires:
 
 - a middle level of software protection,
 
-- a middle level with regard to the degree of conformity.
-
 - a middle level at software examination, and
 
 - a middle level at software examination, and
 
 - a low level with regard to the degree of conformity. Risk class C requires:
+
+- a middle level with regard to the degree of conformity.
 
 The middle level of software protection means that “the software is protected against intentional changes made by using readily available and simple common software tools (e.g. text editors)”.
 
@@ -130,6 +134,8 @@ of automatic weighing instruments under the MID The MID covers the following cat
 
 belt weighers (continuous totalizing weighing instruments) in accordance with OIML R 50 [7]; automatic catchweighers as per OIML R 51 [8];
 
+automatic gravimetric filling instruments according to OIML R 61 [9];
+
 automatic rail-weighbridges as per OIML R 106 [10];
 
 and discontinuous totalizing automatic weighing instruments dealt with under OIML R 107 [11]. Instruments covered by OIML R 51 and R 61 are in most cases intended to check or to produce prepackages. The user needs the option of setting the nominal load of the pre-package and thus could easily tamper with the quantity of product if he so wished. There is, as a consequence, a high responsibility on the part of the user to correctly fill the pre-packages. In comparison to that, fraud by means of manipulating the software is complicated and therefore rather unlikely. Moreover, most countries have provisions for checking pre-packages that are finally delivered to the stores or that are in stock at the producer’s premises. So the challenges associated with the requirements of assigning these instruments to risk class B seem to be sufficiently high. In principle all weighings performed by these instruments can be repeated as long as the packages remain unopened.
@@ -142,11 +148,11 @@ Continuous totalizers (belt weighers) are rarely used for commercial purposes si
 
 Future prospects and benefits The essential ideas of the first WELMEC software Guide WELMEC 2.3 have meanwhile found their way into OIML Recommendations such as R 76:2006 and R 51:2006, as well as into R 107:2007. OIML Recommendations R 51 and R 107:1997 are in turn normative documents to the European Measuring Instruments Directive (2004/22/EC - MID) which means that fulfilling the requirements of these Recommendations leads to the presumption that the essential requirements of the MID are fulfilled as well (see Article 13, §(2) of 2004/22/EC).
 
-Directive” 2004/22/EC – “MID” – (which also deals with automatic weighing instruments) and which contains the following paragraphs in Annex I:
-
 Recommendations R 50 and R 106 are currently under revision* and will probably adopt the software concepts of R 51 and R 76 (already revised), a fact that means a step towards the uniform treatment of weighing instruments. If weighing instrument manufacturers observe the requirements of the recently revised
 
-automatic gravimetric filling instruments according to OIML R 61 [9];
+Vice-versa, European manufacturers are prompted by the MID to follow OIML Recommendations when applying for a Type Examination Certificate and are thus prepared for the worldwide market, at least with regard to OIML Member States.
+
+* BIML note (May 2011): R 106-1 has just been approved for publication by the CIML.
 
 ## References
 
@@ -174,10 +180,4 @@ automatic gravimetric filling instruments according to OIML R 61 [9];
 
 [12] OIML D 31, General requirements for software controlled measuring instruments R 51, R 76 or R 107, obtaining a European Type Examination Certificate will probably be facilitated. Although WELMEC Guide 7.2 shall also be taken into account, this will not be so much an obstacle because the essentials of this Guide can also be found in the revised OIML Recommendations mentioned above.
 
-Vice-versa, European manufacturers are prompted by the MID to follow OIML Recommendations when applying for a Type Examination Certificate and are thus prepared for the worldwide market, at least with regard to OIML Member States.
-
-* BIML note (May 2011): R 106-1 has just been approved for publication by the CIML.
-
-The Author Karsten Schulz Head of “Dynamic Weighing” Working Group, PTB, Germany
-
-![](../figures/fig-p010-01.png)
+## The Author

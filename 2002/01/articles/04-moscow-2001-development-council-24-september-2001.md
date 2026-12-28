@@ -29,6 +29,22 @@ source_pdf: oiml_bulletin_jan_2002.pdf
 series_continuation: false
 ---
 
+MOSCOW 2001 Development Council
+
+## 24 September 2001
+
+REPORT BY CHRIS PULHAM, BIML The OIML Development Council met on Monday 24 September 2001 at the Intourist Hotel.
+
+A summary of the meeting is given in this issue of the Bulletin, and the full Minutes will be published separately.
+
+## Report and discussion on activities since the 2000 meeting (Item 1)
+
+A report drawn up by the BIML was distributed (reproduced in full later in this article).
+
+Discussion was then opened on events that had occurred over the last year. Mr. Magaña called for those who had submitted details of training courses and who had volunteered to act as experts in the field of metrology training, to send all relevant information to the BIML for it to be updated on the web site.
+
+![](../figures/fig-p013-01.png)
+
 18 Moscow 2001 Agenda Participation Opening Roll call Approval of the agenda
 
 ## 1 Report and discussion on activities since the 2000
@@ -89,19 +105,15 @@ Legal Metrology Working Group
 
 ## 9 Conclusion and closure of the meeting
 
-MOSCOW 2001 Development Council
+Mr. Birch suggested that a study could be carried out to ascertain which standards would be applicable to developing countries, beginning by identifying both the products they need and the scope of local requirements before these countries attempt to meet such requirements. Mr. Magaña commented that ISO now works almost exclusively using electronic documents, the advantage being that this modern communication means can speed up standard-setting activity and costs much less than international traveling, but he was aware of the fact that Internet access is not yet available in every country in the world. This question was also raised concerning OIML TC/SC work and will be considered by the BIML over the coming months. Mr. Boudissa felt that maybe another three or five years would be necessary before each country had access to the Internet. He therefore suggested that for the moment, paper copies of relevant documents would still be needed. Mr. Magaña agreed and confirmed that the CIML would be examining this point in more detail during its meeting later in the week.
 
-## 24 September 2001
+On the question of financing, Mr. Boudissa inquired as to what progress had been made. Mr. Dunmill informed participants that the meeting with the World Bank that had been scheduled for 13 September had had to be postponed, but that it would be rescheduled as soon as possible; he confirmed that the World Bank is interested in standard-setting activities and metrology. Mr. Magaña reiterated that the World Bank financing project is looking promising and Mr. Hocine (Algeria) informed participants that he had already visited the World Bank in April - he confirmed that discussions were very encouraging and positive.
 
-REPORT BY CHRIS PULHAM, BIML The OIML Development Council met on Monday 24 September 2001 at the Intourist Hotel.
+Mr. Dunmill noted that the EC also takes standardizing activity into account, but not so much as far as metrology is concerned - one key role of the Development Council would therefore be to increase the EC’s awareness of metrology. The Development Council is also in regular contact with UNIDO, and discussions are progressing.
 
-A summary of the meeting is given in this issue of the Bulletin, and the full Minutes will be published separately.
+An important issue for the Development Council is the progress of OIML D 1 Law on Metrology. Mr.
 
-Report and discussion on activities since the 2000 meeting (Item 1) A report drawn up by the BIML was distributed (reproduced in full later in this article).
-
-Discussion was then opened on events that had occurred over the last year. Mr. Magaña called for those who had submitted details of training courses and who had volunteered to act as experts in the field of metrology training, to send all relevant information to the BIML for it to be updated on the web site.
-
-![](../figures/fig-p013-01.png)
+Klenovsky asked about progress and wondered what the BIPM/ILAC impact would be on the progress of this Document. Mr. Magaña responded that OIML TC 3 would be examining the Draft and Mr. Ehrlich confirmed this.
 
 19 Moscow 2001 Mr. Dunmill confirmed that general awareness of metrology is increasing, a comment echoed by Mr.
 
@@ -116,30 +128,6 @@ Mr. Vichenkov then gave a summary of progress of Working Group 2 Information ove
 Eleven OIML Member States participate in WG 2.
 
 Various questionnaires and surveys have already been Commenting on point 4 of this report, Mr. Magaña said the objective was to identify obstacles and difficulties that developing countries faced in implementing standards, for example budget constraints, language difficulties, etc.
-
-Mr. Birch suggested that a study could be carried out to ascertain which standards would be applicable to developing countries, beginning by identifying both the products they need and the scope of local requirements before these countries attempt to meet such requirements. Mr. Magaña commented that ISO now works almost exclusively using electronic documents, the advantage being that this modern communication means can speed up standard-setting activity and costs much less than international traveling, but he was aware of the fact that Internet access is not yet available in every country in the world. This question was also raised concerning OIML TC/SC work and will be considered by the BIML over the coming months. Mr. Boudissa felt that maybe another three or five years would be necessary before each country had access to the Internet. He therefore suggested that for the moment, paper copies of relevant documents would still be needed. Mr. Magaña agreed and confirmed that the CIML would be examining this point in more detail during its meeting later in the week.
-
-On the question of financing, Mr. Boudissa inquired as to what progress had been made. Mr. Dunmill informed participants that the meeting with the World Bank that had been scheduled for 13 September had had to be postponed, but that it would be rescheduled as soon as possible; he confirmed that the World Bank is interested in standard-setting activities and metrology. Mr. Magaña reiterated that the World Bank financing project is looking promising and Mr. Hocine (Algeria) informed participants that he had already visited the World Bank in April - he confirmed that discussions were very encouraging and positive.
-
-Mr. Dunmill noted that the EC also takes standardizing activity into account, but not so much as far as metrology is concerned - one key role of the Development Council would therefore be to increase the EC’s awareness of metrology. The Development Council is also in regular contact with UNIDO, and discussions are progressing.
-
-An important issue for the Development Council is the progress of OIML D 1 Law on Metrology. Mr.
-
-Klenovsky asked about progress and wondered what the BIPM/ILAC impact would be on the progress of this Document. Mr. Magaña responded that OIML TC 3 would be examining the Draft and Mr. Ehrlich confirmed this.
-
-20 Moscow 2001 other countries; these countries may be interested in developing countries’ reactions to such instruments arriving in developing countries. The BIML could help in such information exchanges but these should be initiated by Members.
-
-Mr. Vichenkov said he would submit ideas in writing to the BIML as and when new proposals came forward.
-
-On the subject of databases, Mr. Vaucher said that METAS is setting up a database of normative documents, catalogues of approved instruments, legal requirements, etc. It was expected that this would be operational in December 2002. He felt that it is important to exchange information between the various legal metrology actors. He agreed that a forum could be a good information transmission media and invited Mr. Vichenkov to make use of the METAS forum.
-
-Mrs. Annabi suggested that Messrs. Vichenkov and Vaucher might consider working together in close cooperation to harmonize such information together.
-
-sent out with a view to preparing technical assistance documents and information centers worldwide. Mr.
-
-Vichenkov suggested the idea of producing a catalogue of actual measuring instruments that have received OIML certificates. Such instruments are widely used in developing countries. A catalogue could indicate traceability to reference standards including international standards and Mr. Vichenkov felt that this work could contribute to a better recognition of OIML certificates and hence lower technical barriers to trade. Mr. Magaña felt it would be advantageous to circulate information on such studies in the various regions to other regions. For example the Asia-Pacific region carried out a grain moisture study with Germany. If this information was publicized, it could quite possibly help other regions and individual countries.
-
-Secondly, Mr. Magaña pointed out that developing countries often need pattern approval information in OIML Development Council Working Groups - Terms of Reference WG 1 Training (Germany) Terms of reference:
 
 - Review of International Document D 14 Training of legal metrology personnel, which was published in 1989 and is currently being revised to ensure that uniform training modules are used and that the competency of the training bodies is assured;
 
@@ -169,6 +157,20 @@ Secondly, Mr. Magaña pointed out that developing countries often need pattern a
 
 - To prepare information related to metrological equipment.
 
+sent out with a view to preparing technical assistance documents and information centers worldwide. Mr.
+
+Vichenkov suggested the idea of producing a catalogue of actual measuring instruments that have received OIML certificates. Such instruments are widely used in developing countries. A catalogue could indicate traceability to reference standards including international standards and Mr. Vichenkov felt that this work could contribute to a better recognition of OIML certificates and hence lower technical barriers to trade. Mr. Magaña felt it would be advantageous to circulate information on such studies in the various regions to other regions. For example the Asia-Pacific region carried out a grain moisture study with Germany. If this information was publicized, it could quite possibly help other regions and individual countries.
+
+Secondly, Mr. Magaña pointed out that developing countries often need pattern approval information in OIML Development Council Working Groups - Terms of Reference WG 1 Training (Germany) Terms of reference:
+
+20 Moscow 2001 other countries; these countries may be interested in developing countries’ reactions to such instruments arriving in developing countries. The BIML could help in such information exchanges but these should be initiated by Members.
+
+Mr. Vichenkov said he would submit ideas in writing to the BIML as and when new proposals came forward.
+
+On the subject of databases, Mr. Vaucher said that METAS is setting up a database of normative documents, catalogues of approved instruments, legal requirements, etc. It was expected that this would be operational in December 2002. He felt that it is important to exchange information between the various legal metrology actors. He agreed that a forum could be a good information transmission media and invited Mr. Vichenkov to make use of the METAS forum.
+
+Mrs. Annabi suggested that Messrs. Vichenkov and Vaucher might consider working together in close cooperation to harmonize such information together.
+
 21 Moscow 2001 Reporting on WG 3 Equipment, Mr. Ragulin said that equipment should be chosen by order of priority, depending on specific local needs. A questionnaire has been drawn up and will be circulated once it has been translated, and an 85-page book sets out recommendations on choosing, setting up and installing measuring instruments.
 
 There was general consensus that additional proposals are needed to define equipment needs.
@@ -195,7 +197,9 @@ Under Item 4 Proposal for the 2002–2003 work program, the key points were:
 
 Under Item 5.1, UNIDO/OIML/PTB cooperation, participants were informed that funding had been obtained in 2001 to finance West African countries’ activities.
 
-Meeting conclusions (Item 9) In line with discussions held during the Development Council meeting on Monday 24 September 2001 the following recommendations are made for consideration and future action:
+## Meeting conclusions (Item 9)
+
+In line with discussions held during the Development Council meeting on Monday 24 September 2001 the following recommendations are made for consideration and future action:
 
 ## 1 The Council reviewed the Working Groups’ terms of
 

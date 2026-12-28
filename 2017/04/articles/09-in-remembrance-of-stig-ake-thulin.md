@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2017-04-11
 issue: 2017/04
 seq: 9
-title: In Remembrance of Stig - Åke Thulin
-authors: []
+title: In Remembrance of Stig
+authors:
+- Åke Thulin
 lang: en
 section: update
 kind: news
@@ -53,7 +54,5 @@ He very much wanted to end his career in France (he had married a French lady) a
 He suffered the pain of losing his wife, Josette Thulin née Claudinot in 2012, and passed away himself in September 2017.
 
 The BIML, together with its past Director Bernard Athané, present their sincere condolences to the children and grandchildren of Stig Åke and Josette Thulin, and also to their whole family.
-
-STIG ÅKE THULIN In Remembrance of Stig Åke Thulin (1927–2017) BERNARD ATHANÉ Former BIML Director
 
 ![](../figures/fig-p039-01.png)

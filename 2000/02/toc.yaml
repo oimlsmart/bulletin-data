@@ -16,9 +16,10 @@ articles:
 - seq: 1
   pubid: OIML Bulletin 2000-02-01
   slug: fuel-dispensers-practical-hints-for-the-verification-of-fuel
-  title: FUEL DISPENSERS Practical hints for the verification of fuel dispensers -
-    W. GÖGGE and E. SCHÄFER
-  authors: []
+  title: FUEL DISPENSERS Practical hints for the verification of fuel dispensers
+  authors:
+  - W. Gögge
+  - E. Schäfer
   lang: en
   section: null
   kind: article
@@ -208,7 +209,11 @@ articles:
   pubid: OIML Bulletin 2000-02-11
   slug: a-oiml-tc-6
   title: A OIML TC 6
-  authors: []
+  authors:
+  - W. Gögge
+  - E. Schäfer
+  - Verification Authority of Rhineland-Palatinate
+  - Bad Kreuznach
   lang: en
   section: null
   kind: article

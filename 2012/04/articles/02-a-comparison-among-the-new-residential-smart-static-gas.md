@@ -113,8 +113,6 @@ conventional meters: historically, the oldest measurement technology is the volu
 
 volumetric meters, also called Positive Displacement meters (PD-meters), measure by internally passing isolated volumes of gas that successively fill and empty compartments with a fixed quantity of gas. For the residential and commercial sectors, the predominant meter is the so-called diaphragm gas meter. innovative meters: these are based on non-traditional measurement techniques, possibly fully electronic meters (also called smart meters) and operating with a static metering principle (with no moving mechanical parts). In the last 10–15 years, the smart static gas meters for residential applications available on the market can be classified into two main measurement technologies: the thermal mass flowmeters and the ultrasonic flowmeters.
 
-Thermal mass flowmeters have been successfully employed for gas flow detection since the 1990’s. R&D carried out in recent years in thermal mass-flow sensor technology has made possible the production of on-chip sensors with good performances for applications in natural gas.
-
 Recently, in addition to their main metrological purpose, gas meters for residential applications should have additional functionalities (suitable for so-called added value services):
 
 suitable for remote reading (AMR) of the meter (i.e. equipped with an electronic module for communication), suitable for the thermo-compensation of the volumetric gas measurement (i.e. equipped with a temperature sensor for the compensation of the volumetric measurement);
@@ -124,6 +122,8 @@ suitable for safety purposes (i.e. equipped with a shutoff valve for interruptin
 Diaphragm gas meters have been used in residential applications for more than 150 years. Today, new emerging (static) gas metering technologies are available and these innovative, smart gas meters (thermal and ultrasonic technologies) open up a new age for residential/commercial gas metering, matching metrological reliability with remote meter reading and safety functionalities.
 
 ## 2 Thermal mass flowmeters
+
+Thermal mass flowmeters have been successfully employed for gas flow detection since the 1990’s. R&D carried out in recent years in thermal mass-flow sensor technology has made possible the production of on-chip sensors with good performances for applications in natural gas.
 
 The new generation micro-thermal mass flow sensors (such as CMOS: Complementary Metal-Oxide Semiconductor, or MEMS: micro-thermal calorimeters) are based on the cooling of a heated object (micro heater) placed in the flow. The measurement arrangement is composed of three basic elements: two temperature sensors and a central micro heater; both the temperature sensors and the micro heater are controlled by a suitable electronic module.
 
@@ -145,9 +145,9 @@ f Figure 2a Temperature profiles in a by-pass capillary thermal mass flowmeter, 
 
 ![](../figures/fig-p007-03.png)
 
-Therefore, the gas sensitivity (or gas identification) represents the main potential measurement limit, since the micro-electro-thermal procedure inevitably entails such dependence, and finally the measurement reliability. Additional parameters can be implicitly Gas enters the meter and is divided into two flow paths; in both the laminar flow regime is ensured: in the bypass capillary tube the laminar flow regime is ensured by the very small diameter of the capillary, and in the main tube by the pressure dropper/laminar flow element. Most of the flow goes through the main pipe with pressure dropper: the pressure drop (p1 – p2) forces a small fraction of flow through the bypass capillary tube.
-
 At the maximum flowrate, the pressure dropper placed in the main gas flow generates a pressure drop typically &lt; 2 mbar. Less than 1 % (a very small amount) of the gas stream, i.e. the mass flow rate in the capillary circuit mc, is thereby forced to flow through the bypass capillary tube and over the sensor.
+
+In the micro-thermal mass flow sensor, the temperature difference between two temperature sensors placed symmetrically upstream and downstream of the micro heater (see Figure 2) detects the passage of gas flow. If no gas is flowing over the sensor, the two thermoelements measure the same rise in temperature (see Figure 2a); if gas stream flows through the micro heater the temperature symmetry is disturbed, and the fow sensor capillary by-pass circuit pressure dropper gas flow p p mc 1 2
 
 asymmetry can be expressed as a temperature difference between the two temperature sensors (see Figure 2b). This temperature difference signal, which exists in the form of a voltage difference (thermopile), is processed in the analogue part of the sensor chip and then digitalized in the digital part. This measurement signal (voltage difference) is proportional to the mass flowrate of the gas flowed over the sensor-chip.
 
@@ -157,9 +157,9 @@ Qel = (R . I)2 = Qth = mccpDT (1) where:
 
 Q is the heat power produced (and measured in terms of electrical power) by the micro heater lost to the gas flow [W] R is electrical resistance [W] I is current intensity [A] mc is the mass flow rate in the capillary bypass [kg/s] cp is the specific heat for a constant pressure [J/(kg K)] DT = T2 – T1 is the net difference in gas temperature [K] T1 is the temperature detected by the upstream sensor [K] T2 is the temperature detected by the downstream sensor [K] The sensor chip detects the mass flow rate in the capillary tube (mc): if the flow regime is laminar in both the circuit (the capillary one and the main one) there is a relationship between the mass flow rate in the capillary circuit and the mass flow rate in the main pipe. The sensor uses the basic principle that each gas molecule has the specific ability to pick up heat (forced convective heat transfer). This property, called the specific heat for a constant pressure (cp), directly relates to the mass and physical structure of the molecule and can be determined experimentally. The physical structure of molecules varies widely from gas to gas, as does the specific heat, cp, which varies depending on the gas composition and temperature (for a gas with a “real” behavior, not ideal gas). Changes in cp also imply changes in the thermal conductivity l of the gas, since the thermal diffusivity of the gas is a = l /(cp . r), where r is the gas density.
 
-For most of the time, both the microcontroller and the sensor are in low power (or sleep) mode, only a timer and the LCD driver in the microcontroller being active. The internal timer signals the start of a measurement procedure and “wakes” the microcontroller from the sleep mode. There are three different measurement sequences:
+Therefore, the gas sensitivity (or gas identification) represents the main potential measurement limit, since the micro-electro-thermal procedure inevitably entails such dependence, and finally the measurement reliability. Additional parameters can be implicitly Gas enters the meter and is divided into two flow paths; in both the laminar flow regime is ensured: in the bypass capillary tube the laminar flow regime is ensured by the very small diameter of the capillary, and in the main tube by the pressure dropper/laminar flow element. Most of the flow goes through the main pipe with pressure dropper: the pressure drop (p1 – p2) forces a small fraction of flow through the bypass capillary tube.
 
-In the micro-thermal mass flow sensor, the temperature difference between two temperature sensors placed symmetrically upstream and downstream of the micro heater (see Figure 2) detects the passage of gas flow. If no gas is flowing over the sensor, the two thermoelements measure the same rise in temperature (see Figure 2a); if gas stream flows through the micro heater the temperature symmetry is disturbed, and the fow sensor capillary by-pass circuit pressure dropper gas flow p p mc 1 2
+For most of the time, both the microcontroller and the sensor are in low power (or sleep) mode, only a timer and the LCD driver in the microcontroller being active. The internal timer signals the start of a measurement procedure and “wakes” the microcontroller from the sleep mode. There are three different measurement sequences:
 
 (1) monitor measurement: in this case measurements with reduced resolution are performed only to see whether the flow rate changes; if a flow change is detected an accurate measurement sequence is activated;
 
@@ -191,9 +191,7 @@ the flow measurement cell, with a pair of ultrasonic sensors, batteries (lithium
 
 The shutoff valve automatically interrupts the gas flow when it detects an abnormal gas flow rate, typically twice the maximum flow rate, (for example due to a pipe break), or in the event of an abnormal drop in gas supply pressure, or in the case of a strong earthquake.
 
-Another improvement compared to traditional diaphragm meters is that the last generation ultrasonic gas meters are able to identify small leaks (in a shorter time), by utilizing the instantaneous flow rate and the pressure sensor.
-
-GAS METERS A comparison among the new residential smart static gas meters FURIO CASCETTA, Second University of Naples, Italy GIUSEPPE ROTONDO, University of Naples, Federico II, Italy, and MARCO VACCHINA, Italgas, Turin, Italy 5
+Another improvement compared to traditional diaphragm meters is that the last generation ultrasonic gas meters are able to identify small leaks (in a shorter time), by utilizing the instantaneous flow rate and the pressure sensor. Italy GIUSEPPE ROTONDO, University of Naples, Federico II, Italy, and MARCO VACCHINA, Italgas, Turin, Italy 5
 
 Experimental tests have proven that the behavior of these last generation ultrasonic gas flowmeters is quite independent of the gas type (for example air vs. city gas) and gas temperature (for example from –25 °C to 60 °C). measured at the same time by the semiconductor sensor, in order to achieve sufficient identification of the gas composition (which is quite variable in natural gas) and to make possible an electronic correction applicable to all current natural gas compositions.
 

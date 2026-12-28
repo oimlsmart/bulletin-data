@@ -112,13 +112,9 @@ source_pdf: oiml_bulletin_oct_2009.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-WOOD MOISTURE Development of an ultrasonic method for measuring the moisture content of wood RUSMIN AMIN, AMORANTO TRISNOBUDI, DEDDY KURNIADI, AGUS SAMSI Applied Physics, Faculty of Industrial Technology, Institute Technology of Bandung, Bandung, Indonesia
+## Abstract Bandung, Indonesia
 
 The economic value of wood depends both on its quality and on its moisture content, the latter being one of the key quality components especially in trade transactions. To determine the moisture content, many methods can be used - for example the ultrasonic method. This study has proved that moisture can be measured using the ultrasonic method by means of the relation between the velocity of the wave and the moisture content: the greater the moisture content, the slower the velocity. The velocity of the wave in the axial direction is compared with that in the radial and transversal directions.
-
-This study has shown that the velocity of an ultrasonic wave can be used to determine the moisture content of wood; the velocity will decrease linearly with increasing moisture and also depends very much on the type of wood. For equal moisture contents, the velocity of the ultrasonic wave in the sample will give different values and become a large value for wood which has a smaller mass density.
 
 ## Introduction
 
@@ -137,8 +133,6 @@ A number of methods for determining the quality of wood have been developed, one
 ## 2 Research method
 
 This study used samples of Alba (Albizzia Falcata Back), Keruing (DipterocarpusSpp), Borneo (Dryobalanops Camphora), and Jati (Tectona Grandis). The sample size of the wood had dimensions 5 cm × 5 cm × 5 cm.
-
-Alba (Albizzia Falcata Back) 2.47 mm/µs Keruing (DipterocarpusSpp) 2.362 mm/µs Borneo (Dryobalanops Camphora) 2.377 mm/µs Jati (Tectona Grandis) 2.440 mm/µs.
 
 Moisture was created by putting the sample in water for a few days, and then heating it up in an oven until it reached a specific moisture content.
 
@@ -182,7 +176,11 @@ Fig. 5 Relationship between the ultrasonic velocity and the moisture content in 
 
 the moisture content is zero), the velocities of the ultrasonic waves are:
 
+Alba (Albizzia Falcata Back) 2.47 mm/µs Keruing (DipterocarpusSpp) 2.362 mm/µs Borneo (Dryobalanops Camphora) 2.377 mm/µs Jati (Tectona Grandis) 2.440 mm/µs.
+
 ## 4 Conclusion
+
+This study has shown that the velocity of an ultrasonic wave can be used to determine the moisture content of wood; the velocity will decrease linearly with increasing moisture and also depends very much on the type of wood. For equal moisture contents, the velocity of the ultrasonic wave in the sample will give different values and become a large value for wood which has a smaller mass density.
 
 ## 5 References
 

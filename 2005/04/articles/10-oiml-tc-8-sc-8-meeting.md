@@ -3,7 +3,10 @@ pubid: OIML Bulletin 2005-04-10
 issue: 2005/04
 seq: 10
 title: OIML TC 8/SC 8 Meeting
-authors: []
+authors:
+- Jos G.M. van der Grinten
+- Nmi Certin
+- The Netherlands
 lang: en
 section: update
 kind: news
@@ -47,6 +50,6 @@ In conclusion we can look back to a successful meeting. Discussions both during 
 
 After the meeting most participants welcomed the opportunity to visit the new length measurement and gas flow laboratories of the NMi Van Swinden Laboratory.
 
-The results from the Working Group meeting in Delft will certainly lead to an improved 3 CD. Depending on the outcome of joint Secretariat meeting, publication is planned for October 2005. Comments on this 3 CD are welcomed before 31 January 2006. The next meeting is scheduled for 18 and 19 May 2006 at a venue still to be decided. K TC/SC NEWS OIML TC 8/SC 8 Working Group Meeting Delft, The Netherlands 2–3 June 2005 JOS G.M. VAN DER GRINTEN NMI CERTIN, THE NETHERLANDS TC 8/SC 8 Secretariat
+The results from the Working Group meeting in Delft will certainly lead to an improved 3 CD. Depending on the outcome of joint Secretariat meeting, publication is planned for October 2005. Comments on this 3 CD are welcomed before 31 January 2006. The next meeting is scheduled for 18 and 19 May 2006 at a venue still to be decided. K TC 8/SC 8 Secretariat
 
 ![](../figures/fig-p050-01.png)

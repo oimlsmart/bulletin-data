@@ -3,7 +3,9 @@ pubid: OIML Bulletin 2010-02-14
 issue: 2010/02
 seq: 14
 title: New CIML Members, Calendar of OIML meetings, Committee Drafts received
-authors: []
+authors:
+- Islamic Republic of Iran
+- Hossein Azareshi
 lang: en
 section: update
 kind: news
@@ -91,13 +93,15 @@ source_pdf: oiml_bulletin_apr_2010.pdf
 series_continuation: false
 ---
 
-OIML Meetings OIML TC 8/SC 7 Gas metering Meeting scheduled for 30 June–2 July 2010 - Verispect (Delft, The Netherlands) 45th CIML Meeting 21–24 September 2010 - Orlando (Florida, USA)) TC 1 Terminology Meeting scheduled for 29–30 September 2010 - GUM (Warsaw, Poland) TC 3/SC 5 Conformity assessment Meeting scheduled for October 2010 (Dates and venue to be confirmed shortly) The OIML is pleased to welcome the following new CIML Members Islamic Republic of Iran:
-
 Mr. Hossein Azareshi Italy:
 
 Mr. Paolo Francisci Turkey:
 
 Mr. Bayram Tek www.oiml.org Stay informed www.metrologyinfo.org Joint BIPM-BIML Web Portal Committee Drafts Received by the BIML, 2010.01 – 2010.02 None Bulletin Subscribers:
+
+## OIML Meetings
+
+OIML TC 8/SC 7 Gas metering Meeting scheduled for 30 June–2 July 2010 - Verispect (Delft, The Netherlands) 45th CIML Meeting 21–24 September 2010 - Orlando (Florida, USA)) TC 1 Terminology Meeting scheduled for 29–30 September 2010 - GUM (Warsaw, Poland) TC 3/SC 5 Conformity assessment Meeting scheduled for October 2010 (Dates and venue to be confirmed shortly) The OIML is pleased to welcome the following new CIML Members Islamic Republic of Iran:
 
 Did you know that the OIML Bulletin is available online?
 
@@ -105,9 +109,7 @@ If you are a Subscriber and do not yet have your login or password, please conta
 
 bulletin@oiml.org
 
-Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
-
-OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+## OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
 
 The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 
@@ -132,3 +134,5 @@ The OIML Bulletin is a forum for the publication of technical papers and diverse
 ![](../figures/fig-p054-07.png)
 
 ![](../figures/fig-p054-08.png)
+
+Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.

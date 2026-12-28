@@ -40,6 +40,4 @@ Although it had been extremely difficult for the BIML to organize such a reconci
 
 The President of INMETRO welcomed participants to Brazil and wished them well with their endeavours to successfully address concerns regarding the statistical matters. The Secretariat then provided background information to explain the importance of the meeting and what was expected of the participants to ensure the final draft of OIML R 87 could be finalised. The main focus of the meeting was to ensure an appropriate sampling plan which would meet the statistical requirements laid down in the final Draft Recommendation. The outcome of the meeting was very successful in that the Secretariat could report that all concerns regarding the statistical sampling plans were addressed as well as all the other comments of a general nature that had been received from CIML Members. Work plans were also set to ensure that the Recommendation could be approved by the CIML during its 51st meeting in 2016.
 
-TC/SC NEWS Reconciliation meeting of OIML TC 6 Prepackaged products OIML R 87 Quantity of product in prepackages 27–29 January 2016 Rio De Janeiro, Brazil
-
 ![](../figures/fig-p046-01.png)

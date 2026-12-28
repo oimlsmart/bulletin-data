@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_july_2022.pdf
 series_continuation: false
 ---
 
-45 OIML Certification System (OIML-CS)
-
 ## Introduction
 
 The OIML-CS is a system for issuing, registering and using OIML Certificates and their associated OIML type evaluation reports for types of measuring instruments (including families of measuring instruments, modules, or families of modules), based on the requirements of OIML Recommendations.
@@ -47,6 +45,8 @@ OIML Issuing Authorities, Utilizers and Associates A summary of the approved OIM
 More information For enquiries regarding the OIML-CS, please contact the OIML-CS Executive Secretary Mr Paul Dixon (executive.secretary@oiml.org). Visit the OIML website: https://www.oiml.org/en/oiml-cs
 
 ![](../figures/fig-p046-01.png)
+
+45 OIML Certification System (OIML-CS)
 
 ## List of OIML Issuing Authorities and their scopes
 
@@ -72,6 +72,8 @@ The list of OIML Issuing Authorities is published in each issue of the OIML Bull
 ## List of Utilizers, Associates and their scopes
 
 The list of Utilizer and Associate scopes is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/utilizers-and-associates.
+
+*Updated: 2022-05-27*
 
 *Updated: 2022-05-27*
 
@@ -113,10 +115,6 @@ Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B
 | ZA | NRCS: Legal Metrology |  |  |  | 3 | 3 |  | 3 |  |  | 1 |  |  |  |  | 1 | 1 |  | 3 |  |  |  |  |  | 3 |
 | ZM | Zambia Metrology Agency | 3 |  | 3 | 3 | 3 | 3 | 3 |  |  | 1 |  | 3 |  | 3 | 1 | 1 |  | 3 |  |  | 3 |  |  | 3 |
 
-## List of Utilizers, Associates and their scopes (Cont’d)
-
-*Updated: 2022-05-27*
-
 Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B · **4** = Scheme A, B and MAA · **5** = Scheme B only
 
 | Code | Utilizer / Associate | R 107:2007 | R 110:1994 | R 117:1995 | R 117:2007 | R 117:2019 | R 122:1996 | R 126:1998 | R 128:2000 | R 129:2000 | R 129:2020 | R 133:2002 | R 134:2006 | R 136:2004 | R 137:2012 | R 139:2014 | R 139:2018 | R 143:2009 | R 144:2013 | R 145:2015 | R 146:2016 | R 148:2020 | R 149:2020 | R 150:2020 |
@@ -154,3 +152,5 @@ Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B
 | US | National Conference on Weights and Measures (NCWM) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | ZA | NRCS: Legal Metrology | 3 |  | 3 | 3 |  |  | 3 |  | 3 |  |  | 3 |  | 3 | 3 |  |  |  |  |  |  |  |  |
 | ZM | Zambia Metrology Agency | 3 |  | 3 | 3 |  |  | 3 |  | 3 |  |  | 3 |  | 3 | 3 |  |  |  |  |  |  |  |  |
+
+## List of Utilizers, Associates and their scopes (Cont’d)

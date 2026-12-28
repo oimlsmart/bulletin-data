@@ -23,9 +23,7 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-Metrology plays an increasingly important role in the medical and healthcare sector, especially in the fight against the COVID-19 pandemic. In this sense, legal metrology for healthcare should attract continuous attention and investment.
+## 1 Shanghai Institute of Measurement and Testing
 
 Technology, Shanghai 201203, P.R. China
 
@@ -34,6 +32,10 @@ Technology, Shanghai 201203, P.R. China
 P.R.C, Beijing 100088, P.R. China;
 
 3 National Institute of Metrology, Beijing 100029, P.R. China
+
+## Abstract
+
+Metrology plays an increasingly important role in the medical and healthcare sector, especially in the fight against the COVID-19 pandemic. In this sense, legal metrology for healthcare should attract continuous attention and investment.
 
 China has been an active player in drafting and revising various OIML International Recommendations and other International Standards, and in promoting the OIML Certification System (OIML-CS), so as to implement mutual recognition and facilitate the global trade of measuring instruments under legal metrological control in conformity with international regulations. Key words: legal metrology, sphygmomanometer, International Recommendation, OIML-CS Measurement for Health is the theme of World Metrology Day in 2021. Metrology plays an increasingly crucial role in the medical and healthcare sector. It has contributed greatly to the well-being of each of us, especially in the fight against the COVID-19 pandemic, which in turn has led to a growing awareness of its significance. Metrology is fundamental in ensuring reliable and accurate measurement results by measuring equipment, such as for setting up the testing system of personal protection masks, applying human body temperature medical thermometers, designing and testing new ventilator systems needed in hospitals, identifying and counting virus molecules in test samples, measuring the efficacy of vaccine doses, and monitoring the vital signs of critically ill patients.
 
@@ -46,10 +48,6 @@ Since globalization and market internationalization have developed at a very fas
 It was stated in the Message from the BIPM and BIML Directors for World Metrology Day 2021 that “international standards should be developed for all types of medical devices with a measuring function, including automated blood-pressure instruments, ophthalmic instruments and medical syringes”. Medical equipment is certainly worthy of attention for technical development and global application. China is an active participant in drafting and implementing the relevant OIML Recommendations on medical equipment such as sphygmomanometers, striving to protect people’s health as its ultimate goal.
 
 Hypertension is a high-risk factor that induces cardiovascular and cerebrovascular diseases as a “silent” killer, and is a threat to more than 1 billion people worldwide. Accurate blood pressure measurement is critical for identifying and correctly controlling blood pressure fluctuations. A non-invasive sphygmomanometer is a type of measuring instrument for measuring human blood pressure. Its performance determines the measurement results obtained, which are important to ensure people’s health. The global trade volume of sphygmomanometers is estimated at nearly USD 1 billion, and continues to increase. Countries such as China, Japan, Germany, Singapore, and Brazil, are major manufacturers of non-invasive sphygmomanometers. In 2019, China’s total volume of trade in sphygmomanometers reached USD 510 million.
-
-HEALTH China’s good practices in legal metrology in conformity with international regulations WANG CAN1, ZHENG HUAXIN2, GAO WEI 3, YAN LIUYING3
-
-## 1 Shanghai Institute of Measurement and Testing
 
 Under such circumstances, internationally harmonized standards are essential for the global sphygmomanometer industry. At present, the international standards on sphygmomanometers include IEC 80601-2-30-2018 Medical electrical equipment - Part 2-30: Particular requirements for the basic safety and essential performance of automated non-invasive sphygmomanometers, ISO 81060-1:2007 Non-invasive sphygmomanometers - Part 1: Requirements and test methods for non-automated measurement type, and ISO 81060-2:2018 Non-invasive sphygmomanometers - Part 2: Clinical investigation of intermittent automated measurement type.
 

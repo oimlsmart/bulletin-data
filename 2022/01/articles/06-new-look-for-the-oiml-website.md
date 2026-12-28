@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2022-01-09
 issue: 2022/01
 seq: 6
 title: New look for the OIML website
-authors: []
+authors:
+- Charles Ehrlich
 lang: en
 section: update
 kind: news
@@ -29,8 +30,6 @@ series_continuation: false
 ---
 
 ![](../figures/fig-p016-01.png)
-
-Dr Charles Ehrlich - RLMO Round Table Chairperson
 
 Dr Ehrlich displayed slides listing two of the key outcomes of this meeting, which were that the OIML website now had a dedicated Round Table section, as well as a new Round Table Workspace, which had been set up so that Round Table participants could share documents of mutual interest. Dr Ehrlich thanked the BIML team, especially Mr Chris Pulham and Mr Luis Mussio for setting these up.
 

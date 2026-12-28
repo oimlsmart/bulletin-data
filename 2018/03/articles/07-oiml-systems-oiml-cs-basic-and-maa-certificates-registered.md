@@ -4,7 +4,8 @@ issue: 2018/03
 seq: 7
 title: 'OIML Systems: OIML-CS, Basic and MAA Certificates registered by the BIML,
   2018.03–2018.05'
-authors: []
+authors:
+- The Oiml Certification System
 lang: en
 section: update
 kind: news
@@ -31,31 +32,17 @@ series_continuation: false
 
 ## Certificates registered 2018.03–2018.05
 
-The OIML-CS was launched on 1 January 2018 and replaces the OIML Basic Certificate System and the OIML Mutual Acceptance Arrangement (MAA).
-
-The aim of the OIML-CS is to facilitate, accelerate and harmonize the work of national and regional bodies that are responsible for type evaluation and approval of measuring instruments subject to legal metrological control. In the same way, instrument manufacturers, who are required to obtain type approval in some countries in which they wish to sell their products, should benefit from the OIML-CS as it will provide evidence that their instrument type complies with the requirements of the relevant OIML Recommendation(s).
-
-### The OIML MAA
-
-### The OIML Basic Certificate System
-
-### The OIML Certification System (OIML-CS)
-
-The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements.
-
 The OIML-CS is a system for issuing, registering and using OIML Certificates and their associated OIML type evaluation reports for types of measuring instruments (including families of measuring instruments, modules, or families of modules), based on the requirements of OIML Recommendations.
 
 It is a single Certification System comprising two Schemes: Scheme A and Scheme B (see the OIML website).
 
-The System provided the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report, indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation. The Basic System was described in OIML B 3 *OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments*, which was withdrawn when the OIML Certification System was introduced in January 2018.
-
-In addition to the Basic System, the OIML developed a Mutual Acceptance Arrangement (MAA) which was related to OIML Type Evaluations. This Arrangement - and its framework - were defined in OIML B 10 *Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations*, which was also withdrawn when the OIML Certification System was introduced in January 2018.
+The aim of the OIML-CS is to facilitate, accelerate and harmonize the work of national and regional bodies that are responsible for type evaluation and approval of measuring instruments subject to legal metrological control. In the same way, instrument manufacturers, who are required to obtain type approval in some countries in which they wish to sell their products, should benefit from the OIML-CS as it will provide evidence that their instrument type complies with the requirements of the relevant OIML Recommendation(s).
 
 It is a voluntary system and OIML Member States and Corresponding Members are free to participate. Participating in the OIML-CS commits, in principle, the signatories to abide by the rules of the OIML-CS. OIML B 18:2017 *Framework for the OIML Certification System (OIML-CS)* establishes these rules whereby signatories voluntarily accept and utilize OIML type evaluation and test reports, when associated with an OIML Certificate issued by an OIML Issuing Authority, for type approval or recognition in their national or regional metrological controls.
 
-**The Basic and MAA certificates shown on the following pages were issued before the launch of the OIML-CS. All existing Basic and MAA certificates remain valid, although no new (or revisions to) Basic and MAA certificates can be issued from 1 January 2018.**
+The OIML-CS was launched on 1 January 2018 and replaces the OIML Basic Certificate System and the OIML Mutual Acceptance Arrangement (MAA).
 
-![](../figures/fig-p034-01.png)
+### The OIML Basic Certificate System
 
 - **This list is classified by OIML Issuing Authority** → ► Issuing Authority: NMi Certin B.V., The Netherlands
 - **OIML-CS Scheme A or B** → `A`
@@ -69,13 +56,37 @@ It is a voluntary system and OIML Member States and Corresponding Members are fr
 
 Example entry shown in diagram:
 
+The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements.
+
+The System provided the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report, indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation. The Basic System was described in OIML B 3 *OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments*, which was withdrawn when the OIML Certification System was introduced in January 2018.
+
+### The OIML MAA
+
+In addition to the Basic System, the OIML developed a Mutual Acceptance Arrangement (MAA) which was related to OIML Type Evaluations. This Arrangement - and its framework - were defined in OIML B 10 *Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations*, which was also withdrawn when the OIML Certification System was introduced in January 2018.
+
+**The Basic and MAA certificates shown on the following pages were issued before the launch of the OIML-CS. All existing Basic and MAA certificates remain valid, although no new (or revisions to) Basic and MAA certificates can be issued from 1 January 2018.**
+
+![](../figures/fig-p034-01.png)
+
 **R76/2006-A-NL1-2018.01**
 *Non-automatic weighing instrument - Type: KS-JPOS*
 Dibal S.A., Astintze Kalea 24, Pol. Ind. Neinver, ES-48160 Derio - Vizcaya, Spain
 
 ## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
 
-**R 76-1 (2006), R 76-2 (2007)**
+## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
+
+## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
+
+## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
+
+## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
+
+## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
+
+## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
+
+## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
 
 ### Taximeters / *Taximètres*
 
@@ -96,24 +107,11 @@ NMi Certin B.V., The Netherlands
 ► Issuing Authority / *Autorité de délivrance*
 NMi Certin B.V., The Netherlands
 
-**R061/2004-B-NL1-2018.01**
-*Automatic gravimetric filling instrument - Type: ITx000E- . . . . AGFI, ITx000ET- — AGFI, ITx000M- — AGFI,*
-Premier Tech, 1 avenue Premier, Rivière-du-Loup, CA-G5R 6C1 Quebec, Canada
-
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
 ► Issuing Authority / *Autorité de délivrance*
 NMi Certin B.V., The Netherlands
 
 ► Issuing Authority / *Autorité de délivrance*
-Physikalisch-Technische Bundesanstalt (PTB), Germany
-
-► Issuing Authority / *Autorité de délivrance*
 NMi Certin B.V., The Netherlands
-
-**R137/2012-B-NL1-2018.01**
-*Thermal Gas Meter - Type: x485xxx*
-MeteRsit, Viale dell'Industria 31, IT-35129 Padova, Italy
 
 **R021/2007-B-NL1-2018.01**
 *Taximeter - Taxitronic type TX80*
@@ -121,13 +119,7 @@ Interfacom S.A., Carrer del Perú, 104, ES-08018 Barcelona, Spain
 
 ---
 
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
 ### Water meters intended for the metering of cold potable water and hot water / *Compteurs d'eau pour le mesurage de l'eau potable froide et de l'eau chaude*
-
-### Water meters intended for the metering of cold potable water / *Compteurs d'eau destinés au mesurage de l'eau potable froide*
-
-**R 49 (2013)**
 
 **R 49 (2006)**
 
@@ -149,15 +141,15 @@ Siemens A/S Flow Instruments, Nordborgvej, DK-6430 Nordborg, Denmark
 
 ---
 
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
+### Water meters intended for the metering of cold potable water / *Compteurs d'eau destinés au mesurage de l'eau potable froide*
+
+**R 49 (2013)**
 
 **R049/2013-NL1-2016.03 Rev. 1 Annex. 1**
 *Electromagnetic water meter - Type: MUT2300 and MUT2200EL with electronic converter MC406M*
 Euromag International S.r.l., Via della Tecnica 20, IT-35035 Mestrino (PD), Italy
 
 ---
-
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
 
 ### Automatic catchweighing instruments / *Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique*
 
@@ -170,17 +162,15 @@ VWS Nederland B.V., Hoogschaihksestraat 25, NL-5374 EC Schaijk, Netherlands
 ► Issuing Authority / *Autorité de délivrance*
 NMRO Certification Services (NMRO), United Kingdom
 
+► Issuing Authority / *Autorité de délivrance*
+NMRO Certification Services (NMRO), United Kingdom
+
+► Issuing Authority / *Autorité de délivrance*
+NMRO Certification Services (NMRO), United Kingdom
+
 **R051/2006-B-GB1-2018.01**
 *CW3 Checkweigher*
 Loma Systems Group and ITW Group, Southwood, Farnborough GU14 0N, Hampshire, United Kingdom
-
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-► Issuing Authority / *Autorité de délivrance*
-NMRO Certification Services (NMRO), United Kingdom
-
-► Issuing Authority / *Autorité de délivrance*
-NMRO Certification Services (NMRO), United Kingdom
 
 ### Metrological regulation for load cells (applicable to analog and/or digital load cells) / *Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique)*
 
@@ -232,11 +222,17 @@ Botek Systems AB, Box 35, Ronnasgatan 5A, SE-523 21 Ulricehamm, Sweden
 
 ---
 
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
 ### Automatic gravimetric filling instruments / *Doseuses pondérales à fonctionnement automatique*
 
 **R 61 (2004)**
+
+**R061/2004-B-NL1-2018.01**
+*Automatic gravimetric filling instrument - Type: ITx000E- . . . . AGFI, ITx000ET- — AGFI, ITx000M- — AGFI,*
+Premier Tech, 1 avenue Premier, Rivière-du-Loup, CA-G5R 6C1 Quebec, Canada
+
+### Non-automatic weighing instruments / *Instruments de pesage à fonctionnement non automatique*
+
+**R 76-1 (2006), R 76-2 (2007)**
 
 **R076/2006-A-DK2-2018.02**
 *Non-automatic weighing indicator - Type: BX30*
@@ -306,6 +302,9 @@ Ishida Co., Ltd., 44, Sanno-cho, Shogoin, Sakyo-ku, JP-606-839 Kyoto, Japan
 *Type: Models EVO. . ., SPO. . ., VIS. . ., LAB. . .*
 Sartorius Weighing Technology GmbH, Weender Landstrasse 94-108, DE-37075 Gottingen, Germany
 
+► Issuing Authority / *Autorité de délivrance*
+Physikalisch-Technische Bundesanstalt (PTB), Germany
+
 **R076/2006-A-DE1-2018.01**
 *Non-automatic electromechanical baby scale - Type: BIS03B, BIS03C*
 Seca GmbH & Co. kg., Hammer Steindamm 9-25, DE-22089 Hamburg, Germany
@@ -316,13 +315,17 @@ Seca GmbH & Co. kg., Hammer Steindamm 9-25, DE-22089 Hamburg, Germany
 
 ---
 
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-### Non-automatic weighing instruments / *Instruments de pesage à fonctionnement non automatique*
-
 ### Gas meters / *Compteurs de gaz*
 
 **R 137 (2012)**
+
+**R137/2012-B-NL1-2018.01**
+*Thermal Gas Meter - Type: x485xxx*
+MeteRsit, Viale dell'Industria 31, IT-35129 Padova, Italy
+
+**R137/2012-B-NL1-2018.02**
+*Diaphragm gas meter - Type: Atmos xxS (steel) / Atmos HPxxA (aluminium) (XX is G6, G10, G16, G25, WG6, WG10, WG16, WG25)*
+ZENNER Metering Technology (Shanghai) Ltd., No. 6558, East Yinggang Road, Qingpu Industrial Zone, CN-Shanghai, P.R. China
 
 **R137/2012-B-NL1-2018.02 Rev. 1**
 *Diaphragm gas meter - Type: Atmos xxS (steel) / Atmos HPxxA (aluminium) (XX is G6, G10, G16, G25, WG6, WG10, WG16, WG25)*
@@ -331,10 +334,6 @@ ZENNER Metering Technology (Shanghai) Ltd., No. 6558, East Yinggang Road, Qingpu
 **R137/2012-B-NL1-2018.03**
 *Diaphragm gas meter - Type: Gx-xx*
 Changdu Qinchuan IoT Technology Co., Ltd., No. 10 Xingye Ave., Jiepai Industrial Park, CN-610100 Chengdu, P.R. China
-
-**R137/2012-B-NL1-2018.02**
-*Diaphragm gas meter - Type: Atmos xxS (steel) / Atmos HPxxA (aluminium) (XX is G6, G10, G16, G25, WG6, WG10, WG16, WG25)*
-ZENNER Metering Technology (Shanghai) Ltd., No. 6558, East Yinggang Road, Qingpu Industrial Zone, CN-Shanghai, P.R. China
 
 **R137/2012-B-NL1-2018.06**
 *Ultrasonic gas meter - Type: SciFlo*

@@ -41,6 +41,4 @@ Although this work has not yet been completed, Prof. Kochsiek was able to presen
 
 Another topic which was discussed was the legal treatment of measuring instruments in test laboratories. For this purpose, Dr. Peter Ulbig (Chairperson of COOMET TC 2) presented a survey of the current regulations in the international accreditation system for test laboratory measuring instruments and compared them with potential national legal regulations.
 
-COOMET: EURO-ASIAN METROLOGY COOPERATION Report on the COOMET Seminar on the Status Quo of Legal Metrology in COOMET Member Countries 27–28 September 2016, Tashkent, Uzbekistan PETER ULBIG, Chairperson of COOMET TC 2 Legal Metrology
-
 ![](../figures/fig-p032-01.png)

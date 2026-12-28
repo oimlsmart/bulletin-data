@@ -31,11 +31,11 @@ series_continuation: false
 
 ## Abstract
 
-ANALOG - DIGITAL Interpolation repeatability of analog scales MAHESH CHANDER GUPTA Dubai Central Laboratory (DCL), Dubai, UAE
-
 Reading the result of a measurement on an analog scale is not limited to integer points: it is also necessary to consider the fractional parts of the scale division. The accuracy of the measurement is therefore affected by reading the fraction. This paper reviews graduation mark specifications laid down for commonly used analog measures and concludes by suggesting the most appropriate fraction that can safely be adopted to minimize the reading error that may occur due to interpolation of the indicator between scale marks.
 
-Analog indicators An analog display has a series of line markings over which a pointer moves. The position of the tip of the needle on the line markings corresponds to the value of the measurement. The pointer can take various forms: it can be a needle, a line mark or a liquid column.
+## Analog indicators
+
+An analog display has a series of line markings over which a pointer moves. The position of the tip of the needle on the line markings corresponds to the value of the measurement. The pointer can take various forms: it can be a needle, a line mark or a liquid column.
 
 Although digital measurements are “accurate”, easy to perform and economical, the real world is analog, because analog measurements use a continuous phenomenon from where the digits are sampled at discrete intervals. Analog measurements have certain advantages over digital measurements, such as the possibility to assess a changing signal. A quick glance at the indicator will show whether the process is stable, or how close it is to the extreme limits and what the trend is. Analog meters are minimal loading devices with an input impedance usually 10 times lower than digital devices. The application of analog scales is everywhere.
 
@@ -43,7 +43,9 @@ Angular and length/displacement measurements by mechanical, optical or electroni
 
 The use of graduated dial gauges is very common for measuring force in force measuring systems such as universal testing machines. The measurement of photometric quantities such as illumination and luminance also depended on subjective judgment by using the Weber-Fechner fraction. Further, such measurements use the V λ filter which essentially represents the human eye response curve over the visible spectrum. Similarly, luminance measurement depends on the ability of an observer to match two juxtaposed stimuli. Disappearing filament thermometry or use of a pyrometer for high temperature measurement also depends on human judgment.
 
-Review of standard specifications In order to understand the effect on measurements of the characteristics of graduation marks, a survey of certain standard specifications was carried out.
+## Review of standard specifications
+
+In order to understand the effect on measurements of the characteristics of graduation marks, a survey of certain standard specifications was carried out.
 
 Instruments that are frequently used for making precision measurements in workshops, industrial work places in laboratories, or at market places are:
 
@@ -51,13 +53,19 @@ Pressure gauges [1,2,3,4];
 
 Force proving devices [5,6,7];
 
-(v) The position of the pointer reading is repeatable. Standard specifications on calibration of pressure gauges by DKD [4] and force proving devices [5,6,7] about how to interpolate the pointer position, are based on these research results. Both point out that:
-
 Linear displacement measuring devices such as dial gauges [8], micrometers [9,10,11], vernier calipers [12,13], line scales, steel/glass scales [14,15,16], tapes [17];
+
+Liquid-in-glass thermometers [18,19,20];
+
+Laboratory glassware such as volumetric glassware [21];
+
+Flasks [21], cylinders [21], pipettes [22] and burettes [23].
 
 From analyzing these specifications, it was found that most of them recommend a line width from 0.10 mm to 0.30 mm and a line interval of 1.0 mm to 2.5 mm. However, in some high precision equipment the width may be as low as 80 µm.
 
-Concepts in analog scale reading In analog scale readings the pointer/indicator will lie either on an integer point or in between two adjacent integer points (i.e. two adjacent lines).
+## Concepts in analog scale reading
+
+In analog scale readings the pointer/indicator will lie either on an integer point or in between two adjacent integer points (i.e. two adjacent lines).
 
 The error of measurement will depend on the accuracy with which the position of the pointer/ indicator can be identified by the observer. In situations where the pointer/indicator falls on the integer point, the ideal position shall be the middle of the graduation to mark the exact value.
 
@@ -78,6 +86,8 @@ The reading is estimated as the measured value. For example, when the pointer fa
 (iii) the error reduces with an increase in the line width;
 
 (iv) The chances of locating a reading near the middle of the scale lines were highest when graduated at 10 mm intervals;
+
+(v) The position of the pointer reading is repeatable. Standard specifications on calibration of pressure gauges by DKD [4] and force proving devices [5,6,7] about how to interpolate the pointer position, are based on these research results. Both point out that:
 
 i) the thickness of the graduation marks on the scale shall be uniform and the width of the pointer shall be approximately equal to the width of a graduation mark;
 
@@ -102,12 +112,6 @@ As a general rule, the fraction of interpolation as well as of the absolute read
 (iii) For 1:10, as a general rule, the line spacing should be 10 times the line width.
 
 (iv) The repeatability increases if a magnifier is used because the parallax is reduced.
-
-Liquid-in-glass thermometers [18,19,20];
-
-Laboratory glassware such as volumetric glassware [21];
-
-Flasks [21], cylinders [21], pipettes [22] and burettes [23].
 
 ## References
 

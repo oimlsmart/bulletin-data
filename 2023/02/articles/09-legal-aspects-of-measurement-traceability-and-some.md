@@ -3,8 +3,10 @@ pubid: OIML Bulletin 2023-02-11
 issue: 2023/02
 seq: 9
 title: Legal aspects of measurement traceability and some national practices in the
-  Russian Federation - L.K. Isaev and A.Yu. Kuzin
-authors: []
+  Russian Federation
+authors:
+- L.K. Isaev
+- A. Yu. Kuzin
 lang: en
 section: evolutions
 kind: article
@@ -49,14 +51,13 @@ series_continuation: false
 
 TRACEABILITY
 
-L.K. ISAEV and A.YU. KUZIN
+# Legal aspects of measurement traceability and some national practices in the Russian Federation
+
 VNIIMS, Russian Federation
 
 ## 1 Abstract
 
 The authors of this article, who have been involved in legal metrology for many years, provide details of the legal aspects of metrological traceability and describe the background to this issue and its actual use these days. The development of legal aspects of metrological traceability at national level is related to the development of international legal metrology based on the activities of the OIML. Some advantages and disadvantages of establishing metrological traceability through verification and calibration are shown. From the point of view of legal metrology in regulated activities such as trade, health care, environmental monitoring, etc., the case with verification is preferable. In the authors’ opinion, the worldwide metrological infrastructure created by the OIML provides the possibility of using both verification and calibration for metrological traceability.
-
-# Legal aspects of measurement traceability and some national practices in the Russian Federation
 
 ## 2 Introduction
 
@@ -65,8 +66,6 @@ The need to emphasize the role of the State in socially significant areas such a
 At the turn of the 1950s and into the early 1960s, there was a growing development worldwide of measurement methods, and many new and different kinds of measuring instruments (MIs) were developed. This was accompanied by intense competition between manufacturing companies, and verification, as a function of public administration, began to act as a brake. However, the State was not inclined to interfere in these market relations, therefore, in order to promote the development and improvement of measuring equipment and to encourage competition, the State was forced to mandate part of its verification function to non-state organizations, while maintaining them under rigid state control. In those days most countries at the legislative level began narrowing down the **nomenclature of regulated measuring** instruments, leaving the rest of the fleet of measuring instruments to another form of “reference”: calibration. As an alternative to verification, in the sense of voluntary activities, calibration turned out to be beneficial to manufacturing companies, allowing them to quickly obtain the required certificates of conformity of the metrological characteristics of the devices produced. Calibration soon became the dominant type of certification of measuring equipment, and providing links of the measurement results in the legislative spheres, i.e. the traceability link to national measurement standards, began to be provided by both verification and calibration.
 
 However, matters were different in Russia. Traceability was ensured through the linking of measurement results to the State measurement standards through verifications performed according to the State verification schemes, which contain the information on the ranges and accuracy characteristics that could be verified in the measuring instruments, the metrological characteristics of the measurement standards at each level of the transfer of a quantity value, as well as methods for transferring a quantity value. It should be noted that all the measuring instrument verification procedures (certification or attestation of measurement standards) at all stages of the verification scheme are tested and checked during the testing of measuring instruments or certification of measurement standards. The traceability of the measurement standards involved in the verification schemes is checked when undergoing approval by the State research metrology institute, the holder of the State primary measurement standard. All verification procedures are approved by the authorized governmental body, Rosstandart. They are published and are publicly available in the Federal Information Fund. Subsequent to their approval, the schemes can be used by any of the verification laboratories, thus undergoing numerous testing in practice, which is a good point. For most commonly used measuring instruments, the verification procedure is tested many times by different laboratories. And besides if any errors are detected in them (which sometimes may occur), this becomes known immediately to the authorized State body. It is also worth noting that the verification procedures are closely regulated by the State organs in
-
-It should be noted that, depending on the legal systems in other nations, calibration certificates that do not have legal support may be regarded as evidence in a court of law. Where court systems are adversarial and any evidence is likely to be challenged, for certain technical reasons legal traceability is an advantage.
 
 respect of amending them, for example, when a new measurement standard or a more efficient method for the transferring of quantity values is developed. The submission of a traceability scheme to prove traceability through verification is not required in the Russian Federation. It is sufficient to provide an indication in the documents of the appropriate State verification scheme.
 
@@ -90,16 +89,18 @@ mutual international recognition of measurement and calibration results is ensur
 
 The ILAC policy, developed in accordance with the requirements of ISO/IEC 17025:2017, does not contradict the Russian Federal Law “On Assurance of Measurement Uniformity”, adopted in 2008 [2]. The term ‘traceability’ is defined in Article 2, item 18 of the Law, as a *“property of a measurement standard of a quantity unit², a measuring instrument or measurement result, which consists in the documented establishment of their connection with the state primary measurement standard or national primary measurement standard of a foreign country of the corresponding quantity unit through the comparison of measurement standards of quantity units, verification, and calibration of measuring instruments.* National legislation, which takes precedence, is focused on verification, while the ILAC policy on the traceability of the measurement result is a special case of the above-mentioned scheme.
 
-Para A.2.3 proceeds: “…This approach, in which the specification limits are imported as the source of uncertainty, is dependent upon:
-
 ISO/IEC 17025 also provides for the possibility of using verification to confirm metrological traceability. Annex A, Para A.2.3 reads: “Measurement standards that have reported information from a competent laboratory that includes only a statement of conformity to a specification (omitting the measurement results and associated uncertainties) are sometimes used to disseminate metrological traceability… The technical basis for this approach is that the declared conformance to a specification defines a range of measurement values, within which the true value is expected to lie, at a specified level of confidence, which considers both any bias from the true value, as well as the measurement uncertainty” [3].
-
-² quantity unit – abbrev. from physical quantity unit used in Russia with the meaning measurement unit as in the VIM.
 
 A positive assessment, based on the results of the verification of a measuring instrument used as a measurement standard, is an assessment of the conformity of the measurement standard provided by a legal entity or an individual entrepreneur accredited in the national accreditation system. At the same time, the declaration of compliance with the specification contains detailed results of studies of the characteristics regulated by the verification methodology, which is undoubtedly an advantage in providing evidence of traceability. Those detailed results should include quality assurance/control measures taken to confirm the ongoing integrity of the measuring instrument between verifications or calibrations.
 
+² quantity unit – abbrev. from physical quantity unit used in Russia with the meaning measurement unit as in the VIM.
+
+Para A.2.3 proceeds: “…This approach, in which the specification limits are imported as the source of uncertainty, is dependent upon:
+
 - the use of an appropriate decision rule to establish conformity;
 - the specification limits subsequently being treated in a technically appropriate way in the uncertainty budget…” *provides opportunities for the application of verification results to demonstrate metrological traceability, because:*
+
+“the rules for decision-making to establish compliance” of the measurement standard are established in the Order of the Ministry of Industry and Trade of the Russian Federation, dated July 31, 2020, No. 2510 “On Approval of the Procedure for Verification of Measuring Instruments, Requirements for the Verification Mark and the Content of the Verification Certificate”, and “the limited values in the uncertainty budget given in the specifications” are taken in state verification schemes and in verification procedures, established in accordance with the Order of the Ministry of Industry and Trade of Russia dated August 28, 2020 No. 2907 “On Approval of the Procedure for Establishing and Changing the Interval between Verifications of Measuring Instruments, the Procedure for Establishing, Canceling Verification Methods and Making Changes to Them, Requirements for Methods for Verifying Measuring Instruments”.
 
 It should be noted that calibration is specified in International Standard 17025 as the main procedure for ensuring metrological traceability.
 
@@ -118,8 +119,6 @@ Even in advanced and well-organized calibration laboratories the implemented tra
 ### 3.2 Traceability through verification
 
 Quite the opposite is the case when traceability is ensured with the use of measuring instruments which have been verified, since metrological requirements for measuring instruments have been established, and if the metrological requirements were not met, based on the results of the verification, the measuring instruments could no longer be allowed for operation.
-
-“the rules for decision-making to establish compliance” of the measurement standard are established in the Order of the Ministry of Industry and Trade of the Russian Federation, dated July 31, 2020, No. 2510 “On Approval of the Procedure for Verification of Measuring Instruments, Requirements for the Verification Mark and the Content of the Verification Certificate”, and “the limited values in the uncertainty budget given in the specifications” are taken in state verification schemes and in verification procedures, established in accordance with the Order of the Ministry of Industry and Trade of Russia dated August 28, 2020 No. 2907 “On Approval of the Procedure for Establishing and Changing the Interval between Verifications of Measuring Instruments, the Procedure for Establishing, Canceling Verification Methods and Making Changes to Them, Requirements for Methods for Verifying Measuring Instruments”.
 
 The traceability during verification is demonstrated by the State verification schemes developed by the National Metrology Institutes and approved by the authorized body – the Rosstandart. The requirements for the State verification schemes are determined by the Ministry of Industry and Trade of the Russian Federation, in accordance with the Order dated February 11, 2020 No. 456 “On Approval of *requirements* for the content and construction of the State verification schemes and local verification schemes, including their development, approval and modification, requirements for the registration of records of primary and periodic attestations of measurement standards used in the field of state regulation to ensure the uniformity of measurements, the form of the certificate of attestation of the measurement standard, requirements for the design of the rules for the maintenance and application of the measurement standard, the form of notification of the unsuitability of the measurement standard for its application”.
 
@@ -154,6 +153,8 @@ secondary measurement standards for the economy and provide calibrations at appr
 In the voluntary sector of products and services, metrological traceability for industry and the community is provided by calibration laboratories. Contractual requirements or market forces determine the need for such traceable calibrations and the level of the associated measurement uncertainty. The calibration certificate issued for a measuring instrument should state the period of validity of the calibration for a measuring instrument used under normal conditions. Recalibration is the responsibility of the user of a measuring instrument and depends on the conditions of use and maintenance of a measurement standard or instrument. The calibration laboratories may or may not be accredited by a third-party accreditation body signatory of the ILAC MRA. And, the need for such third-party accreditation is also determined by contractual obligations or market forces.
 
 Calibration laboratories may be legally appointed to verify measurement standards, reference materials or measuring instruments that support the legally bound instruments [4, Section 7.4]. The laboratories are usually referred to as verifying authorities, issuing verification certificates. The purpose of the verification certificates is to convert measurement results into evidence that would be accepted by a court of law without the need to be supported by expert witnesses, thereby reducing the cost of providing measurement evidence.
+
+It should be noted that, depending on the legal systems in other nations, calibration certificates that do not have legal support may be regarded as evidence in a court of law. Where court systems are adversarial and any evidence is likely to be challenged, for certain technical reasons legal traceability is an advantage.
 
 Therefore, legal traceability, demonstrated by means of verification certificates, may be advantageous in those regulatory areas involved in court proceedings, which are related to traffic measurements, environmental measurements, health measurements and measurements that form the basis of significant financial contracts (e.g. State defense contracts). Before starting to develop legislation on measurements, it is expedient to seek legal advice from the appropriate government authority (attorney general, etc.) about the form of the legislative provisions required to ensure the acceptance of evidentiary certificates in the relevant economy.
 

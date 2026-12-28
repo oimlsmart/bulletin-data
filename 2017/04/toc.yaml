@@ -17,8 +17,9 @@ articles:
   pubid: OIML Bulletin 2017-04-02
   slug: a-more-effective-approach-to-the-legal-metrological
   title: A more effective approach to the legal metrological control of sphygmomanometers
-    - Célio H. M. Fraga and Rafael F. Farias
-  authors: []
+  authors:
+  - Célio H. M. Fraga
+  - Rafael F. Farias
   lang: en
   section: technique
   kind: article
@@ -53,8 +54,7 @@ articles:
 - seq: 3
   pubid: OIML Bulletin 2017-04-05
   slug: oiml-systems-basic-and-maa-certificates-registered-by-the
-  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2017.06–2017.08
-    29'
+  title: OIML Systems Basic and MAA Certificates registered 2017.06–2017.08
   authors: []
   lang: en
   section: update
@@ -136,8 +136,9 @@ articles:
 - seq: 8
   pubid: OIML Bulletin 2017-04-10
   slug: call-for-candidates-biml-director
-  title: Call for candidates – BIML Director
-  authors: []
+  title: Call for candidates
+  authors:
+  - Biml Director
   lang: en
   section: update
   kind: news
@@ -152,8 +153,9 @@ articles:
 - seq: 9
   pubid: OIML Bulletin 2017-04-11
   slug: in-remembrance-of-stig-ake-thulin
-  title: In Remembrance of Stig - Åke Thulin
-  authors: []
+  title: In Remembrance of Stig
+  authors:
+  - Åke Thulin
   lang: en
   section: update
   kind: news
@@ -169,7 +171,8 @@ articles:
   pubid: OIML Bulletin 2017-04-12
   slug: wolfgang-euler-a-life-for-metrology
   title: Wolfgang Euler – A Life for Metrology
-  authors: []
+  authors:
+  - Bernd Zinke
   lang: en
   section: update
   kind: news

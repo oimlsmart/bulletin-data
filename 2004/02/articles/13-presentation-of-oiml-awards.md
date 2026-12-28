@@ -68,9 +68,7 @@ series_continuation: false
 
 for his outstanding contribution to the development of international legal metrology Gerard Faber CIML President
 
-## 4 November 2003
-
-The OIML made awards to four people in recognition of their outstanding contribution to legal metrology Knut Birkeland Ian Hoerlein Gep Engler Jim Williamson
+## 4 November 2003 Knut Birkeland Ian Hoerlein Gep Engler Jim Williamson
 
 ![](../figures/fig-p063-01.png)
 

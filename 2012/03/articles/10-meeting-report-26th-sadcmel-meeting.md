@@ -95,6 +95,8 @@ series_continuation: false
 
 ![](../figures/fig-p031-01.png)
 
+## 20 March 2012
+
 ## 1 General
 
 The 26th SADCMEL annual meeting was held in Lilongwe, Malawi on 20 March 2012. It was attended by 13 of the 14 member states of the Southern African Development Community (SADC), two associate members and several observers including representatives of the BIML and PTB. The meeting was preceded by a technical committee meeting dealing with requirements for prepackages.
@@ -116,8 +118,6 @@ K. Temba.
 ### 4.1 SADCMEL Annual Report
 
 The Annual Report summarized the activities undertaken during the previous twelve months which included representation at the meeting of Regional Legal Metrology Organizations (RLMOs) at the time of the 46th CIML Meeting in Prague and at the ARFIMETS General Assembly in Nairobi. The report concluded that although activities were undertaken as planned it was disappointing that no capacity building had taken place. LIAISONS SADCMEL Report on the 26th meeting Lilongwe, Malawi
-
-## 20 March 2012
 
 ### 4.2 Member country and associated
 

@@ -53,14 +53,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part1.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-e v o l u ti o n s Figure 1: Percentage of all trials for traffic violations (not just speeding) that were discontinued without a decision. The rate of acquittals remained constant at only 2 % over the whole period.
-
-e v o l u ti o n s
-
-of legal metrology mechanisms In the following we present some of the activities we started or intensified to reach the goal of deeper trust in measurement results. These actions were supported by our technical competence and our authority as Germany’s national metrology institute, i.e., as a neutral agent without commercial interests.
-
 Enforcement of legal metrology rules is essential to maintain trust of its stakeholders in the basic promise of legal metrology: Correct measurement results. This is particularly important when legal metrology is applied in the enforcement of other rules, as we discuss here for the case of traffic rule enforcement in Germany.
 
 ## 1 Introduction
@@ -79,11 +71,11 @@ But it is not enough that all the metrological rules are followed. In addition, 
 
 In addition, a recommendation was developed about what the written documentation of a measurement run should contain, so that a judge might find all the information needed to confirm that the device was verified and was operated according to the instructions. This minimum set of information is included as a requirement in the PTB-A documents.
 
-### 3.7 Providing technical advice
-
 In cases where the questions of a judge are not covered by the essays on the special PTB website [7], PTB is sometimes asked directly to provide official expert statements (usually in writing) for the specific court case at hand. This happens about 200 times per year, corresponding to less than half of what the workload was before introduction of the website (Figure 3).
 
 devices, PTB-A 12.05 for laser scanner devices, and PTB-A 12.13 for section control (average speed) devices. The modernized versions are structured to facilitate an easy one-on-one matching of legal requirements, as specified in Germany’s Ordinance on legal metrology, with the resulting technical specifications, as detailed in the PTB-A documents. In addition, the new PTB-A documents carry a digital object identifier (DOI) so that they can be found in the permanent document repository. Because for older device types the PTB-A document to apply is the version that was valid at the time of the original type approval, there is an interest in those older PTB-A versions. These have been assembled in a web archive [12] for easy public access.
+
+### 3.7 Providing technical advice
 
 ## 2 Traffic and speed in Germany
 
@@ -93,17 +85,25 @@ Statistics for speed violations in Germany are hard to obtain because not only t
 
 - and therefore the quality control mechanisms of legal metrology.
 
-Of those 350 000 trials, only about 2 % end in an acquittal (mostly due to formal reasons not connected to the measurement itself) [6]. However, until recently, about 21 % were discontinued without a verdict, i.e., with the driver neither formally acquitted nor convicted (Figure 1). Part of the reason for this high rate could be that the judges were not convinced about the reliability of the measurement result and therefore could not decide either way. In the mid-2010’s we therefore started, together with other actors from the police and the legal system, to work on improving knowledge of legal metrology in the legal system, with the goal of increasing trust in the measurement results. As seen in Figure 1, this effort has contributed to a 25 % decrease ENFORCEMENT CHALLENGES Non-metrological challenges in legal metrology ROBERT WYNANDS1, FRANK MÄRTENS Physikalisch-Technische Bundesanstalt (PTB), Braunschweig, Germany
+Of those 350 000 trials, only about 2 % end in an acquittal (mostly due to formal reasons not connected to the measurement itself) [6]. However, until recently, about 21 % were discontinued without a verdict, i.e., with the driver neither formally acquitted nor convicted (Figure 1). Part of the reason for this high rate could be that the judges were not convinced about the reliability of the measurement result and therefore could not decide either way. In the mid-2010’s we therefore started, together with other actors from the police and the legal system, to work on improving knowledge of legal metrology in the legal system, with the goal of increasing trust in the measurement results. As seen in Figure 1, this effort has contributed to a 25 % decrease Braunschweig, Germany
+
+2002 2006 2010 2014 2018 2022 10 % 12 % 14 % 16 % 18 % 20 % 22 % 24 % 2 5 % Year Figure 2: The “calling card” that links to the special website for technical experts and judges PTB-Stellungnahmen zu technischen Grundsatzfragen bei der Geschwindigkeitsüberwachung
+
+## Abstract
+
+e v o l u ti o n s Figure 1: Percentage of all trials for traffic violations (not just speeding) that were discontinued without a decision. The rate of acquittals remained constant at only 2 % over the whole period.
+
+e v o l u ti o n s
 
 in trials that were discontinued without a verdict. This corresponds to an additional 90 000 drivers caught speeding at check points (typically at accident hotspots or near schools, retirement homes, and other sensitive areas) who are effectively admonished by society to respect life and limb of their fellow citizens.
 
 ## 3 Increasing trust and understanding
 
+of legal metrology mechanisms In the following we present some of the activities we started or intensified to reach the goal of deeper trust in measurement results. These actions were supported by our technical competence and our authority as Germany’s national metrology institute, i.e., as a neutral agent without commercial interests.
+
 ### 3.1 Special website
 
 A special website was set up to distribute general knowledge about legal metrology [7]. The website collects essays on the principles of legal metrology and its quality control, as well as answers and explanations to frequently encountered technical questions in court proceedings. Everything is presented in a language intended to be understood by people without a technical background. We make use of analogies from everyday life, put in explanatory graphics, and avoid the use of equations as much as possible.
-
-2002 2006 2010 2014 2018 2022 10 % 12 % 14 % 16 % 18 % 20 % 22 % 24 % 2 5 % Year Figure 2: The “calling card” that links to the special website for technical experts and judges PTB-Stellungnahmen zu technischen Grundsatzfragen bei der Geschwindigkeitsüberwachung
 
 www.ptb.de/geschwindigkeit_stellungnahmen
 
@@ -129,25 +129,25 @@ A typical result is that the judges gain a much better understanding about (and 
 
 the development of the device;
 
-## 2 Testing of the type specimen by the conformity
-
 The development of a PTB-A document follows a strict consensus principle. A PTB-led working group comprising all relevant stakeholders (PTB, conformity assessment bodies for type approval, verification offices, enforcement bodies for legal metrology, police, judges, technical experts) discusses new or updated PTB-A drafts and passes them unanimously.
 
 In a second step, the new or updated PTB-A document is submitted to the so-called Rule Determination Committee (REA), a body formed by Germany’s Measures and Verifications Act, the basic law governing legal metrology. Its members comprise representatives from all branches of society that have a stake in legal metrology, including consumer associations. As in the previous step, decisions are taken unanimously. The task of REA is to identify existing technical rules and standards, such as the PTB-A documents, and to declare them as state of the art. Devices that meet those standards are considered to be compliant with the legal requirements.
 
 The two steps for each PTB-A document mean that its content is based on a broad public consensus. This is meant to foster their acceptance by all parts of society. In the present context the importance of the PTB-A documents lies in the orientation they give to manufacturers, users, and judges about the level of technical sophistication of the devices and about the technical rules that must be followed to obtain correct measurement results.
 
-### 3.6 Improving user manuals and measurement
-
 documentation Although modern traffic measurement devices are built to high technical standards and can avoid many possible sources of errors automatically, there are still operational procedures that must be followed by the user. For instance, a Doppler radar device must be set up in the correct angle to the driving direction, or else the displayed speed might be incorrect. There can be other operational constraints depending on the device type. e v o l u ti o n s Figure 3: Number of PTB official expert statements given in connection with individual court cases for traffic violations 2006 2010 2014 2018 2022 0 100 200 300 400 Year N u m b er of official e x p ert state m e nts 5 0 %
-
-## 5 Acknowledgement
 
 We thank J. Rohde for a critical reading of the manuscript.
 
-## 4 Conclusion
-
 All the activities described above to increase trust in legal metrology results can only be successful if this trust also extends to the enforcement of the rules of legal metrology. It is therefore important to maintain a useful level of metrological control, including effective enforcement of those rules and effective communication of the rules and their enforcement mechanisms.
+
+## 2 Testing of the type specimen by the conformity
+
+### 3.6 Improving user manuals and measurement
+
+## 5 Acknowledgement
+
+## 4 Conclusion
 
 assessment body;
 

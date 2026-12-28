@@ -3,7 +3,14 @@ pubid: OIML Bulletin 2016-03-02
 issue: 2016/03
 seq: 2
 title: Portable test equipment for residential utility meters.
-authors: []
+authors:
+- Young-Kag Ban
+- Kepid Amstech
+- Republic of Korea
+- Young-Mun Kweon
+- Young Dae Kim
+- Metrology Industry Division
+- Korea Testing
 lang: en
 kind: article
 era: digital-pdf

@@ -41,9 +41,15 @@ series_continuation: false
 
 Absorption spectrometers for medical laboratories English 1 CD TC 18/SC 5 Germany Liquid-in-glass thermometers English 2 CD TC 11/SC 2 USA The OIML is pleased to welcome the following new CIML Members Belgium — Mr. Eggermont Egypt — Mr. Eisa Romania — Mr. Iacobescu Sweden — Mr. Björkqvist USA — Mr. Ehrlich OIML Meetings www.oiml.org Your regularly updated information source News - Calendar - OIML Structures - Members - Publications - Certificate System - Related Web Sites
 
-Let us SHARE your experience and work by PUBLISHING it in the OIML Bulletin. Please send submissions to:
+Are you contributing to your Bulletin?
+
+The Editor, OIML Bulletin, 11 Rue Turgot, F-75009 Paris, France (editor@oiml.org) B U L L E T I N V O L U M E X L I • N U M B E R 1 • J A N U A R Y 2 0 0 0 Key legal metrology meetings held in Tunisia SI SN 0473 2- 812 ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE B U L L E T I N V O L U M E X L I • N U M B E R 2 • A P R I L 2 0 0 0 SSI Taximeters - solutions to combat fraud N 0473 2- 812 ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE B U L L E T I N V O L U M E X L I • N U M B E R 3 • J U LY 2 0 0 0 Vehicle for the verification of truck scales ISSN 0473-2812 ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE Oenology and metrology ISSN 0473-2812 OIML BULLETIN VOLUME XLI • NUMBER 4 OCTOBER 2000 Quarterly Journal Organisation Internationale de Métrologie Légale CIML Members Corresponding Members Liaison Institutions Manufacturers ...
 
 The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
+
+- a titled, typed manuscript;
+
+- the originals of any relevant visual materials (photos, illustrations, diagrams, etc.);
 
 - a disk copy in either WordPerfect or Word (PC or Mac);
 
@@ -57,10 +63,6 @@ Papers selected for publication will be remunerated at the rate of 150 FRF per p
 
 ![](../figures/fig-p041-02.png)
 
-- a titled, typed manuscript;
-
-- the originals of any relevant visual materials (photos, illustrations, diagrams, etc.);
-
 C A L L I N G F O R :
 
 - Technical articles on any legal metrology related subject
@@ -71,6 +73,4 @@ C A L L I N G F O R :
 
 - Announcements of forthcoming events, etc.
 
-Are you contributing to your Bulletin?
-
-The Editor, OIML Bulletin, 11 Rue Turgot, F-75009 Paris, France (editor@oiml.org) B U L L E T I N V O L U M E X L I • N U M B E R 1 • J A N U A R Y 2 0 0 0 Key legal metrology meetings held in Tunisia SI SN 0473 2- 812 ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE B U L L E T I N V O L U M E X L I • N U M B E R 2 • A P R I L 2 0 0 0 SSI Taximeters - solutions to combat fraud N 0473 2- 812 ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE B U L L E T I N V O L U M E X L I • N U M B E R 3 • J U LY 2 0 0 0 Vehicle for the verification of truck scales ISSN 0473-2812 ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE Oenology and metrology ISSN 0473-2812 OIML BULLETIN VOLUME XLI • NUMBER 4 OCTOBER 2000 Quarterly Journal Organisation Internationale de Métrologie Légale CIML Members Corresponding Members Liaison Institutions Manufacturers ...
+Let us SHARE your experience and work by PUBLISHING it in the OIML Bulletin. Please send submissions to:

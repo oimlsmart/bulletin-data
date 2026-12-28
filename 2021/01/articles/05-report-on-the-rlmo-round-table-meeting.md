@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2021-01-07
 issue: 2021/01
 seq: 5
 title: Report on the RLMO Round Table meeting
-authors: []
+authors:
+- Charles Ehrlich
 lang: en
 section: update
 kind: news
@@ -30,8 +31,6 @@ series_continuation: false
 
 The first online Regional Legal Metrology Organisations (RLMO) Round Table meeting was held two weeks prior to the 55th CIML Meeting. Dr Ehrlich had taken over the chair of the RLMO Round Table from the previous RLMO Chairperson, who had also been the CIML’s First and Second Vice-President, Dr Miki from Japan.
 
-At the Round Table meeting questions about the relationship between the OIML and the RLMOs, and how the scope of the RLMO Round Table might be enhanced, were discussed. For example, the OIML, through the BIML, was planning to serve as a possible central coordinator of several matters such as the e-Learning platform and other training efforts, digitalisation, and harmonisation. Also, it had been felt that the OIML could assist the RLMOs in promoting the OIML-CS as well as in assisting countries and economies within the RLMOs to participate in the OIML-CS. Concerning the last two discussion topic questions, it had been felt that a more standardised reporting format for the RLMO presentations could be helpful, and that the OIML Bulletin could be used as a training instrument for some of the RLMOs. Several topics for possible articles for the Bulletin had been proposed, such as national legislation changes, and technological developments. It was mentioned that this could routinely be discussed and developed through use of the Round Table webpage as well as the Bulletin, so there are at least two ways of doing this.
-
 Historically, the Round Table has served as a place to gather and share information about what had taken place in each RLMO during the previous year. Whilst Dr Miki had been interested in exploring the possibilities of expanding the role of the Round Table, time limitations during in-person Round Table meetings had usually limited what could be discussed. Although the COVID-19 pandemic had been terrible this year for many reasons, it had provided the opportunity to explore the use of the online meeting format, such as was being done for the 55th CIML Meeting. This had meant that at the Round Table meeting, in addition to receiving updates from RLMO representatives, it was possible to spend some time discussing what form an expanded role for the Round Table might take.
 
 There were 28 participants in the online RLMO RT meeting from ten OIML Member States; representatives from the six RLMOs (AFRIMETS, APLMF, COOMET, GULFMET, SIM and WELMEC) had all provided updates, including answers to most of the discussion topics.
@@ -48,9 +47,7 @@ No big organisational changes had occurred in COOMET, but the COOMET strategy do
 
 GULFMET reported that it was not an independent legal entity, but operated under the authority of the GCC/GSO. It was a relatively new RLMO, and so they were actively interacting with other RMOs and RLMOs to improve their operation.
 
-The SIM presentation was provided by a newcomer to the Round Table, Mr Pedro Perez Vargas from the Superintendance of Industry and Commerce in Colombia and so Dr Ehrlich warmly welcomed him to the Round Table. Mr Perez Vargas was the new chairperson of the SIM legal metrology working group, and initially he planned to focus on the impact of digitalisation in legal metrology among the SIM countries. He also intended to encourage more SIM countries to join the OIML, and assist those smaller countries that could not do so.
-
-RLMO RT Report on the RLMO Round Table meeting DR CHARLES EHRLICH AND BIML Dr Charles Ehrlich - RLMO Round Table Chairperson
+The SIM presentation was provided by a newcomer to the Round Table, Mr Pedro Perez Vargas from the Superintendance of Industry and Commerce in Colombia and so Dr Ehrlich warmly welcomed him to the Round Table. Mr Perez Vargas was the new chairperson of the SIM legal metrology working group, and initially he planned to focus on the impact of digitalisation in legal metrology among the SIM countries. He also intended to encourage more SIM countries to join the OIML, and assist those smaller countries that could not do so. Dr Charles Ehrlich - RLMO Round Table Chairperson
 
 ![](../figures/fig-p021-01.png)
 
@@ -75,6 +72,8 @@ The final two questions had to do with the reporting format at the Round Table m
 6) Does your RLMO have any suggestions on how the RLMO, and to the OIML, in the future?
 
 21 Probably the most common answer to the questions about the impact of COVID-19 was that the pandemic had stopped a lot of work, but that everything that had moved forward had used online technology. For some of the RLMOs, not too much had stopped, which was a good sign.
+
+At the Round Table meeting questions about the relationship between the OIML and the RLMOs, and how the scope of the RLMO Round Table might be enhanced, were discussed. For example, the OIML, through the BIML, was planning to serve as a possible central coordinator of several matters such as the e-Learning platform and other training efforts, digitalisation, and harmonisation. Also, it had been felt that the OIML could assist the RLMOs in promoting the OIML-CS as well as in assisting countries and economies within the RLMOs to participate in the OIML-CS. Concerning the last two discussion topic questions, it had been felt that a more standardised reporting format for the RLMO presentations could be helpful, and that the OIML Bulletin could be used as a training instrument for some of the RLMOs. Several topics for possible articles for the Bulletin had been proposed, such as national legislation changes, and technological developments. It was mentioned that this could routinely be discussed and developed through use of the Round Table webpage as well as the Bulletin, so there are at least two ways of doing this.
 
 Summarising the points, firstly it was clear that COVID-19 had affected all the RLMOs, having forced meetings and other events to move to an online format. There had been no strong sentiment expressed for developing a more formal relationship between the RLMOs and the OIML, and in fact some opinions were expressed that such a move could be counterproductive. Additionally, there had been no desire to develop terms of reference for the RLMO Round Table, but rather the liaison arrangement that existed between the RLMOs and the OIML should be maintained, and perhaps clarified further. On the other hand, it had been felt that there was a definite benefit to the RLMOs for the OIML to provide a centralised role in matters such as a coordinated e-Learning platform, coordination of CEEMS activities, OIML training centres and training events, and the centralised operation of the OIML-CS. It was suggested that a more standardised reporting format for RLMO presentations during the annual RLMO Round Table meeting should be pursued, but discussion topics could also be followed through use of the new Round Table webpage and possibly through intermediate, and hopefully shorter, RLMO Round Table meetings throughout the year.
 

@@ -87,7 +87,7 @@ Before the weighing test, check the leveling and ensure that electrically powere
 
 ### 2.2.2 Test
 
-Set the indication to zero at no-load. Apply test loads (standard weights, see 2.3.4) from zero up to Max of the CALIBRATION Calibration of weighing instruments and uncertainty of calibration TEUVO LAMMI, The Finnish Association of Technology for Weighing, Helsinki, Finland
+Set the indication to zero at no-load. Apply test loads (standard weights, see 2.3.4) from zero up to Max of the
 
 instrument (Max = the maximum weighing capacity) and similarly remove the test loads back to zero. At least five test loads are used. The indication is read at each load.
 
@@ -201,6 +201,8 @@ The relationship between U (the uncertainty, w = 0) and its components is:
 
 (A) U = 2r [( kn R)2 + 1/r2 (0.3 d)2 + u2 + z2 ]1/2 The relationship between U1 (the uncertainty, w ≠ 0) and its components is:
 
+U = 2r [(kn R)2 + 1/r2 (0.3 d)2 + u2]1/2 = 2 x 0.4 x [42 + 1/0.42 (0.3 x 10)2 + 1.32]1/2 ≈ 7 kg For the loads &gt; 5 000 kg U is (Table 1, point 2, r=1): U = 2r [(kn R)2 + 1/r2 (0.3 d)2 + u2 ]1/2 = 2 x [42 + (0.3 x 10)2 + 1.32]1/2 ≈ 10 kg C) Conclusions Loads from 0 to ≤ 5 000 kg, |MTE| = 10 kg and U = 7 kg The observed errors E are E = 0 but actually they are in the range of –5 kg to +5 kg. The effect of this range is taken into account by using the term (0.3 d)2 in U.
+
 (B) U1= 2r [( kn R)2 + 1/r2 (0.3 d)2 + u2 + z2 + 1/r2 w2 ]1/2 = [U2 + 4 w2]1/2 2 r, kn, R, d, u, z and w are explained below in points 4.1 to 4.6 (see also Section 5). U is dealt with in 4.1 to 4.6.1 and U1 in Table 1 (4.1) and in more detail in 4.6.2.
 
 ### 4.1 Coefficient 2 r and Table 1
@@ -233,15 +235,15 @@ Note 1 A) Suppose that the MTE’s take on the values ±0.5 f and ±1 f. If 1) R
 
 B) If the MTE’s take on the values ± 0.5 f, ±1 f and ±1.5 f and if R &lt; 0.55 f and 2) and 3) above are met, then U ≤ 1/3 x |MTE|. However, if the weights are chosen so that 1/3 is used, R should be R &lt; 0.4 f and 3) above should be met in order that U ≤ 1/3 x |MTE|.
 
+Table 1 Evaluation of U or U1 for different loads. Single-interval instruments Suppose that w = 0. For some “large” loads (4.2 to 4.5) determine a value of knR, u and z (d is the scale interval) in U. These values and r obtained according to the MTE’s (Table) are inserted in Formula (A) for U. In this way the values of U (w = 0) can be evaluated for loads at which the MTE’s takes on different values.
+
+Suppose that w ≠ 0 for some adjacent loads. For these loads the value of U (w = 0) is corrected for w ≠ 0. The corrected value of U equals the value of U1 = [U 2 + 4 w2] 1/2 (Formula B). More information on w and U1 is given in 4.6.2, Figure 2 and Table 2. If w is w ≠ 0 for almost all the loads in the weighing range either U or U1 is evaluated as described in 4.6.1.
+
 Note 2 With the aid of R, variations in some other quantities which have influence on U can be taken into account. Examples are the variations in the hysteresis and that given in 4.6.1. In order to explain the variations in the hysteresis imagine that the weighing test is repeated under the same conditions. It is likely that the location of the weighing curve of each weighing test is slightly different. For a certain load the changes of the locations will indicate the variations in the hysteresis. It should be emphasized that the hysteresis as such cannot be regarded as an uncertainty component but the variations in it can. However, they can be included in R for all the loads so that with the aid of R the variations in the hysteresis can be taken into account without any other measures.
 
 ### 4.3 Term 0.3 d brought about by digital
 
 rounding errors d is the scale interval. If the rounding errors in the digital indications noted in the weighing test are eliminated (2.3.2), set (0.3 d)2 = 0. Otherwise 0.3 d, which is the standard deviation of the digital rounding errors, is used to calculate U.
-
-Table 1 Evaluation of U or U1 for different loads. Single-interval instruments Suppose that w = 0. For some “large” loads (4.2 to 4.5) determine a value of knR, u and z (d is the scale interval) in U. These values and r obtained according to the MTE’s (Table) are inserted in Formula (A) for U. In this way the values of U (w = 0) can be evaluated for loads at which the MTE’s takes on different values.
-
-Suppose that w ≠ 0 for some adjacent loads. For these loads the value of U (w = 0) is corrected for w ≠ 0. The corrected value of U equals the value of U1 = [U 2 + 4 w2] 1/2 (Formula B). More information on w and U1 is given in 4.6.2, Figure 2 and Table 2. If w is w ≠ 0 for almost all the loads in the weighing range either U or U1 is evaluated as described in 4.6.1.
 
 How to obtain 0.3 d The digital rounding errors are in the interval (–0.5 d, +0.5 d) or more exactly in the intervals kd ± 0.5 d, k = 0,1,2,…, n; n = Max/d, i.e., in the n + 1 intervals (–0.5 d, +0.5 d) around the points kd, k = 0, 1, 2, …, n. The distribution of the rounding errors is uniform (they have the uniform, rectangular distribution). Their standard deviation is 0.5 d/√3 ≈ 0.3 d.
 
@@ -347,6 +349,10 @@ For loads from G to H, U1 = [U’ 2 + 4 w2 2] 1/2.
 
 ![](../figures/fig-p014-01.png)
 
+Table 2 Summary of values of uncertainties in Figure 2 Assume that w1 exists both for increasing (E to F) and for decreasing loads (F to E), but for loads from G to H w2 exists for decreasing loads (H to G) only.
+
+* The uncertainty U1 = [U’2 + 4 w2 2 ] 1/2 has to be associated with the calibration results which are obtained for decreasing loads H to G. For increasing loads G to H the uncertainty is U’ (see also 5.1). Loads: A to B B to E E to C C to F F to G G to H H to D Uncertainty: U’’’ U’’ [U’’ 2 + 4w1 2 ] 1/2 [U’ 2 + 4w1 2 ] 1/2 U’ [U’ 2 + 4w2 2 ] 1/2 * U’
+
 ### 5.2 Examples
 
 ### 5.2.1 Example 1
@@ -359,7 +365,11 @@ Both for increasing and decreasing loads the observed errors E are 0 for loads f
 
 Repeatability test (4.2):
 
+Repeatability test (4.2):
+
 A vehicle of about 19 000 kg mass is used as the test load LR. Six weighings are performed. Thus kn = k6 ≈ 0.4. The observed result is R = 0 but according to 4.2.2 R = d = 10 kg has to be used. So k6 R = 4 kg.
+
+Weights (4.4):
 
 Weights (4.4):
 
@@ -367,21 +377,17 @@ For the load LRw = 19 000 kg the sum W of the absolute values of the mpe’s of 
 
 Eccentricity test (4.5.1), zero return (4.5.2) and temperature effect (4.5.3):
 
+Eccentricity test (4.5.1), zero return (4.5.2) and temperature effect (4.5.3):
+
 The eccentricity test is performed with a load 6 500 kg (≈1/3 x Max). ∆1 = 10 kg (&lt; 2f = 20 kg). ∆2 = 0 kg (&lt; f = 10 kg) and the slow changes ∆t in the temperature were about 2 °C during the weighing test. On this basis set z2 = (0.4 ∆1)2 + 1/r2 (0.2 ∆2)2 + (0.2γ LR ∆t)2 = 0. During the weighing test variations in the indication were not noted and thus w = 0 (4.6).
 
 B) Evaluation of U (w = 0) Denote z2 = 0. For loads from 0 to ≤ 5 000 kg the uncertainty U is (Table 1, point 2, r = 0.4):
 
-U = 2r [(kn R)2 + 1/r2 (0.3 d)2 + u2]1/2 = 2 x 0.4 x [42 + 1/0.42 (0.3 x 10)2 + 1.32]1/2 ≈ 7 kg For the loads &gt; 5 000 kg U is (Table 1, point 2, r=1): U = 2r [(kn R)2 + 1/r2 (0.3 d)2 + u2 ]1/2 = 2 x [42 + (0.3 x 10)2 + 1.32]1/2 ≈ 10 kg C) Conclusions Loads from 0 to ≤ 5 000 kg, |MTE| = 10 kg and U = 7 kg The observed errors E are E = 0 but actually they are in the range of –5 kg to +5 kg. The effect of this range is taken into account by using the term (0.3 d)2 in U.
+Loads &gt; 5 000 kg, |MTE| = 20 kg and U = 10 kg The observed errors E are E= +10 kg but actually they are in the range of +5 kg to +15 kg. This is taken into account by using the term (0.3 d)2 in U.
 
 E ± U = (0 ± 7 kg) and is within the MTEs for the loads in question. So the values of the “true” E satisfy the condition | “true” E| ≤ |MTE|. The probability P (3.3.1) is 100 %.
 
-Loads &gt; 5 000 kg, |MTE| = 20 kg and U = 10 kg The observed errors E are E= +10 kg but actually they are in the range of +5 kg to +15 kg. This is taken into account by using the term (0.3 d)2 in U.
-
 E ± U = (10 ± 10 kg) and is within the MTEs for the loads in question. So the values of the “true” E satisfy the condition | “true” E| ≤ |MTE|. The probability P is 100 %.
-
-Table 2 Summary of values of uncertainties in Figure 2 Assume that w1 exists both for increasing (E to F) and for decreasing loads (F to E), but for loads from G to H w2 exists for decreasing loads (H to G) only.
-
-* The uncertainty U1 = [U’2 + 4 w2 2 ] 1/2 has to be associated with the calibration results which are obtained for decreasing loads H to G. For increasing loads G to H the uncertainty is U’ (see also 5.1). Loads: A to B B to E E to C C to F F to G G to H H to D Uncertainty: U’’’ U’’ [U’’ 2 + 4w1 2 ] 1/2 [U’ 2 + 4w1 2 ] 1/2 U’ [U’ 2 + 4w2 2 ] 1/2 * U’
 
 ### 5.2.2 Example 2
 
@@ -395,17 +401,11 @@ A) Tests (According to the recommendations in 2.3.2 and in Section 4 all the fol
 
 Both for increasing and decreasing loads the observed errors E are monotonically increasing from 0 to + 1.5 g for the loads from 0 to Max respectively.
 
-Repeatability test (4.2):
-
 The 10 kg weight is used as the test load LR. Six weighings are made. R = 0.6 g and kn = k6 ≈ 0.4. Thus k6 R = 0.24 g.
-
-Weights (4.4):
 
 LRw = 10 kg. The mpe of the 10 kg weight is 500 mg.
 
 Thus W = 500 mg. According to 4.4.1 u = 0.4 x 500 mg ≈ 0.2 g.
-
-Eccentricity test (4.5.1), zero return (4.5.2) and temperature effect (4.5.3):
 
 The eccentricity test is performed with a 4 kg load (= 1/3 x Max). Since ∆1 = 2 g (= f = 2 g) it is used to calculate z2. ∆2 = 0.2 g (&lt; f = 2 g) and the slow change ∆t in the temperature was about 1 °C during the weighing test. On this basis z2 = (0.4∆1)2+ 1/r2(0.2∆2)2+ (0.2γ LR∆t)2 = (0.4 ∆1)2 = 0.82.
 

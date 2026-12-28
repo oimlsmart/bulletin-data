@@ -59,4 +59,4 @@ Mrs. Vivien Liu reported on this year’s Workshop on Technical Assistance and S
 
 It was suggested that a committee be formed to discuss the financing of technical assistance projects, especially in the light of the WTO’s emphasis on international standardization. The possibility of cooperation between ISO and the OIML was also mentioned since the OIML has just established a list of experts available for projects in the field of metrology.
 
-The next ISO DEVCO meeting will be held on 14 and 15 September 2001 in Sydney, Australia. K REPORT 34th ISO DEVCO meeting Milan, Italy, 27 September 2000 IAN DUNMILL
+The next ISO DEVCO meeting will be held on 14 and 15 September 2001 in Sydney, Australia. K

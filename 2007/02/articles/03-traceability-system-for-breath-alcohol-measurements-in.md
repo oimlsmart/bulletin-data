@@ -254,15 +254,11 @@ source_pdf: oiml_bulletin_apr_2007.pdf
 series_continuation: false
 ---
 
-Since 1998, breath-alcohol measurements have been carried out under German traffic law, and that year saw the first type approval of an evidential breath-alcohol measuring instrument in Germany.
-
-## Abstract
-
-Traceability system for breath-alcohol measurements in Germany DOROTHEA KNOPF Physikalisch-Technische Bundesanstalt (PTB), Braunschweig, Germany
+## Abstract Braunschweig, Germany
 
 breath-alcohol measurements?
 
-Under German traffic law, “alcohol” means that only the ethanol concentration has to be determined. Other components must not influence the measurement.
+Since 1998, breath-alcohol measurements have been carried out under German traffic law, and that year saw the first type approval of an evidential breath-alcohol measuring instrument in Germany.
 
 Over the following years breath-alcohol measurements met with considerable resistance due to drivers’ fear of false positive measurement results. Now, such measurements are established for the determination of the regulatory offence of “Driving under the influence of alcohol”. One of the reasons for the acceptance of this method by both drivers and the law courts is the reliability of the results, this reliability being guaranteed by the closed traceability chain from each breathalcohol measurement to the German national breathalcohol standard. This paper describes the specific way in which evidential breath-alcohol measurements are made in Germany, and the traceability chain behind them.
 
@@ -292,11 +288,11 @@ Now, breath-alcohol measurements are mainly used for the determination of regula
 
 ## 3 Requirements of evidential instruments
 
+and schedule of the measurement in Germany The requirements of evidential breath-alcohol instruments are defined in the BGA report and in DIN 0405 [6]. They not only fulfill those of OIML R 126 [3] but go much further. The requirements include special arrangements for the instruments, for the schedule of Measured breath-alcohol Limit of deviation concentration during tests c &lt; 0.4 mg/l 0.02 mg/l 0.4 mg/l ≤ c &lt; 1 mg/l 0.05 × c 1 mg/l ≤ c ≤ 2 mg/l 0.10 × c c &gt; 2 mg/l 0.20 × c Table 1 Limits for the maximum deviation from a reference standard of breath-alcohol measuring instruments under test
+
 the measurements (method and procedure of execution of measurement, etc. - see Table 2) and, last but not least, type approval and periodic verification of the instruments by verification offices.
 
 The limits for the maximum deviation of the instruments from a reference standard during verification are based on OIML R 126. These limits (as per the verification ordinance - see Eichordnung [4]), can be found in Table 1. The limits for daily use are 1.5 times the test limits.
-
-and schedule of the measurement in Germany The requirements of evidential breath-alcohol instruments are defined in the BGA report and in DIN 0405 [6]. They not only fulfill those of OIML R 126 [3] but go much further. The requirements include special arrangements for the instruments, for the schedule of Measured breath-alcohol Limit of deviation concentration during tests c &lt; 0.4 mg/l 0.02 mg/l 0.4 mg/l ≤ c &lt; 1 mg/l 0.05 × c 1 mg/l ≤ c ≤ 2 mg/l 0.10 × c c &gt; 2 mg/l 0.20 × c Table 1 Limits for the maximum deviation from a reference standard of breath-alcohol measuring instruments under test
 
 The requirements on instrumentation and the measurement schedule are fixed in such a way that one could attain the necessary accuracy of the results and that an intentional or unintentional manipulation is impossible. Table 2 shows the resulting requirements on evidential breath-alcohol measurements according to the BGA report.
 
@@ -312,6 +308,8 @@ One obtains results using instruments for evidential purposes that can have seri
 
 Table 2 Special requirements on instrumentation and measurement schedule of evidential breath-alcohol measurements according to the BGA report What has to be secured? Resulting requirements according to BGA Equilibrium of alcohol in breath and blood can be assumed in the alveoli only. Thus, the analyzed sample should be end-exhaled air or “deep lung air”.
 
+Under German traffic law, “alcohol” means that only the ethanol concentration has to be determined. Other components must not influence the measurement.
+
 Mouth-alcohol or even residual alcohol in the mouth (e.g. after eating a chocolate filled with alcohol) must not influence the measurement of breath-alcohol.
 
 Breath techniques should have no influence.
@@ -323,10 +321,6 @@ The instrument should be valid during the whole measurement.
 driver, which is why reliable results and low uncertainties are essential. Measurement uncertainties are not used here as is usual practice in engineering, because they are included in the “security margin” of the alcohol concentration limit. Nevertheless, they have to be determined accurately following the rules given by the GUM [5]. The determined measurement uncertainties are important for checking whether the instrument is capable of remaining within the limits given in Table 1 during the verification validity period.
 
 It is not possible to determine a reliable result and its uncertainty if there is no traceability of the measurement to a standard with known uncertainty. So for reliable results, traceability of each evidential breathalcohol measurement to a national standard of breathalcohol concentration (or the SI) is essential. Figure 1 shows the principle of how each breathalcohol measurement carried out by the police is traced back to the national standard. The breath-alcohol measuring instruments at the police stations can only be used as evidential instruments if they are verified by the verification offices, whose verification standards are under the control of the PTB, the German National Metrology Institute. The national standard for breathalcohol concentration is located at the PTB.
-
-Is it possible to check the parameters of the instrument and its measurement capability by the verification offices? Additionally, the security level for evidential breathalcohol analyzers is much higher than, for example, for vehicle exhaust-measuring instruments. For evidential instruments used in court, it is important to investigate whether the device can be handled in such a way that both unintentional misuse and intentional manipulation are rendered impossible.
-
-In 1998, the first request for type approval of a breath-alcohol analyzer was received. The bases for the resulting examinations were the BGA report, DIN 0405 and OIML R 126. Some of the tests were delegated to specialized laboratories, e.g. vibration tests, software security or electromagnetic compatibility. In the PTB laboratory, attention was focused on problems concerning ethanol analysis, e.g. accuracy of the measurements, and cross-sensitivities or other influence parameters. Besides testing these parameters, techniques to intentionally manipulate the measurement results were thought up and applied to counter any possible future misuse in the field.
 
 Breath volume and exhaling time have to be measured. A minimum breath volume depending on age and gender should be achieved. Exhalation time has to be greater than 5 s.
 
@@ -348,17 +342,21 @@ Figure 1 Principle of traceability of breath-alcohol measurements in Germany Nat
 
 with:
 
-Is the instrument capable of measuring the breathalcohol concentration and all additional parameters with the required accuracy according to DIN 0405?
-
-### 4.3 The German national breath-alcohol standard
-
-Are the repeatability and the reproducibility of the instrument within the given limits according to DIN 0405?
-
-To investigate the capabilities of the instrument, the German national standard for breath-alcohol concentra4.2 Type approval Before an evidential breath-alcohol measuring instrument can be used for evidential purposes it requires PTB type approval. The PTB has been involved in the process of establishing evidential breath-alcohol analysis since the outset. Together with the experts (i.e. manufacturers, users (the police), scientists and legal authorities), represented in the German standardization committee of DIN concerning breath-alcohol, it was possible to enforce the standard DIN 0405 [6] in such a way that the essential elements necessary for type approval were directly included.
-
 Type approval includes not only the pure test of the instrument but also the specification of how the traceability chain shall be realized for each breathalcohol measurement. This means in practice that the method used for testing the device by the local verification offices (Eichamt) has to be described, and what these institutes should use as their reference standard has to be specified.
 
 To obtain type approval, three points have to be investigated:
+
+Is the instrument capable of measuring the breathalcohol concentration and all additional parameters with the required accuracy according to DIN 0405?
+
+Are the repeatability and the reproducibility of the instrument within the given limits according to DIN 0405?
+
+Is it possible to check the parameters of the instrument and its measurement capability by the verification offices? Additionally, the security level for evidential breathalcohol analyzers is much higher than, for example, for vehicle exhaust-measuring instruments. For evidential instruments used in court, it is important to investigate whether the device can be handled in such a way that both unintentional misuse and intentional manipulation are rendered impossible.
+
+In 1998, the first request for type approval of a breath-alcohol analyzer was received. The bases for the resulting examinations were the BGA report, DIN 0405 and OIML R 126. Some of the tests were delegated to specialized laboratories, e.g. vibration tests, software security or electromagnetic compatibility. In the PTB laboratory, attention was focused on problems concerning ethanol analysis, e.g. accuracy of the measurements, and cross-sensitivities or other influence parameters. Besides testing these parameters, techniques to intentionally manipulate the measurement results were thought up and applied to counter any possible future misuse in the field.
+
+### 4.3 The German national breath-alcohol standard
+
+To investigate the capabilities of the instrument, the German national standard for breath-alcohol concentra4.2 Type approval Before an evidential breath-alcohol measuring instrument can be used for evidential purposes it requires PTB type approval. The PTB has been involved in the process of establishing evidential breath-alcohol analysis since the outset. Together with the experts (i.e. manufacturers, users (the police), scientists and legal authorities), represented in the German standardization committee of DIN concerning breath-alcohol, it was possible to enforce the standard DIN 0405 [6] in such a way that the essential elements necessary for type approval were directly included.
 
 Figure 2 shows the bubble train in principle. The ethanol concentration of the air flowing through the flasks increases subject to the ethanol concentration of the solution and to the gas temperature. This effect is, in principle, described by Henry’s law. The ethanol concentration of the solution decreases with the amount of gas flowing through and absorbing the ethanol. So, if only one flask was used the ethanol concentration in the resulting gas mixture would decrease immediately. To obtain a nearly stable system (for a limited volume) the three-flask model was designed. In the first two flasks the ethanol concentration of the gas is enriched and in the third flask the resulting concentration is reached and held stable. The volume of calibration gas that can be prepared with a stable ethanol concentration can be calculated.
 
@@ -378,19 +376,19 @@ The expanded relative measurement uncertainty determined for the delivered gas c
 
 Verification Offices One of the fundamental requirements for evidential breath-alcohol analyzers described by the BGA report is the periodic verification of each instrument by the local verification offices. In 1992, evidential breath-alcohol analyzers were included in the German verification regulations. The limits for the measurement uncertainties of instruments under test and in daily use are described there (see also section 3), and how often the instruments have to be verified is also laid down. As there was no information about the long-term stability of breath-alcohol analyzers, the verification period was fixed at six months.
 
-Verification Offices In cooperation with the University of Applied Sciences (Gießen), Draeger Safety and the PTB, a reference standard for the local verification offices was established. The result is a compact system based on the principle of a “bubble train” (see Figure 4).
-
 For the verification offices, the verification of evidential breath-alcohol analyzers is unique because not only one measurand has to be checked but also the other relevant measurands such as sampling volume and gas temperature. The maximum deviation from a “known” value of those secondary measurands is specified in the BGA report and in DIN 0405, i.e. 0.3 K for the gas temperature and 15 % of the measured volume for the sampling volume.
 
 In the German Standardization Committee for Breath-alcohol Measurement, the problem was discussed of how to obtain accurate measurements on the one hand and proper handling on the other hand. The best solution was to make a system available to the local verification offices which provides all the necessary measurands in one step.
 
 ### 4.5 Reference standard for the Local
 
+Verification Offices In cooperation with the University of Applied Sciences (Gießen), Draeger Safety and the PTB, a reference standard for the local verification offices was established. The result is a compact system based on the principle of a “bubble train” (see Figure 4).
+
 For use as a reference standard, a reference waterethanol solution with a concentration uncertainty of ≤ 1 % traceable to national standards, a high-level calibrated thermometer capable of measuring the temperature with an uncertainty of ≤ 0.1 K, and optionally a computer are needed.
 
-As a result, users in the verification offices do not need to calculate the actual ethanol concentration in the gas with respect to the gas flowing through the bubble train. To maintain the system, only the containers with new and used ethanol-water solutions have to be controlled.
-
 The reference standard consists of a two-flask bubble train and a calibrated flow-control and measuring system. Regularly, a certain amount of the ethanol-water solution inside the bubble train is replaced by a “fresh” solution. Thus, the wash-out effect of the solution is negligible and the concentration of the solution is held stable.
+
+As a result, users in the verification offices do not need to calculate the actual ethanol concentration in the gas with respect to the gas flowing through the bubble train. To maintain the system, only the containers with new and used ethanol-water solutions have to be controlled.
 
 The reference standard delivers an amount of watersaturated gas with a known ethanol concentration, a known temperature and a known volume flow.
 
@@ -414,30 +412,18 @@ Crowther, R.P. Shumate, W.B. Ziel, R. Zylman, 1964, Department of Police Adminis
 ![](../figures/fig-p022-03.png)
 ![](../figures/fig-p022-04.png)
 
+## Abstract
+
+Different approaches to the philosophy and description of measurement have evolved over time, and they are still evolving. There is not always a clear demarcation between approaches, but rather a blending of concepts and terminologies from one approach to another. This sometimes causes confusion when trying to ascertain the objective of measurement in the different approaches, since the same term may be used to describe different concepts in the different approaches. Important examples include the terms “value,” “true value,” “error,” “probability” and “uncertainty.”
+Constructing a single vocabulary of metrology that is able to unambiguously encompass and harmonize all of the approaches is therefore difficult, if not impossible. This paper examines the evolution of common philosophies and ways of describing measurement.
+Some of the differences between these approaches are highlighted, which provides a rationale for the entries and structure of the August 2006 draft of the 3rd Edition of the International Vocabulary of Metrology – Basic and General Concepts and Associated Terms (VIM3).
+
 ## 1 Introduction
 
 The concept of measurement covers a wide range of activities and purposes. Different approaches to describing and characterizing measurement have been developed and have evolved to address the various types and uses of measurements, and they are still evolving. Many terms have been used over time in the context of describing measurement, and the evolution of the different approaches to measurement has led to sometimes subtle, but undoubtedly different, uses of some terms.
 A “vocabulary” is defined (e.g., ISO 1087-1:2000 “Terminology Work – Vocabulary – Part 1: Theory and Application”) as “terminological dictionary that contains designations and definitions from one or more specific subject fields.” Ideally, every term in a vocabulary should designate only one concept, in order to minimize confusion. However, because of the different concepts that are sometimes associated with the same term in the different approaches to measurement, it is virtually impossible to create a vocabulary of measurement that designates only one concept with each term in the vocabulary. This is a major difficulty that has been encountered in developing the 3rd Edition of the International Vocabulary of Metrology – Basic and General Concepts and Associated Terms (VIM) [1], where “metrology” is defined as “field of knowledge concerned with measurement.”
 This paper examines the evolution of the more common approaches to describing measurement, highlighting a few of the differences in the use of terms, and providing some of the rationale for how several of the terms are likely to be treated in the final version of VIM3.
 In the text, concepts are mostly identified by their full systematic preferred terms of VIM3. In the figures, for convenience, a shortened form, also given in VIM3, is used.
-
-## 4 Uncertainty Approach to Measurement
-
-The concept of measurement uncertainty had its beginnings in addressing the difficulties described above Figure 10 Non-unique true value 1 Figure 11 Non-unique true value 2 Figure 12 Non-unique true value 3
-![](../figures/fig-p029-01.png)
-![](../figures/fig-p029-02.png)
-![](../figures/fig-p029-03.png)
-approach then becomes to establish a probability density function, usually Gaussian (normal) in shape, that can be used to calculate probabilities, based on the belief that no mistakes have been made, that various values obtained through measurement actually correspond to the ‘essentially unique’ (true) value of the measurand. Note that the GUM does not explicitly state the objective of measurement this way, but it can be inferred through its description of standard uncertainty (see, e.g., GUM Section 6.1.2). Another way of viewing the objective of measurement in the GUM approach is that it is to establish an interval within which the ‘essentially unique’ (true) value of the measurand is thought to lie, with a given probability, based on the information used from the measurement. The modifier “true” has been put in parenthesis here as an alert that the GUM discourages use of the term (but not of the concept) “true value,” and instead treats “true value” and “value” as equivalent, and thus omits the modifier “true.” This, however, causes terminological difficulties that are treated in VIM3, and are discussed below.
-VIM3 Rationale for measurement uncertainty. The concept of measurement uncertainty is defined in VIM3 as “parameter characterizing the dispersion of the quantity values being attributed to a measurand, based on the information used.” As stated above, this important concept is introduced in the uncertainty approach to provide a quantitative means of combining information arising from both random and systematic effects (if they can be distinguished at all!) in measurement into a single parameter that can be used to characterize the dispersion of the values being attributed to a measurand, based on the information used from the measurement. The VIM3 definition is modified from the VIM2 [2] (and GUM [3]) definition because of the way that the term “measurement result” has been redefined in VIM3 (see next rationale).
-VIM3 Rationale for measurement result. The GUM uses the VIM2 definition of “measurement result” (value attributed to a measurand, obtained by measurement), which is the same as the estimate mentioned above.
-However, it was decided by the developers of VIM3 to emphasize the importance of including measurement uncertainty in reporting the outcome of a measurement by incorporating into the definition of measurement result the notion that “a complete statement of a measurement result includes information about the uncertainty of measurement,” as stated in Note 2 of the VIM2 definition of measurement result. Accordingly, measurement result is defined in VIM3 as “set of quantity values being attributed to a measurand together with any other available relevant information,” which requires information not about just a single value, but also about the measurement uncertainty. The “other available relevant information,” when available, pertains to being able to state probabilities.
-with the classical approach, namely the questions of 1) whether it is possible, both in principle and in practice, to know the true value and error, 2) whether or not the true value is unique, and 3) how to combine information about random error and systematic error in a generally accepted way that gives information about the overall perceived ‘quality’ of the measurement. Further, if the true value, or set of true values, is not knowable in principle, then the question arises whether the concept of true value is necessary, useful or even harmful! All of these issues and perspectives will be addressed below. While different approaches exist within the uncertainty approach, the two most prominent approaches are those put forward in the Guide to the Expression of Uncertainty in Measurement (GUM, 1993 and 1995) [3] and in IEC 60359 Electrical and Electronic Measurement Equipment – Expression of Performance [4]. IEC describes its approach as being parallel and complementary to the GUM, but uses a more operational or pragmatic philosophy, focusing primarily on single measurements made with measuring instruments. Both of these approaches, along with their impact on VIM3, will be described.
-
-## Abstract
-
-Different approaches to the philosophy and description of measurement have evolved over time, and they are still evolving. There is not always a clear demarcation between approaches, but rather a blending of concepts and terminologies from one approach to another. This sometimes causes confusion when trying to ascertain the objective of measurement in the different approaches, since the same term may be used to describe different concepts in the different approaches. Important examples include the terms “value,” “true value,” “error,” “probability” and “uncertainty.”
-Constructing a single vocabulary of metrology that is able to unambiguously encompass and harmonize all of the approaches is therefore difficult, if not impossible. This paper examines the evolution of common philosophies and ways of describing measurement.
-Some of the differences between these approaches are highlighted, which provides a rationale for the entries and structure of the August 2006 draft of the 3rd Edition of the International Vocabulary of Metrology – Basic and General Concepts and Associated Terms (VIM3).
 
 ## 2 Common Elements of Most Approaches
 
@@ -500,6 +486,18 @@ Before leaving the discussion of the classical approach, it is worth noting that
 
 Generally, a measurand cannot be completely specified (except counts with low values), meaning that there will almost always be a set of true values that are consistent with the definition of a measurand. This is illustrated schematically in Fig. 10, where the interval of the set of true values consistent with the definition of the measurand is indicated by a pair of vertical dotted lines. The corresponding range (defined as the difference between the upper and lower limit of the interval) is shown bracketing the average measured quantity value. infinite amount of information is obtained, so that it is again recognized that, in practice, a true value cannot be known.
 
+## 4 Uncertainty Approach to Measurement
+
+The concept of measurement uncertainty had its beginnings in addressing the difficulties described above Figure 10 Non-unique true value 1 Figure 11 Non-unique true value 2 Figure 12 Non-unique true value 3
+![](../figures/fig-p029-01.png)
+![](../figures/fig-p029-02.png)
+![](../figures/fig-p029-03.png)
+approach then becomes to establish a probability density function, usually Gaussian (normal) in shape, that can be used to calculate probabilities, based on the belief that no mistakes have been made, that various values obtained through measurement actually correspond to the ‘essentially unique’ (true) value of the measurand. Note that the GUM does not explicitly state the objective of measurement this way, but it can be inferred through its description of standard uncertainty (see, e.g., GUM Section 6.1.2). Another way of viewing the objective of measurement in the GUM approach is that it is to establish an interval within which the ‘essentially unique’ (true) value of the measurand is thought to lie, with a given probability, based on the information used from the measurement. The modifier “true” has been put in parenthesis here as an alert that the GUM discourages use of the term (but not of the concept) “true value,” and instead treats “true value” and “value” as equivalent, and thus omits the modifier “true.” This, however, causes terminological difficulties that are treated in VIM3, and are discussed below.
+VIM3 Rationale for measurement uncertainty. The concept of measurement uncertainty is defined in VIM3 as “parameter characterizing the dispersion of the quantity values being attributed to a measurand, based on the information used.” As stated above, this important concept is introduced in the uncertainty approach to provide a quantitative means of combining information arising from both random and systematic effects (if they can be distinguished at all!) in measurement into a single parameter that can be used to characterize the dispersion of the values being attributed to a measurand, based on the information used from the measurement. The VIM3 definition is modified from the VIM2 [2] (and GUM [3]) definition because of the way that the term “measurement result” has been redefined in VIM3 (see next rationale).
+VIM3 Rationale for measurement result. The GUM uses the VIM2 definition of “measurement result” (value attributed to a measurand, obtained by measurement), which is the same as the estimate mentioned above.
+However, it was decided by the developers of VIM3 to emphasize the importance of including measurement uncertainty in reporting the outcome of a measurement by incorporating into the definition of measurement result the notion that “a complete statement of a measurement result includes information about the uncertainty of measurement,” as stated in Note 2 of the VIM2 definition of measurement result. Accordingly, measurement result is defined in VIM3 as “set of quantity values being attributed to a measurand together with any other available relevant information,” which requires information not about just a single value, but also about the measurement uncertainty. The “other available relevant information,” when available, pertains to being able to state probabilities.
+with the classical approach, namely the questions of 1) whether it is possible, both in principle and in practice, to know the true value and error, 2) whether or not the true value is unique, and 3) how to combine information about random error and systematic error in a generally accepted way that gives information about the overall perceived ‘quality’ of the measurement. Further, if the true value, or set of true values, is not knowable in principle, then the question arises whether the concept of true value is necessary, useful or even harmful! All of these issues and perspectives will be addressed below. While different approaches exist within the uncertainty approach, the two most prominent approaches are those put forward in the Guide to the Expression of Uncertainty in Measurement (GUM, 1993 and 1995) [3] and in IEC 60359 Electrical and Electronic Measurement Equipment – Expression of Performance [4]. IEC describes its approach as being parallel and complementary to the GUM, but uses a more operational or pragmatic philosophy, focusing primarily on single measurements made with measuring instruments. Both of these approaches, along with their impact on VIM3, will be described.
+
 ### 4.1 GUM Approach to Uncertainty
 
 The GUM approach to uncertainty provides a more refined means than the classical approach for describing the perceived quality of a measurement. One of the main premises of the GUM approach is that it is possible to characterize the quality of a measurement by accounting for both random and systematic ‘effects’ on an equal footing, and a means for doing this is provided. Another basic premise of the GUM approach is that it is not possible to know the true value of a measurand (see GUM Section 3.3.1): “The result of a measurement after correction for recognized systematic effects is still only an estimate of the value of the measurand because of the uncertainty arising from random effects and from imperfect correction of the result for systematic effects.” A third basic premise of the GUM approach is that it is not possible to know the error of a measurement result (see GUM 3.2.1 Note): “Error is an idealized concept and errors cannot be known exactly.”
@@ -550,19 +548,17 @@ Different philosophies and approaches to measurement still exist and are in comm
 At the time of publication of this paper, the VIM3 has not been finalized. Once the VIM3 has passed the second international comment and review process and has been published, there are plans by the authors to develop an updated and expanded version of this paper for publication and wide distribution.
 The plans for publication of VIM3 include its availability, for no charge, on the Bureau International des Poids et Mesures (BIPM) web site. Hard copies of VIM3 will be available, for a fee, from the International Organization for Standardization (ISO).
 
-[2] “International Vocabulary of Basic and General Terms in Metrology,” 2nd Edition (VIM2), International Organization for Standardization (ISO), 1993.
-
-[3] “Guide to the Expression of Uncertainty in Measurement” (GUM), 1st Edition, International Organization for Standardization (ISO), 1993; corrected and reprinted, 1995.
-
 ## 7 Acknowledgements
 
 The authors wish to acknowledge the valuable contributions of P. De Bievre, W.T. Estler, L. Gonella, C. Hockert, H. Imai and S. Morris.
 
 ## 8 References
 
-## Bibliography
-
 [1] “International Vocabulary of Metrology – Basic and General Concepts and Associated Terms,” 3rd Edition (VIM3), Joint Committee for Guides in Metrology (JCGM), expected 2007.
+
+[2] “International Vocabulary of Basic and General Terms in Metrology,” 2nd Edition (VIM2), International Organization for Standardization (ISO), 1993.
+
+[3] “Guide to the Expression of Uncertainty in Measurement” (GUM), 1st Edition, International Organization for Standardization (ISO), 1993; corrected and reprinted, 1995.
 
 [4] “Electrical and Electronic Measurement Equipment – Expression of Performance,” International Electrotechnical Commission (IEC) International Standard 60359, 3rd Edition, 2001–12.
 
@@ -574,6 +570,7 @@ The authors wish to acknowledge the valuable contributions of P. De Bievre, W.T.
 
 [8] A New Wet Bath Simulator System with Depletion Compensation for Calibrating Evidential Breathalcohol Analyzers, A. Slemeyer, 2001, Blutalkohol Vol. 38/2001, pp. 1-6
 
+## Bibliography
 Note: In this paper, single quotes are used to denote concepts, double quotes are used to denote terms, and &lt;&gt; brackets are used to denote field of usage.
 Editor’s Note: Due to its importance and in order to reach as many members of the measurement community as possible, this article appears also in the journals Accreditation and Quality Assurance and Measure with the consent of the authors and the editors.
 VIM3 Rationale for measurement error. The dual usage of the term “error”, both in an unknowable sense when a measured quantity value is compared with a true quantity value, and in a knowable (calculable) sense when that same measured quantity value is compared with a conventional quantity value, is another dilemma faced in the development of VIM3, since two different concepts are being designated by the same term. The solution presented in VIM3 is to slightly re-define “measurement error” in a more general sense, as “difference of measured quantity value and reference quantity value,” where the reference quantity value may or may not be the true quantity value (e.g., it could be a conventional quantity value). This new definition then encompasses both meanings of the term “error”, the unknowable and the knowable “error.”

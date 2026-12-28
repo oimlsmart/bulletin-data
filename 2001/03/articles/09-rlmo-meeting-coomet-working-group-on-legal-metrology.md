@@ -34,7 +34,7 @@ A questionnaire addressed to all COOMET member countries was handed over by Dr. 
 
 In view of the forthcoming COOMET Committee Meeting in Moldova, the Resolution below was drawn up to be submitted for adoption one month later in Kishinev.
 
-Resolutions (Excerpt)
+## Resolutions (Excerpt)
 
 1. The mutual exchange of documents and information should continue. A number of documents are already available on the Internet and can be downloaded. This distribution method should be intensified.
 
@@ -42,11 +42,7 @@ Resolutions (Excerpt)
 
 3. The increasing importance of the calculation of measurement uncertainties in metrology has been recognized as one indicator of the quality of measurement and it substantially contributes to creating mutual confidence in measurement capabilities. This topic should be dealt with at two different levels:
 
-- the general application and interpretation of the GUM for purely calibration purposes within COOMET member countries should be dealt with again on the agenda of the Committee meeting at Moldova;
-
-RLMO MEETING COOMET Working Group on Legal Metrology:
-
-Second Meeting Minsk, 28–30 March 2001 HARTMUT APEL, Head of Section, “Legal Metrology”, PTB, Germany
+- the general application and interpretation of the GUM for purely calibration purposes within COOMET member countries should be dealt with again on the agenda of the Committee meeting at Moldova; PTB, Germany
 
 - the introduction and application of methods on calculating measurement uncertainties should be dealt with within a particular Sub-Working Group of legal metrology of COOMET and should be interrelated with the work progress obtained so far in the OIML TC 5/SC 2.
 

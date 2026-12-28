@@ -43,7 +43,7 @@ The BIML Director, Mr Anthony Donnellan, and the OIML-CS Management Committee Ch
 
 The event was hosted and organised by the UK Weighing Federation, the recognised national trade association for manufacturers, system integrators, distributors, repairers, installers and service organisations involved in the weighing industry. It was a great opportunity to strengthen the existing, long-standing links between the OIML and the international weighing industry and it was especially good to see that the work of the OIML is fully supported by CECIP.
 
-Participants are now looking forward to the International Congress of Weighing (ICW) 2023 event, at which both the global weighing industry and OIML membership will be present. LIAISONS 72nd CECIP General Assembly 22 to 24 June 2022 London, United Kingdom BIML Mr Anthony Donnellan, BIML Director, giving an update on OIML activities Mr Mannie Panesar, OIML-CS Management Committee Chairman, presenting the OIML Certification System
+Participants are now looking forward to the International Congress of Weighing (ICW) 2023 event, at which both the global weighing industry and OIML membership will be present. BIML Mr Anthony Donnellan, BIML Director, giving an update on OIML activities Mr Mannie Panesar, OIML-CS Management Committee Chairman, presenting the OIML Certification System
 
 ![](../figures/fig-p045-01.png)
 

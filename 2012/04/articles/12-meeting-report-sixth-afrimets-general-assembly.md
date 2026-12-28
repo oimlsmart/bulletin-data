@@ -143,9 +143,7 @@ New Ordinary Member of AFRIMETS Gambia was accepted as an Ordinary Member, and w
 
 Use of the French language The importance of translating official AFRIMETS documentation into French was noted, and a volunteer was found to translate the meeting’s minutes and other relevant documents.
 
-Next meeting It was decided to hold the next AFRIMETS General Assembly in July 2013 in Botswana.
-
-RLMO NEWS Sixth AFRIMETS General Assembly IAN DUNMILL, BIML 34
+Next meeting It was decided to hold the next AFRIMETS General Assembly in July 2013 in Botswana. 34
 
 35 Delegates attending the Sixth AFRIMETS General Assembly Principal Members of AFRIMETS:
 
@@ -159,8 +157,6 @@ Sierra Leone (+ Gambia which was accepted at the 2012 General Assembly)
 
 ![](../figures/fig-p036-03.png)
 
-- OIML Meetings 47th CIML Meeting, 14th Conference & Associated Events 1–5 October 2012 (Bucharest, Romania) TC 6 (Prepackaged products) 22–26 October 2012 (Tokyo, Japan) TC 18/SC 1/p 1 (Blood pressure instruments) 22–26 October 2012 (PTB, Berlin, Germany) TC 8/SC 3 (Dynamic volume and mass measurement - liquids other than water) 13–15 November 2012 (Paris, France) The OIML is pleased to welcome the following new
-
 - CIML Members
 
 - Austria Mr. Robert Edelmaier
@@ -171,11 +167,15 @@ Sierra Leone (+ Gambia which was accepted at the 2012 General Assembly)
 
 - Slovak Republic Prof. Ing. Jozef Mihok
 
-- Corresponding Member
+## - Corresponding Member
 
 - Namibia www.oiml.org Stay informed www.metrologyinfo.org Joint BIPM-BIML Web Portal
 
-- Committee Draft Received by the BIML, 2012.07 – 2012.09 Revision of OIML R 60-1 and -2: E 1 CD TC 9 US Metrological regulation for load cells Part 1: Metrological and technical requirements Part 2: Metrological controls and performance tests Bulletin Subscribers:
+## - Committee Draft
+
+## - OIML Meetings
+
+47th CIML Meeting, 14th Conference & Associated Events 1–5 October 2012 (Bucharest, Romania) TC 6 (Prepackaged products) 22–26 October 2012 (Tokyo, Japan) TC 18/SC 1/p 1 (Blood pressure instruments) 22–26 October 2012 (PTB, Berlin, Germany) TC 8/SC 3 (Dynamic volume and mass measurement - liquids other than water) 13–15 November 2012 (Paris, France) The OIML is pleased to welcome the following new
 
 Did you know that the OIML Bulletin is available online?
 
@@ -183,9 +183,19 @@ If you are a Subscriber and do not yet have your login or password, please conta
 
 bulletin@oiml.org
 
-Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
+Received by the BIML, 2012.07 – 2012.09 Revision of OIML R 60-1 and -2: E 1 CD TC 9 US Metrological regulation for load cells Part 1: Metrological and technical requirements Part 2: Metrological controls and performance tests Bulletin Subscribers:
 
-OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+## OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+
+The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org) OIML BULLETIN VOLUME LIII • NUMBER 4 OCTOBER 2012 Quarterly Journal Organisation Internationale de Métrologie Légale History of scales: Parts 3 and 4 ISSN 0473-2812 OIML BULLETIN VOLUME LIII • NUMBER 3 JULY 2012 Quarterly Journal Organisation Internationale de Métrologie Légale www.worldmetrologyday.org Metrology World Metrology Day
+
+We measure for your safety
+
+## 20 May 2012
+
+World Metrology Day 2012:
+
+A resounding success!
 
 The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 
@@ -197,15 +207,7 @@ The OIML Bulletin is a forum for the publication of technical papers and diverse
 
 Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Technical articles selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to:
 
-The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org) OIML BULLETIN VOLUME LIII • NUMBER 4 OCTOBER 2012 Quarterly Journal Organisation Internationale de Métrologie Légale History of scales: Parts 3 and 4 ISSN 0473-2812 OIML BULLETIN VOLUME LIII • NUMBER 3 JULY 2012 Quarterly Journal Organisation Internationale de Métrologie Légale www.worldmetrologyday.org Metrology World Metrology Day
-
-## 20 May 2012
-
-We measure for your safety
-
-World Metrology Day 2012:
-
-A resounding success!
+Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
 
 ISSN 0473-2812 OIML BULLETIN VOLUME LIII • NUMBER 2 APRIL 2012 Quarterly Journal Organisation Internationale de Métrologie Légale Theme: Evolving Concepts in Metrology ISSN 0473-2812 OIML BULLETIN VOLUME LIII • NUMBER 1 JANUARY 2012 Quarterly Journal Organisation Internationale de Métrologie Légale The CIML meets in Prague, Czech Republic ISSN 0473-2812
 

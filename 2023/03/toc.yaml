@@ -17,9 +17,13 @@ articles:
 - seq: 1
   pubid: OIML Bulletin 2023-03-01
   slug: digital-sampled-value-stream-calibrator-for-performing
-  title: Digital sampled value stream calibrator for performing metrological work
-    at digital substations Kiselev V.V., Kutsobin A.A., Dubrovskaya T.A.
-  authors: []
+  title: VERIFICATION Digital sampled value stream calibrator for performing metrological
+    work at digital substations
+  authors:
+  - Kiselev V.v
+  - Kutsobin A.a
+  - Dubrovskaya T.a
+  - Russian Federation
   lang: en
   section: technique
   kind: article
@@ -36,7 +40,9 @@ articles:
   slug: review-photovoltaics-metrology-and-related-international
   title: 'Review: Photovoltaics metrology and related international standards: Towards
     improved energy efficiency Khaled M. Ahmed'
-  authors: []
+  authors:
+  - Ass. Prof. Khaled M. Ahmed
+  - Saudi Arabia
   lang: en
   section: technique
   kind: article
@@ -51,10 +57,14 @@ articles:
 - seq: 3
   pubid: OIML Bulletin 2023-03-03
   slug: evaluation-of-the-impact-of-environmental-dust-on-the
-  title: Evaluation of the impact of environmental dust on the optical and thermal
-    performance of a solar cell Oqab N. Alotaibi, Mussad Mohammed Alzahrani, Yusuf
-    N. Chanchangi
-  authors: []
+  title: SOLAR ENERGY Evaluation of the impact of environmental dust on the optical
+    and thermal performance of a solar cell
+  authors:
+  - Eng. Oqab N. Alotaibi
+  - Thermometry laboratory/National Measurement
+  - Calibration Center
+  - Saudi Standards
+  - Quality Organization
   lang: en
   section: technique
   kind: article
@@ -69,10 +79,13 @@ articles:
 - seq: 4
   pubid: OIML Bulletin 2023-03-04
   slug: determination-of-carbon-dioxide-emissions-from-coal-and-fuel
-  title: Determination of carbon dioxide emissions from coal and fuel oil in a stationary
-    combustion source using the fuel analysis approach Haifeng Wang, Xiaoping Song,
-    Jia Li
-  authors: []
+  title: CO2 EMISSIONS Determination of carbon dioxide emissions from coal and fuel
+    oil in a stationary combustion source using the fuel analysis approach
+  authors:
+  - Haifeng Wang
+  - Xiaoping Song
+  - Jia Li
+  - National Institute of Metrology of China
   lang: en
   section: technique
   kind: article
@@ -87,9 +100,16 @@ articles:
 - seq: 5
   pubid: OIML Bulletin 2023-03-05
   slug: metrology-boosts-the-quality-of-china-s-photovoltaic
-  title: Metrology boosts the quality of China's photovoltaic products Haifeng Meng,
-    Junchao Zhang, Wende Liu, Nan Xu, Limin Xiong, Haiyong Gan
-  authors: []
+  title: PHOTOVOLTAICS Metrology boosts the quality of China’s photovoltaic products
+  authors:
+  - Haifeng Meng
+  - Junchao Zhang
+  - Wende Liu
+  - Nan Xu
+  - Limin Xiong
+  - Haiyong Gan
+  - National Institute of Metrology
+  - P. R. China
   lang: en
   section: technique
   kind: article
@@ -104,10 +124,16 @@ articles:
 - seq: 6
   pubid: OIML Bulletin 2023-03-06
   slug: research-on-the-monitoring-method-of-intelligent-energy
-  title: Research on the monitoring method of intelligent energy meter operation status
-    based on big data analysis technology Liu Jing, Yu Haibo, Chen Tianyang, Chen
-    Hao, Gao Bo
-  authors: []
+  title: ENERGY METERS Research on the monitoring method of intelligent energy meter
+    operation status based on big data analysis technology
+  authors:
+  - Liu Jing
+  - Yu Haibo
+  - Chen Tianyang
+  - Chen Hao
+  - Gao Bo
+  - China Electric Power Research Institute
+  - P.R. China
   lang: en
   section: technique
   kind: article
@@ -122,9 +148,17 @@ articles:
 - seq: 7
   pubid: OIML Bulletin 2023-03-07
   slug: construction-and-application-of-a-power-metrology
-  title: Construction and application of a power metrology intelligent laboratory
-    Jing Meng, Xiaomeng Duan, Jingfen Bai, Yubo Yang, Bo Gao, Hao Chen
-  authors: []
+  title: POWER METROLOGY Construction and application of a power metrology intelligent
+    laboratory
+  authors:
+  - Jing Meng
+  - Xiaomeng Duan
+  - Jingfen Bai
+  - Yubo Yang
+  - Bo Gao
+  - Hao Chen
+  - China Electric Power Research Institute
+  - P.R. China
   lang: en
   section: technique
   kind: article
@@ -139,9 +173,16 @@ articles:
 - seq: 8
   pubid: OIML Bulletin 2023-03-08
   slug: research-into-an-intelligent-supervision-pattern-of-electric
-  title: Research into an intelligent supervision pattern of electric vehicle charging
-    pile metering Shaohui Chen, Ruiheng Chen, Di Zhou
-  authors: []
+  title: EV CHARGING Research into an intelligent supervision pattern of electric
+    vehicle charging pile metering
+  authors:
+  - Shaohui Chen
+  - Ruiheng Chen
+  - di Zhou
+  - Shenzhen Academy of Metrology
+  - Inspection National Electric Vehicle Industry
+  - Measurement Center
+  - P.R. China
   lang: en
   section: technique
   kind: article
@@ -241,8 +282,9 @@ articles:
 - seq: 14
   pubid: OIML Bulletin 2023-03-14
   slug: unnatural-gas-fuel-for-thought-for-legal-metrology-wim
-  title: 'Unnatural gas: Fuel for thought for legal metrology - Wim Volmer'
-  authors: []
+  title: 'Unnatural gas: Fuel for thought for legal metrology'
+  authors:
+  - Wim Volmer
   lang: en
   section: evolutions
   kind: article
@@ -257,9 +299,10 @@ articles:
 - seq: 15
   pubid: OIML Bulletin 2023-03-15
   slug: legal-aspects-of-digital-transformation-in-metrology
-  title: Legal aspects of digital transformation in metrology - Alexander Kuzin and
-    Alexey Kroshkin
-  authors: []
+  title: Legal aspects of digital transformation in metrology
+  authors:
+  - Alexander Kuzin
+  - Alexey Kroshkin
   lang: en
   section: evolutions
   kind: article

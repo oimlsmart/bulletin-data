@@ -58,16 +58,6 @@ series_continuation: false
 
 The Memorandum of Understanding between ISO and the OIML SAMUEL JUST, Project Leader, BIML
 
-this transfer of responsibility it will be possible for ISO to publish (and sell) these “ex-OIML” Publications as ISO Standards, under ISO rules. The foreword of such an ISO Standard includes an indication of the OIML Publication as the source, with its equivalent OIML designation.
-
-It should be noted that the ISO Fast-track Procedure does not automatically convert an OIML Publication into an ISO Standard. The relevance of the OIML Publication is analyzed during the procedure, and it may be concluded that the Publication is not relevant and should in fact not be published by ISO.
-
-## Conclusion
-
-Even though this revised MoU was only signed recently, it has already been applied when publishing the new OIML R 99. A second direct application is the revision of OIML R 49, carried out in collaboration with ISO which is also revising its ISO 4064 Standard in order to arrive at a new “Jointly Developed Publication”.
-
-OIML TCs and SCs are therefore invited to strengthen their relations with the relevant ISO TCs/SCs with which they enjoy liaisons, via the respective BIML contact persons.
-
 V 3 Hardness testing dictionary (quadrilingual);
 
 R 9 Verification and calibration of Brinell hardness standardized blocks;
@@ -97,3 +87,13 @@ In the case of OIML TC 10/SC 5 Publications, it could be expected that ISO TC 16
 ![](../figures/fig-p042-03.png)
 
 ![](../figures/fig-p042-04.png)
+
+this transfer of responsibility it will be possible for ISO to publish (and sell) these “ex-OIML” Publications as ISO Standards, under ISO rules. The foreword of such an ISO Standard includes an indication of the OIML Publication as the source, with its equivalent OIML designation.
+
+It should be noted that the ISO Fast-track Procedure does not automatically convert an OIML Publication into an ISO Standard. The relevance of the OIML Publication is analyzed during the procedure, and it may be concluded that the Publication is not relevant and should in fact not be published by ISO.
+
+## Conclusion
+
+Even though this revised MoU was only signed recently, it has already been applied when publishing the new OIML R 99. A second direct application is the revision of OIML R 49, carried out in collaboration with ISO which is also revising its ISO 4064 Standard in order to arrive at a new “Jointly Developed Publication”.
+
+OIML TCs and SCs are therefore invited to strengthen their relations with the relevant ISO TCs/SCs with which they enjoy liaisons, via the respective BIML contact persons.

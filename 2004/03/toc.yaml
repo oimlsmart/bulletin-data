@@ -81,8 +81,9 @@ articles:
 - seq: 5
   pubid: OIML Bulletin 2004-03-05
   slug: history-and-worldwide-use-of-the-term-weights-amp-measures
-  title: History and worldwide use of the term “Weights &amp; Measures”
-  authors: []
+  title: History and worldwide use of the term “Weights & Measures”
+  authors:
+  - Detlev Mencke
   lang: en
   section: evolutions
   kind: article
@@ -175,7 +176,8 @@ articles:
   pubid: OIML Bulletin 2004-03-11
   slug: coomet-legal-metrology-working-group
   title: 'COOMET: Legal Metrology Working Group'
-  authors: []
+  authors:
+  - Brian Beard
   lang: en
   section: update
   kind: news

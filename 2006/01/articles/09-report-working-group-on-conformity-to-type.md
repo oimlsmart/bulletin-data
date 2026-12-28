@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2006-01-09
 issue: 2006/01
 seq: 9
 title: 'Report: Working Group on Conformity to Type'
-authors: []
+authors:
+- Grahame Harvey
 lang: en
 section: null
 kind: article
@@ -20,7 +21,6 @@ series_continuation: false
 ---
 
 **Lyon, France — 17 June 2005**  
-**Grahame Harvey**, NSC, Australia
 
 At its meeting in March 2005, the Presidential Council established a Working Group to establish whether there was a need for a proposal on conformity of production instruments to the approved type.
 

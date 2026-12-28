@@ -163,7 +163,8 @@ articles:
   pubid: OIML Bulletin 2006-01-08
   slug: meeting-of-oiml-tc-17-sc-8-agricultural-quality-measurements
   title: 'Meeting of OIML TC 17/SC 8: Agricultural quality measurements ,Grahame Harvey'
-  authors: []
+  authors:
+  - Grahame Harvey
   lang: en
   section: update
   kind: news
@@ -201,7 +202,10 @@ articles:
   pubid: OIML Bulletin 2006-01-10
   slug: 2nd-china-metrology-forum-brief-report
   title: '2nd China Metrology Forum: Brief report'
-  authors: []
+  authors:
+  - edited from a report in the
+  - China Inspection
+  - Quarantine Times
   lang: en
   section: null
   kind: article

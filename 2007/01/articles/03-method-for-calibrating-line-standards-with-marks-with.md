@@ -78,15 +78,9 @@ source_pdf: oiml_bulletin_jan_2007.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-The measurement uncertainty due to the thermometer’s resolution, for a trapezoidal distribution, is equal to:
-
 This paper describes a modern method used for the calibration of line standards with marks using a longitudinal comparator with an He-Ne frequencystabilized laser source, and the subsequent estimation of the errors which occur during the measurement of line standards with such a longitudinal comparator. The author’s contribution consists of:
 
 - the analyses of the sources of error which occur during the measurement due to the line standard, longitudinal comparator, electronic equipment and temperature;
-
-- The line standard (supporting of the line, thermal coefficient of expansion);
 
 - the estimation of the measurement uncertainty budget according to the specifications of the GUM [1]; and
 
@@ -104,8 +98,6 @@ This article also presents the evaluation of components of standard uncertaintie
 
 In Romania, the transmission of the unit of length to standard lines of high accuracy is done using a longitudinal comparator with an He-Ne laser source, stabilized in frequency, presenting the following advantages:
 
-## 11 Stabilized frequency He-Ne laser
-
 - It uses as a measurement unit the wavelength of an He-Ne laser stabilized in frequency that can take the measurement unit directly from the national standard of length. The laser is connected to the cesium standard of frequency and the velocity of light in a vacuum;
 
 - There is high reproducibility of the measurement unit (10-10…10-8);
@@ -118,7 +110,7 @@ In Romania, the transmission of the unit of length to standard lines of high acc
 
 The results obtained by the INM Length Laboratory take into account the limits of measurement uncertainty, declared by the INM for measurement capability in Euromet comparisons.
 
-The longitudinal comparator is a unique reference standard installation, designed and built by the Length Laboratory. It is based on the cinematic method according to the Abbe principle: the reference line measures must be aligned on the same longitudinal axis as the laser beam in the measurement direction, with the objective of eliminating first order errors. During the measurements, the line is placed in a closed box situated on the granite plane base that offers a constant temperature and ensures insulation according to the ambient temperature of the room. The installation is equipped with a view microscope (made by Hirox Japan, type CX-5040SZ), which permits the magnification of LINE STANDARDS Method for calibrating line standards with marks, with nominal length up to 1000 mm: Uncertainty budget ELENA DUGHEANU Romanian Length Laboratory, INM
+The longitudinal comparator is a unique reference standard installation, designed and built by the Length Laboratory. It is based on the cinematic method according to the Abbe principle: the reference line measures must be aligned on the same longitudinal axis as the laser beam in the measurement direction, with the objective of eliminating first order errors. During the measurements, the line is placed in a closed box situated on the granite plane base that offers a constant temperature and ensures insulation according to the ambient temperature of the room. The installation is equipped with a view microscope (made by Hirox Japan, type CX-5040SZ), which permits the magnification of
 
 Fig.1 The longitudinal comparator Table 1 Comparative results between the BIPM and INM certificates
 
@@ -142,11 +134,11 @@ Fig.1 The longitudinal comparator Table 1 Comparative results between the BIPM a
 
 ## 9 Microscope for viewing the marks of lines and CCD Camera
 
-by counting the interferential fringes which appear in the Michelson interferometer when the mobile mirror of the interferometer is displaced from the carriage that supports it. The measurement method is a direct comparison method. The measurement method consists in displacing the reference line measure along the measurement direction. The speed of displacement is about max. 10 mm/min. Viewing of the marks line measure is done using a view microscope with a CCD camera and is captured with special custom-designed software for this the image from 50 to 400 × and a field of view from 6,1 mm to 0,78 mm, a CCD camera (made by Lumenera Scientific, Canada) with a maximum resolution of 1280 × 1024 pixels and software for the image capture. The interferometer comparator is presented in Fig. 1. The view microscope has a vertical optical axis and is fixed on the granite plane base with a rigid support, equipped with vertical and transversal adjusters for viewing the line marks.
-
 The frequency stabilized laser interferometer permits the measurement of the displacement of the line
 
 ## 10 Reference line measure to calibrate
+
+## 11 Stabilized frequency He-Ne laser
 
 ## 12 Michelson interferometer
 
@@ -159,6 +151,8 @@ The frequency stabilized laser interferometer permits the measurement of the dis
 PC for data laser system
 
 ## 16 Closed box
+
+by counting the interferential fringes which appear in the Michelson interferometer when the mobile mirror of the interferometer is displaced from the carriage that supports it. The measurement method is a direct comparison method. The measurement method consists in displacing the reference line measure along the measurement direction. The speed of displacement is about max. 10 mm/min. Viewing of the marks line measure is done using a view microscope with a CCD camera and is captured with special custom-designed software for this the image from 50 to 400 × and a field of view from 6,1 mm to 0,78 mm, a CCD camera (made by Lumenera Scientific, Canada) with a maximum resolution of 1280 × 1024 pixels and software for the image capture. The interferometer comparator is presented in Fig. 1. The view microscope has a vertical optical axis and is fixed on the granite plane base with a rigid support, equipped with vertical and transversal adjusters for viewing the line marks.
 
 The appearance of a fringe in the view field of the interferometer is determined by a deviation of the optical path from the measurement arm of the interferometer equal to λ/2, where λ is the wavelength in the propagating medium at the medium’s temperature, pressure and humidity of the He-Ne radiation laser, used as a monochromatic light source.
 
@@ -174,19 +168,13 @@ Ln nominal length in meters;
 
 t line temperature indicated by electronic thermometers for U = 0,05 °C and resolution 0,01 °C;
 
-L measured length;
-
-n refractive index of air;
-
-nN refractive index of air at t = 20 °C;
-
-(ΔL) λ correction of the wavelength due to the medium conditions.
-
 ## 2 Study of the errors which appear at the
 
 line standards measurement using a longitudinal comparator These errors can be caused by:
 
 - The geometry of the measurement system, such as the comparator and viewing microscope or the CCD camera apparatus;
+
+- The line standard (supporting of the line, thermal coefficient of expansion);
 
 - Temperature errors; and
 
@@ -201,10 +189,6 @@ a) Deviations from the ideal geometrical model, which supposes that the line axi
 ![](../figures/fig-p016-01.png)
 
 ![](../figures/fig-p016-02.png)
-
-uc = 0.01°C / √⎯12 = 0,003 °C (4) The measurement uncertainty due to the non uniformity of the temperature along the line, for Δt = 0,03 °C and α = 8.302 ⋅ 10-6 °C-1 and for a rectangular distribution is:
-
-ug = αLΔt/ √⎯ 3 = 0.08⋅10-6 L/1.73 = 0.143⋅10-6 L (5)
 
 are in the same vertical plane, which means that viewing the marks should be done perpendicular to the mark (see Fig. 2).
 
@@ -222,8 +206,6 @@ Under experimental conditions, a vibration value smaller than 0.5 nm was obtaine
 
 ### 2.2 Errors due to the line standards
 
-a) Error due to the influence of environmental parameters on the refractive index Corrections to the wavelength of the interferometer’s radiation are determined by environmental conditions in which the laser radiation travels, respective of temperature, pressure and environmental humidity, according to the Owens-Edlen formula:
-
 a) Error due to the setting of the line The supporting mode of the line, universally adopted, consists in setting the line on two supports, one fixed and one mobile, adjustable in height and length, to permit the setting of the line in Bessel points, situated at 0.2203 L from the edges. This setting ensures the minimum shortage of the line and a negligible error due to the deformation of the line.
 
 b) Error due to the non uniformity of the thermal coefficient of expansion of material of the line At 20 °C, the thermal coefficient of expansion has a value equal to 8.302⋅10-6 °C-1. Its variation along the line has Δα = 0.5⋅10-6 °C-1 limits. The line temperature measured inside the closed box is 20 °C ± 0.03 °C.
@@ -238,9 +220,27 @@ These types of errors come from the calibration of thermometers, reading errors 
 
 The expanded measurement uncertainty of the thermometers, according to the calibration certificate, is equal to Ut = 0.05 °C. For an extended factor k = 2 and a normal distribution type B, the standard uncertainty is equal to: ut = 0.025 °C;
 
+## Abstract
+
+The measurement uncertainty due to the thermometer’s resolution, for a trapezoidal distribution, is equal to:
+
+uc = 0.01°C / √⎯12 = 0,003 °C (4) The measurement uncertainty due to the non uniformity of the temperature along the line, for Δt = 0,03 °C and α = 8.302 ⋅ 10-6 °C-1 and for a rectangular distribution is:
+
+ug = αLΔt/ √⎯ 3 = 0.08⋅10-6 L/1.73 = 0.143⋅10-6 L (5)
+
 ### 2.4 Errors due to the laser interferometer
 
+a) Error due to the influence of environmental parameters on the refractive index Corrections to the wavelength of the interferometer’s radiation are determined by environmental conditions in which the laser radiation travels, respective of temperature, pressure and environmental humidity, according to the Owens-Edlen formula:
+
 (ΔL)λ = (1 – n/nN) ⋅ L (6) where:
+
+L measured length;
+
+nN refractive index of air at t = 20 °C;
+
+(ΔL) λ correction of the wavelength due to the medium conditions.
+
+n refractive index of air;
 
 p = 760 torr; and u = 10 torr (pressure of water vapor in air).
 

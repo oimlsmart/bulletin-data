@@ -67,9 +67,7 @@ weighing test using a load of 2 kg eccentrically placed; weighing tests for tare
 
 a) tare at 2 kg: 0, 0.5 g, 500 g, 1 kg, 2 kg and 4 kg;
 
-- tare at 2 kg: laboratory No. 5 has a straggler for 0.5 g net load;
-
-b) tare at 4 kg: 0, 0.5 g, 500 g, 1 kg, 1.5 kg and 2 kg. The maximum permissible errors (MPEs) of NAWI for increasing and decreasing loads (expressed in verification scale intervals “e”) are given in Table 1 [1]. VERIFICATION IN ROMANIA Investigation into the performance of laboratories that carry out verifications in legal mass metrology ADRIANA VÂLCU Regional Directorate of Legal Metrology, Bucharest FăNEL IACOBESCU Romanian Bureau of Legal Metrology, Bucharest ROBERTA TODOR Regional Directorate of Legal Metrology, Bucharest STERICă BAICU National Institute of Metrology, Bucharest 5 The content of the paper was presented at the 18th International Metrology Congress which took place in Paris in September 2017
+b) tare at 4 kg: 0, 0.5 g, 500 g, 1 kg, 1.5 kg and 2 kg. The maximum permissible errors (MPEs) of NAWI for increasing and decreasing loads (expressed in verification scale intervals “e”) are given in Table 1 [1]. ROBERTA TODOR Regional Directorate of Legal Metrology, Bucharest STERICă BAICU National Institute of Metrology, Bucharest 5 The content of the paper was presented at the 18th International Metrology Congress which took place in Paris in September 2017
 
 ### 2.3 Participating laboratories
 
@@ -91,6 +89,8 @@ for the weighing test in Table 3, laboratory No. 5 has 2 outliers (at 0.5 g and 
 
 for the weighing test using a tare:
 
+- tare at 2 kg: laboratory No. 5 has a straggler for 0.5 g net load;
+
 - tare at 4 kg: laboratory No. 5 has a straggler at 0.5 g net load and an outlier at 500 g net load.
 
 Table 4 Results obtained by each laboratory during the weighing tests for net loads Table 4a Tare at 2 kg Table 4b Tare at 4 kg Table 5 Results obtained by the participants for the eccentricity test Table 6 Results obtained by the participants for the repeatability test
@@ -105,21 +105,19 @@ Table 3 presents the results obtained by each participating laboratory for the w
 
 Tables 4a and 4b present the results obtained by each laboratory for the weighing tests for net loads using a tare of 2 kg and 4 kg respectively. Table 5 shows the results obtained by each participant for the eccentricity test and Table 6 shows the results for the repeatability test.
 
-9 Table 8a “z” score obtained by the participants for the tare test, T = 2 kg Table 8b “z” score obtained by the participants for the tare test, T=4 kg Table 9 “z” score obtained by the participants for the eccentricity test Table 10 “z” score obtained by the participants for the repeatability test
+## 4 Calculation of the performance criteria
 
 The performance of the participating laboratories was calculated according to the statistical methods used in quantitative proficiency testing and was based on the “z” score.
-
-## 4 Calculation of the performance criteria
 
 The performance of the participating laboratories was calculated according to the statistical methods used in the quantitative proficiency testing and was based on the “z” score which was calculated for every test (accuracy, repeatability, eccentricity and tare) and for each load provided in the PT protocol using the following formula:
 
 Where:
 
+xi represents the result (or the average of the results) reported by a participant for the measurement, X is the assigned value, and s^ is the standard deviation for the proficiency assessment.
+
 Depending on the tests performed on the balance, the calculation for X and were carried out as follows: a) for accuracy and tare tests, where 2 measurements were performed for each load, the basic method for determining the repeatability and reproducibility of a standard measurement method according to [2] was used. In this case, the standard deviation for the proficiency assessment, spt , was calculated according to [3], as follows:
 
 where:
-
-xi represents the result (or the average of the results) reported by a participant for the measurement, X is the assigned value, and s^ is the standard deviation for the proficiency assessment.
 
 sR and sr represent the reproducibility and repeatability standard deviations, m is the number of replicate measurements each participant is to perform in a round of the proficiency testing scheme. The assigned value for this case was based on the results reported by all the participants and consisted in their average.
 
@@ -128,8 +126,6 @@ b) for the eccentricity and repeatability tests, the standard deviation for the 
 The factor “3.0” represents an action limit for an evaluation with a “z” score and the MPEs of the balance are shown in Table 1.
 
 The assigned value X for case b) was calculated from the average of the RL/PL values obtained for each test (eccentricity and repeatability).
-
-Table 7 “z” score obtained by the participants for the accuracy test
 
 ## 5 Performance evaluation of participating
 
@@ -153,6 +149,10 @@ Table 9 presents the “z” score obtained by the participants for the eccentri
 
 Table 10 presents the “z” score obtained by the participants for the repeatability test, for 3000 g and 6000 g loads.
 
+Table 7 “z” score obtained by the participants for the accuracy test
+
+9 Table 8a “z” score obtained by the participants for the tare test, T = 2 kg Table 8b “z” score obtained by the participants for the tare test, T=4 kg Table 9 “z” score obtained by the participants for the eccentricity test Table 10 “z” score obtained by the participants for the repeatability test
+
 ### 5.2 Results for the “z” score in graphical form
 
 Figures 1 to 5 present the results for the “z” score, in graphical form, obtained by the participants for all the tests performed.
@@ -166,8 +166,6 @@ Laboratory No. 5 obtained 4 results with “2 &lt;| z | &lt;3” at the loads of
 Laboratory No. 8 obtained one result with “2 &lt;| z | &lt;3” at the load of 6 kg.
 
 From Table 8a, where the “z” score values for the accuracy test using a tare of 2 kg are presented, it can be seen that laboratory No. 5 has a “z” score greater than “2” at 0.5 g load. From Table 8b where the “z” score values for a tare of 4 kg are presented, it can be seen that lab No. 5 has a “z” score greater than “2” at 0.5 g and 500 g loads.
-
-for the accuracy test using a tare of 4 kg, laboratory No. 5 obtained results with questionable performance at 0.5 g and 500 g loads.
 
 From Tables 9 and 10 where the values obtained by the participant laboratories for the “z” score for the eccentricity and repeatability tests are presented, it can be seen that all the results are correct because |z| ≤ 2.
 
@@ -190,6 +188,8 @@ for the accuracy test, two laboratories obtained results with questionable perfo
 laboratory No. 5 at 0.5 g. 500 g, 1 kg and 2 kg loads; laboratory No. 8 at 6 kg load.
 
 for the accuracy test using a tare of 2 kg, laboratory No.5 obtained a questionable performance result at 0.5 g load.
+
+for the accuracy test using a tare of 4 kg, laboratory No. 5 obtained results with questionable performance at 0.5 g and 500 g loads.
 
 Those participants whose results led to a “questionable” performance, which generated a “warning signal”, should analyze the reasons in order to remedy and correct them.
 
@@ -301,19 +301,13 @@ Measurement. April 2000, pp. 179–196.
 
 http://www4.bcb.gov.br/pec/taxas/port/ptaxnpesq.asp ?id=txcotacao Table 1 Comparison between the costs of calibrations in a private laboratory and using the ML, in USD*, based on 2016 values *exchange rate based on 2016 [8].
 
-In ISO 15169 [5] the requirements are described in more detail relative to obtaining the volume, density and LIQUID MASS Calibration and operation of a system for measuring the mass of liquids in tanks OLEKSANDR SAMOYLENKO, Ukrmetrteststandard, Ukraine 16
-
 This article deals with a method for the calibration of systems for measuring the mass of liquids in tanks in their place of operation after calibration.
 
 The method for measuring the mass of liquids is described in OIML R 125 [1], ISO 15169 [5], ISO 11223-1
 
-In OIML R 125 [1] and ДCTY 7094 (ГOCT 8.587) [9] the maximum permissible error given for the mass of the liquid in the tank is 0.5 %.
-
 [8] and ДCTY 7094 (ГOCT 8.587) [9]. The terminology used in these documents varies, but a generalized name of this method could be “a method for measuring the mass of liquids contained in storage tanks using the hybrid hydrostatic principle”. The systems consist of automatic level gauges (ALG), automatic tank thermometers (ATT) and pressure transmitters (transducers) for measuring the hydrostatic pressure of liquid, etc. Temperature corrections are not considered in this article.
 
 The density of the liquid in the tank is estimated from the measured pressure and the height of liquid above the sensor, measured with an ALG. The volume of liquid in the tank is obtained from the capacity (calibration) table and the liquid level above the dippoint. The mass of the liquid is obtained by multiplying volume and density.
-
-rt is the liquid density which was measured by the System (calculated from the right part of equation (19)); HGt is the liquid level which was measured by the System (calculated from the right part of equation (20)); t is the measurement number of the mass of the liquid in the tank.
 
 The uncertainty of the measurements of the mass of the liquid is related to the main requirements of the System:
 
@@ -323,15 +317,15 @@ have appropriate metrological characteristics according to [5] and conform to th
 
 ## 2 The tank must have a capacity (calibration) table
 
+relative to the dip-point with an uncertainty of 0.1 % (see, for example, [3], [6] and [10]).
+
 ## 3 The reference height of the automatic level gauge and
+
+the reference height of the sensor of the pressure transmitter must be measured with the maximum achievable accuracy relative to the dip-point.
 
 ## 4 During operation, the reference height of the
 
 automatic level gauge and the reference height of the pressure sensor must have minimum deformations.
-
-the reference height of the sensor of the pressure transmitter must be measured with the maximum achievable accuracy relative to the dip-point.
-
-CHP is the multiplicative bias of the reference height of the pressure transmitter sensor;
 
 The authors did not find a recommendation of the relative accuracy when fulfilling point 3 above. But it is logical to assume that its maximum permissible error (MPE) must be better than ± 4 mm for measuring the level of the liquid, as indicated in [2]. This is a difficult task for an empty tank and it is an impossible task using direct measurement for a tank filled with liquid during exploitation. From experience, we know that during exploitation tanks suffer a significant deformation due to the liquid pressure and in time, point 4 above is not fulfilled. These were the two main reasons for developing a new method for the calibration of the system. The calibration process consists of:
 
@@ -339,15 +333,15 @@ measuring the level of liquid from the dip-point, and simultaneously estimating 
 
 17 example, at ten or more points. On these points the liquid level from the dip-point and the mean density given by the transportable measuring standard are measured. Simultaneously the height of the liquid surface above the reference point is measured with the automatic level gauge, and the pressure is measured with the transmitter sensor. Simultaneously the temperature is measured with the temperature standard and the automatic tank thermometer.
 
-CHL is the multiplicative bias of the reference height of the reference point of the automatic level gauge;
-
 Adjusting the measurement results by the least square method (LSM) for the geometrical and other parameters (biases) obtained for the System is a very difficult part of the calibration process. The parameters (biases) are entered into the System as corrections. The uncertainty evaluation is performed for the parameters of the System and for the mass of the liquid, when the System is operating, taking into account the correlation between the parameters and the results of the measurement strictly using the least square method.
-
-Equations (19) and (20) differ from (3) and (4). The parameters of the System that were obtained from calibration and the measurement results by the automatic level gauge and pressure transmitter are entered in the right part of equations (19) and (20). In the left part of the equations (19) and (20) are the measurement results by the System.
 
 ## 2 Analysis of the sources
 
 The general metrological and technical requirements are given in OIML R 125 [1] concerning the relative determination of the mass of the liquid by systems for measuring the mass of liquids in tanks. The testing and verification procedures for the systems and their parts are also described in [1]. The new calibration method described in this article develops general procedures from [1]. In [1] very simplified formulas are described for processing the mass of the liquid and the relevant uncertainty evaluation, but in [1] the correction of the mass of the liquid from the calibration results is not dealt with. The uncertainty evaluation is carried out strictly by the LSM method.
+
+In OIML R 125 [1] and ДCTY 7094 (ГOCT 8.587) [9] the maximum permissible error given for the mass of the liquid in the tank is 0.5 %.
+
+In ISO 15169 [5] the requirements are described in more detail relative to obtaining the volume, density and LIQUID MASS Calibration and operation of a system for measuring the mass of liquids in tanks OLEKSANDR SAMOYLENKO, Ukrmetrteststandard, Ukraine 16
 
 mass of the liquid in vertical and horizontal cylindrical and spherical tanks by means of hybrid tank measurement systems. In [5] the maximum permissible errors of the liquid level measurements, pressure, and temperature are normalized, but for mass only formulas for uncertainty evaluation are given. This is correct, but in this case the calibration results are not used in addition.
 
@@ -387,9 +381,7 @@ The density of the liquid in the tank is calculated from the measurement results
 
 (2) where:
 
-HP is the reference height of the sensor of the pressure transmitter;
-
-where Hi = H0 L – H0 P – Li are the approximate values of the liquid level above the sensor of the pressure transmitter;
+Hi is the level of liquid measured by the automatic level gauge, adjusted on the tank, above the sensor of the pressure transmitter;
 
 Pi is the pressure of the liquid measured by the pressure transmitter adjusted on the tank, when the level of the liquid was ;
 
@@ -405,13 +397,9 @@ H ~ i is the level of liquid in the tank which was measured by the level measuri
 
 P ~ i is the mean density of the liquid in the tank which was measured by the density measuring standard, when the level in the tank was H ~ i ;
 
-Hi is the level of liquid measured by the automatic level gauge, adjusted on the tank, above the sensor of the pressure transmitter;
-
 Li is the distance measured from the automatic level gauge reference point to the surface of the liquid;
 
 Pi is the pressure of the liquid measured by the pressure transmitter.
-
-nr ~ i , nH ~ i , nPi , nLi are the corrections to the measured values of density, level of liquid, pressure and distance to the surface of the liquid.
 
 2) The unknown parameters of the System P0 is the additive bias of the pressure measurement results by the pressure transmitter in the tank (called zero error in [5]);
 
@@ -419,17 +407,23 @@ CP is the multiplicative bias of the pressure measurement results by the pressur
 
 HL is the reference height of the ALG;
 
+CHL is the multiplicative bias of the reference height of the reference point of the automatic level gauge;
+
+HP is the reference height of the sensor of the pressure transmitter;
+
+CHP is the multiplicative bias of the reference height of the pressure transmitter sensor;
+
 i = 1...n is the number of the liquid level where the measurements were fulfilled;
 
 n is the amount of the liquid levels at which the measurements were fulfilled.
 
 Unknowns CHL and CHP characterize the changing of the reference height of the automatic level gauge and the pressure transmitter from the height of the liquid in the tank by the linear law.
 
+Equations (3) and (4) are not fulfilled due to errors that the measurements have and due to the unknown parameters of the System. Equations (3) and (4) are interdependent. The distance measured by the automatic level gauge to the liquid surface, the reference distance of the automatic level gauge and its multiplicative bias are common for the two equations. Thus we have difficulties in aligning the measurement results using the LSM.
+
 ## 5 Writing and deciding the equations
 
 Equations (3) and (4) which connect the measured values with the geometrical and other defined parameters, can be expressed as:
-
-Equations (3) and (4) are not fulfilled due to errors that the measurements have and due to the unknown parameters of the System. Equations (3) and (4) are interdependent. The distance measured by the automatic level gauge to the liquid surface, the reference distance of the automatic level gauge and its multiplicative bias are common for the two equations. Thus we have difficulties in aligning the measurement results using the LSM.
 
 (5) where:
 
@@ -443,15 +437,17 @@ k is the number of the geometrical and other parameters of the System;
 
 m is the number of measurements that are performed on one level of liquid.
 
+The matrix of the parametric equations of corrections gives:
+
 (6) where:
 
 A is the partial derivatives matrix from the mathematical model (5) by the measured values;
 
+B is the partial derivatives matrix from the mathematical model (5) by the defined parameters of the System;
+
 V is the corrections matrix to the measured values;
 
 dt is the corrections vector to the approximate values of the defined parameters of the System;
-
-B is the partial derivatives matrix from the mathematical model (5) by the defined parameters of the System;
 
 l is the constant terms vector of the correction equations.
 
@@ -459,11 +455,9 @@ To compose a system of normal equations the inbetween values ui1 and ui2 are int
 
 (8) where the coefficients of the left part of the parametric equations of corrections (6) and in the formulas are as follows (8):
 
-After solving the normal equations, the corrections to the measured values are calculated:
+where Hi = H0 L – H0 P – Li are the approximate values of the liquid level above the sensor of the pressure transmitter;
 
-(15)
-
-The value VTWV in the numerator of the right part of equation (17) is calculated using equation (16):
+nr ~ i , nH ~ i , nPi , nLi are the corrections to the measured values of density, level of liquid, pressure and distance to the surface of the liquid.
 
 Then equation (6) can be written as U = Bdt + l.
 
@@ -481,11 +475,9 @@ The diagonal terms of the matrix qi are calculated by the following formulas:
 
 is the inversed weight of the measured density by the density measuring standard;
 
-is the inversed weight of the measured pressure by the System pressure transmitters;
-
 is the inversed weight of the measured liquid level by the level measuring standard relative to the dip-point of the tank;
 
-relative to the dip-point with an uncertainty of 0.1 % (see, for example, [3], [6] and [10]).
+is the inversed weight of the measured pressure by the System pressure transmitters;
 
 is the inversed weight of the measured distance by the automatic level gauge of the System from its reference point to the surface of the liquid;
 
@@ -493,29 +485,37 @@ where s2(r ~ 0), s2(H ~ 0), s2(P0), s2(L0), are the variances of the measurement
 
 (12) The weights matrix Wu for all the values ui1 and ui2 is diagonal and consists of the blocks (12) on the diagonal. (7) where:
 
-(17) The standard deviation su is a deviation of a measuring value, the weight of which is equal to one: (19)
-
 The normal equations are solved by the formulas:
-
-The normal equations are solved under the main condition of the LSM:
 
 dt = –N–1 ⋅ L = –Q ⋅ L (13) where N–1 =Q is the inverse matrix of the normal equations.
 
+The normal equations are solved under the main condition of the LSM:
+
 UTWU U = min or VTWV = min (14) where W is the weights matrix of the measurements that consist of blocks inversed to qi .
 
+After solving the normal equations, the corrections to the measured values are calculated:
+
+(15)
+
 ## 6 Uncertainty evaluation by LSM
+
+The value VTWV in the numerator of the right part of equation (17) is calculated using equation (16):
 
 (16) In [4] the simplest case for evaluation of the measurement results uncertainty is described. The uncertainty evaluation using the LMS is a more difficult case, but it is only adequate for mathematical models (3) and (4).
 
 The uncertainty evaluation using LSM starts with the evaluation of the standard deviation weight unit su by the equation:
 
-This standard deviation comprises the errors of the measurement standard, the errors of the measuring System, the nonlinearity of the tank deformation due to the liquid pressure, other nonlinear characteristics, etc. The uncertainty evaluations of the System parameters are calculated by the equations:
+(17) The standard deviation su is a deviation of a measuring value, the weight of which is equal to one: (19)
 
-The matrix of the parametric equations of corrections gives:
+This standard deviation comprises the errors of the measurement standard, the errors of the measuring System, the nonlinearity of the tank deformation due to the liquid pressure, other nonlinear characteristics, etc. The uncertainty evaluations of the System parameters are calculated by the equations:
 
 (18) where Qjj are the diagonal terms of the matrix inverted to the matrix of the normal equations from (13).
 
 The parameters of the System are the biases calculated from the decision based on the equations above. The biases must be introduced into the System and so must the corrections. The mathematical model during operation must be identical to the mathematical model in calibration. The mathematical model (equations (3) and (4)) corrected during operation gives: (20) where:
+
+rt is the liquid density which was measured by the System (calculated from the right part of equation (19)); HGt is the liquid level which was measured by the System (calculated from the right part of equation (20)); t is the measurement number of the mass of the liquid in the tank.
+
+Equations (19) and (20) differ from (3) and (4). The parameters of the System that were obtained from calibration and the measurement results by the automatic level gauge and pressure transmitter are entered in the right part of equations (19) and (20). In the left part of the equations (19) and (20) are the measurement results by the System.
 
 In [1] and [5] are the simplified a priori models for evaluating the measurement uncertainty of the mass of the liquid. These models do not take into account the System calibration results and the correlation between the System parameters and their measurement results, but are considered in the new model.
 

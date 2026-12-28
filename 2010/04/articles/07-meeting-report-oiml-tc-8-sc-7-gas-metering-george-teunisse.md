@@ -95,15 +95,21 @@ source_pdf: oiml_bulletin_oct_2010.pdf
 series_continuation: false
 ---
 
+TC/SC MEETING OIML TC 8/SC 7 Gas metering Sub committee and WG meetings Verispect, Delft, The Netherlands
+
+## 29 June – 2 July 2010
+
 GEORGE TEUNISSE OIML TC 8/SC 7 Secretariat RÉGINE GAUCHER BIML Contact for TC 8/SC 7
+
+The TC 8/SC 7 meeting was held on 1 and 2 July, preceded on 29 and 30 June by a WG meeting, effectively resulting in two 2-day sessions.
 
 The first session consisted of a meeting of the Working Group (set up within OIML TC 8/SC 7) for the revision of OIML R 139 Compressed gaseous fuel measuring systems for vehicles.
 
-Revision of OIML R 139 A first Working Draft (1 WD) was circulated among WG members in December 2008 for comments, with a deadline of 1 April 2009.
-
 The second session was the TC 8/SC 7 meeting, mainly dealing with discussion of the critical comments received on the first Committee Draft (1 CD) drawn up for OIML R 137-1 & -2 which includes some modifications to OIML R 137-1:2006 Gas meters. Part 1: Requirements.
 
-The TC 8/SC 7 meeting was held on 1 and 2 July, preceded on 29 and 30 June by a WG meeting, effectively resulting in two 2-day sessions.
+## Revision of OIML R 139
+
+A first Working Draft (1 WD) was circulated among WG members in December 2008 for comments, with a deadline of 1 April 2009.
 
 In addition to this 1 WD, the TC 8/SC 7 Secretariat circulated a questionnaire to request members’ points of view on specific topics, in particular:
 
@@ -125,17 +131,15 @@ Discussions during the meeting were vivid and constructive and it was possible t
 
 The scope of the Recommendation will be clarified to strictly limit it to CNG dispensers.
 
-OIML R 137-2 and the revision of OIML R 137-1 The 1 CD related to part 2 of OIML R 137 was drawn up as a combined draft with the 1 CD of the revision of OIML R 137-1 Gas meters – Part 1: Metrological and technical requirements.
+## OIML R 137-2 and the revision of OIML R 137-1
+
+The 1 CD related to part 2 of OIML R 137 was drawn up as a combined draft with the 1 CD of the revision of OIML R 137-1 Gas meters – Part 1: Metrological and technical requirements.
 
 The development of testing procedures highlighted the need to clarify various requirements, which is one reason why the revision of OIML R 137-1 was started at the same time. In addition, on the basis of the Draft Recommendation Format, it is recommended to publish parts 1 and 2 of OIML Recommendations together, since the approval procedures for these two parts are the same. This 1 CD was circulated in October 2009 for comments among TC 8/SC 7 members with a deadline of 15 January 2010.
 
 On the basis of the comments received, the TC 8/SC 7 Secretariat has started to draft a 2 CD which will be completed on the basis of the conclusions of the meeting.
 
 The scope of the Recommendation will be clarified to include CNG meters in general, but to exclude CNG meters which are intended to be used in CNG dispensers. These meters will be covered by the revision of OIML R 139.
-
-TC/SC MEETING OIML TC 8/SC 7 Gas metering Sub committee and WG meetings Verispect, Delft, The Netherlands
-
-## 29 June – 2 July 2010
 
 References to energy will be removed. The measured quantities will be the volume at operating conditions (actual volume), the volume at base conditions, and the mass.
 
@@ -151,7 +155,9 @@ the end of August 2010, at which time it will be circulated for a three-month co
 
 If the 2 CD is accepted by TC 8/SC 7 P-members, the Draft Recommendation could be drawn up and submitted to the CIML for approval at its 46th Meeting in 2011.
 
-JCGM Joint Committee for Guides in Metrology (JCGM) WILLEM KOOL BIML
+## JCGM Joint Committee for Guides in Metrology (JCGM)
+
+WILLEM KOOL BIML
 
 ## 1 Introduction
 
@@ -160,6 +166,14 @@ The Joint Committee for Guides in Metrology is a cooperation between eight inter
 Its tasks are to maintain and promote the use of the Guide to the Expression of Uncertainty in Measurement (known as the GUM) and the International Vocabulary of Metrology (known as the VIM).
 
 The JCGM is chaired by Prof. Andrew J. Wallard, Director of the BIPM. The BIPM also facilitates the work of the JCGM and its working groups by hosting meetings and providing secretarial support. Almost all meetings take place on the premises of the BIPM, at the historic site of the Pavillon de Breteuil (Photo 1).
+
+For more information about the JCGM and its working groups, visit:
+
+a table of correspondence between the bibliographic references in the official version and the publications of the MO.
+
+Photo 3: Participants in the JCGM/WG 2 meeting (Paris, 19–21 May 2010): Hidetaka Imai, Françoise Pontet, Marc Priel, Willem Kool, Anders Thor, Chuck Ehrlich, Wolfgang Wöger, Jean Schwob, René Dybkær, Claudine Thomas and Luca Mari.
+
+![](../figures/fig-p025-01.png)
 
 The activities of the JCGM are governed by the JCGM Charter2. The JCGM has two working groups:
 
@@ -177,10 +191,6 @@ A corrected version was published in 1995. The first edition of the GUM publishe
 
 http://www.bipm.org/en/committees/jc/jcgm/ 2 http://www.bipm.org/utils/en/pdf/JCGM_charter.pdf 3 http://www.oiml.org/bulletin/2007/07/oiml_bulletin_jul_2007.pdf Photo 1: The ‘Pavillion de Breteuil’ in Sèvres, near Paris, France. This is where the BIPM is located and where most of the JCGM meetings take place.
 
-4 http://www.oiml.org/publications/ 5 http://www.iso.org/sites/JCGM/GUM-JCGM100.htm
-
-![](../figures/fig-p022-01.png)
-
 http://www.bipm.org/en/committees/jc/jcgm/ JCGM guidance documents are prepared in LaTeX or Word from which PDF versions can be readily produced. Maintaining the LaTeX or Word files is the responsibility of the JCGM working group that drafted the document. The final version, approved by the JCGM Member Organizations, is the ‘official version’ and is distributed to the MOs in PDF format. The publication by a Member Organization will be an exact reproduction of the ‘official version’ with the name and logo of the MO added on the cover page, or with a separate cover page. Optionally, the following may be added:
 
 MO-specific information, copyright page and foreword;
@@ -193,11 +203,15 @@ The following documents, in preparation by WG 1, are nearing completion and shou
 
 JCGM 102 Evaluation of measurement data - Supplement 2 to the “Guide to the expression of uncertainty in measurement”- Extension to any number of output quantities, JCGM 105 Evaluation of measurement data – Concepts and basic principles, JCGM 106 Evaluation of measurement data – The role of measurement uncertainty in conformity assessment. JCGM 106 is of particular importance to the OIML.
 
+- Supplement 2 to the “Guide to the expression of uncertainty in measurement”- Modeling. Revision of the GUM WG 1 has started considerations and consultations for a revision of the GUM. Although the GUM method is now well established as the way to express uncertainty in measurement, it also has some shortcomings.
+
 OIML TC 3/SC 5 has a high priority project to develop a new OIML Document: The role of measurement uncertainty in conformity assessment decisions in legal metrology.
 
-Another document that is currently being prepared by WG 1 is JCGM 103 Evaluation of measurement data
+4 http://www.oiml.org/publications/ 5 http://www.iso.org/sites/JCGM/GUM-JCGM100.htm
 
-- Supplement 2 to the “Guide to the expression of uncertainty in measurement”- Modeling. Revision of the GUM WG 1 has started considerations and consultations for a revision of the GUM. Although the GUM method is now well established as the way to express uncertainty in measurement, it also has some shortcomings.
+![](../figures/fig-p022-01.png)
+
+Another document that is currently being prepared by WG 1 is JCGM 103 Evaluation of measurement data
 
 It basically only deals with cases with one variable, presupposes the existence of a measurement model and does not tell us how to construct a coverage region. These issues have since been (or will be) addressed in the GUM supplements, but should at least be mentioned in the main document.
 
@@ -300,11 +314,3 @@ JCGM: 1 December 2010;
 JCGM/WG 1: 23–26 November 2010 and 24–27 May 2011;
 
 JCGM/WG 2: 29–30 November 2010 and 18–20 May 2011.
-
-For more information about the JCGM and its working groups, visit:
-
-a table of correspondence between the bibliographic references in the official version and the publications of the MO.
-
-Photo 3: Participants in the JCGM/WG 2 meeting (Paris, 19–21 May 2010): Hidetaka Imai, Françoise Pontet, Marc Priel, Willem Kool, Anders Thor, Chuck Ehrlich, Wolfgang Wöger, Jean Schwob, René Dybkær, Claudine Thomas and Luca Mari.
-
-![](../figures/fig-p025-01.png)

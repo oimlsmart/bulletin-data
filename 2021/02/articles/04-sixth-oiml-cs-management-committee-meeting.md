@@ -48,4 +48,4 @@ Looking forward The meeting has again demonstrated that an online meeting can be
 
 It is hoped that an in-person MC meeting can be held in March 2022, but this will require a significant improvement in the global situation regarding OVID-19. The situation will be closely monitored and, if an in-person meeting is not feasible, an online meeting will again be used to ensure continuity in the work of the MC and the smooth running of the OIML-CS.
 
-More use of online meetings will continue to be considered by the various committees and working groups established under the OIML-CS to reduce the need for face-to-face meetings and the associated travel, and to convene ad-hoc meetings to address issues that cannot wait until the formal annual meeting. - OIML-CS Sixth OIML-CS Management Committee meeting PAUL DIXON, BIML
+More use of online meetings will continue to be considered by the various committees and working groups established under the OIML-CS to reduce the need for face-to-face meetings and the associated travel, and to convene ad-hoc meetings to address issues that cannot wait until the formal annual meeting. -

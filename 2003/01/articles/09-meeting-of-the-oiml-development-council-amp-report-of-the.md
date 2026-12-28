@@ -2,9 +2,7 @@
 pubid: OIML Bulletin 2003-01-09
 issue: 2003/01
 seq: 9
-title: Meeting of the OIML Development Council &amp; Report of the Task Group meeting
-  37th Meeting of the International Committee of Legal Metrology Report on BIML activities,
-  2001.10 - 2002.09
+title: SAINT-JEAN 2002 37th CIML Meeting 1–4 October 2002
 authors: []
 lang: en
 kind: article
@@ -250,7 +248,7 @@ in the Regions
 
 ## 16 Adoption of decisions
 
-Closure SAINT-JEAN 2002 37th CIML Meeting 1–4 October 2002 REPORT BY JFM, AS, ID & CP (BIML) The CIML met from 1st through 4th October 2002 at the Hélianthal Hotel, Saint-Jean-de-Luz, France.
+Closure REPORT BY JFM, AS, ID & CP (BIML) The CIML met from 1st through 4th October 2002 at the Hélianthal Hotel, Saint-Jean-de-Luz, France.
 
 ## 54 CIML Members (out of 58) were present or
 

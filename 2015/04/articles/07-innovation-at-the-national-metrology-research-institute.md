@@ -94,16 +94,6 @@ source_pdf: oiml_bulletin_october_2015.pdf
 series_continuation: false
 ---
 
-## Introduction
-
-e v o l u ti o n s Human resources Just like in other countries, including some developed ones, we have faced difficulties to qualify university graduates in metrology, since there is no such degree course at that level of our education system. This is further aggravated by the typical scarcity of resources of an underdeveloped country unable to upgrade the scientific level of its staff, particularly abroad.
-
-e v o l u ti o n s INIMET and its main achievements Mission develop and maintain standard instruments and measuring systems of the physical quantities for which it is responsible;
-
-e v o l u ti o n s In 2015, INIMET received a certificate issued by Lloyd’s Register to demonstrate that there is an ISO 9001:2008-based quality management system in place, of a very high level and similar to those of its counterparts around the world, for services of calibration and verification of measuring instruments and the provision of staff training courses on metrology.
-
-e v o l u ti o n s Y., Reyes Ponce; A. R., Hernández Leonard; A. D. Hernández Ruiz Libro Metrología para la Vida. Editorial Académica Española. 2012 .Edición digital en internet. ISBN 978-3-659- 05249-1. www.morebooks.com.
-
 For the purposes of the present article, innovation must be understood as the set of organizational, scientific, technological, financial and commercial activities that make it possible to place in the market and in society a new or improved product or service or to introduce new organization management techniques or improve the existing ones in order to make them more efficient.
 
 This view can be extended and specified on the basis of what NC ISO 9004:2009 lays down regarding innovation, which according to this standard can be applied to:
@@ -132,8 +122,6 @@ the organization (that is, innovations in its constitution and structure); and t
 
 In today’s world, and particularly in developing countries, the path to progress is contingent on how the following paradigm is conceptualized and implemented: an entity’s level of competitiveness depends on how it has undertaken and applied innovation;
 
-An entity’s innovative character can be seen in three main types of scenarios:
-
 the innovation process must rely on the entity’s strategy for development;
 
 the innovation process uses the information system and addresses industrial property-related issues.
@@ -145,6 +133,8 @@ the top management must take on risks;
 everyone in the entity must participate;
 
 creativity must be encouraged; and responsibility must be shared.
+
+An entity’s innovative character can be seen in three main types of scenarios:
 
 the first is related to investment;
 
@@ -180,6 +170,10 @@ INIMET publications to help the metrological community
 
 ![](../figures/fig-p024-01.png)
 
+## Introduction
+
+e v o l u ti o n s Human resources Just like in other countries, including some developed ones, we have faced difficulties to qualify university graduates in metrology, since there is no such degree course at that level of our education system. This is further aggravated by the typical scarcity of resources of an underdeveloped country unable to upgrade the scientific level of its staff, particularly abroad.
+
 Innovation stands as an alternative solution to minimize these difficulties through short-, medium- and long-term projects to enhance the qualification of newly graduated professionals and prepare them as much as possible for their integration into scientific-technical activities. The use of the aforesaid aspects of the innovation process allows to develop and maintain the minimum necessary infrastructure for the progress of the organization and its human resources, supported by the value-adding qualification of the staff in the measurement of physical quantities of economic interest, which makes it possible in our case to assist those companies and entities once their scientific activity cycle is closed, taking into account that their improved equipment, procedures and processes are then marketed through the provision of metrological assurance services that contribute in turn to our economic development with competitive goods and services. It is worth mentioning that it is precisely because many Cuban enterprises and entities operate under these concepts and principles that we have made progress, despite the existing difficulties, with the creation of a culture of innovation and the strengthening of the foundations for development.
 
 As to our human resources and their influence on the fulfillment of our goals, we must point out that the existence of a spirit of participation, a favorable working environment and a sense of commitment to the tasks at hand are essential to achieve success.
@@ -195,6 +189,8 @@ INIMET building in Cuba INIMET ISO 9001:2008 Certificate
 ![](../figures/fig-p025-01.png)
 
 ![](../figures/fig-p025-02.png)
+
+e v o l u ti o n s INIMET and its main achievements Mission develop and maintain standard instruments and measuring systems of the physical quantities for which it is responsible;
 
 ensure measurement traceability to the SI units and other standard references, as befits its status as National Institute of Metrology (NIM);
 
@@ -233,6 +229,10 @@ It also engages in actions of cooperation in the physical quantities under its r
 Some of INIMET’s outstanding achievements Ever since 2007, the assessment body of the EuroAsian Metrology Cooperation (COOMET) has awarded INIMET’s measurement laboratories a Certificate of competence, according to the Cuban standard NC ISO IEC 17025:2006.
 
 NC ISO/IEC 17 025: 2006. Requisitos generales para la competencia de los laboratorios de ensayo y de calibración. Evento Nacional IX Seminario Científico del Instituto Técnico Militar José Martí. s.a Procedimiento para medir y evaluar el impacto de los resultados de la ciencia e innovación tecnológica en una entidad empresarial. La Habana, Cuba.
+
+e v o l u ti o n s In 2015, INIMET received a certificate issued by Lloyd’s Register to demonstrate that there is an ISO 9001:2008-based quality management system in place, of a very high level and similar to those of its counterparts around the world, for services of calibration and verification of measuring instruments and the provision of staff training courses on metrology.
+
+e v o l u ti o n s Y., Reyes Ponce; A. R., Hernández Leonard; A. D. Hernández Ruiz Libro Metrología para la Vida. Editorial Académica Española. 2012 .Edición digital en internet. ISBN 978-3-659- 05249-1. www.morebooks.com.
 
 In the last four years, four research and technological innovation projects have been finished, which have paved the way for significantly improved technologies and processes used in exports and in the replacement of imports; increased efficiency, productivity and people’s quality of life; and new knowledge in metrological science and technology regarding the upgrading of a national standard, the development of books on metrology for the popularization of science, the training of professionals, and the qualification of human capital. These results have won awards bestowed by various national instances.
 

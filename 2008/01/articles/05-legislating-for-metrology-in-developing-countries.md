@@ -22,7 +22,9 @@ In recent years there has been an increased interest in metrology legislation in
 
 When legal metrology developed some 5000 years ago there were only developing countries. However, the development of state structures created a need for the information provided by measurement to organize, plan, defend and tax with efficiency. Such accounting required metrology systems that could provide consistency of measurement across a wide range of practical measurements. The mandate of the state was essential to ensure conformity to measurement requirements, suppress fraud and provide trust and confidence in the measurement system.
 
-Why and how to legislate on metrology Shanghai, 23 October 2007
+## Why and how to legislate on metrology
+
+Shanghai, 23 October 2007
 
 China [1] well illustrates this traditional relationship between the state and metrology. During the Shang Dynasty some 3500 years ago a system of standard measuring instruments for length, mass and capacity was established. A state organization with special officials was assigned responsibility for checking the accuracy of these instruments twice a year. As well as trade in commodities, these standards were also mandatory for the production of weapons, vehicles, a wide range of handicrafts and the construction of buildings.
 
@@ -40,7 +42,11 @@ The importance of metrology systems to the authority of the state and national s
 
 George Washington in his first Presidential address to Congress identified a standardized system of weights and measures as a top priority for the new nation, and in July 1790 Jefferson introduced legislation to Congress to establish a decimal weights and measures system.
 
-With the development of the modern state, royal decrees and religious commandments were replaced by OIML SEMINAR ON D 1 Legislating for metrology in developing countries JOHN BIRCH AM Hon. Member CIML, Hon. Member APLMF OIML Seminar on D 1 Elements for a Law on Metrology:
+With the development of the modern state, royal decrees and religious commandments were replaced by OIML Seminar on D 1 Elements for a Law on Metrology:
+
+## 3 Why legislate for metrology?
+
+Metrology legislation is central to the development of a metrology system. In developing or revising measurement legislation the following roles of legislation need to be taken into account.
 
 ## 1 It ensures the consistency of measurements by giving
 
@@ -57,6 +63,8 @@ This was essential for the effective operation of trade measurement enforcement 
 enforcement mechanism, it minimizes fraud in transactions based on measurements.
 
 ## 4 Legislation and enforcement will also provide trust
+
+and confidence in measurements, which will significantly reduce transaction costs and contribute to the social capital and maintenance of a civil society. The Nobel economic Laureate Kenneth Arrow stated [4]:
 
 “Virtually every commercial transaction has within itself an element of trust, certainly any transaction conducted over a period of time. It can be plausibly argued that much of the economic backwardness in the world can be explained by the lack of mutual confidence.”
 
@@ -93,8 +101,6 @@ tended to follow the path of development of developed countries, and this has be
 ## 4 Limited resources will mean that the scope of the
 
 measurement legislation should be limited to those measurements, which are of significant economic and social importance and for which it is practical to maintain national standards. Many developing countries have established niche markets in particular products, which should be given priority. weights and measures legislation and administration, which have been most effective in providing trust and confidence in market place measurements. However, regulatory metrology has a different enforcement structure with the government authority operating the measuring instruments. This has led to a legislative fragmentation of legal metrology and in many countries there is now a need for a comprehensive and unified legislative basis for the national measurement system.
-
-## 3 Why legislate for metrology?
 
 ## 5 Enacting comprehensive legislation based on the SI
 
@@ -152,8 +158,6 @@ regionally and internationally to reduce technical barriers to trade.
 
 ## 15 Finally, a most important issue in drafting metrology
 
-Metrology legislation is central to the development of a metrology system. In developing or revising measurement legislation the following roles of legislation need to be taken into account.
-
 legislation is to have a well-defined structure for the administration of the legislation. Too often metrology legislation is enacted that turns out to be unadministrable.
 
 ## 5 Legal metrology in the Pacific Islands
@@ -181,8 +185,6 @@ Traditional systems and values in the Pacific were geared to subsistence living 
 Whilst conducting the study opposition to the introduction of metrology systems was expressed as “there is no place for measurement in our country”, reflecting opposition to commercialization of traditional practices.
 
 For this reason I stressed in my report the role of metrology in establishing trust and confidence in transactions based on measurement and the support given to the ethical nature of metrology by the holy books of the world.
-
-and confidence in measurements, which will significantly reduce transaction costs and contribute to the social capital and maintenance of a civil society. The Nobel economic Laureate Kenneth Arrow stated [4]:
 
 However, the comments opposing measurement also reflected a lack of understanding of the wide use of measurement in these countries, and the contribution it makes to economic and social development, a lack of understanding that is also quite common among governments and industry in developed countries.
 

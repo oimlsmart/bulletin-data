@@ -79,15 +79,11 @@ source_pdf: oiml_bulletin_april_2001.pdf
 series_continuation: false
 ---
 
-In the case of accreditation, proof is usually established indirectly, by the obligation of the national accreditation systems to apply equivalent working methods. The accreditation systems themselves are then subject to international control through regular evaluations. Here, too, clear rules of procedure have been defined as regards the lines along which mutual recognition can be achieved.
-
-- the determination of the uncertainty of measurement in compliance with the Guide to the Expression of Uncertainty in Measurement (GUM) [8], and
+BARRIERS TO TRADE Towards a global measurement system: Contributions of international organizations MANFRED KOCHSIEK AND ANDREAS ODIN, Physikalisch-Technische Bundesanstalt (PTB) Braunschweig / Berlin Bundesallee 100, D-38116 Braunschweig, Germany Barriers to trade Non-technical Technical Tariff trade barriers Non-tariff trade barriers
 
 ## 1 Introduction
 
 Practically all goods and services are subject to barriers to trade, be they industrial goods, agricultural products or the latest forms of electronic commerce via the Internet. But the desire to reduce these barriers, which may impede or prevent fair competition and the exchange of goods, is not new. Not only are there very diverse interests at the root of this desire, but also reducing barriers is an ongoing objective that is expressed by almost all sectors of the world economy. Reliable and comparable measurements play an important role in many cases for the requirements to be met by the products and services (which may be different in the individual states), as do the various approval and test methods laid down by the responsible authorities. But the latter may themselves turn into barriers to trade, defeating the object of the exercise.
-
-BARRIERS TO TRADE Towards a global measurement system: Contributions of international organizations MANFRED KOCHSIEK AND ANDREAS ODIN, Physikalisch-Technische Bundesanstalt (PTB) Braunschweig / Berlin Bundesallee 100, D-38116 Braunschweig, Germany Barriers to trade Non-technical Technical Tariff trade barriers Non-tariff trade barriers
 
 For this reason, the international metrology organizations and the organizations concerned with conformity assessment are increasingly tackling the problem of how best to eliminate technical barriers to trade.
 
@@ -141,10 +137,6 @@ With a view to developing an improved understanding of the role of international
 
 - Encourages members to sign mutual recognition agreements on conformity assessment
 
-- Mutual recognition agreements Fig. 3 Removal of metrological barriers to trade
-
-![](../figures/fig-p013-01.png)
-
 - Encourages the development of international conformity assessment systems Fig. 2 The World Trade Organization (WTO) TBT Agreement
 
 ### 2.2 Organization for Economic Cooperation
@@ -175,8 +167,6 @@ It was, therefore, important as a result of the broad experience gained over the
 
 The revision of ISO/IEC Guide 25, which describes the requirements for laboratory competence, was also of significance in this context. The conclusions drawn from the experience gained and the results of extensive discussions were taken into account when ISO/IEC 17025:1999 General requirements for the competence of testing and calibration laboratories was drawn up, a standard jointly issued by the International Organization for Standardization (ISO) and the International Electrotechnical Commission (IEC). CEN and CENELEC, the European standardization organizations, have taken over the exact wording of this fundamental standard in the European Standard EN ISO/IEC 17025:2000 [7]. Any laboratory in the world which meets the requirements of this standard can therefore be regarded as competent to produce results which are well founded from a technical viewpoint.
 
-[7] EN ISO/IEC 17025:2000: General requirements for the competence of testing and calibration laboratories
-
 ## 3 Activities of international organizations
 
 for metrology and accreditation
@@ -186,6 +176,8 @@ for metrology and accreditation
 Following the Blevin Report, a major step on the path towards the removal of technical barriers to free trade was taken in Paris on October 14, 1999, during the 21st CGPM, the General Conference of the Metre Convention, when representatives of 38 national metrology institutes (NMIs) and two international organizations signed a Mutual Recognition Arrangement (MRA).
 
 This MRA was prepared by the Director of the BIPM and specifies two different ways in which permanent compliance with the competence criteria can be proved and confidence preserved. Depending on the national and regional conditions, self-declaration as well as formal accreditation by internationally recognized accreditation bodies are stated as equivalent means. In the case of self-declaration, compliance with the agreed criteria is made transparent above all by welldefined cooperation among the NMIs. If necessary, all information required is disclosed to remove possible doubts. “Peer reviews“ by renowned experts from other NMIs are another tool by which transparency can be ensured.
+
+In the case of accreditation, proof is usually established indirectly, by the obligation of the national accreditation systems to apply equivalent working methods. The accreditation systems themselves are then subject to international control through regular evaluations. Here, too, clear rules of procedure have been defined as regards the lines along which mutual recognition can be achieved.
 
 Essential points of the MRA, the full title of which is Mutual recognition of national measurement standards and of calibration and measurement certificates issued by national metrology institutes [9], are regulations concerning world-wide key comparisons. The key comparisons are to show the degree of equivalence of national standards and measurement capabilities. The MRA stipulates that the results of the key comparisons are to be published by the BIPM, which will also maintain a key comparison database accessible via the Internet. Besides the results of key comparisons, the database will contain information on the calibration and measurement capabilities notified by the NMIs through their regional metrology organizations (RMOs) and reviewed by a Joint Committee of the RMOs and the BIPM.
 
@@ -222,6 +214,10 @@ Problems
 - Accreditation/self-declaration
 
 - Product standards
+
+- Mutual recognition agreements Fig. 3 Removal of metrological barriers to trade
+
+![](../figures/fig-p013-01.png)
 
 - Calibration procedures
 
@@ -280,6 +276,8 @@ Apparently, the efforts of the American metrologists and the US Government to in
 Independent of whether metrology laboratories or national metrology institutes (NMIs) choose the path of self-declaration or accreditation,
 
 - regular participation in comparison measurements,
+
+- the determination of the uncertainty of measurement in compliance with the Guide to the Expression of Uncertainty in Measurement (GUM) [8], and
 
 - the operation of an appropriate quality management system meeting the requirements of EN ISO/IEC 17025:2000 General requirements for the competence of testing and calibration laboratories [7] are indispensable to ensure reliable metrological services. Only a combination of these elements builds up confidence in the work of the NMIs and fulfils the expectations of the customers at home and abroad. The basic rules which are to be valid in Europe for the application of QM principles were discussed at a EUROMET workshop. Practical application of the results will be accompanied by a EUROMET project, responsibility for which lies with The Netherlands. The aim of this project is to develop methods for the introduction and maintenance of measures which build up confidence in the measurement and calibration capabilities and in the QM system of NMIs, and to organize an intensive exchange of experience. A “Quality System Forum” has been created specially for this exchange of information and know-how, and it has been agreed that before the end of 2001 all EUROMET NMIs in this circle will have presented their respective QM system and reported on the experience gained with the introduction of ISO/IEC 17025.
 
@@ -351,9 +349,9 @@ In this connection it must be kept in mind that:
 
 [6] Mars Climate Orbiter Mishap: Investigation Board. Phase I Report, November 10, 1999
 
-[8] Guide to the Expression of Uncertainty in Measurement (GUM), BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML.
+[7] EN ISO/IEC 17025:2000: General requirements for the competence of testing and calibration laboratories
 
-ISO, Geneva, Corrected & reprinted 1995
+[8] Guide to the Expression of Uncertainty in Measurement (GUM), BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML. ISO, Geneva, Corrected & reprinted 1995
 
 [9] Mutual recognition of national measurement standards and calibration and measurement certificates issued by national metrology institutes, BIPM, Paris, 14 October 1999
 

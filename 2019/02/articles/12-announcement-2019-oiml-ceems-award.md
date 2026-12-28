@@ -38,17 +38,15 @@ Following the establishment of the Advisory Group on matters of Countries and Ec
 
 The OIML CEEMS Award is intended to raise the awareness of, and create a more favorable environment for legal metrology and to promote the work of the OIML.
 
+### Further information
+
+For more details, please contact:
+
+**Ian Dunmill**  
+BIML Assistant Director  
+ian.dunmill@oiml.org
+
 The Award intends: *“to acknowledge and honor new and outstanding activities achieved by individuals, national services or regional legal metrology organizations contributing significantly to legal metrology objectives on national or regional levels.”*
-
-### How can candidates be proposed?
-
-Nominations may be made by any individuals or organizations concerned with legal metrology, including the individual or organization seeking the Award.
-
-Nominations should be sent to Ian Dunmill at the BIML and must contain facts, documents and arguments explaining why the candidate deserves the Award. The closing date is 17 June 2019.
-
-### Selection procedure
-
-The BIML will prepare a list of candidates highlighting the importance of the achievements. The Award winner will be selected by the CIML President and announced at the 54th CIML Meeting in October 2019.
 
 ### Selection criteria
 
@@ -58,7 +56,13 @@ The criteria which will be used to assess the candidates’ contribution or achi
 - its novelty;
 - its attractiveness and adaptability for other legal metrology services.
 
+### How can candidates be proposed?
+
+Nominations may be made by any individuals or organizations concerned with legal metrology, including the individual or organization seeking the Award.
+
 ### The Award
+
+Nominations should be sent to Ian Dunmill at the BIML and must contain facts, documents and arguments explaining why the candidate deserves the Award. The closing date is 17 June 2019.
 
 The Award will consist of:
 
@@ -68,13 +72,9 @@ The Award will consist of:
 
 ![](../figures/fig-p030-01.png)
 
-### Further information
+### Selection procedure
 
-For more details, please contact:
-
-**Ian Dunmill**  
-BIML Assistant Director  
-ian.dunmill@oiml.org
+The BIML will prepare a list of candidates highlighting the importance of the achievements. The Award winner will be selected by the CIML President and announced at the 54th CIML Meeting in October 2019.
 
 ### Past Awards
 

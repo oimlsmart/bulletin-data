@@ -260,7 +260,9 @@ Being able to control the quantity of product in prepackages is important in ord
 
 Traditionally, such controls are performed by using a single step sampling scheme or a double sampling plan according the EU legislation (Directive 76/211/EEC). About the Authors Hans-Peter Vaterlaus hans-peter.vaterlaus@metas.ch hpvat@bluewin.ch Federal Institute of Metrology METAS, Lindenweg 50, 3003 Bern-Wabern, Switzerland Tsuyoshi Matsumoto Hideyuki Tanaka ty-matsumoto@aist.go.jp tanaka-hideyuk@aist.go.jp National Metrology Institute of Japan (NMIJ), AIST 1-1-1 Umezono, Tsukuba, Ibaraki 305-8563, Japan
 
-INFRASTRUCTURES Measuring the benefits of legal metrology to place it in the National Quality Infrastructure BRUNO AMADO RODRIGUES FILHO, D. SC.
+## INFRASTRUCTURES Measuring the benefits of legal metrology to place it in the National Quality Infrastructure
+
+BRUNO AMADO RODRIGUES FILHO, D. SC.
 
 National Institute of Metrology, Quality and Technology – INMETRO, Brazil
 

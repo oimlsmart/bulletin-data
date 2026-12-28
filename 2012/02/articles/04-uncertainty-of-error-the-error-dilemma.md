@@ -62,11 +62,11 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-The error dilemma
-
 CONCEPTS IN METROLOGY Uncertainty of error:
 
 Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y
+
+The error dilemma
 
 ‘Measurement error’ 2 has historically been defined in the metrology community as a difference of ‘values’, usually as a difference between a ‘measured value’ and a ‘reference value.’ The reference value is sometimes considered to be a ‘true value’, which is unknowable, and so the ‘measurement error’ is then unknowable.
 
@@ -75,12 +75,6 @@ Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y
 ## Abstract
 
 However, in some cases the reference value is considered to be a value assigned to a measurement standard (e.g., a ‘conventional value’), which can be known. In this case, ‘measurement error’ is regarded as being knowable and measurable (for example, the ‘error of indication of a measuring system’). The characteristic of being “measurable” requires that there be a corresponding ‘quantity’ that can be measured. When measurement error is considered to be measurable, it must then be regarded as a ‘quantity’ (and not as a ‘quantity value’). Although the concepts of ‘quantity’ and ‘quantity value’ are related, they are distinct concepts, and from a terminological perspective the same term (“error”) cannot be used for both concepts. This paper addresses the dilemma of how best to regard ‘measurement error’ and associated concepts: as quantity values or as quantities. This distinction has important implications when considering the concept of ‘uncertainty of error’, which arises when error is considered to be measurable.
-
-(error of indication) Figure 2 illustrates the situation for verification of a measuring system, where a weighing system is being verified to evaluate whether the ‘error of indication’ is within stated requirements. Error of indication could be defined here as a quantity value, the calculated difference between the indicated value of mass and the calibrated value of mass assigned to the mass standard that is now sitting on the pan of the weighing Figure 2. Demonstration of “knowable” error for a calibrated weight that is used as a measurement standard. ‘Error of indication’ can be considered here to be a difference of two knowable quantity values, or as a difference of two knowable quantities.
-
-Error of Indication: Example for Weighing System (being Verified) possible quantity m values of mass (m) true value of mass of standard weight (exists but unknowable in principle) indicated value of mass of standard weight as given by weighing system measured (calibrated) value of mass of standard weight true value of error of indication = mI m calibrated mI m true - (exists but unknowable in principle) (PDF1) (PDF2) probability density 0 1 unit mI mcalibrated weighing system (being verified) standard weight u , calibrated mI m calibrated - measured value of error of indication = true Error of Indication: Example for Weighing System (Being Verified) Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y
-
-![](../figures/fig-p016-01.png)
 
 ## 1 The authors are members of the Joint Committee on Guides in
 
@@ -91,8 +85,6 @@ Metrology (JCGM) Working Group 2 (VIM). The opinions expressed in this paper do 
 ## 1 Introduction
 
 The concepts of ‘quantity’, of ‘measurement error’ and of ‘error analysis’ have long histories in metrology [1-6]. Relatively recently, the concept of ‘measurement uncertainty’ [7] has been developed in order to try to overcome some of the well-known difficulties associated with ‘error’. One such difficulty is that [7: Section 3.2.1] “error is an idealized concept and errors cannot be known exactly”. Another difficulty is how to combine components of ‘measurement error’ (‘systematic error’ and ‘random error’) in a meaningful way. Despite such difficulties, ‘measurement error’ continues to be used. This paper examines the ways that ‘measurement error’ is perceived and why it continues to be a useful concept (at least in some contexts), how ‘measurement uncertainty’ and ‘measurement error’ are related and yet are fundamentally different from each other, and the dilemma of deciding whether/how measurement error should be defined, either as a ‘quantity’ or as a ‘quantity value’. The latter distinction is important because if measurement error continues to be defined as a quantity value, then use of the concept of ‘uncertainty of error’, widely used in some metrology disciplines such as conformity assessment (see. e.g., [8]), becomes questionable, since quantity values are not themselves measured (only quantities are measured).
-
-The concepts of “unknowable” measurement error, true value and measurement uncertainty are illustrated in Figure 1, in the context of characterizing a calibrated standard weight, shown schematically at the top right of the figure.
 
 A quantity can be described as a “property having a magnitude that is expressed by a quantity value”, where the quantity value is a “number and reference together expressing magnitude of a quantity” [6]. In the present text, the reference is a measurement unit. It is important to note that ‘quantity’ and ‘quantity value’ are different concepts. For example, a quantity typically has a spatiotemporal address and can be measured, while a quantity value does not have a spatiotemporal address and so cannot be measured. While the concepts of quantity and quantity value both use the concept of ‘comparison’, the concept of quantity value requires that a comparison has actually taken place (usually with a measurement unit), whereas the concept of quantity does not require that a comparison has taken place. As a further example of the difference between ‘quantity’ and ‘quantity value’, a quantity such as “length of that specific object” is the unique spatial separation between two specified points at either end of the object, whereas there are multiple possible quantity values (e.g., 1.00 inches or 2.54 cm) that can be used to express the magnitude (number and reference) of the length of the object.
 
@@ -112,15 +104,13 @@ That the concept of true value is useful is sometimes lost, misunderstood or for
 
 Note that, historically, in some metrology disciplines the term “true value” is used to mean a value assigned to a calibrated measurement standard. That is not the meaning of the term in this paper, and therefore the term “conventional value” is used for that concept.
 
+The concepts of “unknowable” measurement error, true value and measurement uncertainty are illustrated in Figure 1, in the context of characterizing a calibrated standard weight, shown schematically at the top right of the figure.
+
 In Fig. 1 it is assumed that the weight is calibrated using a high quality measuring system that is not otherwise mentioned or shown. The calibration certificate of the standard weight contains the measured mass value (mcalibrated) of the standard weight, along with the associated standard measurement uncertainty (ucalibrated). The standard measurement uncertainty is obtained during the calibration of the standard weight, through a calibration hierarchy providing metrological traceability via a traceability chain, back to the measurement unit shown on the horizontal axis of the figure. For illustrative purposes only, a ‘true value’ of the mass of the standard weight is shown in the figure on the horizontal axis, where it is indicated that it exists, but is in principle unknowable (unless it is defined).
 
 Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y standard weight. It is important to keep in mind that, in the context of measurement, despite the possible reality depicted in Fig. 1, where a true value of the mass of the standard weight is significantly outside of the interval defined by the standard measurement uncertainty, the measurement error is typically assumed to be zero, based on all of the available information from the measurement (calibration), since ‘corrections’ should have been made for all known components of (systematic) error.
 
 Also shown in Fig. 1 is a probability density function (PDF1) that provides a probability density for a true value of mass, where probability is taken as an expression of the degree of belief. In particular, the integral of this density between a and b is the probability that a true value is between a and b. As an example, a
-
-possible quantity values of mass (m) m true measured (calibrated) value of mass of standard weight true value of measurement error of the measured (calibrated) standard weight = standard measurement uncertainty mcalibrated mcalibrated standard weight (calibrated) (unknowable in principle; assumed to be equal to zero) u calibrated m calibrated m true - probability density 0 1 unit , probability density function (PDF1) true value of mass of standard weight (exists but unknowable in principle) (u ) calibrated Measurement Error: Example for Standard Weight
-
-![](../figures/fig-p015-01.png)
 
 could be mcalibrated – ucalibrated, and b could be mcalibrated + ucalibrated, in which case the integrated probability is 67 %. ucalibrated is obtained from PDF1, usually as the standard deviation of the (assumed) Gaussian curve, as indicated.
 
@@ -132,25 +122,35 @@ Note that, despite measurement error being “unknowable” (for example, since 
 
 Note that the GUM discourages use of the concept of ‘measurement error’ because it is “unknowable”, and instead promotes ‘measurement uncertainty’, since measurement uncertainty can be calculated, and gives a measure of the belief in a true value of the mass of the Figure 1. Demonstration of “unknowable” ‘measurement error’ and of ‘measurement uncertainty’ for a calibrated weight that will subsequently be used as a measurement standard. While unknowable measurement error is typically assumed to be zero, here it is shown, for illustrative purposes only, that it might actually be significantly different from zero.
 
+Error of Indication: Example for Weighing System (being Verified) possible quantity m values of mass (m) true value of mass of standard weight (exists but unknowable in principle) indicated value of mass of standard weight as given by weighing system measured (calibrated) value of mass of standard weight true value of error of indication = mI m calibrated mI m true - (exists but unknowable in principle) (PDF1) (PDF2) probability density 0 1 unit mI mcalibrated weighing system (being verified) standard weight u , calibrated mI m calibrated - measured value of error of indication = true Error of Indication: Example for Weighing System (Being Verified) Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y
+
+![](../figures/fig-p016-01.png)
+
+Important examples include the verification of measuring systems (‘error of indication’) and the manufacture of machined parts (‘manufacturing error’).
+
+### 2.2.1 Verification of a measuring system
+
+(error of indication) Figure 2 illustrates the situation for verification of a measuring system, where a weighing system is being verified to evaluate whether the ‘error of indication’ is within stated requirements. Error of indication could be defined here as a quantity value, the calculated difference between the indicated value of mass and the calibrated value of mass assigned to the mass standard that is now sitting on the pan of the weighing Figure 2. Demonstration of “knowable” error for a calibrated weight that is used as a measurement standard. ‘Error of indication’ can be considered here to be a difference of two knowable quantity values, or as a difference of two knowable quantities.
+
 instrument. ‘Error of indication’ could also reasonably be defined as a quantity, which means that it must have both a measured value and (an unknowable) true value. Consideration of the quantity corresponding to ‘error of indication’ will be left for another paper.
 
 Figure 2 contains much of the same information as Fig. 1, but in addition shows the value (mI ) of the indication of the mass of the standard weight as obtained from the weighing system being verified. The two ‘errors of indication’ are also shown, the one with respect to a ‘true value’ of the mass of the standard weight (which is still unknowable), and the other with respect to the measured (calibrated) value of the mass of the standard weight (which is knowable and, in fact, known). The measured value of the error of indication is taken as the ‘best-estimate’ of a “true” value of the error of indication since, as discussed above, the error value of the measured (calibrated) mass of the measurement standard (standard weight) is typically assumed to be zero.
 
-### 2.2.1 Verification of a measuring system
-
 In a verification scenario, whether in a “laboratory” or a “field” environment, the objective is not to “correct” or “adjust” the indicated value to the measured (calibrated) value of the mass standard, but rather to assess whether the measured difference (error of indication value) between the indicated value and the 2.2 “Knowable” measurement error While ‘measurement error’ treated above in Section 2.1 is “unknowable”, there are important areas of metrology where measurement error, or at least ‘error’, is treated as “knowable” (that is, a measured value can be obtained for it). Such an ‘error’ could be termed “measured error”, to distinguish from ‘measurement error’.
 
-Important examples include the verification of measuring systems (‘error of indication’) and the manufacture of machined parts (‘manufacturing error’).
+possible quantity values of mass (m) m true measured (calibrated) value of mass of standard weight true value of measurement error of the measured (calibrated) standard weight = standard measurement uncertainty mcalibrated mcalibrated standard weight (calibrated) (unknowable in principle; assumed to be equal to zero) u calibrated m calibrated m true - probability density 0 1 unit , probability density function (PDF1) true value of mass of standard weight (exists but unknowable in principle) (u ) calibrated Measurement Error: Example for Standard Weight
+
+![](../figures/fig-p015-01.png)
 
 calibrated value of the mass standard is within acceptable limits of the “maximum permissible errors” (MPEs), as stated in regulation (e.g., in an OIML Recommendation). While it is highly desirable that the error of indication value be small (and even zero), this is typically not found to be the case in verification.
 
 Also shown in Fig. 2 are two PDFs, one (PDF1) for the measured (calibrated) value of mass of the standard weight (this is the same PDF as shown in Fig. 1), and the other (PDF2) for the indicated value of the mass of the standard weight. Sources of uncertainty of the indicated value could come from lack of reproducibility of repeated measurements, instability (jitter) of the indicated value, and finite resolution of the indicator. The information in these two PDFs is used to make a statement about how well a ‘true value’ of the error of indication is believed to be known. This is illustrated in Fig. 3.
 
+Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y ‘true value’ of the error of indication. As for any measurand, a PDF can be constructed giving the probability density that a ‘true value of the error of indication’ (the measurand in this case) lies within an infinitesimal region around a particular possible ‘true value of the error of indication’. Such a PDF is illustrated in Fig. 3, along with the associated standard measurement uncertainty (uEI ). This PDF (PDF3) is obtained by combining (sometimes called convoluting) the two PDFs in Fig. 2 [10]. Note that uEI is the ‘measurement uncertainty’ of the ‘error of indication’, which explicitly demonstrates the interdependence of the concepts ‘measurement uncertainty’ and ‘error’ in a verification scenario. Most notably, when error is treated in this way as a quantity, it makes sense to talk about both its measured value and the measurement uncertainty associated with that measured value. When a measuring instrument is being verified, the ‘error of indication’ is a known ‘measured error’. When this measuring instrument is subsequently used to perform a measurement, the resulting ‘error’ is an unknown ‘measurement error’. This demonstrates the complexity of use of the term “error”.
+
 Note that the horizontal axis in Fig. 3 is now changed from that in Figs. 1 and 2, and is labeled “possible quantity values of error of indication.” The measured value of the error of indication is the same as is given in Fig. 2 and, as discussed earlier, is the best estimate of a Figure 3. Demonstration of “knowable” error for the same information as in Fig. 2, only plotted as a function of error (and not mass). The PDF3 here is a convolution of the two PDFs in Fig. 2. MPE+ denotes the positive maximum permissible error (of indication) according to some specification. probability density Error of Indication: Example for Weighing System (being Verified) mI m calibrated standard weight u , calibrated possible quantity values of error of indication (EI) MPE+ (PDF3) 0 standard measurement uncertainty (uEI) measured value of error of indication = weighing system (being verified) mI m calibrated - _ EI I, true E true value of error of indication (exists but unknowable in principle) true value of error of indication (exists but unknowable in principle) Error of Indication: Example for Weighing System (Being Verified)
 
 ![](../figures/fig-p017-01.png)
-
-Th eme : Ev o l v i n g Co n c e p ts i n M e t r o l o g y ‘true value’ of the error of indication. As for any measurand, a PDF can be constructed giving the probability density that a ‘true value of the error of indication’ (the measurand in this case) lies within an infinitesimal region around a particular possible ‘true value of the error of indication’. Such a PDF is illustrated in Fig. 3, along with the associated standard measurement uncertainty (uEI ). This PDF (PDF3) is obtained by combining (sometimes called convoluting) the two PDFs in Fig. 2 [10]. Note that uEI is the ‘measurement uncertainty’ of the ‘error of indication’, which explicitly demonstrates the interdependence of the concepts ‘measurement uncertainty’ and ‘error’ in a verification scenario. Most notably, when error is treated in this way as a quantity, it makes sense to talk about both its measured value and the measurement uncertainty associated with that measured value. When a measuring instrument is being verified, the ‘error of indication’ is a known ‘measured error’. When this measuring instrument is subsequently used to perform a measurement, the resulting ‘error’ is an unknown ‘measurement error’. This demonstrates the complexity of use of the term “error”.
 
 ### 2.2.2 Manufacture of machined parts
 

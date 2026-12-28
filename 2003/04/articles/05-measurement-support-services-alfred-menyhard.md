@@ -3,7 +3,9 @@ pubid: OIML Bulletin 2003-04-05
 issue: 2003/04
 seq: 5
 title: Measurement support services, Alfréd Menyhârd
-authors: []
+authors:
+- Alfréd Menyhárd
+- Mta-Mmsz Ltd
 lang: fr
 section: evolutions
 kind: article
@@ -62,7 +64,7 @@ The ISO family of Standards and other quality programs such as Total Quality Com
 
 Measurement standards and measuring equipment shall be calibrated, adjusted and used in an environment controlled to the extent necessary to ensure valid measurement results. Due consideration shall be given to temperature, rate of change of temperature, humidity, lighting, vibration, dust control, cleanliness, electromagnetic interference and other factors affecting the results of measurements. Where pertinent, these factors shall be continuously monitored and recorded and, when necessary, correcting compensations shall be applied to measurement results.
 
-It is evident that quality cannot be assured without strict control and accurate measurements. Well-planned quality management systems are needed which depend upon the background services of the country’s instrumentation infrastructure. Without an instrumentation METROLOGICAL INFRASTRUCTURES Measurement support services ALFRÉD MENYHÁRD MTA-MMSZ Ltd., Budapest, Hungary
+It is evident that quality cannot be assured without strict control and accurate measurements. Well-planned quality management systems are needed which depend upon the background services of the country’s instrumentation infrastructure. Without an instrumentation
 
 A recent example can be quoted: in the framework of the Southern African Developing Countries (SADC) Program on Standardization, Quality Assurance, Accreditation and Metrology (SADC SQAM), the Secretariat of SADC Co-operation in Measurement Traceability (SADCMET) is supporting the implementation of such projects which ensure the long-term viability of the joint vision of the SADC SQAM structures, namely the establishment of an internationally recognized conformity assessment infrastructure in the SADC region. A reliable infrastructure for maintaining and repairing the installed instrumentation base for testing and measurement is an indispensable element of this vision.
 
@@ -73,8 +75,6 @@ In order to achieve the general objectives of the quality systems, a module syst
 ### 2.1 Instrument and measuring technique
 
 investment consulting services In solving a measuring problem it is important to choose the proper measuring method and the appropriate instruments. Institutes and companies are forced to change their profile very often so they have to face new challenges from time to time. In the new fields they lack the suitable instrumentation and expertise to use the instruments. They can choose their new instruments from a wide selection and instrument suppliers are very aggressive in promoting their products, but it is very difficult to obtain unbiased, objective advice when purchasing instruments. The above problems create a steady demand for an effective consulting service. Such a service can be provided by a staff of experts specialized in different specific areas of measurement and instrumentation. Their personal expertise is extended by a comprehensive knowledge base, which consists of
-
-theoretical and practical expertise is also indispensable. At times companies cope with special measuring tasks which their own staff cannot solve. In these cases prompt technical help is needed from companies which can send experts having the necessary knowledge and practical experience to solve the given task. Sometimes in addition to the experts, special instrumentation is needed so the service provider offers a turnkey solution to the problem.
 
 several independent databases, catalogues and leaflet libraries, etc.
 
@@ -106,6 +106,8 @@ and trading The first step in establishing suitable inspection and testing facil
 
 Instruments and testers in themselves are usually not enough to solve special measuring tasks. Specialized
 
+theoretical and practical expertise is also indispensable. At times companies cope with special measuring tasks which their own staff cannot solve. In these cases prompt technical help is needed from companies which can send experts having the necessary knowledge and practical experience to solve the given task. Sometimes in addition to the experts, special instrumentation is needed so the service provider offers a turnkey solution to the problem.
+
 ### 2.8 Development and design of special
 
 purpose instruments Very often, special measuring demands cannot be met by means of general-purpose instruments currently available on the market. In these cases special purpose instruments or sensors with technical and construction specifications suited to the given task are required. This order of support services does not mean a general priority order. On any site the list of services and the priority order has to be identified according to local requirements. The elements may be set up in the most practical sequence as defined according to the said requirements. The support services enable a more efficient use of resources; each activity serves and helps to solve the instrumentation management problems.
@@ -114,11 +116,13 @@ However, it must be emphasized that their complex use within an organization suc
 
 ## 3 Local capabilities and the
 
+System Approach
+
 ### 3.1 General considerations
 
-sufficient repair and maintenance services with the result that many instruments are out of order. Further, all necessary support services (consultancy, measuring engineering, etc.) needed for the safe and reliable operation of the quality systems are lacking. The status of instrumentation in developing countries in general results in wastage of national resources, low efficiency and productivity of the instrumentation services. For that reason the establishment of local capability providing all necessary services for the quality control laboratories is an and widespread need. The optimal utilization of available precision measuring instruments can be achieved through the establishment of a local ISSC. The System Approach to this lack of services enables all services needed for the operation of precision and control instruments to be managed together. The ISSC provides some or all of the services which are needed for the safe operation of precision measuring instruments. The main advantage of the ISSC concept is that the modules which provide seemingly independent services are implemented within the same organization and under the same management and each complements the other.
+Efficient use of national instrumentation resources is necessary not only for the viable operation of the existing systems, but is also a prerequisite for technical, industrial and economic development. In developing countries, limited attention is paid to instrumentation both at the level of policy and strategy. A commonly recurring problem in those countries is the absence of takes a long time. Rental companies provide the instruments needed temporarily from their pool without delay. These instruments are checked and calibrated according to specifications and the customer only pays for the period during which the equipment is rented. Customers even can buy the rented instruments, either through leasing or direct payment.
 
-System Approach
+sufficient repair and maintenance services with the result that many instruments are out of order. Further, all necessary support services (consultancy, measuring engineering, etc.) needed for the safe and reliable operation of the quality systems are lacking. The status of instrumentation in developing countries in general results in wastage of national resources, low efficiency and productivity of the instrumentation services. For that reason the establishment of local capability providing all necessary services for the quality control laboratories is an and widespread need. The optimal utilization of available precision measuring instruments can be achieved through the establishment of a local ISSC. The System Approach to this lack of services enables all services needed for the operation of precision and control instruments to be managed together. The ISSC provides some or all of the services which are needed for the safe operation of precision measuring instruments. The main advantage of the ISSC concept is that the modules which provide seemingly independent services are implemented within the same organization and under the same management and each complements the other.
 
 This system - according to the United Nations Industrial Development Organization (UNIDO, Vienna, Austria) - appears to be unique in its organization and services, responding to any complex problems or inquiries for instrumentation services in developing countries.
 
@@ -160,6 +164,8 @@ According to this example, self-sufficiency was reached two years after the rele
 
 In Vietnam the ISSC was privatized two years after the implementation of the relevant UNIDO/UNDP project in 1991 and it is still working under market conditions. During the start of the implementation of the UNIDO project in Malawi, ISSC operation was commenced. The value of those precision measuring instruments repaired by the ISSC Unit during the first training was about USD 65 000 compared to a new value of approximately USD 200 000. This sum does not contain the added value, such as the value of the measurements carried out by the repaired measuring instruments and the effects of the measurements provided by the customers. New instruments would of course be more reliable and give results of higher accuracy (which is not needed in several cases) but the cost-saving is considerable. The cost of the basic tools could be partially covered by revenue of the Malawi Bureau of Standards (MBS) from the repair activity provided for external customers during the first training, which shows that the MBS ISSC Unit is on the way to becoming a self-sufficient organization [10].
 
+## 5 Step by step implementation
+
 Considering the modular structure [5] of the System Approach, it can be implemented step by step in developing countries and those in transition for more effective use of resources. According to a survey of the most important needs of different services (consultancy, repair and maintenance, etc.) the foundations of the first units of an ISSC should be established. The work can be started with four to eight persons.
 
 For instance in Hungary, the MTA-MMSZ began its activity by renting; in this way it was possible to save convertible currency, as it was emphasized, which could help the procurement. The renting activity needs its own service basis for the necessary repair and calibration work, and this was the basis of the After Sales Service module. There was always steady demand for the advisory service, too, since all responsible decision makers needed special expert information before making a decision. And it was a well-known fact that the success of a decision depends on the information analyzed before making it. To satisfy this requirement the Consultancy module was implemented. The demand for solving special measuring and checking tasks was present throughout the whole national economy, and so the Measuring Engineering module was established.
@@ -184,8 +190,6 @@ The work place (stores, spare parts, room for “dirty” jobs) and racking (to 
 
 Information channels must be built up. Direct communication (such as via the Internet and e-mail) is needed for acquiring catalogues, data sheets, and manufacturers’ brochures.
 
-## 5 Step by step implementation
-
 ### 6.3 Decreasing support from the outside
 
 The sustainability of such services enables the long-term operation of the local ISSC with less and less support from the outside. However, without outside support (financial and technical) the establishment of the local capabilities for providing the necessary services is not possible.
@@ -193,8 +197,6 @@ The sustainability of such services enables the long-term operation of the local
 ### 6.4 Regional aspects
 
 Those local ISSCs which operate in a sustainable way should work as the basis of the region in the implementation of the local units in the neighboring countries. K
-
-Efficient use of national instrumentation resources is necessary not only for the viable operation of the existing systems, but is also a prerequisite for technical, industrial and economic development. In developing countries, limited attention is paid to instrumentation both at the level of policy and strategy. A commonly recurring problem in those countries is the absence of takes a long time. Rental companies provide the instruments needed temporarily from their pool without delay. These instruments are checked and calibrated according to specifications and the customer only pays for the period during which the equipment is rented. Customers even can buy the rented instruments, either through leasing or direct payment.
 
 ## References
 

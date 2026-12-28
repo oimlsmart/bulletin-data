@@ -35,7 +35,7 @@ series_continuation: false
 
 Paul Dixon is currently on assignment at the BIML on a specific task of limited duration. His previous position was Head of Technical Services at Regulatory Delivery (formerly NMRO) in the UK.
 
-LIAISON ACTIVITIES ISO CASCO WG 44 5th meeting Revision of ISO/IEC 17025 20–23 September 2016 Geneva, Switzerland KAI STOLL-MALKE, PTB PAUL DIXON, BIML
+## LIAISON ACTIVITIES ISO CASCO WG 44 5th meeting Revision of ISO/IEC 17025 20–23 September 2016 Geneva, Switzerland
 
 ![](../figures/fig-p031-01.png)
 
@@ -46,6 +46,8 @@ OIML TC 3, which is responsible for metrological control; and OIML TC 4, which i
 ISO/IEC 17025 is referred to in OIML B 3 OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments and OIML B 10-1 Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations as a tool for Issuing Authorities and Issuing Participants respectively to demonstrate their competence. Reference to ISO/IEC 17025 is also made in OIML B 18 Framework for the OIML Certification System (OIML-CS) as the basis for testing laboratories to demonstrate their competence.
 
 OIML D 30 Guide for the application of ISO/IEC 17025 to the assessment of Testing Laboratories involved in legal metrology gives guidance for the application of ISO/IEC 17025 to the assessment of Testing Laboratories involved in legal metrology and will be affected by the revision of ISO/IEC 17025. One objective is to have the additional requirements of the current OIML D 30 included in the revision of ISO/IEC 17025. Meeting The ISO CASCO WG 44 held its fifth meeting in Geneva on 20–23 September 2016. The aim of the meeting was to discuss the comments received on the Second Committee Draft (CD2) that the WG 44 Drafting Group had been unable to resolve in order to prepare a draft for the Draft International Standard (DIS).
+
+The ISO CASCO WG 44 meeting was held in Geneva, Switzerland Dr.-Ing. Kai Stoll-Malke is Quality Manager, Physikalisch-Technische Bundesanstalt (PTB). He is the Head of the Section PSt 2 “Central Quality Management”.
 
 The OIML had submitted comments on the CD2 ISO/IEC 17025 which were a compilation of those received from members of the OIML mirror committee.
 
@@ -82,5 +84,3 @@ end of March 2017: close of DIS ballot and collation of comments for WG consider
 early July 2017: Tentative sixth WG 44 meeting to review the DIS comments and prepare the FDIS/publication;
 
 Autumn 2017: FDIS or publication of ISO/IEC 17025.
-
-The ISO CASCO WG 44 meeting was held in Geneva, Switzerland Dr.-Ing. Kai Stoll-Malke is Quality Manager, Physikalisch-Technische Bundesanstalt (PTB). He is the Head of the Section PSt 2 “Central Quality Management”.

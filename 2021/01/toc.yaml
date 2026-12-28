@@ -84,7 +84,8 @@ articles:
   pubid: OIML Bulletin 2021-01-07
   slug: report-on-the-rlmo-round-table-meeting
   title: Report on the RLMO Round Table meeting
-  authors: []
+  authors:
+  - Charles Ehrlich
   lang: en
   section: update
   kind: news
@@ -101,7 +102,9 @@ articles:
   pubid: OIML Bulletin 2021-01-08
   slug: prof-dr-manfred-kochsiek-celebrates-his-80th-birthday
   title: Prof. Dr. Manfred Kochsiek celebrates his 80th birthday!
-  authors: []
+  authors:
+  - Roman Schwartz
+  - Ciml President
   lang: en
   section: update
   kind: news

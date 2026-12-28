@@ -3,7 +3,10 @@ pubid: OIML Bulletin 2013-04-09
 issue: 2013/04
 seq: 9
 title: 'Meeting reports: TC 17/SC 1 and TC 17/SC 8'
-authors: []
+authors:
+- Diane Lee
+- Grahame Harvey
+- National Measurement Institute
 lang: en
 section: update
 kind: news
@@ -58,6 +61,6 @@ some types of protein measuring instruments that are available are very simple a
 
 in some countries, the use of instruments with ‘networking’ facilities in open networks such as the internet remains a relatively novel concept that should not be inhibited; and in a number of countries, either likelihood or consequence of fraud or misuse involving transmitted or stored data is low.
 
-Consequently, national responsible bodies will be able to specify security provisions at a reduced severity level if they deem it appropriate, including for instrument types that can be used in an open network. - TC/SC NEWS Meetings of TC 17/SC 1 and TC 17/SC 8 DIANE LEE, NIST (USA), TC 17/SC 1 Secretariat GRAHAME HARVEY, National Measurement Institute (Australia), TC 17/SC 8 Secretariat
+Consequently, national responsible bodies will be able to specify security provisions at a reduced severity level if they deem it appropriate, including for instrument types that can be used in an open network. - (Australia), TC 17/SC 8 Secretariat
 
 ![](../figures/fig-p031-01.png)
